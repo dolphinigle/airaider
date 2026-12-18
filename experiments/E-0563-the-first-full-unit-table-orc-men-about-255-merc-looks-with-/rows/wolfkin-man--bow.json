@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 showman flat on his back in a jail cell, shooting a footbow with his feet through the bars, recline or lie (table has 1); 2 bored armoured sellsword at a slow full draw of a greatbow on a fish-scaffold, draw or aim (2 in the table, the archer's natural beat, no other draw in this group); 3 silk-and-brocade heir kneeling at a duelling circle by lamplight, dripping scented fire-oil onto arrowheads, kneel or crouch (2); 4 grumbling porter sweeping a blade-limbed bow low through a rain-soaked spice lane, side swing (1); 5 put-upon tailor planted in a dawn grotto, the bow pinned under his arm, biting a thread off a quiver strap, power stance (1); 6 sworn retainer leaning on a snowy juniper, sealing a graft with the unstrung bow in his elbow, lean (2). The group has no repeated shape and avoids throw, walk and sit. With the scenery hidden, the six still read differently: a footbow on his back, a yawning greatbow draw, a dripping vial, a bladed low sweep, a thread in the teeth and a wax-sealed graft."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--bow-1",
+   "name": "Footbow Jailbreak Showman",
+   "twist": "a ruin-diving teller of tales who gets himself jailed in every town on purpose to collect prison stories, then breaks out with a footbow and takes a bow at the door",
+   "personality": "bold, sunny and theatrical; treats every danger as an act and every guard as an audience",
+   "archetypes": [
+    "thrill-seeker",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a lean black wolf muzzle with a cream underjaw, bright amber eyes, a nicked left ear, a swept crest of bleached-gold hair falling over one brow",
+   "bodyText": "bara furry build: glossy black fur, heavy pecs and sculpted abs, a cream chest and belly, thick arms and big hind legs",
+   "heightCm": 184,
+   "clothes": "a skintight sleeveless acrobat's suit of knitted wool in scarlet and black diamonds, hugging the pecs and abs and cut high at the hips, ending in footless stirrups; a gold-buckled belt slung low",
+   "clothingSubtype": "skintight acrobat knit",
+   "kit": "a long slim footbow of pale ash, a thigh quiver of thin flight arrows, a pouch with a battered chapbook and a charcoal stick",
+   "variant": "ash footbow",
+   "work": "Lore: pressing charcoal rubbings of scratched cell walls; scribbling the tales into his chapbook by candle",
+   "palette": [
+    [
+     "scarlet",
+     "#b3202a"
+    ],
+    [
+     "jet black",
+     "#161414"
+    ],
+    [
+     "pale gold",
+     "#e8c66a"
+    ]
+   ],
+   "pose": "Flat on his back on the floor, knees drawn up, both bare footpaws braced on the footbow's grip and pushing it skyward, both hands hauling the string to his chest, an arrow aimed between his feet, grin wide and fangs showing, one eye winking",
+   "shape": "recline or lie",
+   "setting": "At dusk, clear, in the cell: roomy stone holding cell, barred window, bare stone floor. A tipped straw cot, an iron-barred door half open.",
+   "faces": [
+    "calm and amused, gold crest over one eye, ears up, looking straight at the viewer",
+    "a huge fanged grin, ears perked, chin lifted like he's taking a bow",
+    "snarling, ears pinned back, lip curled off the fangs, amber eyes blazing at the viewer",
+    "eyes wide, ears flung out sideways, jaw dropped, gold crest flopped over his nose"
+   ],
+   "settingLong": "At dusk, clear, in The cell: a roomy stone holding cell, with a barred window casting a strip of light across the floor. A tipped straw cot, an overturned tin bowl, the iron-barred door ahead of him half open. The window's strip of amber dusk light falls across his chest and the scarlet knit, gold on the black fur."
+  },
+  {
+   "id": "wolfkin-man--bow-2",
+   "name": "Gloom-Netstead Greatbow Sellsword",
+   "twist": "a sellsword who charges by the arrow, looses exactly what he is paid for and not one more, and spends the rest of the fight looking bored enough to frighten anyone",
+   "personality": "cold, dry and lazy; does the bare minimum and lets his size and stare finish every argument",
+   "archetypes": [
+    "heartless sellsword",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a broad slate-grey wolf muzzle with a silver underjaw, heavy-lidded pale blue eyes, a scar across the bridge, shaggy dark rust-red hair tied back in a loose knot",
+   "bodyText": "bara furry build: slate-grey fur, huge shoulders and arms, sculpted abs, a pale silver chest",
+   "heightCm": 194,
+   "clothes": "a blackened steel lamellar cuirass laced with rust-red cord over bare furred arms, one heavy left pauldron, a steel draw bracer; fitted dark wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; steel shin greaves over soft boots",
+   "clothingSubtype": "lamellar cuirass on bare arms",
+   "kit": "a near man-high greatbow of black ash with iron-capped nocks, a hip bag of heavy bodkin arrows, a fat coin pouch",
+   "variant": "iron-nocked ash greatbow",
+   "work": "Intimidation: looming over a debtor across a camp table; dropping one heavy fist flat beside the man's cup",
+   "palette": [
+    [
+     "blackened steel",
+     "#2b2f33"
+    ],
+    [
+     "rust cord",
+     "#9c4a26"
+    ],
+    [
+     "bone white",
+     "#e6dfcc"
+    ]
+   ],
+   "pose": "Standing square and loose, weight on his back leg, left arm locked on the greatbow, right hand drawing the string to his ear, eyes half-lidded and bored, a grass stem in his teeth, ears lazily drooped",
+   "shape": "draw or aim",
+   "setting": "At morning, under grey gloom, in the gray netstead: retired fish-drying scaffold, wool net shades, tarred scaffolds, fur strip weather marks. A tarred plank underfoot.",
+   "faces": [
+    "bored, eyes half-lidded, ears slack, grass stem in his teeth, looking at the viewer",
+    "a slow lopsided smirk with one fang showing, eyes still lazy",
+    "eyes cold and fully open, muzzle wrinkled, ears forward, a low warning stare at the viewer",
+    "both ears shot up, eyes wide, the grass stem dropping from his open jaw"
+   ],
+   "settingLong": "At morning, under a grey gloom, in The gray netstead: a jarldom logging and net village folds around an old fish-drying scaffold; wool net shades, tarred scaffolds, fur strip weather marks. He stands on a tarred scaffold plank, drying racks and nets behind him. The flat grey light glints dully along the lamellar plates and silvers his fur."
+  },
+  {
+   "id": "wolfkin-man--bow-3",
+   "name": "Fog-Lamp Perfumed-Arrow Heir",
+   "twist": "a pampered heir who brews scented fire-oil for his arrows and leaves every lover one perfumed arrow on the pillow before he slips away",
+   "personality": "smooth, vain and spoiled; has never once heard no, and charms his way out of every bill",
+   "archetypes": [
+    "casanova",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a fine silver-white wolf muzzle with a snowy underjaw, violet eyes, a gold ring in one ear, slicked jet-black hair with one lock over the brow",
+   "bodyText": "hunk furry build: silver-white fur, broad shoulders, a defined chest and abs, a snowy chest, a narrow waist",
+   "heightCm": 193,
+   "clothes": "an unbuttoned sleeveless plum brocade waistcoat with gold frogging, nothing beneath, bare chest and abs showing; low-slung fitted ivory silk trousers with a gold-tasselled sash at the hip; gold arm cuffs; soft plum slippers",
+   "clothingSubtype": "open brocade dandy",
+   "kit": "a gilded rosewood recurve, a sheaf of arrows wrapped in plum silk, a cut-glass vial of amber oil",
+   "variant": "gilded rosewood recurve",
+   "work": "Alchemy: swirling a glass flask over a lamp; dipping arrowheads into fragrant oil one by one",
+   "palette": [
+    [
+     "deep plum",
+     "#4e1f4a"
+    ],
+    [
+     "burnished gold",
+     "#d4a537"
+    ],
+    [
+     "ivory silk",
+     "#f2ead8"
+    ]
+   ],
+   "pose": "Down on one knee, the other foot planted, left hand fanning four arrowheads over a basin, right hand tipping the cut-glass vial so amber oil drips onto them, the recurve propped against his thigh, looking up with a lazy, knowing smile",
+   "shape": "kneel or crouch",
+   "setting": "At night, in fog, in the duelling cloister: green-stone cloister, chalked duelling circle, twisted twin columns, racks of thin rapiers, orange trees. A surgeon's basin on the flagstones.",
+   "faces": [
+    "composed and charming, one brow lifted, violet eyes on the viewer",
+    "a confident wolfish grin, ears tilted, gold earring catching light",
+    "muzzle wrinkled in disdain, ears flat, a cold glare at the viewer",
+    "eyes wide, ears up, jaw dropped, his slicked lock fallen over one eye"
+   ],
+   "settingLong": "At night by lamp and fire, in fog, in The duelling cloister: square green-stone cloister around a chalked duelling circle, twisted twin columns, racks of thin rapiers, a surgeon's basin, sword cuts in the pillars, orange trees. The basin sits on the flagstones at the circle's edge beside a brass lamp. Warm lamplight gilds his white fur and the brocade through the fog."
+  },
+  {
+   "id": "wolfkin-man--bow-4",
+   "name": "Rain-Bazaar Blade-Bow Grumbler",
+   "twist": "an ex-porter who complains about every errand and every greenhorn in camp, then fights like a cornered bear for any one of them",
+   "personality": "sour, grumbling and never pleased; quietly steady and protective of the young ones",
+   "archetypes": [
+    "sourpuss",
+    "daddy"
+   ],
+   "changed": "",
+   "face": "a heavy dark-brown wolf muzzle with an orange-tan underjaw, deep-set amber eyes under a permanent scowl, a torn right ear, cropped indigo-dyed hair",
+   "bodyText": "musclegut furry build: dark-brown fur, massive arms and shoulders, a big round belly, an orange-tan chest and belly",
+   "heightCm": 188,
+   "clothes": "a short rust-red cotton wrap kilt knotted at one hip, bare chest and belly, a crossed quiver harness over the shoulders, cloth wraps on forearms and shins",
+   "clothingSubtype": "porter's wrap and harness",
+   "kit": "a dark horn bow whose limbs end in hooked steel blades, a harness quiver, a cloth pouch of dried figs",
+   "variant": "steel-horned blade bow",
+   "work": "Athletics: hauling grain sacks up a stair two at a time; running recruits through sprint drills",
+   "palette": [
+    [
+     "saffron",
+     "#e0a326"
+    ],
+    [
+     "indigo",
+     "#2c3a7a"
+    ],
+    [
+     "brick rust",
+     "#a5452a"
+    ]
+   ],
+   "pose": "Low and wide, hips twisted, the blade bow swung level in both fists at shin height, the hooked limb slicing through a brass spice bowl that bursts red, rain dripping from his ears, scowling hard",
+   "shape": "side swing",
+   "setting": "At noon, in rain, in the spice bazaar: vaulted market lane, dripping patterned carpets, cones of colored spice, hanging dried peppers. A brass bowl of red spice, shin-high.",
+   "faces": [
+    "a deep sour scowl, ears half back, looking at the viewer",
+    "a rare gruff grin, one fang out, eyes crinkled",
+    "a full snarl, ears pinned, fangs bared at the viewer",
+    "ears straight up, eyes huge, muzzle open as a fig drops from his mouth"
+   ],
+   "settingLong": "At noon, in rain, in The spice bazaar: vaulted market lane under patterned carpets, cones of red, yellow and green spice in brass bowls, hanging dried peppers, hand scales, shafts of dusty light. Rain drips through gaps in the carpets onto wet flagstones. Shafts of pale noon light catch the red spice cloud and the steel blade, warming his dark fur."
+  },
+  {
+   "id": "wolfkin-man--bow-5",
+   "name": "Grotto-Dawn Thread-Biting Tailor",
+   "twist": "the company tailor who mends everyone's kit for free because he cannot say no, and has sworn to outshoot the quartermaster's son before the year is out",
+   "personality": "agreeable and put-upon on the surface, burning and competitive underneath",
+   "archetypes": [
+    "rival",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a round sandy-fawn wolf muzzle with a buttercream underjaw, earnest brown eyes, a pincered brow, shaggy dark chestnut hair over his ears",
+   "bodyText": "musclegut furry build: sandy-fawn fur, thick arms, a big round belly, a pale buttercream chest and belly",
+   "heightCm": 184,
+   "clothes": "a plain undyed linen shirt buttoned to the collar, sleeves rolled to the elbow, tucked into high-waisted moss-green fitted wool breeches held by brown braces, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; grey wool stockings, turned-down boots, a pincushion cuff on his left wrist",
+   "clothingSubtype": "plain tailor's shirt and braces",
+   "kit": "a short bow with a grip wrapped in waxed linen, a quiver with a torn strap, a needle and waxed thread, a pincushion cuff",
+   "variant": "linen-wrapped short bow",
+   "work": "Tailoring: pushing a needle through stiff quiver hide; biting off thread and smoothing the seam with his thumb",
+   "palette": [
+    [
+     "moss green",
+     "#5d6b3a"
+    ],
+    [
+     "oat linen",
+     "#d9cba6"
+    ],
+    [
+     "chestnut",
+     "#6b3a21"
+    ]
+   ],
+   "pose": "Planted feet apart, the short bow grounded upright and pinned under his left arm, left hand holding the quiver's torn strap up, right hand pulling the waxed thread taut with its end clamped in his fangs, brows knotted, glaring at the seam",
+   "shape": "power stance",
+   "setting": "At dawn, dusty, in the holy grotto: carved totem poles, an underground spring, glowing wisps, small offerings, hanging antlers.",
+   "faces": [
+    "mild and worn, brows slightly knotted, looking at the viewer",
+    "a proud toothy grin, ears up, chin raised as if he just won",
+    "teeth clenched on a thread, ears back, a stubborn furious glare",
+    "eyes wide, ears splayed, thread dropping from his open mouth"
+   ],
+   "settingLong": "At dawn, dusty, in The holy grotto: carved totems and an underground spring; glowing wisps, totem poles, offerings, antlers in the trees. Behind him a totem pole and a spring pool ringed with small offerings. Pale dawn light falls in a dusty shaft onto his shoulders, and blue wisp-glow edges his fawn fur."
+  },
+  {
+   "id": "wolfkin-man--bow-6",
+   "name": "Snow-Garden Graft Retainer",
+   "twist": "the sworn retainer of an exiled old duchess, who builds his own laminated bows from her garden juniper and politely corrects everyone's grafting",
+   "personality": "solemn, dutiful and certain he is right, usually is, and keeps his honour even with his lady",
+   "archetypes": [
+    "loyal retainer",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a narrow cinnamon-red wolf muzzle with a cream-white underjaw, keen green eyes, a black nose with a small scar, ash-blond hair tied back in a short queue",
+   "bodyText": "hunk furry build: cinnamon-red fur, broad shoulders, a firm chest and narrow hips, a cream-white chest",
+   "heightCm": 183,
+   "clothes": "a fitted deep teal quilted wool doublet buttoned to the throat and snug to the chest, a silver juniper-sprig badge on the breast, close-fitting grey knit hose, tall soft boots, fingerless grey gloves",
+   "clothingSubtype": "fitted retainer's quilted doublet",
+   "kit": "an unstrung laminated juniper composite bow, a grafting knife, a cake of red sealing wax, a bundle of scions in waxed cloth",
+   "variant": "laminated juniper composite",
+   "work": "Nature: splicing a scion into a cut stock; binding the graft with twine and sealing it with wax",
+   "palette": [
+    [
+     "deep teal",
+     "#1f5a5e"
+    ],
+    [
+     "frost silver",
+     "#b8bfc4"
+    ],
+    [
+     "rosehip red",
+     "#b23a2e"
+    ]
+   ],
+   "pose": "Leaning one shoulder on a gnarled juniper trunk, ankles crossed, the unstrung bow propped in the crook of his right elbow, left hand cupping a fresh twine-bound graft, right thumb pressing red wax over it, snow on his ears, a faint satisfied smile",
+   "shape": "lean",
+   "setting": "At afternoon, in falling snow, in the juniper cliff-garden: terraced evergreen graft garden, sheer red ridge, bent juniper hedges, plaited twig tracers. A gnarled juniper trunk.",
+   "faces": [
+    "composed and attentive, ears forward, green eyes on the viewer",
+    "a quiet confident smile with a hint of fang, eyes bright",
+    "jaw set, ears back, a stern disapproving glare at the viewer",
+    "ears flung up, eyes wide, snow sliding off his head, muzzle agape"
+   ],
+   "settingLong": "At afternoon, in falling snow, in The juniper cliff-garden: a terraced evergreen graft garden across a sheer red ridge; bent juniper hedges, rosehip staple bands, plaited twig tracers. Snow settles on the hedges and the red rock behind him. Soft white afternoon light through the snow cools the teal doublet and brightens his cinnamon fur."
+  }
+ ],
+ "tokens": 12513,
+ "secs": 125
+}

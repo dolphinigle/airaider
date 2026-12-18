@@ -334,7 +334,7 @@ def write():
 
 # ---- check: section 9's count targets at every level, and the word rules of sections 3 to 5 (code; the readers see the rest) ----
 YOUTH = re.compile(r"\b(loli\w*|shota\w*|child(?!hood home)\w*|kids?(?![ -](gloves?|skin|goat|leather|boots?))|teen\w*|schoolgirl\w*|schoolboy\w*|little (girl|boy)|underage|minor|petite)\b", re.I)  # pt 1731: only what reads as a child, and petite
-MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans|bodysuit\w*|catsuit\w*|leggings|gunmetal|tiled|chrome|neon|steel table)\b", re.I)  # pt 1736: everything reads as a fantasy RPG
+MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans|bodysuit\w*|catsuit\w*|leggings|gunmetal|tiled(?![ -]roofs?)|chrome|neon|steel table)\b", re.I)  # pt 1736: everything reads as a fantasy RPG
 FRONT = re.compile(r"\b(tabard|apron|sash end|front flap|long tunic|knee coat|robe|hakama|kimono|skirt)\b", re.I)
 SHOULDER = re.compile(r"\b(slung|resting|rests|propped|balanced|carried|carries|hoisted|laid|lies|braced) (back )?(over|on|across) (his|her|one|the|a) (broad |left |right |bare )?shoulders?\b|\bshouldered\b", re.I)
 BULGE = 'bulges, hiding a large genital'
@@ -474,11 +474,13 @@ def subject(g, l):
     if f == 'ears': return f"A {r} {gen}, human-skinned, with {ANIMAL[r]} ears and a tail"
     if f == 'horns': return f"A {r} {gen}, human-skinned, with horns, a few scales and a dragon tail"
     return f"An {r} {gen}" if r[0] in 'aeiou' else f"A {r} {gen}"
+HOUR_FIX = re.compile(r'\bAt (morning|afternoon|evening)\b')
+def hour_fix(s): return HOUR_FIX.sub(lambda m: f'In the {m.group(1)}', s)
 def render_one(gid, u, D):
     g = D['groups'][gid]; l = [x for x in g['looks'] if x['id'] == u['id']][0]
     res = f"Restraints: {u['restraint']}." if g['kind'] == 'thrall' and u.get('restraint', 'none').strip().lower() not in ('none', 'none.', '') else None
     sub = f"{subject(g, l)}: {u['face']}; {u['bodyText']}." + (' ' + SCALES if l.get('fur') == 'scales' else '')
-    p = prompt({'out': u['clothes'], 'res': res, 'kit': u['kit'], 'sub': sub, 'pose': u['pose'].rstrip('.'), 'view': '', 'f': u['faces'], 'set': u['setting']})
+    p = prompt({'out': u['clothes'], 'res': res, 'kit': u['kit'], 'sub': sub, 'pose': u['pose'].rstrip('.'), 'view': '', 'f': u['faces'], 'set': hour_fix(u['setting'])})
     if l.get('fur') in ('furry', 'scales'): p = p.replace('Use: a full-body anime game splash', 'Use: a full-body anime game splash, kemono', 1)
     os.makedirs(HERE + '/prompts', exist_ok=True); open(f"{HERE}/prompts/{u['id']}.txt", 'w').write(p + '\n'); return p
 def sample(n=10, seed=10):

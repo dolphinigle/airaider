@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 Mead-Horn Oak-Shield Runner, a tipsy penitent who blocks a blow with a living-oak buckler, mead horn in her other hand [brace or block]; 2 Harbour-Chain Rose Herald, a fae knight-herald planted on a frosty chain link, her estoc point grounded, tucking a flower into her braid [power stance]; 3 Moth-Spy Rope-Walk Queen, a smug wild raider sprawled on hemp coils with moths on her fingers [recline or lie]; 4 Lily-Lake Iron-Nail Name-Keeper, crouched on a lily pad by lantern, tapping cold-iron nails around a bargain [kneel or crouch]; 5 Snow-Camp Elf-Dart Sergeant, a sneering drill sergeant firing a glowing dart from a blowpipe [draw or aim]; 6 Clock-Tower Thorn-Brush Painter, a snobbish painter sweeping a brush that unfurls painted briar [cast or channel]. All six shapes differ. I avoided the table's six-count shapes (lean, walk, sit, turn) and used brace, the lowest at 4. With the scenery hidden, the six stories still differ: a drunk athlete's penance, a beauty-zealot herald, a deluded moth-spy, a paranoid pious scribe, a bullying pickpocket sergeant and a sneering artist-duellist."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--fae-1",
+   "name": "Mead-Horn Oak-Shield Runner",
+   "twist": "a footrace champion who once beat a fairy king by cheating, drinks every night to the shame of it, and now runs the poor's messages for free behind the living-oak buckler he cursed her to carry",
+   "personality": "merry, rumpled and rarely sober, laughs off every insult, then goes quiet and pays a beggar's debt when she thinks no one sees",
+   "archetypes": [
+    "drunkard",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a broad sage-green orc face, short lower tusks with one chipped, a wide flushed-cheeked grin, heavy-lidded amber eyes, a crooked once-broken nose, messy chestnut hair tied up in a falling knot",
+   "bodyText": "a curvy orc build, sage-green skin, full hips and bust, strong runner's thighs and calves, a soft waist, sun-browned forearms",
+   "heightCm": 183,
+   "clothes": "a knee-length undyed oatmeal felt tunic, thick and plain, belted at the waist with a moss-green sash, sleeves rolled to the elbow; snug moss-green wool trousers wrapped from ankle to knee with amber cloth bands; soft amber-dyed runner's boots",
+   "clothingSubtype": "plain runner's felt",
+   "kit": "a round living-oak buckler with green leaves still growing from its rim and a moss boss; a cow-horn of mead on a cord",
+   "variant": "living-oak buckler",
+   "work": "Athletics: sprinting a message pouch across camp, vaulting a cart tongue mid-stride",
+   "palette": [
+    [
+     "moss green",
+     "#4f6b2e"
+    ],
+    [
+     "honey amber",
+     "#d49a2a"
+    ],
+    [
+     "oatmeal felt",
+     "#d8c9a8"
+    ]
+   ],
+   "pose": "Braced behind the living-oak buckler, her left forearm driving it up into a blow, green foxfire flaring from its moss boss; her right fist holds the mead horn back out of harm, her weight sunk on the bent front knee, tusks bared in a tipsy grin.",
+   "shape": "brace or block",
+   "setting": "At noon, in clear weather, in the felt tent court: a huge round white felt tent, orange lattice frame, layered red rugs, horsehair standards. A knocked-over brass cup.",
+   "faces": [
+    "neutral, a lazy half-lidded look at the viewer, cheeks faintly flushed",
+    "a big sloppy confident grin, chipped tusk showing",
+    "a sudden sober glare, brows down, jaw set",
+    "shocked, eyes wide, cheeks flaming, hiccuping mid-gasp"
+   ],
+   "settingLong": "At noon, in clear weather, in the felt tent court: a huge round white felt tent, orange lattice frame, a smoke ring of sky overhead, layered red rugs, horsehair standards, a silver milk-tree fountain. A knocked-over brass cup lies on the rugs at her feet. Hard noon light drops through the smoke ring straight onto her, and warm red light bounces up from the rugs."
+  },
+  {
+   "id": "orc-woman--fae-2",
+   "name": "Harbour-Chain Rose Herald",
+   "twist": "a sworn knight-herald of the Summer Court who holds ugliness to be the only true sin, and stares down smugglers on the quay until they confess it",
+   "personality": "fierce, theatrical and devout to beauty, delivering every threat as a recited verse and every verdict on someone's shoes as a holy judgement",
+   "archetypes": [
+    "crusader",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "a fine-boned jade-green orc face, small neat tusks, high sharp cheekbones, long-lashed grey eyes, a thin haughty mouth, a long silver-blonde braid over one shoulder",
+   "bodyText": "a slender orc build, jade-green skin, long narrow limbs, a straight proud back, lean shoulders",
+   "heightCm": 173,
+   "clothes": "a high-collared fitted doublet of silver-white wool buttoned to the throat, a rose silk sash across the chest from shoulder to hip, a short white shoulder cape, deep teal fitted breeches tucked into tall white riding boots, white gloves",
+   "clothingSubtype": "fae herald's livery",
+   "kit": "a slim silver estoc with a hilt guard of wound silver briar; a small rose-glass herald's badge",
+   "variant": "silver-briar estoc",
+   "work": "Intimidation: looming over a smuggler's crate until he steps back, slapping a glove down across a bribe on a table",
+   "palette": [
+    [
+     "herald white",
+     "#e8e6e0"
+    ],
+    [
+     "thrift rose",
+     "#c4566e"
+    ],
+    [
+     "harbour teal",
+     "#1f5a5c"
+    ]
+   ],
+   "pose": "Standing planted on a weed-draped chain link, feet wide, her left palm resting on the estoc's pommel with its point grounded on the iron, her right hand tucking a pink sea-thrift bloom into her braid, chin high, looking down her nose.",
+   "shape": "power stance",
+   "setting": "At dawn, in cold clear air, in the harbour chain: a colossal rusty chain, links draped in weed, two squat towers, red-sailed galleys, a bronze sea-god.",
+   "faces": [
+    "neutral, cool appraising look down the nose at the viewer",
+    "a gracious confident smile, one brow lifted",
+    "a cold furious glare, lips thin, nostrils flared",
+    "flustered, mouth open, a hand flown to her collar, cheeks pink"
+   ],
+   "settingLong": "At dawn, in cold clear air, in the harbour chain: a crescent harbour closed by a colossal rusty chain between two squat towers, links draped in weed, red-sailed galleys, a bronze sea-god, stacked amphorae. Frost glitters on the iron links under her boots. Pale rose dawn light rims her from the open sea, with cold blue tower shadow across her white doublet."
+  },
+  {
+   "id": "orc-woman--fae-3",
+   "name": "Moth-Spy Rope-Walk Queen",
+   "twist": "a wild hill-raider who swears the dusk moths are her fae spies, and lies in the hemp coils every evening taking their reports, certain she knows every secret in the company and nearly always wrong",
+   "personality": "loud, untamed and grinning, smugly sure she is the cleverest creature in any room, and ready to brawl anyone who laughs at her moths",
+   "archetypes": [
+    "wild barbarian",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a round olive-green orc face, big upturned tusks, a wide smug smirk, half-lidded violet eyes, a ring through one brow, a wild mane of black curls threaded with moth-wing feathers",
+   "bodyText": "a voluptuous orc build, olive-green skin, a heavy bust, wide hips, a soft bare belly, thick thighs, painted lilac swirls on her arms",
+   "heightCm": 168,
+   "clothes": "a lilac-dyed linen wrap top knotted under the bust over a bone-stiffened band, a bare midriff, a short soot-black hide skirt over fitted black linen shorts, a sheer lilac gauze shawl patterned like moth wings slipping off her shoulders, bone bangles, barefoot",
+   "clothingSubtype": "skimpy raider with moth-wing shawl",
+   "kit": "a curved sickle with a pale moth-bone blade; a cord of dried puffball spore gourds at the hip",
+   "variant": "moth-bone sickle",
+   "work": "Nature: shaking puffballs loose from a rotten log, combing moth eggs off bark into a pouch",
+   "palette": [
+    [
+     "dusky lilac",
+     "#8c6fa8"
+    ],
+    [
+     "moth bone",
+     "#e9dfc6"
+    ],
+    [
+     "soot black",
+     "#2a2626"
+    ]
+   ],
+   "pose": "Sprawled on her back across a coil of hemp rope, one knee cocked, the moth-bone sickle lying idle on her belly under her left hand, her right hand raised with three pale moths resting on her fingers, wearing a smug half-lidded smirk.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in rain, in the rope walk: a long, narrow timber shed, pale hemp strands stretched its whole length, toothed hooks, tar kettles, thick coils of hemp rope.",
+   "faces": [
+    "neutral, a lazy knowing look at the viewer",
+    "a wide smug grin, tusks out, one brow up",
+    "a snarling glare, tusks bared, curls bristling",
+    "shocked, eyes huge, mouth agape, a moth landed on her nose"
+   ],
+   "settingLong": "At dusk, in rain, in the rope walk: an endlessly long, narrow timber shed vanishing to a point, pale hemp strands stretched its whole length, toothed hooks, twisting cranks, tar kettles, coils like sleeping snakes. Rain streaks the open far door. A tar kettle's low fire lights her skin orange from one side against the grey dusk behind."
+  },
+  {
+   "id": "orc-woman--fae-4",
+   "name": "Lily-Lake Iron-Nail Name-Keeper",
+   "twist": "a gentle fae-lore keeper who records the true names fairies trade, believes every one of them is lying to her, and nails each written bargain shut with cold iron and a prayer",
+   "personality": "serene and kind in voice, with nervous eyes that check every shadow twice, and a sly earthy joke for anyone who stays to help",
+   "archetypes": [
+    "paranoid",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a soft moss-green orc face, small rounded tusks, wide watchful hazel eyes, a gentle full mouth, a dusting of darker green freckles, long straight auburn hair under a pale gold cloth band",
+   "bodyText": "a curvy orc build, moss-green skin, a full bust and round hips, a soft waist, strong calm hands",
+   "heightCm": 177,
+   "clothes": "a skintight midnight-blue knit wool suit of hose and bodice in one, the bodice laced up the front with pale gold cord and stiffened under the bust, sleeves to the wrist, pale gold knit cuffs and ankle wraps, a cord of iron nails slung at the hip",
+   "clothingSubtype": "skintight lore-keeper's knit",
+   "kit": "a bundle of cold-iron ward nails, a small bone hammer, a horn of salt, a bark-bound book of true names, a horn lantern",
+   "variant": "cold-iron ward nails",
+   "work": "Lore: pressing an iron nail into a fairy ring's edge, reading a true name aloud by lantern",
+   "palette": [
+    [
+     "lantern gold",
+     "#e6c96a"
+    ],
+    [
+     "midnight blue",
+     "#1c2547"
+    ],
+    [
+     "lily pink",
+     "#e7a0b8"
+    ]
+   ],
+   "pose": "Crouched on one knee on a giant lily pad, her left hand pressing a cold-iron nail into the pad's rim and her right lifting the bone hammer mid-tap, the bark book open across her thigh, lips parted in prayer, her eyes darting sideways in suspicion.",
+   "shape": "kneel or crouch",
+   "setting": "At night, in thin fog, in the lily lake: huge lilies on a still lake, giant blooms, vines, thorn walls. A horn lantern on her giant lily pad.",
+   "faces": [
+    "neutral, calm but watchful eyes on the viewer",
+    "a warm confident smile, eyes crinkled",
+    "a hard suspicious frown, brows knit, lips pressed thin",
+    "startled, eyes wide, shoulders jumped up, a nervous flustered laugh"
+   ],
+   "settingLong": "At night by lantern, in thin fog, in the lily lake: huge lilies on a still lake; vines, giant blooms, spore clouds, thorn walls. A horn lantern stands on the pad beside her, a ring of iron nails half finished around the rim. The lantern's warm gold lights her from below, with the fog glowing pale blue-green behind her."
+  },
+  {
+   "id": "orc-woman--fae-5",
+   "name": "Snow-Camp Elf-Dart Sergeant",
+   "twist": "a raider drill sergeant who calls every soldier a maggot to their face, inspects their boots every morning, and picks their pockets clean while she does it",
+   "personality": "rude, exacting and spiteful, always first with the nastiest word, and harder on herself than on anyone she drills",
+   "archetypes": [
+    "jerk",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a square grey-green orc face, long straight tusks, a permanent sneer, narrow cold blue eyes, a scar through the upper lip, black hair shaved at the sides and braided tight down the back",
+   "bodyText": "a voluptuous orc build, grey-green skin, a heavy bust and wide hips, thick strong arms, a sturdy waist, broad shoulders",
+   "heightCm": 180,
+   "clothes": "a fitted crimson cavalry-cut doublet buttoned to the collar with black frogging across the bust, a short charcoal half-cape trimmed with grey fur on one shoulder, a wide black belt, fitted charcoal wool breeches, tall polished black boots",
+   "clothingSubtype": "fitted cavalry military",
+   "kit": "a long black-elder blowpipe; a quiver of green-glowing thorn darts at the hip; lockpicks tucked in one boot",
+   "variant": "black-elder blowpipe",
+   "work": "Roguery: lifting a purse during a boot inspection, picking a strongbox lock with two picks",
+   "palette": [
+    [
+     "regiment crimson",
+     "#9e1b22"
+    ],
+    [
+     "charcoal wool",
+     "#33363b"
+    ],
+    [
+     "frost blue",
+     "#a9c8dd"
+    ]
+   ],
+   "pose": "Aiming the long black-elder blowpipe level at her lips, both hands along the tube, cheeks puffed, a green-glowing thorn dart just leaving the muzzle, her weight on the back foot and one eye narrowed in contempt.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in snowfall, in the war camp in the woods: a spiked palisade between the trunks, hide tents, skull totems, torn red banners.",
+   "faces": [
+    "neutral, a flat contemptuous stare at the viewer",
+    "a nasty confident grin, tusks gleaming",
+    "a furious barking scowl, mouth wide, brows slammed down",
+    "shocked, mouth hanging open, flustered, a dart stuck in her own cape"
+   ],
+   "settingLong": "In the afternoon, in snowfall, in the war camp in the woods: a spiked palisade between the trunks, hide tents, skull totems, spiked logs, torn red banners. Snow lies on the tent ridges and the spikes. Flat white afternoon light falls through the falling snow onto her crimson coat, and the dart's green glow lights her cheek."
+  },
+  {
+   "id": "orc-woman--fae-6",
+   "name": "Clock-Tower Thorn-Brush Painter",
+   "twist": "a fallen fae-court painter who swore on her name never to paint a lie, sneers at every patron as a peasant, and fights by painting thorns into the air",
+   "personality": "icily proud and dismissive of everyone, yet bound to her oath to the letter, even when it costs her a fortune or a friend",
+   "archetypes": [
+    "honor-bound",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a long elegant pale-green orc face, slim polished tusks capped in gilt, sharp arched brows, heavy-lidded emerald eyes, a beauty mark under one eye, glossy black hair piled high with gilt pins",
+   "bodyText": "a slender orc build, pale celadon-green skin, a long neck, bare narrow shoulders, long legs, fine long-fingered hands",
+   "heightCm": 186,
+   "clothes": "an emerald silk gown with a deep plunging boned bodice, bare shoulders, sheer black sleeves threaded with gilt, a thigh-high slit over fitted black silk shorts, a gilt-chain belt, gilt slippers",
+   "clothingSubtype": "revealing court gown",
+   "kit": "a long silver glamour brush; a shell palette of glowing emerald and gold pigment",
+   "variant": "silver glamour brush",
+   "work": "Artistry: grinding pigment in a stone mortar, laying gilt onto a company banner",
+   "palette": [
+    [
+     "court emerald",
+     "#1e7a4c"
+    ],
+    [
+     "gilt",
+     "#c9a227"
+    ],
+    [
+     "ink black",
+     "#111111"
+    ]
+   ],
+   "pose": "Sweeping the long silver brush in a wide arc at chest height with her right hand, a trail of emerald pigment unfurling into thorned briar that lashes ahead, the shell palette held in her left hand, her chin raised in cold disdain.",
+   "shape": "cast or channel",
+   "setting": "In the morning, in cold clear air, in the clock works: a stone clock tower, a long brass pendulum, the back of a round white dial, a thin ladder.",
+   "faces": [
+    "neutral, a cool bored look down at the viewer",
+    "a superior confident smile, chin tilted",
+    "a cold enraged glare, lips curled, nostrils flared",
+    "flustered, mouth open in outrage, cheeks flushed, a pin falling from her hair"
+   ],
+   "settingLong": "In the morning, in cold clear air, inside the clock works: brass gears wider than carts, a long swinging pendulum, the back of a round white dial, a thin ladder. Frost rims the gear teeth. Pale morning light shines through the white dial behind her, outlining her in soft white, and the brass throws gold glints onto her silk."
+  }
+ ],
+ "tokens": 11378,
+ "secs": 114
+}

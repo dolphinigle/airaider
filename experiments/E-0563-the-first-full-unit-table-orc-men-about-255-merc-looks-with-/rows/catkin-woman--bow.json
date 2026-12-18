@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 sellsword leaping between overhanging bridge houses mid-draw in the storm [leap]; 2 loud smith alone at dawn, leaning on the mask post with a mug, the steel bow hung idle [lean]; 3 barefoot cook sweeping a bone sickle low through thorny lilac grass [side swing]; 4 drowsy forager draped belly-down over buried jar lids, hand still on her bow [recline or lie]; 5 gilded heiress bracing her buckler-arm against a swinging chain [brace or block]; 6 raider on the bellows rim, warbow raised overhead like a club [overhead]. The six shapes differ, and none is the table's crowded sit; overhead (1 so far) is well under its cap. With the scenery hidden: a leap, a lonely lean, a harvest sweep, a nap, a shield block, a club swing."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--bow-1",
+   "name": "Storm-Bridge Refund Sellsword",
+   "twist": "a hired bow who names a cold, flat price before every job, then believes every sob story she hears and quietly hands half the coin back",
+   "personality": "Dry and businesslike to your face, a soft-hearted believer underneath, and cheerful however often she is cheated.",
+   "archetypes": [
+    "idealist",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "A heart-shaped face with warm tan skin, rain-wet ink-black hair cropped at the jaw, tall black cat ears with white tufts, wide amber eyes, a small scar through the left eyebrow, a dry half-smile.",
+   "bodyText": "Curvy build: full bust, wide hips, soft waist, strong thighs; warm tan skin bare at the midriff, shoulders and thighs; a long black tail with a white tip.",
+   "heightCm": 172,
+   "clothes": "An ochre corset bodice laced open down the front over a bone-white wrap that holds the bust, bare shoulders and midriff; low-slung slate-teal hip-wrapped breeches slit to the hip on both sides; soft ankle boots; a short teal capelet clasped at one shoulder.",
+   "clothingSubtype": "revealing rogue's corset",
+   "kit": "a bone-eared Magyar horsebow, a hip quiver of teal-fletched arrows, a fat coin purse, a curved dagger at the back of the belt, lockpicks in one boot",
+   "variant": "bone-eared Magyar horsebow",
+   "work": "Roguery: easing a door lock open with two picks; palming a purse off a stall counter",
+   "palette": [
+    [
+     "Wet Ochre",
+     "#c9952f"
+    ],
+    [
+     "Slate Teal",
+     "#2f6b70"
+    ],
+    [
+     "Bone White",
+     "#ece3cf"
+    ]
+   ],
+   "pose": "In mid-leap across a gap, her body stretched long and level, knees bent back and tail streaming behind her; the horsebow at full draw in her left fist, right knuckle at her cheek, arrow angled down past her hip, capelet flying, eyes narrowed, mouth set in a dry little smile.",
+   "shape": "leap",
+   "setting": "At morning, in a storm, in the house bridge: crooked plaster houses, upper floors overhanging the river, timber hoists, blank signboards. A gap between two rooftops.",
+   "faces": [
+    "neutral, a level businesslike look, ears upright, wet hair at her jaw",
+    "a warm crooked grin, ears forward, eyes bright",
+    "jaw set, ears pinned back, amber eyes hard and narrowed",
+    "eyes wide, ears shooting up, mouth open in flustered surprise, cheeks pink"
+   ],
+   "settingLong": "At morning, in a storm, in the house bridge: a river bridge crowded with tall crooked plaster houses in ochre and white, upper floors hanging over the water, hoists, blank signboards, a tunnel street. Slanting rain fills the gap between two leaning upper floors, a hoist rope swings loose, wet shutters hang open below. The cold grey storm light glints off her wet skin and the bone ears of her bow."
+  },
+  {
+   "id": "catkin-woman--bow-2",
+   "name": "Plague-Yard Brawling Arrowsmith",
+   "twist": "the company arrowsmith, the loudest laugh at any fire and the first into any brawl, who slips off before dawn to stand alone by the plague yard and stare at nothing",
+   "personality": "A big voice, big fists and a big appetite for a fight; alone, a heavy gloom nobody has ever been allowed to see.",
+   "archetypes": [
+    "boisterous bruiser",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "A long angular face with pale freckled skin, a cropped copper-red undercut, short notched ginger cat ears, heavy-lidded green eyes, a broken-and-set nose, a smudge of soot on one cheekbone.",
+   "bodyText": "Slender build: long-limbed and narrow, wiry shoulders and ropy forearms, small bust, flat stomach; pale freckled skin at the throat and bare forearms; a thin ginger tail.",
+   "heightCm": 174,
+   "clothes": "A fitted soot-black quilted doublet buttoned from hip to throat with brass buttons, sleeves rolled above the elbow; skin-tight black breeches; a short ember-red sash knotted at the hip; knee-high boots; a scorched half-apron hung from the belt at one side.",
+   "clothingSubtype": "fitted company smith's uniform",
+   "kit": "an unstrung forged spring-steel bow, a quiver of iron bodkin arrows, smith's tongs on the belt, a steaming tin mug",
+   "variant": "spring-steel bow",
+   "work": "Smithing: drawing out a glowing bodkin head on the anvil; quenching the red arrowhead in a water bucket",
+   "palette": [
+    [
+     "Soot Black",
+     "#23201f"
+    ],
+    [
+     "Brass",
+     "#b8893a"
+    ],
+    [
+     "Ember Red",
+     "#b5321f"
+    ]
+   ],
+   "pose": "Leaning back against a post, one boot sole flat on it behind her, shoulders slumped; the unstrung steel bow hooked over her left forearm, both hands wrapped round a steaming tin mug at her chest, tail hanging still, gaze dropped, mouth flat, no trace of her laugh.",
+   "shape": "lean",
+   "setting": "At dawn, clear, in the plague tents: waxed black leather tents, beaked masks, smoking herb pots, white lime powder, yellow flags. The mask post at her back.",
+   "faces": [
+    "neutral, heavy-lidded and tired, ears half down",
+    "a huge loud open grin, ears up, nose wrinkled",
+    "teeth bared, brows down hard, ears flat, green eyes blazing",
+    "caught off guard, eyes wide, ears jolted up, mouth agape, freckles flushing red"
+   ],
+   "settingLong": "At dawn, clear, in the plague tents: a walled yard of waxed black leather tents joined by tunnels, beaked masks on a post, smoking herb pots, a ring of white lime powder, yellow warning flags. The mask post stands at her back, herb smoke curling past her boots. Low clear dawn light comes in level and pale gold across the white lime, lighting the brass buttons and one side of her face."
+  },
+  {
+   "id": "catkin-woman--bow-3",
+   "name": "Thorn-Barefoot Herb Sergeant",
+   "twist": "the company cook who forages barefoot through thornfields because the sting keeps her sharp, and lines up every herb, skewer and recruit in perfect rows",
+   "personality": "Severe, exacting and tireless; grins through every scratch and burn and demands the same grit from everyone, herself first.",
+   "archetypes": [
+    "masochist",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "A round face with olive skin, a severe black-brown braid wound into a crown, large rounded tawny cat ears, narrow hazel eyes, a beauty mark under the left eye, thin fresh scratches across one cheek.",
+   "bodyText": "Curvy build: short and full-figured, heavy bust, wide hips, strong round thighs and calves; olive skin bare on the arms and shins, faint red scratches on her shins; a thick brown tabby tail.",
+   "heightCm": 160,
+   "clothes": "A skintight plum knitted-silk catsuit from neck to knee, sleeveless and cut out across the shoulders; a copper-laced plum corset over the bust and waist; copper bands on both upper arms; bare shins and bare feet.",
+   "clothingSubtype": "skintight forager's catsuit",
+   "kit": "a horn-nocked bamboo bow and quiver slung on her back, a bone herb sickle, a moss-green herb pouch-belt, a bundle of wooden skewers in the belt",
+   "variant": "bone sickle, bamboo bow",
+   "work": "Cooking: sweeping wild herbs off low with the sickle; laying skewers on a hot stone in an exact row",
+   "palette": [
+    [
+     "Plum",
+     "#6a2c5a"
+    ],
+    [
+     "Copper",
+     "#c06a35"
+    ],
+    [
+     "Moss Green",
+     "#4f6b2e"
+    ]
+   ],
+   "pose": "Mid-sweep low through knee-high grass, bare feet planted wide, hips turned; the bone sickle in her right hand just past her shins with a spray of violet herbs flying off it, her left fist clutching a sheaf of cut stems, thorny scratches on her shins, a fierce satisfied grin.",
+   "shape": "side swing",
+   "setting": "At afternoon, in thin fog, in the crystal hollow: corkscrew violet trees, pink crystal clusters, standing stones carved with eyes, knee-high lilac grass. Violet herbs among thorny brambles.",
+   "faces": [
+    "neutral, stern and level, ears upright, braid crown neat",
+    "a fierce proud grin, chin up, ears forward",
+    "lips pressed thin, brows knitted, ears pinned back in disapproval",
+    "eyes round, ears flicked up, mouth open in a flustered gasp, cheeks flushed"
+   ],
+   "settingLong": "At afternoon, in thin fog, in the crystal hollow: a dell of corkscrew violet trees with pink crystal clusters growing from the bark, floating pebbles, standing stones carved with eyes, lilac grass. Lilac thorn brambles around her ankles, a woven basket of cut herbs against a stone. The fog glows soft pink from the crystals and lays a rosy rim light along her plum catsuit and copper bands."
+  },
+  {
+   "id": "catkin-woman--bow-4",
+   "name": "Jar-Cellar Dozing Watcher",
+   "twist": "the company forager who naps on anything at any hour and never quite seems awake, until someone reaches for one of the rookies she has quietly decided are hers",
+   "personality": "Drowsy, slow-spoken and gentle; still and silent as a sleeping cat, and then suddenly not.",
+   "archetypes": [
+    "nemuidere",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "A soft oval face with deep brown skin, a loose silver-grey braid over one shoulder, long drooping silver cat ears, half-lidded pale grey-blue eyes, a wide calm mouth, a few tiny pale birthmarks on one cheekbone.",
+   "bodyText": "Slender build: tall, long-limbed and lean, small bust, long waist; deep brown skin at the throat and hands; a long silver tail.",
+   "heightCm": 174,
+   "clothes": "A plain sage-green wool tunic belted at the waist over a high-necked undyed linen shirt; close-fitting linen trousers tucked into soft walnut-brown boots; a hooded sage half-cape with a plain round company badge.",
+   "clothingSubtype": "plain forager's uniform",
+   "kit": "a sinew-cabled bow, a walnut quiver of grey-fletched arrows, a forager's satchel of roots, a bone trowel",
+   "variant": "sinew-cabled bow",
+   "work": "Nature: prising a root out of the soil with a bone trowel; sorting mushrooms into the satchel",
+   "palette": [
+    [
+     "Sage",
+     "#8fa07a"
+    ],
+    [
+     "Undyed Linen",
+     "#d8cdb4"
+    ],
+    [
+     "Walnut",
+     "#5b3d2a"
+    ]
+   ],
+   "pose": "Draped belly-down along two jar lids, cheek resting on her crossed forearms, one long leg trailing to the floor; her right hand still loosely wrapped round the strung bow lying beside her, eyes half-open and slow-blinking, ears drooping, tail curled over a jar rim.",
+   "shape": "recline or lie",
+   "setting": "At dusk, cold, in the buried jars: huge clay jars sunk to their necks, red wax seals, rope handles, low mud ceiling. Wide jar lids beneath her.",
+   "faces": [
+    "neutral, sleepy half-lidded eyes on the viewer, ears drooping",
+    "a slow soft smile, eyes crinkled, ears lifting a little",
+    "eyes suddenly wide awake and cold, ears flat, mouth a hard line",
+    "startled awake, ears straight up, eyes round, braid askew, mouth open"
+   ],
+   "settingLong": "At dusk, cold, in the buried jars: rows of huge clay jars sunk to their necks in the ground, red wax seals, rope handles, a low curved mud ceiling, long dipping ladles. Her breath fogs; one oil lamp stands on a jar rim near her head. The warm lamplight pools on the clay and lights her face from below, the rest of the cellar falling into cool dusk blue."
+  },
+  {
+   "id": "catkin-woman--bow-5",
+   "name": "Gilt-Plate Pampered Heiress",
+   "twist": "a merchant prince's daughter who bought her way into the company with a suit of gilded plate, trusts every stranger who flatters her, and runs the camp races because no one has ever told her she might lose",
+   "personality": "Sweet, sheltered and spoiled; sure the world adores her, delighted by everything, and furious only when told no.",
+   "archetypes": [
+    "spoiled rich",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "A soft heart-shaped face with fair rosy skin, long honey-blonde curls pinned with pearls, fluffy cream cat ears, wide sky-blue eyes, plump pink lips, a dimple in one cheek.",
+   "bodyText": "Voluptuous build: big bust, narrow waist, broad hips and full thighs; fair skin at the throat, cleavage and upper thighs; a fluffy cream tail.",
+   "heightCm": 167,
+   "clothes": "Gilded half-plate enamelled pearl-white: a sculpted breastplate with a rose-silk-lined cleavage window, gilt pauldrons, articulated vambraces, short gilt tassets over fitted rose-pink breeches, bare upper thighs above gilt greaves; a short pearl silk half-cape.",
+   "clothingSubtype": "gilded parade half-plate",
+   "kit": "a gilded ivory recurve, a small gilt round buckler strapped to the left forearm, a rose-fletched quiver on the hip",
+   "variant": "gilded ivory recurve",
+   "work": "Athletics: sprinting the camp's dawn race; vaulting a fence rail",
+   "palette": [
+    [
+     "Gilt Gold",
+     "#d4af37"
+    ],
+    [
+     "Pearl White",
+     "#f3efe6"
+    ],
+    [
+     "Rose Pink",
+     "#e58fa6"
+    ]
+   ],
+   "pose": "Braced low, knees bent, her left forearm thrown up so the strapped buckler takes a swinging chain end, the gilded recurve gripped in that same fist; right hand at the string with an arrow half-nocked, tail fluffed out, eyes wide and outraged, lips parted.",
+   "shape": "brace or block",
+   "setting": "At noon, in gloom, in the possessed town: red circles painted on doors, houses burning from within, hellfire braziers, charred ground. A heavy chain end swinging loose.",
+   "faces": [
+    "neutral, serene and expectant, chin lifted, ears forward",
+    "a delighted beaming grin, dimple deep, eyes sparkling",
+    "an indignant scowl, lips pouted into a frown, ears flat, brows down",
+    "utterly scandalized, eyes huge, ears straight up, mouth a round O, cheeks pink"
+   ],
+   "settingLong": "At noon, in gloom, in the possessed town: plain red circles painted on the doors, houses burning from within; hellfire braziers, hanging chains, charred ground. A loose chain end swings out of the smoke toward her, embers drifting. The braziers' red glow under the dim noon gloom flares across her gilt plate and pearl enamel."
+  },
+  {
+   "id": "catkin-woman--bow-6",
+   "name": "Pipe-Temple Silent Roarer",
+   "twist": "a hulking hill raider who will not say three words to a stranger, then laughs like a bonfire in a fight and hugs the whole squad after",
+   "personality": "Shy and mute with new faces, warm with old ones; in battle wild, loud and laughing at every rule.",
+   "archetypes": [
+    "dandere",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "A broad square face with sun-browned skin, a wild mane of black hair streaked with cobalt, big tufted lynx ears, dark brown eyes under heavy brows, three cobalt war-paint stripes across the nose, a gap between her front teeth.",
+   "bodyText": "Thick build: broad and heavy, wide shoulders, big strong arms, full bust, thick waist and powerful thighs; sun-browned skin bare on the arms, belly, shoulders and legs; a short bobbed lynx tail.",
+   "heightCm": 171,
+   "clothes": "A grey wolf-fur bandeau binding the bust, bare belly; a loin-skirt of saffron-dyed hide strips over fitted short hide breeches; a wolf-pelt mantle over one shoulder; cobalt-beaded arm rings; feet wrapped in hide strips.",
+   "clothingSubtype": "skimpy raider furs",
+   "kit": "an iron-capped aurochs-horn warbow, a fur quiver of black-fletched arrows, a bone-handled hand axe on the hip",
+   "variant": "aurochs-horn warbow",
+   "work": "Intimidation: looming over a seated prisoner; slamming the hand axe into the table between his hands",
+   "palette": [
+    [
+     "Cobalt Blue",
+     "#274a9e"
+    ],
+    [
+     "Saffron",
+     "#e89a1a"
+    ],
+    [
+     "Wolf Grey",
+     "#6f6c68"
+    ]
+   ],
+   "pose": "Up on the rim of a great bellows, legs braced wide, both fists high above her head gripping the iron-capped warbow by its limbs like a club at the top of its swing; back arched, mane flying, mouth wide in a fierce laughing snarl.",
+   "shape": "overhead",
+   "setting": "At night, in a storm, in the pipe temple: white stone hall, rows of giant silver organ pipes, shell-shaped stair. A great leather bellows beneath her.",
+   "faces": [
+    "neutral, shy and guarded, ears tilted back, eyes on the viewer",
+    "a huge gap-toothed laughing grin, war paint creased, ears forward",
+    "a fierce snarl, teeth bared, brows crushed down, ears flat",
+    "flustered and shy, eyes darting wide, ears folded down, cheeks hot red, mouth clamped shut"
+   ],
+   "settingLong": "At night by lamp and fire, in a storm, in the pipe temple: a white hall crowded with five rows of giant silver organ pipes, a crawling path between them, great leather bellows, a shell-shaped stair. Rain streaks the tall windows as lightning flashes white through them; brass fire-basins burn along the stair. The firelight gilds the silver pipes and throws warm orange over her painted face and furs, a cold blue flash at her back."
+  }
+ ],
+ "tokens": 15818,
+ "secs": 153
+}

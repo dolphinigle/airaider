@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: (1) Chinese crusader-aesthete in a Slavic kaftan, twin jian grounded, judging a clay mask with disdain. Shape: **power stance** (only 3 in the table). (2) Korean two-faced jerk in a Gothic skintight doublet, flinging one bladed war fan while the other hides his smirk. Shape: **throw or toss**. (3) Korean nervous team-dad, bare-chested and in elven hose, stitching a fur cloak by a brazier with his leaf blades laid aside. Shape: **sit**. (4) Japanese berserker-perfectionist miner in plain work clothes, polishing a twin sledge hammer's face at a bridge rail. Shape: **lean**. (5) Korean free-spirit gentleman in Joseon cavalry uniform, airborne off a pike rack with twin flails. Shape: **leap**. (6) Chinese miser-kanedere in a hiked Greek exomis, sweeping deer-horn knives low under the gallows. Shape: **side swing**."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--dual-wield-1",
+   "name": "Chinese Ossuary Creed-Captain",
+   "twist": "a sworn crusader-captain who leads every charge reciting his creed, and refuses to fight beside anything he finds ugly, including most of his own men's armour",
+   "personality": "Proud, exacting, theatrical; his faith and his taste are the same thing to him, and he defends both with the sword.",
+   "archetypes": [
+    "crusader",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "a Chinese face, pale ivory skin, long narrow eyes under straight severe brows, a fine high-bridged nose, a thin mouth set in judgement, black hair in a tight high topknot with one loose strand",
+   "bodyText": "lean build, long-limbed and narrow-waisted, wiry shoulders, pale ivory skin at the throat and wrists",
+   "heightCm": 181,
+   "clothes": "a close-fitting Slavic kaftan of dark indigo wool buttoned high to the throat with bone toggles, belted tight at a narrow waist with an oxblood sash, slim indigo trousers tucked into tall soft oxblood boots, a short sheepskin-lined mantle on one shoulder",
+   "clothingSubtype": "northern Slavic kaftan, fitted",
+   "kit": "twin jian straight swords with bone grips and oxblood tassels, a small bone-bound book of creed at the belt",
+   "variant": "twin jian swords",
+   "work": "Leadership: walking the line straightening each soldier's collar; lifting a jian to point the company forward",
+   "palette": [
+    [
+     "night indigo",
+     "#2b3550"
+    ],
+    [
+     "bone",
+     "#e6dfcf"
+    ],
+    [
+     "oxblood",
+     "#6e1f24"
+    ]
+   ],
+   "pose": "He stands planted with his feet apart and both jian points resting in the dust beside his boots, hands loose on the bone grips, the oxblood tassels hanging still. His chin is lifted and his eyes run down over something before him with a slow, disapproving frown.",
+   "shape": "power stance",
+   "setting": "At dawn, in a grey gloom, in the cast-bone ossuary: pale clay bodies in niches, half-mask casts, buff ceramic vertebrae, dusty floor. A lumpen clay half-mask sits low before him.",
+   "faces": [
+    "level, cool gaze down the nose, mouth thin",
+    "a superior half-smile, one brow arched, topknot strand across his cheek",
+    "teeth bared, brows slammed down, chin jutting in outrage",
+    "eyes wide, mouth open in an appalled gasp, one hand flying to his chest"
+   ],
+   "settingLong": "At dawn, in a grey gloom, in the cast-bone ossuary: a buried mortuary works where pale clay bodies stand in duplicate niches; half-mask casts, buff ceramic vertebrae, white slumped kiln racks. A lumpen clay half-mask sits in the niche before him. A thin cold dawn falls through a shaft above and lays a chalky pallor on his indigo shoulders and the steel of both blades."
+  },
+  {
+   "id": "easterner-man--dual-wield-2",
+   "name": "Korean Fan-Smile Silk Dealer",
+   "twist": "a silk-fan maker who praises your fan to your face and calls it rubbish to the next customer, and who hides every insult behind one of his own bladed iron fans",
+   "personality": "Charming in front of you and spiteful behind you; he says the cruellest thing first and enjoys it most.",
+   "archetypes": [
+    "two-faced",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a Korean face, warm light-golden skin, single-lidded eyes that crease into a sweet false smile, broad smooth cheekbones, a small sharp chin, black hair cut short and swept back glossy",
+   "bodyText": "hunk build, broad chest and shoulders, a tight waist, hard thighs, light-golden skin at the open collar and forearms",
+   "heightCm": 172,
+   "clothes": "a skintight Gothic doublet of plum wool laced up the front and cut close to every muscle, sleeves pushed to the elbow, tight black breeches tucked into polished tall boots, a high starched collar open at the throat",
+   "clothingSubtype": "Gothic skintight doublet and breeches",
+   "kit": "a pair of bladed iron war fans with plum silk leaves and silver steel ribs, a sample case of folded silk fans at the hip",
+   "variant": "bladed iron fans",
+   "work": "Crafting: snapping a fan open to test its ribs; gluing silk leaves rib by rib at a bench",
+   "palette": [
+    [
+     "plum",
+     "#5a2a5e"
+    ],
+    [
+     "polished silver",
+     "#c0c4cc"
+    ],
+    [
+     "deep teal",
+     "#1f6f6a"
+    ]
+   ],
+   "pose": "Mid-throw, his right arm whips forward at full stretch as a bladed iron fan leaves his fingers, spinning edge-first. His left hand holds the second fan spread open across his mouth and jaw. His weight drives onto his front foot, and his eyes smile sweetly above the silk rim.",
+   "shape": "throw or toss",
+   "setting": "At morning, in a soft fog, in the tide-scale fair: lashed floating stages, silk wind socks, hanging scale pans, square eel baskets.",
+   "faces": [
+    "a polite, bland smile with cold eyes",
+    "a sweet crinkle-eyed grin, fan tip tapping his chin",
+    "the smile dropped into a sneer, lip curled, eyes narrowed",
+    "caught off guard, mouth open, fan half-raised to hide a fluster"
+   ],
+   "settingLong": "At morning, in a soft fog, in the tide-scale fair: a silk and eel market on a group of lashed floating stages; silk wind socks, hanging scale pans, square eel baskets. Teal wind socks droop overhead in the mist and a brass scale pan swings beside him. The pale foggy light silvers the edges of the fans and gleams along his tight plum doublet."
+  },
+  {
+   "id": "easterner-man--dual-wield-3",
+   "name": "Korean Throne-Step Cloak Stitcher",
+   "twist": "a fretful company tailor who sews a fur lining into every soldier's cloak before each cold march, sure that this time somebody will freeze, and scolds them while he does it",
+   "personality": "Anxious, fussing, endlessly kind; he expects disaster at every turn and feeds and dresses everyone against it.",
+   "archetypes": [
+    "nervous wreck",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a Korean face, warm tan skin, worried single-lidded eyes under raised brows, a broad flat nose, a short dark beard trimmed close, black hair tied back in a loose short tail",
+   "bodyText": "bara build, massive sculpted chest and shoulders, deep-cut abs, thick arms and thighs, warm tan skin bare from the collar to the waist",
+   "heightCm": 183,
+   "clothes": "bare-chested under a long elven mantle of moss-green wool fastened at the shoulders and hanging down the back, silver leaf clasps, fitted moss-green elven hose laced at the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, soft amber ankle boots",
+   "clothingSubtype": "elven mantle and fitted hose, bare chest",
+   "kit": "a pair of leaf-bladed elven short swords with silver guards, a long steel sewing needle and amber thread, a half-quilted fur-lined cloak",
+   "variant": "leaf-bladed short swords",
+   "work": "Tailoring: drawing a long thread up through a fur lining; snipping the end off with a short sword's edge",
+   "palette": [
+    [
+     "moss green",
+     "#4f7a3a"
+    ],
+    [
+     "silver leaf",
+     "#d8dde0"
+    ],
+    [
+     "warm amber",
+     "#d9932b"
+    ]
+   ],
+   "pose": "Seated on a low step with his knees wide, he draws a long amber thread up taut past his shoulder with his right hand while his left lifts the cloak's fur hem to his chest. His shoulders are hunched and his brows knotted, and both leaf blades lie crossed on the step beside his hip.",
+   "shape": "sit",
+   "setting": "At night, in a hard cold, in the ice throne room: clear blue ice walls, frozen purple banners, a throne of icicles, ice pillars. A low frosted step, a small iron brazier.",
+   "faces": [
+    "a worried, careful look, brows slightly raised",
+    "a broad relieved grin, cheeks round, eyes warm",
+    "a scolding frown, mouth open mid-lecture, finger raised at chest height",
+    "eyes huge, mouth agape, shoulders jumping up toward his ears"
+   ],
+   "settingLong": "At night, in a hard cold, in the ice throne room: a soaring hall of clear blue ice, purple banners frozen inside the walls, a throne of icicles, a frosted stair, ice pillars like glass trees. He sits on the frosted stair below the throne beside a small iron brazier, the cloak's tail spread over the step. The brazier's orange firelight warms his bare chest against the blue glow of the ice."
+  },
+  {
+   "id": "easterner-man--dual-wield-4",
+   "name": "Japanese Bridge-Rail Hammer Polisher",
+   "twist": "a quiet ore-breaker who re-polishes his twin sledge hammers to a mirror after every shift, and who swings them until nothing stands once a fight starts",
+   "personality": "Silent, exacting, never satisfied; calm as stone until blood starts, then a red storm.",
+   "archetypes": [
+    "berserker",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "a Japanese face, sun-browned skin, deep-set narrow eyes, a heavy brow ridge, a broad square jaw with dark stubble, a thin pale scar across the bridge of the nose, black hair cropped short",
+   "bodyText": "bara build, slabbed chest and shoulders, sculpted abs under the cloth, enormous forearms, sun-browned skin on the forearms and throat",
+   "heightCm": 174,
+   "clothes": "a plain rust-dyed hemp work jacket closed and tied at the waist with a charcoal cloth belt, sleeves bound back with a cord, close-fitting charcoal work trousers and straw-coloured cloth leggings, split-toe work sandals",
+   "clothingSubtype": "plain Japanese work clothes",
+   "kit": "twin short-hafted iron sledge hammers with oak handles, a folded polishing cloth",
+   "variant": "twin sledge hammers",
+   "work": "Mining: driving a wedge into a seam with alternating hammer blows; lifting broken ore into a basket",
+   "palette": [
+    [
+     "rust ochre",
+     "#b5652b"
+    ],
+    [
+     "charcoal",
+     "#34332f"
+    ],
+    [
+     "straw",
+     "#d9c48a"
+    ]
+   ],
+   "pose": "He leans his hip and left forearm on a timber railing, one sledge hammer hanging head-down from his left fist. The second stands head-up on the rail under his right hand, where his thumb drives the cloth hard across its iron face. His jaw is set and he squints at the metal.",
+   "shape": "lean",
+   "setting": "At afternoon, under a clear sky, on the house bridge: tall crooked plaster houses, upper floors over the water, timber hoists, blank hanging signboards. A timber railing at his side.",
+   "faces": [
+    "flat, unreadable stare, mouth set",
+    "a rare short grin showing teeth, eyes creased",
+    "lips peeled back, eyes wild and narrowed, veins standing in his neck",
+    "brows shot up, mouth open, startled out of his calm"
+   ],
+   "settingLong": "At afternoon, under a clear sky, on the house bridge: a river bridge crowded with tall crooked plaster houses in ochre and white, upper floors hanging over the water, hoists, blank hanging signboards, a tunnel street. A timber railing runs at his side above the bright river. The warm afternoon sun bounces off the ochre plaster onto his face and flashes on the polished hammer head."
+  },
+  {
+   "id": "easterner-man--dual-wield-5",
+   "name": "Korean Storm-Camp Flail Cavalier",
+   "twist": "a courtly cavalry officer who deserted three regiments for refusing to sleep inside a palisade, and who still bows to every enemy before he jumps their wall",
+   "personality": "Light-hearted, gracious, impossible to keep; courteous to friend and foe and loyal only to open country.",
+   "archetypes": [
+    "free spirit",
+    "gentleman"
+   ],
+   "changed": "",
+   "face": "a Korean face, light honey skin, bright single-lidded eyes, high flat cheekbones, a neat thin moustache, a small smile, black hair in a topknot under a black brimmed military hat with a red feather",
+   "bodyText": "hunk build, broad-shouldered and tapered, long powerful legs, a flat hard stomach, light honey skin at the throat and hands",
+   "heightCm": 184,
+   "clothes": "a Joseon cavalry officer's uniform: a fitted deep-blue coat with slit sides and crimson-lined sleeves, a crimson sash, a gold-braided black chest belt, close-fitting dark trousers tucked into black riding boots, a black brimmed hat with a gold bead cord and a red plume",
+   "clothingSubtype": "military, Joseon cavalry uniform",
+   "kit": "twin horseman's flails with lacquered oak handles and iron-banded strikers on short chains",
+   "variant": "twin horseman's flails",
+   "work": "Athletics: sprinting the palisade line in full kit; vaulting a stacked pike rack",
+   "palette": [
+    [
+     "royal blue",
+     "#1d3f8a"
+    ],
+    [
+     "crimson",
+     "#b0202a"
+    ],
+    [
+     "braid gold",
+     "#d4a73a"
+    ]
+   ],
+   "pose": "Airborne off a stacked pike rack with his left knee tucked high, he whips the right flail forward so its iron striker snaps out straight ahead, while the left flail swings back past his hip. His hat cord streams and his face is calm and courteous, with a small delighted smile.",
+   "shape": "leap",
+   "setting": "At noon, in a driving storm, in the siege camp: black leather pavilions, deep mud, sharpened palisade, a red command tent. A stacked pike rack behind him.",
+   "faces": [
+    "a polite, attentive look, faint smile",
+    "a dashing open grin, eyes bright, hat tilted",
+    "brows lowered, mouth hard, a cold formal anger",
+    "eyes wide, mouth round, hat knocked askew"
+   ],
+   "settingLong": "At noon, in a driving storm, in the siege camp: an orderly war camp of black leather pavilions in a muddy grid, a sharpened palisade, stacked pikes, a red command tent, a covered ram with an iron wolf head. Rain sheets across the mud below him and the red tent glows behind. The flat storm light glints wet on his gold braid and on the iron strikers."
+  },
+  {
+   "id": "easterner-man--dual-wield-6",
+   "name": "Chinese Gallows-Hill Coin Collector",
+   "twist": "a debt collector who weighs every client's love by their purse, charms the rich and frightens the rest, and keeps every copper he has ever earned in a purse chained to his hip",
+   "personality": "Tight-fisted, honey-voiced to money and ice to everyone else; resigned to a world where nothing is free.",
+   "archetypes": [
+    "miser",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light golden skin, long-lashed hooded eyes, a narrow straight nose, a sly thin-lipped smile, high fine cheekbones, black hair cut in a sleek bob with a gold bead at one temple",
+   "bodyText": "lean build, long and whip-thin, ropy arms and a flat stomach, light golden skin bare across one shoulder, the chest side and long legs",
+   "heightCm": 176,
+   "clothes": "a short Greek exomis of terracotta linen pinned on the left shoulder only, falling open over the right side of his chest and belted high at the hip so it ends high on the thigh, gold coin-studded wristbands, laced sandals to the shin",
+   "clothingSubtype": "Greek exomis, skimpy, with coin jewellery",
+   "kit": "a pair of steel deer-horn crescent knives, a fat leather coin purse on a short gold chain at the belt, gold rings on most fingers",
+   "variant": "deer-horn knives",
+   "work": "Intimidation: rapping a crescent knife on a debtor's table; leaning in close to whisper a sum",
+   "palette": [
+    [
+     "coin gold",
+     "#d4a537"
+    ],
+    [
+     "terracotta",
+     "#a9452a"
+    ],
+    [
+     "ash grey",
+     "#7b7d80"
+    ]
+   ],
+   "pose": "Dropped low on a bent front knee, he spins and sweeps the right deer-horn knife level at shin height in a wide flat arc, while the left crescent knife is held up across his brow. The coin purse flies out on its chain and a thin cold smile sits on his lips.",
+   "shape": "side swing",
+   "setting": "At dusk, in a low fog, on the gallows mound: trampled grey clay, a three-sided gallows on stone posts, frayed nooses, a lone thorn bush, ravens.",
+   "faces": [
+    "a cool, appraising look, lips pressed thin",
+    "a honeyed smile, eyes half-lidded, gold bead glinting",
+    "lips drawn back, eyes narrowed to slits, chin low",
+    "eyes popping, mouth open, a hand clutched to the purse strap at his chest"
+   ],
+   "settingLong": "At dusk, in a low fog, on the gallows mound: a bald round hill of trampled grey clay, a three-sided gallows on stone posts, frayed nooses, a lone thorn bush, ravens, a short ladder lying flat. The fog rolls past the stone posts at his back. The last red dusk light catches the gold rings and the steel crescents against the grey clay."
+  }
+ ],
+ "tokens": 10639,
+ "secs": 111
+}

@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 night-rain military surgeon braced on a garden wall, grinning back through the rain: brace or block | 2 armoured hero-copier channelling a glow into a silver basin in the fog: cast or channel | 3 lean survivor stropping a knife on a tower chain, lecturing over his shoulder: turn | 4 shy bara peeking over a herbal he is binding, propped on a press: lean | 5 smiling fair-surgeon leaping off the ice slide with a mallet: leap. No shape repeats in the group. The table's full shapes (sit, kneel, recline, haul, throw, walk, power stance, draw, side swing) are avoided. The other tables' doctor shapes in this group are mostly avoided (turn and lean reused with different moments). Scenery hidden, the five still read differently: a cracked smile in the rain, a saintly fraud's glow, a wry lecture over a blade, a bashful peek over a book, a charming bully mid-air."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--doctor-1",
+   "name": "Rain-Grin Bullet-Puller",
+   "twist": "a regiment surgeon who pulls musket balls out of men while cracking jokes and flouting every officer's order, then slips out alone into the night rain to let the smile drop for a minute",
+   "personality": "cocky, cheerful and rule-mocking in company; hollow and tired the moment no one is watching",
+   "archetypes": [
+    "bad boy",
+    "stepford smiler"
+   ],
+   "changed": "",
+   "face": "a sharp charcoal-black wolf muzzle with a nicked left ear, amber eyes, a crooked grin showing one fang, shaggy copper-red hair plastered to his brow by rain",
+   "bodyText": "hunk furry build, broad shoulders and a hard flat stomach, charcoal-black fur with a smoke-grey chest showing through the open coat, wet fur slicked to the muscle",
+   "heightCm": 191,
+   "clothes": "an oxblood regimental surgeon's coat with brass buttons, unbuttoned to the waist and sleeves shoved past the elbows, a bare wet chest beneath, a crossed shoulder belt with an instrument roll, fitted dark teal breeches and tall black cavalry boots",
+   "clothingSubtype": "military fitted, open coat",
+   "kit": "crane's-bill bullet forceps tucked in the belt, rolled instrument wallet, small clay pipe",
+   "variant": "crane's-bill bullet forceps",
+   "work": "field surgeon: probing a wound and drawing the musket ball out with the forceps; dropping the ball into a tin dish with a flourish",
+   "palette": [
+    [
+     "Regiment Oxblood",
+     "#6e1f24"
+    ],
+    [
+     "Brass Button",
+     "#c9a23f"
+    ],
+    [
+     "Night Teal",
+     "#1f4a4f"
+    ]
+   ],
+   "pose": "Braced with both palms flat against a wall, arms straight, head hung low so rain runs off his muzzle and down his bare chest, he turns his face to the viewer with a crooked, too-bright grin; the forceps glint in his belt, coat soaked dark, weight on his back foot.",
+   "shape": "brace or block",
+   "setting": "At night, in rain, in the hanging gardens: stacked palace terraces, trailing wisteria, jasmine, a blue-glazed retaining wall with golden lions, thin falling streams.",
+   "faces": [
+    "level amber eyes under dripping copper hair, mouth easy, one ear cocked",
+    "a wide cocky grin with one fang out, brows raised, chin tipped up",
+    "ears flat, lips pulled back over his fangs in a snarl, eyes hard",
+    "ears shot up, eyes wide, grin frozen and wobbling, caught off guard"
+   ],
+   "settingLong": "At night by lamplight, in rain, in the hanging gardens: stacked palace terraces overflowing with jasmine, pomegranate and trailing wisteria, blue-glazed retaining walls with golden lions, a bucket-chain waterwheel, peacocks sheltering under the leaves, thin falling streams. A bronze lamp on a lion's head throws warm gold across his wet fur and brass buttons, against the blue glaze and the silver rain."
+  },
+  {
+   "id": "wolfkin-man--doctor-2",
+   "name": "Fog-Well Saint-Water Healer",
+   "twist": "a field healer who copies the dead Saint of the Pails in every gesture, prayer and stitch, and quietly sells the well water he blesses to whichever captain is winning",
+   "personality": "earnest and starry-eyed about his idol, sharp and smiling about the price, and loyal to whoever paid last",
+   "archetypes": [
+    "hero worshipper",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a long silver-grey wolf muzzle with a clean white mask round the eyes, pale blue eyes, a narrow black nose, a smooth reverent smile",
+   "bodyText": "hunk furry build, square shoulders and thick arms, short silver-grey fur with a white chest showing at the throat above the cuirass",
+   "heightCm": 185,
+   "clothes": "a blued-steel lamellar cuirass laced with azure cord, steel vambraces over bare furred forearms, a short mail skirt over fitted grey breeches, articulated greaves and an azure sash knotted at the hip, copied from the saint's own portrait",
+   "clothingSubtype": "lamellar armour, devotional copy",
+   "kit": "a shallow silver lustral basin, a sea sponge, a stoppered water flask on the belt, a small scalpel in a sheath",
+   "variant": "silver lustral basin",
+   "work": "healer: drawing up well water and channelling a blessing into it; washing a wound clean with the soaked sponge",
+   "palette": [
+    [
+     "Burnished Steel",
+     "#9aa3ab"
+    ],
+    [
+     "Saint's Azure",
+     "#2f6db5"
+    ],
+    [
+     "Bone White",
+     "#e8e2d0"
+    ]
+   ],
+   "pose": "Standing square with one boot on a pail's rim, he holds the silver basin at chest height in his left hand while his right palm hovers flat above the water, fingers spread, a pale blue glow rising between them; eyes half-lidded, a pious little smile, the sponge hanging from his belt.",
+   "shape": "cast or channel",
+   "setting": "At noon, in thin fog, in the well court: small sunken stone court, deep well under an iron lid, yoke poles, one fig tree. A dented pail at his feet.",
+   "faces": [
+    "calm pale eyes, a small serene smile, ears neatly upright",
+    "a bright knowing grin, brows lifted as if naming a price",
+    "ears pinned back, muzzle wrinkled, a cold glare",
+    "eyes huge, ears splayed, mouth open in a guilty gasp"
+   ],
+   "settingLong": "At noon, in thin fog, in the well court: a small sunken court in chipped orange and white tiles, a deep well under an iron cage lid, rows of yoke poles, dented pails, one fig tree growing through the floor. A pail of water stands at his feet; the soft white noon through the fog lights his blued plates and the basin's glow paints his muzzle blue."
+  },
+  {
+   "id": "wolfkin-man--doctor-3",
+   "name": "Vulture-Rim Bistoury Lecturer",
+   "twist": "a field surgeon who once lay three days among the dead under circling vultures, and now lectures every recruit on which wounds kill by which ones the birds go for first",
+   "personality": "wry, hard and self-reliant; corrects everyone's bandaging and is right just often enough to be unbearable",
+   "archetypes": [
+    "tough survivor",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a narrow tawny wolf muzzle with a scar notch through the upper lip, green eyes under heavy brows, shaggy black hair tied back with a strip of cloth",
+   "bodyText": "lean furry build, wiry and long-limbed with ropy arms and a tight stomach, tawny sand fur with a cream chest, rain darkening it in streaks",
+   "heightCm": 182,
+   "clothes": "a sleeveless open vest of soot-black leather with bare sides, a short rust-orange wrap kilt belted with a knotted cord, ochre cloth wraps on wrists and shins, bare feet",
+   "clothingSubtype": "skimpy field wrap",
+   "kit": "a curved bistoury knife, a hide razor strop, a waxed cord of sutures at the hip",
+   "variant": "curved bistoury knife",
+   "work": "surgeon: stropping the bistoury to a razor edge; slicing away dead flesh and binding the wound tight",
+   "palette": [
+    [
+     "Mustard Ochre",
+     "#c8922a"
+    ],
+    [
+     "Soot Black",
+     "#232323"
+    ],
+    [
+     "Rust Orange",
+     "#b5522a"
+    ]
+   ],
+   "pose": "Standing side-on, his left fist pulls the hide strop taut while his right hand draws the bistoury down it mid-stroke; he twists at the waist and looks back over his shoulder at the viewer with one brow cocked, muzzle half open mid-lecture, rain beading on his black hair.",
+   "shape": "turn",
+   "setting": "In the afternoon, in rain, in the vulture tower: roofless round tower, sloping ringed floor, hunched vultures along the rim, scattered rags. His strop hooked to a ramp chain.",
+   "faces": [
+    "dry green eyes, one brow slightly up, mouth flat",
+    "a lopsided know-better grin, ears forward, chin lifted",
+    "teeth bared, brows crushed down, an icy stare",
+    "ears flattened in surprise, eyes wide, mouth caught mid-word"
+   ],
+   "settingLong": "In the afternoon, in rain, in the vulture tower: a roofless squat round tower with a sloping ringed floor, hunched vultures along the rim, scattered rags, a central dry shaft, a ramp blocked by chains. The end of his strop is hooked to the ramp's chain; grey rain light falls through the open top and catches the wet blade and his tawny fur."
+  },
+  {
+   "id": "wolfkin-man--doctor-4",
+   "name": "Bindery-Nook Grumbling Herbalist",
+   "twist": "a huge company physician who will not say two words to a stranger but complains for an hour to anyone he trusts, while he binds his own herbal page by page so no fool can lose his remedies",
+   "personality": "shy and silent at first, then long-winded, contrary and wiser than he sounds",
+   "archetypes": [
+    "dandere",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a broad deep-chocolate wolf muzzle, small round brass spectacles low on the nose, warm hazel eyes, ash-blond hair falling in a soft fringe over one eye",
+   "bodyText": "bara furry build, huge chest and arms and a sculpted waist straining the fitted cloth, deep chocolate-brown fur with a cream chest showing at the collar and wrists",
+   "heightCm": 195,
+   "clothes": "a fitted bottle-green wool doublet buttoned to the throat, tight sleeves to the wrist, a plum neckcloth, fitted dark brown breeches and polished knee boots, all snug over the muscle",
+   "clothingSubtype": "body-hugging scholar's doublet",
+   "kit": "a thick hand-bound herbal with pressed leaves between the pages, a bone folder, a stitching awl",
+   "variant": "hand-bound herbal",
+   "work": "physician: pressing dried herbs between new pages; sewing the folded signatures on the frame",
+   "palette": [
+    [
+     "Bottle Green",
+     "#24513a"
+    ],
+    [
+     "Parchment",
+     "#e6d7b0"
+    ],
+    [
+     "Bramble Plum",
+     "#5b2a4e"
+    ]
+   ],
+   "pose": "Leaning his hip against an iron press, he holds the open herbal up in both hands close to his muzzle and peeks over its top edge at the viewer, ears half back, hazel eyes narrowed and wary; the bone folder is tucked behind one ear.",
+   "shape": "lean",
+   "setting": "In the morning, in a storm, in the bindery: narrow room, black iron screw presses, red and blue leather book spines, sewing frames, marbled papers on strings.",
+   "faces": [
+    "guarded hazel eyes over the spectacles, mouth a tight line",
+    "a small rare grin he cannot hide, eyes crinkled, fringe askew",
+    "ears back, brows knotted, a grumpy scowl",
+    "spectacles slipping, ears up, flustered and wide-eyed"
+   ],
+   "settingLong": "In the morning, in a storm, in the bindery: a narrow room crowded with black iron screw presses, book spines in red and blue leather, sheets of gold leaf, sewing frames, marbled papers on strings, rain streaming down a tall window. Pressed leaves are laid out on the press bed; grey storm light from the window and a warm candle on the frame catch his spectacles and glossy fur."
+  },
+  {
+   "id": "wolfkin-man--doctor-5",
+   "name": "Ice-Fair Mallet Bone-Setter",
+   "twist": "a winter-fair bone-setter who greets every customer with a bow and a terrible price, sweetly promises debtors he will set their bones the wrong way, and bolts the moment someone stands up to him",
+   "personality": "polite, charming and ruthless while he has the upper hand; loud and threatening, and hollow when called on it",
+   "archetypes": [
+    "affably evil",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a broad black-and-tan wolf muzzle with a tan brow spot over each eye, bright gold eyes, a wide courteous smile full of fangs",
+   "bodyText": "bara furry build, sculpted abs and a massive chest, black saddle fur with a warm tan chest and legs, thick winter ruff at the neck",
+   "heightCm": 193,
+   "clothes": "a short crimson cape trimmed in white ermine, clasped at the throat and thrown open over a bare chest, a wide gold-studded belt with instrument loops, fitted black breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, fur-cuffed boots",
+   "clothingSubtype": "revealing fair-surgeon showman",
+   "kit": "a lead-weighted bone-setting mallet, a steel bone chisel and splint pins in the belt loops",
+   "variant": "lead bone-setting mallet",
+   "work": "bone-setter: setting the chisel and tapping a bone back into line; binding the limb tight with splints",
+   "palette": [
+    [
+     "Fair Crimson",
+     "#b3122b"
+    ],
+    [
+     "Ermine White",
+     "#f2f0ea"
+    ],
+    [
+     "Gold Leaf",
+     "#d4a017"
+    ]
+   ],
+   "pose": "Mid-leap off the lip of a slide, both boots in the air and body stretched forward, he swings the mallet low across his body in both hands, cape flaring out behind; his chest leads and his muzzle wears a gracious, fanged smile.",
+   "shape": "leap",
+   "setting": "At dawn, under a clear sky, at the winter fair: frozen city river, candy-striped booths, a tall ice slide, trapped ships, bonfires.",
+   "faces": [
+    "a polite closed-mouth smile, gold eyes steady, ears up",
+    "a broad gracious grin with every fang showing, brows raised",
+    "a snarl behind the smile, ears pinned, eyes narrowed",
+    "ears flat, eyes bulging, sweating and backing off in a panic"
+   ],
+   "settingLong": "At dawn, under a clear sky, on the winter fair: a fair pitched on a frozen city river, candy-striped booths, an ice slide, a roasting ox on an iron plate, skates for hire, trapped ships, bonfires. He launches from the top of the slide; low rose-gold dawn light rakes across the ice, the bonfires throw orange up his tan chest and gold studs."
+  }
+ ],
+ "tokens": 10884,
+ "secs": 115
+}

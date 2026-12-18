@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 genki steppe tea-cook turning back mid-step with kettle and bowls, turn | 2 lazy self-styled recipe prophet sprawled on ledgers eating from a skillet, recline or lie | 3 tip-charming grill-cook planted behind a spit-roast, basting, power stance | 4 proud ex-champion netting carp in one wide level sweep, side swing | 5 deadpan old stew-cook striding while tasting from a swinging pot, walk or stride. No shape repeats. All five avoid the crowded sit, kneel, haul, leap, throw and lean. With the scenery hidden there are still five stories: cheerful service, smug idleness, a money-minded showman, a solemn fisher-duellist and a dry veteran."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--cooking-1",
+   "name": "Milk-Tea Dawn Herald",
+   "twist": "a steppe-camp cook who wakes the whole court at dawn bellowing the menu, then pours every bowl measured to the drop",
+   "personality": "loud, bouncing cheer on the surface and exact as a balance scale underneath; he never spills and never stops talking",
+   "archetypes": [
+    "genki",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a broad beaming orc face, olive-green skin, short neat lower tusks, a wide flat nose, bright amber eyes, black hair tied in a high bouncing topknot",
+   "bodyText": "hunk build: broad shoulders, a hard chest and flat sculpted stomach, thick forearms, olive-green skin",
+   "heightCm": 181,
+   "clothes": "a body-hugging saffron-orange quilted cook's jacket closed with red toggle loops down one side, cut snug across chest and waist, sleeves rolled to the elbow; fitted white felt trousers tucked into red felt boots; a red cloth band round the brow",
+   "clothingSubtype": "steppe kitchen uniform, body-hugging",
+   "kit": "a long-spouted copper milk-tea kettle, a stack of three wooden bowls",
+   "variant": "copper tea kettle",
+   "work": "camp cook: pours salted milk tea from the kettle in a high arc into a bowl; ladles mutton broth bowl by bowl down a line",
+   "palette": [
+    [
+     "saffron orange",
+     "#e8962a"
+    ],
+    [
+     "felt white",
+     "#f2ece0"
+    ],
+    [
+     "lacquer red",
+     "#b3262e"
+    ]
+   ],
+   "pose": "Caught mid-step, turning back over his left shoulder with a huge open grin, his weight swinging onto the front foot. His right hand holds the steaming copper kettle out at his side and his left balances three stacked wooden bowls against his chest. The turn flicks his topknot.",
+   "shape": "turn",
+   "setting": "At dawn, clear, in the felt tent court: huge round white felt tent, orange lattice frame, layered red rugs, horsehair standards. A low brass brazier.",
+   "faces": [
+    "neutral, bright-eyed and alert, topknot upright, eyes on the viewer",
+    "a huge confident grin showing both tusks, eyes crinkled at the viewer",
+    "angry, brows slammed down, jaw thrust out, glaring at the viewer",
+    "shocked, mouth wide open, topknot flopped sideways, eyes popping at the viewer"
+   ],
+   "settingLong": "At dawn, clear, in the felt tent court: a huge round white felt tent, orange lattice frame, a smoke ring of sky overhead, layered red rugs, horsehair standards, a silver milk-tree fountain. A low brass brazier steams beside the rugs. Pale dawn light falls through the roof ring onto his shoulders, and the orange lattice and red rugs warm his green skin from below."
+  },
+  {
+   "id": "orc-man--cooking-2",
+   "name": "Storm-Ledger Skillet Prophet",
+   "twist": "an archive cook who claims a dead empire's forbidden recipe is sealed in his blood, and does only as much cooking as that destiny allows",
+   "personality": "makes grand declarations in a sleepy drawl and never stands up when he can reach it lying down",
+   "archetypes": [
+    "chuunibyou",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a heavy-lidded orc face, grey-green skin, long upturned tusks with one silver tusk cap, lazy violet-grey eyes, shaggy ink-black hair falling over one brow",
+   "bodyText": "musclegut build: huge arms and shoulders, a big round belly, thick thighs, grey-green skin",
+   "heightCm": 195,
+   "clothes": "a skintight sleeveless indigo knitted wool jersey stretched smooth over his big belly and chest, bare arms; skintight dark plum knitted hose; a gold-thread cord sash knotted at one hip; bare feet",
+   "clothingSubtype": "skintight knitwear",
+   "kit": "a cast-iron skillet of fried sausages, a long two-pronged cook's fork",
+   "variant": "cast-iron skillet",
+   "work": "archive kitchen cook: shakes sausages in the skillet over a candle stove; forks them out onto split bread",
+   "palette": [
+    [
+     "ink indigo",
+     "#2b2d5c"
+    ],
+    [
+     "candle gold",
+     "#d9b44a"
+    ],
+    [
+     "plum",
+     "#6e2f5e"
+    ]
+   ],
+   "pose": "Sprawled on his back along a ledge of bundled ledgers with one knee up, belly rising. His left hand balances the warm skillet on his belly and his right lifts a sausage on the fork as if raising a sceptre. His half-lidded eyes are on the viewer and his lips set in a smug, grand smirk.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, storm, in the paper archive: canyon of bundled ledgers, red wax seals on ribbons, rolling ladders, a slanted desk. A small iron candle stove.",
+   "faces": [
+    "neutral, droopy-lidded and unbothered, eyes on the viewer",
+    "a confident lazy grin, one tusk gleaming silver, eyes on the viewer",
+    "angry, brows low and a grand theatrical snarl, glaring at the viewer",
+    "shocked, eyes flown wide awake, hair flung back, mouth agape at the viewer"
+   ],
+   "settingLong": "In the afternoon, storm, in the paper archive: a canyon of bundled plain ledgers and sealed contracts reaching the vault, blank red wax seals dangling on ribbons, rolling ladders, mouse nests, a slanted desk, spilled ink. A small iron candle stove glows on the slanted desk, and lightning flashes through a tall window high above. The lightning paints his belly and face cold white while the stove warms his side gold."
+  },
+  {
+   "id": "orc-man--cooking-3",
+   "name": "Tip-Charming Spit Cook",
+   "twist": "a tavern grill-cook who will fix anyone's supper for free, then charm a coin out of them anyway",
+   "personality": "warm, quick to help and generous with seconds, with one eye always on the tip jar",
+   "archetypes": [
+    "kanedere",
+    "nice guy"
+   ],
+   "changed": "",
+   "face": "a handsome square orc face, deep jade-green skin, neat short tusks capped in polished copper, a gold hoop in one ear, warm hazel eyes, slicked-back dark brown hair",
+   "bodyText": "hunk build: wide shoulders, sculpted pecs and abs glistening with grill heat, deep jade-green skin",
+   "heightCm": 182,
+   "clothes": "an open sleeveless cream linen vest hanging wide off his bare chest and abs; snug teal breeches laced at the waist, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a copper chain belt with a small coin purse at the hip side; a cream towel tucked at the back of the belt; copper cuffs on bare forearms; low brown boots",
+   "clothingSubtype": "revealing open vest and breeches",
+   "kit": "a basting mop of tied herbs, a copper glaze pot",
+   "variant": "herb basting mop",
+   "work": "yard grill-cook: brushes honey glaze over a turning spit-roast; carves slices onto bread trenchers for coin",
+   "palette": [
+    [
+     "burnished copper",
+     "#b8693a"
+    ],
+    [
+     "deep teal",
+     "#1f7a78"
+    ],
+    [
+     "linen cream",
+     "#efe3c2"
+    ]
+   ],
+   "pose": "Planted wide behind the fire with his feet set and his chest square to the viewer. His right hand sweeps the herb basting mop across the glistening roast and his left holds the copper glaze pot at his hip, glaze dripping from the mop. He gives a winking, money-sure smile straight out.",
+   "shape": "power stance",
+   "setting": "At dusk, clear, in the tankard yard: orange brick, a wall of pewter tankards, upturned kegs, a painted fox sign without writing. A pork roast on an iron spit over embers.",
+   "faces": [
+    "neutral, easy and friendly, ear hoop glinting, eyes on the viewer",
+    "a confident wink-grin with copper tusk caps flashing, eyes on the viewer",
+    "angry, jaw clenched and nostrils flared, glaring at the viewer",
+    "shocked, eyebrows high and mouth in an O, eyes wide at the viewer"
+   ],
+   "settingLong": "At dusk, clear, in the tankard yard: a small beer yard of orange brick, one wall hung with hundreds of pewter tankards, a sunken bowling lane, upturned kegs, a large painted fox signboard with no writing. A pork shoulder turns on an iron spit over a low ember trench, with a clay tip jar on a keg beside it. The ember glow lights his chest copper-orange from below while the tankard wall throws back cool dusk-blue glints."
+  },
+  {
+   "id": "orc-man--cooking-4",
+   "name": "Carp-Saluting Pond Cook",
+   "twist": "a former pit champion turned company fish-cook who nets carp as if duelling them and salutes every one before it goes in the pot",
+   "personality": "simple, proud and solemn about small honours; he solves a stuck sluice by lifting it out",
+   "archetypes": [
+    "dumb muscle",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a craggy orc face, slate-grey-green skin, thick jutting lower tusks with one chipped, a heavy brow and broken flat nose, earnest small black eyes, a shaved head with a short warrior's braid at the back",
+   "bodyText": "bara build: a massive chest and arms, sculpted abs, a thick neck and legs, slate-grey-green skin",
+   "heightCm": 187,
+   "clothes": "a plain slate-blue company cook's smock, sleeveless and belted tight with a bone-white sash, hem at mid-thigh with side slits; moss-green wool breeches rolled to the knee; bare calves; wooden pattens",
+   "clothingSubtype": "plain company kitchen uniform",
+   "kit": "a long-handled wicker-rimmed pond net, a broad fish-scaling cleaver at his belt, a wicker creel at his hip",
+   "variant": "pond net and cleaver",
+   "work": "company fish-cook: sweeps fat carp from the ponds with the net; scales and splits them on a board with the cleaver",
+   "palette": [
+    [
+     "slate blue",
+     "#5c7389"
+    ],
+    [
+     "moss green",
+     "#6f8a4a"
+    ],
+    [
+     "bone",
+     "#ddd3bd"
+    ]
+   ],
+   "pose": "Mid-sweep, his torso twisting hard to the left and both hands low on the long net handle, swinging the wide wicker hoop level. A fat orange carp thrashes in the dripping mesh. His knees are bent, his stance planted wide, and his jaw is set in a proud, deadly serious frown.",
+   "shape": "side swing",
+   "setting": "In the morning, fog, in the fish ponds: square stepped ponds, tiny sluices, fat orange carp under lily pads, wicker traps, a heron on a post.",
+   "faces": [
+    "neutral, solemn and steady, braid over one shoulder, eyes on the viewer",
+    "a proud confident grin around the chipped tusk, eyes on the viewer",
+    "angry, a warrior's snarl with brow knotted, glaring at the viewer",
+    "shocked, eyes round and mouth hanging open in comic confusion at the viewer"
+   ],
+   "settingLong": "In the morning, fog, in the fish ponds: a chain of square stepped ponds joined by tiny sluices, fat orange carp under lily pads, wicker traps, a heron on a post, long-handled nets. A thin morning fog drifts low over the water, and a gutting board holding a split carp rests on a stone at the pond edge. Soft grey fog light wraps him evenly, with silver glints off the wet net and his slate skin."
+  },
+  {
+   "id": "orc-man--cooking-5",
+   "name": "Fur-Vault Stew Veteran",
+   "twist": "the company's old stew-cook, who keeps his pot among the tailors' furs because it is the coolest room in the fort, and teaches every new kitchen hand by letting them burn something first",
+   "personality": "dry one-liners, never raises his voice, and is quietly proud when a recruit's broth finally tastes right",
+   "archetypes": [
+    "old hand",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a weathered orc face, mossy brown-green skin, worn blunt tusks, a deep scar through one grey eyebrow, flat unimpressed pale-green eyes, cropped iron-grey hair and a short grey beard",
+   "bodyText": "bara build: huge shoulders and chest, sculpted abs, thick scarred arms, mossy brown-green skin",
+   "heightCm": 185,
+   "clothes": "bare chest under a short charcoal wolf-fur shoulder cape fastened with an oxblood cord; a charcoal hide loincloth over a frost-white linen wrap, thigh-high; bare thighs; charcoal fur boots bound with oxblood thongs",
+   "clothingSubtype": "skimpy fur cape and loincloth",
+   "kit": "a black iron stewpot hanging by its bail, a long horn tasting spoon",
+   "variant": "iron stewpot",
+   "work": "company stew-cook: stirs a mutton stew; tastes and salts it before every serving",
+   "palette": [
+    [
+     "charcoal",
+     "#2e2b2a"
+    ],
+    [
+     "frost white",
+     "#e6edf0"
+    ],
+    [
+     "oxblood",
+     "#6b1e22"
+    ]
+   ],
+   "pose": "Mid-stride, the heavy black stewpot swinging from its bail in his right hand, arm straining. His left hand raises the horn spoon to his lips for a taste as steam curls past his beard. One eyebrow is lifted in a deadpan stare at the viewer over the spoon, as if the stew has disappointed him.",
+   "shape": "walk or stride",
+   "setting": "At noon, cold, in the fur vault: rows of silver, black and red pelts, snarling heads still attached, cedar chests, a white wolf cloak on a throne.",
+   "faces": [
+    "neutral, flat and unimpressed, scarred brow level, eyes on the viewer",
+    "a dry confident half-grin, one tusk showing, eyes on the viewer",
+    "angry, a cold glare with the scarred brow pulled down hard at the viewer",
+    "shocked, both brows shot up and beard bristling, mouth agape at the viewer"
+   ],
+   "settingLong": "At noon, cold, in the fur vault: a cool vault hung with rows of silver, black and red pelts, snarling heads still attached, cedar chests, a stretching table, curved needles, a white wolf cloak on a throne. The pot's steam shows white in the chill, and a ring of wooden bowls waits on a cedar chest. Pale noon light from a high grate falls cold on his shoulders while the red pelts tint his green skin warm."
+  }
+ ],
+ "tokens": 11569,
+ "secs": 111
+}

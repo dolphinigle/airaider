@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 Korean fair-spree crusader, a frost-bell flail swept low with a candied hawthorn skewer in her other hand (side swing). 2 Japanese jaded fairy-mound thief, a deep lunge with a foxfire kodachi in wet lacquered armour (thrust or lunge). 3 Chinese self-crowned moth queen enthroned among monkeys that rob her (sit). 4 Japanese sour rookie medic blowing glowing fairy pollen onto a wound (cast or channel). 5 Chinese zealot kennel-mistress pacing the wharf with a misty fae hound on a briar leash (walk or stride). 6 Korean conditioned flirt leaping off a granite block, dragonfly-glass knives scissoring (leap). The six shapes are all different, and none is a shape the table already has six of. With the scenery hidden there are still six stories: a feast brawl, a weary ambush, a mock court, a scowling cure, a cold patrol and a smiling dive."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--fae-1",
+   "name": "Korean Fair-Spree Bell-Flail Crusader",
+   "twist": "a frost-fae crusader who preaches the Winter Queen's creed weapon-first and spends every coin of her pay on sugar, ribbons and skate hire before the sermon is over",
+   "personality": "Bright, loud and generous to a fault, broke by every evening and fiercely sure her faith wins every fight.",
+   "archetypes": [
+    "spendthrift",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair rosy skin with cold-pinked cheeks, single-lidded bright eyes, a small rounded nose, a wide easy mouth, glossy black hair in a long braid tied with three new red ribbons",
+   "bodyText": "slender build, long-limbed and narrow-waisted, fair rosy skin at the wrists and throat",
+   "heightCm": 170,
+   "clothes": "a close-fitted white quilted jacket cut to the waist, high collar and long fitted sleeves, fastened with mother-of-pearl knot buttons; fitted padded holly-green trousers tucked into fur-cuffed boots; a narrow red sash cinched tight",
+   "clothingSubtype": "body-hugging eastern quilted winter wear",
+   "kit": "a short ash-haft flail with a frosted fae-glass bell on a silver chain, a candied hawthorn skewer",
+   "variant": "fae-glass bell flail",
+   "work": "Cooking: ladling hot sweet rice punch into cups, pressing sugar-filled pancakes flat on a griddle",
+   "palette": [
+    [
+     "frost white",
+     "#eef3f7"
+    ],
+    [
+     "candy red",
+     "#d2283c"
+    ],
+    [
+     "holly green",
+     "#2f6b3a"
+    ]
+   ],
+   "pose": "Mid low sweep, hips twisting hard, her right hand whipping the flail level at hip height, the frosted bell head swinging out on its chain trailing white frost. Her left hand holds a half-eaten candied hawthorn skewer up and clear of the swing. She is grinning wide, braid flying.",
+   "shape": "side swing",
+   "setting": "At noon, in hard cold, in the winter fair: a frozen city river, candy-striped booths, an ice slide, a roasting ox, trapped ships, bonfires.",
+   "faces": [
+    "calm and cheerful, pink cheeks, a red ribbon at her braid",
+    "a huge confident grin, eyes creased bright",
+    "brows slammed down, jaw set, eyes blazing at the viewer",
+    "mouth open in a squawk, eyes wide, cheeks flushed with alarm"
+   ],
+   "settingLong": "At noon, in hard cold, in the winter fair: a fair pitched on a frozen city river, candy-striped booths, an ice slide, a roasting ox on an iron plate, skates for hire, ships frozen in the ice, bonfires. A skate rack lies toppled on the ice behind her. The pale noon sun glances off the ice and lights her from below, with bonfire orange warming one side."
+  },
+  {
+   "id": "easterner-woman--fae-2",
+   "name": "Japanese Ash-Wed Foxfire Thief",
+   "twist": "a burned-out burglar of fairy mounds whom nothing surprises any more, except that she falls in love with every fae noble who catches her and plans the wedding before the trial",
+   "personality": "Dry, tired and unimpressed until her heart flips, and then hopelessly, instantly devoted.",
+   "archetypes": [
+    "jaded",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale ivory skin, heavy half-lidded dark eyes with faint shadows under them, a small straight nose, a full lower lip, black hair in a wet low ponytail with loose strands stuck to her cheek",
+   "bodyText": "curvy build, full hips and bust, waist cinched by the armour, pale ivory skin at the throat and wrists",
+   "heightCm": 162,
+   "clothes": "dark plum lacquered lamellar do-maru laced in pink cord, cinched tight at the waist; armoured kote sleeves; plated haidate thigh guards over fitted black hakama trousers bound at the shin; straw-soled tabi boots",
+   "clothingSubtype": "lacquered lamellar armour",
+   "kit": "a fae-silver kodachi whose edge runs with blue foxfire, a cloth roll of lockpicks at the belt",
+   "variant": "foxfire kodachi",
+   "work": "Roguery: easing a lock open with two picks, palming a stolen ring into her sleeve",
+   "palette": [
+    [
+     "plum lacquer",
+     "#3a1f2b"
+    ],
+    [
+     "foxfire blue",
+     "#7fd3ff"
+    ],
+    [
+     "fireweed pink",
+     "#e05b9b"
+    ]
+   ],
+   "pose": "A deep low lunge, front knee bent hard, back leg straight, her right hand driving the kodachi point-first ahead of her with blue foxfire streaming along the blade. Her left arm is flung back open for balance, her face bored and half-lidded, rain running off her lacquer.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in rain, in the burnt forest: black needle-thin trunks, pale ash, bright pink fireweed, smouldering roots, a red smoky sky.",
+   "faces": [
+    "weary half-lidded stare, wet hair on her cheek",
+    "a lopsided knowing grin, one brow up",
+    "eyes narrowed cold, lip curled, glaring at the viewer",
+    "eyes suddenly huge, cheeks crimson, hands pressed to her face, lovestruck"
+   ],
+   "settingLong": "At dawn, in rain, in the burnt forest: miles of black needle-thin trunks standing in pale ash, bright pink fireweed sprouting between, a melted iron cage, smouldering roots, a red smoky sky. Wet ash splashes up under her front foot. The red dawn sky and the blue foxfire rim her wet lacquer in two colours."
+  },
+  {
+   "id": "easterner-woman--fae-3",
+   "name": "Chinese Monkey-Court Moth Queen",
+   "twist": "a forager who insists she is an exiled changeling queen of the moths, and holds court for the temple monkeys each night, sure she outwits them while they rob her basket",
+   "personality": "Theatrical and self-satisfied, speaking in grand prophecies and smugly wrong about almost everything.",
+   "archetypes": [
+    "chuunibyou",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light-tan skin, long upturned almond eyes lined with vermilion powder, a small high nose, a smug red-lipped smile, black hair piled high and stuck with moth-wing feathers",
+   "bodyText": "voluptuous build, heavy bust and wide hips, soft bare midriff, warm light-tan skin on her arms, belly and thighs",
+   "heightCm": 164,
+   "clothes": "a grey wolf-pelt halter wrap tied firmly over the bust; a fur-trimmed hide loincloth skirt open at the sides over short fitted hide shorts; a belt of bone beads; fur leg wraps to the knee; bare arms, midriff and thighs",
+   "clothingSubtype": "skimpy wolfkin pelt-and-hide tribal wear",
+   "kit": "a peachwood wand topped with a fan of glowing pale-green moth wings, a woven forager's basket of figs and bananas",
+   "variant": "moth-wing peachwood wand",
+   "work": "Nature: plucking wild figs from a branch, sorting mushrooms into a basket by hand",
+   "palette": [
+    [
+     "wolf grey",
+     "#8a8580"
+    ],
+    [
+     "vermilion",
+     "#d9381e"
+    ],
+    [
+     "moth green",
+     "#b6e3a0"
+    ]
+   ],
+   "pose": "Sitting enthroned on a stone ledge, one leg crossed high over the other, back straight and chin raised. Her right hand holds the moth-wing wand lazily up at shoulder height, glowing green. Her left hand holds out a banana as if granting it, her smile smug and her eyes half-closed in triumph.",
+   "shape": "sit",
+   "setting": "At night, under a clear sky, in the monkey temple: carved dark rock, rows of stone monkeys, butter lamps, vermilion powder, real monkeys. A stone ledge.",
+   "faces": [
+    "chin raised, cool superior gaze, moth feathers in her hair",
+    "a smug triumphant grin, eyes glinting",
+    "nostrils flared, brows down, a regal glare at the viewer",
+    "jaw dropped in outrage, eyes wide, a monkey's hand in her hair"
+   ],
+   "settingLong": "At night, under a clear sky, by butter-lamp light, in the monkey temple: a temple carved downward from a single mass of dark rock, rows of stone monkeys, butter lamps on ledges, vermilion powder, real monkeys stealing bananas. Behind her a monkey has its arm deep in her basket. Gold butter-lamp light warms her from below, and the wand's green glow touches her face."
+  },
+  {
+   "id": "easterner-woman--fae-4",
+   "name": "Japanese Sour Pollen-Breath Medic",
+   "twist": "a green army doctor who has just found she can heal by breathing fairy pollen into wounds, and complains through every cure about the patient, the dust and the light",
+   "personality": "Eager to prove herself and miserable about everything, scowling at each success as if it were a failure.",
+   "archetypes": [
+    "rookie",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "a Japanese face, fair skin with a light flush, round dark eyes under knotted brows, a button nose dusted with gold pollen, a downturned pursed mouth, a neat black bob",
+   "bodyText": "voluptuous build, full bust and hips strained against the fitted coat, fair skin at the throat and wrists",
+   "heightCm": 163,
+   "clothes": "a short fitted navy officer's frock jacket with scarlet facings and brass buttons strained across the bust; a red medic's armband; fitted white breeches; black knee boots",
+   "clothingSubtype": "military fitted officer's dress",
+   "kit": "a lidded silver box of glowing gold fairy pollen, a roll of linen bandage",
+   "variant": "fairy-pollen box",
+   "work": "Doctor: blowing pollen across a cut, binding the forearm tight with linen",
+   "palette": [
+    [
+     "officer navy",
+     "#1d2a4d"
+    ],
+    [
+     "facing scarlet",
+     "#b3202c"
+    ],
+    [
+     "pollen gold",
+     "#f2c14e"
+    ]
+   ],
+   "pose": "Bent forward at the table's rim, her cupped left palm raised to her lips, cheeks puffed as she blows a stream of glowing gold pollen across a cut forearm. Her right hand pins the patient's wrist flat, the open pollen box under her elbow, her brows knotted in a fierce scowl.",
+   "shape": "cast or channel",
+   "setting": "At afternoon, in clear weather, in the sand table: an enormous table of sculpted sand mountains, painted blue rivers, tiny flags. A seated officer's cut forearm across the rim.",
+   "faces": [
+    "pursed sour mouth, brows knotted, pollen on her nose",
+    "a reluctant proud grin breaking through the scowl",
+    "brows crushed down, a furious glare at the viewer",
+    "eyes wide, cheeks puffed, about to sneeze a cloud of gold"
+   ],
+   "settingLong": "At afternoon, in clear weather, in the sand table: a low room filled by one enormous table of sculpted sand mountains and painted blue rivers, tiny flags, long rakes, a narrow viewing gallery above. A seated officer's bare forearm lies across the table rim. Afternoon sun slants down from the gallery windows, and the pollen's gold glow lights her face."
+  },
+  {
+   "id": "easterner-woman--fae-5",
+   "name": "Chinese Wharf Briar-Hound Keeper",
+   "twist": "a harbour kennel-mistress who walks her mist-pawed fae hound along the wharf at every dusk, and is so sure her lady's word is holy that she would loose it on anyone named",
+   "personality": "Composed, obedient and spotless, with a cold certainty that makes any cruelty an act of duty.",
+   "archetypes": [
+    "knight templar",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "a Chinese face, smooth pale-gold skin, long cool phoenix eyes, high fine cheekbones, a small straight mouth, black hair in a severe sleek bun pinned with a silver thorn",
+   "bodyText": "curvy build, full hips and bust, a narrow waist, pale-gold skin on her bare arms, sides and thighs",
+   "heightCm": 167,
+   "clothes": "a sleeveless high-collared cinnabar silk bodice, structured and frogged at the throat and cut away at the sides to show her ribs; a short silk wrap skirt slit to the hip over fitted pearl-silk shorts; embroidered silk sandals; bare arms and thighs",
+   "clothingSubtype": "revealing eastern silk bodice and slit skirt",
+   "kit": "a braided leash of silver briar thorns, a slim jian with a thorn-wound hilt at her hip, a lean grey-white fae sighthound with moth-pale eyes and mist curling from its paws at her side",
+   "variant": "briar-silver leash",
+   "work": "Animal Handling: brushing the hound's coat in long strokes, checking its paws one by one",
+   "palette": [
+    [
+     "tide teal",
+     "#3e6e6a"
+    ],
+    [
+     "cinnabar silk",
+     "#c2412d"
+    ],
+    [
+     "pearl",
+     "#e8e2d6"
+    ]
+   ],
+   "pose": "Walking in measured upright steps, her right hand holding the briar leash short at her hip, the misty hound pacing at her knee. Her left hand rests on the jian's thorned pommel. Her face is still and composed, eyes cold and level ahead.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in dusty air, in the harbour town: timber wharves, fish markets, hanging nets, shell totems, wrecked boats.",
+   "faces": [
+    "calm, composed, cold level gaze",
+    "a small serene confident smile, eyes untroubled",
+    "eyes hard, mouth thin, a chilling glare at the viewer",
+    "brows shot up, lips parted, a pin slipping loose from her bun"
+   ],
+   "settingLong": "At dusk, in dusty air, in the harbour town: wharves and fish markets; nets, shell totems, wrecked boats, tide pools. Dust drifts low over the boards under her sandals. The low orange dusk sun through the haze gilds her silk and throws a long shadow behind her and the hound."
+  },
+  {
+   "id": "easterner-woman--fae-6",
+   "name": "Korean Smiling Wing-Knife Acrobat",
+   "twist": "a former dancer of a fae court, conditioned to smile and serve, who flirts with everyone in the same three bright lines and leaps into every fight still smiling",
+   "personality": "Shameless, sweet and strangely blank, ogling everyone with a fixed smile that never reaches her eyes.",
+   "archetypes": [
+    "lecher",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a Korean face, porcelain-fair skin, wide single-lidded eyes with an oddly fixed gaze, a small pointed chin, a bright set smile, a high black ponytail",
+   "bodyText": "slender build, lithe and long-muscled, narrow hips, porcelain-fair skin at the throat and hands",
+   "heightCm": 161,
+   "clothes": "a skintight long-sleeved black silk-knit bodysuit with a laced bodice front; a narrow granite-pink sash knotted at the hip; teal wrapped shin guards; soft climbing slippers",
+   "clothingSubtype": "skintight acrobat's bodysuit",
+   "kit": "paired curved knives with blades of iridescent fae dragonfly-wing glass",
+   "variant": "dragonfly-glass knives",
+   "work": "Athletics: running quarry ropes hand over hand, vaulting stacked blocks in drills",
+   "palette": [
+    [
+     "storm black",
+     "#1b1c22"
+    ],
+    [
+     "wing teal",
+     "#2fc4b2"
+    ],
+    [
+     "granite pink",
+     "#e6a7a0"
+    ]
+   ],
+   "pose": "In mid-leap off a block, knees tucked and body turned sideways, both hands sweeping the dragonfly-glass knives outward in a scissor slash, the blades shimmering teal. Her ponytail whips up behind her, and her smile is bright and fixed.",
+   "shape": "leap",
+   "setting": "At morning, in a storm, in the open quarry: a sheer pink granite hillside, squared blocks on rollers, a timber crane, dangling rope seats, iron wedges.",
+   "faces": [
+    "a bright fixed smile, eyes oddly still",
+    "a wide flirty grin, one eye winking",
+    "the smile gone flat, eyes cold and empty, staring at the viewer",
+    "blinking wide-eyed, mouth open, as if waking for a moment"
+   ],
+   "settingLong": "At morning, in a storm, in the open quarry: a sheer pink granite hillside sawn flat like cut cheese, squared blocks on rollers, a swing crane, dangling rope seats, long lines of iron wedges. Rain streams down the cut faces. Grey storm light and a lightning flash strike her from above, and the wet pink granite glows warm across her body."
+  }
+ ],
+ "tokens": 10923,
+ "secs": 110
+}

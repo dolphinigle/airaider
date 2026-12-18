@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 sun temple dawn, a drill-mistress angling a gold mirror-disc into the roof beam to light a fire bowl, a work demo [cast or channel]; 2 gruel kitchen dusk, an armoured steam-tender leaning back on a warm cauldron, ember tongs loose, quiet [lean]; 3 fog bridge night, a tipsy loremistress vaulting a rail with a wine-mist whip [leap]; 4 belfry noon, an ice sculptor glancing back over her shoulder from a frost figure, quiet [turn]; 5 notice passage, a smiling broker throwing up a wall of whirling notices against a blow [brace or block]; 6 fungal caverns, a bragging seamstress raising sand overhead with bronze shears [overhead]. No shape repeats in the group. The overcrowded walk and sit are avoided, and brace, leap, overhead and cast are the table's lowest. With the scenery hidden there are still six stories: a mentor's lesson, a cynic's rest, a drunk's rescue, a mourner's art, a schemer's shield and a big sister's stand."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--elemental-1",
+   "name": "Sun-Mirror Drill Mistress",
+   "twist": "a fire-mage drill mistress who copies her dead war-chief's every gesture and battle cry, and drills her recruits at dawn to catch the sun in a gold mirror and fight only for glory",
+   "personality": "proud, booming and honour-bound; secretly checks every move against how her chief would have done it",
+   "archetypes": [
+    "proud warrior",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a broad green orc face, warm olive-green skin, short polished tusks, heavy dark brows, a strong jaw, amber eyes, a black braided crest of hair with gold rings",
+   "bodyText": "curvy build: full bust, round hips and thick strong thighs, a soft waist over firm muscle, olive-green skin bare across the shoulders, midriff and legs",
+   "heightCm": 181,
+   "clothes": "a skimpy gold-plated bandeau breastplate shaped like a rayed sun, a crimson hip-wrap loincloth over short fitted shorts, gold armbands, bare midriff and legs, sandals laced to the knee",
+   "clothingSubtype": "skimpy sun-priestess war gear",
+   "kit": "a hand-sized gold sun-disc mirror on a chain at her wrist, a short obsidian knife at the hip",
+   "variant": "gold sun-disc mirror",
+   "work": "Leadership: barking a cadence to her recruits, then correcting a stance by mirroring it with her own body",
+   "palette": [
+    [
+     "sun gold",
+     "#d4a017"
+    ],
+    [
+     "obsidian black",
+     "#1c1a24"
+    ],
+    [
+     "maize red",
+     "#b8322a"
+    ]
+   ],
+   "pose": "Planted wide with her weight on the back foot, her left hand tilting the gold sun-disc mirror up toward the roof while her right arm points straight down at the fire bowl, a thick spear of golden light bending from the mirror into it; chin high, tusks bared in a proud demonstrating grin.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in a storm, in the sun temple: round temple plated in beaten gold, rayed sun face above the altar, maize offerings, open roof. A fire bowl beside her.",
+   "faces": [
+    "level proud stare, chin raised, tusks just showing",
+    "a big confident tusked grin, eyes bright",
+    "brows crashed down, tusks bared in a snarl",
+    "wide-eyed and flustered, mouth open, cheeks darkened"
+   ],
+   "settingLong": "At dawn, in a storm, in the sun temple: a round temple plated in beaten gold, a huge rayed sun face above the altar, a fire bowl, obsidian knives, maize offerings, a blinding beam through the roof with storm clouds beyond it. Rain spatters down through the roof opening beside the beam. The gold walls throw warm light up her skin and armour, and the beam rims her in white-gold."
+  },
+  {
+   "id": "orc-woman--elemental-2",
+   "name": "Cauldron-Steam Ox Warden",
+   "twist": "a cool steam-mage who keeps the company's draught oxen warm through winter and the gruel kitchen's cauldrons boiling with her bare heat, does it flawlessly, and expects no thanks and no better days",
+   "personality": "precise, dry and unbothered; trusts oxen more than people and says so",
+   "archetypes": [
+    "consummate professional",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a narrow grey-green orc face, sharp cheekbones, thin slanted dark eyes, small neat tusks, a long hooked nose, ash-black hair cropped short at the sides",
+   "bodyText": "slender build: long-limbed and narrow-waisted, wiry arms, small chest, dusky grey-green skin showing at the throat and forearms",
+   "heightCm": 174,
+   "clothes": "close-fitted blackened lamellar armour, laced plates over a soot-brown quilted jack, sleeves rolled to the elbow, fitted dark breeches tucked into scuffed knee boots, a wide oxhide belt",
+   "clothingSubtype": "lamellar, worn as work armour",
+   "kit": "a pair of long iron ember tongs glowing red at the tips, an ox-horn drover's goad hung from the belt",
+   "variant": "iron ember tongs",
+   "work": "Animal Handling: running a warm palm down an ox's flank, then breathing steam into its frosted nostrils",
+   "palette": [
+    [
+     "gunmetal",
+     "#5b6470"
+    ],
+    [
+     "soot brown",
+     "#4a3a2e"
+    ],
+    [
+     "ember orange",
+     "#e86a1c"
+    ]
+   ],
+   "pose": "Leaning her shoulders back against a warm cauldron's side, one boot heel up on the brick, the glowing ember tongs hanging loose from her right hand; her left palm turned up with a lazy curl of steam rising from it, eyes half-lidded and mouth flat in tired dry boredom.",
+   "shape": "lean",
+   "setting": "At dusk, in a storm, in the gruel kitchen: three enormous black cauldrons sunk in a soot-stained brick platform, short ladders, long paddles, oat sacks, round serving hatches.",
+   "faces": [
+    "flat half-lidded stare, lips pressed",
+    "a slow lopsided smirk, one tusk showing",
+    "narrowed eyes, jaw set, steam curling from her nostrils",
+    "eyebrows shot up, startled mouth open, cheeks gone dark"
+   ],
+   "settingLong": "At dusk, in a storm, in the gruel kitchen: three enormous black cauldrons sunk in a soot-stained brick platform, short ladders leaning on them, paddles long as oars, oat sacks, a row of round serving hatches with rain lashing past them. Steam rolls off the cauldrons. The orange fire glow under the cauldrons lights her armour from below, and grey storm light comes through the hatches."
+  },
+  {
+   "id": "orc-woman--elemental-3",
+   "name": "Wine-Mist Bridge Loremistress",
+   "twist": "the company's tipsy loremistress who believes every tall tale she records and flirts with every reader, and who turns stone sober the instant someone she loves is cornered, whipping her wine into freezing mist",
+   "personality": "sweet, giggly-warm and trusting until a friend is threatened, then cold and exact",
+   "archetypes": [
+    "yottadere",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a round soft-featured orc face, sage-green skin flushed across the cheeks, small rounded tusks, big wide-set hazel eyes, a dusting of dark freckles, loose plum-black curls",
+   "bodyText": "slender build: lean and long-legged, light shoulders, a narrow waist, sage-green skin at the throat and wrists",
+   "heightCm": 171,
+   "clothes": "a plain company uniform: a fitted cream linen doublet buttoned to the throat, sleeves pushed up, fitted wool breeches, low riding boots, a plum-dyed scholar's sash knotted at the hip",
+   "clothingSubtype": "plain company archivist uniform",
+   "kit": "a dented pewter wine flask on a cord, an ink-stained ledger strapped at the hip",
+   "variant": "pewter wine flask",
+   "work": "Lore: copying a soldier's story into the ledger, then tapping the quill to her lips to remember a detail",
+   "palette": [
+    [
+     "mist teal",
+     "#7fb8b0"
+    ],
+    [
+     "wine plum",
+     "#6b2047"
+    ],
+    [
+     "cream linen",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "Mid-leap over a low rail with one knee tucked, her body stretched forward, the open pewter flask flung out in her right hand trailing a long teal ribbon of mist that hardens to ice needles, her left hand reaching ahead; flushed but sharp-eyed and dead serious.",
+   "shape": "leap",
+   "setting": "At night, in thin fog, in the house bridge: crooked plaster houses in ochre and white, upper floors overhanging the water, hoists, blank shop signs. A low wooden rail.",
+   "faces": [
+    "soft warm gaze, cheeks flushed, a hint of a smile",
+    "a wide tipsy grin, tusks peeking, eyes crinkled",
+    "sober and cold, eyes narrowed hard, mouth a thin line",
+    "jaw dropped, hands nowhere, cheeks crimson in comic shock"
+   ],
+   "settingLong": "At night by lamp, in thin fog, in the house bridge: a river bridge crowded with tall crooked plaster houses in ochre and white, upper floors hanging over the water, hoists, blank shop signboards, a tunnel street. A wooden rail runs along the bridge and lanterns hang from the hoists. The lantern light turns the fog gold and catches the ice needles in cold glints across her face."
+  },
+  {
+   "id": "orc-woman--elemental-4",
+   "name": "Belfry Frost Sculptor",
+   "twist": "a hard-bitten frost-mage who survived a winter siege alone and now carves ice statues of the fallen in a belfry, letting no living soul close enough to watch",
+   "personality": "frosty, wry and self-reliant; every warm word has to be dug out of her",
+   "archetypes": [
+    "tough survivor",
+    "ice queen"
+   ],
+   "changed": "",
+   "face": "a long elegant orc face, pale jade skin, high sharp cheekbones, long slim tusks, ice-grey eyes under straight white-blonde brows, white hair in one heavy rope braid",
+   "bodyText": "curvy build: full bust and wide hips, soft strong arms, a cinched waist, pale jade skin bare at the shoulders, back and one long leg",
+   "heightCm": 173,
+   "clothes": "a revealing white quilted wool gown with a plunging neckline and open back, slit high up one thigh over fitted short breeches, a laced bodice holding the bust, a silver-fox stole across the elbows, tall slate-blue boots",
+   "clothingSubtype": "revealing winter court gown",
+   "kit": "a long crystal carving stylus, a small silver chisel at the belt",
+   "variant": "crystal carving stylus",
+   "work": "Artistry: drawing frost into a figure's face with the stylus, then blowing the chips clear with one breath",
+   "palette": [
+    [
+     "ice white",
+     "#e8f1f6"
+    ],
+    [
+     "slate blue",
+     "#4a6a8a"
+    ],
+    [
+     "fox silver",
+     "#b8bec6"
+    ]
+   ],
+   "pose": "Kneeling half-turned on one knee beside a waist-high ice statue of an armoured soldier, the crystal stylus still pressed to its cheek in her right hand, her left hand resting on its shoulder; her head turned back over her bare shoulder in cold irritation at being seen.",
+   "shape": "turn",
+   "setting": "At noon, in the cold, in the belfry: open stone arches, three green bronze bells, thick striped ropes, rooftops tiny beneath. A waist-high ice statue of an armoured soldier.",
+   "faces": [
+    "icy level stare, lips closed",
+    "a thin cool smirk, one brow raised",
+    "eyes slitted, tusks bared, frost at her lashes",
+    "eyes wide, mouth a small round 'oh', cheeks pinking"
+   ],
+   "settingLong": "At noon, in the cold, in the belfry: an open stone-arched belfry holding three green bronze bells of different sizes, thick striped ropes, owl pellets, rooftops tiny beneath. Frost furs the bells and the arches, and ice shavings lie scattered round the statue. The flat noon light through the arches turns the ice bright and paints her pale skin cool blue."
+  },
+  {
+   "id": "orc-woman--elemental-5",
+   "name": "Notice-Storm Smiling Broker",
+   "twist": "the company's genial contract broker who smiles every client into the deal she planned two moves ago, and who goes red and tongue-tied the moment anyone pays her a sincere compliment",
+   "personality": "warm, patient and calculating, flustered only by real kindness",
+   "archetypes": [
+    "schemer",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a heart-shaped orc face, deep moss-green skin, dimpled cheeks, small upturned tusks, heavy-lidded dark eyes, glossy black hair in a low coiled bun",
+   "bodyText": "voluptuous build: big bust, wide hips and heavy thighs, a soft round waist, moss-green skin at the neckline and hands",
+   "heightCm": 181,
+   "clothes": "a body-hugging oxblood officer's coat cut tight at the waist, buttoned under a square neckline with a fitted bodice beneath, fitted ink-navy breeches, polished tall boots, a parchment-coloured cravat",
+   "clothingSubtype": "body-hugging contracts officer uniform",
+   "kit": "three silver signet rings on her right hand, a sheaf of contracts at the belt",
+   "variant": "silver signet rings",
+   "work": "Negotiation: sliding a contract across a desk with two fingers, then folding her hands to wait",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1a22"
+    ],
+    [
+     "ink navy",
+     "#1f2a4a"
+    ],
+    [
+     "parchment",
+     "#d9c89a"
+    ]
+   ],
+   "pose": "Braced with her weight sunk on the back leg, her ringed right palm thrust out flat as a spinning wall of whirled papers and wind stops a short sword in mid-air; her left arm curled across her bust, her smile still polite while her eyes calculate.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in thin fog, in the notice passage: walls layered in pinned blank notices, red wax seals, torn corners, an ink stand. A short sword stopped mid-air.",
+   "faces": [
+    "pleasant closed-lip smile, eyes watchful",
+    "a dimpled knowing grin",
+    "the smile gone, eyes hard and level",
+    "beet-red, mouth working, brows tilted up"
+   ],
+   "settingLong": "In the afternoon, in thin fog, in the notice passage: an open passage with both walls layered in hundreds of pinned blank notices, red wax seals, torn corners, a plain hand-shaped signpost, an ink stand. A hired blade in a grey cloak swings from the left. Hazy daylight down the passage silvers the whirling papers and the fog softens her coat."
+  },
+  {
+   "id": "orc-woman--elemental-6",
+   "name": "Spore-Cave Sand Seamstress",
+   "twist": "the company tailor who brags she once buried a whole army in a sandstorm and usually vanishes before any fight, except when the young soldiers she mothers and mends for are in danger",
+   "personality": "boastful, teasing and doting; laughs at trouble right up until her juniors are hurt",
+   "archetypes": [
+    "braggart",
+    "onee-san"
+   ],
+   "changed": "",
+   "face": "a full-cheeked orc face, warm khaki-green skin, a wide teasing mouth, strong tusks, heavy-lashed gold eyes, a beauty mark under one eye, thick violet-black waves",
+   "bodyText": "voluptuous build: big bust, broad hips and thick thighs, strong rounded arms, khaki-green skin at the neck and hands",
+   "heightCm": 183,
+   "clothes": "a skintight violet bodysuit she knitted herself, high-necked and long-sleeved, under a moss-green corset bodice and a wide bronze-buckled belt, with knee-high wrapped boots",
+   "clothingSubtype": "skintight self-made knit with a corset",
+   "kit": "a pair of long bronze tailor's shears with sand pouring from the blades, a pincushion at the wrist",
+   "variant": "bronze tailor's shears",
+   "work": "Tailoring: snipping a cloak hem with the shears, then biting off a thread and grinning",
+   "palette": [
+    [
+     "spore violet",
+     "#8a4fbf"
+    ],
+    [
+     "moss green",
+     "#5c7a3a"
+    ],
+    [
+     "shear bronze",
+     "#a06a2a"
+    ]
+   ],
+   "pose": "Feet planted, the bronze shears held high overhead in both hands, open blades pouring a rising spiral column of sand toward the cave roof, her hips cocked; her teasing grin turned fierce over her shoulder toward a young soldier crouched behind her.",
+   "shape": "overhead",
+   "setting": "In the morning, in drifting dust, in the fungal caverns: glowing mushrooms big as trees, vines, giant blooms, spore clouds, thorn walls. A young soldier crouched behind her.",
+   "faces": [
+    "amused half-lidded look, smile tugging",
+    "a broad teasing tusky grin, one brow cocked",
+    "a snarl, eyes blazing gold",
+    "cheeks puffed and pink, eyes wide in comic panic"
+   ],
+   "settingLong": "In the morning, in drifting dust, in the fungal caverns: glowing mushrooms as big as trees; vines, giant blooms, spore clouds, thorn walls. A young soldier in a patched cloak crouches behind her, and thorny vines lash toward them. The violet and green glow of the mushrooms lights her from all sides, gilding the sand column."
+  }
+ ],
+ "tokens": 8988,
+ "secs": 97
+}

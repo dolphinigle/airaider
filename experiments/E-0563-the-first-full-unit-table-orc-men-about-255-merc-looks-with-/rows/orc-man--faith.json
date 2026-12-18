@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 old censer deacon sweeping a smoking censer low through risen bones, smirking [side swing]; 2 cocky grey-braided rake flicking blazing prayer beads with a flask at his lips [cast or channel]; 3 scowling drover dragging a balky ox by its halter through falling ash [haul carry or drag]; 4 rain-soaked giant resting against a snow bulwark, thumb on the prayer cut into his named maul [lean]; 5 bored armoured veteran behind a shield taking a blow while chewing a date [brace or block]; 6 night officer walking slowly with a lantern-staff, holding out a candle stub [walk or stride]. No shape repeats in the group. The table's crowded shapes (sit, kneel, turn) and overhead are avoided. With the scenery hidden there are still six stories: smug, reckless, grumbling, zealous, jaded, fixated."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--faith-1",
+   "name": "Crypt Censer Deacon",
+   "twist": "the company's old grave-keeper, who picks crypt locks for the pay and drives the risen dead back to their piles with a smoking censer, critiquing each skeleton's posture as he goes",
+   "personality": "steady as a millstone, the one the squad hides behind, and never misses a chance to needle anyone who looks scared",
+   "archetypes": [
+    "the reliable one",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "an old orc face, grey-green skin creased at the eyes, short yellowed tusks, a heavy brow with a notched left eyebrow, a close-cropped iron-grey beard, a knowing half-smile",
+   "bodyText": "mature build: a big broad-shouldered frame gone thick at the waist, solid forearms, grey-green skin lined at the neck, iron-grey hair cropped short",
+   "heightCm": 187,
+   "clothes": "a skintight black knitted wool shirt with long sleeves and close-fitted black hose laced up the outer seams, both clinging to every line of the body, a narrow bone-white prayer stole hung round the neck, soft black ankle boots",
+   "clothingSubtype": "skintight knitwear, grave-keeper's stole",
+   "kit": "a bronze censer on a long chain, smoking; a ring of lockpicks on the belt",
+   "variant": "bronze censer flail",
+   "work": "Roguery: easing a lockpick into a crypt door's lock, then sliding a grave coin into his sleeve",
+   "palette": [
+    [
+     "tarnished bronze",
+     "#8c6a3a"
+    ],
+    [
+     "soot black",
+     "#2a2522"
+    ],
+    [
+     "bone white",
+     "#e6dcc4"
+    ]
+   ],
+   "pose": "Mid-sweep, weight dropped onto a bent front knee, his right arm whips the chained bronze censer low and level at knee height, pale smoke trailing in a wide arc, a skeleton's legs scattering from the blow; his left hand raised palm-out beside his face, smug smirk, tusks showing.",
+   "shape": "side swing",
+   "setting": "At noon, in dusty air, in the crypt: candles, a circle on the floor, bone piles, broken grave markers, rusted shields. A skeleton's legs, scattering.",
+   "faces": [
+    "calm and level, a faint smirk, steady eyes on the viewer",
+    "a confident grin, one tusk showing, eyebrow cocked",
+    "jaw set, brow down, a hard, angry stare",
+    "eyes wide, beard bristling, mouth open in a flustered half-laugh"
+   ],
+   "settingLong": "At noon, dusty, in the crypt: candles, grave-light and a circle on the floor; bone piles, broken grave markers, rusted shields, green grave-light. A noon sunbeam falls through a cracked ceiling slab onto dust-filled air, two skeletons with rusted swords staggering at the circle's edge. The green grave-light glows along his black knit, and the sunbeam catches the censer bronze and the grey of his beard."
+  },
+  {
+   "id": "orc-man--faith-2",
+   "name": "Storm-Hall Rosary Rake",
+   "twist": "an ex-smuggler devotee who brews his own temple incense from stolen resins and flicks blessed beads that burst into spirit fire, laughing at every rule the priests ever wrote",
+   "personality": "lazy, cocky and unbothered; he prays with a flask in hand and treats every fight as a bit of fun",
+   "archetypes": [
+    "bad boy",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a weathered orc face, olive-green skin, long sharp tusks, a crooked broken nose, heavy-lidded amused eyes, a long grey braid over one shoulder, kohl smudged under the eyes",
+   "bodyText": "mature build: a broad, heavy frame with a softened chest and a thick waist, big shoulders still strong, olive-green skin, a long grey braid",
+   "heightCm": 181,
+   "clothes": "a sleeveless turquoise linen vest left open to the navel and baring the chest and arms, a saffron sash knotted low on the hips, loose kohl-black pantaloons gathered at the ankle, bare feet, copper cuffs on both wrists",
+   "clothingSubtype": "revealing, open vest and desert pantaloons",
+   "kit": "a long string of carved bone prayer beads; a stoppered clay incense flask; an alchemist's resin pouch on the sash",
+   "variant": "bone prayer-bead rosary",
+   "work": "Alchemy: grinding resin in a stone mortar, then pouring the smoking mix into a clay flask",
+   "palette": [
+    [
+     "temple turquoise",
+     "#2fa8a0"
+    ],
+    [
+     "saffron",
+     "#e0a030"
+    ],
+    [
+     "kohl black",
+     "#1c1a24"
+    ]
+   ],
+   "pose": "Rocked back on one heel, his right hand flicks the long bone rosary forward, its beads blazing with turquoise spirit fire, while his left hand tips the clay flask against his lips; eyes half-lidded over the flask, a lazy grin around its neck.",
+   "shape": "cast or channel",
+   "setting": "At morning, in a storm, in the rebuilt temple: yellow sandstone temple front, seated jackal kings, spilled sand, painted turquoise columns, an open sarcophagus.",
+   "faces": [
+    "relaxed and half-lidded, a sly look at the viewer",
+    "a wide cocky grin, tusks gleaming",
+    "lip curled, kohl eyes narrowed in anger",
+    "braid flying, eyes popping, cheeks puffed in comic alarm"
+   ],
+   "settingLong": "At morning, in a storm, in the rebuilt temple: a huge hall holding a yellow sandstone temple front, four seated jackal kings, sand spilled across the floor, painted turquoise columns, an open sarcophagus, numbered blocks waiting on sledges. Rain streaks the high windows and grey storm light washes the sand. A wrapped mummy lurches from the sarcophagus toward him, and the turquoise spirit fire throws teal glints on his bare chest and the painted columns."
+  },
+  {
+   "id": "orc-man--faith-3",
+   "name": "Ash-Field Ox Drover",
+   "twist": "the company's ox-drover, who blesses every beast with a bell before a march, keeps the oxen's ledgers to the ounce, and complains the entire way about how badly they are all kept",
+   "personality": "exacting and sour, he grumbles at oxen, men and weather alike, and has never once lost an animal",
+   "archetypes": [
+    "perfectionist",
+    "grump"
+   ],
+   "changed": "",
+   "face": "an orc face, deep moss-green skin, thick short tusks, a deep scowl line between heavy brows, a flat broad nose, a black topknot, a square stubbled jaw",
+   "bodyText": "bara build: a massive chest, sculpted abs and thick arms, a narrow waist under broad shoulders, deep moss-green skin",
+   "heightCm": 184,
+   "clothes": "a short sleeveless ash-grey wool company jerkin, fitted and buttoned, ending at the belt, an oxblood armband, fitted grey wool breeches tucked into plain brown boots, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; nothing hangs over the front of the breeches",
+   "clothingSubtype": "plain company uniform",
+   "kit": "a bell-headed flanged brass mace on the belt; a rope ox halter; a stiff curry brush on the belt",
+   "variant": "bell-headed mace",
+   "work": "Animal Handling: dragging a stubborn ox to the line, then brushing ash from its flank in hard strokes",
+   "palette": [
+    [
+     "ash grey",
+     "#8a8780"
+    ],
+    [
+     "company oxblood",
+     "#6e1f22"
+    ],
+    [
+     "mace brass",
+     "#c49a3c"
+    ]
+   ],
+   "pose": "Leaning back hard, heels dug in, both fists wrapped round the rope halter of a balky ox, arms and chest straining, the brass bell-mace swinging at his hip; scowling over his shoulder, mouth twisted in a grumble.",
+   "shape": "haul carry or drag",
+   "setting": "At afternoon, in falling ash, in the endless war: tents in rows, a palisade, company banners, weapon racks. A balky ash-grey ox in a rope halter.",
+   "faces": [
+    "flat and unimpressed, eyes steady on the viewer",
+    "a rare gruff grin, one tusk up, as if despite himself",
+    "brows crushed together, a furious glare",
+    "ash in the eyebrows, eyes wide, mouth open mid-complaint"
+   ],
+   "settingLong": "At afternoon, in falling ash, in the endless war: a limbo battlefield; tents in rows, a palisade, company banners, weapon racks. A broad ash-grey ox digs in its hooves at the end of the halter, grey flakes settling on its horns. Flat afternoon light filters through the drifting ash, dusting his green shoulders grey and glinting dully on the brass mace."
+  },
+  {
+   "id": "orc-man--faith-4",
+   "name": "Mountain's-Amen Maul Champion",
+   "twist": "a towering zealot who believes he is the saint his captain's prayers called down, names his maul Mountain's Amen and roars the name before every blow, and would walk off the avalanche wall if his captain asked",
+   "personality": "loud, earnest and theatrical, utterly obedient to one voice, and sincere about every word of his own legend",
+   "archetypes": [
+    "blind loyalist",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a handsome orc face, bright jade-green skin, long upswept tusks, a strong straight nose, fierce amber eyes, a black mane slicked back by rain, a scar through the lip",
+   "bodyText": "hunk build: tall and broad, a deep defined chest, carved abs, heavy arms, bright jade-green skin running with rain",
+   "heightCm": 193,
+   "clothes": "a short grey wolf-hide breechclout belted at the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; two crossed blood-orange prayer-strip baldrics across the bare chest, fur-cuffed boots, nothing else",
+   "clothingSubtype": "skimpy, breechclout and prayer baldrics",
+   "kit": "a two-handed iron maul with a prayer carved along its haft",
+   "variant": "carved iron maul",
+   "work": "Athletics: sprinting the wall top, then hauling a long probing pole up hand over hand",
+   "palette": [
+    [
+     "glacier blue",
+     "#6fa3c8"
+    ],
+    [
+     "wolf grey",
+     "#5d6168"
+    ],
+    [
+     "blood orange",
+     "#d4582a"
+    ]
+   ],
+   "pose": "Leaning back against wet stone, one boot flat against it, the maul's head resting on the ground beside him; his left hand loose on the haft, his right thumb tracing the carved prayer, rain running down his bare chest, a proud, faraway grin.",
+   "shape": "lean",
+   "setting": "At dawn, in rain, at the avalanche wall: wedge-shaped stone bulwarks, piled snow, snapped pines, a horn on a post, long probing poles.",
+   "faces": [
+    "chin raised, solemn and heroic, eyes on the viewer",
+    "a huge confident grin, tusks bright, rain on his face",
+    "teeth bared in a roaring scowl",
+    "eyes huge, wet hair stuck to his face, a flustered gape"
+   ],
+   "settingLong": "At dawn, in rain, at the avalanche wall: wedge-shaped stone bulwarks splitting a mountain of piled snow behind the fort, snapped pines sticking out, a horn on a post, long probing poles, blue shadows. Rain pits the grey snow and darkens the bulwark stone. The first pale dawn light comes over the peaks and rims his wet jade skin, the blue shadows cooling his flank."
+  },
+  {
+   "id": "orc-man--faith-5",
+   "name": "Oasis Date-Chewing Shieldbearer",
+   "twist": "a jaded old crusader who has watched every miracle he prayed for fail, still holds the line because the pay includes supper, and stitches the company's padded coats while he eats",
+   "personality": "bored, unflappable and always chewing; nothing frightens him except an empty ration bag",
+   "archetypes": [
+    "jaded",
+    "glutton"
+   ],
+   "changed": "",
+   "face": "an orc face, dusky olive-green skin, chipped tusks, heavy-lidded bored eyes, a shaved head with a sun-browned scalp, cheeks bulging with a date",
+   "bodyText": "hunk build: tall and broad, a heavy chest under the armour, thick neck and arms, dusky olive-green skin",
+   "heightCm": 197,
+   "clothes": "a burnt-umber brigandine studded with gold rivets over a quilted dune-gold gambeson, steel vambraces and greaves, palm-green prayer ribbons pinned to the shoulders, padded breeches, sand-scuffed boots, a date bag on the belt",
+   "clothingSubtype": "armoured, brigandine over gambeson",
+   "kit": "a spiked bronze aspergillum mace; a round shield hung with prayer strips; a bag of dates; a tailor's needle roll on the belt",
+   "variant": "spiked aspergillum and shield",
+   "work": "Tailoring: drawing a waxed thread through a torn gambeson, then biting it off with his tusks",
+   "palette": [
+    [
+     "dune gold",
+     "#c9a45c"
+    ],
+    [
+     "burnt umber",
+     "#6b3a1e"
+    ],
+    [
+     "date-palm green",
+     "#3f6b3a"
+    ]
+   ],
+   "pose": "Planted low behind the round shield, its face taking a sword blow, sparks at the rim; his right hand holds the spiked aspergillum cocked low at his hip; cheeks bulging with a date, eyes half-lidded and bored over the shield's edge.",
+   "shape": "brace or block",
+   "setting": "At dusk, in cold air, at the oasis pool: small emerald pool, date palms, bare dunes, a white domed tomb, kneeling camels. A curved sword against the shield.",
+   "faces": [
+    "flat, bored stare at the viewer, jaw working on a date",
+    "a lazy grin, date juice on one tusk",
+    "eyes narrowed, a cold, irritated glare",
+    "date dropping from his mouth, eyes wide in comic shock"
+   ],
+   "settingLong": "At dusk, in cold air, at the oasis pool: a small round emerald pool ringed by date palms among bare dunes, a white domed tomb, kneeling camels, woven saddlebags, clay water jars in the shade. A masked raider with a curved sword strikes the shield; his breath clouds in the chill. Low dusk light turns the dunes copper and glows along the brigandine's rivets, the pool throwing green reflections up onto his greaves."
+  },
+  {
+   "id": "orc-man--faith-6",
+   "name": "Candle-Keeper Lantern Captain",
+   "twist": "a quiet company officer who cannot pass a toppled candle without relighting it and leads his file by lantern-staff through haunted streets, and who goes red-eyed and silent and keeps striking until nothing stands",
+   "personality": "calm, fixated and soft-spoken, every order given in a whisper, with a frenzy underneath that his men never mention",
+   "archetypes": [
+    "obsessive",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "an orc face, dark pine-green skin, short thick tusks, deep-set unblinking pale eyes, a long black braid pinned in a coil, a fine scar under the right eye",
+   "bodyText": "bara build: a huge sculpted chest, narrow waist and a carved stomach under the fitted cloth, heavy arms, dark pine-green skin",
+   "heightCm": 189,
+   "clothes": "a long-sleeved midnight-plum quilted doublet buttoned to the throat and fitted like a second skin, cropped at the waist, black gloves, fitted dark wool trousers tucked into tall boots, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a frost-silver gorget, nothing hanging over the front",
+   "clothingSubtype": "body-hugging officer's doublet",
+   "kit": "a shoulder-high iron staff with a shrine lantern hung from its crook; a bundle of candle stubs at the belt",
+   "variant": "shrine-lantern staff",
+   "work": "Leadership: raising the lantern-staff to halt his file, then pointing each man to his post with two fingers",
+   "palette": [
+    [
+     "midnight plum",
+     "#3b2340"
+    ],
+    [
+     "candle amber",
+     "#f0b44c"
+    ],
+    [
+     "frost silver",
+     "#c8ccd4"
+    ]
+   ],
+   "pose": "Mid-stride, slow and deliberate, his left hand carrying the lantern-staff upright, lantern glowing at shoulder height; his right hand holding out a fresh candle stub toward a toppled candle; eyes fixed and unblinking, lips pressed thin.",
+   "shape": "walk or stride",
+   "setting": "At night, in gloom, in the quiet village: doors standing ajar, a cold manor on the hill, cold mist, frost on stone. Toppled candles on a doorstep.",
+   "faces": [
+    "still and intent, pale eyes fixed on the viewer",
+    "a small, certain smile, tusks just showing",
+    "eyes gone hard and wide, a silent, furious stare",
+    "blinking fast, braid loosened, a flustered half-open mouth"
+   ],
+   "settingLong": "At night by lantern, in gloom, in the quiet village: doors standing ajar on empty houses, a cold manor on the hill; cold mist, drifting lights, toppled candles, frost on stone. Toppled candles line a frosted doorstep, pale wisps drifting in the mist between the houses. The amber lantern lights his face and gloves from below, while the cold blue of the mist edges his plum shoulders."
+  }
+ ],
+ "tokens": 9585,
+ "secs": 100
+}

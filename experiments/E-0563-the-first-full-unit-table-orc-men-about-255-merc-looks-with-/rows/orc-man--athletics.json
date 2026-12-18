@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 grinning quarry hauler leaning into a chest strap, dragging a block sledge (haul carry or drag); 2 giant basket-runner mid-leap between boats in a squall (leap); 3 soaked river courier perched on a horn stop wringing out his braid (sit); 4 armoured bear drill-master's underarm sandbag toss with a wink (throw or toss); 5 prim rope acrobat on one knee lacing a slipper (kneel or crouch). Five shapes, none repeated, no overhead. With the scenery hidden they still tell five different stories: a heckling labourer, a reluctant genius in flight, a sly drenched messenger at rest, a leering trainer, a courteous performer."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--athletics-1",
+   "name": "Pun-Cracking Quarry Hauler",
+   "twist": "the fastest block-hauler on any quarry crew, who sells his back by the load and heckles every smaller worker with stone puns",
+   "personality": "loud, crude and funny; his jokes keep a crew moving, and so do his elbows",
+   "archetypes": [
+    "joker",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a broad orc face with moss-green skin, short chipped lower tusks, a flat boxer's nose broken twice, heavy brows and a wide gap-toothed grin, black hair shaved to a ridge",
+   "bodyText": "bara build: a huge chest, sculpted abs, boulder shoulders and thick hauler's thighs, moss-green skin bare and dusted pale with stone grit",
+   "heightCm": 188,
+   "clothes": "a short bone-white fur cape knotted over one shoulder; a slate-blue hide fundoshi whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; rust-orange cloth wraps on both hands; fur-lined hide boots to the shin; chest, abs and thighs bare",
+   "clothingSubtype": "skimpy hauler's fundoshi and fur cape",
+   "kit": "a broad hide hauling strap with an iron ring, a small stone sledge with a squared granite block roped on",
+   "variant": "chest hauling strap",
+   "work": "stone hauler: leans his whole weight into the strap to break the sledge loose, then drags it up the grade in short driving steps",
+   "palette": [
+    [
+     "Bone White",
+     "#e8e2d4"
+    ],
+    [
+     "Slate Blue",
+     "#4f6378"
+    ],
+    [
+     "Rust Orange",
+     "#b5562a"
+    ]
+   ],
+   "pose": "Leaning hard forward into a hide strap across his chest, both wrapped fists clamped on the strap at his sternum, one boot dug deep and the other knee driving, a granite block on its sledge behind him, every muscle strained, mid-laugh with his tusks bared at the viewer.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in hanging stone dust, in The frozen quarry: snowbound cut stone, cage wagons, iron collars on a peg rack, empty manacles. A rutted snowy grade under the sledge.",
+   "faces": [
+    "level, smug half-smile, gap tooth showing, grit on his cheek",
+    "huge gap-toothed grin, brows up, mid-pun",
+    "tusks bared, heavy brows crushed down in a snarl",
+    "eyes wide, mouth hanging open, a flush across his broken nose"
+   ],
+   "settingLong": "At dusk, stone dust hanging in the air, in The frozen quarry: thralls cutting stone in a snowbound quarry far off; cage wagons, iron collars on a peg rack, a chained line of empty manacles, a bare plank table with a blank board. A rutted snowy grade under the sledge. Low orange dusk light through the dust rims his green shoulders and glints on the snow."
+  },
+  {
+   "id": "orc-man--athletics-2",
+   "name": "Reluctant Stilt-Market Runner",
+   "twist": "a towering market runner who has worked out the fastest boat-to-boat route through the lagoon and hates every soaking leap of it",
+   "personality": "clever, dry and put-upon; grumbles first, then makes the jump nobody else can",
+   "archetypes": [
+    "genius",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a long orc face with jade-green skin, slim upturned tusks, narrow amber eyes under one scarred brow, a high narrow nose, a long black braid plastered wet",
+   "bodyText": "hunk build: tall and long-limbed, broad shoulders, defined chest and abs, lean runner's legs, jade-green skin streaming with rain",
+   "heightCm": 199,
+   "clothes": "an open-front sleeveless lagoon-teal linen vest showing chest and abs; a coral-red hip wrap slit high on both thighs over close cotton shorts; a mango-yellow sash knotted at the hip; bare feet; cord anklets",
+   "clothingSubtype": "revealing open vest and slit hip wrap",
+   "kit": "a wide wicker basket heaped with mangoes and limes, a coral-red cord tied round its rim",
+   "variant": "market pannier basket",
+   "work": "market runner: springs from hull to hull with a full basket, then lands crouched to set it down in a buyer's boat",
+   "palette": [
+    [
+     "Lagoon Teal",
+     "#1f8a83"
+    ],
+    [
+     "Mango Yellow",
+     "#f2b632"
+    ],
+    [
+     "Coral Red",
+     "#e0533d"
+    ]
+   ],
+   "pose": "Mid-leap between two boats, body stretched long in the air, the heaped basket clamped against his hip by his left arm, right arm flung out for balance, braid whipping behind, legs split forward and back, brows pinched in weary concentration.",
+   "shape": "leap",
+   "setting": "At morning, in a storm, in The stilt market: slim boats heaped with mangoes and limes, bamboo stilt houses, paper parasols, green lagoon water. A gap of choppy water below him.",
+   "faces": [
+    "flat, unimpressed stare, wet braid over one shoulder",
+    "sudden sharp grin, one tusk showing, eyebrows smug",
+    "eyes narrowed, lips pulled back, scarred brow low",
+    "eyes huge, mouth open, rain dripping off his nose, cheeks flushed"
+   ],
+   "settingLong": "At morning, in a storm, in The stilt market: a floating market of slim boats heaped with mangoes, limes and orchids between bamboo stilt houses, paper parasols, steaming noodle pots, green lagoon water. Rain lashes the water and tilted parasols; a gap of choppy green water below him. Grey storm light, brightened by the market's lanterns, wets his green skin with silver highlights and catches the yellow fruit."
+  },
+  {
+   "id": "orc-man--athletics-3",
+   "name": "Drenched Ferry Courier",
+   "twist": "a river-company courier who swims the crossings faster than the ferry runs and sells each crossing twice",
+   "personality": "sly, unbothered and wry; has outlasted floods and fights and grins about both",
+   "archetypes": [
+    "trickster",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a sharp orc face with olive-green skin, small neat tusks, a crooked knowing smirk, a notched left ear with brass rings, heavy-lidded copper eyes",
+   "bodyText": "hunk build: compact and hard, broad chest, defined arms and a swimmer's back, olive-green skin slick with rain",
+   "heightCm": 183,
+   "clothes": "a soaked oxblood courier's jerkin of a river company, buttoned tight to the neck and clinging to every muscle, brass buttons; matching fitted charcoal breeches; a brass-studded belt; bare feet; a brass company badge with no letters at the collar",
+   "clothingSubtype": "body-hugging river courier's uniform",
+   "kit": "a brass-capped dispatch tube on a strap, a coiled swim rope",
+   "variant": "dispatch tube",
+   "work": "river courier: dives off the ramp with the tube strapped tight, then hauls himself out up the hide ramp on the far bank",
+   "palette": [
+    [
+     "Oxblood",
+     "#6e1e22"
+    ],
+    [
+     "Polished Brass",
+     "#c9a043"
+    ],
+    [
+     "Charcoal",
+     "#33363a"
+    ]
+   ],
+   "pose": "Sitting sideways on a huge horn stop, one knee drawn up and the other leg hanging, both hands twisting rain out of his short braid, the dispatch tube across his lap, shoulders loose, a sly sidelong smirk turned to the viewer.",
+   "shape": "sit",
+   "setting": "At night, in rain, in The ox ferry buttress: a broad river crossing, massive hide-covered ramps, wide horn stops, stitched red hides, triple ox yokes. A fire basket beside him.",
+   "faces": [
+    "half-lidded, crooked smirk, rain on his brow",
+    "wide sly grin, one tusk flashing, eyebrow cocked",
+    "smirk gone, eyes narrowed, tusks bared",
+    "jaw dropped, eyes wide, wet braid stuck to his cheek"
+   ],
+   "settingLong": "At night by lamp and fire, in rain, in The ox ferry buttress: a broad river crossing guarded by massive hide-covered ramps; wide horn stops, stitched red hides, triple ox yokes. A fire basket hisses-free beside the horn stop; dark water below. Warm firelight glows on the wet oxblood jerkin and the brass, cold rain streaks the dark behind him."
+  },
+  {
+   "id": "orc-man--athletics-4",
+   "name": "Leering Drill-Master Bear",
+   "twist": "the company's drill-master, a huge armoured orc who flirts with every recruit while running them until they drop",
+   "personality": "teasing, winking and cruel; enjoys a blush and a collapse equally",
+   "archetypes": [
+    "shameless flirt",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a heavy orc face with dark pine-green skin, thick curved tusks, a full black beard braided in two, a heavy lidded wink and a scar through his upper lip",
+   "bodyText": "bear build: massive and burly, a big hard belly, thick arms and neck, dark pine-green skin showing at forearms and throat",
+   "heightCm": 199,
+   "clothes": "a gunmetal brigandine studded with steel over a mustard-ochre padded gambeson, short sleeves; steel vambraces; a deep plum tabard split at the sides; wide belt; thick wool breeches; iron-toed boots",
+   "clothingSubtype": "brigandine over gambeson, drill-master's armour",
+   "kit": "a fat hide sandbag sewn with rope handles, a steel whistle on a chain",
+   "variant": "training sandbag",
+   "work": "drill-master: tosses sandbags for recruits to catch and carry, then paces the hall barking the laps",
+   "palette": [
+    [
+     "Gunmetal",
+     "#4a4f55"
+    ],
+    [
+     "Mustard Ochre",
+     "#c8962c"
+    ],
+    [
+     "Deep Plum",
+     "#5a2747"
+    ]
+   ],
+   "pose": "Mid-toss, the sandbag just leaving his right hand in a low underarm swing, left hand on his armoured hip, weight rolling onto his front boot, belly forward, giving the viewer a heavy wink with a leering tusk grin.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in hard frost, in The main hall: long trestle table, benches, antlers and old shields on timber walls, a fire pit. Sandbags heaped by the benches.",
+   "faces": [
+    "calm, one brow raised, beard braids resting on the brigandine",
+    "heavy wink, wide tusked leer",
+    "beard bristling, tusks bared, eyes blazing",
+    "both eyes wide, beard braids jolted, mouth agape, ears flushed"
+   ],
+   "settingLong": "At dawn, cold, in The main hall: a big timber hall with a long trestle table, benches pushed back, antlers and old shields on the walls, a fire pit in the middle, smoke going up through a hole in the roof. Frost at the open door; more sandbags heaped by the benches. Pale dawn from the roof hole meets the fire pit's orange glow on his steel studs."
+  },
+  {
+   "id": "orc-man--athletics-5",
+   "name": "Courteous Rope Acrobat",
+   "twist": "a playhouse rope acrobat of a fallen noble house who climbs the rigging exactly as the stage manager wrote it, and bows to the stagehands",
+   "personality": "poised, gracious and correct; keeps every rule and never raises his voice",
+   "archetypes": [
+    "by-the-book",
+    "gentleman"
+   ],
+   "changed": "",
+   "face": "a refined orc face with sage-green skin, small filed tusks, a long straight nose, calm grey eyes, black hair combed back into a neat tail, a trimmed moustache",
+   "bodyText": "bara build: broad and heavily muscled, huge shoulders and arms, thick thighs, sage-green skin showing only at hands, neck and face",
+   "heightCm": 192,
+   "clothes": "a long-sleeved midnight-navy knitted wool acrobat's suit fitted close from neck to ankle, high collar; a buttoned ivory waistcoat over it; an antique-gold sash at the waist; soft ivory hide slippers with long laces",
+   "clothingSubtype": "body-hugging acrobat's knit suit and waistcoat",
+   "kit": "a coiled climbing rope, a small hide chalk pouch at the belt",
+   "variant": "climbing rope",
+   "work": "rigging acrobat: climbs hand over hand up the scenery ropes, then swings out to hang a painted moon",
+   "palette": [
+    [
+     "Midnight Navy",
+     "#1c2541"
+    ],
+    [
+     "Ivory",
+     "#efe8d8"
+    ],
+    [
+     "Antique Gold",
+     "#b58b3a"
+    ]
+   ],
+   "pose": "Kneeling on one knee, the other foot planted forward, both hands drawing a slipper lace tight, the coiled rope over his left forearm, back straight, chin lifted to the viewer with a polite, composed half-smile.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in fog, in The playhouse backstage: painted canvas scenery, a rippled blue cloth sea, a gilded moon on ropes, a crimson curtain. Climbing ropes hanging from above.",
+   "faces": [
+    "composed, polite closed-lip smile, hair neat",
+    "warm confident grin, small tusks showing, eyes bright",
+    "jaw set, brows drawn down, cold grey stare",
+    "eyes wide, moustache twitching, cheeks flushed dark green"
+   ],
+   "settingLong": "At noon, in fog, in The playhouse backstage: painted canvas scenery in stacked layers, a rippled blue cloth sea, a gilded moon on ropes, a crimson curtain, a rack of animal heads. Thin fog drifts in at an open loading door; ropes hang down from above. Soft grey noon through the fog and gold off the painted moon fall on his navy suit."
+  }
+ ],
+ "tokens": 7158,
+ "secs": 74
+}

@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 Desert armoured flatterer crouched behind a broken chalk hoop, aiming a bronze hand-ballista with a smirk (kneel or crouch) | 2 Mediterranean bara in skimpy kit vaulting the barrier pole, firing down to cover a clerk (leap) | 3 Mediterranean bear himbo sitting on the washtub rim, scrubbing mine soot off his forearm (sit) | 4 Desert smith-zealot leaning on the altar, tapping a glowing bolt head on an anvil (lean) | 5 Tribal musclegut cook, half asleep, shooting one-handed from his belly with a spoon in the other hand (draw or aim) | 6 Indian bara crusader planted in the snow, tipping back a wineskin (power stance). Six different shapes, with no turn or walk (each already 4 in the table). With the scenery hidden: a crouched schemer, a leaping protector, a soot-scrubbing giant, a working zealot, a sleepy shot, a swigging lecher."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--crossbow-1",
+   "name": "Desert Purse-Bowing Scale Sniper",
+   "twist": "a sellsword sniper who bows low to whichever officer holds the pay chest, praises his every order to his face, and narrates the man's stupidity in dry asides to anyone crouched beside him",
+   "personality": "silky, fawning and quietly sardonic; never loyal past payday, never without a one-liner",
+   "archetypes": [
+    "flatterer",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a Desert face with tanned skin, a narrow hooked nose, heavy-lidded dark eyes lined with kohl, a neatly trimmed pointed black beard and a thin knowing smile",
+   "bodyText": "hunk build, broad shoulders and a tapered waist, tanned skin on the bare forearms and throat, defined muscular arms",
+   "heightCm": 176,
+   "clothes": "a fitted Mamluk-style lamellar coat of small bronzed scales to the hip, high-collared and short-sleeved, over a lapis quilted undershirt; fitted sand-rose trousers tucked into tall soft riding boots; a bronze-scaled belt with a chalk-dusted dagger",
+   "clothingSubtype": "desert lamellar, fitted",
+   "kit": "bronze cheiroballistra hand crossbow with an arched iron frame and twin torsion springs, a hip quiver of short bronze-headed bolts, a curved dagger",
+   "variant": "bronze cheiroballistra",
+   "work": "Roguery: palming a purse off a sleeping officer's belt, then re-knotting the belt so neatly it looks untouched",
+   "palette": [
+    [
+     "ash bronze",
+     "#8a6a3f"
+    ],
+    [
+     "lapis",
+     "#2a4a8c"
+    ],
+    [
+     "sand rose",
+     "#d9a38a"
+    ]
+   ],
+   "pose": "Crouched low on one knee with his right shoulder tucked behind cover, he rests the cheiroballistra on a curved rim and sights down it with both hands, right finger on the trigger, left palm cupping the frame. One eyebrow raised, his mouth sets in a dry, unimpressed half-smile.",
+   "shape": "kneel or crouch",
+   "setting": "At afternoon, ashfall, in the chalk mold terraces: chalk-cut balconies, sun-baked moulds, blank cylindrical bodies, cream thumbprint bricks. A broken chalk hoop stands as his cover.",
+   "faces": [
+    "kohl-lined eyes half-lidded on the viewer, thin neutral mouth, bronze collar high at the throat",
+    "a sly ingratiating grin, chin dipped as if bowing, one brow arched",
+    "eyes narrowed to slits, lip curled in a cold sneer, beard jutting",
+    "eyebrows shot up, mouth open in an affronted 'oh', a smear of ash on his nose"
+   ],
+   "settingLong": "In the afternoon, under ashfall, on the chalk mold terraces: chalk-cut balconies with blank cylindrical bodies in sun-baked moulds; broken chalk hoops, sawtooth cooling ribs, cream thumbprint bricks. A broken chalk hoop stands as his cover, a half-cast blank body lying beyond it. Grey ash drifts through hazy afternoon sun, and the pale chalk bounces a soft cream glow up onto his bronze scales."
+  },
+  {
+   "id": "southerner-man--crossbow-2",
+   "name": "Mediterranean Barrier-Vaulting Gentle Envoy",
+   "twist": "the company's border haggler who hugs every customs officer he bargains with, remembers their children's names, and goes silent and terrible the instant anyone draws on the clerk behind him",
+   "personality": "warm, open and easy-laughing; quiet, watchful and immovable when protecting someone",
+   "archetypes": [
+    "deredere",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a strong straight Greek nose, thick dark brows, warm brown eyes with smile lines, short black curls and a close-cut beard",
+   "bodyText": "bara build, massive chest and shoulders, sculpted abs, thick arms and thighs, olive skin bare over the chest, belly and legs, rain-slick",
+   "heightCm": 185,
+   "clothes": "a short coral linen wrap kilt belted low on the hips with a teal leather belt, bare chest crossed by a single bolt baldric, sun-yellow cord bracers, open-toed lace-up sandals to the calf",
+   "clothingSubtype": "island skimpy, kilt and baldric",
+   "kit": "Cretan horn-prod crossbow with an olive-wood stock, a baldric of bolts, a small sealed treaty tube at the hip",
+   "variant": "Cretan horn-prod crossbow",
+   "work": "Negotiation: clasping a rival officer's forearm across a table, then sliding a sealed paper across with two fingers",
+   "palette": [
+    [
+     "storm teal",
+     "#1f6f78"
+    ],
+    [
+     "sun yellow",
+     "#e8c547"
+    ],
+    [
+     "coral",
+     "#e0604a"
+    ]
+   ],
+   "pose": "Mid-vault over a pole, his left palm pressed flat on it and his body sailing sideways with knees tucked, he fires the horn-prod crossbow one-handed in his right fist down past his own hip, bolt just leaving the groove. His jaw is set, his eyes calm and hard.",
+   "shape": "leap",
+   "setting": "At noon, storm, in the border post: road of white sand, tiny domed sentry box, two rival flags, opened trunks. A black and yellow barrier pole beneath him.",
+   "faces": [
+    "soft friendly gaze on the viewer, relaxed mouth, wet curls on his brow",
+    "a huge open grin, eyes crinkled nearly shut, beard parting",
+    "brows drawn low, mouth a flat line, eyes steady and dangerous",
+    "eyes wide, cheeks reddening, mouth open in an embarrassed laugh"
+   ],
+   "settingLong": "At noon, in a storm, at the border post: a black and yellow barrier pole across a road of white sand, a tiny domed sentry box, two rival flags whipping, opened trunks on a customs table. The flags strain under a slate-dark sky, and a flash of white storm-light catches the rain sheeting off his bare shoulders and chest."
+  },
+  {
+   "id": "southerner-man--crossbow-3",
+   "name": "Mediterranean Washtub Soot-Giant",
+   "twist": "a huge sweet-natured miner-shot who scrubs the coal from his arms in the hut lane every morning and hums to the children there, and who in a fight goes dead silent and keeps shooting until his quiver is empty and nothing moves",
+   "personality": "slow, simple and kind to the bone; a red frenzy in battle he never remembers after",
+   "archetypes": [
+    "himbo",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a broad flattened nose, soft dark eyes under heavy brows, a full curly black beard and thick wavy hair tied back",
+   "bodyText": "bear build, huge and heavy, a big round belly over a broad powerful chest and thick arms, olive skin bare from the shoulders to the waist, coal smudges on the forearms",
+   "heightCm": 188,
+   "clothes": "bare chest and arms; fitted cream linen breeches rolled to the knee whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held by a wide terracotta leather belt with nothing over the front; bare feet; a whitewash-blue cloth knotted round his neck",
+   "clothingSubtype": "bare-chested miner, revealing",
+   "kit": "lamp-hooked mine crossbow with an iron lamp hook under the stock, a stiff scrubbing brush, a short miner's pick",
+   "variant": "lamp-hooked mine crossbow",
+   "work": "Mining: driving a short pick into a seam at shoulder height, then levering out a coal block with both hands",
+   "palette": [
+    [
+     "whitewash blue",
+     "#3a6fc4"
+    ],
+    [
+     "terracotta",
+     "#b5532f"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Sitting on a washtub rim with his knees apart, he scrubs coal soot from his left forearm with a stiff brush in his right fist, suds running down his belly. His crossbow leans against his thigh. He beams at his arm with gentle, unhurried contentment.",
+   "shape": "sit",
+   "setting": "At morning, clear weather, in the hut lane: tiny whitewashed huts, bright blue doors, clay pots on window ledges. A shared wooden washtub full of soapy water.",
+   "faces": [
+    "calm sleepy-kind eyes on the viewer, beard combed with damp fingers",
+    "a big gap-toothed happy grin, cheeks round and high",
+    "eyes gone flat and red-rimmed, teeth bared in his beard, brows crushed down",
+    "eyes huge, mouth an 'o', a blob of soap suds on the tip of his nose"
+   ],
+   "settingLong": "In the morning, in clear weather, in the hut lane: a crooked lane of tiny whitewashed huts with bright blue doors, clay pots on the window ledges, a shared washtub, a bell on a red striped pole. Soapy grey water fills the tub at his side. Low clear morning sun glances off the white walls and washes his wet olive skin in warm light."
+  },
+  {
+   "id": "southerner-man--crossbow-4",
+   "name": "Desert Sun-Wheel Bolt-Smith",
+   "twist": "a temple-raised smith who forges every bolt head in the company by the light of a sacred fire bowl, blesses each one, and believes every enemy he shoots will thank him for it in the next life",
+   "personality": "radiant, sincere and calm; trusts everyone, and is certain the sun approves of all he does",
+   "archetypes": [
+    "idealist",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a Desert face with deep brown skin, a broad straight nose, large bright amber-brown eyes, high cheekbones, a clean-shaven jaw and close-cropped black hair",
+   "bodyText": "hunk build, lean defined muscle, broad shoulders, brown skin gleaming with sweat on the bare arms and the throat",
+   "heightCm": 180,
+   "clothes": "a sleeveless skintight obsidian-black wrapped vest bound with gold cord, fitted black leggings, a maize-red cloth wound tight round his forearms as smith's guards, bare feet",
+   "clothingSubtype": "desert smith, skintight wraps",
+   "kit": "sun-wheel crank crossbow with a gilded spanning wheel cut as a rayed sun, smith's tongs, a small hammer, a handful of fresh bolt heads",
+   "variant": "sun-wheel crank crossbow",
+   "work": "Smithing: holding a bolt head in the fire on tongs until it glows, then tapping its point to shape on a small anvil",
+   "palette": [
+    [
+     "beaten gold",
+     "#d4a017"
+    ],
+    [
+     "obsidian",
+     "#1b1b22"
+    ],
+    [
+     "maize red",
+     "#a8322d"
+    ]
+   ],
+   "pose": "Leaning his left hip on a stone ledge, he holds a glowing bolt head on tongs in his left hand against a small anvil and taps its point with the hammer in his right. His crossbow lies at his elbow. He gazes at the ember with serene, reverent joy.",
+   "shape": "lean",
+   "setting": "At night, storm, in the sun temple: beaten gold walls, rayed sun face, fire bowl, maize offerings. A small anvil on the altar's stone ledge.",
+   "faces": [
+    "calm bright eyes on the viewer, a faint peaceful smile, firelight on his cheekbones",
+    "a wide radiant grin, eyes shining, chin raised",
+    "brows drawn in fierce conviction, jaw set, eyes blazing",
+    "eyes wide and blinking, mouth open, soot streaked across one cheek"
+   ],
+   "settingLong": "At night, by fire, in a storm, in the sun temple: a round temple plated in beaten gold, a huge rayed sun face above the altar, a fire bowl, obsidian knives, maize offerings. Storm rain streams down through the opening in the roof. A small anvil sits on the altar's edge, and the fire bowl throws gold light that bounces off the plated walls onto his sweating brown skin."
+  },
+  {
+   "id": "southerner-man--crossbow-5",
+   "name": "Tribal Half-Asleep Stew-Shot",
+   "twist": "the company's stew cook who dozes on his feet beside the pot, tells every soldier their food complaints are stupid, and shoots raiders without bothering to open both eyes",
+   "personality": "drowsy, blunt and unbothered; says the plain truth and goes back to napping",
+   "archetypes": [
+    "nemuidere",
+    "blunt"
+   ],
+   "changed": "",
+   "face": "a Tribal face with deep brown skin, a wide flat nose, heavy-lidded sleepy eyes, full lips, ritual dot scars along the cheekbones and a short-cropped scalp",
+   "bodyText": "musclegut build, big muscled arms and shoulders over a big round belly, brown skin on the thick forearms and neck",
+   "heightCm": 175,
+   "clothes": "a plain saffron cotton tunic with sleeves rolled to the elbow, belted under the belly with an indigo cloth, loose date-brown trousers, a plain cook's cloth tied round the waist, worn sandals",
+   "clothingSubtype": "plain camp cook",
+   "kit": "palm-rib camp crossbow with a stock lashed in palm fibre, a long wooden stirring spoon, a bolt pouch on the belt",
+   "variant": "palm-rib camp crossbow",
+   "work": "Cooking: stirring a cauldron with the long spoon, then lifting a dripping taste to his lips",
+   "palette": [
+    [
+     "date brown",
+     "#6b4226"
+    ],
+    [
+     "saffron",
+     "#e09a2a"
+    ],
+    [
+     "deep indigo",
+     "#2e2f6b"
+    ]
+   ],
+   "pose": "Feet planted and belly forward, he fires the palm-rib crossbow one-handed from his right fist, stock braced on his belly, bolt just leaving. His left hand still holds the long stirring spoon dripping stew. His eyes are barely half open, utterly bored.",
+   "shape": "draw or aim",
+   "setting": "At dusk, dust, in the basalt sleeping rings: dark basalt slopes, winter den stores, antler plate stands, bark shelves, unfurled blue wraps. A small iron cauldron of stew beside him.",
+   "faces": [
+    "heavy-lidded eyes on the viewer, flat unimpressed mouth",
+    "a lazy lopsided grin, eyes still half-shut",
+    "eyes finally open wide and hard, lips pressed flat, brows down",
+    "jolted awake, eyes bulging, a stew drip on his chin"
+   ],
+   "settingLong": "At dusk, in dust, in the basalt sleeping rings: a nest of dark slopes turned into interlocked winter den stores; antler plate stands, warm bark shelves, unfurled blue wraps. A small iron cauldron simmers on stones beside him. Dust hangs in the last low orange light, which rims his belly and spoon in warm amber against the dark basalt."
+  },
+  {
+   "id": "southerner-man--crossbow-6",
+   "name": "Indian Frost-Field Wineskin Crusader",
+   "twist": "a crusading captain who leads every charge with his holy banner-cry and a bawdy joke, toasts the dead of old battlefields, and flirts with every soldier in his file between prayers",
+   "personality": "loud, lusty and defiant; fervent in faith, shameless in pleasure, never once retreating",
+   "archetypes": [
+    "lusty",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "an Indian face with tanned golden-brown skin, a strong aquiline nose, large dark eyes under thick arched brows, a full upturned moustache, and long black hair in a warrior's knot",
+   "bodyText": "bara build, massive chest and sculpted abs, thick arms and thighs, tanned skin at the throat and on the bare forearms, flushed with cold",
+   "heightCm": 177,
+   "clothes": "a short fitted kingfisher-blue quilted chest jacket ending at the waist, buttoned tight across the chest; fitted maroon churidar trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, with nothing over the front; silver-studded belt, maroon riding boots, silver arm rings",
+   "clothingSubtype": "Indian body-hugging officer's jacket",
+   "kit": "damascened tiger-head crossbow with a silver-inlaid steel prod and a tiger's head carved at the prow, a goatskin wineskin, a bolt quiver at the hip",
+   "variant": "tiger-head war crossbow",
+   "work": "Leadership: pointing his crossbow forward to send a file advancing, then clapping a soldier's shoulder as they pass",
+   "palette": [
+    [
+     "kingfisher",
+     "#1aa0b8"
+    ],
+    [
+     "maroon",
+     "#6e1e2e"
+    ],
+    [
+     "silver",
+     "#c0c4cc"
+    ]
+   ],
+   "pose": "Planted wide with the tiger-head crossbow grounded on its prow beside his right boot, his right hand on its stock, he tips the wineskin high in his left hand and drinks, head back, wine running down his chin, eyes on the viewer with a lewd wink.",
+   "shape": "power stance",
+   "setting": "At dawn, falling snow, in the frozen battlefield: fallen soldiers half buried in snow, bone piles, broken grave markers, rusted shields, green grave-light.",
+   "faces": [
+    "bold steady gaze on the viewer, moustache twirled, cheeks pink with cold",
+    "a broad lecherous grin, one eye winking, chin lifted",
+    "brows thundering down, teeth bared under the moustache, eyes blazing",
+    "eyes wide and caught out, wine dribbling down his chin, an embarrassed laugh"
+   ],
+   "settingLong": "At dawn, in falling snow, on the frozen battlefield: an old army's fallen half buried in the snow; bone piles, broken grave markers, rusted shields, green grave-light. Fresh snow settles on the shields at his feet. Pale pink dawn light falls across the snowfield, and a faint green grave-glow rises along his blue jacket and silver arm rings."
+  }
+ ],
+ "tokens": 9524,
+ "secs": 99
+}

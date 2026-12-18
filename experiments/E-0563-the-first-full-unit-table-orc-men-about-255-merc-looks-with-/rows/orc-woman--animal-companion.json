@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 prim alchemist tossing a spirit-fire flask, silver fox bounding: throw or toss. 2 riding-jacket sadist drawing a ghost-arrow, spirit hyena cackling at heel: draw or aim. 3 armoured lore-keeper dozing on rope coils, horned owl on watch: recline or lie. 4 short loud dam-warden leaning on a sluice wheel, scratching a spirit ram's chin: lean. 5 tall blushing coin-thief leaping off the saint's brow, daggers down, serpent coiling: leap. 6 caped \"dark-destined\" hunter dragging a carcass by hide rope, vulture alongside: haul carry or drag. The orc men already have kneel, sit, thrust, cast, side swing and turn, so none of those are used here, and the group has no overhead swing. With the scenery hidden: a prim throw, a cruel aim, a doze, a gruff lean, a shy leap, a grim drag."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--animal-companion-1",
+   "name": "Primrose Fox-Flask Alchemist",
+   "twist": "A buttoned-up orc chemist with perfect manners and a filthy mind, who charges a fair price for every flask she throws and blushes at her own thoughts mid-fight.",
+   "personality": "Prim, polite and businesslike aloud; privately lewd, flustered when the two leak into each other.",
+   "archetypes": [
+    "secret pervert",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "a jade-green orc face, always flushed across the cheeks, neat lower tusks, narrow arched brows, grey eyes behind small round spectacles, dark hair in a tight bun",
+   "bodyText": "athletic build, long toned limbs and a flat hard stomach, jade-green skin showing at the throat window and bare upper arms",
+   "heightCm": 179,
+   "clothes": "a skintight dove-grey knitted wool bodysuit, high-collared with a keyhole window at the throat, sleeveless to the shoulder, a fitted plum laced corset over it, tight grey hose into polished ankle boots",
+   "clothingSubtype": "skintight, prim governess",
+   "kit": "a bandolier of glass spirit-fire flasks across the chest, a silver spirit fox at her side",
+   "variant": "spirit-fire flasks",
+   "work": "Alchemy: decanting a glowing tincture drop by drop; corking and shaking a flask to wake its light",
+   "palette": [
+    [
+     "dove grey",
+     "#8a8f99"
+    ],
+    [
+     "prim plum",
+     "#5b2a4e"
+    ],
+    [
+     "ghost teal",
+     "#6fd6c8"
+    ]
+   ],
+   "pose": "Weight snapping onto her front foot, right arm whipping through underhand as a teal-glowing flask leaves her fingertips, left hand pinning her spectacles, cheeks flushed, lips pressed primly; the translucent silver fox bounds past her hip after the flask.",
+   "shape": "throw or toss",
+   "setting": "At mid-afternoon, under a clear sky, in the half-drawn village: blank white land, houses in black ink outline, one red roof, a road ending in a brush stroke.",
+   "faces": [
+    "Flushed, composed, lips neatly closed, eyes on the viewer over her spectacles",
+    "Flushed, a tidy confident grin around her tusks, one brow arched at the viewer",
+    "Flushed, jaw set, eyes narrowed hard at the viewer, spectacles glinting",
+    "Deep red to the ears, mouth open, spectacles knocked crooked, staring at the viewer"
+   ],
+   "settingLong": "In the afternoon, under a clear sky, in The half-drawn village: blank white land with houses drawn only in black ink outline, one roof coloured red, a road ending in a brush stroke. A burst of teal spirit-fire blooms on the inked road ahead; flat white daylight lights her evenly, the teal glow tinting her chest and hands."
+  },
+  {
+   "id": "orc-woman--animal-companion-2",
+   "name": "Gilt-Button Hyena Rider",
+   "twist": "A painter who blows her wages on gold buttons and silk ribbons, then pays for them by hunting men for sport with a cackling spirit hyena.",
+   "personality": "Breezy, generous and laughing; cruel in play, she enjoys a target's panic like a good joke.",
+   "archetypes": [
+    "spendthrift",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a moss-green orc face, heavy-lidded amber eyes, short upturned tusks, a beauty mark under one eye, a curled crimson-dyed fringe",
+   "bodyText": "voluptuous build, full bust and wide hips under the tailoring, moss-green skin at the low collar and wrists",
+   "heightCm": 174,
+   "clothes": "a body-hugging crimson cavalry riding jacket cut low at the chest with three rows of gold buttons, white tight riding breeches, tall black boots, too many rings, silk ribbons on her sleeves",
+   "clothingSubtype": "uniform, cavalry dandy",
+   "kit": "a recurved bone-and-horn shortbow, a quiver of pale ghost-light arrows, a spotted spirit hyena at her heel",
+   "variant": "horn shortbow, ghost arrows",
+   "work": "Artistry: blocking in a portrait with quick brush strokes; scraping paint off with a palette knife",
+   "palette": [
+    [
+     "crimson",
+     "#a3172b"
+    ],
+    [
+     "button gold",
+     "#c9a227"
+    ],
+    [
+     "cream",
+     "#efe4cc"
+    ]
+   ],
+   "pose": "Feet planted wide, hips cocked, she draws a pale ghost-arrow to her cheek with her right hand, left arm straight on the horn bow, wide teasing grin; the translucent spotted hyena crouches low at her boot, jaws open in a laugh.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in thin fog, in the stables: a long aisle of pink brick bays, chestnut horses behind green half-doors, hay racks, saddles on brackets.",
+   "faces": [
+    "Lazy half-smile, heavy-lidded eyes on the viewer",
+    "A wide wicked grin, tusks showing, eyes gleaming at the viewer",
+    "Smile gone, lip curled off a tusk, a cold glare at the viewer",
+    "Mouth agape, ribbons askew, gripping her collar, eyes huge at the viewer"
+   ],
+   "settingLong": "At dawn, in thin fog, in The stables: a long aisle of pink brick bays with white ceilings, chestnut horses behind green half-doors, hay racks, blank brass plates, saddles on brackets. Fog lies low along the aisle floor; pale dawn light from the open far door rims her crimson jacket and gold buttons."
+  },
+  {
+   "id": "orc-woman--animal-companion-3",
+   "name": "Owl-Watched Siege Archivist",
+   "twist": "A keeper of spirit-lore who must order every rope, stone and soldier just so, then falls asleep wherever she finishes, trusting her owl to wake her.",
+   "personality": "Exacting, fussy about order; always drowsy, slow-spoken and unbothered once things are in place.",
+   "archetypes": [
+    "control freak",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a sage-green orc face, sleepy half-lidded violet eyes, a small notched tusk, a broad nose, ash-white hair in a thick braid",
+   "bodyText": "voluptuous build, heavy bust and soft wide hips filling the armour, sage-green skin at the bare arms and thighs",
+   "heightCm": 180,
+   "clothes": "a blued-steel scale corselet shaped to the bust, open at the sides over a padded wool shirt, a short mail skirt over fitted dark breeches, scale pauldrons, fur-lined boots",
+   "clothingSubtype": "armoured, scale corselet",
+   "kit": "a staff hung with knotted spirit-cords and bone rattles, a large white spirit horned owl",
+   "variant": "knotted-cord rattle staff",
+   "work": "Lore: running knotted record-cords through her fingers; reading carved bone tallies by touch",
+   "palette": [
+    [
+     "blued steel",
+     "#3e5068"
+    ],
+    [
+     "lamp amber",
+     "#e0962e"
+    ],
+    [
+     "owl white",
+     "#e8e6df"
+    ]
+   ],
+   "pose": "Lying back on a coil of thick rope, head tipped against a stone ball, eyes half shut, her right hand still loosely holding a knotted cord, left arm curled around the rattle staff across her chest; the glowing white owl perches upright on her armoured knee, staring outward.",
+   "shape": "recline or lie",
+   "setting": "At night, in the cold, in the siege engine shed: a catapult, a giant crossbow on wheels, spare beams. A coil of thick rope beside stacked stone balls.",
+   "faces": [
+    "Drowsy, half-lidded eyes on the viewer, mouth relaxed",
+    "A slow satisfied smile, one eye opening at the viewer",
+    "Suddenly wide awake, brows down, a sharp glare at the viewer",
+    "Jolted awake, braid flying, mouth open, blinking at the viewer"
+   ],
+   "settingLong": "On a cold night by lamplight, in The siege engine shed: a broad shed filled by a catapult and a giant crossbow on wheels, pyramids of stone balls, coils of thick hair rope, spare beams. One hanging lamp burns low; its amber light pools on her scales and the owl's pale glow silvers her face."
+  },
+  {
+   "id": "orc-woman--animal-companion-4",
+   "name": "Sluice-Wheel Ram Warden",
+   "twist": "A short, loud dam-hand who shoves and barks at every soldier in sight, and goes soft and careful the moment her old spirit ram nudges her hand.",
+   "personality": "Coarse, sour and pushy with people; patient and tender with beasts and her carving.",
+   "archetypes": [
+    "bully",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "a deep forest-green orc face, a square jaw, thick lower tusks, a scar through one brow, small fierce brown eyes, a cropped black crest of hair",
+   "bodyText": "curvy build, compact and strong, full hips and bust, broad shoulders, deep forest-green skin at the rolled sleeves and open collar",
+   "heightCm": 171,
+   "clothes": "a plain slate-blue warden's tunic coat, belted tight at the waist, sleeves rolled past the elbow and collar open, fitted oiled trousers, heavy hobnailed boots",
+   "clothingSubtype": "uniform, plain dam warden",
+   "kit": "a carved oak spirit-maul hung with small iron bells, a whittling knife at the belt, a curl-horned spirit ram at her side",
+   "variant": "belled oak maul",
+   "work": "Crafting: carving a bell-hanger with a knife; fitting and pegging an oak haft",
+   "palette": [
+    [
+     "slate blue",
+     "#5c6f86"
+    ],
+    [
+     "sluice rust",
+     "#a8432c"
+    ],
+    [
+     "oatmeal",
+     "#cbb994"
+    ]
+   ],
+   "pose": "Leaning back with one shoulder against a sluice wheel, ankles crossed, the belled maul propped head-down by her left boot under her left hand; her right hand scratches under the chin of the glowing curl-horned ram, her scowl softening into a crooked smile.",
+   "shape": "lean",
+   "setting": "At mid-morning, in a storm, in the great dam: a curving stone dam, red iron sluice wheels, a foaming white spillway, deep blue water.",
+   "faces": [
+    "A flat sour stare at the viewer, jaw set",
+    "A crooked, grudging grin, tusks out, eyes on the viewer",
+    "A snarling bark at the viewer, brows crushed together",
+    "Caught off guard, mouth open, ears flushed dark, gaping at the viewer"
+   ],
+   "settingLong": "In the morning, in a storm, in The great dam: a curving stone dam with a row of red iron sluice wheels, a foaming white spillway, a gear tower, deep blue water held behind. Rain slants on the wind under a bruised sky; flat grey storm light wets her coat and the ram's faint glow warms her hand."
+  },
+  {
+   "id": "orc-woman--animal-companion-5",
+   "name": "Saint's-Brow Serpent Thief",
+   "twist": "A towering, smooth-talking coin thief who can talk any merchant into anything, until someone says something kind and she goes red and mute.",
+   "personality": "Charming, quick and light-fingered, decent underneath; tongue-tied and blushing at any feeling.",
+   "archetypes": [
+    "rogue",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a teal-green orc face, a sly sideways smile, slim tusks, a gold ring in the lower lip, bright copper eyes, a shaved side and a long dark-green fall of hair",
+   "bodyText": "athletic build, very tall and long-legged, rangy shoulders, carved abs, teal-green skin bare at the midriff, arms and thighs",
+   "heightCm": 186,
+   "clothes": "a sea-green bandeau top, a low bronze coin-string belt over short wrapped sea-green breeches, a short slit hip-sash at one side, bare legs, soft wrapped sandals",
+   "clothingSubtype": "skimpy, coin-string rogue",
+   "kit": "a pair of wavy-bladed bone daggers, a pouch of coins, a glowing sea-green spirit serpent",
+   "variant": "twin bone kris",
+   "work": "Negotiation: sliding a coin across a table with one finger; clasping a merchant's hand to seal the deal",
+   "palette": [
+    [
+     "sea green",
+     "#1f7a63"
+    ],
+    [
+     "bronze",
+     "#9a6a2f"
+    ],
+    [
+     "coral",
+     "#e0705a"
+    ]
+   ],
+   "pose": "In mid-air off the saint's stone brow, knees tucked, both bone daggers driving downward reverse-gripped, hair streaming up, a grin of pure nerve; the glowing sea-green serpent spirals around her body in the same leap, jaws open ahead of her.",
+   "shape": "leap",
+   "setting": "At dusk, under a clear sky, in the drowned saint: a flooded stone crypt, dark green water, floating oil lamps, sunken steps. A colossal stone saint submerged to the chin.",
+   "faces": [
+    "A sly easy smile, eyes on the viewer",
+    "A broad bold grin, lip ring glinting, winking at the viewer",
+    "Smile dropped, tusks bared, a hard stare at the viewer",
+    "Bright red to the ears, mouth working wordlessly, eyes darting back to the viewer"
+   ],
+   "settingLong": "At dusk, under a clear sky, in The drowned saint: a flooded square crypt of dark green water, a colossal stone saint submerged to the chin, floating oil lamps in clay saucers, steps vanishing below the surface, coins glinting far down. The floating lamps light her from below in warm gold; the serpent's glow tints the water green."
+  },
+  {
+   "id": "orc-woman--animal-companion-6",
+   "name": "Black-Cape Vulture Huntress",
+   "twist": "A hunter who announces that a death-vulture spirit chose her to herald the end of kings, and in the meantime coldly does whatever keeps the company fed.",
+   "personality": "Grandiose and theatrical in speech; flatly ruthless in practice, wasting nothing and no one.",
+   "archetypes": [
+    "ruthless pragmatist",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "an olive-green orc face, heavy black kohl around pale gold eyes, long sharp tusks, high cheekbones, black hair cut in a severe straight fringe",
+   "bodyText": "curvy build, strong thighs and full hips, firm bust, olive-green skin bare at the chest window, midriff and legs",
+   "heightCm": 173,
+   "clothes": "a short black half-cape with a tall stiff collar, an open-front bone-white bodice laced loose with a deep chest window, a bare midriff, a black hip-slit wrap over fitted short breeches, black hide bracers, wrapped sandals",
+   "clothingSubtype": "revealing, dark herald",
+   "kit": "a spirit-bound flint skinning cleaver at the hip, a hide hauling rope, a lappet-faced spirit vulture",
+   "variant": "flint skinning cleaver",
+   "work": "Survival: skinning game with the flint cleaver; leaning into a drag rope to haul meat to camp",
+   "palette": [
+    [
+     "bone",
+     "#ddd1b5"
+    ],
+    [
+     "raven black",
+     "#1b1a1c"
+    ],
+    [
+     "ochre",
+     "#c07a1a"
+    ]
+   ],
+   "pose": "Bent forward into the pull, the hide rope over her right shoulder in both fists, she drags a trussed antelope carcass behind her, cape whipping back, face hard and pleased; the glowing ochre vulture hops beside her boots, wings half spread.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in gloom, in the toppled racecourse: a ruined chariot track, flaked zebra shields, chariot axle bundles, painted lap stones.",
+   "faces": [
+    "Cool flat stare at the viewer, kohl-dark eyes steady",
+    "A theatrical fang-baring grin, chin raised at the viewer",
+    "A cold contemptuous glare at the viewer, lip curled off a tusk",
+    "Pose cracked, mouth open, collar askew, startled eyes on the viewer"
+   ],
+   "settingLong": "At noon, in gloom, in The toppled racecourse: a ruined chariot track, flaked zebra shields, chariot axle bundles, painted lap stones. She hauls the carcass across the packed track past a fallen lap stone; dull overcast noon light flattens the scene, the vulture's ochre glow lighting her chest and tusks."
+  }
+ ],
+ "tokens": 8386,
+ "secs": 89
+}

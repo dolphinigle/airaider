@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 klutz climber braced against a toppling skin frame, bleach flask held high and safe (brace or block) · 2 severe tall curmudgeon lunging a brass gauge rod down into a pitch pot (thrust or lunge) · 3 affectionate poisoner vaulting a low table, glass stiletto driving down (leap; the table's least-used shape) · 4 serene spoiled jarl's daughter holding a cordial phial up to a candle (draw or aim, a quiet beat) · 5 scowling soap-boiler pitching a bucket of ash into her kettle (throw or toss). No two shapes repeat. The group avoids sit, kneel, lean, recline, walk, turn and power stance, which the table already has five of each. Haul was dropped because the wolfkin matron's kettle-lift is too close. With the scenery hidden the stories still differ: a near-disaster, an inspection, an assassination, a pampered vigil and a grudging charity."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--alchemy-1",
+   "name": "Slavic Parchment-Yard Bleach Climber",
+   "twist": "A Slavic alchemist who brews the whitest bleaching wash in the fort, sure it will win her a scriptorium master's patronage, and knocks over a skin frame every time she gets close to one.",
+   "personality": "Bright, pushy and endlessly flustered; counts every favour owed her and apologises to furniture.",
+   "archetypes": [
+    "ambitious",
+    "klutz"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair rosy skin, broad high cheekbones, a small upturned nose, wide grey-blue eyes and a dusting of freckles; flaxen braids under a kerchief",
+   "bodyText": "curvy build, full bust and round hips, soft waist, fair rosy skin on her forearms and throat",
+   "heightCm": 170,
+   "clothes": "a moss-green wool kirtle laced tight down both sides and fitted to the waist and hips, long sleeves shoved to the elbows, a waxed flax-coloured linen apron tied high, a brick-red kerchief over coiled braids, tall felted boots splashed white",
+   "clothingSubtype": "northern working kirtle, body-hugging",
+   "kit": "a stoppered glass bleaching flask of milky wash, a wide horsehair brush, a coil of twine at the belt",
+   "variant": "bleach flask and brush",
+   "work": "bleaching parchment skins: brushing her wash across a stretched hide, then tilting the frame to the light to judge the white",
+   "palette": [
+    [
+     "moss green",
+     "#4a6b3a"
+    ],
+    [
+     "flax",
+     "#d8c79a"
+    ],
+    [
+     "brick red",
+     "#a33b2a"
+    ]
+   ],
+   "pose": "Braced back with her weight sunk on her rear foot, knees bent, her left shoulder and palm shoved against the rim of a toppling round frame. Her right arm is held high and wide, the flask upright and unspilled, the brush clamped in her teeth, eyes huge over a relieved grin.",
+   "shape": "brace or block",
+   "setting": "At dawn, in rain, in the parchment yard: pale skins stretched on round frames in rows, steaming lime tubs, heaps of curly white shavings. One round frame toppling.",
+   "faces": [
+    "neutral, lips pressed in concentration, kerchief slightly askew",
+    "a broad proud grin, chin up, as if already promoted",
+    "scowling hard, cheeks flushed, jaw set",
+    "shocked, mouth open in an O, braid flopping across her face, eyes on the viewer"
+   ],
+   "settingLong": "At dawn, in rain, in the parchment yard: stretched pale skins on round frames standing in rows like sails, curved scraping knives, steaming lime tubs, heaps of curly white shavings. One frame tips against her, a bucket of milky wash overturned at her boots. The grey dawn and rising steam lay a cool pale sheen on her wet apron and cheeks."
+  },
+  {
+   "id": "northerner-woman--alchemy-2",
+   "name": "Slavic Shipyard Pitch-Assayer",
+   "twist": "A tall Slavic alchemist who cooks the shipyard's caulking pitch, gauges every pot herself, and complains through the whole of it that no yard has caulked properly since her grandmother's.",
+   "personality": "Severe, long-winded and contrary; demands perfection, grumbles while she gets it, and is right more often than anyone admits.",
+   "archetypes": [
+    "disciplinarian",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale weathered skin, a long straight nose, hollow cheeks, deep-set slate-grey eyes under heavy straight brows; ash-blonde hair scraped into a tight knot",
+   "bodyText": "slender build, long-limbed and narrow, wiry forearms, pale weathered skin on her bare arms",
+   "heightCm": 179,
+   "clothes": "an orcish-cut sleeveless tunic of undyed hide, plain and straight to mid-thigh, toggled with bone at one shoulder, belted with a rawhide strap; slate-blue wool trousers, shins wrapped in strips of hide, flat stitched boots, a tusk-bead cord at the throat",
+   "clothingSubtype": "orcish plain workwear",
+   "kit": "a long brass pitch-gauge rod with notched rings, a tally stick, a pair of thick hide mitts tucked in the belt",
+   "variant": "brass gauge rod",
+   "work": "cooking caulking pitch: stirring tar, resin and tallow in the pot, then plunging the gauge to read how it sets",
+   "palette": [
+    [
+     "slate blue",
+     "#4b5d73"
+    ],
+    [
+     "bone",
+     "#e6dcc4"
+    ],
+    [
+     "pitch black",
+     "#1e1a17"
+    ]
+   ],
+   "pose": "In a short lunge onto her bent right leg, left leg long behind, both hands drive the brass gauge rod straight down into a bubbling pitch pot. Her shoulders square, her mouth a thin line, one brow arched at the viewer, plainly unimpressed.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, under a clear sky, in the shipyard cradle: half-built warship, pale curved ribs, steaming plank boxes, giant unpainted eagle figurehead. A bubbling pitch pot on a brazier.",
+   "faces": [
+    "neutral, flat stern stare, mouth thin",
+    "a rare dry grin, one corner only, smug",
+    "furious, brows crashed down, lips drawn back",
+    "shocked, eyebrows shot up, mouth open mid-complaint"
+   ],
+   "settingLong": "At noon, under a clear sky, in the shipyard cradle: half-built warship towering on its slip, pale curved ribs against the sky, steaming plank boxes, caulking pots, a giant unpainted eagle figurehead, shavings underfoot. An iron pot of black pitch smokes on a brazier before her. Hard noon sun bleaches the ribs and throws a sharp shadow across her face and arms."
+  },
+  {
+   "id": "northerner-woman--alchemy-3",
+   "name": "Slavic Lantern-Inn Venom Courier",
+   "twist": "A Slavic poisoner in a courier's uniform who is honestly fond of every target she drinks with, and kisses their cheek before the glass stiletto goes in.",
+   "personality": "Warm, teasing and openly affectionate with everyone; lethal without a flicker of malice.",
+   "archetypes": [
+    "femme fatale",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a Slavic face, milk-pale skin, full lips, wide cheekbones, heavy-lidded green eyes with a beauty mark under the left one; dark auburn hair loose to the shoulders",
+   "bodyText": "athletic build, strong long legs and a tight waist, toned shoulders, milk-pale skin at the throat",
+   "heightCm": 180,
+   "clothes": "a fitted crimson wool courier's doublet with brass toggles and a high collar, cut close over bust and waist, fitted black breeches, black knee boots, a short black cape trimmed in grey fur clasped at one shoulder",
+   "clothingSubtype": "northern courier uniform, body-hugging",
+   "kit": "a hollow glass stiletto filled with green venom, a bandolier of small corked vials at the hip, a sealed dispatch satchel",
+   "variant": "glass venom stiletto",
+   "work": "brewing venoms: grinding hemlock root, then drawing the green liquor up into the hollow glass blade",
+   "palette": [
+    [
+     "crimson",
+     "#8e1b2b"
+    ],
+    [
+     "venom green",
+     "#4fbf5a"
+    ],
+    [
+     "raven black",
+     "#1b1b1f"
+    ]
+   ],
+   "pose": "Airborne over a low table, left knee tucked high and right leg trailing, cape flaring. Her right hand drives the glass stiletto down point-first, the green venom bright inside it; her left arm is flung back for balance. Her hair streams, her smile affectionate.",
+   "shape": "leap",
+   "setting": "In the afternoon, in drifting fog, in the paper lantern inn: sliding white paper walls, straw mats, low black lacquer table, sunken hearth, crane scroll. Two spilled cups.",
+   "faces": [
+    "neutral, soft knowing half-smile, eyes warm",
+    "a wide fond grin, head tilted, eyes on the viewer",
+    "cold and angry, smile gone, eyes narrowed",
+    "flustered and shocked, hand-free shrug of the shoulders, cheeks pink, mouth agape"
+   ],
+   "settingLong": "In the afternoon, with fog drifting in, in the paper lantern inn: sliding white paper walls glowing from within, straw mats, a low black lacquer table, a sunken hearth, a crane scroll, a garden beyond. Two cups lie spilled across the lacquer table under her. The glowing paper walls wrap her in soft white light, the hearth's ember-red catching her blade."
+  },
+  {
+   "id": "northerner-woman--alchemy-4",
+   "name": "Nordic Rib-Hall Marrow Cordialist",
+   "twist": "A Nordic jarl's daughter who demands the best bedroll and the first cup of every brew, and sits out the worst storms in perfect calm, distilling dragon-bone marrow into a silver cordial.",
+   "personality": "Spoiled, entitled and unshakably serene; expects service and never raises her voice.",
+   "archetypes": [
+    "himedere",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a Nordic face, very fair cool skin, a straight high-bridged nose, a strong square jaw, pale ice-blue eyes; white-blonde hair in a long single plait over one shoulder",
+   "bodyText": "slender build, long neck and narrow waist, lean arms, very fair cool skin at the collarbones",
+   "heightCm": 175,
+   "clothes": "an elven-cut seamless bodysuit of frost-silver silk, skintight from throat to ankle, deep-teal leaf vines embroidered at the collar and down each sleeve, pale-gold leaf cuffs at the wrists, soft knee boots; a deep-teal wool blanket slipped off one shoulder",
+   "clothingSubtype": "elven skintight silk, noble",
+   "kit": "a crystal phial of silver cordial, a bone-handled glass dropper, a small carved still in a velvet case",
+   "variant": "crystal cordial phial",
+   "work": "distilling marrow cordial: tending the small still drop by drop, then drawing the cordial up with the dropper",
+   "palette": [
+    [
+     "frost silver",
+     "#c9d3dc"
+    ],
+    [
+     "deep teal",
+     "#1f5c63"
+    ],
+    [
+     "pale gold",
+     "#e0b85a"
+    ]
+   ],
+   "pose": "Standing tall with her weight sunk on one hip, the blanket slipping off her shoulder. Her right hand holds the crystal phial up at eye level, sighting the candle flame through the silver liquid; her left hand cups beneath it. Her face is calm and faintly haughty.",
+   "shape": "draw or aim",
+   "setting": "In the morning, in a storm, in the rib bunkhouse: huge ivory dragon ribs arching overhead, green wool bedrolls, candles along the spine, horned skull doorway. One lit candle close by.",
+   "faces": [
+    "neutral, serene and slightly bored, chin lifted",
+    "a gracious satisfied smile, as if served at last",
+    "icy anger, nostrils flared, eyes hard on the viewer",
+    "shocked and flustered, plait swung forward, lips parted, cheeks pink"
+   ],
+   "settingLong": "In the morning, in a storm, in the rib bunkhouse: a sleeping hall inside a dragon's ribcage, huge ivory ribs arching overhead, green wool bedrolls slung between them, candles along the spine, the horned skull forming the doorway, storm clouds dark between the ribs. Her small still sits on a bedroll beside her. The candles' warm gold lights her face while cold storm light rims her silk."
+  },
+  {
+   "id": "northerner-woman--alchemy-5",
+   "name": "Slavic Camp-Edge Soap-Boiler",
+   "twist": "A Slavic soap-boiler who pitches her tent at the edge of every refugee camp, scowls off anyone who comes near, brawls the camp bullies, and leaves a cake of soap at every tent door by night.",
+   "personality": "Gruff, cocky and allergic to company; secretly kind, and fiercely loyal to whoever she has decided is hers.",
+   "archetypes": [
+    "recluse",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair ruddy skin flushed by cold, a broken-once nose, a full lower lip, narrow hazel eyes, a small scar through one brow; choppy wheat-blonde hair under a pushed-back fur hood",
+   "bodyText": "curvy build, heavy bust, soft round belly, full strong thighs, fair ruddy skin on her bare midriff and arms smudged with soot",
+   "heightCm": 169,
+   "clothes": "a cropped sheepskin vest worn open over a tight wrapped linen breastband, bare midriff, low-slung amber-dyed wool trousers wrapped with cord at the shins, a fur hood pushed back on her shoulders, scuffed felt boots, bare soot-smudged arms",
+   "clothingSubtype": "northern revealing camp wear",
+   "kit": "a wooden bucket of grey wood ash, an iron soap kettle on a chain, a long wooden stirring paddle",
+   "variant": "ash bucket and kettle",
+   "work": "boiling lye soap: pitching ash and tallow into the kettle, then paddling the thickening soap into wooden molds",
+   "palette": [
+    [
+     "burnt amber",
+     "#c47a2c"
+    ],
+    [
+     "charcoal",
+     "#33302c"
+    ],
+    [
+     "sheepskin cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Mid-pitch, her weight swung onto her front left foot and hips twisted. Both hands fling the wooden bucket forward, a fan of grey ash spilling into the steaming kettle. The paddle stands in the pot, and she is scowling sidelong at the viewer.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in cold clear air, in the patchwork camp: tents patched from quilts and old flags, cooking tripods, loaded handcarts, painted clay jugs. A steaming iron kettle over a fire.",
+   "faces": [
+    "neutral, a guarded sullen stare",
+    "a cocky lopsided grin, chin jutting",
+    "snarling angry, teeth bared, brow scar twisted",
+    "shocked and flustered, red to the ears, mouth open, hood half slipping"
+   ],
+   "settingLong": "At dusk, in cold clear air, in the patchwork camp: crowded tents patched from quilts, sails and old flags, cooking tripods, washing on guy ropes, loaded handcarts, painted clay jugs. Her iron kettle hangs steaming from a tripod over a low fire, a row of wooden soap molds at its feet. The fire throws hot orange up her front against the cold blue dusk behind."
+  }
+ ],
+ "tokens": 10621,
+ "secs": 108
+}

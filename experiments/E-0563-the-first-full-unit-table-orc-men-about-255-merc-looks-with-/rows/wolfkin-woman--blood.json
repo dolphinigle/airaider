@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 haughty gate envoy with a bandaged \"cursed eye\" sealing a treaty in blood, strutting out under the arch (walk or stride). 2 prankster quartermaster-tailor leaping a fish counter with giant blood shears (leap). 3 aloof seer crouched on a vat rim, reading her blood as it blooms in dye (kneel or crouch). 4 riddling ex-miner sellsword on a pillar, hurling a blood-crystal pick on a chain (throw or toss). 5 flirtatious armourer lounging on the slope, admiring a blood-quenched dirk (recline or lie). 6 trembling surgeon flinching back while blood tourniquet cords lash from her palm (cast or channel)."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--blood-1",
+   "name": "Bandage-Eyed Gate Envoy",
+   "twist": "the company's gate negotiator who calls herself the Crimson Duchess, seals every deal with a drop of her own blood, wears a bandage over a perfectly healthy 'cursed' eye, and snaps at anyone who thanks her for the good terms she got them",
+   "personality": "Prickly, theatrical and proud; practises a villain's laugh in private and quietly tucks extra rations into the porters' packs.",
+   "archetypes": [
+    "tsundere",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "A narrow, sharp-chinned face with pale ivory skin, a high-bridged nose, a black silk bandage over her right eye and a cool grey left eye under a sharply arched brow. Straight jet-black hair is cut in a blunt jaw-length bob. Tall black wolf ears have silver-frosted tips.",
+   "bodyText": "A slender build, long-limbed and narrow-waisted with small high hips and a straight back. Pale ivory skin shows only at her face and throat. A long black wolf tail is carried high.",
+   "heightCm": 164,
+   "clothes": "A fitted, high-collared black wool riding coat buttoned from throat to hip and tailored close to her waist. It has oxblood cuffs and an oxblood lining that shows at the flaring hem. Under it are slim black fitted trousers and polished knee boots. A short oxblood half-cape is clasped at one shoulder with a silver wolf-skull brooch.",
+   "clothingSubtype": "body-hugging envoy's riding coat",
+   "kit": "A rolled treaty sealed with glossy red blood-wax, a silver signet ring on her right forefinger with a tiny lancet in its bezel, and a silver thumb lancet on a chain at her belt.",
+   "variant": "blood-seal signet",
+   "work": "Negotiation: she unrolls the terms across a table with one sweep, then presses her bleeding signet into the warm wax.",
+   "palette": [
+    [
+     "jet black",
+     "#1c1a22"
+    ],
+    [
+     "oxblood",
+     "#6e1423"
+    ],
+    [
+     "frost silver",
+     "#c9ccd4"
+    ]
+   ],
+   "pose": "Mid-stride, right boot forward and hips swaying, she holds the blood-sealed treaty up beside her face in her left hand. Her right hand flicks the half-cape back off her shoulder. Her chin is raised, her single grey eye looks down her nose, a haughty villain's smirk sits on her lips, and her tail is high.",
+   "shape": "walk or stride",
+   "setting": "At afternoon, cold, in the main gate: twin drum towers of red sandstone, a deep arch, a black portcullis, a carved griffin, wheel ruts worn in the paving.",
+   "faces": [
+    "Neutral: chin lifted, one cool grey eye on the viewer, the black bandage over the other, lips pressed thin.",
+    "Happy: a wide, self-satisfied villain's grin, eyebrow arched high, black ears pricked tall.",
+    "Angry: glaring down at the viewer with a bared fang, brows knotted, ears flat back.",
+    "Flustered: cheeks flaming red, mouth open in a squeak, the bandage slipping crooked, ears bolt upright."
+   ],
+   "settingLong": "At afternoon, cold, in the main gate: twin drum towers of red sandstone flanking a deep arch, a black portcullis drawn up, a carved griffin over the keystone, wheel ruts worn in the paving. There is frost on the ruts, and an envoy's covered cart is halted behind her. The low afternoon sun slants through the arch, rimming her coat in pale gold, and the sandstone throws a warm red glow onto her cheek."
+  },
+  {
+   "id": "wolfkin-woman--blood-2",
+   "name": "Pin-Teeth Quartermaster Tailor",
+   "twist": "the company's tireless quartermaster-tailor who measures every enemy mid-fight and snips through their belts with shears she bleeds into being, then laughs as their breeches drop",
+   "personality": "Sincere, hard-working and never late with a single coat, with a sly prankster streak she lets loose only on the enemy and the officers.",
+   "archetypes": [
+    "workaholic",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "A round, full-cheeked face with warm peach skin, freckles across the nose, bright hazel eyes and a wide mischievous mouth. Thick copper-red hair is pinned up in a messy crown braid stuck with spare needles. Rust-red wolf ears are tufted cream inside.",
+   "bodyText": "A thick build: broad hips, heavy strong thighs, a soft full belly and sturdy arms. Warm peach skin shows at her face and hands. A bushy rust-red wolf tail has a cream tip.",
+   "heightCm": 176,
+   "clothes": "A fitted double-breasted company quartermaster's tunic of slate-teal wool with two rows of brass buttons and gold frogging across the chest. It has a stiff high collar and is cut snug over her bust and belly. Tight cream buckskin breeches run into tall polished black boots, and a pincushion is strapped to her left wrist.",
+   "clothingSubtype": "fitted quartermaster's uniform",
+   "kit": "A huge pair of glowing red blood-forged tailor's shears, a cloth tape measure round her neck, a pincushion bracer and a stick of tailor's chalk at her belt.",
+   "variant": "blood tailor's shears",
+   "work": "Tailoring: she snaps a bolt of wool flat across the cutting table, then chalks and slices a coat panel in one long cut.",
+   "palette": [
+    [
+     "slate teal",
+     "#2f5d62"
+    ],
+    [
+     "brass gold",
+     "#c29a3a"
+    ],
+    [
+     "buckskin cream",
+     "#efe4c8"
+    ]
+   ],
+   "pose": "Mid-leap over a counter, both knees tucked and boots off the ground, she drives the glowing red shears forward in both hands with the blades scissored wide open. The tape measure flies loose from her neck and her tail streams behind. She grins with a pin clenched in her teeth.",
+   "shape": "leap",
+   "setting": "At dusk, fog, in the fish hall: crushed ice under silver tuna and red lobsters, a swordfish on hooks, brass weights, hungry cats. A long timber counter beneath her.",
+   "faces": [
+    "Neutral: lips pursed around a pin, hazel eyes measuring the viewer, rust ears forward.",
+    "Happy: a wide toothy grin with the pin tucked in the corner, freckled cheeks bunched up, ears perked.",
+    "Angry: brows slammed down, teeth gritted on the pin, ears pinned flat.",
+    "Flustered: the pin dropping from a gaping mouth, eyes huge, braid unravelling over one ear."
+   ],
+   "settingLong": "At dusk, fog, in the fish hall: market hall of sea-green tiles, crushed ice under silver tuna and red lobsters, a swordfish on hooks, wet floors, brass weights, hungry cats. A tipped brass scale and scattered ice spray lie beneath her leap. Fog drifting in through the high doors turns the dusk a soft green-grey, and the red glow of the shears gleams on the wet tiles and on her brass buttons."
+  },
+  {
+   "id": "wolfkin-woman--blood-3",
+   "name": "Storm-Vat Blood Seer",
+   "twist": "a lore-keeper who reads old omens from her own blood blooming in the dye vats, is certain she is the only true scholar left in the world, and wags her tail helplessly whenever anyone praises her readings",
+   "personality": "Lofty and condescending until someone admires her, at which point she melts into an eager, beaming puppy desperate for more.",
+   "archetypes": [
+    "kamidere",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "A long, elegant oval face with light golden-beige skin, a straight narrow nose, heavy-lidded amber eyes and a small proud mouth. Long straight silver-white hair is parted in the middle and tied low. Pale cream wolf ears have grey edges.",
+   "bodyText": "A slender build: tall, long-necked and willowy, with narrow shoulders and long fingers. Golden-beige skin shows at her face and hands. A long, pale cream wolf tail.",
+   "heightCm": 175,
+   "clothes": "A plain ankle-length gown of dove-grey linen with long close sleeves and a modest round neck, belted high at the waist with a saffron cord. The gown is soaked dark at the hem, and under it she wears soft grey ankle boots.",
+   "clothingSubtype": "plain scholar's gown",
+   "kit": "A heavy book bound in plum hide with a brass clasp, and a tiny silver fingertip lancet on a ring.",
+   "variant": "blood-drop scrying",
+   "work": "Lore: she cuts a fingertip and lets drops fall into still dye, then leans close to trace the curling shapes with her eyes.",
+   "palette": [
+    [
+     "dove grey",
+     "#9a9a96"
+    ],
+    [
+     "saffron",
+     "#e0a526"
+    ],
+    [
+     "plum",
+     "#5b2a4e"
+    ]
+   ],
+   "pose": "Crouched on her toes on a narrow rim, knees together and the gown bunched in her lap, she holds her cut left forefinger over the vat as glowing red drops fall and bloom into curling shapes. Her right arm clutches the clasped book to her hip. Her chin is lifted proudly, her ears are pricked and her tail is wagging.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, storm, in the dye vats: round clay vats of red, yellow, white and indigo dye, narrow mud rims between them, wet hides over the parapets.",
+   "faces": [
+    "Neutral: heavy-lidded amber eyes looking down at the viewer, small mouth set, silver hair framing her face.",
+    "Happy: a bright, eager open-mouthed smile, eyes shining, cream ears perked high and forward.",
+    "Angry: a cold, offended glare, nostrils flared, lips curled, ears swept back.",
+    "Flustered: blushing to the ears, mouth wobbling between pride and delight, ears flicking every way."
+   ],
+   "settingLong": "At noon, storm, in the dye vats: honeycomb of round clay vats filled with red, yellow, white and indigo dye, narrow mud rims between them, wet hides over the parapets. Rain pocks the dye, and red swirls bloom in the vat below her finger. Bright, flat storm light from a broken grey sky glazes her wet linen, and the coloured vats throw yellow and indigo reflections up onto her face."
+  },
+  {
+   "id": "wolfkin-woman--blood-4",
+   "name": "Chain-Pick Chasm Sellsword",
+   "twist": "an ex-miner sellsword who prices every fight by the pound like ore, hurls a pick of her own blood-crystal on a glowing chain, and answers every question with a riddle",
+   "personality": "Cool, unhurried and faintly amused; does exactly what she is paid for and never a stroke more, and always seems to know where the seam runs.",
+   "archetypes": [
+    "heartless sellsword",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "A heart-shaped face with sun-browned light tan skin, a short upturned nose, deep-set dark green eyes and a faint scar through the left eyebrow. Shaggy ash-brown hair is cut short with long side-swept bangs. Dusky brown wolf ears have one notched tip.",
+   "bodyText": "A curvy build: full bust, small waist, round hips and strong miner's shoulders and calves. Light tan skin is bare across her midriff, shoulders and thighs. A thick ash-brown wolf tail.",
+   "heightCm": 166,
+   "clothes": "A cropped halter of rust-tan canvas lined with hide and cinched with a buckle under the bust, leaving her midriff and shoulders bare. Low-slung charcoal cut-off breeches are hacked high on the thigh. A belt of tool loops hangs over one hip, her knees are wrapped in strips of canvas, and she wears heavy hobnailed boots.",
+   "clothingSubtype": "skimpy miner's halter and cut-offs",
+   "kit": "A miner's pick of glowing red blood-crystal on a long glowing red chain, and a short iron chisel and a cloth ore pouch at her belt.",
+   "variant": "blood chain-pick",
+   "work": "Mining: she swings a short pick into a rock seam, then levers out the loosened ore with the chisel.",
+   "palette": [
+    [
+     "rust tan",
+     "#a5582c"
+    ],
+    [
+     "charcoal",
+     "#3a3a3a"
+    ],
+    [
+     "ember red",
+     "#d8322a"
+    ]
+   ],
+   "pose": "Mid-throw on a narrow pillar, balanced on her left foot with her right leg swung back for counterweight, she whips her right arm forward as the red pick flies out on its glowing chain. Her left hand holds the slack coiled at her hip. She wears a faint, amused half-smile.",
+   "shape": "throw or toss",
+   "setting": "At dawn, clear, in the pendulum bridge: thin rock bridge over a misty chasm, narrow stepping pillars, swinging stone weights, blunt axe blades overhead, red streamers.",
+   "faces": [
+    "Neutral: dark green eyes half-lidded on the viewer, lips closed in a knowing line, bangs over one brow.",
+    "Happy: a slow, crooked smirk showing one fang, scarred eyebrow lifted.",
+    "Angry: flat cold eyes narrowed to slits, jaw set, notched ear turned back.",
+    "Flustered: eyes wide and blinking, mouth caught open mid-word, a rare blush across her tan cheeks."
+   ],
+   "settingLong": "At dawn, clear, in the pendulum bridge: thin natural rock bridge over a misty chasm, swinging stone weights and blunt axe blades overhead, narrow stepping pillars, safety nets far below, red streamers marking the safe beats. A great stone weight hangs mid-swing just above her pillar. Low gold dawn light from one side lights her bare shoulders and midriff, and the red crystal of the pick glows against the pale mist below."
+  },
+  {
+   "id": "wolfkin-woman--blood-5",
+   "name": "Rain-Slick Smooth-Talking Armourer",
+   "twist": "the company's steady armourer who quenches every blade in a drop of her own blood, mends anyone's broken buckle before they ask, and flirts shamelessly with each hand who brings her one",
+   "personality": "Calm, dependable and warm under pressure, with a lazy seducer's charm; collects admirers and keeps every promise but the romantic ones.",
+   "archetypes": [
+    "the reliable one",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "A soft oval face with warm honey skin, full lips with a beauty mark beside them, lazy-lidded rose-brown eyes and long dark lashes. Thick wavy chestnut hair falls loose past her shoulders. Chestnut wolf ears are lined dark.",
+   "bodyText": "A curvy build: generous bust, nipped waist, wide hips and smith's arms that are toned but soft. Warm honey skin shows on her bare arms and shoulders. A full chestnut wolf tail with a darker tip.",
+   "heightCm": 162,
+   "clothes": "A skintight sleeveless bodysuit of deep forest-green knit with a high collar, laced with copper cord up both sides from hip to ribs. She wears copper-studded smith's gauntlets to the elbow and laced brown knee boots. A copper-buckled belt is slung across her hips with tongs hanging from it.",
+   "clothingSubtype": "skintight smith's bodysuit",
+   "kit": "A small cross-peen hammer, a freshly forged dirk with a red-tempered edge, and smith's tongs at her belt.",
+   "variant": "blood-quenched dirk",
+   "work": "Smithing: she strikes a glowing blade on the anvil, then draws it across her cut palm before the quench.",
+   "palette": [
+    [
+     "forest green",
+     "#1f4d34"
+    ],
+    [
+     "copper",
+     "#b8693a"
+    ],
+    [
+     "blush rose",
+     "#e7a1a0"
+    ]
+   ],
+   "pose": "Reclining back on the slope, propped on her elbows with one knee raised and the other leg stretched long, she holds the red-edged dirk up in her right hand to admire its edge. The small hammer dangles loose from her left hand. Rain beads on her lashes, and she wears a slow, knowing smile.",
+   "shape": "recline or lie",
+   "setting": "At morning, storm, in the rubbish hill: steep slope of old bones, oyster shells, smashed pots and cracked wheels, black crows.",
+   "faces": [
+    "Neutral: lazy-lidded rose-brown eyes on the viewer, full lips relaxed, wet chestnut waves.",
+    "Happy: a sultry, confident grin with a wink of a fang, one ear tipped rakishly.",
+    "Angry: brows lowered, full lips pressed hard, rose-brown eyes cold and level.",
+    "Flustered: caught off guard, cheeks pink, mouth an open O, ears shot straight up."
+   ],
+   "settingLong": "At morning, storm, in the rubbish hill: steep hill of old bones, oyster shells, smashed pots and cracked wheels, black crows, a long chute dropping from a high window. A cracked cart wheel leans behind her shoulders, and crows hunch on it in the wind. Grey storm light and slanting rain gloss the green knit to a sheen, and a pale red glow runs along the dirk's edge."
+  },
+  {
+   "id": "wolfkin-woman--blood-6",
+   "name": "Lantern-Barge Trembling Surgeon",
+   "twist": "a jittery field surgeon who apologises to every wound she closes and, when cornered, flinches away while her own blood lashes out as tourniquet cords that bind her attacker fast",
+   "personality": "Anxious, soft-spoken and sure everything will go wrong; hides at the back of every tent, and her hands go perfectly steady the moment someone is bleeding.",
+   "archetypes": [
+    "nervous wreck",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "A round, sweet face with fair rosy skin, a small button nose, big pale blue eyes under worried brows and a soft trembling mouth. Fluffy ash-blonde hair is tied in a loose low bun with stray wisps. Pale grey wolf ears are usually pressed flat.",
+   "bodyText": "A thick build: full bust, soft round arms, wide hips and heavy thighs. Fair rosy skin shows on her bare shoulder, cleavage and legs, beaded with rain. A thick pale grey wolf tail, tucked low.",
+   "heightCm": 176,
+   "clothes": "A bone-white linen surgeon's chemise with a wide neckline slipping off one shoulder. Over it is a sea-blue corset bodice laced tight beneath a deep cleavage. A short wrap skirt is split to the hip over fitted linen shorts. Leather straps around her bare thighs hold corked vials, and she wears soft ankle boots.",
+   "clothingSubtype": "revealing surgeon's chemise and corset",
+   "kit": "A bone-handled lancet, a canvas satchel of bandages on a cross-strap, and corked vials on her thigh straps.",
+   "variant": "blood tourniquet cords",
+   "work": "Doctor: she pulls a bandage tight around a wounded arm, then stitches the cut closed with quick, steady fingers.",
+   "palette": [
+    [
+     "bone linen",
+     "#e8e2d6"
+    ],
+    [
+     "sea blue",
+     "#2b6f8f"
+    ],
+    [
+     "coral pink",
+     "#e06a6a"
+    ]
+   ],
+   "pose": "Shrinking back on her heels with her shoulders hunched and her body half-turned to flinch away, she thrusts her bleeding right palm forward as long glowing red cords whip out of it. Her left hand clutches the bone lancet to her chest. Her ears are flat, her tail is tucked and her eyes are wide.",
+   "shape": "cast or channel",
+   "setting": "At night, rain, in the river barges: timber barges, deserted posts, empty armour, threads of dark light. An oil lantern on the stern post.",
+   "faces": [
+    "Neutral: big pale blue eyes on the viewer, worried brows, lips pressed together, ears low.",
+    "Happy: a shy but bright relieved smile, rosy cheeks, ears lifting a little.",
+    "Angry: a rare frightened glare, brows drawn hard, teeth bared, ears pinned flat.",
+    "Flustered: a wobbling mouth and teary wide eyes, cheeks blazing, wisps of hair puffed out."
+   ],
+   "settingLong": "At night by lamp, rain, in the river barges: barges poled in unison, deserted posts, empty armour, threads of dark light, an unfamiliar carved knot shape on the mast. A hanging lantern swings on the stern post, and the wet deck boards gleam. Warm lantern light and the red glow of her cords splash across her rain-wet skin and soaked linen against the dark river."
+  }
+ ],
+ "tokens": 13190,
+ "secs": 134
+}

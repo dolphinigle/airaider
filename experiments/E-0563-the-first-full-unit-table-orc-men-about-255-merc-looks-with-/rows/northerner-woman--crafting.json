@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1) mirror-silverer dragging a tall gilded looking-glass across a hostage bedchamber, eyes on a reflection behind her: haul carry or drag. 2) steeplejack glazier sprawled on her back along a garden wall, holding a stained-glass roundel up to the fog light: recline or lie. 3) obsidian knapper under a volcano, sighting down a fresh black blade with a smug grin: draw or aim. 4) saddler perched astride her own camel saddle in a desert bazaar, arms folded, chin up: sit. 5) canary-cage weaver leaning on the rail of a mine shaft, threading bamboo round a live canary: lean. No shape repeats, and two of the five are the table's least-used shapes (haul 1, recline 1). With the scenery hidden: a suspicious veteran dragging a mirror, a gleeful climber sprawled with coloured glass, a smug stonecutter with a black blade, a proud arms-folded saddler, and a gentle cage-weaver with a bird. Five different stories."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--crafting-1",
+   "name": "Slavic Watching-Glass Mirror Silverer",
+   "twist": "a scarred ex-scout turned mirror-silverer who hangs a looking-glass in every room of the fort, angled so she can always see the door behind her, and uses what the glasses show her to set the officers against each other",
+   "personality": "Quiet, cold and patient; flinches at sudden movement behind her, then smiles as if she planned the flinch.",
+   "archetypes": [
+    "haunted veteran",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale fair skin with a faint pink chill on the cheeks, deep-set grey eyes under straight dark brows, high flat cheekbones, a thin white scar through the left eyebrow, ash-blonde hair scraped back into a tight low braid",
+   "bodyText": "slender build, long-limbed and narrow-waisted with lean wiry arms, pale fair skin showing at the throat and wrists",
+   "heightCm": 179,
+   "clothes": "an orc warband's fitted hide jerkin dyed clan ochre, laced up the front with tusk toggles, a soot-black band painted across the chest, high collar and sleeves tight to the wrist; fitted black hide leggings; tall boots strapped with bone buckles; a narrow belt of tool loops",
+   "clothingSubtype": "orcish clan uniform, body-hugging hide",
+   "kit": "a tall oval looking-glass in a gilded frame; a roll of tin foil, a squirrel-hair burnisher and a small mercury flask on her belt",
+   "variant": "gilded looking-glass",
+   "work": "mirror-silverer: smoothing tin foil flat onto a glass with the burnisher; walking a finished mirror into place on its edge",
+   "palette": [
+    [
+     "clan ochre",
+     "#b5762e"
+    ],
+    [
+     "soot black",
+     "#2a2522"
+    ],
+    [
+     "mirror silver",
+     "#c9ced4"
+    ]
+   ],
+   "pose": "Dragging the tall gilded mirror backwards across the floor on its bottom edge, both arms wrapped round the frame and its weight tipped against her chest, heels sliding. Her head is turned to the glass, eyes narrowed on something reflected behind her, her jaw set and her lips just starting a cold smile.",
+   "shape": "haul carry or drag",
+   "setting": "At morning, in the rain, in the hostage suite: rose marble bedchamber, swan-shaped bed, sugared fruits on gold plates, gilded bars across every window. An empty hook on the marble wall.",
+   "faces": [
+    "calm and watchful, grey eyes level on the viewer, mouth flat",
+    "a slow knowing grin, one brow lifted, eyes on the viewer",
+    "jaw clenched, eyes hard and narrowed on the viewer, scarred brow drawn down",
+    "startled wide-eyed at the viewer, shoulders jerked up, mouth open mid-gasp"
+   ],
+   "settingLong": "At morning, in the rain, in the hostage suite: a beautiful rose marble bedchamber with a swan-shaped bed, sugared fruits on gold plates, fine gilded bars across every window, a long ankle chain of silver, a spyhole in a painted eye. Rain streaks the barred windows; a hook waits empty on the marble wall. Grey rain-light through the bars falls in stripes across her and flashes pale off the mirror's face."
+  },
+  {
+   "id": "northerner-woman--crafting-2",
+   "name": "Slavic High-Tower Glazier",
+   "twist": "a steeplejack glazier who climbs the tallest towers in any city for the rush of setting their windows, and smashes every pane in the house of anyone she judges wicked, with the same laughing glee, whoever is still inside",
+   "personality": "Fearless, laughing and restless, never still; utterly sure she is in the right, and cheerful about the cruelty that follows.",
+   "archetypes": [
+    "thrill-seeker",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin flushed rosy at the cheekbones, wide pale-blue eyes, a short upturned nose, a broad laughing mouth, a sprinkle of freckles; honey-blonde hair in a loose thick braid wound with lilac ribbon",
+   "bodyText": "curvy build with full hips and bust, a soft waist and strong climber's shoulders and calves, fair skin bare on the shoulders, cleavage and long legs",
+   "heightCm": 177,
+   "clothes": "a white linen chemise with red-embroidered cuffs slipped off both shoulders and cut low over a snug laced poppy-red bodice; a short poppy-red sarafan split up both thighs over linen shorts; bare legs; lilac-ribboned climbing boots laced to mid-calf",
+   "clothingSubtype": "revealing Slavic sarafan, climber's cut",
+   "kit": "a round stained-glass roundel in lead cames; a grozing iron and a glazier's knife in a belt pouch; a coil of climbing rope at the hip",
+   "variant": "grozing iron",
+   "work": "glazier: nibbling a pane's edge to shape with the grozing iron; pressing the glass into its lead came",
+   "palette": [
+    [
+     "poppy red",
+     "#c8323a"
+    ],
+    [
+     "bleached linen",
+     "#efe6d2"
+    ],
+    [
+     "wisteria lilac",
+     "#a58ac8"
+    ]
+   ],
+   "pose": "Lying on her back along a wall top, one knee bent up and the other leg dangling, braid spilling over the edge. Both hands hold the stained-glass roundel up at arm's length above her face, coloured light falling on her grin, eyes bright and delighted.",
+   "shape": "recline or lie",
+   "setting": "At afternoon, in thin fog, in the hanging gardens: stacked palace terraces, trailing wisteria, pomegranate, peacocks, thin falling streams. A broad blue-glazed wall top beside a golden lion.",
+   "faces": [
+    "a relaxed easy smile, pale-blue eyes bright on the viewer",
+    "a wide reckless grin, chin tipped up, eyes sparkling at the viewer",
+    "a hard righteous glare at the viewer, mouth thin, brows drawn tight",
+    "a startled squeak, eyes huge on the viewer, freckled cheeks bright pink"
+   ],
+   "settingLong": "At afternoon, in thin fog, in the hanging gardens: stacked palace terraces overflowing with jasmine, pomegranate and trailing wisteria, blue-glazed retaining walls with golden lions, a bucket-chain waterwheel, peacocks, thin falling streams. She lies along the top of a blue-glazed wall beside a golden lion, a peacock below. Soft pale fog-light glows through the roundel and throws red and blue patches across her face and chest."
+  },
+  {
+   "id": "northerner-woman--crafting-3",
+   "name": "Slavic Lava-Court Obsidian Knapper",
+   "twist": "a knapper dragged to the dragon court against her will to flake obsidian blades for its scaled lords, who teases every one of them to his face, and still knaps the keenest edge in the mountain whenever the company needs one",
+   "personality": "Smug, sassy and sighing; complains she never wanted any of this, then does the hard part anyway with a smirk.",
+   "archetypes": [
+    "smug tease",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin warmed pink by the heat, heavy-lidded hazel eyes, a short straight nose, a lopsided smirk with a dimple in the left cheek; chestnut hair cropped to the jaw and tucked behind her ears",
+   "bodyText": "curvy build, short and full-figured, round hips and bust, sturdy forearms, fair skin showing at the throat and hands",
+   "heightCm": 168,
+   "clothes": "a quilted forest-green wool kaftan buttoned to the throat and fitted close through the waist and bust, a birch-white embroidered collar and cuffs; thick close-knit leggings; a padded leather knapping pad strapped round her left thigh; felt boots",
+   "clothingSubtype": "fitted northern kaftan, covered",
+   "kit": "a fresh obsidian blade; an antler billet and a copper pressure flaker on a thong at her belt; the leather thigh pad",
+   "variant": "antler billet",
+   "work": "obsidian knapper: striking flakes off a black core with the antler billet; pressing a fine edge along the blade with the copper flaker",
+   "palette": [
+    [
+     "forest green",
+     "#2f5d3a"
+    ],
+    [
+     "ember orange",
+     "#e0652b"
+    ],
+    [
+     "birch white",
+     "#e8e4da"
+    ]
+   ],
+   "pose": "Standing with her weight on one hip, she holds the new obsidian blade up before her right eye in her right hand, sighting down its edge; her left fist rests on her hip, the antler billet in it. One brow is raised, a smug smirk tugging her mouth.",
+   "shape": "draw or aim",
+   "setting": "At noon, in a storm, in the Dragonkin' home: a fortress carved into a volcano, lava falls, black basalt walls. A stone block heaped with obsidian flakes.",
+   "faces": [
+    "a lazy half-lidded look at the viewer, a small smirk",
+    "a smug dimpled grin, chin tipped up, eyes on the viewer",
+    "a sour scowl at the viewer, lips pressed tight, brows down",
+    "caught flustered, eyes wide on the viewer, mouth open in a sputter, cheeks flushed"
+   ],
+   "settingLong": "At noon, in a storm, in the Dragonkin' home: a fortress carved into a volcano, with lava falls. Black storm clouds churn above the crater while lava pours down the carved walls; a basalt block beside her is heaped with black flakes and a half-worked core. The orange glow of the lava falls lights her from below and glints along the glassy blade."
+  },
+  {
+   "id": "northerner-woman--crafting-4",
+   "name": "Nordic Saddle-Proud Arm-Wrestler",
+   "twist": "a Nordic saddler who sneers at every saddle made south of the snow line, and arm-wrestles caravan masters for the right to rebuild theirs, which she always wins",
+   "personality": "Haughty and blunt, competitive to the bone; looks down on everyone, then claps them on the back the moment they beat her at anything.",
+   "archetypes": [
+    "snob",
+    "tomboy"
+   ],
+   "changed": "",
+   "face": "a Nordic face, very fair skin with a cold pink tint at the nose and cheeks, ice-blue eyes, a strong square jaw, a high-bridged straight nose; platinum hair in a single thick braid over one shoulder",
+   "bodyText": "voluptuous build, tall and full with a heavy bust, wide hips and thick strong arms, fair skin showing at the throat and hands",
+   "heightCm": 172,
+   "clothes": "a close-knit fjord-blue wool body-suit worn skintight from throat to ankle, saffron knotwork bands knitted round the collar, cuffs and hips; a walnut leather tool belt slung low; short fur-cuffed boots",
+   "clothingSubtype": "skintight Nordic knitwear",
+   "kit": "a new walnut-leather camel saddle; a saddler's round knife, a stitching awl and a hank of waxed thread on her belt",
+   "variant": "round knife",
+   "work": "saddler: cutting a curved panel with the round knife; punching and saddle-stitching it with the awl and waxed thread",
+   "palette": [
+    [
+     "fjord blue",
+     "#2b5c8a"
+    ],
+    [
+     "saffron",
+     "#e0a92e"
+    ],
+    [
+     "walnut",
+     "#5a3a22"
+    ]
+   ],
+   "pose": "Sitting astride her finished camel saddle set on a trestle, back straight and chin raised, both arms folded firmly under her bust, one boot hooked in a stirrup and the other planted. Her eyes look down her nose at the viewer, mouth set in a cool superior line.",
+   "shape": "sit",
+   "setting": "At night, in thin fog, in the Catfolk' home: a domed oasis city, sandstone walls, silk awnings, brass lamps. A sturdy timber trestle under the saddle.",
+   "faces": [
+    "a cool appraising look down her nose at the viewer, lips closed",
+    "a big competitive grin at the viewer, chin up, eyes daring",
+    "a furious glare at the viewer, jaw jutting, nostrils flared",
+    "startled and flustered, eyes wide on the viewer, braid swung, mouth open"
+   ],
+   "settingLong": "At night by lamplight, in thin fog, in the Catfolk' home: a domed oasis city of sandstone and silk awnings. A bazaar alley glows under hanging brass lamps, silk awnings sagging with mist, stacked saddles and hides at her trestle. Warm amber lamplight from above gilds her braid and shines along the knitted bands, the fog soft behind her."
+  },
+  {
+   "id": "northerner-woman--crafting-5",
+   "name": "Slavic Canary-Cage Weaver",
+   "twist": "a gentle Slavic cage-weaver in an eastern mining guild's jacket who weaves every canary cage that goes down the shaft, guards each bird like her own heart, and teases the miners softly until they promise to bring it back alive",
+   "personality": "Graceful, soft-spoken and endlessly calm, with a playful teasing streak and a spine of iron about her birds.",
+   "archetypes": [
+    "tease",
+    "yamato nadeshiko"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin with soft pink cheeks, gentle almond-shaped green eyes, a small rounded chin, full lips in a faint teasing smile; long dark-auburn hair tied low under a white cloth headband",
+   "bodyText": "voluptuous build with a full bust and wide hips in a snug jacket, soft strong arms, fair skin showing at the throat and forearms",
+   "heightCm": 174,
+   "clothes": "an indigo guild hanten work jacket belted snug at the waist, a canary crest on the back, sleeves pushed to the elbow; tight indigo momohiki trousers; split-toe tabi boots; a white cloth headband",
+   "clothingSubtype": "eastern mining-guild uniform, plain",
+   "kit": "a half-woven split-bamboo canary cage with a live yellow canary inside; a bundle of bamboo strips and a small splitting knife at her belt",
+   "variant": "split bamboo",
+   "work": "cage-weaver: splitting bamboo into thin strips with the knife; threading the strips round the cage's ribs",
+   "palette": [
+    [
+     "indigo",
+     "#2c3e70"
+    ],
+    [
+     "canary yellow",
+     "#f2cf3a"
+    ],
+    [
+     "bamboo green",
+     "#9aa458"
+    ]
+   ],
+   "pose": "Leaning her left hip and forearm on an iron railing, her body relaxed and tilted. The half-woven cage sits on the rail by her elbow, the canary inside; her right hand threads a bamboo strip through its ribs. She smiles softly sideways at the bird, one brow lifted teasingly.",
+   "shape": "lean",
+   "setting": "At dawn, in a storm, in the great shaft: bottomless round shaft, iron rings, bucket lift on four chains, lanterns spiralling down, horse-turned winch. An iron railing.",
+   "faces": [
+    "a serene gentle look at the viewer, a faint smile",
+    "a warm teasing grin, eyes crinkled at the viewer",
+    "a quiet steely glare at the viewer, lips pressed, brows level",
+    "flustered and startled, eyes wide on the viewer, cheeks pink, mouth in a little O"
+   ],
+   "settingLong": "At dawn, in a storm, in the great shaft: a bottomless round shaft braced with iron rings, a bucket lift big as a cottage on four chains, lanterns spiralling down into blackness, a horse-turned winch. Rain pours down the shaft from the storm-dark opening high above, and an empty hook dangles from a chain at her rail. Cold grey dawn from above mixes with warm lantern glow below on her face and jacket."
+  }
+ ],
+ "tokens": 10931,
+ "secs": 112
+}

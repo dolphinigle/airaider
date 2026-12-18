@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 recline: a gloomy armoured tailor lying back in the snow, holding up a silk bolt she cannot afford, a gold spirit dragon draped on her (quiet). 2 cast or channel: a fawning envoy swinging a brass dragon censer as a saffron fire-dragon pours out (combat). 3 power stance: a silent farrier planted in pouring rain, smiling at a red-hot horseshoe burning her bare palm (quiet). 4 leap: a laughing northern beast-tamer flying off the court benches with twin axes beside a crimson dragon (combat). 5 haul carry or drag: a flat-eyed cellar warden dragging a sunken jar up by its rope handles, her great axe planted beside her (work). 6 draw or aim: a gentle bow-woman drawing a green spirit-fire arrow on a lamplit barge (combat). No shape repeats inside the group. Cast (2) and leap (3) are the table's rarest shapes, so they fill two of the combat slots. The over-used sit, turn, walk and side swing are left out. Draw or aim is used only once among the other draconic looks, and that one is a pistol. With the scenery hidden, the six stories are: silk-sigh, fire-flattery, burn-smile, wild leap, grim haul, soft aim."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--draconic-1",
+   "name": "Roman Silk-Debt Lamellar Tailor",
+   "twist": "the company's armour-tailor, who spends every wage the hour it is paid on bolts of foreign silk, lines her lacquered dragon armour with them, and sighs that none of it will ever be beautiful enough",
+   "personality": "Heavy-lidded and mournful, generous to the point of ruin; she never quite stops buying, and never quite stops hoping.",
+   "archetypes": [
+    "spendthrift",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a Roman face, warm fair skin, a strong high-bridged nose, heavy-lidded dark brown eyes, full lips with a melancholy downturn; black hair piled up in a loose knot pinned with gold dragon hairpins",
+   "bodyText": "voluptuous build: a heavy full bust, a soft waist, wide hips and thick soft thighs; warm fair skin at the deep neckline and the bare upper arms",
+   "heightCm": 165,
+   "clothes": "an eastern lamellar war-coat of small plum-lacquered scales laced with gold cord, open at a high stiff collar and cut low to show a fitted gold-embroidered silk bodice and deep cleavage; armoured lamellar skirt panels split at the front over fitted black silk trousers; padded scale shoulder guards; black boots; a bright snow-blue silk lining flashing inside every panel",
+   "clothingSubtype": "eastern lamellar armour with silk-lined panels",
+   "kit": "a jewelled dragon-hilt jian in a gold-banded plum scabbard; a long bolt of gold-embroidered silk; a needle case and shears at the belt",
+   "variant": "jewelled dragon jian",
+   "work": "Tailoring: smoothing a silk panel flat across her knee; drawing a long gold thread through a lamellar lace",
+   "palette": [
+    [
+     "plum lacquer",
+     "#5e1f4a"
+    ],
+    [
+     "gold leaf",
+     "#d4a537"
+    ],
+    [
+     "snow-blue silk",
+     "#9ec3e0"
+    ]
+   ],
+   "pose": "Lying back on her elbows in the snow, legs stretched long, she holds a gold-embroidered silk bolt unrolled above her face in both hands and gazes up at it with a heavy, wistful sigh; a translucent gold spirit dragon lies coiled loosely over her shoulders and chest; the sheathed jian rests in the snow by her hip.",
+   "shape": "recline or lie",
+   "setting": "At noon, clear, in the avalanche wall: wedge-shaped stone bulwarks, a mountain of piled snow, snapped pines sticking out, a horn on a post. A trodden snow slope.",
+   "faces": [
+    "heavy-lidded and quiet, a faint downturned mouth, a gold dragon coil glinting at her shoulder, eyes on the viewer",
+    "a rare lopsided grin with tired eyes, a gold hairpin catching the light, looking at the viewer",
+    "brows drawn hard, lips tight with weary anger, plum collar raised, glaring at the viewer",
+    "eyes wide and mouth open in dismay, cheeks flushed, one gold hairpin slipping loose, staring at the viewer"
+   ],
+   "settingLong": "At noon, clear, in the avalanche wall: wedge-shaped stone bulwarks splitting a mountain of piled snow, snapped pines sticking out, a horn on a post, long probing poles, blue shadows. A trodden snow slope at the foot of a bulwark, a cord-tied bundle of new silk bolts beside her; the high noon sun glares white off the snow, lighting her lacquer and the silk from below while blue shadow pools behind her."
+  },
+  {
+   "id": "westerner-woman--draconic-2",
+   "name": "European Saffron-Censer Envoy",
+   "twist": "a green treaty envoy who praises every lord to the skies to win a seat at the table, desperate to prove she belongs there, and who settles any talks that turn to blows with a dragon of saffron fire from her brass censer",
+   "personality": "Sweet-tongued, eager and tireless; she flatters upward, works herself raw, and never once gives up.",
+   "archetypes": [
+    "flatterer",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a European face, fair rosy skin, round bright hazel eyes, a dusting of freckles over a small upturned nose, a wide eager smile-line; chestnut hair in a neat low bun with loose strands",
+   "bodyText": "voluptuous build: a big bust filling the coat, a soft waist, broad hips and heavy thighs; fair rosy skin at the open throat and forearms",
+   "heightCm": 161,
+   "clothes": "a plain cream linen envoy's long coat in a southern cut, fitted close over a stiff saffron-yellow bodice and fastened with cloth buttons to the waist, then slit to the hip on both sides; a wide teal sash; fitted cream trousers tucked into teal boots; a short cream wool capelet against the cold",
+   "clothingSubtype": "plain southern envoy's uniform",
+   "kit": "a brass dragon-head hand censer on a short chain; a teal dispatch satchel; a small signet seal on a cord",
+   "variant": "dragon-head hand censer",
+   "work": "Negotiation: pouring wine for a stubborn lord with a deep bow; sliding a sealed treaty across a table with a warm smile",
+   "palette": [
+    [
+     "saffron",
+     "#e2a33a"
+    ],
+    [
+     "cream linen",
+     "#efe4cc"
+    ],
+    [
+     "deep teal",
+     "#1f7a7a"
+    ]
+   ],
+   "pose": "Feet braced wide on packed snow, weight driving forward, she swings the brass censer out on its chain in her right hand while her open left palm thrusts after it; a long serpentine dragon of saffron flame bursts from the censer's mouth, jaws wide; her brows are knit and her lips pressed in eager determination.",
+   "shape": "cast or channel",
+   "setting": "At dusk, clear, in the ice-bound tower: slim round tower sheathed in frozen waterfall ice, blue ridges and fangs, a trapped door, pickaxes. Packed snow at its foot.",
+   "faces": [
+    "attentive and polite, a small eager smile, freckles bright in the cold, eyes on the viewer",
+    "a big beaming grin, cheeks round and pink, chin lifted proudly, looking at the viewer",
+    "freckled face set hard, brows knit, jaw tight, glaring determinedly at the viewer",
+    "eyes huge, mouth an O, a strand of hair fallen across her nose, cheeks flaming, staring at the viewer"
+   ],
+   "settingLong": "At dusk, clear, in the ice-bound tower: a slim round tower sheathed in frozen waterfall ice, blue ridges and fangs, a door trapped behind it, pickaxes, small fires burning below. Trampled snow at the tower's foot, a fresh scorched gouge glowing in the ice; the low orange dusk sky and her dragon's saffron fire wash warm light over her front while the ice throws cold blue onto her back."
+  },
+  {
+   "id": "westerner-woman--draconic-3",
+   "name": "European Ember-Palm Farrier",
+   "twist": "the fort's silent farrier, who stands guard over the smiths without a word, and sets every red-hot horseshoe in her bare palm first to test the heat, smiling softly while it burns",
+   "personality": "Near-silent and gentle with everyone in her yard, she finds a quiet joy in every burn, blister and ache of the forge, and turns cold as iron on anyone who threatens her smiths.",
+   "archetypes": [
+    "silent protector",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a European face, pale cool skin, a long straight nose, deep-set grey eyes, a thin calm mouth, a pale old burn scar along one cheekbone; ash-blonde hair cropped short and plastered wet",
+   "bodyText": "slender build: long-limbed and narrow, a small bust, wiry forearms and lean hands; pale skin at the throat and the bare forearms, faint pink burn marks across her palms",
+   "heightCm": 163,
+   "clothes": "a fitted black wool farrier-corps doublet laced tight down the front, high-collared, copper-buttoned at the cuffs, sleeves rolled to the elbow and soaked dark; fitted grey breeches; tall black boots; a split hide farrier's apron tied at the waist and parted over the thighs",
+   "clothingSubtype": "body-hugging western farrier-corps uniform",
+   "kit": "a drake-head farrier's hammer; a glowing horseshoe; nail pouch and rasp at the belt",
+   "variant": "drake-head farrier's hammer",
+   "work": "Crafting: hammering a shoe round the anvil horn; quenching it hissing in the oil tub",
+   "palette": [
+    [
+     "soot charcoal",
+     "#2e2e33"
+    ],
+    [
+     "ember orange",
+     "#e8641e"
+    ],
+    [
+     "burnished copper",
+     "#b06a3b"
+    ]
+   ],
+   "pose": "Planted square with feet apart in the rain, she holds a red-hot horseshoe flat on her bare left palm, gazing down at it with a faint pleased smile as steam lifts off it; her right hand lets the drake-head hammer hang grounded against her boot; a slim ember-red spirit drake lies along her left forearm, breathing on the iron.",
+   "shape": "power stance",
+   "setting": "In the morning, in a storm, in the horseshoe yard: walls covered by thousands of nailed horseshoes, five anvils on stumps, a leaf-shaped bellows. Rain puddles.",
+   "faces": [
+    "calm and still, grey eyes steady, wet hair on her brow, looking at the viewer",
+    "a slow quiet smile, eyes softened, the burn scar creasing, gazing at the viewer",
+    "eyes gone cold and narrow, mouth a hard line, chin lowered, staring the viewer down",
+    "eyebrows shot up, lips parted, a flush rising over her pale cheeks, startled at the viewer"
+   ],
+   "settingLong": "In the morning, in a storm, in the horseshoe yard: a small yard whose walls are covered by thousands of nailed horseshoes, five anvils on stumps in a ring, a leaf-shaped bellows, a tub of green oil. Rain sheets across the ring of anvils, puddles shining between the stumps; the grey storm light dulls the yard while the glowing horseshoe and the drake's ember light paint her face and wet doublet from below."
+  },
+  {
+   "id": "westerner-woman--draconic-4",
+   "name": "European Crimson-Wyrm Court-Breaker",
+   "twist": "a wild northern-raised drake-tamer who has sworn to break the crimson spirit dragon that lives in her own blood, laughs at every law and judge, and once leapt into a court dock to free a chained bear",
+   "personality": "Loud, joyful and lawless, she fights for the fun of it and talks of nothing but her dragon, which she means to master if it kills her.",
+   "archetypes": [
+    "wild barbarian",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin flushed at the cheeks, wide-set fierce blue eyes, a strong jaw, a scattering of freckles, a broad grin full of teeth; copper-red hair in two thick wild braids with bronze rings",
+   "bodyText": "curvy build: a full bust, a narrow bare midriff, broad hips and strong full thighs; fair freckled skin across the bare shoulders, belly and thighs",
+   "heightCm": 171,
+   "clothes": "a northern blood-red wool wrap bodice pinned with two bronze oval brooches, cut low and short over a bare midriff; a short bone-white fur-trimmed hide skirt over fitted iron-blue shorts; bronze arm rings on bare arms; fur-topped wrap boots laced to the knee",
+   "clothingSubtype": "revealing northern raider dress",
+   "kit": "a pair of dragon-tooth hand axes; a coiled drake-catching rope at the hip; bronze arm rings",
+   "variant": "dragon-tooth hand axes",
+   "work": "Animal Handling: throwing a loop of rope over a drake's snout; hauling it down to scratch under its jaw",
+   "palette": [
+    [
+     "blood red",
+     "#9c1b1b"
+    ],
+    [
+     "bone white",
+     "#e6dcc6"
+    ],
+    [
+     "iron blue",
+     "#3e5c78"
+    ]
+   ],
+   "pose": "Airborne off a bench rail, knees tucked and braids streaming, she flings both dragon-tooth axes out wide at chest height, mouth open in a wild laugh; a crimson spirit dragon leaps beside her, jaws wide and forelegs thrown out in step with her arms.",
+   "shape": "leap",
+   "setting": "In the afternoon, rain, in the courtroom: black oak panelling, an iron-barred dock, a judge's bench high as a pulpit, huge gold scales, rising benches. A splintered bench rail.",
+   "faces": [
+    "chin up, a restless half-smile, braids over the shoulders, blue eyes bright on the viewer",
+    "a huge toothy laugh, freckled cheeks bunched, eyes crinkled, grinning at the viewer",
+    "teeth bared in a snarl, brows slammed down, nostrils flared, glaring at the viewer",
+    "jaw dropped, eyes popping, cheeks scarlet, a braid bouncing over her face, gaping at the viewer"
+   ],
+   "settingLong": "In the afternoon, rain, in the courtroom: a steep courtroom panelled in black oak, an iron-barred dock in the middle, a judge's bench high as a pulpit, huge gold scales, rising benches. Rain streams down tall windows, blank papers scattered on the floor, a splintered bench rail below her; grey window light rakes the black oak while the gold scales and the dragon's crimson glow throw warm light up her skin."
+  },
+  {
+   "id": "westerner-woman--draconic-5",
+   "name": "European Jar-Cellar Death-Warden",
+   "twist": "the company's cellar warden, who guards the buried wine jars with a flat stare that has never once cared whether a thief swings first, and arm-wrestles the whole garrison for their ration",
+   "personality": "Blunt, sporty and fearless to the point of not caring if she lives; she hates fuss and only lights up when someone dares her.",
+   "archetypes": [
+    "death seeker",
+    "tomboy"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, a crooked once-broken nose, flat steady green eyes under straight dark brows, a hard square chin; dark brown hair shaved at the sides and tied back short",
+   "bodyText": "slender build: tall and narrow-waisted, a small bust, long ropey arms and lean strong legs; pale skin on the bare arms and shoulders",
+   "heightCm": 168,
+   "clothes": "a skintight sleeveless wine-black hide bodysuit laced up the front to a high collar, fitted from throat to ankle; a wide ash-grey belt; over-knee black boots; fingerless verdigris-green wrist wraps",
+   "clothingSubtype": "skintight western hide bodysuit",
+   "kit": "a wyrm-fang great axe; a long dipping ladle; a ring of cellar keys at the belt",
+   "variant": "wyrm-fang great axe",
+   "work": "Intimidation: dragging a heavy jar into the light to check its seal; staring a would-be thief out of the cellar",
+   "palette": [
+    [
+     "wine black",
+     "#2a1018"
+    ],
+    [
+     "verdigris",
+     "#4f9a86"
+    ],
+    [
+     "ash grey",
+     "#a9a39b"
+    ]
+   ],
+   "pose": "Leaning back with her heels dug into the earth, she drags a red-sealed clay jar half up out of its hole by its rope handles, both fists clenched, arms and back corded, jaw set and eyes flat and fearless; her great axe stands head-down in the ground beside her, a smoky grey spirit wyrm coiled round its haft.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, fog, in the buried jars: rows of huge clay jars sunk to their necks, plain red wax seals, rope handles, a low curved mud ceiling. Crumbling earth.",
+   "faces": [
+    "flat and unbothered, green eyes level, mouth set, looking at the viewer",
+    "a cocky crooked grin, one brow raised in a dare, looking at the viewer",
+    "eyes narrowed to slits, jaw clenched, nostrils flared, glaring at the viewer",
+    "eyes wide and mouth caught open in an awkward grimace, a red flush up her neck, staring at the viewer"
+   ],
+   "settingLong": "At dawn, fog, in the buried jars: rows of huge clay jars sunk to their necks in the ground, plain red wax seals, rope handles, a low curved mud ceiling, long dipping ladles. Thin fog hangs between the jar mouths, a ladle propped against the wall, earth crumbling round the jar she lifts; pale dawn light from the cellar door cuts through the mist onto one side of her, the wyrm's smoky glow edging the other."
+  },
+  {
+   "id": "westerner-woman--draconic-6",
+   "name": "European Jade-Fire Barge Archer",
+   "twist": "a soft-spoken ex-mine gem-sorter who can never say no, quietly pays off her captain's gambling debts one shift at a time, and guards his favourite gaming barge with a dragon-horn bow whose arrows burn green",
+   "personality": "Graceful, modest and endlessly agreeable, with a spine of steel no one sees until she draws.",
+   "archetypes": [
+    "yamato nadeshiko",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a European face, fair porcelain skin, gentle almond-shaped grey-blue eyes, a soft rounded chin, a small mole beneath the left eye; long straight black hair falling loose, two curved rose-gold dragon-horn pins in it",
+   "bodyText": "curvy build: a full bust, a slim bare waist, round hips and soft full thighs; fair porcelain skin across the bare shoulders, midriff and legs",
+   "heightCm": 173,
+   "clothes": "dragonkin-style dress: a short emerald scale-plate halter bustier; a narrow scaled belt with one long hanging panel behind and two short side panels over brief fitted midnight-blue shorts; rose-gold scale bracers; thigh-high midnight wraps and soft scaled sandals",
+   "clothingSubtype": "skimpy dragonkin scale dress",
+   "kit": "a dragon-horn longbow; a quiver of green-fletched arrows; a small gem pick and a sorting pouch at the belt",
+   "variant": "dragon-horn longbow",
+   "work": "Mining: chipping a gem free of rock with a small pick; sorting the stones into her palm",
+   "palette": [
+    [
+     "emerald",
+     "#1d8a4f"
+    ],
+    [
+     "rose gold",
+     "#e3a08c"
+    ],
+    [
+     "midnight blue",
+     "#1c2340"
+    ]
+   ],
+   "pose": "Side-on with her weight on her back foot, she draws the dragon-horn longbow full to her cheek, left arm straight, right hand at her jaw, an arrow of green spirit-fire nocked; a slim emerald dragon spirals out along the shaft; her face is calm and soft, lips gently parted.",
+   "shape": "draw or aim",
+   "setting": "At night, rain, in the gambling barge: plum silk curtains, round card tables, towers of ivory counters, a spinning fortune wheel, a tiger on a gold chain. An overturned table.",
+   "faces": [
+    "gentle and composed, a soft closed-mouth smile, grey-blue eyes on the viewer",
+    "a warm bright smile, eyes curved, head tilted modestly, looking at the viewer",
+    "soft brows drawn into cold steel, lips firm, eyes hard on the viewer",
+    "eyes wide, a hand-free gasp with lips parted, deep blush to the ears, startled at the viewer"
+   ],
+   "settingLong": "At night by lamp, in rain, in the gambling barge: a low river barge hung with plum silk curtains, round card tables, towers of ivory counters, a spinning fortune wheel, a tiger on a gold chain. Rain slants in under the awning onto the deck, counters scattered from an overturned table; the brass lamps throw warm gold over her skin while the arrow's green fire lights her face from the side."
+  }
+ ],
+ "tokens": 14735,
+ "secs": 148
+}

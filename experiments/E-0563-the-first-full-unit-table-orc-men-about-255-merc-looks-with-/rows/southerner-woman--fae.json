@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 doctor brings a blossoming pestle down on a bread-hoarding ghost (overhead); 2 wreck thief drives a giant coral key into a skeleton's breastbone and its ribs open like cabinet doors (thrust or lunge); 3 net-maker rests on a rim with a glowing cat's cradle between her hands (lean); 4 garland-maker whips a living wedding garland low and level, hooking off a helmet (side swing); 5 tall smith sprawled across a burnt chair, crying and grinning over a sleeping fire salamander (recline or lie); 6 armoured alchemist draws a ribbon of amber sap out of a giant snail shell to mend a bone (cast or channel). No shape repeats; the six fullest shapes (sit, kneel, brace, haul, throw) are avoided and the two rarest (overhead, cast) are used. Without scenery: a punishment, a burglary, a lull, a proposal, a vigil, a repair."
+ ],
+ "rows": [
+  {
+   "id": "southerner-woman--fae-1",
+   "name": "Mediterranean Bread-Heresy Pestle Doctor",
+   "twist": "a field doctor who has declared hunger the only heresy, feeds whole starving villages from her own pot, and breaks the hands of anyone she catches hoarding bread, with a perfectly clear conscience",
+   "personality": "Jolly, warm and generous at table; serenely merciless the moment she finds a locked larder.",
+   "archetypes": [
+    "knight templar",
+    "foodie"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with warm olive skin, a strong straight nose, full round cheeks, heavy dark brows and wide hazel eyes, a small mole beside her full mouth; thick chestnut hair in a loosened crown braid with almond blossoms caught in it",
+   "bodyText": "a voluptuous build, full bust, soft waist and wide heavy hips outlined under close cloth, strong rounded forearms; olive skin showing at her hands, throat, and calves below the torn hem",
+   "heightCm": 168,
+   "clothes": "a ragged elven physician's gown in moss green, body-hugging from its high leaf-pointed collar to the hips, long tight sleeves frayed at the wrists, the bodice fully covering her bust with laced leaf-shaped panels, the skirt torn to uneven strips at mid-calf over cream leggings; a wine-red sash knotted at the waist, patched soft elven boots",
+   "clothingSubtype": "ragged elven physician's gown",
+   "kit": "a four-foot pestle of living almond wood with a heavy rounded head, pink-white blossoms sprouting along its shaft and amber fae pollen glowing in the grain; a round loaf in a net bag at her hip; a small roll of bandages in her sash",
+   "variant": "living almond-wood pestle",
+   "work": "Doctor: pounds herbs into a poultice in a stone mortar; spoons broth into a bowl and checks a bandage",
+   "palette": [
+    [
+     "moss green",
+     "#66763f"
+    ],
+    [
+     "almond cream",
+     "#f0dcae"
+    ],
+    [
+     "wine red",
+     "#7c1d38"
+    ]
+   ],
+   "pose": "At the top of an overhead smash, both hands clenched on the pestle's shaft above her head, its blossoming head tipped back and trailing amber pollen. Her weight is up on her front foot, back heel lifted, hips twisting, torn skirt strips flying. She beams with bright, righteous good cheer, eyes fixed on her target.",
+   "shape": "overhead",
+   "setting": "At noon, in gloom, in the quiet village: doors open on dark rooms, cold mist, drifting lights, frost on stone. A small pale ghost low before her.",
+   "faces": [
+    "neutral: a calm, motherly look, lips softly closed, brows level",
+    "happy: a broad confident grin that bunches her round cheeks, eyes bright",
+    "serious: brows drawn hard together, jaw set, a cold righteous glare",
+    "shocked: eyes huge, cheeks puffed full as if caught mid-mouthful, a crumb on her lip"
+   ],
+   "settingLong": "At noon, in gloom, in the quiet village: doors standing open on dark rooms, a cold manor on the hill; cold mist, drifting lights, toppled candles, frost on stone. Low in front of her a small pale see-through ghost shrinks back, hugging a round loaf to its chest. Grey noon light falls flat from above, while the pestle's amber glow warms her face and sleeves and glints on the frosted cobbles."
+  },
+  {
+   "id": "southerner-woman--fae-2",
+   "name": "Beach Coral-Key Wreck Heiress",
+   "twist": "a wreck thief who claims every beached ship as her royal inheritance, and lectures the drowned crews on their own bad knots while she unlocks their ribs with a fairy key",
+   "personality": "Haughty, precise and insufferably well read; expects the dead to bow and corrects them when they do it wrong.",
+   "archetypes": [
+    "know-it-all",
+    "himedere"
+   ],
+   "changed": "",
+   "face": "a Beach islander face with sun-tanned golden skin, high rounded cheekbones, a short broad-tipped nose, narrow arched brows and large sea-green eyes, freckles over the nose; long sun-bleached brown hair in a high tail wound with pearl strings",
+   "bodyText": "a slender build, narrow waist, long legs and lightly toned arms; tanned skin bare at the shoulders, midriff and thighs",
+   "heightCm": 164,
+   "clothes": "a skimpy coral-pink wrapped bandeau top, firmly lined and edged in tiny shells, snug white low-slung shorts under a short turquoise hip wrap knotted open at one side, a collar of pearl strands, a small pearl circlet set crooked on her brow, coral bangles, bare feet with shell anklets",
+   "clothingSubtype": "beach wrap with stolen royal pearls",
+   "kit": "a sword-long fairy key of pink coral with a pierced round bow for a grip and jagged teeth at the tip, turquoise fae light running along its shaft; a ring of small stolen brass keys at her hip",
+   "variant": "giant coral key",
+   "work": "Roguery: turns a fine pick in a chest's lock with her ear close to it; holds a pearl up to the light and tucks it into her top",
+   "palette": [
+    [
+     "coral pink",
+     "#ff7565"
+    ],
+    [
+     "pearl white",
+     "#f5f0e7"
+    ],
+    [
+     "turquoise",
+     "#1cb3ae"
+    ]
+   ],
+   "pose": "A long low lunge, front knee bent deep, back leg straight, her right hand driving the coral key into a skeleton's breastbone at full reach, its ribs swung open like cabinet doors and spilling turquoise light. Her left hand is raised behind her with one finger lifted. Chin high, she wears a superior little smile.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in clear weather, on the wreck shore: beached warships, grey coast, bone piles, broken grave markers. One skeleton sailor in a rusted helmet before her.",
+   "faces": [
+    "neutral: chin raised, lids half lowered, a cool appraising look",
+    "happy: a smug, dazzling grin with one brow arched",
+    "serious: nostrils flared, brows sharply pinched, lips pressed in royal outrage",
+    "shocked: mouth a small round O, deep blush over the freckles, circlet slipping over one brow"
+   ],
+   "settingLong": "At dawn, in clear weather, on the wreck shore: beached warships along a grey coast; bone piles, broken grave markers, rusted shields, green grave-light. One skeleton sailor in a rusted helmet stands before her, knocked back on its heels, its cutlass dropping from its fingers. Low pink sunrise comes between the hulls and rims her hair and bare shoulder, while the key's turquoise light shines up on her face."
+  },
+  {
+   "id": "southerner-woman--fae-3",
+   "name": "Beach Spider-Silk Night Biller",
+   "twist": "a net-maker who mends every comrade's clothes and tucks in every drunk with the same amused smile, then hands each of them an itemised bill at breakfast",
+   "personality": "Teasing, unhurried and endlessly capable; fond of everyone, and works for none of them unpaid.",
+   "archetypes": [
+    "onee-san",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a Beach islander face with deep-tanned bronze skin, a broad soft nose, wide full lips, heavy-lidded dark brown eyes and a thin pale scar through one eyebrow; loose waist-long wavy black hair swept over one side",
+   "bodyText": "a voluptuous build, heavy bust, defined waist, broad round hips and thick thighs; tanned skin bare at the shoulders, arms, upper back and lower legs",
+   "heightCm": 172,
+   "clothes": "a skintight sleeveless aubergine eelskin bodysuit with a soft sheen, ending at the knee, a laced keyhole at the chest showing cleavage, copper rings down both outer thighs with small windows of skin between them; a low copper-disc belt, copper upper-arm bands, bare grape-stained feet",
+   "clothingSubtype": "skintight eelskin net-maker's suit",
+   "kit": "a long loop of glowing lime-silver fairy-spider silk; one thumb-sized silver fae spider; a carved netting needle and a small coin pouch on the belt",
+   "variant": "fairy-spider silk cradle",
+   "work": "Crafting: knots a torn net with a carved needle; pulls the new mesh taut between both hands to test it",
+   "palette": [
+    [
+     "aubergine",
+     "#40204b"
+    ],
+    [
+     "lime silver",
+     "#c8e56c"
+    ],
+    [
+     "copper",
+     "#b9693b"
+    ]
+   ],
+   "pose": "Leaning back with her hips against a waist-high rim, ankles crossed, one shoulder dropped. Both hands are spread apart before her ribs, holding a star-shaped cat's cradle of glowing silk between her fingers, the silver spider dangling from its lowest thread. Her head is tilted, and she wears a slow, amused half-smile.",
+   "shape": "lean",
+   "setting": "At night, under a clear sky, in the grape treading court: purple-stained terracotta, wide treading vats, baskets of dark grapes, a timber screw press. A waist-high vat rim behind her.",
+   "faces": [
+    "neutral: heavy-lidded and composed, the faintest curve at one corner of her mouth",
+    "happy: a wide, teasing, confident grin, one brow raised",
+    "serious: smile gone, eyes flat and cold, jaw firm",
+    "shocked: eyes popped wide, cheeks flushed dark, a strand of hair stuck across her open mouth"
+   ],
+   "settingLong": "At night by lamplight, under a clear sky, in the grape treading court: a sloped court of terracotta tiles stained purple, wide shallow treading vats, baskets of dark grapes, a giant screw press, juice channels running to a spout. She rests against the rim of the nearest vat, with a pile of mended shirts folded beside her. An oil lamp on the press gives warm side light that slides along the eelskin, and the silk casts pale green light on her hands and chin."
+  },
+  {
+   "id": "southerner-woman--fae-4",
+   "name": "Indian Marigold-Noose Battle Bride",
+   "twist": "a garland-maker who proposes to the strongest warlord on any battlefield by roping him with a living wedding garland, and picks a new groom the moment the battle turns",
+   "personality": "Radiant, breathless and utterly sincere each time, with a very quick eye for who is winning.",
+   "archetypes": [
+    "kekkondere",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "an Indian face with rich brown skin, a slender high-bridged nose with a small gold stud, long-lashed almond-shaped dark eyes lined in kohl, full lips and a pointed chin; glossy black hair in one thick braid threaded with marigolds",
+   "bodyText": "a curvy build, full bust, small waist, round hips and firm thighs; brown skin bare at the midriff and in a band of upper thigh",
+   "heightCm": 167,
+   "clothes": "a catfolk-style cavalry uniform: a fitted cropped peacock-blue jacket buttoned over the bust with gold frogging and claw-shaped clasps, a stiff collar with a small round bell, a short side-split peacock skirt over snug black shorts, a hot-pink officer's sash at the waist, thigh-high soft black boots with gold cuffs, henna on both hands",
+   "clothingSubtype": "catfolk cavalry uniform with bridal touches",
+   "kit": "a ten-foot living garland, thick as a wrist, of orange marigolds on a green fae vine, its blooms glowing at the hearts; a small pot of red paint and a fine brush on the belt",
+   "variant": "living marigold garland",
+   "work": "Artistry: threads marigolds onto a long string with a needle; paints a curling vine border along a shield",
+   "palette": [
+    [
+     "marigold orange",
+     "#f79c05"
+    ],
+    [
+     "peacock blue",
+     "#0e5a79"
+    ],
+    [
+     "hot pink",
+     "#df2a7e"
+    ]
+   ],
+   "pose": "A level sweep at hip height, hips twisted hard, weight on her bent left leg and right leg trailing. Both hands grip one end of the marigold garland as it whips across in a wide curve, its far loop cinched round a horned iron helmet wrenched into the air, petals bursting loose. Her braid flies, and her smile is blissful and lovestruck.",
+   "shape": "side swing",
+   "setting": "In the morning, in gloom, in the junk town: toppled statues, hide tents, skull totems, spiked logs, torn red banners. A big bareheaded orc warlord at the edge.",
+   "faces": [
+    "neutral: a soft dreamy look, lips parted, head slightly tipped",
+    "happy: a glowing triumphant grin, eyes sparkling, cheeks warm",
+    "serious: kohl-lined eyes narrowed to slits, teeth clenched in jilted fury",
+    "shocked: blushing to the ears, eyes round, mouth wobbling open, a marigold dropping over one eye"
+   ],
+   "settingLong": "In the morning, in gloom, in the junk town: a fallen city walled in with scrap and toppled statues; hide tents, skull totems, spiked logs, torn red banners. A big bareheaded orc warlord staggers back at the edge of the scene, one hand clapped to his bald scalp, his horned iron helmet caught in the garland. Dull grey light comes through the smoke, and the glowing marigolds throw orange light on her jacket, throat and cheeks."
+  },
+  {
+   "id": "southerner-woman--fae-5",
+   "name": "Mediterranean Salamander-Vigil Smith",
+   "twist": "a towering smith of fairy horseshoes who weeps, laughs and rages over every bent nail, and falls perfectly quiet only when the burnt keep's last fire salamander is asleep on her",
+   "personality": "Every feeling arrives at full size, except on guard, when she becomes still, gentle and very dangerous.",
+   "archetypes": [
+    "mood swinger",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a bold aquiline nose, a wide expressive mouth, strong jaw and large amber-brown eyes wet at the lashes, a smudge of soot on one cheekbone; short thick black curls, damp and wild, held by a thin bronze band",
+   "bodyText": "a curvy build on a very tall frame, full bust, strong waist, generous hips and powerful smith's shoulders; olive skin bare at the arms, midriff, sides and one whole long leg",
+   "heightCm": 178,
+   "clothes": "a revealing soot-black draped Greek-style top, its two wide panels crossing over the bust and tied behind the neck, open at the sides; a long ember-orange wrap skirt split to the hip over fitted black shorts; a broad bronze belt, pale-blue cloth wraps round both forearms, strapped sandals",
+   "clothingSubtype": "open-sided draped southern dress for the forge",
+   "kit": "a pair of heavy silver fairy horseshoes fitted with finger grips as knuckle weapons, pale-blue fae fire in their nail holes; a cat-sized orange fire salamander with glowing spots; a small nail hammer through the belt",
+   "variant": "fairy-horseshoe knuckles",
+   "work": "Smithing: beats a glowing horseshoe round the anvil's horn; holds it up, sights through it and wipes her eyes",
+   "palette": [
+    [
+     "soot black",
+     "#252122"
+    ],
+    [
+     "ember orange",
+     "#ee5a20"
+    ],
+    [
+     "pale fae blue",
+     "#a8d5e8"
+    ]
+   ],
+   "pose": "Sprawled sideways across a high-backed chair, her back against one arm and both long legs hooked over the other, one sandal dangling. The salamander sleeps curled on her bare midriff, her left palm cupped over it. Her right hand hangs low with a silver horseshoe round its knuckles. Tears run down past a huge, tender grin.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in a storm, in the scorched keep: smoke-blackened plaster, painted hunting scenes, a melted chandelier, ash drifts, broken roof. A charred high-backed chair.",
+   "faces": [
+    "neutral: quiet and watchful, lips closed, lashes still damp",
+    "happy: an enormous open grin with a tear caught on one cheek",
+    "serious: utterly still, brows low, a silent level glare",
+    "shocked: face crumpling between sob and laugh, eyes brimming, curls sticking out wildly"
+   ],
+   "settingLong": "At dusk, in a storm, in the scorched keep: a burnt-out great chamber, smoke-blackened plaster flaking from painted hunting scenes, a melted chandelier on the floor, a charred high-backed chair, ash drifts, stormy sky through the broken roof. Rain falls in a bright column just beyond the chair, and the other silver horseshoe lies in the ash below it. Violet storm light rims her legs and curls, and the salamander glows orange up onto her belly and wet cheeks."
+  },
+  {
+   "id": "southerner-woman--fae-6",
+   "name": "Tribal Snail-Shell Bone Mender",
+   "twist": "a small alchemist in enamelled armour who took charge of the dragon hall on her first morning, mends its giant bones with fairy sap, and studies the haulers' bare backs rather longer than the lifting requires",
+   "personality": "Crisp, fair and tireless, the one everybody turns to; immaculately proper aloud and shameless in her thoughts.",
+   "archetypes": [
+    "born leader",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a Tribal North African hill-people face with fair, rosy skin, a narrow straight nose, high cheekbones, grey-green eyes and a fine blue tattooed line on the chin, light freckles; dark auburn hair in two thick braids looped up under a silver browband",
+   "bodyText": "a slender build, small bust, trim waist and neat straight shoulders; fair skin showing at the upper arms, collarbones and thighs",
+   "heightCm": 160,
+   "clothes": "a fitted hammered-silver breastplate with cobalt and yellow enamel panels and small coral studs, matching round shoulder plates and forearm guards, a short skirt of overlapping silver plates over snug cobalt shorts, a yellow-striped woven sash, silver greaves over soft boots, bare thighs between",
+   "clothingSubtype": "enamelled silver hill-tribe half-plate",
+   "kit": "a spiral fairy snail shell as big as a head, banded cream and gold, with a silver spout at its mouth, full of glowing amber sap; a bone-handled scraper and three corked vials in the sash",
+   "variant": "fairy snail-shell retort",
+   "work": "Alchemy: tips powder into the snail shell and swirls it; draws out a glowing thread of sap and smooths it into a crack",
+   "palette": [
+    [
+     "hammered silver",
+     "#c2c9cd"
+    ],
+    [
+     "enamel cobalt",
+     "#2249a9"
+    ],
+    [
+     "enamel yellow",
+     "#f1c431"
+    ]
+   ],
+   "pose": "Up on the balls of her feet, back arched a little, the snail shell held in the crook of her left arm. Her right hand draws upward at face height, fingers pinched, pulling a long curling ribbon of glowing amber sap from the silver spout into a crack in a huge bone beside her. Lips pursed primly, cheeks pink.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, in fog, in the dragon hall: one complete dragon skeleton, spread wing bones, fossil slabs, a raised timber walkway. A cracked rib tall as herself beside her.",
+   "faces": [
+    "neutral: composed and attentive, chin level, lips neatly closed",
+    "happy: a bright, commanding grin, freckled cheeks lifted",
+    "serious: a stern captain's frown, grey-green eyes hard, jaw tight",
+    "shocked: scarlet to the hairline, eyes darting wide at the viewer, lips clamped in a guilty wobble"
+   ],
+   "settingLong": "In the afternoon, in fog, in the dragon hall: a long high hall filled by one complete dragon skeleton on steel rods, spread wing bones, fossil slabs on the walls, rope barriers, a raised iron walkway. She stands on the walkway beside a cracked rib as tall as herself, with a coiled hoisting rope at her feet. Pale foggy light from the tall windows silvers her armour, and the amber sap lights her face and gilds the edge of the rib."
+  }
+ ],
+ "tokens": 11772,
+ "secs": 108
+}

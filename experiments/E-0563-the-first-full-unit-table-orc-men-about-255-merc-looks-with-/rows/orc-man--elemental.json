@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 fire, opera box, quiet: a loudmouth holds a small sun above his head to look at the cherubs [overhead]. 2 water, rain drill square, quiet: a polite recruit crouches with one palm in the mud while rain coils up his arm [kneel or crouch]. 3 frost, snow plunge, work: a would-be dark lord draws a long icicle off the parapet like a sword and stares the viewer down [draw or aim]. 4 wind, saddler's loft, combat: a street tough lunges with an iron war fan and a palm gale while harness flies [thrust or lunge]. 5 lightning, salt wharf storm, combat: a shy, bawdy cook in copper gauntlets sends forked lightning out of both hands [cast or channel]. 6 earth, snowy slave dig, combat: a simple oath-keeper hurls a frozen slab torn from the dig [throw or toss]. All six shapes differ. Sit and turn, the table's two most used, are avoided. With the scenery hidden the six still read as different people: stargazer, schemer, poseur, brawler, blusher, guardian."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--elemental-1",
+   "name": "Cherub-Talking Ember Brute",
+   "twist": "a loud company fire-mage who shoves smaller folk out of the best seat in any house, then holds long, earnest conversations with the gilt cherubs on the walls",
+   "personality": "pushy, bellowing and petty with people, dreamy and tender with anything painted or carved, and he sometimes says something wise by accident",
+   "archetypes": [
+    "bully",
+    "cloudcuckoolander"
+   ],
+   "changed": "",
+   "face": "an orc face, olive-green skin, short ivory tusks jutting from a heavy underbite, a broad flat nose with a gold ring, small bright amber eyes under a thick brow, black hair shaved at the sides into a long top knot",
+   "bodyText": "hunk build: broad shoulders, a deep sculpted chest and hard ridged abs bare under the open vest, thick veined forearms, olive-green skin with a faint ember glow at the fingertips",
+   "heightCm": 182,
+   "clothes": "a short sleeveless saffron silk vest hanging open to the belt, chest and abs bare; wide black silk trousers slung low on the hips under a broad ember-red sash; gold cuffs on both biceps; barefoot",
+   "clothingSubtype": "revealing open vest, bare chest",
+   "kit": "a black oak fire-staff capped with a gilt brass flame and a flint pouch on the sash",
+   "variant": "gilt fire-staff",
+   "work": "Nature: coaxing seedlings in a warm frame with a breath of low heat; turning compost while his palms keep it steaming",
+   "palette": [
+    [
+     "saffron",
+     "#e8a628"
+    ],
+    [
+     "cinder black",
+     "#2a2220"
+    ],
+    [
+     "ember red",
+     "#c8361e"
+    ]
+   ],
+   "pose": "Standing with his feet wide on a velvet seat, his right arm raised straight overhead with a fist-sized ball of soft fire floating above the open palm, his left hand gripping the gilt fire-staff against his hip; head tipped back, mouth open mid-word, eyes wide and delighted, gazing up at the cherubs.",
+   "shape": "overhead",
+   "setting": "At noon, clear, in the opera house: five tiers of red velvet boxes, gilt cherubs overhead, a painted curtain of clouds, rows of empty velvet seats.",
+   "faces": [
+    "neutral: chin up, amber eyes on the viewer, tusks resting on his lip, a faint absent look",
+    "happy: a huge open grin round the tusks, eyes crinkled, top knot swinging",
+    "serious: brow crushed down, nostrils flared round the gold ring, glaring at the viewer as if they took his seat",
+    "shocked: eyes huge, mouth dropped open, ears flushed darker green, both shoulders jerked up"
+   ],
+   "settingLong": "At noon, clear, in the opera house: a horseshoe theatre with five tiers of red velvet boxes, gilt cherubs, a painted curtain of clouds, an orchestra pit and rows of empty seats. He stands in a front box, a scuffed velvet chair pushed over beside him. Noon light from the high windows washes the gilt, and the fire in his hand throws warm gold up his chest and jaw."
+  },
+  {
+   "id": "orc-man--elemental-2",
+   "name": "Mannerly Rain-Drowner Recruit",
+   "twist": "a green quarry-blasting recruit who thanks every drill-sergeant by name, and has already worked out quietly how he would drown each of them in the mud",
+   "personality": "earnest, eager to please and impeccably courteous, with a ruthless calm under the good manners",
+   "archetypes": [
+    "rookie",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "an orc face, deep moss-green skin, long curved tusks with neat brass caps, wide-set calm grey eyes, a straight broad nose, close-cropped black hair plastered flat by rain, a small polite smile",
+   "bodyText": "bara build: a massive sculpted chest, a slab of hard abs, huge rounded shoulders and thighs, deep moss-green skin streaming with rain",
+   "heightCm": 198,
+   "clothes": "a slate-teal cotton fundoshi whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; wet hide wraps on both forearms; a short oat-wool hooded capelet pinned off one shoulder; bare feet",
+   "clothingSubtype": "skimpy fundoshi and capelet",
+   "kit": "a copper-banded water gourd on a cord at his hip and a short miner's pick",
+   "variant": "water gourd focus",
+   "work": "Mining: driving a jet of water into a rock seam to split it; prying the loosened stone free with the short pick",
+   "palette": [
+    [
+     "slate teal",
+     "#3f6f78"
+    ],
+    [
+     "oat",
+     "#d8c9a3"
+    ],
+    [
+     "rust iron",
+     "#8a4b2a"
+    ]
+   ],
+   "pose": "Crouched low on one knee, his right palm flat on the wet ground while ribbons of rainwater lift from the puddles and coil up his forearm; his left hand rests the short pick across his raised knee, the copper gourd swinging; he looks up at the viewer with a mild, polite smile.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, in the drill square: pale packed earth, painted white footprints and circles, straw dummies in rows. Rain puddles on the ground.",
+   "faces": [
+    "neutral: calm grey eyes on the viewer, rain on his brow, a small courteous smile",
+    "happy: a bright, eager grin around the brass-capped tusks, eyebrows lifted",
+    "serious: the smile held perfectly in place while the eyes go cold and flat",
+    "shocked: eyes wide, mouth open, rainwater dripping off his nose, one shoulder flinching up"
+   ],
+   "settingLong": "At dawn, in rain, in the drill square: a wide flat square of pale packed earth, white footprints and circles painted across it, straw dummies in rows, a water clock on a post. Puddles fill the painted circles around him. The grey-pink dawn sheens on his wet skin, and the rising water casts cool rippling light up his chest."
+  },
+  {
+   "id": "orc-man--elemental-3",
+   "name": "Self-Crowned Frost Sovereign",
+   "twist": "a company enforcer who calls himself the Winter Tyrant, speaks only to people he judges worthy, and puts on the full dark-lord act for every debtor he is sent to frighten",
+   "personality": "theatrical, disdainful and grand, with a cackle he has practised, and secretly soft enough to warm a frozen kitten in his coat",
+   "archetypes": [
+    "chuunibyou villain",
+    "snob"
+   ],
+   "changed": "",
+   "face": "an orc face, ash grey-green skin, slim polished tusks, a long hooked nose, narrow ice-blue eyes with the left one ringed by painted frost marks, silver-white hair swept back to his collar",
+   "bodyText": "hunk build: broad, square and tall in the shoulders, hard and lean at the waist under the fitted coat, ash grey-green skin at the hands and throat",
+   "heightCm": 184,
+   "clothes": "a high-collared raven-black wool longcoat buttoned to the throat and fitted close through the chest and waist, its hem to the knees; black kid gloves; dark grey breeches tucked into polished knee boots; a silver chain across the coat front",
+   "clothingSubtype": "plain fitted longcoat",
+   "kit": "a pale crystal frost rod in a silver holder at his hip",
+   "variant": "crystal frost rod",
+   "work": "Intimidation: frosting a debtor's doorframe white with one gloved touch; looming over a ledger with a long icicle laid across it",
+   "palette": [
+    [
+     "raven black",
+     "#1c1d24"
+    ],
+    [
+     "frost blue",
+     "#a9cfe3"
+    ],
+    [
+     "silver",
+     "#c0c4c8"
+    ]
+   ],
+   "pose": "Twisting a long icicle free of the parapet with his right hand, drawing it down and out like a sword from a scabbard; his left gloved hand lifts beside his face with frost creeping over the fingers; his chin is high and one painted eye is narrowed at the viewer, a slow sneer on his lips.",
+   "shape": "draw or aim",
+   "setting": "At morning, in fog, in the snow plunge: high terrace in deep snow, round steaming black pool, bearskin robes on iron hooks, icicles fringing the parapet.",
+   "faces": [
+    "neutral: chin lifted, ice-blue eyes on the viewer down the hooked nose, unimpressed",
+    "happy: a theatrical villain's grin, head tipped back, painted eye gleaming",
+    "serious: lip curled off a tusk, brows drawn into a cold scowl at the viewer",
+    "shocked: the pose broken, eyes round, cheeks flushed grey-green, collar half undone"
+   ],
+   "settingLong": "At morning, in fog, in the snow plunge: a high terrace buried in deep snow, one round steaming black pool at its centre, birch switches in a bucket, bearskin robes on iron hooks, icicles fringing the parapet. He stands at the parapet, steam from the pool curling past him. Pale fog light flattens the snow and lies cold and silver along his collar and the icicle."
+  },
+  {
+   "id": "orc-man--elemental-4",
+   "name": "Gale-Fan Loft Brawler",
+   "twist": "a street tough of the tanners' quarter who brokers the company's horse and harness deals, and takes every haggle as a fight he must win",
+   "personality": "cocky, quick-tempered and light-fingered, loyal to his crew to the bone and to no one else",
+   "archetypes": [
+    "delinquent",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "an orc face, dark jade-green skin, a short chipped left tusk, a split scar through the right eyebrow, sly yellow-green eyes, a flat broken nose, a black undercut with a long fringe swept over one eye, three silver rings in one ear",
+   "bodyText": "bara build: a huge sculpted chest and shoulders, thick ridged abs under the skintight jerkin, massive arms bare to the shoulder, dark jade-green skin with a scuffed knuckle tattoo",
+   "heightCm": 187,
+   "clothes": "a skintight sleeveless jerkin of thin sage-dyed calfskin laced up both sides and showing every ridge of the chest and abs; skintight charcoal wool hose; scuffed bone-white ankle boots; a charcoal kerchief knotted at the throat",
+   "clothingSubtype": "skintight laced jerkin and hose",
+   "kit": "a folding iron war fan with sage-green paper ribs, a coin purse on a cord",
+   "variant": "iron war fan",
+   "work": "Negotiation: slapping the war fan shut on a merchant's counter to close a price; counting coin into his palm with a crooked grin",
+   "palette": [
+    [
+     "sage green",
+     "#8fae86"
+    ],
+    [
+     "charcoal",
+     "#333638"
+    ],
+    [
+     "bone white",
+     "#e6e0d2"
+    ]
+   ],
+   "pose": "Mid-lunge with his weight driving onto the front foot, his right hand thrusting the open iron war fan forward while a visible spiral gale tears out from it; his left palm pushes flat beside it, sleeves of wind curling off his fingers; fringe blown back, teeth bared in a cocky snarl.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, clear, in the saddler's loft: attic draped with oxblood harness, glossy black boots hanging in pairs, half-stitched saddles on humps, a boar-hide apron.",
+   "faces": [
+    "neutral: sly half-lidded yellow-green eyes on the viewer, fringe over one eye",
+    "happy: a crooked grin showing the chipped tusk, one brow cocked",
+    "serious: teeth bared, scarred brow pulled low, glaring straight at the viewer",
+    "shocked: eyes wide, fringe flung back, mouth open, ears flushed dark"
+   ],
+   "settingLong": "At dusk, clear, in the saddler's loft: an attic draped with oxblood harness, glossy black boots hanging in pairs, half-stitched saddles on humps, curved needles, beeswax cakes, a boar-hide apron. Harness straps and boots swing out level in the gale ahead of him. Low orange dusk light through a gable window rakes across the loft and his jade-green shoulders."
+  },
+  {
+   "id": "orc-man--elemental-5",
+   "name": "Blushing Storm-Gauntlet Cook",
+   "twist": "a barge cook who writes bawdy love verses to half the company and never sends one, and whose lightning hits hardest when he is flustered",
+   "personality": "loud and filthy-mouthed in a crowded galley, shrinking and red-faced the instant anyone answers him back",
+   "archetypes": [
+    "lusty",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "an orc face, warm grass-green skin, short thick tusks, round soft cheeks, big dark violet eyes under heavy lashes, a wide flat nose, a curly black beard trimmed close, his cheeks dusky with a blush",
+   "bodyText": "musclegut build: big muscles with a big round belly, huge arms and thick shoulders, warm grass-green skin, static lifting the hair on his forearms",
+   "heightCm": 181,
+   "clothes": "a polished steel breastplate strapped over his bare chest and riding high on his round belly, copper-riveted pauldrons, a mail skirt-free waist; fitted dark violet wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; steel greaves over salt-white boots",
+   "clothingSubtype": "breastplate on bare skin with copper pauldrons",
+   "kit": "a pair of copper-wound storm gauntlets, a long iron ladle hooked at his hip",
+   "variant": "copper storm gauntlets",
+   "work": "Cooking: searing a fish over a flicker of lightning between his gauntlets; ladling stew into a row of tin bowls",
+   "palette": [
+    [
+     "copper",
+     "#b86a32"
+    ],
+    [
+     "storm violet",
+     "#5b4a8a"
+    ],
+    [
+     "salt white",
+     "#eeeae0"
+    ]
+   ],
+   "pose": "Feet planted wide with his belly forward, both copper-gauntleted arms flung out ahead of him and a forked bolt of white-violet lightning streaking from the spread fingers; the ladle swings at his hip; his face is bright red, eyes squeezed half-shut in embarrassed fury, mouth open in a shout.",
+   "shape": "cast or channel",
+   "setting": "At night, in a storm, in the salt wharf: tall white salt pyramids, long grey stone quay, glittering crusts on ropes and posts, flat black barges.",
+   "faces": [
+    "neutral: soft violet eyes on the viewer, cheeks faintly flushed, lips pressed shy",
+    "happy: a broad bawdy grin round the tusks, eyebrows waggling, cheeks rosy",
+    "serious: brows down, flushed dark, glaring at the viewer through a crackle of static in his beard",
+    "shocked: face beet-dark, eyes huge, both shoulders hunched to his ears"
+   ],
+   "settingLong": "At night by lamp or fire, in a storm, in the salt wharf: tall white salt pyramids on a long grey quay, glittering crusts on ropes and posts, wide scoops, weighing tripods, flat black barges. Rain lashes the quay and a scoop lies tipped at his feet. Swinging wharf lamps throw yellow pools, and his own lightning flashes white-violet across the salt and the steel on his chest."
+  },
+  {
+   "id": "orc-man--elemental-6",
+   "name": "Oath-Bound Stone Smith",
+   "twist": "a slow, simple company smith who swore an oath to break every manacle he ever forged as a thrall, and keeps it with his bare hands and the ground itself",
+   "personality": "quiet, gentle and dutiful, slow to understand and impossible to stop once he does",
+   "archetypes": [
+    "honor-bound",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "an orc face, dark forest-green skin, heavy blunt tusks, a broad wide face with a square jaw, small steady brown eyes, a faded old collar scar round his neck, a short black beard and a shaved head",
+   "bodyText": "musclegut build: big muscles with a big round belly, vast arms and a thick neck, dark forest-green skin dusted with grey stone grit and snow",
+   "heightCm": 182,
+   "clothes": "a smith's fitted long-sleeved ochre wool tunic belted tight over his round belly, rolled to the elbows; close-fitting moss-brown wool trousers; thick hide gauntlets; heavy hobnailed boots; a smoke-grey scarf wound high at the throat over the scar",
+   "clothingSubtype": "body-hugging smith's tunic and trousers",
+   "kit": "a smith's hammer with a black basalt head, a ring of broken manacle keys at his belt",
+   "variant": "basalt-head hammer",
+   "work": "Smithing: shaping a red-hot bar with a fist wrapped in living stone; quenching it in snow packed into a trough",
+   "palette": [
+    [
+     "ochre",
+     "#b98a3e"
+    ],
+    [
+     "moss brown",
+     "#5e5236"
+    ],
+    [
+     "smoke grey",
+     "#8c8f8e"
+    ]
+   ],
+   "pose": "Twisting through the hips in a full throw, both arms hurling a wagon-sized slab of frozen earth he has torn from the ground, its root-ends trailing snow; the basalt hammer is jammed in his belt; his weight sinks on the back foot and his face is calm, jaw set, brown eyes fixed ahead.",
+   "shape": "throw or toss",
+   "setting": "At afternoon, in falling snow, in the dig of the bound: half-buried city walls, cage wagons, iron collars on a peg rack. A raw pit in frozen earth.",
+   "faces": [
+    "neutral: steady small brown eyes on the viewer, mouth closed over the tusks, patient",
+    "happy: a slow wide grin, cheeks bunched, snow on his brows",
+    "serious: jaw clenched, brow lowered, a hard unmoving stare at the viewer",
+    "shocked: eyes round, mouth hanging open, eyebrows high on the shaved head"
+   ],
+   "settingLong": "At afternoon, in falling snow, in the dig of the bound: the half-dug walls of a buried city, cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a blank board. A raw pit gapes in the earth where the slab tore free. Soft grey afternoon light through the snowfall lies even on his shoulders and the frozen clods."
+  }
+ ],
+ "tokens": 10468,
+ "secs": 111
+}

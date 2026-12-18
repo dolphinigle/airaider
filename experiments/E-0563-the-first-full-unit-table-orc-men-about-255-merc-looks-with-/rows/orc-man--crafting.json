@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 jeweller sprawled under a dripping silk awning, eating someone else's fig while mending an anklet (recline or lie). 2 prim harbour tailor caught mid-thread, glancing back over his shoulder by lamplight (turn). 3 armoured coachwright sweeping a broadaxe level in a storm to guard his coaches (side swing). 4 crystal-cutter sighting a chisel along a crystal's grain, mallet drawn back (draw or aim). 5 smiling locksmith on his toes, arms up, picking a padlock on a chain hanging down a pit (overhead). No shape repeats in the group. All five avoid the table's crowded sit, kneel and haul. With the scenery hidden they still read as five stories: a lounging freeloader, a dry prim tailor, a furious guard, a performer's careful cut, and a cheerful prisoner breaking out."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--crafting-1",
+   "name": "Awning-Lounger Goldsmith",
+   "twist": "A cheerful goldsmith who lives off everyone's food and coin, yet would melt down every ring he owns the instant his captain asked.",
+   "personality": "Shameless, sunny and unbothered; borrows without asking and never pays back, but treats the captain's word as law and never questions an order.",
+   "archetypes": [
+    "freeloader",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a broad jade-green orc face, short polished lower tusks, a wide easy grin, heavy-lidded amber eyes, a gold hoop through one pointed ear, black hair knotted up in a loose topknot",
+   "bodyText": "hunk build: broad shoulders, a full defined chest and flat ridged abs, smooth jade-green skin glistening with rain spray",
+   "heightCm": 192,
+   "clothes": "a short sleeveless saffron silk vest with no fastening, worn wide open to show the whole chest and belly; low-slung turquoise sirwal trousers tied below the navel, gathered at the ankle with gold cuffs; bare feet; gold armbands on both biceps",
+   "clothingSubtype": "revealing desert silks",
+   "kit": "fine jeweller's pliers, a brass loupe, a roll of goldsmith's tools, a half-mended gold anklet",
+   "variant": "goldsmith's pliers and loupe",
+   "work": "goldsmith: bending a hair-fine gold link closed with the pliers; checking the joint through the loupe",
+   "palette": [
+    [
+     "saffron silk",
+     "#e8a317"
+    ],
+    [
+     "oasis turquoise",
+     "#2fb8ac"
+    ],
+    [
+     "rose madder",
+     "#c0395a"
+    ]
+   ],
+   "pose": "Reclining on his side across a heap of cushions, propped on his left elbow, a fig halfway to his grinning mouth in his left hand, his right hand dangling a half-mended gold anklet from fine pliers, the loupe pushed up on his brow, one knee raised, utterly at ease.",
+   "shape": "recline or lie",
+   "setting": "At noon, in rain, in the Catfolk's home: domed oasis city, sandstone walls, dripping silk awnings. A heap of silk cushions, a brass platter of figs.",
+   "faces": [
+    "a relaxed, sleepy half-smile, eyes on the viewer, topknot loose",
+    "a wide shameless grin showing his tusks, one eyebrow cocked",
+    "a hard, flat stare, jaw set and tusks bared, all the cheer gone",
+    "eyes wide and cheeks puffed as if caught with a mouthful, one shoulder hunched"
+   ],
+   "settingLong": "At noon, in rain, in the Catfolk's home: a domed oasis city of sandstone and silk awnings. He lies beneath a dripping saffron awning on someone else's silk cushions, a brass platter of figs and dates beside him and his tool roll spread open, rain streaming off the awning's edge. Grey rain light filters warm and golden through the silk onto his skin and the gold at his arms."
+  },
+  {
+   "id": "orc-man--crafting-2",
+   "name": "Buttoned Harbour Tailor",
+   "twist": "A buttoned-up company tailor with a dry one-liner for every disaster, who takes every client's measurements far more slowly than the job needs.",
+   "personality": "Prim, precise and bone-dry in speech; perfectly proper in public, and privately enjoys his fittings a little too much.",
+   "archetypes": [
+    "deadpan snarker",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a long ash-grey orc face, neat short tusks, sharp cheekbones, narrow sceptical dark-green eyes, one brow permanently half-raised, black hair slicked back tight and gleaming",
+   "bodyText": "hunk build: tall, broad-shouldered and narrow-waisted, the muscle pressing against the fitted cloth, smooth ash-grey skin",
+   "heightCm": 189,
+   "clothes": "a navy doublet fitted close to the body, with a high collar buttoned to the throat by a row of pearl buttons and coral piping down the seams; close-fitting navy hose; tall polished black boots; fingerless black gloves; a measuring cord round his neck",
+   "clothingSubtype": "body-hugging tailored doublet",
+   "kit": "long iron tailor's shears, a threaded needle, a measuring cord, a pincushion strapped to the left wrist",
+   "variant": "tailor's shears and needle",
+   "work": "tailor: pulling a seam thread taut with his teeth; snipping it clean with the shears",
+   "palette": [
+    [
+     "ink navy",
+     "#1c2a4a"
+    ],
+    [
+     "pearl white",
+     "#ece6d6"
+    ],
+    [
+     "coral",
+     "#e0674f"
+    ]
+   ],
+   "pose": "Standing turned three-quarters away, glancing back over his right shoulder with one brow raised, a long thread pulled taut between his teeth and his raised left hand, the closed shears held flat against his chest in his right hand, weight on one hip, utterly unimpressed.",
+   "shape": "turn",
+   "setting": "At night, in rain, in the Southerners' home: tropical harbour town, white domes, stilt houses, boats in the bay. A wooden dress form wearing a half-sewn coat.",
+   "faces": [
+    "a cool, level look, one brow slightly raised, collar crisp",
+    "a small, smug, knowing smirk, eyes narrowed",
+    "lips pressed thin, glare icy, nostrils flared in disgust",
+    "eyes wide and ash-grey cheeks darkening, a hand flying to his collar button"
+   ],
+   "settingLong": "At night by lamp, in rain, in the Southerners' home: a tropical harbour town of white domes and stilt houses, boats in the bay. He stands on a covered stilt-house veranda beside a wooden dress form wearing a half-sewn coat, bolts of cloth on a bench, rain sheeting off the eaves. A hanging oil lamp throws warm light across one side of him, and the wet blue glow of the harbour lines the other."
+  },
+  {
+   "id": "orc-man--crafting-3",
+   "name": "Storm-Court Coachwright",
+   "twist": "A grumbling coachwright who builds the company's wagons, hates every one he finishes, and fights anyone who so much as leans on a wheel.",
+   "personality": "Sour, fault-finding and controlling; nothing is ever built right, everything must stay exactly where he put it, and woe to whoever moves it.",
+   "archetypes": [
+    "sourpuss",
+    "control freak"
+   ],
+   "changed": "",
+   "face": "a heavy olive-green orc face, thick chipped lower tusks, a deep permanent scowl, a broken flat nose, small fierce black eyes under a jutting brow, a shaved head with a short grey-black beard",
+   "bodyText": "bear build: huge and heavy, thick arms and shoulders, a broad solid round belly, olive-green skin",
+   "heightCm": 197,
+   "clothes": "a brigandine of black lacquered plates riveted in brass over an oxblood quilted gambeson, worn round his big belly; plate half-gauntlets; steel greaves over oxblood breeches; heavy hobnailed boots; a scorched leather wright's apron hanging below the brigandine",
+   "clothingSubtype": "brigandine over a working apron",
+   "kit": "a long-hafted carpenter's broadaxe, a spokeshave and a wooden mallet hanging from his belt",
+   "variant": "wright's broadaxe",
+   "work": "coachwright: shaving a new wheel spoke smooth with the spokeshave; driving the spoke home into the hub with the mallet",
+   "palette": [
+    [
+     "black lacquer",
+     "#151515"
+    ],
+    [
+     "oxblood",
+     "#6e1a1f"
+    ],
+    [
+     "rivet brass",
+     "#b5892f"
+    ]
+   ],
+   "pose": "Mid-sweep of a broadaxe swung level at hip height in both hands, his whole bulk turning into it, rear boot pivoting, belly and brigandine swinging with the twist, a split club haft spinning away off the blade's edge, his face twisted in offended fury.",
+   "shape": "side swing",
+   "setting": "At dusk, in a storm, in the carriage court: pale fan-shaped cobbles, blue-glazed porch roof, black lacquered coaches, painted crests. A split club haft.",
+   "faces": [
+    "a heavy, permanent scowl, eyes on the viewer as if judging them",
+    "a rare tusked grin, grudging and smug, as if something was finally done right",
+    "a full roar, tusks bared and brow crushed down in rage",
+    "eyes bulging and beard bristling, mouth open in a sputtering, outraged gape"
+   ],
+   "settingLong": "At dusk, in a storm, in the carriage court: a curved court paved in pale fan-shaped cobbles, a blue-glazed porch roof, three black lacquered coaches, a row of painted crests, a stone mounting block. One coach is jacked up with a wheel off, and new spokes lie stacked on a trestle. Rain whips across the court, and a lightning flash throws cold white light off his lacquer plates while the porch glaze casts a blue sheen behind."
+  },
+  {
+   "id": "orc-man--crafting-4",
+   "name": "Geode-Cell Crystal Cutter",
+   "twist": "A retired parade sergeant turned crystal-cutter who narrates every strike to an empty cell as if to a cheering crowd, then goes perfectly still for the cut.",
+   "personality": "Flamboyant and theatrical between strikes, serene and patient as still water at the moment of the cut; he never hurries and never stops performing.",
+   "archetypes": [
+    "showman",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a striking deep-teal orc face, long elegant upturned tusks capped in silver, a strong square jaw, calm bright violet eyes, a waxed curling moustache, long black hair tied in a high warrior's tail",
+   "bodyText": "bara build: massive sculpted chest, thick arms, deep ridged abs, a narrow hard waist, deep-teal skin",
+   "heightCm": 190,
+   "clothes": "a cropped waist-length slate-grey military shell jacket hung open over his bare chest, with silver frogging, violet piping and a single fringed epaulette; fitted slate breeches with a violet side stripe, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall black cavalry boots; a tool belt with pouches at each hip",
+   "clothingSubtype": "open cavalry jacket, bare chest",
+   "kit": "a steel cleaving chisel, a small brass mallet, a velvet roll of fine faceting chisels",
+   "variant": "lapidary chisel and mallet",
+   "work": "crystal-cutter: sighting the chisel down a crystal's grain; tapping the point free with one clean blow",
+   "palette": [
+    [
+     "parade slate",
+     "#5a6472"
+    ],
+    [
+     "amethyst violet",
+     "#7b4fa8"
+    ],
+    [
+     "frogging silver",
+     "#c9ccd2"
+    ]
+   ],
+   "pose": "Standing square, his left hand setting the chisel against a crystal point at eye level, sighting down its line with one eye narrowed, his right hand drawing the brass mallet back past his ear, elbow high, chest flexed, a calm theatrical half-smile.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in clear weather, in the crystal oratory: giant split geode, purple crystals pointing inward, single white candle, silver bowl, worn kneeling stone.",
+   "faces": [
+    "a serene, composed look, moustache neat, eyes calm on the viewer",
+    "a dazzling showman's grin, chin lifted as if to applause",
+    "a cold fixed glare, brows drawn, all the stillness turned to threat",
+    "violet eyes wide and moustache drooping, mouth open in a stagey, comic gasp"
+   ],
+   "settingLong": "In the afternoon, in clear weather, in the crystal oratory: a tiny prayer cell built inside a giant split geode, purple crystals pointing inward on every side, a single white candle, a silver bowl, a worn kneeling stone. Cut crystal points lie on a cloth beside the bowl, his chisel roll open on the kneeling stone. Daylight through the split and the candle glow scatter purple flecks of light across his skin and silver frogging."
+  },
+  {
+   "id": "orc-man--crafting-5",
+   "name": "Oubliette Locksmith",
+   "twist": "A genial locksmith who smiles his way into every prison the company needs opened, and has let himself be thrown into this pit to prove a point.",
+   "personality": "Patient, friendly and always two moves ahead; quiet off the field, but in a fight a red frenzy takes him and he does not stop.",
+   "archetypes": [
+    "schemer",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a warm moss-green orc face, short blunt tusks, a friendly crooked smile, crinkled clever brown eyes, a nick in one ear, shaggy black hair falling across his brow",
+   "bodyText": "bara build: dense sculpted muscle, a deep ridged six-pack, broad back and thick forearms, moss-green skin with the morning cold raising gooseflesh",
+   "heightCm": 188,
+   "clothes": "a short rust-dyed hide loincloth on a rope belt; a narrow tool harness of straps with bone buckles crossing his bare chest; moss-green wool wrapped round his left forearm; feet bound in strips of bone-coloured cloth",
+   "clothingSubtype": "skimpy loincloth and tool harness",
+   "kit": "a slim steel file, a ring of lockpicks, a pouch of key blanks",
+   "variant": "locksmith's file and picks",
+   "work": "locksmith: filing a key blank to shape; feeling a lock's pins with a slim pick",
+   "palette": [
+    [
+     "iron rust",
+     "#8a4b2a"
+    ],
+    [
+     "bone",
+     "#ddd2b8"
+    ],
+    [
+     "moss green",
+     "#4f6b3a"
+    ]
+   ],
+   "pose": "Up on the balls of his feet, both arms raised overhead: the left hand grips the padlock on the dangling chain, the right works a slim file into its keyhole, a lockpick clenched in his smiling teeth, breath misting, back and abs stretched long and taut.",
+   "shape": "overhead",
+   "setting": "In the morning, in the cold, in the oubliette: bottle-shaped pit, wet black rock, small barred hole far above, scratched tally marks. A padlock on a dangling chain.",
+   "faces": [
+    "a mild, pleasant half-smile, eyes friendly and watchful",
+    "a wide crooked grin, tusks showing, eyes crinkled with mischief",
+    "a wild red-eyed snarl, tusks bared, veins standing in his neck",
+    "eyebrows shooting up and mouth dropping open, as if a lock had laughed at him"
+   ],
+   "settingLong": "In the morning, in the cold, in the oubliette: a bottle-shaped pit cut in wet black rock, seen from the floor, one small barred hole far above, rows of scratched lines on the rock, a dangling chain, a tin cup. Key blanks lie on a flat stone at his feet. A pale shaft of morning light falls from the bars onto his raised hands and upturned face, the rest of him gleaming in wet blue-black shadow."
+  }
+ ],
+ "tokens": 9612,
+ "secs": 100
+}

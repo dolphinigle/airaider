@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 laughing cook-barbarian chops level with twin cleavers through rain on the trebuchet terrace (side swing). 2 flirting oathkeeper hurls one short spear and keeps the other cocked (throw or toss). 3 bespectacled sapper-tinkerer drives twin spring-katars forward in a punching lunge (thrust or lunge). 4 gloomy armoured bruiser slumps on a spindle crate, flanged maces between her knees (sit). 5 smiling retainer strolls between looms, her forged sai reversed along her forearms (walk or stride). 6 jittery goat-keeper combs her kid goat in the joinery and twists to stare at the stormy window (turn)."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--dual-wield-1",
+   "name": "Shot-Stack Cleaver Glutton",
+   "twist": "a trebuchet crew's runner who sprints the shot up the bastion stairs for fun, cooks the whole crew's supper on the counterweight, and laughs out loud when raiders climb the wall into her kitchen",
+   "personality": "Loud, wild and generous: she fights like it's a feast and feeds the enemy's wounded afterwards out of pure good mood.",
+   "archetypes": [
+    "wild barbarian",
+    "foodie"
+   ],
+   "changed": "",
+   "face": "a broad moss-green orc face with short upturned tusks, a wide laughing mouth, a gap-chipped left tusk, heavy dark brows and a flattened nose, black hair shaved at the sides and braided into a thick crest",
+   "bodyText": "voluptuous: a heavy bust, a soft small waist and wide hips with thick strong thighs, moss-green skin rain-slick on bare forearms and the throat",
+   "heightCm": 168,
+   "clothes": "the siege crew's livery cut tight to her: a fitted laced quilted doublet in rust-red with brass buttons straining over the bust, sleeves cut off at the shoulder, fitted oiled-black breeches tucked into calf boots, a tied cook's kerchief at the neck",
+   "clothingSubtype": "artillery crew livery, body-hugging",
+   "kit": "two heavy square-bladed butcher's cleavers, a string of dried sausages tied at the belt, a soot-black stew ladle hooked behind the hip",
+   "variant": "twin butcher's cleavers",
+   "work": "Athletics: sprinting stone shot up the bastion stairs two at a time; vaulting the sling coils to reach the counterweight box",
+   "palette": [
+    [
+     "siege rust",
+     "#a33b22"
+    ],
+    [
+     "oiled black",
+     "#1e1d1f"
+    ],
+    [
+     "brass button",
+     "#c9973a"
+    ]
+   ],
+   "pose": "Mid-sweep, she pivots on a planted front foot and carves the right cleaver level at waist height while the left cleaver is cocked back by her ear for the next chop; braid flying, rain streaming off her arms, mouth wide open in a delighted laugh.",
+   "shape": "side swing",
+   "setting": "At night, in a storm, in the trebuchet terrace: broad stone bastion, one towering trebuchet, pyramids of round white shot, coiled slings. A stewpot on a brazier.",
+   "faces": [
+    "a wide easy half-smile, tusks showing, rain on her brow",
+    "a huge open-mouthed grin, eyes squeezed bright, braid swung forward",
+    "brows crashed down, lips curled back off both tusks in a snarl",
+    "jaw dropped, eyes huge, both cheeks puffed as if caught mid-bite"
+   ],
+   "settingLong": "At night by lamp and fire, in a storm, on the trebuchet terrace: a broad semicircular stone bastion carrying one towering trebuchet, pyramids of round white shot, a hanging counterweight box, coiled slings, painted stripes on the paving. A stewpot steams on a brazier beside the shot. Hissing brazier-fire throws orange up her side and the wet paving glints under it."
+  },
+  {
+   "id": "orc-woman--dual-wield-2",
+   "name": "Dawn-Oath Javelin Flirt",
+   "twist": "a sworn wild-guide who keeps every promise she has ever made to a lover, and has made a great many, each one paid back with a wink and a spear thrown on their behalf",
+   "personality": "Shameless, warm and scrupulous: she ogles everyone in sight and would die before breaking a word given.",
+   "archetypes": [
+    "lecher",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a long sage-green orc face with high cheekbones, a sly half-lidded gaze under one cocked brow, slim tusks just over the lip, a gold ring through one tusk, copper hair cut in a short ragged crop",
+   "bodyText": "athletic: long hard runner's legs, a flat cut belly and toned shoulders, sage-green skin bare across the waist, back and thighs, dust on the shins",
+   "heightCm": 183,
+   "clothes": "a wrapped hide bandeau stitched over a stiff leather bust-band, a bare midriff, a slit hide loin-skirt hanging front and back over close fitted hide shorts, knee-wrapped sandals, a single shoulder-pauldron of boiled bone on the left",
+   "clothingSubtype": "wild-guide revealing hide wrap",
+   "kit": "two short ash-shafted boar spears with leaf blades and cross-lugs, a pouch of gathered herbs at the hip",
+   "variant": "paired short boar spears",
+   "work": "Nature: crouching to strip leaves from a scorched hedge herb; bundling the herbs in twine at a dead run",
+   "palette": [
+    [
+     "sage hide",
+     "#9aa57e"
+    ],
+    [
+     "sun copper",
+     "#c4652a"
+    ],
+    [
+     "bone white",
+     "#e6dcc4"
+    ]
+   ],
+   "pose": "In the throw, her right arm whips forward at full stretch as one boar spear leaves her fingers, her weight driven onto the front foot; the left hand holds the second spear low and ready; she winks at the viewer over the throwing shoulder.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in a dusty wind, in the razed city: melted towers, scorched rock, kobold huts, glints of gold, huge claw marks.",
+   "faces": [
+    "one brow up, a slow appraising look, tusk-ring glinting",
+    "a wide sly grin and a wink, tongue tip at a tusk",
+    "flat narrowed eyes, mouth set, chin dropped like taking an oath",
+    "eyes wide, a hand-free flinch, ears tinged dark green with a blush"
+   ],
+   "settingLong": "At dawn, in a dusty wind, in the razed city: its towers melted, scorched rock, kobold huts, glints of gold, huge claw marks. A broken stair of slumped stone at her heels. A low gold sunrise rakes through the dust and warms her side and the spearhead."
+  },
+  {
+   "id": "orc-woman--dual-wield-3",
+   "name": "Spring-Katar Sapper Saint",
+   "twist": "a devout siege sapper who believes her saint speaks through clockwork, and has built every blade she owns to fire, spin or spring in the name of a revelation",
+   "personality": "Serene and earnest to the point of danger: she tinkers in prayerful calm and tests every invention on the nearest enemy.",
+   "archetypes": [
+    "mad scientist",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a square grey-green orc face with short blunt tusks, round brass-rimmed spectacles pushed onto the brow, a calm wide stare, a burn scar across one cheek, dark hair tied up in a tight knot",
+   "bodyText": "athletic: compact strong arms and shoulders, a firm build, grey-green skin bare on the rolled forearms and smudged with soot",
+   "heightCm": 174,
+   "clothes": "the sappers' plain uniform: a belted ash-grey linen work tunic, sleeves rolled to the elbow, buttoned close, a short tool apron at the back only, fitted grey breeches, scuffed ankle boots",
+   "clothingSubtype": "plain sapper's uniform with tinkerer's gear",
+   "kit": "two punch-daggers with H-grips and brass spring housings at the hilts, a belt of tiny screwdrivers and gears, spectacles",
+   "variant": "twin spring katars",
+   "work": "Crafting: tightening a spring with a tiny screwdriver at the cookfire; hammering a brass housing on a crate lid",
+   "palette": [
+    [
+     "sapper ash",
+     "#7d7b74"
+    ],
+    [
+     "spring brass",
+     "#b58834"
+    ],
+    [
+     "soot teal",
+     "#2d4a4c"
+    ]
+   ],
+   "pose": "Mid-lunge, low and long, she drives the right katar straight forward at full reach with the left drawn back at her hip ready to follow; spectacles slipping, lips moving in a calm prayer.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in dusty air, in the smugglers' caves: crates stacked in the tunnels, lean-tos, loot piles, a cookfire. A spilled tray of brass trinkets.",
+   "faces": [
+    "placid, spectacles on brow, lips softly parted",
+    "a beatific closed-lip smile widening into a proud grin",
+    "brows knitted, jaw set, eyes burning behind lowered spectacles",
+    "spectacles askew, cheeks puffed, eyebrows shot up in alarm"
+   ],
+   "settingLong": "At noon, with dust in the air, in the smugglers' caves: crates stacked in the tunnels, lean-tos, loot piles, blank-faced posters pinned to the rock, a cookfire. A spilled tray of brass gears at her feet. A sunshaft drops from a crack overhead, laying white light across her shoulders through the hanging dust."
+  },
+  {
+   "id": "orc-woman--dual-wield-4",
+   "name": "Gloom-Plate Mace Sulker",
+   "twist": "a hulking enforcer who frightens debtors for a living and spends every hour between jobs sitting in the same corner, sighing at the ceiling, convinced nothing will ever get better",
+   "personality": "Slow, heavy and melancholy: she obeys without question and sulks without end.",
+   "archetypes": [
+    "shundere",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a heavy jade-green orc face with long jutting tusks, drooping heavy-lidded eyes with dark shadows under them, a broad flat nose, a small sad mouth, lank black hair hanging in her eyes",
+   "bodyText": "curvy: a full bust, broad hips and round thick thighs under the armour, strong arms, jade-green skin showing at the bare upper arms and the throat",
+   "heightCm": 178,
+   "clothes": "blackened half-plate: a breastplate with fauld over a plum quilted gambeson, bare upper arms, steel vambraces, plated thighs over fitted dark breeches, iron sabatons",
+   "clothingSubtype": "blackened half-plate over gambeson",
+   "kit": "two flanged iron maces on leather wrist loops",
+   "variant": "twin flanged maces",
+   "work": "Intimidation: looming over a debtor's stall; setting a mace down on the counter in front of him",
+   "palette": [
+    [
+     "blackened steel",
+     "#2a2a30"
+    ],
+    [
+     "plum gambeson",
+     "#5c2a4a"
+    ],
+    [
+     "jade",
+     "#4f8a6a"
+    ]
+   ],
+   "pose": "Slumped on a squat crate, elbows on her knees, both flanged maces hanging loose from their wrist loops between her boots; shoulders rounded, chin propped on a gauntlet, staring up at the viewer from under her hair.",
+   "shape": "sit",
+   "setting": "In the morning, in gloomy weather, in the thimble tunnels: vertical tailors' galleries, silver thimble caps, plum silk bags, brass floor spindles. A squat wooden crate.",
+   "faces": [
+    "drooping eyes, a small downturned mouth",
+    "a slow, reluctant, lopsided grin",
+    "lower lip shoved out over the tusks, brows down hard",
+    "eyes wide, hair flung back, mouth open in a dumb O"
+   ],
+   "settingLong": "In the morning gloom, in the thimble tunnels: a smugglers' bazaar tucked into vertical tailors' galleries, silver thimble caps, plum silk bags, brass floor spindles. Stacked silk bags behind her crate. A grey shaft of daylight comes down the gallery and gives the steel of her breastplate a dull sheen."
+  },
+  {
+   "id": "orc-woman--dual-wield-5",
+   "name": "Loom-Room Sai Steward",
+   "twist": "a forge-steward who forges every sai and pin for her lady's household, smiles sweetly at every rival, and steers each of them into ruin for her lady's sake alone",
+   "personality": "Composed, silken and cold to all but one: she plays the court like a board game and serves her mistress to the death.",
+   "archetypes": [
+    "manipulator",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "an oval dark-teal-green orc face with fine slim tusks, almond eyes rimmed with kohl, a long straight nose, a small soft smile that never reaches the eyes, silver-white hair in a long heavy plait",
+   "bodyText": "voluptuous: a deep bust, a narrow waist, broad hips and heavy thighs, long arms, dark-teal-green skin bare across the midriff, shoulders and legs",
+   "heightCm": 185,
+   "clothes": "a stiff silver-embroidered bust-band, a bare midriff, a short wrapped hip-skirt of dark silk over tight fitted shorts with a silver chain belt, thigh-high laced boots, fingerless black gloves",
+   "clothingSubtype": "skimpy court-steward silk wrap",
+   "kit": "two hand-forged steel sai with silver pommels, a tiny forge-file at the belt",
+   "variant": "twin forged sai",
+   "work": "Smithing: drawing a sai prong under the hammer; quenching it with a hiss in a bucket",
+   "palette": [
+    [
+     "dark teal",
+     "#1f4f52"
+    ],
+    [
+     "silver embroidery",
+     "#c6c9cc"
+    ],
+    [
+     "court black",
+     "#151517"
+    ]
+   ],
+   "pose": "Strolling forward on long legs, she holds both sai reversed along her forearms, prongs at her elbows; one gloved fingertip trails along the threads beside her; her head is tilted, eyes on the viewer, with a soft unreadable smile.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in cold weather, in the loom room: two huge upright looms, a half-woven green forest tapestry, spools of coloured thread, a spinning wheel.",
+   "faces": [
+    "a still, small closed-lip smile, eyes half-lidded",
+    "a sudden warm full smile, tusks shown",
+    "eyes gone flat and cold, lips thinned",
+    "kohl-rimmed eyes wide, a hand-less flinch, plait swinging"
+   ],
+   "settingLong": "On a cold afternoon, in the loom room: two huge upright looms side by side, a half-woven green forest tapestry, spools of a hundred colours along one wall, baskets of raw fleece, a spinning wheel. A cold pale afternoon light from a high window lays across her shoulders and glints on the sai."
+  },
+  {
+   "id": "orc-woman--dual-wield-6",
+   "name": "Joinery Goat-Comb Fretter",
+   "twist": "a jumpy company goat-keeper who swears her kid goat is the only creature she trusts, combs it a hundred strokes every night and jumps a foot at every thunderclap",
+   "personality": "Anxious, devoted and fierce: always expecting the worst, and terrifying when anyone touches her goat.",
+   "archetypes": [
+    "nervous wreck",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a rounded olive-green orc face with small nervous tusks, wide amber eyes with dark circles, a freckled snub nose, a chewed lower lip, frizzy auburn hair half-tied with goat-wool ribbon",
+   "bodyText": "curvy: soft round hips and bust, a small waist and plump strong legs, olive-green skin showing at the bare arms and throat",
+   "heightCm": 170,
+   "clothes": "laced fitted hose of dark green wool, a skintight sleeveless knitted jerkin buttoned up to the throat, a scarf of goat wool, ankle boots",
+   "clothingSubtype": "skintight knitted jerkin and hose",
+   "kit": "two short falchions in a crossed back-sheath, a wooden goat-comb, a soft brush, a small white kid goat at her side",
+   "variant": "twin short falchions",
+   "work": "Animal Handling: combing burrs from her kid goat; coaxing it onto the bench with a crust",
+   "palette": [
+    [
+     "wool green",
+     "#3e5b37"
+    ],
+    [
+     "goat white",
+     "#ece6d8"
+    ],
+    [
+     "auburn",
+     "#8e3b1e"
+    ]
+   ],
+   "pose": "Mid-stroke, she holds the kid goat close against her hip with one arm and draws the comb down its back with the other hand, twisting at the waist to look back over her shoulder, wide-eyed and biting her lip; the falchion hilts peek over her shoulders.",
+   "shape": "turn",
+   "setting": "At dusk, in a storm, in the joinery: curled pale shavings, half-finished chairs hanging from the ceiling, planes in a rack, a glue pot on a stove.",
+   "faces": [
+    "wide worried eyes, lip bitten",
+    "a startled relieved grin, freckles bunched",
+    "eyes slitted, tusks bared, chin jutting",
+    "hair puffed up, eyes huge, both brows shot up, mouth a wobbling O"
+   ],
+   "settingLong": "At dusk, in a storm, in the joinery: bench room knee-deep in curled pale shavings, half-finished chairs hanging from the ceiling, planes in a rack, clamps, a giant glue pot on a stove. Rain lashes the window. Warm stove light from behind her rims the goat's white coat and her shoulder."
+  }
+ ],
+ "tokens": 8117,
+ "secs": 88
+}

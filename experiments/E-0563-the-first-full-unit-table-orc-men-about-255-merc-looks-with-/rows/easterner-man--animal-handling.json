@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: (1) Glutton goat-man, quiet: leans on the saint's carved foot eating a bun while his pack goat tries to steal it. Shape: lean. (2) Goose-drill psycho, work: lunges low by lamplight and hooks a runaway war goose by the neck. Shape: thrust or lunge. (3) Haughty fox-trainer, work: crouches and fits a tiny fox mask onto a red fox. Shape: kneel or crouch. (4) Ragged veteran stag-warden, work: wades through the spring with an injured fawn held against his chest. Shape: haul carry or drag. (5) Bruiser macaw-teaser, quiet: sits on a spiral stair while a macaw tugs his earring. Shape: sit. The five shapes differ. Overhead and side swing are avoided, and so are this job's eastern-woman shapes. With the scenery hidden the stories still differ: theft, drill, craft, rescue and teasing."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--animal-handling-1",
+   "name": "Chinese Bun-Hoarding Goatherd",
+   "twist": "A lean pack-goat handler who is sure he out-thinks everyone, yet loses every steamed bun he owns to his own goat",
+   "personality": "Cheerful, smug and always chewing; he lectures his goat on manners with his mouth full",
+   "archetypes": [
+    "glutton",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light-tan skin, narrow single-lidded eyes with a sly upward tilt, a small straight nose, a pointed chin with a thin wisp of goatee, black hair in a short topknot",
+   "bodyText": "lean build, long wiry limbs and a flat stomach, light-tan skin on the bare forearms and throat",
+   "heightCm": 172,
+   "clothes": "a skintight sleeveless persimmon silk tunic with a high mandarin collar and frog buttons, hugging his narrow chest and flat stomach; skintight jade silk trousers tucked into cream cloth leg wraps; soft black slippers; a cream sash knotted at the hip",
+   "clothingSubtype": "skintight eastern silk",
+   "kit": "a steamed bun, a bamboo food basket on a cord, a lead rope with a brass goat bell, a short herding switch tucked in the sash",
+   "variant": "brass-belled lead rope",
+   "work": "pack-goat handler: loading panniers onto the goat; checking each hoof with a thumb",
+   "palette": [
+    [
+     "persimmon orange",
+     "#e2742b"
+    ],
+    [
+     "jade green",
+     "#3c8f6e"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Leaning back with one shoulder against the stone, ankles crossed, cheeks full. His right hand raises a half-eaten steamed bun out of reach while his left hand pushes against the muzzle of a shaggy black pack goat stretching up for it. His smile is smug.",
+   "shape": "lean",
+   "setting": "At noon, in thin fog, in the sleeping saint: giant reclining saint carved from a brown roadside cliff, marigold garlands, coins heaped in the open palm, a narrow road.",
+   "faces": [
+    "chewing calmly, one brow raised, eyes on the viewer",
+    "a wide smug grin with crumbs at the corner of his mouth",
+    "teeth bared, glaring over a clutched bun",
+    "cheeks stuffed, eyes wide, caught mid-bite"
+   ],
+   "settingLong": "At noon, in thin fog, in the sleeping saint: a giant reclining figure carved from a brown roadside cliff, marigold garlands, coins heaped in the open palm, moss-green stone feet, a narrow road. The goat's panniers are half-loaded and the bamboo basket hangs open. Soft white noon light diffuses through the fog onto the persimmon silk and picks up marigold-orange reflections from the garlands."
+  },
+  {
+   "id": "easterner-man--animal-handling-2",
+   "name": "Chinese Goose-Drill Sergeant",
+   "twist": "A towering goose-keeper who drills the fort's war geese with perfect obedience to orders, and a grin that says he hopes one of them breaks rank",
+   "personality": "Correct to the letter, gleefully violent underneath; he follows every rule and enjoys enforcing them far too much",
+   "archetypes": [
+    "psycho",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "a Chinese face, golden-tan skin, heavy-lidded single-lidded eyes, a broad flat nose bridge, a hard square jaw with a thin scar across the chin, shaved sides and a long black queue",
+   "bodyText": "bara build, a huge sculpted chest, a deep-cut six-pack and thick arms, golden-tan skin bare over the chest, stomach and thighs",
+   "heightCm": 183,
+   "clothes": "a short open sleeveless indigo vest framing the bare chest and abs; a black fundoshi whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; bone-white shin wraps; red cord bracers on both wrists; straw sandals",
+   "clothingSubtype": "skimpy eastern drill-keeper",
+   "kit": "a short wooden goose crook with an iron hook, a small paper lantern on a short handle, a red cord whistle at the neck",
+   "variant": "iron-hooked goose crook",
+   "work": "war-goose keeper: drilling the flock in rows; hooking stragglers back into line",
+   "palette": [
+    [
+     "night indigo",
+     "#2a3360"
+    ],
+    [
+     "bone white",
+     "#e6dfcf"
+    ],
+    [
+     "blood red",
+     "#a3202a"
+    ]
+   ],
+   "pose": "Lunging low and far forward on a bent front knee, back leg straight. His right hand thrusts the iron crook out and hooks the neck of a fleeing white war goose with its wings spread. His left hand swings the paper lantern up and back. His grin is wide and wild.",
+   "shape": "thrust or lunge",
+   "setting": "At night, under a clear sky, in the kitchen garden: high stone walls, glass cloches, espalier trees, a narrow gravel walk. A few loose white goose feathers.",
+   "faces": [
+    "stiff and correct, chin level, eyes on the viewer",
+    "a too-wide grin with teeth showing",
+    "jaw clenched, eyes narrowed in a cold glare",
+    "eyebrows shot up, mouth open in an affronted gasp"
+   ],
+   "settingLong": "At night by lamplight, under a clear sky, in the kitchen garden: a walled kitchen garden with glass cloches, espalier trees and a narrow gravel walk. A row of white war geese stands at attention along the walk, with a few loose feathers on the gravel. Warm orange lantern light falls up across his bare chest and gleams off the cloches beside him."
+  },
+  {
+   "id": "easterner-man--animal-handling-3",
+   "name": "Chinese Fox-Mask Trainer",
+   "twist": "A silent, aloof breeder of performing foxes who considers himself far above the mask-maker he rents from, and whispers only to his foxes",
+   "personality": "Haughty and wordless with people, endlessly gentle and chatty with his animals once the door is shut",
+   "archetypes": [
+    "kamidere",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a Chinese face, pale ivory skin, long narrow phoenix eyes under fine arched brows, a high-bridged slim nose, thin lips, long black hair half tied up with a gold dragon pin",
+   "bodyText": "hunk build, a broad smooth chest and defined abs, ivory skin bare over the chest and down the waist",
+   "heightCm": 176,
+   "clothes": "a dragon-court robe of teal silk with gold scale embroidery, left open to the waist and hanging off one shoulder so the chest and abs show; a black lacquered belt with a gold dragon buckle; fitted black silk trousers; gold horn-shaped ear cuffs; black boots",
+   "clothingSubtype": "revealing dragon-court robe",
+   "kit": "a small painted fox mask with silk ties, a pouch of dried meat, a fine sable brush tucked in the belt",
+   "variant": "painted fox mask",
+   "work": "fox trainer: tying masks on performing foxes; rewarding each trick with a morsel",
+   "palette": [
+    [
+     "dragon teal",
+     "#1f7a7a"
+    ],
+    [
+     "antique gold",
+     "#d4a63a"
+    ],
+    [
+     "black lacquer",
+     "#1b1715"
+    ]
+   ],
+   "pose": "Crouched on his heels with the robe pooling behind him and his back straight. Both hands gently tie a tiny painted mask over the face of a red fox sitting calmly between his knees. His chin is raised in cool disdain.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, in the mask maker's shop: dark little shop, staring paper-pulp masks, gilded suns, plague beaks, peacock feathers, glue pots.",
+   "faces": [
+    "aloof, lids half lowered, eyes on the viewer",
+    "a small superior smile with one corner raised",
+    "lips pressed thin, a withering cold stare",
+    "eyes wide, a flush across his cheeks, lips parted"
+   ],
+   "settingLong": "At dawn, in rain, in the mask maker's shop: a dark little shop walled with staring paper-pulp masks, gilded suns, demons, plague beaks and foxes, peacock feathers, glue pots, a half-painted face on a stand. A second red fox sits on the workbench. Grey dawn light from the rain-streaked doorway falls across his ivory chest, and gold glints from the gilded masks shine on the robe's embroidery."
+  },
+  {
+   "id": "easterner-man--animal-handling-4",
+   "name": "Chinese Grotto Stag-Warden",
+   "twist": "A worn-out war veteran who hires on to tend the company's war stags, and who quietly carries every injured fawn home no matter who pays",
+   "personality": "Grim, steady and plain-spoken; the job is the job, but he never leaves an animal behind",
+   "archetypes": [
+    "haunted veteran",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "a Chinese face, weathered tan skin, deep-set tired single-lidded eyes, a broken nose, gray stubble and a long scar down one cheek, gray-streaked black hair tied back loosely",
+   "bodyText": "bara build, a massive chest and sculpted abs under the cloth, heavy arms, tan skin on the bare forearms and neck",
+   "heightCm": 179,
+   "clothes": "a long elven-cut layered overrobe of moss grey wool, torn and frayed at the hem and sleeves, over an ash-brown high-necked tunic; a wide hide belt; loose ash-brown trousers soaked to the knee; worn wrapped boots; a ragged bone-pale scarf",
+   "clothingSubtype": "ragged elven warden layers",
+   "kit": "a carved antler-handled staff on his back, a bundle of linen bandages at the belt, a waterskin",
+   "variant": "antler-handled staff",
+   "work": "stag warden: binding a stag's leg; leading the herd to water",
+   "palette": [
+    [
+     "moss grey",
+     "#6b7258"
+    ],
+    [
+     "ash brown",
+     "#7a5f48"
+    ],
+    [
+     "pale bone",
+     "#d9d2bd"
+    ]
+   ],
+   "pose": "Wading forward knee-deep, leaning back against the weight. Both arms cradle a spotted fawn against his chest, with its splinted foreleg bound in linen and its head on his shoulder. His jaw is set and his eyes are grim but soft.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, under a gloomy sky, in the holy grotto: knee-deep underground spring, carved totem poles, glowing wisps, offerings, antlers in the trees.",
+   "faces": [
+    "tired and steady, eyes on the viewer",
+    "a rare crooked grin that creases the scar",
+    "a hard flat glare, brows drawn low",
+    "startled, eyes wide, mouth half open in surprise"
+   ],
+   "settingLong": "In the morning, under a gloomy sky, in the holy grotto: carved totems and an underground spring, glowing wisps, totem poles, offerings, antlers in the trees. A grown war stag waits on the bank of the spring. The pale green glow of the wisps lights the fawn's coat and the wet folds of his robe from below."
+  },
+  {
+   "id": "easterner-man--animal-handling-5",
+   "name": "Korean Macaw-Wrangler",
+   "twist": "A loud, jolly brawler who keeps the jungle dome's macaws and teaches them to mock officers",
+   "personality": "Big, cheeky and grinning; he picks fights for fun and teases everyone, mostly his birds",
+   "archetypes": [
+    "boisterous bruiser",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair skin with a warm flush, broad high cheekbones, monolid eyes creased with laughter, a strong straight nose, short spiky black hair, a gold hoop earring",
+   "bodyText": "hunk build, broad shoulders, a muscled chest and firm abs, fair skin bare at the chest and arms",
+   "heightCm": 184,
+   "clothes": "an elven masquerade costume: a sleeveless coat of overlapping orchid-magenta silk petals cut open to the waist; a leaf-green feathered shoulder mantle; fitted pearl-white breeches with petal-cut cuffs; green wrapped sandals; a leafy circlet",
+   "clothingSubtype": "costume: elven orchid masquerade",
+   "kit": "a cloth pouch of sunflower seeds, a padded leather perch glove on the left hand, a little brass seed tin",
+   "variant": "padded perch glove",
+   "work": "aviary keeper: hand-feeding the macaws; clipping perches and nets",
+   "palette": [
+    [
+     "orchid magenta",
+     "#b8327d"
+    ],
+    [
+     "leaf green",
+     "#4f9a3a"
+    ],
+    [
+     "pearl",
+     "#ece6f0"
+    ]
+   ],
+   "pose": "Sitting sprawled on a step, knees wide, leaning back on his right elbow. His gloved left forearm is raised, where a scarlet macaw perches and tugs his gold earring with its beak. He laughs with his head tipped back.",
+   "shape": "sit",
+   "setting": "In the afternoon, in rain, in the broken palm dome: cracked glass dome, white iron ribs, jungle palms bursting through, orchid baskets, a green spiral stair.",
+   "faces": [
+    "easy and amused, eyes on the viewer",
+    "a huge open-mouthed grin, eyes crinkled",
+    "brows slammed down, teeth bared like a brawler",
+    "a comic flustered gape, cheeks red, eyes wide"
+   ],
+   "settingLong": "In the afternoon, in rain, in the broken palm dome: a vast cracked glass dome on white iron ribs, jungle palms bursting through the panes, orchid baskets, a green spiral stair. Two more macaws perch on the stair rail. The rain-washed afternoon light through the glass falls green-gold across his bare chest and shines on the silk petals."
+  }
+ ],
+ "tokens": 7202,
+ "secs": 72
+}

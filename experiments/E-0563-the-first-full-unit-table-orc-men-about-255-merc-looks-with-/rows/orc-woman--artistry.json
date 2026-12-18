@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 grumbling court painter out in the pit desert, sighting a husk down her held-out brush; draw or aim | 2 stoic glassblower swinging her blowpipe level to stretch the molten gather; side swing | 3 lazy smug juggler tossing painted clubs over her shoulder; throw or toss | 4 hungry regimental drummer sprawled on her back with the drum as pillow, eating; recline or lie | 5 polite, deadly tattooist striding along a plank, blowing on fresh ink on her own wrist; walk or stride. Five different shapes, none of the orc men's (lean, sit, turn, kneel, power stance), only one level swing and no overhead. With the scenery hidden: a measuring painter, a furnace worker, a show-off performer, a soldier at rest and a sinister artisan."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--artistry-1",
+   "name": "Grumbling Court Portraitist",
+   "twist": "A court portraitist who praises every lord to his face and grumbles about his chin the moment she turns back to the canvas.",
+   "personality": "Honeyed to patrons and sour to everyone else; she complains through every sitting and paints the best likeness in the company.",
+   "archetypes": [
+    "flatterer",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "Olive-green orc face, short ivory tusks, heavy-lidded amber eyes, a permanent crease between the brows, a beauty mark by her mouth, iron-grey hair pinned in a tight painter's bun with a brush stuck through it",
+   "bodyText": "Curvy build: full hips and bust, soft waist, strong forearms; olive-green skin shows at the open collar and rolled sleeves",
+   "heightCm": 173,
+   "clothes": "A painters' guild uniform: a fitted dun linen smock-coat buttoned to the waist over a laced soot-black bodice, open at the collar to show cleavage, sleeves rolled past the elbow, a burgundy guild sash at the hips, fitted black breeches, buckled ankle boots; paint flecks down the front",
+   "clothingSubtype": "guild uniform, painter's livery",
+   "kit": "A long-handled sable brush, a thumb-hole wooden palette crusted with oil paint, a folding three-legged easel holding a half-painted canvas, a paint box on a strap",
+   "variant": "oil paints and easel",
+   "work": "Field portrait painter: sighting proportions down a brush held at arm's length; laying a quick stroke of colour onto the canvas",
+   "palette": [
+    [
+     "dun",
+     "#b49a72"
+    ],
+    [
+     "soot black",
+     "#262422"
+    ],
+    [
+     "burgundy",
+     "#6e1f2b"
+    ]
+   ],
+   "pose": "Standing square to the easel, weight on her back foot, right arm fully out with the brush held upright to sight a measure, one eye squinted, the left hand cradling the palette against her hip, mouth twisted in a grumble, smock hem swaying.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in falling ash, in the pit desert: sand pits, burrows in the dunes, pale webs, egg sacs, insect husks. One giant hollow beetle husk on a dune crest.",
+   "faces": [
+    "Lips pressed together, one brow raised, measuring the viewer like a sitter",
+    "A sly, oily grin showing both tusks, chin lifted, eyes warm on the viewer",
+    "Brows slammed down, tusks bared, nostrils flared, glaring at the viewer",
+    "Eyes popped wide, cheeks flushed, the brush in her bun knocked crooked, mouth agape"
+   ],
+   "settingLong": "At dawn, in falling ash, in the pit desert: sand pits and burrows in the dunes, pale webs, egg sacs and empty insect husks. A giant hollow beetle husk sits on a dune crest as her subject, the easel's legs sunk in the sand beside her. Pink dawn light through the ash rims her green skin and the wet paint gold."
+  },
+  {
+   "id": "orc-woman--artistry-2",
+   "name": "Silent Glassblower",
+   "twist": "A glassblower who says nothing all day, lets no one touch her pipes, and has smashed a flawless vase because one bubble sat off-centre.",
+   "personality": "Grave and wordless, exact to a hair; order is the only kindness she trusts.",
+   "archetypes": [
+    "the stoic",
+    "control freak"
+   ],
+   "changed": "",
+   "face": "Grey-green orc face, long straight tusks, deep-set steel-grey eyes, a heat-burnished nose and cheeks, a thin scar through one brow, black hair shaved at the sides and braided back tight",
+   "bodyText": "Curvy build: heavy bust, wide hips, thick thighs, shoulders and arms hardened by the pipe; grey-green skin glistening with furnace sweat across the bare midriff and back",
+   "heightCm": 169,
+   "clothes": "A revealing furnace rig: a short scorched leather breast-band laced at the sternum, a low-slung leather work skirt slit high up both thighs, a single long padded gauntlet on the left arm, bare midriff and shoulders, cobalt cloth wrapped round the brow, thick-soled wooden clogs",
+   "clothingSubtype": "revealing workwear, furnace rig",
+   "kit": "A long iron blowpipe with a glowing orange gather of molten glass, a wooden shaping block on a cord at the hip, steel jacks tucked in the belt",
+   "variant": "blowpipe and jacks",
+   "work": "Glassblower: swinging the blowpipe in a level arc to stretch the gather; rolling it on the marver and blowing",
+   "palette": [
+    [
+     "molten orange",
+     "#e8661c"
+    ],
+    [
+     "cobalt",
+     "#1f4fa8"
+    ],
+    [
+     "charcoal",
+     "#2b2b2e"
+    ]
+   ],
+   "pose": "Mid-swing, hips turned, feet planted wide, both hands on the iron blowpipe sweeping it level past her waist, the glowing gather stretching long at its end, gauntleted left hand leading, braid flung out, face calm and fixed on the glass.",
+   "shape": "side swing",
+   "setting": "At noon, under a gloomy sky, in the spindle village: small timber mills, copper weights, holed spindle bricks, blue wheel guards. A brick glass furnace and a stone slab.",
+   "faces": [
+    "Utterly still, steady grey eyes on the viewer, lips closed",
+    "A rare tight grin, one tusk showing, chin up, eyes proud on the viewer",
+    "Jaw clenched, tusks forward, brows low, a cold furious stare at the viewer",
+    "Eyes huge, brow wrap slipped askew, cheeks flushed, mouth caught open"
+   ],
+   "settingLong": "At noon, under a gloomy sky, in the spindle village: a model mill village hung with copper weights, holed spindle bricks, joining charts pinned to walls, blue wheel guards on tiny mills. A brick glory-hole furnace glows in a cleared lane, a marver slab beside it. The furnace's orange glow lights her sweating skin against the grey noon gloom."
+  },
+  {
+   "id": "orc-woman--artistry-3",
+   "name": "Lazy Club Juggler",
+   "twist": "A street juggler who can keep seven clubs aloft half asleep, and does exactly that to avoid every other chore in camp.",
+   "personality": "Smug, drowsy and teasing; she wins every bet on her own tricks and naps on the winnings.",
+   "archetypes": [
+    "smug tease",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "Moss-green orc face, small upturned tusks, half-lidded teal eyes with a lazy smirk, a dusting of dark freckles, a plum-painted lower lip, loose plum-dyed curls tumbling over one eye",
+   "bodyText": "Voluptuous build: big bust, narrow waist, wide hips, plush thighs; moss-green skin shows at the deep neckline and bare arms",
+   "heightCm": 175,
+   "clothes": "A skintight performer's costume: a plum and saffron diamond-patched bodice laced tight, cut low and sleeveless, skintight teal knitted hose to the hip, soft saffron dancing slippers, a jingling hip chain of small bells",
+   "clothingSubtype": "skintight, harlequin performer",
+   "kit": "Three bottle-shaped wooden juggling clubs painted plum and saffron, a fourth tucked in the hip chain",
+   "variant": "painted juggling clubs",
+   "work": "Juggler and performer: tossing clubs in a cascade; catching them behind her back",
+   "palette": [
+    [
+     "plum",
+     "#6b2d6b"
+    ],
+    [
+     "saffron",
+     "#e3a72f"
+    ],
+    [
+     "teal",
+     "#1f8a86"
+    ]
+   ],
+   "pose": "Leaning back with a lazy hip-shot slouch, one club just leaving her right hand behind her back toward the left shoulder, two more hanging in the air above her, left palm open and waiting, eyes on the viewer, not on the clubs, with a smug half-yawn.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in the cold, in the skittle alley: long narrow cellar of whitewashed brick, one polished lane, nine fat white skittles, black slate, balls in an iron cradle.",
+   "faces": [
+    "Heavy-lidded and smirking slightly, chin tilted, eyes on the viewer",
+    "A wide cocky grin, one eye winking, tusks peeking",
+    "Lip curled, brows knitted, an irritated glare at the viewer",
+    "Curls bounced over both eyes, flustered blush, mouth in a startled O"
+   ],
+   "settingLong": "At dusk, in the cold, in the skittle alley: a long narrow cellar of whitewashed brick, one polished lane down the middle, nine fat white skittles, chalk score marks on black slate, balls in an iron cradle. Breath fogs faintly in the chill air. Warm lantern light down the lane gleams on the polished wood and on her green shoulders and the spinning clubs."
+  },
+  {
+   "id": "orc-woman--artistry-4",
+   "name": "Regimental Drum-Sergeant",
+   "twist": "A drum-sergeant who beats the whole army into step and then out-eats every one of them at the fire afterwards.",
+   "personality": "Loud, blunt and jolly; she shares her rations with anyone who can beat her at arm-wrestling, which nobody can.",
+   "archetypes": [
+    "foodie",
+    "tomboy"
+   ],
+   "changed": "",
+   "face": "Ruddy brown-green orc face, broad stubby tusks, round cheeks, bright hazel eyes, a gap between her front teeth, cropped coarse black hair under a brass-badged bottle-green shako pushed back",
+   "bodyText": "Voluptuous build: huge bust, thick waist, broad hips and heavy thighs, solid strong arms; ruddy brown-green skin shows at the open coat and bare forearms",
+   "heightCm": 184,
+   "clothes": "A military drummer's kit: a fitted bottle-green regimental coat with brass buttons and cream braid, worn open over a laced cream linen chemise cut low, cuffs pushed up, cream breeches tucked into tall black riding boots, a white crossbelt across the chest",
+   "clothingSubtype": "military, fitted infantry drummer",
+   "kit": "A big brass-shelled side drum with cream rope tension and a white sling, two ebony drumsticks, a skewer of roasted mushrooms",
+   "variant": "regimental side drum",
+   "work": "Regimental drummer: beating a marching roll; tightening the drum's ropes",
+   "palette": [
+    [
+     "bottle green",
+     "#24533a"
+    ],
+    [
+     "brass",
+     "#c19a3f"
+    ],
+    [
+     "cream white",
+     "#e9e2d0"
+    ]
+   ],
+   "pose": "Lying back with her head on her side drum, one knee bent up, the other boot stretched out, the right hand lifting a mushroom skewer to her grinning mouth, the left hand twirling a drumstick on her belly, shako tipped over one brow.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in the cold, in the mushroom deep: damp cave floor, glowing blue mushrooms tall as houses, floating spores, huge white snails, a still pool. A small campfire.",
+   "faces": [
+    "Plain and relaxed, chewing, eyes on the viewer",
+    "A big gap-toothed grin, cheeks round, eyes crinkled at the viewer",
+    "Tusks bared, brows down, shako jammed on, glaring at the viewer",
+    "Cheeks stuffed full, eyes bulging, a crumb on her lip, caught red-handed"
+   ],
+   "settingLong": "In the afternoon, in the cold, in the mushroom deep: a damp cave floor crowded with glowing blue mushrooms tall as houses, floating spores, frilled shelf fungi up the walls, huge white snails, a still pool. A small campfire roasts a skewer beside her. Cool blue mushroom light washes her coat and brass, warmed by the fire's orange on her face."
+  },
+  {
+   "id": "orc-woman--artistry-5",
+   "name": "Courteous Ink-Needle Tattooist",
+   "twist": "A soft-spoken tattooist who bows to every client, and marks every traitor she is paid to find with a tiny red mark before they disappear.",
+   "personality": "Gracious, patient and gentle-handed, with perfect manners; nothing at all moves her when the work is cruel.",
+   "archetypes": [
+    "yamato nadeshiko",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "Slate-grey orc face, fine slim tusks, almond-shaped dark violet eyes, high sharp cheekbones, a small vermilion mark painted on her lower lip, glossy black hair in a long low ponytail with a straight fringe",
+   "bodyText": "Slender build: long neck, long limbs, narrow waist, small bust, toned flat belly; slate-grey skin shows across the bare midriff, shoulders and long legs, with fine indigo tattoos curling up one arm",
+   "heightCm": 180,
+   "clothes": "A skimpy wrap: an ivory silk bandeau tied at the back, a short ivory wrap skirt slit to the hip and bound with an indigo sash, bare midriff and shoulders, a vermilion-lined half-sleeve on one arm only, thin-strapped sandals",
+   "clothingSubtype": "skimpy, silk wrap",
+   "kit": "A long lacquered black needle case on a cord, a bundled bamboo tattooing needle, a small stoppered ink pot of vermilion",
+   "variant": "hand-poke needles",
+   "work": "Tattooist: tapping ink into skin with a hand-poke needle; wiping and blowing on the fresh mark",
+   "palette": [
+    [
+     "vermilion",
+     "#d2352a"
+    ],
+    [
+     "ivory",
+     "#f1ead8"
+    ],
+    [
+     "indigo",
+     "#2a2f6b"
+    ]
+   ],
+   "pose": "Mid-stride along a plank, back straight and graceful, the left forearm raised to her lips as she blows softly on a fresh vermilion mark on her own wrist, right hand holding the needle bundle low, ponytail swinging, eyes slanting to the viewer with a polite smile.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in drifting dust, in the tortoise bilge caves: a stranded turtle-shaped hull, brass fittings, dark shell-shaped panels, tarred crates. A narrow plank between the crates.",
+   "faces": [
+    "Serene, faint polite smile, eyes calm on the viewer",
+    "A sweet, gracious grin, slim tusks showing, eyes softly crinkled",
+    "The smile gone, eyes narrowed and cold, jaw set, staring at the viewer",
+    "Eyes wide, a hand-fan blush on both cheeks, fringe ruffled, lips parted in surprise"
+   ],
+   "settingLong": "In the morning, in drifting dust, in the tortoise bilge caves: a brackish cave salvage store propped against a stranded turtle-shaped hull, brass bilge fittings, dark shell-shaped panels, crates tied with tarred rope. A narrow plank runs between the crates, a lantern hung on a brass fitting. Dusty morning shafts through the cave mouth pick out her ivory silk and grey shoulders."
+  }
+ ],
+ "tokens": 7958,
+ "secs": 85
+}

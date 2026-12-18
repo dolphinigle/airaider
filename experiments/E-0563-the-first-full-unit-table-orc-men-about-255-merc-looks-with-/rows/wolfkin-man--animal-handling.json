@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 genki hyena-keeper tossing a rope toy high among tombs (throw or toss); 2 smug kennel-sergeant aiming a hand crossbow as his war mastiff charges past (draw or aim); 3 cruel professional baiting a rearing black bear with meat held high (overhead); 4 death-seeking crusader on the wall looking back, hand buried in an old white wolf's ruff (turn); 5 vain armoured log-master striding beside a giant beaver hauling a log (walk or stride). No shape repeats in the group. sit, haul, kneel and lean, the shapes this job already uses twice, are avoided, and every shape used here appears only once elsewhere in the job. With the scenery hidden the five still tell five stories: play, a command shot, a cruel tease, a quiet vigil and a proud parade, with five different animals."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--animal-handling-1",
+   "name": "Hyena-Romping Tomb Keeper",
+   "twist": "A tireless hyena-keeper who treats his laughing pack like little brothers and the whole company like his pack, and cuffs anyone who sulks",
+   "personality": "Loud, bouncing and warm; never stops moving, gives advice nobody asked for and a friendly thump on the ear to go with it",
+   "archetypes": [
+    "genki",
+    "big brother"
+   ],
+   "changed": "",
+   "face": "A long tawny-sand wolf muzzle with a darker brown saddle across the bridge, bright amber eyes, one ear notched at the tip, a shock of jet-black hair falling over his brow",
+   "bodyText": "lean furry build, long-limbed and wiry with ropey forearms, tawny-sand fur with a cream chest, a long brush tail",
+   "heightCm": 194,
+   "clothes": "a fitted long-sleeved wrap shirt of saffron linen bound snug at the waist with a turquoise sash, close-wrapped ash-grey trousers tied at the shins, soft desert boots, a light cloth neck-wrap",
+   "clothingSubtype": "body-hugging desert linen wraps",
+   "kit": "a knotted rope toy, a hide treat pouch at the hip, a short braided lead looped on the sash; a striped hyena companion at his side",
+   "variant": "knotted rope toy",
+   "work": "Hyena kennel-keeper: tossing chews to settle the pack, then hauling a bucket of water from kennel to kennel",
+   "palette": [
+    [
+     "dusty saffron",
+     "#d9a441"
+    ],
+    [
+     "ash grey",
+     "#8a8580"
+    ],
+    [
+     "desert turquoise",
+     "#2fa4a0"
+    ]
+   ],
+   "pose": "Springing up onto his toes, his right arm flung high and forward, just releasing the knotted rope toy into the air; his left hand cupped beside his wide-open grinning mouth, ears pricked, tail lashing, the striped hyena crouched at his knee to spring after it.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in ashfall, in the sunstamp necropolis: cracked painted caskets, sun-black pottery faces, blank cracked red clay seals, rusted burner slits, open desert sand.",
+   "faces": [
+    "calm amber eyes on the viewer, ears relaxed, muzzle closed in an easy half-smile",
+    "a huge toothy grin, ears flung up, eyes crinkled with cheer",
+    "brows down, lips peeled back from his fangs, ears pinned in a big-brother scolding glare",
+    "ears shot straight up, eyes wide, jaw dropped, black hair puffed up in comic surprise"
+   ],
+   "settingLong": "At dusk, in ashfall, in the sunstamp necropolis: an uncovered desert mortuary cemetery with heat-cracked painted caskets; sun-black pottery faces, cracked red clay seals as blank round discs, rusted burner slits. Caskets stand at odd angles in the sand around him. The low orange dusk warms one side of his fur while the drifting grey ash dusts the other side pale."
+  },
+  {
+   "id": "wolfkin-man--animal-handling-2",
+   "name": "Smirking War-Dog Sergeant",
+   "twist": "A silver-tongued kennel-sergeant who swears his war mastiff is smarter than every officer, and the officers who hire him mostly agree",
+   "personality": "Smug, charming and theatrical; flatters the paymaster, insults the enemy, and always takes the credit for what his dog does",
+   "archetypes": [
+    "smug",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "A sleek charcoal wolf muzzle, narrow knowing gold eyes, a white blaze down the nose, one ear permanently cocked at a jaunty tilt, a sly lopsided smile",
+   "bodyText": "lean furry build, trim waist and long legs, charcoal fur with a smoke-grey chest, a long dark tail",
+   "heightCm": 185,
+   "clothes": "a short fitted navy kennel-sergeant's jacket with brass buttons, open at the throat, a blood-red crossbelt, close-fitted grey wool breeches, tall black riding boots",
+   "clothingSubtype": "military fitted, kennel corps",
+   "kit": "a hand crossbow, a brass dog whistle on a cord, a coiled spiked-collar lead on the belt; a brindle war mastiff companion at his side",
+   "variant": "hand crossbow and whistle",
+   "work": "War-dog trainer: snapping the whistle to drop the mastiff mid-run, then tossing it a scrap from his pocket",
+   "palette": [
+    [
+     "midnight navy",
+     "#1c2541"
+    ],
+    [
+     "brass",
+     "#b5913a"
+    ],
+    [
+     "blood red",
+     "#8e1b1b"
+    ]
+   ],
+   "pose": "Half-turned with his weight on his back foot, his right arm extended to aim the hand crossbow at eye level; his left hand thrown forward, palm open, signalling the brindle war mastiff as it charges past his leg; a smug lopsided smile, ears forward, tail high.",
+   "shape": "draw or aim",
+   "setting": "At night, in gloom, in the raided village: burning barns, hide tents, skull totems, spiked logs, torn red banners. A toppled cart in the mud.",
+   "faces": [
+    "cool gold eyes on the viewer, one ear cocked, a faint superior smile",
+    "a wide sly grin showing one fang, eyes half-lidded with self-satisfaction",
+    "lip curled off his fangs, ears flat, a sneering glare",
+    "ears bolt up, eyes huge, muzzle open in a flustered sputter, all composure gone"
+   ],
+   "settingLong": "At night by firelight, in gloom, in the raided village: barns burning, the square taken; hide tents, skull totems, spiked logs, torn red banners. A toppled cart sits in the trampled mud. The burning barn rims his charcoal fur and brass buttons in orange from behind, while the gloom lies cool and blue across his front."
+  },
+  {
+   "id": "wolfkin-man--animal-handling-3",
+   "name": "Cold-Eyed Bear-Pit Keeper",
+   "twist": "A precise pit-keeper who keeps the company's war bear fed and fierce to the ounce, and who enjoys making it beg a little too much",
+   "personality": "Quiet, exact and cruel in small ways; never wastes a motion, never raises his voice, smiles only when something is suffering",
+   "archetypes": [
+    "sadist",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "A heavy rust-red wolf muzzle, pale ice-blue eyes, a ragged scar splitting the lower lip, ears cropped short with old bites, a thin cruel half-smile",
+   "bodyText": "bara furry build, huge shoulders and sculpted abs, rust-red fur with a pale buff chest, rain-slicked to every muscle, a thick tail",
+   "heightCm": 182,
+   "clothes": "a short wrapped hide kilt slung low on the hips, a single dark strap harness crossing the bare chest, bone-coloured wrist wraps, bare feet",
+   "clothingSubtype": "skimpy pit-keeper's hide and harness",
+   "kit": "a long iron gaff hook hung with a raw haunch of meat, a ring of iron hatch keys at the hip; a black bear in the pit with him",
+   "variant": "iron gaff hook",
+   "work": "Beast-pit keeper: hoisting meat on the gaff, then sliding the iron feeding hatch shut with one hand",
+   "palette": [
+    [
+     "wet slate",
+     "#4a5560"
+    ],
+    [
+     "raw umber",
+     "#6b4423"
+    ],
+    [
+     "bone",
+     "#e8dcc2"
+    ]
+   ],
+   "pose": "Planted on the root of the dead tree, both arms raised straight above his head and gripping the iron gaff, the raw haunch dangling just out of reach of the black bear rearing up against his legs; chest heaving and rain-slick, ears back, a thin cruel half-smile.",
+   "shape": "overhead",
+   "setting": "At dawn, in rain, in the bear pit: deep circular stone walls, clawed grooves, an iron feeding hatch, a broken chain. A dead climbing tree with thick roots.",
+   "faces": [
+    "flat ice-blue stare at the viewer, ears level, muzzle still",
+    "a slow thin grin baring the front fangs, eyes glittering with cruel amusement",
+    "ears pinned, a low snarl splitting the scarred lip, eyes cold and narrowed",
+    "ears jerked up, eyes wide, the cool mask cracked into a startled flinch"
+   ],
+   "settingLong": "At dawn, in rain, in the bear pit: a deep circular pit with smooth grey walls, a dead climbing tree in the centre, clawed grooves in the stone, an iron feeding hatch, a huge broken chain. Puddles fill the pit floor. Pale grey dawn falls down the walls from above, sheeting silver along his wet fur and the slick iron."
+  },
+  {
+   "id": "wolfkin-man--animal-handling-4",
+   "name": "Wall-Watch Wolf-Warden",
+   "twist": "A sworn warrior of a lost order who keeps his old white war-wolf by him on the wall, and waits for a battle worthy of dying in",
+   "personality": "Grave, unafraid and unbending; speaks of his vows as if they still bind, and of his own death as if it were an errand",
+   "archetypes": [
+    "crusader",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "A broad dark-brown wolf muzzle greyed at the jaw, steady deep-green eyes, a long white-blond braid falling over one shoulder, a nick through the left ear",
+   "bodyText": "bara furry build, massive bare chest and sculpted abs, dark-brown fur with a warm fawn chest, a heavy brush tail",
+   "heightCm": 191,
+   "clothes": "bare chest under a short crimson half-cape pinned at the left shoulder and falling behind, a wide sword belt, close-fitted steel-grey wool breeches tucked into tall boots, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape",
+   "clothingSubtype": "revealing knightly half-cape and breeches",
+   "kit": "a broad arming sword in its scabbard at the hip, a chain choke-lead looped at the belt; an old scarred white war-wolf companion at his side",
+   "variant": "chain choke-lead",
+   "work": "War-wolf handler: running the chain lead through the wolf's ruff, then grooming out its winter coat with his fingers",
+   "palette": [
+    [
+     "crimson",
+     "#a51c30"
+    ],
+    [
+     "steel grey",
+     "#7d8792"
+    ],
+    [
+     "snow white",
+     "#f2f2ee"
+    ]
+   ],
+   "pose": "Standing with his left hand resting on a crenel, turning to look back over his left shoulder at the viewer; his right hand is buried deep in the neck ruff of the scarred white wolf pressed against his thigh; a calm, unafraid gaze, tail low, the cape lifting behind him.",
+   "shape": "turn",
+   "setting": "At afternoon, in biting cold, in the wall walk: chest-high stone crenels, a long drop, arrow stacks under oilcloth, a horn on a hook, hill wind.",
+   "faces": [
+    "steady green eyes on the viewer, muzzle set, braid over the shoulder",
+    "a rare broad grin, fangs showing, eyes warm with grim joy",
+    "ears pinned, fangs bared in a vow-bound snarl, eyes blazing",
+    "ears flung up, eyes wide, muzzle open in a flustered start, the braid swinging"
+   ],
+   "settingLong": "At afternoon, in biting cold, in the wall walk: a narrow walk along the top of the curtain wall, crenels at chest height, a long drop on either side, arrow stacks under oilcloth, a horn on a hook, wind straight off the hills. Pale hills stretch beyond the wall. The low, clear afternoon sun lights his fur gold-brown and turns the wolf's coat bright against the grey stone."
+  },
+  {
+   "id": "wolfkin-man--animal-handling-5",
+   "name": "Gilded Beaver-Master",
+   "twist": "A vain log-yard beast-master in polished armour who drives a giant beaver team and believes the forest itself admires him",
+   "personality": "Preening, serene and utterly sure; calm in any storm, convinced his creed and his reflection are both flawless",
+   "archetypes": [
+    "narcissist",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "A fine-boned pale silver wolf muzzle, long lashes over bright violet-grey eyes, a flowing golden mane swept back, a serene self-admiring smile",
+   "bodyText": "slender furry build, long and narrow with fine wrists, pale silver fur with a white chest, a groomed plume of a tail",
+   "heightCm": 188,
+   "clothes": "polished gold-edged half-plate fitted close to a slender frame: breastplate, pauldrons and vambraces over a pine-green padded doublet, fitted green breeches, greaves over tall boots",
+   "clothingSubtype": "armoured, polished half-plate",
+   "kit": "a long gilt-tipped ox-goad, a small hand mirror at the belt; a giant beaver companion at his side",
+   "variant": "gilt-tipped goad",
+   "work": "Log-team beast-master: steering the beaver with taps of the goad, then guiding a floating trunk into line along the bank",
+   "palette": [
+    [
+     "polished gold",
+     "#d4af37"
+    ],
+    [
+     "pine green",
+     "#2e5e3a"
+    ],
+    [
+     "sky blue",
+     "#6fa8dc"
+    ]
+   ],
+   "pose": "Mid-stride along the bank with his chin raised, his right hand angling the long gilt-tipped goad forward to steer the giant beaver dragging a peeled log beside him; his left hand smoothing back his windblown golden mane; a serene, self-admiring smile, tail held proudly.",
+   "shape": "walk or stride",
+   "setting": "At noon, in a storm, in the log slide: a steep flume of peeled yellow logs, a pond jammed with floating trunks, pike poles. A muddy bank.",
+   "faces": [
+    "serene violet-grey eyes on the viewer, chin lifted, mane perfect",
+    "a dazzling confident grin, eyes half-closed in self-delight",
+    "ears flat, lip lifted in an offended snarl, eyes sharp",
+    "ears bolted up, eyes wide, mane wind-tousled, mouth open in a flustered gasp"
+   ],
+   "settingLong": "At noon, in a storm, in the log slide: a steep flume of peeled yellow logs running down a hillside into a pond jammed with floating trunks, pike poles, a long saw frame. Rain slants across the pond. Storm light breaks through the clouds, flashing white off his polished plate and glossing his silver fur."
+  }
+ ],
+ "tokens": 9407,
+ "secs": 97
+}

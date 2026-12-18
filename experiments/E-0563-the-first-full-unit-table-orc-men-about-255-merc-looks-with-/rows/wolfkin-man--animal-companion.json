@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 berserker resting easy, feeding his spirit wolverine bread with the club across his knees (sit); 2 a lean old schemer leaping across the gear teeth, bone war pick hooking down while a spirit raven dives (leap); 3 a russet penitent miner sweeping a mattock low beside a charging spirit stag (side swing); 4 a blunt bear-smith on one knee quenching a seax in rain water, a spirit otter at the bucket (kneel or crouch); 5 a frightened bara pressed flat to a toppled shelf with a spirit marten round his neck and a bell staff clutched (lean); 6 a dreamy white bear opening his palms as a giant spirit stoat bursts out of a whittled totem (cast or channel). No shape repeats, and throw, walk and turn are avoided. With the scenery hidden: calm feeding, mid-air attack, low sweep, smith's quench, cowering, a strange summoning."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--animal-companion-1",
+   "name": "Bread-Breaking Wolverine Berserker",
+   "twist": "A quiet toll-pass enforcer who shares every meal with his spirit wolverine and talks to nobody else, until a fight starts and the two of them go red together and do not stop.",
+   "personality": "Soft-spoken and slow to anger off the field, a roaring, fearless frenzy on it; he burns hot for any underdog's cause.",
+   "archetypes": [
+    "berserker",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a broad wolf muzzle in dun grey-brown fur, a notched left ear, a scar across the bridge of the nose, calm deep amber eyes",
+   "bodyText": "hunk furry build, broad shoulders and a tapering waist, dun grey-brown fur with a cream chest, thick forearms",
+   "heightCm": 185,
+   "clothes": "a long-sleeved undyed wool tunic under a laced brown hide jerkin, belted, fitted wool trousers, cloth-wrapped boots; only the cream throat fur shows at the collar",
+   "clothingSubtype": "plain road-warden wool",
+   "kit": "a spiked oak war club with an iron-banded head, a heel of bread, a spirit wolverine with translucent amber fur and pale fire along its back",
+   "variant": "spiked oak club",
+   "work": "Intimidation: he looms in front of travellers at the barrier, then cracks his knuckles slowly in their faces",
+   "palette": [
+    [
+     "dust ochre",
+     "#b8955a"
+    ],
+    [
+     "iron grey",
+     "#5d6066"
+    ],
+    [
+     "clot red",
+     "#9e2a22"
+    ]
+   ],
+   "pose": "Sitting forward on a log with his knees wide, the spiked club laid across his thighs, he holds out a torn heel of bread in his right hand to the glowing spirit wolverine and scratches behind its ear with his left; shoulders loose, ears soft, a faint gentle smile.",
+   "shape": "sit",
+   "setting": "At morning, in blowing dust, at the toll pass: a mountain road, lean-tos, loot piles, torn paper posters, a cookfire. A log seat by the fire.",
+   "faces": [
+    "calm amber eyes on the viewer, muzzle relaxed, ears up",
+    "a wide fanged grin, ears perked, chest puffed",
+    "lips peeled back over fangs, hackles up at the neck, eyes burning red-gold",
+    "ears flat back, eyes huge, muzzle open, crumbs on his lip"
+   ],
+   "settingLong": "In the morning, in blowing dust, at the toll pass: a toll on the mountain road, lean-tos, loot piles, torn paper posters, a cookfire. A striped toll barrier and a log seat by the fire. Low dusty sunlight rakes in from one side, gilding his fur in warm gold and catching the amber glow of the wolverine on his hands."
+  },
+  {
+   "id": "wolfkin-man--animal-companion-2",
+   "name": "Clock-Gear Raven Schemer",
+   "twist": "A grizzled clock-tower alchemist who has taught a dozen young fighters the hard way and sold out half the masters who hired him, always with his spirit raven on his shoulder.",
+   "personality": "Dry, patient, quietly proud of his students; he changes sides the moment the odds change and calls it good teaching.",
+   "archetypes": [
+    "old hand",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a long lean wolf muzzle in charcoal fur gone silver at the muzzle tip, a torn right ear, narrow knowing yellow eyes",
+   "bodyText": "hunk furry build, long-limbed and hard, charcoal fur with a silver-grey chest and abs",
+   "heightCm": 195,
+   "clothes": "a brass-buckled leather strap from one shoulder across the bare chest, a short dark wrap kilt slit at the thigh, leather bracers, bare legs, soft wrapped feet",
+   "clothingSubtype": "skimpy alchemist's harness",
+   "kit": "a bone-hafted war pick with a brass spike, phials of glowing teal on the chest strap, a spirit raven of smoky teal light",
+   "variant": "bone war pick",
+   "work": "Alchemy: he drips teal tincture into a phial with the pick hooked at his belt, then corks and shakes it to see it glow",
+   "palette": [
+    [
+     "old brass",
+     "#b5893a"
+    ],
+    [
+     "phial teal",
+     "#2c8c88"
+    ],
+    [
+     "soot charcoal",
+     "#2b2b30"
+    ]
+   ],
+   "pose": "In mid-air between two gear teeth, legs tucked, his tail streaming out, he brings the bone war pick down two-handed at a target below, spike first; the spirit raven dives ahead of the blow, wings swept back; his teeth are bared in a cool smile.",
+   "shape": "leap",
+   "setting": "At afternoon, clear, in the clock works: a stone clock tower, toothed brass wheels wider than carts, a long swinging pendulum, a thin ladder.",
+   "faces": [
+    "level yellow eyes on the viewer, muzzle shut, one ear cocked",
+    "a sly sideways fanged grin, eyes crinkled",
+    "ears pinned, a snarl showing the full row of teeth, eyes narrow",
+    "ears straight up, eyes wide, muzzle dropped open, a teal smudge on his nose"
+   ],
+   "settingLong": "In the afternoon, clear, in the clock works: inside a clock tower, brass gears wider than carts, a long swinging pendulum, the back of a round white dial, a thin ladder. Daylight glows through the white dial, lighting him from behind in a pale rim and flashing on the brass teeth and his buckles."
+  },
+  {
+   "id": "wolfkin-man--animal-companion-3",
+   "name": "Stag-Guided Penitent Miner",
+   "twist": "A russet-red former mine foreman who once sealed a shaft with men still inside, and now digs out anyone trapped, anywhere, for no fee, while his spirit stag finds the way.",
+   "personality": "Easygoing, warm and unhurried; he jokes, shrugs and never forgives himself.",
+   "archetypes": [
+    "penitent",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a russet red wolf muzzle with a pale buff jaw, a long black braid of head hair over one shoulder, heavy-lidded tired green eyes",
+   "bodyText": "bara furry build with sculpted abs and a huge chest, russet red fur with a pale buff chest and belly, long black braided head hair",
+   "heightCm": 197,
+   "clothes": "an open sleeveless vest of white bearskin hanging off both shoulders, bare chest and abs, low-slung dark wool breeches, wide studded belt, laced boots",
+   "clothingSubtype": "revealing miner's bearskin",
+   "kit": "a long-hafted iron mattock with a chipped blade, a soot-blackened miner's lamp at the belt, a spirit stag of pale blue light with branching antlers",
+   "variant": "long-hafted mattock",
+   "work": "Mining: he swings the mattock into a seam and levers the rock loose, then hauls the broken stone out by hand",
+   "palette": [
+    [
+     "deep sea blue",
+     "#1f3b5c"
+    ],
+    [
+     "ember orange",
+     "#e0742a"
+    ],
+    [
+     "bone white",
+     "#e6dcc4"
+    ]
+   ],
+   "pose": "Dropped low onto his bent left leg, his whole torso twisting, he sweeps the mattock in a flat arc at knee height with both hands, braid flying; the spirit stag lowers its antlers and charges beside the stroke; his face calm and almost sorry.",
+   "shape": "side swing",
+   "setting": "At dusk, cold, in the longhouse hall: dragon-carved posts, a long central fire trench, round painted shields, drinking horns, white bearskins on broad benches. An overturned bench.",
+   "faces": [
+    "drowsy green eyes on the viewer, a soft closed muzzle, braid forward",
+    "an easy lopsided grin, one ear tipped, warm crinkled eyes",
+    "brows down, muzzle wrinkled in a snarl, eyes hard",
+    "ears flicked up, a startled huff, cheeks puffed, braid swung across his snout"
+   ],
+   "settingLong": "At dusk, cold, in the longhouse hall: a smoky hall shaped like an upturned ship, dragon-carved posts, a long central fire trench, round painted shields, drinking horns, white bearskins on broad benches. An overturned bench and a spilled horn. The fire trench throws hot orange up his bare chest while the stag's blue glow cools his back."
+  },
+  {
+   "id": "wolfkin-man--animal-companion-4",
+   "name": "Rain-Quench Otter Smith",
+   "twist": "A heavy bear-built field smith who mends the raiders' blades for whichever side pays, tells every client their weapon is rubbish, and lets nobody near his spirit otter but himself.",
+   "personality": "Gruff, precise and resentful of fools; does the job perfectly, takes the coin and leaves.",
+   "archetypes": [
+    "blunt",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a heavy square wolf muzzle in dark brown fur, a cropped white mane and short white beard, small sharp grey eyes under thick brows",
+   "bodyText": "bear furry build, massive and thick with a round heavy belly and huge arms, dark brown fur with a tan chest, cropped white head hair and beard",
+   "heightCm": 192,
+   "clothes": "a sleeveless brigandine of riveted rust-brown plates over a padded jack, bare heavy arms, iron gorget, thick wool trousers tucked into hobnail boots",
+   "clothingSubtype": "armoured smith's brigandine",
+   "kit": "a cross-peen smith's hammer, long iron tongs, a half-finished seax blade, a wooden bucket, a sleek spirit otter of seafoam light",
+   "variant": "forge hammer and seax",
+   "work": "Smithing: he hammers the seax edge on a stump anvil, then plunges it in water to quench it",
+   "palette": [
+    [
+     "rust brown",
+     "#8a4a2a"
+    ],
+    [
+     "wet slate",
+     "#4a5560"
+    ],
+    [
+     "seafoam green",
+     "#6fb39a"
+    ]
+   ],
+   "pose": "Down on one knee in the wet stones, he drives a glowing seax point-first into the water bucket with the tongs in his right hand, steam bursting up; the hammer hangs from his left fist; the spirit otter rears on the rim; his brows knit in exact scrutiny.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in rain, on the raider beach: longboats dragged up wet shingle, a driftwood fire, hide tents, skull totems, torn red banners. A stump anvil.",
+   "faces": [
+    "flat grey eyes on the viewer, muzzle set, beard dripping rain",
+    "a short satisfied fanged grin, one brow up",
+    "a deep scowl, lip curled off his teeth, ears back",
+    "eyes bulging, ears shot up, muzzle open in a bark, steam on his beard"
+   ],
+   "settingLong": "At noon, in rain, on the raider beach: longboats dragged up the shingle round a driftwood fire, hide tents, skull totems, spiked logs, torn red banners. A stump anvil and a heap of broken blades. Grey rainlight runs down his plates and fur, and the hot blade lights his muzzle orange from below."
+  },
+  {
+   "id": "wolfkin-man--animal-companion-5",
+   "name": "Marten-Clutching Lantern Captain",
+   "twist": "A golden bara wolf who leads squads with booming speeches, bursts into tears at the first ooze, and is braver than he knows whenever his little spirit marten is threatened.",
+   "personality": "Huge feelings, all of them at once: laughing, wailing, raging, fleeing; his skin first, except for the marten.",
+   "archetypes": [
+    "mood swinger",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a handsome tawny-gold wolf muzzle, big expressive blue eyes, wet nose, ears that never stay still",
+   "bodyText": "bara furry build with sculpted abs and a broad chest, tawny gold fur with a cream chest",
+   "heightCm": 183,
+   "clothes": "a skintight sleeveless laced jack of dyed violet hide, fitted dark knit hose, tall soft boots, every muscle drawn through the cloth",
+   "clothingSubtype": "skintight officer's jack",
+   "kit": "a short bell staff hung with small brass bells, a hooded lamp, a spirit pine marten of acid-green light",
+   "variant": "spirit bell staff",
+   "work": "Leadership: he climbs a crate to rally the squad with the bell staff high, then hops down and slaps backs down the line",
+   "palette": [
+    [
+     "royal violet",
+     "#6a3d8f"
+    ],
+    [
+     "acid green",
+     "#8fd14f"
+    ],
+    [
+     "ink black",
+     "#1a1a1f"
+    ]
+   ],
+   "pose": "Back pressed flat against a leaning shelf, tail tucked, he clutches the bell staff to his chest with both hands while the spirit marten curls tight round his neck; his eyes wide and wet, lip trembling, one ear flattened.",
+   "shape": "lean",
+   "setting": "At night, in gloom, in the broken laboratory: a wizard's stone workroom, shattered jars, dripping ooze, dissolved bones, acid-eaten timber. A leaning bookshelf, his hooded lamp on the floor.",
+   "faces": [
+    "big blue eyes on the viewer, ears half up, muzzle soft",
+    "a beaming fanged grin, chest puffed, ears perked",
+    "a furious tearful snarl, ears flat, eyes glaring",
+    "a comic yelp, eyes huge and watery, ears straight up, the marten clinging round his neck"
+   ],
+   "settingLong": "At night, in gloom by lamplight, in the broken laboratory: a wizard's workrooms, shattered jars, dripping ooze, dissolved bones, glistening pools, acid-eaten wood. A toppled bookcase and his hooded lamp on the floor. The lamp lights him low and gold while the green ooze pools glow sickly on his skintight violet."
+  },
+  {
+   "id": "wolfkin-man--animal-companion-6",
+   "name": "Stoat-Totem Daydream Whittler",
+   "twist": "A soft white bear-wolf who whittles tiny animals for anyone who asks, cannot say no to a single chore, and talks to the stoat in his carvings as if it could answer.",
+   "personality": "Sweet, pliable and dreamy; says baffling things about weather and spirits that turn out right.",
+   "archetypes": [
+    "doormat",
+    "cloudcuckoolander"
+   ],
+   "changed": "",
+   "face": "a round snow-white wolf muzzle, a pink-dotted nose, dreamy pale violet eyes, soft rounded ears",
+   "bodyText": "bear furry build, heavy and thick with a round belly and big shoulders, pale grey fur with a snow-white chest",
+   "heightCm": 191,
+   "clothes": "a fitted pine-green quilted gambeson buttoned to the throat, fitted grey wool trousers, fur-lined boots, red wool mittens hanging from strings",
+   "clothingSubtype": "body-hugging quilted coat",
+   "kit": "a whittled bone stoat totem, a short carving knife, a pouch of wood shavings, a spirit stoat of white light grown huge",
+   "variant": "carved bone totem",
+   "work": "Crafting: he shaves curls off a tiny wooden fox with the knife, then blows the dust off and holds it up",
+   "palette": [
+    [
+     "snow white",
+     "#f2f2ee"
+    ],
+    [
+     "pine green",
+     "#2f5a3f"
+    ],
+    [
+     "marker red",
+     "#c23a2e"
+    ]
+   ],
+   "pose": "Feet set wide, belly forward, he thrusts the bone totem out in his right palm with his left fingers spread open beside it, and a giant white spirit stoat pours from the carving in a lunge; his face wears a mild delighted smile.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in fog, at the pass halt: black peaks, a stone hut buried to its eaves in snow, red-tipped marker poles, a sled coach, dog kennels.",
+   "faces": [
+    "soft violet eyes on the viewer, ears relaxed, a faint smile",
+    "a big happy fanged grin, eyes squeezed nearly shut",
+    "ears flat, muzzle wrinkled in an odd little snarl, eyes sharp",
+    "flustered blush through white fur, eyes wide, mouth a small open o"
+   ],
+   "settingLong": "At dawn, in fog, at the pass halt: a coach halt between black peaks, a stone hut buried to its eaves in snow, red-tipped marker poles, a sled coach, dog kennels. A spilled heap of whittled animals in the snow. Pink dawn through the mist flushes his white fur, and the stoat's cold light floods his face from below."
+  }
+ ],
+ "tokens": 9145,
+ "secs": 94
+}

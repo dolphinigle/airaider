@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 bara cocky recruit striding a bastion wall at dawn, white gyrfalcon on his fist, feeding it (walk or stride). 2 tipsy grey gentleman thief leaning back on a joinery bench, toasting with a flask and twirling a lockpick (lean). 3 cold Nordic-dressed hospital clerk cutting a backhand under the awning while his axe hooks a spear down (side swing, a backhand at chest height, not the waist pivot already used). 4 smiling Roman surgeon in orcish scrap plate lunging a tusk dirk through a shield (thrust or lunge). 5 grumbling copper-haired runner springing up to hook a giant rib by lamplight (leap, as a climb). 6 shy musclegut in a mummer's orc costume shoulder-shoving a raider's shield down with crossed billhooks in the rain (brace or block, as a shove, not a blade catch). The six shapes are all different, and none is a crowded shape (recline, haul, kneel, sit and turn are avoided). With the scenery hidden there are six stories: falconer, drunk thief, clerk-killer, surgeon-duellist, climber, frightened guardian."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--dual-wield-1",
+   "name": "European Falcon-Roost Recruit",
+   "twist": "a green dragoon recruit who mocks every sergeant and breaks every curfew, then sneaks up before the whole fort at dawn to hand-feed the company's falcons, terrified someone will catch him trying so hard",
+   "personality": "cocky, rule-mocking and swaggering on top; underneath, desperately eager to be good at something",
+   "archetypes": [
+    "earnest rookie",
+    "bad boy"
+   ],
+   "changed": "",
+   "face": "a European face, fair windburned skin, a broken high-bridged nose, a cleft chin, cropped dark-blond hair shaved at the sides, a lopsided smirk",
+   "bodyText": "bara build: a massive chest and shoulders, sculpted abs, thick arms, fair skin bare down the open front of his coat",
+   "heightCm": 181,
+   "clothes": "an open-front Prussian-blue hussar dolman with brass frogging, hanging open on a bare chest, sleeves pushed to the elbow; fitted bone-white buckskin breeches; tall black riding boots; a brass-buckled crossbelt with two hammer frogs at the hips; a long leather falconer's gauntlet on the left arm",
+   "clothingSubtype": "military open, cavalry, with a falconer's gauntlet",
+   "kit": "two horseman's hammers with crow-beak backs in frogs at the hips; a falconer's gauntlet; a meat pouch; a white gyrfalcon companion",
+   "variant": "horseman's hammers",
+   "work": "Animal Handling: cutting meat strips for the mews; casting a falcon off the fist",
+   "palette": [
+    [
+     "Prussian blue",
+     "#1f3a5f"
+    ],
+    [
+     "frogging brass",
+     "#c9a13b"
+    ],
+    [
+     "bone white",
+     "#ece6d6"
+    ]
+   ],
+   "pose": "Striding forward with a swagger, chin up, he holds his gauntleted left fist high with the white gyrfalcon perched on it, and his right hand lifts a strip of meat to its beak; both hammers bounce at his hips, coat flaring open; a cool grin he can't quite hold.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in blowing dust, in the white pinion bastion: an icy fort, long wing braces, white pinion-shaped buttresses, bronze wind gates. A wooden falcon perch.",
+   "faces": [
+    "calm, chin slightly raised, a faint smirk, eyes on the viewer",
+    "a wide cocky grin, one brow up, eyes on the viewer",
+    "jaw set and nostrils flared, glaring at the viewer, ready to swing",
+    "caught off guard, eyes wide, ears red, a flustered half-laugh at the viewer"
+   ],
+   "settingLong": "At dawn, in blowing dust, in the white pinion bastion: an icy fort with long wing braces; white pinion-shaped buttresses, hanging visor rings, bronze wind gates. A frosted wall-walk runs between wooden falcon perches and a hooded mews cage. The low rose-gold sun comes through the drifting dust, glinting on his brass frogging and on the falcon's white feathers."
+  },
+  {
+   "id": "westerner-man--dual-wield-2",
+   "name": "European Glue-Pot Gentleman Thief",
+   "twist": "an ageing gentleman burglar who is always a little drunk and flirts with every joiner in the fort, and who goes stone-silent and stone-sober the moment a friend is in danger",
+   "personality": "wry, tipsy and gallant on the surface; grave and disciplined underneath, showing almost nothing",
+   "archetypes": [
+    "yottadere",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a European face, pale lined skin, a long aquiline nose, heavy-lidded grey eyes, a silver widow's peak and a clipped grey moustache, cheeks pink with drink",
+   "bodyText": "mature build: broad shoulders gone a little heavy, a solid chest, lined pale skin at the open collar and wrists",
+   "heightCm": 180,
+   "clothes": "a plain dove-grey steward's livery coat, cut close and buttoned to the chest with pewter buttons, the collar undone at the throat; a plum waistcoat; plain grey breeches; white stockings; black buckled shoes",
+   "clothingSubtype": "plain household livery worn as a thief's cover",
+   "kit": "a sea hanger and a long dirk in a twin frog on the belt; a roll of lockpicks; a pewter hip flask",
+   "variant": "hanger and dirk",
+   "work": "Roguery: easing a lock open with a rake pick; palming a key from a pocket",
+   "palette": [
+    [
+     "plum",
+     "#5b2a4a"
+    ],
+    [
+     "pewter",
+     "#8a8f94"
+    ],
+    [
+     "candle cream",
+     "#f1e3b8"
+    ]
+   ],
+   "pose": "Leaning back on both elbows against a high bench, one buckled shoe hooked on its rail, he lifts the pewter flask in his left hand in a lazy toast and spins a lockpick across the knuckles of his right; hanger and dirk hilts at his hip; a slow, tipsy, knowing smile.",
+   "shape": "lean",
+   "setting": "At noon, in the cold, in the joinery: curled pale shavings, half-finished chairs hanging from the ceiling, planes in a rack, a glue pot. A high railed bench.",
+   "faces": [
+    "relaxed, heavy-lidded, a faint wry smile, eyes on the viewer",
+    "a warm roguish grin, moustache lifted, eyes twinkling at the viewer",
+    "suddenly sober, mouth hard, cold grey eyes fixed on the viewer",
+    "spluttering mid-sip, eyes wide, cheeks redder than ever, looking at the viewer"
+   ],
+   "settingLong": "At noon, in the cold, in the joinery: a bench room knee-deep in curled pale shavings, half-finished chairs hanging from the ceiling, planes in a rack, clamps, a giant glue pot on a stove. A locked tool chest sits open on the bench behind him. Pale winter noon light falls through a high window and the stove's red glow warms his pewter buttons and flushed face."
+  },
+  {
+   "id": "westerner-man--dual-wield-3",
+   "name": "European Field-Ledger Axeman",
+   "twist": "a field-hospital clerk who writes down every wounded man's name in the exact order the regulations demand, and who cuts down raiders under the awning by the same book, with no more feeling than a tally mark",
+   "personality": "obedient, correct and emotionless; does what works and buries every want of his own",
+   "archetypes": [
+    "by-the-book",
+    "ruthless pragmatist"
+   ],
+   "changed": "",
+   "face": "a European face, fair pale skin, pale ice-blue eyes, a straight narrow nose, a braided ash-blond beard, shaved temples with one long braid on top",
+   "bodyText": "hunk build: broad shoulders, defined pecs and abs, long muscled arms, fair skin bare from the waist up",
+   "heightCm": 186,
+   "clothes": "bare-chested; a grey wolf-fur mantle pinned at the right shoulder and falling down the back; bronze arm rings; a wide studded belt; fitted dark slate wool trousers cross-gartered to the knee with flax bands; fur-topped boots",
+   "clothingSubtype": "revealing Nordic, bare chest and fur mantle",
+   "kit": "a broad Viking sword and a bearded hand axe; a wax tablet and stylus on a cord at the belt",
+   "variant": "sword and hand axe",
+   "work": "Lore: copying names onto a wax tablet; sorting linen-wrapped scrolls of records",
+   "palette": [
+    [
+     "oxblood",
+     "#6b1d1d"
+    ],
+    [
+     "slate",
+     "#4a5560"
+    ],
+    [
+     "flax",
+     "#d8c38a"
+    ]
+   ],
+   "pose": "Stepping back on his rear foot, body twisted at the hips, he lashes a backhand cut with the sword in his left hand at chest height while the hand axe in his right hooks a spear shaft down and away; braid swinging, wax tablet flying on its cord, face utterly flat.",
+   "shape": "side swing",
+   "setting": "At midafternoon, under a clear sky, in the field hospital: a white canvas awning, a line of folded linen, timber cots. A long spear shaft.",
+   "faces": [
+    "impassive, mouth level, pale eyes on the viewer",
+    "a thin, precise smile that does not reach the eyes, looking at the viewer",
+    "brows down, a cold hard stare at the viewer",
+    "both brows shot up, mouth open in a stiff, startled 'oh', eyes on the viewer"
+   ],
+   "settingLong": "At midafternoon, under a clear sky, in the field hospital: a white field-hospital awning with a line of folded linen and sunlight filtered through canvas. Cots, an overturned stool, and a broken spear tip in the dust. The canvas turns the afternoon sun soft and white, glowing on his bare shoulders and catching the sword's edge."
+  },
+  {
+   "id": "westerner-man--dual-wield-4",
+   "name": "Roman Tusk-Plate Surgeon-Duellist",
+   "twist": "a smiling Roman surgeon who joins every fight he can find so there will be wounds to stitch afterward, treats both sides for a fee, and always knows who owes him",
+   "personality": "genial, patient and pleasant, always two moves ahead, and happiest in the thick of a fight",
+   "archetypes": [
+    "blood knight",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin, a strong Roman nose with a bump at the bridge, heavy dark brows, close-cropped black curls, a pleasant knowing smile",
+   "bodyText": "hunk build: broad shoulders, a lean muscled waist, thick bare forearms and biceps, fair skin on the arms",
+   "heightCm": 188,
+   "clothes": "orcish scrap armour: blackened iron plates riveted crudely over a quilted moss-green gambeson, one spiked pauldron on the left shoulder, boar-tusk studs along the breastplate, a rusty mail skirt over fitted dark leather trousers, heavy iron greaves; arms bare from the shoulder",
+   "clothingSubtype": "orcish scrap plate over a gambeson, bare arms",
+   "kit": "a serrated orcish war-saw and a long boar-tusk dirk; a rolled surgeon's kit strapped at the hip",
+   "variant": "war-saw and tusk dirk",
+   "work": "Doctor: sawing a splint to length; stitching a gash with a curved needle",
+   "palette": [
+    [
+     "blackened iron",
+     "#2b2b2e"
+    ],
+    [
+     "rust",
+     "#9c4a1f"
+    ],
+    [
+     "moss green",
+     "#5d6b2f"
+    ]
+   ],
+   "pose": "In a long low lunge, front knee deep, he drives the tusk dirk straight forward at full reach, its point punching through a ribbon-wrapped wooden shield, while the serrated war-saw waits drawn back at his hip, teeth out; a delighted, pleasant smile.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, under a heavy gloom, in the foxed ribbon borough: iron parcel hooks, narrow colored strips, mock escutcheon doors. A ribbon-wrapped wooden shield.",
+   "faces": [
+    "composed, a mild pleasant smile, eyes on the viewer",
+    "a broad relish-filled grin, eyes bright on the viewer",
+    "smile gone, dark brows down, a predatory glare at the viewer",
+    "blinking, mouth open, caught off guard with a sheepish laugh at the viewer"
+   ],
+   "settingLong": "In the morning, under a heavy gloom, in the foxed ribbon borough: a ribbon guild town; iron parcel hooks, narrow coloured strips, blank mock-escutcheon doors. Coloured ribbons hang from hooks over a cobbled lane. The dull grey morning light makes the bright strips glow and runs a cold sheen along his blackened plates."
+  },
+  {
+   "id": "westerner-man--dual-wield-5",
+   "name": "European Rib-Climber Courier",
+   "twist": "a reluctant company courier who grumbles through every night run over the salt flats and still hands his water to every stranger he passes, sure they would do the same",
+   "personality": "complaining, unwilling and soft-hearted; trusts the world far more than is wise, and never quits once he's started",
+   "archetypes": [
+    "reluctant hero",
+    "idealist"
+   ],
+   "changed": "",
+   "face": "a European face, fair sunburnt skin, freckles across a snub nose, a wide soft mouth, tousled copper hair under a knitted cap",
+   "bodyText": "bara build: a huge chest and shoulders, sculpted abs and thick arms showing through tight knit, fair freckled skin at the neck and wrists",
+   "heightCm": 184,
+   "clothes": "a close-knit saffron wool jersey hugging every slab of muscle, high-necked and long-sleeved; fitted charcoal wool hose; soft hide climbing shoes; fingerless hide gloves; a knitted charcoal cap",
+   "clothingSubtype": "body-hugging knitwear, climber-runner",
+   "kit": "two iron hand-hooks with leather-wrapped grips on wrist cords; a waterskin; a small teal-glass lantern at the hip",
+   "variant": "iron hand-hooks",
+   "work": "Athletics: running the salt course between ribs; hauling himself hook over hook up a rib",
+   "palette": [
+    [
+     "saffron",
+     "#d49a28"
+    ],
+    [
+     "charcoal",
+     "#333333"
+    ],
+    [
+     "lantern teal",
+     "#2f7f7a"
+    ]
+   ],
+   "pose": "Springing up off the ground, body stretched long, he swings the right hand-hook over the curved rim of a rib above him while the left hook trails low on its wrist cord; knees tucked, cap slipping, face screwed into a grumbling grimace.",
+   "shape": "leap",
+   "setting": "At night, in the cold, in the rib arches: gigantic bleached ribs, a cracked salt pan, a house-sized skull, tattered awnings. One curved rib overhead.",
+   "faces": [
+    "mildly put-upon, mouth turned down, eyes on the viewer",
+    "a sudden open, sunny grin, freckles bunched, eyes on the viewer",
+    "brows knotted, jaw set, a stubborn scowl at the viewer",
+    "flailing panic, eyes huge, mouth wide, cap askew, staring at the viewer"
+   ],
+   "settingLong": "At night, in the cold, in the rib arches: a corridor of gigantic bleached ribs curving over a cracked salt pan, a skull big as a house, tattered awnings tied between ribs. Hanging lamps mark a course from rib to rib. The lamplight and his teal lantern throw warm gold and cold green across the white bone and his jersey."
+  },
+  {
+   "id": "westerner-man--dual-wield-6",
+   "name": "Roman Fig-Court Billhook Mummer",
+   "twist": "a shy Roman gardener who wears a mummer's orc war-chief costume for every festival because it hides his face, and who throws himself between his lady and the raiders with two billhooks, still in it",
+   "personality": "timid, soft-spoken and self-effacing; solemn, dutiful and devoted unto death to the one he serves",
+   "archetypes": [
+    "shrinking violet",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin, gentle dark eyes under long lashes, a round dimpled chin, short dark curls, green festival paint smeared across his cheekbones",
+   "bodyText": "musclegut build: big muscles with a big round belly, thick arms and shoulders, fair skin bare across his chest and belly",
+   "heightCm": 177,
+   "clothes": "a mummer's orc war-chief costume: a red-ochre painted hide harness crossing a bare chest and belly, a shaggy green-dyed fur mantle on the shoulders, carved wooden tusks on a cord at his chest, ochre paint stripes on his arms; a short hide loincloth on a belt, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; fur-wrapped calves; hide sandals",
+   "clothingSubtype": "costume, mummer's orc war-chief",
+   "kit": "two hedging billhooks; a twine pouch on the belt",
+   "variant": "twin billhooks",
+   "work": "Nature: pruning a fig tree; laying a hedge with the billhook",
+   "palette": [
+    [
+     "festival green",
+     "#3f7a3a"
+    ],
+    [
+     "red ochre",
+     "#b5482d"
+    ],
+    [
+     "tarnished gold",
+     "#d8b04a"
+    ]
+   ],
+   "pose": "Shoulder down and belly forward, he shoves into a raider's round shield with both billhook blades hooked over its rim, wrenching it down, his weight driving off the back foot; fur mantle swinging; face turned up past the rim, frightened eyes and a set jaw.",
+   "shape": "brace or block",
+   "setting": "At dusk, in the rain, in the well court: a small sunken stone court, a deep well, yoke poles, dented pails, one fig tree. A raider's round shield.",
+   "faces": [
+    "shy and solemn, eyes lowered then lifted to the viewer",
+    "a bashful, dimpled smile, eyes on the viewer",
+    "frightened but furious, jaw clenched, glaring at the viewer",
+    "bright red under the paint, eyes huge, mouth open, looking at the viewer"
+   ],
+   "settingLong": "At dusk, in the rain, in the well court: a small sunken court in chipped orange and white tiles, a deep well under an iron cage lid, rows of yoke poles, dented pails, one fig tree growing through the floor. Rain runs off the fig leaves. The last orange glow off the wet tiles lights his painted skin from below."
+  }
+ ],
+ "tokens": 14534,
+ "secs": 145
+}

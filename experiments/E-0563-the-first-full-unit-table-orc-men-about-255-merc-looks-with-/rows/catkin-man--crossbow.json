@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 Jaguarundi smuggler-father lunging with a dagger in his left hand and a cocked pocket crossbow in his right, grinning too wide on a rainy salt quay [thrust or lunge]; 2 golden-cat giant sergeant kneeling to sight down one bolt beside a ruler-straight bolt row at a gear gate [kneel or crouch]; 3 leopard hostage-charmer spinning to whip his own silver ankle chain at knee height in a rose-marble bedchamber, a crossbow in his other hand [side swing]; 4 sand-cat zealot runner walking nose-first along black coaches in fog, scenting the door seams [walk or stride]; 5 tortoiseshell sellsword shouldering an empty cage wagon over in the snow while firing one-handed [brace or block]; 6 Scottish-fold braggart in a red brigandine, sitting on a hunt rail plucking a pheasant [sit]. All six shapes differ. Haul and lean, the table's most used, are avoided. With the scenery hidden there are six stories: a knife lunge, a quiet inspection, a chain trick, a scenting stalk, a wagon heave and a game-plucker."
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--crossbow-1",
+   "name": "Jaguarundi Salt-Wharf Smiler",
+   "twist": "a grinning salt smuggler who took in three orphaned dock urchins, runs contraband to buy their bread, and keeps smiling through every cracked rib so they never see him hurt",
+   "personality": "Bright, joking and endlessly upbeat on the surface; stern and immovable the moment one of his kids is threatened; never tells anyone how much it costs him.",
+   "archetypes": [
+    "daddy",
+    "stepford smiler"
+   ],
+   "changed": "",
+   "face": "a sleek, short jaguarundi muzzle with a flat, otter-like head, small rounded ears, amber eyes, a thin old scar across the bridge of the nose, and a wide, practised grin",
+   "bodyText": "hunk furry build, sleek short charcoal-grey fur, a pale ash-grey chest and belly, broad shoulders and a defined, rain-wet torso, long whip-thin tail",
+   "heightCm": 177,
+   "clothes": "a short sleeveless oiled-hide vest worn hanging open to the waist over a bare chest and belly, a wide rust-orange sash knotted at the hip, dark wool breeches rolled to the calf, bare feet with cloth toe-wraps, a cord of salt-crusted lockpicks round one wrist",
+   "clothingSubtype": "revealing dockside smuggler",
+   "kit": "a small steel-bowed ballestrino pocket crossbow, a rondel dagger, a bandolier of short bolts across the hip, a rolled lockpick wrap",
+   "variant": "steel ballestrino",
+   "work": "Roguery: easing a padlock open with two picks; lifting a purse off a belt in one smooth pass",
+   "palette": [
+    [
+     "rain slate",
+     "#4b5866"
+    ],
+    [
+     "rust orange",
+     "#c4622d"
+    ],
+    [
+     "salt white",
+     "#ebe6d8"
+    ]
+   ],
+   "pose": "Lunging deep onto his bent front foot, he drives the rondel dagger forward at full stretch in his left hand while his right hand holds the loaded ballestrino cocked back at his hip. His tail lashes out straight for balance, his ears are pinned flat, and his face wears a bright, too-wide grin.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in rain, in the salt wharf: white salt pyramids, a long grey quay, salt-crusted ropes and posts, flat black barges. A toppled weighing tripod.",
+   "faces": [
+    "calm and watchful, a faint polite smile, amber eyes on the viewer, rain beading on his short fur",
+    "a huge sunny grin showing every fang, ears perked up, chin lifted cockily",
+    "the grin gone flat and hard, ears pinned back, eyes narrowed in a cold glare at the viewer",
+    "eyes wide and whiskers splayed, mouth caught mid-laugh, ears askew as if caught crying"
+   ],
+   "settingLong": "At dusk, in rain, in the salt wharf: tall white salt pyramids on a long grey quay, glittering crusts on ropes and posts, wide scoops, weighing tripods, flat black barges. A weighing tripod lies toppled beside him and a salt scoop has fallen on the wet stones; the last orange dusk glow catches the salt pyramids through the rain and throws a cold white sheen across his wet grey fur."
+  },
+  {
+   "id": "catkin-man--crossbow-2",
+   "name": "Golden-Cat Bolt-Line Sergeant",
+   "twist": "a slow-talking giant file-sergeant who cannot read a map and solves most problems by lifting them, but makes his whole file lay every bolt out in a ruler-straight line before anyone may eat",
+   "personality": "Simple, gentle and obedient to his captain; utterly stubborn about straight bolts, clean strings and tidy rows; praises a perfect line like a work of art.",
+   "archetypes": [
+    "dumb muscle",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "a broad, heavy-jawed Asian golden cat muzzle with white-and-grey cheek stripes, round honest green eyes and thick brows furrowed in concentration",
+   "bodyText": "bara furry build, short russet-gold fur, a cream-white chest over a huge sculpted chest and sharply cut abs, massive arms and thick thighs, a short, ringed tail tip",
+   "heightCm": 183,
+   "clothes": "a short brown hide loincloth over close linen drawers, a single brass-studded shoulder strap crossing his bare chest, hide forearm wraps, plain strapped sandals; his inky-black hair is cropped short and tied in a stubby warrior's knot",
+   "clothingSubtype": "skimpy strap-and-loincloth infantry",
+   "kit": "a tin-sheathed wall arbalest, a quiver of perfectly matched bolts, a knotted measuring cord",
+   "variant": "tin-sheathed wall arbalest",
+   "work": "Leadership: walking a line of recruits and straightening each one's stance with a heavy hand; pointing each crossbow file to its post",
+   "palette": [
+    [
+     "old brass",
+     "#b8892f"
+    ],
+    [
+     "dust khaki",
+     "#a69a7a"
+    ],
+    [
+     "soot black",
+     "#2a2826"
+    ]
+   ],
+   "pose": "Kneeling on his right knee, he holds one bolt level to his right eye in his right fingers and squints down its shaft, brow heavily furrowed. His left palm rests flat beside a row of bolts laid out in a perfectly straight line, the arbalest resting across his left thigh.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in drifting dust, in the sealed gate: a great mountain door, scorched stone, broken brass guardians. A flat stone slab at his knee holds the bolt row.",
+   "faces": [
+    "placid and earnest, mouth slightly open, round green eyes on the viewer",
+    "a big simple proud grin, chest puffed, ears high",
+    "brows crushed together in a scowl, lip curled over a fang, glaring at the viewer",
+    "eyes huge and baffled, mouth hanging open, one ear flopped sideways"
+   ],
+   "settingLong": "In the morning, in drifting dust, in the sealed gate: a great mountain door kept by metal guardians; brass gears, steam pipes, scorch marks, broken automatons. The bolt row lies on a flat slab at his knee; dust-hazed morning sun slants off the brass gears and lays a dull bronze glow along his golden fur and bare shoulders."
+  },
+  {
+   "id": "catkin-man--crossbow-3",
+   "name": "Leopard Hostage-Bait Charmer",
+   "twist": "a flirting schemer who lets rich enemies take him hostage on purpose, charms his jailers for weeks while tending their window roses, then opens the house to the company from the inside",
+   "personality": "Warm, teasing and endlessly patient; winks at everyone just to watch them blush; always two moves ahead and never says which two.",
+   "archetypes": [
+    "shameless flirt",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a fine-boned leopard muzzle with dense black rosettes along the cheeks, heavy-lidded gold eyes, a pink nose, and a sly one-sided smile",
+   "bodyText": "hunk furry build, sleek golden fur scattered with black rosettes, a cream chest, long lean limbs and a tapering waist, a long spotted tail curling at the tip",
+   "heightCm": 188,
+   "clothes": "a sleeveless doublet of wine-red silk cut skintight and laced up both sides, black knit hose tight as skin to the ankle, barefoot, a slim silver chain locked round his right ankle; his long platinum-blonde hair is tied loose at the nape with a black ribbon",
+   "clothingSubtype": "skintight courtly silk with a hostage's chain",
+   "kit": "a slim rosewood garden crossbow carved with briars, a small quiver of thorn-tipped bolts, a grafting knife",
+   "variant": "rosewood garden crossbow",
+   "work": "Nature: splitting a rose stem and binding a graft; coaxing a wary hawk down onto his wrist with a strip of meat",
+   "palette": [
+    [
+     "wine silk",
+     "#6e1630"
+    ],
+    [
+     "night black",
+     "#151216"
+    ],
+    [
+     "rose gold",
+     "#d9a089"
+    ]
+   ],
+   "pose": "Spinning on his chained foot, he whips the free length of the silver chain from his ankle round in a level arc at knee height with his right hand, while his left holds the loaded rosewood crossbow out level. His tail curls, his hair swings, and he gives a slow, sly wink.",
+   "shape": "side swing",
+   "setting": "At night, in clear weather, in the hostage suite: rose marble walls, a swan-shaped bed, gilded window bars, sugared fruits on gold plates. A long silver ankle chain.",
+   "faces": [
+    "half-lidded and amused, a faint knowing smile, gold eyes on the viewer",
+    "a wide teasing grin with a wink, chin tipped down, ears forward",
+    "smile dropped, eyes narrowed to cold slits, ears pressed flat, staring at the viewer",
+    "caught off guard: eyes round, cheeks flushed under the fur, mouth open mid-stammer, hair ribbon slipping"
+   ],
+   "settingLong": "At night, on a clear night by lamplight, in the hostage suite: a beautiful rose marble bedchamber with a swan-shaped bed, sugared fruits on gold plates, fine gilded bars across every window, a long ankle chain of silver, a spyhole in a painted eye. A gold plate lies knocked over and scattering sugared fruits; warm oil-lamp glow off the rose marble flushes pink across his spotted fur and glints along the chain."
+  },
+  {
+   "id": "catkin-man--crossbow-4",
+   "name": "Sand-Cat Apostate-Scent Courser",
+   "twist": "a small, sun-pale crusading courser who has chased one apostate on foot across three kingdoms, sleeps standing, and burns down any inn that sheltered his quarry",
+   "personality": "Quiet, polite and utterly certain; sees only his one hunt; treats any cruelty that serves it as plain duty.",
+   "archetypes": [
+    "knight templar",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a wide, flat sand-cat head with low-set broad ears, faint grey bars on the cheeks, pale green eyes with pupils narrowed to slits, and a fixed, unblinking stare",
+   "bodyText": "lean furry build, short pale sand-coloured fur, a white chest, wiry runner's legs and narrow hips, a short black-ringed tail, large thick-furred paws",
+   "heightCm": 171,
+   "clothes": "a close-fitting dove-grey wool running doublet buttoned to the throat, long fitted bone-white hose, soft knee-high running boots laced tight, fingerless gloves, a short pale cape pinned at one shoulder",
+   "clothingSubtype": "body-hugging courser's wool",
+   "kit": "a slim steel-limbed coursing crossbow on a hip sling, a narrow case of bolts, a small waterskin",
+   "variant": "steel coursing crossbow",
+   "work": "Athletics: running a courier route at a long, even lope; vaulting a fence rail without breaking stride",
+   "palette": [
+    [
+     "bone white",
+     "#e8e4da"
+    ],
+    [
+     "dove grey",
+     "#8f939a"
+    ],
+    [
+     "steel blue",
+     "#3c5a7a"
+    ]
+   ],
+   "pose": "Mid-stride, he walks slowly with his nose a hand's breadth from a lacquered coach door, nostrils flared, his left gloved fingertips trailing along the lacquer and his right hand resting on the crossbow's grip at his hip. His ears are swivelled forward and his pupils are thin slits.",
+   "shape": "walk or stride",
+   "setting": "At noon, in thin fog, in the carriage court: pale fan-shaped cobbles, a blue-glazed porch roof, painted crests, a stone mounting block. A black lacquered coach beside him.",
+   "faces": [
+    "expressionless and still, slit pupils fixed on the viewer",
+    "a thin, satisfied smile, ears up, eyes bright as if he has caught the scent",
+    "lips drawn back from small fangs, ears flat, eyes cold and burning at the viewer",
+    "ears shooting up, eyes round, whiskers bristled, a sneeze caught halfway"
+   ],
+   "settingLong": "At noon, in thin fog, in the carriage court: a curved court paved in pale fan-shaped cobbles, a blue-glazed porch roof, three black lacquered coaches, a row of painted crests, a stone mounting block. Flat white noon glare through the thin fog washes the cobbles, and the black lacquer mirrors a pale strip of his sandy fur."
+  },
+  {
+   "id": "catkin-man--crossbow-5",
+   "name": "Tortoiseshell Cage-Breaker",
+   "twist": "a hired sellsword who swears the job is only the job, then loses his temper at every slave pen and tips the cage wagons over himself, pay or no pay",
+   "personality": "Gruff and matter-of-fact about killing for coin; hot-tempered, loud and fearless when he sees chains; drives the company's mule string with surprising tenderness.",
+   "archetypes": [
+    "mercenary professional",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a blunt, broad tortoiseshell tomcat muzzle patched black and ginger down the middle, a torn left ear, copper eyes, and a heavy jaw",
+   "bodyText": "bara furry build, thick tortoiseshell fur in black and ginger patches, a cream chest, a huge sculpted chest and cut abs, tree-trunk arms, a short thick tail",
+   "heightCm": 194,
+   "clothes": "a long-sleeved undyed wool tunic belted at the waist, quilted grey wool trousers tucked into fur-lined boots, a plain slate-grey hooded cloak thrown back, wool mittens hanging from cords at his cuffs",
+   "clothingSubtype": "plain winter wool",
+   "kit": "a skein-torsion crossbow with twisted sinew skeins in an oak frame, a coiled mule whip at the belt, a canvas bolt bag",
+   "variant": "skein-torsion crossbow",
+   "work": "Animal Handling: leading a string of pack mules with one hand on the lead's halter; checking a mule's hoof held across his knee",
+   "palette": [
+    [
+     "undyed oat",
+     "#c9b896"
+    ],
+    [
+     "slate grey",
+     "#5d6166"
+    ],
+    [
+     "mule brown",
+     "#6b4a32"
+    ]
+   ],
+   "pose": "His left shoulder is rammed into the side of an empty cage wagon and both boots are dug deep, and the wagon tips up off two wheels as he fires the skein crossbow one-handed past its corner with his right. His mouth is wide in a snarl and his ears are flat.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in falling snow, in the frozen quarry: snowbound cut stone, iron collars on a peg rack, a chained line of empty manacles. One empty cage wagon.",
+   "faces": [
+    "flat and businesslike, copper eyes on the viewer, snow on his torn ear",
+    "a big fierce laughing grin, fangs bared, chin up",
+    "a roaring snarl, ears pinned, eyes blazing at the viewer",
+    "eyes popping wide, ears straight up, a snowflake on his nose, mouth agape"
+   ],
+   "settingLong": "In the afternoon, in falling snow, in the frozen quarry: a snowbound stone quarry; cage wagons, iron collars on a peg rack, a chained line of empty manacles, a bare trestle table with a blank board. Snow piles against the tipping wagon's wheels; grey afternoon snowlight falls soft and cool on him, with a warm rim from a brazier beside the table."
+  },
+  {
+   "id": "catkin-man--crossbow-6",
+   "name": "Scottish-Fold Hare-Snare Braggart",
+   "twist": "a royal huntsman who tells the whole camp he wrestled a dire stag barehanded, vanishes the instant a horn blows, and goes red and stammering whenever the cook thanks him for the hares he really does snare every dawn",
+   "personality": "Loud, theatrical and full of tall tales; kind underneath; tongue-tied and flustered the moment anyone shows him real feeling.",
+   "archetypes": [
+    "braggart",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a round Scottish fold face with small ears folded flat forward, chubby cheeks of silver tabby fur, big copper eyes, and a pink nose",
+   "bodyText": "bear furry build, thick silver tabby fur with dark swirls, a pale cream chest, heavy shoulders, thick arms and a big round belly, a fluffy ringed tail; his chestnut-brown hair is a shaggy mop over the folded ears",
+   "heightCm": 186,
+   "clothes": "a riveted brigandine of red quilted velvet with brass rivet heads over a short mail shirt, steel vambraces, steel greaves over thick wool hose, fur-trimmed boots, gauntlets hanging from his belt",
+   "clothingSubtype": "armoured royal-hunt brigandine",
+   "kit": "a bone-inlaid stag arbalest with a cheek rest, coils of brass-wire hare snares, a skinning knife, a brace of pheasants",
+   "variant": "bone-inlaid stag arbalest",
+   "work": "Survival: pegging a brass-wire snare across a hare run; plucking and dressing game for the pot",
+   "palette": [
+    [
+     "hunt red",
+     "#a3242b"
+    ],
+    [
+     "polished brass",
+     "#c99a3c"
+    ],
+    [
+     "forest green",
+     "#2f4a33"
+    ]
+   ],
+   "pose": "He sits on a clean oak rail with his boots hooked under the lower bar. A pheasant lies across his round belly, and he holds it by the neck in his left hand while his right plucks a burst of feathers loose. The arbalest leans against the rail beside him, and his cheeks puff in a proud grin.",
+   "shape": "sit",
+   "setting": "At dawn, in falling snow, in the royal hawthorn hunt: a hunting road, brass antler badges, quilted red pads, clean oak rails. Two snared hares hang beside him.",
+   "faces": [
+    "pleasant and a little puffed-up, copper eyes on the viewer, snow in his hair",
+    "a huge boastful grin, chest out, one brow raised as if mid-tall-tale",
+    "cheeks puffed and brows knotted in an indignant glare at the viewer",
+    "beet-red under the fur, eyes darting wide, mouth wobbling in a stammer, ears pressed even flatter"
+   ],
+   "settingLong": "At dawn, in falling snow, in the royal hawthorn hunt: a showpiece hunting road toward a secluded stag yard; brass antler badges, quilted red pads, clean oak rails. Two snared hares hang from the rail beside him and loose feathers drift into the snow; pink dawn light through the soft snow catches the brass badges and warms his silver fur and red velvet."
+  }
+ ],
+ "tokens": 16386,
+ "secs": 169
+}

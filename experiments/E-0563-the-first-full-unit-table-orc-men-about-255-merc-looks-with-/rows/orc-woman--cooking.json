@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1) gyaru ladle-cook perched on a loot crate in the fogged toll pass, tasting and waving: **sit** (new to the table). 2) shy, cold egg-cook crouched on a steaming terrace rim, lowering a rope basket of eggs into a pool: **kneel or crouch** (1 so far). 3) tipsy fermenting cook in the skull taproom, raising a candle-lit jar of pickled peppers overhead while holding a horn cup: **overhead** as a quiet raise, not a swing (1 so far). 4) deadpan dumpling cook at a snowy relay, a tall stack of steamers on her hip and one lid lifted: **haul carry or drag** (1 so far). 5) paranoid crusader roast-cook in an ash-blown dune camp, lunging with an iron roasting spit: **thrust or lunge** (0 so far)."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--cooking-1",
+   "name": "Gilt-Scale Toll-Pass Ladle Cook",
+   "twist": "a flashy toll-road cook who polishes her scale armour brighter than any blade, feeds bandits and travellers from the same pot, and calls every one of them 'darling'",
+   "personality": "loud, sunny and openly affectionate, sure that a good stew and a big smile can turn any ambush into a supper party",
+   "archetypes": [
+    "gyaru",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a bright olive-green orc face with short polished lower tusks, long lashes painted gold at the tips, a wide glossy mouth, high arched brows and several gold rings up each pointed ear; long bleached-blonde hair in a high tousled ponytail",
+   "bodyText": "slender build, long-limbed and narrow-waisted, olive-green skin, toned long arms and long legs, light shoulders",
+   "heightCm": 183,
+   "clothes": "a fitted gilt-studded scale brigandine bodice in rose-dyed hide that covers the bust and stops at the navel, a short pleatless scale-lappet skirt over snug wool shorts, rose-enamelled knee greaves over bare thighs, and one polished gilt pauldron on the left shoulder; armpits, midriff and thighs bare",
+   "clothingSubtype": "flashy scale brigandine, light armour",
+   "kit": "a long-handled iron ladle with a gilt-wrapped grip; a small dented stew pot hanging from her belt hook",
+   "variant": "long iron ladle",
+   "work": "road cook: stirring a big pot with long sweeping loops of the ladle, then sipping from the ladle's lip to taste",
+   "palette": [
+    [
+     "Rose Pink",
+     "#e8559a"
+    ],
+    [
+     "Gilt Gold",
+     "#d9a62e"
+    ],
+    [
+     "Snow White",
+     "#f2f0ec"
+    ]
+   ],
+   "pose": "Sitting sideways on a crate, one long leg crossed over the other knee, leaning back on her left hand flat on the lid. Her right hand holds the ladle up to her lips mid-taste, eyes on the viewer, and she gives a delighted wink with a grin and her greaves gleaming.",
+   "shape": "sit",
+   "setting": "At morning, fog, in The toll pass: mountain road, lean-tos, loot piles, weathered posters, a cookfire. A sturdy loot crate.",
+   "faces": [
+    "calm, a half-smile, lashes low, eyes on the viewer",
+    "a huge bright grin flashing tusks, eyes sparkling at the viewer",
+    "brows slammed down, tusks bared, a furious glare at the viewer",
+    "eyes wide, mouth a round O, ponytail flipping, cheeks red at the viewer"
+   ],
+   "settingLong": "In the morning, in fog, in The toll pass: a toll on the mountain road; lean-tos, loot piles, blank weathered posters nailed to a post, a cookfire. A big black stew pot hangs steaming over the fire beside her loot crate, and sacks and rolled carpets are heaped behind her. The pale fog diffuses the light softly, and the orange cookfire glints warm on her gilt scales and on one cheek."
+  },
+  {
+   "id": "orc-woman--cooking-2",
+   "name": "Steam-Terrace Egg Cook",
+   "twist": "a timid spring-cook who hides in steam all day boiling eggs in the hot pools, and calmly sells the company's rations to whoever pays most when no one is looking",
+   "personality": "soft-voiced and easily startled, yet cold as stone about prices, waste and who gets fed first",
+   "archetypes": [
+    "shrinking violet",
+    "ruthless pragmatist"
+   ],
+   "changed": "",
+   "face": "a pale sage-green orc face with small neat tusks, downcast heavy-lidded dark eyes, a long straight nose and a faint scar across her chin; damp black hair cut in a heavy fringe that half hides her eyes",
+   "bodyText": "athletic build, lean defined muscle, sage-green skin glossy with steam, toned abs, strong thighs and calves, broad swimmer's shoulders",
+   "heightCm": 181,
+   "clothes": "a tight rust-dyed linen breast wrap bound flat and knotted at the sternum, a short wrapped linen hip cloth tied high on one hip over a fitted loincloth, a coarse grey bath towel slung around her neck, and bare feet; shoulders, midriff and long legs bare and steaming",
+   "clothingSubtype": "bath-house wraps, skimpy",
+   "kit": "a woven rope basket of brown eggs on a long cord; a wooden slotted spoon tucked into her hip knot",
+   "variant": "rope egg basket",
+   "work": "spring cook: lowering basket after basket of eggs into the boiling pools, then lifting them out and rolling them in salt",
+   "palette": [
+    [
+     "Slate Grey",
+     "#5f6a73"
+    ],
+    [
+     "Rust Orange",
+     "#c0602a"
+    ],
+    [
+     "Bone",
+     "#e3dbc8"
+    ]
+   ],
+   "pose": "Crouched low on the balls of her bare feet, knees wide, her left forearm on one knee. Her right hand lowers the egg basket on its cord into the water; she peeks up at the viewer through her fringe with a wary, unblinking stare, half hidden behind her shoulder.",
+   "shape": "kneel or crouch",
+   "setting": "At afternoon, cold, in The terraced hot springs: white mineral terraces, turquoise pools, thick steam, orange-stained rims, snow monkeys bathing.",
+   "faces": [
+    "quiet and wary, the fringe over one eye, eyes on the viewer",
+    "a small sly confident grin, tusks just showing, eyes on the viewer",
+    "a cold narrow glare, mouth set flat, eyes hard on the viewer",
+    "eyes huge, the towel clutched up to her chin, ears flushed dark, gaping at the viewer"
+   ],
+   "settingLong": "In the afternoon, in the cold, in The terraced hot springs: white mineral terraces spilling bright turquoise pools down a hillside, thick steam, orange-stained rims, snow monkeys bathing, folded towels on a flat rock. A row of basket cords is staked into the rim beside her, and a salt bowl sits by her feet. The bright pale-turquoise light bounces up from the pools onto her wet skin, softened through the steam."
+  },
+  {
+   "id": "orc-woman--cooking-3",
+   "name": "Skull-Bar Pickle Alchemist",
+   "twist": "a tipsy taproom cook who ferments peppers into sauces hot enough to strip paint, tastes every batch with a drink in her other hand, and once smoked out the whole cellar chasing a perfect heat",
+   "personality": "flirty, giggly-drunk and charming until a new recipe grips her, then intense and obsessive; sober in an instant if a friend is hurt",
+   "archetypes": [
+    "yottadere",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a deep moss-green orc face with flushed cheekbones, thick tusks with one capped in copper, heavy-lidded amber eyes, a wide crooked smirk and a small nose ring; messy plum-black curls pinned up with a wooden skewer",
+   "bodyText": "slender build, tall and narrow-hipped, moss-green skin, wiry forearms flecked with old small burns, long neck",
+   "heightCm": 176,
+   "clothes": "a long high-collared plum wool kitchen dress buttoned to the throat and falling to her ankles, sleeves rolled to the elbow, a long oatmeal linen apron tied twice round the waist and stained with red spatters, and soft calf boots",
+   "clothingSubtype": "taproom kitchen dress, plain",
+   "kit": "a large glass jar of red pickled peppers sealed with wax; a horn cup; a short tasting spoon tied at her apron string",
+   "variant": "ferment jar",
+   "work": "sauce cook: pounding peppers in a stone mortar, then packing the paste into jars and sealing them with wax",
+   "palette": [
+    [
+     "Plum",
+     "#5a2d4e"
+    ],
+    [
+     "Oatmeal",
+     "#cdbf9e"
+    ],
+    [
+     "Pepper Red",
+     "#b3261e"
+    ]
+   ],
+   "pose": "Standing on her toes, she raises the glowing pepper jar high over her head in her right hand. Her left hand toasts it with a sloshing horn cup; her hips tilt and she gives a dreamy, flushed, lopsided grin, slightly unsteady, eyes on the viewer.",
+   "shape": "overhead",
+   "setting": "At dawn, storm, in The skull taproom: stacked yellow skulls, candles in jaws, a giant thighbone bar, horn cups on hooks, dark violet curtains.",
+   "faces": [
+    "drowsy-eyed and smiling, cheeks flushed, eyes on the viewer",
+    "a wide tipsy grin, copper tusk gleaming, eyes bright on the viewer",
+    "suddenly sober, jaw clenched, a fierce cold glare at the viewer",
+    "eyes wide, hiccup-face, curls flopping loose, cheeks flaming at the viewer"
+   ],
+   "settingLong": "At dawn, in a storm, in The skull taproom: a cramped drinking den walled with stacked yellow skulls, a candle in every jaw, a bar made from one giant thighbone, horn cups on hooks, dark violet curtains. Rows of sealed red pepper jars line the bar and a stone mortar sits by them. The flickering candle light from the skulls glows red through the raised jar onto her face."
+  },
+  {
+   "id": "orc-woman--cooking-4",
+   "name": "Lacquer-Station Dumpling Cook",
+   "twist": "a relay-station dumpling cook who greets every inspector with a bored one-liner and a free dumpling, and has smuggled more silk out in her steamers than any courier ever carried",
+   "personality": "flat-voiced, dry and unbothered, quietly delighted by every prank and every fooled official",
+   "archetypes": [
+    "deadpan snarker",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "a cool jade-green orc face with long sharp tusks, half-lidded black eyes with sharp winged liner, a small beauty mark under one eye and full dark-painted lips in a lazy smirk; glossy black hair in a low braided bun stuck with two lacquered chopsticks",
+   "bodyText": "curvy build, full bust and wide hips, soft round arms, a small waist, jade-green skin dusted with flour",
+   "heightCm": 174,
+   "clothes": "a short black lacquer-silk jacket worn open off both shoulders over a stiff mulberry brocade bustier, a long jade wrap skirt slit to the hip on both sides over fitted black shorts, a floured black waist apron and padded cloth shoes; shoulders, cleavage and thighs bare",
+   "clothingSubtype": "eastern brocade with an off-shoulder jacket, revealing",
+   "kit": "a tall stack of five round bamboo steamer baskets; a lacquered steamer lid",
+   "variant": "bamboo steamer stack",
+   "work": "dumpling cook: pleating dumplings fast with floury fingers, then hauling the steaming stacks out to the couriers",
+   "palette": [
+    [
+     "Lacquer Black",
+     "#1c1a1d"
+    ],
+    [
+     "Mulberry",
+     "#7a2948"
+    ],
+    [
+     "Jade",
+     "#3f9e7c"
+    ]
+   ],
+   "pose": "Mid-carry, she braces the tall steamer stack on her right hip with her right arm wrapped around it. Her left hand lifts the top lid, letting steam pour out, and she gives a flat-eyed deadpan smirk over the lid to the viewer.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, snowfall, in The mulberry relay: silk plantations, indigo tassels, reeded courier baskets, black lacquer screens. A wok steaming on a charcoal brazier.",
+   "faces": [
+    "half-lidded and unimpressed, a faint smirk, eyes on the viewer",
+    "a sly wide grin, one brow up, tusks gleaming at the viewer",
+    "a flat cold scowl, eyes narrowed to slits at the viewer",
+    "eyes popped wide, a chopstick slipping from her bun, mouth agape at the viewer"
+   ],
+   "settingLong": "At dusk, in snowfall, in The mulberry relay: a mulberry road station hemmed by silk plantations; indigo inspection tassels, reeded courier baskets, black lacquer screens. A charcoal brazier glows under a big wok of boiling water beside her. Snow flakes melt in the dumpling steam, and the warm brazier glow lights her from below against the blue dusk."
+  },
+  {
+   "id": "orc-woman--cooking-5",
+   "name": "Ash-Camp Spit-Spear Taster",
+   "twist": "a sworn camp roast-cook who swears that no tainted meat will ever reach her company, tastes every bite twice for poison, and charges any stranger near the fire with a red-hot roasting spit",
+   "personality": "fierce, zealous and suspicious of everyone, sure each kindness hides a knife, utterly loyal to the people she feeds",
+   "archetypes": [
+    "crusader",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a deep grey-green orc face with heavy jutting tusks, a broad flat nose, a thick scarred brow, wary sharp ochre eyes ringed in charcoal, and short shaved sides under a long braided crest of copper hair",
+   "bodyText": "curvy build, heavy bust and broad hips, thick strong thighs, powerful rounded arms, grey-green skin streaked with ash",
+   "heightCm": 178,
+   "clothes": "a skintight oiled-buckskin suit laced up both sides from ankle to collar, cut sleeveless and dyed ochre, a stiff charcoal hide bodice laced over the bust, a wide charcoal belt hung with tasting spoons and spice pouches, and wrapped sky-blue cloth bands round both forearms",
+   "clothingSubtype": "laced buckskin bodysuit, skintight",
+   "kit": "a long iron roasting spit sharpened to a point, its tip still glowing; a carved bone tasting spoon on a cord at her neck",
+   "variant": "iron roasting spit",
+   "work": "roast cook: turning whole goats over the coals on her spit, then carving and tasting each slice before serving",
+   "palette": [
+    [
+     "Ochre",
+     "#c8902d"
+    ],
+    [
+     "Charcoal",
+     "#33302e"
+    ],
+    [
+     "Sky Blue",
+     "#6aa6d6"
+    ]
+   ],
+   "pose": "Lunging hard forward on her bent right leg, the left leg stretched long behind her. Both hands drive the roasting spit straight ahead, the glowing tip thrust out at the viewer's side of the picture. Her tusks are bared in a snarl, eyes blazing with suspicion.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, ashfall, in The nomad tents: striped tents, hide huts, bone fetishes, war drums, painted poles. A fire pit of red coals.",
+   "faces": [
+    "steady and watchful, jaw set, eyes on the viewer",
+    "a fierce proud grin, tusks bared, eyes bright on the viewer",
+    "a snarling glare, brow scar bunched, teeth gritted at the viewer",
+    "eyes wide, crest braid flying, mouth gaping in startled outrage at the viewer"
+   ],
+   "settingLong": "At noon, in ashfall, in The nomad tents: a dune camp of striped tents; hide huts, bone fetishes, war drums, painted poles. A fire pit of red coals smoulders behind her, its iron spit-forks standing empty, and a half-carved roast lies on a hide mat. The flat grey ash-veiled noon light catches the glowing spit tip, which throws an orange glint across her face and arms."
+  }
+ ],
+ "tokens": 7453,
+ "secs": 77
+}

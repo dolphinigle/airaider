@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 bear herb-nerd lugging a rare potted pine he just overpaid for into the lantern inn, twin kama at his belt (haul carry or drag). 2 cold ice-climber hooking a level sweep with twin war picks past the frozen mammoth (side swing). 3 regal barbarian bara vaulting a clerk's desk with twin bearded hatchets spread wide (leap). 4 big kindly desert bear glancing back while passing a waterskin rearward, twin scimitars crossed on his back (turn). 5 armoured bara daddy sprawled on furs in falling snow, winking, obsidian clubs resting (recline or lie). 6 shy, jumpy skirmisher catching a blade in the fork of sabre and parrying dagger (brace or block). No shape repeats; sit, kneel, power stance, walk and lean, the table's heaviest, are all avoided. With the scenery hidden the six still differ: a shopper, a climber, a vaulter, a host, a flirt and a nervous parry."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--dual-wield-1",
+   "name": "Bonsai-Broke Sickle Gardener",
+   "twist": "a huge herb-mad orc who blows every payday on rare dwarf trees and will lecture anyone within reach on root-pruning, while his twin sickles mostly cut parsley",
+   "personality": "Sunny, chatty and hopeless with money; he lights up explaining moss and forgets the coin he owes before he finishes the sentence.",
+   "archetypes": [
+    "spendthrift",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a broad moss-green orc face, heavy brow, short chipped lower tusks, small warm amber eyes crinkled at the corners, a thick black beard braided with a twist of twine",
+   "bodyText": "bear build: huge, thick-limbed and heavy, a big round belly and broad soft-muscled chest, moss-green skin, thick forearms dusted with soil",
+   "heightCm": 197,
+   "clothes": "a long-sleeved quilted indigo work coat belted with a rope at the belly, sleeves tied back with a cord, loose grey hemp trousers wrapped at the shins, straw sandals; plain and covered, only his forearms and neck showing",
+   "clothingSubtype": "plain gardener's quilted work coat",
+   "kit": "twin kama sickles hung crossed at the rope belt, a glazed persimmon-orange pot holding a gnarled dwarf pine, a cloth pouch of seed packets",
+   "variant": "twin kama sickles",
+   "work": "Nature: the inn's gardener and herb-keeper; beats: pruning a dwarf pine's needles with one sickle tip, hauling pots of soil and trees in from the rain",
+   "palette": [
+    [
+     "Indigo",
+     "#2f3e6b"
+    ],
+    [
+     "Persimmon",
+     "#e2702e"
+    ],
+    [
+     "Rice paper",
+     "#efe6cf"
+    ]
+   ],
+   "pose": "Mid-step, leaning back against the weight, he hugs the big glazed pot to his belly with both arms, the dwarf pine's crown brushing his beard; his knees are bent, sandals planted, the twin sickles swinging at his hip, and he grins down at the tree like a proud new owner.",
+   "shape": "haul carry or drag",
+   "setting": "At night, in a storm, in the paper lantern inn: sliding white paper walls, straw mats, a low black lacquer table, a sunken hearth, a crane scroll.",
+   "faces": [
+    "calm, beard braid resting on the quilted collar, eyes on the viewer",
+    "a huge gap-tusked grin, cheeks bunched, eyes bright",
+    "brow crushed down, tusks bared, glaring",
+    "eyes wide, mouth open, a pine needle stuck in his beard, scandalised"
+   ],
+   "settingLong": "At night, by lamp and fire, in a storm, in the paper lantern inn: a quiet inn of sliding white paper walls glowing from within, straw mats, a low black lacquer table, a sunken hearth, a crane scroll, and the garden beyond flattened by wind and rain. A wet trail of soil crosses the mats. The warm lantern glow behind the paper walls rims his coat gold, the hearth fire lighting the pot's glaze."
+  },
+  {
+   "id": "orc-man--dual-wield-2",
+   "name": "Glacier-Pick Climber",
+   "twist": "a mountain guide who has climbed every peak worth a title and keeps a private list of which lords he left on which ledge",
+   "personality": "Quiet, amused and cold; he speaks softly, smiles at nothing and is always three moves ahead of whoever hired him.",
+   "archetypes": [
+    "ambitious",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a lean slate-grey orc face, high hard cheekbones, long upper tusks capped in silver, pale ice-blue eyes, a shaved head with a single long white braid at the crown",
+   "bodyText": "hunk build: tall and broad-shouldered, a sharply cut chest and abs, slate-grey skin, frost-white scar lines across the ribs",
+   "heightCm": 193,
+   "clothes": "an open sleeveless white wolf-fur vest hanging off the shoulders, bare chest and stomach showing, low-slung fitted grey wool trousers tucked into fur-cuffed climbing boots, a rust-red sash knotted at one hip with its ends behind",
+   "clothingSubtype": "revealing open fur vest, mountaineer",
+   "kit": "twin steel war picks with hooked adze backs, coiled climbing rope at the hip, crampon straps on the boots",
+   "variant": "twin war picks",
+   "work": "Survival: the company's mountain guide; beats: chopping footholds into ice, testing a rope belay with his whole weight",
+   "palette": [
+    [
+     "Glacier white",
+     "#e8eef2"
+    ],
+    [
+     "Steel blue",
+     "#5a7d99"
+    ],
+    [
+     "Rust red",
+     "#a3402a"
+    ]
+   ],
+   "pose": "Mid-sweep, he pivots low on his front foot and whips the right pick level at waist height while the left pick is held back, hooked and ready; the fur vest flares off his bare chest and the braid trails behind him, his face calm with a thin knowing smile.",
+   "shape": "side swing",
+   "setting": "In the morning, in rain, in the mammoth ice hall: a house-sized block of clear ice, a shaggy red mammoth inside, curved tusks breaking through, fur-covered benches.",
+   "faces": [
+    "level stare, faint unreadable smile",
+    "a slow confident grin showing the silver tusk caps",
+    "eyes narrowed to slits, lips drawn back from the tusks",
+    "eyebrows shot up, mouth open, braid flopped over one eye"
+   ],
+   "settingLong": "In the morning, in rain, in the mammoth ice hall: a cold hall around a house-sized block of clear ice with a shaggy red mammoth inside, its curved tusks breaking through, melt channels, fur-covered benches, lanterns shining from behind; rain streaks the high windows and drips into the channels. Ice chips spray from the block's edge. The lanterns' glow through the ice washes him in pale blue light."
+  },
+  {
+   "id": "orc-man--dual-wield-3",
+   "name": "Desk-Vaulting Hatchet Prince",
+   "twist": "a runaway warlord's son with perfect court manners who would rather carve furniture than sign anything, and goes over the counter when the clerks refuse his pay",
+   "personality": "Gracious and distant one moment, howling with laughter the next; he bows to the rules, then leaps over them.",
+   "archetypes": [
+    "wild barbarian",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a jade-green orc face, a proud hooked nose, short polished tusks with gold bands, kohl-lined dark eyes, a tall black topknot bound in a gold ring",
+   "bodyText": "bara build: massive sculpted chest, deep cut abs, thick arms and thighs, jade-green skin with black clan paint striping the shoulders",
+   "heightCm": 185,
+   "clothes": "a crimson loincloth on a gold-studded belt, a heavy gold torc at the throat, two charcoal leather straps crossed over the bare chest, gold armrings, bare legs and wrapped bare feet",
+   "clothingSubtype": "skimpy barbarian royalty, loincloth with torc",
+   "kit": "twin bearded hatchets with carved handles, a woodcarver's knife in the belt",
+   "variant": "twin bearded hatchets",
+   "work": "Crafting: the company's woodcarver; beats: roughing out a chair leg with a hatchet, paring fine curls with the knife",
+   "palette": [
+    [
+     "Torc gold",
+     "#d4a531"
+    ],
+    [
+     "Crimson",
+     "#9c1b2a"
+    ],
+    [
+     "Charcoal",
+     "#2a2626"
+    ]
+   ],
+   "pose": "Airborne over a tall desk, knees tucked, he flies forward with both hatchets flung wide like wings, topknot whipping back, his mouth open in a joyful roar; a scatter of loose coins and papers lifts from the desk beneath his bare heels.",
+   "shape": "leap",
+   "setting": "In the afternoon, in clear weather, in the clerks' grilles: tall desks, curling brass grilles, stacked coin scales, little windows. Loose coins and papers on the nearest desk.",
+   "faces": [
+    "chin lifted, cool princely calm",
+    "a wide wild laughing grin, tusks gleaming",
+    "a snarl, nostrils flared, kohl eyes blazing",
+    "eyes huge, a slip of paper stuck to his cheek, mouth agape"
+   ],
+   "settingLong": "In the afternoon, clear, in the clerks' grilles: an office of tall desks behind curling brass grilles, green glass lamps on chains, a ticket wheel, stacked coin scales, a row of little windows. One grille hangs bent open and a coin scale tips over. Afternoon sun through the little windows slants across the brass, throwing gold glints and green lamp tints on his skin."
+  },
+  {
+   "id": "orc-man--dual-wield-4",
+   "name": "Waterskin Sand Champion",
+   "twist": "an undefeated desert duellist who scares bandits off the roads by his size alone, and spends every rest handing out water and dates to the people he just frightened",
+   "personality": "Proud of his name and his scars, yet the first to carry your pack; he never backs down and never forgets a kindness.",
+   "archetypes": [
+    "proud warrior",
+    "nice guy"
+   ],
+   "changed": "",
+   "face": "a weathered olive-brown orc face, a broad flat nose with a gold ring, thick lower tusks, gentle deep-set brown eyes, a short grey-shot beard and a sand-coloured head wrap",
+   "bodyText": "bear build: enormous and heavy-set, a broad soft-muscled chest and big round belly, olive-brown skin, thick neck and heavy arms",
+   "heightCm": 195,
+   "clothes": "a fitted ash-grey quilted gambeson cut close to his chest and belly, long fitted sleeves, fitted sand-coloured trousers tucked into wrapped boots, a teal scarf wound loosely at the neck",
+   "clothingSubtype": "body-hugging desert quilted gambeson",
+   "kit": "twin curved scimitars in crossed back scabbards, a big goatskin waterskin, a pouch of dates",
+   "variant": "twin scimitars",
+   "work": "Intimidation: caravan escort and gate-keeper; beats: looming in a doorway, slamming a scimitar flat on a table",
+   "palette": [
+    [
+     "Dune sand",
+     "#c9a97a"
+    ],
+    [
+     "Ash grey",
+     "#6e6a66"
+    ],
+    [
+     "Oasis teal",
+     "#2b7a78"
+    ]
+   ],
+   "pose": "Walking away, he turns his head and shoulders back over one shoulder, his right arm stretched behind him holding out the dripping waterskin, his left hand pulling the teal scarf down from his mouth; the crossed scimitar hilts rise behind his shoulders and his face is a kind, crooked smile.",
+   "shape": "turn",
+   "setting": "At noon, under falling ash, in the desert caravanserai: a walled inn in the sand, shuttered rooms, black banners, coffins, blood-red candles.",
+   "faces": [
+    "steady, calm, ash on his head wrap",
+    "a broad warm grin, tusks out, eyes creased",
+    "brows down, beard bristling, a deep warning glare",
+    "eyes wide and round, scarf slipping, flustered and caught off guard"
+   ],
+   "settingLong": "At noon, under falling ash, in the desert caravanserai: a walled inn in the sand, its rooms shuttered tight; black banners, bats hanging under the eaves, coffins stacked by a wall, blood-red candles in the archways. Grey ash drifts over the sand and his shoulders. The flat white noon light through the ash haze greys his outline, the candles adding red points on his scabbards."
+  },
+  {
+   "id": "orc-man--dual-wield-5",
+   "name": "Snow-Furs Club Father",
+   "twist": "the company's sergeant who mothers every recruit like his own, and flirts shamelessly with every one of their older sisters, uncles and innkeepers",
+   "personality": "Steady, warm and unflappable, and an incorrigible flirt; he will carry you off the field and wink at you all the way back.",
+   "archetypes": [
+    "daddy",
+    "lecher"
+   ],
+   "changed": "",
+   "face": "a rugged dark olive-green orc face, a scarred square jaw, thick upper-curving tusks, a salt-and-pepper short beard, heavy-lidded golden eyes, a lopsided half smile",
+   "bodyText": "bara build: huge sculpted chest and arms, hard cut abs, thick powerful thighs, dark olive-green skin with a few pale old scars on the chest",
+   "heightCm": 190,
+   "clothes": "bronze lamellar plates laced over the shoulders and upper chest, open at the middle to the bare cut stomach, bronze vambraces, fitted dark moss breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, knee-high bronze greaves over hide boots",
+   "clothingSubtype": "lamellar armour open on bare skin",
+   "kit": "twin obsidian-edged wooden war clubs, a bone whistle on a cord",
+   "variant": "twin obsidian war clubs",
+   "work": "Leadership: the company's sergeant; beats: drilling a squad with barked counts, straightening a recruit's guard by hand",
+   "palette": [
+    [
+     "Bronze",
+     "#9a6a35"
+    ],
+    [
+     "Moss green",
+     "#4d6b34"
+    ],
+    [
+     "Bone",
+     "#e3d9c0"
+    ]
+   ],
+   "pose": "He lies back on a heap of furs propped on one elbow, legs stretched and crossed at the ankle, one war club resting across his stomach under his right hand while the left hand catches a snowflake; his head tilts toward the viewer with a slow, shameless wink.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in snowfall, in the jungle village: hide huts in a clearing, bone fetishes, war drums, painted poles. A heap of furs, the second club beside it.",
+   "faces": [
+    "easy, heavy-lidded calm",
+    "a slow sly grin with one eyebrow raised",
+    "jaw set, tusks bared, a stern father's glare",
+    "eyes wide, cheeks darkening, mouth open in a sputtering laugh"
+   ],
+   "settingLong": "At dusk, in snowfall, in the jungle village: hide huts in a clearing, bone fetishes, war drums, painted poles, snow settling on broad jungle leaves. A heap of hide furs lies by a drum with the second club propped against it. The last orange dusk light and a hut fire warm his bronze plates, the snow cool blue around him."
+  },
+  {
+   "id": "orc-man--dual-wield-6",
+   "name": "Jumpy Sabre-and-Dagger Scout",
+   "twist": "a raid-company skirmisher who barely says a word, checks every doorway twice, and once someone earns his trust will not stop telling them every route he has ever scouted",
+   "personality": "Shy, wary and silent among strangers; warm and chatty with the few he trusts, and convinced the rest are about to sell him out.",
+   "archetypes": [
+    "dandere",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a narrow pale grey-green orc face, a long thin nose, small neat lower tusks, wide watchful violet-grey eyes under a fringe of messy black hair, a thin scar through one eyebrow",
+   "bodyText": "hunk build: tall-shouldered and tightly muscled, a firm cut chest under the coat, grey-green skin",
+   "heightCm": 182,
+   "clothes": "a fitted dark navy infantry coat with dove-grey facings buttoned to the chest, crossed white belts, fitted navy breeches, black knee boots, cornflower-blue cord at the shoulder",
+   "clothingSubtype": "military fitted infantry coat",
+   "kit": "a curved sabre and a long parrying dagger with a broad guard, a small powder flask, a lockpick roll in the belt",
+   "variant": "sabre and main-gauche",
+   "work": "Roguery: scout and lock-breaker; beats: easing a door's latch open with picks, slipping along a wall in a crouch",
+   "palette": [
+    [
+     "Dark navy",
+     "#1d2b47"
+    ],
+    [
+     "Dove grey",
+     "#a8adb3"
+    ],
+    [
+     "Cornflower",
+     "#6a8fd0"
+    ]
+   ],
+   "pose": "Braced low with his weight on the back leg, he catches a downward blade in the fork where his raised sabre crosses the parrying dagger, both arms locked overhead and to the side, shoulders hunched; his eyes are wide and his teeth gritted, the coat tails swinging behind him.",
+   "shape": "brace or block",
+   "setting": "At dawn, in grey gloom, in the emptied village: empty homes, broken doors, cage wagons, iron collars on a peg rack. A blade pressing down from the frame's top edge.",
+   "faces": [
+    "guarded, lips pressed, eyes on the viewer",
+    "a small rare shy grin, tusks just showing",
+    "brow knotted, teeth gritted, eyes hard and suspicious",
+    "eyes huge, shoulders up to his ears, mouth open mid-yelp"
+   ],
+   "settingLong": "At dawn, in grey gloom, in the emptied village: empty homes, broken doors, cage carts in the square, iron collars on a peg rack, a chained line of empty manacles, a closed book on a table and a blank board beside it. An enemy's blade edge enters the frame from above. The cold grey dawn light silvers his crossed blades and leaves his navy coat dark."
+  }
+ ],
+ "tokens": 8892,
+ "secs": 94
+}

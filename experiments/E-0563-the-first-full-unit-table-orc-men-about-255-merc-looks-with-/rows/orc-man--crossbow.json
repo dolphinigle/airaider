@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 snowbound bounty runner firing one of two hand crossbows at arm's length while loading the other, draw or aim; 2 dreamy sapper slammed behind a pavise with an axe in its rim and the arbalest held loaded at his hip, brace or block; 3 crew boss lying on a giant cask with the crossbow across his chest and a bottle in hand, recline or lie; 4 bare-chested debt-taker in a whale-jaw doorway, crossbow grounded at his boot and broth in hand, power stance; 5 sobbing, laughing forager clubbing with his empty repeater in a wide level arc, side swing; 6 gentleman ratter striding a ward aisle holding up a ferret with its catch, stonebow lowered, walk or stride. No shape repeats in the group. The table's crowded shapes (sit, kneel or crouch, haul, leap, throw, lean) are avoided. With the scenery hidden these read as a two-gun shot, a shield block, a lazy smirk, a planted stare, a weeping club-swing and a courtly stroll."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--crossbow-1",
+   "name": "Snowbound Bounty Runner",
+   "twist": "a bounty runner who chases marks across rooftops all day without a single break, charges by the street crossed and keeps no friends among the people he brings in",
+   "personality": "Tireless, dry and businesslike; he does every job fully and does not care who pays for it.",
+   "archetypes": [
+    "workaholic",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a lean orc face with cool grey-green skin, short lower tusks, a flat broken nose, heavy-lidded amber eyes, a black undercut with the top tied back, a frost-white scar through one brow",
+   "bodyText": "bara build: broad sculpted chest, hard ridged abs, thick arms and thighs, grey-green skin, every muscle outlined under the tight knit",
+   "heightCm": 190,
+   "clothes": "skintight charcoal knitted wool hose and a skintight laced long-sleeved knit jerkin moulded to the chest and abs, a fitted frost-blue hood-cowl round the neck, brass-buckled bracers, soft fitted ankle boots",
+   "clothingSubtype": "skintight runner's knit",
+   "kit": "two brass-fitted hand crossbows, a thigh quiver of short bolts, a coil of thin rope at the hip, a bundle of folded bounty papers",
+   "variant": "twin hand crossbows",
+   "work": "Athletics: sprinting rooftop courier routes for the company; vaulting a gap, then landing in a roll",
+   "palette": [
+    [
+     "charcoal black",
+     "#2a2a2e"
+    ],
+    [
+     "frost blue",
+     "#8fb4d6"
+    ],
+    [
+     "dull brass",
+     "#b08a3c"
+    ]
+   ],
+   "pose": "Planted wide with breath steaming, he levels a hand crossbow at arm's length in his right fist, the bolt just leaving the string, while his left hand thumbs a fresh bolt into the second hand crossbow pressed against his thigh; face flat and bored, snow settling on his shoulders.",
+   "shape": "draw or aim",
+   "setting": "At morning, in snowfall, in the thieves' quarter: narrow alleys, timber lean-tos, loot piles, wanted posters, a cookfire.",
+   "faces": [
+    "a flat unreadable stare, jaw set, snowflakes in his hair",
+    "a thin confident grin showing one tusk, eyes half-lidded",
+    "lips drawn back from his tusks, brow scar pulled tight in anger",
+    "eyes wide and one tusk bared, caught flustered, hood-cowl knocked askew"
+   ],
+   "settingLong": "At morning, in snowfall, in the thieves' quarter: alleys and a guild house; lean-tos, loot piles, blank wanted posters, a cookfire. Snow lies thick on the lean-to roofs and loot sacks, footprints run down the alley behind him, and a heap of stolen candlesticks sits by the guild house door. Pale snowlight lights him from above and the cookfire's orange glow catches his brass buckles from one side."
+  },
+  {
+   "id": "orc-man--crossbow-2",
+   "name": "Bone-Chapel Pavise Sapper",
+   "twist": "a sunny, dreamy sapper who wanders smiling through every siege mine he digs, until a tremor of the earth drops him back into a war twenty years gone",
+   "personality": "Cheerful and vague, lucky to a fault; under the smile he is steady and grim when the old fear surfaces.",
+   "archetypes": [
+    "airhead",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a broad orc face with sage-green skin, long upturned tusks, round soft brown eyes, a wide gap-toothed mouth, a shaved head with an old dented scar above one ear",
+   "bodyText": "hunk build: broad shoulders, a strong chest and a flat waist, muscular forearms, sage-green skin showing at the neck and hands",
+   "heightCm": 182,
+   "clothes": "dark gunmetal brigandine riveted over an oxblood padded doublet, steel couters and vambraces, plate tassets over fitted oxblood breeches, steel greaves, an open-faced sallet pushed back on his head",
+   "clothingSubtype": "armoured: dark brigandine and half-plate",
+   "kit": "a heavy windlass arbalest with its crank windlass hooked at the belt, a tall pavise painted with a pick-and-shovel crest, a bolt case of square-headed quarrels, a short miner's pick on the hip",
+   "variant": "windlass arbalest",
+   "work": "Mining: cutting siege tunnels; swinging the short pick into a seam, then propping the cut with a timber",
+   "palette": [
+    [
+     "gunmetal",
+     "#4a5058"
+    ],
+    [
+     "oxblood",
+     "#6e1f22"
+    ],
+    [
+     "bone ivory",
+     "#e6dcc0"
+    ]
+   ],
+   "pose": "He drops his weight behind a tall pavise, left shoulder rammed into its back with a thrown axe stuck in its rim, right hand gripping the loaded windlass arbalest upright against his hip; his sunny grin half-slipped, eyes suddenly wide and far away.",
+   "shape": "brace or block",
+   "setting": "At noon, in a storm, in the chapel of bones: walls of skulls and thighbones, a finger-bone chandelier, an altar of ribs, candles in eye sockets.",
+   "faces": [
+    "a mild, dreamy half-smile, sallet tipped back",
+    "a huge gap-toothed grin, tusks up, eyes crinkled happily",
+    "the smile gone, jaw clenched and eyes hard and hollow with anger",
+    "eyes popping and mouth open in comic surprise, sallet slipping over one eye"
+   ],
+   "settingLong": "At noon, in a storm, in the chapel of bones: a low chapel built entirely of skulls and thighbones, a chandelier of finger bones, an altar of ribs, candles in eye sockets. Lightning flares through a cracked bone-lattice window onto the rib altar, and spent quarrels lie on the bone floor. The candle flames paint his brigandine warm gold while the lightning edges his helmet and pavise in cold white."
+  },
+  {
+   "id": "orc-man--crossbow-3",
+   "name": "Cask-Top Crew Boss",
+   "twist": "the brawling boss of the company's crossbow file, who would fight any man for his crew and would sell the whole company to whichever side is winning by sundown",
+   "personality": "Cocky, quick with his fists and loyal to his own few; for anyone else the price is open.",
+   "archetypes": [
+    "delinquent",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a sharp orc face with deep olive-green skin, short chipped tusks, a smirking split lip, narrow gold eyes, a messy black pompadour, two iron rings in one ear",
+   "bodyText": "bara build: a huge sculpted chest and shelf of abs, heavy round shoulders, thick neck, deep olive-green skin showing at the open shirt",
+   "heightCm": 188,
+   "clothes": "a loose cream linen shirt with the sleeves rolled to the elbow and the laces open at the collar, a plain plum wool waistcoat, ochre canvas breeches, worn knee boots with turned tops",
+   "clothingSubtype": "plain: shirt, waistcoat and breeches",
+   "kit": "a stirrup crossbow with a goat's-foot lever hanging from its strap, a leather bolt bag, a dented tin whistle on a cord, a dusty green bottle",
+   "variant": "goat's-foot stirrup crossbow",
+   "work": "Leadership: running the crossbow file; shoving a man into line by the shoulder, then pointing out the arc of fire",
+   "palette": [
+    [
+     "wine plum",
+     "#5c2340"
+    ],
+    [
+     "honey ochre",
+     "#c99a45"
+    ],
+    [
+     "cream linen",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "He lies on his back across a curved surface, one boot planted and one knee up, the stirrup crossbow resting across his chest under his right hand, left hand lifting a dusty green bottle toward his mouth; head turned to the viewer with a crooked, knowing smirk.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in thin mist, in the wine caves: a honey-coloured rock tunnel, cobwebbed green bottles, candle wax mounds, giant oval casks, one lying under him.",
+   "faces": [
+    "a lazy, half-lidded look, smirk tugging his split lip",
+    "a wide cocky grin, chipped tusks showing, chin tipped up",
+    "teeth bared and brows crushed down, ready to swing",
+    "blushing dark, eyes wide and mouth crooked open, pompadour flopped over his brow"
+   ],
+   "settingLong": "At dusk, in a thin mist, in the wine caves: a curving tunnel hewn through honey-coloured rock, giant oval casks with carved bacchic faces, cobwebbed green bottles, candle wax mounds, a long glass wine thief. He sprawls on top of one giant cask, a pried-open crate of bottles beside him. Candlelight from the wax mounds glows warm amber up the cask and along his shirt, and the mist softens the tunnel behind him."
+  },
+  {
+   "id": "orc-man--crossbow-4",
+   "name": "Jawbone Debt-Taker",
+   "twist": "the company's debt collector, who walks into your inn in the cold half-naked, tells you to the copper what you owe and then says nothing else at all",
+   "personality": "Blunt to the bone and sparing with every word; he seems to know far more about you than you have said.",
+   "archetypes": [
+    "blunt",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a heavy orc face with dark jade skin, thick straight tusks, a square jaw with dark stubble, pale ice-blue eyes, long braided rust-red hair, a bone bead at each temple",
+   "bodyText": "hunk build: broad bare chest, defined abs and a tapered waist, big arms, dark jade skin bare from the collarbones to the hips with the cold raising a sheen on it",
+   "heightCm": 181,
+   "clothes": "bare chest, a short sealskin shoulder cape clasped with a bone toggle, a hide loincloth over short fitted hide breeches, a wide studded belt, fur-topped calf boots",
+   "clothingSubtype": "skimpy: bare-chested cape and loincloth",
+   "kit": "a steel-prod crossbow with a cranequin hung at the belt, a small tally board of notched bone, a horn cup",
+   "variant": "steel-prod crossbow, cranequin",
+   "work": "Intimidation: collecting the company's debts; leaning over a table toward a debtor, then laying the tally board flat",
+   "palette": [
+    [
+     "sealskin brown",
+     "#5a4636"
+    ],
+    [
+     "ice teal",
+     "#4fa3a5"
+    ],
+    [
+     "rust orange",
+     "#c25b2a"
+    ]
+   ],
+   "pose": "He stands planted with his feet wide and shoulders squared, the steel-prod crossbow standing on its stirrup by his right boot under his resting right hand, left hand holding a steaming horn cup at his chest; head tilted, unblinking pale stare fixed on the viewer.",
+   "shape": "power stance",
+   "setting": "At afternoon, in hard cold, in the whalebone inn: a whale's jawbone doorway, walls of packed vertebrae, an oil lamp, net floats, smoked eels.",
+   "faces": [
+    "an unblinking pale stare, mouth a flat line",
+    "a slow, small confident grin, one brow lifted",
+    "tusks bared and eyes narrowed to slits, cold anger",
+    "eyes blown wide and cheeks flushed, steam from the cup in his face"
+   ],
+   "settingLong": "At afternoon, in hard cold, in the whalebone inn: a low turf-roofed coastal inn entered through a whale's jawbones, walls of packed vertebrae, a smoky fish-oil lamp in the window, net floats, smoked eels. He stands just inside the jawbone arch beside a bench of eel racks, frost on the bones. Grey afternoon light falls through the jaw arch onto his bare shoulders while the lamp's warm yellow lights his chest."
+  },
+  {
+   "id": "orc-man--crossbow-5",
+   "name": "Weeping Repeater Forager",
+   "twist": "a sweet herb forager who believes every soul he meets is good, then laughs, sobs and rages through a fight in the span of one breath",
+   "personality": "Trusting and soft-hearted, easily fooled; every feeling he has is enormous and on his face.",
+   "archetypes": [
+    "mood swinger",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a round orc face with bright leaf-green skin, small blunt tusks, big wet hazel eyes, full cheeks, shaggy brown curls with a sprig of yarrow tucked behind one ear",
+   "bodyText": "musclegut build: big muscled arms and chest over a big round belly, thick legs, bright leaf-green skin bare across the chest and belly",
+   "heightCm": 185,
+   "clothes": "an open sleeveless forest-green jerkin with no shirt, a scarlet sash knotted at the hip, short tan hide breeches to mid-thigh, bare calves wrapped in green cloth strips, soft boots",
+   "clothingSubtype": "revealing: open jerkin and short breeches",
+   "kit": "a repeating crossbow with a box magazine, a scarlet satchel of cut herbs, a sickle knife on the sash",
+   "variant": "repeating box crossbow",
+   "work": "Nature: gathering herbs for the camp; cutting a stem with the sickle knife, then tucking the bundle into the satchel",
+   "palette": [
+    [
+     "forest green",
+     "#2f6b3a"
+    ],
+    [
+     "scarlet",
+     "#c4302b"
+    ],
+    [
+     "hide tan",
+     "#c8a06e"
+    ]
+   ],
+   "pose": "He swings the empty repeating crossbow by its stock in a wide level arc, both hands clenched at its butt, belly and hips twisting into the blow, one heel pivoting; tears streaming down his cheeks while his mouth is open in a furious, laughing yell.",
+   "shape": "side swing",
+   "setting": "At night, in gloom, in the dungeons: stone cells, racks, gibbets, holy banners, a smouldering pyre. Spent bolts on the flagstones.",
+   "faces": [
+    "a soft, open, trusting look, eyes shining",
+    "a huge beaming grin, cheeks round, tusks peeking",
+    "face crumpled in tearful rage, brows knotted, tusks bared",
+    "jaw dropped and eyes huge, a fat tear frozen mid-cheek, comically lost"
+   ],
+   "settingLong": "At night, by lamp and fire, in gloom, in the dungeons: cells and racks under the city; pyres, gibbets, holy banners, burned books. Spent bolts lie scattered across the flagstones beside an open cell door, and a smouldering pyre stands at the back. Pyre firelight floods him orange from one side, and a hanging iron lamp drops a pool of yellow over his shoulders."
+  },
+  {
+   "id": "orc-man--crossbow-6",
+   "name": "Velvet-Voiced Ratter",
+   "twist": "a gentleman rat-catcher of a ruined clan who clears plague wards with his ferrets, bows to every nurse, and shoots anyone who gets between him and his fee as politely as any rat",
+   "personality": "Gracious, distant and gently charming; there is nothing he would not do, and he never raises his voice.",
+   "archetypes": [
+    "aloof prince",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a refined orc face with pale ash-grey skin, slim polished tusks capped in silver, a long straight nose, cool violet eyes, slicked-back silver hair, a neatly trimmed goatee",
+   "bodyText": "musclegut build: broad heavy chest and big arms over a big round belly held smooth by the fitted coat, ash-grey skin showing at the neck and face",
+   "heightCm": 190,
+   "clothes": "a fitted midnight-violet wool doublet buttoned to the throat and close over the belly, a high stiff collar, fitted black breeches, tall black riding boots, long black gauntlet gloves, a silver chain across the chest",
+   "clothingSubtype": "body-hugging: buttoned courtier's doublet",
+   "kit": "a stonebow with a pouch of clay bullets, a pair of sleek ferrets, a drawstring sack, a silver-capped cane-length pole hook at the belt",
+   "variant": "bullet stonebow",
+   "work": "Animal Handling: ratting with ferrets; slipping a ferret into a hole, then lifting it back out with its catch",
+   "palette": [
+    [
+     "midnight violet",
+     "#3b2a5c"
+    ],
+    [
+     "pewter silver",
+     "#c0c4cc"
+    ],
+    [
+     "saffron",
+     "#e0a526"
+    ]
+   ],
+   "pose": "Mid-stride with his chin high, he lifts a sleek ferret in his gloved left hand, a dead rat in its jaws, and holds it up to the viewer like a gift; his right hand lets the stonebow hang lowered at his thigh, a second ferret draped round his shoulders; a gracious, chilling smile.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in thin fog, in the plague ward: narrow arched beds, white curtains, beaked masks on hooks, vinegar bowls, smoking herb burners.",
+   "faces": [
+    "a cool, courteous half-smile, eyes distant",
+    "a gracious, confident smile, silver tusk caps gleaming",
+    "smile gone thin and eyes cold, a quiet menace",
+    "brows shot up and mouth round, a ferret clambering onto his collar"
+   ],
+   "settingLong": "At dawn, in thin fog, in the plague ward: a long blue-washed ward with narrow arched beds, white curtains, beaked masks on hooks, vinegar bowls, smoking herb burners, a red cross painted across the far door. He strides down the aisle between the beds, a sack of dead rats at a bedpost. Grey dawn light through the shutters silvers his hair and collar, and the herb burners' haze glows saffron round his boots."
+  }
+ ],
+ "tokens": 9976,
+ "secs": 103
+}

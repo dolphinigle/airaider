@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 sweet light-fingered bear doctor bringing a giant toadstool maul down on a clay golem (overhead, the table's rarest shape); 2 scarred fae-lore officer lunging a wisp-lantern boar spear into a bath spirit (thrust or lunge); 3 tipsy shy miner leaning on a sundial in herb-garden fog, dowsing fork idle (lean); 4 wind-haired cynic sighting through a hag-stone with his sling drawn back (draw or aim); 5 self-styled Moth Sovereign tailor flinging out a moth-silk cloak he just finished (throw or toss); 6 sneering proud cook glancing back over his shoulder with a lacquer bowl (turn). All six shapes differ, none is one of the four shapes at 6, and none repeats the other tables' Fae shape and weapon pairs. With the scenery hidden they still read as six stories: a lumbering healer's smash, a drilled officer's stab, a drowsy drunk, a sniper's squint, a theatrical tailor and a cook's sneer."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--fae-1",
+   "name": "Toadstool-Maul Pocket Doctor",
+   "twist": "a huge, sweet, not-very-bright field doctor who heals with fairy dust he pinches from the toadstool rings every morning, sure the fairies let him, and who pockets any shiny bolt he passes",
+   "personality": "warm, slow to understand and loyal to the bone, with light fingers he cannot quite help and a habit of returning what he took with a sheepish apology",
+   "archetypes": [
+    "himbo",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a broad, kind wolf face with cinnamon-brown fur, a cream muzzle, soft amber eyes under heavy brows, a nicked left ear, a shaggy mop of ash-blond curls falling over his forehead",
+   "bodyText": "bear furry build, huge and heavy, thick arms and a big rounded belly over a broad chest, cinnamon-brown fur with a lighter cream chest and belly, the open vest showing his chest and belly",
+   "heightCm": 197,
+   "clothes": "a short sleeveless vest of moss-green felt hanging open over the bare chest and belly, low-slung toadstool-red wool breeches belted under the belly with a plaited cord, bare furred calves, wrapped cloth foot-bindings, a doctor's satchel on a cross-strap",
+   "clothingSubtype": "revealing open vest and low breeches, fae field doctor",
+   "kit": "a giant red-capped toadstool maul with white-spotted cap and a twisted root haft, a doctor's satchel of rolled bandages, a small glass jar of glowing fairy dust on a cord",
+   "variant": "toadstool-cap maul",
+   "work": "Doctor: shaking a pinch of glowing fairy dust into a bandage; binding a splint tight round a mule's leg",
+   "palette": [
+    [
+     "toadstool red",
+     "#c0392b"
+    ],
+    [
+     "moss green",
+     "#4f7a3a"
+    ],
+    [
+     "mushroom cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "At the top of an overhead smash, both hands high on the twisted root haft, the red toadstool cap raised behind his head and shedding glowing gold spores, his belly leading, knees bent and weight rocking forward, the satchel swinging out, his face wide-eyed and earnest with his tongue caught in his teeth.",
+   "shape": "overhead",
+   "setting": "At noon, under a grey gloom, in the spindle village: timber mill cottages, copper weights on ropes, holed spindle bricks, blue wooden wheel guards.",
+   "faces": [
+    "calm and gentle, ears relaxed, amber eyes on the viewer, blond curls over his brow",
+    "a huge happy grin, tongue just showing, eyes crinkled, shoulders lifted",
+    "brows drawn down hard, lips pulled back from his fangs, ears pinned, glaring at the viewer",
+    "ears shot up, eyes wide, cheeks puffed, a stolen bolt half-hidden at his collar, caught red-handed"
+   ],
+   "settingLong": "At noon, under a grey gloom, in the spindle village: a model mill village of copper weights and turning wheels; holed spindle bricks, pinned joining charts, blue wheel guards. A squat clay golem of spindle bricks lurches up in front of him, one arm raised. The flat grey noon light lies soft on his cinnamon fur and glints off the copper weights, and the spores throw a gold glow up under his chin."
+  },
+  {
+   "id": "wolfkin-man--fae-2",
+   "name": "Bathhouse Wisp-Spear Lore Officer",
+   "twist": "a scarred fae-lore officer who has written a regulation for every fairy custom in the province and enforces each one at spear-point, and who keeps a lame glowing moth in a tin box in his breast pocket and feeds it sugar",
+   "personality": "rigid, glaring and barking orders at anyone out of line, and so obviously soft over the moth that the whole company pretends not to notice",
+   "archetypes": [
+    "control freak",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "a heavy, scarred wolf face with iron-grey fur, a pale silver muzzle, a white scar from brow to jaw across the right eye, hard ice-blue eyes, cropped rust-red hair with one tight braid behind the left ear",
+   "bodyText": "bear furry build, massive and thick-set, broad shoulders and a solid heavy belly under the coat, iron-grey fur with a lighter pale silver chest showing at the open collar",
+   "heightCm": 197,
+   "clothes": "a fitted midnight-navy officer's coat with two rows of brass buttons, collar unbuttoned to the chest, white cross-belts, tall navy trousers with a brass stripe tucked into black knee boots, a tin box buttoned into the breast pocket, sleeves pushed up off thick furred forearms",
+   "clothingSubtype": "military infantry officer, fitted",
+   "kit": "a short boar spear no taller than his shoulder, its ash haft carved with fae rules and a brass cage at the socket holding a pale blue will-o'-wisp, a small tin box with a glowing moth, a slim regulation book on his belt",
+   "variant": "wisp-lantern boar spear",
+   "work": "Lore: copying a fairy custom into the regulation book; checking a ward-ring of salt with a measuring cord",
+   "palette": [
+    [
+     "midnight navy",
+     "#1f2a44"
+    ],
+    [
+     "drill brass",
+     "#b08d3c"
+    ],
+    [
+     "wisp blue",
+     "#a8d8ea"
+    ]
+   ],
+   "pose": "A deep driving lunge, his front boot planted on the wet tiles, back leg straight, both hands thrusting the boar spear forward, the brass wisp cage blazing blue at the socket, coat tails flying, his scarred face set in a furious, disciplined glare.",
+   "shape": "thrust or lunge",
+   "setting": "At night, in a storm, in the old bathhouse: a steamy octagonal stone bath, a star-pierced dome, a sunken hot pool, brass ladles, stacked red towels, wet flagstones.",
+   "faces": [
+    "stern and level, scar pale across the right eye, ears upright, eyes on the viewer",
+    "a rare crooked grin, the tin box held up by his cheek, eyes softened",
+    "teeth bared, ears pinned flat, scar pulled tight, barking an order at the viewer",
+    "ears flung back, eyes wide, a glowing moth perched on his nose, cheeks flushed"
+   ],
+   "settingLong": "At night, in a storm, by lamp and fire, in the tiled bathhouse: a steamy octagonal bath under a star-pierced dome, walls of turquoise and white tiles, a sunken hot pool, brass ladles, stacked red towels, wet slippers. Rain streams through the dome's star holes, and a pale steam spirit rears out of the pool on his spear point. The oil lamps throw warm gold across his grey fur while the wisp's blue light rakes up his face and the tiles shine with both."
+  },
+  {
+   "id": "wolfkin-man--fae-3",
+   "name": "Sundial Dew-Wine Seam Finder",
+   "twist": "a shy, hermit-quiet miner who finds silver seams by following fairy lights, can only talk to people after a flask of fairy dew-wine, and goes stone-sober and fearless the moment a friend is in danger",
+   "personality": "withdrawn and mumbling until tipsy, then a warm, lazy flirt with a soft drawl, and quietly kind to everyone either way",
+   "archetypes": [
+    "recluse",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a soft-edged wolf face with dusky sable-brown fur, a tan muzzle, half-lidded hazel eyes glazed from drink, a slightly flushed nose, a torn notch in the right ear, no hair on his head, just smooth fur between the ears",
+   "bodyText": "bara furry build, broad shoulders, heavy pecs and sculpted abs, thick arms and thighs, dusky sable-brown fur with a lighter tan chest and abs, bare-chested with the abs on show",
+   "heightCm": 183,
+   "clothes": "a bark-brown linen fundoshi tied high on the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a crossed honey-amber strap harness over the bare chest holding a small foxfire lamp at one shoulder, borage-blue cloth wrapped round each forearm, bare legs, rope sandals",
+   "clothingSubtype": "skimpy fundoshi with a lamp harness, fae miner",
+   "kit": "a forked rowan dowsing rod tied with blue thread, a small foxfire miner's lamp on the harness, a stoppered horn flask of pale fairy dew-wine",
+   "variant": "rowan dowsing fork",
+   "work": "Mining: following the dowsing fork as it dips toward the ground; prising a silver nugget from a rock face with his claws",
+   "palette": [
+    [
+     "borage blue",
+     "#4a6fd1"
+    ],
+    [
+     "honey amber",
+     "#d9a441"
+    ],
+    [
+     "bark brown",
+     "#5a3d2b"
+    ]
+   ],
+   "pose": "Leaning back against the sundial, one shoulder and hip resting on its stone, ankles crossed, the left hand lifting the horn flask to his muzzle, the right hand letting the rowan dowsing fork dangle loose by his thigh, his ears drooping and a sleepy, tipsy half-smile on his face.",
+   "shape": "lean",
+   "setting": "In the afternoon, in fog, in the herb spiral: a snail-shaped mound of dark earth, silver sage, red poppies, blue borage, buried clay bottles. A waist-high stone sundial.",
+   "faces": [
+    "shy, ears half-down, eyes on the viewer but half-lidded, nose faintly flushed",
+    "a slow, tipsy, flirtatious grin, one brow raised, flask at the edge of the frame",
+    "suddenly sober, eyes sharp and hard, ears pinned, lips drawn back from the fangs",
+    "ears shot straight up, eyes wide, flushed to the nose, mouth open mid-hiccup"
+   ],
+   "settingLong": "In the afternoon, in fog, at the herb spiral: a snail-shaped mound of dark earth planted with silver sage, red poppies and blue borage, blank slate markers, a sundial at the top, buried clay bottles. A few fairy lights hang in the fog over the poppies. The pale fogged afternoon light softens everything to silver, and the foxfire lamp at his shoulder casts a small green glow across his chest and abs."
+  },
+  {
+   "id": "wolfkin-man--fae-4",
+   "name": "Hag-Stone Slinger Drifter",
+   "twist": "a wandering alchemist who will not stay in any town past a second night, distils fairy dew into blasting shot for his sling, and sights every throw through a hag-stone because he trusts his own eyes even less than people",
+   "personality": "breezy and restless, but every word out of him is dry and doubting; he believes in nothing except the road and the next horizon",
+   "archetypes": [
+    "free spirit",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a lean-cheeked wolf face with jet-black fur, a smoky grey muzzle, narrow pale-gold eyes, a split upper lip scar, wind-tangled sea-green locks tied back with copper wire",
+   "bodyText": "bara furry build, broad shoulders, heavy pecs and sculpted abs under the fitted coat, thick arms, jet-black fur with a lighter smoky grey chest showing at the throat",
+   "heightCm": 188,
+   "clothes": "a high-collared soot-black wool coat fitted close to the chest and waist, buttoned to the throat with verdigris toggles, close-cut copper-brown trousers tucked into tall soft boots, fingerless gloves, a bandolier of small corked phials across the chest",
+   "clothingSubtype": "body-hugging travelling alchemist's coat",
+   "kit": "a braided hemp sling with a pouch, a smooth grey hag-stone with a hole through it on a copper wire, a bandolier of glowing fairy-dew shot phials",
+   "variant": "hag-stone sling",
+   "work": "Alchemy: tipping fairy dew from a glass into a phial; corking and shaking a glowing shot",
+   "palette": [
+    [
+     "verdigris",
+     "#3f8f7f"
+    ],
+    [
+     "soot black",
+     "#2b2b2e"
+    ],
+    [
+     "copper brown",
+     "#b8733a"
+    ]
+   ],
+   "pose": "Taking aim, feet set apart, the left hand holding the hag-stone up to his left eye and squinting through it, the right hand drawn back past his ear with the sling taut and a glowing green phial in the pouch, sea-green locks blowing, his face cool and unimpressed.",
+   "shape": "draw or aim",
+   "setting": "At dawn, under a grey gloom, in the fallen city: cracked stone plaza, scorched walls, dead iron lanterns, broken brass automatons.",
+   "faces": [
+    "flat and unbothered, one ear cocked, pale-gold eyes on the viewer",
+    "a lopsided grin, the scarred lip lifted, hag-stone dangling by his cheek",
+    "eyes narrowed to slits, ears back, a cold sneer showing a fang",
+    "ears blown back, eyes wide, sea-green hair sticking up, a puff of green smoke at his nose"
+   ],
+   "settingLong": "At dawn, under a grey gloom, in the city of gears: dead lamps and gears in a fallen city; brass gears, steam pipes, scorch marks, broken automatons. A tall rusted automaton lurches toward him across a cracked plaza, one arm raised. The dim grey dawn picks out the brass in cold gleams, and the green glow of the phial lights his gold eye through the hag-stone."
+  },
+  {
+   "id": "wolfkin-man--fae-5",
+   "name": "Moth-Sovereign Toll-Road Tailor",
+   "twist": "a road tailor who calls himself the Moth Sovereign of the Night Court, laughs darkly over every hem, hides a perfectly ordinary eye under his hair, and stitches moth-silk cloaks for toll guards at a lazy, unhurried pace",
+   "personality": "theatrical and grandly sinister in every word, and in every deed easy-going, gentle and in no hurry at all",
+   "archetypes": [
+    "chuunibyou villain",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a long, elegant wolf face with deep charcoal fur, a silver muzzle, a lazy violet left eye, long silver-white hair swept down over the right eye, a silver ring through the left ear",
+   "bodyText": "hunk furry build, tall and broad-shouldered with a defined chest and narrow waist, charcoal fur with a lighter silver chest showing in the deep collar",
+   "heightCm": 192,
+   "clothes": "a close-fitted plum-black livery tailcoat with silver piping and a deep V collar baring a strip of silver chest fur, a crimson silk cravat loosely tied, tight black breeches, polished knee boots with silver buckles, a pincushion strapped to the left wrist",
+   "clothingSubtype": "uniform, a fae court's tailor livery, body-hugging",
+   "kit": "a shimmering moth-wing silk cloak, a long silver bodkin, a moonlight thimble that glows faintly, a wrist pincushion",
+   "variant": "moth-silk cloak and bodkin",
+   "work": "Tailoring: flinging out a finished cloak to shake it straight; drawing a glowing thread through a hem with the bodkin",
+   "palette": [
+    [
+     "plum black",
+     "#4b2a5e"
+    ],
+    [
+     "court silver",
+     "#c9ccd4"
+    ],
+    [
+     "blood crimson",
+     "#8e1b2e"
+    ]
+   ],
+   "pose": "Flinging a moth-wing silk cloak outward with both hands so it unfurls wide in the air in a sheet of pale glowing wing-patterns, the silver bodkin pinched between two fingers of the right hand, his weight leaning back on one heel, his face a languid, theatrical villain's smirk.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in clear weather, in the toll tunnel: a mountain road, a horseshoe brick arch shaped as a screaming face, a striped timber barrier, hanging lanterns.",
+   "faces": [
+    "languid and calm, violet eye half-lidded on the viewer, silver hair over the other eye",
+    "a grand villain's grin, chin raised, fangs showing, thimble glowing at his cheek",
+    "brow lowered, lips peeled back, the visible eye burning violet at the viewer",
+    "hair blown off his perfectly ordinary right eye, both eyes wide, ears up, mouth agape"
+   ],
+   "settingLong": "In the morning, in clear weather, at the toll tunnel: a mountain road swallowed by a horseshoe brick arch shaped as a screaming face, a coin chute in its tongue, a striped barrier, hanging lanterns, blank weathered plaques. A sewing basket and folded cloth sit on the barrier beside him. The bright morning sun pours over his shoulders and catches the cloak's silk, while the tunnel's shadow lies cool behind him."
+  },
+  {
+   "id": "wolfkin-man--fae-6",
+   "name": "War-Fan Cistern Broth Duelist",
+   "twist": "a proud duelist of a fallen fae war-school who cooks the cistern workers' noodles as his penance, sneers at every eater and every dish, and has sworn to cross his war fan only with a foe worthy of his school",
+   "personality": "cutting and condescending to everyone, still sneering at the few he has come to like, and fierce in honour where a fight or a debt is concerned",
+   "archetypes": [
+    "hinedere",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a sharp, narrow wolf face with sandy fawn fur, a cream muzzle, slanted saffron-gold eyes, a sneering upper lip, a black topknot bound with an indigo cord",
+   "bodyText": "hunk furry build, tall and broad-shouldered with long limbs, a defined chest and tight waist under clinging silk, sandy fawn fur with a lighter cream chest",
+   "heightCm": 195,
+   "clothes": "a skintight deep-indigo silk wrap top with short sleeves, cinched by a saffron sash with storm-grey ends falling at the hip, skintight indigo hose, storm-grey split-toe cloth shoes, bare furred forearms",
+   "clothingSubtype": "skintight silk duelist's wrap",
+   "kit": "a folded moonsilver war fan with steel ribs tucked in the sash, a black lacquer bowl of noodles, lacquer chopsticks",
+   "variant": "moonsilver war fan",
+   "work": "Cooking: tossing noodles in a wok over a brazier; tasting broth from a ladle and scowling",
+   "palette": [
+    [
+     "storm grey",
+     "#6b7280"
+    ],
+    [
+     "saffron gold",
+     "#e0a526"
+    ],
+    [
+     "deep indigo",
+     "#2d2f6b"
+    ]
+   ],
+   "pose": "Turning his head and shoulders back over his left shoulder, body facing away, the left hand holding a steaming lacquer bowl at his chest, the right hand raising chopsticks of noodles halfway to his muzzle, the war fan in his sash, his face a disdainful, sideways sneer.",
+   "shape": "turn",
+   "setting": "At dusk, in dusty air, in the porcelain rain galleries: a lacquer workshop, glazed catch cups, black timber doors, blue wading mats. A small brazier and wok.",
+   "faces": [
+    "cool and superior, chin tilted, saffron eyes looking down at the viewer",
+    "a smug, sneering grin, one brow raised, fan tip at his cheek",
+    "eyes blazing, ears pinned, fangs bared, the fan snapped open by his face",
+    "ears bolt upright, eyes wide, a noodle stuck to his muzzle, flushed"
+   ],
+   "settingLong": "At dusk, in dusty air, in the porcelain rain galleries: a lacquer cistern workshop under terraced rice towns; glazed catch cups, black drain doors, blue wading mats. A small brazier and a wok stand on a blue mat behind him. The low amber dusk slants through drain grates in dusty shafts, gilding his fawn fur and the glazed cups, while the brazier glows red at his back."
+  }
+ ],
+ "tokens": 12996,
+ "secs": 136
+}

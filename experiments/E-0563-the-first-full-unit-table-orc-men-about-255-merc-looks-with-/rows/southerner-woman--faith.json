@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 smith dragging her chained anvil, crusted with dead knights' swords, out of slime (haul carry or drag); 2 bored alchemist lounging inside a man-eating flower as it closes (recline or lie); 3 winking ward doctor driving a crutch through a slime's core (thrust or lunge); 4 rude tailor backhanding an imp out of her new chair with a tambourine (side swing); 5 prankster captain springing off a post to lasso a skeleton with a burning garland (leap); 6 sleepy doomsayer propped on an oar, dangling a toy boat in a storm (lean). Six different shapes; haul is among the table's fuller shapes but far under its cap, and sit, kneel, brace and throw are avoided. Without scenery: a salvage, a dare, a rescue, an eviction, a prank, a shrug."
+ ],
+ "rows": [
+  {
+   "id": "southerner-woman--faith-1",
+   "name": "Mediterranean Anvil-Dragging Steel Salvager",
+   "twist": "a roaring, jolly smith who drags her blessed anvil into any hell where good knights died, reforges their swords on the spot to a hair's breadth, and hands over an exact bill with a beer",
+   "personality": "Loud, hearty and spoiling for a scrap, yet cold-eyed and exact the moment steel is in front of her",
+   "archetypes": [
+    "consummate professional",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a strong high-bridged nose with an old bump, thick straight black brows, a wide full mouth and dark brown eyes; cropped black curls pushed back by a soot-marked hide band",
+   "bodyText": "a voluptuous build with a heavy bust, full hips and strong smith's arms; olive skin bare at the shoulders, midriff and one thigh, shining with sweat",
+   "heightCm": 172,
+   "clothes": "a ragged skintight orcish bodysuit of oxblood hide, laced up both sides with sinew, torn open across the midriff and down the left thigh; a riveted soot-iron breastband holding the bust; a wide belt set with boar tusks; frayed fur cuffs at the wrists; scorched knee boots with iron toecaps",
+   "clothingSubtype": "ragged orcish hide bodysuit with scrap iron",
+   "kit": "a small blessed anvil on a thick iron chain, a sun disc stamped in its side and glowing straw-gold; a short forging hammer in a belt loop",
+   "variant": "chained blessed anvil",
+   "work": "Smithing: hauls the anvil in hand over hand by its chain; taps a bent blade true along the anvil's edge",
+   "palette": [
+    [
+     "oxblood hide",
+     "#5e1f1a"
+    ],
+    [
+     "soot iron",
+     "#2f3136"
+    ],
+    [
+     "hot straw gold",
+     "#e8c34a"
+    ]
+   ],
+   "pose": "Leaning far back on her heels, knees bent and hips low, she hauls a taut iron chain hand over hand, right fist close to her ribs, left fist stretched ahead on the links. At the chain's end the glowing anvil slides toward her, crusted with old swords and trailing slime. Her head is thrown back in an open-mouthed laugh.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in falling ash, in the primordial sea: living goo, green sky, dripping ooze, dissolved bones, glistening pools. A furrow of slime runs behind the anvil.",
+   "faces": [
+    "level, measuring look, brows straight, lips closed, a smear of soot on one cheek",
+    "huge toothy grin, chin up, nose crinkled, one brow cocked",
+    "brows slammed down, jaw thrust forward, teeth bared on one side",
+    "eyes popping, cheeks puffed out, curls on end, mouth squeezed into a tight crooked line"
+   ],
+   "settingLong": "At noon, in falling ash, in the primordial sea: a world of living goo under a green sky; dripping ooze, dissolved bones, glistening pools, acid-eaten wood. A furrow of steaming slime runs behind the anvil, and two straightened swords stand upright in a half-eaten plank beside her. Sickly green skylight glints along her wet shoulders and the hide, while the anvil's straw-gold glow warms her from below and pale ash flecks her curls."
+  },
+  {
+   "id": "southerner-woman--faith-2",
+   "name": "Tribal Flower-Baiting Rattle Alchemist",
+   "twist": "a battle-drunk alchemist who will bless any poison that works, and who is so bored by peace that she lies down in man-eating flowers and tickles them until they try to close on her",
+   "personality": "Cold, practical and unsentimental, with a slow hungry smile that only danger brings out",
+   "archetypes": [
+    "ruthless pragmatist",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a Tribal face with deep brown skin, broad high cheekbones, a wide softly rounded nose, full lips and heavy-lidded amber eyes, a row of white clay dots over each brow; long black locs shaved close on one side and tipped with copper rings",
+   "bodyText": "a curvy build with a full bust, a narrow waist and round hips; brown skin bare at the shoulders, belly and legs, with thin white clay lines down the arms",
+   "heightCm": 167,
+   "clothes": "a skimpy dragonkin set: a snug bandeau of overlapping peacock-teal lacquer scales closed by a copper claw clasp, high-cut scale briefs with a short teal silk half-skirt open over one hip, a copper dragon-tail armlet coiled round the left arm, a bone-scaled thigh band holding three stoppered vials, bare feet with copper anklets",
+   "clothingSubtype": "dragonkin scale bandeau and briefs",
+   "kit": "a turtle-shell war rattle on a thick bone handle, pale green spirit fire leaking from its seams; three small glass vials on the thigh band",
+   "variant": "turtle-shell war rattle",
+   "work": "Alchemy: drips flower sap into a vial; swirls the vial until the liquid changes colour",
+   "palette": [
+    [
+     "peacock teal",
+     "#0f6f78"
+    ],
+    [
+     "bone",
+     "#e9dcc0"
+    ],
+    [
+     "raw copper",
+     "#b8632f"
+    ]
+   ],
+   "pose": "Stretched on her side inside an enormous fleshy blossom, one hip high and her top knee bent, she props her head on her left fist. Her right hand reaches out lazily with the glowing turtle-shell rattle, its rim pressed to the tip of a petal curling over her legs. Her eyes are half-lidded, with a slow, pleased smile.",
+   "shape": "recline or lie",
+   "setting": "At night, in thin fog, in the heart-tree: colossal jungle trunk, red thorn vines, hanging roots, blue butterflies, meat-pink flowers wide as carts, one holding her like a couch.",
+   "faces": [
+    "heavy-lidded, unimpressed stare, lips relaxed, chin slightly raised",
+    "slow confident grin with the teeth just showing, eyes bright and hungry",
+    "cold narrowed glare, nostrils flared, lips pressed thin",
+    "eyes wide, brows shot up, a blue butterfly sitting on her nose, mouth twisted in disbelief"
+   ],
+   "settingLong": "At night by lamplight, in thin fog, in the heart-tree: a colossal jungle trunk strangled by red thorn vines, meat-pink flowers wide as carts, curtains of hanging roots, blue butterflies. One of the great flowers holds her like a couch, its toothed petals half folded inward, and a small clay oil lamp burns on a root beside it. The lamp throws warm amber along her hip and shoulder, the petals bounce soft pink onto her skin, and the fog beyond fades to blue."
+  },
+  {
+   "id": "southerner-woman--faith-3",
+   "name": "Mediterranean Kiss-It-Better Crutch Doctor",
+   "twist": "a ward doctor who obeys her captain's every word to the letter, including his old joke about kissing the patients better, and who fights with the crutch her first cured man left behind",
+   "personality": "Utterly obedient, sunny and teasing, winking her way through orders that would make anyone else desert",
+   "archetypes": [
+    "blind loyalist",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with warm olive skin, a long straight Greek nose, a beauty mark beside the mouth, large hazel eyes with thick lashes and a dimpled chin; long chestnut hair in one thick braid under a coral kerchief",
+   "bodyText": "a tall curvy build with a full bust, a defined waist and wide hips; olive skin showing at the throat, forearms and knees",
+   "heightCm": 177,
+   "clothes": "a plain southern ward uniform: a knee-length lemon-cream linen dress with short sleeves and a square neck, fitted at the bust and waist by a cobalt laced bodice, a narrow coral sash, a coral kerchief tied over the hair, rolled bandages in a cobalt hip pouch, tall waxed brown boots",
+   "clothingSubtype": "plain southern hospital uniform",
+   "kit": "a worn olive-wood crutch with an iron-shod foot burning with pale blue spirit fire, a faded ribbon tied round its armrest; a hip pouch of rolled bandages",
+   "variant": "iron-shod votive crutch",
+   "work": "Doctor: winds a bandage round a forearm; tips a spoon of tonic into a patient's mouth",
+   "palette": [
+    [
+     "lemon cream",
+     "#f3e6a8"
+    ],
+    [
+     "cobalt",
+     "#2146a0"
+    ],
+    [
+     "coral",
+     "#d9503f"
+    ]
+   ],
+   "pose": "In a long forward lunge, front knee deep and back leg straight, she drives the crutch ahead of her, left hand near its middle and right palm pushing behind the armrest. The blue-burning iron foot is buried in a man-high slime, its dark core cracked and its jelly bulging outward. Her braid streams back, and she winks with a bright smile.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, under heavy gloom, in the spill town: dripping ooze, dissolved bones, glistening pools, acid-eaten wood. A man-high amber slime fills the lane between timber houses.",
+   "faces": [
+    "soft attentive look, a small closed smile, kerchief neat, brows relaxed",
+    "dazzling dimpled grin with one brow raised in invitation",
+    "smile gone, jaw set, hazel eyes hard and steady under lowered brows",
+    "scarlet cheeks, kerchief slipped over one brow, mouth open, eyes round"
+   ],
+   "settingLong": "In the morning, under heavy gloom, in the spill town: an alchemist's works burst open over the streets; dripping ooze, dissolved bones, glistening pools, acid-eaten wood. A translucent amber slime fills the lane between two sagging timber houses, and an empty stretcher lies on the cobbles behind her. Dull grey light lies flat on the walls, while the blue spirit fire shines through the slime and lights her face, bodice and cream skirt."
+  },
+  {
+   "id": "southerner-woman--faith-4",
+   "name": "Mediterranean Cursed-Chair Tambourine Tailor",
+   "twist": "a foul-tempered temple tailor who blows her whole pay on any pretty antique, never asks why it was so cheap, and beats the demon out of it while telling it how ugly it is",
+   "personality": "Rude, vain and quick with the worst possible remark, and blissfully happy for an hour after every purchase",
+   "archetypes": [
+    "jerk",
+    "spendthrift"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a proud hooked nose, sharply arched black brows, a small pointed chin, full plum-painted lips and narrow green eyes; a blunt black bob with one marigold-dyed lock",
+   "bodyText": "a thick build with a full bust, a soft strong waist, broad hips and heavy thighs, the shape clear under close-fitted cloth; olive skin showing only at the face and hands",
+   "heightCm": 162,
+   "clothes": "a catkin-cut coat-dress in aubergine velvet, high-necked and long-sleeved, hugging bust, waist and hips and buttoned down one side with gold cat-eye buttons, split at the sides over thick mint-green leggings; a marigold silk sash hung with small gold bells, a velvet pincushion strapped to the left wrist, soft split-toed velvet boots",
+   "clothingSubtype": "catkin fitted velvet coat-dress",
+   "kit": "a gilded temple tambourine with a steel-edged rim, its brass jingles burning with marigold spirit fire; a wrist pincushion full of pins",
+   "variant": "steel-rimmed temple tambourine",
+   "work": "Tailoring: pins a sleeve to fit; snips a loose thread and smooths the seam flat",
+   "palette": [
+    [
+     "aubergine velvet",
+     "#4a1f4f"
+    ],
+    [
+     "marigold",
+     "#f0a322"
+    ],
+    [
+     "pale mint",
+     "#a9dcc0"
+    ]
+   ],
+   "pose": "Hips and shoulders whipping round, weight rolling onto her left leg, she swings a level backhand with her right arm, the blazing tambourine smacking flat into the belly of a horned grey imp and folding it in mid-air. Her left hand clamps the back of a small gilded chair behind her. Her lip is curled in a disgusted sneer.",
+   "shape": "side swing",
+   "setting": "In the afternoon, in rain, in the joinery: curled pale shavings knee-deep, half-finished chairs hanging from the ceiling, planes in a rack, clamps. A small gilded chair stands behind her.",
+   "faces": [
+    "bored, judging stare, one arched brow lifted, plum lips pursed",
+    "smug wide grin, chin high, green eyes gleaming",
+    "lip curled off the teeth, brows in a sharp V, nose wrinkled",
+    "jaw dropped sideways, bob fluffed out, a wood shaving stuck to her cheek, face bright red"
+   ],
+   "settingLong": "In the afternoon, with rain on the windows, in the joinery: a bench room knee-deep in curled pale shavings, half-finished chairs hanging from the ceiling, planes in a rack, clamps, a giant glue pot on a stove. The gilded chair has a split seat leaking grey smoke, and shavings spray up around her boots. Cool rainy window light catches the nap of the velvet, the stove glows orange on her far side, and the tambourine's fire lights her sneer and the imp's belly."
+  },
+  {
+   "id": "southerner-woman--faith-5",
+   "name": "Indian Garland-Looping Prank Captain",
+   "twist": "a drill captain who swears to her recruits that the skeletons in the ring are only men in costume, ropes the real ones with a blessed marigold garland, then looks round at once for her commander's pat on the head",
+   "personality": "Sly, bouncy and shameless about a good trick, glad of every bruise and starving for praise",
+   "archetypes": [
+    "trickster",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "an Indian face with tanned skin, a round full-cheeked shape, a short straight nose with a small gold stud, thick curved brows and big dark kohl-lined eyes, a thin scar through the left brow; glossy black hair in a high swinging ponytail",
+   "bodyText": "a thick build with a full bust, a solid waist, wide hips and powerful thighs; tanned skin bare at the upper arms, midriff and the gap above the boots",
+   "heightCm": 164,
+   "clothes": "a dragonkin officer's uniform worn open: a cropped emerald military jacket with black lacquer scale pauldrons, frogged across the bust and cut away above the bare midriff, short puffed sleeves; tight black breeches with emerald side stripes ending above the knee, a saffron officer's sash knotted at the left hip, black scaled greaves over low boots",
+   "clothingSubtype": "dragonkin cropped officer's uniform",
+   "kit": "a long thick rope of blessed marigolds burning with saffron spirit fire; a short captain's baton tucked in the sash",
+   "variant": "blessed marigold garland",
+   "work": "Leadership: straightens a recruit's guard with the baton; claps both hands to set the line moving",
+   "palette": [
+    [
+     "emerald",
+     "#127a4a"
+    ],
+    [
+     "black lacquer",
+     "#1b1a20"
+    ],
+    [
+     "saffron",
+     "#f28c1c"
+    ]
+   ],
+   "pose": "High in mid-leap, front knee tucked to her chest and back leg stretched behind, she pulls a blazing marigold garland tight with both hands held wide. Its far loop cinches a charging skeleton's arms to its ribs, the bones cracking where the flowers touch and its rusty sword dropping. Her ponytail flies up, her eyes sparkling above a gleeful grin.",
+   "shape": "leap",
+   "setting": "At dusk, in light rain, in the roped sand ring: deep yellow sand, thick white ropes, padded blue posts, leather gloves drying on a line, a wide ladder.",
+   "faces": [
+    "innocent look, brows lifted a little too high, lips pressed over a smile",
+    "beaming open grin, cheeks round, eyes shining up from a lowered chin",
+    "brows hooked down, teeth gritted, kohl-lined eyes blazing",
+    "eyes huge and watery, lower lip caught in her teeth, ponytail fallen over one side of her face"
+   ],
+   "settingLong": "At dusk, in light rain, in the roped sand ring: a round pit of deep yellow sand ringed with thick white ropes, six padded blue posts, leather gloves drying on a line, a wide ladder down the side. Wet sand scatters below one post, its padding dented by a fresh footprint. The violet dusk light cools the ropes and the sand, while the burning garland throws strong saffron light up her bare midriff, jacket and lacquered shoulders."
+  },
+  {
+   "id": "southerner-woman--faith-6",
+   "name": "Mediterranean Last-Morning Boat Carver",
+   "twist": "a votive-boat carver who is certain the world will end before supper, has been certain every day for nine years, and so sees no point in hurrying breakfast, work or war",
+   "personality": "Slow, loose and easygoing on the surface, forever listing calmly the dreadful things about to happen",
+   "archetypes": [
+    "laid-back",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a narrow high-bridged nose, a scatter of dark freckles over the cheeks, wide-set grey eyes with faint shadows under them and a long soft mouth; waist-length wavy auburn hair, rain-wet and wind-blown",
+   "bodyText": "an athletic build with a firm bust, defined shoulders, a flat toned stomach and long runner's legs; olive skin bare at the shoulders, cleavage, midriff and both thighs",
+   "heightCm": 174,
+   "clothes": "a revealing western set: a white off-shoulder linen chemise cropped under the bust and held by a slate-blue laced half-corset that leaves the stomach bare, a low-slung rose-pink wool skirt slit to both hips over slate-blue shorts, a narrow belt with a carving knife in its sheath, bare feet, a string of tiny carved wooden boats round the neck",
+   "clothingSubtype": "western off-shoulder chemise and slit skirt",
+   "kit": "a shoulder-high steering oar with a painted eye on its iron-edged blade, faint white spirit light round the eye; a palm-sized carved votive boat with a linen sail; a sheathed carving knife",
+   "variant": "iron-edged steering oar",
+   "work": "Crafting: shaves a curl of wood from a small hull; blows the dust off and presses in a tiny mast",
+   "palette": [
+    [
+     "old rose",
+     "#d87a93"
+    ],
+    [
+     "slate blue",
+     "#4b5f7d"
+    ],
+    [
+     "chalk white",
+     "#f4f1ea"
+    ]
+   ],
+   "pose": "Slumped comfortably against her upright oar, hip pushed out and one bare foot crossed over the other, she hooks her left arm round the shaft and rests her cheek on that wrist. Her right hand dangles a tiny carved boat by its mast. Her hair and skirt stream sideways; her brows are pinched with worry above a sleepy half-smile.",
+   "shape": "lean",
+   "setting": "At dawn, in a storm, in the sunken court: amber sandstone, crisscross stairs, a green square pool, carved elephants, marigolds afloat. Three little wooden boats rock by the lowest step.",
+   "faces": [
+    "sleepy grey eyes, brows faintly pinched, mouth slack and soft",
+    "lazy lopsided grin, head tipped, wet hair across one cheek",
+    "brows drawn low, freckled nose tense, lips tight, eyes suddenly wide awake",
+    "eyes bulging, teeth clenched in a wobbling grimace, hair blown straight up"
+   ],
+   "settingLong": "At dawn, in a storm, in the sunken court: a vast inverted stepped well of amber sandstone, thousands of crisscross stairs descending to a green square pool, carved elephants, marigolds afloat, tiny shaded balconies. She is on the lowest wet step, where three more little wooden boats rock among the marigolds. A band of pale gold dawn under the black clouds rims her wet hair and shoulders, and the amber stone throws warm light back along her legs."
+  }
+ ],
+ "tokens": 13402,
+ "secs": 124
+}

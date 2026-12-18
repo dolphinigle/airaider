@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 gilded showman spinning away mid-slash, grinning back at his \"audience\" while his spirit stallion rears (turn: none in the table) | 2 dour Roman templar behind a heater shield, taking a blow while his spirit bear charges past (brace or block: none in the table) | 3 gruff Roman brickmaker crouched at a kiln in a storm, drying his wet spirit eagle's wings (kneel or crouch: none in the table) | 4 cowardly charm-painter bent over a reef plate, painting a false channel while his spirit pelican holds the paint (lean: 1 in the table) | 5 Roman loner sitting in a canoe prow in dawn rain, scratching his spirit crocodile's jaw (sit: none in the table) | 6 silk-clad snob flicking throwing knives off a barge rail as his spirit snow leopard pounces (throw or toss: 1 in the table). Six different shapes, with recline, overhead and side swing avoided. With the scenery hidden: a performer, a zealot, a gruff father, a liar at work, a loner and a dandy assassin."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--animal-companion-1",
+   "name": "European Gilt-Plate Stallion Showman",
+   "twist": "A tourney showman who fights every skirmish as if a grandstand were watching, blows each purse on new gilding for his armour, and mines in the company's pits for weeks to pay it off, still waving to nobody.",
+   "personality": "Flamboyant, generous to a fault, broke, and sunnier the deeper the debt.",
+   "archetypes": [
+    "showman",
+    "spendthrift"
+   ],
+   "changed": "",
+   "face": "a European face with fair, lightly sun-reddened skin, a strong cleft chin, a crooked once-broken nose, bright hazel eyes and a waxed curled moustache, chestnut hair swept back in a showy wave",
+   "bodyText": "hunk build, broad shoulders and a tapered waist, fair skin flushed with effort on the bare forearms and throat",
+   "heightCm": 177,
+   "clothes": "polished half-plate etched and gilded at every edge: a fluted breastplate, flared pauldrons with scalloped gilt rims, articulated vambraces with the forearms bare above gilt-cuffed gauntlets, fitted crimson arming hose with steel poleyns and sabatons, and a short scarlet half-cape pinned at one shoulder",
+   "clothingSubtype": "gilded parade half-plate",
+   "kit": "basket-hilted backsword with a gilt basket; a spirit white stallion, translucent and glowing pale gold, at his side",
+   "variant": "basket-hilted backsword",
+   "work": "Mining: swinging a short pick into a seam; tipping a full ore basket into a cart with a flourish",
+   "palette": [
+    [
+     "parade crimson",
+     "#a3192c"
+    ],
+    [
+     "burnished gilt",
+     "#d4a535"
+    ],
+    [
+     "polished steel",
+     "#b9c2cc"
+    ]
+   ],
+   "pose": "Spinning on his left heel, his back half-turned, he slashes the backsword behind him in his right hand while grinning over his right shoulder at the viewer, his left gauntlet flung out wide in a showman's flourish, the cape flaring, and the spirit stallion rears over him, hooves striking.",
+   "shape": "turn",
+   "setting": "At dusk, dusty, in the statue plaza: cracked statues, empty plinths, stone rubble, carved wards. A headless marble hero lies across the flagstones.",
+   "faces": [
+    "chin lifted, a showman's half-smile under the curled moustache, eyes on the viewer",
+    "a wide dazzling grin, eyebrows up, as if taking a bow to the viewer",
+    "jaw clenched and moustache bristling, glaring at the viewer as if someone had dared to heckle",
+    "mouth dropped open, eyes huge, cheeks red, caught by a purse that turned out to be empty"
+   ],
+   "settingLong": "At dusk, dusty, in the statue plaza: the toppled statues of a fallen city; cracked statues, empty plinths, stone rubble, carved wards. A headless marble hero lies across the flagstones behind him. Low orange sun through the drifting dust gilds his plate and throws long statue shadows across his legs, while the stallion's pale glow rims his shoulders."
+  },
+  {
+   "id": "westerner-man--animal-companion-2",
+   "name": "Roman Bear-Shield Zealot",
+   "twist": "A Roman lay-brother turned sellsword who believes his spirit bear was sent to punish the wicked, decides who is wicked on the spot, and comments on each verdict in one dry flat sentence.",
+   "personality": "Righteous, unbending and merciless, with a bone-dry tongue and no doubts whatsoever.",
+   "archetypes": [
+    "knight templar",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a Roman face with light olive-free fair skin weathered pink at the cheeks, a heavy aquiline nose, deep-set grey eyes under a straight heavy brow, a close-cropped dark beard and short dark curls",
+   "bodyText": "musclegut build: thick arms and a broad chest over a big round hard belly, fair skin at the forearms and neck",
+   "heightCm": 178,
+   "clothes": "a plain undyed linen shirt with sleeves rolled to the elbow, a short close-laced oxblood jerkin ending at the waist, and fitted brown wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, with nothing over the front; a plain belt and knee-high boots",
+   "clothingSubtype": "plain workman's jerkin",
+   "kit": "heater shield painted plain grey; flanged iron mace; a spirit brown bear, translucent and glowing ember-amber, at his side",
+   "variant": "flanged mace and shield",
+   "work": "Nature: pruning the company's herb rows with a hooked knife; heeling in seedlings with his boot",
+   "palette": [
+    [
+     "oxblood jerkin",
+     "#5e1f1c"
+    ],
+    [
+     "ash grey",
+     "#8a8d8f"
+    ],
+    [
+     "bear amber",
+     "#d98a2b"
+    ]
+   ],
+   "pose": "Braced low behind the heater shield, left shoulder driven into it, knees bent and his back heel dug in, he takes a blow on the shield face while his right hand holds the mace back level at his hip; his face is calm and bored as the spirit bear lunges past his flank.",
+   "shape": "brace or block",
+   "setting": "At morning, clear, in the crate aisles: towering aisles of pine crates, a dark timber roof, an iron hoisting hook, one straight narrow corridor. A split crate spills straw.",
+   "faces": [
+    "flat level stare at the viewer, mouth a straight line under the beard",
+    "a slow confident grin, one eyebrow cocked as if he had just won the argument",
+    "brows crashing down, teeth bared, glaring in judgement at the viewer",
+    "eyes wide and mouth slack, ears gone red, utterly thrown for once"
+   ],
+   "settingLong": "At morning, clear, in the crate aisles: towering aisles of stencilled pine crates up to a dark roof, a sliding gantry hook, rolling stairs, painted numbers left as blank painted shapes, one straight narrow corridor. A split crate spills straw at his feet. Clean morning light falls in a shaft down the aisle onto his shield and shoulder, and the bear's amber glow warms his side."
+  },
+  {
+   "id": "westerner-man--animal-companion-3",
+   "name": "Roman Kiln-Warm Eagle Brickmaster",
+   "twist": "A Roman brickmaster who bellows at the young recruits all day and makes them carry double, then sits up all night by the kiln drying their boots and his spirit eagle's feathers.",
+   "personality": "Coarse, loud and overbearing, with a stubborn, hidden tenderness he would never admit.",
+   "archetypes": [
+    "daddy",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair skin ruddy from kiln heat, a broad flattened nose, a square heavy jaw with greying stubble, small sharp dark eyes and grizzled black hair cropped short with grey temples",
+   "bodyText": "bara build, a slab chest and sculpted abs, huge shoulders and arms, fair skin glowing with sweat and chalk dust",
+   "heightCm": 187,
+   "clothes": "a sleeveless knitted wool vest worn skin-tight, damp and clinging over his chest and abs, tight knitted hose to the calf, bare forearms, rough wrapped hide foot-bindings, and a chalk-whitened cloth tied round one bicep",
+   "clothingSubtype": "clinging knitwork",
+   "kit": "iron-shod oak cudgel; a wooden brick mould; a spirit golden eagle, translucent and glowing tawny gold",
+   "variant": "iron-shod cudgel",
+   "work": "Crafting: slapping wet clay into the brick mould; striking the mould clean with the flat of his hand",
+   "palette": [
+    [
+     "kiln ochre",
+     "#c98b3a"
+    ],
+    [
+     "chalk white",
+     "#ece6d8"
+    ],
+    [
+     "soot charcoal",
+     "#2e2b2a"
+    ]
+   ],
+   "pose": "Crouched on his heels, knees wide, the cudgel on the ground by his boot, he holds the spirit eagle's open wet wing out to the warmth in both broad hands, scowling gruffly while the eagle leans into his shoulder.",
+   "shape": "kneel or crouch",
+   "setting": "At night, stormy, at the lime kiln: a fat kiln of scorched yellow brick, its low mouth white-hot, chalky powder, broken limestone heaps, long iron rakes.",
+   "faces": [
+    "stern stare at the viewer, brows low, jaw set",
+    "a big rough grin with crinkled eyes, chin up",
+    "mouth wide in a bellow, veins at the temple, glaring at the viewer",
+    "caught off guard, eyes wide and cheeks red, mouth open on a stammer"
+   ],
+   "settingLong": "At night by firelight, stormy, at the lime kiln: a fat bottle-shaped kiln of scorched yellow brick, white-hot glow in its low mouth, drifts of chalky powder, broken limestone heaps, long iron rakes, a whitened wheelbarrow. A row of wet boots stands drying on the bricks. Rain slants in from the black dark, and the kiln's white-orange glow blazes across his chest and face from the front."
+  },
+  {
+   "id": "westerner-man--animal-companion-4",
+   "name": "European Pelican Chart-Painter",
+   "twist": "A handsome chart-painter who flees every fight with his spirit pelican under his arm, and paints every reef chart with one false channel that only he knows, sold to whoever is chasing the company.",
+   "personality": "Smiling, soft-spoken and calculating; afraid of everything except the long game.",
+   "archetypes": [
+    "coward",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a European face with fair sun-freckled skin, a narrow straight nose, pale blue heavy-lidded eyes, a sly thin smile, and loose sun-bleached blond hair to the jaw",
+   "bodyText": "hunk build, long tapered torso and defined chest, fair skin pinked and freckled by the sun across bare shoulders and chest",
+   "heightCm": 184,
+   "clothes": "an open sleeveless sea-green silk vest hanging loose off his bare chest and abs, a low-slung linen sash belt cinched short, rolled sailcloth knee breeches, bare calves and plaited rope sandals",
+   "clothingSubtype": "open vest, harbour-loose",
+   "kit": "verdigris paintbrush; pot of green-copper paint; a slim stiletto at his hip; a spirit pelican, translucent and glowing pearl-white",
+   "variant": "verdigris brush, stiletto",
+   "work": "Artistry: painting channel lines onto a white reef plate; tapping copper inlay home with a little mallet",
+   "palette": [
+    [
+     "verdigris",
+     "#3f9f86"
+    ],
+    [
+     "reef white",
+     "#f1ece0"
+    ],
+    [
+     "coral rose",
+     "#e07b6b"
+    ]
+   ],
+   "pose": "Leaning on his left forearm across a stone plate, hips cocked back, he paints a thin channel line with the brush in his right hand, glancing sideways at the viewer with a conspirator's smile while the spirit pelican holds the paint pot in its bill beside him.",
+   "shape": "lean",
+   "setting": "At noon, dusty, in the reef compass shrine: coral soundings, green copper tide roses, white reef plates. A half-painted reef plate lies on the stone altar.",
+   "faces": [
+    "easy half-smile, heavy-lidded, eyes on the viewer",
+    "a charming confident grin, a wink in the eyes",
+    "thin lips pressed hard, cold narrowed eyes on the viewer",
+    "eyes huge, shoulders hunched up, red to the ears, a squeak of panic"
+   ],
+   "settingLong": "At noon, dusty, in the reef compass shrine: a harbour votive shrine of coral soundings, green copper tide roses, white reef plates. A half-painted reef plate lies on the stone altar under his arm. Hard noon light through drifting dust bleaches the white plates and bounces up onto his chest, while the copper roses throw green tints onto his skin."
+  },
+  {
+   "id": "westerner-man--animal-companion-5",
+   "name": "Roman Crocodile-Canoe Loner",
+   "twist": "A Roman beast-catcher who walked out on the legions in a rage, paddles alone at the edge of every camp, and only raises his voice now to defend his spirit crocodile from whoever wants it gone.",
+   "personality": "Fierce, hot-tempered and stubborn, yet silent and distrustful until something he loves is threatened.",
+   "archetypes": [
+    "hot-blooded",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair skin weathered golden-brown at the cheeks, a long straight Roman nose, a strong brow, fierce dark eyes, a thin old scar through the left eyebrow, and black rain-soaked curls",
+   "bodyText": "bara build, a heavy sculpted chest and ridged abs, thick thighs, fair weathered skin streaming with rain",
+   "heightCm": 179,
+   "clothes": "a short wrapped linen loincloth knotted at the hip, a single bone-beaded hide strap across his bare chest, braided hide bands on both biceps, and bare feet",
+   "clothingSubtype": "loincloth and chest strap",
+   "kit": "bone-tipped fishing spear; a spirit crocodile, translucent and glowing deep jade green",
+   "variant": "bone-tipped fishing spear",
+   "work": "Animal Handling: looping a noose over a snapping jaw; bracing the struggling beast across his knees",
+   "palette": [
+    [
+     "river jade",
+     "#2f7a5c"
+    ],
+    [
+     "raw linen",
+     "#d9ceb1"
+    ],
+    [
+     "bone ochre",
+     "#b48a4f"
+    ]
+   ],
+   "pose": "Sitting on the gunwale with his knees wide and rain running off him, the fishing spear laid across his thighs under his left hand, he scratches the spirit crocodile's jaw with his right hand, watching the viewer with a guarded, warning stare.",
+   "shape": "sit",
+   "setting": "At dawn, rainy, in the stilt village: hide huts on stilts, bone fetishes, war drums, painted poles. A dugout canoe is tied to a pole.",
+   "faces": [
+    "guarded stare at the viewer, jaw tight, rain on his brow",
+    "a fierce proud grin that splits his face",
+    "teeth bared, nostrils flared, glaring hotly at the viewer",
+    "eyes wide and reddening, mouth open, startled into embarrassment"
+   ],
+   "settingLong": "At dawn, in the rain, in the stilt village: a lake village on stilts, dugout canoes; hide huts, bone fetishes, war drums, painted poles. He sits in the prow of a dugout tied to a pole, the crocodile's head resting on its rim. Grey-pink dawn light through the rain silvers his wet shoulders, and the crocodile's jade glow lights his chest from below."
+  },
+  {
+   "id": "westerner-man--animal-companion-6",
+   "name": "European Silk-Knife Leopard Dandy",
+   "twist": "A disowned lord's son who dresses in catfolk court silk, sells forged passes on the river docks, and sneers at every customer as he charms them, while his spirit snow leopard settles any refunds.",
+   "personality": "Haughty, honey-tongued and vain; looks down on everyone and smiles while he does it.",
+   "archetypes": [
+    "snob",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a European face with pale fair skin, a high-bridged narrow nose, lazy grey-green eyes under arched brows, a neat pointed goatee, and glossy auburn hair tied in a low queue",
+   "bodyText": "musclegut build: big shoulders and arms over a broad, round, firm belly; pale fair skin at the throat and wrists",
+   "heightCm": 181,
+   "clothes": "catfolk court dress: a cropped close-fitted brocade bolero with frog clasps and tasselled shoulders, a body-hugging silk undershirt stretched over his belly, a narrow silk sash cinched flat with no hanging ends, and fitted silk-brocade trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, with nothing over the front; pointed soft boots",
+   "clothingSubtype": "catfolk court silks",
+   "kit": "a bandolier of slim throwing knives; a spirit snow leopard, translucent and glowing ice blue",
+   "variant": "throwing knives",
+   "work": "Roguery: forging a pass seal with a heated stamp; palming the coin from a buyer's hand",
+   "palette": [
+    [
+     "plum brocade",
+     "#5c2a5e"
+    ],
+    [
+     "ice blue",
+     "#9fd3e8"
+    ],
+    [
+     "pale gold",
+     "#e2c878"
+    ]
+   ],
+   "pose": "Weight snapping onto his front foot, he flicks a fan of three throwing knives from his right hand at shoulder height while his left hand smooths his goatee, his lip curled in a bored sneer as the spirit snow leopard springs ahead of the blades.",
+   "shape": "throw or toss",
+   "setting": "At afternoon, clear, at the river dock: a dark canal basin, a spiked water gate, flat black barges, lanterns on tall prows, stone-hand mooring rings. A barge deck underfoot.",
+   "faces": [
+    "chin up, looking down his nose at the viewer, a faint sneer",
+    "a silky confident grin, one brow raised",
+    "lips curled back, cold glare at the viewer, nostrils pinched",
+    "mouth open in outrage, cheeks red, eyes huge, as if something has splashed his silks"
+   ],
+   "settingLong": "At afternoon, clear, at the river dock: a dark canal basin beneath a spiked water gate, three flat black barges with empty shackle rails, orange lanterns on tall prows, mooring rings held by stone hands, drifting mist. He stands on a barge deck by the rail. Clear afternoon light falls across the water and flashes off his brocade, with the lanterns' orange touching his cheek."
+  }
+ ],
+ "tokens": 9399,
+ "secs": 98
+}

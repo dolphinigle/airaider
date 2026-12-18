@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 arena moocher flinging a fan of blood darts off a burning galley (throw or toss); 2 snowbound grumbler raising a blood shield from her bracer (brace or block); 3 silent bodyguard sweeping a blood whip low through bone dust (side swing); 4 show-off doctor kneeling to draw blood from a wounded reindeer (kneel or crouch); 5 giant shy treaty-bearer glancing back from a storm shrine with a lantern (turn); 6 correct sentry painting a blood sigil on her cheek at attention (power stance). The orc men already use cast, haul, thrust, leap, sit and lean, so none of those appear here, and there is no overhead swing. With the scenery hidden the six still differ: a throw, a block, a whip sweep, a healing, a look back and a quiet ritual."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--blood-1",
+   "name": "Orc Galley-Deck Moocher",
+   "twist": "a shameless orc blood mage who blows kisses to the crowd, pockets the purse of every rival she drops, and has never once paid for her own drink",
+   "personality": "flirty, greedy, cheerful and impossible to stay angry at; ogles friend and foe alike and borrows coin she forgets on purpose",
+   "archetypes": [
+    "lecher",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a heart-shaped orc face with sea-green skin, short ivory tusks with a little gold ring on the left one, a wide wicked smile, arched brows and a beauty mark under the right eye, wet tousled coral-red hair in a high tail",
+   "bodyText": "athletic build, long sculpted sea-green legs, toned arms and a flat hard stomach, broad swimmer's shoulders, a full chest held firm by the suit",
+   "heightCm": 175,
+   "clothes": "a sleeveless skintight one-piece of glossy dark-teal sealskin from collarbone to high-cut hips, laced up both sides with coral cord, deep scoop at the bust over a stiff boned front, bare arms and legs, coral-red wrap sandals laced to the knee",
+   "clothingSubtype": "skintight sealskin swim-fighter",
+   "kit": "a bandolier of thin blood-glass darts across the chest, a corked flask of her own blood, a small pearl-handled lancet on a cord at the wrist, a stolen purse at the hip",
+   "variant": "blood-glass throwing darts",
+   "work": "Nature: wading the shallows cutting kelp with the lancet, shaking sand from a net of clams",
+   "palette": [
+    [
+     "Sea teal",
+     "#1f8a8a"
+    ],
+    [
+     "Coral",
+     "#ff6f59"
+    ],
+    [
+     "Pearl",
+     "#efe6d8"
+    ]
+   ],
+   "pose": "Mid-throw, balanced on her right foot with her body twisted hard, she whips her left arm forward and a fan of glowing red darts leaves her fingers; her right hand holds the corked flask high; she winks over the throw, tusked grin wide.",
+   "shape": "throw or toss",
+   "setting": "At dawn, clear, in the flooded arena: two painted galleys locked prow to prow, burning pitch on the water, dark fins circling, sluice gates pouring. A tilted galley deck underfoot.",
+   "faces": [
+    "chest up, a lazy half-smile, one brow raised, eyes on the viewer",
+    "a wide wicked tusked grin, a wink, chin tipped up",
+    "lips peeled back from her tusks, brows down hard, glaring at the viewer",
+    "eyes huge, mouth open in a gasp, a hand-sized flush across her cheeks, caught out"
+   ],
+   "settingLong": "At dawn, clear, in the flooded arena: the arena drowned for a sea battle, two painted galleys locked prow to prow, burning pitch on the water, a fake island with a volcano, dark fins circling, sluice gates pouring. She fights on a tilted galley deck slick with water. Pale gold dawn rakes from the left and the burning pitch throws orange from below, glinting on the wet sealskin and her tusk ring."
+  },
+  {
+   "id": "orc-woman--blood-2",
+   "name": "Orc Shield-Keep Grumbler",
+   "twist": "a heavy-set orc who mined for the kingdom until they drafted her for her blood wards, and who complains loudly through every siege while shielding everyone around her",
+   "personality": "grumpy, proud and prickly, denies caring about anyone, and always steps in front of the arrows anyway",
+   "archetypes": [
+    "reluctant hero",
+    "tsundere"
+   ],
+   "changed": "",
+   "face": "a broad square orc face with deep olive-green skin, heavy lower tusks, a strong flat nose with a thin scar across the bridge, a permanent scowl and cheeks easily flushed, a short thick black bob cut straight at the jaw",
+   "bodyText": "thick build, wide hips and heavy thighs, a broad back and powerful forearms from the mines, a soft full belly and a heavy bust under the padded doublet",
+   "heightCm": 179,
+   "clothes": "a plain navy quilted gambeson-doublet buttoned to the throat with brass buttons, fitted to her heavy frame, an oxblood company armband on the right sleeve, fitted navy wool breeches, scuffed black knee boots, a short navy shoulder cape",
+   "clothingSubtype": "plain company uniform",
+   "kit": "a heavy iron bracer on the left forearm with a spurred vent for bleeding, a short miner's pick at the belt, a tin flask of salt water",
+   "variant": "blood-ward bracer",
+   "work": "Mining: swinging the pick into a seam, shovelling ore into a basket",
+   "palette": [
+    [
+     "Navy",
+     "#22305a"
+    ],
+    [
+     "Brass",
+     "#c8a040"
+    ],
+    [
+     "Oxblood",
+     "#6e1a24"
+    ]
+   ],
+   "pose": "Mid-block, feet planted wide and knees bent, she thrusts her bleeding left forearm forward as a curved shield of hardened red blood flares out from the bracer; her right fist clenches the short pick at her hip; scowling, cheeks pink, tusks bared.",
+   "shape": "brace or block",
+   "setting": "At morning, in snowfall, in the faceted shield keep: polygonal stone walls, angled arrow cheeks, painted heraldic shutters, bright escutcheon brackets. Broken black-fletched arrows in the snow.",
+   "faces": [
+    "chest up, a flat sulky look, mouth tight, eyes on the viewer",
+    "a reluctant crooked grin, cheeks pink, chin up proudly",
+    "brows crushed down, tusks bared in a snarl, glaring at the viewer",
+    "flustered, eyes wide, bright blush, mouth open mid-denial"
+   ],
+   "settingLong": "At morning, in snowfall, in the faceted shield keep: a polygonal keep faceted like steel shields; angled arrow cheeks, painted heraldic shutters, bright escutcheon brackets. Black-fletched arrows stand broken in the snow around her boots. Soft grey morning light through falling snow, with a crimson glow from the blood shield lighting her jaw and brass buttons."
+  },
+  {
+   "id": "orc-woman--blood-3",
+   "name": "Orc Bone-Dust Bodyguard",
+   "twist": "a silent orc bodyguard who guards her patron to the letter while quietly learning every secret of his trade, meaning to own the mill one day",
+   "personality": "patient, watchful and few-worded, gentle with the weak, coldly ambitious about her own rise",
+   "archetypes": [
+    "silent protector",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "an oval orc face with ash grey-green skin, slim pointed lower tusks, high sharp cheekbones, heavy-lidded amber eyes and dark plum lips, long straight black hair in a single tight braid",
+   "bodyText": "curvy build, a narrow waist under a full bust and round hips, strong shoulders, ash grey-green hands with a fine cut scar across each palm",
+   "heightCm": 177,
+   "clothes": "a high-collared long-sleeved plum wool coat-dress fitted close from throat to hip, buttoned up the front, flaring into a long skirt split at both sides for stride over fitted plum leggings, dusky-rose sash at the waist, soft knee boots, ivory bone buttons",
+   "clothingSubtype": "body-hugging guard's coat-dress",
+   "kit": "a carved bone whip handle at the right wrist from which a lash of hardened blood unspools, a small ivory-hilted bleeding knife at the sash",
+   "variant": "blood-lash whip",
+   "work": "Crafting: shaving a bone handle with a drawknife, fitting it into a brass socket",
+   "palette": [
+    [
+     "Plum",
+     "#5a2a5e"
+    ],
+    [
+     "Ivory",
+     "#e8dcc0"
+    ],
+    [
+     "Dusky rose",
+     "#c0687a"
+    ]
+   ],
+   "pose": "Mid-sweep, low on bent knees and pivoting on her left heel, she sweeps a long whip of hardened red blood level in a flat arc, its bone handle in her right fist, her left arm thrown back for balance, braid swinging, face calm and cold.",
+   "shape": "side swing",
+   "setting": "At afternoon, clear, in the bone mill: a great millstone, white bone meal, dusty ivory heaps, a donkey harness on a beam, sacks stamped with black skulls.",
+   "faces": [
+    "chest up, a still, unreadable look, lips closed, eyes on the viewer",
+    "a small confident smile, one corner of the mouth, eyes half-lidded",
+    "jaw set, amber eyes hard and cold, tusks showing, a quiet glare at the viewer",
+    "startled, eyes wide, cheeks flushed dark, lips parted, braid flipping"
+   ],
+   "settingLong": "At afternoon, clear, in the bone mill: a round mill where a millstone crushes bones into white meal, dusty ivory heaps, a donkey harness on a beam, sacks stamped with black skulls, a huge ribbed hopper. White bone dust hangs in the air around the swinging lash. Afternoon sun slants through the high doorway in dusty shafts, lighting the dust gold and catching the red gleam of the whip on her coat."
+  },
+  {
+   "id": "orc-woman--blood-4",
+   "name": "Orc Bloodletter Show-Off",
+   "twist": "a brilliant orc field doctor who draws poison out through the blood and tells everyone she is the greatest healer of three kingdoms, and somehow keeps proving it",
+   "personality": "brash, sharp and boastful; hardworking and precise in the work, loud and theatrical about it after",
+   "archetypes": [
+    "genius",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a round-cheeked orc face with bright jade-green skin, small neat tusks, a button nose dusted with darker freckles, big sharp gold eyes and a smug mouth, wild curly amber hair tied up with a red wool band",
+   "bodyText": "curvy build, full bust and wide soft hips, a rounded waist, toned arms, jade-green skin flushed at the shoulders by the cold",
+   "heightCm": 170,
+   "clothes": "a scarlet wool wrap bandeau bound tight over the bust, a short wrapped scarlet wool skirt to mid-thigh on a wide pine-green belt, a short white fox-fur shoulder capelet, wool leg wraps and fur-topped boots, bare midriff and thighs",
+   "clothingSubtype": "skimpy watch-wool field doctor",
+   "kit": "a bone lancet, a stoppered glass jar of black leeches, a roll of linen bandage, a pine-green satchel of herbs and needles",
+   "variant": "bone lancet and leeches",
+   "work": "Doctor: drawing out bad blood through a cut, binding the wound in linen",
+   "palette": [
+    [
+     "Pine green",
+     "#2e5a3a"
+    ],
+    [
+     "Amber",
+     "#e0a030"
+    ],
+    [
+     "Scarlet",
+     "#d02a2a"
+    ]
+   ],
+   "pose": "Kneeling on one knee beside a wounded reindeer lying in the snow, she presses her left palm flat on its bandaged flank as a thread of dark blood rises into her hand; her right hand lifts the bone lancet; she grins smugly at the viewer.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in snowfall, in the resin watch: winter pines, a frozen lake arm, red wool wraps, bone pegs, split reindeer yokes. A wounded reindeer, an open satchel.",
+   "faces": [
+    "chest up, chin lifted, a smug little smile, eyes on the viewer",
+    "a huge boastful tusked grin, eyes bright, one brow cocked",
+    "brows down, freckled nose scrunched, glaring at the viewer, tusks bared",
+    "eyes popping, mouth open in a squawk, cheeks flaming, curls springing loose"
+   ],
+   "settingLong": "At dusk, in snowfall, in the resin watch: a winter pine patrol station above a frozen lake arm; red wool watch wraps, bone pegs, split reindeer yokes. A wounded brown reindeer lies in trampled snow beside an open satchel and a linen roll. Violet dusk over the frozen lake behind, with a brazier's orange firelight warming her jade skin and the scarlet wool."
+  },
+  {
+   "id": "orc-woman--blood-5",
+   "name": "Orc Storm-Shrine Treaty-Bearer",
+   "twist": "a towering shy orc who barely speaks at the bargaining table and wins every treaty because her silence unnerves the other side, and who loses herself to a red frenzy when talks fail",
+   "personality": "soft-voiced and bashful with strangers, warm with friends, frightening once the blood is up",
+   "archetypes": [
+    "dandere",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a long gentle orc face with dark moss-green skin, heavy curving tusks, a soft full mouth, large timid violet eyes under a heavy fringe, a light blush, wet silver-white hair hanging long and loose",
+   "bodyText": "thick build, very tall and broad, heavy round hips and thick thighs, a strong full belly and heavy bust, powerful arms, moss-green skin streaked with rain",
+   "heightCm": 185,
+   "clothes": "a cropped indigo silk wrap top tied under the bust with deep cleavage, a low-slung indigo wraparound skirt slit to the left hip, thin silver chains slung at the hips, bare midriff and shoulders, barefoot",
+   "clothingSubtype": "revealing silk envoy wrap",
+   "kit": "a hooked sickle of hardened blood at the hip, a brass storm lantern, an oilcloth tube holding a rolled treaty",
+   "variant": "hooked blood sickle",
+   "work": "Negotiation: unrolling terms across a table, pressing a blood-red thumbprint seal",
+   "palette": [
+    [
+     "Midnight indigo",
+     "#2a2050"
+    ],
+    [
+     "Silver",
+     "#b8bcc8"
+    ],
+    [
+     "Cherry",
+     "#9a1030"
+    ]
+   ],
+   "pose": "Turned half away with her weight on her back foot, she looks back over her right shoulder at the viewer, the lantern raised in her right hand, the treaty tube clutched to her chest in her left, wet hair whipping, a small shy blush.",
+   "shape": "turn",
+   "setting": "At night, in a storm, in the sea stack shrine: dark rock in crashing waves, a tiny red-roofed shrine, an iron chain ladder, a bronze gong, swirling spray.",
+   "faces": [
+    "chest up, a quiet shy look, lips pressed, eyes on the viewer under her fringe",
+    "a soft warm grin, tusks showing, cheeks rosy, eyes crinkled",
+    "eyes gone hard, tusks bared in a low snarl, glaring at the viewer, menacing",
+    "deeply flustered, hand-sized blush, eyes wide, mouth open, hair falling in her face"
+   ],
+   "settingLong": "At night by lantern, in a storm, in the sea stack shrine: a needle of dark rock standing alone in crashing waves, a tiny red-roofed shrine on top, an iron chain ladder, puffins, a bronze gong, swirling spray. She stands at the shrine's open door beside the gong. Warm lantern light falls on her face and wet skin, with a cold white flash of lightning edging her back and the spray."
+  },
+  {
+   "id": "orc-woman--blood-6",
+   "name": "Orc Wall Sigil-Painter",
+   "twist": "a towering, perfectly correct orc sentry who paints the company's shield sigils in her own blood and always seems to know who will die before the battle",
+   "personality": "obedient, precise and soft-spoken; amused, cryptic, never quite saying what she sees",
+   "archetypes": [
+    "by-the-book",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a narrow elegant orc face with cool slate grey-green skin, fine straight tusks, a long straight nose, pale gold eyes with a knowing half-lidded look, a thin red sigil painted under the left eye, black hair shaved at the sides and pulled into a sleek knot",
+   "bodyText": "athletic build, very tall and long-limbed, broad squared shoulders, a lean muscled waist and strong legs, slate grey-green hands stained red at the fingertips",
+   "heightCm": 186,
+   "clothes": "a fitted charcoal wool uniform tunic with a high collar and saffron piping, buttoned tight to the hip and hugging the body, fitted charcoal breeches, tall black boots, a chalk-white sash across the chest, white cuffs",
+   "clothingSubtype": "body-hugging company uniform",
+   "kit": "a chest-high blood-iron rod, a fine sable brush, a small lidded blood-ink pot on the belt",
+   "variant": "blood-iron rod and brush",
+   "work": "Artistry: painting company sigils on shield faces, stretching and pinning a banner",
+   "palette": [
+    [
+     "Charcoal",
+     "#222222"
+    ],
+    [
+     "Saffron",
+     "#e8b020"
+    ],
+    [
+     "Chalk white",
+     "#ece8dc"
+    ]
+   ],
+   "pose": "Standing planted at attention with heels together, she grounds the chest-high blood-iron rod with her left hand while her right lifts the fine brush to her cheek, painting a red sigil under her eye, a faint knowing smile, eyes level on the viewer.",
+   "shape": "power stance",
+   "setting": "At noon, in dusty wind, in the border wall: a stone wall across a mountain pass, tents in rows, a timber palisade, company banners, weapon racks.",
+   "faces": [
+    "chest up, composed, a faint unreadable smile, eyes on the viewer",
+    "a slow knowing grin, tusks showing, eyes half-lidded",
+    "cold and still, brows level, a hard stare at the viewer, tusks bared",
+    "caught off guard, eyes wide, a dark flush, brush-red fingertips near her open mouth"
+   ],
+   "settingLong": "At noon, in dusty wind, in the border wall: a wall across a mountain pass; tents in rows, a palisade, company banners, weapon racks. A rack of round shields freshly painted with red sigils stands beside her. Hard white noon sun through blowing dust, bleaching the stone, sharp short shadows under her collar and a saffron glint on the piping."
+  }
+ ],
+ "tokens": 10044,
+ "secs": 102
+}

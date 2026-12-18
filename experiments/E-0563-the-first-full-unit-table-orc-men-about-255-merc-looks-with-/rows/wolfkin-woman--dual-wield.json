@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 drunk perfectionist engraver leaping off a toppled armour stand, gladii crossed mid-air (leap: lowest-used shape, combat) · 2 yawning braggart powder-corporal crouched grinding saltpetre on a floating perch, karambits idle on her belt (kneel or crouch, work) · 3 wiry, simple field-surgeon shooting forward off a hay slide in a long rondel thrust (thrust or lunge, combat) · 4 kind, sour-tongued smuggler-gardener sitting on a hollowed statue feeding a caged parrot, machetes across her lap (sit, quiet) · 5 poised duchess-officer shoving a blade aside with one cutlass while the other waits low, chin high (brace or block, combat) · 6 tipsy, scrape-proud rock-scrambler reclining by a fire, admiring a fresh graze, wineskin raised (recline or lie, quiet). Six shapes, none repeated; draw or aim, walk or stride and haul carry or drag (5 each) are avoided. With the scenery hidden they read as a drunk artist mid-flight, a sleepy soldier at chemistry, a brute medic charging, a gentle woman with a bird, an aristocrat fencing, and a lounging daredevil."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--dual-wield-1",
+   "name": "Wine-Flask Gladius Engraver",
+   "twist": "a merry, rarely sober blade-engraver who scrolls vines along both her gladii, scrapes them off and starts again because no line is ever quite right, and fights her straightest when she is drunkest",
+   "personality": "Jolly, rumpled and generous with her flask; exacting to the point of tears over a single crooked curl.",
+   "archetypes": [
+    "perfectionist",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "a warm tan wolfkin face with tall silver-grey wolf ears, heavy-lidded amber eyes, a strong straight nose, rosy wine-warmed cheeks, a crooked loose smile",
+   "bodyText": "voluptuous build, full bust and wide hips, soft strong arms, warm tan skin, a long silver-grey wolf tail",
+   "heightCm": 170,
+   "clothes": "a burgundy linen bodice laced low and cropped above a bare midriff, a brass-buckled hip belt, a slit burgundy wrap skirt over fitted dark teal shorts, bare thighs, laced teal half-boots, brass rings in both wolf ears",
+   "clothingSubtype": "revealing tavern-artist bodice and slit skirt",
+   "kit": "two gladii with vine-engraved blades and brass pommels, a leather wine flask on a cord at the hip, an engraver's burin roll tucked in the belt",
+   "variant": "paired engraved gladii",
+   "work": "Artistry: blade engraving; she bends close over a blade, burin shaving a curl of steel, then holds it to the light and scowls",
+   "palette": [
+    [
+     "Wine burgundy",
+     "#6e1a2e"
+    ],
+    [
+     "Old brass",
+     "#b8893a"
+    ],
+    [
+     "Slate teal",
+     "#3f6b6e"
+    ]
+   ],
+   "pose": "Airborne mid-leap, knees tucked, skirt and tail flaring, she crosses both gladii before her chest ready to scissor outward; the wine flask swings out on its cord at her hip; her flushed face grins in fierce, fixed concentration, eyes locked ahead.",
+   "shape": "leap",
+   "setting": "At noon, in ashfall, in the quarry: a giant face carved from the rock, deserted posts, empty armour, threads of dark light. A toppled armour stand.",
+   "faces": [
+    "Rosy-cheeked and calm, ears relaxed, a faint loose smile, eyes on the viewer",
+    "A wide tipsy grin, ears perked, cheeks flushed bright",
+    "Brows knit hard, lips pressed thin, ears pinned back, the glare of a critic finding a flaw",
+    "Eyes huge, cheeks scarlet, mouth open mid-hiccup, ears shot straight up"
+   ],
+   "settingLong": "At noon, in ashfall, in the quarry: a giant face carved from the rock; deserted posts, empty armour, threads of dark light, a carved knotwork mark on the cliff. A toppled armour stand behind her heels and pale ash flakes drifting; grey noon light through the ash dulls the scene and glints white off her engraved blades and brass rings."
+  },
+  {
+   "id": "wolfkin-woman--dual-wield-2",
+   "name": "Medal-Hung Drowsy Powder Corporal",
+   "twist": "a company powder-mixer who wears a chestful of medals she bought at fairs, tells everyone how she won each, and falls asleep standing between batches",
+   "personality": "Grand tales delivered through endless yawns; unbothered by anything until a medal is questioned.",
+   "archetypes": [
+    "braggart",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a fair rosy wolfkin face with floppy-tipped chestnut wolf ears, half-shut sleepy hazel eyes, round soft cheeks, a small upturned nose, a lopsided proud smirk",
+   "bodyText": "curvy build, full hips and bust, soft waist, fair rosy skin, a fluffy chestnut wolf tail",
+   "heightCm": 162,
+   "clothes": "a fitted bottle-green short regimental coat cut close to her waist, its saffron facings open over a snug white shirt, a dozen mismatched medals pinned across the breast, a saffron sash belt, fitted bottle-green breeches, polished knee boots, a small corporal's gorget",
+   "clothingSubtype": "military fitted infantry coat",
+   "kit": "a pair of hooked karambits in a crossed belt sheath, a brass mortar and pestle, a lidded powder horn, small corked phials of lilac crystals",
+   "variant": "paired karambits",
+   "work": "Alchemy: powder mixing; she grinds crystals slow in the mortar, then tips a measure into the horn with one eye shut",
+   "palette": [
+    [
+     "Bottle green",
+     "#2f5a3a"
+    ],
+    [
+     "Saffron",
+     "#e0a62c"
+    ],
+    [
+     "Pale lilac",
+     "#b9a6d4"
+    ]
+   ],
+   "pose": "Crouched low on her heels, the brass mortar wedged between her knees, she grinds with the pestle in her right hand and lifts a phial of lilac crystals in her left, mid-yawn, eyes half closed, medals hanging forward, karambits idle in their belt sheath.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in gloom, in the wind's empty roosts: closely spaced floating roosts, detached birch perches, pale wing markers, spiral trail ropes. A spilled powder pouch.",
+   "faces": [
+    "Sleepy-eyed and placid, ears drooping, a faint smug curl of the lips",
+    "A broad boastful grin, chin up, ears perked, medals glinting at her chest",
+    "Eyes suddenly open and narrowed, a scowl, ears flat at a slight to her medals",
+    "Jolted awake, eyes wide, mouth agape mid-yawn, cheeks pink, ears bolt upright"
+   ],
+   "settingLong": "At dawn, in gloom, in the wind's empty roosts: closely spaced floating roosts; detached birch perches, pale wing markers, spiral trail ropes. She crouches on a broad birch perch with a spilled powder pouch beside her boot; the grey dawn gloom lies soft and cool on her, warming only where the medals catch a pale gleam."
+  },
+  {
+   "id": "wolfkin-woman--dual-wield-3",
+   "name": "Hay-Slide Rondel Stitcher",
+   "twist": "a wiry company surgeon of few thoughts and fewer words who stitches every wound the same way, carries the wounded out on her back, and settles every argument by charging it",
+   "personality": "Simple, calm and unbreakable; wry about hardship, baffled by anything clever.",
+   "archetypes": [
+    "dumb muscle",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a pale wolfkin face with short sharp black wolf ears, cropped black hair, narrow grey eyes, a thin scar across the bridge of her nose, a firm square jaw",
+   "bodyText": "slender build, long and wiry, ropey lean arms and narrow hips, pale skin, a lean black wolf tail",
+   "heightCm": 169,
+   "clothes": "a charcoal high-collared fitted jerkin buttoned to the throat with long tight sleeves, rust-orange stitched seams, fitted charcoal breeches tucked into wrapped calf-high boots, sky-blue linen wraps on both forearms",
+   "clothingSubtype": "body-hugging surgeon's jerkin",
+   "kit": "two long rondel daggers with disc guards, a rolled kit of curved needles and catgut at the belt, a coil of sky-blue bandage linen",
+   "variant": "paired rondel daggers",
+   "work": "Doctor: field stitching; she pinches a wound shut with two fingers, then draws the curved needle through in one steady pull",
+   "palette": [
+    [
+     "Charcoal",
+     "#2e3136"
+    ],
+    [
+     "Rust orange",
+     "#b5532a"
+    ],
+    [
+     "Sky blue",
+     "#8fb8d8"
+    ]
+   ],
+   "pose": "Shooting forward in a long low lunge off the foot of a hay slide, front knee bent deep, she drives the right rondel straight ahead at full reach while the left rondel stays cocked by her ribs; tail streaming level behind her, her face blank and set, eyes fixed.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in the cold, in the hay barn: golden hay up to the rafters, a red cart tipped on its shafts, swallow nests, a smooth slide worn in the stack.",
+   "faces": [
+    "Expressionless and steady, ears upright, grey eyes on the viewer",
+    "A slow wry half-grin, one brow raised, ears forward",
+    "Jaw clenched, eyes hard and narrow, ears pinned flat, the scarred nose wrinkled",
+    "Eyes wide in total bafflement, mouth slack, ears askew, cheeks reddening"
+   ],
+   "settingLong": "At dusk, in the cold, in the hay barn: a cavernous barn filled with golden hay up to the rafters, a pulley and hook, a red cart tipped on its shafts, swallow nests, a smooth slide worn in the stack. Loose straw sprays from her heels; low cold dusk light slants through the doors, gilding the hay and rimming her dark jerkin in amber."
+  },
+  {
+   "id": "wolfkin-woman--dual-wield-4",
+   "name": "Parrot-Feeding Machete Smuggler",
+   "twist": "a smuggler's hold-keeper who nurses every sick parrot and sprout that comes through the contraband vault, swears nobody in the trade can be trusted, and has cut down three men for trying to sell her birds",
+   "personality": "Tender with creatures, dry and sour with people; stubborn as stone once she guards something.",
+   "archetypes": [
+    "sweetheart",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a golden-brown wolfkin face with large soft honey-blonde wolf ears, a thick honey-blonde braid, warm brown eyes under heavy lids, a wide full mouth, a faint skeptical tilt of one brow",
+   "bodyText": "voluptuous build, heavy bust, wide hips and full thighs, soft arms, golden-brown skin, a thick honey-blonde wolf tail",
+   "heightCm": 162,
+   "clothes": "a skintight plum knitted wool bodysuit with long sleeves, a scooped neckline and a coral corded lacing up the front, a moss-green sash knotted at the hip, coral-dyed wrapped sandals, bare toes",
+   "clothingSubtype": "skintight knitted bodysuit with sash",
+   "kit": "two broad-bladed machetes with moss-wrapped grips, a cloth seed pouch, a small brass watering cup",
+   "variant": "paired machetes",
+   "work": "Nature: bird and seedling keeping; she feeds seed through the cage bars with her fingertips, then waters a pot of shoots from the brass cup",
+   "palette": [
+    [
+     "Plum",
+     "#5a2d5c"
+    ],
+    [
+     "Coral",
+     "#ff7f5e"
+    ],
+    [
+     "Moss green",
+     "#6b8f3a"
+    ]
+   ],
+   "pose": "Seated sideways on a hollowed statue, knees together, both machetes lying crossed across her lap, she holds a pinch of seed to a cage with her right hand while her left rests on the machete hilts; her tail curls round the statue, her face softly smiling at the bird.",
+   "shape": "sit",
+   "setting": "In the afternoon, in rain, in the contraband hold: sooty yellow brick, hollowed statues, bright caged parrots, smuggled idols, a shuttered lantern, a low canal hatch.",
+   "faces": [
+    "Gentle and tired, ears soft, a faint unimpressed tilt of the mouth",
+    "A warm broad grin, eyes crinkled, ears perked",
+    "Eyes hard, lips drawn back over teeth, ears flat, protective fury",
+    "Cheeks flushed, eyes wide, mouth a small round 'oh', a green feather stuck in her hair"
+   ],
+   "settingLong": "In the afternoon, in rain, in the contraband hold: a hidden vault of sooty yellow brick behind a swinging false wall, hollowed statues stuffed with powder, bright caged parrots, smuggled idols, a shuttered lantern, a low canal hatch. Rain drips through the canal hatch; the shuttered lantern throws warm slits of light across her face and the plum knit, the brick glowing ochre round her."
+  },
+  {
+   "id": "wolfkin-woman--dual-wield-5",
+   "name": "Storm-Loft Cutlass Duchess",
+   "twist": "a dispossessed duke's daughter who rose to captain of the company's mounted guard, rules every mess hall with a pleasant smile, and challenges any rival to a fair duel she has never lost",
+   "personality": "Poised, gracious and merciless; lives for a worthy opponent and a crowd to watch her beat them.",
+   "archetypes": [
+    "queen bee",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "an ivory-skinned wolfkin face with tall white-blonde wolf ears, a sleek white-blonde chignon, cool ice-pale eyes, high sharp cheekbones, a thin aristocratic nose, a small knowing smile",
+   "bodyText": "curvy build, full bust and hips, nipped waist, firm horsewoman's thighs, ivory skin, a sleek white-blonde wolf tail",
+   "heightCm": 166,
+   "clothes": "a navy cavalry tunic tailored tight to her waist with a high collar, a row of silver buttons and silver braid at the cuffs, fitted ivory riding breeches, tall polished navy boots, ivory kid gloves",
+   "clothingSubtype": "uniform tailored cavalry tunic",
+   "kit": "two silver-hilted cutlasses with shell guards, a silver officer's whistle on a chain",
+   "variant": "twin cutlasses",
+   "work": "Intimidation: mess discipline; she stops before a slouching recruit and lifts his chin with one gloved finger, then smiles until he straightens",
+   "palette": [
+    [
+     "Ivory",
+     "#efe6d2"
+    ],
+    [
+     "Navy",
+     "#1e2a4a"
+    ],
+    [
+     "Polished silver",
+     "#a7adb5"
+    ]
+   ],
+   "pose": "Weight braced on her back leg, she sweeps an attacker's blade aside across her body with the flat of the right cutlass, while the left cutlass hangs low and ready behind her hip; chin high, tail rigid, a cool smile on her lips.",
+   "shape": "brace or block",
+   "setting": "In the morning, in a storm, in the saddler's loft: oxblood harness, glossy black boots hanging in pairs, half-stitched saddles on humps, beeswax cakes. A small dormer window.",
+   "faces": [
+    "Composed and cool, ears tall, a faint polite smile",
+    "A gleaming confident smile, chin lifted, ears forward",
+    "Eyes icy and narrowed, lips curled in a sneer, ears flattened",
+    "Cheeks pink, mouth open in outrage, chignon sprung loose, ears askew"
+   ],
+   "settingLong": "In the morning, in a storm, in the saddler's loft: an attic draped with oxblood harness, glossy black boots hanging in pairs, half-stitched saddles on humps, curved needles, beeswax cakes, a boar-hide apron. Rain lashes the small dormer window; flat storm-grey morning light falls across her, flashing white on the silver buttons and blades against the deep oxblood leathers."
+  },
+  {
+   "id": "wolfkin-woman--dual-wield-6",
+   "name": "Graze-Proud Seax Scrambler",
+   "twist": "a tipsy, flirting rock-scrambler who races the company's climbers through every boulder maze barehanded, loves every scrape she earns, and turns stone-sober and silent the moment one of her friends falls",
+   "personality": "Bubbly, cheeky and fearless; collects bruises like trophies and lovers like bruises.",
+   "archetypes": [
+    "yottadere",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a sun-freckled wolfkin face with ragged russet wolf ears, a tousled russet mane, bright green eyes, a sharp chin, freckles across nose and cheeks, a lazy flirt's smile",
+   "bodyText": "slender build, long-limbed and wiry, lean climber's arms and a flat stomach, sun-freckled skin with fresh grazes on shins and knuckles, a bushy russet wolf tail",
+   "heightCm": 175,
+   "clothes": "a narrow soot-black wrap binding her chest, a copper-studded belt over a short soot-black hide hip-wrap, bare stomach, long bare legs, ice-blue wool wraps on her fingers and wrists, bare feet",
+   "clothingSubtype": "skimpy climber's chest wrap and hip-wrap",
+   "kit": "two bone-handled seaxes, a fat wineskin, a coil of climbing cord",
+   "variant": "paired seaxes",
+   "work": "Athletics: boulder scrambling; she jams her fingers into a crack and hauls herself up, then springs to the next ledge",
+   "palette": [
+    [
+     "Burnished copper",
+     "#b86b3a"
+    ],
+    [
+     "Ice blue",
+     "#a8d4e6"
+    ],
+    [
+     "Soot black",
+     "#222222"
+    ]
+   ],
+   "pose": "Reclining on one elbow, long legs stretched and one knee raised, she lifts the wineskin high in her left hand and runs a right fingertip admiringly along a fresh graze on her shin; both seaxes stand stuck upright beside her hip; a delighted, lazy grin.",
+   "shape": "recline or lie",
+   "setting": "At night, in dust, in the howl breaks: hunting shelves in a cold boulder labyrinth, blue chalk track marks, split antler hoops, rawhide windbreaks. A small fire.",
+   "faces": [
+    "Lazily relaxed, ears half-folded, a slow sly smile",
+    "A wide wine-flushed grin, a wink, ears perked",
+    "Suddenly sober, jaw tight, eyes hard, ears flat back",
+    "Eyes wide, cheeks scarlet, mouth open in a squawk, mane tangled"
+   ],
+   "settingLong": "At night by a fire, in dust, in the howl breaks: hunting shelves tucked in a cold boulder labyrinth; blue chalk track marks, split antler hoops, loden rawhide windbreaks. A small fire crackles on the shelf beside her, fine dust drifting through its glow; the firelight paints her freckled skin copper and lights the blue chalk marks on the boulders behind."
+  }
+ ],
+ "tokens": 9150,
+ "secs": 96
+}

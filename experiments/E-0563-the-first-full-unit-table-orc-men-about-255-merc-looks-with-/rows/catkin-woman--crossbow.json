@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 haughty falconer shelters her hooded hawk under a raised cape in the storm (overhead, quiet) · 2 cold crossbow-wright drops to one knee in snow and fires her clockwork bow off the knee (kneel or crouch, combat) · 3 cheerful brute haggler heaves a whole foil rack overarm (throw or toss, combat) · 4 ragged survivor leans over a glowing kiln vent roasting a lizard on a bolt (lean, work) · 5 flirt captain struts along a giant spoon, firing forward and beckoning back (walk or stride, combat) · 6 sour mock-villain medic stands planted holding up a dose spoon at dawn rounds (power stance, quiet). Six shapes with no repeats. Sit and recline, the table's heaviest at 4 each, are avoided, and overhead goes to the table's lightest. Hide the scenery and the six still read as six people: a lovestruck snob with a hawk, an icy marksman, a laughing furniture-thrower, a hollow scavenger cooking, a strutting seducer, and a grumbling doctor playing villain."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--crossbow-1",
+   "name": "Storm-Cape Hawking Fiancée",
+   "twist": "a haughty falconer of a fallen house who sneers at the whole company as beneath her notice, yet fell for the quartermaster at first sight and has already picked the hawk to carry the rings",
+   "personality": "cold and lofty to everyone else, flushing and starry-eyed the moment her chosen one walks past, naming their future children aloud",
+   "archetypes": [
+    "kekkondere",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with warm ivory skin, sleek cream cat ears tipped in soft grey, heavy-lidded amber eyes with long lashes, a small haughty upturned nose and full rosy lips held in a disdainful line",
+   "bodyText": "voluptuous build, warm ivory skin, a full bust and wide soft hips, round thighs, a long cream-and-grey cat tail curling high",
+   "heightCm": 168,
+   "clothes": "a plunging plum velvet bodice laced tight up the front, deep cleavage showing; a pearl-grey skirt slit to the hip on both sides over fitted plum riding shorts, bare thighs flashing; tall black riding boots; a long hawking gauntlet on the left arm; a short plum cape lined in teal silk",
+   "clothingSubtype": "revealing noble hawking dress",
+   "kit": "pearl-stocked hawking crossbow on a back strap, a slim bolt case at the hip, a feathered lure on a cord, a hooded peregrine falcon as her companion",
+   "variant": "pearl-stocked hawking crossbow",
+   "work": "Animal Handling: unhooding the falcon on her raised fist; swinging the feathered lure in a wide circle for the bird",
+   "palette": [
+    [
+     "storm plum",
+     "#5b2a4a"
+    ],
+    [
+     "pearl grey",
+     "#d9d3c7"
+    ],
+    [
+     "deep teal",
+     "#1f5e63"
+    ]
+   ],
+   "pose": "Hips cocked and chin lifted in disdain, she raises her cape high above her head with her right arm straight up, sheltering the hooded peregrine perched on her gloved left fist close to her bust. The crossbow hangs on her back, rain beading on her bare thighs, her lips pursed in offended dignity.",
+   "shape": "overhead",
+   "setting": "At morning, in a storm, in the gabled square: tall dark-red brick houses, white stepped gables, a stone market cross, red cobbles. Rain puddles round her boots.",
+   "faces": [
+    "cool aristocratic look down the nose, ears upright, lips set, eyes on the viewer",
+    "a confident lofty grin, chin tilted up, cheeks faintly pink as if thinking of her betrothed",
+    "an icy glare, ears pinned back, lip curled in offended scorn",
+    "flustered and scarlet to the ears, mouth open in a gasp, one ear flicked sideways"
+   ],
+   "settingLong": "At morning, in a storm, in the gabled square: a square of tall dark-red brick houses with white stepped gables, a clock with knight figures, a stone market cross and red cobbles. Rain streams off the gables and puddles on the cobbles round her boots, and the cross stands at her back. Pale grey storm light falls flat on her face, and the wet red brick throws a warm glow onto the velvet."
+  },
+  {
+   "id": "catkin-woman--crossbow-2",
+   "name": "Clockspring Snow-Kneel Rival",
+   "twist": "a silent crossbow-wright who forges every spring and bolt she shoots, and who keeps a strict tally against one rival demon-hunter from another company whose count she must beat",
+   "personality": "blunt, flat-voiced and unreadable; she quietly re-tunes her squad's bows at night and never mentions it",
+   "archetypes": [
+    "kuudere",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a narrow face with cool pale skin, short glossy black cat ears, sharp slate-grey eyes under straight dark brows, a fine straight nose and a small level mouth",
+   "bodyText": "curvy build, cool pale skin, a firm full bust, a narrow waist flaring to round hips and strong thighs, a long sleek black cat tail held straight",
+   "heightCm": 162,
+   "clothes": "a one-piece suit of oiled black knit drawn skintight over every curve from throat to ankle; a cropped brass-buckled leather corset over it cinching the waist; fitted brass-studded bracers; thigh-high black boots",
+   "clothingSubtype": "skintight artificer's bodysuit with corset",
+   "kit": "clockwork spring crossbow with a brass winding key, a bolt quiver at the hip, a small file and pliers on the belt",
+   "variant": "clockwork spring crossbow",
+   "work": "Crafting: winding a fresh steel spring round a brass mandrel; filing a bolt head to an edge at the bench",
+   "palette": [
+    [
+     "soot black",
+     "#1c1c22"
+    ],
+    [
+     "burnished brass",
+     "#b98a3a"
+    ],
+    [
+     "frost white",
+     "#dfe8ee"
+    ]
+   ],
+   "pose": "Dropped to her right knee in the snow, left knee raised, she rests the clockwork crossbow across it and fires, right finger squeezing the lever as the bolt leaves the groove, left hand steadying the brass key. Her face is blank, one ear flicked back, her tail laid flat behind her.",
+   "shape": "kneel or crouch",
+   "setting": "At night, in falling snow, in the black iron keep: scorched ground, hellfire braziers, hanging chains, red sigils on black walls. Snow lies round her knee.",
+   "faces": [
+    "expressionless, mouth level, ears straight up, steady grey eyes on the viewer",
+    "a faint confident smirk at one corner of the mouth, eyes narrowed in quiet satisfaction",
+    "a cold hard glare, brows lowered, ears flat, jaw set",
+    "caught off guard, eyes wide, a small flustered blush across her nose, ears springing upright"
+   ],
+   "settingLong": "At night by firelight, in falling snow, in the black iron keep: a fortress on scorched ground; hellfire braziers, chains, charred ground, red glowing carved shapes on the black walls. Snow settles on the charred earth round her knee, and hanging chains sway from the walls. The braziers wash her left side in red-orange light, and the snow lights her right in cold blue."
+  },
+  {
+   "id": "catkin-woman--crossbow-3",
+   "name": "Rack-Hurling River Haggler",
+   "twist": "a cheerful wanderer who drifts from contract to contract and haggles by beaming at the other side until they give in; when talks fail, she throws the furniture",
+   "personality": "sunny, simple, easily bored by rules, and will walk out of any deal that tries to fence her in",
+   "archetypes": [
+    "free spirit",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a round open face with sun-browned skin and a dusting of freckles, big tawny-orange tabby ears, wide honey-brown eyes, a broad snub nose and a huge easy grin",
+   "bodyText": "voluptuous build, sun-browned freckled skin, broad strong shoulders, a heavy full bust, thick muscled arms and a wide soft waist over big round hips, a thick orange tabby tail",
+   "heightCm": 164,
+   "clothes": "a long-sleeved undyed linen shirt tucked in; a buttoned quilted moss-green waistcoat closed over the bust; high-waisted brown wool breeches with a broad belt; sturdy knee boots",
+   "clothingSubtype": "plain traveller's working clothes",
+   "kit": "iron-capped bludgeon crossbow on a back strap, a bolt bag at the hip, a coin purse she never closes properly",
+   "variant": "iron-capped bludgeon crossbow",
+   "work": "Negotiation: slapping a palm down on the deal table; shaking hands so hard the other side's arm jolts",
+   "palette": [
+    [
+     "sun ochre",
+     "#c9922f"
+    ],
+    [
+     "moss green",
+     "#5d6b3a"
+    ],
+    [
+     "linen buff",
+     "#d8c7a2"
+    ]
+   ],
+   "pose": "Weight thrown onto her front foot, she heaves a whole wooden foil rack overarm with both hands, mesh masks and thin foils sliding off it in mid-air. She grins with her teeth bared in pure delight, ears forward, tail lashing; the crossbow bumps on her back.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in fog, in the fencing school: a long timber hall, lemon yellow plaster walls, painted coats of arms, high round windows. Thin foils and mesh masks.",
+   "faces": [
+    "relaxed and open, a small easy smile, ears forward, eyes on the viewer",
+    "a huge toothy grin, cheeks bunched, eyes bright with mischief",
+    "an angry scowl, ears flattened, nostrils flared, jaw thrust out",
+    "comic shock, mouth a round O, ears standing straight up, a sweat drop on her brow"
+   ],
+   "settingLong": "At dusk, in fog, in the fencing school: a long hall with lemon yellow walls, narrow black floor strips, racks of thin foils and mesh masks, painted coats of arms with plain shapes, high round windows. Mist drifts in through the windows and hangs low over the floor strips, and a second empty rack stands behind her. The last dusk glow comes through the round windows and lights her freckled face and the flying foils in soft amber."
+  },
+  {
+   "id": "catkin-woman--crossbow-4",
+   "name": "Ash-Kiln Scrap-Bow Survivor",
+   "twist": "the lone survivor of a caravan lost in the devils' kiln basin, who lives off the wastes like a scavenger, ties a knot in her cord for every devil she still owes, and walks into every fight not caring if she walks out",
+   "personality": "hollow and quiet, dry as the ash, keeping score with patient menace",
+   "archetypes": [
+    "death seeker",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a gaunt angular face with dust-pale skin smudged with ash, torn-tipped grey cat ears, sunken pale green eyes with dark shadows beneath, sharp cheekbones and thin chapped lips",
+   "bodyText": "slender build, dust-pale skin streaked with ash, long lean limbs, a flat bare midriff, ribs faint under the skin, a thin grey cat tail with a kink near its tip",
+   "heightCm": 172,
+   "clothes": "a torn strip of sun-bleached linen wound tight as a breastband; a short scorched skirt of tattered linen strips over a loincloth, bare thighs and hips showing through the rents; rag-wrapped feet; a torn hooded scarf over her shoulders",
+   "clothingSubtype": "ragged skimpy wasteland wraps",
+   "kit": "rag-bound scrap crossbow with a cracked prod wired together, a knotted cord of vengeance knots at the hip, a skinning knife, a patched waterskin",
+   "variant": "rag-bound scrap crossbow",
+   "work": "Survival: turning a spitted lizard over a hot vent; scraping a hide clean with the skinning knife",
+   "palette": [
+    [
+     "bleached bone",
+     "#e3d9c3"
+    ],
+    [
+     "cinnabar red",
+     "#b33a24"
+    ],
+    [
+     "ash grey",
+     "#7a7570"
+    ]
+   ],
+   "pose": "Leaning forward from the hips over the heat, she turns a skinned lizard spitted on a crossbow bolt with her left hand, her raised right forearm shielding her eyes. Her face is flat and tired, ears drooping, and the scrap crossbow hangs at her side.",
+   "shape": "lean",
+   "setting": "At noon, in falling ash, in the cinnabar bill kilns: a dry cracked basin, blood-red stone kilns, sulphur-yellow hooks, faded sails. A low kiln vent before her.",
+   "faces": [
+    "empty and tired, mouth flat, ears low, pale eyes on the viewer",
+    "a thin crooked grin with no warmth, eyes glinting with grim satisfaction",
+    "a cold menacing stare, ears pinned, teeth just showing",
+    "startled for once, eyes wide, ash-smudged cheeks flushing, ears jerking up"
+   ],
+   "settingLong": "At noon, in falling ash, in the cinnabar bill kilns: a dry basin of court kilns; faceted blood-red kiln vents, sulphur-yellow hooks, faded patched sails. Fine ash drifts down onto the cracked ground, and a low vent glows in front of her. The vent's red heat lights her face and hands from below, under the hazy white noon."
+  },
+  {
+   "id": "catkin-woman--crossbow-5",
+   "name": "Spoon-Strolling Heart Thief",
+   "twist": "the company's file captain, who flirts every recruit into following her anywhere, teases them without mercy, and has never let a single one stay until morning",
+   "personality": "unflappable, playful and smooth; she leads with a wink and never raises her voice",
+   "archetypes": [
+    "tease",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "an oval face with golden-tan skin, glossy chocolate-brown cat ears, half-lidded jade-green eyes with a winged line of kohl, a beauty mark under the left eye and full smirking lips",
+   "bodyText": "curvy build, golden-tan skin, a full bust and narrow waist, rounded hips and shapely legs, a swishing chocolate-brown tail",
+   "heightCm": 161,
+   "clothes": "a high-collared emerald riding doublet buttoned to the throat and tailored close over her curves, long fitted sleeves; slim buff doeskin breeches clinging to her hips and thighs; tall polished cognac boots; a gold silk sash knotted at the waist",
+   "clothingSubtype": "body-hugging officer's riding dress",
+   "kit": "garnet-sighted target crossbow, a slim bolt case on the hip, a captain's gilt whistle on a chain",
+   "variant": "garnet-sighted target crossbow",
+   "work": "Leadership: tapping a recruit's chin up to fix his stance; pointing the whole file onward with two fingers",
+   "palette": [
+    [
+     "emerald",
+     "#1d7a55"
+    ],
+    [
+     "rose gold",
+     "#c98a78"
+    ],
+    [
+     "cognac",
+     "#8a4b26"
+    ]
+   ],
+   "pose": "Mid-stride with her hips swaying, she fires the target crossbow forward at arm's length in her right hand, the bolt just loosed. Her left hand reaches back over her shoulder in a two-finger beckon to her followers, and she aims a wink and a smirk past the sight.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, under a clear sky, in the giants' hall: colossal grey stone, a table high as a cliff, hide huts. A ship-long fallen spoon underfoot.",
+   "faces": [
+    "a cool half-lidded look, the faintest smirk, eyes on the viewer",
+    "a wide confident grin with one eye winking",
+    "a dangerous narrowed glare, smile gone, ears flattened",
+    "flustered for once, cheeks pink, mouth open, ears bent sideways in surprise"
+   ],
+   "settingLong": "In the afternoon, under a clear sky, in the giants' hall: a colossal grey hall, a fallen spoon as long as a ship, a table as high as a cliff with hide huts clustered between its legs. She strides along the spoon's broad handle, scuffed grey stone floor far below. Clear afternoon light slants in from high openings, warming her tan skin and catching the emerald doublet."
+  },
+  {
+   "id": "catkin-woman--crossbow-6",
+   "name": "Lace-Eyepatch Plague Countess",
+   "twist": "a regimental doctor who calls herself the Plague Countess of the Eternal Ward, wears a lace eyepatch over a perfectly good eye, scolds every patient for recovering too slowly, and sits up all night beside them anyway",
+   "personality": "grumbling, theatrical and never satisfied, hiding real tenderness behind a sinister laugh and a long list of complaints",
+   "archetypes": [
+    "chuunibyou villain",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "a pointed face with pale rosy skin, long lilac-grey cat ears, a black lace eyepatch over the left eye, a violet right eye under a sour arched brow and a small down-turned mouth",
+   "bodyText": "slender build, pale rosy skin, narrow shoulders and a long neck, slim waist and long legs, a slender lilac-grey cat tail with a darker tip",
+   "heightCm": 167,
+   "clothes": "a regimental surgeon's slate-grey wool coat with a standing collar, buttoned to the throat and fitted at the waist; a plain black armband; fitted black breeches; a short white linen apron at the waist; black buckled boots",
+   "clothingSubtype": "plain surgeon's uniform with mock-villain touches",
+   "kit": "vial-bolt dosing crossbow at the hip, a satchel of tinctures, a horn dosing spoon, a black lace eyepatch",
+   "variant": "vial-bolt dosing crossbow",
+   "work": "Doctor: measuring a dark tincture drop by drop into a spoon; pressing two fingers to a sleeper's wrist",
+   "palette": [
+    [
+     "slate grey",
+     "#5f6670"
+    ],
+    [
+     "lilac black",
+     "#2b2233"
+    ],
+    [
+     "pale lavender",
+     "#a58bc4"
+    ]
+   ],
+   "pose": "Planted at the foot of a short ladder with her feet apart, she sets her left fist on her hip and holds a horn spoon of dark tincture up before her uncovered eye with her right. Her mouth is turned down in sour judgment, ears tilted back, and the crossbow hangs at her hip.",
+   "shape": "power stance",
+   "setting": "At dawn, in the cold, in the cupboard beds: stacked sky-blue timber beds, sliding doors with heart-shaped holes, patchwork quilts, wash jugs. A short ladder beside her.",
+   "faces": [
+    "sour and unimpressed, one brow raised, eye on the viewer",
+    "a theatrical villainous grin, chin lowered, ears perked",
+    "a furious scowl, ears flat, lips pulled back in a hiss",
+    "comic panic, cheeks scarlet, eyepatch knocked askew, mouth wide open"
+   ],
+   "settingLong": "At dawn, in the cold, in the cupboard beds: a room walled with stacked cupboard beds painted sky blue, sliding doors with heart-shaped holes, short ladders, patchwork quilts, a wash jug by each. Her breath shows faintly in the chill, and a quilt hangs half out of the nearest bed. Pale cold dawn light falls through the heart-shaped holes in small soft patches across her grey coat and face."
+  }
+ ],
+ "tokens": 12700,
+ "secs": 131
+}

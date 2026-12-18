@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 smoke-mage curing sausages with a smouldering wand while eating one (cast or channel); 2 smith at a bar pressing a dent out of a mug, quicksilver flail on her hip (lean); 3 fire-ribbon dancer springing over a raider in the ice house (leap); 4 scholar-lieutenant sighting an astrolabe as a tentacle turns to salt (draw or aim); 5 rain-soaked storm guide grinning with sparks crawling over her, harpoon grounded (power stance); 6 veteran tailor catching an axe on a slab of living stone (brace or block). No shape repeats, and the crowded sit, kneel, haul and throw are avoided. Without scenery: a cook, a regretful brawler, a jealous dancer, a cold scholar, a happy lightning-catcher, a stubborn veteran."
+ ],
+ "rows": [
+  {
+   "id": "southerner-woman--elemental-1",
+   "name": "Desert Smoke-Ribbon Sausage Cynic",
+   "twist": "a smoke-mage cook who cures a whole company's meat with one smouldering wand, believes in no god, captain or victory, and eats a third of every batch because supper is the only promise anyone ever kept to her",
+   "personality": "dry, unshockable and permanently hungry; expects the worst of everyone and shares her opinion freely, her sausages never",
+   "archetypes": [
+    "glutton",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a Desert Berber face with fair, sun-freckled skin, a strong high-bridged nose, heavy-lidded hazel eyes and full cheeks, a small blue chin tattoo of three dots, thick copper-brown hair in a loose braid crown",
+   "bodyText": "curvy build with a full bust, soft waist and wide round hips, fair freckled skin showing at the throat, shoulders and hands",
+   "heightCm": 170,
+   "clothes": "an elven skintight bodysuit of pistachio silk knit clinging from collarbone to ankle, embroidered with curling leaf veins, bare at both shoulders; a structured smoked-aubergine bodice laced tight under and over the bust; fitted aubergine hip-shorts over the bodysuit; a copper leaf-link belt; soft pointed ankle boots",
+   "clothingSubtype": "elven skintight silk bodysuit with laced bodice",
+   "kit": "a forearm-long smouldering cedar wand with a copper grip and glowing tip, a smoked sausage, a small curved kitchen knife sheathed at the belt",
+   "variant": "smouldering cedar wand",
+   "work": "Cooking: winding smoke round hanging sausages with the wand; slicing a cured sausage and tasting the end",
+   "palette": [
+    [
+     "pistachio",
+     "#a9c27a"
+    ],
+    [
+     "smoked aubergine",
+     "#4b2a45"
+    ],
+    [
+     "copper",
+     "#b8703a"
+    ]
+   ],
+   "pose": "Mid-cast with one hip dropped, her right hand sweeps the glowing cedar wand outward at chest height, a thick ribbon of blue-grey smoke streaming from its tip and coiling in loops round a hanging string of sausages. Her left hand holds a bitten sausage close to her mouth, one cheek full, her eyebrows flat and unimpressed.",
+   "shape": "cast or channel",
+   "setting": "In the morning, rain, in the handprint passage: narrow ochre cave, red and black handprints, painted elk, bowls of pigment on ledges. A string of sausages hangs from a pole.",
+   "faces": [
+    "heavy-lidded eyes level on the viewer, one cheek slightly full, mouth flat and unimpressed",
+    "a lopsided, greasy-lipped grin, eyes narrowed with smug satisfaction",
+    "brows pulled low, jaw jutting, lips pressed hard like a woman whose plate was touched",
+    "eyes wide, cheeks bulging with a mouthful, crumbs on her lips, freckles lost in a blush"
+   ],
+   "settingLong": "In the morning, rain, in the handprint passage: a narrow ochre cave covered in red and black handprints, a herd of painted elk, bowls of pigment on ledges, a hide drum. Strings of sausages and split fish hang from a pole wedged between the walls, and rain falls in a bright curtain across the cave mouth. Grey daylight from the mouth silvers the smoke and one side of her body, while the ochre walls bounce warm colour onto her bare shoulders."
+  },
+  {
+   "id": "southerner-woman--elemental-2",
+   "name": "Indian Quicksilver Dent-Mender",
+   "twist": "a severe company smith who fines herself for every mug, nail and nose she breaks in her red frenzies, and stays behind after each brawl to press the dents out one by one until the shelf is straight again",
+   "personality": "exacting, soft-spoken and frighteningly tidy; hardest on herself, and the whole room goes still when her hands stop being careful",
+   "archetypes": [
+    "berserker",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "an Indian face with deep brown skin, a narrow straight nose with a small silver stud, long dark almond eyes under sharply arched brows, high hollow cheeks, black hair scraped into a flawless tight knot with one silver streak",
+   "bodyText": "slender build, long-necked and narrow-waisted with lean wiry forearms, deep brown skin showing only at the face, throat and hands",
+   "heightCm": 167,
+   "clothes": "an elven high-collared coat of gunmetal-blue brocade tailored close to the body from throat to hip, fastened by a ruler-straight row of silver leaf clasps; long fitted sleeves with vermilion cuffs; close-fitting dark blue trousers; a narrow vermilion waist sash; polished knee boots",
+   "clothingSubtype": "elven high-collared brocade coat, body-hugging",
+   "kit": "a short iron-handled flail whose head is a fist-sized ball of liquid quicksilver on a fine chain, hung from the belt; a dented pewter mug; a smooth steel burnishing stone",
+   "variant": "quicksilver flail",
+   "work": "Smithing: pressing a dent from pewter with the burnishing stone; drawing a thread of quicksilver along a seam to fill a crack",
+   "palette": [
+    [
+     "gunmetal blue",
+     "#3f4f63"
+    ],
+    [
+     "quicksilver",
+     "#c5ccd2"
+    ],
+    [
+     "vermilion",
+     "#c8371f"
+    ]
+   ],
+   "pose": "Leaning one hip and elbow on a counter with her ankles crossed, she cradles a dented pewter mug in her left hand and presses the steel burnishing stone into the dent with her right. A thin thread of liquid quicksilver winds up from the flail at her belt and circles her right wrist. Her head is bent, her mouth tight with regret.",
+   "shape": "lean",
+   "setting": "At night, fog, in the sunken taproom: brick cellar, long curved bar of stacked kegs, hundreds of hanging pewter mugs, knife-scarred dartboard, stuffed wolf wearing a hat.",
+   "faces": [
+    "chin level, eyes cool and measuring, mouth a perfectly straight line",
+    "a thin, controlled, confident grin, one arched brow raised in approval",
+    "nostrils flared, teeth bared, a red gleam in the dark eyes and one strand of hair sprung loose",
+    "eyes round and mortified, lips parted, a deep flush over the brown cheeks, the tight knot slipping sideways"
+   ],
+   "settingLong": "At night by lamp, fog, in the sunken taproom: a cosy brick cellar with a long curved bar of stacked kegs, hundreds of pewter mugs hanging overhead, a knife-scarred dartboard, a stuffed wolf wearing a hat, a trapdoor half under a rug. Two overturned stools lie on the floor, mended mugs stand in an exact row along the bar, and pale fog presses at a small high window. One oil lamp on the bar throws amber light up her face and glints along the quicksilver."
+  },
+  {
+   "id": "southerner-woman--elemental-3",
+   "name": "Desert Flame-Ribbon Portrait Burner",
+   "twist": "a fire-dancer who scorches the same beloved face into every shield and tabletop in camp with a ribbon of flame, and kills anyone who looks at that face too long, taking care that they fall beautifully",
+   "personality": "rapturous, tender and theatrical; weeps at a good sunset and at a badly composed corpse, and smiles sweetest just before she burns someone",
+   "archetypes": [
+    "yandere",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "a Desert Bedouin face with golden tanned skin, a fine aquiline nose, huge kohl-rimmed amber eyes, a pointed chin and a beauty mark under the left eye, long loose black waves with ends dyed flame orange",
+   "bodyText": "slender dancer's build with a small waist, long toned legs and a flat stomach, golden tanned skin bare at the midriff, arms and thighs",
+   "heightCm": 165,
+   "clothes": "wolfkin hunting dress cut down for dancing: a moulded deep-teal hide bandeau edged with ivory fur and bone beads, snug teal hide shorts under a very short fringed ivory-fur hip wrap open at both sides, one ivory fur cuff on the left forearm, a wolf-tooth necklace with a small carved-wood portrait locket, fur-topped boots laced to the knee",
+   "clothingSubtype": "wolfkin fur-and-hide dancer's two-piece",
+   "kit": "a slim carved bone baton trailing a long ribbon of living flame, a carved-wood portrait locket at the neck",
+   "variant": "flame-ribbon baton",
+   "work": "Artistry: scorching a portrait into a wooden shield with the tip of the flame ribbon; blowing ash from the finished lines",
+   "palette": [
+    [
+     "ivory fur",
+     "#ebe1cc"
+    ],
+    [
+     "flame orange",
+     "#f07a1c"
+    ],
+    [
+     "deep teal",
+     "#0f5a5e"
+    ]
+   ],
+   "pose": "High in a split leap, front leg stretched and back leg bent behind her, her right hand trails the bone baton so its long ribbon of flame coils round a stocky raider's axe haft below and burns it in two. Her left hand clasps the locket to her breastbone. Her back is arched, her smile adoring, her eyes fever-bright.",
+   "shape": "leap",
+   "setting": "At noon, cold, in the ice house: egg-shaped underground pit, stacked blue ice blocks, yellow straw, frosted hooks holding whole boars, breath-white mist. A stocky raider's long-hafted axe below.",
+   "faces": [
+    "kohl-rimmed eyes soft and dreamy, head tilted, lips just parted",
+    "a radiant, adoring grin, amber eyes shining and a little too wide",
+    "smile gone dead still, chin lowered, eyes burning flat and jealous from under her lashes",
+    "eyes enormous, kohl running in one streak, mouth open in theatrical horror, cheeks scarlet"
+   ],
+   "settingLong": "At noon, cold, in the ice house: an egg-shaped underground pit stacked with blue ice blocks, yellow straw between the layers, frosted hooks holding whole boars, giant iron tongs, breath-white mist. The stocky raider in a mail shirt reels below her beside a toppled ice block, the broken axe head dropping from its charred haft. A white shaft of noon sun falls from the round roof hatch onto her hair, and her flame ribbon paints orange reflections across the blue ice and her bare skin."
+  },
+  {
+   "id": "southerner-woman--elemental-4",
+   "name": "Desert Salt-Astrolabe Lieutenant",
+   "twist": "a scholar-lieutenant who has salted wells, roads and one entire besieging army because it was the shortest way to win, and who turns pink and loses the whole language when somebody saves her a seat at supper",
+   "personality": "cold, brief and unsentimental about everything except kindness, which she has no counter for and flees from with a full salute",
+   "archetypes": [
+    "ruthless pragmatist",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a Desert Persian face with warm tanned skin, a long straight nose, thick level dark brows, pale grey-green eyes and a squared jaw, chin-length dark brown hair crusted white with salt at the tips",
+   "bodyText": "athletic build, tall and broad-shouldered with a firm stomach and strong thighs, warm tanned skin showing at the open collar, forearms and a strip of midriff",
+   "heightCm": 177,
+   "clothes": "a desert cavalry officer's cropped olive-drab jacket with white frogging and the collar open, sleeves rolled to the elbow; a fitted salt-white undershirt ending above the navel; a rose-pink officer's sash tied at the hip; close-fitting olive riding breeches; tall sand-scuffed boots; a short white neck cloth",
+   "clothingSubtype": "desert light-cavalry uniform, cropped and open",
+   "kit": "a palm-wide brass astrolabe crusted with salt crystals, a small field notebook strapped to the thigh, a sheathed straight dagger",
+   "variant": "salt-crusted brass astrolabe",
+   "work": "Lore: measuring a map with the astrolabe's arm; sprinkling salt over wet ink and shaking the page clean",
+   "palette": [
+    [
+     "salt white",
+     "#f2f0ea"
+    ],
+    [
+     "olive drab",
+     "#5f6238"
+    ],
+    [
+     "rose pink",
+     "#d98a94"
+    ]
+   ],
+   "pose": "Side-on with her weight on the back leg, she sights along her straight right arm through the raised brass astrolabe, a narrow beam of white crystals streaming from its centre. Where it strikes, a thick rearing tentacle has turned to cracked white salt halfway along its length. Her left hand steadies her right wrist, her face cold, one eye narrowed.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, gloom, in the breathing deep: cavern of swollen, warped stone, staring eyes, tentacles from cracks, violet glow. One huge rearing tentacle, half turned to white salt.",
+   "faces": [
+    "level brows, pale eyes flat and assessing, mouth closed and neutral",
+    "a small, sharp, winning grin on one side of her mouth, chin lifted",
+    "eyes narrowed to cold slits, jaw set hard, a vein showing at the temple",
+    "bright pink to the ears, eyes round, mouth half open on a word that will not come"
+   ],
+   "settingLong": "In the afternoon, gloom, in the breathing deep: a cavern of swollen, rippling stone with tentacles reaching from the cracks, staring eyes in the rock, warped pillars and a violet glow. One huge tentacle rears in front of her, half wet purple flesh and half crumbling white salt, with salt drifts piled on the ground round her boots. The violet glow rims her shoulders and breeches from behind, and the white crystal beam lights her face and the brass from the front."
+  },
+  {
+   "id": "southerner-woman--elemental-5",
+   "name": "Beach Bolt-Catching Storm Guide",
+   "twist": "a storm guide who leads lost squads home through thunderstorms by taking every lightning bolt herself, adores the burn of it, and then hugs everybody at the gate while still crackling",
+   "personality": "sunny, affectionate and alarmingly delighted by pain; knows every recruit's name and has shocked all of them at least once",
+   "archetypes": [
+    "masochist",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a Beach islander face with rich brown skin, a broad nose, wide full lips, round dark eyes and deep dimples, a pale forked lightning scar running from the left temple down the neck, curly black hair full of rain and standing up at the ends",
+   "bodyText": "athletic swimmer's build with strong shoulders, defined abs and powerful thighs, rich brown skin bare across the stomach, arms, back and legs, pale branching lightning scars over the left shoulder and ribs",
+   "heightCm": 176,
+   "clothes": "a lagoon-turquoise wrapped halter top of thick woven cotton, firmly knotted behind the neck and back; a short coral-printed sarong slung low and tied on the right hip, open along the thigh over fitted turquoise shorts; a braided cord anklet; a violet shell-bead belt; bare feet in rope sandals",
+   "clothingSubtype": "island halter and open sarong",
+   "kit": "a chest-high eel-bone harpoon with a twisted copper barb, a coil of wet rope at the hip",
+   "variant": "copper-barbed eel harpoon",
+   "work": "Survival: testing the wind with a wet finger and pointing the path; knotting the guide rope round each traveller's waist",
+   "palette": [
+    [
+     "electric violet",
+     "#7a4be0"
+    ],
+    [
+     "lagoon turquoise",
+     "#1fb5ad"
+    ],
+    [
+     "coral",
+     "#ff7a5c"
+    ]
+   ],
+   "pose": "Planted barefoot-loose with her feet wide and hips square, dripping wet, her right hand grips the harpoon standing upright on its butt beside her. Her left hand presses a fresh pink scorch on her ribs while tiny violet sparks crawl up her arm and shoulder. Her curls stand on end, her lower lip is caught in a blissful, dimpled grin.",
+   "shape": "power stance",
+   "setting": "At dusk, storm, in the notice passage: open passage, walls layered in pinned blank parchment, red wax seals, torn corners, hand-shaped signpost. A puddle on the floor.",
+   "faces": [
+    "warm open gaze, dimples faintly showing, a single spark in her damp curls",
+    "a huge dimpled grin, eyes bright, curls standing up with static",
+    "brows drawn down, teeth set, violet light flaring in her dark eyes",
+    "eyes wide and lips rounded, cheeks glowing hot, every curl sprung straight out"
+   ],
+   "settingLong": "At dusk, storm, in the notice passage: an open passage with both walls layered in hundreds of pinned blank parchment sheets, plain red wax blobs, torn corners, a hand-shaped signpost, an ink stand. Every loose sheet near her lifts from the wall and bends toward her body, a puddle spreads round her sandals, and slanting rain fills the open archway behind. Dim blue dusk from the archway rims her wet skin, and the violet sparks light her stomach, jaw and the nearest parchment."
+  },
+  {
+   "id": "southerner-woman--elemental-6",
+   "name": "Mediterranean Stone-Seam Regimental Tailor",
+   "twist": "a veteran regimental tailor who pulls rock into shape like cloth, has counted every blow she has stopped for thirty years, and will not retire until she is one ahead of the pupil who left her for a rival company",
+   "personality": "sharp-tongued, proud and unbeatable at sulking; teaches by knocking recruits down, then mends their coats overnight and denies it",
+   "archetypes": [
+    "rival",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a Mediterranean Greek face with olive skin, a proud straight nose, strong dark brows, deep-set brown eyes with fine lines at the corners and a small scar through the upper lip, dark hair with two broad iron-grey streaks in a thick side braid",
+   "bodyText": "curvy mature build with a heavy bust, firm waist, broad hips and solid thighs, olive skin showing at the face, throat and hands",
+   "heightCm": 172,
+   "clothes": "a northern regiment's pine-green wool uniform coat tailored like a glove over bust, waist and hips and ending at the hip, with pale-gold braid across the chest and a narrow grey fur collar; matching fitted pine-green trousers with a gold side stripe; a canyon-red waist belt with a needle case; black fur-cuffed boots",
+   "clothingSubtype": "northern regimental uniform, body-hugging",
+   "kit": "a forearm-long iron sail needle threaded with red cord, a leather needle case at the belt, a slab of red stone shaped by her magic",
+   "variant": "iron sail needle",
+   "work": "Tailoring: pulling a long stitch tight through heavy wool; biting the thread and smoothing the seam flat with her thumb",
+   "palette": [
+    [
+     "pine green",
+     "#1f4a35"
+    ],
+    [
+     "canyon red",
+     "#a63d22"
+    ],
+    [
+     "pale gold",
+     "#e0c070"
+    ]
+   ],
+   "pose": "Braced low with her back leg locked and front knee bent, she holds up her left forearm behind a curved slab of striped red stone as a bearded raider's axe bites into its face and cracks it. Her right hand holds the iron sail needle low at her hip, its red cord trailing into the slab's edge. Her scarred lip curls in a scornful smirk.",
+   "shape": "brace or block",
+   "setting": "At dawn, rain, in the red narrows: slot canyon, flowing orange and crimson stripes, walls almost touching, thin strip of sky, smooth sandy floor. A bearded raider's axe.",
+   "faces": [
+    "chin high, deep-set eyes steady and appraising, scarred lip at rest",
+    "a wolfish, confident grin, crow's feet creasing, one brow cocked in challenge",
+    "brows clamped together, lip curled off her teeth, eyes hard as a drill sergeant's",
+    "eyes popped wide, cheeks burning, mouth twisted between outrage and being caught out as kind"
+   ],
+   "settingLong": "At dawn, rain, in the red narrows: a slot canyon of flowing orange and crimson stripes, walls almost touching, a thin strip of pale sky, a smooth sandy floor, a wedged boulder. The stone slab peels away from the canyon wall beside her like a turned-back hem, and the bearded raider in a wet hide coat leans over his buried axe. Rose dawn light slides down the wet walls from the strip of sky, warming her cheek and braid and glinting on the gold braid of her coat."
+  }
+ ],
+ "tokens": 10981,
+ "secs": 100
+}

@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 ashfall observatory, gyaru bluffer perched on a sundial painting her nails with glowing tincture: **sit** (one of three in the table, a different picture from the orc's vial rack). 2 mud-bath perfectionist in a flat-heeled delinquent squat at a pit, hydrometer plunged in: **kneel or crouch** (squat, not seiza or a knee down). 3 big curvy brewer hugging a huge copper pot-still out of a foggy turf inn, dice between her teeth: **haul carry or drag** (hugged to the chest, not a pail, kettle or sledge). 4 tall chuunibyou bomber braced behind a copper still-lid buckler with a vial cocked: **brace or block** (rare in the table). 5 ragged wild elf lying prone at a breathing crack, pipetting violet ichor: **recline or lie** (on her belly, where the others lie on their backs or sides). No two shapes repeat. The busiest shapes (lean, turn, power stance, thrust, draw or aim) are avoided. With the scenery hidden there are still five stories: a vain bluffer lounging, a fussy tough testing, a gambling strongwoman hauling, a posing hero blocking and a laughing wild woman sampling."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--alchemy-1",
+   "name": "Ash-Lacquer Bluffing Glamour Elf",
+   "twist": "A loud, glittering elf alchemist who threatens to melt anyone who crosses her and brews her own glowing nail lacquer, but is first to hide when someone actually draws steel.",
+   "personality": "Flashy, chatty and bold-mouthed, all threat and sparkle until called out, then sunny again within a minute.",
+   "archetypes": [
+    "paper tiger",
+    "gyaru"
+   ],
+   "changed": "",
+   "face": "a sun-kissed elf face with long swept ears hung with gold hoops, heavy winged liner, glossy tangerine lips, a beauty mark under one eye, a bleached platinum fringe",
+   "bodyText": "curvy elf build, full hips and bust, soft tanned skin with a glitter of ash on the shoulders and bare midriff",
+   "heightCm": 166,
+   "clothes": "a skintight tangerine bodysuit cut high on the hips with a laced bubblegum-pink bustier corset over the bust, long platinum fishnet sleeves, thigh-high pink boots with gold buckles, a short open cropped jacket of white quilted silk",
+   "clothingSubtype": "skintight bodysuit with corset, flashy street-glam",
+   "kit": "a gold-capped lacquer phial with a fine glowing brush, a belt bandolier of small coloured potion vials, a hand-sized brass mixing bowl",
+   "variant": "lacquer phial and brush",
+   "work": "brews glowing tinctures and lacquers: grinding pigment into the brass bowl, brushing the tincture on to test its shine",
+   "palette": [
+    [
+     "Tangerine",
+     "#f28c28"
+    ],
+    [
+     "Bubblegum pink",
+     "#ff6fae"
+    ],
+    [
+     "Platinum",
+     "#e8e4d8"
+    ]
+   ],
+   "pose": "Sitting on the edge of a stone plinth, one leg crossed high over the other, leaning back on her left palm. Her right hand brushes glowing tangerine lacquer onto the nails of her raised left foot's toes. Her head tilts toward the viewer, lips pursed in a smug, unbothered smile.",
+   "shape": "sit",
+   "setting": "At noon, in ashfall, in the house of light measures: exposed salt observatory, sun brass sightplates, bent blue sight rods, bleached twin sundials. A stone plinth.",
+   "faces": [
+    "chin lifted, glossy lips closed, eyes half-lidded and bored, looking at the viewer",
+    "a wide flashy grin with a wink, one gold hoop swinging",
+    "teeth bared and brows slammed down in a loud threat, eyes on the viewer",
+    "eyes huge and mouth a wobbling O, hoops jumping, bluff called"
+   ],
+   "settingLong": "At noon, in ashfall, in the house of light measures: an exposed salt observatory in the waste, sun brass sightplates, bent blue sight rods, bleached twin sundials. She sits on the rim of one bleached sundial, the brass bowl and two uncorked vials set beside her on the stone. Grey ash drifts slowly down, and the white salt and brass throw a flat bright noon light up onto her skin and corset."
+  },
+  {
+   "id": "elf-woman--alchemy-2",
+   "name": "Mud-Pit Assay Delinquent",
+   "twist": "A sharp-tongued elf ex-street-gang alchemist who tests the fort's healing muds to the third decimal and will punch anyone who steps in a pit before she has finished reading it.",
+   "personality": "Rough, cocky and impatient with others, ruthlessly exacting with her own work, loyal to her crew without a word about it.",
+   "archetypes": [
+    "perfectionist",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a narrow elf face with long sharp ears pierced with three iron studs each, a hard scowling mouth, a nicked eyebrow, black hair shaved on one side with a long sulphur-yellow streak, fierce pale green eyes",
+   "bodyText": "slender elf build, long lean limbs and a flat taut stomach, pale skin flecked with grey mud on the shins and forearms",
+   "heightCm": 174,
+   "clothes": "a scarlet bandeau wrapped tight over the bust, a long open black sleeveless coat with the hem knotted back, low-slung black fitted breeches rolled to the knee, barefoot with mud to the ankles, black wraps round both forearms",
+   "clothingSubtype": "revealing street-tough: bandeau and open long coat",
+   "kit": "a long glass hydrometer with a brass weight bulb, a wooden mud scraper, a corked clay sample jar on a cord at the hip",
+   "variant": "glass hydrometer",
+   "work": "assays healing muds: plunging the hydrometer into a pit to read its weight, scraping a clean sample into the jar",
+   "palette": [
+    [
+     "Sumi black",
+     "#1e1e24"
+    ],
+    [
+     "Sulphur yellow",
+     "#d8c23a"
+    ],
+    [
+     "Scarlet",
+     "#c0202a"
+    ]
+   ],
+   "pose": "Squatting low at a pit's edge with her heels flat and knees wide, forearms over her knees. Her right hand plunges the glass hydrometer upright into the bubbling mud; her left hand points the wooden scraper sideways like a warning. Eyes locked on the glass, jaw set in a fierce scowl.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in storm, in the mud baths: low cavern, bubbling grey mud pits, ochre clay edges, thick hanging ropes, sulphur-yellow crust.",
+   "faces": [
+    "flat unimpressed stare, mouth hard, eyes on the viewer",
+    "a cocky crooked grin, one fang showing, chin jutted",
+    "scowling with brows down and lip curled, jabbing a glare at the viewer",
+    "ears flat back and eyes wide, mud-flecked cheeks blazing red, caught out"
+   ],
+   "settingLong": "In the morning, in storm, in the mud baths: a low cavern of bubbling grey mud pits edged with ochre clay, thick ropes hanging over each pit, wooden scrapers, dried footprints, sulphur-yellow crust creeping up the walls. Rain sheets past a cave mouth behind her, the sample jar and a second scraper lie on the clay rim, and lightning glare from the cave mouth catches the sulphur crust and rims her bare shoulders in white."
+  },
+  {
+   "id": "elf-woman--alchemy-3",
+   "name": "Turf-Inn Still-Hauling Gambler",
+   "twist": "A big, slow-talking elf brewer who carries her whole copper pot-still from inn to inn under one arm and bets the next batch on any dice game going.",
+   "personality": "Easy-going and simple, answers every snag by lifting it, yet keen-eyed and sly whenever coin and dice are on the table.",
+   "archetypes": [
+    "dumb muscle",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a broad, sunny elf face with short drooping ears, full rosy cheeks, a gap between her front teeth, thick copper-red braids pinned in a crown, sleepy amber eyes",
+   "bodyText": "curvy elf build, strong broad shoulders and heavy arms, wide hips and full bust, freckled fair skin",
+   "heightCm": 174,
+   "clothes": "a body-hugging moss-green brewers' guild uniform coat, short and fitted to the waist with copper buttons and the sleeves pushed to the elbows, a laced cream linen chemise under it, fitted cream breeches, tall brown boots, a copper guild badge on the collar",
+   "clothingSubtype": "fitted guild uniform, brewer's",
+   "kit": "a huge hammered copper pot-still with its coiled worm pipe, a pair of bone dice, a pouch of malted grain at the belt",
+   "variant": "copper pot-still",
+   "work": "distils road spirits and cordials: hauling the still into place, stoking the little firebox under it",
+   "palette": [
+    [
+     "Moss green",
+     "#4f6b3a"
+    ],
+    [
+     "Copper",
+     "#b8733a"
+    ],
+    [
+     "Cream",
+     "#efe3c2"
+    ]
+   ],
+   "pose": "Mid-stride out of a doorway, leaning back against the weight, both arms hugging the huge copper pot-still to her chest, its coiled pipe bobbing over her forearm. A bone die is clamped in her gap-toothed grin; her eyes cut sideways to the viewer, daring a bet.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in fog, in the turf inn: green hill, grass roof, grazing goat, round yellow windows, cut sod benches. An open timber doorway.",
+   "faces": [
+    "placid half-smile, sleepy amber eyes on the viewer",
+    "a wide gap-toothed grin with a die flashing between her teeth",
+    "brows lowered, lips pressed, a slow heavy glare at the viewer",
+    "cheeks puffed and eyes round, braids knocked loose, freckles lost in a red flush"
+   ],
+   "settingLong": "At dusk, in fog, in the turf inn: a roadside inn half buried in a green hill, grass roof with a grazing goat, round yellow windows, a blank boot-shaped signboard, benches of cut sod, a crooked chimney. A dice cup and a stack of copper coins sit on a sod bench beside her. The round windows glow gold through the fog and warm one side of her, the copper pot gleaming with it."
+  },
+  {
+   "id": "elf-woman--alchemy-4",
+   "name": "Still-Lid Legend Bomber",
+   "twist": "A towering elf bomber who names her copper still-lid buckler 'Aegis of the Ninth Distillation', shouts the name of every vial she throws and smirks at whoever she just wrong-footed.",
+   "personality": "Theatrical, smug and teasing, utterly sure she is the hero of a long ballad, and good enough in a fight that nobody can quite argue.",
+   "archetypes": [
+    "smug tease",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a striking elf face with very long upswept ears, sharp violet eyes with dramatic swept liner, a narrow high-bridged nose, a sly lopsided smirk, long silver hair with one teal-dyed lock over the eye",
+   "bodyText": "tall athletic elf build, defined abs and long muscled thighs, pale cool skin with a faint blush of cold on the nose and knuckles",
+   "heightCm": 180,
+   "clothes": "a skimpy royal-violet halter top crossed with a silver-buckled vial bandolier, a short violet wrap skirt slit to the hip over fitted black shorts, one long silver-trimmed gauntlet on the left arm, thigh-high laced boots, a short teal half-cape on one shoulder",
+   "clothingSubtype": "skimpy halter and wrap skirt with bomber's bandolier",
+   "kit": "a round copper still-lid strapped on as a buckler, a bandolier of teal and violet acid vials, one fizzing glass vial",
+   "variant": "still-lid buckler and acid vials",
+   "work": "brews acid and smoke vials: pouring the reagent into thin glass, wax-sealing each stopper",
+   "palette": [
+    [
+     "Royal violet",
+     "#5b2a86"
+    ],
+    [
+     "Silver",
+     "#c0c4cc"
+    ],
+    [
+     "Teal",
+     "#1f8a8a"
+    ]
+   ],
+   "pose": "Braced low with her weight sunk on her back leg, left arm thrusting the copper still-lid buckler up as a thrown knife glances off it in a spray of sparks. Her right hand is cocked back by her ear, gripping a fizzing teal vial. Smirking at the viewer over the rim.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in the cold, in the contraband hold: sooty yellow brick vault, hollowed statues, caged parrots, smuggled idols, low canal hatch. A glancing thrown knife.",
+   "faces": [
+    "a cool smirk, one brow raised, eyes on the viewer",
+    "a broad triumphant grin, chin up, teal lock tossed back",
+    "brows knit and teeth set, glaring at the viewer, hero mode",
+    "eyes wide and cheeks red, mouth open mid-yelp, pose broken"
+   ],
+   "settingLong": "In the afternoon, in the cold, in the contraband hold: a hidden vault of sooty yellow brick behind a swinging false wall, hollowed statues stuffed with powder, bright caged parrots, smuggled idols, a shuttered lantern, a low canal hatch. Frost rimes the brick and her breath fogs; a knocked-over statue spills grey powder at her boots. A thin blade of light from the shuttered lantern flares on the copper buckler and the violet of her halter."
+  },
+  {
+   "id": "elf-woman--alchemy-5",
+   "name": "Breathing-Deep Ichor-Sampler",
+   "twist": "A wild, barefoot elf who threw out every guild rule but kept the torn guild smock, and lies flat on living stone laughing as she bottles the ichor of whatever lives under it.",
+   "personality": "Fearless, loud and joyfully reckless in the work, teasing her nervous crew with a lazy calm that never cracks.",
+   "archetypes": [
+    "wild barbarian",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a wind-burned elf face with long notched ears, a wide laughing mouth, a scar through one lip, wild tangled ash-blonde hair with bone beads, bright ice-blue eyes",
+   "bodyText": "slender elf build, long wiry limbs and a lean bare back, sun-browned skin streaked with violet ichor on the forearms",
+   "heightCm": 167,
+   "clothes": "a deliberately ragged ash-grey guild alchemist's smock, the sleeves torn off, the back ripped open to the waist and the hem shredded to mid-thigh, belted with a rust-red rope, fitted grey breeches torn at one knee, bare feet",
+   "clothingSubtype": "ragged plain guild uniform",
+   "kit": "a long glass pipette with a rubber-hide bulb, a rack of three corked bottles on a rope at the hip, a bone hook knife",
+   "variant": "long glass pipette",
+   "work": "harvests strange reagents: drawing ichor up the pipette, stoppering it into a bottle",
+   "palette": [
+    [
+     "Ash grey",
+     "#8a8a86"
+    ],
+    [
+     "Rust",
+     "#9a4a2a"
+    ],
+    [
+     "Ice blue",
+     "#a8d4e6"
+    ]
+   ],
+   "pose": "Lying flat on her belly, legs bent up at the knees and feet crossed in the air. Her right arm reaches down into a crack, sliding the long pipette into violet ichor; her left hand holds an open bottle ready by her cheek. Laughing, eyes up to the viewer.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in gloom, in the breathing deep: cavern of warped stone, tentacles from cracks, staring eyes, violet glow. A crack brimming with violet ichor.",
+   "faces": [
+    "a lazy half-smile, ice-blue eyes on the viewer",
+    "a wide open laugh, scarred lip pulled, head tipped back",
+    "a feral snarl, teeth bared and brows down, staring the viewer down",
+    "eyes popped wide and ears straight up, mouth gaping in a delighted shriek"
+   ],
+   "settingLong": "At dawn, in gloom, in the breathing deep: a cavern where the stone rises and falls, tentacles from cracks, staring eyes, warped stone, violet glow. A slow tentacle curls from the crack beside her arm, and two filled bottles stand on the warped stone at her elbow. The violet glow from the crack floods up across her face, arms and torn smock."
+  }
+ ],
+ "tokens": 7963,
+ "secs": 84
+}

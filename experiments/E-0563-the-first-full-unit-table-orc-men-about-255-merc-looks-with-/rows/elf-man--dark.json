@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 quarry tailor, mature, grey braid roaring, hoisting a thread-bound granite block overhead with a black ell rod (overhead) | 2 dreamy lean runner climbing a galleon rib on a rope of his own shadow (haul carry or drag) | 3 sneering chuunibyou cook sprawled on courtroom benches with stew and a named mallet (recline or lie) | 4 flushed perfectionist smith in a fencing lunge with a self-forged black-glass rapier (thrust or lunge) | 5 pained snob hunk aiming a bone hand-crossbow, kerchief to his nose (draw or aim) | 6 silent armoured broker planted in a storm, sword grounded, offering a flame in his open palm (power stance). Six shapes, none repeated. I avoided kneel, walk and lean (4 each) and used overhead, thrust and recline, which have 2 each. With the scenery hidden there are still six stories: a furious old man, a daydreamer, a lounging braggart, a flirt in a duel, a reluctant snob, a calm dealmaker."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--dark-1",
+   "name": "Granite-Hurling Ell-Rod Tailor",
+   "twist": "an old quarry-camp tailor who measures every lord he meets for the coat he will wear when he outranks them, and roars into any fight for his crew with a black-iron ell rod that binds stone in threads of shadow",
+   "personality": "loud, fiery and fearless on the surface, quietly keeping a ledger of every favour that lifts him one rung higher",
+   "archetypes": [
+    "hot-blooded",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a weathered elf face with deep laugh lines, a hooked nose, heavy silver brows over fierce amber eyes and a close-trimmed grey beard",
+   "bodyText": "mature build, broad-shouldered and wiry, the wet shirt clinging to a solid chest and sinewy forearms, pale weathered skin",
+   "heightCm": 180,
+   "clothes": "a plain undyed linen shirt with rolled sleeves soaked through, a slate-grey wool waistcoat buttoned tight, oxblood wool trousers tucked into scuffed knee boots, a tailor's pincushion strapped to the left wrist, long grey hair in a single thick braid",
+   "clothingSubtype": "plain workman's tailoring",
+   "kit": "black-iron ell rod notched with measure marks, coils of black shadow thread, wrist pincushion, chalk stub in the waistcoat pocket",
+   "variant": "black-iron ell rod",
+   "work": "Tailoring: snapping a knotted cord across a broad back to measure it; chalking a long cut line across folded wool",
+   "palette": [
+    [
+     "slate grey",
+     "#5a6470"
+    ],
+    [
+     "oxblood",
+     "#6e1f24"
+    ],
+    [
+     "bone linen",
+     "#e6dcc4"
+    ]
+   ],
+   "pose": "Feet braced wide in a forward stride, rain-soaked shirt clinging, both arms flung high over his head gripping the ell rod crosswise as black threads from it bind a squared granite block lifted above him, the grey braid whipping, mouth wide in a roaring grin.",
+   "shape": "overhead",
+   "setting": "At noon, in the rain, in the open quarry: sheer pink granite hillside, squared blocks on rollers, dangling rope seats, long lines of iron wedges.",
+   "faces": [
+    "chin up, steady amber stare, rain beading on the grey brows",
+    "a huge roaring grin, beard split wide, eyes blazing with delight",
+    "teeth bared in fury, brows crashing down, nostrils flared",
+    "eyes wide and mouth agape, braid flopped over one shoulder in comic shock"
+   ],
+   "settingLong": "At noon, in the rain, in the open quarry: a sheer pink granite hillside sawn flat like cut cheese, squared blocks on rollers, a swing crane, dangling rope seats, long lines of iron wedges. Two armoured raiders stagger back below the lifted block on the wet ledge. Flat grey rain light glazes the stone pink and silvers his soaked shirt and beard."
+  },
+  {
+   "id": "elf-man--dark-2",
+   "name": "Dream-Climbing Wreck Runner",
+   "twist": "a runner who trains by scaling shipwrecks on ropes of his own shadow, talks to the gulls about the weather on the moon, and only ever fights when someone he likes is already bleeding",
+   "personality": "sunny, vague and odd, sighing at every hard job and then doing it better than anyone",
+   "archetypes": [
+    "cloudcuckoolander",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a narrow elf face with soft grey-green eyes set wide and dreamy, a long straight nose, a dusting of freckles across the cheekbones and a loose half-smile",
+   "bodyText": "lean build, long and ropy, a flat stomach, long runner's legs and sharp collarbones bare, pale skin reddened by the cold",
+   "heightCm": 175,
+   "clothes": "a sleeveless cropped sea-teal wool vest open over the bare chest, a short black linen wrap belted high on the hips leaving the thighs bare, a coral cord sash, bare feet, hair the colour of wet sand bound in a messy topknot",
+   "clothingSubtype": "skimpy runner's wrap",
+   "kit": "a rope of black shadow pouring from his own shadow, a knotted coral sash, a small brass sand-timer on a cord at the hip",
+   "variant": "shadow climbing rope",
+   "work": "Athletics: sprinting barefoot along a mudflat between tide markers; hauling himself hand over hand up a hanging rope",
+   "palette": [
+    [
+     "sea teal",
+     "#2f7f7a"
+    ],
+    [
+     "kelp black",
+     "#1c231f"
+    ],
+    [
+     "coral",
+     "#e07a5f"
+    ]
+   ],
+   "pose": "Hanging off a bare curving ship's rib, bare soles planted flat against the timber, both hands gripping the rope of black shadow that runs down to his own shadow below, body stretched long and taut, head tipped back with a dreamy, faraway smile.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in bitter cold, in the wrecked galleon: broken warship on its side, bare curving ribs, tattered black sails, gilded stern windows, gulls along the keel.",
+   "faces": [
+    "a soft blank half-smile, eyes slightly unfocused on the viewer",
+    "a sunny open grin, freckles bunching, eyes crinkled",
+    "a reluctant scowl, lips pressed, grey-green eyes suddenly sharp",
+    "eyes huge and mouth in a round O, topknot flopped sideways"
+   ],
+   "settingLong": "In the morning, in a bitter cold, in the wrecked galleon: a broken warship lying on its side on a mudflat, ribs bare, tattered black sails, gilded stern windows, spilled chests, crabs, gulls along the keel. Frost rims the timbers he climbs. Low pale morning sun rakes across the ribs and catches gold on his freckles and the frosted edges of his vest."
+  },
+  {
+   "id": "elf-man--dark-3",
+   "name": "Verdict-Mallet Courtroom Cook",
+   "twist": "a sour old field cook who has named his cursed iron meat-mallet the Final Verdict, insists he is the chosen judge of a forgotten shadow court, and serves every stew with a sentence on whoever eats it",
+   "personality": "rude, theatrical and bitter, shouting the name of every chop and insulting the meal before anyone else can",
+   "archetypes": [
+    "jerk",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a gaunt elf face with sunken cheeks, a sharp pointed chin, heavy-lidded violet eyes ringed in faint kohl and silver hair slicked straight back",
+   "bodyText": "mature build, long-limbed and spare, a lean chest under a fitted doublet and long fine hands, pale skin with the right forearm wrapped in black bandages",
+   "heightCm": 182,
+   "clothes": "a fitted high-collared plum wool doublet buttoned to the throat, close-cut black wool breeches, knee boots, a long fitted plum coat cut to the waist, a gold-trimmed cook's cloth knotted at the hip, black bandage wound from the right wrist to the elbow",
+   "clothingSubtype": "fitted court doublet with a cook's cloth",
+   "kit": "cursed black-iron meat-mallet with a gold-wired grip, steaming tin bowl of stew, horn spoon",
+   "variant": "cursed meat-mallet",
+   "work": "Cooking: hammering a cut of meat flat on a board; ladling stew from a cauldron into a waiting bowl",
+   "palette": [
+    [
+     "deep plum",
+     "#4b2346"
+    ],
+    [
+     "old gold",
+     "#c9a23a"
+    ],
+    [
+     "candle ivory",
+     "#f3e8cc"
+    ]
+   ],
+   "pose": "Sprawled along a rising bench on his left elbow, one boot propped on the bench below, the left hand balancing the steaming stew bowl on his chest, the right hand twirling the mallet as a curl of shadow wraps its head, lip curled in a bored sneer.",
+   "shape": "recline or lie",
+   "setting": "At night, in a thin fog, in the courtroom: black oak panelling, an iron-barred dock, a judge's bench high as a pulpit, huge gold scales, rising benches.",
+   "faces": [
+    "heavy-lidded, chin raised, a cold unimpressed stare",
+    "a smug theatrical grin, one brow arched high",
+    "a vicious snarl, kohl-rimmed eyes narrowed to slits",
+    "flustered and goggle-eyed, cheeks pink, mouth stammering open"
+   ],
+   "settingLong": "At night, by lamp, in a thin fog, in the courtroom: steep panelling of black oak, an iron-barred dock in the middle, a judge's bench high as a pulpit, huge gold scales, rising benches. Fog drifts low between the benches. A single oil lamp hung on the dock rail throws warm gold light up his face and coat against the black oak."
+  },
+  {
+   "id": "elf-man--dark-4",
+   "name": "Flushed Dawn-Gate Rapier Smith",
+   "twist": "a bladesmith who reforges his black-glass rapier every week because it is never quite perfect, duels at the town gate for practice, and flirts loudly with every guard, merchant and donkey-driver he passes",
+   "personality": "exacting and tireless at the anvil, bawdy and shameless everywhere else",
+   "archetypes": [
+    "perfectionist",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a fine-boned elf face, cheeks flushed, sharp cheekbones, heavy-lashed black eyes, a wide wicked mouth and glossy black hair cut in a sharp short bob",
+   "bodyText": "lean build, small and quick, a flat hard stomach and long sinewy arms with a smith's thick wrists, warm pale skin",
+   "heightCm": 173,
+   "clothes": "a skintight cobalt silk knit body-shirt laced up the front, skintight black knitted hose, a saffron leather smith's half-apron tied at the back of the hips only, short soft boots, a scarred leather cuff on the right wrist",
+   "clothingSubtype": "skintight knitwear with smith's cuff",
+   "kit": "black-glass rapier with a cobalt-enamelled swept hilt, smith's leather cuff, small finishing file at the belt",
+   "variant": "black-glass rapier",
+   "work": "Smithing: drawing a glowing blade out of the coals with tongs; tapping it true on the anvil with a light hammer",
+   "palette": [
+    [
+     "cobalt",
+     "#2449a8"
+    ],
+    [
+     "saffron",
+     "#e3a42c"
+    ],
+    [
+     "ebony",
+     "#1a1410"
+    ]
+   ],
+   "pose": "A long fencing lunge, front knee deep, back leg straight, the right arm fully extended driving the black-glass rapier forward as a needle of shadow shoots from its point, the left hand flung up behind him with fingers splayed, a flushed wicked smirk on his face.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, under a clear sky, in the mudbrick gate: tapering ochre towers bristling with palm poles, clay water spouts, a small cobalt door, heaped striped melons.",
+   "faces": [
+    "a flushed, appraising half-smile, lashes low",
+    "a wide filthy grin, flushed cheeks, eyes sparkling",
+    "a furious flushed glare, jaw tight, nostrils flared",
+    "flushed scarlet to the ears, mouth open, eyes huge in comic alarm"
+   ],
+   "settingLong": "At dawn, under a clear sky, in the mudbrick gate: tapering ochre mudbrick gate towers bristling with palm poles, clay water spouts, a small cobalt door, heaped striped melons, donkey panniers. A masked bandit reels back against the melon heap, his scimitar knocked aside. Rose dawn light rakes the ochre walls and glints along the rapier and his silk."
+  },
+  {
+   "id": "elf-man--dark-5",
+   "name": "Lace-Kerchief Foundry Enforcer",
+   "twist": "a fallen elf noble who despises every sweating soul in the foundry, yet cannot refuse the foundry boss when told to go and frighten a debtor, so he does it with a bone crossbow and a lace kerchief held to his nose",
+   "personality": "haughty and fastidious, sighing at everyone beneath him, and helplessly agreeable to anyone who asks firmly",
+   "archetypes": [
+    "snob",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "an aristocratic elf face, a long high-bridged nose, a cleft chin, pale grey eyes under arched silver-blond brows and long silver-blond hair tied with a violet ribbon",
+   "bodyText": "hunk build, broad-shouldered with a deep sculpted chest and ridged abs, thick arms, the chest bare and lightly sheened with soot, pale skin",
+   "heightCm": 175,
+   "clothes": "a sleeveless amethyst brocade vest hanging open to the waist over the bare chest, tight pearl-grey wool breeches, polished black boots, a lace cravat with nothing beneath it, silver rings",
+   "clothingSubtype": "revealing fallen-noble finery",
+   "kit": "black-bone hand crossbow loaded with a smoking shadow bolt, lace handkerchief, silver signet ring",
+   "variant": "black-bone hand crossbow",
+   "work": "Intimidation: looming over a seated debtor with the crossbow resting on the table; slowly pulling on a black glove while staring him down",
+   "palette": [
+    [
+     "pearl grey",
+     "#e8e4f0"
+    ],
+    [
+     "amethyst",
+     "#7d4fb3"
+    ],
+    [
+     "charcoal",
+     "#2b2b30"
+    ]
+   ],
+   "pose": "Standing side-on and upright, chin lifted, the right arm extended aiming the black-bone hand crossbow with the shadow bolt smoking on its rail, the left hand pressing a lace kerchief to his nose, a pained apologetic frown under arched brows.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in a smoky haze, in the foundry: soot-black brick hall, a tilting iron crucible pouring orange metal, sand moulds in the floor, overhead chains.",
+   "faces": [
+    "cool, disdainful, eyes half-lidded down the long nose",
+    "a superior smirk, chin raised high",
+    "a cold furious glare, lips thin and white",
+    "flustered and wide-eyed, a hand-shaped blush, mouth opening to agree"
+   ],
+   "settingLong": "In the afternoon, in a smoky haze, in the foundry: a soaring soot-black brick hall, a tilting iron crucible pouring orange metal, a grid of sand moulds in the floor, overhead chains and a rolling crane. A hulking bandit with a cudgel freezes between the moulds. Orange metal-glow lights his bare chest and brocade from below through the grey haze."
+  },
+  {
+   "id": "elf-man--dark-6",
+   "name": "Storm-Terrace Silent Broker",
+   "twist": "a silent armoured envoy who settles every dispute over the fort's fields by holding out a small black flame in his bare palm and letting both sides read in it whatever they fear, and has never once said what he saw",
+   "personality": "grave, still and unreadable, faintly amused, saying three words where others need thirty",
+   "archetypes": [
+    "the stoic",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a long austere elf face, a straight strong nose, a square jaw, pale gold eyes and a thin faint smile, ink-black hair cut close at the sides and long on top",
+   "bodyText": "hunk build, tall and broad, a heavy chest and thick arms under the scale, big bare hands, pale skin",
+   "heightCm": 190,
+   "clothes": "a knee-length coat of blackened bronze scales over a moss-green padded jack, scale pauldrons, bronze vambraces, dark moss wool trousers and tall riding boots, bare hands",
+   "clothingSubtype": "scale armour",
+   "kit": "black-bladed bastard sword with a bronze crossguard, a small black flame he conjures in his palm, a sealed treaty scroll at the belt",
+   "variant": "black bastard sword",
+   "work": "Negotiation: unrolling a treaty on a barrelhead between two scowling parties; pressing a wax seal down with his thumb",
+   "palette": [
+    [
+     "blackened bronze",
+     "#5b4a2e"
+    ],
+    [
+     "moss green",
+     "#4f6b3a"
+    ],
+    [
+     "storm blue",
+     "#3b4d6b"
+    ]
+   ],
+   "pose": "Planted square in his black scale, rain streaming off the pauldrons, the right fist resting on the pommel of the bastard sword with its point grounded, the left hand held out open, palm up, a small black flame resting on it, face calm with the faintest knowing smile.",
+   "shape": "power stance",
+   "setting": "At dusk, in a storm, in the pumpkin terraces: steep terraces below ramparts, huge orange pumpkins, curling vines, a scarecrow in rusty mail, clay bird-rattles.",
+   "faces": [
+    "calm and unreadable, gold eyes steady on the viewer",
+    "a slow, quiet, knowing smile, one corner of the mouth raised",
+    "a cold, level stare, jaw set hard, brows lowered a hair",
+    "eyebrows shot up, a startled blink, the stoic mask cracked into comic surprise"
+   ],
+   "settingLong": "At dusk, in a storm, in the pumpkin terraces: steep terraces below the ramparts sprawling with huge orange pumpkins and curling vines, a scarecrow in rusty mail, clay bird-rattles, upturned glass bells. Rain lashes the vines and a lightning fork splits the violet sky over the ramparts. The flash throws cold white light across his wet bronze scales, and the black flame casts no light at all."
+  }
+ ],
+ "tokens": 10840,
+ "secs": 113
+}

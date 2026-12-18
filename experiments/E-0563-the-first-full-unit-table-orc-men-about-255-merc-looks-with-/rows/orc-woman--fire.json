@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 vain bruiser miner leaning on a basalt horn, admiring herself in her lit lantern's brass, fire curling on her knuckles (lean) · 2 seductive tailor sweeping a burning silk ribbon low across the stage (side swing) · 3 smiling barbarian thief dragging a looted pay-chest through mud while her red-hot brand softens its lock (haul carry or drag) · 4 sneering-sweet scout whirling an ember sling above her head (overhead) · 5 lone enforcer braced behind a flaming brazier-buckler, blue fire roaring off its rim (brace or block) · 6 steady envoy striding a storm shore, lighting her pipe off her thumb with her censer staff in the other hand (walk or stride). Six different shapes. None use recline, kneel or draw, the table's most used. With the scenery hidden the six still read apart: preening, seducing, stealing, slinging, guarding, walking to a parley."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--fire-1",
+   "name": "Lantern-Vain Seam Breaker",
+   "twist": "a booming mine-blaster who cracks rock seams by pouring fire into them, and stops mid-shift to admire her own reflection in her polished brass lantern",
+   "personality": "loud, jolly and theatrical; picks fights and drinking bouts for the audience, sulks if no one looks",
+   "archetypes": [
+    "narcissist",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a broad jade-green orc face with heavy lower tusks capped in brass, a strong square jaw, thick dark brows and amber eyes lined with soot she applies on purpose, a short black crop swept up in a proud crest",
+   "bodyText": "thick build: wide strong hips and thighs, heavy shoulders and solid arms, a full bust and soft belly under the fitted cloth, jade-green skin showing at the throat and forearms",
+   "heightCm": 186,
+   "clothes": "a slate-grey quilted miner's doublet fitted tight and buttoned to the throat with brass buttons, sleeves rolled to the elbow; fitted grey wool trousers tucked into heavy brass-toed knee boots; a short scorched hide apron-skirt over the trousers",
+   "clothingSubtype": "body-hugging miner's quilting",
+   "kit": "a caged brass ember lantern on a short chain, polished mirror-bright; a heavy iron blasting chisel at the belt",
+   "variant": "caged ember lantern",
+   "work": "Mining: pressing her flaming palm into a rock seam until it glows; driving the iron chisel into the cracked stone",
+   "palette": [
+    [
+     "slate grey",
+     "#5a5f66"
+    ],
+    [
+     "polished brass",
+     "#b5893b"
+    ],
+    [
+     "ember orange",
+     "#e0632a"
+    ]
+   ],
+   "pose": "Leaning one broad shoulder against a stone horn, hip cocked, she holds the brass lantern up at face height in her left hand to admire her reflection in its side, her right hand's knuckles curled with small orange flames, grinning wide with her tusks bared.",
+   "shape": "lean",
+   "setting": "At noon, in gloom, in The mute echo towers: abandoned stone signal towers, charcoal wing marks, empty basalt sound horns, birch hawk perches. A great basalt horn beside her.",
+   "faces": [
+    "chest up, chin lifted proudly, a faint pleased smirk, eyes on the viewer",
+    "a huge tusky grin, head thrown back a little, eyes bright on the viewer",
+    "brows crashed down, tusks bared in a snarl, glaring at the viewer",
+    "eyes wide, mouth open in an offended gasp, hand-fluster of a soot smudge on her cheek, staring at the viewer"
+   ],
+   "settingLong": "At noon, in gloom, in The mute echo towers: abandoned stone signal towers with charcoal wing marks on the walls, empty basalt sound horns, birch hawk perches. A great basalt horn mouth beside her, chips of split rock at her boots; the grey overcast flattens the stone while her lantern and knuckle flames throw warm orange onto her face and brass buttons."
+  },
+  {
+   "id": "orc-woman--fire-2",
+   "name": "Velvet-Stage Flame Seamstress",
+   "twist": "a seductive theatre seamstress who sews costumes no actress can fault, keeps a lover in every playhouse, and fights with a ribbon of silk she sets alight with a kiss",
+   "personality": "smooth, confident and teasing, but furious at a crooked seam; never satisfied with her own work",
+   "archetypes": [
+    "casanova",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "an olive-green orc face with fine small tusks, high cheekbones, heavy-lidded copper eyes and a beauty mark under the left one, lips painted coral, long black hair pinned up in a loose glossy twist",
+   "bodyText": "curvy build: full bust, narrow waist, wide hips and round thighs, olive-green skin at the bare shoulders and collarbones",
+   "heightCm": 182,
+   "clothes": "a skintight plum silk bodice laced firmly up the front, cupping the bust, worn over second-skin plum hose; short cream silk puffed oversleeves off the shoulders; a pincushion cuff on her left wrist; heeled cream ankle boots",
+   "clothingSubtype": "skintight playhouse silk",
+   "kit": "a long cream silk ribbon wound from a carved wooden spool, its free end burning with coral flame; a silver thimble on one finger",
+   "variant": "burning silk ribbon",
+   "work": "Tailoring: pinning a costume seam straight with her lips full of pins; snipping the thread with a heat-pinch of her fingers",
+   "palette": [
+    [
+     "plum velvet",
+     "#5e2a5a"
+    ],
+    [
+     "cream silk",
+     "#efe3c8"
+    ],
+    [
+     "coral flame",
+     "#f06a4a"
+    ]
+   ],
+   "pose": "Mid-sweep, she pivots on her front foot and whips the flaming ribbon in a low level arc at knee height, the spool in her right hand, her left hand flung back for balance, a sly half-smile and one eyebrow raised.",
+   "shape": "side swing",
+   "setting": "At dawn, clear, in The puppet theatre: plum velvet drapes, a gilded stage like an open jaw, long-nosed puppets on strings, rows of stools. Two stools knocked over.",
+   "faces": [
+    "chest up, a calm knowing look under heavy lids, eyes on the viewer",
+    "a slow wicked grin, chin tipped down, eyes holding the viewer's",
+    "lips pressed thin, brows knitted in exacting anger, staring at the viewer",
+    "a hot flush across both cheeks, mouth fallen open, pins dropping from her lips, eyes wide on the viewer"
+   ],
+   "settingLong": "At dawn, clear, in The puppet theatre: a tiny theatre swathed in plum velvet, a gilded stage shaped like an open jaw, long-nosed puppets dangling from strings, painted storm waves on rollers, footlight candles in shells, rows of stools. Two stools knocked over before the stage; the footlights and the burning ribbon wash her silk and skin with coral and gold."
+  },
+  {
+   "id": "orc-woman--fire-3",
+   "name": "Smiling Pay-Chest Raider",
+   "twist": "a cheerful raider who robs every army camp she is hired to guard, sings while she melts their pay-chests open, and never lets anyone see her stop smiling",
+   "personality": "bright, wild and laughing, ignores every rule; behind the smile is a war she never talks about",
+   "archetypes": [
+    "wild barbarian",
+    "stepford smiler"
+   ],
+   "changed": "",
+   "face": "a narrow moss-green orc face with long upswept tusks, a scar through the left brow, sharp hazel eyes and a wide fixed smile, damp braided black hair with saffron cords tied in",
+   "bodyText": "slender build: long limbs, narrow waist, lean hard arms, moss-green skin at the throat and the bare upper arms",
+   "heightCm": 176,
+   "clothes": "a short-skirted oxblood brigandine studded with gunmetal rivets over a quilted gambeson; gunmetal plate vambraces and greaves; tall rain-blackened boots; a saffron sash knotted at the hip",
+   "clothingSubtype": "brigandine raider armour",
+   "kit": "a short iron brand-rod with a glowing saffron tip; a coil of tarred rope",
+   "variant": "red-hot brand rod",
+   "work": "Roguery: holding the glowing rod to a lock until the iron sags; kicking the softened lid open",
+   "palette": [
+    [
+     "gunmetal",
+     "#3d4249"
+    ],
+    [
+     "oxblood",
+     "#6e1f22"
+    ],
+    [
+     "saffron",
+     "#e8a630"
+    ]
+   ],
+   "pose": "Bent low and leaning back, she drags a heavy iron-bound chest through the mud by a rope wound round her left fist, her right hand pressing the glowing brand-rod to its lock, a bright smile on her face.",
+   "shape": "haul carry or drag",
+   "setting": "At afternoon, in rain, in The siege camp: black leather pavilions, sharpened palisade, stacked pikes, a red command tent. A heavy iron-bound chest in the mud.",
+   "faces": [
+    "chest up, a too-bright smile held steady, eyes on the viewer",
+    "a wild laughing grin with tusks out, eyes dancing at the viewer",
+    "smile gone, brows low, jaw set in a cold hard stare at the viewer",
+    "eyes huge, mouth flapping open mid-excuse, rain dripping from her braids, looking at the viewer"
+   ],
+   "settingLong": "At afternoon, in rain, in The siege camp: an orderly war camp of black leather pavilions in a muddy grid, a sharpened palisade, stacked pikes, a red command tent, a covered ram with an iron wolf head. Deep wheel ruts behind the chest; the rain greys everything, and the brand's saffron glow lights her hands, her face and the wet rivets."
+  },
+  {
+   "id": "orc-woman--fire-4",
+   "name": "Ash-Road Ember Slinger",
+   "twist": "a road scout who sneers at every recruit's campcraft, then shares her blanket and her last ration with them, and hurls burning stones from a sling",
+   "personality": "sarcastic and condescending in every word, warm and easy in every deed; never jealous, never quiet",
+   "archetypes": [
+    "hinedere",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a sun-weathered sage-green orc face with stubby filed tusks, a broad flat nose with a bone ring, narrow teal-ringed grey eyes and a crooked sneer, shaggy black hair shaved on one side",
+   "bodyText": "athletic build: firm abs, strong defined shoulders and long powerful legs, sage-green skin bare across the midriff, arms and thighs",
+   "heightCm": 178,
+   "clothes": "a wrapped bone-linen breastband bound firmly over the bust; a short rust hide wrap skirt over fitted bone linen shorts; teal cord wound round her upper arms; laced sandals to the shin",
+   "clothingSubtype": "skimpy wasteland scout wraps",
+   "kit": "a braided hide sling with a cradled glowing stone; a rust pouch of ember stones at the hip; a flint knife",
+   "variant": "ember-stone sling",
+   "work": "Survival: kindling a fire with a flick of her fingers; skinning a hare with the flint knife",
+   "palette": [
+    [
+     "bone linen",
+     "#e6dcc8"
+    ],
+    [
+     "rust hide",
+     "#a8481f"
+    ],
+    [
+     "deep teal",
+     "#2f7d7a"
+    ]
+   ],
+   "pose": "Feet planted wide, her right arm whirls the sling high above her head with its stone blazing, her left hand pointing at the target, her chin up in a sneering smile.",
+   "shape": "overhead",
+   "setting": "At dusk, in ashfall, in The burnt standard roads: an old Crown road, a sandstone monument, sun-bleached red pennons, folded shield poles.",
+   "faces": [
+    "chest up, one brow raised in a bored sneer, eyes on the viewer",
+    "a lopsided cocky grin, warm despite itself, eyes on the viewer",
+    "lip curled off her tusks, eyes narrowed in scorn at the viewer",
+    "caught out in kindness, cheeks dark, mouth open on a stammered insult, eyes on the viewer"
+   ],
+   "settingLong": "At dusk, in ashfall, in The burnt standard roads: an old Crown road curving around a sandstone garrison monument, sun-bleached red pennons, folded shield poles, cream stirrup notches. Grey ash drifting in the low red light; the dusk glow rims her back while the blazing stone throws orange across her raised arm and face."
+  },
+  {
+   "id": "orc-woman--fire-5",
+   "name": "Blue-Brazier Pack-Room Warden",
+   "twist": "a solitary company enforcer who keeps the stores and frightens every thief with a buckler of blue fire, then weeps over the first ruined pack she finds",
+   "personality": "cold and alone by choice, until a feeling hits: then she laughs, sobs or rages all at once",
+   "archetypes": [
+    "lone wolf",
+    "mood swinger"
+   ],
+   "changed": "",
+   "face": "a round dark fern-green orc face with short thick tusks, full lips, deep-set ice-blue eyes and a hard stare, black hair in a single tight braid down her back",
+   "bodyText": "curvy build: full bust, soft waist, wide hips and heavy thighs under the plain cloth, dark fern-green skin at the hands and neck",
+   "heightCm": 170,
+   "clothes": "a plain olive wool company tunic buttoned to the collar and belted tight at the waist; fitted charcoal breeches; plain black boots; a charcoal scarf",
+   "clothingSubtype": "plain company uniform",
+   "kit": "a round iron buckler with a brazier basket for its boss, burning blue; a heavy ring of store keys at the belt",
+   "variant": "brazier buckler",
+   "work": "Intimidation: slamming the blazing buckler down on a table; leaning in close over a cowering thief",
+   "palette": [
+    [
+     "olive drab",
+     "#6b6a3f"
+    ],
+    [
+     "charcoal",
+     "#2e2c2b"
+    ],
+    [
+     "blue flame",
+     "#4a8fd6"
+    ]
+   ],
+   "pose": "Braced low behind the buckler, left forearm locked behind it and shoulder pressed into it, a wall of blue fire roars off its rim; her right hand is clenched at her hip, her teeth bared and her eyes wet with fury.",
+   "shape": "brace or block",
+   "setting": "At night, in fog, in The pack room: stuffed canvas packs on hooks, coils of white rope, rolled green tents, a basket of bandage rolls. Packs scattered at her feet.",
+   "faces": [
+    "chest up, a flat cold look, eyes on the viewer",
+    "a sudden wide laughing grin, eyes damp, on the viewer",
+    "tusks bared in a raw shout of anger, eyes blazing at the viewer",
+    "tears springing, mouth wobbling open in comic dismay, eyes on the viewer"
+   ],
+   "settingLong": "At night by lamp, in fog, in The pack room: a small room walled with stuffed canvas packs on hooks, coils of white rope, rolled green tents, a basket of bandage rolls, whetstones. Mist curling in at the doorway, packs scattered at her feet; the lamp gives a dim yellow light, but the blue fire floods her face and uniform in cold blue."
+  },
+  {
+   "id": "orc-woman--fire-6",
+   "name": "Storm-Shore Censer Envoy",
+   "twist": "the company's calm truce-envoy whom every captain trusts to carry terms, sweet and patient with all of them, and who will burn anyone who lays a hand on her captain",
+   "personality": "steady, warm and level-headed, the one everyone leans on; quietly, terribly possessive",
+   "archetypes": [
+    "the reliable one",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a soft sea-green orc face with neat curved tusks, a gentle wide mouth, calm dark-gold eyes with long lashes and a small silver stud in one ear, heavy wet black waves of hair blowing loose",
+   "bodyText": "thick build: broad soft shoulders, a deep full bust, solid waist and powerful heavy thighs, sea-green skin bare at the deep neckline and down one leg",
+   "heightCm": 184,
+   "clothes": "a navy corseted bodice cut low over a deep cleavage, sleeveless and laced at the back; a navy wrap skirt slit high to the hip over fitted verdigris shorts; white-gold cord bracelets; bare-calf sandal boots",
+   "clothingSubtype": "revealing envoy's corset and wrap",
+   "kit": "a tall iron staff hung with a white-gold censer smouldering green-gold fire; a long clay pipe; a sealed verdigris treaty case at the hip",
+   "variant": "censer staff",
+   "work": "Negotiation: sealing a treaty's wax with a fingertip flame; pouring wine across the table for the other side",
+   "palette": [
+    [
+     "midnight navy",
+     "#1f2a44"
+    ],
+    [
+     "verdigris",
+     "#4f9a86"
+    ],
+    [
+     "white gold",
+     "#f2d48a"
+    ]
+   ],
+   "pose": "Mid-stride into the wind, the censer staff swinging in her left hand, she cups a flame on her right thumb to the bowl of the clay pipe between her teeth, her skirt and hair whipping, her face serene.",
+   "shape": "walk or stride",
+   "setting": "At morning, in a storm, in The wreck shore: beached warships, a grey coast, bone piles, broken grave markers, rusted shields. Wet sand under her feet.",
+   "faces": [
+    "chest up, a calm patient look, eyes on the viewer",
+    "a soft warm grin around the pipe stem, eyes on the viewer",
+    "smile still in place but eyes gone flat and dangerous, fixed on the viewer",
+    "pipe slipping from her lips, cheeks flushed, eyes wide on the viewer"
+   ],
+   "settingLong": "At morning, in a storm, in The wreck shore: beached warships along a grey coast, bone piles, broken grave markers, rusted shields, green grave-light. Waves breaking white behind her and wet sand under her feet; the stormlight is slate grey, with the green grave-glow on her back and her thumb flame warming her face."
+  }
+ ],
+ "tokens": 8612,
+ "secs": 93
+}

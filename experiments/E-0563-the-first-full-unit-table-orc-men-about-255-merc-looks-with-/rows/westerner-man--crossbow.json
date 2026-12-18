@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 the pun-broker walks the prayer-wheel row, spinning each wheel and flipping a coin, crossbow on his back: walk or stride. 2 the bear marine stands rain-soaked at the chain, arbalest grounded, cape held over a wet dock cat: power stance. 3 the ragged Roman cook stands one-legged on a rock and shoots a fishing crossbow down into an ooze pool, crab basket swinging: draw or aim. 4 the gilt knight twists to shoot back over his left shoulder in the storm, chin up for an imagined painter: turn. 5 the surgeon raises a boiled-water phial above his head to the light, tongs gripping a bolt-head: overhead (the table has only 3). 6 the himbo tailor hurls a weighted net he sewed at the bonfire: throw or toss. No shape repeats. The group skips the table's crowded kneel, sit and lean. With the scenery hidden, the six still read as a schemer, a silent cat-feeder, a scolding forager, a vain bridegroom, a fussing surgeon and a joyful brute."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--crossbow-1",
+   "name": "European Prayer-Wheel Pun Broker",
+   "twist": "a smooth company negotiator who treats every treaty table as one more rung toward a title of his own, and opens each bargain with a pun so bad the other side is still groaning when they sign",
+   "personality": "Sly, warm and endlessly joking, and quietly keeping a ledger of every favour owed to him; the laugh is real and so is the climb.",
+   "archetypes": [
+    "ambitious",
+    "joker"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin with a light flush at the cheekbones, a long straight nose, a narrow clever jaw, laugh lines at the corners of grey-green eyes, neat chestnut hair swept back with one loose lock",
+   "bodyText": "hunk build: broad shoulders, a firm chest and a narrow waist under close plain cloth, fair skin at the throat and wrists, long-legged and easy in his stride",
+   "heightCm": 186,
+   "clothes": "an elven-cut long sage wool coat, high-collared and slim to the waist, closed with leaf-shaped silver clasps, over a birch-cream linen shirt buttoned to the throat; slim moss-green trousers and soft knee boots; plain and covered, the cut doing all the work",
+   "clothingSubtype": "plain elven travelling coat",
+   "kit": "a pale silverwood elven crossbow with a leaf-shaped prod, slung diagonally on his back by a green strap; a quiver of green-fletched bolts at his right hip; a silver coin; a slim leather treaty case on his belt",
+   "variant": "leaf-prod elven crossbow",
+   "work": "Negotiation: sliding a treaty across the table with two fingers; tapping the clause he wants signed while telling the joke that hides it",
+   "palette": [
+    [
+     "mist sage",
+     "#a7b8a0"
+    ],
+    [
+     "birch cream",
+     "#ece4cf"
+    ],
+    [
+     "deep moss",
+     "#3f5a3a"
+    ]
+   ],
+   "pose": "Mid-stride along a row of prayer wheels, he trails his right hand to spin each wheel as he passes. He flicks a silver coin up off his left thumb, the coin turning in the air above his palm. The crossbow rides on his back, coat tails swinging, mouth curled in a sly sideways grin.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in still cold air, in the cliff monastery: white and maroon walls, bare cliff, golden roof finials, long horns on a terrace. A row of brass prayer wheels.",
+   "faces": [
+    "calm, one brow a hair higher than the other, a closed-lipped knowing look at the viewer",
+    "a broad confident grin, teeth showing, eyes creased as if he has just landed the worst pun alive",
+    "jaw set, eyes narrowed and cold on the viewer, the joker gone and the schemer left",
+    "eyes wide and mouth open mid-yelp, collar knocked askew, a startled flush up to his ears"
+   ],
+   "settingLong": "In the afternoon, in still cold air, in the cliff monastery: a white and maroon monastery clinging to a bare cliff, tapering black-framed windows, golden roof finials, rows of brass prayer wheels, long horns resting on a terrace. A long gallery of brass prayer wheels runs along a whitewashed wall above a sheer drop. Pale afternoon sun glances off the brass and the golden finials, laying a warm gleam along his coat and coin."
+  },
+  {
+   "id": "westerner-man--crossbow-2",
+   "name": "European Rain-Chain Marine",
+   "twist": "a blunt harbour marine who says almost nothing to anyone, stops dead on patrol whenever the red sails come in because they are beautiful, and has fed the dock cats in secret for eleven years",
+   "personality": "Cool, flat and hard to read, with a quiet eye for beauty that he never mentions; his care shows only in what he does when he thinks no one is watching.",
+   "archetypes": [
+    "kuudere",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "a European face, ruddy fair skin reddened by sea wind, a heavy brow, a once-broken nose, a short dark-blond beard dripping with rain, pale blue unreadable eyes",
+   "bodyText": "bear build: huge and heavy, a thick chest and a broad round belly straining the coat, great forearms; ruddy fair skin at the neck and hands",
+   "heightCm": 185,
+   "clothes": "a northern-style navy wool marine's watch coat, double-breasted with pewter buttons, belted tight round the belly, a grey wolf-fur collar plastered flat by rain; an oxblood wool sash under the belt; heavy navy trousers tucked into tarred sea boots; an oilcloth cape over the shoulders",
+   "clothingSubtype": "naval military watch coat with northern fur collar",
+   "kit": "a heavy marine arbalest with oiled cloth bound round its steel prod and an iron stirrup; a belt spanning hook; a short bolt case on the belt; a fold of dried fish in a coat pocket",
+   "variant": "oilcloth marine arbalest",
+   "work": "Survival: lashing a rain tarp taut over a driftwood frame; splitting wet driftwood with short heavy chops",
+   "palette": [
+    [
+     "storm navy",
+     "#22304a"
+    ],
+    [
+     "wet pewter",
+     "#7d8790"
+    ],
+    [
+     "oxblood red",
+     "#7a1f22"
+    ]
+   ],
+   "pose": "Planted wide on wet stones, he stands the arbalest upright on its stirrup at his right side, his right palm resting on the stock. His left arm holds the oilcloth cape out like a roof over a soaked tabby cat on a bollard beside him. Rain runs off his beard; his face stays flat, eyes lifted far off.",
+   "shape": "power stance",
+   "setting": "In the morning, in steady rain, in the harbour chain: colossal rusty chain, two squat towers, weed-draped links, red-sailed galleys, stacked amphorae. An iron bollard on wet stones.",
+   "faces": [
+    "flat and unreadable, mouth level, pale eyes steady on the viewer",
+    "the smallest confident grin pulling one corner of his beard, eyes warmer than his mouth",
+    "brows lowered into a hard line, jaw clenched, a cold stare straight at the viewer",
+    "eyes suddenly wide, ears gone red above the fur collar, a wet cat's tail flicking across his chest"
+   ],
+   "settingLong": "In the morning, in steady rain, in the harbour chain: a crescent harbour closed by a colossal rusty chain between two squat towers, links draped in weed, red-sailed galleys, a bronze sea-god, stacked amphorae. He stands by an iron bollard at the foot of a tower, the great chain rising behind him. Grey rain-light silvers his wet coat, and the red sails throw a faint warm tint onto his face."
+  },
+  {
+   "id": "westerner-man--crossbow-3",
+   "name": "Roman Tide-Pool Crab Scold",
+   "twist": "a ragged shore forager who calls the whole file useless mouths to their faces, then wades alone into the acid pools so none of them have to, and comes back with crabs for their supper",
+   "personality": "Rude, sour and quick with an insult, yet the first to scold a man for not eating and the last to sleep; he would never admit he worries.",
+   "archetypes": [
+    "jerk",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a Roman face, weathered fair skin sunburned across the nose, a strong aquiline nose, deep-set dark eyes under thick black brows, a cleft chin and short salt-crusted black curls",
+   "bodyText": "bara build: a massive sculpted chest, hard-cut abs, thick arms and thighs, wet with sea spray; weathered fair skin burned pink at the shoulders",
+   "heightCm": 180,
+   "clothes": "a sea-frayed saffron loincloth knotted at the left hip, torn ragged at the edges, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a shredded sailcloth vest hanging open off his shoulders, holes worn through; rope sandals and a frayed teal rag round one wrist; bare chest and belly",
+   "clothingSubtype": "ragged shore forager",
+   "kit": "a short line-reel fishing crossbow with a barbed bolt on a cord; a wicker crab basket on a rope; a shell-handled gutting knife in his loincloth knot",
+   "variant": "line-reel fishing crossbow",
+   "work": "Cooking: cracking crab claws on a flat stone; stirring a seaweed stew while slapping a hand away from the pot",
+   "palette": [
+    [
+     "sun-bleached saffron",
+     "#d9a441"
+    ],
+    [
+     "tide teal",
+     "#2f7f7a"
+    ],
+    [
+     "kelp brown",
+     "#5b4a2a"
+    ]
+   ],
+   "pose": "One bare foot on a slick rock, the other knee lifted clear of the water, he fires the fishing crossbow straight down at arm's length in his right hand. The barbed bolt has struck a rearing green ooze, its cord taut. His left hand clutches a dripping crab basket swung back; his lip curls in a disgusted sneer.",
+   "shape": "draw or aim",
+   "setting": "At noon, under a clear sky, in the tide pools: glistening rock pools, dissolved bones, acid-eaten wood. A slick rock, a rearing green ooze.",
+   "faces": [
+    "a sour, unimpressed look at the viewer, mouth flat, one brow cocked",
+    "a confident crooked grin, teeth showing, as if he has just proved everyone wrong again",
+    "teeth bared and brows crushed down, glaring at the viewer mid-scold",
+    "eyes bulging, mouth open, a small crab clamped to his ear and his cheeks flushed"
+   ],
+   "settingLong": "At noon, under a clear sky, in the tide pools: rock pools at low tide; dripping ooze, glistening pools, white bones half-dissolved in the shallows, acid-eaten driftwood. A glistening green ooze rears out of the pool below his rock, a barbed bolt sunk in it. Hard noon sun blazes off the wet rock and water, throwing bright reflections up across his chest and jaw."
+  },
+  {
+   "id": "westerner-man--crossbow-4",
+   "name": "Roman Storm-Gilt Bridegroom",
+   "twist": "a gilded Roman knight-scholar who proposes to a different lady after every siege, recites his own pedigree to each of them, and fights every storm as if a court painter were catching his best side",
+   "personality": "Vain, theatrical and helplessly romantic, sulking without admirers and planning a wedding by the second meeting; brave mostly because he is sure he looks good doing it.",
+   "archetypes": [
+    "kekkondere",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a Roman face, smooth fair skin, a classic straight Roman nose, high carved cheekbones, a dimpled chin, long-lashed hazel eyes and glossy dark brown curls oiled into place despite the wind",
+   "bodyText": "hunk build: broad shoulders, a strong chest and a trim waist, a soldier's legs; smooth fair skin at the throat and bare upper arms",
+   "heightCm": 183,
+   "clothes": "a polished gilt breastplate with a sculpted chest over a short-sleeved ivory arming shirt, gilt pauldrons and vambraces; a short imperial-purple cape clasped at one shoulder; fitted purple wool breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; gilt greaves on the shins only, no tassets or skirt over the front",
+   "clothingSubtype": "gilt half-plate on breeches",
+   "kit": "a gilt-chased arbalest with a mirror-polished steel prod; a quiver of ivory-fletched bolts at his hip; a small rolled genealogy scroll tucked in his belt",
+   "variant": "mirror-steel arbalest",
+   "work": "Lore: unrolling a genealogy scroll across a desk; inking a new branch with a flourish of the quill",
+   "palette": [
+    [
+     "burnished gold",
+     "#c9a23a"
+    ],
+    [
+     "imperial purple",
+     "#5a2a6e"
+    ],
+    [
+     "ivory",
+     "#f3ecdc"
+    ]
+   ],
+   "pose": "Twisted hard at the waist, he looks back over his left shoulder and shoots behind him, both hands on the arbalest, its stock tucked under his left arm, the bolt just leaving the prod. His purple cape whips sideways and his chin is lifted, posed in profile, a smug half-smile on his face.",
+   "shape": "turn",
+   "setting": "At dusk, under a storm, in the Westerners' home: walled city, stone castle on a hill, timber and plaster houses. A muddy road.",
+   "faces": [
+    "composed and pleased with himself, chin lifted, eyes on the viewer as if posing",
+    "a dazzling confident grin, teeth bright, one brow raised in practised charm",
+    "lips pressed thin, nostrils flared, an offended glare at the viewer",
+    "mouth dropped open in horror, a mud splash across one cheek, curls blown flat, flushing scarlet"
+   ],
+   "settingLong": "At dusk, under a storm, in the Westerners' home: a European walled city with a stone castle on a hill. He stands on a muddy road below the city walls, the castle dark on its hill behind him under a bruised sky. A flash of lightning flares white across his gilt breastplate while the last red dusk glows along his back."
+  },
+  {
+   "id": "westerner-man--crossbow-5",
+   "name": "European Boiled-Bolt Surgeon",
+   "twist": "a camp surgeon who boils every bolt-head before anyone may load it, lectures the whole file on clean wounds while they wait, and is right, which is worse",
+   "personality": "Fixated, tireless and insufferably correct; he will correct a dying man's grammar, then stay up three nights to keep him alive.",
+   "archetypes": [
+    "obsessive",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin with a sheen of sweat, a sharp hooked nose, heavy-lidded pale grey eyes behind small round spectacles, close-cropped sandy hair and a neat sandy moustache",
+   "bodyText": "musclegut build: big muscles with a big round belly, a heavy chest and thick arms; pale fair skin across his bare chest and belly, a few old scalds on the forearms",
+   "heightCm": 176,
+   "clothes": "bare chest and belly; a cropped white linen surgeon's half-apron tied low at the waist, to mid-thigh, over brief black loin shorts; leather forearm wraps; laced sandal boots; a red cord with a bone whistle round his neck",
+   "clothingSubtype": "skimpy field surgeon",
+   "kit": "a compact belt pistol crossbow on his hip; long iron tongs; a stoppered glass phial of boiled water; a small copper kettle; a roll of lancets on the apron string",
+   "variant": "belt pistol crossbow",
+   "work": "Doctor: lifting a boiled bolt-head from the kettle with long tongs; raising a phial to the light to check that the water is clear",
+   "palette": [
+    [
+     "clotted crimson",
+     "#8e1b2a"
+    ],
+    [
+     "lamp amber",
+     "#e6a23c"
+    ],
+    [
+     "slate black",
+     "#2b2b30"
+    ]
+   ],
+   "pose": "Up on his toes, he holds the glass phial high above his head in his right hand and squints up through it, lips pursed. His left hand holds the long iron tongs out to the side, a steaming bolt-head clamped in their jaws. His belly is thrust forward, his face fixed in fussy concentration.",
+   "shape": "overhead",
+   "setting": "At dawn, in dusty air, in the underground sea: dark lake under the mountains, hanging nets, shell totems, tide pools. A wrecked boat's hull, a small bed of coals.",
+   "faces": [
+    "a level, faintly disapproving look at the viewer over the spectacles",
+    "a smug confident grin, one finger raised, ready to explain why he was right",
+    "eyes blazing behind the spectacles, mouth open mid-lecture, glaring at the viewer",
+    "spectacles knocked crooked, eyes wide, cheeks flushed, soot smeared across his nose"
+   ],
+   "settingLong": "At dawn, in dusty air, in the underground sea: a dark lake under the mountains; nets, shell totems, wrecked boats, tide pools. A wrecked boat's hull serves as his bench, a copper kettle steaming on a small bed of coals beside it. A pale shaft of dawn falls through a crack in the cavern roof, gold with dust; it catches the phial and lights his chest, the coals glowing below."
+  },
+  {
+   "id": "westerner-man--crossbow-6",
+   "name": "European Bonfire Net-Hurler",
+   "twist": "a huge, sweet tailor-bruiser who stitches fur cloaks for every lodge that feeds him, cannot count past his fingers, and fights by throwing whatever he sewed last",
+   "personality": "Simple, loud, jolly and loyal to the bone; loves a fight, a drink and a full table in equal measure, and never notices when he is being teased.",
+   "archetypes": [
+    "himbo",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a European face, rosy fair skin flushed by firelight, a wide square jaw, a broad snub nose, big earnest cornflower-blue eyes and a shaggy mane of copper-red hair",
+   "bodyText": "bara build: a towering frame, a massive sculpted chest and hard-cut abs showing through tight wool, enormous arms; rosy fair skin at the neck and hands",
+   "heightCm": 189,
+   "clothes": "a fitted charcoal wool jerkin laced tight up both sides, hugging every line of the chest and abs, high collar, sleeves snug to the wrist with hearth-orange stitching; close-fitted charcoal wool hose; fur-cuffed hide boots; plainly covered",
+   "clothingSubtype": "body-hugging tailored wool",
+   "kit": "a huge cranked bench arbalest slung diagonally on his back; a weighted sailcloth net with orange-stitched seams; a thimble on a cord at his belt; a fat spool of waxed thread",
+   "variant": "bench great arbalest",
+   "work": "Tailoring: drawing a long waxed thread through a fur cloak with a big swing of the arm; biting the thread off and holding the cloak up proudly",
+   "palette": [
+    [
+     "hearth orange",
+     "#d9632a"
+    ],
+    [
+     "charcoal wool",
+     "#3a3836"
+    ],
+    [
+     "cornflower blue",
+     "#6a8fd0"
+    ]
+   ],
+   "pose": "Twisting on his planted left foot, he flings a weighted sailcloth net sideways from both hands at chest height, the net already blooming open in the air ahead of him. The great arbalest is still slung on his back. His mouth is wide in a joyous roar, copper hair flying.",
+   "shape": "throw or toss",
+   "setting": "At night, in the cold, in the Wolfkin home: ring of fur-hung lodges, great bonfire, snowy pines. Trampled snow.",
+   "faces": [
+    "open and friendly, a soft easy smile at the viewer, eyes a little dreamy",
+    "a huge confident grin, teeth showing, cheeks pushed up, eyes squeezed with delight",
+    "brows slammed down, nostrils flared, a roaring scowl at the viewer",
+    "eyes huge and mouth open, a thread still between his teeth, red to the ears"
+   ],
+   "settingLong": "At night, by firelight, in the cold, in the Wolfkin home: a ring of fur-hung lodges around a great bonfire among snowy pines. Trampled snow runs between the lodges, and a cloak half-stitched lies dropped behind him. The great bonfire throws hot orange light up across his chest and face, with cold blue snow-shadow along his back."
+  }
+ ],
+ "tokens": 13474,
+ "secs": 141
+}

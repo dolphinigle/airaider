@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 shipyard, sculptor gouging the eagle figurehead's eye from a rung, LEAN (into the wood) · 2 pipe temple, armoured busker eating a pie on the shell stair, lute across his knees, SIT · 3 storm road, battle-sketcher halted mid-climb glancing back at the valley, board under his arm, TURN · 4 snowy witch-hunt camp, crouched painting a crest onto salvaged shields, KNEEL OR CROUCH · 5 dark lake, exiled prince sounding a bronze lur from a wrecked prow, POWER STANCE. No shape repeats, and no overhead or swing. With the scenery hidden: a grinning woodcarver, a bored eater, a brooding walker, a scowling painter, a regal horn player."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--artistry-1",
+   "name": "Figurehead Carver",
+   "twist": "A shipwright's carver who weeps over every finished eye, then quietly sells the same design to three rival fleets.",
+   "personality": "Huge laughs and huge tears, all of it sincere, and a ledger in his head that never stops counting.",
+   "archetypes": [
+    "mood swinger",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "Sage-green orc face, short upturned tusks, a broad flat nose with a gold septum ring, wide expressive brows, black hair shaved at the sides into a short topknot, a smile line carved deep at one cheek",
+   "bodyText": "hunk build, sage-green skin over a broad chest, square pecs and a clean ridged stomach, thick forearms dusted with pale wood shavings",
+   "heightCm": 184,
+   "clothes": "a short grey wolf-fur shoulder cape pinned at one collarbone, bare chest and belly, a wide hide belt hung with gouges, snug knee-length tan hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, wool-wrapped calves, low boots",
+   "clothingSubtype": "skimpy workman: fur cape over a bare torso",
+   "kit": "a curved carving gouge, a round wooden mallet, a belt of chisels in hide loops",
+   "variant": "gouge and mallet",
+   "work": "woodcarving: sets the gouge to the grain; taps the mallet so a pale curl lifts away",
+   "palette": [
+    [
+     "Sage skin",
+     "#8fa67a"
+    ],
+    [
+     "Wolf grey",
+     "#8a8680"
+    ],
+    [
+     "Tan hide",
+     "#b88a5a"
+    ]
+   ],
+   "pose": "Leaning his chest into the curve of a giant carved wooden eagle head, one boot braced on a rung, left hand setting the gouge into the eagle's eye socket, right hand tapping the mallet against its butt, tongue at the corner of his grin, eyes wet with joy.",
+   "shape": "lean",
+   "setting": "At mid-afternoon, in cold clear air, in the shipyard cradle: half-built warship on its slip, pale curved ribs, caulking pots, shavings underfoot. A giant unpainted eagle figurehead, a short ladder against it.",
+   "faces": [
+    "calm, tusks resting, a fleck of shaving on one cheek, eyes on the viewer",
+    "a huge beaming grin, tusks up, eyes crinkled",
+    "brows crashing down, tusks bared, glaring at the viewer",
+    "eyes wide and glassy, a tear on one cheek, mouth open in a wobbling gasp"
+   ],
+   "settingLong": "In the afternoon, in cold clear air, in the shipyard cradle: a half-built warship towering on its slip, pale curved ribs against the sky, steaming plank boxes, caulking pots, shavings underfoot. The giant unpainted eagle figurehead rises at the bow with a short ladder against it. Low sun gilds the raw timber and throws warm wood-light across his green chest."
+  },
+  {
+   "id": "orc-man--artistry-2",
+   "name": "Armoured Busker",
+   "twist": "A lutist in scale armour who plays only for supper and says no song ever changed a thing.",
+   "personality": "Cheerfully bored and dryly unimpressed, fond of his food above any audience.",
+   "archetypes": [
+    "glutton",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "Deep moss-green orc face, heavy lower tusks, a broken nose, half-lidded amber eyes, cheeks full from chewing, a close-cropped grey-streaked beard, a pierced ear with three iron rings",
+   "bodyText": "bara build, deep moss-green skin, a massive chest and sculpted abs under the scale, thick neck and arms",
+   "heightCm": 190,
+   "clothes": "a coat of bronze scale armour, sleeveless, open at the throat to the top of the chest, a quilted ochre gambeson skirt beneath, steel pauldrons, dark wool trousers, scuffed greaves and boots",
+   "clothingSubtype": "armoured: bronze scale coat and pauldrons",
+   "kit": "a round-backed lute with a rain-dark strap, a half-eaten meat pie, a small hip flask",
+   "variant": "lute",
+   "work": "music: tightens a peg by ear; picks out a run with a callused thumb",
+   "palette": [
+    [
+     "Moss skin",
+     "#556b3a"
+    ],
+    [
+     "Bronze scale",
+     "#a8763a"
+    ],
+    [
+     "Ochre quilt",
+     "#c9a24a"
+    ]
+   ],
+   "pose": "Sitting sprawled on a curved stone step, knees wide, the lute laid across his thighs, his right hand lifting a meat pie to his mouth mid-bite, his left hand idly resting on the strings, eyes rolling sideways in deep unimpressed contentment.",
+   "shape": "sit",
+   "setting": "At dawn, in rain, in the pipe temple: white hall, rows of giant silver organ pipes, great leather bellows, a shell-shaped stone stair.",
+   "faces": [
+    "flat half-lidded look at the viewer, crumbs on the beard",
+    "a wide full-cheeked grin, tusks gleaming",
+    "lip curled over a tusk, a hard sour stare",
+    "cheeks bulging, eyes popping, mid-choke on a bite"
+   ],
+   "settingLong": "At dawn, in rain streaking the high windows, in the pipe temple: a white hall crowded with five rows of giant silver organ pipes, a crawling path between them, great leather bellows, a shell-shaped stair. He sits on the lowest step of the shell stair, a wet cloak dripping beside him. Pale grey dawn shines off the silver pipes, cold silver light along his bronze scales."
+  },
+  {
+   "id": "orc-man--artistry-3",
+   "name": "Battle Sketcher",
+   "twist": "A war-artist who walks to every battlefield to draw it, and only looks alive the night before the fighting.",
+   "personality": "Grim and quiet, hungry for war, rarely smiles and never stops climbing.",
+   "archetypes": [
+    "blood knight",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "Grey-green orc face, long downward tusks, deep-set red-brown eyes with dark shadows beneath, a long hooked nose, a scar through one brow, long wet black hair tied back loosely",
+   "bodyText": "bara build, grey-green skin, heavy shoulders and sculpted chest under the shirt, thick hands smudged black with charcoal",
+   "heightCm": 194,
+   "clothes": "a buttoned charcoal wool coat to mid-thigh, a high-collared off-white linen shirt, a slate wool waistcoat, heavy dark breeches, tall worn boots, all soaked and clinging",
+   "clothingSubtype": "plain: travelling wool coat and waistcoat",
+   "kit": "a wide wooden drawing board in a waxed cover, a stick of charcoal, a cord satchel of rolled sketches",
+   "variant": "charcoal and drawing board",
+   "work": "drawing: blocks the ridgeline in long charcoal strokes; smudges a shadow with his thumb",
+   "palette": [
+    [
+     "Charcoal wool",
+     "#3a3c40"
+    ],
+    [
+     "Slate grey",
+     "#6b7682"
+    ],
+    [
+     "Linen white",
+     "#e8e2d4"
+    ]
+   ],
+   "pose": "Halted mid-step on a slope, weight on the forward boot, torso twisting back over his shoulder toward the viewer, the covered drawing board clamped under his left arm, his right hand raising a stick of charcoal toward his lips, a faint dark hunger in his eyes.",
+   "shape": "turn",
+   "setting": "At dusk, in a storm, on the road up: steep cobbled road, milestones, a broken cart, the fort's walls looming above, the valley spread below.",
+   "faces": [
+    "sombre, rain on the brow, steady eyes on the viewer",
+    "a rare slow grin, tusks bared, eyes lit",
+    "a dark glare, tusks clenched, brow lowered",
+    "eyes wide, a raindrop on the nose, mouth half open in surprise"
+   ],
+   "settingLong": "At dusk, in a storm, on the road up: a steep cobbled road climbing the last stretch to the gate, milestones, a broken cart at the side, the fort's walls looming above, the valley spread below. Rain slants across the cobbles and lightning splits the clouds over the valley. A cold white flash rims his wet coat and tusks."
+  },
+  {
+   "id": "orc-man--artistry-4",
+   "name": "Shield Painter",
+   "twist": "A street brawler turned crest painter who paints every company shield by hand and fights anyone who scuffs one.",
+   "personality": "Cocky and quick to swing, but works through the cold until each crest is perfect.",
+   "archetypes": [
+    "delinquent",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "Olive-green orc face, short chipped tusks, a split lip scar, narrow yellow eyes, a crooked smirk, a black undercut slicked back with snow in it, a bead of paint on one cheek",
+   "bodyText": "hunk build, olive-green skin, a trim tapered torso and broad shoulders under the tight cloth, scabbed knuckles",
+   "heightCm": 187,
+   "clothes": "a black wool doublet laced tight to the throat, fitted long sleeves pushed up to the elbow, close crimson wool hose, knee boots, a paint-splashed hide apron tied at the hip and swung behind",
+   "clothingSubtype": "body-hugging: laced doublet and hose",
+   "kit": "a fine brush, a wide brush in his teeth, three clay pigment pots, a stack of round wooden shields",
+   "variant": "brushes and pigments",
+   "work": "sign painting: lays a wet crimson line across the shield; dabs gold into the crest's eye",
+   "palette": [
+    [
+     "Olive skin",
+     "#7a8a48"
+    ],
+    [
+     "Crimson hose",
+     "#a8202c"
+    ],
+    [
+     "Leaf gold",
+     "#d4a826"
+    ]
+   ],
+   "pose": "Crouched low on one heel over a round shield laid on the snow, his left hand steadying its rim, his right drawing a fine brush along a crimson stripe, a wide brush clamped in his teeth, eyes narrowed, shoulders hunched in fierce focus.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in falling snow, at the witch hunt: pyres at the forest's edge, gibbets, holy banners, burned books. A stack of round shields, pigment pots in the snow.",
+   "faces": [
+    "a cocky sideways smirk at the viewer, paint on his cheek",
+    "a wide crooked grin, chipped tusks showing",
+    "a snarling glare, lip curled, chin jutting",
+    "eyes wide, cheeks flushed green-dark, mouth open, caught off guard"
+   ],
+   "settingLong": "At noon, in falling snow, at the witch hunt: pyres at the forest's edge, empty gibbets, tall pale banners, burned books in the ash. A stack of fresh-painted shields leans on a cart wheel beside him, pigment pots in the snow. Flat white snow-light lies cold on him, with an ember glow from the pyres along one side."
+  },
+  {
+   "id": "orc-man--artistry-5",
+   "name": "Exiled Horn Prince",
+   "twist": "An exiled orc prince who plays a bronze war-horn alone over a black lake, hoping no one comes to listen.",
+   "personality": "Stately, courteous and remote, painfully shy behind it, kind to anyone who stays.",
+   "archetypes": [
+    "aloof prince",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "Slate-teal orc face, long ivory tusks capped in gold, high heavy cheekbones, calm pale green eyes, a long braided white mane threaded with gold beads, a thin gold circlet",
+   "bodyText": "musclegut build, slate-teal skin, big muscled arms and chest over a big round belly, a soft gold sheen on the skin",
+   "heightCm": 189,
+   "clothes": "an open sleeveless sealskin vest falling to the hip and baring his chest and belly, a deep indigo wrap kilt slit high up one thigh, wide gold arm rings, bare feet",
+   "clothingSubtype": "revealing regalia: open vest and slit kilt",
+   "kit": "a long curved bronze lur horn, a pearl-strung sash",
+   "variant": "bronze lur",
+   "work": "music: fills his lungs and sounds a long note; turns the horn's mouth slowly as it rings",
+   "palette": [
+    [
+     "Teal skin",
+     "#4a7a7c"
+    ],
+    [
+     "Deep indigo",
+     "#2b2f6b"
+    ],
+    [
+     "Royal gold",
+     "#d9b24a"
+    ]
+   ],
+   "pose": "Standing planted on a tilted wooden deck, feet wide, belly forward, both hands holding the curved bronze horn to his lips with its flared mouth arching up over his head, chest swelling, eyes half-closed with a lonely, regal calm.",
+   "shape": "power stance",
+   "setting": "At morning, in still, damp air, on the underground sea: a dark lake under the mountains, nets, shell totems, tide pools. A wrecked boat's tilted wooden deck.",
+   "faces": [
+    "composed and distant, a faint polite look at the viewer",
+    "a soft shy grin breaking through, tusks showing",
+    "a cold regal glare, chin raised",
+    "flustered, cheeks darkening, eyes wide, a hand-sized fluster of braid on his shoulder"
+   ],
+   "settingLong": "In the morning, in deep gloom, on the underground sea: a dark lake under the mountains, nets, shell totems, wrecked boats, tide pools. He stands on the tilted prow of a wrecked boat at the waterline. Pale light from luminous tide pools glows blue-green up along his belly and gleams on the bronze horn."
+  }
+ ],
+ "tokens": 6521,
+ "secs": 70
+}

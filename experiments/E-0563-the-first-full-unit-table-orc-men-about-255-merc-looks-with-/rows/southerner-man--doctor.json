@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: (1) Indian freeloader in a stolen opera warlord costume, sitting on a looted chest in a dead camp, eating with his fingers: **sit**. (2) Indian miser-lecher, crouched under a gallery in the storm, sawing a broken pike into free splints: **kneel or crouch**. (3) Desert rookie ship's mate on cave-dock stairs, calmly sighting down a new crutch: **draw or aim**. (4) Tribal chuunibyou in a dragon-scale harness, posing on a toppled totem with his named arrow-spoon: **power stance**. (5) Beach brute driving an iron joint-lever into a golem's elbow seam: **thrust or lunge**."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--doctor-1",
+   "name": "Indian Opera-Robe Rice-Thief Purger",
+   "twist": "a field doctor who eats every abandoned ration he finds and never pays for a meal, wears an opera warlord's costume he 'borrowed' and never returned, and lances out sickness as sin with a cheerful, merciless hand",
+   "personality": "Sunny, greedy and shameless at the table; certain he is righteous and pitiless with a lancet",
+   "archetypes": [
+    "freeloader",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "an Indian face, warm brown skin, a broad flat-bridged nose, heavy-lidded dark eyes under thick straight brows, full lips with a grain of rice at the corner, a short black beard",
+   "bodyText": "bara build, warm brown skin over a huge sculpted chest, deep-cut abs and thick arms, bare down the open front of the jacket",
+   "heightCm": 180,
+   "clothes": "a stolen Chinese opera warlord's short jacket in crimson silk, stiff gold-embroidered shoulders, hanging open over his bare chest and abs; a wide black silk belt; fitted black silk trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, nothing over the front; padded opera boots",
+   "clothingSubtype": "costume, Chinese opera warlord (eastern dress)",
+   "kit": "a rolled cloth case of slim copper surgical probes and lancets tied at his hip; a looted clay rice pot",
+   "variant": "copper probe roll",
+   "work": "field doctor: he unrolls the probe case on a patient's chest, then lances the wound and pours wine over it",
+   "palette": [
+    [
+     "opera crimson",
+     "#a3122a"
+    ],
+    [
+     "embroidery gold",
+     "#d4a62a"
+    ],
+    [
+     "lacquer black",
+     "#1a1a1e"
+    ]
+   ],
+   "pose": "Sitting wide-kneed on a looted supply chest, he scoops rice from a clay pot into his mouth with his right fingers while his left hand rests on the tied probe roll at his hip. He chews with his cheeks full and smiles, unbothered.",
+   "shape": "sit",
+   "setting": "At dusk, in gloom, in The silent ruins: an empty camp, claw marks, mist, things half-seen. A looted supply chest under him.",
+   "faces": [
+    "calm, mid-chew, one brow raised at the viewer",
+    "a wide greasy grin, cheeks full, utterly unashamed",
+    "jaw set, eyes hard and pitiless, a judge's glare",
+    "caught mid-bite, eyes wide, rice falling from his open mouth"
+   ],
+   "settingLong": "At dusk, in gloom, in The silent ruins: an empty camp, claw marks, mist, shapes half-seen in it. Tents sag around him, a dead campfire and scattered sacks lie at his feet, and he sits on the pried-open supply chest. The grey dusk mist dulls everything but the opera silk, whose crimson and gold catch the last pale light on his chest."
+  },
+  {
+   "id": "southerner-man--doctor-2",
+   "name": "Indian Pike-Splint Penny Surgeon",
+   "twist": "a regimental surgeon who saws every broken practice weapon into splints so he never buys timber, bills each patient to the copper, and flirts loudly with every one he treats",
+   "personality": "Tight-fisted and bawdy; he counts every nail and winks at every bare shoulder",
+   "archetypes": [
+    "miser",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "an Indian face, deep brown skin, a long hooked nose, a narrow oval jaw, a thin clipped moustache, sly almond eyes with a lazy lid",
+   "bodyText": "hunk build, deep brown skin, broad shoulders and a hard lean chest, wet and gleaming where the open shirt falls away",
+   "heightCm": 186,
+   "clothes": "a plain Western regimental surgeon's undress: a sleeveless dark grey waistcoat buttoned at the waist only, a soaked white linen shirt open to the navel with the sleeves rolled to the shoulder, plain fitted grey breeches, tall black boots",
+   "clothingSubtype": "uniform, plain Western regimental surgeon",
+   "kit": "a small brass-framed bow-saw; a broken ash practice pike; a hide purse heavy with copper on a cord at his belt; a horn lantern",
+   "variant": "splint bow-saw",
+   "work": "regimental surgeon: he saws scrap shafts into splint lengths, then binds a split forearm to one tight with linen",
+   "palette": [
+    [
+     "storm slate",
+     "#4a5560"
+    ],
+    [
+     "shirt linen",
+     "#ece6d6"
+    ],
+    [
+     "copper purse",
+     "#b8693a"
+    ]
+   ],
+   "pose": "Crouched on one heel with the other knee down, he pins the broken pike shaft under his left palm on a block and drags the bow-saw through it with his right hand. Rain drips off his chin as he glances up with a crooked, wolfish grin.",
+   "shape": "kneel or crouch",
+   "setting": "At night, in a storm, in The training yard: a fortress drill yard, worn practice lane, timber galleries. A sawing block and a horn lantern.",
+   "faces": [
+    "calm, appraising, one eye narrowed as if pricing the viewer",
+    "a broad bawdy grin, eyebrows waggling",
+    "lips pulled tight, glaring as if someone asked for a discount",
+    "flustered and wide-eyed, mouth open, as if caught dropping a copper"
+   ],
+   "settingLong": "At night by lamp or fire, in a storm, in The training yard: a fortress drill yard with a worn practice lane under a line of timber galleries. He crouches at the edge of the gallery's shelter. A horn lantern sits on the sawing block, and a heap of cut splints and broken practice weapons lies beside it. Rain sheets across the lane beyond, and the lantern's warm gold lights his wet skin and shirt from below."
+  },
+  {
+   "id": "southerner-man--doctor-3",
+   "name": "Desert Still-Water Crutch Mate",
+   "twist": "a corsair fleet's newest surgeon's mate, on his very first voyage, who whittles crutches for the crew and stays as calm as deep water while the old hands panic around him",
+   "personality": "Serene, patient and eager to learn; every lesson is a gift and nothing ruffles him",
+   "archetypes": [
+    "zen master",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a Desert face, sun-tanned skin, a strong high-bridged nose, wide calm amber-brown eyes, a neat short beard along a round jaw",
+   "bodyText": "musclegut build, tanned skin over big rounded shoulders, thick arms and a big round belly, broad and solid",
+   "heightCm": 175,
+   "clothes": "a corsair fleet surgeon's-mate's short sky-blue military jacket with brass buttons, worn open over his bare chest and belly; a wide saffron sash; loose white desert sirwal trousers gathered at the calf; bare feet",
+   "clothingSubtype": "military naval, desert corsair surgeon's mate",
+   "kit": "a freshly whittled ash crutch with a padded crosspiece; a small spokeshave; a canvas surgeon's-mate satchel across his chest",
+   "variant": "crutch and spokeshave",
+   "work": "surgeon's mate: he shaves a crutch smooth with the spokeshave, then fits it under a limping sailor's arm",
+   "palette": [
+    [
+     "corsair sky blue",
+     "#3f8fc4"
+    ],
+    [
+     "saffron sash",
+     "#e8a417"
+    ],
+    [
+     "sirwal white",
+     "#f3efe4"
+    ]
+   ],
+   "pose": "Standing on a wet stair, he holds the new crutch level at eye height in his left hand and sights down its length with one eye shut, checking it is true. His right hand hangs loose with the spokeshave, and his face is quietly content.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, clear, in The sea cave dock: a flooded cave, a moored tall ship, iron rings in black rock, barnacled stairs, turquoise water.",
+   "faces": [
+    "serene, soft-eyed, a faint patient smile",
+    "a bright eager grin, eyes shining",
+    "a calm, stern level stare, brows drawn",
+    "startled, mouth open, eyebrows shot up, a wood shaving stuck in his beard"
+   ],
+   "settingLong": "In the afternoon, clear, in The sea cave dock: a flooded cave with a tall ship moored inside, iron rings in black rock, barnacled stairs, a hand crane, bright turquoise water lighting the roof. He stands on a barnacled step, with a coil of pale wood shavings at his feet and an empty crutch rack beside the crane. Turquoise light rippling off the water plays across his jacket and belly."
+  },
+  {
+   "id": "southerner-man--doctor-4",
+   "name": "Tribal Dragon's-Talon Arrow Healer",
+   "twist": "a battlefield healer who calls himself the Last Scale-Sworn Mender, names his arrow spoon the Dragon's Talon and shouts the names of his stitches, and has already pulled the arrows out of half the camp before anyone asked",
+   "personality": "Kind and helpful to everyone, and theatrical about all of it",
+   "archetypes": [
+    "nice guy",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a Tribal face, tanned skin, broad high cheekbones, a wide flat nose, bright gold-brown eyes, twin white chalk stripes under each eye, long black braids",
+   "bodyText": "hunk build, tanned skin, a broad sculpted chest and shoulders bare under the harness, flat hard abs",
+   "heightCm": 178,
+   "clothes": "a dragonkin-style harness of overlapping bronze scale plates over one shoulder and across his bare chest; a short scaled mantle down his back; fitted dark hide trousers banded with scale plates at the thigh; clawed bronze greaves",
+   "clothingSubtype": "revealing, dragonkin scale harness",
+   "kit": "a long hooked bronze arrow-extracting spoon with a fanged grip; a bandolier of linen rolls; a bundle of pulled broken arrows tied at his hip",
+   "variant": "arrow-extracting spoon",
+   "work": "battlefield healer: he slides the spoon down the arrow's path to cup the head, then draws it out in one smooth pull",
+   "palette": [
+    [
+     "scale bronze",
+     "#8c5a2b"
+    ],
+    [
+     "dragon jade",
+     "#2e9c78"
+    ],
+    [
+     "chalk white",
+     "#f2f0ea"
+    ]
+   ],
+   "pose": "Planted with his right foot up on a fallen log, chest thrust out, he holds the arrow spoon across in front of his face in his right hand like a named blade. His left fist is on his hip, and he wears a grand, solemn half-smile.",
+   "shape": "power stance",
+   "setting": "At dawn, in ashfall, in The horde camp: war wagons, hide tents, skull totems, spiked logs, torn red banners. A fallen log under his right foot.",
+   "faces": [
+    "composed, chin up, posing even at rest",
+    "a huge heroic grin, one eye squinting under a raised brow",
+    "a fierce theatrical scowl, nostrils flared",
+    "flustered, blushing, mouth open, as if his pose was just laughed at"
+   ],
+   "settingLong": "At dawn, in ashfall, in The horde camp: a sprawl of war wagons and beast pens in the badlands; hide tents, skull totems, spiked logs, torn red banners. The camp is empty, and he stands on a toppled spiked log with pulled arrows scattered at his feet. Grey ash drifts down through the pink dawn light, which glints off his bronze scales and the spoon."
+  },
+  {
+   "id": "southerner-man--doctor-5",
+   "name": "Beach Joint-Wrench Bone-Lord",
+   "twist": "a huge bone-setter who fixes every problem by force, golems included, and expects patients and enemies alike to kneel and thank him for the honour",
+   "personality": "Slow, simple and enormously strong, and serenely certain he outranks everyone",
+   "archetypes": [
+    "dumb muscle",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a Beach islander face, deep brown skin, a broad flat nose, heavy brows over sleepy half-lidded eyes, a wide full mouth, black curls tied up in a topknot",
+   "bodyText": "bara build, deep brown skin over a towering slab chest, sharply sculpted abs and massive arms, almost all of it bare",
+   "heightCm": 183,
+   "clothes": "a catkin-style short wrap loincloth of tufted ochre cloth with a fringe of small brass bells at the hem; tasselled bracers carved with claw marks; a single shell necklace; bare feet",
+   "clothingSubtype": "skimpy, catkin bell-fringed wrap",
+   "kit": "a long forged iron joint-lever for setting shoulders and hips, hooked at one end and padded with hide at the grip",
+   "variant": "iron joint-lever",
+   "work": "bone-setter: he hooks the lever under a dislocated joint, then heaves it back into place with one pull",
+   "palette": [
+    [
+     "ochre tuft",
+     "#c98a2e"
+    ],
+    [
+     "bell brass",
+     "#d9b44a"
+    ],
+    [
+     "lagoon teal",
+     "#1f7f86"
+    ]
+   ],
+   "pose": "Lunging forward on a bent front leg, he drives the hooked end of the iron lever two-handed into the seam of a huge clay golem's elbow, levering it apart. Black joint sand spills from the gap, and his face is bored and lordly.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in gloom, in The pieced colossus: an abandoned city, giant ceramic statues, ceramic finger sections, mounds of black joint sand. A huge clay golem.",
+   "faces": [
+    "bored, heavy-lidded, chin lifted",
+    "a slow, self-satisfied grin",
+    "an affronted glare down his nose",
+    "baffled, brows knotted, mouth agape, utterly lost"
+   ],
+   "settingLong": "At noon, in gloom, in The pieced colossus: clay and stone golems salvage an abandoned city of giant ceramic statues; ceramic finger sections, blank glazed plates, mounds of black joint sand. A hulking clay golem looms over him with its arm outstretched, giant ceramic fingers lie scattered around, and black sand pools at his feet. The flat grey noon light gleams dully on the glazed ceramic and his sweating brown skin."
+  }
+ ],
+ "tokens": 8419,
+ "secs": 88
+}

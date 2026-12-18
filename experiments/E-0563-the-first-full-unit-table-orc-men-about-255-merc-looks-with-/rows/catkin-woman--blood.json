@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 sprawled on rubble at a ruined watchtower, tossing a blood-crystal wedge (recline or lie: unused in table); 2 hussar-surgeon leaping down and splitting a stone monkey head with a blood sabre (leap: unused); 3 stamping wards on a stretched skin while offering a cake back over her shoulder (turn: 1 so far); 4 towering armoured cook climbing a throne stair with a blood-warmed tureen (walk or stride: 1); 5 street glassblower aiming a blowpipe as a blood-glass bubble bursts into shards (draw or aim: 1); 6 heiress envoy with a lantern, lassoing a clawed thing in the fog with a ribbon of blood (cast or channel: 1). No shape repeats, and none is one of the table's 2-count shapes. Hidden scenery still tells six stories: a napping miner, a leaping cavalry cut, a mother's blessing, a shy servant's climb, a street brawl, and a noble's disdainful catch."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--blood-1",
+   "name": "Rubble-Nap Wedge Miner",
+   "twist": "a bubbly hard-rock miner who once split a seam with a careless drop of her blood and buried a whole shift under it, and who now runs first to every collapse, chattering the whole way so no one hears how scared she is",
+   "personality": "Loud, sunny and never still, until someone mentions a cave-in and she goes quiet and starts digging.",
+   "archetypes": [
+    "genki",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a round, freckled face with warm peach skin, a snub nose, big amber cat eyes, a wide gap-toothed grin, short messy ginger hair under tall ginger cat ears with dark tips",
+   "bodyText": "curvy build, soft full hips and thighs, a dusted bare midriff and strong forearms, warm peach skin smudged with rock dust, a long ginger cat tail",
+   "heightCm": 161,
+   "clothes": "a cropped ochre hide bandeau top laced at the front, snug soot-grey short miner's breeches cut high on the thigh, a wide rust-red belt with hanging tool loops, thick hide kneepads and scuffed knee-high boots; bare shoulders, midriff and thighs",
+   "clothingSubtype": "skimpy miner's work gear",
+   "kit": "three glowing blood-crystal splitting wedges with iron feathers on a belt loop, a small brass miner's lamp",
+   "variant": "blood-crystal splitting wedges",
+   "work": "Mining: setting a blood-crystal wedge into a crack in the rock face; then tapping it home until the stone splits along the line",
+   "palette": [
+    [
+     "soot grey",
+     "#3b3d42"
+    ],
+    [
+     "ochre",
+     "#c8892e"
+    ],
+    [
+     "rust red",
+     "#9a3324"
+    ]
+   ],
+   "pose": "Lying on her back along a toppled statue's chest, one knee raised and the other boot dangling, her left arm folded behind her head, she tosses a glowing red blood-crystal wedge up from her right hand, eyes following it, grinning, her tail curled lazily over the stone.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in gloom, in the watchtower: cracked statues, empty plinths, stone rubble, carved wards. A toppled stone statue lies on its back, a small brass miner's lamp at its head.",
+   "faces": [
+    "neutral, a small easy smile, ears up, freckles dusted with rock powder",
+    "a wide gap-toothed grin, ears perked, eyes crinkled bright",
+    "serious, brows hard down, lips pressed tight, ears pinned back",
+    "shocked, eyes huge, mouth open in a squeak, ears shot straight up"
+   ],
+   "settingLong": "At dawn, in gloom, in the watchtower: a statue-crowned tower and its walls; cracked statues, empty plinths, stone rubble, carved wards. A toppled stone statue lies on its back across the rubble at the tower's foot, a brass miner's lamp glowing at its head; the grey dawn light settles cool on her skin while the lamp throws a warm amber glow along her side."
+  },
+  {
+   "id": "catkin-woman--blood-2",
+   "name": "Monkey-Temple Sabre Surgeon",
+   "twist": "a regimental surgeon who stitches every wound with flawless, unhurried care and looks bored to tears doing it, until the bugle sounds and she rides first into the line with a sabre of her own blood",
+   "personality": "Cool, exact and efficient at the cot; hungry and smiling only once the steel comes out.",
+   "archetypes": [
+    "blood knight",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a narrow, sharp face with pale ivory skin, high cheekbones, a thin straight nose, cool green slit-pupil eyes, glossy black hair in a severe low bun under sleek black cat ears",
+   "bodyText": "slender build, long lean limbs and a tight waist, pale ivory skin, a sleek black cat tail",
+   "heightCm": 167,
+   "clothes": "a fitted bottle-green hussar dolman buttoned to the throat with rows of brass frogging, a matching fur-trimmed pelisse slung from the left shoulder, snug white riding breeches and tall glossy black boots",
+   "clothingSubtype": "military: fitted cavalry hussar",
+   "kit": "a curved glowing blood sabre with a brass knuckle-guard, a rolled surgeon's kit strapped at her hip",
+   "variant": "blood cavalry sabre",
+   "work": "Doctor: drawing a neat suture through a gash on a soldier's arm; then snipping the thread and knotting it in one motion",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a3a"
+    ],
+    [
+     "brass",
+     "#b8913a"
+    ],
+    [
+     "oxblood",
+     "#6e1420"
+    ]
+   ],
+   "pose": "Mid-leap down off a ledge, left knee tucked and right leg trailing, pelisse flaring, she has just cut the curved glowing red blood sabre down through a stone monkey's head, the halves splitting apart; her left arm flung back, a cut palm trailing red droplets, her face calm with a thin pleased smile.",
+   "shape": "leap",
+   "setting": "In the morning, in the cold, in the monkey temple: dark carved rock, rows of stone monkeys, butter lamps on ledges, vermilion powder. A stone monkey's split head below the ledge.",
+   "faces": [
+    "neutral, a cool level stare, ears upright, lips thin",
+    "a confident, hungry grin, one fang showing, eyes bright",
+    "serious, eyes narrowed to slits, jaw set, ears flat back",
+    "shocked, a single raised brow, mouth slightly open, ears twitching up in surprise"
+   ],
+   "settingLong": "In the morning, in the cold, in the monkey temple: a temple carved downward from a single mass of dark rock, rows of stone monkeys, butter lamps on ledges, vermilion powder, real monkeys stealing bananas. A stone monkey's split head tumbles from its ledge below her, vermilion powder bursting in a cloud; pale morning light falls cold on her dolman while the butter lamps gild the brass frogging gold."
+  },
+  {
+   "id": "catkin-woman--blood-3",
+   "name": "Ward-Stamp Parchment Mother",
+   "twist": "the company's illuminator who stamps a ward in her own blood on every page, every bedroll and every recruit's forehead before a march, scolds anyone who wipes theirs off, and feeds them all honey cakes after",
+   "personality": "Placid and patient, fussing gently over everyone, and certain that every black bird and spilled salt means something.",
+   "archetypes": [
+    "superstitious",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a soft heart-shaped face with warm golden-tan skin, a small rounded nose, full lips, heavy-lidded honey-brown eyes, a beauty mark under the left eye, long cream-blonde hair in two thick braids under cream cat ears",
+   "bodyText": "voluptuous build, a full bust, soft round belly and wide hips, warm golden-tan skin, a cream cat tail with a brown tip",
+   "heightCm": 162,
+   "clothes": "a long-sleeved bone-white knitted jersey bodysuit fitted close from neck to ankle with a deep square neckline, under a short lilac bodice laced firm at the front over the bust, and soft lilac ankle slippers",
+   "clothingSubtype": "skintight knit bodysuit with a laced bodice",
+   "kit": "a carved bone ward-stamp, a small shell dish of her own blood, a honey cake",
+   "variant": "bone ward-stamp",
+   "work": "Artistry: rolling the bone stamp through the red in the shell dish; then pressing a clean ward onto a stretched pale skin",
+   "palette": [
+    [
+     "bone white",
+     "#ece3d0"
+    ],
+    [
+     "lilac",
+     "#a58bc4"
+    ],
+    [
+     "vermilion",
+     "#e0412b"
+    ]
+   ],
+   "pose": "Standing at a stretched skin with her back half to the viewer, she presses the bone ward-stamp onto it with her right hand, a fresh red mark spreading, while she looks back over her left shoulder and holds a honey cake out behind her in her left hand, smiling softly, tail curled.",
+   "shape": "turn",
+   "setting": "At noon, in clear weather, in the parchment yard: pale skins stretched on round frames, curved scraping knives, steaming lime tubs, curly white shavings. A shell dish of blood on the crossbar.",
+   "faces": [
+    "neutral, a calm motherly half-smile, ears soft and tilted",
+    "a warm, beaming grin, cheeks round, eyes crinkled",
+    "serious, a stern scolding frown, brows drawn, ears back",
+    "shocked, a hand-to-heart gasp, eyes wide, braids swinging, ears flat"
+   ],
+   "settingLong": "At noon, in clear weather, in the parchment yard: stretched pale skins on round frames standing in rows like sails, curved scraping knives, steaming lime tubs, heaps of curly white shavings. A shell dish of red rests on the frame's crossbar beside her; the high noon sun shines through the pale skins and wraps her in soft, even, glowing light."
+  },
+  {
+   "id": "catkin-woman--blood-4",
+   "name": "Stair-Bearing Tureen Knight",
+   "twist": "a towering armoured cook who says yes to every captain's midnight supper order, never asks to be thanked, and keeps the soup hot through any siege by pressing her bleeding palm to the pot",
+   "personality": "Soft-spoken and apologetic, ducking her head to seem smaller, unable to refuse anyone anything.",
+   "archetypes": [
+    "shrinking violet",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a gentle oval face with pale rosy skin, a long nose, soft rounded cheeks, downturned grey-blue eyes under long lashes, long wavy chestnut hair over one shoulder, brown cat ears that sit low",
+   "bodyText": "voluptuous build, tall and broad-shouldered, a full bust and wide hips, pale rosy skin, a fluffy chestnut cat tail tucked low",
+   "heightCm": 174,
+   "clothes": "a polished silver half-plate breastplate with steel pauldrons over a quilted teal arming doublet, steel tassets over fitted teal hose, steel greaves and sabatons, a short cranberry cloth sash knotted at the hip",
+   "clothingSubtype": "armoured: half-plate over a quilted doublet",
+   "kit": "a large lidded steel soup tureen, a long iron ladle hooked on its rim",
+   "variant": "blood-warmed soup tureen",
+   "work": "Cooking: ladling steaming soup into bowl after bowl; then pressing her cut palm to the tureen's side as it glows warm again",
+   "palette": [
+    [
+     "teal",
+     "#2f7f86"
+    ],
+    [
+     "silver",
+     "#c0c6cc"
+    ],
+    [
+     "cranberry",
+     "#a3203f"
+    ]
+   ],
+   "pose": "Mid-stride up a steep stair, right sabaton landing on the next step, she carries the big steaming steel tureen in both arms against her breastplate, her right palm flat on its side with red glowing from beneath it; shoulders hunched to seem smaller, ears low, eyes peeking up shyly.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in rain, in the throne room: white and gold marble, a steep stair to a winged throne, malachite urns, tall candle trees, a blue runner carpet.",
+   "faces": [
+    "neutral, a shy downturned look, ears low, lips pressed together",
+    "a timid but proud smile, cheeks pink, ears lifting a little",
+    "serious, brows knitted, lower lip set, ears pinned flat",
+    "shocked, a bright blush, eyes wide, both ears flattened sideways"
+   ],
+   "settingLong": "At dusk, in rain, in the throne room: a long palace hall of white and gold marble, a steep stair to a winged throne, malachite urns, tall candle trees, a blue runner carpet. Rain streaks the tall windows along the hall; the candle trees throw warm gold light across her polished plate, while the grey-blue dusk from the windows cools her other side."
+  },
+  {
+   "id": "catkin-woman--blood-5",
+   "name": "Bazaar Blowpipe Glass-Brawler",
+   "twist": "a lane glassblower who blows trinkets for any stall that pays her and quietly pockets one from each, and who defends her lane crew by blowing her own blood into glass bubbles that burst into shards",
+   "personality": "Cocky, crooked and quick with her fists, but she would burn the whole bazaar down for her crew.",
+   "archetypes": [
+    "rogue",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a sharp, cocky face with sun-browned skin, a crooked nose, a scar through one eyebrow, narrow gold cat eyes, a short silver undercut with a long fringe under silver-grey striped cat ears, one ear notched",
+   "bodyText": "curvy build, a full bust, a toned bare midriff and strong rounded hips, sun-browned skin, a striped silver-grey cat tail",
+   "heightCm": 168,
+   "clothes": "a saffron-gold halter wrap top knotted under the bust, low-slung turquoise harem trousers slit up both thighs and gathered at the ankle, a stack of copper bangles, bare midriff and shoulders, a short scorched hide apron tied at one hip",
+   "clothingSubtype": "revealing street wrap and slit trousers",
+   "kit": "a long iron glassblower's blowpipe, a cut left palm wrapped loosely in a rag",
+   "variant": "glassblower's blowpipe",
+   "work": "Crafting: twirling a glowing gather of glass on the end of the blowpipe; then pinching it into a trinket with iron jacks",
+   "palette": [
+    [
+     "saffron",
+     "#f2b134"
+    ],
+    [
+     "turquoise",
+     "#2bb3a8"
+    ],
+    [
+     "garnet",
+     "#8c1c3a"
+    ]
+   ],
+   "pose": "Side-on with her left foot forward and knees bent, she holds the long iron blowpipe level at her lips with both hands like a rifle, cheeks puffed and one eye narrowed; at its far end a glowing red glass bubble cracks open into a fan of flying shards, her grin showing around the pipe.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in clear weather, in the bazaar lane: overlapping orange and magenta awnings, cones of bright spice, strings of slippers, hanging rugs. A toppling stack of brass pots.",
+   "faces": [
+    "neutral, a bored half-lidded smirk, notched ear cocked",
+    "a cocky crooked grin, one fang out, eyebrow scar raised",
+    "serious, teeth bared, eyes slitted, ears flat back",
+    "shocked, eyes round, mouth gaping, ears straight up, fringe flying"
+   ],
+   "settingLong": "In the afternoon, in clear weather, in the bazaar lane: a narrow lane beneath overlapping orange and magenta awnings, cones of bright spice, stacked brass pots, strings of slippers, rugs hanging to the ground. A stack of brass pots topples ahead of her under the spray of red shards; afternoon sun pours through the awnings and dapples her skin orange and magenta."
+  },
+  {
+   "id": "catkin-woman--blood-6",
+   "name": "Fog-Lamp Blood-Ribbon Envoy",
+   "twist": "a pampered merchant heiress who talks the company into every contract it cannot afford and out of every debt it cannot pay, and who ties up anything that interrupts her with a ribbon of her own blood",
+   "personality": "Honey-voiced, utterly sure of herself, and genuinely puzzled whenever the world does not do as she asks.",
+   "archetypes": [
+    "smooth talker",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "an elegant long face with cool porcelain skin, a delicate pointed chin, a beauty mark by her lip, half-lidded violet-blue eyes, platinum hair in smooth finger waves under cream point-tipped cat ears",
+   "bodyText": "slender build, long-necked and long-legged, narrow shoulders, cool porcelain skin, a slim cream cat tail with a darker tip",
+   "heightCm": 173,
+   "clothes": "a plain tailored midnight-navy envoy's frock coat with a high collar and no braid, a pearl silk cravat, fitted navy breeches and polished knee boots, a thin gold lancet ring on her right forefinger",
+   "clothingSubtype": "plain envoy's uniform coat",
+   "kit": "a silver hand-lantern, a gold lancet ring",
+   "variant": "blood-ribbon lasso",
+   "work": "Negotiation: sliding a sealed contract across a table with two fingers; then leaning back and lifting her glass as the other side gives in",
+   "palette": [
+    [
+     "midnight navy",
+     "#1c2340"
+    ],
+    [
+     "pearl",
+     "#e8e2d6"
+    ],
+    [
+     "rose gold",
+     "#c98f7a"
+    ]
+   ],
+   "pose": "Weight on her back foot and chin lifted, she holds the silver hand-lantern high in her left hand and flicks her right hand forward, a glowing red ribbon of blood unspooling from her pricked fingertip and coiling tight round a long clawed shadowy arm, her mouth curved in amused disdain.",
+   "shape": "cast or channel",
+   "setting": "At night, in fog, in the fog shore: an empty boat in the shallows, an empty camp, claw marks, mist. A long clawed shadowy arm, wet sand.",
+   "faces": [
+    "neutral, a cool half-lidded look, a faint polite smile, ears poised",
+    "a sly, confident grin, one brow arched, ears tilted forward",
+    "serious, a cold narrow glare, lips thin, ears flattened back",
+    "shocked, a scandalised gasp, eyes wide, ears bolt upright, a curl knocked loose"
+   ],
+   "settingLong": "At night by lamp, in fog, in the fog shore: an empty boat drifting in the shallows; an empty camp, claw marks, mist, things half-seen. A long clawed shadowy arm reaches out of the mist toward her across the wet sand; her lantern's warm gold light falls on her face and coat, with red glow from the ribbon on her hand."
+  }
+ ],
+ "tokens": 12859,
+ "secs": 133
+}

@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: (1) Roman ruin-fresco copier, a scarred brute cooing at a jewel beetle he holds up on one fingertip: overhead (the table has used it only once). (2) Saxon helm engraver, planted and arms set, judging his own finished helm against a rival's: power stance. (3) Roman filigree mage, calm, drawing a thread of molten gold into a floating laurel: cast or channel (used only once). (4) Roman turncoat herald, dragging a broom-wide brush level across a giant flat lion crest: side swing. (5) Norman raven-post miniaturist in a torn uniform, flicking a capsule up to a diving raven with a wink: throw or toss."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--artistry-1",
+   "name": "Roman Ruin-Fresco Copier",
+   "twist": "A scarred ruin-diver who crawls into swarmed temples to copy dying frescoes before they crumble, and coos like a grandmother at every jewel beetle he finds.",
+   "personality": "Loud, reckless and grinning at danger, he glares at people and goes soft and babbling over anything small and shiny.",
+   "archetypes": [
+    "thrill-seeker",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair weathered skin, an aquiline nose broken once, a heavy brow with a pale scar through the left eyebrow, a cleft chin under a short dark beard, cropped black curls",
+   "bodyText": "musclegut build, big muscles with a big round belly, fair skin bare on the broad chest, thick arms and round gut, old pale scars across the shoulders",
+   "heightCm": 183,
+   "clothes": "a leopard-spotted fur loincloth on a low hide belt, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; two crossed straps of amber beads over the bare chest, tufted fur armbands on both biceps, a claw-bead necklace, fur-trimmed sandal boots laced to the calf",
+   "clothingSubtype": "catkin tribal skimpy: spotted fur and beadwork",
+   "kit": "a folding wax-slate sketchboard, charcoal sticks in a hide pouch, a tiny iridescent green beetle",
+   "variant": "charcoal and wax slate",
+   "work": "fresco copying: rubbing charcoal across a slate pressed to a carved relief; blowing grit off the finished copy",
+   "palette": [
+    [
+     "Leopard Ochre",
+     "#c8902e"
+    ],
+    [
+     "Beetle Teal",
+     "#1f7a7a"
+    ],
+    [
+     "Bone White",
+     "#e8dfc8"
+    ]
+   ],
+   "pose": "Standing with his feet planted, his right arm raised straight above his head, a tiny iridescent beetle balanced on his fingertip, he stares up at it with a soft helpless grin; his left arm clamps the sketchboard against his round belly, charcoal smudged on his knuckles.",
+   "shape": "overhead",
+   "setting": "In the morning, in gloom, in the swarmed temple: a blackened temple, webs, egg sacs, husks, burrows. A cracked fresco of painted dancers behind him.",
+   "faces": [
+    "steady scowl under the scarred brow, eyes on the viewer",
+    "a wide reckless grin, beard split, eyes bright on the viewer",
+    "teeth bared, brow crushed down, a hard glare at the viewer",
+    "eyes huge and cheeks pink, mouth open, caught cooing, looking at the viewer"
+   ],
+   "settingLong": "In the morning, in gloom, in the swarmed temple: a temple blackened by a swarm; webs, egg sacs, husks, burrows. A cracked fresco of painted dancers half-hidden under web on the wall behind him, a dry husk at his feet; the grey light through the broken roof catches the beetle's green shine and lies pale across his scarred shoulders and belly."
+  },
+  {
+   "id": "westerner-man--artistry-2",
+   "name": "Saxon Helm Engraver",
+   "twist": "An armour engraver who etches knotwork on helms to the hair's breadth, and engraves every one to beat a single rival in another company whose work he has never once praised.",
+   "personality": "Precise, dry and unsmiling, he does the job perfectly, and goes quietly fierce whenever that one name comes up.",
+   "archetypes": [
+    "consummate professional",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a Saxon face, ruddy fair skin, a broad flat-bridged nose, deep-set pale grey eyes, a braided blond beard and a shaved-sided topknot",
+   "bodyText": "musclegut build, big muscles with a big round belly, fair ruddy skin on the bare thick forearms and neck",
+   "heightCm": 181,
+   "clothes": "a riveted mail byrnie to mid-thigh belted under the round belly with a broad hide belt, a lamellar shoulder mantle with a grey wolf-fur collar, wool trousers bound in crossed leg wraps, heavy boots, sleeves of the padded undercoat pushed up to show bare forearms",
+   "clothingSubtype": "northern mail and lamellar, Viking-cut",
+   "kit": "a polished steel spangenhelm with fresh engraved knotwork, a roll of gravers and burins, a small chasing hammer",
+   "variant": "gravers and chasing hammer",
+   "work": "armour engraving: tapping a graver along a knotwork line on a helm; buffing the cut bright with a thumb",
+   "palette": [
+    [
+     "Gunmetal",
+     "#4a5058"
+    ],
+    [
+     "Frost Blue",
+     "#9fc3d6"
+    ],
+    [
+     "Rust Red",
+     "#9a3b26"
+    ]
+   ],
+   "pose": "Standing planted with his feet wide and his belly forward, he holds the engraved helm at chest height in both hands, tilted a quarter turn to the light, the chasing hammer hanging from a finger of his right hand; his jaw is set, one eyebrow raised, unimpressed.",
+   "shape": "power stance",
+   "setting": "At noon, in dusty haze, in the fungal caverns: glowing mushrooms as big as trees, vines, giant blooms, spore clouds. A flat boulder holds the open tool roll.",
+   "faces": [
+    "level, measuring stare at the viewer, mouth flat",
+    "a tight satisfied grin through the braided beard, eyes on the viewer",
+    "nostrils flared, brow down, a cold furious stare at the viewer",
+    "eyebrows shot up, mouth agape, cheeks flushing, staring at the viewer"
+   ],
+   "settingLong": "At noon, in dusty haze, in the fungal caverns: glowing mushrooms as big as trees; vines, giant blooms, spore clouds, thorn walls. A flat boulder beside him holds the open tool roll; the mushrooms' blue-green glow rakes across the polished helm and his mail rings, and haloes the spores drifting behind him."
+  },
+  {
+   "id": "westerner-man--artistry-3",
+   "name": "Roman Goldfire Filigree Mage",
+   "twist": "A silent goldsmith-mage who draws molten gold into filigree laurels with a still hand, says three words a day to strangers and talks for hours once he trusts you.",
+   "personality": "Shy, slow to speak and serene; nothing hurries his hands.",
+   "archetypes": [
+    "dandere",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a Roman face, pale fair skin, a long straight nose, heavy-lidded dark eyes under thick lashes, high cheekbones, short black hair combed forward",
+   "bodyText": "lean build, long flat muscle and a narrow waist, pale fair skin showing on the bare chest and arms through the open silk",
+   "heightCm": 178,
+   "clothes": "a sleeveless ivory silk tunic open to the navel, edged in gold leaf embroidery, a plum silk sash knotted low at the hip, fitted ivory silk leggings, soft leaf-stitched slippers, thin gold armbands on both upper arms",
+   "clothingSubtype": "elven-cut revealing silk",
+   "kit": "a small stone crucible of glowing molten gold, a floating filigree laurel",
+   "variant": "crucible and spell",
+   "work": "filigree goldsmithing: drawing a thread of molten gold up from the crucible; coiling it into a leaf in the air",
+   "palette": [
+    [
+     "Gold Leaf",
+     "#d4a72c"
+    ],
+    [
+     "Ivory Silk",
+     "#f3ecd9"
+    ],
+    [
+     "Plum",
+     "#5e2a4e"
+    ]
+   ],
+   "pose": "Standing calm and upright, his left hand cradles the glowing crucible at his waist while his right hand rises palm-up at shoulder height, a thread of molten gold lifting from the crucible and coiling into a floating filigree laurel above his fingers; eyes lowered on it, mouth soft.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in fog, in the bank vault: a domed stone strongroom, a round iron door standing open, gold bars in pyramids, a brass coin scale. A velvet tray of finished laurels.",
+   "faces": [
+    "quiet, faintly shy look at the viewer, lips closed",
+    "a small sure smile that reaches the eyes, looking at the viewer",
+    "brows drawn, eyes hard and still on the viewer, mouth set",
+    "eyes wide, a deep blush, lips parted, glancing at the viewer"
+   ],
+   "settingLong": "At dawn, in fog, in the bank vault: a domed strongroom of polished steel, a round door wider than a wagon standing open, gold bars in pyramids, plain metal boxes, a coin scale. Fog creeps in at the open door; a velvet tray of finished laurels sits by the scale; the crucible's gold glow lights his face and chest from below, and the steel walls throw it back in warm streaks."
+  },
+  {
+   "id": "westerner-man--artistry-4",
+   "name": "Roman Turncoat Herald Painter",
+   "twist": "A herald painter who repaints the company's crest overnight to whichever side is winning, and walks onto battlefields unarmed because he would rather die than pick a side for good.",
+   "personality": "Sly, unhurried and morbidly cheerful; always on the winning side and never caring if he lives.",
+   "archetypes": [
+    "opportunist",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a Roman face, soft fair skin, a strong hooked nose, full cheeks, heavy-lidded brown eyes, a receding hairline with grey-shot dark curls",
+   "bodyText": "chubby build, a big soft belly, full cheeks, little visible muscle, fair skin on the bare forearms and thick neck",
+   "heightCm": 188,
+   "clothes": "a long undyed wool tunic belted with rope under the belly, sleeves rolled to the elbow and spattered with red paint, a shaggy sheepskin vest, loose wool trousers tucked into fur-cuffed winding boots",
+   "clothingSubtype": "plain northern work wool",
+   "kit": "a broom-wide flat brush on a long handle, a wooden bucket of vermilion enamel",
+   "variant": "broom-wide flat brush",
+   "work": "heraldic painting: dragging a wide flat brush along a crest; dabbing a sharp edge with the brush's corner",
+   "palette": [
+    [
+     "Heraldic Vermilion",
+     "#c4302b"
+    ],
+    [
+     "Oat Wool",
+     "#cdbb93"
+    ],
+    [
+     "Soot Black",
+     "#2a2624"
+    ]
+   ],
+   "pose": "Mid-sweep with his feet apart and his hips turning, both hands on the long handle, he drags the broom-wide brush level across a giant flat crest on the ground, a fresh red stroke wet behind the bristles; heavy-lidded, a faint lopsided smirk.",
+   "shape": "side swing",
+   "setting": "At night, in falling ash, in the heraldry inside the shield: geometric enamel hills, heavy iron edging, large flat animal crests. A half-painted red lion crest on the ground, a bucket.",
+   "faces": [
+    "drowsy half-smile, heavy lids, eyes on the viewer",
+    "a wide knowing grin, full cheeks lifted, eyes on the viewer",
+    "smirk gone, a cold flat glare at the viewer, jaw tight",
+    "eyebrows up, mouth a startled O, cheeks flushed, looking at the viewer"
+   ],
+   "settingLong": "At night by fire, in falling ash, in the heraldry inside the shield: a painted kingdom inside a wide armoured shield; geometric enamel hills, heavy iron edging, large flat animal crests. A half-painted flat red lion spans the ground before him, a brazier burns beside the bucket; firelight glows orange on his spattered wool, ash flecks settling on his shoulders."
+  },
+  {
+   "id": "westerner-man--artistry-5",
+   "name": "Norman Raven-Post Miniaturist",
+   "twist": "A courier-artist in a torn uniform who paints tiny cipher miniatures to roll into raven capsules, winks at every soldier on the stair and answers every question in two blunt words.",
+   "personality": "Coolly unreadable and blunt, with a lazy flirt's wink that never warms his voice.",
+   "archetypes": [
+    "shameless flirt",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a Norman face, cool fair skin, a long narrow nose, sharp angled cheekbones, pale green eyes, a dusting of freckles, tousled auburn hair",
+   "bodyText": "lean build, a long wiry frame with a flat stomach, fair freckled skin showing through the ripped shirt at the chest",
+   "heightCm": 181,
+   "clothes": "a fitted navy wool courier's doublet, one sleeve torn off at the shoulder and the hem frayed, buttons missing; a cream shirt beneath ripped open at the chest; tight navy breeches with amber tabby-striped fur cuffs at the knee; a small brass bell on a cord at the collar; knee boots with a split seam",
+   "clothingSubtype": "ragged courier uniform with catkin trim",
+   "kit": "a crow-quill pen, a tin paint box of tiny pans, brass message capsules",
+   "variant": "crow-quill and paint pans",
+   "work": "cipher miniature painting: dotting a tiny painted cipher with the crow-quill; rolling it into a brass capsule",
+   "palette": [
+    [
+     "Raven Navy",
+     "#1d2540"
+    ],
+    [
+     "Frost White",
+     "#dfe6ea"
+    ],
+    [
+     "Tabby Amber",
+     "#b8752e"
+    ]
+   ],
+   "pose": "Standing with his weight on his back foot, his left hand flicks a tiny brass capsule upward toward a diving raven, his right hand still holding the crow-quill at his chest; his head tilts in one lazy wink, the rest of his face deadpan.",
+   "shape": "throw or toss",
+   "setting": "In the afternoon, in the cold, in the raven tower: white-streaked basalt, hundreds of nesting holes, drifting black feathers, a spiral ledge, a rack of message capsules. A raven diving overhead.",
+   "faces": [
+    "cool blank stare at the viewer, mouth flat",
+    "a slow lopsided grin and one wink at the viewer",
+    "eyes narrowed to ice, a hard stare at the viewer, lips thin",
+    "both eyes wide, a sudden blush to the ears, mouth open, staring at the viewer"
+   ],
+   "settingLong": "In the afternoon, in the cold, in the raven tower: a hollow tower of white-streaked basalt ringed with hundreds of nesting holes, black feathers drifting down, tiny message capsules on a rack, a spiral ledge, a bowl of raw meat. A raven dives toward his raised hand; pale cold light from the open top falls down the shaft onto his face and torn navy shoulders, his breath misting."
+  }
+ ],
+ "tokens": 10603,
+ "secs": 104
+}

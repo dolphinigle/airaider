@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 smith-gourmand leaning on the boar ram, mid-bite, hex hammer on hip (lean); 2 gloomy tailor planted among the cairns in falling ash, drawing a shadow-thread stitch (power stance); 3 drowsy veteran surgeon pulling a kobold's life out as smoke into her palm (cast or channel); 4 deadpan loremistress hauling a barnacled strongbox up by her grimoire's chain (haul carry or drag); 5 timid thief dropping from a captured banner as she flings a silk rope dart (leap); 6 eager crow-handler aiming a raven baton as shadow crows burst out (draw or aim). Six different shapes in the group. Recline, kneel, sit, overhead and turn are avoided, and cast takes the table's rarest slot. With the scenery hidden there are still six stories: a meal, a stitch, a drain, a salvage, a drop and a command."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--dark-1",
+   "name": "Ram-Shed Hex-Smith Gourmand",
+   "twist": "a siege-smith who hammers curses into the trebuchets' rivets, eats from every soldier's plate with a wink, and slips a hex into the plate of whoever she has been paid to finish",
+   "personality": "warm, greedy and sly; never without a bite in hand, never without a second motive behind the smile",
+   "archetypes": [
+    "glutton",
+    "femme fatale"
+   ],
+   "changed": "",
+   "face": "a heavy-lidded jade-green orc face with full dark lips, short polished ivory tusks, a beauty mark under one eye and thick arched black brows",
+   "bodyText": "voluptuous: deep jade-green skin, a full bust pushed up by the breastplate, soft round belly showing below it, wide hips and heavy thighs, strong smith's forearms",
+   "heightCm": 179,
+   "clothes": "a low-cut blackened scale breastplate worn on bare skin, its plunging neckline showing deep cleavage, a bare midriff, a hip-slung plum leather war-skirt slit to the hip over fitted black breeches, scale vambraces, studded knee boots",
+   "clothingSubtype": "breastplate on bare skin with a slit war-skirt",
+   "kit": "a short-hafted forge hammer with a shadow-etched black head trailing thin smoke, a roast mutton leg, a pouch of black iron rivets at her belt",
+   "variant": "shadow-etched forge hammer",
+   "work": "Smithing: hammering a glowing rivet flat on a field anvil; quenching it in a hissing black bucket of hexed water",
+   "palette": [
+    [
+     "Ember Copper",
+     "#b8622e"
+    ],
+    [
+     "Black Iron",
+     "#26262b"
+    ],
+    [
+     "Bruised Plum",
+     "#6b2f57"
+    ]
+   ],
+   "pose": "Hip and shoulder leaned against a carved wooden snout, weight sunk on one heel, the right hand lifting a half-eaten mutton leg to her lips mid-bite, the left hand resting the smoking forge hammer on her hip, eyes half-lidded on the viewer, cheeks full, one brow lifted in a slow wink",
+   "shape": "lean",
+   "setting": "At morning, under a clear sky, in the siege park: muddy field, looming trebuchets, a wheeled siege tower, pyramids of round shot, a ram carved as a snarling boar.",
+   "faces": [
+    "calm and heavy-lidded, a faint knowing smile, tusks just showing",
+    "a wide sly grin with a wink, a crumb on her lip, shoulders rolled back",
+    "lips peeled from her tusks, brows knotted, chin dropped, glaring hard",
+    "eyes wide and cheeks puffed full of food, both brows shot up, caught mid-chew"
+   ],
+   "settingLong": "In the morning, under a clear sky, in the siege park: a muddy field of looming trebuchets with folded arms, a battering ram carved as a snarling boar, a wheeled siege tower, pyramids of round shot, pots of pitch, mallets. A field anvil with glowing rivets and a quench bucket stand beside the boar's head. Low gold morning sun warms her green skin and flashes along the dark scales."
+  },
+  {
+   "id": "orc-woman--dark-2",
+   "name": "Ash-Cairn Gloom Seamstress",
+   "twist": "a regiment tailor who stitches the shadows of the dead into the company's cloaks, never smiles, and turns red-eyed and unstoppable when anyone lays a hand on her work",
+   "personality": "quiet, gloomy and weary, sighing at everything; inside the fight a red frenzy takes her and she does not stop",
+   "archetypes": [
+    "shundere",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a pale sage-green orc face with tired shadowed eyes, a broad flat nose with a nick in one nostril, small blunt tusks and a straight-cut black fringe",
+   "bodyText": "curvy: pale sage-green skin, a full bust and soft waist under the buttoned jacket, round hips, short and sturdy",
+   "heightCm": 168,
+   "clothes": "a plain charcoal wool regimental jacket buttoned high and fitted close to the bust and waist, its cuffs pinned with rows of bone needles, straight ash-grey wool trousers tucked into flat black boots, a canvas tailor's apron tied at the hip, open at the front",
+   "clothingSubtype": "plain company field uniform with a tailor's hip apron",
+   "kit": "a forearm-long black bone needle, a spool of smoke-black shadow thread, iron shears at the belt, a half-sewn black cloak",
+   "variant": "bone needle, shadow thread",
+   "work": "Tailoring: drawing a long stitch of shadow thread through a cloak; biting the thread off with her tusks",
+   "palette": [
+    [
+     "Ash Grey",
+     "#8a8784"
+    ],
+    [
+     "Glacier Blue",
+     "#9cc3d6"
+    ],
+    [
+     "Charcoal Wool",
+     "#3a3a40"
+    ]
+   ],
+   "pose": "Feet planted square, a half-sewn black cloak draped over the left forearm, the right hand drawing a long stitch of smoke-black thread up from it with the bone needle, head bowed and shoulders sagging, eyes lifted flat and gloomy to the viewer, mouth a tired line",
+   "shape": "power stance",
+   "setting": "At dawn, in falling ash, in the cairns of twice winter: snowy valley, inverted glacier, pale ice keels, rope rune crowns, doubled drift ridges. A cairn hung with black cloaks.",
+   "faces": [
+    "flat and gloomy, heavy-lidded, mouth a tired line",
+    "a rare small confident smirk, one tusk showing, chin raised",
+    "eyes gone red-rimmed and wild, tusks bared, face thrust forward",
+    "flustered, eyes round, cheeks darkened, a thread caught between her teeth"
+   ],
+   "settingLong": "At dawn, in falling ash, in the cairns of twice winter: a valley where cold grey sunlight falls between snow and an inverted glacier; pale ice keels, rope knot crowns on the cairns, doubled drift ridges. A cairn behind her is hung with finished black cloaks. Grey dawn light catches the drifting ash, frosting her jacket and lighting her green skin cold."
+  },
+  {
+   "id": "orc-woman--dark-3",
+   "name": "Gold-Scorch Drowsy Field Surgeon",
+   "twist": "a war-worn field surgeon who yawns through ambushes, pulls the life out of enemies to close her friends' wounds, and wakes most nights reaching for a saw that is not there",
+   "personality": "unhurried and dry, nothing ruffles her by day; the old battles catch her off guard in quiet moments",
+   "archetypes": [
+    "haunted veteran",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a weathered moss-green orc face with half-shut amber eyes, a pale scar splitting one brow, long curved tusks and a shaved head with one black braid",
+   "bodyText": "athletic: moss-green skin over long hard muscle, a toned stomach with faint abs, strong shoulders crossed by old pale scars, long legs, towering",
+   "heightCm": 186,
+   "clothes": "a bone-white linen breast wrap bound tight, a bare scarred midriff, a low-slung crimson loin-skirt split high on both thighs over short fitted bone-white shorts, a surgeon's bandolier of tools across the chest, wrapped forearms, sandals laced to the knee",
+   "clothingSubtype": "surgeon's bandolier over a breast wrap and split loin-skirt",
+   "kit": "a cracked skull reliquary on a short chain with glowing eye sockets, a bone-handled surgeon's saw on the bandolier, rolled bandages",
+   "variant": "skull reliquary on chain",
+   "work": "Doctor: sawing a splint to length; pressing her glowing palm over a stitched wound to seal it",
+   "palette": [
+    [
+     "Old Bone",
+     "#ddd0b0"
+    ],
+    [
+     "Dragon Gold",
+     "#c99a2e"
+    ],
+    [
+     "Clotted Red",
+     "#7a1f1f"
+    ]
+   ],
+   "pose": "Weight settled back on one hip, the left palm flung toward a charging kobold whose life tears off it as green-black smoke streaming into her open hand, the right hand hanging the skull reliquary loosely by its chain, eye sockets glowing, face calm, eyes half-lidded, one brow lifted",
+   "shape": "cast or channel",
+   "setting": "At afternoon, in gloom, in the dragon idol's temple: golden dragon idol, scorched rock, kobold huts, glints of gold, huge claw marks. A small kobold spearman.",
+   "faces": [
+    "drowsy and level, eyes half shut, mouth relaxed",
+    "a lazy lopsided grin, tusks showing, eyes still half-lidded",
+    "eyes snapped wide and hard, tusks bared, brow scar pulled tight",
+    "startled awake, eyes huge, braid flung, mouth open mid-yawn"
+   ],
+   "settingLong": "In the afternoon, in gloom, at the dragon idol: a temple to a golden dragon; scorched rock, kobold huts, glints of gold, huge claw marks. A small kobold spearman staggers mid-charge, shrivelling in the smoke. The dull grey light warms where gold glints, and the green smoke throws a sickly glow up her body."
+  },
+  {
+   "id": "orc-woman--dark-4",
+   "name": "Hull-Cave Drowned-Name Loremistress",
+   "twist": "a salvage loremistress who reads ghosts' names out of drowned ships' logs, sells each name to whichever side pays more, and has a dry line ready for every curse she wakes",
+   "personality": "deadpan and unimpressed, shrugging at horror; loyal to the coin and the winning side, and honest about it",
+   "archetypes": [
+    "deadpan snarker",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a dusky olive-green orc face with narrow cool grey eyes, a crooked half-smile, a gold hoop through one tusk and wet black hair slicked back",
+   "bodyText": "curvy: dusky olive-green skin beaded with sea spray, a full bust, a soft rounded stomach and wide hips, thick strong arms",
+   "heightCm": 182,
+   "clothes": "a teal sailcloth bandeau knotted between the breasts, a bare midriff and back, a short tar-black sailcloth loincloth skirt over fitted teal shorts, a net shawl knotted at one hip, barefoot with rope anklets",
+   "clothingSubtype": "salvager's sailcloth bandeau and loincloth skirt",
+   "kit": "an iron-bound grimoire chained to her belt, black smoke drifting from its open pages, a black bone quill behind one ear, a coil of heavy chain",
+   "variant": "chained iron grimoire",
+   "work": "Lore: hauling a drowned chest up by chain; tracing a binding circle in salt round its open lid",
+   "palette": [
+    [
+     "Brine Teal",
+     "#2f7f7a"
+    ],
+    [
+     "Barnacle White",
+     "#e6e1d3"
+    ],
+    [
+     "Tar Black",
+     "#1c1a17"
+    ]
+   ],
+   "pose": "Heels braced on a slick beam, back arched and leaning away, both hands wrapped round the grimoire's chain hauling it hand over hand, a barnacled iron strongbox rising at its end, the open grimoire swinging at her hip smoking black, one eyebrow cocked at the viewer, mouth crooked",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in the cold, in the hull cave: upturned ship hull roof, barnacled ribs, hanging nets, black water. A slick beam, a barnacled iron strongbox.",
+   "faces": [
+    "unimpressed, one brow up, a flat crooked half-smile",
+    "a smug sharp grin, tusk hoop glinting, chin tilted",
+    "cold narrowed glare, lips drawn off the tusks",
+    "eyes popped wide, wet hair flopped over one eye, mouth an awkward O"
+   ],
+   "settingLong": "At dusk, in the cold, in the hull cave: an upturned ship hull jammed between cave walls as a roof, barnacled ribs, hanging nets, a brass ship's wheel, black water beneath. A barnacled strongbox breaks the black water, streaming. Last dusk light slants red through the hull's split planks across her wet green skin; the brass wheel glints."
+  },
+  {
+   "id": "orc-woman--dark-5",
+   "name": "Banner-Loft Silent Shadowstep",
+   "twist": "a timid standard-thief who barely says a word, slips into enemy camps on the shadows to steal their banners, and sits among her trophies like a monk at prayer",
+   "personality": "shy and soft-spoken, shrinking from attention, yet utterly still and calm when the fighting starts",
+   "archetypes": [
+    "shrinking violet",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a soft fern-green orc face with large dark gentle eyes, a small upturned nose, tiny pearl-white tusks and long black hair tied in a low braid",
+   "bodyText": "voluptuous: fern-green skin, a full bust and a narrow waist, broad hips and full thighs, soft rounded shoulders",
+   "heightCm": 176,
+   "clothes": "a skintight midnight-silk long-sleeved bodice laced up the back with gold thread, a high neck, fitted midnight-silk leggings with gold-stitched seams, a faded rose silk sash bound tight at the waist, soft wrapped silk foot-wraps",
+   "clothingSubtype": "skintight thief's silks",
+   "kit": "a black silk rope dart with an obsidian head, a coil of the silk cord, a folded stolen pennant tucked in the sash",
+   "variant": "silk rope dart",
+   "work": "Roguery: picking the lock of a banner chest; folding a stolen standard small enough to hide",
+   "palette": [
+    [
+     "Midnight Silk",
+     "#15142a"
+    ],
+    [
+     "Gold Thread",
+     "#e0b84a"
+    ],
+    [
+     "Faded Rose",
+     "#c77a86"
+    ]
+   ],
+   "pose": "Mid-drop from a hanging banner, knees tucked and body turning in the air, the left hand still trailing a torn silk edge, the right arm whipping the rope dart out in a long arc with its obsidian head trailing shadow, smoke peeling off her like a cloak, face serene and eyes calm",
+   "shape": "leap",
+   "setting": "At noon, in rain, in the banner loft: hundreds of captured banners, torn silk lions and serpents, burnt edges, a sewing table, spools of gold thread. A straw training dummy.",
+   "faces": [
+    "quiet and soft, eyes lowered then lifted shyly, lips pressed",
+    "a small serene confident smile, eyes warm and steady",
+    "calm and cold, eyes narrowed, tiny tusks showing",
+    "cheeks flushed dark, eyes huge, braid flying, hands-free startled gasp"
+   ],
+   "settingLong": "At noon, in rain, in the banner loft: a high loft hung with hundreds of captured banners, torn silk lions, suns and serpents, burnt edges, a sewing table, spools of gold thread, slanting dusty light. Rain streaks the high windows; a straw training dummy below takes the dart's head. Grey slanting light shafts through the dust and catches the gold thread on her silks."
+  },
+  {
+   "id": "orc-woman--dark-6",
+   "name": "Plague-Yard Crow Marshal",
+   "twist": "the company's crow-handler who knows every bird by name and every disease by its smell, corrects the surgeons all day, and hugs everyone she meets whether they like it or not",
+   "personality": "warm, eager and relentlessly helpful; lectures without stopping and is right just often enough to be unbearable",
+   "archetypes": [
+    "know-it-all",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a bright emerald orc face with wide eager violet eyes, round spectacles, a freckle-dusted nose, short neat tusks and a high black ponytail",
+   "bodyText": "athletic: emerald-green skin, a lean toned waist, strong arms and long runner's legs, broad square shoulders",
+   "heightCm": 184,
+   "clothes": "a fitted raven-violet infantry field coat with lime-white facings, open to the waist over a laced warning-yellow bodice with a square neckline, fitted black breeches, a lime-white cross-belt, tall black riding boots",
+   "clothingSubtype": "fitted infantry coat, open over a bodice",
+   "kit": "a black baton capped with a carved raven head, a great raven companion the size of an eagle at her side, a pouch of seed and bone whistles",
+   "variant": "raven-headed baton",
+   "work": "Animal Handling: feeding the crows from her glove; tying a sealed note to a raven's leg",
+   "palette": [
+    [
+     "Lime White",
+     "#f0efe6"
+    ],
+    [
+     "Warning Yellow",
+     "#e8c623"
+    ],
+    [
+     "Raven Violet",
+     "#3b2a5c"
+    ]
+   ],
+   "pose": "Left foot forward, weight driving onto it, the right arm thrust straight out aiming the raven-headed baton, a stream of shadow-crows bursting from its tip, the left forearm raised with the great raven spreading its wings on it, ponytail swinging, eyes bright and an eager open grin",
+   "shape": "draw or aim",
+   "setting": "At night, in thin fog, in the plague tents: waxed black leather tents, beaked masks on a post, smoking herb pots, a white lime ring, yellow flags. A ragged ghoul.",
+   "faces": [
+    "open and friendly, eyes bright behind the spectacles, mouth mid-word",
+    "a huge confident grin, tusks showing, ponytail bouncing",
+    "scolding frown, brows down, finger-wag mood, tusks bared",
+    "spectacles askew, eyes wide, cheeks flushed, mouth flapping open"
+   ],
+   "settingLong": "At night, in thin fog, by lamp and herb-fire, in the plague tents: a walled yard of waxed black tents joined by tunnels, beaked masks on a post, smoking herb pots, a ring of white lime powder, yellow warning flags. A ragged ghoul staggers back inside the lime ring under the shadow-crows. The herb-pot fires glow orange through the fog onto her coat and catch her spectacles."
+  }
+ ],
+ "tokens": 10415,
+ "secs": 108
+}

@@ -34,9 +34,9 @@ E-0562 piloted the rules on four groups (36 looks); the designer: "ok looks good
 
 ## Next
 
-**Resume (waiting on the designer's go after the compaction; the designer: "short is better", "rewrite ALL the ones already written, just the settings though"):**
+**Resume (the designer's go 2026-12-18; the designer: "short is better", "rewrite ALL the ones already written, just the settings though"):**
 
-1. `python3 build.py resettle` (log in `write.log`): the 302 groups written before point 1736 (`rows/`, a copy of `rows-v1/`) keep every field; one Opus medium call a group rewrites only the settings over 30 words, keeping the old one as `settingLong`. Six at a time, resumable.
+1. **Done 2026-12-18:** `build.py resettle` rewrote the 1,686 settings of the 302 groups (0 failed, 0 over 32 words; old ones kept as `settingLong`). My `At {hour}` template gave 203 "At afternoon/morning"; `render_one` now writes "In the afternoon" (`hour_fix`). The checker's "tiled" no longer flags tiled roofs.
 2. `nohup python3 build.py write --workers 6 > write.out 2>&1 &`: the other 886 groups, with the new brief (settings at most 30 words, everything reads as a fantasy RPG). Lanes skip groups already written.
 3. `python3 build.py check`: every section 9 target; then the two readers (Opus low), `render`, the zero-context read (Opus low) and its fixes, then the designer's read. The sheet poses, the mapping and the drawing after that.
 

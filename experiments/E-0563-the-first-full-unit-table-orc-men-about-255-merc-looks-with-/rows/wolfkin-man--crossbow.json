@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 snowbound genki sellsword lunging low through slush, firing a gaffle-lever crossbow from the hip (thrust or lunge); 2 bear team-dad sitting astride a broken automaton by lamplight, painting flowers on a recruit's rampart-crossbow stock (sit); 3 cream bear zealot hauling a cord-and-pulley crossbow to full span, staring the viewer down through ash (haul carry or drag); 4 blushing chosen-hero sighting a nomad sinew-prod crossbow inside a foggy yurt, his eagle flaring wings beside him (draw or aim); 5 armoured tinkerer bracing a bucking home-made slurbow against his hip in a storm (brace or block); 6 gloomy loner pausing on lantern steps, glancing back over his shoulder with a bestiary under his arm (turn). Six shapes, none repeated. The most-used shapes (throw, walk, side swing, recline, power stance, kneel) are avoided. With the scenery hidden there are still six stories: a cheerful lunge in rags, a fatherly painter, a looming fanatic, a flustered poser, a mad inventor, a brooding scholar."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--crossbow-1",
+   "name": "Slush-Sliding Ragged Lever-Shot",
+   "twist": "a sellsword who sold his last good coat for a hot meal and is perfectly happy about it, sprints every errand on the border wall for a copper and asks for the next job before the bolt lands",
+   "personality": "loud, bouncing and endlessly cheerful, he treats every contract as a plain day's pay and holds no grudge against anyone he shoots",
+   "archetypes": [
+    "genki",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "a sandy-grey wolf face with a cream muzzle, bright amber eyes, one torn ear notch and a wide open-mouthed grin, a mop of tousled jet-black hair falling over his brow",
+   "bodyText": "hunk furry build, long-limbed and broad-shouldered with lean, defined muscle, sandy-grey fur with a lighter cream chest showing through the torn tunic, a bushy grey tail",
+   "heightCm": 194,
+   "clothes": "a frayed, undyed wool tunic with one sleeve torn off at the shoulder and the other ripped at the elbow, a rust-red patch sewn over the belly, patched oatmeal breeches, rag-wrapped shins and cracked hide boots, a knotted slate-grey rope belt",
+   "clothingSubtype": "plain ragged wool, deliberately tattered",
+   "kit": "a gaffle-lever crossbow with a dented iron lever, a scuffed hide quiver of bolts at the hip, a dented tin cup tied to the belt",
+   "variant": "gaffle-lever crossbow",
+   "work": "Athletics: sprinting the length of the wall with messages, vaulting over palisade stakes on the run",
+   "palette": [
+    [
+     "Oatmeal wool",
+     "#c8b89a"
+    ],
+    [
+     "Brick patch",
+     "#a34a33"
+    ],
+    [
+     "Slate rope",
+     "#4f5b66"
+    ]
+   ],
+   "pose": "He lunges low and far forward, front knee bent deep and back leg straight, sliding through snow. He fires the gaffle-lever crossbow from the hip with his right hand on the trigger and his left gripping the fore-stock, the bolt just leaving the string, his tail flung out behind, grinning wide.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in snowfall, in The border wall: a wall across a mountain pass, tents in rows, a palisade, company banners. Deep trampled snow underfoot.",
+   "faces": [
+    "a relaxed, open look with ears perked and black hair tousled over amber eyes, meeting the viewer",
+    "a huge open-mouthed grin with his tongue just showing at the side, ears straight up, eyes on the viewer",
+    "ears flat and lip curled off his fangs, brows down hard, glaring at the viewer",
+    "ears shot backwards and eyes wide, mouth a startled O, one tuft of black hair flopping over an eye, staring at the viewer"
+   ],
+   "settingLong": "In the afternoon, in snowfall, in The border wall: a wall across a mountain pass; tents in rows, a palisade, company banners, weapon racks. Trampled snow churned into slush along the palisade foot, a weapon rack dusted white. Flat grey afternoon light off the snowfield lights his fur from below, and big flakes catch in his black hair."
+  },
+  {
+   "id": "wolfkin-man--crossbow-2",
+   "name": "Lamp-Lit Flower-Painting Bruiser",
+   "twist": "the company's huge camp father, who paints little flowers on every recruit's crossbow stock so they come back to him, and who after a fight cannot stop smiling until he has fed them all",
+   "personality": "warm, fussing and scolding in peace, then gleeful and frightening when the shooting starts; the boredom between battles is the only thing he hates",
+   "archetypes": [
+    "team mom/dad",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a heavy, broad wolf face with near-black brown fur, a greying muzzle, small deep-set gold eyes with laugh creases and a scarred lip, shaggy copper-red hair swept back to his nape",
+   "bodyText": "bear furry build, massive and thick-limbed with a big round belly and heavy forearms, dark brown-black fur with a lighter cream chest and belly, thick fur on the arms",
+   "heightCm": 196,
+   "clothes": "a short sleeveless verdigris-green hide vest open over the bare chest and belly, a wide plum-dyed waist wrap, a short loincloth-style kilt to mid-thigh, bare legs, hide sandals tied at the ankle",
+   "clothingSubtype": "skimpy open vest and short kilt",
+   "kit": "a heavy oak rampart crossbow with a steel prod, a small pot of amber paint, a fine squirrel-hair brush, a cloth roll of bolts",
+   "variant": "oak rampart crossbow",
+   "work": "Artistry: painting small flowers and wolf heads onto crossbow stocks, blowing the wet paint dry",
+   "palette": [
+    [
+     "Verdigris",
+     "#4a8c7d"
+    ],
+    [
+     "Lamp amber",
+     "#e0a040"
+    ],
+    [
+     "Soot plum",
+     "#4b2f45"
+    ]
+   ],
+   "pose": "He sits astride a toppled iron sentry, the huge rampart crossbow laid across his thighs. His left paw steadies the stock while his right holds a tiny brush, painting a small amber flower, his tongue tip pinched in concentration and his tail curled round one boot.",
+   "shape": "sit",
+   "setting": "At night, in drifting dust, in The turret fort: a stone fort of iron sentries, scorch marks, broken automatons. A toppled iron sentry, a dented oil lamp.",
+   "faces": [
+    "a calm, fatherly look under heavy brows, copper hair swept back, gold eyes on the viewer",
+    "a broad warm grin with creased eyes and a scarred lip lifted, eyes on the viewer",
+    "fangs bared in a wild, hungry snarl, ears pinned, eyes lit and fixed on the viewer",
+    "jaw dropped and ears flung back, eyes wide, a smudge of amber paint on his nose, staring at the viewer"
+   ],
+   "settingLong": "At night by lamp light, in drifting dust, in The turret fort: a fort of iron sentries and turrets; brass gears, steam pipes, scorch marks, broken automatons. A dented oil lamp set on a fallen automaton's shoulder beside a pot of paint. The amber lamplight glows on the brass gears and catches warm on his belly fur and the copper of his hair, the dust hanging gold in the beam."
+  },
+  {
+   "id": "wolfkin-man--crossbow-3",
+   "name": "Ash-Choked Cord-Span Zealot",
+   "twist": "the crusade's chosen enforcer, who spans his crossbow slowly in front of any doubter because his commander told him fear is a kind of prayer, and has never once asked her why",
+   "personality": "serene, soft-spoken and utterly certain, he does whatever his commander says with a calm that frightens more than any shout",
+   "archetypes": [
+    "zealot",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a wide, heavy-jawed wolf face in pale cream fur, pale ice-blue eyes with heavy lids, a long scar from brow to cheek, raven-black hair cropped close at the sides and longer on top",
+   "bodyText": "bear furry build, thick and broad with a heavy round belly, huge shoulders and thick forearms, pale cream fur with a lighter snow-white chest, ash flecking the fur",
+   "heightCm": 190,
+   "clothes": "a skintight bone-white knitted wool shirt clinging to every roll of chest and belly, sleeves pushed to the elbow, a gilt sunburst stitched over the heart, skintight blood-crimson knitted hose whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, high laced black boots, a narrow belt at the waist",
+   "clothingSubtype": "skintight knitted shirt and hose",
+   "kit": "a cord-and-pulley crossbow with a twin-sheave cocking rope, a quiver of gilt-fletched bolts on the hip",
+   "variant": "cord-and-pulley crossbow",
+   "work": "Intimidation: spanning the crossbow slowly in full view of a doubter, setting the bolt in the groove with one claw",
+   "palette": [
+    [
+     "Bone white",
+     "#e9e2cf"
+    ],
+    [
+     "Blood crimson",
+     "#8e1b22"
+    ],
+    [
+     "Old gilt",
+     "#c9a227"
+    ]
+   ],
+   "pose": "One boot planted in the crossbow's stirrup, he leans back and hauls the cocking cord up to his chest with both fists, the pulleys taut and the prod bending, his heavy shoulders flexed. His face is perfectly calm, pale eyes holding the viewer without blinking.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in falling ash, in The crusade camp: a holy army's desert camp, pyres, gibbets, holy banners. Charred book pages on the sand.",
+   "faces": [
+    "a still, serene look under lowered lids, black hair neat, pale eyes on the viewer",
+    "a slow, confident smile with fangs just showing and pale eyes steady on the viewer",
+    "a cold, hard glare with ears flattened and muzzle wrinkled, fixed on the viewer",
+    "ears jerked up and pale eyes wide, mouth fallen open, for once rattled, staring at the viewer"
+   ],
+   "settingLong": "At noon, in falling ash, in The crusade camp: a holy army camped in the desert; pyres, gibbets, holy banners, burned books. Charred book pages scattered in the sand round his boot, a smoking pyre behind. The flat noon sun is dulled to a pale orange disk through the ash, bleaching his cream fur and throwing the crimson of his hose bright against the grey."
+  },
+  {
+   "id": "wolfkin-man--crossbow-4",
+   "name": "Eagle-Wing Chosen-Bolt Envoy",
+   "twist": "the company's envoy to the steppe clans, who is sure he is the prophesied Wind Hunter, names every bolt he shoots, and goes scarlet and tongue-tied whenever the khan's daughter thanks him",
+   "personality": "dramatic and posing in a fight, friendly and easy at the bargaining rug, and hopeless the moment anyone mentions feelings",
+   "archetypes": [
+    "chuunibyou hero",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a fine-boned, long wolf face with red-ochre fur, a white blaze down the muzzle, bright green eyes and a strong brow, long silver-white hair in a single braid over one shoulder",
+   "bodyText": "bara furry build, broad and heavy-chested with sculpted abs under the cloth, thick arms and a narrow waist, red-ochre fur with a lighter cream chest, a full red tail",
+   "heightCm": 187,
+   "clothes": "a close-fitting kingfisher-blue wool riding coat buttoned to the throat and belted tight at the waist, high collar trimmed in saffron braid, fitted cream felt trousers, soft red-heeled riding boots, a saffron scarf knotted at the neck",
+   "clothingSubtype": "body-hugging steppe riding coat",
+   "kit": "a recurved sinew-prod nomad crossbow with saffron tassels, a horn bolt case on the belt, a hunting eagle at his side",
+   "variant": "sinew-prod nomad crossbow",
+   "work": "Negotiation: pouring tea for a clan elder on the rug, sliding a gift knife across the rug with a bow",
+   "palette": [
+    [
+     "Kingfisher blue",
+     "#1f6fb2"
+    ],
+    [
+     "Saffron",
+     "#f2b51e"
+    ],
+    [
+     "Cream felt",
+     "#f3ead6"
+    ]
+   ],
+   "pose": "He sights down the tasselled nomad crossbow at full arm's length, cheek pressed to the stock, his right finger squeezing the trigger and his left paw under the prod, feet set wide in a dramatic stance. His braid swings, and his hooded eagle flares its wings beside him.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in fog, in The nomad's yurt: round white felt tent, red lattice frame, orange roof spokes, layered patterned rugs, an eagle perch. An open door flap.",
+   "faces": [
+    "a composed, heroic look with chin lifted and silver braid over one shoulder, green eyes on the viewer",
+    "a big confident hero's grin, one brow arched, green eyes gleaming at the viewer",
+    "ears back and fangs bared, brows knitted in fierce resolve, glaring at the viewer",
+    "face flushed scarlet under the fur, ears flattened, mouth wobbling open, eyes darting wide to the viewer"
+   ],
+   "settingLong": "At dawn, in fog, in The nomad's yurt: round white felt tent on a red lattice frame, orange painted roof spokes, a central stove of dung fire, layered patterned rugs, a horse-head fiddle, an eagle perch with hood. The door flap is thrown open on white fog, an overturned tea bowl on the rug. Pale dawn light from the door cools one side of him, and the stove's glow warms his red fur on the other."
+  },
+  {
+   "id": "wolfkin-man--crossbow-5",
+   "name": "Storm-Hill Slurbow Tinkerer",
+   "twist": "a gun-mad tinkerer in mended plate who builds ever stranger barrel crossbows from the camp's rubbish, and will lead any squad that pays for his next brass spring",
+   "personality": "brilliant, earnest and reckless, sweetest to whoever holds the purse, and perfectly happy to risk the camp for one more test shot",
+   "archetypes": [
+    "mad scientist",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a lean, sharp wolf face in charcoal-grey fur with a buff muzzle, bright violet-flecked amber eyes behind small round brass goggles pushed up on his brow, a soot smudge on one cheek, short-furred head with no hair",
+   "bodyText": "hunk furry build, tall-shouldered and well-muscled with a narrow waist, charcoal-grey fur with a lighter buff chest, a scorched tip on his tail",
+   "heightCm": 183,
+   "clothes": "a burnished copper-washed breastplate strapped over bare fur, mismatched gunmetal pauldrons, articulated vambraces, fitted gunmetal-grey hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, steel greaves over boots, an amethyst sash tied only at the waist with nothing hanging in front",
+   "clothingSubtype": "mended plate and breastplate on bare fur",
+   "kit": "a brass-barrelled slurbow with a spring-wound prod and a bolt tube, a satchel of spare springs and screws, small brass goggles",
+   "variant": "brass-barrelled slurbow",
+   "work": "Leadership: waving a squad up the slope with his slurbow, pointing out each firing spot with a claw",
+   "palette": [
+    [
+     "Burnished copper",
+     "#b8733a"
+    ],
+    [
+     "Gunmetal",
+     "#2e3338"
+    ],
+    [
+     "Amethyst",
+     "#7a4fb5"
+    ]
+   ],
+   "pose": "He braces the bucking slurbow hard against his right hip, both paws clamped on the stock and barrel, feet planted wide on a shifting slope, his whole body leaning into the shot. A bolt streaks from the barrel's mouth, and he is laughing wildly.",
+   "shape": "brace or block",
+   "setting": "At dusk, in a storm, in The rubbish hill: steep hill of old bones, oyster shells, smashed pots, black crows. A cracked cartwheel on the sliding slope.",
+   "faces": [
+    "an alert, calculating look with goggles up on his brow, amber eyes on the viewer",
+    "a gleeful toothy grin with soot on one cheek, eyes on the viewer",
+    "muzzle wrinkled and fangs bared, ears pinned, glaring at the viewer",
+    "goggles knocked askew and ears flung back, mouth open in a startled yelp, staring at the viewer"
+   ],
+   "settingLong": "At dusk, in a storm, in The rubbish hill: steep hill of old bones, oyster shells, smashed pots and cracked wheels, black crows, a long chute dropping from a high window. Rain lashes the heap and crows scatter round a cracked cartwheel at his feet. The last violet dusk light and a lightning flash glint white on his copper breastplate and wet charcoal fur."
+  },
+  {
+   "id": "wolfkin-man--crossbow-6",
+   "name": "Lantern-Stair Bestiary Loner",
+   "twist": "a gloomy scholar-shot who reads every monster's weakness out of a battered bestiary before a hunt, and climbs the market stairs alone each morning because he trusts no one else's notes",
+   "personality": "melancholic, cold and quiet, he rarely smiles and never asks for company, but he never quite gives up on anything",
+   "archetypes": [
+    "shundere",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a long, lean wolf face in glossy black fur with a smoky grey muzzle, pale gold eyes under heavy brows, a nicked left ear, a short-furred head with no hair",
+   "bodyText": "bara furry build, deep-chested with sculpted abs and thick arms, glossy black fur with a lighter smoky-grey chest, a long black tail",
+   "heightCm": 187,
+   "clothes": "a short midnight-ink wool jacket worn open with no shirt, bare chest and abs showing, sleeves rolled to the elbow, fitted ink-dark breeches tucked into boots, a jade sash at the waist, a lantern-red cord tying back his tail tuft",
+   "clothingSubtype": "revealing open jacket over bare chest",
+   "kit": "a slim whalebone-prod crossbow on a back strap, a battered bestiary bound in hide, a quiver of black-fletched bolts",
+   "variant": "whalebone-prod crossbow",
+   "work": "Lore: thumbing through the bestiary for a beast's sketch, marking a page corner with a claw",
+   "palette": [
+    [
+     "Midnight ink",
+     "#1b2440"
+    ],
+    [
+     "Lantern red",
+     "#d1352b"
+    ],
+    [
+     "Jade",
+     "#3f9b6e"
+    ]
+   ],
+   "pose": "He pauses mid-step on a stair, body turned away up the steps, and looks back over his right shoulder at the viewer. His left arm tucks the open bestiary against his ribs and his right thumb holds the page, the crossbow on his back. His face is glum and guarded, breath fogging.",
+   "shape": "turn",
+   "setting": "In the morning, in the cold, in The night market steps: steep crooked stone stairway, tiny stalls, round red paper lanterns, a cat-headed arch. Frost on the steps.",
+   "faces": [
+    "a flat, guarded look under heavy brows, gold eyes on the viewer",
+    "a rare, small crooked smile of confidence, one fang showing, eyes on the viewer",
+    "ears flattened and lip lifted off his fangs, a cold glare at the viewer",
+    "ears jerked up, gold eyes wide, mouth fallen open in flustered surprise, staring at the viewer"
+   ],
+   "settingLong": "In the morning, in the cold, in The night market steps: steep crooked stone stairway lined with tiny stalls, hundreds of round red paper lanterns overhead, caged crickets, skewers over coals, jars of eyes, a cat-headed arch at the top. Frost on the step edges, a coal brazier with skewers at one side. Pale cold morning light filters through the unlit red lanterns and casts a soft rose tint on his black fur."
+  }
+ ],
+ "tokens": 11218,
+ "secs": 118
+}

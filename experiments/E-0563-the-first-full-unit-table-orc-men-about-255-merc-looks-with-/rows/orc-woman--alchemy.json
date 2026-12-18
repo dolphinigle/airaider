@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1) perfumer lazing on a bench at dusk, phial held up to the light: recline or lie. 2) noble court alchemist striding through rain, swirling a swan-neck flask with a frog cupped to her chest: walk or stride. 3) seal-forger dripping solvent on wax and glancing back: turn. 4) a botched smoking alembic held up while she laughs through tears, feet planted: power stance. 5) veteran raider brewer with her palms over a steaming crucible: cast or channel. No shape repeats, and none uses the men's sit, haul, kneel, throw or lean. With the scenery hidden there are still five stories: a lazy gold-digger, a haughty softie, a calm forger, a weeping and laughing tease, and a serene elder."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--alchemy-1",
+   "name": "Sunset Love-Tonic Perfumer",
+   "twist": "A dreamy, sun-brained orc perfumer who sells love tonics to rich officers, adores whoever pays best and keeps surviving her own spills by blind luck.",
+   "personality": "Sunny, vague and sweetly mercenary; forgets your name but never your purse.",
+   "archetypes": [
+    "airhead",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a soft sage-green orc face with small rounded lower tusks, heavy-lidded honey-brown eyes, a button nose with a gold stud, long pointed ears hung with gold hoops, a cloud of strawberry-blonde curls",
+   "bodyText": "curvy: full bust, small waist, wide round hips and thick thighs, sage-green skin glowing along the curves the bodysuit hugs",
+   "heightCm": 181,
+   "clothes": "a skintight rose silk bodice and hose sewn as one piece, long-sleeved, laced down the front to a deep neckline, clinging over every curve, gold braid at cuffs and hips, soft ivory ankle boots",
+   "clothingSubtype": "skintight courtesan silk",
+   "kit": "a gold-stoppered rose-glass phial, a small brass balance scale hung at the hip, a fat embroidered coin purse, a ribbon of tiny scent vials",
+   "variant": "rose-glass phial",
+   "work": "perfumer and love-tonic brewer: dripping rose oil into a phial drop by drop; shaking the phial and sniffing the stopper",
+   "palette": [
+    [
+     "dusk rose",
+     "#c9607a"
+    ],
+    [
+     "coin gold",
+     "#d4a537"
+    ],
+    [
+     "ivory cream",
+     "#f1e3c8"
+    ]
+   ],
+   "pose": "Reclining on her back along a bench, one knee raised, curls spilling over the edge. Her right hand holds the rose-glass phial up above her face, squinting dreamily into its glow; her left hand rests on the fat coin purse on her belly. A lazy, delighted smile.",
+   "shape": "recline or lie",
+   "setting": "At dusk, clear, in the training yard: fortress drill yard, worn practice lane, timber galleries. A long timber bench.",
+   "faces": [
+    "calm and dreamy, heavy-lidded eyes on the viewer, a faint smile",
+    "a wide sunny grin, tusks showing, cheeks dimpled",
+    "pouting brows drawn down, eyes narrowed at the viewer as if you owe her coin",
+    "eyes huge, mouth open in a squeak, curls flying, cheeks flushed"
+   ],
+   "settingLong": "At dusk, clear, in the training yard: a fortress drill yard with a worn practice lane under a line of timber galleries. A long timber bench beside the lane, straw practice dummies and a weapon rack behind it. The low orange sun slants under the galleries and turns the rose silk and her green skin to warm gold."
+  },
+  {
+   "id": "orc-woman--alchemy-2",
+   "name": "Court-Livery Tonic Mistress",
+   "twist": "A haughty orc noble who brews tonics for a castle court, glares everyone into silence and turns to mush over any frog, kitten or sugared plum.",
+   "personality": "Imperious and scowling, with a gentleness for small things that she hides very badly.",
+   "archetypes": [
+    "ojou-sama",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "a deep forest-green orc face with long upturned tusks, a scar across the left brow, cold pale-grey eyes, a high proud nose, black hair pinned in a severe braided crown",
+   "bodyText": "voluptuous: very full bust and hips, strong shoulders and broad back, dark forest-green skin, rain-wet at the throat",
+   "heightCm": 176,
+   "clothes": "a fitted plum wool court coat cut to the waist and buttoned tight over the bust with silver frogging, high stand collar, matching fitted breeches into tall black riding boots, a short ice-blue shoulder cape, all rain-soaked and clinging",
+   "clothingSubtype": "court livery uniform",
+   "kit": "a long glass swan-neck flask of green tonic, a silver-clasped satchel of stoppered vials, a tiny green frog",
+   "variant": "glass swan-neck flask",
+   "work": "court tonic-maker: swirling a flask to blend it; holding it to the light to judge the colour",
+   "palette": [
+    [
+     "court plum",
+     "#4b2346"
+    ],
+    [
+     "frogging silver",
+     "#b9bec4"
+    ],
+    [
+     "ice blue",
+     "#9fc3d6"
+    ]
+   ],
+   "pose": "Striding forward through the rain, chin high, cape flaring. Her right hand swirls the swan-neck flask at eye level, a green spiral turning inside it; her left hand is cupped against her chest sheltering a tiny frog, her glare melting as she glances down at it.",
+   "shape": "walk or stride",
+   "setting": "At noon, rain, in the Westerners' home: walled city, stone castle on a hill. A wet cobbled road.",
+   "faces": [
+    "cool and haughty, chin raised, pale eyes on the viewer",
+    "a confident, slightly smug grin with tusks bared",
+    "a fierce scarred glare straight at the viewer, lip curled",
+    "caught out, cheeks flushing dark, eyes wide and darting back to the viewer, mouth flustered open"
+   ],
+   "settingLong": "At noon, rain, in the Westerners' home: a European walled city with a stone castle on a hill. A wet cobbled road outside the gate, puddles reflecting the walls and the castle above. The grey rain light gleams on the wet silver frogging and the glass flask."
+  },
+  {
+   "id": "orc-woman--alchemy-3",
+   "name": "Seal-Melting Quiet Chemist",
+   "twist": "A calm, long-limbed orc chemist who melts customs wax seals for smugglers and reseals them perfectly, for a flat fee and a private joke.",
+   "personality": "Dry, precise and unhurried; her pranks are as tidy as her work.",
+   "archetypes": [
+    "trickster",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a lean ash grey-green orc face with neat short tusks, sharp cheekbones, narrow amber eyes with a sly glint, a long straight nose, a sleek shaved undercut with a slate-black topknot",
+   "bodyText": "slender: tall, narrow-hipped and long-limbed, flat lean waist, long ash grey-green hands",
+   "heightCm": 186,
+   "clothes": "a plain slate-grey wool coat-dress buttoned to the throat and falling to the shins, long sleeves, a mustard wool scarf, fitted charcoal gloves and soft charcoal boots",
+   "clothingSubtype": "plain townswoman",
+   "kit": "a glass dropper pipette, a small tin of red sealing wax, a tiny brass seal-warmer, a slim satchel of stoppered solvent bottles",
+   "variant": "glass dropper pipette",
+   "work": "seal-chemist: squeezing one drop of solvent onto wax; pressing fresh wax smooth with a gloved thumb",
+   "palette": [
+    [
+     "slate grey",
+     "#5b6168"
+    ],
+    [
+     "mustard",
+     "#b8902f"
+    ],
+    [
+     "charcoal",
+     "#2b2a2e"
+    ]
+   ],
+   "pose": "Bent at a shutter, weight on her back foot, head turned to look back over her shoulder at the viewer. Her right hand squeezes a single bead of solvent from the glass pipette onto a red wax seal; her left gloved hand is flat beside it. A sly half-smile.",
+   "shape": "turn",
+   "setting": "At afternoon, under gloom, in Purrwick: cramped village, shuttered houses, hinged striped shutters, copper roof cats. A closed shutter with a plain red wax seal.",
+   "faces": [
+    "composed and level, amber eyes on the viewer",
+    "a sly, satisfied grin, one tusk showing",
+    "cold narrowed eyes, jaw set, a flat warning stare",
+    "brows shot up, lips pressed in a stifled laugh, eyes wide at the viewer"
+   ],
+   "settingLong": "At afternoon, under gloom, in Purrwick: a cramped toll village of shuttered houses; hinged striped shutters, copper cat figures on the roofs, plain red wax seal blobs on the shutters. A narrow alley, crates stacked under the eaves. The dull grey light catches the copper roofs and the bead of solvent on the wax."
+  },
+  {
+   "id": "orc-woman--alchemy-4",
+   "name": "Storm-Barn Fume Brewer",
+   "twist": "A big-hearted, big-voiced orc who brews smoke cures for sick livestock, laughs and sobs over every result and teases anyone who flinches at the stink.",
+   "personality": "All feeling at full blast, sunny or stormy by the minute, never cruel.",
+   "archetypes": [
+    "mood swinger",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a bright jade-green orc face with chunky lower tusks, freckles of darker green across the nose, big wet green eyes, thick expressive brows, a wild mane of copper-red hair",
+   "bodyText": "curvy: generous bust, soft waist, full round hips and thighs, jade-green skin with a bare midriff shining with sweat",
+   "heightCm": 178,
+   "clothes": "a crimson cropped bodice laced low over deep cleavage, bare shoulders and midriff, a black wrap skirt slung on the hips and slit to the hip over fitted black shorts, an amber sash, bare feet",
+   "clothingSubtype": "revealing tavern-wench",
+   "kit": "a cracked clay alembic, a small belt lantern, a bandolier of corked vials across the hips",
+   "variant": "clay alembic",
+   "work": "herd fume-brewer: heating herbs in the alembic; wafting the smoke over the stalls",
+   "palette": [
+    [
+     "crimson",
+     "#a3202c"
+    ],
+    [
+     "soot black",
+     "#1c1416"
+    ],
+    [
+     "amber",
+     "#e08a2a"
+    ]
+   ],
+   "pose": "Planted with her feet wide and hip cocked, her right hand thrusting up a cracked clay alembic trailing smoke, her left fist on her hip. She laughs open-mouthed while tears run down her sooty cheeks.",
+   "shape": "power stance",
+   "setting": "At night, in a storm, in the barn: high timber barn, slatted boards, open doors, sloping pasture. Hay bales.",
+   "faces": [
+    "neutral, a little teary, green eyes on the viewer",
+    "a huge laughing grin, tusks bared, eyes crinkled",
+    "furious, brows slammed down, teeth bared at the viewer",
+    "aghast, mouth wide, soot on her nose, hair standing on end"
+   ],
+   "settingLong": "At night by lamplight, in a storm, in the barn: a high timber barn with slatted light across the boards and open doors onto a sloping pasture. Hay bales, a goat in a stall, rain driving past the doors. The warm lamplight from her belt lights her skin and the smoke from below."
+  },
+  {
+   "id": "orc-woman--alchemy-5",
+   "name": "Fog-Beach Elder Brewer",
+   "twist": "A graceful old raider orc who brews war tonics for her crew, bows to her chief and lets the young ones burn their fingers once so they learn.",
+   "personality": "Gentle-mannered, patient and loyal, with steel under every soft word.",
+   "archetypes": [
+    "yamato nadeshiko",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a dark moss-green orc face with long ivory tusks, fine laugh lines, calm deep-brown eyes, a tattooed line down the chin, thick black hair with a silver streak tied in a low knot",
+   "bodyText": "voluptuous: full heavy bust, wide hips, strong arms and thighs, dark moss-green skin, old pale scars on the shoulders",
+   "heightCm": 183,
+   "clothes": "a sea-teal wrapped breast band, bone-white loincloth panels on a coral-dyed rope belt, shell anklets and armlets, bare midriff, shoulders and thighs",
+   "clothingSubtype": "skimpy raider-shore",
+   "kit": "a squat iron crucible on an iron tripod, a long bone stirring ladle hung at the belt, a pouch of crushed seaweed and red powder",
+   "variant": "iron crucible",
+   "work": "war-tonic brewer: stirring the crucible with a bone ladle; drawing its vapour up between her palms to judge it",
+   "palette": [
+    [
+     "sea teal",
+     "#2f8f88"
+    ],
+    [
+     "bone white",
+     "#e7dfcc"
+    ],
+    [
+     "coral",
+     "#e0674e"
+    ]
+   ],
+   "pose": "Standing over the iron crucible, weight even and spine straight, both palms spread face-down above it. Green vapour curls up between her fingers. Her eyes are steady and her mouth holds a calm half-smile.",
+   "shape": "cast or channel",
+   "setting": "At morning, thin fog, in the raider beach: longboats on the shingle, driftwood fire, hide tents, skull totems, torn red banners. An iron crucible on its tripod.",
+   "faces": [
+    "serene and patient, deep-brown eyes on the viewer",
+    "a warm proud grin, tusks gleaming, lines crinkling",
+    "a hard flat stare at the viewer, jaw set like a blade",
+    "caught off guard, eyes wide, a hand-free flustered laugh, silver streak loose"
+   ],
+   "settingLong": "At morning, thin fog, in the raider beach: longboats dragged up the shingle round a driftwood fire; hide tents, skull totems, spiked logs, torn red banners. The iron crucible on its tripod beside the fire. The pale fog light and the orange firelight from below gild her tusks and skin."
+  }
+ ],
+ "tokens": 8108,
+ "secs": 85
+}

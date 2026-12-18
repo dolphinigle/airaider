@@ -1,0 +1,224 @@
+{
+ "plan": [
+  "PLAN: 1 snow-court ice-lantern carver: a big sweet giant glancing back over her shoulder, a lit ice lantern in one hand and the pick hidden behind her hip (turn) | 2 crossbow-wright in a storm-swaying pine nest, aiming her own repeating crossbow (draw or aim, combat) | 3 shy freeloading shipwright perched on a beached hull's rail, eating someone else's pie with her caulking mallet in her lap (sit, quiet) | 4 grim woodblock-carver of wanted posters flicking a finished block into the cookfire (throw or toss, quiet) | 5 sour cot-smith braced against an upended iron cot, driving a rivet (brace or block, work). The five shapes are all different, and the crowded ones (side swing, leap, haul, recline) are avoided. With the scenery hidden they still read as five stories: a sweet two-faced smile, a cool sniper, a shy snacker, a judge burning a face, and a grump mending beds."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--crafting-1",
+   "name": "Sweet-Pick Ice-Lantern Giantess",
+   "twist": "A towering, soft-voiced dragonkin who carves the snow court's ice lanterns, praises every passer-by to the moon, and quietly carves an ugly little face into the lantern outside the door of whoever she praised most.",
+   "personality": "Gentle, slow and careful with her hands and her words; her kindness is real to your face and her spite is real behind your back.",
+   "archetypes": [
+    "two-faced",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "A broad soft face with full rosy cheeks, heavy-lidded amber eyes with slit pupils, a small curving mouth, a scatter of pale frost-blue scales along the cheekbones, two long swept-back ivory horns through loose ash-blonde waves",
+   "bodyText": "Curvy and tall: a full bust, a soft round belly line over wide hips and heavy thighs, strong shoulders; warm pale skin with a few frost-blue scales on the hips and down the spine, a long thick frost-blue dragon tail",
+   "heightCm": 180,
+   "clothes": "A cropped laced bodice of white wool lined with snowy fur, cut low and tight to frame the bust, the midriff bare; a short fur-edged wrap skirt over snug wool shorts, bare thighs, tall soft fur boots to the knee, fingerless knitted mitts",
+   "clothingSubtype": "revealing winter furs",
+   "kit": "A slim steel ice pick with a bone grip, a small hollowed ice lantern with a lit candle inside, a fur-lined tool roll at the hip",
+   "variant": "ice pick and lantern",
+   "work": "ice-lantern carver: hollowing a block of ice with short, careful pick strokes; turning the finished lantern to set the candle in",
+   "palette": [
+    [
+     "frost blue",
+     "#9cc8e0"
+    ],
+    [
+     "snow white",
+     "#f2f4f6"
+    ],
+    [
+     "candle amber",
+     "#e8a33c"
+    ]
+   ],
+   "pose": "Mid-turn, her body three-quarters away and her head twisting back over her right shoulder with a sweet wide smile, tail curling round her boots. Her left hand lifts the glowing ice lantern at shoulder height. Her right hand tucks the ice pick behind her hip, out of sight of anyone in front of her.",
+   "shape": "turn",
+   "setting": "At night, clear, in the snow court: deep snow, paths dug like trenches, snow-capped lion statues, icicles long as spears. A row of ice lanterns along the trench wall.",
+   "faces": [
+    "calm and soft, lips gently closed, eyes on the viewer",
+    "a sweet wide grin, cheeks round and rosy, eyes warm on the viewer",
+    "a cold narrow look, the smile gone flat, eyes hard on the viewer",
+    "flustered wide eyes and an open-mouthed gasp, a mitt raised to her cheek, eyes on the viewer"
+   ],
+   "settingLong": "At night, by lamp and fire, clear, in the snow court: an inner court buried in deep snow, paths dug through it like trenches, snow-capped lion statues, a red sled, icicles long as spears. A row of glowing ice lanterns sits along the trench wall, shavings of ice at her feet. Candlelight through the ice lanterns throws gold and pale blue across her bare midriff and her face."
+  },
+  {
+   "id": "dragonkin-woman--crafting-2",
+   "name": "Storm-Nest Crossbow Wright",
+   "twist": "A crossbow-wright who sells her repeating crossbows to both sides of any war, talks every buyer into a second one, and tests each batch herself on whoever is shooting at her customer that week.",
+   "personality": "Cool, exact and smiling; every word is a sales pitch and every shot is a demonstration.",
+   "archetypes": [
+    "consummate professional",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "A sharp oval face with a knowing half-smile, narrow emerald slit-pupilled eyes under level dark brows, a fine straight nose, a thin line of copper scales along the jaw, short curved black horns over a sleek black bob",
+   "bodyText": "Curvy and compact: a full bust, a narrow waist, rounded hips and strong thighs; light tan skin with a few copper scales on the shoulders and the backs of the hands, a sleek copper-and-black dragon tail",
+   "heightCm": 171,
+   "clothes": "A skintight bodysuit of oiled dark-green hide laced up the sides from hip to armpit, a stiff hide corset belt over the waist, fitted hide gauntlets to the elbow, soft climbing boots wrapped to the knee",
+   "clothingSubtype": "skintight oiled hide",
+   "kit": "A repeating crossbow of her own making with a box magazine of bolts and a brass cocking lever, a quiver of spare magazines at the hip",
+   "variant": "repeating crossbow",
+   "work": "crossbow-wright: filing the lever's catch smooth; fitting the bowstave into its stock and stringing it",
+   "palette": [
+    [
+     "pine green",
+     "#2f5a3a"
+    ],
+    [
+     "oiled black",
+     "#1c1d1f"
+    ],
+    [
+     "polished copper",
+     "#c9733a"
+    ]
+   ],
+   "pose": "Down on one knee with the crossbow's foreend laid on a forked rest, her cheek pressed to the stock and one eye sighting down it. Her left hand steadies the foreend; her right hand has the cocking lever pulled halfway back. Her tail is braced round the post behind her, her smile thin and sure.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in a storm, in the treetop blind: tiny lookout nest, pine crown, green needles, swaying rope bridge. A forked crossbow rest and a timber post.",
+   "faces": [
+    "cool and composed, a faint polite smile, eyes on the viewer",
+    "a confident salesman's grin, one brow raised, eyes on the viewer",
+    "eyes narrowed and lips pressed tight, a sniper's cold stare at the viewer",
+    "caught off guard, eyes wide, rain-plastered bangs, mouth open in a flustered 'oh', eyes on the viewer"
+   ],
+   "settingLong": "At dusk, in a storm, in the treetop blind: a tiny lookout nest high in a pine crown, green needles on every side, a swaying rope bridge to the next trunk, a feathered lure. A crossbow rest, a scatter of spent bolts and a wet canvas tool roll on the planks. The last red dusk light breaks between storm clouds and gleams on her wet hide and copper scales."
+  },
+  {
+   "id": "dragonkin-woman--crafting-3",
+   "name": "Pie-Pinching Wreck Caulker",
+   "twist": "A shy shipyard caulker who mends the company's boats without a word of complaint, and quietly eats every snack left within arm's reach of her workbench, then apologises in a whisper with crumbs on her lips.",
+   "personality": "Timid, sweet and shameless about food; she would rather vanish than talk, but she never refuses a meal.",
+   "archetypes": [
+    "freeloader",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "A round soft face with big downturned lilac eyes with slit pupils, a small upturned nose, plump lips, a few pearl-grey scales on the temples, short stubby grey horns half hidden in a messy plum-coloured fringe",
+   "bodyText": "Voluptuous: a heavy bust, a soft full belly, broad hips and thick thighs; pale peach skin with pearl-grey scales on the forearms and along the outer thighs, a plump pearl-grey dragon tail",
+   "heightCm": 178,
+   "clothes": "The plain dun uniform of a navy yard: a buttoned wool work coat with brass buttons strained over the bust, sleeves rolled to the elbow, a plain linen shirt under it, fitted canvas breeches tucked into tarred sea boots",
+   "clothingSubtype": "naval yard uniform, plain",
+   "kit": "A short iron caulking iron and a round wooden caulking mallet, a coil of tarred oakum on her belt, a half-eaten meat pie",
+   "variant": "caulking iron and mallet",
+   "work": "ship's caulker: driving oakum into a hull seam with the iron and mallet; paying the seam over with hot pitch",
+   "palette": [
+    [
+     "dun wool",
+     "#a18f6b"
+    ],
+    [
+     "tarred black",
+     "#2a2522"
+    ],
+    [
+     "plum",
+     "#7b3f6e"
+    ]
+   ],
+   "pose": "Sitting sideways on a beached hull's rail, knees together and one boot dangling, shoulders hunched small. Her left hand holds a stolen meat pie to her mouth mid-bite; her right hand rests the caulking mallet in her lap with the iron. Her tail curls round her ankles, and her eyes are wide and guilty.",
+   "shape": "sit",
+   "setting": "In the afternoon, clear, in the wreck shore: beached warships, grey coast, bone piles, broken grave markers, rusted shields. A tilted timber hull and a tar pot.",
+   "faces": [
+    "shy and quiet, lips pressed together, eyes peeking up at the viewer",
+    "a happy crumb-dotted grin, cheeks full, eyes bright on the viewer",
+    "a cross little frown, brows down, cheeks puffed, eyes on the viewer",
+    "bright red and flustered, eyes huge, a crumb on her lip, eyes on the viewer"
+   ],
+   "settingLong": "In the afternoon, clear, in the wreck shore: beached warships along a grey coast, bone piles, broken grave markers, rusted shields, green grave-light. A tar pot and a coil of oakum sit on the sand beneath the tilted hull, a pie basket beside them. The flat bright afternoon light catches her brass buttons, and the faint green glow tints her tail."
+  },
+  {
+   "id": "dragonkin-woman--crafting-4",
+   "name": "Woodblock Wanted-Face Judge",
+   "twist": "A grizzled woodblock carver who cuts the faces for the outlaw posters, teaches every green recruit to read a face in the grain, and believes anyone she has carved has already earned the rope.",
+   "personality": "Patient and dry with her students, iron-cold with everyone else; she is quietly proud of every recruit who grows and certain of every verdict she carves.",
+   "archetypes": [
+    "old hand",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "A lean weathered face with deep laugh lines and a hard mouth, narrow steel-grey slit-pupilled eyes, a thin hooked nose, an old scar through one brow, a band of dusky bronze scales across the forehead, long straight black horns over cropped silver hair",
+   "bodyText": "Slender and wiry: long lean limbs, a flat hard stomach, small high bust, sinewy forearms; sun-browned skin with bronze scales on the shoulders and down the ribs, a long thin bronze dragon tail",
+   "heightCm": 169,
+   "clothes": "A short wrapped bandeau of faded red hide, a low-slung hide loincloth over snug short breeches, a short dusty half-cape pinned at one shoulder, bare midriff and arms, wrapped sandals to the calf",
+   "clothingSubtype": "skimpy wanderer's hides",
+   "kit": "A roll of woodblock gouges, a small carved pearwood woodblock with a face cut into it, a carving knife in a sheath on her thigh",
+   "variant": "woodblock gouges",
+   "work": "woodblock carver: gouging a face out of a pear-wood block; inking it and pressing paper over the block",
+   "palette": [
+    [
+     "faded red",
+     "#9a4a3a"
+    ],
+    [
+     "dust bronze",
+     "#8b6c42"
+    ],
+    [
+     "charcoal",
+     "#3a3737"
+    ]
+   ],
+   "pose": "Standing loose, weight on her back hip, her right arm just flicked forward and open as a small carved woodblock tumbles from her fingers toward the flames. Her left hand holds the rolled gouges against her ribs. Her chin is level, her eyes flat and certain.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in a dusty haze, in the outlaw fort: old stone walls, lean-tos, loot piles, wanted posters. A burning cookfire and a timber carving bench.",
+   "faces": [
+    "level and unreadable, mouth set, eyes steady on the viewer",
+    "a dry proud grin, one corner higher, eyes on the viewer",
+    "a cold glare, brows drawn, jaw set, eyes hard on the viewer",
+    "startled and caught out, eyes wide, mouth open, a hand at her collarbone, eyes on the viewer"
+   ],
+   "settingLong": "At dawn, in a dusty haze, in the outlaw fort: an old fort taken, lean-tos, loot piles, blank paper posters nailed up with sketched faces, a cookfire. A carving bench with paper and an inkpot stands beside the fire, shavings scattered in the dirt. The low pink dawn glows through the hanging dust, and the cookfire lights her bronze scales and her face from below."
+  },
+  {
+   "id": "dragonkin-woman--crafting-5",
+   "name": "Sour Cot-Smith of the Vault",
+   "twist": "The barracks' cot-smith, who rivets every broken bed in the vault back together while complaining that soldiers sleep like wild boars, and slips a hot stone wrapped in cloth into the cot of anyone who is sick.",
+   "personality": "Blunt, unsmiling and never satisfied; her care shows only in what she quietly fixes.",
+   "archetypes": [
+    "kuudere",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "A heart-shaped face with a permanent faint scowl, pale ice-blue slit-pupilled eyes under heavy brows, high cheekbones, a small sharp chin, a few slate scales at the corners of the eyes, thick ridged slate horns over a tight dark-red braid",
+   "bodyText": "Voluptuous: a heavy bust, a cinched waist, broad round hips and thick strong thighs, strong forearms; fair skin with slate-blue scales along the collarbone and the backs of the arms, a heavy slate-blue dragon tail",
+   "heightCm": 177,
+   "clothes": "A fitted high-collared wool doublet in dark slate buttoned to the throat and hugging the bust and waist, long tight sleeves, fitted dark breeches, polished knee boots, a short hide smith's apron tied at the hip, plain hide gloves",
+   "clothingSubtype": "body-hugging smith's doublet",
+   "kit": "A short rivet hammer and an iron drift, a pouch of iron rivets at the belt",
+   "variant": "rivet hammer and drift",
+   "work": "cot-smith: driving a rivet through a cot's broken joint; straightening a bent iron leg over her knee",
+   "palette": [
+    [
+     "slate blue",
+     "#4c5f74"
+    ],
+    [
+     "blanket red",
+     "#a42f2f"
+    ],
+    [
+     "iron grey",
+     "#7d7f82"
+    ]
+   ],
+   "pose": "Braced with her left shoulder and hip pressed into an upended iron cot frame, her boots staggered and her tail planted as a third leg. Her left hand holds the drift to the broken joint; her right hand has the rivet hammer drawn back for the blow. Her mouth is set in a flat, sour line.",
+   "shape": "brace or block",
+   "setting": "In the morning, in a storm, in the barracks vault: low grey barrel vault, iron cots in two rows, folded red blankets, wall niches. One upended cot, spilled rivets.",
+   "faces": [
+    "blank and cool, mouth flat, eyes level on the viewer",
+    "a rare small smug grin, one brow up, eyes on the viewer",
+    "a sour glare, nose wrinkled, lips tight, eyes hard on the viewer",
+    "flustered and red to the ears, eyes wide, mouth open in protest, eyes on the viewer"
+   ],
+   "settingLong": "In the morning, in a storm, in the barracks vault: a low grey barrel vault like a tunnel, iron cots in two straight rows, red blankets folded square, a niche cut above every bed. Spilled rivets and a toppled cot sit in the aisle, with a cloth-wrapped stone on a blanket nearby. Grey storm light falls from a high slit window, cold on her slate scales and the iron."
+  }
+ ],
+ "tokens": 7660,
+ "secs": 79
+}

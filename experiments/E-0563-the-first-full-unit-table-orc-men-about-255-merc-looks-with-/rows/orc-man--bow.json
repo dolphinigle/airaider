@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1) cavern sniper, sneering mid-draw on a slick mushroom cap, yew longbow: draw or aim. 2) himbo \"chosen one\" sprawled on the leader's cot holding his recurve up to admire it: recline or lie. 3) devoted guard planted wide, catching a flying gear on his steel bracer while reaching for an arrow: brace or block. 4) smug company bowyer in a flooded gallery, raising a freshly strung flatbow over his head to check its curve: overhead (none in the table yet). 5) grumbling jokester wading through the crypt with a crow on his fist and a short horsebow: walk or stride. 6) wolf-toothed barbarian leaping off an ice bunk, loosing downward: leap. All six shapes differ and avoid sit, kneel and haul. With the scenery hidden they read as six stories: a sneer at full draw, a lazy daydreamer, a guardian, a craftsman, a comic animal-keeper, and a wild leap."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--bow-1",
+   "name": "Sneering Cavern Marksman",
+   "twist": "a former deep-miner who scores every shot he looses out of ten, never above a six, and mocks anyone who praises one",
+   "personality": "exacting, tireless and acid-tongued; still sneers at the squad he would die for",
+   "archetypes": [
+    "perfectionist",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a lean grey-green orc face with a heavy squared jaw, short ivory tusks, narrow amber eyes under a scarred brow, and a black undercut tied in a tight knot",
+   "bodyText": "hunk build, broad shoulders and a hard tapered torso, grey-green skin with old pick scars along the forearms",
+   "heightCm": 198,
+   "clothes": "a plain undyed wool tunic belted tight at the waist, sleeves rolled to the elbow, fitted brown wool breeches, a leather bracer on the bow arm, knee-high miner's boots",
+   "clothingSubtype": "plain miner's workwear",
+   "kit": "a tall yew longbow, a hip quiver of grey-fletched arrows, a short miner's pick hung at the belt",
+   "variant": "yew longbow",
+   "work": "Mining: driving the pick into a seam, then prying the loosened ore free with both hands",
+   "palette": [
+    [
+     "moss slate",
+     "#4f6152"
+    ],
+    [
+     "oat wool",
+     "#d8ccae"
+    ],
+    [
+     "rust ochre",
+     "#a4582a"
+    ]
+   ],
+   "pose": "At full draw on one knee-high mushroom cap, weight on the back foot, the yew longbow bent deep in his left fist, right hand anchored at the jaw, the arrow tip level, one eyebrow cocked in a disdainful sneer.",
+   "shape": "draw or aim",
+   "setting": "At noon, in a storm, in the mushroom cavern: house-high mushrooms with glowing teal gills, springy moss floor, floating yellow spores, giant snails. One knee-high mushroom cap.",
+   "faces": [
+    "flat unimpressed stare, mouth a thin line",
+    "a lopsided smug grin, one tusk showing",
+    "lip curled, brow crushed down in a cold glare",
+    "eyes wide, ears flushed dark, mouth open mid-sputter"
+   ],
+   "settingLong": "At noon, in a storm, in the mushroom cavern: a cavern of house-high mushrooms with glowing teal gills, a springy moss floor, floating yellow spores, giant snails, stems like pillars. White storm light spills through a split in the cavern roof onto wet moss; the teal gills wash his grey-green skin cold blue-green from below, the storm light rims his shoulders white."
+  },
+  {
+   "id": "orc-man--bow-2",
+   "name": "Self-Proclaimed Arrow Chosen",
+   "twist": "a sweet, slow-witted orc runner who believes his recurve whispers a dark destiny to him, and lies on the captain's cot to hear it better",
+   "personality": "loyal, gentle and grandly theatrical; announces his secret powers to anyone, believes every word",
+   "archetypes": [
+    "himbo",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a broad deep-olive orc face with soft round cheeks, a wide easy smile, stubby tusks, big earnest dark-green eyes, and a messy shock of black hair with one braid",
+   "bodyText": "musclegut build, heavy arms and a big round hard belly, thick thighs, deep olive skin",
+   "heightCm": 195,
+   "clothes": "a skintight black knitted wool jerkin stretched over the belly and chest, a high collar, knitted hose clinging down the legs, a short ragged black half-cape pinned at one shoulder, bare feet",
+   "clothingSubtype": "skintight knitwear with a dramatic cape",
+   "kit": "a horn-and-sinew recurve bow wrapped in red cord, a black leather quiver lying beside him",
+   "variant": "horn recurve",
+   "work": "Athletics: sprinting the wall-walk in laps, then vaulting the stair rail at the turn",
+   "palette": [
+    [
+     "night black",
+     "#1c1b22"
+    ],
+    [
+     "cord crimson",
+     "#b1222f"
+    ],
+    [
+     "horn cream",
+     "#e9dcbc"
+    ]
+   ],
+   "pose": "Sprawled on his back on a narrow cot, one bare foot dangling to the floor, both hands holding the recurve up at arm's length above his face, gazing at it in rapt solemn wonder, the black cape tangled under him.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in the rain, in the leader's room: whitewashed walls, a heavy table covered in maps, a strongbox, a narrow window. A narrow cot in the corner.",
+   "faces": [
+    "soft open-mouthed earnestness",
+    "a huge proud grin, chin raised like a hero",
+    "brows drawn in a mock-ominous scowl, hand at his collar",
+    "eyes huge, cheeks red, mouth an embarrassed O"
+   ],
+   "settingLong": "In the morning, in the rain, in the leader's room: a whitewashed room over the gate with a heavy table covered in unmarked maps and closed ledgers, a strongbox under it, a cot in the corner, a narrow window looking down the road. Grey rainy light falls from the narrow window across the cot, silvering his skintight black wool and the curve of his belly."
+  },
+  {
+   "id": "orc-man--bow-3",
+   "name": "Silent Gatekeeper's Shadow",
+   "twist": "a mute-seeming bodyguard archer who has silently chosen one company captain as his to keep, and grows quietly terrifying when anything comes near them",
+   "personality": "grave, disciplined and devoted to the point of menace; shows nothing until his chosen one is threatened",
+   "archetypes": [
+    "yandere",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a dark jade orc face with a heavy brow ridge, long curving tusks, deep-set pale gold eyes, a shaved scalp painted with one black stripe",
+   "bodyText": "musclegut build, massive shoulders and arms, thick round belly over a heavy waist, dark jade skin glossed with sweat",
+   "heightCm": 192,
+   "clothes": "bare-chested, a quiver harness crossing the chest, a fitted black breechclout whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, heavy steel bracers on both forearms, bronze greaves over bare shins",
+   "clothingSubtype": "skimpy warrior harness and breechclout",
+   "kit": "a squat steel-limbed war bow, a harness quiver of iron-headed bodkin arrows",
+   "variant": "steel-limbed war bow",
+   "work": "Intimidation: looming over a captive in silence, then slamming a palm flat on the table beside him",
+   "palette": [
+    [
+     "jade dark",
+     "#2e5a44"
+    ],
+    [
+     "brass glint",
+     "#c99a3c"
+    ],
+    [
+     "soot black",
+     "#16161a"
+    ]
+   ],
+   "pose": "Planted wide and low, left forearm raised to take a whirling brass gear on its steel bracer, the war bow gripped in that fist, right hand already pulling a bodkin from the shoulder quiver, his gold eyes fixed and utterly calm.",
+   "shape": "brace or block",
+   "setting": "At dusk, in drifting dust, in the sealed gate: a great mountain door, scorch marks, broken brass guardians. One toothed brass wheel whirling in the air at his bracer.",
+   "faces": [
+    "still, unreadable stare",
+    "a slow, faint closed-mouth smile",
+    "eyes narrowed to slits, tusks bared, utterly cold",
+    "stunned blink, ears flushing, lips pressed tight"
+   ],
+   "settingLong": "At dusk, in drifting dust, in the sealed gate: a great mountain door kept by metal guardians; brass gears, steam pipes, scorch marks, broken automatons. A brass gear spins in the air at his bracer, an automaton's arm reaching from the haze. Low orange dusk light through the dust gilds the brass and burns warm along his sweat-slick jade skin."
+  },
+  {
+   "id": "orc-man--bow-4",
+   "name": "Bragging Company Bowyer",
+   "twist": "the company bowyer who insists he can bend a better bow than any guild master, and charges into flooded tunnels to prove ancient yew is down there",
+   "personality": "smug, loud and fearless; wrong half the time and twice as sure of himself",
+   "archetypes": [
+    "smug",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a bright olive-green orc face with a cleft chin, a broken nose, short sharp tusks, keen hazel eyes and a fiery red topknot",
+   "bodyText": "bara build, sculpted abs and a huge chest, thick corded arms, bright olive-green skin",
+   "heightCm": 187,
+   "clothes": "a fitted company infantry jacket of quilted dark blue wool with brass buttons, open down to the belt over the bare chest, fitted grey breeches, black riding boots, a red sash knotted tight at the waist",
+   "clothingSubtype": "fitted infantry jacket, open",
+   "kit": "a freshly strung ash flatbow, a drawknife and a bundle of arrow shafts tied at the hip",
+   "variant": "ash flatbow",
+   "work": "Crafting: shaving a bow stave with the drawknife, then flexing it across his knee to test it",
+   "palette": [
+    [
+     "company blue",
+     "#22355e"
+    ],
+    [
+     "brass",
+     "#c59b45"
+    ],
+    [
+     "topknot red",
+     "#c23a22"
+    ]
+   ],
+   "pose": "Standing shin-deep, both arms thrust straight up, the newly strung flatbow held high overhead in both fists, he squints along its curve with a triumphant crooked grin, jacket thrown open, water streaming off his boots.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in the gloom, in the flooded mine: a collapsed timber gallery, shin-deep water, cold mist, drifting lights, frost on stone.",
+   "faces": [
+    "chin up, half-lidded superior look",
+    "a wide crooked brag grin",
+    "brow knotted, teeth gritted in a roar",
+    "jaw dropped, red topknot askew, sputtering"
+   ],
+   "settingLong": "In the afternoon, in the gloom, in the flooded mine: a collapsed gallery, lamps moving under the water; cold mist, drifting lights, toppled candles, frost on stone. Timbers jut overhead, a stack of yew staves rests on a dry ledge. Pale drifting lights under the water throw a cold glow up his body and under his chin."
+  },
+  {
+   "id": "orc-man--bow-5",
+   "name": "Grumbling Crypt Crow-Keeper",
+   "twist": "an old-soul archer who keeps the company's messenger crows, complains about every one of them, and tells them bone puns to keep their spirits up",
+   "personality": "crotchety and contrary on the surface, a relentless punster underneath; wiser than he lets on",
+   "archetypes": [
+    "joker",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a weathered khaki-green orc face with deep laugh lines, a bushy grey-streaked beard, short worn tusks, a hooked nose and wry squinting brown eyes",
+   "bodyText": "hunk build, broad and solid, hard chest and flat stomach, khaki-green skin with a crow-claw scratch on the forearm",
+   "heightCm": 184,
+   "clothes": "a sleeveless open rust-red vest hanging off the bare chest and stomach, low-slung brown breeches, worn ankle boots, a feathered cord tied round one bicep",
+   "clothingSubtype": "revealing open vest",
+   "kit": "a short horn horsebow in his left hand, a bait pouch of beetles at the belt, a black crow perched on his leather-gauntleted right fist",
+   "variant": "short horsebow",
+   "work": "Animal Handling: hooding a crow on his fist, then tossing it skyward from the wall",
+   "palette": [
+    [
+     "rust vest",
+     "#9a4a2c"
+    ],
+    [
+     "crow ink",
+     "#262433"
+    ],
+    [
+     "khaki green",
+     "#8b8f5a"
+    ]
+   ],
+   "pose": "Mid-stride, shoulders hunched, the horsebow swinging loose in his left hand, the crow on his right fist leaning to peck his beard, his mouth twisted halfway between a grumble and a grin.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in the rain, in the skull crypt: a low vault of stacked skulls and crossed thighbones, a chandelier of ribs, dripping black candles, a chained stone coffin.",
+   "faces": [
+    "skeptical sideways frown aimed at the viewer",
+    "a broad cackling grin, beard bristling",
+    "bushy brows slammed down in a furious glower",
+    "eyes popping, mouth agape, beard ruffled"
+   ],
+   "settingLong": "At dawn, in the rain, in the skull crypt: a low vault lined floor to ceiling with stacked skulls and crossed thighbones, a chandelier made of ribs, dripping black candles, a chained stone coffin. Rain spills down the entry stair and pools between the bones. Pale dawn light from the stair meets the warm candle glow, which picks out the sweat on his bare chest."
+  },
+  {
+   "id": "orc-man--bow-6",
+   "name": "Omen-Reading Ice Raider",
+   "twist": "a howling glacier raider who reads omens in every lamp flicker and will leap into any fight the flames tell him to, then wait hours if they say no",
+   "personality": "wild and joyful in a fight, oddly serene in between; fears bad signs more than enemies",
+   "archetypes": [
+    "wild barbarian",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a pale blue-grey orc face with high cheekbones, long thick tusks hung with tiny bone beads, wild ice-blue eyes, white war paint across the eyes, a shaggy mane of dark braids",
+   "bodyText": "bara build, sculpted abs, a deep heavy chest, massive arms, pale blue-grey skin",
+   "heightCm": 189,
+   "clothes": "a body-hugging sealskin suit laced up the chest and sides, long sleeves to the wrist, wolf-fur cuffs, a wolf-tooth necklace over the collar, sealskin boots bound with sinew",
+   "clothingSubtype": "body-hugging sealskin hunting suit",
+   "kit": "a big double-curved bone-and-sinew bow, a fur quiver of black-fletched arrows with resin-sealed alchemical tips, a bundle of rune-free omen sticks at the belt",
+   "variant": "bone-and-sinew bow",
+   "work": "Alchemy: grinding blackroot in a stone mortar, then dipping arrowheads into a smoking resin pot",
+   "palette": [
+    [
+     "glacier blue",
+     "#7fb3cf"
+    ],
+    [
+     "wolf black",
+     "#1f2024"
+    ],
+    [
+     "lamp amber",
+     "#e29b3b"
+    ]
+   ],
+   "pose": "Leaping off a sleeping shelf in mid-air, knees tucked high, the bone bow drawn in both hands and angled down, a black-fletched arrow at full draw, braids flying, mouth wide in a wild joyful roar.",
+   "shape": "leap",
+   "setting": "At night, in clear weather, in the ice bunks: a long blue glacier-ice cave, whale-oil lamps in frosted hollows, a sledge. A carved sleeping shelf heaped with black wolf furs.",
+   "faces": [
+    "calm, distant, faintly watchful",
+    "a wild tusked grin, eyes bright",
+    "teeth bared, war-paint creased in a snarl",
+    "eyes huge, braids bristling, mouth agape in alarm"
+   ],
+   "settingLong": "At night by lamplight, clear, in the ice bunks: a long cave cut into blue glacier ice, sleeping shelves carved in the walls and heaped with black wolf furs, whale-oil lamps in frosted hollows, a sledge standing by the entrance. Furs fly off the shelf behind him. Amber lamplight from the frosted hollows warms one side of his pale skin; the ice glows blue on the other."
+  }
+ ],
+ "tokens": 7489,
+ "secs": 79
+}

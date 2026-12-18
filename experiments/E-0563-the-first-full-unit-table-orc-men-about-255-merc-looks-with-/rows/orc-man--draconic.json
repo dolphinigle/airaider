@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 grizzled armoured freeloader in the broken menagerie, tossing a stolen sausage to his ember drake (throw or toss) · 2 cocky bara deal-maker on a fogged cave-town ledge, holding a sealed dragon-scale bargain overhead while a spirit wyrm coils his arm (overhead, a raise not a swing) · 3 blank-smiling old painter writing a dragon sigil in the ash air with a brush-staff (cast or channel) · 4 grumbling bear sage braced behind a jade scale shield, a spirit wing flaring off it (brace or block) · 5 gilded spoiled heir leaping claws-first through salt light (leap) · 6 silent ragged alchemist by lamplight glancing back over his shoulder from a crucible (turn). All six shapes differ, the crowded sit, kneel, lean, stride and stance are avoided, and without scenery they read as a thief feeding his pet, a showman closing a deal, a trance painter, a shielding grump, a pouncing brat and a quiet watchman."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--draconic-1",
+   "name": "Menagerie Scrounger",
+   "twist": "a grey old orc dragon-caller who eats from every pot in camp, pays in compliments, and feeds the best of it to his ember drake",
+   "personality": "cheerful, shameless and unbothered; teases the cooks he robs until they laugh, and has never repaid a coin",
+   "archetypes": [
+    "freeloader",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a weathered grey-green orc face with short chipped tusks, a silver-streaked topknot, a broken nose, deep laugh lines and bright amber eyes",
+   "bodyText": "mature build: broad, thick-necked and still strong, a little softness at the waist, grey-green skin with old scars along the forearms",
+   "heightCm": 183,
+   "clothes": "dented steel lamellar cuirass laced over a rust-red padded gambeson with rolled sleeves, steel pauldron on the left shoulder only, mustard wool breeches tucked into scuffed buckled boots, a belt hung with stolen spoons and a sausage string",
+   "clothingSubtype": "lamellar half-armour, camp-cook scrounger",
+   "kit": "a dragon-bone meat cleaver; a string of sausages; an ember drake the size of a hound at his side, glowing red scales and smoking nostrils",
+   "variant": "dragon-bone cleaver",
+   "work": "Cooking: rendering fat in a stolen pan, then flicking scraps to the drake",
+   "palette": [
+    [
+     "dented steel",
+     "#8a8f94"
+    ],
+    [
+     "mustard wool",
+     "#c99a2e"
+    ],
+    [
+     "ember red",
+     "#b23a1f"
+    ]
+   ],
+   "pose": "Weight on his back foot, he tosses a fat sausage underhand with his right hand toward the ember drake rearing at his knee; his left hand holds the bone cleaver low with half a sausage string over its blade, grinning around a bite he has already taken.",
+   "shape": "throw or toss",
+   "setting": "At noon, in dust, in the broken menagerie: beast pits broken open, dens, gnawed bones, claw-marked trees. A cookpot hangs on a tripod.",
+   "faces": [
+    "calm amused half-smile, grey topknot, amber eyes on the viewer",
+    "wide tusky grin, cheeks full, eyes crinkled at the viewer",
+    "brows down, tusks bared in a glare at the viewer",
+    "eyes wide, a sausage end dropping from his open mouth, caught out"
+   ],
+   "settingLong": "At noon, in dust, in the broken menagerie: a castle's beast pits broken open; dens, gnawed bones, claw-marked trees, tracks. A smashed den gate and a toppled feed trough sit behind him, a cookpot hangs on a tripod. Hard noon sun through the dust gilds his steel lamellar, and the drake's red glow warms his chin."
+  },
+  {
+   "id": "orc-man--draconic-2",
+   "name": "Cliffside Wyrm Broker",
+   "twist": "a cocky deal-broker who closes every bargain by daring the other side to fight his spirit wyrm instead, and secretly hopes they will",
+   "personality": "swaggering, reckless and hungry for a fight; laughs at every rule of the table and bores the moment a deal goes smoothly",
+   "archetypes": [
+    "blood knight",
+    "bad boy"
+   ],
+   "changed": "",
+   "face": "a dark moss-green orc face with long ivory tusks, a shaved head with a black braided crest, a scar through one eyebrow and a hooked smirk",
+   "bodyText": "bara build: towering, sculpted abs and a huge chest under a second skin of cloth, dark moss-green skin, veined forearms",
+   "heightCm": 198,
+   "clothes": "a sleeveless midnight-indigo silk second-skin vest laced tight up the sides, copper-studded vambraces, skintight indigo hide breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a thin copper belt and bare feet in toe-wraps",
+   "clothingSubtype": "skintight duelling silks",
+   "kit": "a horn-hilted dragon-tooth falchion at the hip; a round dragon scale stamped as a bargain token; a pale spirit wyrm coiled along his left arm",
+   "variant": "dragon-tooth falchion",
+   "work": "Negotiation: slapping the scale token onto a deal, then holding it up to seal it",
+   "palette": [
+    [
+     "midnight indigo",
+     "#1f2550"
+    ],
+    [
+     "burnished copper",
+     "#b8693a"
+    ],
+    [
+     "bone white",
+     "#e8e0cc"
+    ]
+   ],
+   "pose": "Chest out, one foot on a ledge lip, he holds the dragon-scale token high over his head in his right hand while the pale spirit wyrm spirals up his left arm and over his shoulders; his left hand rests on the falchion hilt, his smirk aimed down at an unseen rival.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in fog, in the cave town: pale cone-shaped rock spires, round doors at many heights, knotted ropes, apricots drying on flat ledges.",
+   "faces": [
+    "bored half-lidded smirk at the viewer",
+    "huge tusky grin, chin tilted up, daring the viewer",
+    "jaw clenched, eyes narrowed to slits, a snarl at the viewer",
+    "eyebrows shot up, mouth open, a flush across the cheeks"
+   ],
+   "settingLong": "In the afternoon, in fog, in the cave town: pale cone-shaped rock spires hollowed into homes, round doors at many heights, pigeon holes, knotted ropes, apricots drying on flat ledges, coloured rugs airing. He stands on a ledge among the apricot trays beside a rug. Soft fogged afternoon light pales his silks and the wyrm glows faintly through the mist."
+  },
+  {
+   "id": "orc-man--draconic-3",
+   "name": "Ash-Sigil Painter",
+   "twist": "an old temple painter conditioned to paint one dragon sigil on command, who smiles the same smile whether it is a shrine wall or a man",
+   "personality": "calm, blank and obedient; answers in stock phrases, never asks why, and buries anything he once wanted",
+   "archetypes": [
+    "brainwashed",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "an ash-green orc face, lined and gaunt, with filed small tusks, a neat white beard, a shaved scalp painted with a red dragon line, and a fixed gentle smile with pale grey eyes",
+   "bodyText": "mature build: long-limbed and lean-strong, stooped a little at the shoulders, ash-green skin, ink-stained hands",
+   "heightCm": 191,
+   "clothes": "a high-collared, long-sleeved ash-grey quilted coat cut close to the body and buttoned to the throat, fitted black hose, wrapped vermilion cuffs, soft black boots, a red cord across the chest holding ink gourds at the back",
+   "clothingSubtype": "fitted temple-painter's quilted coat",
+   "kit": "a long brush-staff with a dragon-bone ferrule; two ink gourds",
+   "variant": "dragon-ink brush staff",
+   "work": "Artistry: grinding red ink on stone, then laying one unbroken stroke on a shrine wall",
+   "palette": [
+    [
+     "ash grey",
+     "#6e6a66"
+    ],
+    [
+     "vermilion",
+     "#d8402a"
+    ],
+    [
+     "ink black",
+     "#1a1a1e"
+    ]
+   ],
+   "pose": "Feet planted wide, he sweeps the brush-staff in both hands through the air, its tip trailing a glowing vermilion stroke that is already curling into a dragon's head lunging forward from the line; his face stays perfectly still, eyes calm, the fixed smile unchanged.",
+   "shape": "cast or channel",
+   "setting": "In the morning, in ashfall, in the cairn wastes: wind and sand whirling among the cairns, totem poles, offerings, antlers in the trees.",
+   "faces": [
+    "fixed gentle smile, unblinking grey eyes on the viewer",
+    "the same smile, wider, teeth showing, eerily bright",
+    "smile gone flat, brows tight, eyes hard on the viewer",
+    "eyes wide, smile cracking, a flush over the ash-green cheeks"
+   ],
+   "settingLong": "In the morning, in ashfall, in the cairn wastes: wind and sand whirling among the cairns; glowing wisps, totem poles, offerings, antlers in the trees. Grey ash drifts over the cairns and settles on his shoulders. Flat morning light through the ash greys him out, and the red stroke throws a warm glow up his face."
+  },
+  {
+   "id": "orc-man--draconic-4",
+   "name": "Jade-Wing Grumbler",
+   "twist": "a huge herb-gathering sage who meditates as still as a stone and then complains for an hour about everything that interrupted him",
+   "personality": "serene in a fight, crotchety out of one; long-winded, contrary, and always right in the end",
+   "archetypes": [
+    "zen master",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a deep olive orc face, heavy-browed, with thick yellowed tusks, a bushy grey-black beard, heavy-lidded patient eyes and a permanently unimpressed mouth",
+   "bodyText": "bear build: enormous, heavy chest and round belly over thick muscle, broad olive-green bare chest and shoulders, beaded hair in the beard",
+   "heightCm": 199,
+   "clothes": "bare chest under an open sleeveless jade wrap-coat falling off one shoulder, low-slung saffron wrap trousers, a wide umber rope sash at the waist, wooden prayer beads across the chest, bare feet",
+   "clothingSubtype": "open-chested hermit sage",
+   "kit": "a round jade dragon-scale shield; a forager's satchel of roots",
+   "variant": "jade scale shield",
+   "work": "Nature: digging bitter roots with bare fingers, then shaking the earth from them",
+   "palette": [
+    [
+     "jade",
+     "#3f9e7a"
+    ],
+    [
+     "saffron",
+     "#e0a030"
+    ],
+    [
+     "umber",
+     "#5a3a22"
+    ]
+   ],
+   "pose": "Knees bent, belly forward, he braces the jade shield on his left forearm as a translucent green dragon wing flares out from its rim and takes a blow on its edge; his right palm is raised flat and steady, and his face is bored and patient.",
+   "shape": "brace or block",
+   "setting": "At dusk, in gloom, in the wax urn galleries: an underground burial store, brown mortuary wax, dented copper urn rims, split blank plaques.",
+   "faces": [
+    "heavy-lidded unimpressed stare at the viewer",
+    "a rare broad grin through the beard, eyes creased",
+    "brows crashing down, tusks bared, a lecture-ready scowl",
+    "eyebrows up, mouth open mid-grumble, caught off guard"
+   ],
+   "settingLong": "At dusk, in gloom, in the wax urn galleries: a reoccupied burial store beneath a pale subterranean drainage channel; brown mortuary wax, dented copper urn rims, split blank plaques. Toppled urns and cracked wax lie at his feet. Dim dusk light from the channel slit greys the wax, and the wing's green glow lights his chest and beard."
+  },
+  {
+   "id": "orc-man--draconic-5",
+   "name": "Gilded Claw Heir",
+   "twist": "a pampered orc heir who bought his dragon spirit's pact with family gold, and tells every foe exactly how ugly they are before he pounces",
+   "personality": "spoiled, blunt and resentful of anyone who will not obey; never softens a word and has never heard no",
+   "archetypes": [
+    "spoiled rich",
+    "blunt"
+   ],
+   "changed": "",
+   "face": "a rich bronze-green orc face with gold-capped tusks, a long black mane tied with gold rings, kohl-lined eyes, a sneer and a gold stud in one ear",
+   "bodyText": "bear build: massive and thick, heavy round belly over strong muscle, broad bronze-green chest and thighs bare, gold armlets biting into big arms",
+   "heightCm": 196,
+   "clothes": "a short gold-trimmed royal purple loincloth on a jewelled belt, gold chains slung across the bare chest, a tiny ivory silk half-cape at the shoulders, jewelled armlets, gilded sandals",
+   "clothingSubtype": "skimpy jewelled heir",
+   "kit": "a pair of gilded dragon-claw gauntlets with long gold talons",
+   "variant": "gilded claw gauntlets",
+   "work": "Roguery: palming a jewel from a tomb, then weighing it in one hand",
+   "palette": [
+    [
+     "gold leaf",
+     "#d4af37"
+    ],
+    [
+     "royal purple",
+     "#5b2a7a"
+    ],
+    [
+     "ivory silk",
+     "#f2ead6"
+    ]
+   ],
+   "pose": "Airborne, belly and chest thrust forward, he leaps with both gilded gauntlets reaching ahead, a pale golden dragon's head spirit-shape snapping open around his fists; his cape flies back, his legs tuck, and his sneering mouth is open mid-insult.",
+   "shape": "leap",
+   "setting": "At dawn, under a clear sky, in the salt tomb: glittering white salt cavern, glass-clear salt coffin, salt-crusted roses, still mirror pool, carved salt pilgrims.",
+   "faces": [
+    "chin up, bored sneer, kohl eyes on the viewer",
+    "smug gold-tusked grin, eyebrows raised",
+    "lip curled, teeth bared, an outraged glare",
+    "jaw dropped, eyes wide, cheeks flushed, utterly offended"
+   ],
+   "settingLong": "At dawn, under a clear sky, in the salt tomb: glittering white salt cavern with a glass-clear salt coffin, the dim shape of a crowned knight inside, salt-crusted roses, a still mirror pool, carved salt pilgrims along the walls. He leaps over the mirror pool past the coffin. Pale dawn through a shaft makes the salt glitter, bouncing white light up onto his gold and skin."
+  },
+  {
+   "id": "orc-man--draconic-6",
+   "name": "Dockside Crucible Watch",
+   "twist": "a silent alchemist who brews in the ship cave by night with his small coal wyrm warming the crucible, and never once takes his eyes off the gangplank",
+   "personality": "quiet, precise and steady; finishes the batch, guards whoever sleeps aboard, and leaves without a word",
+   "archetypes": [
+    "silent protector",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a dusky teal-green orc face with straight short tusks, a close-cropped black beard, a long scar from cheekbone to jaw and calm dark eyes",
+   "bodyText": "bara build: sculpted abs and broad shoulders under thin cloth, dusky teal-green skin, burn spots on the forearms",
+   "heightCm": 187,
+   "clothes": "a patched oat-linen shirt with torn-off sleeves and a ripped hem, a sea-teal sash tied at the hip, rust-brown worn wool trousers frayed at the knees, bare feet; a deliberately ragged outfit",
+   "clothingSubtype": "plain ragged dock labourer",
+   "kit": "a dragon-horn war pick; a stone crucible on a chain; a cat-sized coal wyrm, black scales with orange seams",
+   "variant": "dragon-horn pick",
+   "work": "Alchemy: tilting the crucible over the wyrm's breath, then pouring a thin silver stream into a mould",
+   "palette": [
+    [
+     "sea teal",
+     "#1f8a8a"
+    ],
+    [
+     "rust",
+     "#8b4a2b"
+    ],
+    [
+     "oat linen",
+     "#cbbf9e"
+    ]
+   ],
+   "pose": "Half-turned at the crucible, his right hand holds its chain steady while the coal wyrm on his forearm breathes a thin flame under it; he looks back over his left shoulder, left hand resting on the war pick's haft against his leg, face calm and watchful.",
+   "shape": "turn",
+   "setting": "At night, in fog, in the sea cave dock: flooded cave, moored tall ship, iron rings in black rock, barnacled stairs. Casting moulds sit on a step.",
+   "faces": [
+    "calm level stare at the viewer, mouth closed",
+    "a small rare grin, eyes softening",
+    "brows lowered, jaw set, a cold warning glare",
+    "eyes wide, scar twitching, a flustered flush"
+   ],
+   "settingLong": "At night by lamp, in fog, in the sea cave dock: flooded cave with a tall ship moored inside, iron rings in black rock, barnacled stairs, a hand crane, bright turquoise water lighting the roof. A lantern hangs on the crane and moulds sit on a barnacled step. Turquoise water-light ripples up his back while the wyrm's orange flame lights his face."
+  }
+ ],
+ "tokens": 7943,
+ "secs": 83
+}

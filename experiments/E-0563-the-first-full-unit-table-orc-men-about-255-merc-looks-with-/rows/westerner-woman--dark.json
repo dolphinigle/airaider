@@ -1,0 +1,267 @@
+{
+ "plan": [
+  "PLAN: 1 sit: a polite doctor on a crucible by lamplight, testing a vial twice, shadow lancet resting on her knee | 2 haul carry or drag: a beaming drill-runner in harness, dragging a shadow-roped sledge through snowy webs | 3 cast or channel: a prim herbalist bursting black briars from her palm at a foggy gate | 4 thrust or lunge: an amused tailor-loyalist lunging with a shadow-threaded bodkin among drifting feathers | 5 turn: a blank-faced miner turning in the rain to lift her eyepatch and show the \"cursed eye\" | 6 side swing: a calm veteran sweeping a shadow-bladed war scythe low at dusk. No shape repeats in the group. Five shapes sit at 3 or under in this table; sit is at 3. The crowded shapes (walk or stride, overhead) are avoided. With the scenery hidden there are still six stories: a doctor's paranoia, a runner's joy, a turncoat's spell, a loyal lunge, a pretend dark lord, a death seeker."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--dark-1",
+   "name": "European Twice-Tasted Hex-Surgeon",
+   "twist": "the company doctor who tests every remedy twice before trusting it to a patient, smiles warmly at everyone, and calmly curses anyone who harms a patient of hers to wither from the inside",
+   "personality": "gracious, soft-spoken and suspicious of every kindness, and pitiless once she decides someone deserves it",
+   "archetypes": [
+    "paranoid",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a European face, pale cool-ivory skin, narrow high-bridged nose, sharp grey eyes under fine straight brows, a small courteous smile, dark brown hair pinned in a tight low knot",
+   "bodyText": "slender build, long narrow limbs and a long neck, pale cool-ivory skin at the wrists and throat",
+   "heightCm": 163,
+   "clothes": "a dove-grey wool doctor's coat buttoned to the throat with a high collar, long fitted sleeves, a long ink-violet skirt, a plain linen apron tied at the waist, tall laced black boots",
+   "clothingSubtype": "plain physician's coat",
+   "kit": "a slim black-glass lancet that trails shadow, a rack of corked glass vials, a verdigris-green instrument satchel",
+   "variant": "black-glass shadow lancet",
+   "work": "Doctor: holding a vial to the light to check its colour, then stitching a wound in neat close stitches",
+   "palette": [
+    [
+     "bone white",
+     "#e8e0cf"
+    ],
+    [
+     "ink violet",
+     "#3a2a4a"
+    ],
+    [
+     "verdigris",
+     "#4f8f7a"
+    ]
+   ],
+   "pose": "Sitting upright on an upturned crucible, knees together, the left hand raising a small corked vial to eye level as she studies it a second time, the right hand resting the black-glass lancet across her knee with shadow curling from its tip, eyes narrowed, a polite smile.",
+   "shape": "sit",
+   "setting": "At night, in falling snow, in The brass tooth redoubt: squat fort, brass dentil-shaped hoard walls, quench hoods, red lap seams. An upturned crucible.",
+   "faces": [
+    "calm courteous look, lips closed in a small polite smile, eyes on the viewer",
+    "confident warm grin, head tipped, eyes bright on the viewer",
+    "cold narrowed glare, jaw set, the smile gone, eyes on the viewer",
+    "flustered wide eyes, brows shot up, mouth open in a startled gasp, shoulders lifted, eyes on the viewer"
+   ],
+   "settingLong": "At night by lamplight, in falling snow, in The brass tooth redoubt: a squat industrial fort where the fortifications double as casting molds; brass dentil-shaped hoard walls, quench hoods, red lap seams. An upturned crucible, an open satchel and a rolled bandage on the ground beside her. Warm lamplight glints off the brass walls and gilds her grey coat, while the snowflakes catch the light around her."
+  },
+  {
+   "id": "westerner-woman--dark-2",
+   "name": "Roman Shadow-Sledge Drill-Runner",
+   "twist": "the company's drill-runner who drags a sledge tied on with her own shadow-rope through any terrain to time the march, counts every stride out loud, and cheers herself across the finish every single time",
+   "personality": "exact and tireless at the work, and loud, sunny and restless the moment it is done",
+   "archetypes": [
+    "consummate professional",
+    "genki"
+   ],
+   "changed": "",
+   "face": "a Roman face, light warm-ivory skin, a strong straight nose, wide dark-brown eyes, a broad bright mouth, black hair in a high tight braid",
+   "bodyText": "slender build, long and wiry with lean runner's legs, light warm-ivory skin on the bare upper arms",
+   "heightCm": 175,
+   "clothes": "a catkin courier's uniform: a fitted sleeveless tabby-striped ochre wool tunic cut to mid-thigh over fitted charcoal leggings, a charcoal belt, wrapped running shoes, a little brass bell tied at each ankle",
+   "clothingSubtype": "catkin courier uniform",
+   "kit": "a padded charcoal running harness, a coil of black shadow-rope, a low oak training sledge stacked with iron weights",
+   "variant": "shadow-rope training sledge",
+   "work": "Athletics: hauling the weighted sledge in harness, then sprinting timed laps with knees driving high",
+   "palette": [
+    [
+     "tabby ochre",
+     "#c8873a"
+    ],
+    [
+     "charcoal",
+     "#2b2b30"
+    ],
+    [
+     "frost blue",
+     "#a9c6db"
+    ]
+   ],
+   "pose": "Leaning hard into the pull, the body angled low and forward, the back foot driving into the ground, both hands gripping the harness straps at her chest as a taut black shadow-rope runs back from it, her braid swinging, mouth open in a bright grin.",
+   "shape": "haul carry or drag",
+   "setting": "At mid-afternoon, in falling snow, in The webbed forest: trees wrapped in silk, webs, egg sacs, husks, burrows. A low oak sledge stacked with iron weights.",
+   "faces": [
+    "alert keen look, lips pressed, eyes on the viewer",
+    "huge confident grin, teeth showing, eyes sparkling at the viewer",
+    "fierce frown, brows down, teeth gritted, eyes on the viewer",
+    "flustered wide eyes, cheeks puffed, mouth an open O, braid flicked up, eyes on the viewer"
+   ],
+   "settingLong": "At mid-afternoon, in falling snow, in The webbed forest: trees wrapped in silk; webs, egg sacs, husks, burrows. The low oak sledge stacked with iron weights drags a furrow through the snow behind her. Pale grey daylight sifts through the silk-wrapped branches, cool on her striped tunic and bright on her face."
+  },
+  {
+   "id": "westerner-woman--dark-3",
+   "name": "Roman Black-Briar Turncoat Herbalist",
+   "twist": "a prim herbal witch who sells her black-briar curses to whichever side is winning by dawn, and blushes properly in company while her mind is elsewhere entirely",
+   "personality": "proper, sweet-voiced and quietly filthy-minded, with a nose for the winning side",
+   "archetypes": [
+    "opportunist",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair warm-ivory skin, a long straight nose, heavy-lidded hazel eyes, full lips and a dimpled chin, chestnut hair in neat pinned waves",
+   "bodyText": "voluptuous build, full bust and wide hips, soft thighs, fair warm-ivory skin across the bare midriff and thighs",
+   "heightCm": 163,
+   "clothes": "a cream linen corset bodice laced low and cropped above the navel, a short slashed briar-crimson skirt over fitted moss-green shorts, bare midriff and thighs, laced sandals tied to the knee",
+   "clothingSubtype": "skimpy herbalist bodice",
+   "kit": "a moss-green pouch of black thorn seeds, sprigs of black briar tucked at the bodice lace, a curved pruning knife at the hip",
+   "variant": "black-briar seed curse",
+   "work": "Nature: pruning wild herbs with the curved knife, then crushing leaves into the seed pouch",
+   "palette": [
+    [
+     "briar crimson",
+     "#8e1c2e"
+    ],
+    [
+     "moss",
+     "#5b6b2e"
+    ],
+    [
+     "cream",
+     "#f1e6c8"
+    ]
+   ],
+   "pose": "Weight set on the back foot, the left palm thrust forward as black thorned briars burst out of the ground ahead of it in a lashing coil, the right hand holding the open seed pouch at her hip, chin lifted, a prim and faintly smug smile.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in fog, in The leper gate: small peeling grey side gate, town wall, wooden clappers on strings, lime-filled trough, barred squint window. Black briars.",
+   "faces": [
+    "prim composed look, lips neat, eyes demure on the viewer",
+    "sly confident grin, one brow raised, eyes on the viewer",
+    "sharp angry glare, lips thin, nostrils flared, eyes on the viewer",
+    "flustered pink cheeks, eyes wide, mouth open, hands of the shoulders lifted, eyes on the viewer"
+   ],
+   "settingLong": "At dawn, in fog, in The leper gate: a small peeling grey side gate outside a town wall, a begging-bowl shelf, wooden clappers on strings, a lime-filled trough, a faded painted mural, a barred squint window. Black briars coil across the cobbles. Soft pink dawn light through the thin fog warms her skin against the grey stone."
+  },
+  {
+   "id": "westerner-woman--dark-4",
+   "name": "European Shadow-Bodkin Coat-Mistress",
+   "twist": "the captain's personal tailor, who sews every coat he wears and stitches shut, with a bodkin of shadow, whoever he points at, all with the same fond big-sister smile",
+   "personality": "teasing, doting and serene, and utterly obedient to her captain",
+   "archetypes": [
+    "blind loyalist",
+    "onee-san"
+   ],
+   "changed": "",
+   "face": "a European face, light honey-fair skin, a soft rounded nose, warm amber eyes with long lashes, a beauty mark under the left eye, dark auburn hair in a loose low braid",
+   "bodyText": "curvy build, full hips and bust, a soft waist, light honey-fair skin across the bare midriff and arms",
+   "heightCm": 161,
+   "clothes": "a southern-style short saffron choli bodice with cap sleeves, cut low, bare midriff, low-slung sheer plum silk harem trousers over a fitted plum underskirt, a jewelled turquoise hip chain, gold-thread slippers",
+   "clothingSubtype": "southern silk choli and harem trousers",
+   "kit": "a long obsidian bodkin-stiletto trailing a thread of shadow, a turquoise spool of shadow thread, a pincushion bracelet",
+   "variant": "obsidian shadow bodkin",
+   "work": "Tailoring: drawing a long stitch through a coat seam, then snipping the thread with her teeth",
+   "palette": [
+    [
+     "saffron",
+     "#e0a422"
+    ],
+    [
+     "deep plum",
+     "#5a1f4e"
+    ],
+    [
+     "turquoise",
+     "#2aa8a0"
+    ]
+   ],
+   "pose": "A deep lunge onto the bent front leg, back heel lifted, the right arm fully extended driving the obsidian bodkin forward as a black stitch of shadow pierces a spinning goose quill, the left hand drawing the shadow thread taut from the spool, an amused calm smile.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in thin fog, in The goose loft: long orange brick loft, arched nesting holes, white geese on straw, barrels of cut quills. A spinning goose quill.",
+   "faces": [
+    "calm fond look, a soft closed smile, eyes on the viewer",
+    "teasing confident grin, head tilted, eyes on the viewer",
+    "cold angry stare, smile gone, brows low, eyes on the viewer",
+    "flustered wide eyes, hand-raised shoulders, mouth open in a surprised laugh, eyes on the viewer"
+   ],
+   "settingLong": "At noon, in thin fog, in The goose loft: a long orange brick loft with arched nesting holes, white geese on straw, barrels bristling with cut quills, drifting feathers, trays of hot sand, small curved penknives. Feathers hang in the air around her. Soft hazy noon light through the arched holes warms the orange brick and glows on her saffron silk."
+  },
+  {
+   "id": "westerner-woman--dark-5",
+   "name": "European Abyss-Eye Prospector",
+   "twist": "a blunt, near-silent miner who wears an eyepatch over a 'cursed eye of the abyss' that she swears sees ore through stone, and quietly leaves the best of her finds in other people's bedrolls",
+   "personality": "flat and unreadable in public, theatrically sinister in private, kind in deeds alone",
+   "archetypes": [
+    "kuudere",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a European face, cool pale-pink skin, a sharp narrow nose, one heavy-lidded slate-grey eye and a black eyepatch, a firm flat mouth, straight black hair cut blunt at the jaw",
+   "bodyText": "curvy build, full hips and a full bust under fitted cloth, cool pale-pink skin at the face and hands",
+   "heightCm": 172,
+   "clothes": "a catkin-style slate wool jerkin fitted close to the body, high-necked and long-sleeved, with a hood ending in two cat-ear points, fitted slate leggings, knee boots, a rust bell-tasselled cord belt",
+   "clothingSubtype": "catkin hooded jerkin",
+   "kit": "a rune-etched black prospector's hammer, a black eyepatch with a violet stone, a rust canvas ore sack at the hip",
+   "variant": "rune-etched prospector's hammer",
+   "work": "Mining: splitting a seam with the prospector's hammer, then sifting ore into the sack",
+   "palette": [
+    [
+     "storm slate",
+     "#5d6670"
+    ],
+    [
+     "rust orange",
+     "#b5522a"
+    ],
+    [
+     "pale moon gold",
+     "#e3d48a"
+    ]
+   ],
+   "pose": "Walking away and turning back over her right shoulder, the left hand lifting the eyepatch to bare a faintly glowing violet eye, the right hand holding the prospector's hammer down by her thigh, rain-wet hair clinging, the face blank.",
+   "shape": "turn",
+   "setting": "At mid-morning, in rain, in The melee pit: round churned mud pit, sharpened stakes, splintered shields in puddles, tall pole hung with dented helmets, smoking torches.",
+   "faces": [
+    "flat unreadable look, mouth level, eye on the viewer",
+    "rare confident grin, eyepatch lifted, eyes on the viewer",
+    "cold angry glare, jaw set, eye narrowed on the viewer",
+    "flustered wide eye, eyepatch knocked askew, mouth open, eyes on the viewer"
+   ],
+   "settingLong": "At mid-morning, in rain, in The melee pit: a round churned mud pit ringed by sharpened stakes, splintered shields trodden into puddles, a tall pole hung with dented helmets, a huge ox-hide drum, smoking torches around the rim. Grey rain light washes the mud, and the torches cast warm orange glints on her wet slate jerkin."
+  },
+  {
+   "id": "westerner-woman--dark-6",
+   "name": "European Hound-Mistress Scythe-Widow",
+   "twist": "a border war veteran who keeps the company's warhounds, walks into every fight as if hoping it is her last, and still sleeps with her dead horse's bridle round her wrist",
+   "personality": "grim, steady and gentle with animals, past caring whether she lives",
+   "archetypes": [
+    "death seeker",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a European face, weathered fair skin with freckles over the nose, a thin pale scar through the left brow, deep-set green eyes, ash-blonde hair cropped short",
+   "bodyText": "voluptuous build, a full bust and wide hips, strong thighs, weathered fair skin at the throat and hands",
+   "heightCm": 167,
+   "clothes": "a skintight midnight-teal wool-silk bodysuit with long sleeves and a high neck, laced hide stays over the waist, a wax-white sash, a worn horse bridle knotted round the left wrist, tall riding boots",
+   "clothingSubtype": "skintight bodysuit with stays",
+   "kit": "a war scythe with a curved blade of black shadow, a hound whistle on a cord, a coiled kennel lead at the belt",
+   "variant": "shadow-bladed war scythe",
+   "work": "Animal Handling: brushing down a warhound's coat, then leashing the pack for the march",
+   "palette": [
+    [
+     "midnight teal",
+     "#1f3d4a"
+    ],
+    [
+     "wax white",
+     "#f4efe4"
+    ],
+    [
+     "ember red",
+     "#c23b22"
+    ]
+   ],
+   "pose": "Mid low sweep, weight sunk on the bent front leg, both hands driving the war scythe level across the knees as its black shadow blade shears a straw effigy's pole in half, the eyes calm and almost peaceful.",
+   "shape": "side swing",
+   "setting": "At dusk, under a clear sky, in The wax stones: tall leaning grey stones, bald green hill, dripped red and white wax. A straw effigy on a pole.",
+   "faces": [
+    "grim steady look, mouth closed, eyes on the viewer",
+    "rare confident grin, crooked and tired, eyes on the viewer",
+    "cold furious glare, teeth bared, eyes on the viewer",
+    "flustered wide eyes, brows raised, mouth open, shoulders flinched up, eyes on the viewer"
+   ],
+   "settingLong": "At dusk, under a clear sky, in The wax stones: a ring of tall leaning grey stones on a bald green hill, red and white wax dripped thick down their sides, straw effigies on poles, a flat altar slab. A cut effigy topples in the grass. Low copper dusk light rakes the stones and lights her teal bodysuit, with long shadows behind her."
+  }
+ ],
+ "tokens": 10347,
+ "secs": 104
+}
