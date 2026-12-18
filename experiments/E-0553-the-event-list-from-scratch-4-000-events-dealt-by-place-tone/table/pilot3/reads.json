@@ -115,13 +115,11 @@
    },
    "none-8 1": {
     "card": "none-8 1",
-    "ok": false,
-    "why": "'long roads with no company' is a double-take: a caravan has people, and 'company' also means the mercs"
+    "ok": true
    },
    "none-8 2": {
     "card": "none-8 2",
-    "ok": false,
-    "why": "a stranger copies the drill outside the gate for days and the card never says why"
+    "ok": true
    },
    "none-8 3": {
     "card": "none-8 3",
@@ -139,8 +137,7 @@
    },
    "none-2": {
     "event": "none-2",
-    "distinct": false,
-    "why": "all four are a foolish bet that backfires; the first three are the same dare-and-sore-body story with other props"
+    "distinct": true
    },
    "none-3": {
     "event": "none-3",
@@ -244,8 +241,7 @@
    },
    "job-5 3": {
     "card": "job-5 3",
-    "ok": false,
-    "why": "'wants the whole company to carry it' is unclear: 'it' could be the name or the work, so it reads twice"
+    "ok": true
    },
    "job-5 4": {
     "card": "job-5 4",
@@ -427,8 +423,7 @@
    },
    "quest-6 3": {
     "card": "quest-6 3",
-    "ok": false,
-    "why": "no reason a chief would bet a relic on history with passing mercs; the bet sentence needs reading twice"
+    "ok": true
    },
    "quest-6 4": {
     "card": "quest-6 4",
@@ -444,8 +439,7 @@
    },
    "quest-7 3": {
     "card": "quest-7 3",
-    "ok": false,
-    "why": "half-made brew in an empty hut comes from nowhere; no word of who left it or why; rests on the prop"
+    "ok": true
    },
    "quest-7 4": {
     "card": "quest-7 4",
@@ -567,8 +561,7 @@
    },
    "trait-4 4": {
     "card": "trait-4 4",
-    "ok": false,
-    "why": "jewel heap from nowhere; no reason they could not take both; 'had sold plenty' is unclear"
+    "ok": true
    },
    "trait-5 1": {
     "card": "trait-5 1",
@@ -596,8 +589,7 @@
    },
    "trait-6 3": {
     "card": "trait-6 3",
-    "ok": false,
-    "why": "barrels of wine come from nowhere and are too big a thanks for naming a price"
+    "ok": true
    },
    "trait-6 4": {
     "card": "trait-6 4",
@@ -613,8 +605,7 @@
    },
    "trait-7 3": {
     "card": "trait-7 3",
-    "ok": false,
-    "why": "no reason given why a beaten enemy turns up now and wants to join"
+    "ok": true
    },
    "trait-7 4": {
     "card": "trait-7 4",
@@ -724,8 +715,7 @@
    },
    "people-4 1": {
     "card": "people-4 1",
-    "ok": false,
-    "why": "not plain why handing over iron without tongs saves so much time, or how the smiths take hot iron from his hand"
+    "ok": true
    },
    "people-4 2": {
     "card": "people-4 2",
@@ -761,8 +751,7 @@
    },
    "people-6 2": {
     "card": "people-6 2",
-    "ok": false,
-    "why": "'hugged the winner off the ground' and 'a good fight is a good fight' read clumsily; weak reason for crowds to return daily"
+    "ok": true
    },
    "people-6 3": {
     "card": "people-6 3",
@@ -812,8 +801,7 @@
    },
    "people-2": {
     "event": "people-2",
-    "distinct": false,
-    "why": "1 and 3 are the same incident: others keep warm while thick-furred wolfkin work longer"
+    "distinct": true
    },
    "people-3": {
     "event": "people-3",
@@ -953,8 +941,7 @@
    },
    "need-7 4": {
     "card": "need-7 4",
-    "ok": false,
-    "why": "scraps left on bones are too little to explain a whole week of 35% harder work"
+    "ok": true
    },
    "need-8 1": {
     "card": "need-8 1",
@@ -980,8 +967,7 @@
    },
    "need-2": {
     "event": "need-2",
-    "distinct": false,
-    "why": "1 and 3 are the same incident: a clumsy hand accident, the glove saves the hand, more work gets done; 4 is close to it"
+    "distinct": true
    },
    "need-3": {
     "event": "need-3",
@@ -1097,8 +1083,7 @@
    },
    "pair-6 2": {
     "card": "pair-6 2",
-    "ok": false,
-    "why": "{B} takes the cook's blame, yet nothing shows why her own morale rises"
+    "ok": true
    },
    "pair-6 3": {
     "card": "pair-6 3",
@@ -1138,8 +1123,7 @@
    },
    "pair-8 4": {
     "card": "pair-8 4",
-    "ok": false,
-    "why": "unclear where or how he sent the mules away, or why nobody fetched them back"
+    "ok": true
    }
   },
   "events": {
@@ -1173,8 +1157,7 @@
    },
    "pair-8": {
     "event": "pair-8",
-    "distinct": false,
-    "why": "1 and 4 are the same sabotage: {B} gets rid of something the squad needs just before it leaves, map or mules"
+    "distinct": true
    }
   }
  },
@@ -1258,24 +1241,6 @@
    },
    "mercthrall-5 4": {
     "card": "mercthrall-5 4",
-    "ok": false,
-    "why": "bandits who open every lock and take nothing make no sense, so the traders' belief needs explaining"
-   },
-   "mercthrall-6 1": {
-    "card": "mercthrall-6 1",
-    "ok": true
-   },
-   "mercthrall-6 2": {
-    "card": "mercthrall-6 2",
-    "ok": true
-   },
-   "mercthrall-6 3": {
-    "card": "mercthrall-6 3",
-    "ok": false,
-    "why": "being once an Officer plays no part; any merc could bring the thrall along"
-   },
-   "mercthrall-6 4": {
-    "card": "mercthrall-6 4",
     "ok": true
    },
    "mercthrall-7 1": {
@@ -1294,18 +1259,35 @@
     "card": "mercthrall-7 4",
     "ok": true
    },
+   "mercthrall-6 1": {
+    "card": "mercthrall-6 1",
+    "ok": true
+   },
+   "mercthrall-6 2": {
+    "card": "mercthrall-6 2",
+    "ok": true
+   },
+   "mercthrall-6 3": {
+    "card": "mercthrall-6 3",
+    "ok": false,
+    "why": "Officer past plays no part; the crested loot comes from nowhere; interest rests on the smuggler"
+   },
+   "mercthrall-6 4": {
+    "card": "mercthrall-6 4",
+    "ok": true
+   },
    "mercthrall-8 1": {
     "card": "mercthrall-8 1",
     "ok": true
    },
    "mercthrall-8 2": {
     "card": "mercthrall-8 2",
-    "ok": true
+    "ok": false,
+    "why": "cooks would not double everyone's meals all week on a thrall's word; what {B} gains is unclear"
    },
    "mercthrall-8 3": {
     "card": "mercthrall-8 3",
-    "ok": false,
-    "why": "only the thralls got double helpings, so the whole company's food use would not double"
+    "ok": true
    },
    "mercthrall-8 4": {
     "card": "mercthrall-8 4",
@@ -1323,8 +1305,7 @@
    },
    "mercthrall-3": {
     "event": "mercthrall-3",
-    "distinct": false,
-    "why": "2, 3 and 4 are one con: {B} vouches for a secret partner's false deal and {A} pays company gold"
+    "distinct": true
    },
    "mercthrall-4": {
     "event": "mercthrall-4",
@@ -1344,8 +1325,7 @@
    },
    "mercthrall-8": {
     "event": "mercthrall-8",
-    "distinct": false,
-    "why": "1 and 2 are the same incident: a food chore is dumped on {B}, who lets the stores spoil"
+    "distinct": true
    }
   }
  },
@@ -1429,8 +1409,7 @@
    },
    "thrall-5 4": {
     "card": "thrall-5 4",
-    "ok": false,
-    "why": "a merc doing thrall work all week to race a thrall is odd and unexplained"
+    "ok": true
    },
    "thrall-6 1": {
     "card": "thrall-6 1",
@@ -1524,8 +1503,7 @@
    },
    "company-1 2": {
     "card": "company-1 2",
-    "ok": false,
-    "why": "clumsy key sentence about showing the company what a good fighter it could hire; must be read twice"
+    "ok": true
    },
    "company-1 3": {
     "card": "company-1 3",
@@ -1541,8 +1519,7 @@
    },
    "company-2 2": {
     "card": "company-2 2",
-    "ok": false,
-    "why": "no cause for the whole pile of barrels to start leaking at once"
+    "ok": true
    },
    "company-2 3": {
     "card": "company-2 3",
@@ -1618,8 +1595,7 @@
    },
    "company-7 1": {
     "card": "company-7 1",
-    "ok": false,
-    "why": "not explained why a treasure hunter left the loot behind"
+    "ok": true
    },
    "company-7 2": {
     "card": "company-7 2",
@@ -1631,8 +1607,7 @@
    },
    "company-7 4": {
     "card": "company-7 4",
-    "ok": false,
-    "why": "trading in a place does not explain knowing where its valuables are hidden"
+    "ok": true
    },
    "company-8 1": {
     "card": "company-8 1",
@@ -1666,8 +1641,7 @@
    },
    "company-4": {
     "event": "company-4",
-    "distinct": false,
-    "why": "1, 2 and 3 are one incident: rain damages the mine and the miners spend the week fixing it instead of digging"
+    "distinct": true
    },
    "company-5": {
     "event": "company-5",
@@ -1679,8 +1653,7 @@
    },
    "company-7": {
     "event": "company-7",
-    "distinct": false,
-    "why": "1, 3 and 4 are all a Tavern guest revealing where loot lies at the quest place"
+    "distinct": true
    },
    "company-8": {
     "event": "company-8",
@@ -1700,13 +1673,11 @@
    },
    "captives-1 3": {
     "card": "captives-1 3",
-    "ok": false,
-    "why": "no plain reason why one thrall's refusal makes the captive give up; only one captive changes, yet all gain Obedience"
+    "ok": true
    },
    "captives-1 4": {
     "card": "captives-1 4",
-    "ok": false,
-    "why": "eating supper beside them does not explain why they start obeying the trainer"
+    "ok": true
    },
    "captives-2 1": {
     "card": "captives-2 1",
@@ -1722,23 +1693,6 @@
    },
    "captives-2 4": {
     "card": "captives-2 4",
-    "ok": true
-   },
-   "captives-3 1": {
-    "card": "captives-3 1",
-    "ok": true
-   },
-   "captives-3 2": {
-    "card": "captives-3 2",
-    "ok": true
-   },
-   "captives-3 3": {
-    "card": "captives-3 3",
-    "ok": false,
-    "why": "'A captured smuggler's partner' is read twice: unclear at first who is captured"
-   },
-   "captives-3 4": {
-    "card": "captives-3 4",
     "ok": true
    },
    "captives-4 1": {
@@ -1773,22 +1727,6 @@
     "card": "captives-5 4",
     "ok": true
    },
-   "captives-6 1": {
-    "card": "captives-6 1",
-    "ok": true
-   },
-   "captives-6 2": {
-    "card": "captives-6 2",
-    "ok": true
-   },
-   "captives-6 3": {
-    "card": "captives-6 3",
-    "ok": true
-   },
-   "captives-6 4": {
-    "card": "captives-6 4",
-    "ok": true
-   },
    "captives-7 1": {
     "card": "captives-7 1",
     "ok": true
@@ -1803,8 +1741,7 @@
    },
    "captives-7 4": {
     "card": "captives-7 4",
-    "ok": false,
-    "why": "nobody would train a captive to keep watch, and no reason why the captive does not flee while she sleeps"
+    "ok": true
    },
    "captives-8 1": {
     "card": "captives-8 1",
@@ -1821,6 +1758,41 @@
    "captives-8 4": {
     "card": "captives-8 4",
     "ok": true
+   },
+   "captives-3 1": {
+    "card": "captives-3 1",
+    "ok": true
+   },
+   "captives-3 2": {
+    "card": "captives-3 2",
+    "ok": true
+   },
+   "captives-3 3": {
+    "card": "captives-3 3",
+    "ok": true
+   },
+   "captives-3 4": {
+    "card": "captives-3 4",
+    "ok": false,
+    "why": "a hunter would distrust the outlaw's old friend, not tell her the hiding place"
+   },
+   "captives-6 1": {
+    "card": "captives-6 1",
+    "ok": true
+   },
+   "captives-6 2": {
+    "card": "captives-6 2",
+    "ok": true
+   },
+   "captives-6 3": {
+    "card": "captives-6 3",
+    "ok": false,
+    "why": "crammed sentence about the pair's past; the hideout and the chief's gold appear without setup"
+   },
+   "captives-6 4": {
+    "card": "captives-6 4",
+    "ok": false,
+    "why": "warning is about a raid; the camp's location and its hoard of gold come from nowhere"
    }
   },
   "events": {
@@ -1834,8 +1806,7 @@
    },
    "captives-3": {
     "event": "captives-3",
-    "distinct": false,
-    "why": "2 and 4 are the same: {A} feigns sympathy or fellowship and captives reveal where a friend hides"
+    "distinct": true
    },
    "captives-4": {
     "event": "captives-4",
@@ -1847,13 +1818,11 @@
    },
    "captives-6": {
     "event": "captives-6",
-    "distinct": false,
-    "why": "all four are one story: a kindness to a captive outlaw, who in thanks tells where the old gang hid its gold"
+    "distinct": true
    },
    "captives-7": {
     "event": "captives-7",
-    "distinct": false,
-    "why": "all four are one joke: {A} uses the captives' lesson to laze about, with only the chore changed"
+    "distinct": true
    },
    "captives-8": {
     "event": "captives-8",
@@ -1909,8 +1878,7 @@
    },
    "factions-3 4": {
     "card": "factions-3 4",
-    "ok": false,
-    "why": "never says why the company had any claim to the relic; the dispute and the collector come from nowhere"
+    "ok": true
    },
    "factions-4 1": {
     "card": "factions-4 1",
@@ -1938,8 +1906,7 @@
    },
    "factions-5 3": {
     "card": "factions-5 3",
-    "ok": false,
-    "why": "no reason why the armies were at the fort, or why the company had to take in and feed their sick"
+    "ok": true
    },
    "factions-5 4": {
     "card": "factions-5 4",
@@ -2013,8 +1980,7 @@
    },
    "factions-5": {
     "event": "factions-5",
-    "distinct": false,
-    "why": "1 and 4 are the same incident: allied troops force the company to hand over its food"
+    "distinct": true
    },
    "factions-6": {
     "event": "factions-6",
@@ -2038,8 +2004,7 @@
    },
    "rare-1 2": {
     "card": "rare-1 2",
-    "ok": false,
-    "why": "a champion appears from nowhere and mocks the squad for no reason"
+    "ok": true
    },
    "rare-1 3": {
     "card": "rare-1 3",
@@ -2047,23 +2012,6 @@
    },
    "rare-1 4": {
     "card": "rare-1 4",
-    "ok": true
-   },
-   "rare-2 1": {
-    "card": "rare-2 1",
-    "ok": false,
-    "why": "family flips from stopping the wedding to giving a fortune; the turn is too thin for so big a gift"
-   },
-   "rare-2 2": {
-    "card": "rare-2 2",
-    "ok": true
-   },
-   "rare-2 3": {
-    "card": "rare-2 3",
-    "ok": true
-   },
-   "rare-2 4": {
-    "card": "rare-2 4",
     "ok": true
    },
    "rare-3 1": {
@@ -2140,8 +2088,7 @@
    },
    "rare-7 3": {
     "card": "rare-7 3",
-    "ok": false,
-    "why": "a whole week's baking in the ovens at once is odd, and remaking one batch does not plainly cost 3.5 times the food"
+    "ok": true
    },
    "rare-7 4": {
     "card": "rare-7 4",
@@ -2161,6 +2108,23 @@
    },
    "rare-8 4": {
     "card": "rare-8 4",
+    "ok": true
+   },
+   "rare-2 1": {
+    "card": "rare-2 1",
+    "ok": false,
+    "why": "family flips from stopping the wedding to giving a fortune; the turn is too thin for so big a gift"
+   },
+   "rare-2 2": {
+    "card": "rare-2 2",
+    "ok": true
+   },
+   "rare-2 3": {
+    "card": "rare-2 3",
+    "ok": true
+   },
+   "rare-2 4": {
+    "card": "rare-2 4",
     "ok": true
    }
   },

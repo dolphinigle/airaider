@@ -2,6 +2,8 @@
 #   python3 table.py write [cat ...]   Opus medium writes each category's slots -> table/pilot/<cat>.jsonl
 #   python3 table.py check             code checks + statistics -> table/pilot/stats.json
 #   python3 table.py read              a zero-context Opus (low) reads every card -> table/pilot/reads.json
+#   python3 table.py dupes             a reader sees each category's general lines at once and names the events that retell an earlier one -> dupes.json
+#   python3 table.py fix               up to three passes of mend + check + read on the failing events; the best version stays (point 1770)
 #   python3 table.py mend              once: events with faults, failed cards or one incident told four ways go back to the writer with the reasons
 #   python3 table.py brief CAT         prints the rendered prompt
 import json, re, sys, os, collections, concurrent.futures as cf
@@ -48,7 +50,25 @@ def brief():
 PLAN8 = {'none': '1g 1b 1g 1b 2g 2b 2g 3g', 'job': '1g 1b 2g 2b 2g 3g 3b 3g', 'quest': '1g 2g 2b 2g 3b 3g 3g 1b', 'trait': '1g 1b 1g 2g 2b 2g 3g 1g', 'people': '1g 1g 1b 2g 2b 2g 1g 3g',
          'need': '1g 1g 1b 1g 1b 2g 1g 2b', 'pair': '1g 1b 2g 2b 2g 1g 3g 3b', 'mercthrall': '1b 2g 2b 1g 2g 3g 1b 3b', 'thrall': '1b 1g 2b 1g 2g 1b 2g 3g', 'company': '2g 3b 4g 2b 3g 4b 3g 2g',
          'captives': '1g 2b 3g 1b 2g 3g 1g 2b', 'factions': '2g 3b 4g 3g 4b 2b 3g 4g', 'rare': '4b 5g 5b 5g 4g 5g 4b 5b'}
-PLAN = PLAN8 if os.environ.get('TABLE_PLAN') == '8' else {c: v[1] for c, v in CATS.items()}
+# The full table (TABLE_PLAN=full): 2,000 / 1,000 / 500 / 300 / 200 at 1-5★ (events.md, "What the list holds"), split by category; each (category, star) cell is 60% good, 40% bad,
+# so the good side is 60% of the value. The slots are interleaved by a fixed shuffle, so every call gets a mix of stars and sides.
+FULL = {'none': (490, 180, 80, 30, 10), 'job': (200, 110, 70, 25, 5), 'quest': (120, 110, 80, 40, 10), 'trait': (250, 120, 55, 20, 5), 'people': (100, 40, 10, 0, 0), 'need': (200, 50, 0, 0, 0),
+        'pair': (180, 80, 30, 10, 0), 'mercthrall': (140, 70, 30, 10, 0), 'thrall': (150, 70, 25, 5, 0), 'company': (80, 70, 50, 35, 15), 'captives': (60, 60, 30, 0, 0), 'factions': (30, 40, 40, 25, 15), 'rare': (0, 0, 0, 100, 140)}
+def full_plan(cat):
+    import random; r = random.Random('E-0553 ' + cat); out = []
+    for st, n in enumerate(FULL[cat], 1):
+        g = round(n * .6); out += [f'{st}g'] * g + [f'{st}b'] * (n - g)
+    r.shuffle(out); return ' '.join(out)
+PLAN = PLAN8 if os.environ.get('TABLE_PLAN') == '8' else {c: full_plan(c) for c in CATS} if os.environ.get('TABLE_PLAN') == 'full' else {c: v[1] for c, v in CATS.items()}
+import threading; GATE = threading.Semaphore(int(os.environ.get('TABLE_CALLS', '4')))  # calls at once, over every category
+def gated(*a, **k):
+    from llm import ask
+    with GATE:
+        import time
+        for t in range(4):
+            try: return ask(*a, **k)
+            except Exception as x: err = x; print('retry', t + 1, str(x)[:200], flush=True); time.sleep(120 * (t + 1))
+        raise err
 BATCH = int(os.environ.get('TABLE_BATCH', '4'))
 def slots(cat):
     return [{'slot': n, 'star': int(s[0]), 'side': {'g': 'good', 'b': 'bad'}[s[1]]} for n, s in enumerate(PLAN[cat].split(), 1)]
@@ -60,13 +80,23 @@ def user(cat, part=None, prior=()):
     if prior: extra += ('\n\nAlready written in this category (triggers | general line). Write other incidents with other people and, where you can, other triggers: '
                         'nothing below may be retold with new props.\n' + done_list(prior))
     return f'Category: {CATS[cat][0]}.{extra}\n\nSlots:\n' + '\n'.join(f'{s["slot"]}. {s["star"]}★ {s["side"]}' for s in (part or slots(cat))) + '\n\nWrite one JSON line for each slot, in order, and nothing else.'
+WIDTH = int(os.environ.get('TABLE_WIDTH', '1'))  # calls side by side in one category; each sees every event written before its wave
 def write(cat):
-    from llm import ask, lines
-    S = slots(cat); E = []; ks = 0
-    for i in range(0, len(S), BATCH):
-        text, k = ask(brief(), user(cat, S[i:i + BATCH], E), effort='medium'); ks += k
-        for e in lines(text): e['id'] = f'{cat}-{e.get("slot")}'; e['cat'] = cat; E.append(e)
-    os.makedirs(OUT, exist_ok=True); open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
+    from llm import lines
+    S = slots(cat); P = f'{OUT}/{cat}.jsonl'; os.makedirs(OUT, exist_ok=True)
+    E = [json.loads(l) for l in open(P) if l.strip()] if os.path.exists(P) else []; have = {e.get('slot') for e in E}; ks = 0  # resumes where it stopped
+    todo = [x for x in S if x['slot'] not in have]; parts = [todo[i:i + BATCH] for i in range(0, len(todo), BATCH)]
+    for w in range(0, len(parts), WIDTH):
+        wave = parts[w:w + WIDTH]
+        with cf.ThreadPoolExecutor(len(wave)) as ex: R = list(ex.map(lambda p: gated(brief(), user(cat, p, E), effort='medium'), wave))
+        new = []
+        for (text, k), p in zip(R, wave):
+            ks += k; want = {x['slot']: x for x in p}
+            for e in lines(text):
+                if e.get('slot') not in want: continue
+                x = want.pop(e['slot']); e['star'], e['side'] = x['star'], x['side']; e['id'] = f'{cat}-{e["slot"]}'; e['cat'] = cat; new.append(e)
+        E += new; open(P, 'a').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in new))
+        print(cat, len(E), 'of', len(S), flush=True)
     return cat, len(E), ks
 # ---- checks
 def known():
@@ -138,7 +168,7 @@ def load():
     for c in CATS:
         if os.path.exists(f'{OUT}/{c}.jsonl'): E += [json.loads(l) for l in open(f'{OUT}/{c}.jsonl') if l.strip()]
     return E
-def check():
+def check(quiet=False):
     K = known(); E = load(); S = {}
     for e in E: e['_faults'] = faults(e, K)
     seen = C(v.get('title', '').lower() for e in E for v in e.get('variations') or [])  # a title once in the whole table
@@ -156,14 +186,22 @@ def check():
     S['story words in 15%+'] = [k for k, c in C(x for v in V for x in set(re.findall(r"[a-z]{4,}", v.get('text', '').lower())) - stop).most_common() if c >= .15 * len(V)]
     S['openings used 3+'] = [k for k, c in C(' '.join(v.get('text', '').split()[:2]).lower() for v in V).most_common() if c >= 3]
     json.dump({'stats': S, 'faults': {e['id']: e['_faults'] for e in E if e['_faults']}, 'values': {e['id']: e['_value'] for e in E}}, open(f'{OUT}/stats.json', 'w'), indent=1, ensure_ascii=False)
+    if quiet: return S
     for k, v in S.items(): print(f'{k}: {v}')
     for e in E:
         for b in e['_faults']: print(f'  {e["id"]}: {b}')
 # ---- the reader (point 1690): a player who sees only the card; and whether the four are four incidents
 RSYS = 'You are a player of a fantasy mercenary-company game. Each week an event card shows why it came (its "needs"), a title, a short text and the effect. {A} and {B} stand for the names of the company\'s people (its mercs and thralls).'
-def read_cat(cat):
-    from llm import ask, lines
-    E = [json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()]; cards = []
+READ_CHUNK = 8  # events a reader call
+def read_cat(cat, ids=None):
+    E = [e for e in (json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()) if ids is None or e['id'] in ids]; out = {'cards': {}, 'events': {}}; ks = 0
+    with cf.ThreadPoolExecutor(4) as ex:
+        for o, k in ex.map(read_chunk, [E[i:i + READ_CHUNK] for i in range(0, len(E), READ_CHUNK)]):
+            out['cards'].update(o['cards']); out['events'].update(o['events']); ks += k
+    return cat, out, ks
+def read_chunk(E):
+    from llm import lines
+    cards = []
     for e in E:
         chips = '; '.join(x.get('what', '') for x in e.get('effects') or [])
         cards.append(f'== Event {e["id"]} | needs: {e.get("needs") or "nothing"} | effect: {chips}\n' + '\n'.join(f'[{e["id"]} {n}] {v.get("title")}: {v.get("text")}' for n, v in enumerate(e.get('variations') or [], 1)))
@@ -172,12 +210,20 @@ def read_cat(cat):
          'if a step has no cause a player can see (a gift with no reason; somebody does a strange thing nobody would do); if it is absurd rather than funny or uncanny; if its interest is an odd place, prop or twist rather than who the people are; if a sentence is clumsy so that a player would read it twice; '
          'or if the effect does not follow plainly from the story (the size and kind of the chip fit what happened). Then, for each event, say whether its four variations are four different incidents (not one incident retold with other props).\n'
          'Answer with JSON lines only: one {"card":"<id> <number>","ok":true or false,"why":"a few words when false"} for every card, in order, and after each event\'s four one {"event":"<id>","distinct":true or false,"why":"a few words when false"}.\n\n' + '\n\n'.join(cards))
-    text, k = ask(RSYS, q, effort='low'); out = {'cards': {}, 'events': {}}
+    text, k = gated(RSYS, q, effort='low'); out = {'cards': {}, 'events': {}}
     for x in lines(text):
         if 'card' in x: out['cards'][x['card']] = x
         elif 'event' in x: out['events'][x['event']] = x
-    return cat, out, k
+    return out, k
 # ---- the fix-once pass: an event with code faults, failed cards or four tellings of one incident goes back to the writer once, with the reasons (text only)
+DUP = json.load(open(f'{OUT}/dupes.json')) if os.path.exists(f'{OUT}/dupes.json') else {}
+def dupes(cat):  # the whole category's general lines at once: which event retells an earlier one (calls side by side never saw each other)
+    from llm import lines
+    E = [json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()]
+    q = ('Below are the events of one category of a game\'s event table, one line each: id, triggers, and the general line (the gist and the effect). '
+         'Find every event that is the same event as one above it: the same cause and the same kind of incident, only with other props, names or wording. Two events that share a trigger but tell different incidents are fine. '
+         'Answer with JSON lines only, one {"id":"<the later id>","of":"<the earlier id>","why":"a few words"} for each, and nothing when there are none.\n\n' + done_list(E))
+    text, k = gated(RSYS, q, effort='low'); return cat, {x['id']: x for x in lines(text) if x.get('id')}
 def problems(cat):
     st = json.load(open(f'{OUT}/stats.json'))['faults']; R = json.load(open(f'{OUT}/reads.json')).get(cat, {'cards': {}, 'events': {}}); P = {}
     for l in open(f'{OUT}/{cat}.jsonl'):
@@ -185,23 +231,65 @@ def problems(cat):
         why += [f'variation {k.split()[-1]}: a player reading only this card found: {x.get("why")}' for k, x in R['cards'].items() if k.split()[0] == e['id'] and not x.get('ok')]
         ev = R['events'].get(e['id'])
         if ev and not ev.get('distinct'): why.append(f'the four variations are not four incidents: {ev.get("why")}')
+        d = DUP.get(e['id'])
+        if d: why.append(f'it retells {d.get("of")} of this category ({d.get("why")}): write another incident')
         if why: P[e['id']] = why
     return P
-def mend(cat):
+def mend(cat, P=None):
     from llm import ask, lines
-    E = [json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()]; P = problems(cat); log = []
+    E = [json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()]; P = problems(cat) if P is None else P; log = []
     for i, e in enumerate(E):
         if e['id'] not in P: continue
         clean = {k: v for k, v in e.items() if not k.startswith('_') and k not in ('id', 'cat')}
         q = (f'Category: {CATS[cat][0]}.\n\nThis event from the table came back with these faults:\n' + '\n'.join('- ' + w for w in P[e['id']]) +
              '\n\nThe event:\n' + json.dumps(clean, ensure_ascii=False) + '\n\nThe other events in this category (triggers | general line), which it must not retell:\n' + done_list(E, e['id']) +
              '\n\nWrite the event again as one JSON line, nothing else: the same slot, star and side; fix every fault, by rewriting a card or by changing the event where the fault is in the event itself; keep what was fine.')
-        text, k = ask(brief(), q, effort='medium'); new = lines(text)
+        text, k = gated(brief(), q, effort='medium'); new = lines(text)
         if not new: log.append({'id': e['id'], 'why': P[e['id']], 'error': text[-300:]}); continue
         n = new[0]; n['id'] = e['id']; n['cat'] = cat; n['slot'] = e.get('slot'); n['_mended'] = True; E[i] = n
         log.append({'id': e['id'], 'why': P[e['id']], 'before': clean, 'after': {k: v for k, v in n.items() if not k.startswith('_')}})
     open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
     return cat, log
+def fix(cats, passes=3):  # point 1770: up to three passes; an event still failing after the third keeps its best version (the fewest problems)
+    import shutil
+    if not os.path.exists(f'{OUT}/first'):
+        os.makedirs(f'{OUT}/first')
+        for f in os.listdir(OUT):
+            if f.endswith(('.jsonl', '.json')): shutil.copy(f'{OUT}/{f}', f'{OUT}/first/{f}')
+    H = collections.defaultdict(list); M = {}  # every version an event had, with its problems and its read
+    def keep(P):
+        R = json.load(open(f'{OUT}/reads.json'))
+        for cat in cats:
+            E = {json.loads(l)['id']: json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()}
+            for i, why in P[cat].items():
+                H[i].append({'event': E[i], 'why': why, 'cards': {k: v for k, v in R[cat]['cards'].items() if k.split()[0] == i}, 'ev': R[cat]['events'].get(i)})
+    for p in range(1, passes + 1):
+        check(quiet=True); P = {c: problems(c) for c in cats}; n = sum(len(v) for v in P.values()); print(f'pass {p}: {n} events to fix', flush=True)
+        if not n: break
+        keep(P)
+        with cf.ThreadPoolExecutor(4) as ex: M[p] = dict(ex.map(lambda c: mend(c, P[c]), cats))
+        for c in cats:
+            for i in P[c]: DUP.pop(i, None)  # a mended event was told to write another incident
+        json.dump(DUP, open(f'{OUT}/dupes.json', 'w'), indent=1, ensure_ascii=False)
+        check(quiet=True); R = json.load(open(f'{OUT}/reads.json'))
+        with cf.ThreadPoolExecutor(4) as ex:
+            for cat, out, k in ex.map(lambda c: read_cat(c, set(P[c])), [c for c in cats if P[c]]):
+                R[cat]['cards'].update(out['cards']); R[cat]['events'].update(out['events'])
+        json.dump(R, open(f'{OUT}/reads.json', 'w'), indent=1, ensure_ascii=False)
+    check(quiet=True); P = {c: problems(c) for c in cats}; left = {i for v in P.values() for i in v}
+    keep({c: {i: w for i, w in P[c].items()} for c in cats})
+    R = json.load(open(f'{OUT}/reads.json')); chosen = {}
+    for cat in cats:  # still failing: the version with the fewest problems stays (the latest on a tie)
+        E = [json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()]
+        for j, e in enumerate(E):
+            if e['id'] not in left: continue
+            b = min(reversed(H[e['id']]), key=lambda v: len(v['why'])); E[j] = b['event']; chosen[e['id']] = len(b['why'])
+            R[cat]['cards'] = {k: v for k, v in R[cat]['cards'].items() if k.split()[0] != e['id']} | b['cards']
+            if b['ev']: R[cat]['events'][e['id']] = b['ev']
+        open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
+    json.dump(R, open(f'{OUT}/reads.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump({'passes': M, 'versions': H, 'best kept': chosen}, open(f'{OUT}/fixes.json', 'w'), indent=1, ensure_ascii=False)
+    check(quiet=True); print('still failing after', passes, 'passes:', len(chosen), 'events, best kept:', chosen)
 if __name__ == '__main__':
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == 'brief': print(brief()); print('\n---- user\n' + user(args[0] if args else 'none')); print(len(brief().split()), 'words')
@@ -209,6 +297,13 @@ if __name__ == '__main__':
         with cf.ThreadPoolExecutor(4) as ex:
             for r in ex.map(write, args or list(CATS)): print(*r, flush=True)
     elif cmd == 'check': check()
+    elif cmd == 'dupes':
+        D = dict(DUP)
+        with cf.ThreadPoolExecutor(4) as ex:
+            for cat, d in ex.map(dupes, args or [c for c in CATS if os.path.exists(f'{OUT}/{c}.jsonl')]):
+                D = {k: v for k, v in D.items() if not k.startswith(cat + '-')} | d; print(cat, len(d), 'retell an earlier one', flush=True)
+        json.dump(D, open(f'{OUT}/dupes.json', 'w'), indent=1, ensure_ascii=False)
+    elif cmd == 'fix': fix(args or [c for c in CATS if os.path.exists(f'{OUT}/{c}.jsonl')])
     elif cmd == 'mend':  # once: keeps the first texts in first/ and the reasons in mends.json
         import shutil; os.makedirs(f'{OUT}/first', exist_ok=True); M = {}
         for f in os.listdir(OUT):
