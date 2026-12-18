@@ -92,6 +92,49 @@ for sec, key in (('bodies', 'body'), ('clothing', 'clothing')):
         out[sec][g] = [{'label': k, 'proposed': round(100 * c[k] / n, 1), 'ideal': idl.get(k, 0)} for k, _ in c.most_common()]
 out['dragonkin_mature'] = {'mercs': 3, 'thralls': 1, 'of_mercs': 255, 'of_thralls': 105,
                            'note': 'D-1103 pt 1743: the ban lifted, very very few; catkin and wolfkin men keep the ban'}
+# thralls (E-0359 method): the merc mix mapped to temperaments (v5 deal.ts FAMILY_TEMP, else archetypes.json), every temperament at
+# least FLOOR (E-0359: 8 of 378 rows), taken from the largest; then the captivity dispositions (pt 1383), Claude's shares: they come
+# only from the player's pick (Brainwashed also from its archetype), so each gets a small share of looks of its own. The two gagged ones
+# draw no gag (pt 1383: "ignore the gagged arts"), so they take Defiant's and Docile's looks.
+import re
+src = open(os.path.join(HERE, '../../v5/src/unitart/deal.ts')).read()
+FT = dict(re.findall(r"'([^']+)': '([^']+)'", src[src.index('FAMILY_TEMP'):src.index('const temperament')]))
+AT = {}
+for a in json.load(open(os.path.join(HERE, '../../v5/src/engine/data/archetypes.json')))['archetypes']:
+    AT[a['name']] = a['temperament']
+    for w in (a.get('words') or {}).values(): AT[w] = a['temperament']
+NEAR = {'masked mystery': 'mysterious', 'dojikko / anxious klutz': 'klutz', 'otaku / NEET': 'recluse', 'brat': 'smug tease'}  # Claude's
+temp_of = lambda f: FT.get(f) or AT.get(f) or AT.get(f.split(' / ')[0]) or AT[NEAR[f]]
+TEMPS = [k for k in json.load(open(glob.glob(os.path.join(HERE, '../E-0358-*/temperaments.json'))[0])) if not k.startswith('_')]
+FLOOR = 2.1
+CAPTIVITY = {'Broken will': 1.5, 'Perfectly trained': 1.5, 'Content in slavery': 1.5, 'Longing': 1.5, 'Brainwashed': 1.5,
+             'Willing': 1.5, 'Blind loyalty': 1.5, 'Violent': 1.5}
+CAPT_SHARED = {'Gagged defiant': 'Defiant', 'Gagged obedient': 'Docile'}
+cut_of = {'revealing': 'open', 'skimpy': 'bare', 'skintight': 'fitted', 'non-revealing, body-hugging': 'fitted', 'uniform, body-hugging': 'fitted'}
+out['thralls'] = {'looks': THRALLS, 'per_table': 105, 'floor': FLOOR, 'captivity_shared': CAPT_SHARED, 'near': NEAR}
+for g in ('man', 'woman'):
+    m = collections.Counter()
+    for x in out['archetypes'][g]['families']: m[temp_of(x['family'])] += x['proposed']
+    tot = sum(m.values()); m = {k: 100 * m.get(k, 0) / tot for k in TEMPS}
+    for _ in range(50):
+        low = [k for k in TEMPS if m[k] < FLOOR]
+        if not low: break
+        need = sum(FLOOR - m[k] for k in low)
+        for k in low: m[k] = FLOOR
+        big = sorted(TEMPS, key=lambda k: -m[k])[:5]; bt = sum(m[k] for k in big)
+        for k in big: m[k] -= need * m[k] / bt
+    room = 100 - sum(CAPTIVITY.values())
+    rows = [{'name': k, 'share': round(m[k] * room / 100, 1), 'kind': 'temperament',
+             'from': sorted({x['family'] for x in out['archetypes'][g]['families'] if temp_of(x['family']) == k})} for k in TEMPS]
+    rows += [{'name': k, 'share': v, 'kind': 'captivity', 'from': []} for k, v in CAPTIVITY.items()]
+    for r in rows: r['looks'] = round(THRALLS / 2 * r['share'] / 100)
+    c = collections.Counter(); n = 0
+    for t, v in q.items():
+        if t.endswith('-' + g):
+            for k, c2 in v['clothing'].items(): c[cut_of.get(k, 'covered')] += c2
+            n += 45
+    out['thralls'][g] = {'dispositions': sorted(rows, key=lambda r: -r['share']),
+                         'rags': {k: round(100 * v / n, 1) for k, v in c.most_common()}}
 json.dump(out, open(os.path.join(HERE, 'distribution-proposal.json'), 'w'), indent=1)
 for g in ('man', 'woman'):
     a = out['archetypes'][g]; print(g, 'sum', a['sum'], 'new', a['new_share'], 'original-only', a['original_only'])

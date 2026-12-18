@@ -74,6 +74,13 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
   - Against the original writers' mix, the ideal is sharper at the top. Genki women are 12.5% against 7.7%, kuudere women 8.6% against 5.2%, and bishop cynic men 5.5% against 3.5%.
 - **Mature dragonkin men:** 3 of about 255 merc looks and 1 of 105 thralls. Catkin and wolfkin men keep the ban.
 - **Bodies and clothing:** the quotas v4 shares. Revealing is 22.2% of men and 25.2% of women, against the ideal's 22.7% and 26.2%.
+- **Thralls (the designer: "you also need to make a new table for thralls", "their disposition/clothings"):** made the E-0359 way, 1,890 looks, 105 a table.
+  - The 20 temperaments come from the merc mix through `FAMILY_TEMP`/archetypes.json. Four families take a near one's temperament (Claude's): masked mystery as mysterious, dojikko as klutz, otaku/NEET as recluse, brat as smug tease.
+  - Every temperament gets at least 2.1% (E-0359's 8 of 378).
+  - The eight captivity dispositions that look different get 1.5% each (Claude's). Gagged defiant and gagged obedient take Defiant's and Docile's looks (pt 1383: no gag drawn).
+  - Rags follow the merc clothing (E-0359 `CUT`): men covered 34%, fitted 27%, open 22%, bare 17%; women fitted 35%, open 25%, covered 24%, bare 16%.
+  - Restraints follow the ruled table (unit-art section 5).
+  - Page tab 2.
 - **Page:** claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo (tab 1; samples go on tab 2 later). Waiting on the designer.
 
 ## Result

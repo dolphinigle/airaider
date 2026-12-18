@@ -1222,5 +1222,563 @@
   "of_mercs": 255,
   "of_thralls": 105,
   "note": "D-1103 pt 1743: the ban lifted, very very few; catkin and wolfkin men keep the ban"
+ },
+ "thralls": {
+  "looks": 1890,
+  "per_table": 105,
+  "floor": 2.1,
+  "captivity_shared": {
+   "Gagged defiant": "Defiant",
+   "Gagged obedient": "Docile"
+  },
+  "near": {
+   "masked mystery": "mysterious",
+   "dojikko / anxious klutz": "klutz",
+   "otaku / NEET": "recluse",
+   "brat": "smug tease"
+  },
+  "man": {
+   "dispositions": [
+    {
+     "name": "Enduring",
+     "share": 9.2,
+     "kind": "temperament",
+     "from": [
+      "daddy",
+      "haunted veteran",
+      "old hand",
+      "stoic warrior"
+     ],
+     "looks": 87
+    },
+    {
+     "name": "Resigned",
+     "share": 8.6,
+     "kind": "temperament",
+     "from": [
+      "bishop cynic",
+      "heartless sellsword",
+      "jaded cynic",
+      "penitent",
+      "reluctant hero"
+     ],
+     "looks": 81
+    },
+    {
+     "name": "Earnest worker",
+     "share": 7.2,
+     "kind": "temperament",
+     "from": [
+      "craftsman",
+      "earnest rookie",
+      "genius scientist",
+      "strict perfectionist"
+     ],
+     "looks": 68
+    },
+    {
+     "name": "Docile",
+     "share": 6.9,
+     "kind": "temperament",
+     "from": [
+      "gentle giant",
+      "golden himbo"
+     ],
+     "looks": 65
+    },
+    {
+     "name": "Menacing",
+     "share": 6.5,
+     "kind": "temperament",
+     "from": [
+      "berserker",
+      "sadistic villain",
+      "scary softie",
+      "wild barbarian"
+     ],
+     "looks": 61
+    },
+    {
+     "name": "Devoted",
+     "share": 6.4,
+     "kind": "temperament",
+     "from": [
+      "blind loyalist",
+      "hero worshipper",
+      "innocent sweetheart",
+      "loyal retainer",
+      "nice guy"
+     ],
+     "looks": 60
+    },
+    {
+     "name": "Defiant",
+     "share": 6.2,
+     "kind": "temperament",
+     "from": [
+      "bad boy",
+      "born leader",
+      "hot-blooded hero",
+      "rival",
+      "tsundere"
+     ],
+     "looks": 59
+    },
+    {
+     "name": "Dramatic",
+     "share": 4.5,
+     "kind": "temperament",
+     "from": [
+      "aesthete",
+      "hero otaku",
+      "showman"
+     ],
+     "looks": 43
+    },
+    {
+     "name": "Captured noble",
+     "share": 4.2,
+     "kind": "temperament",
+     "from": [
+      "aloof prince",
+      "divine entity",
+      "gentleman",
+      "narcissist"
+     ],
+     "looks": 40
+    },
+    {
+     "name": "Cheerful survivor",
+     "share": 4.0,
+     "kind": "temperament",
+     "from": [
+      "foodie",
+      "free spirit",
+      "genki",
+      "joker"
+     ],
+     "looks": 38
+    },
+    {
+     "name": "Schemer",
+     "share": 4.0,
+     "kind": "temperament",
+     "from": [
+      "ambitious",
+      "sly rogue",
+      "smiling schemer"
+     ],
+     "looks": 38
+    },
+    {
+     "name": "Cold",
+     "share": 3.7,
+     "kind": "temperament",
+     "from": [
+      "kuudere",
+      "masked mystery",
+      "ruthless pragmatist"
+     ],
+     "looks": 35
+    },
+    {
+     "name": "Unruffled",
+     "share": 2.6,
+     "kind": "temperament",
+     "from": [
+      "cool guy",
+      "lazy slacker"
+     ],
+     "looks": 25
+    },
+    {
+     "name": "Serene",
+     "share": 2.6,
+     "kind": "temperament",
+     "from": [
+      "ancient sage",
+      "zealot"
+     ],
+     "looks": 25
+    },
+    {
+     "name": "Shy",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Obsessive",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Charmer",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [
+      "lecher"
+     ],
+     "looks": 17
+    },
+    {
+     "name": "Fearful",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Resentful",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Masochistic",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Broken will",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Perfectly trained",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Content in slavery",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Longing",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Brainwashed",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Willing",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Blind loyalty",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Violent",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    }
+   ],
+   "rags": {
+    "covered": 33.6,
+    "fitted": 26.9,
+    "open": 22.2,
+    "bare": 17.3
+   }
+  },
+  "woman": {
+   "dispositions": [
+    {
+     "name": "Cheerful survivor",
+     "share": 11.2,
+     "kind": "temperament",
+     "from": [
+      "airhead",
+      "dojikko / anxious klutz",
+      "free spirit",
+      "genki",
+      "gyaru",
+      "joker"
+     ],
+     "looks": 106
+    },
+    {
+     "name": "Defiant",
+     "share": 7.7,
+     "kind": "temperament",
+     "from": [
+      "born leader",
+      "delinquent",
+      "hot-blooded",
+      "rival",
+      "tomboy",
+      "tsundere"
+     ],
+     "looks": 73
+    },
+    {
+     "name": "Cold",
+     "share": 7.5,
+     "kind": "temperament",
+     "from": [
+      "kuudere",
+      "mysterious",
+      "ruthless pragmatist"
+     ],
+     "looks": 71
+    },
+    {
+     "name": "Enduring",
+     "share": 6.8,
+     "kind": "temperament",
+     "from": [
+      "haunted veteran",
+      "old hand",
+      "stoic warrior",
+      "tough survivor"
+     ],
+     "looks": 64
+    },
+    {
+     "name": "Unruffled",
+     "share": 6.7,
+     "kind": "temperament",
+     "from": [
+      "lazy / laid-back",
+      "onee-san"
+     ],
+     "looks": 63
+    },
+    {
+     "name": "Charmer",
+     "share": 5.9,
+     "kind": "temperament",
+     "from": [
+      "brat",
+      "femme fatale",
+      "lusty"
+     ],
+     "looks": 56
+    },
+    {
+     "name": "Dramatic",
+     "share": 5.7,
+     "kind": "temperament",
+     "from": [
+      "aesthete",
+      "chuunibyou",
+      "idol / diva"
+     ],
+     "looks": 54
+    },
+    {
+     "name": "Schemer",
+     "share": 4.9,
+     "kind": "temperament",
+     "from": [
+      "ambitious",
+      "schemer",
+      "trickster"
+     ],
+     "looks": 46
+    },
+    {
+     "name": "Shy",
+     "share": 4.8,
+     "kind": "temperament",
+     "from": [
+      "dandere",
+      "otaku / NEET"
+     ],
+     "looks": 45
+    },
+    {
+     "name": "Devoted",
+     "share": 4.1,
+     "kind": "temperament",
+     "from": [
+      "blind loyalist",
+      "hero worshipper",
+      "sweetheart"
+     ],
+     "looks": 39
+    },
+    {
+     "name": "Earnest worker",
+     "share": 3.6,
+     "kind": "temperament",
+     "from": [
+      "earnest hard worker",
+      "strict disciplinarian"
+     ],
+     "looks": 34
+    },
+    {
+     "name": "Captured noble",
+     "share": 3.2,
+     "kind": "temperament",
+     "from": [
+      "ojou-sama"
+     ],
+     "looks": 30
+    },
+    {
+     "name": "Menacing",
+     "share": 2.6,
+     "kind": "temperament",
+     "from": [
+      "berserker",
+      "sadist",
+      "scary softie"
+     ],
+     "looks": 25
+    },
+    {
+     "name": "Docile",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [
+      "gentle giant"
+     ],
+     "looks": 17
+    },
+    {
+     "name": "Obsessive",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [
+      "yandere"
+     ],
+     "looks": 17
+    },
+    {
+     "name": "Resigned",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [
+      "penitent",
+      "reluctant hero"
+     ],
+     "looks": 17
+    },
+    {
+     "name": "Serene",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [
+      "holy saint"
+     ],
+     "looks": 17
+    },
+    {
+     "name": "Fearful",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Resentful",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [
+      "gruff grump"
+     ],
+     "looks": 17
+    },
+    {
+     "name": "Masochistic",
+     "share": 1.8,
+     "kind": "temperament",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Broken will",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Perfectly trained",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Content in slavery",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Longing",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Brainwashed",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Willing",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Blind loyalty",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    },
+    {
+     "name": "Violent",
+     "share": 1.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 14
+    }
+   ],
+   "rags": {
+    "fitted": 35.1,
+    "open": 25.2,
+    "covered": 24.2,
+    "bare": 15.6
+   }
+  }
  }
 }
