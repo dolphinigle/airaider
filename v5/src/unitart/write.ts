@@ -159,7 +159,7 @@ function thrallLines(m: ArtInput, d: Deal, worn?: string): { look: string[]; pos
     look: [
       temper,
       `Clothes: worn prisoner rags, a little rugged, sexy where it suits, e.g. ${tops}; below, a loincloth, shorts or long pants; with one small piece of ${his} ${trade} work kit worn on the body and one small keepsake from ${his} old life.`,
-      `Restraints, ${RESTRAINTS[w]!(man)}.` + (w === 'none' ? '' : ' Hide is tan or brown rawhide, stitched and tied with cord. A collar sits loose and low on the collarbones. Each cuff is on its own, so the hands work and fight freely. Name the restraints in the clothes: they are worn in the splash and in every box.'),
+      `Restraints, ${RESTRAINTS[w]!(man)}.` + (w === 'none' ? '' : ' Hide is tan or brown rawhide, stitched and tied with cord. Each cuff is on its own, so the hands work and fight freely. Name the restraints in the clothes: they are worn in the splash and in every box.'),
       ...prop,
     ],
     poses: [temper, ...prop], bound: w !== 'none',
