@@ -32,7 +32,7 @@ if sys.argv[1:] == ['prompts']:  # the pictures of the fresh samples
         d = D[i]['tellings'][int(j) - 1]; n = 's-' + x; ids.append(n)
         open(f'{here}/prompts/{n}.txt', 'w').write(prompt({**d, **({'place': t['place']} if t.get('place') else {})}, t, dark(D[i])))
     for s, e, fd in more():
-        n = 's-' + e['id']; ids.append(n); open(f'{here}/prompts/{n}.txt', 'w').write(prompt(fd or {'people': [1], 'tone': 'proud'}, e, False))
+        n = 's-' + e['id']; ids.append(n); open(f'{here}/prompts/{n}.txt', 'w').write(prompt(fd or {'people': [{'race': 'human'}], 'tone': 'proud'}, e, False))
     open(S + '/draw.txt', 'w').write(''.join(x + '\n' for x in ids)); print(len(ids), 'prompts'); sys.exit()
 if sys.argv[1:] != ['page']:
     R = random.Random(1728); by = collections.defaultdict(list)
