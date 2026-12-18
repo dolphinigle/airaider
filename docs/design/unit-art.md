@@ -444,6 +444,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 - **The cross-table reader** (Opus at low): the same job across the race and gender tables and men against women: one idea per job in every race, man and woman twins (E-0208 critics, E-0354), the same signature kit or companion.
 - **Faces** (picture stage): reused facial identities across looks are told apart, keeping complexion, fur and scale colours (E-0487).
 - Thralls never repeat the mercs (D-0862; the family rule of pt 1769 prevents most of it in the draft).
+- **The session reads each table side by side before showing it** (pt 1771, *Claude's*): code cannot see that two rags of one cut are the same garment (two long smocks, two tunics strapped with cloth bands), or that two men share an old job (two hunters of runaways, four river boatmen) or a role (three kind gods). Repeats go to `unit_table.py redo` (another person) or `mend` (another outfit). **The wolfkin men table is the benchmark** for the other 17.
 
 ## 10. Making the set
 

@@ -136,44 +136,45 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-4",
-  "name": "Wolfkin love-potion peddler thrall",
-  "archetypeFamily": "showman",
-  "twist": "A charming wolfkin peddler who sells his sweet potions with a wink and a smile.",
-  "personality": "charming, warm, shameless, flirtatious",
-  "expression": "dazzling lopsided grin, one brow lifted, warm inviting eyes",
-  "face": "a charming adult wolf face with peach fur, a white muzzle and white cheeks, bright magenta-pink eyes with long dark lashes, a short broad muzzle made for grinning, one small gold-furred freckle patch under the left eye, soft rounded ear tips; glossy violet-black curls growing out of his crown fur, tumbling between the ears and over one temple",
+  "name": "Wolfkin court poisoner thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel wolfkin poisoner who mixes his brews slowly and enjoys the fear they cause.",
+  "personality": "cruel, patient, proud, mocking",
+  "expression": "slow, menacing smirk, eyes half-lidded",
+  "face": "a darkly handsome adult wolf face, glossy black fur with a sharp-edged ivory mask over the brow, cheeks and broad heavy muzzle, deep-set poison-yellow eyes rimmed in black, thick arched black brows, a black nose, long fangs, tall black ears; long dark-green hair growing out of his crown fur, slicked straight back between the ears and falling to his shoulder blades",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, peach furry build with a white furry chest and belly, thick arms, wide soft-edged pecs, sturdy thighs, a plush peach tail with a white tip",
-  "heightCm": 182,
-  "bulge": "none",
+  "bodyText": "heavy musclegut furry build, glossy black fur with an ivory furry chest and belly, big muscles with a big round belly, wide heavy pecs, thick black-furred arms and powerful thighs",
+  "heightCm": 188,
+  "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "belly window, cropped showman's doublet",
-  "clothes": "a cropped faded-fuchsia velvet doublet worn bald at the edges, hooked shut only across his chest and cut away below it in a wide arch that bares his whole round belly, with big puffed sleeves slashed to show dusty-charcoal lining; full dusty-charcoal knee breeches with thin pale stripes, patched at the seat, darned pale stockings and scuffed low shoes with one tarnished buckle",
+  "clothingSubtype": "belly window, court doublet",
+  "clothes": "a scorched venom-green brocade court doublet cut off in a high arch just under his pecs, with a deep square neckline baring his ivory chest, huge puffed shoulders slashed with faded black and long tight sleeves burned ragged at the cuffs by acid, his whole round ivory belly bare below it; snug faded-black wool hose fitted smooth across the front and over his thighs, a flat waistband with nothing hanging from it, one knee darned in green thread; scuffed low black court shoes",
   "palette": [
    [
-    "faded fuchsia",
-    "#b0567f"
+    "scorched venom",
+    "#6f8a35"
    ],
    [
-    "dusty charcoal",
-    "#57545a"
+    "faded black",
+    "#35353a"
    ],
    [
-    "peach fur",
-    "#eab08e"
+    "ivory fur",
+    "#e6dcc3"
    ]
   ],
-  "kit": "a small glass vial of rose-pink liquid with a heart-shaped stopper",
-  "variant": "heart-stoppered vial",
-  "work": "Alchemy: mixes perfumes, bath oils and sweet cordials",
-  "disposition": "Charmer",
-  "before": "A travelling peddler who sold fake love potions",
+  "kit": "a slender black glass vial with a ground-glass stopper, a thin green vapour curling from its neck",
+  "variant": "black glass vial",
+  "work": "Alchemy: distils strong potions and bottles them for the stores",
+  "disposition": "Menacing",
+  "before": "A court poisoner who served a ruthless duke",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Rough iron cuffs hold both wrists on one long slack chain that loops below his belly, and a thin hammered iron collar, its front smooth and plain all the way round, sits at his throat.",
-  "jobPiece": "heart-stoppered glass vial",
-  "keepsake": ""
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat collar of rough dark iron sits round his neck, its front smooth and plain all the way round, with a short iron chain from each side of it holding a heavy iron cuff on his left wrist and a matching iron cuff on his right wrist up close to the collar, and an iron fetter on his left ankle is joined by a short chain to a matching fetter on his right ankle.",
+  "jobPiece": "black glass vial",
+  "keepsake": "",
+  "lowerGarment": "snug faded-black wool hose fitted smooth across the front"
  },
  {
   "kind": "thrall",

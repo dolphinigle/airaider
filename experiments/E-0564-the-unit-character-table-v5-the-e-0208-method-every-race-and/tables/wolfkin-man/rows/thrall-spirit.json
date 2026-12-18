@@ -93,44 +93,44 @@
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-spirit-3",
-  "name": "Wolfkin ferry-shrine caretaker thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A gentle wolfkin shrine keeper who rings his bells to comfort lost ghosts.",
-  "personality": "gentle, soft-spoken, obliging, welcoming",
-  "expression": "a sleepy, tender half-smile with lowered eyes",
-  "face": "a gentle handsome adult wolf face, rose-tan fur with a cream muzzle and cream cheeks; drowsy warm hazel eyes with long lashes, a wide blunt muzzle, a pink-brown nose, ears that tip softly outward; soft long chestnut hair growing out of his crown fur, falling loose behind his ears to the shoulder blades",
-  "body": "musclegut",
-  "bodyText": "big musclegut furry build, big muscles with a big round belly, broad sloping shoulders and thick arms, rose-tan fur with a cream chest and belly, a fluffy cream-tipped tail",
-  "heightCm": 188,
+  "name": "Wolfkin noble heir thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A remote wolfkin noble who commands his ancestors' spirits and fights with cool, courtly grace.",
+  "personality": "aloof, proud, composed, dutiful",
+  "expression": "cool level gaze, chin slightly raised, lips closed",
+  "face": "a handsome aristocratic adult wolf face, bluish-black fur with a clean silver muzzle and silver cheek fur, a long straight muzzle, deep-set jade-green eyes with dark rims under fine silver brows, tall pointed black ears with silver inner fur; long straight silver hair growing out of his crown fur, parted in the centre and falling smoothly behind his ears to the middle of his back",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk furry build, bluish-black fur with a lighter silver furry chest, broad shoulders, firm defined pecs and abs, a trim waist, long muscular legs",
+  "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a wide ash-brown sackcloth robe wrapped across the chest and tied with a plain cloth cord above the round belly, covered with visible mends in pale thread, loose wide sleeves ending in frayed cuffs, the hem ragged at the ankles over bare paws",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide fencing suit",
+  "clothes": "a scuffed royal-violet hide fencing suit fitted to every line of his chest, waist and thighs, laced tight down both sides from underarm to hip with tarnished-silver cord that shows narrow gaps of dark fur, its high tarnished-silver brocade collar torn open at the throat, the long sleeves worn pale at the elbows, scratched violet hide boots to the knee",
   "palette": [
    [
-    "ash brown",
-    "#8c7a68"
+    "scuffed violet",
+    "#594a86"
    ],
    [
-    "pale thread",
-    "#d9cfb9"
+    "tarnished silver",
+    "#a9abb0"
    ],
    [
-    "rose-tan fur",
-    "#cf9f86"
+    "jade",
+    "#4fa884"
    ]
   ],
-  "kit": "a string of small dull-bronze spirit bells on a braided cord, each with a faint warm glow inside",
-  "variant": "spirit bells",
-  "work": "Spirit: rings friendly ghosts into a shield for bouts",
-  "disposition": "Docile",
-  "before": "A caretaker of a small river shrine",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "light",
-  "restraint": "A single thin hammered collar of dark iron sits loosely round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "string of spirit bells",
-  "keepsake": ""
+  "kit": "a slim ancestral sceptre of tarnished silver, as long as his forearm, topped with a small wolf head, pale jade-green spirit-fire curling round its tip",
+  "variant": "ancestral silver sceptre",
+  "work": "Spirit: drills with his sceptre and ancestral spirit-fire for the arena's gladiator bouts",
+  "disposition": "Captured noble",
+  "before": "A noble heir who tended his family's ancestral shrine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A hinged rough dark iron collar sits round his neck inside the torn brocade, a short iron chain hanging loose from its front, with an iron manacle on his left wrist and a matching iron manacle on his right wrist, the two linked by a short iron chain.",
+  "jobPiece": "ancestral silver sceptre",
+  "keepsake": "a small carved jade pendant of his family crest on a thin silver cord"
  },
  {
   "kind": "thrall",

@@ -41,37 +41,37 @@
   "group": "ranged-unorthodox",
   "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
   "id": "ranged-unorthodox-2",
-  "name": "Wolfkin plains bolas rider",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A wild wolfkin rider of the plains who brings down giants with his bolas and sings about it.",
-  "personality": "loud, fearless, wild, generous with praise",
-  "expression": "wide fanged grin, eyes blazing",
-  "face": "a rugged adult wolf face with dusty brown fur, a cream muzzle, two bold yellow paint stripes across each cheek, bright turquoise-green eyes under strong dark brows, a nick in his left ear, and long black hair growing out of his crown fur in thick braids ringed with turquoise beads",
+  "name": "Wolfkin ring-blade thrower",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery wolfkin who hurls spinning steel rings and rushes to help anyone in trouble.",
+  "personality": "fiery, brave, generous, impatient",
+  "expression": "a fierce, eager grin, brows drawn low, fangs showing",
+  "face": "a broad, rugged, handsome wolf face with deep russet fur, a cream muzzle and cream brow spots, blazing orange-gold eyes, a heavy square jaw with thick cheek ruffs, dark-tipped upright ears with two small steel rings in the left one; a swept-back black mohawk crest growing out of his crown fur and running down to his nape, the sides short russet fur",
   "body": "bara",
-  "bodyText": "bara furry build, massive shoulders, huge pecs and sculpted abs, dusty brown fur with a cream furry chest, yellow paint stripes over his ribs and upper arms",
-  "heightCm": 196,
+  "bodyText": "a towering bara furry build, a huge cream furry chest, deeply sculpted abs, massive round throwing shoulders and thick arms in russet fur, powerful thighs, a big bushy russet tail with a dark tip",
+  "heightCm": 193,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth, tribal rider",
-  "clothes": "a fitted tan hide breechclout fringed only along its side seams, a plain braided belt with nothing hanging from it, a short breastplate of turquoise and bone beads strung across his bare upper chest, tan hide forearm wraps with turquoise stitching, and soft fringed riding boots to the knee, his abs, back and thighs bare",
+  "clothingSubtype": "bare-chested with a quilted rib girdle and slashed breeches",
+  "clothes": "a broad quilted jade cotton girdle wrapped snugly around his lower ribs and waist and laced at the side with night-brown cord, his huge furry chest, shoulders and arms bare above it, tight blazing-red wool breeches slashed open across the outer thighs to show russet fur, a night-brown leather guard on each forearm, night-brown shin wraps and bare paws",
+  "lowerGarment": "tight blazing-red wool breeches slashed open across the outer thighs",
   "palette": [
    [
-    "fringe tan",
-    "#c6955a"
+    "blazing red",
+    "#ee3b2f"
    ],
    [
-    "stripe yellow",
-    "#ffe033"
+    "bright jade",
+    "#1fa37a"
    ],
    [
-    "bead turquoise",
-    "#1a9fa3"
+    "night brown",
+    "#33231f"
    ]
   ],
-  "kit": "weighted bolas, three hide-wrapped stone balls on long braided cords, with a spare set coiled at his hip",
-  "variant": "stone bolas",
-  "work": "Animal Handling: catches, gentles and feeds the half-wild herd stock",
-  "lowerGarment": "a fitted tan hide breechclout fringed only along its side seams"
+  "kit": "a set of broad flat steel throwing rings with sharpened outer edges and grips bound in jade cord, with a round night-brown leather ring case",
+  "variant": "bladed throwing rings",
+  "work": "Smithing: forges and tempers blades, tools and iron fittings at the forge"
  },
  {
   "kind": "merc",

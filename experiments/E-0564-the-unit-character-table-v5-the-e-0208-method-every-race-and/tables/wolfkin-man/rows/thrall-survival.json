@@ -4,45 +4,44 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-1",
-  "name": "Wolfkin glacier-guide thrall",
-  "archetypeFamily": "old hand",
-  "twist": "A patient old wolfkin guide who knows the mountains well and gladly teaches others.",
-  "personality": "patient, hardy, dry-humoured, helpful",
-  "expression": "steady half-smile, calm narrowed eyes",
-  "face": "a broad, handsome adult wolf face in its prime, dark grey fur with a pale silver muzzle and a very thick snow-white ruff round the jaw and neck; long black hair growing out of his crown fur in several trail braids tied with cord, falling behind his upright ears; warm amber eyes, heavy straight brows, a small nick in the left ear",
+  "name": "Wolfkin mountain fur-trapper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle, homesick wolfkin fur trapper who knows every herb on the northern mountains.",
+  "personality": "gentle, homesick, quiet, patient",
+  "expression": "wistful, faraway eyes with a small, soft smile",
+  "face": "a broad, handsome adult wolf face, husky-grey fur with a clean white face mask, white muzzle and white cheeks, a darker grey point running down between the brows, a strong blunt muzzle with a black nose, soft pale-blue eyes under heavy white brows, thick upright ears with white insides; long iron-grey hair growing out of his crown fur, parted between his ears and bound in two thick braids that fall to his chest",
   "body": "bear",
-  "bodyText": "bear furry build, huge rounded shoulders, thick arms and a solid heavy belly, dark grey fur with a deep snow-white furry chest",
-  "heightCm": 191,
-  "bulge": "large",
+  "bodyText": "huge, heavy bear furry build, husky-grey fur over the back, shoulders and outer arms with a thick white furry chest and belly, broad sloping shoulders, a solid round middle, powerful forearms and thighs, a full grey tail with a white tip",
+  "heightCm": 194,
+  "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a torn weathered-brown hide vest edged with matted snow-grey fur, sleeveless and hanging open over his bare furry chest and belly, with snug rough snow-grey wool trousers patched at the knees and frayed at the ankles",
+  "clothes": "a worn snow-grey felt tunic to mid-thigh with short frayed sleeves and a patched hem, bound snug to his big chest and belly by brown rawhide thongs crossing over the front, a tuft of white chest fur showing at the split neck, close snow-grey felted leggings darned at the knees and tied below them with brown thongs, bare paws",
   "palette": [
    [
-    "weathered hide",
-    "#8c6c4c"
-   ],
-   [
     "snow grey",
-    "#b9bab6"
+    "#b9bdbf"
    ],
    [
-    "rope orange",
-    "#d8752c"
+    "thong brown",
+    "#8b6b4d"
+   ],
+   [
+    "gentian blue",
+    "#3f63b8"
    ]
   ],
-  "kit": "a bundle of cord snare lines wound round a few sharpened wooden stakes",
-  "variant": "snare lines",
-  "work": "Survival: traps small game and teaches others to set snares",
-  "disposition": "Enduring",
-  "before": "A mountain guide who led caravans over the ice",
+  "kit": "a thick bundle of freshly cut wild mountain herbs with small white flowers, tied with plain cord",
+  "variant": "bundle of wild herbs",
+  "work": "Survival: gathers and sorts wild herbs for the healers and the kitchen",
+  "disposition": "Longing",
+  "before": "A fur trapper in the high northern mountains",
   "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "light",
-  "restraint": "A pair of broad rawhide cuffs, one tied with cord round each wrist, not linked to each other.",
-  "jobPiece": "a bundle of snare lines and stakes",
-  "keepsake": "a short knot of bright orange climbing rope on a cord round his neck",
-  "lowerGarment": "snug rough snow-grey wool trousers"
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough hemp rope is tied round his left wrist and round his right wrist with a short length of the same rope joining the two, and a thick rope collar sits round his neck with the short, frayed end of a cut leash hanging from it.",
+  "jobPiece": "bundle of wild herbs",
+  "keepsake": "a gentian-blue glass bead tied at the end of one braid"
  },
  {
   "kind": "thrall",

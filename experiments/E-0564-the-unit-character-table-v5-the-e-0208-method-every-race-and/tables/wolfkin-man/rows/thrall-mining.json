@@ -48,45 +48,47 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-2",
-  "name": "Wolfkin well-digger thrall",
-  "archetypeFamily": "gentle giant",
-  "twist": "A gentle wolfkin giant who carries the heaviest ore baskets and helps anyone in need.",
-  "personality": "gentle, soft-spoken, helpful, selfless",
-  "expression": "a small, warm, patient smile",
-  "face": "Wolf head with off-white fur, sandy ears with one tip folded over, a broad cream muzzle with a big dark nose, gentle honey-brown eyes under soft straight brows, a smudge of red clay across one cheek; short sleek fur over his crown, no head hair",
+  "name": "Wolfkin mineral scholar thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever wolfkin mineral scholar who tests every ore himself and delights in each discovery.",
+  "personality": "clever, curious, hard-working, cheerful",
+  "expression": "bright, delighted half-smile, eyes wide with interest",
+  "face": "a handsome adult wolf face with smooth graphite-grey fur, a pale yellow muzzle and throat, two small pale yellow spots above the brows, a long straight nose bridge, a strong clean jaw, vivid violet eyes, tall narrow ears with pale yellow insides; short sleek fur over his crown, no head hair",
   "body": "bara",
-  "bodyText": "bara furry build, towering and massively muscled, a deep cream furry chest, sculpted abs, enormous shoulders and forearms from years on the digging rope, off-white fur dusted with clay to the elbows, a big fluffy sandy-tipped tail",
-  "heightCm": 198,
-  "bulge": "large",
+  "bodyText": "big bara furry build, graphite-grey fur with a pale yellow furry chest, broad heavy shoulders, thick pecs, sharply sculpted abs, powerful forearms and large dark-furred hands",
+  "heightCm": 187,
+  "bulge": "none",
+  "furry": true,
+  "hair": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "A snug clay-caked loincloth of rough red-brown cotton, held by a hemp rope belt with nothing hanging from it; pale hemp wraps wound round his palms and feet; bare chest, bare thighs",
+  "clothes": "a loose acid-buff sackcloth tunic to mid-thigh, fastened on a slant from neck to hip with dull-slate cloth ties, with a tall floppy folded collar, wide square sleeves to the elbow and one big sagging dull-slate pocket sewn across the belly for ore samples, spotted with small acid-burned holes and rust-brown stains; very wide dull-slate linen trousers, patched in buff and gathered in at mid-calf, bare ankles and bare furry feet",
   "palette": [
    [
-    "clay",
-    "#a5694a"
+    "acid buff",
+    "#c0a877"
    ],
    [
-    "hemp",
-    "#b8a47e"
+    "dull slate",
+    "#5e6873"
    ],
    [
-    "off-white fur",
-    "#e3dccd"
+    "amethyst",
+    "#8a5bb5"
    ]
   ],
-  "kit": "a deep wicker basket heaped with rough copper ore",
-  "variant": "ore basket",
-  "work": "Mining: carries ore up from the lower shafts",
-  "disposition": "Docile",
-  "before": "A village well-digger who saved a trapped slaver",
+  "kit": "a small brass ore scale with two shallow hanging pans",
+  "variant": "brass ore scales",
+  "work": "Mining: tests and sorts the raw ore by weight and purity",
+  "disposition": "Earnest worker",
+  "before": "A mineral scholar who tested ores for a mining guild",
   "clothesKind": "rags",
-  "ragsCut": "bare",
+  "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "A plain dark iron ring round each thick ankle, the two not linked",
-  "jobPiece": "a wicker basket of ore",
-  "keepsake": "",
-  "lowerGarment": "A snug clay-caked loincloth of rough red-brown cotton"
+  "restraint": "A single broad cuff of rough dark iron sits round his right ankle, closed with one thick rivet, with no chain on it.",
+  "jobPiece": "small brass ore scales",
+  "keepsake": "a chipped amethyst on a thin cord round his neck",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

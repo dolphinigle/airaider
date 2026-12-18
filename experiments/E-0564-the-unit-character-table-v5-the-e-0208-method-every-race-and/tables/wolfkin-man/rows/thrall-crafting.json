@@ -4,44 +4,44 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-1",
-  "name": "Wolfkin barrel-maker thrall",
-  "archetypeFamily": "craftsman",
-  "twist": "A hard-working wolfkin barrel maker who takes pride in his craft and mends whatever is broken.",
-  "personality": "earnest, cheerful, fussy, hard-working",
-  "expression": "bright, absorbed look, one brow up, small satisfied grin",
-  "face": "a handsome wolfkin face with dusty grey-brown fur, a broad white muzzle and white cheeks, a short crop of copper hair growing out of his crown fur between upright ears, warm amber eyes, thick copper brows, a blunt strong jaw and a small nick in the left ear",
+  "name": "Wolfkin village wheelwright thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly wolfkin wheelwright who teaches the younger thralls and shares his tools with everyone.",
+  "personality": "fatherly, patient, generous, steadfast",
+  "expression": "warm, tired half-smile with steady eyes",
+  "face": "a handsome, weathered adult wolf face with bark-brown fur, a broad cream muzzle and cream fur under the jaw; calm moss-green eyes with deep smile creases, thick dark brows, a wide black nose, a heavy square jaw and large upright ears with cream inner fur; a thick swept-back mane of dark brown hair streaked with grey growing out of his crown fur, falling behind the ears to the nape",
   "body": "musclegut",
-  "bodyText": "musclegut furry build, big muscles with a big round belly, thick forearms and heavy shoulders, dusty grey-brown fur with a white furry chest and belly",
-  "heightCm": 184,
+  "bodyText": "heavy musclegut furry build, bark-brown fur with a cream furry chest and belly, big muscles with a big round belly, wide sloping shoulders, very thick forearms and strong broad hands",
+  "heightCm": 188,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "moulded jerkin strapped over the belly, tight hose",
-  "clothes": "a sleeveless oak-brown hide jerkin moulded round his chest and big belly like a cask, closed by three broad buckled straps set one above another like barrel hoops, its edges scuffed pale, over a faded-mustard knit undershirt with long sleeves tight on his thick arms; close faded-mustard wool hose darned at both knees and oak-brown wooden-soled clogs",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull moss-green wool tunic darned at the elbows and shoulders, its long sleeves pushed up over thick forearms, held snug round his big belly by a wide wrap of sackcloth wound in flat layers, close-fitting sackcloth trousers patched at both knees and frayed at the ankles, bare paws",
   "palette": [
    [
-    "faded mustard",
-    "#bd9a45"
+    "dull moss",
+    "#74794f"
    ],
    [
-    "oak brown",
-    "#6f5238"
+    "sackcloth",
+    "#b59f78"
    ],
    [
-    "dusty grey fur",
-    "#9a948c"
+    "bead red",
+    "#b83a35"
    ]
   ],
-  "kit": "a cooper's mallet with a stout round oak head, worn pale on both faces",
-  "variant": "cooper's mallet",
-  "work": "Crafting: makes and mends buckets, tubs and casks",
-  "disposition": "Earnest worker",
-  "before": "A barrel maker who supplied the local breweries",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a cooper's mallet",
-  "keepsake": ""
+  "kit": "a spoked wooden cart wheel with a pale new ash rim and a dark old oak hub",
+  "variant": "spoked cart wheel",
+  "work": "Crafting: shapes spokes and rims and builds wooden cart wheels",
+  "disposition": "Enduring",
+  "before": "A village wheelwright who trained many apprentices",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A single broad cuff of rough dark iron is closed round his left ankle, with no chain on it.",
+  "jobPiece": "spoked cart wheel",
+  "keepsake": "a round red wooden bead on a thin cord round his neck"
  },
  {
   "kind": "thrall",
@@ -181,43 +181,43 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-5",
-  "name": "Wolfkin swing-maker thrall",
-  "archetypeFamily": "nice guy",
-  "twist": "A kind wolfkin carpenter who took his neighbour's place in chains and works without regret.",
-  "personality": "kind, easygoing, brave, modest, willing",
-  "expression": "soft open smile, kind steady eyes",
-  "face": "a friendly, good-looking wolfkin face with warm beige fur, a cream muzzle and cheeks, tidy hazelnut hair growing out of his crown fur and combed to one side, soft brown eyes, gently tilted ears with darker brown backs, a rounded muzzle and a smile line at each cheek",
+  "name": "Wolfkin stage carpenter thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An enthusiastic wolfkin stage carpenter who builds theatre swords and dreams of playing the hero.",
+  "personality": "enthusiastic, dramatic, imaginative, good-hearted",
+  "expression": "bright, theatrical grin with shining eyes",
+  "face": "a dashing young adult wolf face with bright russet fur, a clean white muzzle and white cheeks; large vivid violet eyes, slim expressive brows, a straight tapered muzzle, a strong chin and tall pointed ears with dark brown tips; tall spiky blond hair growing out of his crown fur, swept up and back between the ears",
   "body": "hunk",
-  "bodyText": "hunk furry build, broad shoulders, firm chest and trim waist, strong carpenter's arms, warm beige fur with a darker brown saddle over the back and a cream furry chest",
-  "heightCm": 187,
+  "bodyText": "athletic hunk furry build, bright russet fur with a white furry chest, broad shoulders, firm full pecs, defined abs, a narrow waist and long muscular legs",
+  "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a dull-blue homespun shirt belted snug at the waist with a linen cord, close over his chest and shoulders, its sleeves torn off at the elbow and its neck loosely laced, with close-cut linen-coloured trousers mended in small careful stitches and simple rope-soled shoes",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced stage doublet and hose",
+  "clothes": "a faded-cobalt stage doublet laced skintight down the front from collar to waist, moulded to his pecs and abs, its long sleeves split open at the elbows, matching faded-cobalt hose tight over the thighs and calves with worn knees, a torn stage-cream cape falling only to the shoulder blades, scuffed soft cream ankle boots",
   "palette": [
    [
-    "dull blue",
-    "#65788c"
+    "faded cobalt",
+    "#476aa3"
    ],
    [
-    "linen",
-    "#c9bd9f"
+    "stage cream",
+    "#dccfae"
    ],
    [
-    "daisy yellow",
-    "#e6c54a"
+    "gilt",
+    "#dcb342"
    ]
   ],
-  "kit": "a wooden hand plane with a worn curved grip and a steel blade",
-  "variant": "wooden hand plane",
-  "work": "Crafting: planes and joins stools, beds and tables",
-  "disposition": "Willing",
-  "before": "A village carpenter who made swings and cradles",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "light",
-  "restraint": "A broad rawhide cuff tied with cord sits on each wrist, the two cuffs separate and unlinked.",
-  "jobPiece": "a wooden hand plane",
-  "keepsake": "a pressed yellow daisy in a tiny round glass locket on a cord at his neck"
+  "kit": "a half-carved wooden stage sword of pale limewood, its crossguard finished and its blade still rough with chisel marks",
+  "variant": "half-carved stage sword",
+  "work": "Crafting: saws, carves and joins planks into wooden furniture and household woodenware",
+  "disposition": "Dramatic",
+  "before": "A stage carpenter for a travelling theatre troupe",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "half-carved wooden sword",
+  "keepsake": "a small gilt star pin from his old theatre, fastened at the collar of the cape"
  }
 ]

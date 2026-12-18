@@ -37,6 +37,13 @@ if os.path.exists(p4 + '/stage.json'):
             if key == 'h':
                 for n in range(1, 5): Image.open(f'{HERE}/raw/cuts/{i}-{n}.png').resize((256, 256), Image.LANCZOS).save(f'{out}/pilot/cut-{i}-{n}.jpg', quality=90); shots[-1]['cuts'].append(f'pilot/cut-{i}-{n}.jpg')
         dyn = json.load(open(p4 + '/dynamic-poses.json')).get(i); pics.append(by[i] | {'dyn': dyn or '', 'shots': shots, 'pic': pic, 'job': by[i]['job'].split(' (')[0]} | {k: S4[i][k] for k in ('pose',)})
+new = set(''.join(open(f).read() for f in glob.glob(TB.D + '/redo-*.txt')).replace('\n', ' | ').split(' | ')); R = [x | ({'isNew': 1} if x['id'] in new else {}) for x in R]
+smp = []; ps = TB.D + '/sample5'  # the five samples after the fix
+if os.path.exists(ps + '/lean.json'):
+    for x in json.load(open(ps + '/lean.json')):
+        i = x['id']; u = next(r for r in R if r['id'] == i); f = f'{HERE}/raw/wolfkin-man-sample5/{i}.png'; src = ''; pr = open(f'{ps}/prompts/{i}.txt').read(); cuts = []
+        if os.path.exists(f): src = f'pilot/sample5-{i}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{src}', quality=90)
+        smp.append(u | {'job': u['job'].split(' (')[0], 'shot': {'title': 'Splash and faces', 'place': x['pose'] + ' ' + x['place'], 'src': src, 'prompt': pr, 'words': len(pr.split()), 'faces': '', 'cuts': cuts}})
 def against(R, f, want, rest=True):
     c = Counter(f(x) for x in R); return [[k, c.get(k, 0), want.get(k, 0)] for k in dict.fromkeys(list(want) + (list(c) if rest else []))]
 M, TH = [x for x in R if x['kind'] == 'merc'], [x for x in R if x['kind'] == 'thrall']; q = TB.Q[TB.T]; cw = {k: v for k, v in q['clothing'].items() if v}; fam = TB.MIX['archetypes'][TB.GEN]['families']; worn = [x for x in TH if x['clothesKind'] == 'worn-out']
@@ -45,8 +52,8 @@ counts4 = [[f'Mercs: archetypes ({len(M)})', against(M, lambda x: x['archetypeFa
            [f'Thralls: dispositions ({len(TH)})', against(TH, lambda x: x['disposition'], {x['name']: round(x['share'] * len(TH) / 100) for x in TB.MIX['thralls'][TB.GEN]['dispositions']})],
            ['Thralls: restraint weight', against(TH, lambda x: x['restraintWeight'], P.counts({'none': 20, 'very light': 18, 'light': 22, 'middle': 24, 'heavy': 20}, len(TH)))],
            ['Thralls: clothes', against(TH, lambda x: x['clothesKind'], P.counts({'rags': 50, 'worn-out': 50}, len(TH)))], ['Thralls: bodies', against(TH, lambda x: x['body'], P.counts(q['body'], len(TH)))]]
-T4 = {'rows': R, 'pics': pics, 'counts': counts4, 'groups': [[g[1], ('Thrall: ' if g[0] == 'thrall' else '') + g[2].split(' (')[0] + (f' ({g[2].split("(")[1].split()[0]})' if g[4] == 'style' and 'Unorthodox' in g[2] else '')] for g in TB.groups()]}
+T4 = {'rows': R, 'pics': pics, 'samples': smp, 'counts': counts4, 'groups': [[g[1], ('Thrall: ' if g[0] == 'thrall' else '') + g[2].split(' (')[0] + (f' ({g[2].split("(")[1].split()[0]})' if g[4] == 'style' and 'Unorthodox' in g[2] else '')] for g in TB.groups()]}
 js = lambda d: json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
 h = open(HERE + '/page-template.html').read()
-open(out + '/index.html', 'w').write(h.replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)))
+open(out + '/index.html', 'w').write(h.replace('__CHANGED__', str(sum('isNew' in x for x in R))).replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)))
 print(len(rows), 'units', sum(bool(r['pic']) for r in rows), 'pictures')

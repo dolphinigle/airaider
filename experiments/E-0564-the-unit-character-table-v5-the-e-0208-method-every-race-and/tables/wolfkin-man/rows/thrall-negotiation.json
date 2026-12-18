@@ -4,43 +4,43 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-1",
-  "name": "Wolfkin auctioneer thrall",
-  "archetypeFamily": "smiling schemer",
-  "twist": "A smiling wolfkin auctioneer who talks every price up with warmth and patience.",
-  "personality": "warm, cunning, patient, calculating",
-  "expression": "a warm closed-lip smile under half-lidded, calculating eyes",
-  "face": "a handsome adult wolf face with sleek cream-gold fur, a paler cream muzzle and cheeks, narrow brown eye-marks sweeping back from the outer corners like drawn liner, sly amber eyes, a long elegant muzzle with a dark brown nose, tall upright ears; sleek dark-blond hair growing out of his crown fur, combed back between the ears into a neat low tail",
-  "body": "hunk",
-  "bodyText": "tall, trim-waisted hunk furry build, square shoulders and a firm chest, cream-gold fur with a pale cream chest and belly, a full brushed cream-gold tail",
-  "heightCm": 188,
+  "name": "Wolfkin wool-trader thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, soft-spoken wolfkin wool trader who would rather lower his price than argue.",
+  "personality": "gentle, obliging, patient, soft-spoken",
+  "expression": "mild, sleepy smile with lowered eyes",
+  "face": "a big, round, handsome adult wolf face with thick curly cream fur, a short broad white muzzle and tan ears that fold softly at the tips, a large rosy-brown nose, calm cornflower-blue eyes under thick curly brows, and deep woolly cheek ruffs; dense cream curls of fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "huge bear furry build, thick curly cream fur with a lighter white furry chest and belly, very broad sloping shoulders, heavy arms, a wide solid middle and big tan-furred hands",
+  "heightCm": 196,
   "bulge": "none",
-  "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "long coat",
-  "clothes": "a faded jade wool long coat, loose and calf-length, buttoned to the breastbone with one mismatched horn button, its wide cuffs worn through to the lining and its elbows patched, over a dusty cream high-necked linen shirt and baggy dusty cream trousers gathered at scuffed ankle boots; only his throat, hands and tail show",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shapeless heather-grey wool blanket robe falling in heavy folds to his ankles, its wide sleeves and hem edged with long uneven fringe, patched at one elbow and belted with a broad strip of frayed dull-plum cloth, bare paws; only his head, hands and feet show",
   "palette": [
    [
-    "faded jade",
-    "#6d9480"
+    "heather grey",
+    "#9a96a0"
    ],
    [
-    "dusty cream",
-    "#d5c8a6"
+    "dull plum",
+    "#6d4b62"
    ],
    [
-    "cream-gold fur",
-    "#e2c48c"
+    "cream fur",
+    "#e9dcc0"
    ]
   ],
-  "kit": "a small turned-wood auction gavel, its head dented from years of closing sales",
-  "variant": "wooden gavel",
-  "work": "Negotiation: runs the sales and bidding at the trading post",
-  "disposition": "Schemer",
-  "before": "A slave auctioneer sold for his own debts",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a round bale of raw white sheep fleece tied with twine",
+  "variant": "bale of sheep fleece",
+  "work": "Negotiation: sells the company's wool and fleeces to visiting traders",
+  "disposition": "Docile",
+  "before": "A wool trader who travelled between hill farms",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "light",
-  "restraint": "He wears one broad rawhide collar edged with small dull iron rivets, its front smooth and plain all the way round, sitting snug above his shirt neck.",
-  "jobPiece": "a wooden gavel",
+  "restraint": "A broad, soft rawhide collar sits loosely round his neck, tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "bale of sheep fleece",
   "keepsake": ""
  },
  {
@@ -48,87 +48,87 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-2",
-  "name": "Wolfkin peace-envoy thrall",
-  "archetypeFamily": "gentleman",
-  "twist": "A courteous wolfkin envoy who settles every contract with quiet dignity.",
-  "personality": "courteous, proud, patient, unforgiving",
-  "expression": "a composed, level gaze with one brow slightly raised and a faint, cool smile",
-  "face": "a noble adult wolf face with silver fur, a paler silver-white muzzle and throat, a charcoal widow's peak running back over the crown, deep steel-blue eyes, a strong straight muzzle, a heavy jaw and one small nick in the left ear; wavy black hair growing out of his crown fur, neatly tied back at the nape with two loose strands at the temple",
-  "body": "bara",
-  "bodyText": "towering bara furry build, massive chest and sculpted abs, thick arms and neck, silver fur with a silver-white chest and a charcoal back, a heavy charcoal-topped tail",
-  "heightCm": 195,
+  "name": "Wolfkin jewel-merchant thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain wolfkin jewel merchant who is sure that he is the finest treasure on sale.",
+  "personality": "vain, proud, elegant, persuasive",
+  "expression": "haughty half-smile, chin high, one brow raised",
+  "face": "a beautiful adult wolf face with lustrous gold fur and a slender white muzzle, a straight elegant snout with a small black nose, long dark lashes over brilliant emerald-green eyes, fine arched brows, high cheekbones and slim pointed ears; long golden hair a shade deeper than his fur growing out of his crown fur, falling behind his ears in large glossy curls past his shoulders",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, lustrous gold fur with a lighter white furry chest, broad shoulders, firm round pecs, a narrow waist, toned abs and long muscular legs",
+  "heightCm": 186,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "waistcoat and shirt straining over chest and arms",
-  "clothes": "a faded midnight-blue brocade waistcoat strained tight across his huge chest, one button gone and the rest pulling, over a yellowed white fitted dress shirt with a limp neckcloth, its seams split at the shoulders and its sleeves torn off at the elbow, with narrow faded midnight trousers darned at the knee and scuffed black court shoes; silver fur shows at the split seams and forearms",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset doublet and hose",
+  "clothes": "a sleeveless emerald-satin corset doublet, its satin cracked and rubbed at the seams, laced skintight from hips to mid-chest with a low square neckline showing his white chest fur, dulled gilt trim set with empty jewel settings, matching skintight emerald hose snagged and darned at the knees, scuffed low gilt shoes; his shoulders and arms bare",
   "palette": [
    [
-    "faded midnight",
-    "#39435f"
+    "cracked emerald",
+    "#2f7a5b"
    ],
    [
-    "yellowed white",
-    "#ded6c0"
+    "dulled gilt",
+    "#bf9c4d"
    ],
    [
-    "silver fur",
-    "#aab0b8"
+    "garnet",
+    "#a3243b"
    ]
   ],
-  "kit": "a tightly rolled parchment trade contract, blank on the outside, closed with a plain dark red wax seal",
-  "variant": "sealed contract scroll",
-  "work": "Negotiation: brokers supply contracts with merchants at the trading post",
+  "kit": "a small flat wooden tray of bright cut-glass gems",
+  "variant": "tray of glass gems",
+  "work": "Negotiation: values gems and sells them to wealthy buyers",
   "disposition": "Captured noble",
-  "before": "A noble peace envoy seized under a white flag",
+  "before": "A noble-born jewel merchant who supplied royal courts",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "Heavy rough iron bracers close round both thick forearms, joined to each other by a short dark chain drawn taut before his chest, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a rolled trade contract with a wax seal",
-  "keepsake": ""
+  "restraintWeight": "middle",
+  "restraint": "A slim dark iron manacle on his left wrist is joined by a short chain to a matching manacle on his right wrist, and a close-fitting iron collar, its band worn smooth, circles his neck with a short length of chain hanging from its front.",
+  "jobPiece": "tray of glass gems",
+  "keepsake": "a single garnet drop earring in his left ear"
  },
  {
   "kind": "thrall",
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-3",
-  "name": "Wolfkin ransom-collector thrall",
-  "archetypeFamily": "heartless sellsword",
-  "twist": "A cold wolfkin sellsword who weighs coin and names a price without any feeling.",
-  "personality": "blunt, dry, cold, practical",
-  "expression": "a flat, weary stare with a faint sardonic pull at one corner of the mouth",
-  "face": "a rugged adult wolf face with brown-black brindle fur, a lighter tan-brown muzzle, one milky white eye crossed by a thin old scar and one sharp copper eye, a broad blunt muzzle, heavy brows and thick cheek ruffs; short sleek brindle fur over his crown, no head hair",
+  "name": "Wolfkin grain-broker thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt wolfkin grain broker who settles every deal quickly and wastes no time on kindness.",
+  "personality": "blunt, cold, efficient, shrewd",
+  "expression": "flat, level stare with a closed mouth",
+  "face": "a stern, striking adult wolf face with slate-blue fur, a white muzzle and one clean white stripe running up between his brows, a square heavy jaw, a long blunt snout with a black nose, narrow ice-grey eyes under straight dark brows, close-lying cheek fur and tall upright ears; short sleek fur over his crown, no head hair",
   "body": "bara",
-  "bodyText": "thick-set bara furry build, very wide shoulders, a deep chest and sculpted abs under the cloth, brown-black brindle fur with a tan-brown chest, big scarred hands and a rough dark tail",
-  "heightCm": 191,
+  "bodyText": "powerful bara furry build, slate-blue fur with a lighter white furry chest, massive square pecs, sharply sculpted abs, thick bare arms and heavy thighs",
+  "heightCm": 190,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a bulky hip-length padded jacket of soot-grey rag quilting, straw poking from its split seams, closed off-centre up to the neck with three wooden toggles, its blocky shoulders making him look even wider, a thick sackcloth scarf wound twice round his throat; very wide sackcloth trousers gathered tight at the ankles with cord, sackcloth strips wrapped round both wrists, broken straw sandals",
+  "clothes": "a tight husk-coloured shirt cut from old grain sacks, with two faded iron-grey sack stripes down each side of the chest, a frayed square neckline showing a little white chest fur and short sleeves split over his thick biceps, tucked into very high-waisted iron-grey linen trousers that wrap snug from his hips to just under his pecs and tie at one side, narrow in the leg, with a husk patch on one thigh and torn hems above the ankle, plain rope sandals",
   "palette": [
    [
-    "soot grey",
-    "#5d5b5a"
+    "husk",
+    "#c7b07a"
    ],
    [
-    "sackcloth",
-    "#a39170"
+    "iron grey",
+    "#5a5d62"
    ],
    [
-    "brindle fur",
-    "#7a5b3f"
+    "slate fur",
+    "#56677a"
    ]
   ],
-  "kit": "a small brass hand-held coin scale with two shallow pans on thin chains",
-  "variant": "brass coin scale",
-  "work": "Negotiation: weighs coin and values goods at the trading post",
-  "disposition": "Resigned",
-  "before": "A hired sword who collected ransoms for warlords",
+  "kit": "a plain dark-wood abacus with worn round beads",
+  "variant": "wooden abacus",
+  "work": "Negotiation: bargains over grain prices and closes bulk sales",
+  "disposition": "Cold",
+  "before": "A grain broker who supplied three cities",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Two rough dark iron manacles close over the cloth wraps at his wrists, one on each, linked by a short heavy chain.",
-  "jobPiece": "a small brass coin scale",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wooden abacus",
   "keepsake": ""
  },
  {
@@ -136,44 +136,45 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-4",
-  "name": "Wolfkin market-peacemaker thrall",
-  "archetypeFamily": "nice guy",
-  "twist": "This kind wolfkin trader listens to both sides and always finds a fair price.",
-  "personality": "kind, patient, fair, loyal",
-  "expression": "a gentle open smile with soft, attentive eyes",
-  "face": "a kind, handsome adult wolf face with honey-brown fur, a white muzzle and chin, pale eyebrow spots, warm hazel-green eyes with smile creases, a broad short muzzle, full fluffy cheeks and one ear that folds at the tip; a shaggy mid-brown mop of hair growing out of his crown fur and falling between his ears",
-  "body": "bear",
-  "bodyText": "broad, heavy bear furry build, thick arms, a wide chest and a solid round belly, honey-brown fur with a white chest and belly, a big plush tail",
-  "heightCm": 186,
-  "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a washed-green linen shirt straining at its wooden buttons over his chest and belly, white fur peeking through the gaps, its sleeves rolled above thick forearms and one shoulder darned in pale thread, belted snug with a twist of undyed linen, and close-fitting undyed linen trousers with washed-green knee patches, frayed above bare paws",
+  "name": "Wolfkin carpet-merchant thrall",
+  "archetypeFamily": "lecher",
+  "twist": "An amorous wolfkin carpet merchant who pays every customer a compliment before naming his price.",
+  "personality": "flirtatious, warm, confident, smooth-talking",
+  "expression": "slow, inviting grin, eyes half-lidded, cheeks faintly flushed",
+  "face": "a ruggedly handsome adult wolf face with dark-brown fur, a golden muzzle and golden spots above the brows, a strong broad snout, smoky violet eyes with dark rims and heavy lids, a wide grinning mouth, a pointed tuft of golden fur at the chin and tall dark ears; long, loose, wavy black hair growing out of his crown fur, parted off-centre and falling behind his ears to his shoulder blades",
+  "body": "bara",
+  "bodyText": "big bara furry build, glossy dark-brown fur with a lighter golden furry chest, huge round pecs, deeply sculpted abs, broad shoulders, thick arms and strong thighs",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "tight faded-fuchsia cotton trousers with frayed gold braid down the outer seams, worn low on the hips under a plain hide belt with nothing hanging from it, a short threadbare fuchsia scarf with gold fringe draped round his shoulders and ending above his pecs, scuffed hide slippers with curled toes; his golden chest, abs and arms all bare",
   "palette": [
    [
-    "washed green",
-    "#7f9270"
+    "faded fuchsia",
+    "#b4527f"
    ],
    [
-    "linen",
-    "#cbbf9f"
+    "frayed gold",
+    "#cba14a"
    ],
    [
-    "honey fur",
-    "#d6a052"
+    "dark-brown fur",
+    "#4d3426"
    ]
   ],
-  "kit": "a shallow wicker basket of sample goods: folded cloth squares, small spice pouches and a corked honey jar",
-  "variant": "basket of samples",
-  "work": "Negotiation: carries samples between stalls and agrees fair prices",
-  "disposition": "Devoted",
-  "before": "A market peacemaker in a hill town",
-  "clothesKind": "rags",
-  "ragsCut": "fitted",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "a basket of sample goods",
-  "keepsake": "a carved honey-coloured wooden market token on a string round his neck"
+  "kit": "a small rolled carpet with a fuchsia and gold pattern and a knotted fringe",
+  "variant": "small rolled carpet",
+  "work": "Negotiation: sells carpets and fine cloth to the company's customers",
+  "disposition": "Charmer",
+  "before": "A carpet merchant with a busy bazaar stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin, rough dark iron cuff sits round his left wrist and a matching thin iron cuff round his right wrist, with no chain between them.",
+  "jobPiece": "small rolled carpet",
+  "keepsake": "",
+  "lowerGarment": "tight faded-fuchsia cotton trousers with frayed gold braid down the outer seams"
  },
  {
   "kind": "thrall",

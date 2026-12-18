@@ -77,73 +77,72 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-3",
-  "name": "Wolfkin gem-cutter cynic",
-  "archetypeFamily": "bishop cynic",
-  "twist": "A cynical wolfkin gem cutter who scoffs at riches and quietly gives to those in need.",
-  "personality": "dry, cynical, precise, secretly generous",
-  "expression": "one brow raised, a faint wry smirk",
-  "face": "a handsome, narrow wolf face with smoky grey fur, a silver muzzle, a long straight nose, dark fur lining sharp amethyst-violet eyes, neat silver cheek ruffs, and tall pointed ears with one small amethyst stud; short sleek fur over his crown, no head hair",
+  "name": "Wolfkin black-powder blaster",
+  "archetypeFamily": "joker",
+  "twist": "A grinning wolfkin blaster who splits the rock with black powder and keeps his crew laughing.",
+  "personality": "cheerful, bold, quick-witted, good-hearted",
+  "expression": "a wide, toothy grin, eyes bright with mischief",
+  "face": "a handsome, lively adult wolf face with sandy brindle fur striped in darker brown, a cream muzzle and cheeks, a black nose, bright copper-orange eyes, one thick brow set higher than the other, a faint smudge of soot along the jaw, tall upright ears with dark tips; a short spiked ginger head tuft growing out of his crown fur between clear ears",
   "body": "hunk",
-  "bodyText": "trim, well-cut hunk furry build with a firm chest, narrow waist and deft long-fingered paws, smoky grey fur with a silver furry chest",
-  "heightCm": 179,
+  "bodyText": "a hunk furry build, broad shoulders, a firm cream furry chest, a trim waist and strong legs, sandy brindle fur with darker stripes over the arms and back, a bushy brindle tail with a dark tip",
+  "heightCm": 181,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted knit and leather vest",
-  "clothes": "a tight navy fine-knit roll-neck stretched over the chest and arms with the sleeves pushed to the elbow, a close-fitted navy leather vest with amethyst stitching and small cut-amethyst buttons, slim sand-coloured wool trousers, and polished navy ankle boots",
+  "clothingSubtype": "fitted side-laced tunic and hose",
+  "clothes": "a tight blasting-blue felt tunic laced along one shoulder with plum cord, hip-length and moulded to his chest and abs, long close sleeves with quilted sulphur-lemon elbow patches, a narrow plum leather belt, snug soot-plum wool hose that show the shape of his thighs, short plum leather boots with lemon cuffs",
   "palette": [
    [
-    "navy",
-    "#25345c"
+    "blasting blue",
+    "#2f62c9"
    ],
    [
-    "amethyst",
-    "#a06cd0"
+    "sulphur lemon",
+    "#f0e25a"
    ],
    [
-    "sand",
-    "#d6c6a4"
+    "soot plum",
+    "#3b2636"
    ]
   ],
-  "kit": "a fine steel gem chisel with a small brass mallet, and a brass eye loupe on a thin cord",
-  "variant": "gem chisel",
-  "work": "Mining: digs out raw gems, then sorts and cuts them"
+  "kit": "a small iron-hooped wooden powder keg, a long coil of hemp fuse cord and an iron rock chisel",
+  "variant": "powder keg and rock chisel",
+  "work": "Mining: drills and blasts the rock face with black powder to open new seams of ore"
  },
  {
   "kind": "merc",
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-4",
-  "name": "Wolfkin cave-in rescue foreman",
-  "archetypeFamily": "hot-blooded hero",
-  "twist": "A fearless wolfkin foreman who rushes in to dig out anyone trapped by a cave-in.",
-  "personality": "loud, fearless, hot-blooded, determined",
-  "expression": "blazing eyes, wide fanged grin",
-  "face": "a bold young adult wolf face with rust-red fur, a cream muzzle, fierce dark brows, bright golden eyes, a small nick across the nose, one prominent fang, and alert forward-turned ears; upright flame-red hair spikes growing out of his crown fur between the ears, pushed up by a knotted headband",
-  "body": "bara",
-  "bodyText": "broad bara furry build with sculpted abs, a big square chest and rounded digger's shoulders, rust-red fur with a cream furry chest and stomach",
+  "name": "Wolfkin gem prospector",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous wolfkin prospector who searches the deep caves for gems and treats every miner with respect.",
+  "personality": "courteous, patient, observant, respectful",
+  "expression": "a warm, polite smile, eyes attentive",
+  "face": "a handsome, refined wolf face with cinnamon-red fur and a cream muzzle and cheeks, a long straight snout with a dark brown nose, almond-shaped leaf-green eyes under slim dark brows, short cream cheek ruffs brushed neat, tall slender ears with cream inner fur; dark brown hair growing out of his crown fur, slicked back between his clear ears into a low tail at the nape",
+  "body": "hunk",
+  "bodyText": "a tall hunk furry build, a firm cream furry chest, defined abs, square shoulders, a trim waist and long strong legs, cinnamon-red fur over the arms and back, a full brushed tail with a cream tip",
   "heightCm": 184,
-  "bulge": "large",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, sleeveless work jacket",
-  "clothes": "a waist-length sleeveless blaze-orange canvas jacket with brass buckles and a turned-up collar, worn wide open over a bare furry chest and abs, tight soot-black wool breeches, a plain brass-buckled belt with nothing hanging from it, a blaze-orange headband knotted at the back, soot-black fingerless gloves, and brass-capped boots",
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted pleated jacket with slim breeches",
+  "clothes": "a hip-length tourmaline-pink moleskin jacket with narrow stitched pleats down the front, buttoned closed and drawn tight over his chest and shoulders, a neat pale mint stand collar and mint cuffs, a broad taupe leather belt cinching his waist with two small buttoned gem pouches at the hips, slim moleskin-taupe breeches close along his thighs, taupe leather gloves, laced taupe ankle boots under fitted mint wool gaiters",
   "palette": [
    [
-    "blaze orange",
-    "#f2641c"
+    "tourmaline pink",
+    "#c9406f"
    ],
    [
-    "soot",
-    "#222022"
+    "moleskin taupe",
+    "#8b7d72"
    ],
    [
-    "brass",
-    "#c9a03f"
+    "pale mint",
+    "#bfeed8"
    ]
   ],
-  "kit": "a big broad-bladed iron shovel with a brass-bound grip, and a coil of thick rescue rope",
-  "variant": "big rescue shovel",
-  "work": "Mining: leads the ore crew and clears blocked tunnels",
-  "lowerGarment": "tight soot-black wool breeches"
+  "kit": "a slim steel gem hammer with a square face, a chisel tail and a polished pearwood handle, and a round brass hand lens on a short cord",
+  "variant": "gem hammer and hand lens",
+  "work": "Mining: finds gem veins, chips the rough stones free and sorts them by quality"
  },
  {
   "kind": "merc",
