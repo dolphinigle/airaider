@@ -334,7 +334,7 @@ def write():
 
 # ---- check: section 9's count targets at every level, and the word rules of sections 3 to 5 (code; the readers see the rest) ----
 YOUTH = re.compile(r"\b(loli\w*|shota\w*|child(?!hood home)\w*|kids?(?![ -](gloves?|skin|goat|leather|boots?))|teen\w*|schoolgirl\w*|schoolboy\w*|little (girl|boy)|underage|minor|petite)\b", re.I)  # pt 1731: only what reads as a child, and petite
-MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans|bodysuit\w*|catsuit\w*|leggings|gunmetal|sleek|tiled|chrome|neon|steel table)\b", re.I)  # pt 1736: everything reads as a fantasy RPG
+MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans|bodysuit\w*|catsuit\w*|leggings|gunmetal|tiled|chrome|neon|steel table)\b", re.I)  # pt 1736: everything reads as a fantasy RPG
 FRONT = re.compile(r"\b(tabard|apron|sash end|front flap|long tunic|knee coat|robe|hakama|kimono|skirt)\b", re.I)
 SHOULDER = re.compile(r"\b(slung|resting|rests|propped|balanced|carried|carries|hoisted|laid|lies|braced) (back )?(over|on|across) (his|her|one|the|a) (broad |left |right |bare )?shoulders?\b|\bshouldered\b", re.I)
 BULGE = 'bulges, hiding a large genital'
@@ -495,5 +495,35 @@ def sample(n=10, seed=10):
     json.dump([u['id'] for gid, u in got], open(HERE + '/samples.json', 'w'))
     for gid, u in got: print(u['id'], '|', u['name'], '|', u.get('shape'))
 
+# ---- resettle: the groups written before pt 1736 keep every field but the setting, rewritten short (one Opus call a group, medium) ----
+RESET_SYS = ('You rewrite the setting line of character splash prompts for a medieval-fantasy RPG (swords, crossbows, flintlocks, magic; nothing modern). '
+       'The rule, the designer\'s: the setting is AT MOST 30 WORDS: "At {hour}, {weather}, in {place name}: {three to six of the place\'s words}." then at most the one or two props the moment needs. '
+       'No story (no foe\'s action, no second person, no history), no light clause: the light comes from the place on its own. The place\'s words are a pool to pick from: leave out any that read modern or futuristic '
+       '(tiled walls, steel tables, pipes, gears, a huge lamp) or say them the old way (stone, timber, plaster, iron, brass, candles, oil lamps). Keep what the pose needs to make sense.')
+def resettle_group(gid, D):
+    f = gfile(gid); d = json.load(open(f)); rows = d['rows']; g = D['groups'][gid]
+    todo = [u for u in rows if not u.get('kept') and 'settingLong' not in u and len(u.get('setting', '').split()) > 32]
+    if not todo: return 'ok'
+    place = {l['id']: l['place'] for l in g['looks']}; err = ''
+    for attempt in range(4):
+        body = '\n\n'.join(f"=== {u['id']}\nPose: {u['pose']}\nKit: {u['kit']}\nPlace dealt: {json.dumps(place[u['id']], ensure_ascii=False)}\nOld setting: {u['setting']}" for u in todo)
+        try: txt, toks = ask(RESET_SYS, body + '\n\nReply with one JSON object per prompt, each on ONE line: {"id": ..., "setting": ...}' + (f'\nYour last reply could not be used: {err}.' if err else ''), effort='medium')
+        except Exception as e: log(f'{gid} resettle call failed ({e}); waiting'); time.sleep(min(1800, 120 * 2 ** attempt)); continue
+        new = {}
+        for l in txt.splitlines():
+            l = l.strip().rstrip(',')
+            if l.startswith('{'):
+                try: x = json.loads(l); new[x['id']] = x['setting']
+                except Exception: pass
+        bad = [u['id'] for u in todo if u['id'] not in new or len(new[u['id']].split()) > 32]
+        if bad: err = f'missing or over 30 words: {bad}'; continue
+        for u in todo: u['settingLong'] = u['setting']; u['setting'] = new[u['id']]
+        json.dump(d, open(f, 'w'), indent=1, ensure_ascii=False); return f'{len(todo)} settings, {toks} tokens'
+    return 'FAILED'
+def resettle():
+    D = json.load(open(HERE + '/deal.json')); gs = [g for g in D['groups'] if os.path.exists(gfile(g))]
+    with cf.ThreadPoolExecutor(6) as ex:
+        for gid, msg in zip(gs, ex.map(lambda g: resettle_group(g, D), gs)): log(f'{gid} resettle {msg}')
+
 if __name__ == '__main__':
-    {'deal': deal, 'write': write, 'check': check, 'sample': sample}[sys.argv[1]]()
+    {'deal': deal, 'write': write, 'check': check, 'sample': sample, 'resettle': resettle}[sys.argv[1]]()

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 snow-circle barbarian brewer lunging a dragon-tooth spear through a post with a frost-wyrm jaw on the point (thrust or lunge); 2 tipsy armoured cook sweeping a dragon-tail flail low through a gargoyle, flask held up (side swing); 3 smug haggler seated on the market cross steps flicking dice, ember drakeling on her shoulder (sit); 4 lazy rain-soaked doctor wading through mud counting her fee, a river dragon coiled round her (walk or stride); 5 trembling ragged retainer aiming a dragon-mouth pistol as a flame dragon bursts out (draw or aim); 6 silent dawn leader at a water tank, palm raised, a mist dragon rising (cast or channel). No shape repeats in the group. The table's crowded shapes (lean, recline, kneel, haul, power stance) are avoided. Overhead, throw, brace, leap and turn are kept apart from the orc-man Draconic looks; look 6's cast is a still prayer, not his brush sweep. With the scenery hidden, the six stories are a roaring lunge, a drunken sweep, a dice game, a lazy stroll, a frightened shot and a dawn prayer."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--draconic-1",
+   "name": "Frost-Fang Spear Brewer",
+   "twist": "a roaring snow-circle brawler who brews dragon-blood tonics measured to the drop, keeps every flask in strict order, and charges laughing into any fight that might knock her shelves crooked",
+   "personality": "loud, wild and joyful in a fight, rigidly exacting over her brews and everyone's place in the line",
+   "archetypes": [
+    "wild barbarian",
+    "control freak"
+   ],
+   "changed": "",
+   "face": "a broad jade-green orc face, short ivory lower tusks, wild amber eyes, a pale scar through the left brow, a shaggy black mane with braids bound in brass rings",
+   "bodyText": "curvy: full bust, wide hips, soft strong arms and thighs, jade-green skin bare across shoulders, midriff and legs",
+   "heightCm": 169,
+   "clothes": "a white-fur-trimmed breastband of small steel scales, a short hide loincloth over a fitted scaled bottom, fur boots to the knee, midriff and thighs bare, a bandolier of corked flasks slung across the chest",
+   "clothingSubtype": "skimpy barbarian fur and scale with an alchemist's bandolier",
+   "kit": "a dragon-tooth war spear with a long white fang for a blade, a bandolier of corked red tonic flasks, a brass measuring spoon on a cord",
+   "variant": "dragon-tooth spear",
+   "work": "Alchemy: grinding dragon-scale flakes in a stone mortar; tipping a measured drop of red tonic into a flask",
+   "palette": [
+    [
+     "frost blue",
+     "#a9c8dd"
+    ],
+    [
+     "blood crimson",
+     "#8e1b24"
+    ],
+    [
+     "bone ivory",
+     "#e8dfc8"
+    ]
+   ],
+   "pose": "Lunging deep off her right foot, she drives the dragon-tooth spear forward two-handed, a pale frost-wyrm's open jaws flaring around the point; her braids whip back, her mouth is wide in a roaring laugh, flasks swing on the bandolier and her left heel digs into the snow.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in fog, in the snow circle: a round terrace of trampled snow on a mountain shelf, black standing posts worn by fists, a half-frozen waterfall, buckets of hot gravel, a huge bronze gong rimmed with icicles. One black post splits at the spear point, frost spreading across its wood; the gong's bronze throws a warm dusk glow across her green skin against the cold blue fog.",
+   "faces": [
+    "level amber stare, tusks resting on her lip, braids framing her shoulders",
+    "a huge open-mouthed grin, tusks bared, eyes crinkled with glee",
+    "brows crushed down, lips pulled back over her tusks in a snarl",
+    "eyes popped wide, cheeks flushed, one braid flopped across her face, mouth agape"
+   ]
+  },
+  {
+   "id": "orc-woman--draconic-2",
+   "name": "Watchtower Tail-Flail Cook",
+   "twist": "a merry, half-drunk field cook in dragon-scale plate who talks enemies into lowering their guard over a shared flask, then sweeps them off the wall with a flail shaped like a dragon's tail",
+   "personality": "warm, rumpled and endlessly persuasive, never fully sober and never quite caught out",
+   "archetypes": [
+    "drunkard",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a heavy grey-green orc face, a rosy drinker's flush across the cheeks, thick lower tusks with the left one chipped, heavy-lidded laughing brown eyes, auburn hair in a messy topknot",
+   "bodyText": "thick: broad hips, heavy thighs, solid arms and a soft strong belly, grey-green skin at throat, cleavage and upper arms",
+   "heightCm": 186,
+   "clothes": "a dark bronze scale cuirass fitted to her heavy frame and open at the throat over deep cleavage, overlapping lames down the hips, bare upper arms, plated greaves over fitted breeches, a stained cook's rag tucked at the belt",
+   "clothingSubtype": "scale armour with camp-cook touches",
+   "kit": "a dragon-tail chain flail with a spiked scaled head, a dented brass hip flask, a long-handled iron skillet strapped across her back",
+   "variant": "dragon-tail flail",
+   "work": "Cooking: tossing onions in the iron skillet over coals; ladling stew into soldiers' bowls",
+   "palette": [
+    [
+     "bronze",
+     "#a4733a"
+    ],
+    [
+     "wine plum",
+     "#5e2440"
+    ],
+    [
+     "dust sand",
+     "#d8c49a"
+    ]
+   ],
+   "pose": "Pivoting on her planted left foot, she sweeps the scaled flail low and level right to left with her right hand, a dust-coloured spirit dragon's tail streaming along the chain; her left hand holds the brass flask aloft, untouched, and she grins with her mouth open, cheeks flushed.",
+   "shape": "side swing",
+   "setting": "At noon, in dusty wind, in the watchtower: a statue-crowned tower and its walls; cracked statues, empty plinths, stone rubble, carved wards. The flail's head smashes through a stone gargoyle's wing on the parapet, chips flying; hard noon sun pours down through the drifting dust and gleams off her bronze scales.",
+   "faces": [
+    "easy half-smile, flushed cheeks, topknot slipping sideways",
+    "broad confident grin around her chipped tusk, eyes twinkling",
+    "flush gone dark, brows down, tusks bared in a growl",
+    "eyes crossed in surprise, cheeks scarlet, mouth a startled O, topknot toppling"
+   ]
+  },
+  {
+   "id": "orc-woman--draconic-3",
+   "name": "Gable-Square Dice Haggler",
+   "twist": "a sharp-tongued company negotiator who insults every merchant's goods to their face, then offers to settle the price on a throw of dragon-bone dice she swears are fair",
+   "personality": "rude, smug and quick, always counting the odds and saying the nastiest thing first",
+   "archetypes": [
+    "jerk",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a narrow sage-green orc face, sharp cheekbones, small filed tusks, slanted gold eyes, a ring through one nostril, glossy black hair shaved on one side",
+   "bodyText": "curvy: generous bust and hips, narrow waist, sage-green skin bare at shoulders, cleavage and thighs",
+   "heightCm": 177,
+   "clothes": "a plunging oxblood velvet bodice laced over a sheer linen chemise slipping off both shoulders, a short black wrap skirt slit to the hip over fitted black shorts, thigh-high soft boots, a fur-trimmed half-cape hanging off one shoulder",
+   "clothingSubtype": "revealing merchant finery",
+   "kit": "an iron war fan painted with a coiled red dragon, a pair of dragon-bone dice, a coin purse, a rolled contract",
+   "variant": "dragon war fan",
+   "work": "Negotiation: slapping the dice down on a barrel head; sliding a contract across to a merchant",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1420"
+    ],
+    [
+     "jet black",
+     "#18151a"
+    ],
+    [
+     "brass gold",
+     "#c9a13b"
+    ]
+   ],
+   "pose": "Seated sideways on stone steps, one boot drawn up, she flicks two dragon-bone dice from her right hand onto a rolled contract while her left hand holds the half-open dragon fan to her chin; a tiny ember drakeling perches on her shoulder, and she smirks with one eyebrow raised.",
+   "shape": "sit",
+   "setting": "At night by lamp and fire, clear and cold, in the gabled square: a square of tall dark-red brick houses with white stepped gables, a gilded clock with carved knights, a stone market cross, red cobbles glittering with frost. A brazier beside the market cross steps, a barrel for a table; the brazier's orange firelight and the drakeling's ember glow warm one side of her face.",
+   "faces": [
+    "bored half-lidded gold eyes, lip curled over a filed tusk",
+    "a smug lopsided grin, one brow arched high",
+    "eyes narrowed to slits, a sneer baring every tusk",
+    "jaw dropped, nose ring trembling, cheeks gone dark green with a fluster"
+   ]
+  },
+  {
+   "id": "orc-woman--draconic-4",
+   "name": "Mud-Bank Fee-First Surgeon",
+   "twist": "a cool, unhurried field doctor who sets a bone only after the fee is counted, and strolls through any swamp at the same easy pace whether the dead are friends or foes",
+   "personality": "dry, relaxed and coldly businesslike; nothing hurries her, nothing moves her",
+   "archetypes": [
+    "heartless sellsword",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a round moss-green orc face, heavy-lidded dark eyes, full lips round a chewed reed, small rounded tusks, dark wet hair in a loose low tail",
+   "bodyText": "voluptuous: heavy bust, wide hips, thick thighs, moss-green skin with rain beading on bare shoulders and arms",
+   "heightCm": 168,
+   "clothes": "a sleeveless oiled sealskin bodysuit laced up the front, skintight over every curve and cut high on the thighs, wading boots to mid-thigh, bare arms and shoulders",
+   "clothingSubtype": "skintight waterproof sealskin",
+   "kit": "a drake-spine urumi coiled at her hip like a belt, a surgeon's satchel of bone saws and gut thread, a handful of silver coins",
+   "variant": "drake-spine urumi",
+   "work": "Doctor: stitching a gash with gut thread; binding a splint to a broken leg",
+   "palette": [
+    [
+     "river teal",
+     "#1f5f5b"
+    ],
+    [
+     "mud umber",
+     "#5a4330"
+    ],
+    [
+     "pale lichen",
+     "#c4cfa0"
+    ]
+   ],
+   "pose": "Wading unhurried through ankle-deep mud, weight swinging onto her left boot, she counts silver coins in her right palm with her thumb while her left hand trails the bloodied surgeon's satchel; a long river-green spirit dragon coils lazily round her shoulders, and she chews her reed, eyes half-lidded.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in rain, in the river banks: muddy banks, eyes in the water; dens, gnawed bones, claw-marked trees, tracks. A pair of yellow eyes and a scaled snout breaking the brown water behind her; grey rain light washes over her, and the spirit dragon's green sheen gleams on her wet skin.",
+   "faces": [
+    "sleepy unreadable stare, reed at the corner of her mouth",
+    "a slow lazy grin, the reed tilted up",
+    "eyes gone flat and cold, reed bitten clean through",
+    "eyes wide open for once, reed dropping from her lips, rain-flattened hair"
+   ]
+  },
+  {
+   "id": "orc-woman--draconic-5",
+   "name": "Ash-Market Dragoon Retainer",
+   "twist": "the last trembling retainer of a burned noble house, still in its torn livery, who shakes before every fight and still steps in front of her lady's heir with a dragon-mouthed pistol",
+   "personality": "anxious and jumpy, expecting the worst, yet utterly faithful and proud of her house's honour",
+   "archetypes": [
+    "loyal retainer",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a long olive-green orc face, large anxious green eyes, small tusks, freckles of darker green, a bitten lower lip, thick copper-red hair in a frayed braid",
+   "bodyText": "voluptuous: full bust straining the coat, wide hips, strong thighs, olive-green skin at the throat and one bare arm",
+   "heightCm": 183,
+   "clothes": "a fitted dragoon's livery coat in faded crimson, deliberately ragged: buttons torn open over a laced linen shirt, one sleeve ripped away to the shoulder; tight buckskin breeches split at one knee, scuffed riding boots, a frayed house sash",
+   "clothingSubtype": "ragged dragoon livery uniform",
+   "kit": "a flintlock horse pistol with a brass dragon's-head muzzle, a powder horn, a ring of lockpicks",
+   "variant": "dragon-mouth pistol",
+   "work": "Roguery: easing a lockpick into a strongbox; palming a purse from a belt",
+   "palette": [
+    [
+     "faded crimson",
+     "#9b3a35"
+    ],
+    [
+     "ash grey",
+     "#8a8780"
+    ],
+    [
+     "tarnished silver",
+     "#b8b8ae"
+    ]
+   ],
+   "pose": "Feet braced apart, knees trembling, she aims the dragon-mouthed pistol at arm's length in her right hand as its muzzle bursts into a coiling flame dragon; her left arm is flung back protectively, her eyes wide, teeth gritted, her braid swinging.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in falling ash, in the stolen market: a fey market on a winding road; lean-tos, loot piles, tattered posters with painted faces, a cookfire. The flame dragon tears through a canvas lean-to and scatters loot; grey ash drifts through dim afternoon light, and the pistol's fire throws hot orange across her face and torn coat.",
+   "faces": [
+    "wary wide green eyes, lower lip caught in her teeth",
+    "a shaky but proud grin, chin lifted",
+    "brows knotted, teeth gritted, eyes glaring through fear",
+    "eyes huge, hands-free shriek, braid flying, freckles lost in a deep blush"
+   ]
+  },
+  {
+   "id": "orc-woman--draconic-6",
+   "name": "Salt-Road Dawn Captain",
+   "twist": "a silent caravan war-leader who commands the salt road's guards by example alone, prays wordlessly to the dawn dragon each morning, and expects every guard to stand when she stands",
+   "personality": "cool, blunt and unreadable; serene in her faith, caring only in quiet deeds",
+   "archetypes": [
+    "kuudere",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a long fine-boned slate-green orc face, narrow pale-silver eyes, straight level brows, slender tusks, white-blonde hair cut blunt at the jaw",
+   "bodyText": "slender: long-limbed, narrow waist, small bust, slate-green skin at the hands and face",
+   "heightCm": 184,
+   "clothes": "a high-collared sand wool coat fitted close to her body, long-sleeved and buttoned from throat to hip, slit at the sides over close-fitting indigo trousers, soft knee boots, a long white sun-cloth falling down her back",
+   "clothingSubtype": "non-revealing fitted desert command coat",
+   "kit": "an iron staff of command, shoulder height, topped with a gilded dragon's head; a curved dragon-scale saber at the hip",
+   "variant": "dragon-head command staff",
+   "work": "Leadership: tracing the march route in the sand with the staff; posting guards along the caravan line with a pointed hand",
+   "palette": [
+    [
+     "dawn gold",
+     "#e0b052"
+    ],
+    [
+     "desert sand",
+     "#cdb894"
+    ],
+    [
+     "indigo night",
+     "#2b2f5a"
+    ]
+   ],
+   "pose": "Standing at the tank's rim, weight even, she lifts her open left palm toward the sunrise while her right hand holds the dragon-head staff upright at her side; a pale gold spirit dragon unfurls from the water like mist around her raised arm, her face calm, eyes lowered.",
+   "shape": "cast or channel",
+   "setting": "At dawn, under a clear sky, in the salt road caravanserai: a square desert courtyard of patterned tan brick with two storeys of pointed arches, kneeling camels, grey salt slabs roped in pairs, a central raised water tank. The low sun pours through the eastern arches, gilding her face and the mist dragon and laying long blue shadows across the brick.",
+   "faces": [
+    "still silver gaze, mouth a flat line",
+    "the faintest confident smile, one corner of the mouth lifted",
+    "icy narrowed eyes, tusks just showing, jaw set hard",
+    "eyebrows shot up, a faint flush on slate cheeks, lips parted in surprise"
+   ]
+  }
+ ],
+ "tokens": 12425,
+ "secs": 120
+}

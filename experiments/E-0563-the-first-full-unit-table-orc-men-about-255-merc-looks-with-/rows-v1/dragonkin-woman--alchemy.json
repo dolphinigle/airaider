@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 scarred thick still-warden hauling back on a chain to tip a giant copper still, kitten on her shoulder (haul carry or drag); 2 cowardly tipsy brandy-maker hiding up the dead tree in the bear pit, lying along a branch hugging her jug (recline or lie); 3 big sly guild assayer flicking blue powder into the Abyss braziers to turn them (throw or toss); 4 tall lone rust-scholar oiling a giant horned suit's gauntlet, turning back over her shoulder at the intruder (turn); 5 deadpan retainer planted under a giant bloom, shearing its stamen into a jar (power stance). No shape twice. Avoided the dragonkin men's cast, lean, side swing, kneel and walk. Each tool differs from the whole job list. Hidden scenery still leaves five stories: a protective brute, a hiding drunk, a prankster, a loner at work, a dry servant."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--alchemy-1",
+   "name": "Scarred Still-Cellar Warden",
+   "twist": "A scarred, glaring dragonkin distiller who runs the fort's still cellar like a guard post and lets a stray grey kitten ride on her shoulder through every shift.",
+   "personality": "Rough-voiced and scowling at everyone, silent and watchful over the cellar crew, and helplessly soft the moment the kitten mews.",
+   "archetypes": [
+    "scary softie",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "A broad, heavy-jawed face with warm tan skin, a pale scar cutting through her left brow, a patch of charcoal scales along one cheekbone, deep-set amber slit-pupilled eyes, a permanent glare, cropped rust-red hair and thick dark-red horns curving back",
+   "bodyText": "Thick build: heavy powerful thighs, wide hips, a broad strong back and thick arms, a soft solid waist; warm tan skin bare across the shoulders, midriff and thighs, charcoal scales scattered on the shoulders and hips, a heavy charcoal-scaled dragon tail",
+   "heightCm": 175,
+   "clothes": "A low-cut black boiled-leather bustier laced tight at the front, leaving shoulders and midriff bare; short high-cut copper-brown leather breeches baring the thighs; thick soot-stained elbow gauntlets; laced work boots to mid-calf",
+   "clothingSubtype": "revealing distiller's leathers",
+   "kit": "A long iron pot-hook with a length of chain, a ring of brass valve keys on her belt, a small grey kitten riding on her left shoulder",
+   "variant": "iron pot-hook and chain",
+   "work": "Distilling spirits and tonics in the still cellar: hauling on chains to tip the great stills, then closing the brass valves as the green spirit runs",
+   "palette": [
+    [
+     "verdigris green",
+     "#3f8f78"
+    ],
+    [
+     "oxidised copper",
+     "#b8693a"
+    ],
+    [
+     "soot black",
+     "#2a2422"
+    ]
+   ],
+   "pose": "Leaning back hard against the weight, heels dug in, knees bent, thick thighs straining. Both gauntleted hands grip the chain hand over hand, hauling it taut. The grey kitten clings on her shoulder, pressed to her cheek; she glares ahead but her mouth has softened into a tiny guarded smile.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, clear, in The copper still cellar: a cellar packed with copper stills shaped like onions, looping coils across the ceiling, a glowing fire trench, green flasks under every spout, a brass pressure dial. The chain runs from her hands up to a huge copper still tilted on its cradle, its spout over a row of green flasks. The fire trench throws orange light up her legs and the copper bounces warm gleams across her skin and scales.",
+   "faces": [
+    "Neutral: a flat heavy glare from under the scarred brow, jaw set, the grey kitten on her shoulder beside her cheek",
+    "Happy: a crooked confident grin showing one fang, the scar creasing, chin tipped up",
+    "Serious: a furious glare, lips pulled back from her fangs, brow crushed down, horns lowered toward the viewer",
+    "Shocked: eyes wide and cheeks hot red, caught nuzzling the kitten, mouth open mid-protest"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--alchemy-2",
+   "name": "Pit-Hiding Plum-Brandy Tippler",
+   "twist": "A merry dragonkin brandy-distiller who bolts at the first sign of trouble and always turns up afterwards somewhere absurd, cosy, slightly drunk, and sharing her jug.",
+   "personality": "Giggly-loud, warm and generous with the bottle, and the first to run, with no shame about it at all.",
+   "archetypes": [
+    "coward",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "A round, soft face with creamy peach skin flushed pink across the cheeks and nose, heavy-lidded violet eyes with slit pupils, a wide lopsided smile, tiny lavender scales at the temples, tousled plum-dark waves and small curled pearl-grey horns",
+   "bodyText": "Curvy build: a full bust, a narrow waist, round hips and soft full thighs; creamy peach skin bare across the midriff, shoulders and legs, a dusting of lavender scales down her spine and hips, a long lavender-scaled dragon tail",
+   "heightCm": 171,
+   "clothes": "A tiny embroidered plum silk bandeau top with gold edging, knotted at the front; a low-slung gold-fringed hip skirt slit to the hip over short plum silk shorts; bare midriff and legs; bare feet with a gold toe ring",
+   "clothingSubtype": "skimpy dancer's silks",
+   "kit": "A corked clay jug of her own plum brandy, a little copper tasting cup on a cord, a pouch of dried plums at her hip",
+   "variant": "clay brandy jug",
+   "work": "Distilling fruit brandies and cordials: mashing plums into the pot, then tasting each run from the still's spout",
+   "palette": [
+    [
+     "deep plum",
+     "#5e2a4e"
+    ],
+    [
+     "tarnished gold",
+     "#c19a3b"
+    ],
+    [
+     "dusty rose",
+     "#d48a92"
+    ]
+   ],
+   "pose": "Lying on her back along a thick dead branch, one knee raised and the other leg dangling, her tail wound twice round the branch. Her left arm hugs the clay jug to her chest; her right arm hangs loose, the copper cup swinging from one finger. Half-lidded tipsy grin, eyes to the viewer.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in thin fog, in The bear pit: a deep circular pit with smooth grey walls, a dead climbing tree in the centre, clawed grooves in the stone, an iron feeding hatch, a huge broken chain. She lies in the dead tree's lower fork above the broken chain. Pale violet dusk light spills down from the rim and catches the gold on her silks and the sheen of the jug.",
+   "faces": [
+    "Neutral: a sleepy pink-cheeked half smile, heavy lids, curls fallen over one horn",
+    "Happy: a wide giddy grin, cheeks flushed bright, the copper cup raised beside her face",
+    "Serious: a pouting glare with the brow knitted, lips pressed, more sulky than fierce",
+    "Shocked: eyes huge and teary, shoulders hunched up to her horns, mouth open in a squeak"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--alchemy-3",
+   "name": "Hellfire Salt-Trick Assayer",
+   "twist": "A big, slow-moving dragonkin guild assayer sent to sample hellfire, who secretly doses the demons' braziers with her own powders just to watch them burn the wrong colour.",
+   "personality": "Gentle, patient and careful with every measure, with a sly prankster's twinkle no one expects from someone her size.",
+   "archetypes": [
+    "trickster",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "A broad, gentle face with smooth deep-brown skin, wide-set gold eyes with slit pupils, a small knowing smirk, a faint dimple, a ridge of slate-blue scales over each brow, a thick black braid and long glossy black horns swept straight back",
+   "bodyText": "Voluptuous build: a heavy full bust, broad soft shoulders, a full waist and wide heavy hips and thighs; deep-brown skin at the throat and rolled forearms, slate-blue scales along the forearms, a thick slate-blue-scaled dragon tail",
+   "heightCm": 173,
+   "clothes": "A plain buttoned slate-grey wool guild coat, fitted tight over the bust and hips, a double row of pewter buttons, a high collar, sleeves rolled to the elbow; plain black wool trousers tucked into tall black boots; a cream linen cravat",
+   "clothingSubtype": "plain guild-assayer uniform",
+   "kit": "A horn powder scoop, a leather pouch of cobalt-blue powder, a sealed rack of three sampling flasks on a belt strap",
+   "variant": "horn powder scoop",
+   "work": "Assaying fires and salts for the guild: scooping powders into a flame, then reading the flame's colour against her notes",
+   "palette": [
+    [
+     "slate grey",
+     "#5f666e"
+    ],
+    [
+     "cobalt blue",
+     "#2a56c6"
+    ],
+    [
+     "parchment cream",
+     "#e8dcc0"
+    ]
+   ],
+   "pose": "Mid-toss with her weight rolled onto her front foot and her big hips swung round. Her right hand flicks the horn scoop forward, a fan of cobalt powder in the air before her. Her left hand clutches the pouch to her hip, her tail swinging wide. A sly, delighted sideways smirk, eyes to the viewer.",
+   "shape": "throw or toss",
+   "setting": "At noon, in falling ash, in The Abyss: ledges over an endless burning drop; hellfire braziers, chains, charred ground, glowing red carved marks. She stands on a charred ledge beside a tall iron brazier of red hellfire hung with chains. The red glare from the drop below lights her from underneath, and grey ash settles on her horns and shoulders.",
+   "faces": [
+    "Neutral: a calm, mild look, the faint smirk tucked at one corner of her mouth, ash on her horns",
+    "Happy: a broad sly grin with the dimple deep, gold eyes glinting",
+    "Serious: a slow heavy frown, brow scales drawn together, jaw set and quietly dangerous",
+    "Shocked: eyes wide, blue powder smudged across her nose, mouth a startled round"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--alchemy-4",
+   "name": "Rain-Gallery Rust Scholar",
+   "twist": "A tall dragonkin ex-cavalry alchemist who works alone in the armour gallery testing her own rust-proof oils on the old suits, and can talk about corrosion for an hour if you are fool enough to ask.",
+   "personality": "Cold and curt with company, trusts no one's formulas but her own, then gushes breathlessly about patina and brass the moment the subject comes up.",
+   "archetypes": [
+    "lone wolf",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "A long, angular face with fair cool-toned skin, narrow sharp green eyes with slit pupils, a straight thin nose, a small line of jade scales under each eye, a severe high black-green ponytail and straight jade-green horns angled back",
+   "bodyText": "Athletic build: long legs, a firm flat stomach, defined shoulders and arms, high tight hips; fair skin at the throat and wrists, jade scales along the jaw and the backs of the hands, a long lean jade-scaled dragon tail",
+   "heightCm": 180,
+   "clothes": "A short fitted bottle-green cavalry jacket with crimson piping and brass-frogged fastening, open at the throat over a laced buff linen bodice; skin-tight buff riding breeches; tall black riding boots to the knee",
+   "clothingSubtype": "fitted cavalry uniform",
+   "kit": "A brass long-spout oil can, a polishing cloth, a rolled formula notebook tucked in her belt",
+   "variant": "brass long-spout oil can",
+   "work": "Brewing rust-proof oils and lacquers for the armoury: dripping oil into each joint, then rubbing it to a shine with the cloth",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a3a"
+    ],
+    [
+     "buff",
+     "#d8c08a"
+    ],
+    [
+     "regimental crimson",
+     "#9e1b2c"
+    ]
+   ],
+   "pose": "Standing up on her toes, side-on to a giant gauntlet, weight on her back hip. Her right hand tips the oil can's long spout into a knuckle joint; her left hand holds the cloth ready. She turns her head and shoulders back to the viewer, a cool flat stare at the interruption, tail curled behind her.",
+   "shape": "turn",
+   "setting": "In the afternoon, rain, in The armour gallery: a long gallery floored in black and white marble squares, empty suits of armour posed like chess pieces, plumed helmets on plinths, polishing cloths, one horned suit twice human height. She works at the knee of the giant horned suit. Grey rainlight from tall streaming windows slides down the steel and casts a cool sheen across her jacket and horns.",
+   "faces": [
+    "Neutral: a cool, unimpressed stare down her straight nose, ponytail over one shoulder",
+    "Happy: a sudden bright eager grin, eyes alight, chin up and confident",
+    "Serious: a narrow-eyed cold glare, lips thin, jaw tight under the jade scales",
+    "Shocked: cheeks flushed, eyes wide, mouth open mid-ramble, caught out gushing"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--alchemy-5",
+   "name": "Glasshouse Pollen-Taking Retainer",
+   "twist": "A dragonkin retainer-alchemist who harvests rare pollens for her lady's medicines from the most dangerous glasshouse in the land, and comments on every lunging vine in the same bored voice.",
+   "personality": "Solemn, faithful to her lady unto death and honour-bound, and dry as dust about everything else.",
+   "archetypes": [
+    "loyal retainer",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "A heart-shaped face with olive-gold skin, heavy-lidded deep-brown eyes with slit pupils, a perfectly flat mouth, a fine scatter of gold scales across the nose and cheeks, a sleek copper-red bob and smooth ivory horns curving forward",
+   "bodyText": "Curvy build: a full bust, a cinched narrow waist, round hips and full thighs; olive-gold skin at the throat and bare upper arms, gold scales along her collarbones and down the outer thighs, a long gold-scaled dragon tail",
+   "heightCm": 179,
+   "clothes": "A skin-tight sleeveless deep-teal waxed-silk bodysuit with a high collar, worn under a laced saffron leather corset; long ivory kid gloves to the elbow; a thin ivory gauze scarf pulled down round her neck; knee-high teal boots",
+   "clothingSubtype": "skintight retainer's waxed silk",
+   "kit": "Long-handled brass pollen shears, a wide-mouthed stoppered glass jar, a sealed leather case of glass vials on her hip",
+   "variant": "brass pollen shears",
+   "work": "Harvesting and refining rare pollens and saps: clipping stamens into a jar, then sifting the pollen through silk",
+   "palette": [
+    [
+     "deep teal",
+     "#145c5c"
+    ],
+    [
+     "saffron",
+     "#e8a91f"
+    ],
+    [
+     "ivory",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "Planted with her feet wide, one boot up on a cut thorn stump, weight forward. Her right hand closes the long brass shears on a giant stamen; her left holds the open jar beneath it, gold pollen falling in. Head tipped, mouth flat, an utterly bored look at the viewer.",
+   "shape": "power stance",
+   "setting": "In the morning, under gloom, in The glasshouse: a tower of glass, its plants loose; vines, giant blooms, spore clouds, thorn walls. A huge crimson bloom droops over her, vines coiled across the glass panes behind. Dim green light filters through the glass and the spore haze, glinting gold off her scales and the brass shears.",
+   "faces": [
+    "Neutral: a perfectly flat stare, heavy lids, not one muscle moving",
+    "Happy: a small dry confident smirk, one brow raised",
+    "Serious: a cold hard look, eyes narrowed, gauze scarf at her chin",
+    "Shocked: eyes wide and blinking, pollen dusted on her nose, mouth a tiny o, cheeks pink"
+   ]
+  }
+ ],
+ "tokens": 9930,
+ "secs": 102
+}

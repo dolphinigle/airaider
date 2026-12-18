@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: (1) Umbrella-maker, a tall gentle snob leaning on a rainy bridge parapet under her own vermilion umbrella: lean. (2) Smiling poisoner-dyer flinging a long indigo cloth out over the black tarn: throw or toss. (3) Jade-carver sitting on a glazed garden wall, sulkily holding a bangle up to the dawn light: sit. (4) Clumsy, blunt gunsmith clubbing with a half-finished flintlock in the fog: side swing. (5) Suspicious glass-bead maker crouched at a brazier on a frosted wall walk: kneel or crouch. No shape repeats. The crowded shapes (overhead, draw or aim, thrust or lunge, brace, cast) are avoided, and lean and throw are new to the table. With the scenery hidden there are still five stories: a lounging aristocrat, a flinging mother-poisoner, a mercenary jeweller, a stumbling brawler and a hunched paranoiac."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--crafting-1",
+   "name": "Japanese Parapet Umbrella-Maker",
+   "twist": "A towering, soft-handed umbrella maker who would never hurt a fly, and who will not let a single person in the company carry an umbrella she did not make, since everyone else's are beneath notice.",
+   "personality": "Slow, careful and gentle with every living thing; quietly, unshakeably snobbish about craft, manners and taste.",
+   "archetypes": [
+    "gentle giant",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale ivory skin, heavy-lidded almond eyes, a long straight nose, a small full mouth with a faint downturn, black hair pinned high with a lacquer comb",
+   "bodyText": "curvy, tall and broad-framed, full bust and wide hips, soft strong arms; pale ivory skin bare at the shoulders, arms and midriff",
+   "heightCm": 169,
+   "clothes": "a vermilion silk halter bodice edged in gold, wrapped tight with a deep cleavage; bare midriff; a low-slung ivory silk skirt slit to the hip over fitted teal silk shorts; stacked gold bangles; gold anklets; lacquered wooden sandals",
+   "clothingSubtype": "revealing catfolk oasis silks",
+   "kit": "an open vermilion oiled-paper umbrella on a long bamboo handle; a loose split bamboo rib; a small rib-splitting knife in a teal sash",
+   "variant": "oiled-paper wagasa",
+   "work": "umbrella-maker: splitting bamboo into fine ribs with the knife; stretching and oiling paper over a ribbed frame",
+   "palette": [
+    [
+     "vermilion",
+     "#d4402a"
+    ],
+    [
+     "ivory",
+     "#efe6d2"
+    ],
+    [
+     "deep teal",
+     "#1f5c5a"
+    ]
+   ],
+   "pose": "Leaning her right hip and forearm on a wet stone parapet, her big frame relaxed and slow. Her left hand tilts the open vermilion umbrella back over her shoulder; her right hand turns a rejected bamboo rib between finger and thumb. She looks down her nose with half-lidded, mild disdain.",
+   "shape": "lean",
+   "setting": "At noon, in rain, in the seven-arch bridge: a long narrow bridge of seven pale arches across a deep gorge, a tiny shrine on each pier, a toll hut, a thread of river far below. A bundle of finished umbrellas tied with cord leans against the wet parapet. The grey rain light is soft and even, and the vermilion paper throws a warm glow over her face and bare shoulders.",
+   "faces": [
+    "calm and heavy-lidded, chin slightly raised, eyes on the viewer",
+    "a slow, pleased, confident smile, eyes warm on the viewer",
+    "brows drawn down, lips pressed thin, a cold stare at the viewer",
+    "eyes wide, cheeks pink, mouth open in a scandalised little gasp at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--crafting-2",
+   "name": "Japanese Tarn Indigo-Dyer",
+   "twist": "The company's dyer, who sews everyone a new sash, makes sure they eat, scolds them for wet socks, and mixes her mordants strong enough to poison a well with the same warm smile.",
+   "personality": "Fussing, nurturing and always polite; perfectly ruthless with anyone outside her flock.",
+   "archetypes": [
+    "team mom/dad",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a Japanese face, warm beige skin, round soft cheeks, narrow dark eyes with a sharp glint, a small upturned nose, black hair tied back in a practical knot under a dyed headband",
+   "bodyText": "athletic, compact and strong, toned shoulders and firm thighs; warm beige skin, hands and forearms stained deep blue to the wrists",
+   "heightCm": 160,
+   "clothes": "a fitted long-sleeved sand-coloured silk tunic dress cut close to the body in the desert style, high-collared and slit at the sides over close rust-red trousers tucked into soft wrapped boots; a wide indigo sash bound at the waist; sleeves clinging wet to the arms",
+   "clothingSubtype": "body-hugging catfolk desert travel silks",
+   "kit": "a long length of fresh indigo-dyed cloth; a wooden dye paddle hooked at her sash; a small stoppered clay jar of mordant",
+   "variant": "dyed cloth length",
+   "work": "indigo dyer: stirring the vat with the paddle; flinging a dyed length out to rinse and wringing it hand over hand",
+   "palette": [
+    [
+     "indigo",
+     "#2b3a7a"
+    ],
+    [
+     "sand",
+     "#c9a66b"
+    ],
+    [
+     "rust red",
+     "#a0442c"
+    ]
+   ],
+   "pose": "Mid-fling, stepping forward onto her left foot, both arms swept out ahead as a long indigo cloth unfurls from her blue-stained hands in a wide arc. Her wet sleeves cling to her forearms. She wears a warm, motherly smile and cold, measuring eyes.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in rain, in the mirror tarn: a perfectly round black mountain tarn under scree slopes, a sword hilt rising from its centre, a ring of white pebbles, one twisted rowan with red berries. A wooden dye tub sits on the pebbles at her feet, and the cloth's far end lies on the black water. Violet dusk light and rain sheen glint on her wet sleeves and stained hands.",
+   "faces": [
+    "a mild, pleasant look, eyes steady on the viewer",
+    "a broad, warm, confident grin, eyes crinkled at the viewer",
+    "the smile gone flat, eyes cold and narrowed at the viewer",
+    "eyebrows shooting up, blue-stained hand at her cheek, flustered at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--crafting-3",
+   "name": "Chinese Garden-Wall Jade-Carver",
+   "twist": "A jade carver who never wanted to follow the company to war, and who stays, grumbling, for as long as the captain keeps paying her in uncut stone.",
+   "personality": "Sighing, reluctant and sharp-tongued, but steady when it counts; openly charmed by money and finery, and cool the moment the purse runs dry.",
+   "archetypes": [
+    "reluctant hero",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light golden skin, single-lidded phoenix eyes, high fine cheekbones, a small rosebud mouth, black hair in a glossy low coil pinned with a jade pin",
+   "bodyText": "curvy and tall, full bust, small waist, rounded hips and long legs; light golden skin showing at the throat, arms and through the high leg slits",
+   "heightCm": 170,
+   "clothes": "a skintight jade-green silk sheath dress with a high mandarin collar, cap sleeves and side slits to the upper thigh, glossy black lacquered frog clasps down the side; fitted black silk shorts beneath; peach embroidered slippers",
+   "clothingSubtype": "skintight Chinese high-collared sheath",
+   "kit": "a polished jade bangle; a slim steel carving burin; a small peach silk pouch of polishing grit tied at her hip",
+   "variant": "jade burin",
+   "work": "jade carver: grinding a stone against the wheel with water; polishing a finished bangle on a cloth against her thigh",
+   "palette": [
+    [
+     "jade green",
+     "#3f9a6e"
+    ],
+    [
+     "peach",
+     "#f0b49a"
+    ],
+    [
+     "black lacquer",
+     "#1c1a1a"
+    ]
+   ],
+   "pose": "Sitting sideways on a low glazed wall, one knee drawn up and the other leg dangling through her slit. Her left hand holds a jade bangle up at eye level; her right hand rests the carving burin loose against her thigh. Her lips are pursed in a reluctant half-sulk while her eyes appraise the stone.",
+   "shape": "sit",
+   "setting": "At dawn, clear, in the hanging gardens: stacked palace terraces overflowing with jasmine, pomegranate and trailing wisteria, blue-glazed retaining walls with golden lions, a bucket-chain waterwheel, peacocks, thin falling streams. A cloth of rough jade pieces lies spread on the wall beside her. Low pink-gold dawn light shines through the green stone and sheens along her silk.",
+   "faces": [
+    "cool and unimpressed, one brow faintly raised at the viewer",
+    "a sly, confident, glittering grin at the viewer",
+    "a sharp glare, mouth tight, eyes fixed on the viewer",
+    "cheeks flushed, eyes wide, lips parted in flustered surprise at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--crafting-4",
+   "name": "Japanese Stumbling Gunsmith",
+   "twist": "A Japanese gunsmith in a foreign army coat who trips over every crate in the armoury, drops every screw twice, and tells the captain to her face exactly which of his muskets are junk.",
+   "personality": "Sweet, earnest and endlessly clumsy; blunt to the bone, never softens a word, and resents anyone who laughs at her stumbles.",
+   "archetypes": [
+    "klutz",
+    "blunt"
+   ],
+   "changed": "",
+   "face": "a Japanese face, fair skin with a light dusting of freckles, wide dark eyes, a short straight nose, a soot smudge on one cheek, black hair cut in a blunt chin-length bob",
+   "bodyText": "slender and long-limbed, narrow waist and lean arms; fair skin at the face, throat and bare hands",
+   "heightCm": 170,
+   "clothes": "a fitted slate-grey Western military frock coat with mustard facings, brass buttons and a high collar, cut tight through the waist and flaring at the tails; oxblood breeches; tall black riding boots; a crossbelt with a tool pouch",
+   "clothingSubtype": "Western military fitted infantry coat",
+   "kit": "a half-finished flintlock long gun, stock bare of varnish; a gunsmith's turnscrew and small files in the crossbelt pouch",
+   "variant": "unfinished flintlock club",
+   "work": "gunsmith: filing a lock plate in the vise; fitting a barrel into the stock and tapping it home",
+   "palette": [
+    [
+     "slate grey",
+     "#5b6470"
+    ],
+    [
+     "mustard",
+     "#c79a2c"
+    ],
+    [
+     "oxblood",
+     "#6e1f22"
+    ]
+   ],
+   "pose": "Mid-swing, a half-finished flintlock gripped by the barrel in both hands and swung level at waist height, her body twisting through it. Her right boot skids out from under her and her coat tails fly. Her mouth is set flat and blunt while her eyes go wide at the stumble.",
+   "shape": "side swing",
+   "setting": "In the morning, in thin fog, in the Catfolk' home: a domed oasis city of sandstone and silk awnings. An overturned workbench lies on the paving, with gun locks and small brass parts scattered across the flagstones. Soft, diffuse fog light whitens the domes behind and catches the brass buttons and gun barrel.",
+   "faces": [
+    "a flat, frank stare at the viewer, soot on one cheek",
+    "a big, proud, confident grin, chin up at the viewer",
+    "brows knotted, lips pressed, a hard blunt glare at the viewer",
+    "eyes huge, mouth open in an 'oh no', cheeks bright red at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--crafting-5",
+   "name": "Chinese Wall-Walk Bead-Maker",
+   "twist": "A Chinese glass-bead maker in a foreign guild's uniform who believes her craft is a sacred duty, counts every bead three times, and is sure someone in the company is stealing them.",
+   "personality": "Calm, certain and devout in her work; trusts nobody, checks everything twice, and treats every kind word as a trick.",
+   "archetypes": [
+    "zealot",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a Chinese face, pale porcelain skin, narrow watchful single-lidded eyes, a sharp chin, thin pressed lips, black hair in a tight braid wound into a bun",
+   "bodyText": "slender and narrow-shouldered, wiry forearms; pale porcelain skin bare at the midriff and arms, the fingertips reddened by heat",
+   "heightCm": 162,
+   "clothes": "a guild uniform in the Indian style: a fitted plum silk choli with short sleeves and copper-thread trim, bare midriff, close-wrapped plum trousers bound at the ankle; a white wool shawl over one shoulder against the cold; soft white felt boots",
+   "clothingSubtype": "body-hugging southern guild uniform",
+   "kit": "a long iron mandrel rod; fine brass tongs; a small copper tray of finished glass beads in counted rows",
+   "variant": "glass mandrel and tongs",
+   "work": "glass-bead maker: winding molten glass onto the rod over the flame; rolling and shaping the hot bead with the tongs",
+   "palette": [
+    [
+     "plum",
+     "#6a2d5a"
+    ],
+    [
+     "snow white",
+     "#f2f2ee"
+    ],
+    [
+     "copper",
+     "#b8683a"
+    ]
+   ],
+   "pose": "Crouched on her heels before a small clay brazier, her left hand turning an iron rod wound with a glowing bead, her right hand pinching it with fine brass tongs. Her white shawl slips off one shoulder. Her eyes are narrowed in suspicion and her lips are pressed tight.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, cold and clear, in the Westerners' home: a European walled city with a stone castle on a hill. She crouches on a frosted wall walk by the battlements, a clay brazier and a copper tray of counted beads beside her. Pale low winter sun lies across the stone, and the brazier's orange glow lights her hands and face from below.",
+   "faces": [
+    "a still, watchful look, eyes narrowed at the viewer",
+    "a tight, triumphant, confident grin at the viewer",
+    "a fierce, suspicious scowl straight at the viewer",
+    "jolting back, eyes wide, lips parted, flustered and pink at the viewer"
+   ]
+  }
+ ],
+ "tokens": 9113,
+ "secs": 93
+}

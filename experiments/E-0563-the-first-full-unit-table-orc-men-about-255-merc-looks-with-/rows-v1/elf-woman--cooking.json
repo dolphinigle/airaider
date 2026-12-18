@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 armoured lady-knight cook kneeling at a bridge brazier, clamping long wafer irons shut (kneel or crouch). 2 storm-soaked broker leaning on the bounty wall, stuffing monster-meat sausage through a horn (lean, the table's least-used shape). 3 sneering hired cook perched on a ruined lab bench, grinding spice in a stone mortar (sit). 4 big-armed earnest kitchen hand planted beside her grounded butter churn among candles she has set in rows (power stance). 5 scarred, glaring baker tossing bun crumbs to bath carp with a helpless soft smile (throw or toss, a gentle underhand flick, not a wok, cleaver or dough throw). The five shapes are all different. Recline, brace and walk (3 each in the table) and overhead are avoided. With the scenery hidden there are five stories: knightly devotion, a war-worn hustler, a contemptuous professional, a strong woman who needs order, and a softie caught out."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--cooking-1",
+   "name": "Lacquer-Plate Wafer-Iron Lady",
+   "twist": "A soft-spoken knightly elf who bakes honey wafers for every traveller crossing the bridge, bows to each one in full armour, and formally challenges to a duel anyone who refuses a wafer.",
+   "personality": "Gentle, modest and impeccably courteous, with a fierce warrior's pride that flares at any slight to her craft or her company.",
+   "archetypes": [
+    "yamato nadeshiko",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "An elven face, pale warm ivory skin, a soft oval face with a small rounded chin, long tapering pointed ears, gentle almond-shaped amber eyes under straight dark brows, a small composed mouth; glossy black hair in a low knot pinned with a red lacquer comb.",
+   "bodyText": "Curvy elf build, full bust and wide hips under the armour, a soft waist, rounded thighs, pale ivory skin at the throat and forearms.",
+   "heightCm": 165,
+   "clothes": "A fitted red-lacquered lamellar cuirass laced with white cord over a pearl-white quilted gambeson with snug sleeves; red lamellar tassets over close steel-grey wool trousers tucked into lacquered greaves; gambeson sleeves bound back with a white cord so her forearms show.",
+   "clothingSubtype": "lacquered lamellar over quilted gambeson",
+   "kit": "A pair of long-handled hinged iron wafer irons with round patterned plates, a small three-legged iron brazier, a lidded honey crock, a slim curved sword sheathed at her left hip.",
+   "variant": "hinged wafer irons",
+   "work": "Wafer baker: pressing the long wafer irons shut over the coals, then flipping them open to lift a crisp golden wafer free.",
+   "palette": [
+    [
+     "lacquer red",
+     "#9e2a2b"
+    ],
+    [
+     "pearl white",
+     "#ece6da"
+    ],
+    [
+     "steel blue-grey",
+     "#5b6b78"
+    ]
+   ],
+   "pose": "Kneeling on her right knee with her back straight and her armoured shoulders square. Both hands clamp the long wafer-iron handles shut over the brazier, and her forearms tense with the squeeze. Her head is bowed slightly with her eyes lifted to the viewer and a calm, modest smile.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in light fog, in the covered bridge: a long roofed footbridge with diamond lattice sides painted red, worn planks, swallow nests in the rafters, the river glinting through the gaps. A small iron brazier glows on the planks with a honey crock and a stack of golden wafers on a cloth beside it. Pale fog-light through the lattice dapples her red lacquer, and the coals warm her face from below.",
+   "faces": [
+    "Calm and composed, soft amber eyes on the viewer, a faint polite smile.",
+    "A bright, proud grin, chin lifted, eyes shining with warm confidence.",
+    "Brows drawn hard, lips pressed thin, a cold fierce stare of offended honour.",
+    "Eyes wide and cheeks pink, mouth open in a startled little gasp, comb knocked askew."
+   ]
+  },
+  {
+   "id": "elf-woman--cooking-2",
+   "name": "Bounty-Wall Serpent-Sausage Broker",
+   "twist": "An old campaign cook who buys the monster carcasses at the payment hatch for a copper and sells the hunters back their own kills as sausage, and who still goes stiff every time lightning flashes.",
+   "personality": "Dry, calculating and quietly weary; always angling for the better deal, steady until some old memory catches her off guard.",
+   "archetypes": [
+    "opportunist",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "An elven face, weathered light olive skin, sharp high cheekbones, long pointed ears with a notched left tip, narrow grey-green eyes with tired lids, a thin scar through her right eyebrow; ash-brown hair cropped short and plastered wet.",
+   "bodyText": "Athletic elf build, wiry corded forearms, strong shoulders, flat hard stomach, long lean legs, weathered olive skin on her bare forearms.",
+   "heightCm": 173,
+   "clothes": "A faded slate-grey wool cook's doublet buttoned to the throat with sleeves rolled to the elbow, plain dark breeches, worn knee boots, an ochre canvas half-apron stained dark, and a short black oilcloth shoulder cape slick with rain.",
+   "clothingSubtype": "plain campaign cook's working dress",
+   "kit": "A polished cow-horn sausage funnel, a long coil of filled sausage casing, a tin bowl of ground meat, a small purse of coins on her belt, a skinning knife in a hip sheath.",
+   "variant": "horn sausage funnel",
+   "work": "Sausage maker: thumbing ground meat through the horn into the casing, then twisting the filled length into links.",
+   "palette": [
+    [
+     "slate charcoal",
+     "#3a3d42"
+    ],
+    [
+     "mustard ochre",
+     "#c8962e"
+    ],
+    [
+     "oxblood",
+     "#5c1f22"
+    ]
+   ],
+   "pose": "Leaning her right shoulder against the wet stone with her ankles crossed and her weight easy. Her left hand holds the horn funnel to the casing while her right thumb presses meat through, and a sausage coil loops over her forearm. Her eyes narrow sidelong at the viewer with a thin, knowing smile.",
+   "shape": "lean",
+   "setting": "At night by lamp, in a storm, in the bounty wall: a grim courtyard wall of dark stone set with iron hooks holding monster heads, a tusked troll, a one-eyed serpent, a blood gutter, a payment hatch, plain chalk marks under each. A tin bowl of ground meat sits on a barrel beside her under a dripping hook. The hanging lamp throws warm amber across her wet cape while a flash of lightning rims her edges in white.",
+   "faces": [
+    "Flat and watchful, grey-green eyes on the viewer, mouth set in a thin line.",
+    "A crooked, sly grin, one brow up, the look of someone who just named her price.",
+    "Jaw clenched, eyes hard and haunted, a grim warning glare.",
+    "Eyes wide and shoulders hunched, mouth agape, rain-wet hair flicked up as if startled."
+   ]
+  },
+  {
+   "id": "elf-woman--cooking-3",
+   "name": "Ooze-Lab Spice-Mortar Cynic",
+   "twist": "A hired cook paid triple to feed the crew clearing a dead wizard's sanctum, who grinds her spices in the wizard's own stone mortar and sneers at every dish she makes, eaten or not.",
+   "personality": "Sarcastic, condescending and unbothered; does the job exactly as paid and never lets anyone forget how far beneath her they are, even the ones she likes.",
+   "archetypes": [
+    "hinedere",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "An elven face, cool pale skin with a faint grey-lilac undertone, a long narrow face, a sharp straight nose, very long swept-back pointed ears, heavy-lidded pale green eyes under thin arched brows, a mouth fixed in a half-sneer; sleek black hair in a high tight tail.",
+   "bodyText": "Slender elf build, long narrow limbs, small high bust, a bare flat midriff and long bare thighs, cool pale skin.",
+   "heightCm": 176,
+   "clothes": "A cropped black wrapped breast-band tied behind the neck, low-slung bone-white fitted shorts under a short black wrap skirt open at the front, long black hide gloves to the elbow, and black knee-high laced sandals; her bare midriff, shoulders and thighs show.",
+   "clothingSubtype": "skimpy wrap with acid-proof gloves",
+   "kit": "A heavy green-veined stone mortar and pestle, a small corked jar of dried peppers, a bundle of bay leaves tied with string, a narrow paring knife in a thigh sheath.",
+   "variant": "stone mortar and pestle",
+   "work": "Spice grinder: crushing peppers round the bowl with the pestle, then pinching the powder to her tongue to taste.",
+   "palette": [
+    [
+     "acid green",
+     "#8fd14f"
+    ],
+    [
+     "black lacquer",
+     "#1c1a1f"
+    ],
+    [
+     "bone",
+     "#e3d7bf"
+    ]
+   ],
+   "pose": "Perched on the edge of a cracked bench with one long leg crossed over the other. The stone mortar rests on her thigh, her right hand grinds the pestle round the bowl, and her left hand pinches dried pepper above it. She looks down her nose at the viewer, lip curled.",
+   "shape": "sit",
+   "setting": "At dusk, in gloom, in the broken laboratory: a wizard's workrooms with shattered jars, dripping ooze, dissolved bones, glistening pools and acid-eaten wood. The cracked stone bench holds a pepper jar and a bundle of bay leaves among broken glass. Faint green light from the glistening pools glows up across her pale legs and gloves under the dim dusk from a broken window.",
+   "faces": [
+    "Bored and aloof, heavy-lidded green eyes on the viewer, a faint curl to the lip.",
+    "A smug, superior grin, chin tipped up, enjoying being right.",
+    "A sharp, contemptuous scowl, brows knit, nostrils flared.",
+    "Eyes wide and cheeks flushed pink, mouth open mid-splutter, ponytail flipped forward."
+   ]
+  },
+  {
+   "id": "elf-woman--cooking-4",
+   "name": "Candle-Rank Churn Matron",
+   "twist": "A big-armed, simple-hearted kitchen hand who hauled the company's butter churn into the cathedral to wait out the storm, and spent the whole wait setting every candle in the nave into exact straight rows.",
+   "personality": "Earnest, plain and endlessly hard-working; she solves every problem by lifting it, and cannot rest until everything around her is lined up just so.",
+   "archetypes": [
+    "control freak",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "An elven face, rosy warm fair skin, a broad open face with full cheeks, short pointed ears, wide-set honest brown eyes, a snub nose and a dimpled chin; thick honey-blonde hair in one heavy braid over her shoulder.",
+   "bodyText": "Curvy elf build, strong and solid, thick muscular arms, a full bust and broad hips, a soft waist, sturdy thighs, rosy fair skin on her bare forearms and collarbones.",
+   "heightCm": 167,
+   "clothes": "A skintight long-sleeved deep-violet knit jerkin with a scooped neck showing her collarbones, matching skintight knit hose, sleeves shoved up past her elbows, a wide copper-studded hide belt cinched at the waist, and low copper-buckled boots.",
+   "clothingSubtype": "skintight knit jerkin and hose",
+   "kit": "A tall copper-banded oak butter churn with its long wooden dasher, a folded linen butter cloth tucked in her belt, a small wooden butter pat.",
+   "variant": "copper-banded butter churn",
+   "work": "Butter churner: driving the dasher down hard into the churn, then lifting the butter out on the wooden pat.",
+   "palette": [
+    [
+     "deep violet",
+     "#4b2a6b"
+    ],
+    [
+     "polished copper",
+     "#b87333"
+    ],
+    [
+     "candle gold",
+     "#e8c46a"
+    ]
+   ],
+   "pose": "Planted wide in the aisle with her feet set and her chest square. Her left hand rests on top of the dasher of the tall churn grounded beside her, and her right fist is set on her hip. Her chin is up and her serious, satisfied frown is on the viewer.",
+   "shape": "power stance",
+   "setting": "At noon, in a storm, in the cathedral nave: an immense pale nave with branching pillars like trees, one great rose window, a forest of candles, a swinging silver censer, carved tomb knights, an empty nave. Rows of candles stand in perfectly straight lines across the stone floor around her. Storm-dimmed daylight through the rose window throws coloured patches over her violet knit, and the candle flames warm her face gold.",
+   "faces": [
+    "Earnest and calm, honest brown eyes on the viewer, mouth set straight.",
+    "A broad, proud grin, cheeks dimpling, shoulders squared.",
+    "Brows knotted and jaw tight, a stern glare at the viewer.",
+    "Eyes huge and mouth a round O, braid flung over her shoulder, cheeks flushed."
+   ]
+  },
+  {
+   "id": "elf-woman--cooking-5",
+   "name": "Lion-Spout Bun-Feeder",
+   "twist": "A scarred, glowering pastry baker who clears every bather out of the great pool at dawn with one look, then crouches by the water cooing at the bath's little gold carp and feeding them her sweet buns.",
+   "personality": "Rough-spoken and menacing to people, jolly and generous with food, and helpless with tenderness toward anything small; she hides it badly.",
+   "archetypes": [
+    "foodie",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "An elven face, light golden-tan skin, a long angular jaw, high sharp cheekbones, long pointed ears, a pale diagonal scar from her left brow across the nose to the right cheek, deep-set dark teal eyes, a wide full mouth; wavy dark auburn hair loose to the shoulders.",
+   "bodyText": "Slender elf build, very tall and long-limbed, lean arms, a small bust, a narrow waist and long bare legs, golden-tan skin with a few pale old scars on her shoulders.",
+   "heightCm": 180,
+   "clothes": "A short rose-pink sleeveless wrap tunic with a deep plunging neckline, slit high on both thighs and open at the sides, held by a thin teal cord belt; a cream fleece stole over her bare shoulders against the cold, and laced sandals.",
+   "clothingSubtype": "revealing slit wrap tunic with fleece stole",
+   "kit": "A round wicker basket of glazed sweet buns, a folded linen cloth over its rim, a short bread knife in a sheath on her belt cord.",
+   "variant": "sweet-bun basket",
+   "work": "Pastry baker: shaping and glazing sweet buns, then breaking them warm to share out.",
+   "palette": [
+    [
+     "rose pink",
+     "#e48aa0"
+    ],
+    [
+     "sea teal",
+     "#2f8f8a"
+    ],
+    [
+     "fleece cream",
+     "#f2ead8"
+    ]
+   ],
+   "pose": "Standing at the edge of the water, bent slightly forward with her weight on her front foot. Her right hand flicks a pinch of bun crumbs underhand, and her left arm hugs the bun basket to her hip. Her scarred face is caught in a soft, helpless smile, and her eyes are on the viewer.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in the cold, in the great pool: a vast white marble hall around a long emerald pool, a double row of columns, gilded lion-head spouts, sea monsters painted across the ceiling. Small gold carp rise among the crumbs on the still green water at her feet. Cool pale dawn light off the white marble lights her from one side, and the emerald pool throws a green shimmer up under her chin.",
+   "faces": [
+    "A hard, scarred stare at the viewer, mouth flat, faintly menacing.",
+    "A big, jolly open grin that softens the scar, eyes crinkled.",
+    "A fierce snarl, brows dragged down, the scar pulled tight.",
+    "Cheeks flushed scarlet, eyes wide, mouth open caught mid-coo, stole slipping."
+   ]
+  }
+ ],
+ "tokens": 10775,
+ "secs": 112
+}

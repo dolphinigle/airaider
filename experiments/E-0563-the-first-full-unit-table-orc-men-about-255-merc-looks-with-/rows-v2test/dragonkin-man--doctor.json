@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--doctor-1",
+   "name": "Flame-Saw Bonesetter",
+   "twist": "A wild hill bonesetter who insults every patient, cleans his tools with his own fire breath and has never left one behind",
+   "personality": "Gruff, loud and blunt; grumbles through every treatment, laughs at tidy physicians and stays up all night with the worst cases",
+   "archetypes": [
+    "grump",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a broad dragon head covered in verdigris scales, heavy scowling brow ridges, a blunt scarred snout, short thick swept-back black horns, a jagged crest of bone-coloured spines, amber eyes, one chipped fang",
+   "bodyText": "bara dragon build, fully scaled in verdigris with a pale sand-coloured scaled chest, massive shoulders and arms, huge pecs, sculpted abs, thick bare thighs, a heavy spined tail",
+   "heightCm": 184,
+   "clothes": "a short madder-red hide loincloth on a wide studded belt, a single chest strap hung with rolled bandages and bone needles, a necklace of old pulled teeth, hide wraps on the forearms, bare feet; chest, abs and thighs bare",
+   "clothingSubtype": "barbarian bonesetter loincloth",
+   "kit": "a broad iron bone saw with an antler handle, a bundle of wooden splints tied at the belt, a roll of clean linen",
+   "variant": "antler-handled bone saw",
+   "work": "Bonesetter in the infirmary: snaps splints to length over his knee; yanks a linen binding tight with his teeth",
+   "palette": [
+    [
+     "verdigris scales",
+     "#3f9a86"
+    ],
+    [
+     "madder red",
+     "#a8322a"
+    ],
+    [
+     "pale sand",
+     "#dcc79a"
+    ]
+   ],
+   "pose": "Feet planted wide and chest swelling, he breathes a narrow jet of orange flame along the bone saw held out level in his right hand, its iron teeth glowing red. His left fist presses a roll of clean linen against his hip. His brow is knotted in a bad-tempered scowl, his tail curled up behind him.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, in falling ash, in the sky isles: floating islands, scorched rock, kobold huts, glints of gold, huge claw marks.",
+   "faces": [
+    "flat unimpressed stare under heavy brow ridges, jaw set, a wisp of smoke at one nostril",
+    "wide wild grin with every fang showing, chin thrust forward, amber eyes blazing",
+    "snarling scowl, snout wrinkled, crest spines raised, embers glowing between his teeth",
+    "eyes bulging, jaw dropped, a startled puff of smoke bursting from his nostrils"
+   ]
+  },
+  {
+   "id": "dragonkin-man--doctor-2",
+   "name": "Daredevil Rope Medic",
+   "twist": "A climbing medic who cannot refuse an errand, so his pack carries everyone's requests, and who secretly loves how dangerous they all are",
+   "personality": "Sunny, restless and far too agreeable; says yes before hearing the question and grins hardest when the rope starts to fray",
+   "archetypes": [
+    "thrill-seeker",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a handsome sleek dragon head covered in crimson scales, a narrow snout, long slim golden horns curving back, finned ears, a golden stripe down the nose, bright orange eyes, an easy crooked smile",
+   "bodyText": "hunk dragon build, fully scaled in crimson with a warm golden scaled chest, broad shoulders, firm pecs, defined abs, strong climber's arms, a long whip-thin tail",
+   "heightCm": 181,
+   "clothes": "an open cropped black vest with marigold lining, low-slung fitted black breeches laced at the hips and cut away over the outer thighs, a marigold sash knotted at one side, fingerless climbing gloves, soft ankle boots; chest, abs and outer thighs bare",
+   "clothingSubtype": "open-vest climber",
+   "kit": "a bulging canvas medicine pack tied all over with coloured ribbons and small parcels, a coiled rope with an iron grapnel, a round clay flask",
+   "variant": "ribboned medicine pack",
+   "work": "Field medic in the infirmary: winds a bandage round a wooden arm form; packs jars into an already full satchel",
+   "palette": [
+    [
+     "crimson scales",
+     "#c2203a"
+    ],
+    [
+     "marigold",
+     "#f0a81e"
+    ],
+    [
+     "soot black",
+     "#25202a"
+    ]
+   ],
+   "pose": "He sprawls on his back against his bulging ribboned medicine pack, one knee up and the other leg stretched out long, tail trailing loose. His right hand tips a round clay flask toward his lips; his left rests on the coiled rope and grapnel across his bare stomach. His head lolls toward the viewer with a tired, exhilarated grin.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in gloom, in the burned town: a roost on the bell tower, gold in the gutters, scorched rock, huge claw marks; a broad roof ledge.",
+   "faces": [
+    "easy half-smile, brows lifted, bright eyes open and willing",
+    "dazzling reckless grin, head tipped, one brow cocked, fangs gleaming",
+    "brows drawn hard together, teeth gritted, ear fins pinned flat, eyes burning",
+    "sheepish wobbling grimace, eyes huge, ear fins flared, a dark blush across his snout"
+   ]
+  },
+  {
+   "id": "dragonkin-man--doctor-3",
+   "name": "Snow-Sledge Camp Doctor",
+   "twist": "The big jolly doctor who walks out alone into the snow with a sledge to bring back whoever did not come home",
+   "personality": "Stern about wet socks and skipped meals, booming with laughter otherwise; treats the whole company as his to keep alive",
+   "archetypes": [
+    "daddy",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a wide weathered dragon head covered in bronze-ochre scales, a heavy square jaw fringed with short blunt spines like a beard, thick ram-curled brown horns, warm green eyes with deep laugh creases, an old nick in one brow",
+   "bodyText": "musclegut dragon build, fully scaled in bronze-ochre with a cream scaled chest, big muscles with a big round belly, enormous shoulders and forearms, thick legs, a stout heavy tail",
+   "heightCm": 193,
+   "clothes": "a thick oatmeal wool shirt with the sleeves rolled over his forearms and stretched round over his belly, a fir-green quilted waistcoat, sturdy brown wool trousers, a wide plain belt, a knitted green scarf, heavy fur-topped boots; only the forearms bare",
+   "clothingSubtype": "homely winter woollens",
+   "kit": "a thick hauling rope, a small wooden medicine chest with iron corners on a hip strap, a bundle of long splints tied across the back",
+   "variant": "splints and hauling rope",
+   "work": "Camp doctor in the infirmary: stirs a steaming kettle of willow-bark broth; tucks and knots a heavy arm sling",
+   "palette": [
+    [
+     "bronze ochre scales",
+     "#b47a34"
+    ],
+    [
+     "oatmeal wool",
+     "#ddd0b4"
+    ],
+    [
+     "fir green",
+     "#2f5a41"
+    ]
+   ],
+   "pose": "He leans his whole weight forward into a thick rope drawn tight round his chest, dragging a sledge through deep snow, one boot driving ahead and the other pushing off. Both fists grip the rope at his breastbone, forearms bulging. The medicine chest swings at his hip and steam pours from his hearty, determined grin.",
+   "shape": "haul carry or drag",
+   "setting": "In the cold morning, in the wolf pines: black pines bowed under heavy snow, a dying campfire, a wide ring of paw prints; a wooden sledge piled with blankets.",
+   "faces": [
+    "calm steady look, chin level, warm eyes crinkled at the corners",
+    "huge hearty grin, cheeks bunched, head thrown slightly back, eyes shining",
+    "stern fatherly glare, jaw spines bristling, brows low, mouth a hard line",
+    "brows shot up, mouth a round gape, scarf bunched up against his jaw"
+   ]
+  },
+  {
+   "id": "dragonkin-man--doctor-4",
+   "name": "Two-Cup Gentleman Surgeon",
+   "twist": "A well-bred surgeon who pours tea for friend and foe alike, and always sets out the second cup before anyone asks",
+   "personality": "Poised, warm and exactingly polite; notices a limp across a room and has it bandaged before the thanks begin",
+   "archetypes": [
+    "gentleman",
+    "nice guy"
+   ],
+   "changed": "",
+   "face": "an elegant long dragon head covered in midnight-blue scales, a fine straight snout, slender silver horns swept back in a clean line, neat small cheek fins, pale grey eyes behind small round brass-rimmed spectacles",
+   "bodyText": "hunk dragon build, fully scaled in midnight blue with a silvery-blue scaled throat and chest, broad shoulders and a trim waist clear under close tailoring, strong thighs, a smooth long tail",
+   "heightCm": 183,
+   "clothes": "a burgundy brocade waistcoat cut tight to the chest and waist with silver buttons, a cream linen shirt snug over the arms with a high collar and tied cravat, close-fitted charcoal breeches, polished black knee boots, pale kid gloves; covered from throat to toe, every muscle plain through the fit",
+   "clothingSubtype": "tailored gentleman surgeon",
+   "kit": "a small copper kettle, two small porcelain cups, a rolled velvet case of silver surgical tools at the belt",
+   "variant": "velvet surgeon's roll",
+   "work": "Surgeon in the infirmary: draws a silver needle through a neat row of stitches; wipes and lays out each tool in order",
+   "palette": [
+    [
+     "midnight blue scales",
+     "#27386e"
+    ],
+    [
+     "burgundy",
+     "#7a1f3d"
+    ],
+    [
+     "cream linen",
+     "#f1e6cf"
+    ]
+   ],
+   "pose": "He sits upright with one boot crossed over the other, pouring a thin stream of steaming tea from a small copper kettle in his right hand into a porcelain cup held in his left. A second cup stands balanced on his thigh. Snowflakes rest on his horns, and he looks up with a gentle, inviting smile.",
+   "shape": "sit",
+   "setting": "At dawn, in snowfall, in the toppled racecourse: a ruined chariot track, flaked zebra shields, painted lap stones; a bundle of chariot axles as a seat.",
+   "faces": [
+    "composed polite smile, chin level, clear grey eyes attentive behind his spectacles",
+    "warm assured grin, head inclined in a slight bow, cheek fins lifted",
+    "cold level glare over the rims of his spectacles, jaw tight, fins pressed flat",
+    "spectacles slipped crooked down his snout, eyes round, mouth open, cheeks flushed violet"
+   ]
+  },
+  {
+   "id": "dragonkin-man--doctor-5",
+   "name": "Sweet-Smiling Novice Physician",
+   "twist": "A new company physician who plays the bumbling beginner so well that nobody asks what is in the second vial",
+   "personality": "All apologies and eager nods in company; alone, cold, spiteful and keeping careful count of every slight",
+   "archetypes": [
+    "two-faced",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a smooth handsome adult dragon head covered in ivory scales, a tapered snout, polished black horns curling forward at the tips, narrow venom-green eyes with long dark lashes, a sweet closed-mouth smile, a long glossy black mane tied loosely at the nape",
+   "bodyText": "bara dragon build, fully scaled in ivory with a pale gold scaled chest, towering and wide-shouldered, huge pecs and arms, sculpted abs, powerful thighs, a long thick tail with a black tuft matching his mane",
+   "heightCm": 197,
+   "clothes": "blackened steel half-plate, new and unscratched: a fitted breastplate and backplate, one large left pauldron, plate thigh guards and greaves over fitted dark breeches, a venom-green sash tied at the hip with rows of crooked practice stitches; the right arm bare to the shoulder",
+   "clothingSubtype": "one-shouldered blackened half-plate",
+   "kit": "a belt rack of small corked glass vials, one dark green vial, a pewter medicine cup",
+   "variant": "vials and dosing cup",
+   "work": "Novice physician in the infirmary: counts drops from a vial into a cup; grinds dried herbs in a stone mortar",
+   "palette": [
+    [
+     "ivory scales",
+     "#e6dcc0"
+    ],
+    [
+     "blackened steel",
+     "#33363d"
+    ],
+    [
+     "venom green",
+     "#5fae2e"
+    ]
+   ],
+   "pose": "Seen from behind at a three-quarter angle, he twists to look back over his bare right shoulder, caught mid-dose. His right hand tips a dark green vial, one drop hanging from its lip above the pewter cup in his left hand. His black mane swings with the turn; his smile is sugary, his narrow eyes cold.",
+   "shape": "turn",
+   "setting": "At night by lamplight, under a clear sky, in the siege park: a muddy field, looming trebuchets, a ram carved as a snarling boar, a wheeled siege tower.",
+   "faces": [
+    "mild sweet smile, head tilted, lashes low over watchful green eyes",
+    "gleaming confident grin, one fang showing, chin raised, eyes glittering slyly",
+    "the sweetness gone, lip curled off his fangs, pupils thin as slits, mane falling across one eye",
+    "flustered nervous gape, eyes wide, ivory cheeks flushed pink, strands of mane sticking out"
+   ]
+  }
+ ],
+ "tokens": 7654,
+ "secs": 69
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: "
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--bow-1",
+   "name": "Hushed Plum-Scaled Duelist",
+   "twist": "An undefeated archery duelist who sews each beaten rival's secret into her coat lining and only ever smiles about it",
+   "personality": "Soft-spoken, amused and unreadable, with a warrior's pride that will not let a challenge pass",
+   "archetypes": [
+    "mysterious",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "A narrow, elegant face with pale cool skin, heavy-lidded violet eyes, a fine straight nose and a small knowing mouth; a few plum scales along the cheekbones, slim black horns swept straight back, very long straight silver-lilac hair",
+   "bodyText": "Slender build, long-legged and narrow-waisted with a straight proud back; pale human skin, plum scales scattered on the throat and the backs of the hands, a long thin plum dragon tail",
+   "heightCm": 169,
+   "clothes": "A fitted wine-plum cavalry jacket with rows of silver braid, open at the throat to a deep narrow neckline; a short half-cape lined in pale celadon silk covered with tiny embroidered knots; tight celadon riding breeches; tall black boots with silver spurs",
+   "clothingSubtype": "braided cavalry officer",
+   "kit": "A slim engraved steel bow with silver inlay, a narrow black hip quiver of grey-fletched arrows, a silver needle case on the belt",
+   "variant": "engraved steel bow",
+   "work": "Tailoring: draws a long silk thread through a coat lining; bites the thread and smooths the seam flat with her thumb",
+   "palette": [
+    [
+     "wine plum",
+     "#5a2346"
+    ],
+    [
+     "tarnished silver",
+     "#b4b6ba"
+    ],
+    [
+     "pale celadon",
+     "#a9c9b1"
+    ]
+   ],
+   "pose": "Caught mid-step in a slow, gliding walk toward the viewer, one boot crossing before the other, half-cape and long hair drifting behind. Her left hand trails the steel bow low beside her thigh; her right forefinger rests against her smiling lips. Chin high, violet eyes half-lidded, tail curling in a lazy arc behind her boots.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in rain, in the cathedral nave: pale branching pillars like trees, a great rose window, a forest of candles, carved tomb knights.",
+   "faces": [
+    "Violet eyes half-lidded, lips closed in a faint knowing curve, chin slightly raised",
+    "A slow confident grin showing one small fang, one brow arched in private amusement",
+    "Eyes narrowed cold and hard, jaw set, nostrils flared with offended pride",
+    "Eyes wide, mouth a small open O, a blush across the plum scales, her composure gone"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-2",
+   "name": "Honey-Tongued Hawk Keeper",
+   "twist": "A swindling huntress who sweet-talks nobles out of their jewels and then complains about the quality",
+   "personality": "Velvet-voiced and flirtatious with marks, crotchety about everything else, and tender only with her spoiled hawk",
+   "archetypes": [
+    "smooth talker",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "A broad, handsome face with golden-tan skin, sly amber eyes, strong dark brows, a slightly hooked nose and full lips with a beauty mark below; small turquoise scales at the temples, thick ivory horns curled like a ram's, big wavy chestnut hair",
+   "bodyText": "Curvy build, full bust, small waist and wide round hips; golden-tan human skin, turquoise scales over the collarbones and outer arms, a thick turquoise dragon tail",
+   "heightCm": 180,
+   "clothes": "A skintight marigold hide corset with bronze clasps, pushing up a deep cleavage, over bare shoulders; tight chocolate hide breeches laced down the outside of both legs with skin showing between the laces; one long falconer's glove on the left arm; knee boots, a turquoise necklace",
+   "clothingSubtype": "laced hide huntress",
+   "kit": "A short hunting bow inlaid with ivory, a tooled thigh quiver with marigold-fletched arrows, a belt pouch of dried meat strips; a brown hawk companion",
+   "variant": "ivory-inlaid hunting bow",
+   "work": "Animal Handling: strokes a hawk's breast feathers with one knuckle; ties a soft cord round its leg on a perch",
+   "palette": [
+    [
+     "marigold",
+     "#dc982a"
+    ],
+    [
+     "chocolate",
+     "#4b2c1c"
+    ],
+    [
+     "turquoise",
+     "#2ea59b"
+    ]
+   ],
+   "pose": "Standing with one hip thrown out, she flicks a strip of dried meat upward from the fingertips of her bare right hand, the strip hanging in the air at head height. Her gloved left hand rests on the tip of the hunting bow planted by her boot. Her brown hawk swoops in, talons open. She smirks with one brow raised, unimpressed.",
+   "shape": "throw or toss",
+   "setting": "At noon, in drifting dust, in the old noble quarter: ruined mansions, tattered black banners, blood-red candles on broken steps, a cracked stone coffin.",
+   "faces": [
+    "Amber eyes appraising, one brow lifted, lips pursed in mild disapproval",
+    "A warm, winning grin with a glint of fang, head tipped in easy charm",
+    "Brows crashed together, lip curled in a disgusted scowl, teeth showing",
+    "Eyes popping, jaw dropped in outrage, cheeks hot pink, one curl fallen over her nose"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-3",
+   "name": "Bashful Coral Wildling",
+   "twist": "A clanswoman too shy to ask for the salt, who turns into a whooping savage the moment an arrow is on the string",
+   "personality": "Silent and blushing among strangers, talkative with friends, gleefully untamed in a fight",
+   "archetypes": [
+    "dandere",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "A round-cheeked face with deep bronze skin, large pale-gold eyes, a short broad nose and plush lips; coral-red scales across the nose bridge like war paint, jagged coral horns pointing up and outward, a wild ash-white mane with thin bead-tied braids",
+   "bodyText": "Voluptuous build, very full bust, soft strong waist, heavy hips and powerful thighs; deep bronze human skin, coral scales on the shoulders and outer thighs, a heavy coral dragon tail with a ridge of spines",
+   "heightCm": 175,
+   "clothes": "A stiff bone-white hide halter laced between the breasts, baring the midriff and underbust; a low-slung hide breechclout over fitted short hide trunks, hips and thighs bare; a thick wolf-grey fur collar, fur-topped boots, coral bead armbands",
+   "clothingSubtype": "fur-trimmed clan huntress",
+   "kit": "A heavy bow made of two joined stag antlers bound in red sinew, a grey fur back quiver of bone-tipped arrows",
+   "variant": "stag-antler bow",
+   "work": "Athletics: heaves a boulder up onto her thighs; vaults a log fence with one hand planted",
+   "palette": [
+    [
+     "bone white",
+     "#eadfc6"
+    ],
+    [
+     "coral red",
+     "#d4452f"
+    ],
+    [
+     "wolf grey",
+     "#7c7f87"
+    ]
+   ],
+   "pose": "High in mid-leap, whole body clear of the ground, front knee tucked up and back leg flung out behind, tail whipping wide for balance. Her left arm thrusts the antler bow forward and slightly down; her right hand holds the string drawn to her cheek, arrow ready. White mane flying, she laughs open-mouthed with fangs bared, cheeks flushed.",
+   "shape": "leap",
+   "setting": "At night by firelight, in snowfall, in the statue plaza: toppled cracked statues, empty plinths, stone rubble, carved wards. A burning iron brazier.",
+   "faces": [
+    "Chin tucked into the fur collar, big gold eyes peeking up shyly, lips pressed together",
+    "A huge wild grin with both fangs bared, eyes blazing with joy, cheeks flushed",
+    "Teeth clenched in a snarl, coral scales bunched on the wrinkled nose, eyes burning",
+    "Face scarlet to the ears, eyes round, mouth wobbling, white mane puffed out"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-4",
+   "name": "Reckless Nest-Broker",
+   "twist": "A self-taught alchemist who raids monster nests for ingredients and haggles with guilds over samples that may still hatch",
+   "personality": "Sunny, obsessive and fearless, she treats every near-death as a promising result",
+   "archetypes": [
+    "thrill-seeker",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "A lively heart-shaped face with fair, heavily freckled skin, bright leaf-green eyes behind small round brass spectacles, an upturned nose and a wide mouth; moss-green scales along the jaw, short upright brown horns with one broken tip capped in brass, choppy black hair with a sulphur-yellow streak",
+   "bodyText": "Curvy build, full bust and round hips plain under thick clothes; fair freckled human skin on face and hands, moss-green scales on the knuckles, a sturdy moss-green dragon tail",
+   "heightCm": 177,
+   "clothes": "A thick moss-green quilted wool coat belted at the waist and buttoned to the neck, scorched at the cuffs; a sulphur-yellow knitted scarf; loose russet wool trousers tucked into laced snow boots; a wide belt hung with corked glass vials",
+   "clothingSubtype": "quilted wool field coat",
+   "kit": "A small pellet bow with a double string and a hide pouch for clay shot, slung across the back; a belt bag of clay pellets, a corked jar of amber resin, a rope-drawn wooden sledge of netted husks",
+   "variant": "double-string pellet bow",
+   "work": "Negotiation: holds a sample jar up to a buyer's candle; slaps a counted stack of coins down and offers a handshake",
+   "palette": [
+    [
+     "moss green",
+     "#5c7140"
+    ],
+    [
+     "sulphur yellow",
+     "#d6c03c"
+    ],
+    [
+     "russet",
+     "#8c4a2a"
+    ]
+   ],
+   "pose": "Leaning hard forward mid-trudge, boots dug deep, she drags the loaded wooden sledge behind her by a rope wrapped round her right fist at her hip. Her left hand holds the jar of amber resin up near her face. Pellet bow slung across her back, scarf blown sideways, spectacles askew, she grins in breathless delight, tail stiff with effort.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in snowfall, at the nest cliffs: paper nests the size of houses on sheer rock, thick webs, pale egg sacs, dark burrows.",
+   "faces": [
+    "Green eyes bright and curious behind round spectacles, lips parted as if about to ask something",
+    "A broad gleeful grin, freckled cheeks bunched, spectacles slipping down her nose",
+    "Brows low over the spectacles, mouth a hard line, yellow streak fallen across one furious eye",
+    "Spectacles crooked, soot on one cheek, eyes huge, a nervous open-mouthed half-laugh"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-5",
+   "name": "Doomsaying Slate Scout",
+   "twist": "A pathfinder who tells every commander exactly how the plan will kill them all, and is usually the first one running",
+   "personality": "Tactless, jumpy and sour, forever braced for disaster and annoyingly often right",
+   "archetypes": [
+    "blunt",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "A sharp, angular face with rosy-brown skin, wide-set pale grey eyes with tired shadows, a pointed chin and thin straight brows; slate-blue scales across the forehead, two short straight horns, sleek blue-black hair cut blunt at the jaw",
+   "bodyText": "Slender build, wiry and long-limbed with a small bust and lean runner's thighs; rosy-brown human skin, slate-blue scales on the neck and forearms, a whip-thin slate-blue dragon tail",
+   "heightCm": 173,
+   "clothes": "A plain slate-blue wool scout's tunic, fitted and hip-length, with a chalk-white collar and a single row of copper buttons, sleeves rolled to the elbow; snug chalk-white breeches; copper-brown knee boots and a matching wide belt, a short hooded shoulder cape",
+   "clothingSubtype": "plain scout-company uniform",
+   "kit": "A short driftwood bow backed with twisted sinew cord, a flat belt quiver of white-fletched arrows, a coil of snare cord, a small waterskin",
+   "variant": "cord-backed driftwood shortbow",
+   "work": "Survival: strikes flint over a nest of dry moss; ties a snare loop and tests it with a tug",
+   "palette": [
+    [
+     "slate blue",
+     "#5a7d9c"
+    ],
+    [
+     "chalk white",
+     "#dedacd"
+    ],
+    [
+     "copper brown",
+     "#b4663a"
+    ]
+   ],
+   "pose": "Mid-run away from the viewer, hips and legs driving forward, she wrenches her upper body round to shoot behind her. Her left arm stretches the driftwood bow back past her thin tail; her right hand holds the string drawn to her jaw, arrow on it. Short cape and hair swing with the twist; grey eyes wide, teeth gritted.",
+   "shape": "turn",
+   "setting": "At dawn, in bitter cold, in the open quarry: a sheer pink granite hillside, squared blocks on log rollers, a timber swing crane, dangling rope seats.",
+   "faces": [
+    "Grey eyes wary and tired, flat mouth, one thin brow twitching upward",
+    "A crooked, vindicated grin, chin jutting, eyes gleaming under the blunt hair",
+    "A flat withering glare, lips peeled back from clenched teeth, forehead scales furrowed",
+    "Eyes stretched wide, sweat beading at the temples, mouth open in a wavering yelp, hair on end"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-6",
+   "name": "Dozing Rose Guardian",
+   "twist": "A sleepy mural painter who naps through battles until someone threatens a friend, and then cannot be moved an inch",
+   "personality": "Drowsy, gentle and forgiving, with a bottomless stubborn streak once she has someone to protect",
+   "archetypes": [
+    "nemuidere",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "A soft oval face with warm peach skin, drooping teal eyes with long pale lashes, a small rounded nose and a full lower lip; rose-pink scales under the eyes, smooth rose horns curling down beside the ears, very long fluffy honey-blonde hair with a pillow-flattened side",
+   "bodyText": "Voluptuous build, very full bust, soft waist and broad generous hips; warm peach human skin, rose-pink scales on the chest above the neckline and down one thigh, a plump rose-pink dragon tail",
+   "heightCm": 171,
+   "clothes": "A deep teal guard-company jacket cut tight to the waist with cream piping and rose ribbon ties, its square neckline framing a full cleavage, one side misbuttoned; a close-fitting cream wool skirt over the hips, slit high on one thigh; cream stockings, teal ankle boots, rose ribbon garters",
+   "clothingSubtype": "body-hugging guard uniform",
+   "kit": "A long, broad elm flatbow painted with rose blossoms, a teal hip quiver of cream-fletched arrows, a paintbrush tucked in the hair",
+   "variant": "painted elm flatbow",
+   "work": "Artistry: strokes a petal onto a shield with a fine brush; leans back with her thumb raised to measure the picture",
+   "palette": [
+    [
+     "deep teal",
+     "#1d5b5f"
+    ],
+    [
+     "cream",
+     "#f2e5cc"
+    ],
+    [
+     "rose pink",
+     "#da8799"
+    ]
+   ],
+   "pose": "Braced in a wide low stance, one shoulder turned forward, she holds the broad painted flatbow crosswise before her chest, both fists clenched round the stave with space between them. A thrown knife stands stuck in the wood between her hands. Her bare thigh drives through the skirt slit, tail pressed to the floor; her eyes are sleepy, her mouth stubbornly set.",
+   "shape": "brace or block",
+   "setting": "On a clear afternoon, in the locked guest room: peeling mustard plaster, a four-poster bed nailed to the ceiling, claw marks around the door, a rocking chair.",
+   "faces": [
+    "Teal eyes half shut under heavy lashes, lips softly parted, hair flattened on one side",
+    "A slow, sunny grin with sleepy eyes crinkled, cheeks warm, head tilted",
+    "Drowsy eyes suddenly sharp and level, brows drawn down, jaw stubbornly set",
+    "Bolt awake, eyes enormous, cheeks bright pink, hair frizzed, a tiny drool mark at her lip"
+   ]
+  }
+ ],
+ "tokens": 9183,
+ "secs": 82
+}

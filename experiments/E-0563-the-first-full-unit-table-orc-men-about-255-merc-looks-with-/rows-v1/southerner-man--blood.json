@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: (1) Desert grey drillmaster seated on a basalt step under lava falls, letting blood drip off a khopesh, sit. (2) Shy fair Desert smith sweeping a blood-forged billhook low across the rainy leech-pond jetty, side swing (new to the table). (3) Indian debt-collector strolling out of the fog toward a walled city, a blood chakram spinning on one finger, walk or stride. (4) Haughty Indian bear envoy driving a hooked blood ankus forward at fireside in the snow, thrust or lunge (new to the table). (5) Island big-brother crouched in camp mud, lighting a fire with his bleeding palm, blood machete in his other hand, kneel or crouch. (6) Indian cheetah-keeper whirling a flexible blood urumi in a ring above his head, the cheetah beside him, overhead (only one in the table so far). The shapes do not repeat in the group, and I avoided throw, turn, draw, haul and power stance. With the scenery hidden, the six still tell different stories: a sadist resting, a shy smith fighting, a schemer strolling, a snob lunging, a brother at work, a devoted keeper defending."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--blood-1",
+   "name": "Desert Lava-Step Drillmaster",
+   "twist": "a grey retired desert footracer who runs the company's recruits up volcano stairs until they drop, smiles at every collapse, and says hope is for people who have not raced yet",
+   "personality": "dry, idle-voiced and quietly cruel; believes in nothing but his own lungs and enjoys watching others find their limits",
+   "archetypes": [
+    "sadist",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a Desert face, tanned weathered skin, a hawk-hooked nose, deep-set amber eyes under heavy brows, a close-cropped grey beard and silvered temples, a thin knowing smile",
+   "bodyText": "mature build, broad and still hard at the shoulders and forearms, a solid thickened waist, tanned skin creased at the neck and lined with old pale scars across the bare arms",
+   "heightCm": 175,
+   "clothes": "orcish military kit: a fitted black lamellar cuirass of iron plates laced with rawhide, bare tanned arms, one bone-studded pauldron on the left shoulder, a broad iron-buckled war belt, thick knee-length wool breeches, wrapped shins and heavy hobnailed boots",
+   "clothingSubtype": "military, orcish lamellar drill kit",
+   "kit": "a blood-glass khopesh with a black grip, a bone drill-whistle on a cord, a stained runner's towel",
+   "variant": "blood-glass khopesh",
+   "work": "Athletics: pacing recruits up a long stair beside them; pressing a stopwatch-free count with his fingers against his own pulse",
+   "palette": [
+    [
+     "basalt black",
+     "#2a2624"
+    ],
+    [
+     "ember orange",
+     "#d9541e"
+    ],
+    [
+     "old bone",
+     "#e6dcc4"
+    ]
+   ],
+   "pose": "Seated on a broad stone step with his knees apart, he rests the curved blood-glass khopesh flat across his right thigh and lets a thread of his blood run from his left fingertip down the blade, head tilted, watching the viewer with a lazy, amused smile.",
+   "shape": "sit",
+   "setting": "At dusk, in a storm, in The Dragonkin' home: a fortress carved into a volcano, with lava falls. A wide black basalt stair climbs past him, a towel slung on the step beside his boot, storm clouds glowing red overhead; the orange lava light washes up his left side and glints along the khopesh while the cold storm light greys his right shoulder.",
+   "faces": [
+    "a flat, appraising look with a faint thin smile",
+    "a slow crooked grin, eyes narrowed with amusement",
+    "jaw set, eyes hard and cold under lowered brows",
+    "brows shot up, mouth slack, a grey eyebrow twitching in disbelief"
+   ]
+  },
+  {
+   "id": "southerner-man--blood-2",
+   "name": "Desert Leech-Jetty Bladesmith",
+   "twist": "a big fair-skinned desert smith who forges every blade in the company and believes every bandit can be talked into honest work, until one draws on the apothecary, and then he swings a billhook forged from his own blood",
+   "personality": "warm, hopeful and painfully shy; goes scarlet and stammers if anyone thanks him",
+   "archetypes": [
+    "idealist",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a Desert face, fair sun-pinked skin, a straight long nose, wide soft brown eyes, a short dark curled beard, blushing cheeks",
+   "bodyText": "bara build, huge rounded chest and shoulders, sculpted flat abs under the shirt, thick forearms, fair skin freckled red at the wrists from the forge",
+   "heightCm": 181,
+   "clothes": "plain western smith's clothes: a loose undyed linen shirt with sleeves rolled to the elbow, a sleeveless brown wool doublet laced shut, a short scorched leather smithing apron, dark wool trousers tucked into tall boots",
+   "clothingSubtype": "plain, western smith's working dress",
+   "kit": "a long blood-forged billhook on an ash haft, a smith's leather wrist guard, a pair of tongs hooked at his belt",
+   "variant": "blood billhook polearm",
+   "work": "Smithing: drawing a glowing bar from the coals; striking it flat on the anvil horn",
+   "palette": [
+    [
+     "slate blue",
+     "#4f6a86"
+    ],
+    [
+     "oat linen",
+     "#e8dcc0"
+    ],
+    [
+     "forge copper",
+     "#b5652e"
+    ]
+   ],
+   "pose": "Low on bent knees, pivoting on his left heel, he sweeps the glowing red billhook level across his body in both hands, the hooked blade at the end of its arc, rain beading on the shaft; his cheeks are flushed and his brows pinched, more sorry than fierce.",
+   "shape": "side swing",
+   "setting": "At morning, in rain, in The leech pond: a small round pond covered in bright duckweed, a crooked plank jetty, dozens of glass jars hanging on strings, tall white foxgloves, a stone frog spout. He stands on the wet jetty boards, a jar swinging cut from its string; the grey rain light softens his outline and the billhook's red glow lights the drops on his face and the duckweed below.",
+   "faces": [
+    "a mild, open look with a shy half-smile",
+    "a big bashful grin, cheeks reddening",
+    "brows knotted, jaw set, rain-wet and stern",
+    "bright red to the ears, eyes wide, mouth open mid-stammer"
+   ]
+  },
+  {
+   "id": "southerner-man--blood-3",
+   "name": "Indian Fog-Road Debt Collector",
+   "twist": "the company's tireless debt collector who never misses a payment day and never cuts a corner, and quietly sells each debtor's secrets to whichever lord is winning that season",
+   "personality": "polite, diligent and calculating; works harder than anyone and is loyal only to the side ahead",
+   "archetypes": [
+    "opportunist",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "an Indian face, warm brown skin, a strong straight nose, heavy-lidded dark eyes, a neat trimmed moustache, a small gold stud in one ear",
+   "bodyText": "hunk build, broad shoulders and a tapered waist, muscle clear under fitted cloth, warm brown skin at the open collar and wrists",
+   "heightCm": 182,
+   "clothes": "a fitted saffron angarkha jacket tied at the side, close over the chest and arms, a deep indigo cummerbund, slim fitted indigo churidar trousers wrinkling at the ankle, pointed embroidered leather slippers",
+   "clothingSubtype": "body-hugging, Indian court collector's dress",
+   "kit": "a blood-glass chakram, a leather satchel of rolled bonds sealed with plain wax, a brass seal-ring",
+   "variant": "blood-glass chakram",
+   "work": "Intimidation: leaning across a debtor's counter; setting the chakram spinning on the wood between them",
+   "palette": [
+    [
+     "saffron",
+     "#f2a516"
+    ],
+    [
+     "deep indigo",
+     "#2d2f6b"
+    ],
+    [
+     "ivory",
+     "#f4efe1"
+    ]
+   ],
+   "pose": "Mid-stride toward the viewer, right slipper landing, he spins the glowing red chakram lazily round his raised left forefinger while his right hand rests on the satchel strap at his hip, chin tipped up, a courteous, assessing half-smile.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in fog, in The Westerners' home: a European walled city with a stone castle on a hill. He walks a cobbled road down from the open gate, the walls and castle grey shapes in the thin fog behind him; the pale dawn light silvers his shoulders and the chakram's red glow lights his fingertips and jaw.",
+   "faces": [
+    "a calm, polite, measuring look",
+    "a smooth confident smile, one brow raised",
+    "eyes narrowed, lips tight, a cold warning stare",
+    "eyes wide, moustache twitching, caught off guard"
+   ]
+  },
+  {
+   "id": "southerner-man--blood-4",
+   "name": "Indian Snow-Halt Ankus Envoy",
+   "twist": "a towering high-born envoy who bargains passage over the passes, is certain his blood is the purest in the realm, and spends it with open disdain to hook down anyone who interrupts him",
+   "personality": "haughty, unshakably calm and fervent in his own superiority; looks down on everyone, serenely",
+   "archetypes": [
+    "snob",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "an Indian face, tanned golden-brown skin, a high-bridged aquiline nose, long-lashed dark eyes, a thick black beard trimmed sharp, a gold hoop in his ear",
+   "bodyText": "bear build, huge and thick all over, a broad heavy chest and a big solid belly, massive arms, tanned golden-brown skin bare to the waist and the thighs",
+   "heightCm": 188,
+   "clothes": "catkin-style skimpy dress: a royal purple silk loincloth wrapped high at the hips, a beaded gold body harness crossing the bare chest, a snow-fox fur stole over the shoulders, beaded armbands, gold bell anklets over bare calves, fur-lined sandal-boots",
+   "clothingSubtype": "skimpy, catkin harness and silks with fur",
+   "kit": "a hooked blood-crystal ankus on a gilded haft, a silver signet ring",
+   "variant": "blood-crystal ankus",
+   "work": "Negotiation: laying out terms at a halt's table; snapping the ring onto the agreed paper",
+   "palette": [
+    [
+     "royal purple",
+     "#5b2a6e"
+    ],
+    [
+     "gilt gold",
+     "#d4a636"
+    ],
+    [
+     "snow white",
+     "#f3f6f8"
+    ]
+   ],
+   "pose": "Mid-lunge with his right knee deep and left leg straight, he drives the hooked blood-crystal ankus forward in his right hand, its glowing red point foremost, his left hand held back open and disdainful, the fur stole swinging, chin raised, unbothered.",
+   "shape": "thrust or lunge",
+   "setting": "At night by lamp or fire, in bitter cold, in The pass halt: a coach halt between black peaks, a stone hut buried to its eaves in snow, red-tipped marker poles, a sled coach, dog kennels. He lunges through knee-deep snow past a crackling brazier by the hut door; the orange firelight gilds his bare chest and harness while the ankus's red glow lights the snow.",
+   "faces": [
+    "a cool, superior look down his nose",
+    "a slow, condescending smile",
+    "nostrils flared, brows lowered, icy contempt",
+    "eyes popped wide, lips parted, offended outrage"
+   ]
+  },
+  {
+   "id": "southerner-man--blood-5",
+   "name": "Island Camp-Fire Big Brother",
+   "twist": "a huge laughing beach-born forager who keeps the whole siege camp fed and warm, lights wet kindling with a drop of his own blood, and clips any recruit who does something stupid round the ear",
+   "personality": "loud, jolly and protective; loves a brawl, a drink and his crew, and tells them so",
+   "archetypes": [
+    "big brother",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "an Island face, deep brown skin, a broad flat nose, wide dark eyes with laugh lines, a thick wavy black topknot, a wide toothy grin",
+   "bodyText": "bara build, massive chest and rounded shoulders, sculpted abs, thick thighs, deep brown skin bare and shining with sweat in the cold",
+   "heightCm": 178,
+   "clothes": "a short sleeveless open vest of patterned tapa bark cloth showing the whole chest and abs, a teal-dyed fitted malo loincloth, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, braided cord at the hips, bare thighs, bound shin wraps and rawhide sandals",
+   "clothingSubtype": "revealing, island tapa vest and loincloth",
+   "kit": "a blood-glass bush machete, a fire-flint, a coil of cord",
+   "variant": "blood-glass machete",
+   "work": "Survival: splitting kindling with the machete; coaxing a fire from wet wood with his bleeding palm",
+   "palette": [
+    [
+     "tapa brown",
+     "#7a4a2a"
+    ],
+    [
+     "sea teal",
+     "#1f8a8a"
+    ],
+    [
+     "sand",
+     "#d8c08e"
+    ]
+   ],
+   "pose": "Crouched on one knee in the mud, he presses his cut left palm flat on a heap of split kindling as small red flames lick up between his fingers, the blood-glass machete loose in his right hand on his raised knee, grinning up at the viewer.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in hard cold, in The siege camp: an orderly war camp of black leather pavilions in a muddy grid, a sharpened palisade, stacked pikes, a red command tent, a covered ram with an iron wolf head. A ring of fire stones and a stack of split logs sit before him; the white noon light lies flat on the frosted mud and the small fire throws warm orange onto his chest and grin.",
+   "faces": [
+    "an easy, friendly look, mouth relaxed",
+    "a huge open-mouthed laughing grin",
+    "brows down, jaw jutting, a big-brother glare",
+    "eyes bulging, mouth wide in an exaggerated shout of surprise"
+   ]
+  },
+  {
+   "id": "southerner-man--blood-6",
+   "name": "Indian Cheetah-Keeper Urumi Dancer",
+   "twist": "the company's eager cheetah-keeper who lives for one word of praise from the captain, and whirls a coiling sword of his own blood round anyone who comes near her",
+   "personality": "sweet, puppyish and clingy, glad of any hurt taken for his captain; turns frighteningly possessive in a heartbeat",
+   "archetypes": [
+    "inudere",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "an Indian face, deep brown skin, a soft rounded nose, big bright black eyes, thick dark brows, a shaggy black fringe falling over the forehead",
+   "bodyText": "hunk build, broad shoulders, a lean tapered waist and long muscled legs, every line of muscle shown under fitted silk, deep brown skin bare at the arms and throat",
+   "heightCm": 176,
+   "clothes": "catkin-style skintight dress: a sleeveless high-necked silk jerkin dyed with leopard spots, sewn close over chest and abs, skintight black silk hose, a rose-red silk sash knotted at one hip, bell anklets, soft wrapped hide foot-bindings",
+   "clothingSubtype": "skintight, catkin leopard-spotted silks",
+   "kit": "a blood urumi coiled sword, a braided rose leash at his belt; a hunting cheetah companion at his side",
+   "variant": "blood urumi coil-sword",
+   "work": "Animal Handling: brushing the cheetah's coat; feeding her strips of meat from his hand",
+   "palette": [
+    [
+     "leopard ochre",
+     "#c98a2b"
+    ],
+    [
+     "jet black",
+     "#1a1a1a"
+    ],
+    [
+     "rose red",
+     "#c23a6b"
+    ]
+   ],
+   "pose": "Up on the balls of his feet, he whirls the long flexible blood urumi in a glowing red ring above his head with his right hand, his left arm flung out to shield the crouching cheetah beside him, eyes wide and fixed, a too-sweet smile.",
+   "shape": "overhead",
+   "setting": "At afternoon, in a storm, in The ice larder: a round domed pit lined with clear ice blocks, whole frozen boars hanging in a circle, silver fish stacked like firewood, long iron tongs, a lantern glowing behind the ice. Storm clouds churn through the open hatch overhead; the blue ice light and the lantern's gold glow through the walls onto his face and silks.",
+   "faces": [
+    "a soft eager look, bright eyes on the viewer",
+    "a beaming puppyish grin, head tilted",
+    "a sweet smile gone rigid, pupils sharp, eyes unblinking",
+    "flushed and wide-eyed, mouth open, flustered by praise"
+   ]
+  }
+ ],
+ "tokens": 9972,
+ "secs": 105
+}

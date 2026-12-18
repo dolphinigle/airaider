@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 guardroom smith-templar, smiling, at rest with a mug, morningstar grounded, sabre-tooth spirit at her boots: power stance (quiet). 2 tipsy leather-stitcher diving sideways through the tunnel, raking with tiger claws, spirit lemur leaping beside her: leap (combat). 3 serene seamstress-knight on one knee in the silk grove, hauling a glowing thread taut while her spirit mantis strikes over her: kneel or crouch (combat). 4 gloomy shrine-servant thief lifting an omen mask into her satchel and glancing back, spirit magpie on her shoulder: turn (work). 5 sergeant who copies her old captain, stretched along the gatehouse bench with her spirit collie's head on her belly: recline or lie (quiet). 6 big-sister desert guide with her atlatl cocked and aiming, spirit scorpion's tail raised: draw or aim (combat). Six different shapes. Three of them (power stance, leap, recline) are at zero in the table, and the other three are at one each, so none adds to a shape the table already has two of. With the scenery hidden there are still six stories: a smiling enforcer, a drunk who enjoys pain, a calm protector, a sour thief, a doormat who idolises her captain, and a teasing know-it-all."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--animal-companion-1",
+   "name": "Sabre-Tooth Smiling Keywarden",
+   "twist": "The company's key-and-shackle smith, who smiles at everyone like sunshine and puts the same bright smile on while she breaks a deserter's fingers, sure she has never once been wrong.",
+   "personality": "Relentlessly cheerful and warm on the surface, cold and certain underneath; cruelty is just a chore she smiles through.",
+   "archetypes": [
+    "stepford smiler",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a long oval face with pale ivory skin, wide bright amber eyes, a small straight nose, a fixed dimpled smile, a thin pale scar through the left eyebrow, silver-grey cat ears with dark tips, straight ash-blonde hair in a neat chin-length bob",
+   "bodyText": "slender build, tall and long-limbed, narrow waist and lean arms, pale ivory skin at the bare throat and forearms, a long silver-grey cat tail with a dark tip",
+   "heightCm": 174,
+   "clothes": "fitted blued-steel half-plate: a cuirass with ivory-enamelled edging, pauldrons and one gauntlet, the right hand bare; plate tassets over fitted dark breeches; steel sabatons; the tail out through a slit in the backplate's skirt; sleeves of a dark padded arming coat show at the elbows",
+   "clothingSubtype": "half-plate, blued with enamel trim",
+   "kit": "a steel morningstar on a long haft, a ring of iron keys at her belt, a tin mug, a spirit sabre-tooth cat of ghostly ember-gold light",
+   "variant": "long-hafted morningstar",
+   "work": "Smithing: hammering a key blank flat on a bench anvil, filing the bit's notches",
+   "palette": [
+    [
+     "blued steel",
+     "#2b3a55"
+    ],
+    [
+     "enamel ivory",
+     "#ece6d6"
+    ],
+    [
+     "ember gold",
+     "#d9a03a"
+    ]
+   ],
+   "pose": "Standing planted at ease, feet apart, she rests her bare right hand on the grounded morningstar's haft, its head on the floor. Her left hand lifts a steaming tin mug toward the viewer as if offering it. The ember-gold sabre-tooth lies across her sabatons. Her smile is wide and bright and does not reach her eyes.",
+   "shape": "power stance",
+   "setting": "In the afternoon, in a storm, in the guardroom: a small triangular room of painted red brick, a wall of keys on hooks, dice on a drumhead table, a round stove, a peephole. Rain streams down a narrow window, a shackle lies half-filed on a bench anvil, and an iron key ring hangs from her belt. The round stove's orange glow rakes across the blued plate and lights her smile from below, and a grey storm light falls from the window behind her.",
+   "faces": [
+    "chest-up, a pleasant closed-lip smile, amber eyes steady on the viewer, ears up",
+    "chest-up, a huge bright grin, dimples deep, head tilted, eyes on the viewer",
+    "chest-up, the smile still on but the eyes gone flat and cold, brows down, ears pinned back, staring at the viewer",
+    "chest-up, smile frozen crooked, eyes wide, ears shot straight up, a sweat drop at the temple, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-companion-2",
+   "name": "Tipsy Stitched-Scar Claw Diver",
+   "twist": "A tipsy leather-stitcher who sews her own cuts shut between drinks, grins wider the harder she's hit, and flirts with the whole camp until a friend bleeds; then she sobers in a heartbeat.",
+   "personality": "Giggly, flirtatious and always a little drunk; loves the sting of a wound; dead sober and fierce when someone she loves is hurt.",
+   "archetypes": [
+    "masochist",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a round soft face with warm peach skin and pink tipsy cheeks, half-lidded green eyes, a small upturned nose, a neat line of stitches across the right cheekbone, orange tabby cat ears, messy copper-red hair pinned up in a loose knot",
+   "bodyText": "curvy build, soft full hips and bust and a small waist, warm peach skin at the throat and hands, an orange tabby cat tail with dark rings",
+   "heightCm": 161,
+   "clothes": "a long-sleeved moss-green suede jerkin laced snug from hip to high collar, fitted rose-pink suede breeches, knee-high soft boots cross-laced in cream cord, a cream leather belt with a stitching awl pouch; covered throat to wrist, every curve shown by the fit",
+   "clothingSubtype": "body-hugging leatherwork",
+   "kit": "a pair of iron bagh nakh tiger claws on her right hand, a cream wineskin, an awl and waxed thread in a belt pouch, a spirit ring-tailed lemur of glowing rose light",
+   "variant": "bagh nakh tiger claws",
+   "work": "Crafting: punching awl holes along a jerkin seam, pulling waxed thread tight with her teeth",
+   "palette": [
+    [
+     "moss green",
+     "#4f6b3a"
+    ],
+    [
+     "rose pink",
+     "#e07a9a"
+    ],
+    [
+     "cream",
+     "#f2e4c8"
+    ]
+   ],
+   "pose": "In mid-air in a sideways dive, body almost level, knees bent, tail streaming, she rakes the bagh nakh across in her right hand, the iron claws trailing glowing rose streaks. Her left hand flings the wineskin back for balance. The spirit lemur leaps beside her. She is grinning, eyes wide and bright.",
+   "shape": "leap",
+   "setting": "At noon, in the rain, in the night tunnel: a curving tunnel of dark plum brick, clusters of hanging bats, barred alcoves full of paired yellow eyes, glowing mushrooms along the floor, dim blue lanterns, a bowl of cut fruit. Rain drips from a grate high in the roof, catching a thin shaft of noon light. The blue lanterns rim her suede in cold light while the mushrooms glow green up under her and the lemur's rose glow lights her grin.",
+   "faces": [
+    "chest-up, a lazy tipsy half-smile, pink cheeks, half-lidded eyes on the viewer",
+    "chest-up, a wide flirty grin showing a fang, cheeks flushed, winking at the viewer",
+    "chest-up, suddenly sober, jaw set, brows hard down, ears flat, glaring at the viewer",
+    "chest-up, cheeks scarlet, mouth open mid-hiccup, ears askew, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-companion-3",
+   "name": "Silk-Bound Mantis Seamstress",
+   "twist": "A calm wandering seamstress who mends the poor's cloaks for nothing and kneels between them and any blade, binding the attacker in spirit-thread while her pale spirit mantis strikes.",
+   "personality": "Still, patient and gently wise; nothing rattles her, and she never once steps aside for a bully.",
+   "archetypes": [
+    "zen master",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with deep brown skin, calm heavy-lidded grey eyes, full lips, a broad soft nose, a tiny silver needle piercing in the right ear, black cat ears, long black hair in one thick braid over the shoulder",
+   "bodyText": "voluptuous build, full bust and wide hips, strong thighs, deep brown skin at the neck and hands, a sleek black cat tail",
+   "heightCm": 164,
+   "clothes": "a skintight oxblood silk-jersey bodysuit from throat to wrist and ankle, a pearl-white silk corset bodice laced firmly over the bust and waist, black thigh-high silk-wrapped boots, a pincushion cuff on the left wrist; every curve shown in the clinging silk",
+   "clothingSubtype": "skintight silk with a corset bodice",
+   "kit": "a large spool of glowing spirit thread, long iron tailor's shears at her hip, a pincushion cuff, a spirit praying mantis of pale jade light the size of a tiger",
+   "variant": "spirit thread and shears",
+   "work": "Tailoring: drawing a needle through a cloak's torn hem, snipping the thread off with the shears",
+   "palette": [
+    [
+     "oxblood",
+     "#7a1c24"
+    ],
+    [
+     "pearl white",
+     "#e8e3dc"
+    ],
+    [
+     "jet black",
+     "#1a1a1a"
+    ]
+   ],
+   "pose": "Down on her left knee, right foot planted, she hauls a glowing thread taut between both fists. The spool is in her left hand and the thread is wrapped twice round her right, pulled hard toward her chest. Above her the jade mantis lunges forward, forelegs striking. Her face is utterly calm.",
+   "shape": "kneel or crouch",
+   "setting": "At night, by lamplight, clear, in the spinning grove: a grove wrapped in thick white spider silk, trunks joined by hanging sheets, barrel-sized cocoons, egg clusters like pearls, black needles below. A dropped oil lamp burns on the needles beside her and stars show through the silk. The lamp throws warm gold up her oxblood silk, and the mantis's pale jade glow lights the silk sheets and her calm face from above.",
+   "faces": [
+    "chest-up, serene, a faint closed smile, calm grey eyes on the viewer",
+    "chest-up, a warm confident grin, braid swinging forward, eyes on the viewer",
+    "chest-up, still and stern, lips pressed thin, ears back, a cold level stare at the viewer",
+    "chest-up, eyebrows shot up, mouth a small round O, ears straight up, a loose thread stuck on her nose, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-companion-4",
+   "name": "Gloom-Faced Magpie Shrine Thief",
+   "twist": "A sour thief who signs on as a servant in every shrine the company passes, sighs through every rite, and walks out with whatever omen mask will buy her the next rung up.",
+   "personality": "Gloomy, sighing and unimpressed by everything; quietly and hungrily ambitious underneath.",
+   "archetypes": [
+    "ambitious",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a narrow face with light tan skin, heavy-lidded dark blue eyes with deep shadows, a sharp thin nose, a small downturned mouth, a beauty mark under the left eye, smoke-grey cat ears, a straight black fringe and a low knot",
+   "bodyText": "curvy build, soft hips and bust under a straight uniform, light tan skin at the neck and wrists, a smoke-grey cat tail held low",
+   "heightCm": 170,
+   "clothes": "a plain slate-grey shrine-servant's uniform: a fitted high-collared tunic buttoned to mid-thigh, a teal sash knotted at the waist, fitted grey trousers tucked into soft cloth shoes, a plain copper disc pinned at the collar, sleeves rolled to the elbow",
+   "clothingSubtype": "plain servant's uniform",
+   "kit": "a slim parrying dagger at the sash, a roll of lockpicks, a deep shoulder satchel, a spirit magpie of glowing black and teal light",
+   "variant": "parrying dagger and lockpicks",
+   "work": "Roguery: easing a lockpick in a case lid, slipping the prize into the satchel",
+   "palette": [
+    [
+     "slate grey",
+     "#5a6068"
+    ],
+    [
+     "shrine teal",
+     "#2f7f7a"
+    ],
+    [
+     "copper",
+     "#b06a35"
+    ]
+   ],
+   "pose": "Mid-step away, she lowers a slip-painted omen mask into the open satchel with her right hand while her left still holds a lockpick in a lifted brass lid. She glances back over her right shoulder with a flat bored stare. The spirit magpie on her left shoulder grips a brass scale weight in its beak.",
+   "shape": "turn",
+   "setting": "At dusk, in gloom, in the kiln-host oracle: a shrine of arched thermal chambers, fired ceramics laid in rows, slip-painted omen masks, brass lid scales, cinnabar row cloth. A row of masks lines a shelf and one brass case stands open. The kiln mouths glow deep orange through the gloom and light her side and the satchel in hot amber, while the magpie's teal glow catches her bored eyes.",
+   "faces": [
+    "chest-up, a flat weary look, heavy lids, mouth turned down, eyes on the viewer",
+    "chest-up, a rare sly lopsided grin, one brow up, eyes on the viewer",
+    "chest-up, a sour glare, lip curled, ears flat sideways, eyes on the viewer",
+    "chest-up, caught out, eyes wide, mouth open, ears straight up, a small mask held up at her chin, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-companion-5",
+   "name": "Collie-Herd Copycat Sergeant",
+   "twist": "A sergeant who copies her old captain down to his sayings and the way he scratches his chin, takes every extra watch anyone hands her, and lets her spirit collie herd the squad for her.",
+   "personality": "Worshipful, eager and unable to say no; sweetly tired, always on duty for someone else.",
+   "archetypes": [
+    "hero worshipper",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a sweet oval face with rosy fair skin, big honey-brown eyes, a freckled button nose, a soft wide mouth, cream-and-brown calico cat ears, fluffy honey-blonde hair cut short like a man's",
+   "bodyText": "slender build, long legs and a flat toned midriff, rosy fair skin bare at the belly, arms and thighs, a calico cat tail of cream, brown and honey",
+   "heightCm": 167,
+   "clothes": "a short sky-blue quilted jacket cropped above the ribs, worn open over a honey-yellow wrapped breastband, tiny chocolate-brown leather shorts on a wide belt, brown thigh-high wool stockings, short brown boots; a man's oversized captain's scarf wound round her neck",
+   "clothingSubtype": "skimpy, with a borrowed captain's scarf",
+   "kit": "a brass signal horn on a cord, a short arming sword in its scabbard, a spirit collie of glowing honey light",
+   "variant": "arming sword and horn",
+   "work": "Leadership: sounding the horn for the watch change, waving the squad into line",
+   "palette": [
+    [
+     "sky blue",
+     "#6fa8dc"
+    ],
+    [
+     "honey yellow",
+     "#e0b14a"
+    ],
+    [
+     "chocolate brown",
+     "#5a3a2a"
+    ]
+   ],
+   "pose": "Lying on her back along a bench, boots crossed up on the table's edge, her right hand behind her head and her left resting on the collie's head, which lies on her bare belly. The horn rests on her chest and the sheathed sword lies against the bench. She smiles up at the viewer, tired and soft.",
+   "shape": "recline or lie",
+   "setting": "In the morning, cold, in the gatehouse: a guard room beside the gate, a table with dice and mugs, spears in a rack, a winch for the portcullis with its chain, a slit window onto the road. Frost rims the slit window and breath hangs in the air above a steaming mug. Pale cold morning light falls in a blade from the slit window across her bare midriff and the collie's honey glow, warm on her face.",
+   "faces": [
+    "chest-up, a soft eager smile, big eyes on the viewer, scarf up to the chin",
+    "chest-up, a proud grin, chin up as if copying someone, hand stroking her chin, eyes on the viewer",
+    "chest-up, trying to look stern, brows knotted, lips pushed out, ears back, eyes on the viewer",
+    "chest-up, blushing hard, eyes huge, ears flattened, scarf yanked up over her mouth, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-companion-6",
+   "name": "Big-Sister Scorpion Salt Guide",
+   "twist": "A desert guide who corrects everyone's water ration, knots and footing in a warm teasing big-sister voice and is right every single time, while her amber spirit scorpion stings whoever ignores her.",
+   "personality": "Calm, doting and amused, an unbearable lecturer who is also the person everyone runs to.",
+   "archetypes": [
+    "know-it-all",
+    "onee-san"
+   ],
+   "changed": "",
+   "face": "a strong oval face with golden-tan skin, knowing almond-shaped hazel eyes with gold liner, high cheekbones, a teasing curve to full lips, sandy tawny cat ears, long wavy chestnut hair tied back with a turquoise cord",
+   "bodyText": "voluptuous build, full bust, wide hips, soft strong belly and thick thighs, golden-tan skin bare across the shoulders, midriff and legs, a sandy tawny cat tail",
+   "heightCm": 168,
+   "clothes": "a saffron linen halter top tied high at the neck and firmly wrapped under the bust, bare shoulders and midriff, sand-coloured fitted short drawers under a turquoise wrap skirt slit to the hip on both sides, laced sandals up the calves, a turquoise bead belt with water gourds",
+   "clothingSubtype": "revealing desert wrap",
+   "kit": "a carved wooden atlatl spear-thrower, three long darts, two water gourds, a spirit desert scorpion of glowing amber light the size of a large dog",
+   "variant": "atlatl and darts",
+   "work": "Survival: digging a seep hole in the salt crust, tying a dew cloth over it",
+   "palette": [
+    [
+     "saffron",
+     "#e08a2a"
+    ],
+    [
+     "turquoise",
+     "#3fb8b0"
+    ],
+    [
+     "salt sand",
+     "#d8c39a"
+    ]
+   ],
+   "pose": "Weight sunk on her back foot, hips turned, she holds the atlatl cocked back by her right ear with a dart laid in it, level and aimed. Her left arm points straight at the target, two spare darts in that fist. The amber scorpion crouches by her leg, tail raised high. She wears a calm, teasing half-smile.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in a storm, in the rib arches: a corridor of gigantic bleached ribs curving over a cracked salt pan, a skull big as a house, tattered awnings tied between ribs. Wind tears at the awnings and dark clouds hang low over the salt. The first red dawn light breaks under the storm clouds and lights her golden skin and saffron cloth from the side, while the scorpion's amber glow catches her legs.",
+   "faces": [
+    "chest-up, a calm knowing look, one corner of the mouth up, eyes on the viewer",
+    "chest-up, a teasing confident grin, head tilted, a finger raised as if lecturing, eyes on the viewer",
+    "chest-up, a sharp scolding frown, brows down, ears back, eyes hard on the viewer",
+    "chest-up, caught wrong for once, mouth open, cheeks pink, ears flicked sideways, eyes wide on the viewer"
+   ]
+  }
+ ],
+ "tokens": 12741,
+ "secs": 130
+}

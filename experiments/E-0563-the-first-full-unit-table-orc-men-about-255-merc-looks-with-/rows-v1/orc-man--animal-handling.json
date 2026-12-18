@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 armoured hunk sits on a toppled shelf over floodwater with a giant otter in his lap, showing it a soggy picture book (sit). 2 wet bear in clinging knitwear leans back on a halter rope, dragging a mired war boar up the ditch bank by lamplight (haul carry or drag). 3 bara in an open jerkin crouches under the copper pan out of the rain, combing a snow leopard and sneering at it fondly (kneel or crouch). 4 slim hunk in a buttoned gambeson strides through the gate passage with two wolfhounds coupled on one leash, one of them carrying his hat (walk or stride). 5 skimpy bara casts a hooded falcon off his gauntlet into the ashfall with a fixed smile (throw or toss). The five shapes are all different, and none is an overhead. With the scenery hidden there are still five stories: a daydreamer with an otter, a mud fight with a boar, a sour grooming, a hound prank on the march, a blank-eyed falconer."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--animal-handling-1",
+   "name": "Bookish Otter-Keeper",
+   "twist": "A hired beast-warden who reads stolen books aloud to his giant otter and swears she has opinions on them",
+   "personality": "Dreamy, unbothered and oddly wise; does the paid job without fuss, then wanders off into talk about what the otter thinks of poetry",
+   "archetypes": [
+    "cloudcuckoolander",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "A moss-green orc face with short lower tusks, a broad flat nose with a silver septum ring, heavy-lidded amber eyes with a faraway look, and a loose black topknot",
+   "bodyText": "Hunk build: broad shoulders, a thick neck and big arms. Moss-green skin shows at the throat and forearms.",
+   "heightCm": 191,
+   "clothes": "A dented steel breastplate strapped over a quilted ochre arming shirt, mail sleeves to the elbow with the forearms bare, steel tassets over fitted brown breeches, and tall waxed boots wet to the knee",
+   "clothingSubtype": "breastplate over quilting, field armour",
+   "kit": "A swollen water-stained picture book, a hide pouch of small fish on the belt, a short boathook, and a giant river otter companion",
+   "variant": "fish-bait pouch",
+   "work": "Animal Handling: tossing fish to a working otter; towelling her down with a rag after a dive",
+   "palette": [
+    [
+     "Weathered steel",
+     "#8a9199"
+    ],
+    [
+     "Ochre quilt",
+     "#c08a2e"
+    ],
+    [
+     "Otter brown",
+     "#5b3a24"
+    ]
+   ],
+   "pose": "Sitting sideways on a toppled shelf, one boot dangling, a giant sleek otter curled heavy across his armoured lap. His left hand holds the open soggy book up to her face, his right fingertip taps a painted bird on the page, and his eyes are wide with delight",
+   "shape": "sit",
+   "setting": "In the afternoon, clear, in the sunken library: a flooded library of leaning shelves, swollen pages floating on brown water, chained lecterns, purple tentacles wrapped round the gallery rails. A toppled bookshelf juts out of the water as a bench, and a chained lectern leans beside it. Clear afternoon light falls through a high broken window onto his breastplate and glints gold off the wet otter fur.",
+   "faces": [
+    "Calm, heavy-lidded, a faint absent smile, eyes on the viewer",
+    "A broad tusky grin as if he has just heard a marvellous secret",
+    "Brows down, tusks bared, the dreaminess gone hard and flat",
+    "Eyes huge, topknot askew, mouth open mid-word, utterly lost"
+   ]
+  },
+  {
+   "id": "orc-man--animal-handling-2",
+   "name": "Mudbank Boar-Wrangler",
+   "twist": "A green hand who talks his way into every job, now hip-deep in his first real one: a war boar that will not leave the ditch",
+   "personality": "Eager, chatty and charming; he flatters the boar, the sergeant and the mud, and learns everything the hard way",
+   "archetypes": [
+    "rookie",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "A grey-green orc face with long curved lower tusks, a wide easy mouth, a dimpled chin, bright hopeful green eyes and shaggy chestnut hair plastered with mud",
+   "bodyText": "Bear build: huge thick arms, a deep chest and a big round belly over heavy muscle. Grey-green skin is wet and mud-streaked.",
+   "heightCm": 195,
+   "clothes": "A sleeveless oatmeal knitted wool vest soaked and clinging to every curve of chest and belly, fitted dark brown wool breeches plastered wet to the thighs, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and bare mud-caked calves above rope-soled shoes. Nothing hangs over the front of the breeches.",
+   "clothingSubtype": "wet knitwear, skintight work clothes",
+   "kit": "A thick rope halter line, a short ash goad tucked in the belt, and a bristling black war boar on the halter",
+   "variant": "rope halter",
+   "work": "Animal Handling: hauling a balky boar by the halter; scratching behind its ears to bribe it forward",
+   "palette": [
+    [
+     "Oatmeal knit",
+     "#d8c9a6"
+    ],
+    [
+     "Ditch brown",
+     "#4a3524"
+    ],
+    [
+     "Lamp amber",
+     "#e8a33a"
+    ]
+   ],
+   "pose": "Leaning far back with heels dug into slick mud, both fists wrapped in the taut halter rope, belly and arms straining. A black war boar braces its forelegs against him from the water. He is grinning through gritted tusks, half laughing at himself",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamp and fire, cold, in the ditch: a wide muddy ditch below the outer wall, stakes set in the far bank, brown water in the bottom, nettles and reeds, a plank bridge. A lantern hangs from a stake and a brazier burns on the bank above. The lamp and fire throw warm orange light across his wet knit and his breath shows pale in the cold.",
+   "faces": [
+    "Open, friendly, mud on one cheek, eyes on the viewer",
+    "A huge confident grin, tusks shining, chin up like he has sold you something",
+    "Jaw set and brows knotted, nostrils flared, done being polite",
+    "Eyes popping, cheeks flushed, mouth wide in a comic yelp, mud dripping off his hair"
+   ]
+  },
+  {
+   "id": "orc-man--animal-handling-3",
+   "name": "Sour Leopard-Groom",
+   "twist": "A scarred survivor who insults his snow leopard all day and would kill anyone who touched her",
+   "personality": "Cynical, sarcastic and contemptuous of everyone; the sneer never leaves, even while he is tender",
+   "archetypes": [
+    "tough survivor",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "A deep olive-green orc face with thick lower tusks, a scar notching one eyebrow, a broken hooked nose, narrow cold grey eyes and a shaved head with one black braid at the nape",
+   "bodyText": "Bara build: massive pecs, sculpted abs and broad lats. Deep olive-green skin shows across the bare chest and stomach, with old claw scars on the ribs.",
+   "heightCm": 185,
+   "clothes": "A sleeveless black hide jerkin hanging open to the waist over the bare chest and abs, a wide studded belt, a short dark red wool kilt over fitted black breeches, and wrapped shins",
+   "clothingSubtype": "open jerkin and kilt, revealing",
+   "kit": "A bone curry comb, a light chain leash, a strip of jerky, and a big snow leopard companion",
+   "variant": "curry comb",
+   "work": "Animal Handling: combing out a big cat's coat; checking its paws for stones",
+   "palette": [
+    [
+     "Charred black",
+     "#1f1d1c"
+    ],
+    [
+     "Kilt madder",
+     "#8c2a2a"
+    ],
+    [
+     "Leopard smoke",
+     "#c7c3b8"
+    ]
+   ],
+   "pose": "Crouched on his heels in wet sand, forearms on his knees, a strip of jerky held in his teeth. His right hand drags the bone comb down a snow leopard's back while his left hand rubs under her chin, and one lip curls in a fond sneer",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, in the great balance: a cloister floored with rippled gold sand, an immense copper balance between thin blue pillars, one pan full of stones, rolled rugs. He shelters under the low-hanging empty copper pan. Grey dawn light and rain shine off the copper, and a warm reflected glow falls on his wet green chest.",
+   "faces": [
+    "Flat, unimpressed stare, one lip slightly curled, eyes on the viewer",
+    "A crooked smug grin, one tusk showing, eyebrow cocked",
+    "A snarl, brows crushed down over the scarred brow, tusks bared",
+    "Startled wide eyes, braid flipped forward, a flustered scowl as if caught being kind"
+   ]
+  },
+  {
+   "id": "orc-man--animal-handling-4",
+   "name": "Hat-Thief Houndmaster",
+   "twist": "A prankster kennel-master who trained his wolfhounds to steal officers' hats, and somehow the whole company follows him anyway",
+   "personality": "Sly, mischievous and quick; takes charge without asking and covers for his crew when the pranks go wrong",
+   "archetypes": [
+    "trickster",
+    "born leader"
+   ],
+   "changed": "",
+   "face": "A slate-grey orc face with neat small tusks, a sharp sly smile, a pointed chin with a short dark goatee, quick narrow yellow eyes and swept-back black hair with a grey streak",
+   "bodyText": "Hunk build, lean-waisted: wide shoulders and strong thighs. Slate-grey skin at the face and hands.",
+   "heightCm": 181,
+   "clothes": "A snug buttoned teal quilted gambeson fitted close to the chest and waist, high collar done up, fitted grey breeches tucked into tall black riding boots, and black gloves",
+   "clothingSubtype": "fitted gambeson, body-hugging",
+   "kit": "A double coupling leash in his hand, a bone dog whistle on a cord at his neck, a treat bag, and two shaggy grey wolfhound companions, one holding a feathered officer's hat in its jaws",
+   "variant": "coupling leash",
+   "work": "Animal Handling: running hounds through drills; whistling them to heel",
+   "palette": [
+    [
+     "Deep teal",
+     "#1e5c5a"
+    ],
+    [
+     "Slate grey",
+     "#6b7078"
+    ],
+    [
+     "Plume scarlet",
+     "#c8312b"
+    ]
+   ],
+   "pose": "Mid-stride with long steps, coupled leash in his left fist and two grey wolfhounds pulling eagerly at his knees, one carrying a scarlet-plumed hat. His right hand lifts the bone whistle toward his lips and he throws a sly sidelong smirk",
+   "shape": "walk or stride",
+   "setting": "At noon, cold, in the murder passage: a tight dark gate passage with round holes in its ceiling, soot and tar streaks down grey blocks, arrow slits both sides, portcullis teeth at each end. Straw is scattered on the stones. Noon sun drops through the ceiling holes in hard white shafts that catch his teal shoulders and the hounds' fur.",
+   "faces": [
+    "A composed half-smile, one brow up, eyes on the viewer",
+    "A wicked wide grin, tusks out, eyes glittering with a joke",
+    "A sharp glare, chin down, goatee jutting, a commander's anger",
+    "Mouth agape, both eyebrows shot up, a comic gasp of an actual surprise"
+   ]
+  },
+  {
+   "id": "orc-man--animal-handling-5",
+   "name": "Smiling Falconer",
+   "twist": "A falconer trained so long and so hard that he smiles the same smile at his hawk, his master and the enemy",
+   "personality": "Obedient, calm and correct; speaks in stock courtesies, does every task to the letter, and never says what he wants",
+   "archetypes": [
+    "by-the-book",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "A jade-green orc face with smooth short tusks, a fixed serene smile, wide clear pale-blue eyes that rarely blink, high cheekbones and a shaved scalp with a painted white line down the crown",
+   "bodyText": "Bara build: huge shoulders, a heavy chest and carved abs. Jade-green skin bare from neck to thigh, dusted with grey ash.",
+   "heightCm": 188,
+   "clothes": "A cream linen loincloth on a thin braided cord, a single bronze-buckled strap crossing the bare chest to a hip pouch, and soft wrapped hide boots; otherwise bare",
+   "clothingSubtype": "loincloth and chest strap, skimpy",
+   "kit": "A long tan falconer's gauntlet on the left arm, a hooded peregrine falcon companion, a feathered swing lure at the hip, and a brass bell on a thong",
+   "variant": "falconry gauntlet",
+   "work": "Animal Handling: casting a falcon into flight; calling it back to the lure",
+   "palette": [
+    [
+     "Jade green",
+     "#3fa37a"
+    ],
+    [
+     "Cream linen",
+     "#ede3c8"
+    ],
+    [
+     "Burnished bronze",
+     "#a8692e"
+    ]
+   ],
+   "pose": "Rising onto his toes with his left gauntleted arm flung up and forward, a peregrine leaving his fist with wings spread wide, the hood dangling from his right fingers. His chest is open to the sky and his face holds an unchanging serene smile",
+   "shape": "throw or toss",
+   "setting": "At dusk, in ashfall, in the wind's empty roosts: closely spaced floating roosts, detached birch perches, pale wing markers, spiral trail ropes. A floating birch perch sits at his feet and spiral ropes trail beside him. Fine grey ash drifts through low red dusk light, which rims his green shoulders and the falcon's wings in copper.",
+   "faces": [
+    "Serene, fixed gentle smile, unblinking eyes on the viewer",
+    "The same smile wider and brighter, tusks just showing, perfectly confident",
+    "The smile gone flat and still, pale eyes cold and hard",
+    "Eyes wide, smile cracked into a startled O, cheeks flushed and ash on his nose"
+   ]
+  }
+ ],
+ "tokens": 6877,
+ "secs": 74
+}

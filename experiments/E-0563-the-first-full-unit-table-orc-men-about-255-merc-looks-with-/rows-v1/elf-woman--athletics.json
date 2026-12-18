@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 shy-then-bubbly aerialist resting in a knotted silk sling high on a wax tower, munching a dried fig, ribbons trailing: **sit**. 2 rude, gullible armoured hammer-thrower letting fly a chain-and-ball hammer in a flooded gallery: **throw or toss**. 3 snobbish stride-obsessed hurdler clearing a toppled column in a perfect split hurdle over fresh snow: **leap**. 4 short, menacing pankration auction-enforcer lying back on the rain-lashed block, stone halteres resting on her belly, smirking: **recline or lie**. 5 bawdy, reluctant drill-instructor doing straight-armed dips between two schoolroom desks: **brace or block**. The five shapes are all different. Overhead, turn, lean, kneel and walk are already crowded in the table, so I avoided them. With the scenery hidden there are still five stories: a hidden rester, a furious thrower, a flawless hurdle, a lounging threat and a grudging, flirting drill."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--athletics-1",
+   "name": "Silk-Hidden Tower Aerialist",
+   "twist": "a company aerialist so shy she trains only where no one climbs, until someone spots her, when she bursts into loud delighted chatter and a show of tricks",
+   "personality": "withdrawn and awkward alone, a firework of cheer and kindness the moment she is found, secretly leaving food for whoever looks hungry",
+   "archetypes": [
+    "recluse",
+    "genki"
+   ],
+   "changed": "",
+   "face": "a soft heart-shaped elf face, warm golden-tan skin, long pointed ears with a fine silver cuff, wide honey-brown eyes under heavy lashes, a small gap between her front teeth, waist-length honey-blonde hair in a loose rope braid",
+   "bodyText": "voluptuous: full bust and broad hips, strong rounded thighs and firm shoulders from climbing, warm golden-tan skin with chalked palms",
+   "heightCm": 176,
+   "clothes": "a moth-white boned halter bodice cut low at the front and open down both sides to the hip, high-cut violet drawers, sheer violet gauze sleeves gathered at the wrist, bare legs and bare feet",
+   "clothingSubtype": "revealing aerialist halter and gauze",
+   "kit": "two long amber silk aerial ribbons, a small chalk pouch on a cord at her hip, a twist of dried figs",
+   "variant": "aerial silk ribbons",
+   "work": "aerial climbing drill: wrapping a foot-lock in the silk, inverting into a hanging split",
+   "palette": [
+    [
+     "honey amber",
+     "#d99a2b"
+    ],
+    [
+     "moth white",
+     "#ece4d0"
+    ],
+    [
+     "deep violet",
+     "#4b2a63"
+    ]
+   ],
+   "pose": "Sitting deep in a knotted loop of amber silk, swaying gently, one bare leg hooked through the ribbon and the other dangling; her left hand holds the silk beside her cheek, her right lifts a dried fig halfway to her mouth; caught mid-bite, eyes wide and startled at the viewer, cheeks rounding into a sudden beaming smile.",
+   "shape": "sit",
+   "setting": "At night by lamp or fire, in ashfall, in The hive world: wax towers; webs, egg sacs, husks, burrows. The amber silks hang knotted from a jutting spur of wax tower, a hooded lamp tied below her in the webbing, grey ash drifting past; the lamp throws warm gold up across her legs and bodice, and the waxen walls glow honey behind her.",
+   "faces": [
+    "calm and a little guarded, eyes on the viewer, a loose blonde strand across her cheek",
+    "a huge gap-toothed grin, eyes squeezed bright, shoulders lifted with delight",
+    "brows knit and mouth set firm, eyes hard on the viewer, the shy softness gone",
+    "jolted back, ears flicked up, cheeks pink, a fig half-hidden behind her fingers"
+   ]
+  },
+  {
+   "id": "elf-woman--athletics-2",
+   "name": "Foul-Mouthed Mine Hammer-Thrower",
+   "twist": "the company's hammer-thrower, who insults every crew in earshot and then believes every tall tale they tell her back, including that the hammer flies farther underground",
+   "personality": "rude, abrasive and quick to sneer, yet wide-eyed and trusting, sweetly fooled by anyone who flatters her throw",
+   "archetypes": [
+    "jerk",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a sharp oval elf face, pale freckled peach skin, long pointed ears notched at one tip, narrow frost-teal eyes, a snub nose with a dusting of freckles, a wide mouth, copper-red hair cropped short at the nape with a long fringe",
+   "bodyText": "curvy: full bust and wide hips, a defined waist, thick thighs and powerful bare forearms, pale freckled peach skin",
+   "heightCm": 174,
+   "clothes": "a gunmetal riveted brigandine vest fitted close over the bust and waist, sleeveless, bare freckled arms, close rust-orange breeches tucked into hobnailed boots, a wide belt of plate tassets at the hips",
+   "clothingSubtype": "brigandine over bare arms",
+   "kit": "an iron throwing hammer: a round iron ball on a short chain with a wooden grip bar, leather-wrapped throwing gloves",
+   "variant": "chain-and-ball hammer",
+   "work": "hammer-throw drill: winding the ball round in three turns, releasing it low and long down the gallery",
+   "palette": [
+    [
+     "gunmetal",
+     "#4a5058"
+    ],
+    [
+     "frost teal",
+     "#6fb7b0"
+    ],
+    [
+     "rust orange",
+     "#b4532a"
+    ]
+   ],
+   "pose": "The instant of release at the end of her spin: weight driven onto her braced left leg, hips turned through, both gloved hands flung high and wide past her left shoulder, the chain just leaving her fingers, the iron ball streaking off; teeth bared in a fierce triumphant snarl, eyes chasing the throw.",
+   "shape": "throw or toss",
+   "setting": "At dusk, dust hanging in the air, in The flooded mine: a collapsed gallery, lamps glowing under the water; cold mist, drifting lights, toppled candles, frost on stone. She throws from a dry stone ledge above the flooded floor, rubble and fallen timbers around her; the green glow of the drowned lamps lights her from below, glinting cold off her brigandine rivets.",
+   "faces": [
+    "flat and unimpressed, one brow cocked, eyes on the viewer",
+    "a broad delighted grin, freckles bunched, eyes shining with easy trust",
+    "lip curled in a snarl, brows slammed down, glaring straight out",
+    "jaw dropped, ears shot up, cheeks flushed blotchy red, both eyes huge"
+   ]
+  },
+  {
+   "id": "elf-woman--athletics-3",
+   "name": "Snow-Silk Stride Purist",
+   "twist": "a highborn hurdler who counts every stride of every race she has run, and runs only where no lesser feet have marked the ground",
+   "personality": "cold, superior and dismissive, wholly consumed by the perfect stride, blind to danger and to people alike",
+   "archetypes": [
+    "snob",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a narrow sculpted elf face, porcelain-pale skin, very long swept-back pointed ears, ice-blue almond eyes under fine arched brows, high sharp cheekbones, a thin straight nose, platinum hair scraped back into a tight high knot",
+   "bodyText": "slender: long lean runner's legs and a narrow waist, small high bust, fine-boned shoulders, porcelain-pale skin flushed at the cheeks with cold",
+   "heightCm": 167,
+   "clothes": "a skintight ice-blue knitted racing suit from throat to ankle, long-sleeved, sleek over every line, carmine racing stripes down the sides, thin charcoal hide running slippers",
+   "clothingSubtype": "skintight knit racing suit",
+   "kit": "a brass stride-counting cord of knotted beads at her wrist, a charcoal silk headband",
+   "variant": "bare-course hurdling",
+   "work": "hurdle training: pacing out her run-up, clearing obstacle after obstacle in an unbroken rhythm",
+   "palette": [
+    [
+     "ice blue",
+     "#a9cde3"
+    ],
+    [
+     "carmine",
+     "#a3192e"
+    ],
+    [
+     "charcoal",
+     "#2b2b30"
+    ]
+   ],
+   "pose": "Mid-clearance over a fallen column in a flawless hurdle split: lead leg straight out in front, toe pointed, trail leg folded sideways and level behind her, body pitched forward low; left arm reaching ahead over her knee, right arm swept back; face cool and composed, chin up, eyes on the viewer.",
+   "shape": "leap",
+   "setting": "At dawn, in falling snow, in The silent ruins: an empty camp, claw marks, mist, dim shapes half-seen. A toppled marble column lies across untrodden snow, abandoned tents sagging beyond and deep claw gouges on the broken walls; the pale dawn turns the snow and her suit the same cold blue.",
+   "faces": [
+    "chin lifted, lids half-lowered, a look of polite contempt at the viewer",
+    "a thin satisfied smile, brows raised, plainly pleased with herself",
+    "nostrils flared, lips pressed white, a cold furious stare",
+    "mouth a little open, ears twitched back, pink spots on her cheeks, utterly affronted"
+   ]
+  },
+  {
+   "id": "elf-woman--athletics-4",
+   "name": "Rain-Lashed Block Pankratiast",
+   "twist": "a short pankration fighter hired to keep the auction honest, who breaks any cheat she finds without a flicker of doubt, and teases the honest bidders till they blush",
+   "personality": "unshakeably calm and playful on the surface, with a righteous certainty beneath that makes any cruelty to a cheat feel just to her",
+   "archetypes": [
+    "knight templar",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a round elf face, deep olive-bronze skin, short pointed ears with three bronze rings, hooded green eyes with a sly tilt, a full lower lip, a small scar through one brow, dark chestnut hair in wet curls",
+   "bodyText": "curvy: a short, solid hourglass, full bust and heavy hips, rounded strong arms and thick thighs, a firm soft belly, deep olive-bronze skin running with rain",
+   "heightCm": 163,
+   "clothes": "a forest-green wrapped breastband knotted between the breasts, a short green hip-wrap tied high on one thigh, blush-pink knuckle and shin wraps, otherwise bare and barefoot",
+   "clothingSubtype": "skimpy pankration wraps",
+   "kit": "a pair of carved stone jumping weights with iron handles, blush-pink linen hand wraps",
+   "variant": "stone jumping halteres",
+   "work": "pankration and strength work: swinging the stone weights in long jumps, grappling drills on the block",
+   "palette": [
+    [
+     "forest green",
+     "#2f5d3a"
+    ],
+    [
+     "bronze",
+     "#a8742f"
+    ],
+    [
+     "blush pink",
+     "#e2a3a8"
+    ]
+   ],
+   "pose": "Lying back flat across the round block, one knee raised, the other leg stretched off the edge; one stone weight rests on her belly under her right hand, her left arm folded behind her head; rain beads on her skin; head tipped toward the viewer with a lazy, dangerous smirk.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in a lashing storm, in The auction yard: sunken octagon of yellow brick, a raised round block at the centre, stepped benches on all sides, a bronze bell on a post, plain red paddles left on the benches. The second weight lies beside her on the wet block; grey storm light gleams on the soaked brick and along her wet bronze skin.",
+   "faces": [
+    "eyes heavy-lidded and amused, the faintest curl of a smile",
+    "a wide teasing grin, one eyebrow up, chin tipped",
+    "the smile gone flat, green eyes cold and fixed on the viewer, brow scar pulled tight",
+    "eyes popped wide, cheeks flushed, wet curls flicked across her face, lips pursed in a startled 'oh'"
+   ]
+  },
+  {
+   "id": "elf-woman--athletics-5",
+   "name": "Bawdy Billeted Drill-Sergeant",
+   "twist": "a cashiered regiment's calisthenics sergeant who never wanted to fight, stuck billeted in a village schoolroom with a fresh squad, who trains them with filthy jokes and would still stand in front of every one of them",
+   "personality": "frank, loud and openly lusty, flirting with every recruit and guest, yet weary and reluctant under the laughter, stepping up when it truly matters",
+   "archetypes": [
+    "lusty",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a long elf face, always flushed, light warm-beige skin, tall pointed ears with a nicked rim, half-lidded dark-brown eyes, a wide red-lipped mouth, a strong straight nose, glossy black hair pulled back in a low tail with loose strands",
+   "bodyText": "slender: very tall and long-limbed, narrow-hipped with a light bust, wiry corded arms and a flat hard stomach, light warm-beige skin",
+   "heightCm": 180,
+   "clothes": "a madder-red infantry drill jacket with brass buttons, worn fully unbuttoned and open over a navy breastband, sleeves shoved past the elbows, close navy breeches with a red side stripe, black knee boots",
+   "clothingSubtype": "open infantry drill jacket",
+   "kit": "a brass drill whistle on a red cord, a short wooden pace stick tucked through her belt",
+   "variant": "bodyweight drill",
+   "work": "calisthenics drilling: counting her squad through dips and push-ups, showing each one herself",
+   "palette": [
+    [
+     "madder red",
+     "#9c2a22"
+    ],
+    [
+     "navy",
+     "#1f2c4f"
+    ],
+    [
+     "brass",
+     "#c7a04a"
+    ]
+   ],
+   "pose": "Braced between two tiny desks in a straight-armed dip: both palms pressed flat on the desk tops, arms locked, shoulders pushed down, knees bent and boots crossed off the floor behind her; the open jacket hangs from her shoulders; flushed and grinning, eyes on the viewer with a lazy wink.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in the cold, in The schoolroom: a low cream-walled schoolroom, a painted frieze of animals round the top, tiny benches, black slates, a stuffed owl, an abacus, apples on a desk. Her breath shows in the cold air, a coat flung over a bench; the pale afternoon window light falls across her shoulders and gleams on her brass buttons.",
+   "faces": [
+    "flushed and easy, half-lidded eyes on the viewer, a crooked smile",
+    "a wide bawdy laugh, flushed cheeks, head tipped back",
+    "flushed with anger, brows down, jaw set, a hard sergeant's glare",
+    "flushed scarlet to the ear-tips, mouth open, eyes wide, the whistle cord slipping off her shoulder"
+   ]
+  }
+ ],
+ "tokens": 8695,
+ "secs": 93
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 sunny penance-smith, low level sweep of a blood odachi across a brass clerks' office (side swing). 2 armoured dice brute squatting over a game of blood dice on the salt quay (kneel or crouch). 3 vain blood alchemist leaning on a map globe, admiring himself in a vial (lean). 4 charming zealot aiming a line of floating blood needles at the viewer in a burnt hall (draw or aim). 5 gloomy miner leaping between dye vats, a blood war-pick hooked low (leap). 6 unruffled cook tossing dumplings over a blood-lit flame at the letter wall (throw or toss). Shapes: six different. The table's crowded overhead, cast and thrust are avoided. Each shape here also appears in another table, but the weapon and the picture differ every time: the sweep is a blade, not a whip; the crouch is a dice game; the lean is bent over a globe; the aim uses needles, not a bow; the leap is across vats with a pick; the toss is a pan. With the scenery hidden: a grinning smith-swordsman, a squatting gambler in lacquer, a preening scholar, a pointing duellist in black, a sad leaping miner and a calm cook still tell six stories."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--blood-1",
+   "name": "Japanese Sunny Penance-Smith",
+   "twist": "a cheerful, scatterbrained smith whose botched bleeding spell once burned down his master's forge, who now hammers free tools for anyone who asks and keeps forgetting that he is bleeding",
+   "personality": "sunny, absent-minded and endlessly apologetic, with a quiet guilt under the grin that he never lets himself forget",
+   "archetypes": [
+    "penitent",
+    "airhead"
+   ],
+   "changed": "",
+   "face": "a Japanese face, warm light-tan skin, single-lidded bright eyes, a straight short nose, a soot smudge across one cheekbone, shaggy black hair tied back in a short stubby tail",
+   "bodyText": "hunk build, broad shoulders, a solid chest and defined abs, thick smith's forearms, warm light-tan skin bare across the chest, belly and thighs, a cloth-wrapped cut on the left forearm",
+   "heightCm": 185,
+   "clothes": "a short open indigo happi jacket with the sleeves torn off, hanging open over the bare chest; a white fundoshi wrapped tight; hammered copper rings on both upper arms; cloth strips wound round the left forearm; straw sandals",
+   "clothingSubtype": "skimpy smith's fundoshi and open sleeveless happi",
+   "kit": "a long curved odachi blade of hardened glowing blood; a small smith's hammer hanging from the fundoshi cord",
+   "variant": "blood odachi",
+   "work": "Smithing: hammering a glowing nail head on the anvil; quenching a hissing hinge in a bucket",
+   "palette": [
+    [
+     "indigo",
+     "#2b3a67"
+    ],
+    [
+     "bone white",
+     "#ece6d6"
+    ],
+    [
+     "hammered copper",
+     "#b8733a"
+    ]
+   ],
+   "pose": "Mid-sweep, low on bent knees and pivoting on his right heel, he swings the long curved blood odachi level across his body with both hands, a thin red tail running back from the blade to the cut on his left forearm; the open jacket flares, his face startled and grinning, as if surprised it worked.",
+   "shape": "side swing",
+   "setting": "At dawn, in a storm, in The clerks' grilles: an office of tall desks behind curling brass grilles, green glass lamps on chains, a ticket wheel, stacked coin scales, a row of little windows. A brass grille just sliced clean through beside him, coins spilling from a tipped scale. Grey storm dawn through the little windows meets the green lamp glow, and the blade's red light washes his bare chest.",
+   "faces": [
+    "calm and pleasant, eyes soft on the viewer, a faint absent smile",
+    "a huge sunny grin, eyes crinkled, head tipped happily",
+    "brows knotted, jaw set, eyes hard on the viewer, the grin gone",
+    "eyes wide, mouth open in a sheepish yelp, a hand's worth of shoulder hunched up to his ear"
+   ]
+  },
+  {
+   "id": "easterner-man--blood-2",
+   "name": "Japanese Salt-Quay Dice Brute",
+   "twist": "a huge, slow armour-lacer who laces lamellar with perfect stitches and bets every coin on dice he hardens from his own thumb blood, never suspecting why they always roll his way",
+   "personality": "big, gentle and simple, delighted by every win, trusting everyone, with a gambler's itch he cannot scratch enough",
+   "archetypes": [
+    "gambler",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a Japanese face, ruddy tan skin, heavy brows over single-lidded eyes, a broad flattened nose, a short black beard along the jaw, black hair shaved at the sides with a thick topknot",
+   "bodyText": "bara build, massive sculpted chest and shoulders, hard ridged abs, huge bare arms, ruddy tan skin on the arms and the shoulders above the cuirass",
+   "heightCm": 184,
+   "clothes": "a dark green lacquered lamellar cuirass laced in bright orange silk, sleeveless, the bare arms showing; lamellar skirt panels over loose black hakama; lacquered shin guards; straw sandals; a blood-red thumb wrapping",
+   "clothingSubtype": "armoured: lamellar cuirass on bare arms",
+   "kit": "three cube dice of hardened glowing blood; a small stack of copper coins; a lacing awl and a coil of orange silk cord at the belt",
+   "variant": "blood dice",
+   "work": "Tailoring: pulling silk lacing tight through lamellar plates; stitching a torn armour cord with the awl",
+   "palette": [
+    [
+     "lacquer green",
+     "#2f4a3a"
+    ],
+    [
+     "silk orange",
+     "#e07a2e"
+    ],
+    [
+     "lacquer black",
+     "#1c1c1e"
+    ]
+   ],
+   "pose": "Squatting low on his heels with his knees wide, he lets three glowing red blood dice tumble from his right hand onto the stones, his left hand fanning a stack of coins on one knee; he leans in, eyes wide on the roll, a hopeful open-mouthed grin.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in bitter cold, in The salt wharf: tall white salt pyramids on a long grey quay, glittering crusts on ropes and posts, wide scoops, weighing tripods, flat black barges. A flat stone with scattered coins between his feet, an upturned scoop beside him. Pale morning sun bounces off the white salt onto his lacquer, his breath fogging.",
+   "faces": [
+    "blank and patient, a simple steady gaze at the viewer",
+    "a broad delighted grin, cheeks bunched, as if he just won",
+    "brows crashing down, nostrils flared, a big bull glare at the viewer",
+    "jaw dropped, eyes huge and baffled, beard bristling"
+   ]
+  },
+  {
+   "id": "easterner-man--blood-3",
+   "name": "Japanese Map-Room Blood Alchemist",
+   "twist": "a vain field alchemist who distils fighting tonics from his own blood, corrects every captain's route on the map and checks his reflection in each vial before he corks it",
+   "personality": "precise, lecturing and theatrical; sulks without admiration and is right just often enough to be unbearable",
+   "archetypes": [
+    "know-it-all",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale ivory skin, narrow upturned eyes, high fine cheekbones, a small pointed chin, glossy black hair in a sleek side-swept cut, one bone hoop in the ear",
+   "bodyText": "slender build, long-limbed and narrow-waisted, long fine hands, pale ivory skin at the throat, the wrists and a lean forearm where the sleeve is pushed up",
+   "heightCm": 176,
+   "clothes": "a plain undyed hide tunic cut like an orc camp uniform, closed with bone toggles to a short fur-lined collar, belted high with a wide hide strap; fitted dark wool trousers; tall hide boots laced with sinew; one sleeve pushed up over a bandaged wrist",
+   "clothingSubtype": "plain orc-camp hide uniform",
+   "kit": "a hide bandolier of small glass vials of glowing red blood; a slim glass alembic; a brass pointing rod",
+   "variant": "blood vials",
+   "work": "Alchemy: tipping a thread of blood into a bubbling alembic; corking and shaking a red vial to the light",
+   "palette": [
+    [
+     "hide tan",
+     "#b89a72"
+    ],
+    [
+     "deep teal",
+     "#2f7f7a"
+    ],
+    [
+     "bone",
+     "#e3d9c3"
+    ]
+   ],
+   "pose": "Leaning his hip and left elbow on the cradle of a great globe, he lifts a glowing red vial in his right hand to eye level and studies his own reflection in the glass, chin raised, one eyebrow arched, a small pleased smile.",
+   "shape": "lean",
+   "setting": "At noon, in rain, in The map tower: a round room papered entirely with yellowed maps drawn as plain coastlines and rivers, a huge painted globe in a cradle, red threads pinned between cities, scroll tubes, brass compasses, candle stubs. The brass pointing rod laid across the globe. Grey noon light through a rain-streaked window lies cool on his face, the vial throwing red onto his cheek.",
+   "faces": [
+    "cool and superior, chin a touch high, eyes on the viewer",
+    "a smug, delighted grin, eyes half-lidded in self-admiration",
+    "lips pressed thin, a sharp lecturing glare, eyebrow cocked",
+    "mouth agape, eyes wide, cheeks flushed with offended embarrassment"
+   ]
+  },
+  {
+   "id": "easterner-man--blood-4",
+   "name": "Japanese Ash-Hall Blood Duellist",
+   "twist": "a silver-tongued captain who woos his enemies' heirs at dinner and burns their halls by morning, certain that every cruelty he commits is plain justice",
+   "personality": "smooth, warm-voiced and flirtatious on the surface, with a cold righteous certainty that nothing can shake",
+   "archetypes": [
+    "casanova",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a Japanese face, smooth light-golden skin, heavy-lidded almond eyes, a long straight nose, a beauty mark under the left eye, long black hair loose to the shoulders with one lock across the brow",
+   "bodyText": "slender build, tall and narrow, an elegant long neck, light-golden skin only at the face and the bare right fingertips",
+   "heightCm": 180,
+   "clothes": "a fitted black silk jacket with a high mandarin collar buttoned to the throat, close-cut to the waist with gold-thread trim; slim black fitted trousers; tall polished black boots; a long black glove on the left hand, the right hand bare",
+   "clothingSubtype": "body-hugging high-collared silk officer's jacket",
+   "kit": "a line of fine floating needles of hardened glowing blood; a closed black lacquered folding fan",
+   "variant": "blood needle volley",
+   "work": "Leadership: tapping a chart to set a raid; lifting the closed fan to send the line forward",
+   "palette": [
+    [
+     "jet black",
+     "#141218"
+    ],
+    [
+     "antique gold",
+     "#c9a14a"
+    ],
+    [
+     "deep wine",
+     "#6e1f2e"
+    ]
+   ],
+   "pose": "Side-on with his left foot forward, he aims his right arm straight at the viewer, two fingers pointing, a row of glowing red needles hovering in line along the arm and streaking off the fingertips; his left hand holds the closed fan at his hip; a slow knowing smile, eyes steady.",
+   "shape": "draw or aim",
+   "setting": "At night, by firelight, in fog, in The scorched keep: a burnt-out great chamber, smoke-blackened plaster flaking from painted hunting scenes, a melted chandelier on the floor, a charred high-backed chair, ash drifts, sky through the roof. Low fires smoulder among the rafters, thin fog drifting through the hole above. Orange firelight rims his black silk and gold trim, the needles' red light on his face.",
+   "faces": [
+    "composed and charming, a faint smile, eyes holding the viewer",
+    "a sly confident grin, one eyebrow lifted, utterly at ease",
+    "eyes gone cold and narrow, mouth flat, a righteous stare",
+    "eyes wide, a flustered half-laugh, hair knocked across his face"
+   ]
+  },
+  {
+   "id": "easterner-man--blood-5",
+   "name": "Korean Vat-Rim Grief Miner",
+   "twist": "a sorrowful, gentle hill miner who splits stone with a war-pick of his own blood, sighs after every fight and secretly feeds every stray dog in camp",
+   "personality": "gloomy and soft-spoken, quietly kind, with a sly dry humour he rarely lets slip",
+   "archetypes": [
+    "shundere",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a Korean face, warm wheat-tan skin, droopy single-lidded eyes, broad flat cheekbones, a straight wide mouth, unruly black hair falling over the brow, a bone stud in one ear",
+   "bodyText": "hunk build, broad and well-cut, a thick chest and sharp abs, strong legs, warm wheat-tan skin bare from the collarbones to the hips, faint old pick scars on the forearms",
+   "heightCm": 182,
+   "clothes": "bare-chested under a russet fox-fur mantle hung off the left shoulder and pinned with a bone toggle; a tusk-and-bead necklace; a hide loincloth with fringed ends over short hide breeches; tall fur-topped hide boots; hide wraps on both wrists",
+   "clothingSubtype": "revealing orc-style fur mantle and loincloth",
+   "kit": "a heavy war-pick of hardened glowing blood with a long iron haft; a small hide pouch of ore crumbs on a cord",
+   "variant": "blood war-pick",
+   "work": "Mining: driving the pick into a seam; hauling a basket of ore up a slope",
+   "palette": [
+    [
+     "fox russet",
+     "#9a4e2a"
+    ],
+    [
+     "slate",
+     "#55606b"
+    ],
+    [
+     "pale jade",
+     "#a8c8b0"
+    ]
+   ],
+   "pose": "Mid-leap from one vat rim to the next, his left knee tucked and right leg trailing, he hooks the blood war-pick low and across in both hands toward a foe below; the fur mantle lifts behind him, breath steaming, his face sad and set.",
+   "shape": "leap",
+   "setting": "In the afternoon, in bitter cold, in The dye vats: a honeycomb of round clay vats filled with red, yellow, white and indigo dye, narrow mud rims between them, wet hides over the parapets. A splash of indigo dye leaps from the vat below where a foe's spear has fallen. Low cold afternoon sun glints off the dye pools, tinting his bare skin with reflected red and indigo.",
+   "faces": [
+    "quiet and downcast, heavy-lidded eyes meeting the viewer",
+    "a rare small grin, warm and a little sly, eyes softened",
+    "brows drawn, mouth hard, a heavy sorrowful glare",
+    "eyes popped wide, mouth in a startled flat O, hair flopping forward"
+   ]
+  },
+  {
+   "id": "easterner-man--blood-6",
+   "name": "Korean Letter-Hall Dusk Cook",
+   "twist": "an unhurried company cook who fries his dumplings over a flame lit from his own blood wherever the work takes him, and always seems to know whose letter is bad news before it is opened",
+   "personality": "calm, dry and cryptic, amused by everything and impressed by nothing",
+   "archetypes": [
+    "cool guy",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Korean face, smooth medium-beige skin, calm half-lidded monolid eyes, a strong square jaw, a thin neat mustache, black hair cropped short with a clean undercut",
+   "bodyText": "bara build, heavy rounded shoulders and a deep chest under the jacket, thick bare forearms with the sleeves rolled, medium-beige skin on the forearms and throat, a cut across the left palm",
+   "heightCm": 178,
+   "clothes": "a closed ash-grey jeogori jacket tied at the chest with a plum cord, sleeves rolled to the elbow; loose plum baji trousers bound at the ankles with saffron cloth; soft hide shoes; a folded cook's cloth tucked in the belt",
+   "clothingSubtype": "plain Korean cook's jeogori and baji",
+   "kit": "a shallow long-handled iron frying pan; a heavy cleaver at the belt; a small iron brazier",
+   "variant": "blood-flame frying pan",
+   "work": "Cooking: tossing dumplings in the pan; chopping scallions with the cleaver in quick strokes",
+   "palette": [
+    [
+     "ash grey",
+     "#8a8580"
+    ],
+    [
+     "plum",
+     "#5a2f4f"
+    ],
+    [
+     "saffron",
+     "#e3a72f"
+    ]
+   ],
+   "pose": "Mid-toss, feet planted easy, he flips a shower of golden dumplings up out of the iron pan in his right hand while his left palm, cut, holds a thin curling ribbon of red blood-flame beneath it; his face is calm, half-lidded, one corner of the mouth amused.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in a storm, in The letter wall: a tall corridor of pigeonholes stuffed with rolled letters, ribbons in five colours, a rolling ladder, brass message tubes, drifts of torn paper along the floor. A small iron brazier set on the flagstones before him. Storm-dark dusk through a high window, and the brazier's warm glow and red flame light his face and forearms from below.",
+   "faces": [
+    "unbothered and even, eyes calm on the viewer, mouth relaxed",
+    "a slow confident grin, one brow lifted, quietly amused",
+    "eyes narrowed and icy, jaw tight, a cold level stare",
+    "brows shot up, a startled sputter, mustache twitching"
+   ]
+  }
+ ],
+ "tokens": 10959,
+ "secs": 111
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: (1) thick Korean lore-keeper perched on a high ladder rung by lamplight in the storm, taking a charcoal rubbing of a keyhole rim, twin daggers at her back: **sit**. (2) slender Chinese goose-drill prodigy on the foggy wall walk, linked hook swords at the top of a whirling arc: **overhead**. (3) slender Japanese field medic in lacquer armour, back against a huge red drum, knotting a bandage with her teeth, jitte in her sash: **lean**. (4) curvy Chinese officer planted on the bell ridge, painting a plum blossom on an iron bell, butterfly swords at her hips: **power stance**. (5) thick Japanese runner dropped into a low crouch in the empty abbey, a tonfa splitting a ghost-light: **kneel or crouch**. (6) curvy, flushed Japanese sellsword in a long lazy lunge at the pagoda, daisho pair: **thrust or lunge**."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--dual-wield-1",
+   "name": "Korean Keyhole-Rubbing Loremistress",
+   "twist": "a reclusive lore-keeper who lives on the outside ladders of a nine-locked keep, copying every keyhole rim because she insists the locks are dreaming, and leaves rice balls on the rungs for anyone lost below",
+   "personality": "dreamy, odd and soft-spoken; flees conversation, then says one baffling thing that turns out to be exactly right",
+   "archetypes": [
+    "cloudcuckoolander",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a Korean face, pale warm ivory skin, soft single-lidded eyes with a far-away look, a small rounded nose, a beauty mark under the left eye, long black hair in a loose low braid with damp strands stuck to her cheeks",
+   "bodyText": "thick build: wide hips, heavy thighs, a soft full belly and a full bust, pale ivory skin shining wet on her bare shoulders and thighs",
+   "heightCm": 162,
+   "clothes": "a short teal jeogori jacket worn open off both shoulders over a cream wrapped breast band, a high-waisted plum chima skirt slit to the hip on both sides showing the full length of her thighs, bare calves, straw-soled cloth slippers, everything rain-dark and clinging",
+   "clothingSubtype": "revealing Korean hanbok, open-shouldered",
+   "kit": "two bronze ring-pommel daggers in a crossed sheath at the small of her back, a charcoal stick, a sheet of rubbing paper, a hooded oil lamp",
+   "variant": "ring-pommel bronze daggers",
+   "work": "Lore: lays thin paper over a carved stone rim; rubs charcoal across it until the pattern rises",
+   "palette": [
+    [
+     "deep teal",
+     "#1f5f5b"
+    ],
+    [
+     "rice cream",
+     "#efe3c8"
+    ],
+    [
+     "dusk plum",
+     "#6b2d4f"
+    ]
+   ],
+   "pose": "Seated sideways on a high ladder rung, heavy thighs braced against both rails, she presses a sheet of paper flat with her left palm while her right hand sweeps charcoal across it; the hooded lamp hangs from the rung beside her knee, the crossed daggers at her back, and she smiles dreamily past the paper.",
+   "shape": "sit",
+   "setting": "At night by lamplight, in a storm, in the keep of nine locks: a many-sided block of orange sandstone with small blue doors scattered at odd heights, outside ladders, nine round keyholes tall as windows. Her ladder rises beside one huge keyhole with a carved knotwork rim, rain sheeting down the stone around it. The hooded lamp throws warm gold up her wet skin and the orange sandstone, against cold blue rain-light.",
+   "faces": [
+    "calm, slightly unfocused gaze at the viewer, wet braid over one shoulder",
+    "a sudden delighted grin, eyes crinkled, a charcoal smudge on her cheek",
+    "brows drawn hard, lips pressed thin, glaring at the viewer as if she had been interrupted",
+    "eyes wide, cheeks pink, shoulders hunched up to her ears, caught being looked at"
+   ]
+  },
+  {
+   "id": "easterner-woman--dual-wield-2",
+   "name": "Chinese Goose-Drilling Hook-Sword Prodigy",
+   "twist": "the fort's war-goose trainer, who drills her flock like a regiment, predicts every raid a day early, and is bored to tears until someone finally climbs the wall",
+   "personality": "brilliant, smug and restless; diligent at every chore, alive only in a fight",
+   "archetypes": [
+    "genius",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a Chinese face, fair porcelain skin, long narrow phoenix eyes with sharp black liner, a fine straight nose, a sharp chin, glossy black hair in a high tight bun pierced by a jade pin",
+   "bodyText": "slender build: long limbs, a narrow waist, small high bust, lean shoulders, fair porcelain skin at her bare arms and collarbones",
+   "heightCm": 170,
+   "clothes": "a sleeveless black silk jacket with a high mandarin collar, cut skintight and laced up both sides so slivers of skin show between the laces, jade-green frog fastenings, black silk leggings wrapped tight to the ankle, soft-soled black cloth boots, jade-green wrist bindings",
+   "clothingSubtype": "skintight Chinese silk, laced",
+   "kit": "a pair of silver-steel hook swords with crescent hand guards, a goose-herding switch tucked in a wrist binding",
+   "variant": "paired hook swords",
+   "work": "Animal Handling: drives a line of war geese across the yard with the switch; scatters grain in a tight circle to call them in",
+   "palette": [
+    [
+     "silk black",
+     "#141418"
+    ],
+    [
+     "jade green",
+     "#2f9e6e"
+    ],
+    [
+     "hook silver",
+     "#c7ccd2"
+    ]
+   ],
+   "pose": "At the top of a whirling overhead swing, both arms stretched high, she holds the two hook swords linked tip to hook into one long silver arc above her head, weight driven onto her front foot, hips twisted, bun jolted loose, a wolfish delighted grin.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in fog, on the wall walk: a narrow walk along the top of the curtain wall, crenels at chest height, a long drop on either side, arrow stacks under oilcloth, a horn on a hook. A grapnel's iron hooks bite the crenel beside her, its rope trailing into the fog. Soft grey fog-light silvers the blades and her black silk.",
+   "faces": [
+    "level, faintly bored gaze at the viewer, chin lifted",
+    "a sharp smug grin, one eyebrow raised",
+    "teeth bared in a hungry snarl, eyes narrowed to slits",
+    "jaw dropped, cheeks pink, bun half falling, caught off guard"
+   ]
+  },
+  {
+   "id": "easterner-woman--dual-wield-3",
+   "name": "Japanese Drum-Plain Bluster Medic",
+   "twist": "a field medic who shouts down soldiers twice her size, wins every arm-wrestle in the hospital tent, and still hides under a cot whenever the war drums start",
+   "personality": "loud, blunt and sporty; hates being fussed over and is terrified of being found out",
+   "archetypes": [
+    "tomboy",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light warm beige skin, wide almond eyes under thick straight brows, a short upturned nose, a chipped front tooth, short choppy black hair plastered by rain",
+   "bodyText": "slender build: wiry arms, flat lean belly, narrow hips, a small bust, light beige skin with scraped knuckles and rain beading on her bare midriff",
+   "heightCm": 166,
+   "clothes": "a cut-down red-lacquered dō cuirass laced over a short charcoal undershirt that bares her midriff, a single lacquered shoulder guard on the left, tied charcoal hakama shorts above the knee, linen shin wraps, straw sandals, a linen headband",
+   "clothingSubtype": "one-shouldered Japanese lacquer armour, cut short",
+   "kit": "a pair of iron jitte through her sash, a roll of linen bandage, a small medicine box on a cord",
+   "variant": "paired iron jitte",
+   "work": "Doctor: cleans a gash with a splash from a gourd; winds the bandage tight and knots it",
+   "palette": [
+    [
+     "lacquer red",
+     "#9b1b1e"
+    ],
+    [
+     "ink charcoal",
+     "#2b2b2e"
+    ],
+    [
+     "undyed linen",
+     "#e6dcc3"
+    ]
+   ],
+   "pose": "She leans her back against a huge drum hide, one sandal sole planted flat on its hoop, left fist held out while her right hand winds a linen strip round the knuckles, its loose end gripped in her teeth; both jitte stick from her sash, and her eyes dart sideways, nervous, under a scowl.",
+   "shape": "lean",
+   "setting": "At dawn, in rain, on the drum plain: a flat orange plain with huge upright round red hides laced on hoops, white finger marks, a row of padded clubs, long stretched cords. Rain darkens the orange earth and beads on the taut red hide behind her. Low pink dawn light under grey cloud warms her lacquer from one side.",
+   "faces": [
+    "chin jutted, a challenging stare at the viewer",
+    "a big gap-toothed grin, nose scrunched",
+    "teeth bared, brows slammed down, shouting at the viewer",
+    "eyes huge, shoulders jumped up, mouth a wobbly line, cheeks flushed"
+   ]
+  },
+  {
+   "id": "easterner-woman--dual-wield-4",
+   "name": "Chinese Bell-Painting Banner Officer",
+   "twist": "a sworn officer of her lady's house who paints plum blossoms on every bell, shield and door her lady passes, and smiles warmly at the rivals whose ruin she is quietly arranging",
+   "personality": "solemn and dutiful to one woman; honey-sweet to everyone else and merciless behind their backs",
+   "archetypes": [
+    "loyal retainer",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light golden skin, soft round cheeks, gentle upturned eyes with a cool watchful glint, small red-painted lips, black hair in a smooth low chignon with two cinnabar ribbons",
+   "bodyText": "curvy build: full bust, a cinched waist, round wide hips, soft arms, warm golden skin at her open collar and wrists",
+   "heightCm": 170,
+   "clothes": "a fitted navy cavalry officer's coat cut close to the waist and buttoned with ochre frog fastenings, open at the throat to a low ochre silk lining, short split skirts over fitted navy riding breeches, knee boots, a cinnabar sash with a brass officer's plaque",
+   "clothingSubtype": "military, fitted Chinese cavalry coat",
+   "kit": "a pair of butterfly swords in one shared scabbard at her left hip, a slim ink brush, a small pot of cinnabar paint",
+   "variant": "paired butterfly swords",
+   "work": "Artistry: grinds cinnabar in a small stone well; lays plum petals onto metal in quick single strokes",
+   "palette": [
+    [
+     "ochre gold",
+     "#d4a017"
+    ],
+    [
+     "officer navy",
+     "#1d2a4d"
+    ],
+    [
+     "cinnabar",
+     "#c33b23"
+    ]
+   ],
+   "pose": "Feet planted wide on the rock, she holds the paint pot in her left palm and lifts the slim brush in her right, laying a red plum blossom on an iron bell's flank; the butterfly swords sit at her hip, and she glances up with a sweet, unreadable smile.",
+   "shape": "power stance",
+   "setting": "In the morning, clear, on the wind bell ridge: a knife-edged grey crag with seven iron bells hung in natural rock holes, faded yellow prayer flags streaming sideways, a chain handrail, a flat offering slab, sheer cloud-filled drops. A small stone ink well sits on the offering slab beside her. Bright clean morning sun gleams on her brass buttons and the dark iron of the bell.",
+   "faces": [
+    "a composed, gentle smile, eyes steady on the viewer",
+    "a warm, dimpled grin that does not reach her eyes",
+    "the smile gone, lips thin, a cold cutting stare",
+    "eyes wide, a hand-fan of fingers at her mouth, cheeks bright red"
+   ]
+  },
+  {
+   "id": "easterner-woman--dual-wield-5",
+   "name": "Japanese Silent Tonfa Run-Leader",
+   "twist": "the company's run-leader, who says perhaps ten words a day, carries the slowest recruits' packs up every hill herself, and has never once mentioned it",
+   "personality": "cool, blunt and unreadable; the steady one everyone leans on without being asked",
+   "archetypes": [
+    "kuudere",
+    "the reliable one"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale cool fair skin, heavy-lidded dark eyes with a flat calm gaze, a straight small nose, a firm unsmiling mouth, a blunt black bob cut level at the jaw",
+   "bodyText": "thick build: strong broad thighs, a wide solid waist, heavy calves and a full bust, pale fair skin bare across her stomach, arms and legs",
+   "heightCm": 161,
+   "clothes": "a cropped black short-sleeved wrap top tied off under the bust over an ash-white sarashi chest wrap, a bare midriff, high-cut black shorts belted with a dusk-violet obi cord, ash-white forearm and shin wraps, split-toe tabi socks",
+   "clothingSubtype": "skimpy Japanese runner's wrap",
+   "kit": "a pair of black oak tonfa with violet-bound grips",
+   "variant": "paired oak tonfa",
+   "work": "Athletics: runs the hill path with a recruit's pack on her back; drops and drives out sets of squats on the summit",
+   "palette": [
+    [
+     "ash white",
+     "#d9d6cf"
+    ],
+    [
+     "dusk violet",
+     "#4a3a6b"
+    ],
+    [
+     "oak black",
+     "#111111"
+    ]
+   ],
+   "pose": "Dropped into a deep crouch, rear knee nearly on the stone, she drives her right tonfa's long end upward through a pale drifting light that bursts apart into sparks; the left tonfa lies flat along her forearm before her face, her bob swinging, her expression completely calm.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, under a heavy gloom, in the empty abbey: an empty chapel, cold mist, drifting lights, toppled candles, frost on stone. Toppled candlesticks and frosted pews surround her. Cold blue mist-light and the pale glow of the drifting lights catch the sweat on her bare skin.",
+   "faces": [
+    "flat, calm, steady gaze at the viewer",
+    "the smallest confident half-smile, one corner of the mouth",
+    "eyes narrowed, jaw set, a cold hard stare",
+    "eyes suddenly wide, a faint blush, lips parted in a tiny surprised 'oh'"
+   ]
+  },
+  {
+   "id": "easterner-woman--dual-wield-6",
+   "name": "Japanese Drowsy Daisho Sellsword",
+   "twist": "a sword-for-hire who charges by the cut, sleeps through every briefing, digs gemstones out of whatever ground she is paid to guard, and flirts shamelessly with every client who pays on time",
+   "personality": "dry, lazy and mercenary; unbothered by everything except an unpaid bill and a handsome face",
+   "archetypes": [
+    "heartless sellsword",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a Japanese face, warm peach-fair skin always flushed pink across the cheeks, half-lidded sleepy eyes with long lashes, a full lower lip, a small mole at the chin, long black hair in a loose half-tied tail with a bronze scale hairpin",
+   "bodyText": "curvy build: full bust, narrow waist, wide hips and round thighs, warm peach-fair skin showing through the coat's high slits and open collar",
+   "heightCm": 168,
+   "clothes": "a body-hugging guard's coat in bronze silk quilted in a dragon-scale pattern, cut tight to bust and waist, a deep open collar and side slits to the hip, horn-shaped lacquered shoulder caps, crimson fitted trousers tucked into bronze-plated shin guards, a crimson sash",
+   "clothingSubtype": "body-hugging uniform, dragonkin-style scale-quilted guard coat",
+   "kit": "a katana and wakizashi pair in crimson-lacquered scabbards, a short miner's pick hooked at the sash, a pouch of uncut gems",
+   "variant": "katana and wakizashi",
+   "work": "Mining: chips a vein open with the short pick; pries a stone loose with her thumb and squints at it",
+   "palette": [
+    [
+     "scale bronze",
+     "#a5672f"
+    ],
+    [
+     "deep crimson",
+     "#7a1426"
+    ],
+    [
+     "plum-blossom pink",
+     "#e8a0b4"
+    ]
+   ],
+   "pose": "In a long low lunge, front knee deep, she drives the katana straight forward at full reach, a falling plum petal split on its point; the wakizashi lies reversed along her left forearm behind her, hair streaming, eyes heavy-lidded, a lazy flushed smile.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, clear, at the porcelain pagoda: a nine-storey octagonal pagoda faced in white and green porcelain, upturned eaves hung with tiny bells, bronze cranes, an incense cauldron, pink plum blossom. Petals drift across the stone court around her. Hard noon sun bounces off the glossy porcelain, washing her bronze coat in white and green highlights.",
+   "faces": [
+    "flushed cheeks, half-lidded eyes resting on the viewer, mouth relaxed",
+    "flushed, a slow sly grin, one eyebrow lifted at the viewer",
+    "flushed and scowling, eyes narrowed, demanding her pay",
+    "flushed bright red, eyes snapped wide open, mouth gaping, hairpin askew"
+   ]
+  }
+ ],
+ "tokens": 11448,
+ "secs": 119
+}

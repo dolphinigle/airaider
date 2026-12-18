@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 armoured hound-master levels a bronze-lock crossbow one-handed with a bolt stuck in his own shoulder, smiling [draw or aim] · 2 vain bara sprawls on wet pagoda steps fixing his topknot in a hand mirror, volley crossbow on his knees [sit] · 3 hero-posing doctor vaults a toppled cookpot and shoots mid-air, rice ball in his teeth [leap] · 4 yawning artist drags a fresh bamboo cane backward through a storm [haul carry or drag] · 5 bare-chested cook flings a pot of chili ash at a burrow, harpoon crossbow at his hip [throw or toss] · 6 ragged deserter-scholar leans on a pale tree-tower, reading a war chronicle and peeking round the trunk [lean]. All six shapes are different. Kneel, turn, brace and walk are avoided because the table already has four of each, and haul gets a third use. With the scenery hidden the six still tell six stories: a bleeding mystic, a vain bruiser, a ham hero, a lazy painter, a flirting cook and a trembling scribe."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--crossbow-1",
+   "name": "Korean Smiling Hound-Bolt Master",
+   "twist": "a war-hound master who walks first into every ambush because each new wound feels like proof he is still here, and who is the only man his mastiffs will not bite",
+   "personality": "serene, soft-spoken and unafraid, grateful for pain, tender with animals and careless of his own life",
+   "archetypes": [
+    "masochist",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a Korean face, pale warm ivory skin, single-lidded calm eyes, a long straight nose, a thin white scar through the left eyebrow, black hair tied in a low tail",
+   "bodyText": "lean build, long wiry limbs and a narrow waist under the armour, pale ivory skin at the throat and the bare wrists",
+   "heightCm": 173,
+   "clothes": "a fitted Korean dujeong-gap brigandine coat to mid-thigh, oxblood cloth studded with brass rivets over iron plates, a laced iron shoulder plate on the left, close-fitting dark trousers tucked into hide riding boots, an ochre cord sash",
+   "clothingSubtype": "armoured, Korean brigandine coat",
+   "kit": "a bronze-lock crossbow with a short horn prod and a cast bronze trigger box, a quiver of black-fletched bolts at the right hip, an iron-linked hound lead, a brindle war mastiff at his side",
+   "variant": "bronze-lock crossbow",
+   "work": "Animal Handling: brushing down a mastiff's coat with a stiff bristle brush; bandaging a hound's paw with quick, careful turns",
+   "palette": [
+    [
+     "Oxblood",
+     "#7a1f24"
+    ],
+    [
+     "Rivet Ochre",
+     "#c8962e"
+    ],
+    [
+     "Iron Grey",
+     "#5a5f66"
+    ]
+   ],
+   "pose": "He levels the bronze-lock crossbow at full arm's length in his right hand, sighting down it with a calm, almost grateful smile. A black-fletched bolt stands lodged in his left shoulder plate, a thin line of blood beneath it. His left fist holds the taut chain lead of the snarling mastiff lunging forward beside him.",
+   "shape": "draw or aim",
+   "setting": "At mid-afternoon, in rain, in The paper lantern inn: sliding white paper walls glowing from within, straw mats, a low black lacquer table, a sunken hearth, a crane scroll, the garden beyond. One paper wall stands torn open to the rain-dark garden, a sake cup spilled on the overturned table. The paper walls throw a soft white glow over his brass rivets, cooled by the grey rain light.",
+   "faces": [
+    "calm level gaze, a faint peaceful smile, rain-damp hair at the temples",
+    "a slow warm grin, eyes creased, chin lifted toward the viewer",
+    "jaw set, brows drawn hard down, pale eyes cold and fixed on the viewer",
+    "eyebrows shot up, mouth open in a startled laugh, cheeks pinking"
+   ]
+  },
+  {
+   "id": "easterner-man--crossbow-2",
+   "name": "Korean Bell-Strapped Volley Peacock",
+   "twist": "a hot-tempered file leader who shoots before the order is given, wins anyway, and spends every break checking his topknot in a bronze mirror he took off a dead magistrate",
+   "personality": "loud, vain and explosive, sulking the moment no one admires him, but men follow his swagger into anything",
+   "archetypes": [
+    "loose cannon",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a Korean face, golden-tan skin, sharp single-lidded eyes lined with kohl, high flat cheekbones, a square jaw, a glossy black topknot pinned with a jade stick",
+   "bodyText": "bara build, a broad heavy chest, carved abs and thick arms, golden-tan skin bare and rain-glossed from collarbones to hips",
+   "heightCm": 181,
+   "clothes": "catkin-style dress: crossed jade-green hide straps over the bare chest hung with tiny gold bells, tasselled gold armbands, a short wrapped plum silk loincloth on a beaded belt, bare thighs, laced sandals",
+   "clothingSubtype": "skimpy, catkin bell harness and silk wrap",
+   "kit": "a triple-bolt volley crossbow with three grooves on a lacquered jade stock, a bolt case on the beaded belt, a round bronze hand mirror",
+   "variant": "triple-bolt volley crossbow",
+   "work": "Leadership: barking a file of crossbowmen into a firing line with a sweep of his arm; walking the line and slapping each man's shoulder",
+   "palette": [
+    [
+     "Pagoda Jade",
+     "#2f8f6a"
+    ],
+    [
+     "Bell Gold",
+     "#d4a72c"
+    ],
+    [
+     "Plum Blossom",
+     "#d97aa0"
+    ]
+   ],
+   "pose": "Sprawled wide-kneed on a wet stone step, he angles the bronze hand mirror up in his left hand and tucks a loose strand into his topknot with his right, lips pursed in self-approval. The volley crossbow rests across his thighs, rain beading on his chest.",
+   "shape": "sit",
+   "setting": "At dusk, in rain, in The porcelain pagoda: a nine-storey octagonal pagoda faced in white and green porcelain, upturned eaves hung with tiny bells, bronze cranes, an incense cauldron, pink plum blossom. Wet petals stick to the steps by a smoking cauldron. The last violet dusk light gleams off the wet porcelain and glints on his bells and oiled skin.",
+   "faces": [
+    "chin raised, one brow cocked, a bored lidded look at the viewer",
+    "a huge cocky grin, teeth flashing, head tilted to show his good side",
+    "lips curled in a snarl, nostrils flared, eyes blazing at the viewer",
+    "mouth agape, hand flying to his topknot, cheeks blotched red"
+   ]
+  },
+  {
+   "id": "easterner-man--crossbow-3",
+   "name": "Japanese Starfall Field Surgeon",
+   "twist": "a field surgeon who believes he was born to slay the Frost Tyrant, calls his folding crossbow Starfall, shouts every shot's name, and refuses to fight on an empty stomach",
+   "personality": "theatrical and endlessly cheerful, a fine doctor, always chewing, and fiercely protective of the snack bag at his hip",
+   "archetypes": [
+    "chuunibyou hero",
+    "glutton"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light warm beige skin, round bright eyes under thick dramatic brows, a short straight nose, a scattering of freckles, a crimson cloth headband over messy black hair",
+   "bodyText": "hunk build, broad shoulders and a solid trim chest under snug wool, light beige skin at the neck and hands",
+   "heightCm": 175,
+   "clothes": "western plain dress: a buttoned navy wool doublet with a high collar, a cream linen surgeon's apron pinned over it, fitted grey breeches, tall laced boots, a long crimson scarf trailing",
+   "clothingSubtype": "plain, Western surgeon's doublet and apron",
+   "kit": "a lacquered folding cavalry crossbow with a hinged prod, a hide doctor's satchel of bandage rolls, a cloth bag of rice balls",
+   "variant": "folding cavalry crossbow",
+   "work": "Doctor: splinting a soldier's arm between two slats with brisk turns of linen; stitching a cut while chewing a rice ball",
+   "palette": [
+    [
+     "Doublet Navy",
+     "#2c3e5c"
+    ],
+    [
+     "Apron Cream",
+     "#ece4d0"
+    ],
+    [
+     "Scarf Crimson",
+     "#b0242e"
+    ]
+   ],
+   "pose": "Mid-vault over a toppled iron cookpot, knees tucked and scarf streaming, he fires Starfall downward one-handed with his right arm locked straight, the bolt already leaving the groove. His left hand splays open in a dramatic hero's flourish, a half-eaten rice ball clamped in his teeth, eyes blazing.",
+   "shape": "leap",
+   "setting": "At noon, in a dry wind of blowing snow dust, in The lost camp: a frozen camp on the ice, its tents still standing; cold mist, drifting lights, toppled candles, frost on stone. A cookpot lies on its side, frozen stew spilled across the ice. The flat white noon glare off the ice bleaches his apron and catches the pale drifting lights in his eyes.",
+   "faces": [
+    "chewing, cheeks full, a solemn heroic stare at the viewer",
+    "a blazing two-fisted grin, headband ends flying",
+    "brows slammed down, teeth bared in a battle shout",
+    "eyes huge, rice ball dropping from his open mouth, red-faced"
+   ]
+  },
+  {
+   "id": "easterner-man--crossbow-4",
+   "name": "Korean Drowsy Lantern-Cane Painter",
+   "twist": "a green recruit who built and lacquered his own bamboo crossbow and paints night lanterns for the whole camp, and does both only between long naps",
+   "personality": "drowsy, easygoing and unflappable, new to everything, quietly proud when a lantern turns out well",
+   "archetypes": [
+    "slacker",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a Korean face, pale porcelain skin, heavy-lidded sleepy monolid eyes, soft full lips, a small mole under the right eye, rain-plastered black hair falling over the brow",
+   "bodyText": "hunk build, wide shoulders, firm chest and arms outlined under soaked cloth, pale porcelain skin at the throat and forearms",
+   "heightCm": 177,
+   "clothes": "a body-hugging indigo cotton jeogori jacket wet through and clinging, sleeves pushed to the elbows, close-tied indigo baji trousers bound at the ankle, straw sandals, a cinnabar cord at the waist",
+   "clothingSubtype": "body-hugging, rain-soaked Korean jeogori and baji",
+   "kit": "a lacquered bamboo crossbow with cinnabar-painted cranes on the stock, slung on his back by a cord, a hand saw at his belt, a paint pot and brush on a cord",
+   "variant": "lacquered bamboo crossbow",
+   "work": "Artistry: dragging home a fresh bamboo cane for lantern frames; painting a cinnabar crane onto a paper lantern with slow strokes",
+   "palette": [
+    [
+     "Indigo",
+     "#2b3a7a"
+    ],
+    [
+     "Cinnabar",
+     "#d0452b"
+    ],
+    [
+     "Bamboo Pale",
+     "#d9d49a"
+    ]
+   ],
+   "pose": "Leaning back against the weight, he drags a tall fresh-cut bamboo cane behind him, both fists clenched round its cut end, heels skidding on a wet stepping stone. Rain streams off his face mid-yawn, eyes half shut, the lacquered crossbow bumping on his back.",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamp and fire, in a storm, in The bamboo gorge: dense jade-green bamboo rising from both sides of a narrow gorge, a stone lantern covered in moss, a thin waterfall, round stepping stones, hanging wind chimes. The stems bend hard in the gale and the chimes swing. The lit stone lantern throws warm gold up his wet side against the cold green dark.",
+   "faces": [
+    "half-lidded drowsy stare, a damp lock over one eye",
+    "a slow lazy smile, head tipped, eyes barely open",
+    "eyes suddenly open and narrowed, mouth a flat annoyed line",
+    "jolted awake, wide-eyed, mouth open, ears red"
+   ]
+  },
+  {
+   "id": "easterner-man--crossbow-5",
+   "name": "Japanese Chili-Pot Harpoon Cook",
+   "twist": "a company cook sworn to the captain for life, who flirts outrageously with every soldier at the pot and hunts giant desert crawlers for the stew with a harpoon crossbow and a pot of fire-chili",
+   "personality": "bawdy, warm and shameless, winking through every meal, yet grave as stone whenever the captain's life is at stake",
+   "archetypes": [
+    "lusty",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a Japanese face, deep sun-bronzed skin, sly hooded eyes, a broad nose, a short trimmed jaw-line beard, a knotted white towel round his shaved-sided head",
+   "bodyText": "bara build, a massive bare chest and sculpted abs, heavy arms dusted with ash, sun-bronzed skin bare from neck to waist",
+   "heightCm": 178,
+   "clothes": "a sleeveless burnt-orange happi coat hanging open to the waist, bare chest, a thick rope belt, short close-fitting charcoal momohiki breeches to mid-thigh, bare calves, straw waraji",
+   "clothingSubtype": "revealing, open happi and momohiki",
+   "kit": "a harpoon crossbow with a barbed iron harpoon and a coil of line on a spool under the stock, a clay pot of red chili ash, a cleaver at the rope belt",
+   "variant": "harpoon crossbow",
+   "work": "Cooking: butterflying a giant crawler's leg with the cleaver; stirring a cauldron of red stew with a long paddle",
+   "palette": [
+    [
+     "Sand",
+     "#d9b98a"
+    ],
+    [
+     "Burnt Orange",
+     "#c4561c"
+    ],
+    [
+     "Charcoal",
+     "#33302e"
+    ]
+   ],
+   "pose": "Weight hurled onto his front foot, he flings the clay pot of chili ash overarm from his right hand, the red cloud blooming toward a burrow mouth. His left hand braces the harpoon crossbow against his hip, its barbed harpoon and line levelled. He throws a wink over the throw.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in ashfall, in The pit desert: sand pits and burrows in the dunes; webs, egg sacs, husks, burrows. Huge pale insect legs jut from a burrow mouth under drooping webs. The low rose dawn light comes through the falling grey ash and paints his bronze skin and the red dust gold.",
+   "faces": [
+    "a lazy appreciative once-over of the viewer, one brow up",
+    "a wide wolfish grin and a wink",
+    "jaw clenched, eyes hard and fixed on the viewer, ash on his cheek",
+    "eyes popping, mouth open, a flush spreading to his ears"
+   ]
+  },
+  {
+   "id": "easterner-man--crossbow-6",
+   "name": "Chinese Trembling Chronicle-Bearer",
+   "twist": "the last clerk of a wiped-out regiment, who swore to carry its war chronicle to the emperor, flinches at every shadow, and has never once let go of the book",
+   "personality": "jumpy, apologetic and scholarly, quick to hide and slow to fight, but unbreakable about his oath",
+   "archetypes": [
+    "honor-bound",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light olive-beige skin, narrow anxious almond eyes, a thin long nose, hollow cheeks, a wispy moustache, a frayed queue of black hair",
+   "bodyText": "lean build, narrow shoulders and a slight frame swimming in old uniform, light olive-beige skin at the wrists and the bare forearm through a torn sleeve",
+   "heightCm": 172,
+   "clothes": "a ragged faded teal regimental surcoat with a torn-off rank badge and one sleeve ripped away, a quilted dun jacket under it worn through at the elbows, patched trousers bound at the shins, cracked cloth boots",
+   "clothingSubtype": "military, ragged regimental surcoat",
+   "kit": "a sighted army crossbow with a brass sighting post and a lever, a thick bound war chronicle, an ink case on a cord, a bolt bag",
+   "variant": "sighted army crossbow",
+   "work": "Lore: copying battle records into a ledger by careful brushstroke; reading old maps aloud for the captain",
+   "palette": [
+    [
+     "Faded Teal",
+     "#4f7f7c"
+    ],
+    [
+     "Dun",
+     "#a08c6a"
+    ],
+    [
+     "Rust",
+     "#8c3b2a"
+    ]
+   ],
+   "pose": "Pressed back against a pale trunk, he clutches the open chronicle to his chest with his left arm and lifts a page with his right fingertips, mid-read, while craning sideways to peek round the bark with wide, worried eyes. The army crossbow leans against the root by his boot.",
+   "shape": "lean",
+   "setting": "At mid-morning, in clear weather, in The Elves' home: a city of pale towers grown into giant trees. Spiral stairs wind up the silver-barked trunks, a carved root bench below. Clear morning sun falls in shafts between the towers, dappling his ragged teal surcoat and catching the open pages.",
+   "faces": [
+    "a tight-lipped wary look at the viewer, eyebrows pinched",
+    "a relieved shaky grin, clutching the book's spine to his chest",
+    "a trembling but stubborn glare, chin thrust out",
+    "eyes wide as plates, mouth a squeaking O, queue flying"
+   ]
+  }
+ ],
+ "tokens": 11868,
+ "secs": 125
+}

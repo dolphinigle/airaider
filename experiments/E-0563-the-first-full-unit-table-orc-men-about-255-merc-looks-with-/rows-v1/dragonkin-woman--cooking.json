@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 cove cook at night, walking off from the fire and glancing back with a charred octopus on a driftwood rod (turn). 2 soaked klutz on the rainy ferry, sitting on a rope coil and sheltering her steamed pudding under her cape (sit). 3 grumpy schemer at the loom hall, piping a marzipan likeness at eye level (draw or aim). 4 cruel, cowardly galley cook on the foggy docks, flicking a hard biscuit off her thumb (throw or toss). 5 drowsy team mom dozing upright at dawn in the ice throne room, hugging the warm porridge kettle (lean). No two shapes repeat in the group. The table's crowded shapes are avoided: side swing, leap, haul and recline all sit at 3. With the scenery hidden, the five read as a dry stroller with seafood, a wet girl nursing a burned finger, a squinting decorator, a smirking tosser poised to run, and a sleepy woman hugging a pot."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--cooking-1",
+   "name": "Driftwood-Octopus Cove Cook",
+   "twist": "a pirate cove's night cook who says every ship, oath and captain is worthless, then saves the best charred tentacle for whoever looks loneliest at the fire",
+   "personality": "dry as salt, believes in nothing, and is warmly, easily fond of absolutely everyone anyway",
+   "archetypes": [
+    "cynic",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a long sun-browned face with heavy-lidded amber eyes, a few copper scales along each cheekbone, black horns sweeping back through loose dark-auburn hair, a crooked half-smile",
+   "bodyText": "slender build, long and narrow-hipped, sun-browned skin with a scatter of copper scales on the shoulders and hips, a long copper-scaled dragon tail",
+   "heightCm": 175,
+   "clothes": "a short laced kelp-green linen bodice ending under the bust, bare midriff, a low-slung wrap sarong slit to the hip on both sides, bare feet, a knotted grey headscarf pushed up between the horns",
+   "clothingSubtype": "revealing cove wrap",
+   "kit": "a long forked driftwood toasting rod with a whole charred octopus on it, a dented tin cup, a gutting knife on a cord at the hip",
+   "variant": "driftwood toasting rod",
+   "work": "cove fire-cook: turns octopus and fish over the open coals, then carries each one round the fire on the rod",
+   "palette": [
+    [
+     "kelp green",
+     "#3f6b4a"
+    ],
+    [
+     "driftwood grey",
+     "#8a8077"
+    ],
+    [
+     "coral",
+     "#e8735a"
+    ]
+   ],
+   "pose": "Mid-step away from the fire, turning back over her right shoulder. Her right hand holds the driftwood rod out behind her with the charred octopus offered on its fork. Her left hand hangs the tin cup by her hip. Her weight is on the front bare foot, her tail curling after her, and her mouth is set in a dry half-smile.",
+   "shape": "turn",
+   "setting": "At night by the cookfire, under a clear starry sky, in the pirate cove: a hidden harbour, driftwood lean-tos, loot piles of chests and sailcloth, torn blank posters nailed to a post, a cookfire. Behind her a coal bed holds skewered fish, and a black cauldron hangs on a tripod. The fire throws orange light up her front and glints on her copper scales, and the moonlit water edges her horns with cold blue.",
+   "faces": [
+    "level heavy-lidded look, mouth flat, a faint sardonic tilt of the head",
+    "a lazy, warm grin, eyes crinkling, chin dipped toward the viewer",
+    "eyes narrowed, lip curled off one fang, horns lowered",
+    "eyebrows shot up, mouth open mid-'oh, honestly', cheeks pink"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--cooking-2",
+   "name": "Rain-Soaked Pudding Ferry Cook",
+   "twist": "a green ferry-crossing cook on her first posting, who has burned, dropped or drenched every steamed pudding so far and is certain that this one will make it across",
+   "personality": "sweet, flustered and tripping over her own tail, and she never once stops trying",
+   "archetypes": [
+    "klutz",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a round soft face with wide hazel eyes, freckles across a short nose, small curved ivory horns half-hidden under a soaked fringe of honey-blonde hair, a few pale-gold scales at the temples",
+   "bodyText": "curvy build, full bust and hips, fair rosy skin, pale-gold scales on the backs of the hands, a thick honey-gold dragon tail",
+   "heightCm": 169,
+   "clothes": "a fitted long-sleeved mustard wool dress laced close down the front from a high collar to the ankle, a short plum oilcloth hooded cape over the shoulders, sturdy wet ankle boots",
+   "clothingSubtype": "body-hugging travelling dress",
+   "kit": "a cloth-wrapped copper pudding basin tied with string, a wooden spoon, a small tin of sugar",
+   "variant": "copper pudding basin",
+   "work": "steamed-pudding cook: ties the cloth over the basin, then lifts it steaming from the pot",
+   "palette": [
+    [
+     "mustard",
+     "#c9a227"
+    ],
+    [
+     "plum",
+     "#6b3a5e"
+    ],
+    [
+     "slate blue",
+     "#50657a"
+    ]
+   ],
+   "pose": "Sitting on a heap of coiled wet rope, knees together and her tail draped over the coils. Her left arm hugs the cloth-wrapped pudding basin to her lap under the cape. Her right forefinger is at her lips over a fresh burn, and a sheepish, hopeful grin is breaking through.",
+   "shape": "sit",
+   "setting": "In the morning, in steady rain, on the cable ferry: a flat ferry on a wide brown river, a thick guide rope running bank to bank, a painted cow-head prow, a bell post, tall reeds. A small steaming pot sits on a brazier lid beside the bell post. The grey rain light is cool and soft on her, with a warm wash from the brazier coals rising on her face.",
+   "faces": [
+    "wide-eyed earnest look, lips pressed together, wet fringe in her eyes",
+    "big beaming grin, cheeks round and pink, chin up",
+    "brows knit, a determined scowl, puffed cheeks",
+    "eyes huge, mouth open in a squeak, shoulders hunched to her ears, blushing"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--cooking-3",
+   "name": "Marzipan-Likeness Loom Confectioner",
+   "twist": "a sour confectioner who pipes flattering sugar likenesses of the officers onto their cakes, grumbling the whole while, and collects a small favour from each one that is pleased",
+   "personality": "gruff, complaining and blunt to your face, and quietly arranging everyone she feeds like pieces on a board",
+   "archetypes": [
+    "grump",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a sharp heart-shaped face with narrowed green eyes, a strong straight nose, a small mole under the left eye, glossy black ram's horns curling round thick wine-red hair in a low knot, a few black scales at the jaw",
+   "bodyText": "curvy build, full hips and bust, pale olive skin, black scales trailing down the spine and over the hips, a sleek black dragon tail",
+   "heightCm": 170,
+   "clothes": "a crimson wool halter top knotted behind the neck, bare shoulders, back and midriff, a short black wrap skirt over close crimson shorts, a cream cotton half-apron tied low, bare feet, yarn-red ribbons in the hair knot",
+   "clothingSubtype": "skimpy confectioner's halter",
+   "kit": "a horn piping cone of white icing, a small round cake topped with marzipan wolves, a palette knife tucked in the apron",
+   "variant": "horn piping cone",
+   "work": "sugar confectioner: pipes icing lines at eye level, then smooths the marzipan figures with the palette knife",
+   "palette": [
+    [
+     "crimson",
+     "#a3202c"
+    ],
+    [
+     "charcoal black",
+     "#2a2629"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Leaning in with her weight on the front foot, the cake balanced on her flat left palm at eye level. Her right hand squeezes the horn piping cone, laying a fine white line onto a marzipan wolf. One eye is squinted, her lips are pursed in a grumble, and her tail lashes behind her.",
+   "shape": "draw or aim",
+   "setting": "At noon, in a thin fog, in the tapestry loom hall: a high hall with one loom as wide as the room, a half-woven battle of red knights and black wolves, hundreds of hanging wool bobbins, baskets of yarn, a tall mirror. A side table holds bowls of tinted marzipan. Pale foggy noon light falls from high windows behind her, rim-lighting her horns, with red wool glow on her skin.",
+   "faces": [
+    "a flat, unimpressed stare, mouth turned down",
+    "a sly, knowing grin, one brow raised",
+    "teeth bared in an irritated snarl, horns tilted forward",
+    "caught off guard, eyes wide, mouth open mid-complaint, cheeks red"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--cooking-4",
+   "name": "Hardtack-Flicking Galley Cook",
+   "twist": "the slavers' galley cook who flicks every rower his biscuit just out of reach for the fun of it, and is the first one off the quay the moment a sword is drawn",
+   "personality": "cruel and toying, purring with amusement at others' misery, and quick to run when the danger turns her way",
+   "archetypes": [
+    "sadist",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a long elegant face with slanted slate-grey eyes, a thin arched nose, a lazy cruel smirk, long rust-orange hair braided over one shoulder, swept-back dark bronze horns, a few teal scales along the brow",
+   "bodyText": "voluptuous build, heavy bust and wide hips, tall and long-limbed, deep tan skin, teal scales down the outer thighs, a long teal dragon tail",
+   "heightCm": 180,
+   "clothes": "a skintight dark-teal eelskin bodice laced tight from hip to bust, matching skintight hose, knee boots of tarred hide, a rust-orange sash belt knotted at the hip, bare arms",
+   "clothingSubtype": "skintight galley eelskin",
+   "kit": "a hemp sack of hard ship's biscuits, an iron gruel ladle hooked on the sash",
+   "variant": "hardtack biscuit sack",
+   "work": "galley cook: ladles thin gruel from the kettle, then doles out the hard biscuits one by one",
+   "palette": [
+    [
+     "bilge teal",
+     "#2f5f5c"
+    ],
+    [
+     "rust orange",
+     "#b5562a"
+    ],
+    [
+     "tar black",
+     "#1d1c1f"
+    ]
+   ],
+   "pose": "Hip cocked, her left hand propping the biscuit sack on her hip. Her right thumb flicks a hard biscuit spinning upward while she looks down along her nose with a slow, cruel smirk. Her rear heel is already lifted, ready to bolt, and her tail twitches.",
+   "shape": "throw or toss",
+   "setting": "In the afternoon, in drifting fog, at the galley docks: oared galleys moored at a stone quay with oars shipped, cage wagons, iron collars on a peg rack, a line of empty manacles, a ledger table with a blank board. An iron gruel kettle steams on a brazier beside her. The flat grey fog light silvers her teal scales, with a dull ember glow from the brazier warming one side of her face.",
+   "faces": [
+    "a cool appraising look down the nose, lips barely curved",
+    "a wide, delighted, wicked grin showing a fang",
+    "eyes narrowed to slits, a hissing sneer",
+    "eyes huge with alarm, mouth agape, shoulders jerked up, about to flee"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--cooking-5",
+   "name": "Drowsy Porridge-Kettle Mother",
+   "twist": "the company's mess mother, who keeps every recruit fed and scolded on the march, then dozes off on her feet the instant the porridge is on",
+   "personality": "fussing, warm and bossy, and never more than half awake",
+   "archetypes": [
+    "team mom/dad",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a broad soft face with sleepy deep-brown eyes, full cheeks, a wide gentle mouth, a dusting of warm brown scales across the nose, short thick chestnut curls around stubby rounded horns",
+   "bodyText": "voluptuous build, heavy bust, soft belly and wide hips, warm brown skin, brown scales on the forearms, a heavy chestnut dragon tail curled at her feet",
+   "heightCm": 175,
+   "clothes": "a plain oatmeal quilted company cook's coat buttoned to the throat, a thick pine-green knitted scarf, brick-red wool trousers tucked into fur-topped boots, a plain apron",
+   "clothingSubtype": "plain company cook's uniform",
+   "kit": "a dented copper porridge kettle with a lid, a long wooden spoon through its handle",
+   "variant": "copper porridge kettle",
+   "work": "mess cook: stirs the porridge kettle, then ladles bowls down the line",
+   "palette": [
+    [
+     "oatmeal",
+     "#d9c9a3"
+    ],
+    [
+     "brick red",
+     "#9c3b2e"
+    ],
+    [
+     "pine green",
+     "#2e4a3a"
+    ]
+   ],
+   "pose": "Leaning her shoulder and cheek against a pillar, eyes heavy-lidded and nearly shut. Both arms hug the warm porridge kettle to her bosom like a pillow, the spoon poking out. Her weight sinks onto one hip, and her tail is curled over her boots.",
+   "shape": "lean",
+   "setting": "At dawn, clear and bitter cold, in the ice throne room: a soaring hall of clear blue ice, purple banners frozen inside the walls, a throne of icicles, a frosted stair, ice pillars like glass trees. A small coal brazier glows at her feet beside a stack of wooden bowls. Rose dawn light pours through the ice walls, lighting her pink and blue, with a warm glow from the kettle on her chest.",
+   "faces": [
+    "drowsy half-lidded gaze, soft mouth, head tilted",
+    "a big warm motherly grin, eyes crinkled",
+    "eyebrows drawn down in a scolding glare, finger-wag frown",
+    "jolted awake, eyes wide, mouth open, curls askew, cheeks flushed"
+   ]
+  }
+ ],
+ "tokens": 9428,
+ "secs": 102
+}

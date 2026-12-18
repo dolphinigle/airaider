@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 grey penitent wheelwright with kukris dropping into a low crouching rising cut between cage wagons (kneel or crouch). 2 cream doctor with chestnut hair sitting on a marble floor, reading the endless contract and nursing a pricked thumb, smallswords across his lap (sit). 3 dark-brown miner bruiser with white hair whirling twin morningstars low in a lamplit tunnel (side swing). 4 rust-red armoured rookie with a manic grin leaping off a crate, both khopesh hooked down (leap). 5 silver-white fop tailor reaching high to drape a cloak over a broken automaton in falling snow (overhead; the table has only 2). 6 black wolf thief striding grumpily through dusk rain under a paper umbrella, tanto at his hips (walk or stride). No two shapes repeat, and turn, lean and brace are avoided. With the scenery hidden, the six still read as six stories: a remorseful crouch, a trusting reader, a roaring brawler, a gleeful leaper, a preening tailor and a jumpy walker."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--dual-wield-1",
+   "name": "Cage-Wright Kukri Penitent",
+   "twist": "a former slaver's wagon driver who now keeps the company's cage wagons in repair, files every lock so it opens from the inside, and never says why",
+   "personality": "grave, silent and patient; does every kindness without a word and takes no thanks for any of it",
+   "archetypes": [
+    "penitent",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a long slate-grey wolf muzzle with a pale grey underjaw, deep-set amber eyes under heavy brows, one notched ear, a calm unsmiling mouth",
+   "bodyText": "musclegut furry build: a broad chest and heavy round belly over big arms and thick thighs, slate-grey fur with an ash-white chest and belly, no hair",
+   "heightCm": 187,
+   "clothes": "a cropped open vest of undyed hide that bares his chest and the whole round belly, a wide oxblood belt with two scabbard frogs, a short charcoal wrap kilt to mid-thigh, shin wraps and bare clawed feet",
+   "clothingSubtype": "skimpy hide vest and wrap kilt",
+   "kit": "two heavy kukris with horn grips, a spokeshave and a small lock file tucked in the belt",
+   "variant": "twin kukris",
+   "work": "Crafting, as a wheelwright: shaving a new spoke smooth with the spokeshave; tapping an iron tyre onto a wheel rim",
+   "palette": [
+    [
+     "slate grey",
+     "#5f6670"
+    ],
+    [
+     "oxblood",
+     "#6e1f22"
+    ],
+    [
+     "wagon yellow",
+     "#d9a62e"
+    ]
+   ],
+   "pose": "Dropped into a deep crouch, his left knee almost on the gravel, he drives the right kukri forward and up in a rising cut at full reach while the left kukri is held reversed along his forearm beside his cheek; belly low, tail flat behind, eyes steady and mouth shut.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in biting cold, in the cage wagon park: a gravel yard crowded with empty iron cage wagons in green and black paint, yellow spoked wheels, coils of rope, a flat weighing plate, feed buckets. A wagon wheel lies propped on a bucket at his side. The hard, clear noon light glints off the kukri edges and catches the frost on the grey fur of his shoulders.",
+   "faces": [
+    "level amber eyes on the viewer, mouth closed, ears upright, calm and unreadable",
+    "a rare small closed-mouth smile, eyes softening, chin lifted, quietly confident",
+    "ears pinned back, lips peeled from his fangs, brows down hard, a cold glare",
+    "both ears shot up, eyes wide, muzzle open mid-gulp, startled out of his calm"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dual-wield-2",
+   "name": "Contract-Reading Smallsword Physician",
+   "twist": "the company physician who reads every word of every contract he signs, believes each one was written in good faith, and has never yet noticed a trap",
+   "personality": "warm, earnest and correct; follows orders exactly and thinks everyone else does too",
+   "archetypes": [
+    "idealist",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "a neat cream wolf muzzle with a pale ivory throat, bright hazel eyes, a sweep of glossy chestnut-brown hair tied back at the nape, soft brows and an open expression",
+   "bodyText": "hunk furry build: broad shoulders, a firm chest and a narrow waist, cream fur with a lighter ivory chest, chestnut hair",
+   "heightCm": 184,
+   "clothes": "a close-fitted moss-green wool doublet buttoned to the throat and tailored to the chest, matching fitted breeches, knee boots, white linen cuffs showing at the wrists",
+   "clothingSubtype": "fitted physician's doublet",
+   "kit": "a matched pair of silver-hilted smallswords, a linen pad, and a hide roll of lancets and needles on the belt",
+   "variant": "paired smallswords",
+   "work": "Doctor: threading a curved needle through a gash; pressing a poultice flat with both palms",
+   "palette": [
+    [
+     "moss green",
+     "#4f6b3a"
+    ],
+    [
+     "chestnut",
+     "#8a4b2a"
+    ],
+    [
+     "silver",
+     "#c9cdd2"
+    ]
+   ],
+   "pose": "Seated cross-legged on the floor, the two sheathed smallswords lying crossed on his lap; his right forefinger traces a line of the long contract draped over his knees while his left hand presses a linen pad to the pricked thumb, ears forward, earnest and absorbed.",
+   "shape": "sit",
+   "setting": "In the afternoon, in fog, in the blood seal chamber: a small circular chamber of red-veined black marble, a waist-high stone hand holding a silver needle, one endless contract unrolling from the ceiling, crimson wax pooling in floor grooves. Pale fogged light falls from a high slit onto the parchment and glows on his cream fur and chestnut hair.",
+   "faces": [
+    "calm hazel eyes on the viewer, a polite closed smile, ears relaxed",
+    "a broad trusting grin showing his fangs, eyes crinkled, head tilted happily",
+    "brows knitted and ears flat, jaw set, stern and disappointed",
+    "ears straight up, eyes huge, muzzle dropped open, hand-free blush under the cream fur"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dual-wield-3",
+   "name": "Lamp-Tunnel Morningstar Boss",
+   "twist": "a jovial miner who buys every crew their drinks and every tunnel's loyalty with them, then quietly sells the crews to whichever overseer pays more",
+   "personality": "big, loud and laughing; every friendship is a move on his board",
+   "archetypes": [
+    "manipulator",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a broad dark-brown wolf muzzle with a tan underjaw, sly narrow gold eyes, a shock of shaggy snow-white hair falling over his brow, a wide laughing mouth",
+   "bodyText": "musclegut furry build: massive shoulders and arms, a huge chest over a big round belly, dark-brown fur with a tan chest and belly, white hair",
+   "heightCm": 193,
+   "clothes": "a sleeveless black dyed-leather jerkin laced skin-tight over the chest and round belly, the lacing straining, tight dark chausses, cuffed mining boots, bare furred arms",
+   "clothingSubtype": "skin-tight laced leather jerkin",
+   "kit": "two short-hafted spiked iron morningstars, a brass miner's lamp hooked on his belt",
+   "variant": "twin morningstars",
+   "work": "Mining: driving a pick into an ore seam; heaving a full ore cart up its rails",
+   "palette": [
+    [
+     "pitch black",
+     "#1d1b1a"
+    ],
+    [
+     "lamp gold",
+     "#e0a030"
+    ],
+    [
+     "copper ore",
+     "#a4532c"
+    ]
+   ],
+   "pose": "Mid-spin on a planted left foot, he sweeps the right morningstar level at knee height in a wide arc while the left one trails low behind him, the belly turning with the swing; white hair flung sideways, mouth wide in a roaring laugh.",
+   "shape": "side swing",
+   "setting": "At night by lamp and fire, in dusty air, in the thrall mines: deep mine tunnels worked by collared thralls, ore carts and wooden overseers' posts; cage wagons, iron collars on a peg rack, a chained line of empty manacles, a ledger table with a closed blank book and a blank board. Dust hangs in the beam of a hanging lamp, which throws orange light across his white hair and the shine of the black leather.",
+   "faces": [
+    "sly gold eyes on the viewer, a lazy half-smile, ears cocked, friendly on the surface",
+    "a huge open-mouthed grin, fangs bared, eyes glinting with mischief",
+    "lips snarled back, brows crashed down, white hair bristling, eyes hard",
+    "eyes bulging, ears flung back, muzzle gaping, caught out mid-scheme"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dual-wield-4",
+   "name": "Bilge-Dawn Khopesh Newblood",
+   "twist": "a raw recruit from the islands, cheerful at drill and eager to learn, who goes giddy and laughing the moment a fight starts and has to be pulled off",
+   "personality": "earnest, keen and polite in camp; gleeful and frightening with a blade out",
+   "archetypes": [
+    "rookie",
+    "psycho"
+   ],
+   "changed": "",
+   "face": "a lean rust-red wolf muzzle with a cream underjaw, wide pale-green eyes, a too-broad grin, a black-tipped ear",
+   "bodyText": "bara furry build: big rounded shoulders, a deep chest and sculpted abs, rust-red fur with a cream chest, no hair",
+   "heightCm": 186,
+   "clothes": "a sleeveless cuirass of dark bronze scales fitted to the chest and abs, a scaled skirt over fitted teal breeches, bronze greaves, bare muscled arms with brass armbands",
+   "clothingSubtype": "bronze scale cuirass on bare arms",
+   "kit": "two bronze sickle-bladed khopesh swords, a gutting knife on the hip",
+   "variant": "twin khopesh",
+   "work": "Nature: wading a tidal pool to gather mussels; tying salt-grass into bundles",
+   "palette": [
+    [
+     "rust red",
+     "#a8442a"
+    ],
+    [
+     "dark bronze",
+     "#6a4a26"
+    ],
+    [
+     "sea teal",
+     "#2f7a78"
+    ]
+   ],
+   "pose": "Airborne off a crate with both knees tucked, he swings both khopesh down and inward, hooked blades curling toward one point below him, arms crossed at the wrists; tail streaming up behind, eyes huge and grin wide.",
+   "shape": "leap",
+   "setting": "At dawn, in grey gloom, in the tortoise bilge caves: a brackish cave salvage store propped against a stranded turtle-shaped hull; brass bilge fittings, dark shell-shaped panels, tarred crate ties. A stack of tarred crates sits beneath him. Thin dawn light from the cave mouth gleams green-gold off the brass and the bronze scales.",
+   "faces": [
+    "pale eyes on the viewer, a polite eager smile, ears up and keen",
+    "a wild toothy grin stretched too wide, eyes bright and glittering",
+    "ears flat, fangs fully bared, eyes wide and staring, gleeful fury",
+    "ears shot up, mouth open in a nervous yelp, eyes round as a raw recruit's"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dual-wield-5",
+   "name": "Snowgate Silk-Pinning Fop",
+   "twist": "a fallen noble's tailor who will only measure clients he considers well-born, mocks everyone else's seams, and uses a wrecked brass guardian as his dress dummy",
+   "personality": "vain, smug and teasing; looks down his muzzle at everyone and loves making them squirm",
+   "archetypes": [
+    "snob",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "a narrow silver-white wolf muzzle with a frost-white underjaw, half-lidded ice-blue eyes, a sharp smirk, a small gold ring in one ear",
+   "bodyText": "bara furry build: tall and broad with a sculpted chest and hard abs, silver-white fur with a pure white chest, no hair",
+   "heightCm": 196,
+   "clothes": "an open-front violet silk doublet with slashed puffed sleeves and no shirt, baring his chest and abs, tight black breeches, tall black riding boots, a tape measure hung round his neck",
+   "clothingSubtype": "open slashed silk doublet",
+   "kit": "two gilt-hilted rapiers worn crossed at his hips, a pincushion cuff on one wrist, a length of crimson cloak cloth",
+   "variant": "paired rapiers",
+   "work": "Tailoring: pinning a cloak to shape on the guardian's shoulders; snipping a hem straight with long shears",
+   "palette": [
+    [
+     "royal violet",
+     "#5b2a86"
+    ],
+    [
+     "frost white",
+     "#e8edf2"
+    ],
+    [
+     "gilt",
+     "#c9a23a"
+    ]
+   ],
+   "pose": "On his toes, both arms raised high above his head, he spreads the crimson cloak cloth over a tall automaton's shoulders; one hand pins its collar while the other smooths the fall; his rapiers hang at his hips, and he wears a smug half-smile.",
+   "shape": "overhead",
+   "setting": "In the morning, in falling snow, in the sealed gate: a great mountain door kept by metal guardians; brass gears, steam pipes, scorch marks, broken automatons. A toppled brass guardian stands propped upright as his dress form. Soft snow light fills the scene and gleams on the brass, edging his white fur and the violet silk.",
+   "faces": [
+    "half-lidded ice-blue eyes on the viewer, chin raised, a faint disdainful smirk",
+    "a sly fang-baring grin, one brow cocked, smugly delighted",
+    "muzzle wrinkled in disgust, ears back, eyes narrowed to slits",
+    "ears straight up, eyes wide, muzzle open in an offended gasp, flustered at last"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dual-wield-6",
+   "name": "Rain-Umbrella Tanto Grouch",
+   "twist": "a cutpurse who complains about every job, every client and the weather, is sure each theft will be the one that hangs him, and has never once failed to come back with the purse",
+   "personality": "gruff, jittery and grumbling; expects the worst and delivers anyway",
+   "archetypes": [
+    "grump",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a black wolf muzzle with rust markings at the brows and a rust underjaw, darting yellow eyes, a permanent scowl, a scarred lip",
+   "bodyText": "hunk furry build: broad shoulders, firm chest and narrow waist, glossy black fur with a rust-tan chest, no hair",
+   "heightCm": 189,
+   "clothes": "a short plain indigo cotton jacket closed with ties that ends at the waist, a dark grey sash belt, fitted charcoal trousers, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, wrapped ankles and straw sandals",
+   "clothingSubtype": "plain short jacket and fitted trousers",
+   "kit": "two short tanto, one worn at each hip, a red oiled-paper umbrella, a small cloth purse",
+   "variant": "paired tanto",
+   "work": "Roguery: picking a lock with a bent pin; slicing a purse string in one flick",
+   "palette": [
+    [
+     "indigo",
+     "#2c3a63"
+    ],
+    [
+     "umbrella red",
+     "#b8322a"
+    ],
+    [
+     "rust tan",
+     "#b0703a"
+    ]
+   ],
+   "pose": "Striding along, shoulders hunched, he holds the red umbrella low over his head with his right hand while his left hand clutches the stolen purse tight to his chest; ears pinned back, eyes darting sideways, lip curled in a grumble, tanto bouncing at his hips.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in rain, in the Easterners' home: a Japanese castle town with curved tiled roofs beside a wide river. A wet paved lane runs along the bank, with lanterns lit under the eaves. Warm lantern light glows through the red umbrella and shines on the wet black fur of his arms.",
+   "faces": [
+    "yellow eyes on the viewer, a sour scowl, ears half back",
+    "a crooked reluctant grin, one fang showing, smug that he got away with it",
+    "ears flat, snarling hard, brows knotted, eyes blazing",
+    "ears shot up, eyes huge and white-rimmed, muzzle agape, fur bristled in panic"
+   ]
+  }
+ ],
+ "tokens": 8898,
+ "secs": 92
+}

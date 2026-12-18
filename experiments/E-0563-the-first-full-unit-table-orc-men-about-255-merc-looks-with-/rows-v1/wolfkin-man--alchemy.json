@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 fjord-town glutton brewer tossing crushed juniper into a steaming cauldron in snow, smoked fish in the other fist (throw or toss); 2 two-faced coach-yard tonic seller bent over a trunk, funnelling tonic into bottles, smiling with his teeth only (lean); 3 puppyish glassblower copying his dragon master, braced back with a blowpipe dipped into a lava fall to gather glass (brace or block); 4 hairless dramatic noble sprawled on a rug among drying apricots, holding a cracked phial to the sun with tears in his eyes (recline or lie); 5 paranoid storm-captain bear aiming a brass fire-siphon jet of green flame across the heather (draw or aim). No shape repeats in the group. I avoided walk and turn, which the table already uses twice, and the open overhead shape. With the scenery hidden the five still tell different stories: a hungry brewer, a two-faced salesman, an eager disciple, a weeping aristocrat and a wary commander."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--alchemy-1",
+   "name": "Fjord-Town Juniper Stewmaster",
+   "twist": "A huge, always-hungry wolf alchemist who brews healing broths he eats half of himself, and keeps a knotted cord with one knot for every man who ever stole from his pot.",
+   "personality": "Booming, generous and greedy at once; laughs with his mouth full, and never forgets a thief.",
+   "archetypes": [
+    "glutton",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "A broad silver-grey wolf muzzle with a white throat, amber eyes, a notched left ear, thick copper-red hair in two warrior braids, a grease-shiny grin",
+   "bodyText": "Hunk furry build, broad shoulders and a carved chest, silver-grey fur with a lighter cream-white chest and belly, a thick bushy tail",
+   "heightCm": 196,
+   "clothes": "An open sleeveless sheepskin vest worn on the bare chest, a broad hide belt hung with small pouches and a knotted cord, low-slung oxblood wool trousers wrapped at the shins, fur-cuffed boots",
+   "clothingSubtype": "revealing northern brewer, bare chest under an open sheepskin vest",
+   "kit": "A long horn ladle tucked through the belt, a linen sack of crushed juniper and salt, a smoked whole fish, a row of clay broth jars in a rope sling",
+   "variant": "juniper sack and horn ladle",
+   "work": "Alchemy, brewing healing broths: tossing crushed juniper into the boiling cauldron, then tasting from the horn ladle",
+   "palette": [
+    [
+     "oxblood wool",
+     "#6e1f22"
+    ],
+    [
+     "juniper green",
+     "#3f6b4a"
+    ],
+    [
+     "frost silver",
+     "#c9d1d6"
+    ]
+   ],
+   "pose": "Mid-toss, his weight rocking forward onto his left foot. His right hand flings a fistful of crushed juniper that scatters in a green spray over the steaming cauldron, and his left fist holds a half-eaten smoked fish against his chest. Tail lifted, cheek bulging, eyes gleaming with delight.",
+   "shape": "throw or toss",
+   "setting": "At morning, in the cold, in the Northerners' home: a Nordic longhouse town of dark timber and snowy roofs beside a frozen fjord. A black iron cauldron steams on a stone fire ring in trampled snow, with clay jars stacked on a sled beside it. The pale morning light glints off the frozen fjord, and the orange firelight warms the cream fur of his chest.",
+   "faces": [
+    "Calm and heavy-lidded, chewing slowly, eyes on the viewer",
+    "A huge greasy grin, fangs showing, braids swinging",
+    "Ears flat, lips drawn off his fangs, eyes narrowed in a grudge",
+    "Ears shot up, cheeks stuffed, eyes wide, caught mid-bite"
+   ]
+  },
+  {
+   "id": "wolfkin-man--alchemy-2",
+   "name": "Swan-Yard Travel-Tonic Peddler",
+   "twist": "A sharp-dressed wolf who sells travel tonics to coach passengers with honeyed charm, then grumbles at length about every one of them the moment the coach pulls out.",
+   "personality": "Sweet as syrup to a buyer's face and sour as vinegar behind it; a fussy complainer who is usually right.",
+   "archetypes": [
+    "two-faced",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "A long dark-brown wolf muzzle with a greying jaw, sly yellow eyes under heavy brows, slicked-back white hair, a polite closed-lip smile that stops below his eyes",
+   "bodyText": "Bara furry build, massive arms and pecs and sculpted abs straining a fitted waistcoat, dark-brown fur with a lighter fawn chest, a short neat tail",
+   "heightCm": 186,
+   "clothes": "A high-collared long-sleeved linen shirt fitted to the arms, a tight double-breasted plum waistcoat buttoned to the throat, fitted grey breeches, polished knee boots, a pair of thin kid gloves",
+   "clothingSubtype": "body-hugging merchant, fitted waistcoat and breeches",
+   "kit": "A tin funnel, a stoppered copper jug of amber tonic, a hide case of small corked bottles, a folded handkerchief",
+   "variant": "tin funnel and jug",
+   "work": "Alchemy, bottling travel tonic: pouring the tonic through the funnel into each bottle, then corking it with his thumb",
+   "palette": [
+    [
+     "plum velvet",
+     "#5b2a4e"
+    ],
+    [
+     "pewter grey",
+     "#7f8489"
+    ],
+    [
+     "amber tonic",
+     "#d9902b"
+    ]
+   ],
+   "pose": "Leaning over a travelling trunk with his weight on one forearm, his broad back bent. His left hand holds the tin funnel in a bottle's neck, and his right hand tips the copper jug so a thin amber stream runs into it. He glances up at the viewer with a sugary smile and cold eyes.",
+   "shape": "lean",
+   "setting": "At noon, in a thin fog, in the coach yard: a square yard with three floors of red balconies on white plastered walls, a yellow coach, piled travelling trunks and a big swinging swan-shaped sign, blank. Rows of corked amber bottles stand along the lid of a trunk. The soft white fog light glows on the plaster, and red reflections from the balconies tint his waistcoat.",
+   "faces": [
+    "Lips pressed in a thin polite line, one brow raised, eyes on the viewer",
+    "A broad salesman's grin, gloved hand at his chest, eyes glittering",
+    "A sour snarl, ears back, muzzle wrinkled in disgust",
+    "Ears up, jaw dropped, eyes darting with a guilty flush under the fur"
+   ]
+  },
+  {
+   "id": "wolfkin-man--alchemy-3",
+   "name": "Lava-Fall Glassblower Disciple",
+   "twist": "An eager wolf who apprenticed himself to a dragon alchemist and copies his master in everything, down to a scaled shoulder mantle and a forked way of flicking his tongue when he thinks.",
+   "personality": "Bright, panting and desperate for one word of praise; takes burns and scoldings gladly if the vial comes out right.",
+   "archetypes": [
+    "inudere",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "A sandy tawny wolf muzzle with a cream throat, big shining brown eyes, ears perked forward, shaggy black hair tied in a horn-like topknot in imitation of his master",
+   "bodyText": "Hunk furry build, a broad chest and lean hard waist, tawny fur with a lighter cream chest and soot-dusted forearms, a wagging plume tail",
+   "heightCm": 186,
+   "clothes": "A short red-dyed loincloth on a knotted rope belt, a narrow hide chest harness with loops of empty glass vials, a single half-mantle of copper-coloured dragon scales on the left shoulder, wrapped sandals; chest, arms and thighs bare",
+   "clothingSubtype": "skimpy disciple, loincloth with a vial harness and a copied scale mantle",
+   "kit": "A long iron glassblower's blowpipe, a glowing clay crucible, singed hide wrist guards, a smoked-glass eyeshade pushed up on his brow",
+   "variant": "iron glassblower's blowpipe",
+   "work": "Alchemy, blowing vial glass: dipping the blowpipe into the lava to gather a glowing bead, then blowing it into a vial",
+   "palette": [
+    [
+     "ember red",
+     "#b8321c"
+    ],
+    [
+     "dragon copper",
+     "#b0703a"
+    ],
+    [
+     "obsidian",
+     "#1f1a1c"
+    ]
+   ],
+   "pose": "Braced back against the heat, his knees bent and weight sunk on his rear foot. Both hands grip the long iron blowpipe, its tip dipped into the molten flow and gathering a glowing orange bead. Chest heaving, tail wagging, eyes shining with eager focus.",
+   "shape": "brace or block",
+   "setting": "At dawn, in a thin fog, in the Dragonkin's home: a fortress carved into a volcano, with lava falls. A narrow basalt ledge with a clay crucible and a rack of cooling vials runs beside a falling sheet of lava. The orange glow of the lava falls blazes up his tawny fur and harness through the pale dawn haze.",
+   "faces": [
+    "Ears up, eyes bright and attentive, waiting to be told what to do",
+    "A wide panting grin, tongue just showing, eyes crinkled with joy",
+    "Brows knotted, teeth bared in a fierce protective growl",
+    "Ears flattened, eyes huge, a soot smear on his nose, caught out"
+   ]
+  },
+  {
+   "id": "wolfkin-man--alchemy-4",
+   "name": "Cave-Spire Weeping Aristocrat",
+   "twist": "A sleek black wolf of a fallen noble house who brews sun-cordials on a cliff ledge, swearing he is the finest alchemist alive and then weeping over every cracked phial.",
+   "personality": "Imperious and theatrical; he expects worship, sobs at a flaw and roars at a laugh.",
+   "archetypes": [
+    "mood swinger",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "A sleek coal-black wolf muzzle with a silvered chin, piercing pale-gold eyes, a long elegant snout, wet tear-tracks shining in the fur, no hair, just smooth black fur",
+   "bodyText": "Bara furry build, huge sculpted chest and arms and carved abs under clinging silk, glossy black fur with a lighter pale-cream chest, a long sweeping tail",
+   "heightCm": 188,
+   "clothes": "A skintight sleeveless saffron silk vest laced tight up the front, skintight black knitted hose, a jewelled sash knotted at the hip, gold arm cuffs, bare feet",
+   "clothingSubtype": "skintight noble, laced silk vest and knitted hose",
+   "kit": "A cracked rock-crystal phial of sun-gold cordial, a silk kerchief, a small silver mortar and pestle",
+   "variant": "cracked crystal phial",
+   "work": "Alchemy, steeping sun-cordials: grinding dried apricot stones in the silver mortar, then holding the phial up to ripen in the sun",
+   "palette": [
+    [
+     "saffron",
+     "#e0a21f"
+    ],
+    [
+     "coal black",
+     "#17161a"
+    ],
+    [
+     "turquoise rug",
+     "#2c9a9c"
+    ]
+   ],
+   "pose": "Reclining full length on his side on a rug, propped on one elbow, his long tail curled over the edge. His right hand raises the cracked crystal phial to the sun, and his left presses the silk kerchief to his chest. His chin lifts proudly while tears run down his muzzle.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, clear, in the cave town: pale cone-shaped rock spires hollowed into homes, round doors at many heights, pigeon holes, knotted ropes, apricots drying on flat ledges and coloured rugs airing. A turquoise rug is spread on a ledge beside trays of apricots and a silver mortar. The warm sunlight bounces off the pale rock and gilds his black fur.",
+   "faces": [
+    "Chin raised, eyes half-lidded and haughty, looking down at the viewer",
+    "A dazzling triumphant grin, ears up, gleaming with self-regard",
+    "Teeth bared, ears pinned, eyes blazing with outraged fury",
+    "Eyes brimming, jaw dropped, ears flopped, mid-sob and mortified"
+   ]
+  },
+  {
+   "id": "wolfkin-man--alchemy-5",
+   "name": "Moor-Storm Fire-Siphon Captain",
+   "twist": "A grizzled, bearish wolf who leads a company of fire-siphon gunners, carries everyone's load on the march, and tastes every batch of firewater himself because he trusts no one to mix it.",
+   "personality": "Steady, commanding and fiercely protective, yet suspicious to the bone; checks every buckle twice and thanks no one for a gift.",
+   "archetypes": [
+    "born leader",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "A heavy grizzled red-brown wolf muzzle with a scarred lip, wary deep-set green eyes, a torn right ear, a shaggy mane of steel-grey hair falling to the shoulders",
+   "bodyText": "Bear furry build, huge and thick with a heavy round belly and broad hairy-looking shoulders, grizzled red-brown fur with a lighter tan chest, a thick brush tail",
+   "heightCm": 191,
+   "clothes": "Dark iron lamellar armour laced over a quilted rust gambeson, iron-plated gauntlets, splinted greaves over wool breeches, a short hooded oilskin cape thrown back",
+   "clothingSubtype": "armoured grenadier, dark lamellar over a quilted gambeson",
+   "kit": "A brass fire-siphon with a leather bellows and a copper fuel tank on a back strap, a hooded lantern on the belt, a bandolier of sealed clay firewater flasks",
+   "variant": "brass fire-siphon",
+   "work": "Alchemy, mixing firewater: pouring black oil into a clay flask, then sealing it with wax by the lantern",
+   "palette": [
+    [
+     "rust quilt",
+     "#8a4422"
+    ],
+    [
+     "gunmetal",
+     "#3c4146"
+    ],
+    [
+     "alchemical green",
+     "#5fd35a"
+    ]
+   ],
+   "pose": "Aiming low and side-on, his feet planted wide and his belly braced behind the weapon. His right hand grips the brass siphon's nozzle, and his left fist pumps the leather bellows, so a jet of green fire roars out. His eyes stay narrowed along the flame.",
+   "shape": "draw or aim",
+   "setting": "At night, in a storm, by firelight, in the heather moor: endless rolling purple heather beneath heavy cloud, a lonely stone cross leaning sideways, grouse butts of turf, a sheep skull, one white winding track. A lightning flash shows the moor wide behind him. The green fire jet blazes across the heather and lights his lamellar and grizzled fur from below.",
+   "faces": [
+    "Jaw set and eyes narrowed, measuring the viewer",
+    "A gruff fanged grin, chin up, sure of his crew",
+    "A snarl with ears flat, eyes wide with suspicion and rage",
+    "Ears up, eyes bulging, singed whiskers smoking, startled"
+   ]
+  }
+ ],
+ "tokens": 7783,
+ "secs": 81
+}

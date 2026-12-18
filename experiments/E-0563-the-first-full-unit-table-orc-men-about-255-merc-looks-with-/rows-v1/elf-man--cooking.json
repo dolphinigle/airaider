@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: (1) Frost-cold pastry stickler kneeling at an abbey altar step, slicing a layered pie level against a brass rule: kneel or crouch. (2) Huge armoured belly-cook standing guard at a lift passage mouth, eating calmly from a giant bowl, chopper at his belt: power stance. (3) Silver-haired jaded cook frying eggs in his own fire jet mid-fight in a storm-lit burnt forest: cast or channel. (4) Bare-chested bully butcher striding through shrine snow, dragging his cleaver across a steel: walk or stride. (5) Vain rose-silk baker spinning honey-bread dough off his fingertips in the gladiators' baths: throw or toss. No shape repeats in the group. The table's crowded shapes (haul, leap) are avoided, and the cooking jobs' cast and channel gap is filled. With the scenery hidden, the five read as a stickler, a guardian, a jaded mage, a brute and a peacock."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--cooking-1",
+   "name": "Frost-Cold Pastry Inspector",
+   "twist": "a field pastry cook who cuts every layered pie to a measured finger's width and rebakes a whole batch over one crooked layer, quietly certain he could run the company better than the captain",
+   "personality": "severe, exacting and coolly superior; corrects everyone's knife grip, his own first, and is wrong about strategy more often than he admits",
+   "archetypes": [
+    "disciplinarian",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a long, fine-boned elf face with pale cool skin, sharply pointed ears, narrow grey eyes under one arched eyebrow, a thin straight nose and a faint superior half-smile; ash-blond hair combed back flat and tied at the nape",
+   "bodyText": "hunk build, broad-shouldered and trim-waisted with solid arms and a firm chest under the shirt, pale skin on his rolled forearms",
+   "heightCm": 180,
+   "clothes": "a high-collared slate-grey linen shirt buttoned to the throat, sleeves rolled precisely to the elbow and tucked in tight; a short buttoned oatmeal waistcoat ending at the waist; fitted grey wool breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; polished plum leather boots to the knee; a folded white cloth tucked through the waistcoat's side seam",
+   "clothingSubtype": "plain pastry-cook's uniform, tailored",
+   "kit": "a long thin pastry knife, a brass measuring rule, a wooden pie board",
+   "variant": "pastry knife and rule",
+   "work": "pastry cook: slicing layered pies level against a rule; crimping crust edges with a thumb, one even notch after another",
+   "palette": [
+    [
+     "slate grey",
+     "#5b6470"
+    ],
+    [
+     "oatmeal",
+     "#d8c8a8"
+    ],
+    [
+     "deep plum",
+     "#5a2a4a"
+    ]
+   ],
+   "pose": "Down on his right knee, back ruler-straight, his left hand pressing the brass rule flat along a tall layered pie on the board. His right hand draws the long pastry knife level through the crust. His chin is lifted, one eyebrow arched, his mouth set in a small satisfied smile.",
+   "shape": "kneel or crouch",
+   "setting": "At morning, in clear weather, in the empty abbey: an empty chapel; cold mist, drifting lights, toppled candles, frost on stone. The pie board rests on the frosted altar step, a row of four flawless pies cooling beside it, a toppled candle at his boot; pale morning light through the high broken windows falls silver across his shoulders and glints along the knife.",
+   "faces": [
+    "cool and level, eyebrow faintly raised, lips pressed thin",
+    "a smug, confident grin, chin tilted up as if he has just been proven right",
+    "eyes narrowed and jaw tight, a cold glare of disapproval",
+    "eyes wide and ears flicked back, mouth open in scandalised shock, cheeks pinking"
+   ]
+  },
+  {
+   "id": "elf-man--cooking-2",
+   "name": "Lamellar Porridge Sentinel",
+   "twist": "a giant armoured cook who eats his own porridge standing in the doorway of the kitchen passage every afternoon, so that no one reaches the cook-fires he guards without passing his belly first",
+   "personality": "jolly, hungry and generous, slow to speak; turns quietly immovable the moment anyone threatens his kitchen hands",
+   "archetypes": [
+    "foodie",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a broad, kind elf face with warm golden-tan skin, long drooping pointed ears, round full cheeks, soft brown eyes under heavy brows and a short chestnut beard; chestnut hair in one thick braid",
+   "bodyText": "musclegut build, enormous arms and a barrel chest over a big round belly that pushes out the cuirass, golden-tan skin on his thick forearms and neck",
+   "heightCm": 194,
+   "clothes": "a bronze lamellar cuirass laced over a moss-green padded gambeson, cut wide around his belly; mail sleeves to the elbow; bronze greaves over moss-green trousers; heavy boots; a cream linen napkin tucked into the cuirass collar",
+   "clothingSubtype": "bronze lamellar armour with a kitchen napkin",
+   "kit": "a great wooden porridge bowl, a horn spoon, a broad butcher's chopper hanging at his belt",
+   "variant": "giant porridge bowl",
+   "work": "porridge cook: stirring a vat of oats with a long paddle; ladling bowls for the queue, one heaped scoop each",
+   "palette": [
+    [
+     "polished bronze",
+     "#8c6a3a"
+    ],
+    [
+     "moss green",
+     "#4f6b3a"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Planted wide and square, filling the frame like a door, belly forward, weight evenly set. His left hand cradles the huge wooden bowl against his cuirass; his right lifts a heaped horn spoon toward his mouth. His eyes are calm and watchful over the spoon, his cheeks round in contentment.",
+   "shape": "power stance",
+   "setting": "At afternoon, in thin fog, in the lifts under the arena: a maze of narrow brown brick passages, huge winches, rope lifts, trapdoors in the ceiling trickling sand, animal ramps, big painted arch numbers shown as plain bold shapes. A low cook-fire glows in the passage behind him; dusty afternoon light falls through a trapdoor onto his bronze lamellar, and firelight warms his back.",
+   "faces": [
+    "calm and gentle, a faint contented smile, cheeks full",
+    "a huge warm grin, eyes crinkled, a smear of porridge on his beard",
+    "brows lowered and jaw set, a silent, immovable stare",
+    "eyes wide, spoon-stuffed cheeks puffed out, ears drooping in comic alarm"
+   ]
+  },
+  {
+   "id": "elf-man--cooking-3",
+   "name": "Storm-Ember Skillet Elder",
+   "twist": "an old war-cook who has seen every kind of battle and now fries his eggs in his own fire spell mid-fight, because he is hungry and the enemy is not worth stopping for",
+   "personality": "unhurried, dry and impossible to impress; answers every crisis with a shrug and an eggs-are-done remark",
+   "archetypes": [
+    "cool guy",
+    "jaded"
+   ],
+   "changed": "",
+   "face": "a lean, lined elf face with sun-weathered fair skin, long pointed ears with a notch in the left, hooded amber eyes, high hollow cheekbones and a short silver stubble; long silver hair loose in the wind",
+   "bodyText": "mature build, still lean and corded, the muscle of his arms and chest gone wiry, weathered fair skin across his bare chest and long legs",
+   "heightCm": 190,
+   "clothes": "a short charcoal hide loincloth on a knotted cord belt; an open sleeveless vest of scorched teal linen hanging loose off his bare chest; ember-orange cloth wraps on both forearms; strapped hide sandals",
+   "clothingSubtype": "skimpy open vest and loincloth, fire-mage cook",
+   "kit": "a long-handled black frying pan with two eggs in it, a ring of ember-glass on his left hand",
+   "variant": "long-handled frying pan",
+   "work": "field cook: frying eggs and flatbread over a spell-flame; scraping the pan clean with a flat stick",
+   "palette": [
+    [
+     "ember orange",
+     "#e0662a"
+    ],
+    [
+     "charcoal",
+     "#2e2b2a"
+    ],
+    [
+     "deep teal",
+     "#2f7f7a"
+    ]
+   ],
+   "pose": "Standing sideways, weight easy on his back leg, his left arm thrust out with the palm open and a roaring jet of fire streaming from it across the frame, scorching the ash ahead. His right hand holds the frying pan out in the edge of the flame, eggs sizzling. His face is bored, eyelids heavy.",
+   "shape": "cast or channel",
+   "setting": "At noon, in a storm, in the burnt forest: miles of black needle-thin trunks standing in pale ash, bright pink fireweed sprouting between, a melted iron cage, smouldering roots, a red smoky sky with lightning in the clouds. A scorched black streak runs across the ash where his fire lands; the spell-fire throws hot orange light up his chest and face against the red storm sky.",
+   "faces": [
+    "heavy-lidded and unbothered, mouth a flat line",
+    "a slow, knowing crooked grin, one eyebrow up",
+    "amber eyes narrowed, lip curled in cold contempt",
+    "both eyebrows shot up, mouth agape, ears flared back, flustered at last"
+   ]
+  },
+  {
+   "id": "elf-man--cooking-4",
+   "name": "Antler-Shrine Cleaver Bully",
+   "twist": "a hulking game butcher-cook who carves the hunters' kill at the old shrine, mocks every hunter who brings him too little, and goes red-eyed and silent if anyone reaches for the larder",
+   "personality": "loud, coarse and pushy to anyone smaller; when the frenzy takes him, quiet and terrifying",
+   "archetypes": [
+    "berserker",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a hard, handsome elf face with ruddy pale skin flushed by the cold, short swept-back pointed ears, a broken bridge on a strong nose, pale ice-blue eyes and a sneering mouth; black hair shaved at the sides, a thick braid down his back",
+   "bodyText": "hunk build, broad and heavy-chested with a ridged stomach and thick arms, snowflakes melting on his bare ruddy-pale chest and shoulders",
+   "heightCm": 178,
+   "clothes": "bare-chested; an open wolf-grey fur mantle slipping off both shoulders and fastened by a bone pin; fitted black hide trousers slung low on the hips; crimson cloth wraps from wrist to elbow; fur-lined boots",
+   "clothingSubtype": "revealing bare-chested barbarian butcher",
+   "kit": "a broad bone-handled cleaver, an iron sharpening steel, a brace of snow hares on a cord at his belt",
+   "variant": "bone-handled game cleaver",
+   "work": "game butcher: stropping the cleaver on the steel; jointing a hare on a stump in two hard chops",
+   "palette": [
+    [
+     "blood crimson",
+     "#9e1b22"
+    ],
+    [
+     "ice blue",
+     "#9cc9e0"
+    ],
+    [
+     "pitch black",
+     "#1d1d22"
+    ]
+   ],
+   "pose": "Mid-stride toward the viewer, the weight landing on his front boot. His right hand drags the heavy cleaver down along the iron steel held up in his left, both forearms tensed. The hares swing at his hip, and his head is tilted back in a sneer.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in falling snow, in the old gods' shrine: a ruined shrine to forgotten gods; glowing wisps, totem poles, offerings, antlers in the trees. A blood-dark butchering stump stands behind him with a hare half jointed on it; cold blue dawn light and the pale glow of the wisps catch the snow on his bare shoulders and the edge of the cleaver.",
+   "faces": [
+    "a flat, heavy stare, lip faintly curled",
+    "a broad mocking grin, teeth bared, chin up",
+    "ice-blue eyes wide and fixed, teeth gritted, veins standing in his neck",
+    "eyebrows flung up, mouth open, ears pinned back, red to the tips"
+   ]
+  },
+  {
+   "id": "elf-man--cooking-5",
+   "name": "Rose-Silk Honey-Bread Peacock",
+   "twist": "a vain bath-house baker who bakes honey flatbreads for the gladiators, preens in every polished scraper he passes, and adores each fighter he feeds exactly as much as the last",
+   "personality": "theatrical, warm and openly affectionate; sulks only when no one admires the bread, or him",
+   "archetypes": [
+    "narcissist",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a round, pretty elf face with warm ivory skin, long upswept pointed ears hung with tiny gold hoops, wide green eyes lined in kohl, full lips and a dimple; glossy honey-blond curls pinned up with a gold comb",
+   "bodyText": "musclegut build, big rounded arms and a broad chest over a full round belly, warm ivory skin at his throat and wrists",
+   "heightCm": 182,
+   "clothes": "a long-sleeved rose-pink silk tunic-shirt fitted close over his chest, arms and round belly, with a high gold-trimmed collar; fitted ivory trousers; soft gold-stitched slippers; a gold sash knotted at the hip",
+   "clothingSubtype": "body-hugging silk baker's finery",
+   "kit": "a disc of honey flatbread dough, a small gold honey pot on his sash, a flour pouch",
+   "variant": "spun dough disc",
+   "work": "flatbread baker: spinning dough thin on his fingertips; slapping the discs onto the oven wall and brushing them with honey",
+   "palette": [
+    [
+     "rose pink",
+     "#d97a92"
+    ],
+    [
+     "honey gold",
+     "#d4a63a"
+    ],
+    [
+     "ivory",
+     "#f4ecdf"
+    ]
+   ],
+   "pose": "Hip cocked and belly proudly forward, he flicks a thin disc of dough spinning up off the fingertips of his raised right hand. His left hand rests on his hip, and his head is tilted to show off his profile with a pleased, admiring smile and one eye half closed in a wink.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in clear weather, in the gladiators' baths: a barrel-vaulted bath painted with red fighters on cracked ochre plaster, a long sunken plunge pool tinged pink, oil flasks, curved bronze scrapers, stone massage slabs, scratched marks on the wall. A clay flatbread oven glows on a massage slab beside a stack of golden breads; warm dusk light and the oven's glow ripple off the pool onto his rose silk.",
+   "faces": [
+    "serene and self-satisfied, lashes lowered, soft smile",
+    "a dazzling grin with the dimple deep, a playful wink",
+    "pouting brows drawn tight, lips pressed in an offended sulk",
+    "eyes huge, hand-free shoulders hunched, flour on his nose, mouth a startled O"
+   ]
+  }
+ ],
+ "tokens": 9496,
+ "secs": 98
+}

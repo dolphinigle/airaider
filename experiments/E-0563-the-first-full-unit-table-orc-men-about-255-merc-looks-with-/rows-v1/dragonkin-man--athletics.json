@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 opera-house braggart wirewalker in bored deadpan, crossing a high rope with a brimming goblet, tail as counterweight: walk or stride. 2 airhead-psycho kick-boxer on the rain beach, low roundhouse kick into a sand-stuffed insect-husk heavy bag, wide happy grin: side swing. 3 lone survivor resting on a pyramid step after step-runs, emptying a waterskin over his head under falling ash: sit. 4 armoured rookie in the snowy webbed forest, vaulting one-handed over a silk-wrapped log with a rock pack, grinning back to tease: leap, as a sideways vault, not a jump or a hurdle. 5 devoted bear atlas-stone lifter at night, leaning on a giant crossbow wheel, cradling a siege ball like a treasure and smiling too sweetly: lean. There are five different shapes and no overhead. With the scenery hidden there is still a high wire with a goblet, a kick into a hung bag, a man drenching his head, an armoured vault and a man hugging a stone, which are five different stories."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--athletics-1",
+   "name": "Deadpan Goblet Wirewalker",
+   "twist": "a theatre wirewalker who boasts he has crossed volcano gorges on a single hair and delivers every boast in a flat, bored drawl, yet has never once walked a wire anywhere but over a safe stage",
+   "personality": "dry, sarcastic and unshakably vain; claims legendary feats in a monotone and slips out the back door whenever real danger is announced",
+   "archetypes": [
+    "deadpan snarker",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a long, narrow dragon muzzle with fine midnight-indigo scales, swept-back gilt horns, heavy-lidded pale gold eyes and a thin, unimpressed line of a mouth with one fang showing",
+   "bodyText": "hunk scaled build, broad shoulders, a narrow waist and long, sculpted legs, fully covered in midnight-indigo scales with pearl-white belly plates from throat to groin; a long, slender tail",
+   "heightCm": 195,
+   "clothes": "a short gold-sequined bolero jacket worn open on his bare scaled chest and abs, gold cuffs at his wrists, and high-cut fitted white silk breeches ending mid-thigh, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, with soft gilt wire-walking slippers",
+   "clothingSubtype": "skimpy stage costume, bolero and cut-off breeches",
+   "kit": "a gilt wine goblet filled to the brim; soft gilt wire-walking slippers",
+   "variant": "tightrope with goblet",
+   "work": "Athletics: wirewalking drills; sliding each foot heel to toe along the rope, then pausing with the goblet held out level",
+   "palette": [
+    [
+     "Gilt Gold",
+     "#c9a23a"
+    ],
+    [
+     "Midnight Indigo",
+     "#23264f"
+    ],
+    [
+     "Pearl White",
+     "#ece6d8"
+    ]
+   ],
+   "pose": "Mid-step on a taut wire, his right slipper sliding forward heel to toe and his left heel lifting, knees soft; his left hand holds the brimming goblet out level at arm's length and his right arm spreads wide; his tail stretches straight out behind as a counterweight; a bored, half-lidded stare",
+   "shape": "walk or stride",
+   "setting": "At morning, cold, in the opera house: a horseshoe theatre with five tiers of red velvet boxes, gilt cherubs, a painted curtain of clouds, an orchestra pit and rows of empty seats. A taut wire is strung high across the stage between two gilt-railed boxes. Pale morning light from the high windows washes over the gilt and casts a warm red glow from the velvet onto his indigo scales and sequins.",
+   "faces": [
+    "flat, half-lidded gold eyes on the viewer, mouth a thin unimpressed line, horns tilted slightly",
+    "a lazy, one-fanged smirk, brow cocked in total self-satisfaction",
+    "eyes narrowed to slits, muzzle wrinkled, a cold contemptuous sneer",
+    "eyes popped wide, frills flared, muzzle hanging open in a strangled squawk"
+   ]
+  },
+  {
+   "id": "dragonkin-man--athletics-2",
+   "name": "Sunny Husk-Bag Kicker",
+   "twist": "a cheerful, empty-headed kickboxer who stuffs dead insect husks with sand to use as heavy bags and laughs with pure delight every time something breaks",
+   "personality": "sunny, dreamy and gleefully violent; forgets what day it is but never forgets how good a hard kick feels",
+   "archetypes": [
+    "airhead",
+    "psycho"
+   ],
+   "changed": "",
+   "face": "a broad, blunt dragon muzzle with jade-green scales, short stubby coral horns, round bright amber eyes and a huge, guileless grin full of white fangs",
+   "bodyText": "bara scaled build, massive slabbed pecs, sculpted abs and thick muscled thighs, fully covered in jade-green scales with pale moss-cream belly plates; a heavy, club-ended tail",
+   "heightCm": 185,
+   "clothes": "a sleeveless coral-orange fishnet top hanging open to his abs, and a low-slung tide-grey linen wrap kilt slit high up the right hip that bares the whole kicking leg; wet cord wraps on both ankles",
+   "clothingSubtype": "revealing net top and slit wrap kilt",
+   "kit": "a gutted giant-insect husk stuffed with sand and hung on a rope from a driftwood frame, used as a heavy bag",
+   "variant": "husk heavy bag",
+   "work": "Athletics: kick conditioning; whipping a low roundhouse into the husk bag, then resetting his feet in the wet sand",
+   "palette": [
+    [
+     "Jade Green",
+     "#5d7a3a"
+    ],
+    [
+     "Tide Grey",
+     "#6f7f86"
+    ],
+    [
+     "Coral Orange",
+     "#e0703a"
+    ]
+   ],
+   "pose": "Mid low roundhouse kick, his right shin sweeping level into the hanging husk bag at knee height, his left foot pivoted on the ball, hips turned through; both fists up loose by his jaw, his tail flung out the other way for balance; rain flying off his scales and a delighted wide-open grin",
+   "shape": "side swing",
+   "setting": "At dusk, in rain, in the burrow beach: a shore riddled with burrows, webs, egg sacs and husks. A driftwood frame stands above the wet sand with the stuffed husk bag swinging from its rope. The dull orange dusk light comes low across the beach under the rain clouds, gleaming wet on his jade scales and the glossy husk.",
+   "faces": [
+    "round amber eyes on the viewer, mouth slightly open in a dreamy, vacant half-smile",
+    "a huge toothy grin, eyes squeezed up in pure sunny delight",
+    "eyes wide and glittering, the grin gone tight and fanged, a giddy, unhinged stare",
+    "jaw dropped, eyes crossed slightly, a confused blink as if he forgot what he was doing"
+   ]
+  },
+  {
+   "id": "dragonkin-man--athletics-3",
+   "name": "Ash-Drenched Step Runner",
+   "twist": "a lone step runner who climbs the cultists' sun pyramid with a sand sack a hundred times a day because no one else dares go near it, and has outlived every company he ever ran with",
+   "personality": "hard, wry and closed off; trusts no one, shares nothing, and takes a grim satisfaction in still being alive",
+   "archetypes": [
+    "tough survivor",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a heavy, square dragon muzzle with rust-red scales, a notched ridge of thick backswept horns, deep-set ochre eyes and an old scale-scar across the bridge of the snout",
+   "bodyText": "bara scaled build, huge slabbed chest, sharply cut abs and thick arms, fully covered in rust-red scales with sand-ochre belly plates; short battered wings folded tight to his back",
+   "heightCm": 188,
+   "clothes": "a plain sleeveless undyed linen shirt soaked dark with sweat and clinging to his chest, tucked into plain fitted ash-grey wool breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and bare clawed feet",
+   "clothingSubtype": "plain sweat-soaked linen and breeches",
+   "kit": "a sand-filled hide carrying sack; a sagging waterskin",
+   "variant": "weighted step runs",
+   "work": "Athletics: weighted step runs; driving up each pyramid step with the sand sack on his back, then jogging back down",
+   "palette": [
+    [
+     "Rust Red",
+     "#9a3b23"
+    ],
+    [
+     "Ochre Sand",
+     "#c79a5b"
+    ],
+    [
+     "Ash Grey",
+     "#8b8680"
+    ]
+   ],
+   "pose": "Sitting heavily on a broad stone step, knees wide, his left forearm across his knee; his right hand tips the waterskin over his head so water sheets down his horns and muzzle; the sand sack slumped against his shin, his tail coiled round his feet; a tired, guarded stare",
+   "shape": "sit",
+   "setting": "At afternoon, in ashfall, in the sun pyramid: a stepped pyramid in the sand with candle rings, ritual circles, robed effigies and altars. He sits on a broad step halfway up, with the steps rising behind him and the effigies standing above. The hazy grey-gold afternoon light filters through the falling ash and catches the water running bright over his rust scales.",
+   "faces": [
+    "guarded ochre eyes on the viewer, muzzle shut, water dripping from his horns",
+    "a slow, crooked, wry grin showing one fang, eyes still wary",
+    "lips peeled back from his fangs, brow ridge lowered, a hard warning glare",
+    "eyes wide, muzzle half-open, caught off guard, blinking water out of his eyes"
+   ]
+  },
+  {
+   "id": "dragonkin-man--athletics-4",
+   "name": "Brigandine Log-Vaulter",
+   "twist": "a first-season recruit who runs the company obstacle course in full brigandine and a rock pack to prove he is worth his pay, and teases every veteran who stops to watch",
+   "personality": "eager, tireless and good-natured; never gives up, never gets ruffled, and can never resist a cheeky remark",
+   "archetypes": [
+    "earnest rookie",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a sleek tapered dragon muzzle with bright copper scales, two smooth curving horns, clear frost-blue eyes and a cheeky, lopsided grin with one fang peeking out",
+   "bodyText": "hunk scaled build, broad shoulders and long, lean sculpted limbs, fully covered in bright copper scales with pale frost-cream belly plates; a long, fin-crested tail",
+   "heightCm": 182,
+   "clothes": "a steel-blue cloth brigandine jack studded with brass rivets, sleeveless over his bare copper-scaled arms, fitted wool breeches, steel greaves and short steel gauntlets",
+   "clothingSubtype": "armoured brigandine, sleeveless",
+   "kit": "a rock-filled hide rucksack strapped on his back; short steel gauntlets",
+   "variant": "armoured obstacle vault",
+   "work": "Athletics: armoured obstacle runs; sprinting through the snow under the rock pack, then vaulting each fallen trunk",
+   "palette": [
+    [
+     "Steel Blue",
+     "#4f6d8f"
+    ],
+    [
+     "Copper",
+     "#b56a34"
+    ],
+    [
+     "Frost White",
+     "#dfe8ee"
+    ]
+   ],
+   "pose": "Mid side-vault over a fallen trunk, his left gauntlet planted flat on the bark, his body sailing sideways above it with knees tucked and boots together; his right arm flung out for balance, the rock pack riding high, his tail trailing; looking back at the viewer with a cheeky grin",
+   "shape": "leap",
+   "setting": "At noon, in snowfall, in the webbed forest: trees wrapped in silk, with webs, egg sacs, husks and burrows. A fallen trunk wrapped in grey silk lies across a snowy trail between the white-shrouded trees. The flat white noon light comes through the snow and silk canopy and gleams on his copper scales and brass rivets.",
+   "faces": [
+    "clear blue eyes on the viewer, an eager, attentive look, snowflakes on his horns",
+    "a wide lopsided grin with one fang out, eyebrow ridge cocked teasingly",
+    "jaw set, brow ridge lowered, a determined scowl",
+    "eyes huge, cheek plates flushed, muzzle open in a flustered yelp"
+   ]
+  },
+  {
+   "id": "dragonkin-man--athletics-5",
+   "name": "Doting Siege-Ball Lifter",
+   "twist": "a gentle stone-lifter who trains with the company's catapult balls every night so he can carry his captain out of any wreck, and has quietly decided that anyone who threatens the captain will end up under one",
+   "personality": "soft-spoken, sweet and utterly devoted; follows every order without a question, and turns icily possessive the moment his captain is threatened",
+   "archetypes": [
+    "yandere",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a wide, rounded dragon muzzle with slate-teal scales, short thick ram-curled horns, soft plum-violet eyes and a small, sweet smile that never quite reaches them",
+   "bodyText": "bear scaled build, massive and heavy, with a big round belly over powerful thick arms and trunk-like thighs, fully covered in slate-teal scales with oatmeal-cream belly plates; a thick, heavy tail",
+   "heightCm": 195,
+   "clothes": "a snug sleeveless plum knitted wool jersey clinging to his broad chest and round belly, and fitted oatmeal knitted wool breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, with wool wraps on his forearms",
+   "clothingSubtype": "body-hugging knitwear",
+   "kit": "a round stone catapult ball; wool forearm wraps",
+   "variant": "atlas siege stone",
+   "work": "Athletics: stone lifting; rolling a catapult ball up his thighs, then hoisting it to his chest and setting it down",
+   "palette": [
+    [
+     "Plum",
+     "#5b2c4f"
+    ],
+    [
+     "Oatmeal",
+     "#cbb895"
+    ],
+    [
+     "Forest Teal",
+     "#2f5d58"
+    ]
+   ],
+   "pose": "Leaning one broad shoulder against a huge wooden wheel, ankles crossed, his weight sunk into it; his left arm cradles the stone ball against his belly like something precious and his right hand slowly strokes its curve; his tail curled close round his legs; a sweet, too-fond smile and an unblinking stare",
+   "shape": "lean",
+   "setting": "At night by lamplight, in thin fog, in the siege engine shed: a broad shed filled by a catapult and a giant crossbow on wheels, pyramids of stone balls, coils of thick hair rope and spare beams. He leans on the giant crossbow's wheel beside a stone-ball pyramid. A hanging oil lamp throws warm amber light through the drifting fog onto his teal scales and plum knit.",
+   "faces": [
+    "soft violet eyes fixed on the viewer, a small, gentle, devoted smile",
+    "a wide adoring grin, eyes crinkled warm and happy",
+    "the smile still there, eyes gone flat and unblinking, a chilling possessive stare",
+    "eyes wide, cheek plates flushed, muzzle open in a bashful, startled gasp"
+   ]
+  }
+ ],
+ "tokens": 9677,
+ "secs": 100
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 vaulting over a post, a coal-filled tailor's iron trailing flame (leap); 2 whirling round to catch an assassin's knife on a burning hatchet, delighted (turn); 3 candling a falcon egg over a palm flame (kneel or crouch); 4 lounging on a toadstool stem with a flame moth on her finger (lean); 5 driving a white-hot estoc through a clay golem (thrust or lunge); 6 lifting a viper high to inspect its fangs by a fingertip flame (overhead). No shape repeats, and all six are among the table's less-used shapes. Without scenery they read as acrobatic strike, ambush caught, tender vigil, blissful idleness, weary kill and showy examination."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--fire-1",
+   "name": "Coal-Iron Silk-Splurging Tailor",
+   "twist": "a company tailor who blows every wage by sundown on silk and gemstones, owns no winter coat because of it, and still finishes each fight as neatly as hemming a cuff",
+   "personality": "sunny and reckless with coin, exact and unruffled the moment there is a job to do",
+   "archetypes": [
+    "spendthrift",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a heart-shaped elf face with warm golden-tan skin, long ears stacked with mismatched gem studs, bright turquoise eyes, a small straight nose, full lips, a beauty mark under the left eye, and long honey-brown waves tied up with a saffron scarf",
+   "bodyText": "voluptuous build with a full bust, a soft narrow waist, wide hips and strong round thighs, golden-tan skin bare at the shoulders, midriff and legs",
+   "heightCm": 177,
+   "clothes": "a structured fuchsia silk bodice cut low and cropped above the navel, its edges trimmed in three different costly braids; a saffron silk wrap skirt slit to both hips over snug fuchsia shorts; a wide turquoise sash studded with brooches; stacked gold bangles; soft gold-stitched ankle boots",
+   "clothingSubtype": "luxury silk dancer's wrap",
+   "kit": "a heavy brass tailor's pressing iron filled with burning coals, flames licking from its side vents; a pincushion strapped to the left wrist; small silver shears in the sash",
+   "variant": "charcoal pressing iron",
+   "work": "Tailoring: pressing a seam flat with the coal iron; drawing a long thread through silk",
+   "palette": [
+    [
+     "fuchsia silk",
+     "#c2257a"
+    ],
+    [
+     "saffron",
+     "#f0a81e"
+    ],
+    [
+     "turquoise",
+     "#1fa6a0"
+    ]
+   ],
+   "pose": "Vaulting sideways in mid-air, her weight on her left palm planted atop a post, both long legs swung out together to one side and skirt flying, she sweeps the coal-filled iron past her hip in her right hand, a ribbon of flame curling behind it. Her face is calm and precise, lips lightly pressed.",
+   "shape": "leap",
+   "setting": "At dusk, rain, in the snow circle: a round terrace of trampled snow on a mountain shelf, black standing posts worn by fists, a half-frozen waterfall, buckets of hot gravel, a huge bronze gong rimmed with icicles. The post beside her bears a glowing, smoking scorch in the shape of an iron. Blue dusk cools her back while the coals and the gong's bronze reflection throw orange light across her wet skin and silk.",
+   "faces": [
+    "chin level, a cool attentive look, lips closed, one brow slightly lifted",
+    "a broad sparkling grin, head tipped so her gem earrings swing",
+    "brows drawn low, jaw set, a hard flat stare",
+    "eyes huge, mouth dropped open, cheeks pink, scarf slipping over one brow"
+   ]
+  },
+  {
+   "id": "elf-woman--fire-2",
+   "name": "Knife-Expecting Hatchet Captain",
+   "twist": "a raid captain who checks every cup, bed and shadow for assassins, and is never happier than on the night she finally finds one",
+   "personality": "twitchy and suspicious in peace, gleeful and terrifying once the blades are out",
+   "archetypes": [
+    "paranoid",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a sharp-boned elf face with pale, wind-reddened skin, long ears with a notch in the right one, wide pale-amber eyes with faint shadows beneath them, a narrow arched nose, a scar through one brow, and thick copper-red hair in a tight crown braid with loose strands",
+   "bodyText": "voluptuous build with a heavy bust, a firm waist, broad hips and powerful thighs, every curve outlined under close-fitted clothing, only her face and hands bare",
+   "heightCm": 170,
+   "clothes": "a high-necked charcoal-blue wool jacket quilted and laced tight down both sides, moulded to bust and waist; matching close-fitted wool trousers; a broad bone-buckled belt; a short fox-red fur collar; tall dark boots bound with cord",
+   "clothingSubtype": "fitted northern raider wool",
+   "kit": "two short bearded hatchets with burning edges; a ring of small keys and a tasting spoon on the belt",
+   "variant": "twin flame-edged hatchets",
+   "work": "Leadership: jabbing a finger along a map; waving a patrol forward with one arm",
+   "palette": [
+    [
+     "charcoal blue",
+     "#27303f"
+    ],
+    [
+     "fox red",
+     "#a8421f"
+    ],
+    [
+     "pale bone",
+     "#d9cfae"
+    ]
+   ],
+   "pose": "Caught whirling round, hips still facing away and shoulders twisted back towards the viewer, weight on the ball of her left foot, she holds one burning hatchet upright behind her shoulder in her right hand, a thrown knife stopped against its blade. Her left hand keeps the second hatchet low at her thigh. Her eyes are wide above a wild, delighted grin.",
+   "shape": "turn",
+   "setting": "At night by firelight, snowfall, in the gray netstead: a logging and net village folded around an old fish-drying scaffold, with wool net shades, tarred scaffolds and fur strips hanging from poles. Behind her a hooded knifeman crouches half-hidden in the nets, his throwing hand still open. The hatchet flames and a low fire basket light her face and the curves of her jacket in orange, while snow-reflected blue edges her back.",
+   "faces": [
+    "eyes slightly narrowed, chin tucked into the fur collar, mouth tight and watchful",
+    "a fierce toothy grin, eyes gleaming, head tilted forward",
+    "brows slammed down, teeth bared, nostrils flared",
+    "eyes bulging, shoulders hunched to her ears, mouth a crooked wobble, cheeks red"
+   ]
+  },
+  {
+   "id": "elf-woman--fire-3",
+   "name": "Egg-Candling Silent Falconer",
+   "twist": "a lady's sworn falconer who has never said a kind word to anyone, and has gone eleven nights without sleep keeping one abandoned falcon egg warm in her hands",
+   "personality": "blunt, still and unreadable, with a devotion that shows only in what she does",
+   "archetypes": [
+    "loyal retainer",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a smooth oval elf face with deep brown skin, long slim ears, heavy-lidded silver-grey eyes, a long straight nose, a small firm mouth, high flat cheekbones, and a blunt chin-length silver bob with a straight fringe",
+   "bodyText": "curvy build with a rounded bust, a trim waist and full hips and thighs, every line clear under skintight cloth, deep brown skin bare at the hands, throat and a narrow opening down the back",
+   "heightCm": 169,
+   "clothes": "a skintight bottle-green hunting suit of fine suede from collar to ankle, seamed along the ribs and thighs, with a keyhole opening at the collarbone and a narrow open back; a silver-grey falconer's gauntlet on the left forearm; a slim brown belt; flat brown ankle boots",
+   "clothingSubtype": "skintight falconer's suit",
+   "kit": "a speckled falcon egg; a small conjured palm flame; a brown egg-pannier lined with down; a silver whistle on a cord",
+   "variant": "egg-candling palm flame",
+   "work": "Animal Handling: feeding a falcon from the gauntlet; smoothing a ruffled wing",
+   "palette": [
+    [
+     "bottle green",
+     "#16463a"
+    ],
+    [
+     "silver grey",
+     "#a9b0b5"
+    ],
+    [
+     "saddle brown",
+     "#7a4a2c"
+    ]
+   ],
+   "pose": "Kneeling upright with her hips resting on her heels, back straight, she holds the speckled egg between finger and thumb of her right hand just above a small steady flame on her open left palm, its shell glowing amber with the dark curl of a chick inside. Her head is bent close, her face still, the corner of her mouth barely softened.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, cold, in the sunken court: a vast inverted stepped well of amber sandstone, thousands of crisscross stairs descending to a green square pool, carved elephants, marigolds afloat and tiny shaded balconies. The open egg-pannier sits on the step beside her knee, with a grey falcon perched on its rim. Low sun rebounds from the amber stone along her shoulder and hip, and the palm flame warms her face from below.",
+   "faces": [
+    "level heavy-lidded gaze, lips closed, not a trace of feeling",
+    "a small, sure, one-sided grin, chin slightly raised",
+    "eyes narrowed to cold slits, brows low, mouth a hard line",
+    "eyes round, fringe blown askew, a dark blush across her cheeks, lips parted"
+   ]
+  },
+  {
+   "id": "elf-woman--fire-4",
+   "name": "Flame-Moth Blessing Speaker",
+   "twist": "a truce-speaker raised in a flame shrine to recite the same four blessings, who has ended nine goblin feuds by saying them very slowly and never noticed that anyone was angry",
+   "personality": "blissfully calm and obedient, unhurried by anything, always wearing the same soft smile",
+   "archetypes": [
+    "brainwashed",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a long delicate elf face with porcelain-pale skin, very long drooping ears, half-closed coral-red eyes with a glassy shine, a slender nose, a soft fixed smile, a small painted vermilion dot on each cheekbone, and waist-length pale mint hair worn loose",
+   "bodyText": "slender build with a small high bust, a long flat waist, slim hips and very long legs, porcelain skin bare at the arms, midriff, back and thighs",
+   "heightCm": 180,
+   "clothes": "a chalk-white linen bandeau banded firmly across the bust and tied behind the neck; a low-slung chalk-white hip wrap, very short and open on the left side over fitted vermilion shorts; a thin vermilion cord wound round the waist; bare feet with mint glass anklets",
+   "clothingSubtype": "skimpy shrine attendant's linen",
+   "kit": "three small moths made of living flame; a leafy truce branch tucked through the waist cord",
+   "variant": "conjured flame moths",
+   "work": "Negotiation: offering the truce branch with both hands; pouring two cups to the same level",
+   "palette": [
+    [
+     "chalk white",
+     "#f2efe6"
+    ],
+    [
+     "pale mint",
+     "#a8dcc0"
+    ],
+    [
+     "vermilion",
+     "#e04b2a"
+    ]
+   ],
+   "pose": "Lounging back with her shoulder blades against a tall stem, hips pushed forward and one bare foot crossed over the other, she rests her left hand behind her head and stretches her right arm out lazily, a moth of flame standing on her fingertip. Two more flutter by her hair. Her smile is sweet and distant, her eyes half-closed.",
+   "shape": "lean",
+   "setting": "At noon, light ashfall, in the mushroom wild: a glowing toadstool forest with hide tents, skull totems, spiked logs and torn red banners. A giant pale toadstool stem rises behind her, and a heap of dropped goblin spears lies near her feet under a thin coat of ash. Hazy noon light filters through the caps in teal and rose over her pale skin, and the moths add small orange glows to her cheek and arm.",
+   "faces": [
+    "half-closed glassy eyes, the same soft smile, head perfectly level",
+    "a wide easy grin, eyes creased but open, head tilted into her hair",
+    "smile gone, coral eyes wide and blank, brows drawn low",
+    "smile stuck crookedly, eyes huge, cheeks bright red, a lock of hair across her nose"
+   ]
+  },
+  {
+   "id": "elf-woman--fire-5",
+   "name": "White-Hot Estoc Golem Sculptor",
+   "twist": "a weary sculptor who yawns at every horror in the wastes, has modelled the same beloved sergeant's face in forty kilns, and melts anyone who stands too near him",
+   "personality": "tired, dry and impossible to shock, until her sergeant is threatened and she turns sweetly murderous",
+   "archetypes": [
+    "jaded",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a gaunt, beautiful elf face with cool ivory skin, long backswept ears, violet eyes with dark tired hollows, a thin high-bridged nose, sharp cheekbones, a pale wide mouth, and long straight ash-lilac hair in a low side tail",
+   "bodyText": "slender build with a modest bust, a narrow waist, lean hips and long wiry limbs, ivory skin showing at the right shoulder, upper arm and a band of each thigh",
+   "heightCm": 179,
+   "clothes": "a close-fitted corselet of small violet-blued steel scales from collarbone to hip; a single full plate arm and layered pauldron on the left side, the right shoulder bare; a short split scale skirt over dark fitted shorts; copper-edged plate greaves to mid-thigh; a clay-smeared copper-brown glove on the right hand",
+   "clothingSubtype": "one-shouldered scale and plate",
+   "kit": "a long narrow estoc heated white-hot along its blade; a fired-clay medallion of a man's face on a neck cord; two wooden modelling tools in the belt",
+   "variant": "white-hot estoc",
+   "work": "Artistry: thumbing a cheekbone into wet clay; scraping a jawline smooth with a wooden tool",
+   "palette": [
+    [
+     "blued violet",
+     "#4b3f8f"
+    ],
+    [
+     "old copper",
+     "#b8703a"
+    ],
+    [
+     "ash lilac",
+     "#c9bcd6"
+    ]
+   ],
+   "pose": "Deep in a long lunge, right knee bent and left leg stretched straight behind, she drives the white-hot estoc forward at full reach in her right hand, half its blade sunk into a clay chest that glows orange around the wound. Her armoured left hand presses the medallion to her breastbone. Her eyes are tired and half-lidded above a tender little smile.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, dusty, in the chalk mold terraces: chalk-cut balconies lined with blank cylindrical bodies in sun-baked moulds, broken chalk hoops, sawtooth cooling ribs and cream thumbprint bricks. A faceless clay golem, taller than she is, reels back on the end of her blade, cracks spreading from its chest. Dusty gold sunlight bounces off the white chalk onto her scales, and the hot blade lights her bare shoulder.",
+   "faces": [
+    "heavy tired eyes, mouth flat, one brow a little raised",
+    "a slow confident grin, violet eyes suddenly bright, head tilted",
+    "chin down, eyes wide and fixed, teeth clenched in a cold glare",
+    "eyes popping, ears pinned back, a fierce blush, mouth a wavering line"
+   ]
+  },
+  {
+   "id": "elf-woman--fire-6",
+   "name": "Viper-Courting Grenadier Surgeon",
+   "twist": "a highborn regimental surgeon who milks the fort's vipers herself because no servant does it gracefully enough, and pays the snakes the same outrageous compliments she pays her patients",
+   "personality": "haughty, pampered and wickedly flirtatious, and the first one down the steps when someone is bitten",
+   "archetypes": [
+    "ojou-sama",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a proud, full-cheeked elf face with rosy fair skin, long upswept ears with pearl drops, large emerald eyes under arched golden brows, a small upturned nose, glossy red lips, and long golden hair in thick ringlets",
+   "bodyText": "curvy build with a full bust, a cinched waist, round hips and shapely thighs, rosy fair skin showing at the throat and upper chest",
+   "heightCm": 173,
+   "clothes": "a crimson grenadier officer's coat with black facings and gold frogging, worn open and cut short at the front; a fitted ivory waistcoat laced like a bodice over the bust; tight ivory breeches; polished black thigh boots; a black neck ribbon; gold epaulettes",
+   "clothingSubtype": "open grenadier officer's dress",
+   "kit": "a live green viper; a fingertip flame; a slim black case of venom vials on a hip strap",
+   "variant": "fingertip examining flame",
+   "work": "Doctor: pressing a viper's fangs over a milking cup; warming a vial over one fingertip",
+   "palette": [
+    [
+     "grenadier crimson",
+     "#9c1226"
+    ],
+    [
+     "boot black",
+     "#17161a"
+    ],
+    [
+     "pale gold",
+     "#e8cf7a"
+    ]
+   ],
+   "pose": "Standing tall with one hip thrown out, she lifts a green viper high above her head in her right hand, gripping it just behind its open jaws, its body wound down her raised sleeve. Her left forefinger, tipped with a small flame, is held up near its bared fangs. Her chin is raised, red lips curved in a teasing, admiring smile.",
+   "shape": "overhead",
+   "setting": "At dawn, storm, in the venom cellar: a cold cellar of acid-green tiles, coiled snakes in deep glazed pits, fangs hooked over milking cups, rows of tiny black vials, long iron tongs and an antidote cupboard marked with a white hand. Rain streams down a small barred window near the ceiling. Grey dawn light falls from the window across her ringlets and epaulettes, green reflects off the tiles onto her breeches, and the fingertip flame gilds her face.",
+   "faces": [
+    "chin lifted, cool emerald gaze down her nose, lips closed",
+    "a dazzling grin with one brow arched, ringlets tossed back",
+    "brows knitted, lips curled in disdain, eyes blazing",
+    "eyes round, mouth a startled oval, face scarlet, one ringlet sprung loose"
+   ]
+  }
+ ],
+ "tokens": 10301,
+ "secs": 96
+}

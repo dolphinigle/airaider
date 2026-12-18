@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: faith-1 carver-painter planted beside her grounded shield, its holy sun half repainted from red to blue, brush raised mid-lecture (power stance); faith-2 sprawled on her belly on a cage-wagon roof, twirling opened manacles, sulking (recline or lie); faith-3 ripping down a black banner so noon sun burns a vampire (haul carry or drag); faith-4 heiress stopping crossbow bolts with an open holy parasol, purse clutched tight (brace or block); faith-5 blank-smiling chapel guard lazily pouring candle fire from a candelabrum into a mist-beast (cast or channel); faith-6 tiptoe on a stool, hanging a mended mug for a dead comrade (overhead, a reach and not a swing). Six shapes, none repeated; the table's fullest shapes (lean, side swing, sit, thrust, kneel) are avoided; without scenery they read as turncoat painter, sulking thief, sunlight ambush, rich girl's shield, serene caster, grieving smith."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--faith-1",
+   "name": "Two-Sun Shield Iconist",
+   "twist": "a temple icon-painter who repaints the holy sun on her shield to match whichever army is winning, then lectures both sides on why it was always that colour",
+   "personality": "smooth, pedantic and shameless; she is right about doctrine nearly every time and loyal to nobody",
+   "archetypes": [
+    "opportunist",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a long elegant face with light golden skin, a straight narrow nose, sharp amber eyes under one arched brow, a small mole beside the mouth; ash-brown hair in a high sleek ponytail, tall grey-brown wolf ears, the left one pierced with two small rings",
+   "bodyText": "a tall athletic build with light golden human skin, toned shoulders and arms, a firm flat waist and long strong thighs; grey-brown wolf ears and a thick grey-brown wolf tail",
+   "heightCm": 176,
+   "clothes": "a sleeveless skintight plum silk-knit suit from high collar to ankles, laced open down both flanks so a strip of bare skin shows from ribs to hip, a structured plum bodice panel with a keyhole over the cleavage, bare arms flecked with paint, a narrow belt of brush loops, soft black ankle boots",
+   "clothingSubtype": "laced silk-knit temple painter's suit",
+   "kit": "a waist-high round wooden shield painted with a holy sun, half vermilion and half cobalt; a long sable paintbrush; small corked paint pots on the belt",
+   "variant": "painted sun-icon shield",
+   "work": "Artistry: lays wet cobalt over an old vermilion sun ray; burnishes the shield rim with a smooth stone",
+   "palette": [
+    [
+     "plum",
+     "#5b2a4f"
+    ],
+    [
+     "cobalt",
+     "#2f55b8"
+    ],
+    [
+     "vermilion",
+     "#d8432b"
+    ]
+   ],
+   "pose": "Standing tall with feet planted apart, weight on her right leg and hip cocked, the shield grounded upright at her left side with her left hand spread on its rim; her right hand holds the cobalt-wet brush upright beside her cheek, index finger raised along it; chin lifted, one brow arched, a knowing half-smile.",
+   "shape": "power stance",
+   "setting": "At night, by lamplight, in cold fog, in the ice cellar: an egg-shaped underground chamber packed with snow and sawn blue ice blocks, hanging sides of beef, frosted fish crates, a ladder curling down the wall. An oil lamp and two open paint pots stand on an ice block beside her; the lamp's amber light warms her face and bare arms while the blue ice throws a cool glow along her legs and the shield's wet paint.",
+   "faces": [
+    "chin raised, one brow arched, cool measuring look at the viewer",
+    "confident closed-lip grin widening to one side, ears tipped forward, eyes bright",
+    "brows drawn hard down, lips pressed thin, ears angled back, icy stare",
+    "eyes wide, mouth open mid-correction, cheeks red, a smear of cobalt across her nose"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--faith-2",
+   "name": "Cage-Roof Saint's-Hand Grouch",
+   "twist": "a relic-thief who claims to have freed a hundred slave camps single-handed, spends every battle hiding on a wagon roof, and complains that the rescue was badly organised",
+   "personality": "crabby, boastful and sharp-eyed; her grumbling is usually good advice and her war stories never are",
+   "archetypes": [
+    "curmudgeon",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a narrow foxlike face with pale cool skin, cheeks pink from cold, heavy-lidded violet eyes, a pointed chin and a permanent downturn to the full lips; choppy chin-length silver-white hair, white wolf ears with black tips",
+   "bodyText": "a slender build with pale human skin, a narrow waist, a smooth bare back, slim long legs and a small firm bust; white wolf ears with black tips and a bushy white tail",
+   "heightCm": 165,
+   "clothes": "a backless bottle-green velvet halter bodice edged with white fur that bares the midriff, a low-slung lilac silk wrap skirt split to both hips over short fitted green shorts, bare thighs, knee-high white fur boots, lilac fingerless gloves to the elbow",
+   "clothingSubtype": "fur-trimmed backless halter and split silks",
+   "kit": "a short silver mace whose head is a saint's open hand, its palm set with a pale glowing stone; a ring of lockpicks on the belt",
+   "variant": "silver saint's-hand mace",
+   "work": "Roguery: works a pick in a manacle lock; slips a stolen relic up her glove",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a3a"
+    ],
+    [
+     "pale lilac",
+     "#c9b6e0"
+    ],
+    [
+     "silver",
+     "#c3ccd4"
+    ]
+   ],
+   "pose": "Stretched out on her belly, propped on her elbows, calves crossed in the air behind her and tail draped over one hip; her left fist props up her cheek, her right hand dangles an opened iron manacle from one hooked finger; the silver hand-mace lies beside her elbow; lips pushed into a sour frown, eyes half-lidded.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in drifting stone dust and powder snow, in the frozen quarry: small distant thralls cutting stone in a snowbound quarry, cage wagons, iron collars on a peg rack, a chained line of empty manacles, a bare wooden table. She lies on the flat plank roof of the nearest cage wagon, its barred door hanging open below her; low pink dawn light skims the snow and catches her bare back, her pale hair and the silver mace.",
+   "faces": [
+    "heavy-lidded and unimpressed, mouth turned down at one corner",
+    "smug toothy grin with one fang showing, chin up, ears perked",
+    "nose wrinkled, teeth bared, ears flat, violet eyes narrowed to slits",
+    "eyes huge, ears shot straight up, mouth a wobbling line, cheeks flaming"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--faith-3",
+   "name": "Curtain-Ripping Sunmace Scholar",
+   "twist": "a vampire scholar who charges into every dark castle at noon, rips down the curtains, and cheerfully lists everything wrong with the decor while its owner burns",
+   "personality": "loud, tireless and beaming, with a complaint about every gift, meal and throne room she has ever been shown",
+   "archetypes": [
+    "genki",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "a round lively face with warm brown skin, freckles over a snub nose, big honey-gold eyes, thick expressive brows and a wide mouth with small fangs; a wild mane of copper-orange curls, russet wolf ears",
+   "bodyText": "a voluptuous build with warm brown human skin, a very full bust, soft waist, wide hips and heavy thighs; russet wolf ears and a big russet tail",
+   "heightCm": 168,
+   "clothes": "gilded half-plate: a rounded breastplate cut low over a deep cleavage, one large sun-rayed left pauldron, bright steel gauntlets, plate tassets over an orange quilted short skirt with fitted orange shorts beneath, bare upper thighs, steel greaves to the knee",
+   "clothingSubtype": "gilded sun half-plate with a low neckline",
+   "kit": "a one-handed gilt mace with a flat sun-rayed disc head and a glass centre; a small thick bestiary strapped at the hip",
+   "variant": "sun-disc monstrance mace",
+   "work": "Lore: flips through the bestiary with a licked thumb; scribbles a correction in the margin",
+   "palette": [
+    [
+     "sunflower gold",
+     "#e3ab2c"
+    ],
+    [
+     "bright steel",
+     "#b9c0c8"
+    ],
+    [
+     "burnt orange",
+     "#e0662a"
+    ]
+   ],
+   "pose": "Throwing her whole weight backward, heels skidding and hips low, her left fist hauls a long black banner down, its cloth half torn free in a taut diagonal; her right hand holds the sun-disc mace out to the side, its glass blazing; curls flying, a huge fanged grin under scornfully knotted brows.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in heavy gloom, in the dark castle: its throne room with black banners, bats, coffins, blood-red candles. The banner she pulls has covered a tall window, and a hard white shaft of sun falls through the gap across a pale vampire lord in front of the throne, his raised arm crumbling to glowing ash. The same shaft strikes her gilded breastplate and copper curls, and red candlelight fills the shadows on her legs.",
+   "faces": [
+    "bright-eyed half-smile with one brow already raised in criticism",
+    "enormous fanged grin, cheeks bunched, curls bouncing, ears high",
+    "cheeks puffed, brows knotted, lower lip jutting, honey eyes blazing",
+    "jaw dropped, pupils tiny, curls standing on end, a blush across her freckles"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--faith-4",
+   "name": "Toll-Dodging Parasol Heiress",
+   "twist": "a gold-merchant's heiress on pilgrimage who sells her goddess's protection by the purse, adores whoever pays most, and will outrun a whole garrison before she pays a toll",
+   "personality": "pampered, coaxing and quick on her feet; her affection rises and falls exactly with your purse",
+   "archetypes": [
+    "spoiled rich",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with creamy peach skin, large emerald eyes with long lashes, a small upturned nose, glossy rose lips and a beauty mark under the left eye; honey-blonde hair in two thick coiled ringlets over the shoulders, cream wolf ears with pearl drops",
+   "bodyText": "a short curvy build with creamy peach human skin at face and throat, a full bust, cinched waist and round hips clearly shaped under close cloth; cream wolf ears and a brushed, fluffy cream tail tied with an emerald bow",
+   "heightCm": 161,
+   "clothes": "a body-hugging rose velvet riding dress with a high ivory lace collar, long tight sleeves and a row of pearl buttons down the front, its knee-length skirt slit at one side over thick ivory hose, an emerald sash, ivory kid gloves, heeled rose ankle boots",
+   "clothingSubtype": "fitted velvet pilgrim-heiress riding dress",
+   "kit": "an ivory silk processional parasol with gilt ribs, a steel shaft and a fringe of tiny prayer beads; a fat emerald silk purse",
+   "variant": "gilt-ribbed holy parasol",
+   "work": "Athletics: vaults a barrier with one gloved hand; sprints a lap with her skirt gathered in a fist",
+   "palette": [
+    [
+     "rose pink",
+     "#e58aa6"
+    ],
+    [
+     "ivory",
+     "#f4ead6"
+    ],
+    [
+     "emerald",
+     "#1f8f62"
+    ]
+   ],
+   "pose": "Braced sideways on a deep back knee, front heel dug in, her left arm thrusts the open parasol out to her side like a shield, its silk ablaze with golden light as two crossbow bolts splinter against it; her right hand hugs the emerald purse tight to her chest; face toward the viewer, nose in the air, affronted.",
+   "shape": "brace or block",
+   "setting": "In the morning, in rain, in the toll tunnel: a mountain road swallowed by a horseshoe brick arch shaped as a screaming face, a coin chute in its tongue, a striped barrier, hanging lanterns, blank weathered plaques. Behind her the striped barrier stands closed, and two toll guards with crossbows crouch at the far side of the wet road. Grey morning light shines on the puddles, while the parasol's gold glow and the lanterns warm her cheek, velvet and pearls.",
+   "faces": [
+    "sweet appraising smile, lashes lowered a little, eyes on the viewer",
+    "dazzling confident grin, head tipped, emerald eyes sparkling, ears perked",
+    "chin up, brows sharply pinched, lips curled in outrage, ears pinned back",
+    "mouth a round O, ringlets sprung loose, eyes watering, face bright pink"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--faith-5",
+   "name": "All-Is-Well Candle Warden",
+   "twist": "a chapel guard raised underground by a vanished order, who digs its crypts and lights its candles for nobody, and meets every horror with the same calm smile and the words 'all is well'",
+   "personality": "placid, unhurried and obedient to orders nobody gives any more; nothing has ever alarmed her, which alarms everyone else",
+   "archetypes": [
+    "laid-back",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a smooth oval face with deep bronze skin, sleepy pale-grey eyes with faint gold rings, a broad soft nose, full lips in a fixed gentle smile; long straight black hair with a blunt fringe, black wolf ears with one notched edge",
+   "bodyText": "a curvy build with deep bronze human skin, a full bust, soft waist, broad round hips and strong digger's forearms; black wolf ears and a long sleek black tail",
+   "heightCm": 170,
+   "clothes": "a chapel-guard uniform cut close to the body: a slate-blue double-breasted jacket with brass buttons straining slightly at the bust, a stiff chalk-white collar, sleeves neatly rolled to the elbow, a tight slate knee-length skirt slit up one thigh, white stockings, a wide brass-buckled belt, polished black boots",
+   "clothingSubtype": "tailored chapel-guard uniform",
+   "kit": "a heavy five-branched brass candelabrum with lit white candles; a short miner's hand pick through the belt",
+   "variant": "five-branched brass candelabrum",
+   "work": "Mining: chips a crypt wall with the hand pick; shovels loose rubble into a basket",
+   "palette": [
+    [
+     "slate blue",
+     "#4a5d78"
+    ],
+    [
+     "chalk white",
+     "#eceae4"
+    ],
+    [
+     "aged brass",
+     "#b98a3c"
+    ]
+   ],
+   "pose": "Standing loose and unhurried, one hip dropped and knees soft, her right arm extends the candelabrum forward at chest height, its five flames streaming out and twisting into one broad ribbon of white-gold fire that burns through the chest of a clawed shape of mist; her left thumb is hooked in her belt; eyes half-lidded, smile serene.",
+   "shape": "cast or channel",
+   "setting": "At dusk, in deep gloom, in the empty chapel: rows of burning candles, an abandoned camp with bedrolls and a cold pot, claw marks, mist, things half-seen. The tall clawed shape of mist rears between the broken pews in front of her, torn open by the fire. Dim violet dusk comes through the narrow windows, and the white-gold fire lights her bronze face, brass buttons and white collar from the front.",
+   "faces": [
+    "fixed gentle smile, sleepy grey eyes resting calmly on the viewer",
+    "smile spreading into an easy sure grin, head tilted, ears relaxed",
+    "smile gone, face perfectly still, brows lowered, gold rings bright in the eyes",
+    "smile frozen and crooked, one eye twitching wide, ears askew, a deep blush"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--faith-6",
+   "name": "Last-Mug Crusade Tinsmith",
+   "twist": "the only survivor of a lost crusade, who hammers the dents from the tavern's mugs, hangs one for every comrade who never came home, and still marches whenever her creed calls, with half a sword",
+   "personality": "steady, spare with words and stubborn in her faith; a dropped tray can still put her hand on her hilt",
+   "archetypes": [
+    "haunted veteran",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a lean grave face with fair weathered skin, high cheekbones, tired sea-green eyes with faint shadows beneath, a thin pale scar through the left brow; dark auburn hair in a loose low braid with a grey streak at the temple, dark red-brown wolf ears",
+   "bodyText": "a slender, wiry build with fair human skin, a flat bare stomach, lean corded arms, slim hips and long bare thighs, a few old pale scars on the ribs; dark red-brown wolf ears and a red-brown tail",
+   "heightCm": 162,
+   "clothes": "a cropped rust-brown hide smith's halter laced at the back, baring shoulders and stomach, very short fitted teal wool shorts under a low slanted sword belt, one long pewter-studded smith's glove on the left arm, rust thigh-wraps, scuffed low boots",
+   "clothingSubtype": "skimpy tinsmith's halter and shorts",
+   "kit": "a broken arming sword with half its blade left, prayer lines of plain knotwork cut in the steel and a faint white glow at the break, in an open belt loop; a small round-faced tinsmith's hammer",
+   "variant": "broken consecrated arming sword",
+   "work": "Smithing: taps a dent out of a pewter mug with the small hammer; hangs the mended mug on its hook",
+   "palette": [
+    [
+     "rust",
+     "#9c4a2c"
+    ],
+    [
+     "pewter",
+     "#8d9298"
+    ],
+    [
+     "deep teal",
+     "#1f6f73"
+    ]
+   ],
+   "pose": "Up on tiptoe, body stretched in one long line from toes to fingertips, her bare right hand reaches high above her head and slips the handle of a gleaming mended mug onto an iron hook; her gloved left hand holds the small hammer low at her thigh; the broken sword hangs at her hip; face toward the viewer, lips parted, eyes wet and steady.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in rain, in the sunken taproom: a cosy brick cellar with a long curved bar of stacked kegs, hundreds of pewter mugs hanging overhead, a knife-scarred dartboard, a stuffed wolf wearing a hat, a trapdoor beneath a rug. She stands on a low oak stool beside a small bench anvil and a row of dented mugs. Grey light from a rain-streaked street-level window runs down her raised arm and bare side, and the hearth's orange glow reflects from the pewter onto her face.",
+   "faces": [
+    "grave and level, tired sea-green eyes steady on the viewer",
+    "a rare sure grin, crooked and warm, the scarred brow lifted",
+    "jaw set, brows low, ears back, a hard burning stare",
+    "flinching back, eyes wide, ears flat out sideways, cheeks red, a sheepish grimace"
+   ]
+  }
+ ],
+ "tokens": 11188,
+ "secs": 100
+}

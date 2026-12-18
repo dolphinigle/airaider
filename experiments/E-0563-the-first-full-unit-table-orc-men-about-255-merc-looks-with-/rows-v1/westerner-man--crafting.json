@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: (1) Roman genki binder, crouched at a crypt pedestal riveting a chain onto a tome and beaming: **kneel or crouch**. (2) Sour Roman lacquer-armourer seated under a shuttered arch in a storm, brush paused over a helm, staring past it: **sit**. (3) Roman millstone-dresser in festival costume, lunging with the spike of his mill pick, smirking: **thrust or lunge**. (4) Green European clockwright in elven scale, sighting down a salvaged gear-shaft for true, frowning: **draw or aim**. (5) Drowsy, gloomy European drawer-fitter leaning back on a chain to haul an iron drawer home: **haul carry or drag**."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--crafting-1",
+   "name": "Roman Crypt Chain-Binder",
+   "twist": "a beaming Roman bookbinder who re-chains every sealed book in the crypt by hand, greets each one aloud like an old friend, and will not let anyone near a book he has decided is his to look after",
+   "personality": "loud, bouncing and warm-hearted, forgives every clumsy reader, and turns immovable once he decides to guard something",
+   "archetypes": [
+    "genki",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair warm-toned skin, a high-bridged aquiline nose, thick dark brows, a dimpled cleft chin, short tight black curls, a wide open grin",
+   "bodyText": "hunk build: broad shoulders, a deep sculpted chest, defined arms and a tapered waist, fair warm-toned skin bare across one shoulder, the chest and the arms",
+   "heightCm": 189,
+   "clothes": "a short cream linen exomis tunic pinned on the left shoulder only, leaving the right shoulder, arm and half the chest bare, belted tight with a sky-blue cord; fitted knee-length breeches; laced sandals",
+   "clothingSubtype": "revealing Roman work tunic",
+   "kit": "a small copper-headed rivet hammer, a coil of fine linked chain, a binder's awl tucked in the belt cord",
+   "variant": "rivet hammer and chain",
+   "work": "bookbinder and chain-fitter: fitting a new chain link to a book clasp; tapping the rivet home",
+   "palette": [
+    [
+     "sky blue",
+     "#7fa9c9"
+    ],
+    [
+     "linen cream",
+     "#efe3c8"
+    ],
+    [
+     "burnished copper",
+     "#b87333"
+    ]
+   ],
+   "pose": "Crouched low on his heels before a pedestal, knees wide, leaning in. His left hand holds a chain end against a book's brass clasp and his right hand taps a rivet with the small copper hammer. A coil of chain hangs from his wrist, and he is grinning broadly at the book.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in thin fog, in the sealed stacks: a low crypt of black slate cells, each holding one book wrapped in chain on a pedestal, glowing blue lines of carved knotwork cut in the floor, a lead reading desk. An open tool roll and spare chain lie on the slate by his feet; the blue floor glow lights his bare shoulder and jaw from below, grey dawn fog paling the doorway behind him.",
+   "faces": [
+    "calm open look, curls tousled, a faint smile already tugging, eyes on the viewer",
+    "huge confident grin showing teeth, brows high, shoulders lifted, eyes bright on the viewer",
+    "jaw set and brows pulled down hard, glaring straight at the viewer, guarding stance in the shoulders",
+    "eyes wide and mouth dropped open, cheeks pink, shoulders jerked up, staring at the viewer"
+   ]
+  },
+  {
+   "id": "westerner-man--crafting-2",
+   "name": "Roman Lacquer-Sleeve Snob",
+   "twist": "a former legion armourer who learned eastern lacquer abroad, sneers at every painted shield in the company as daubing, and still goes rigid and far away whenever a storm comes in off the walls",
+   "personality": "cold, superior and exacting, contemptuous of lesser work, steady in a fight but quietly haunted by an old war",
+   "archetypes": [
+    "snob",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin weathered at the cheeks, a long straight nose, heavy-lidded deep-set eyes, a thin old scar through the left brow, close-cropped greying black hair, a disdainful set mouth",
+   "bodyText": "hunk build: broad shoulders and solid arms, a firm chest under the jacket, fair skin showing on the forearms and the open throat",
+   "heightCm": 176,
+   "clothes": "a plain charcoal samue work jacket wrapped closed and tied at the side, sleeves held back to the elbow by a cinnabar tasuki cord crossing his back, matching fitted trousers bound at the shin, split-toe tabi boots",
+   "clothingSubtype": "plain eastern craftsman's uniform",
+   "kit": "a flat hake lacquer brush, a small lidded lacquer pot, a half-lacquered black helmet with a gold-leaf crest",
+   "variant": "hake brush and lacquer",
+   "work": "lacquer-armourer: drawing a thin lacquer coat over a helmet; smoothing gold leaf onto the crest",
+   "palette": [
+    [
+     "soot charcoal",
+     "#34312e"
+    ],
+    [
+     "cinnabar",
+     "#b5402a"
+    ],
+    [
+     "gold leaf",
+     "#c9a24a"
+    ]
+   ],
+   "pose": "Seated upright on a crate, his back straight. The half-lacquered helmet rests on his left knee, steadied by his left hand, and his right hand holds the brush stopped mid-stroke above it. His chin is raised and his eyes stare past the work, far away.",
+   "shape": "sit",
+   "setting": "At dusk, in a storm, in the faceted shield keep: a polygonal keep whose walls echo steel shields; angled arrow cheeks, painted heraldic shutters, bright escutcheon brackets. He sits under a deep shuttered archway on an upturned crate, lacquer pots set on a plank beside him; stormy violet sky and slanting rain behind, warm lamplight from the arch lighting one cheek and the glossy helm.",
+   "faces": [
+    "cool level look down the nose at the viewer, mouth thin, chin slightly raised",
+    "a confident superior smirk, one brow lifted, eyes on the viewer as if he has just been proven right",
+    "brows hard down, lip curled, glaring at the viewer with cold fury",
+    "eyes widened, scarred brow jumping, mouth half open, colour in his cheeks, staring at the viewer caught off guard"
+   ]
+  },
+  {
+   "id": "westerner-man--crafting-3",
+   "name": "Roman Festival Mill-Pick Preacher",
+   "twist": "a Roman millstone-dresser in a borrowed eastern festival costume who preaches the honest-flour creed of his guild, teases every short-weighting miller he catches, and then charges him with the mill pick",
+   "personality": "smug, playful and needling, fiercely sure of his guild's creed, eager to fight anyone who cheats it",
+   "archetypes": [
+    "smug tease",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair ruddy skin, a broad strong nose, heavy square jaw with dark stubble, laughing creased eyes under thick brows, short black hair under a knotted headband",
+   "bodyText": "bara build: huge sculpted chest, hard defined abs, thick arms and thighs, fair ruddy skin bare across the chest, belly and legs",
+   "heightCm": 184,
+   "clothes": "a short persimmon-orange festival happi coat with white trim worn open over the bare chest, sleeves to the elbow, a white twisted cloth belt, a white fundoshi, white cloth shin wraps, straw sandals, a knotted white hachimaki headband",
+   "clothingSubtype": "eastern festival costume",
+   "kit": "a long-hafted millwright's dressing pick with a steel spike at one end and a chisel blade at the other, a flour sack tied at the belt",
+   "variant": "long-hafted mill pick",
+   "work": "millstone dresser: cutting the grooves of a millstone with the chisel end; sweeping stone dust from the furrows",
+   "palette": [
+    [
+     "persimmon",
+     "#e0682b"
+    ],
+    [
+     "washed white",
+     "#f2efe6"
+    ],
+    [
+     "millstone grey",
+     "#7d7a74"
+    ]
+   ],
+   "pose": "Lunging deep onto his bent left leg, right leg straight behind him. Both hands drive the long mill pick forward spike-first at chest height, right hand at the butt and left hand high on the haft. The open coat flares and his mouth is set in a cocky grin.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in the bright cold, at the windmill: a short round mill on a grassy hump, four enormous red canvas sails filling the view, sacks on a hoist, a spare millstone at the door. Frosted grass and a scatter of spilled flour lie under his feet; pale low sunlight lights one side of his chest and face, the red sails glowing warm behind him.",
+   "faces": [
+    "easy half-smile, headband knotted, eyes on the viewer with a teasing glint",
+    "broad smug grin, one eyebrow cocked, chin up, eyes daring the viewer",
+    "jaw clenched, brows slammed down, glaring at the viewer with righteous fury",
+    "eyes popped wide and mouth agape, ears red, shoulders hunched, staring at the viewer in comic surprise"
+   ]
+  },
+  {
+   "id": "westerner-man--crafting-4",
+   "name": "European Gear-Sighting Hothead",
+   "twist": "a green clockwright in salvaged elven armour who blew his first master's workshop sky-high and still takes apart anything that ticks, sure that this time he can fix it",
+   "personality": "eager and nervous, learning fast, then suddenly reckless, diving into the job before anyone can stop him",
+   "archetypes": [
+    "rookie",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a European face, fair freckled skin, a short upturned nose, wide grey-green eyes, a square jaw with a soot smear across one cheek, shaggy sandy-brown hair",
+   "bodyText": "bara build: massive sculpted shoulders and chest, a hard flat abdomen, thick bare arms, fair freckled skin on the arms and the throat",
+   "heightCm": 187,
+   "clothes": "a sleeveless elven leaf-scale cuirass of overlapping verdigris plates cut close to the chest and waist, long layered leaf-shaped tassets over fitted dusk-violet breeches, tall curved greaves, bare arms with one brass vambrace",
+   "clothingSubtype": "elven leaf-scale armour",
+   "kit": "a long brass gear-shaft, a fistful of small salvaged gears, a canvas tool satchel of picks and tiny wrenches",
+   "variant": "brass gear-shaft and picks",
+   "work": "clockwright: testing a salvaged shaft for true; fitting a gear onto its spindle",
+   "palette": [
+    [
+     "verdigris",
+     "#3f8f80"
+    ],
+    [
+     "dusk violet",
+     "#5b4a7a"
+    ],
+    [
+     "brass",
+     "#c49a3a"
+    ]
+   ],
+   "pose": "Standing with his weight back on his right leg, the left foot forward. His left hand holds the long brass gear-shaft level at eye height while he sights down it with one eye squinted shut. His right hand clutches loose gears against his hip, and his brow is knotted.",
+   "shape": "draw or aim",
+   "setting": "At noon, in falling ash, at the buried colossus: a giant machine half sunk in the dunes; brass gears, steam pipes, scorch marks, broken automatons. His tool satchel lies open on a toppled automaton's palm; high flat noon light through drifting grey ash, brass gleams bouncing warm onto his scales and freckled arms.",
+   "faces": [
+    "earnest open look, soot on the cheek, slightly unsure, eyes on the viewer",
+    "bright cocky grin, eyes shining at the viewer, chin up as if he just fixed it",
+    "teeth bared and brows crushed down, glaring at the viewer, ready to blow",
+    "eyes wide, mouth a round O, cheeks flushed, hair sticking up, staring at the viewer in alarm"
+   ]
+  },
+  {
+   "id": "westerner-man--crafting-5",
+   "name": "European Drowsy Drawer-Fitter",
+   "twist": "a gloomy drawer-fitter who fits every iron drawer in the debt stacks so smoothly that nothing ever sticks, never once smiles about it, and naps inside the empty ones between jobs",
+   "personality": "melancholic, slow and half asleep, unbothered by threats or deadlines, quietly unwilling to ever give up",
+   "archetypes": [
+    "shundere",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, a broad flattened nose, heavy-lidded drooping blue eyes with dark circles, a full brown beard, untidy chestnut hair falling over the brow",
+   "bodyText": "musclegut build: big muscles with a big round belly, heavy shoulders and thick arms straining the sleeves, pale fair skin at the hands and the throat",
+   "heightCm": 183,
+   "clothes": "a long-sleeved bottle-green wool doublet buttoned to the throat and fitted tight over the round belly and broad chest, close-fitted pewter-grey hose, tall brick-brown boots, a brick-brown tool belt",
+   "clothingSubtype": "fitted western work doublet",
+   "kit": "an iron drawer hook on a short chain, a flat file, a small flask of oil hung from the tool belt",
+   "variant": "drawer hook and file",
+   "work": "drawer-fitter: filing an iron runner smooth; hauling a fitted drawer home into its slot",
+   "palette": [
+    [
+     "bottle green",
+     "#2e4b3c"
+    ],
+    [
+     "brick brown",
+     "#8a4b38"
+    ],
+    [
+     "pewter",
+     "#8c9196"
+    ]
+   ],
+   "pose": "Leaning back against the weight, heels set and knees bent, both hands wrapped round a chain hooked to a heavy drawer front. His belly strains the doublet buttons and his arms swell taut. His eyes are half shut and his mouth is flat and glum.",
+   "shape": "haul carry or drag",
+   "setting": "At night, by lamplight, on a clear night, in the iron debt stacks: a contract depot in a maze of split sulphur pillars; red key tabs, black bronze drawers, blank soot-white wax seals. One long drawer stands half out of its slot at the end of his chain; a hanging lamp casts amber light on his belly and face, the sulphur-yellow pillars glowing dimly behind.",
+   "faces": [
+    "heavy-lidded flat look at the viewer, beard unkempt, mouth turned slightly down",
+    "a slow, rare, confident lopsided grin, eyes half open but warm on the viewer",
+    "brows lowered, a dark tired glare straight at the viewer, jaw tight under the beard",
+    "eyes jolted wide awake, mouth open, hair in his face, cheeks pink, staring at the viewer"
+   ]
+  }
+ ],
+ "tokens": 10481,
+ "secs": 106
+}

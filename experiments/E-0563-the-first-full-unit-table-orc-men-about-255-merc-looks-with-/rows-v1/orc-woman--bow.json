@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 thick forager, rain-lit brine cellar, standing on a cabbage-pit lid at full draw (draw or aim). 2 bored noble cook at the raven tower's edge, feeding a raven from her knife (sit). 3 deserter skirmisher dipping poison arrows with a flourish on a snowy ivy route (kneel or crouch). 4 silent ex-blaster on tiptoe hanging her warbow on a high quarantine hook at dusk, a slow smile (overhead, a stretch rather than a swing). 5 contract-captain twisting to loose behind her among red kilns (turn). 6 eager flirt lunging downhill on the gallows mound, drawing mid-lunge (thrust or lunge)."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--bow-1",
+   "name": "Blushing Brine-Cellar Forager",
+   "twist": "the company forager who believes every deserter she tracks down was only lost, and goes red and mute the moment anyone thanks her",
+   "personality": "warm, hopeful and painfully shy; brave without noticing it, and tongue-tied around praise",
+   "archetypes": [
+    "idealist",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a broad olive-green orc face with short rounded lower tusks, a wide flat nose dusted with darker freckles, soft round cheeks and big hazel eyes under heavy straight brows; chestnut hair in a thick low braid",
+   "bodyText": "thick build: broad shoulders, strong heavy arms, a soft full belly, wide hips and very thick thighs; olive-green skin on the forearms and calves",
+   "heightCm": 179,
+   "clothes": "a company forager's plain uniform: a buttoned slate-blue wool jerkin closed over an oatmeal linen shirt with sleeves rolled to the elbow, a wide rust-brown belt, snug oatmeal knee breeches, rust wool stockings and low hobnailed boots",
+   "clothingSubtype": "plain company uniform",
+   "kit": "short birch self-bow with a bark-wrapped grip, hide hip quiver of grey-fletched arrows, coil of snare wire, skinning knife in a belt sheath",
+   "variant": "birch self-bow",
+   "work": "Survival: twisting a snare-wire noose round a sapling; gutting a hare with quick knife strokes",
+   "palette": [
+    [
+     "Oatmeal",
+     "#cdb98f"
+    ],
+    [
+     "Slate blue",
+     "#465a78"
+    ],
+    [
+     "Rust brown",
+     "#7a3f22"
+    ]
+   ],
+   "pose": "Standing square on a weighted pit lid, feet planted wide, the birch bow at full draw tipped slightly downward, left arm locked straight, right fist anchored under her jaw with the string pressing her cheek, a second arrow pinched between the fingers of her bow hand, cheeks pink, brows pinched in apologetic focus.",
+   "shape": "draw or aim",
+   "setting": "At noon, in rain, in The brine cellar: a low white cellar crusted with salt, square brine pits full of grey cabbage, flat weighting stones on lids, salt-stiff aprons, rakes, a blue lantern on a frosted chain. Rain streams down the stone steps from an open hatch, and a rake lies knocked across a pit. Grey daylight from the hatch and the blue lantern glow on her braid and the wet salt crust.",
+   "faces": [
+    "calm and a little hesitant, lips pressed together, eyes on the viewer",
+    "a broad bashful grin that shows both tusks, eyes crinkled",
+    "brows down and tusks bared, cheeks flushed with anger, staring hard at the viewer",
+    "beet-red to the ears, eyes huge, mouth open in a squeak, shoulders hunched up"
+   ]
+  },
+  {
+   "id": "orc-woman--bow-2",
+   "name": "Raven-Ledge Disgraced Lady",
+   "twist": "an exiled clan lady who judges no soldier worthy of her cooking and feeds the ravens instead, sitting on the tower's open edge because she no longer cares if she falls",
+   "personality": "languid, cutting and grandly bored; fearless only because nothing seems worth keeping",
+   "archetypes": [
+    "snob",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a fine-boned jade-green orc face with small neat tusks, a long straight nose, sharp cheekbones, heavy-lidded amber eyes lined in gold and a beauty mark under one eye; glossy black hair pinned high with a gold comb",
+   "bodyText": "curvy build: a full bust, a narrow waist, rounded hips and soft thighs; jade-green skin bare across the shoulders, midriff and one long leg",
+   "heightCm": 171,
+   "clothes": "a deep plum silk wrap bodice cut low and boned firm over the bust, bare shoulders and midriff, a plum hip skirt slit to the hip over fitted ivory silk shorts, a thin gold chain belt, ivory elbow-length gloves and gold-heeled sandals laced to the knee",
+   "clothingSubtype": "revealing court silks",
+   "kit": "tall lacquered asymmetric bow with a gold-wrapped grip, slim silver carving knife, small copper sauté pan hung at her hip",
+   "variant": "asymmetric tall bow",
+   "work": "Cooking: shaving paper-thin slices from a roast with the silver knife; flicking a copper pan to toss the slices in butter",
+   "palette": [
+    [
+     "Deep plum",
+     "#5b1f4a"
+    ],
+    [
+     "Old gold",
+     "#c9a227"
+    ],
+    [
+     "Ivory",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "Sitting on a ledge edge, one leg dangling, the other knee drawn up, the tall lacquered bow laid across her lap, her right hand holding the silver knife out sideways with a sliver of raw meat on its tip for a perched raven, left hand propping her chin, eyes half-lidded, mouth curled in boredom.",
+   "shape": "sit",
+   "setting": "In the afternoon, in fog, in The raven tower: a hollow tower of white-streaked basalt ringed with hundreds of nesting holes, black feathers drifting down, tiny message capsules on a rack, a spiral ledge, a bowl of raw meat. A black raven leans to her knife from the ledge beside her, and fog fills the shaft below. Pale fog-light from the open top silvers her silk and the gold comb.",
+   "faces": [
+    "cool and unimpressed, chin lifted, eyes on the viewer",
+    "a sly confident smirk with one brow raised, small tusks showing",
+    "lips peeled back from her tusks, eyes narrowed in icy contempt at the viewer",
+    "flustered, gold comb askew, mouth open in offended shock, a black feather stuck in her hair"
+   ]
+  },
+  {
+   "id": "orc-woman--bow-3",
+   "name": "Holly-Weave Poison Showgirl",
+   "twist": "a charming deserter from a royal skirmisher regiment who still wears the jacket, brews her own sleeping poison for her arrows and performs every dip like a stage trick",
+   "personality": "flamboyant, light-fingered and secretly kind; plays every moment to an audience, even one of trees",
+   "archetypes": [
+    "rogue",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a long narrow grey-green orc face with slim upcurved tusks, a sharp hooked nose, hollow cheeks, one gold-capped tusk and a quick crooked smile; bright grey eyes; her copper-red hair in a short swept-back crop",
+   "bodyText": "slender build: long lean limbs, narrow hips, a flat waist and wiry forearms; grey-green skin at the throat and wrists",
+   "heightCm": 183,
+   "clothes": "a fitted holly-red skirmisher's short jacket buttoned to the throat with brass frogging across the chest and a brass gorget, bottle-green fitted breeches tucked into tall black boots, a brass-buckled cross belt and a cocked bottle-green bicorne with one red feather",
+   "clothingSubtype": "military fitted, skirmisher regiment",
+   "kit": "sinew-backed regimental bow, bundle of steel bodkin arrows, bandolier of corked glass vials, small brass dipping cup",
+   "variant": "sinew-backed regimental bow",
+   "work": "Alchemy: tipping a vial of milky poison into a brass cup; rolling a bodkin head in it and corking the vial with her teeth",
+   "palette": [
+    [
+     "Holly red",
+     "#a3172b"
+    ],
+    [
+     "Bottle green",
+     "#1f4d34"
+    ],
+    [
+     "Brass",
+     "#b58a3a"
+    ]
+   ],
+   "pose": "Crouched low on one heel, the other knee out, the bow strapped across her back, left hand tipping a glass vial of milky poison into the brass cup balanced on her knee, right hand twirling a wet bodkin arrow above it between two fingers, chin lifted, winking at the viewer with a crooked grin.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in snowfall, in The holly weave: a braided forest of shaped hollies and ivy terraces; raised ivy routes, waxed bark ribbons, bird-shaped amber pins. She crouches on a raised ivy route dusted with fresh snow, a row of finished arrows stuck upright in the ivy beside her. Cool white morning light through falling snow glints on her brass frogging and the vial glass.",
+   "faces": [
+    "poised and amused, one corner of the mouth up, eyes on the viewer",
+    "a wide showman's grin, gold tusk flashing, bicorne tipped",
+    "lip curled over her tusks, eyes narrowed and glittering, jaw tight",
+    "caught out, eyes wide, both brows up, a vial cork dropping from her open mouth"
+   ]
+  },
+  {
+   "id": "orc-woman--bow-4",
+   "name": "Shutter-Hook Quiet Blaster",
+   "twist": "a former tunnel blaster who says almost nothing all day, and smiles slow and wide only when the dead start walking",
+   "personality": "grave, still and controlled on the surface; underneath, a delighted appetite for violence she never explains",
+   "archetypes": [
+    "the stoic",
+    "psycho"
+   ],
+   "changed": "",
+   "face": "a heavy-jawed deep moss-green orc face with long straight lower tusks, a broad flattened nose, a pale old burn scar across one cheek and flat unblinking pale yellow eyes; ash-blonde hair shaved at the sides and tied back in a short tail",
+   "bodyText": "voluptuous build: a heavy full bust, a small waist, wide hips, thick strong thighs and broad powerful shoulders; deep moss-green skin bare across the belly, shoulders and legs",
+   "heightCm": 172,
+   "clothes": "a soot-black hide bandeau bound firm across the bust with copper rings, bare shoulders and belly, a short split hide skirt over fitted black shorts, copper-studded hide wrist straps, scuffed miner's knee pads and laced ankle boots",
+   "clothingSubtype": "skimpy miner's hide",
+   "kit": "iron-ribbed elm warbow, bundle of heavy broadhead arrows tied with cord, short miner's pick-hammer at the hip, teal-glass miner's lamp hung from her belt",
+   "variant": "iron-ribbed elm warbow",
+   "work": "Mining: driving the pick-hammer into a seam with short hard blows; levering out a loosened block with the haft",
+   "palette": [
+    [
+     "Soot black",
+     "#2a2626"
+    ],
+    [
+     "Copper",
+     "#b5652d"
+    ],
+    [
+     "Lamp teal",
+     "#2f8a86"
+    ]
+   ],
+   "pose": "Up on her toes, both arms stretched high to loop the elm warbow's string over a tall iron hook, ribs lifted, hips swayed to one side, the teal lamp swinging at her belt, head tilted back toward the viewer with a slow lopsided half-smile and level, unblinking eyes.",
+   "shape": "overhead",
+   "setting": "At dusk, in gloom, in The folded shutters: a village's evacuation hooks and quarantine screens stand around the slumped dead residents; tied white shutters, pale fishless troughs, open roof alarm bells. A row of tall iron evacuation hooks lines a white-shuttered wall, with the slumped dead along a trough behind her. The last grey dusk light and her teal lamp glow cast cold green on her skin and bare belly.",
+   "faces": [
+    "expressionless, jaw set, unblinking eyes on the viewer",
+    "a slow too-wide smile that bares every tusk, eyes unchanged",
+    "a flat stare with the burn scar pulled tight, tusks clenched, nostrils flared",
+    "brows shot up, mouth open in startled disbelief, a cold teal smudge across her nose"
+   ]
+  },
+  {
+   "id": "orc-woman--bow-5",
+   "name": "Kiln-Basin Contract Captain",
+   "twist": "the company's contract-keeper who negotiates every deal herself, keeps each one to the letter, and shoots anyone who tries to change a word of it",
+   "personality": "proud, exacting and honourable; ice-calm at the table, fierce in the field and hardest on herself",
+   "archetypes": [
+    "proud warrior",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a strong square sage-green orc face with thick upturned tusks capped in silver, a high proud nose, a cleft chin and stern dark-brown eyes under sharp arched brows; iron-grey hair in a single tight braid",
+   "bodyText": "curvy build: a full bust, a cinched waist, rounded hips and firm thighs under a strong upright frame; sage-green skin at the face and hands only",
+   "heightCm": 174,
+   "clothes": "a fitted midnight-navy wool doublet buttoned with silver to a high collar, long fitted sleeves, a saffron silk sash at the waist, close-cut navy trousers and polished black knee boots, all of it covering and tailored close to the body",
+   "clothingSubtype": "body-hugging tailored doublet",
+   "kit": "brass-tipped horn-and-wood composite bow, saffron-fletched arrows in a black hip quiver, a rolled contract tied with cord at the belt, steel stiletto",
+   "variant": "brass-tipped composite bow",
+   "work": "Negotiation: sliding a contract across a table under two fingers; holding out an open hand to seal the deal",
+   "palette": [
+    [
+     "Midnight navy",
+     "#1b2340"
+    ],
+    [
+     "Silver grey",
+     "#a7adb5"
+    ],
+    [
+     "Saffron",
+     "#e0a21c"
+    ]
+   ],
+   "pose": "Twisting hard at the hips to loose behind her, back heel pivoting, the composite bow swung across her body toward the viewer's side, string hand just opened beside her cheek, the arrow leaving, braid flung wide, jaw set and eyes narrowed along the shaft.",
+   "shape": "turn",
+   "setting": "At night by kiln fire, in ashfall, in The cinnabar bill kilns: a dry basin of court kilns stacked with hard blank clay discs; faceted blood-red kiln vents, sulphur hooks, faded blank cloth sails. Grey ash drifts through the dark around a row of glowing vents. Red kiln light from below rims her navy doublet and silver buttons and lights the ash.",
+   "faces": [
+    "composed and severe, chin level, eyes on the viewer",
+    "a proud confident grin, silver-capped tusks gleaming",
+    "teeth bared, brows hard down, a cold furious stare straight at the viewer",
+    "jaw dropped, eyes wide, a smear of grey ash across her collar and cheek"
+   ]
+  },
+  {
+   "id": "orc-woman--bow-6",
+   "name": "Gallows-Hill Eager Fletcher",
+   "twist": "a sunny fletcher who flirts with every soldier, begs the captain for the worst chores and runs uphill into storms grinning because hard going makes her happy",
+   "personality": "bubbly, loyal and teasing; lives for a pat on the head, a wink back and a punishing day's work",
+   "archetypes": [
+    "inudere",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a round bright teal-green orc face with short stubby tusks, a small upturned nose, dimpled cheeks and big sparkling violet eyes with long lashes; a mop of wavy rose-gold hair tied up with a sky-blue ribbon",
+   "bodyText": "voluptuous build: a big full bust, a narrow waist, wide hips and long thick legs on a tall frame; teal-green skin bare at the shoulders, upper chest and arms",
+   "heightCm": 185,
+   "clothes": "a skintight sleeveless rose-pink knit top under a close-laced charcoal corset bodice, bare shoulders and arms, skintight charcoal knit hose to the hip, sky-blue ribbon garters, laced ankle boots and charcoal fingerless gloves",
+   "clothingSubtype": "skintight knit and corset",
+   "kit": "twin-limbed whalebone bow, arrows fletched with sky-blue feathers in a back quiver, fletching knife in the boot, pouch of loose blue feathers",
+   "variant": "whalebone double-curve bow",
+   "work": "Crafting: splitting a blue feather down its spine with the fletching knife; binding it to a shaft with quick wraps of thread",
+   "palette": [
+    [
+     "Rose pink",
+     "#d9708f"
+    ],
+    [
+     "Charcoal",
+     "#3a3a40"
+    ],
+    [
+     "Sky blue",
+     "#8fc3e8"
+    ]
+   ],
+   "pose": "Lunging downhill onto her front foot, back leg straight behind her, torso pitched forward, the whalebone bow thrust out in her left fist and the string half drawn to her chest in her right, an arrow nocked, ribbon and hair streaming, winking at the viewer with a bright dimpled grin.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in storm, in The gallows mound: a bald round hill of trampled grey clay, a three-sided gallows on stone posts, frayed nooses, a lone thorn bush, ravens, a short ladder lying flat. Driving rain slants across the hill under torn black clouds, the nooses blown sideways. A pink dawn break low on the horizon lights her face and wet knit with warm rose.",
+   "faces": [
+    "open and eager, head tilted, eyes bright on the viewer",
+    "a huge dimpled grin and a wink, stubby tusks showing",
+    "pouting brows dragged down, tusks bared, glaring at the viewer",
+    "flushed and flustered, eyes wide, both hands-free shoulders jumping up, ribbon slipping over one eye"
+   ]
+  }
+ ],
+ "tokens": 11329,
+ "secs": 117
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 Ration-Debt mace quartermaster vaults the well rim, copper-flame wyrm jaws round her mace (leap) | 2 self-crowned dragon-blood smith punches twin katars forward as a spirit dragon head bursts out (thrust or lunge) | 3 tall soft-spoken painter kneels in snow painting a dragon on a lantern, a spirit drake curled warm on her shoulders (kneel or crouch) | 4 shy, teasing lore-copyist leans into a ruin wall taking a charcoal rubbing as a ghost dragon slides out of the relief (lean) | 5 battered-armoured company mother pins sheets in a storm and smiles back over her shoulder (turn) | 6 reckless drake-wrangler lashes a dragon-tooth chain whip low and level through firelit fog (side swing). Six different shapes. None is overhead or one of the five-count shapes, and each tells a different story with the scenery hidden: a hungry penitent, a sneering princess, a gentle schemer, a shy tease, a seductive mother hen and a wild whip-hand."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--draconic-1",
+   "name": "Ration-Debt Wyrm-Mace Quartermaster",
+   "twist": "a company leather-cutter who ate the last siege rations alone years ago, still eats anything in reach, and now quietly slips half of every meal into the plates of the hungriest recruits",
+   "personality": "cheerful and ravenous, quick to laugh, with a quiet guilt that turns into fierce generosity",
+   "archetypes": [
+    "glutton",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a broad, sun-browned face with a wide mouth, a crumb at the corner of her lips, a strong square jaw and warm amber eyes under heavy dark brows; tall grey wolf ears",
+   "bodyText": "athletic build, long strong legs and hard rounded shoulders, a flat muscled stomach; light brown skin, a thick grey wolf tail, ash-grey hair in a short practical braid",
+   "heightCm": 176,
+   "clothes": "a plain slate-grey quartermaster's uniform: a fitted buttoned wool jacket with rolled sleeves over a cream linen shirt, high-waisted grey breeches tucked into scuffed copper-buckled boots, a broad belt hung with a bread pouch",
+   "clothingSubtype": "plain company uniform, quartermaster",
+   "kit": "a wyrm-head flanged mace with a copper dragon skull for a head, a half-eaten loaf in the belt pouch, a leather-cutter's round knife sheathed at the hip",
+   "variant": "wyrm-head mace",
+   "work": "Crafting: cutting harness leather with the round knife in one rocking push; stitching the strap with two needles pulled tight at once",
+   "palette": [
+    [
+     "slate grey",
+     "#6b7078"
+    ],
+    [
+     "burnished copper",
+     "#b8733a"
+    ],
+    [
+     "oat cream",
+     "#e6d8b8"
+    ]
+   ],
+   "pose": "Airborne over a low rim, knees drawn up and tail streaming, she swings the wyrm-head mace forward in her right hand; a pair of translucent copper-flame dragon jaws opens around its head. Her left hand still clutches a bitten bread roll, her mouth full, her eyes fierce and happy.",
+   "shape": "leap",
+   "setting": "In the afternoon, clear, in the well house: a deep well beneath a pointed roof of glossy orange tiles on four blue pillars, a donkey wheel, copper buckets, a mossy round rim. A tipped copper bucket spills water across the flagstones below her. Bright afternoon sun pours through the pillars, and the copper buckets throw warm orange glints across her grey jacket and brown skin.",
+   "faces": [
+    "calm and well-fed, a faint crumb on her lip, amber eyes on the viewer",
+    "a huge cheek-stuffed grin, ears up, eyes crinkled at the viewer",
+    "brows clamped low, teeth bared, ears pinned back, glaring straight at the viewer",
+    "cheeks puffed full of bread, eyes wide, ears shot straight up, caught mid-chew"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--draconic-2",
+   "name": "Self-Crowned Wyrm-Blood Katar Princess",
+   "twist": "a forge-hand who insists she is the last daughter of a dragon queen, forges only her own katars, and refuses to touch any common soldier's iron",
+   "personality": "grandiose and theatrical, cuttingly dismissive, given to long speeches about her bloodline",
+   "archetypes": [
+    "chuunibyou",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a sharp, haughty face with high arched brows, a narrow aristocratic nose, a beauty mark under one eye and gold-ringed pupils of pale ice blue; black wolf ears tipped white, a thin gold circlet she made herself",
+   "bodyText": "athletic build, sleek long muscles, defined abs and strong forearms from the hammer; pale cool skin, a full black wolf tail, long straight black hair to the waist",
+   "heightCm": 176,
+   "clothes": "an oxblood scaled bandeau and a cropped open smith's half-jacket of ivory hide with flared gold-trimmed shoulders, a slit wrap skirt over fitted black shorts, bare midriff and long bare thighs, knee-high gold-buckled boots",
+   "clothingSubtype": "revealing smith-royal, bandeau and open half-jacket",
+   "kit": "a matched pair of dragon-claw katars with oxblood scale guards, a small forging hammer at the hip, a gold circlet",
+   "variant": "twin dragon-claw katars",
+   "work": "Smithing: drawing a glowing katar blade out with quick light hammer taps; quenching it in a hissing trough at arm's length",
+   "palette": [
+    [
+     "oxblood",
+     "#7a1626"
+    ],
+    [
+     "ice white",
+     "#f0f2f5"
+    ],
+    [
+     "old gold",
+     "#c99a3c"
+    ]
+   ],
+   "pose": "Lunging deep off her right foot, she punches both katars forward together at chest height; a pale crimson spirit dragon's head bursts out past her fists, jaws wide. Her hair whips behind her, chin lifted in contempt, lips curled in a superior smile.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, cold, in the siege park: a muddy field of looming trebuchets with folded arms, a ram carved as a snarling boar, a wheeled siege tower, pyramids of round shot, pots of pitch, mallets. Her breath fogs in the frost and frost rimes the round shot. Pink dawn light rakes low across the field, and the crimson glow of the spirit dragon washes red over her bare skin and gold trim.",
+   "faces": [
+    "cool and superior, chin raised, ice-blue eyes looking down at the viewer",
+    "a smug, radiant grin, circlet glinting, eyes bright on the viewer",
+    "fangs bared, brows sharply knit, ears flat, a furious glare at the viewer",
+    "flustered and pink-cheeked, circlet knocked crooked, mouth open in outrage"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--draconic-3",
+   "name": "Snow-Lantern Drake-Shawl Painter",
+   "twist": "a towering, careful lantern-painter who paints every officer's face on a lantern as a gift, and studies each portrait afterward to learn exactly how to move them",
+   "personality": "slow-spoken, gentle in every gesture, and quietly calculating behind a soft smile",
+   "archetypes": [
+    "gentle giant",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a long, serene face with soft round cheeks, a small pointed chin, heavy-lidded violet-grey eyes and a faint knowing smile; tall pale silver wolf ears",
+   "bodyText": "slender build, very tall and long-limbed, narrow waist and long elegant hands; fair rosy skin, a long silver-white wolf tail, pale lilac hair in a heavy low braid over one shoulder",
+   "heightCm": 175,
+   "clothes": "a skintight periwinkle wool bodysuit, high-necked and long-sleeved, under a fitted pearl-grey corset vest; slim pearl leggings into soft lilac felt boots, painter's paint smudges on the cuffs",
+   "clothingSubtype": "skintight painter's bodysuit and corset vest",
+   "kit": "a pair of dragon-bone tonfa hung crossed at the small of her back, a fine sable brush, a small lacquered paint box, a white cloth lantern",
+   "variant": "dragon-bone tonfa pair",
+   "work": "Artistry: laying a single long brushstroke of a dragon's spine across a lantern; tilting the lantern to judge it against the light",
+   "palette": [
+    [
+     "periwinkle",
+     "#8a96d6"
+    ],
+    [
+     "pearl",
+     "#ece6f0"
+    ],
+    [
+     "lilac smoke",
+     "#6e5a86"
+    ]
+   ],
+   "pose": "Kneeling on one knee in fresh snow, she holds a white cloth lantern steady in her left hand and paints a coiling dragon on it with the brush in her right; a small pale-blue spirit drake lies curled warm across her shoulders, watching. Her face is soft and absorbed.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, snowfall, in the larkward grove: a branch chapel above grassy glades; white cloth lanterns, silver rings, carved feathers. Snow settles on the branches and the green grass below her knee, an open paint box beside her. Flat white noon light comes through the falling snow, and the spirit drake's faint blue glow lights the underside of her chin and hands.",
+   "faces": [
+    "calm and gentle, a faint smile, violet-grey eyes resting on the viewer",
+    "a warm confident smile with a sly glint, eyes narrowed fondly at the viewer",
+    "a cold, still stare, the smile gone, ears turned back, eyes fixed on the viewer",
+    "flustered and pink, a smear of paint on her cheek, ears tilted, eyes wide"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--draconic-4",
+   "name": "Rubbing-Charcoal Ruin Scribe",
+   "twist": "a withdrawn ruin-copyist who barely speaks in camp, but leaves teasing doodles of each officer in the margins of the dragon inscriptions she copies for them",
+   "personality": "awkward and shy face to face, playfully mischievous on paper, unruffled by danger",
+   "archetypes": [
+    "tease",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a round, soft face with full cheeks, a dusting of freckles, a small upturned nose and wide dark-green eyes behind brass-rimmed reading spectacles; sandy-brown wolf ears",
+   "bodyText": "curvy build, full hips and bust, a soft waist; warm golden-tan skin dusted with ruin grit, a bushy sandy-brown wolf tail, honey-brown hair tied up under a teal headscarf",
+   "heightCm": 166,
+   "clothes": "a body-hugging high-collared ochre scholar's wrap coat belted tight at the waist, long fitted sleeves, slim umber trousers tucked into dusty laced boots; a teal headscarf and a satchel of rolled papers",
+   "clothingSubtype": "fitted scholar's wrap coat, field copyist",
+   "kit": "a dragon-bone throwing boomerang hooked at her belt, a stick of charcoal, a long sheet of rubbing paper, a satchel of rolled scrolls",
+   "variant": "dragon-bone boomerang",
+   "work": "Lore: pressing rubbing paper flat to a carved relief with one palm; sweeping charcoal across it in long even strokes",
+   "palette": [
+    [
+     "sand ochre",
+     "#c79a55"
+    ],
+    [
+     "deep teal",
+     "#2f7a7a"
+    ],
+    [
+     "umber",
+     "#4a3324"
+    ]
+   ],
+   "pose": "Leaning her shoulder and hip into a carved ruin wall, she presses a long sheet of rubbing paper flat with her left palm and sweeps charcoal across it with her right; a smoky golden spirit dragon slides out of the carving beside her face. Her tail curls, and she wears a small private smirk.",
+   "shape": "lean",
+   "setting": "In the morning, dusty, in the mound ruins: a fallen city swallowed by mounds; webs, egg sacs, husks, burrows. A carved dragon relief on a cracked wall, an open satchel of scrolls at her feet. Hazy morning sun cuts gold through the drifting dust, and the spirit dragon's amber glow catches her spectacles and the charcoal on her fingers.",
+   "faces": [
+    "quiet and guarded, spectacles low, green eyes peeking up at the viewer",
+    "a sly little smirk, a confident teasing grin aimed at the viewer",
+    "brows drawn hard, mouth tight, ears flat, glaring at the viewer over her spectacles",
+    "spectacles askew, bright red cheeks, ears straight up, mouth open in a squeak"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--draconic-5",
+   "name": "Storm-Line Scale-Coat Mother",
+   "twist": "a company runner-champion who washes, mends and feeds the whole troop like their mother, and has charmed three paymasters into raising their wages",
+   "personality": "warm, scolding and tireless, with a slow seductive smile she uses on purpose",
+   "archetypes": [
+    "team mom/dad",
+    "femme fatale"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with full dark-painted lips, a strong straight nose, laugh lines and smouldering heavy-lashed hazel eyes; russet-brown wolf ears, one notched",
+   "bodyText": "curvy build, deep hourglass, strong calves and thighs from racing; warm olive-brown skin, a thick russet wolf tail, long wavy chestnut hair blown loose",
+   "heightCm": 172,
+   "clothes": "a battered verdigris dragon-scale coat of armour, cinched at the waist and torn open at one hip, several scales missing and the hem frayed, worn over a rose-red fitted bodice with a deep neckline, fitted pewter breeches and worn knee boots",
+   "clothingSubtype": "ragged scale armour over a bodice",
+   "kit": "a verdigris dragon-scale kite shield on her back, a dragon-fang meteor hammer coiled at her hip, a mouthful of wooden pegs",
+   "variant": "dragon-fang meteor hammer",
+   "work": "Athletics: sprinting the drill course with a loaded pack; vaulting the hurdle rail in one long stride",
+   "palette": [
+    [
+     "verdigris",
+     "#4f8a76"
+    ],
+    [
+     "rose madder",
+     "#b5485e"
+    ],
+    [
+     "pewter",
+     "#8d8f93"
+    ]
+   ],
+   "pose": "Mid-reach, pinning a snapping sheet to the line with both raised hands, she twists to look back over her shoulder, a wooden peg between her teeth; a faint green spirit dragon wraps the sheet against the wind. Her hips are cocked, her smile slow and knowing.",
+   "shape": "turn",
+   "setting": "At dusk, storm, in the washing line: lines strung across a corner of the yard, shirts and sheets snapping in the wind, wooden pegs, a big tub of grey water, a mangle beside it. A wicker basket of company shirts at her boots. Heavy storm clouds glow violet at dusk, rain slants across the line, and the spirit dragon's green light gleams on her wet scales.",
+   "faces": [
+    "composed and warm, a faint smile, hazel eyes holding the viewer",
+    "a slow, sultry confident grin aimed at the viewer, one brow raised",
+    "a scolding mother's glare, brows knit, ears back, at the viewer",
+    "caught flustered, a peg falling from her lips, cheeks flushed, ears flattened"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--draconic-6",
+   "name": "Fire-Fog Chain-Whip Drake Wrangler",
+   "twist": "a cove drake-wrangler who jumps into any fight without warning, and breaks any wild drake she cannot sell by whatever means work fastest",
+   "personality": "explosive, reckless and grinning, and cold as stone the moment a job needs doing",
+   "archetypes": [
+    "loose cannon",
+    "ruthless pragmatist"
+   ],
+   "changed": "",
+   "face": "a narrow, fox-sharp face with a scar across one cheekbone, sharp canines, a pierced lower lip and wild jade-green eyes; black wolf ears with ragged tips",
+   "bodyText": "slender build, wiry and lithe, hard thin muscle and a lean bare stomach; deep bronze skin with soot smudges, a scruffy black wolf tail, short spiky black hair shaved at one side",
+   "heightCm": 164,
+   "clothes": "a skimpy charcoal hide wrap top tied at the back, a jade sash tied at one hip over short charcoal hide shorts, a tight high-cut ember-orange thigh garter, bare arms, waist and legs, wrapped hide sandals",
+   "clothingSubtype": "skimpy wrangler's wraps",
+   "kit": "a long dragon-tooth chain whip of linked iron and jagged fangs, a coiled hide drake-lasso at her hip, a scorched hide wrist guard",
+   "variant": "dragon-tooth chain whip",
+   "work": "Animal Handling: casting the lasso over a young drake's head; hauling it in hand over hand, heels dug in",
+   "palette": [
+    [
+     "jade green",
+     "#2bb37a"
+    ],
+    [
+     "charcoal",
+     "#2a2a2e"
+    ],
+    [
+     "ember orange",
+     "#e0602a"
+    ]
+   ],
+   "pose": "Pivoting on her planted left foot, she whips the dragon-tooth chain low and level from right to left with her right hand, a jade spirit serpent-dragon riding along its links; her left arm flung out for balance, she grins wildly, eyes wide and gleeful.",
+   "shape": "side swing",
+   "setting": "At night, by fire, thin fog, in the serpent cove: wrecks on the rocks; scorched rock, kobold huts, glints of gold, huge claw marks. A small campfire burns among the huts and a gold coin pile glints in the sand. Orange firelight glows through the thin fog and the jade spirit light streaks green across her bronze skin.",
+   "faces": [
+    "flat and coldly appraising, jade eyes narrowed at the viewer",
+    "a wild, fang-flashing grin, ears forward, eyes on the viewer",
+    "lips pulled back, scar taut, ears pinned, a savage glare at the viewer",
+    "startled, ears straight up, mouth open, a smudge of soot on her flushed cheek"
+   ]
+  }
+ ],
+ "tokens": 9204,
+ "secs": 94
+}

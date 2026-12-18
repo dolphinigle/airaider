@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 Mule-warden draws a blood-strung yumi beside her Akita (draw or aim). 2 Vain doctor reclines on a warm bellows, admiring a gold-stitched cut on her arm (recline or lie). 3 Scowling veteran strides through ash, sowing blood-seeds that sprout thorns (walk or stride). 4 Lanky grinning brawler hoists a giant blood kanabō overhead in snow (overhead, the group's only one). 5 Gloomy armoured portraitist sits on a herb trough, painting a bee in blood (sit). 6 Sweet tailor spreads a web of blood-threads between her ten fingers (cast or channel). The orc tables have no draw, recline, stride or overhead, so those four come first. Sit and cast repeat one orc look each, but they show a different picture: a painter, not a cook with a crock, and finger-threads, not a palm ribbon. With the scenery hidden there are still six stories: a guard, a vain doctor, a grieving sower, a brawler, a sulking artist and a sweet schemer."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--blood-1",
+   "name": "Japanese Mule-Warden",
+   "twist": "a quiet drover who guards the company's pack mules like family and bleeds a red bowstring from her own wrist when raiders come",
+   "personality": "few words, steady eyes, endlessly patient with animals and frightened people, immovable once something she guards is threatened",
+   "archetypes": [
+    "silent protector",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale warm ivory skin, single-lidded dark eyes under straight level brows, a small straight nose, a soft rounded jaw, a calm closed mouth; long black hair in a low wet tail",
+   "bodyText": "curvy build, full bust and wide hips under a narrow waist, strong drover's arms; pale ivory skin at the throat and wrists",
+   "heightCm": 168,
+   "clothes": "a fitted indigo bodysuit of oiled silk clinging from neck to ankle, a stiff quilted crimson chest guard laced over the bust, a short sleeveless crimson kosode jacket cinched by a wide marigold obi, knee-high split-toe tabi boots",
+   "clothingSubtype": "skintight eastern drover",
+   "kit": "a tall black lacquered yumi bow strung with glowing hardened blood, red arrows of hardened blood in a hip quiver, a lancet bracer on the left wrist, a coiled mule lead rope at the hip; a black-and-tan Akita dog at her side",
+   "variant": "blood-strung yumi",
+   "work": "Animal Handling: runs a soothing hand down a mule's neck; cinches a pack strap tight",
+   "palette": [
+    [
+     "night indigo",
+     "#2a2f5e"
+    ],
+    [
+     "crimson",
+     "#b3122e"
+    ],
+    [
+     "marigold",
+     "#e8a317"
+    ]
+   ],
+   "pose": "Mid-draw, feet planted wide, she holds the tall black bow upright in her left hand and pulls the glowing red blood-string back to her cheek with her right, a red blood arrow nocked; her Akita stands braced against her knee, hackles up; her face is calm and level, eyes down the arrow",
+   "shape": "draw or aim",
+   "setting": "At dusk, in rain, in The sleeping saint: a giant reclining saint carved from a brown roadside cliff, marigold garlands, coins heaped in the open palm, moss-green feet, a narrow road. Two laden pack mules stand on the wet road behind her. The last orange dusk light and the red glow of the bowstring catch the rain on her shoulders and the wet sheen of her bodysuit.",
+   "faces": [
+    "neutral: calm, watchful, lips closed, rain on her cheeks",
+    "happy: a quiet confident grin, eyes creased warmly",
+    "serious: brows hard down, jaw set, a cold protective glare",
+    "shocked: eyes wide, cheeks red, a wet strand of hair stuck across her mouth"
+   ]
+  },
+  {
+   "id": "easterner-woman--blood-2",
+   "name": "Chinese Gold-Stitch Surgeon",
+   "twist": "a vain field doctor who stitches every wound, her own most of all, with gold thread so the scars come out beautiful, and sighs happily at each new cut",
+   "personality": "languid, theatrical and fussy about beauty, delighted by pain, a superb surgeon who judges a fight by how pretty the wounds were",
+   "archetypes": [
+    "aesthete",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm porcelain skin, long upswept almond eyes lined in wine red, a delicate high-bridged nose, a small full mouth with wine lip paint; glossy black hair coiled high with jade pins",
+   "bodyText": "curvy build, generous bust and hips, soft rounded arms with a fresh gold-stitched cut on the left forearm; warm porcelain skin bare along the thigh, back and arms",
+   "heightCm": 160,
+   "clothes": "a sheer pale jade silk gown in long leaf-cut panels, slit to the hip and showing a full bare thigh, a pearl-white embroidered bodice holding the bust, a deep open back, gold leaf armlets, soft pearl slippers",
+   "clothingSubtype": "revealing elven-style silk gown",
+   "kit": "a gold suturing needle and a spool of gold thread, a crystal phial of her own blood on a fine chain, a slim silver lancet",
+   "variant": "gold suture needle",
+   "work": "Doctor: threads the gold needle against the light; draws a stitch closed across a cut",
+   "palette": [
+    [
+     "pale jade",
+     "#a8d8c0"
+    ],
+    [
+     "pearl white",
+     "#f2ece2"
+    ],
+    [
+     "wine red",
+     "#7a1f3d"
+    ]
+   ],
+   "pose": "Reclining on her side along a warm ledge, propped on her right elbow, she holds a crystal phial of her own blood up before her eyes in her right hand while her left fingertips trace the gold-stitched cut on her forearm; her legs lie long through the slit, her lips parted in a pleased sigh",
+   "shape": "recline or lie",
+   "setting": "At morning, in gloom, in The green-copper lung: a low duct foundry where ore comes up past split vent stones; long copper vent fins, hexagonal bellows, green smelt lenses. She lies along the warm copper housing of a bellows, a folded surgeon's cloth under her elbow. The green glow of the smelt lenses lays jade light over her skin and turns the phial a deep ruby.",
+   "faces": [
+    "neutral: heavy-lidded, serene, faintly bored",
+    "happy: a confident sly grin, one brow lifted in approval",
+    "serious: lips pressed thin, eyes narrowed in disgust at something ugly",
+    "shocked: eyes wide, flushed, a hand-fan of fingers... no, mouth open in an offended gasp, a jade pin slipping from her hair"
+   ]
+  },
+  {
+   "id": "easterner-woman--blood-3",
+   "name": "Chinese Ash-Sower",
+   "twist": "a scarred, glaring border veteran who walks every battle as if it were her last and plants blood-fed flowers on every grave, and goes soft whenever a lizard climbs onto her boot",
+   "personality": "curt, fearless, gruff to everyone; secretly tender over small creatures and pretty blooms, and furious when anyone notices",
+   "archetypes": [
+    "death seeker",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "a Chinese face, sun-browned light skin, a pale scar from brow to cheekbone, deep-set single-lidded eyes, a strong straight nose, a hard set mouth; black hair cropped at the jaw",
+   "bodyText": "athletic build, flat hard stomach, long strong legs, broad capable shoulders; sun-browned light skin on the bare midriff and forearms, a few old scars",
+   "heightCm": 166,
+   "clothes": "a fitted rust-red cavalry jacket with brass frog closures left open, a bone-white wrapped chest binding beneath, bare midriff, olive breeches tucked into tall riding boots, a sword belt crossed at the hip",
+   "clothingSubtype": "military open cavalry jacket",
+   "kit": "a plain straight jian at the hip, a canvas seed satchel, a lancet thumb-ring on the right hand",
+   "variant": "blood-seed satchel",
+   "work": "Nature: scatters seeds from her cut palm across bare ground; presses a sprout in with her boot heel",
+   "palette": [
+    [
+     "olive drab",
+     "#5c6b3a"
+    ],
+    [
+     "bone white",
+     "#e6dcc8"
+    ],
+    [
+     "rust red",
+     "#a3401f"
+    ]
+   ],
+   "pose": "Mid-stride, one long step forward, she flings a low arc of red-glistening seeds from her cut right palm while her left hand holds the satchel open at her hip; small red thorn-sprouts uncurl in the ash at her heels; she scowls ahead, jaw set",
+   "shape": "walk or stride",
+   "setting": "At noon, in ashfall, in The house of light measures: an exposed salt observatory; sun brass sightplates, bent blue sight rods, bleached twin sundials. Red thorn-sprouts dot the salt behind her. The high noon sun through falling grey ash makes a flat white glare off the salt, and the brass plates throw warm glints onto her jacket.",
+   "faces": [
+    "neutral: a flat glare, scar pale, mouth hard",
+    "happy: a crooked confident grin she cannot quite hide",
+    "serious: teeth bared, brows crushed down, murderous",
+    "shocked: cheeks bright red, eyes huge, a tiny lizard perched on her shoulder"
+   ]
+  },
+  {
+   "id": "easterner-woman--blood-4",
+   "name": "Japanese Snow-Kanabō Brawler",
+   "twist": "a lanky, grinning brawler who never learned a single spell properly and simply bleeds a giant spiked club into her hands and hits things with it",
+   "personality": "simple, cheerful and fearless, happiest charging into the worst of it, easily led by anyone with a good plan and a better snack",
+   "archetypes": [
+    "dumb muscle",
+    "thrill-seeker"
+   ],
+   "changed": "",
+   "face": "a Japanese face, fair rosy skin flushed by cold, wide-set bright dark eyes, a small upturned nose, a big open grin with one crooked canine; messy short black hair with a red headband",
+   "bodyText": "slender build, long and wiry, lean ropy arms, a flat stomach and long bare legs; fair skin rosy from cold across the bare midriff and thighs",
+   "heightCm": 167,
+   "clothes": "a tight white sarashi chest wrap binding the bust, an open sleeveless charcoal happi jacket, bare midriff, short charcoal shorts belted with a sky-blue cord, shin wraps and straw waraji sandals",
+   "clothingSubtype": "skimpy festival brawler",
+   "kit": "a huge spiked kanabō club of glowing hardened blood, a small wrist razor on a cord",
+   "variant": "blood kanabō club",
+   "work": "Intimidation: slams the kanabō into a doorframe; leans in grinning nose to nose",
+   "palette": [
+    [
+     "sky blue",
+     "#6fa8dc"
+    ],
+    [
+     "charcoal black",
+     "#222222"
+    ],
+    [
+     "blood scarlet",
+     "#d0202a"
+    ]
+   ],
+   "pose": "Up on the balls of her feet, back arched, she holds the huge blood kanabō high overhead in both hands at the top of the swing, jacket flaring, snow settling on her bare shoulders, with a wide delighted grin",
+   "shape": "overhead",
+   "setting": "At dawn, in snowfall, in The foxed ribbon borough: a ribbon guild town; iron parcel hooks, narrow colored strips, mock escutcheon doors. Coloured ribbons hang stiff with frost above the snowy lane. Pale pink dawn light fills the falling snow, and the red glow of the club lights her face and arms from above.",
+   "faces": [
+    "neutral: open, easy, a little vacant smile",
+    "happy: a huge confident grin, crooked canine showing",
+    "serious: teeth bared in a battle snarl, eyes blazing",
+    "shocked: mouth open, eyes crossed at a snowflake on her nose"
+   ]
+  },
+  {
+   "id": "easterner-woman--blood-5",
+   "name": "Korean Rooftop Portraitist",
+   "twist": "a gloomy portrait painter who can talk any captain into buying a portrait and paints them in her own blood, never once smiling at the result",
+   "personality": "velvet-voiced and persuasive, then sighing and melancholic the moment the deal is done; keeps working anyway",
+   "archetypes": [
+    "smooth talker",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a Korean face, smooth pale honey skin, heavy-lidded monolid eyes with faint shadows under them, broad high cheekbones, a soft full mouth; straight black hair in a low loose knot",
+   "bodyText": "thick build, broad hips, heavy thighs and a soft strong frame; pale honey skin at the throat and hands",
+   "heightCm": 164,
+   "clothes": "a dark steel Gothic breastplate fitted over the bust, plum puff-sleeved linen chemise, steel tassets over full plum breeches, tall black boots",
+   "clothingSubtype": "armoured dark breastplate, western Gothic",
+   "kit": "a fine sable brush, a small silver bowl of her own blood, a lancet ring, a small stretched canvas",
+   "variant": "blood paintbrush",
+   "work": "Artistry: dips the brush in the blood bowl; lays a long careful stroke on the canvas",
+   "palette": [
+    [
+     "plum",
+     "#5b2a4e"
+    ],
+    [
+     "steel grey",
+     "#8a8f99"
+    ],
+    [
+     "rose gold",
+     "#c98a6b"
+    ]
+   ],
+   "pose": "Seated sideways on a low trough edge, one knee drawn up with the small canvas propped on it under her left hand, she dabs a blood-wet sable brush in her right to paint a red bee; the silver bowl sits beside her hip; her lids are heavy, her mouth faintly sulky",
+   "shape": "sit",
+   "setting": "At afternoon, in clear weather, in The herb roof: a flat roof striped with silver sage, purple basil and orange marigolds in lead troughs, six straw beehives, smoking chimney pots shaped like heads, bundles of drying chillies on wires. Bees drift over the troughs. Warm afternoon sun slides gold along her breastplate and soft chimney smoke hazes behind her.",
+   "faces": [
+    "neutral: heavy-lidded, melancholy, mouth soft",
+    "happy: a slow confident grin, one eyebrow cocked like closing a sale",
+    "serious: a sullen, cold stare, lips pressed thin",
+    "shocked: eyes wide, cheeks flushed, a bee sitting on her nose"
+   ]
+  },
+  {
+   "id": "easterner-woman--blood-6",
+   "name": "Japanese Thread-Binder",
+   "twist": "a soft-voiced company tailor who mends everyone's coats with kindness and stitches traitors up in threads of her own blood, and keeps exact accounts of which is which",
+   "personality": "gentle, forgiving and endlessly sweet to her own; behind it, a cold patient schemer who plays enemies like spools on a frame",
+   "archetypes": [
+    "manipulator",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a Japanese face, cool ivory skin, gentle downturned eyes with long lashes, a small rounded nose, a sweet soft smile that never reaches the eyes; long straight black hair with blunt bangs",
+   "bodyText": "slender build, narrow shoulders, long fine hands and a small waist; cool ivory skin at the throat and hands",
+   "heightCm": 162,
+   "clothes": "a fitted wolf-grey hide ranger coat cut close to the waist with a deep fur collar and bone toggles, midnight-blue fitted leggings, wrapped fur boots, a wolf-tooth necklace",
+   "clothingSubtype": "body-hugging wolfkin-style ranger uniform",
+   "kit": "steel thimble rings on every finger, tailor's shears on the belt, a pincushion bracelet",
+   "variant": "blood-thread thimbles",
+   "work": "Tailoring: pulls a long stitch tight through a torn coat; snips the thread with her shears",
+   "palette": [
+    [
+     "wolf grey",
+     "#7d756c"
+    ],
+    [
+     "midnight blue",
+     "#1b2440"
+    ],
+    [
+     "silver",
+     "#c8ccd2"
+    ]
+   ],
+   "pose": "Mid-cast, stepping back on her right foot, she spreads both hands wide with fingers splayed, a web of fine glowing red blood-threads strung between her ten thimbled fingers and pulled taut toward the viewer; her head tilts with a sweet smile and cold eyes",
+   "shape": "cast or channel",
+   "setting": "At night by lamp, in cold, clear air, in The glass arcade: a shopping arcade with a long curved glass roof, white shopfronts with plain gold trim, window displays of clocks, gloves and tiered cakes. Frost rims the glass roof above. Warm lamplight through the shop windows gilds one side of her fur collar, and the red threads light her face from below.",
+   "faces": [
+    "neutral: a soft sweet smile, eyes calm and unreadable",
+    "happy: a confident little grin, eyes creased warmly",
+    "serious: smile gone, eyes cold and flat, lips thin",
+    "shocked: flustered and red-cheeked, a loose red thread stuck across her bangs"
+   ]
+  }
+ ],
+ "tokens": 10461,
+ "secs": 104
+}

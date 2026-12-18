@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 rain-soaked bluffer leaning on a lean-to post, lantern throwing a horned shadow, beaming at a poster (lean) · 2 hermit sigil-painter blocking a tentacle with a wall of glowing ink glyphs (brace or block) · 3 cold fence in black lamellar lunging with an obsidian dagger and flicking a burning hex coin (thrust or lunge) · 4 gentle smith uncoiling a cursed chain while black frost spills from his palm onto the ice (cast or channel) · 5 sneering strongman striding the ford with a lifting stone, runes smoking on his arms (walk or stride) · 6 smirking heir planted at the sacrifice stone, holding back a straining shadow mastiff (power stance). All six shapes differ. The group avoids sit and kneel, the table's most-used shapes, and uses the thin ones: brace, thrust, cast and lean. With the scenery hidden it still reads as six stories: a hopeful bluff, a shy guardian, a cold blade, a reluctant smith, a bored athlete and a cruel heir."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--dark-1",
+   "name": "Soft-Hearted Shadow Bluffer",
+   "twist": "a pirate-cove enforcer whose dark lantern throws a monstrous horned shadow behind him, who believes every cutthroat is good underneath and quietly panics whenever one calls his bluff",
+   "personality": "warm, hopeful and loud on purpose; his menace is a costume he puts on, and he sweats through it the moment anyone pushes back",
+   "archetypes": [
+    "idealist",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a broad, kind orc face in deep moss-green skin, short chipped tusks, round amber eyes under heavy brows, a shaved scalp with a short black topknot, rain beading on his cheeks",
+   "bodyText": "bear build: huge soft-muscled shoulders and arms, a thick chest and a big round belly, deep moss-green skin glistening with rain",
+   "heightCm": 195,
+   "clothes": "a skintight oiled black sealskin suit from throat to wrists and ankles, clinging to the heavy chest, round belly and thick thighs, sea-teal piping down the seams, a broad tar-black belt, bare green hands and feet in short sea boots",
+   "clothingSubtype": "skintight sealskin diver's suit",
+   "kit": "a brass storm lantern burning with a black-violet flame; a hooked bone talisman on a cord at the belt",
+   "variant": "black-flame lantern",
+   "work": "Intimidation: looming over a debtor while his lantern makes his shadow swell; then patting the man's shoulder and lending him a coin",
+   "palette": [
+    [
+     "Storm Teal",
+     "#2f5d62"
+    ],
+    [
+     "Wet Tar",
+     "#1c1b1f"
+    ],
+    [
+     "Lantern Amber",
+     "#e0a23a"
+    ]
+   ],
+   "pose": "Leaning one heavy shoulder against a wet post, belly forward, the black-flame lantern raised in his left hand, the right palm pressing a damp poster flat to the wood; a huge horned shadow rises behind him while he beams down at the poster in hope.",
+   "shape": "lean",
+   "setting": "At dawn, in soft rain, in the pirate cove: a hidden harbour; lean-tos, loot piles, wanted posters with sketched faces and blank sheets, a cookfire. A sagging canvas lean-to with posters nailed to its post, a sputtering cookfire beneath it, chests of loot glinting in the shallows. The pale grey dawn wets his skin while the lantern's violet flame and the orange cookfire catch on his oiled suit.",
+   "faces": [
+    "neutral: a gentle, slightly hopeful look, rain on his brow, eyes on the viewer",
+    "happy: a wide, open grin showing both chipped tusks, eyes crinkled with warmth",
+    "serious: a forced scowl, brows crushed down, tusks bared, a bead of nervous sweat at the temple",
+    "shocked: eyes huge, mouth agape, shoulders jumping up to his ears, the topknot flopping"
+   ]
+  },
+  {
+   "id": "orc-man--dark-2",
+   "name": "Hermit Ward-Painter",
+   "twist": "a hermit sigil-painter who hardly says a word to anyone, yet plants his round body between anything weak and the dark without being asked",
+   "personality": "awkward, mumbling and private; brave as a wall once someone needs him, and gone back to his scrolls before anyone can thank him",
+   "archetypes": [
+    "recluse",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a soft, round orc face in pale jade-green skin, small neat tusks, narrow grey eyes behind thick lashes, ink smudged on one cheekbone, black hair cropped short and tucked behind pointed ears",
+   "bodyText": "musclegut build: big muscled arms and shoulders over a large round belly, thick legs, pale jade-green skin",
+   "heightCm": 181,
+   "clothes": "a high-collared quilted indigo doublet buttoned tight over the belly, long fitted sleeves, fitted ivory hose and knee boots, ink-stained fingerless gloves, a short bone-white sash knotted at the hip",
+   "clothingSubtype": "body-hugging scholar's quilted doublet",
+   "kit": "a long horsehair calligraphy brush; a stoneware pot of glowing black shadow-ink on a belt hook; a long sigil scroll",
+   "variant": "ink brush and scroll",
+   "work": "Artistry: grinding shadow-ink on a stone slab; then laying one long unbroken brushstroke across a fresh scroll",
+   "palette": [
+    [
+     "Ink Indigo",
+     "#2b2a5c"
+    ],
+    [
+     "Bone Ivory",
+     "#e8e0c8"
+    ],
+    [
+     "Verdigris",
+     "#4f8f7a"
+    ]
+   ],
+   "pose": "Feet planted wide, belly forward, left forearm thrust out holding the unrolled scroll like a shield, a wall of glowing black glyphs blooming from it; the right hand is mid-stroke with the dripping brush, adding a glyph. Jaw clenched, eyes wide but unflinching.",
+   "shape": "brace or block",
+   "setting": "At afternoon, in a violent storm, in the black cove: a drowned altar; tentacles from cracks, staring eyes in the rock, warped stone, violet glow. A slick tentacle is stopped flat against his glyph wall, waves breaking over the cracked altar steps. Grey storm light washes the scene while the violet glow from the cracks paints his doublet and face from below.",
+   "faces": [
+    "neutral: a guarded, sidelong-shy look that still meets the viewer, ink on his cheek",
+    "happy: a small, surprised grin he did not plan, tusks just showing, cheeks rounding",
+    "serious: brows down hard, lips pressed tight, eyes steady and fierce",
+    "shocked: eyes wide, mouth a small round O, ink smeared further as he jerks back"
+   ]
+  },
+  {
+   "id": "orc-man--dark-3",
+   "name": "Bazaar Hex-Fence",
+   "twist": "a black-market fence who pays debts in hexed coins that rot the purse they land in, and has lived through three knives in the back",
+   "personality": "cold, patient and dry; he reads every buyer like a ledger and expects the next betrayal before breakfast",
+   "archetypes": [
+    "manipulator",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a lean, hard-cut orc face in ash grey-green skin, long straight tusks, pale yellow eyes with heavy lids, a scar notched through one eyebrow, black hair shaved at the sides and braided back",
+   "bodyText": "hunk build: broad shoulders, a hard defined chest and tapered waist, long powerful legs, ash grey-green skin on the bare forearms",
+   "heightCm": 197,
+   "clothes": "a blackened gunmetal lamellar cuirass laced in oxblood cord over a fitted dark coat, plated vambraces over bare forearms, a short lamellar skirt over fitted black breeches, tall riding boots, a saffron-lined short cape",
+   "clothingSubtype": "dark lamellar over a fitted coat",
+   "kit": "an obsidian curse-dagger with a black-smoke edge; a pouch of black-flame hex coins at the belt",
+   "variant": "obsidian curse-dagger",
+   "work": "Roguery: weighing stolen rings on a small scale; then palming one into his sleeve without looking down",
+   "palette": [
+    [
+     "Oxblood",
+     "#5e1a1d"
+    ],
+    [
+     "Gunmetal",
+     "#4a4f57"
+    ],
+    [
+     "Saffron",
+     "#e3a21a"
+    ]
+   ],
+   "pose": "A low lunge, weight driven onto the front leg, back heel lifted, the right arm fully extended in a thrust with the obsidian dagger trailing black smoke; the left hand flicks a burning black coin between two fingers. A thin smile, eyes cold.",
+   "shape": "thrust or lunge",
+   "setting": "At morning, in clear cold air with breath steaming, in the bazaar lane: a narrow lane beneath overlapping orange and magenta awnings, cones of bright spice, stacked brass pots, strings of slippers, rugs hanging to the ground. A slashed rug sways in his path and a spice cone bursts beside him. Morning sun through the awnings throws orange and magenta light over his black lamellar.",
+   "faces": [
+    "neutral: a flat, appraising stare at the viewer, lips closed over the tusks",
+    "happy: a slow, knowing grin, one tusk showing, eyes not joining in",
+    "serious: eyes narrowed to slits, jaw set, the scarred brow drawn low",
+    "shocked: brows shooting up, a coin frozen halfway to his lips, mouth slightly open"
+   ]
+  },
+  {
+   "id": "orc-man--dark-4",
+   "name": "Frost-Lane Chainwright",
+   "twist": "a soft-spoken forge-smith who talks rival riders into yielding the joust lane, and only when they refuse does he wake the cursed chain he forged himself",
+   "personality": "gentle, careful and silver-tongued; he apologises before he fights and compliments your seat while unhorsing you",
+   "archetypes": [
+    "gentle giant",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a wide, handsome orc face in olive-green skin, thick lower tusks, warm brown eyes under heavy brows, a short black beard trimmed close, black hair tied in a low knot, a soot smudge on his nose",
+   "bodyText": "bara build: huge sculpted chest and shoulders, hard defined abs, thick arms and thighs, olive-green skin wet with drizzle",
+   "heightCm": 189,
+   "clothes": "a short black hide kilt trimmed with white fur, crossed leather straps over the bare chest, a white fur half-mantle on the left shoulder, dark iron bracers, fur-lined boots",
+   "clothingSubtype": "skimpy northern smith's kilt and straps",
+   "kit": "a long cursed iron chain wrapped round the right forearm, its links glowing black-violet; a smith's hammer hanging at the hip",
+   "variant": "cursed forge chain",
+   "work": "Smithing: drawing a glowing link out of the coals with tongs; then closing it with two careful hammer taps",
+   "palette": [
+    [
+     "Frost White",
+     "#dce8ef"
+    ],
+    [
+     "Ember Orange",
+     "#d4622a"
+    ],
+    [
+     "Iron Black",
+     "#2a2a2e"
+    ]
+   ],
+   "pose": "Knees bent, left palm spread flat toward the ice with black frost-fire spilling from it, right arm flung forward so the cursed chain uncoils through the air, links glowing black-violet. An apologetic frown, brows tipped up.",
+   "shape": "cast or channel",
+   "setting": "At noon, in cold drizzle, in the frozen joust: a long frozen lake marked with blue dye lanes, sledges fitted with lances, bonfires in iron bowls at each end, snow-block stands, one jagged black hole fenced with rope. A lance-sledge skids sideways toward him as black frost spreads beneath it. Flat noon light glazes the wet ice while the bonfires cast ember-orange warmth along his bare chest.",
+   "faces": [
+    "neutral: a calm, kindly look straight at the viewer, soot on his nose",
+    "happy: a broad, charming grin around both tusks, eyes warm",
+    "serious: brows down, mouth pressed into a hard line, the gentleness gone flat",
+    "shocked: eyes wide, both shoulders up, beard bristling, an embarrassed half-gasp"
+   ]
+  },
+  {
+   "id": "orc-man--dark-5",
+   "name": "Fog-Ford Stone Runner",
+   "twist": "a camp strongman who runs the night ford with a lifting stone for sport, his dark runes smoking on his skin, and tells every sentry exactly how slow they are",
+   "personality": "unhurried and unimpressed by everything, and rude about all of it; he says the nastiest true thing first and never raises his voice",
+   "archetypes": [
+    "cool guy",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a sharp-jawed orc face in dark swamp-green skin, long curved tusks, heavy-lidded red-brown eyes, a pierced brow ring, black hair in a short mohawk slicked back with fog",
+   "bodyText": "bara build: massive sculpted chest and shoulders, deep-cut abs, thick arms traced with glowing black runes, dark swamp-green skin wet with fog",
+   "heightCm": 190,
+   "clothes": "an open sleeveless black wolf-hide vest framing the bare chest and abs, fitted black hide breeches cut short above the knee, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; rust-red cloth wrappings on the shins, bare feet",
+   "clothingSubtype": "revealing open vest and short breeches",
+   "kit": "a round granite lifting stone; a bone wand tucked through the belt at the hip",
+   "variant": "bone wand",
+   "work": "Athletics: hoisting the lifting stone from the mud to his chest; then striding it up the bank and back without a pause",
+   "palette": [
+    [
+     "Violet Smoke",
+     "#6b4c8a"
+    ],
+    [
+     "Fog Grey",
+     "#9aa0a6"
+    ],
+    [
+     "Rust",
+     "#a24a2a"
+    ]
+   ],
+   "pose": "Mid-stride through calf-deep water, the round lifting stone hugged against his chest in both arms, runes glowing black-violet along his forearms with smoke curling off his shoulders; chin raised, a bored half-lidded look, one corner of his mouth curled in a sneer.",
+   "shape": "walk or stride",
+   "setting": "At night by torchlight, in low fog, in the river crossing: a held ford and a pontoon bridge; tents in rows, a palisade, company banners, weapon racks. Torches on the pontoon posts, the water swirling round his calves. Thin fog lets the tents and palisade show behind him, and the torches throw warm orange along his wet chest against the violet glow of his runes.",
+   "faces": [
+    "neutral: a bored, heavy-lidded stare at the viewer, brow ring catching the light",
+    "happy: a lopsided, mocking grin, one tusk up, eyes still unimpressed",
+    "serious: a curled lip and narrowed eyes, the contempt now hard",
+    "shocked: eyebrows up for once, mouth open mid-insult, mohawk dripping"
+   ]
+  },
+  {
+   "id": "orc-man--dark-6",
+   "name": "Ziggurat Kennel Heir",
+   "twist": "the pampered heir of a jungle temple house who keeps a shadow mastiff and loosens its leash on the servants to watch them run",
+   "personality": "silky, idle and cruel; he has never been told no, and finds other people's fear the best entertainment money cannot buy",
+   "archetypes": [
+    "sadist",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a fine-boned, handsome orc face in bright jade-green skin, small polished tusks capped in gold, sleepy gold eyes, a narrow nose, long glossy black hair worn loose to the shoulders",
+   "bodyText": "hunk build: broad shoulders, a firm chest and narrow waist under fitted linen, long legs, bright jade-green skin at the hands and throat",
+   "heightCm": 192,
+   "clothes": "a long-sleeved fitted ivory linen tunic belted at the waist with a plain gold-buckled belt, plain dark trousers, soft brown boots, a plain wool cloak clasped at one shoulder",
+   "clothingSubtype": "plain fine linen of a rich house",
+   "kit": "a braided leash of black shadow; a jade-headed riding crop; a red parrot feather; a shadow mastiff at his side, built of black smoke with glowing eyes",
+   "variant": "shadow leash",
+   "work": "Animal Handling: tugging the shadow mastiff to heel with a flick of the leash; then rewarding it with a scrap tossed from his fingers",
+   "palette": [
+    [
+     "Ivory Linen",
+     "#efe6d2"
+    ],
+    [
+     "Jade",
+     "#2f8f5b"
+    ],
+    [
+     "Gold Leaf",
+     "#c9a227"
+    ]
+   ],
+   "pose": "Planted square with feet apart, the left hand holding the shadow leash taut as the smoke-black mastiff strains forward, the right hand twirling a red parrot feather under his chin with the riding crop tucked beneath that arm. A lazy, amused smirk, gold eyes half-closed with pleasure.",
+   "shape": "power stance",
+   "setting": "At dusk, in cold air, in the vine ziggurat: a steep stepped pyramid choked by jungle creepers, jaguar heads along the stair, a dark doorway at the summit, bright parrots, a stained round sacrifice stone. He stands beside the sacrifice stone partway up the stair. The low red dusk light rakes across the stone steps and warms his ivory linen, while the mastiff's eyes glow cold against the shadowed creepers.",
+   "faces": [
+    "neutral: a lazy, half-lidded look at the viewer, a gold-capped tusk showing",
+    "happy: a slow, delighted grin with both gold tusks, eyes gleaming with mischief",
+    "serious: a cold, thin-lipped glare, nostrils flared, the spoiled anger plain",
+    "shocked: jaw dropped, hair flung back, an outraged gasp as if someone finally said no"
+   ]
+  }
+ ],
+ "tokens": 11221,
+ "secs": 115
+}

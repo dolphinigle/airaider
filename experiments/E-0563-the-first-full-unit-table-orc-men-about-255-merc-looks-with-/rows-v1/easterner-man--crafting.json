@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 kiln-road rake lunge, scarred freeloader skewering a tin scute (thrust or lunge, table has 1) | 2 rain-damp typecaster planted with ladle and tea, sneering (power stance, table has 1) | 3 ice-hall carver shouldering a tilting ice block into the throne with tongs (brace or block, table has 1) | 4 nervous prince-bowyer raising a yumi stave overhead to sight its curve in snowy jungle (overhead, table has 1, well under its 8% cap) | 5 obsessive enameller striding off with a hot crest plaque, blowing on it (walk or stride, table has 2). The group has five different shapes and avoids the crowded ones: kneel, leap, lean and sit. With the scenery hidden, the five read as a brawler's stab, a sneering tea break, a heave of strength, a fearful inspection and a fussing walk."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--crafting-1",
+   "name": "Japanese Kiln-Rake Moocher",
+   "twist": "a scarred, glaring kiln-wright in scavenged orc hides who eats everyone's rations without asking, and keeps a sun gecko warm in his hood that he talks to in baby words when he thinks no one is near",
+   "personality": "growls at every greeting and pays back nothing, then goes soft and helpless the moment something small and scaly climbs his arm",
+   "archetypes": [
+    "scary softie",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a Japanese face, sun-browned golden skin, a pale knife scar from brow to cheekbone through the left eyebrow, narrow single-lidded eyes under heavy brows, a square stubbled jaw, black hair hacked short and tied in a stubby topknot",
+   "bodyText": "hunk build, broad sun-browned golden shoulders and chest, hard defined abs and thick arms, ash-dusted skin, a burn-shiny patch on the left forearm",
+   "heightCm": 180,
+   "clothes": "deliberately ragged orcish dress: a torn hide loincloth on a knotted rope belt hung with bone beads, a shredded fur mantle over one shoulder with a hood at the back, bare chest and thighs, shins wrapped in frayed kiln-red cloth strips, cracked hide sandals",
+   "clothingSubtype": "skimpy orcish ragged hides",
+   "kit": "a long iron kiln rake with a hooked, glowing orange tip; a small yellow sun gecko riding in his mantle's hood; a half-eaten rice cake tucked in his belt",
+   "variant": "iron kiln rake",
+   "work": "kiln-wright: raking white-hot coals level across a kiln floor; hooking a glowing tin scute out of the fire",
+   "palette": [
+    [
+     "kiln red",
+     "#b5402a"
+    ],
+    [
+     "tin blue",
+     "#6f8fb3"
+    ],
+    [
+     "bone",
+     "#e4d8bf"
+    ]
+   ],
+   "pose": "Lunging deep onto his bent front leg, rear leg straight, driving the kiln rake point-first in both hands, left hand forward on the shaft and right at the butt, its glowing hook punching through a thin blue tin scute; scarred face glaring, teeth bared, the gecko clinging wide-eyed in his hood.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in falling ash, in The brazed scute road: a line of dropped kilns and sun-fired post shelters across badlands; thin blue tin scutes, sun-red kiln bells, empty yellow sand traps. A cracked tin scute spins off the rake's hook, ash drifting through the flat white noon light that bleaches his shoulders and throws the kiln bells' red glow up his legs.",
+   "faces": [
+    "neutral: a heavy, scarred glare, mouth flat, ash on his cheekbones, the gecko peeking over his shoulder",
+    "happy confident grin: a crooked, shameless grin with a crumb of rice cake on his lip, scarred brow lifted",
+    "serious angry: teeth bared, brows crushed down, the scar pulled tight, glaring straight into the viewer",
+    "shocked flustered comic: eyes wide and cheeks red as the gecko licks his ear, mouth open mid-squawk"
+   ]
+  },
+  {
+   "id": "easterner-man--crafting-2",
+   "name": "Chinese Rain-Day Typecaster",
+   "twist": "a towering typecaster who sneers at every word the company prints and still casts every letter to the exact weight he swore to his dead master, even when the job is a tavern bill",
+   "personality": "dry, cutting and condescending, never warms his tone for anyone, and keeps every promise to the letter",
+   "archetypes": [
+    "hinedere",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light-golden skin, a long straight nose, narrow upswept eyes with a single lid, a thin sneering mouth, rain-damp black hair combed back in a short tail, a neat thin moustache",
+   "bodyText": "bara build, a huge chest and thick sculpted shoulders, chiselled abs under the tight wool, heavy thighs, light-golden skin on the bare arms with ink smudges to the wrist",
+   "heightCm": 184,
+   "clothes": "western townsman's dress: a skintight sleeveless oxblood wool jerkin laced up the front over a bare chest, the laces straining; fitted slate-grey buckskin breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall brass-buckled black boots; nothing over the front of the breeches",
+   "clothingSubtype": "skintight western jerkin and breeches",
+   "kit": "a long-handled iron casting ladle; a brass hand mould for type hanging from his belt on a cord; a dented tin cup of tea",
+   "variant": "type-casting ladle",
+   "work": "typecaster: pouring molten lead into the brass hand mould; snapping the mould open to tip out a fresh letter",
+   "palette": [
+    [
+     "oxblood",
+     "#7a2430"
+    ],
+    [
+     "slate grey",
+     "#3d4a5a"
+    ],
+    [
+     "brass",
+     "#b8913f"
+    ]
+   ],
+   "pose": "Standing planted with his feet wide and his hips square, the casting ladle's bowl grounded at his side under his right hand like a cane. His left hand lifts the tin cup halfway to his mouth, little finger out. His chin is up and his eyebrow is raised in a slow, sneering judgement.",
+   "shape": "power stance",
+   "setting": "At morning, in rain, in The printing house: an attic crossed by strings of drying sheets patterned with dense grey ink blocks, two tall screw presses, slanted trays of small lead blocks, ink rollers, paper reams to the ceiling. Rain streaks the skylight above him, and its cool grey light glazes the wet shine on his hair and the strained jerkin laces.",
+   "faces": [
+    "neutral: chin up, eyes half-lidded, a thin unimpressed line of a mouth",
+    "happy confident grin: a smug, one-sided smirk, eyebrow arched, as if he has caught the viewer misspelling",
+    "serious angry: nostrils flared, lips pressed white, the narrow eyes cold and hard",
+    "shocked flustered comic: tea-wet moustache, eyes popped wide, cheeks blotched red, mouth caught open"
+   ]
+  },
+  {
+   "id": "easterner-man--crafting-3",
+   "name": "Korean Ice-Throne Carver",
+   "twist": "a beaming ice sculptor who flatters every envoy while he carves their throne, then tears into them in the carvers' tent, and charges sword-first at anyone who mocks the old carvers' code of honest work",
+   "personality": "honey-sweet to faces and venomous behind backs, yet his one true zeal is the code, and he would bleed for it",
+   "archetypes": [
+    "two-faced",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair rosy-ivory skin, a broad flat brow, softly hooded single-lidded eyes, full cheeks with dimples, a wide polite smile, glossy black hair in a short sangtu knot under a band",
+   "bodyText": "bara build, massive rounded pecs and deeply cut abs bare down the front, thick trunk-like arms flushed pink with cold, fair rosy-ivory skin with frost on the shoulders",
+   "heightCm": 177,
+   "clothes": "eastern dress made revealing: a crimson silk sleeveless jeogori vest hanging fully open to the waist, baring chest and abs; loose frost-white baji trousers tied at the ankles with gold cords; a gold-knotted crimson sash; quilted white ankle wraps and straw-soled ice boots",
+   "clothingSubtype": "revealing Korean open vest and baji",
+   "kit": "a pair of long iron ice tongs; a flat-bladed steel ice chisel hung from his sash; a short ceremonial sword in a crimson scabbard at his hip",
+   "variant": "ice tongs and chisel",
+   "work": "ice carver: setting a clear block with the tongs; shaving a curve smooth with the chisel's flat",
+   "palette": [
+    [
+     "crimson",
+     "#c0263a"
+    ],
+    [
+     "frost white",
+     "#e8f0f5"
+    ],
+    [
+     "old gold",
+     "#d4a72c"
+    ]
+   ],
+   "pose": "Braced with his left shoulder driven into a tilting slab of clear ice taller than his head. His legs are staggered and his back leg is straight. Both hands clamp the iron tongs into the slab's base, his whole bara frame straining against it. He is smiling sweetly over the effort at someone who is not helping.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in thin fog, in The ice envoy's hall: a long hall of carved clear ice blocks, a frozen table set with silver, white bearskins on ice benches, pale blue lamps inside the walls, narwhal tusks framing a tall throne. The half-carved throne arm stands beside the slab, and the pale blue wall-light shines through the ice onto his bare chest and the crimson silk.",
+   "faces": [
+    "neutral: a pleasant, dimpled half-smile, eyes calm and attentive",
+    "happy confident grin: a broad, sugary grin with both dimples, eyes crinkled shut-bright but still on the viewer",
+    "serious angry: the smile gone flat and cold, jaw set, hooded eyes hard as the ice",
+    "shocked flustered comic: cheeks bright pink with cold and embarrassment, mouth open, eyes wide as if caught mid-gossip"
+   ]
+  },
+  {
+   "id": "easterner-man--crafting-4",
+   "name": "Japanese Exiled Prince-Bowyer",
+   "twist": "a disinherited court bowyer of royal blood who bends the finest yumi in the company, keeps every soldier at a polite arm's length, and bolts at the first rustle of anything bigger than a hare",
+   "personality": "courteous, distant and composed in his manners, and openly terrified the moment danger moves",
+   "archetypes": [
+    "coward",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale ivory skin, a long elegant nose, almond-shaped double-lidded eyes with long lashes, high fine cheekbones, a small mole under the right eye, black hair in a smooth high topknot",
+   "bodyText": "hunk build, broad but trim shoulders and a defined chest under the jacket, strong forearms bare where the sleeves are tied back, pale ivory skin",
+   "heightCm": 174,
+   "clothes": "a plain uniform of the court bowyers' guild: a fitted indigo cotton jacket with a high collar and a small persimmon crest at the breast, the sleeves tied back with a cord; moss-green hakama trousers; white tabi with straw waraji; a padded indigo winter vest buttoned close",
+   "clothingSubtype": "plain Japanese guild uniform",
+   "kit": "a freshly lacquered laminated bamboo yumi stave, unstrung; a small steel spokeshave tucked in his belt; a coil of bowstring at his hip",
+   "variant": "yumi stave and spokeshave",
+   "work": "bowyer: shaving the bamboo laminate thin with the spokeshave; raising the stave to sight its curve",
+   "palette": [
+    [
+     "indigo",
+     "#2a3560"
+    ],
+    [
+     "moss green",
+     "#5b6e3a"
+    ],
+    [
+     "persimmon",
+     "#d9692b"
+    ]
+   ],
+   "pose": "Up on his toes with his arms raised straight overhead, both hands holding the long unstrung yumi stave level above his head to sight its curve. His back is arched, his chin lifted and one eye squinting along the lacquer, while the other eye has darted wide sideways with naked fright.",
+   "shape": "overhead",
+   "setting": "At dawn, in snowfall, in The strangling jungle: vines thick as arms, giant blooms, thin spore clouds, thorn walls. Snow settles on the broad leaves and the open blooms around him. A giant bloom leans close over his shoulder, and the pink dawn light through the falling snow glows along the wet lacquer of the stave and his upturned face.",
+   "faces": [
+    "neutral: composed and distant, chin slightly raised, polite unreadable eyes",
+    "happy confident grin: a rare, refined smile, chin lifted proudly as if presenting a perfect bow",
+    "serious angry: lips thin, nostrils pinched, a cold aristocratic glare down the nose",
+    "shocked flustered comic: eyes huge, topknot askew, both cheeks red, mouth in a startled squeak-shaped O"
+   ]
+  },
+  {
+   "id": "easterner-man--crafting-5",
+   "name": "Korean Crest-Enamel Fusser",
+   "twist": "a wiry enameller who has re-fired the same lion crest forty-one times because the mane's third curl is never quite right, and does not notice battles, meals or the captain while he works",
+   "personality": "exacting and tireless, devoted to one perfect crest, and deaf and blind to everything else",
+   "archetypes": [
+    "perfectionist",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a Korean face, smooth pale-beige skin, a narrow pointed chin, sharp single-lidded eyes with dark under-eye shadows, thin arched brows, straight black hair cut in a precise bowl fringe",
+   "bodyText": "lean build, long wiry limbs, a flat narrow torso hidden by a close-cut coat, long thin pale-beige fingers stained with enamel colours",
+   "heightCm": 172,
+   "clothes": "dragonkin-style dress, fitted and fully covering: a high-collared jade coat cut in overlapping scale-shaped panels, close to the body down to mid-thigh, fastened with horn toggles; slim pewter-grey trousers; soft fitted ankle boots; thin violet gloves with the fingertips cut off",
+   "clothingSubtype": "body-hugging dragonkin scale-panel coat",
+   "kit": "a small round enamel plaque of a violet lion crest, still glowing at the edges, held in iron tweezer tongs; a roll of fine sable brushes in his coat pocket; a tiny folding brazier on a cord at his hip",
+   "variant": "enamel tongs and plaque",
+   "work": "enameller: brushing powdered colour into a copper cell; sliding the plaque into a tiny brazier to fuse",
+   "palette": [
+    [
+     "jade teal",
+     "#2f8a7a"
+    ],
+    [
+     "enamel violet",
+     "#6a3f8c"
+    ],
+    [
+     "pewter",
+     "#8c9196"
+    ]
+   ],
+   "pose": "Striding fast, mid-step on his left foot. His right hand holds the iron tongs up close to his face, gripping the glowing lion plaque, and his lips are pursed to blow on it. His left hand reaches toward the plaque with a fine brush. His eyes are locked on the mane, he is frowning, and he walks oblivious.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in falling ash, in The heraldry inside the shield: a painted kingdom held inside a wide armored shield; geometric enamel hills, heavy iron edging along the horizon, large flat animal crests, knights' pennons standing empty on the hills. The low amber dusk light glints off the enamel hills, and the plaque's orange glow lights his chin and pursed lips.",
+   "faces": [
+    "neutral: tired, intent eyes and a faint frown, as if measuring the viewer's proportions",
+    "happy confident grin: a tight, triumphant little smile, eyes shining, at last satisfied",
+    "serious angry: lips pressed thin, a cold, offended glare at an imperfection",
+    "shocked flustered comic: fringe blown up, eyes wide, cheeks flushed, mouth open in horror at a smudge"
+   ]
+  }
+ ],
+ "tokens": 10141,
+ "secs": 107
+}

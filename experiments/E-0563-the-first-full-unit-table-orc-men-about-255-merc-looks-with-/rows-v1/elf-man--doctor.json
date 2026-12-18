@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 bara drumhead lounger scooping salve onto his abs, recline or lie (table 2) | 2 smiling apothecary pouring a tincture from an ewer held high into a low flask, overhead (table 2, a pour, not a swing) | 3 noble surgeon perched on a folder pile spinning a gilt trepan brace, sit | 4 crypt anatomist flicking a finger bone up off his thumb, throw or toss | 5 vault physician drawing up a brass syringe, draw or aim. No shape repeats in the group, and none of the table's 4-count shapes (kneel or crouch, walk or stride, lean) is used. With the scenery hidden the five stories still differ: a lazy brawler, a cracked smile over a pour, a bored aristocrat, a cold player of games, and a gentle keeper of secrets."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--doctor-1",
+   "name": "Drumhead Salve Lounger",
+   "twist": "a huge, roaring field surgeon who picks a fight in every orc camp he passes, then patches up both sides from a lazy sprawl, never once getting up if he can reach",
+   "personality": "loud, jolly and bone-idle; laughs at every brawl, drinks with whoever he just punched, and does exactly as much doctoring as can be done lying down",
+   "archetypes": [
+    "boisterous bruiser",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a broad elf face with long swept-back pointed ears, a heavy square jaw with copper stubble, a once-broken nose, sleepy hooded amber eyes and laugh lines, sun-browned skin, shaggy copper hair tied up in a loose knot",
+   "bodyText": "bara build: a huge deep chest, sculpted abs, thick arms and thighs, sun-browned skin dusted with grey ash, an old stitched scar across one pec",
+   "heightCm": 189,
+   "clothes": "a short sleeveless open-front hide vest that leaves his chest and abs bare, a bandolier of bandage rolls across it, wide copper armbands, snug ochre hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bare feet",
+   "clothingSubtype": "revealing field surgeon, open vest and bandolier",
+   "kit": "a clay salve pot of green poultice, a broad wooden salve spatula, a bandolier of linen bandage rolls, a stoppered spirits flask on a cord",
+   "variant": "salve pot and spatula",
+   "work": "camp surgeon: scooping thick poultice from the pot; smearing it onto a bandage across his knee",
+   "palette": [
+    [
+     "burnt sienna",
+     "#a0522d"
+    ],
+    [
+     "chalk white",
+     "#eeeadf"
+    ],
+    [
+     "verdigris",
+     "#3f8f7f"
+    ]
+   ],
+   "pose": "Lying back propped on his left elbow, one knee drawn up, his bare chest turned to the viewer, he balances the clay salve pot on his abs and scoops a thick green dollop out with the spatula in his right hand, eyes half-lidded, grinning wide and lazy.",
+   "shape": "recline or lie",
+   "setting": "In the morning, under ashfall, in the drumskin horizon: a stretched yellow land between round walls the size of giant drum heads; reddish hide moons, copper hoop ribs, drums striped with white chalk. He sprawls across a taut chalk-striped drumhead, a spirits flask and loose bandage rolls beside him; the warm yellow land throws its light up onto his skin while grey ash drifts down and catches on his chest.",
+   "faces": [
+    "Neutral: heavy-lidded and easy, mouth relaxed, ash in his copper stubble, eyes on the viewer.",
+    "Happy: a huge open-mouthed laughing grin, eyes crinkled, head tipped back a little, eyes on the viewer.",
+    "Angry: brows crashed down, jaw jutting, teeth bared in a bruiser's snarl, glaring at the viewer.",
+    "Shocked: eyes popped wide, mouth hanging open, shoulders jerked up in comic alarm, staring at the viewer."
+   ]
+  },
+  {
+   "id": "elf-man--doctor-2",
+   "name": "Bright-Coat Ewer Apothecary",
+   "twist": "a beaming regimental apothecary who buys stolen medicine back at the bandits' market, smiles at every thief, threatens loudly to cut off the hand of any cheat, and has never once done it",
+   "personality": "relentlessly sunny and polite on the surface, holding a grief he will not name; blusters and threatens when cornered, then folds the moment anyone stands up to him",
+   "archetypes": [
+    "stepford smiler",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a fine-boned elf face with long upswept pointed ears, a bright fixed smile with dimples, tired grey-blue eyes with faint dark rings, a straight narrow nose, fair skin, neat short ash-blond hair parted at the side",
+   "bodyText": "hunk build: broad shoulders, a strong chest and trim waist under a fitted coat, fair skin, capable veined forearms where the sleeves are rolled",
+   "heightCm": 181,
+   "clothes": "a fitted navy regimental surgeon's coat, cut short at the waist, buttoned to the chest with brass buttons, sleeves rolled to the elbow, a plain white linen shirt, a narrow brass-buckled belt, fitted grey breeches, black knee boots",
+   "clothingSubtype": "plain regimental uniform, short surgeon's coat",
+   "kit": "a long-spouted copper tincture ewer, a clear glass flask of amber tincture, a brass-buckled satchel of small corked bottles",
+   "variant": "copper tincture ewer",
+   "work": "regimental apothecary: pouring tincture from the ewer in a long thin stream; corking and stacking the filled flasks",
+   "palette": [
+    [
+     "regiment navy",
+     "#1f2f4f"
+    ],
+    [
+     "polished brass",
+     "#b5933a"
+    ],
+    [
+     "dove grey",
+     "#b8b8b8"
+    ]
+   ],
+   "pose": "Standing tall with his back straight, he holds the copper ewer high above his head in his right hand and pours a thin amber stream down into the glass flask held low at his hip in his left, a wide fixed smile on his face that never reaches his eyes.",
+   "shape": "overhead",
+   "setting": "At dusk, in gloom, in the stolen market: a fey market on a winding road; lean-tos, loot piles, posters with sketched faces, a cookfire. An upturned crate beside him holds rows of corked bottles, with a sack of looted jars at his feet; the cookfire lights him orange from below while the grey dusk gloom cools his shoulders.",
+   "faces": [
+    "Neutral: a polite small smile held in place, tired eyes on the viewer.",
+    "Happy: a dazzling wide smile with dimples, brows lifted, almost too bright, eyes on the viewer.",
+    "Angry: a forced scowl, chin thrust out in a loud threat, eyes a touch too wide, at the viewer.",
+    "Shocked: the smile collapsed, mouth open, ears flattened back, blinking in alarm at the viewer."
+   ]
+  },
+  {
+   "id": "elf-man--doctor-3",
+   "name": "Gilt-Brace Archive Peer",
+   "twist": "a noble-born surgeon who claims every life the company ever saved as his own work, reads the dead contracts of the men he lost on his idle afternoons, and expects the clerks to thank him for visiting",
+   "personality": "grand, boastful and serenely sure he is better than everyone; tells endless tales of his own brilliance and is mysteriously elsewhere whenever the blades come out",
+   "archetypes": [
+    "braggart",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "an aristocratic elf face with very long elegant pointed ears, high sharp cheekbones, a long aquiline nose, heavy-lidded violet eyes under thin arched brows, pale porcelain skin, sleek black hair swept back with one silver streak",
+   "bodyText": "hunk build: broad shoulders, a firm chest and narrow waist, the muscle showing clearly through a tight doublet, pale porcelain skin at the throat and hands",
+   "heightCm": 180,
+   "clothes": "a tight oxblood surgeon's doublet with a high stiff collar and a row of gilt buttons to the throat, long close sleeves, fitted black breeches, tall polished black boots, a gilt chain at the waist",
+   "clothingSubtype": "body-hugging noble surgeon's doublet",
+   "kit": "a gilt-handled trepanning brace, an open contract scroll, a gilt-rimmed monocle on a chain",
+   "variant": "gilt trepanning brace",
+   "work": "court surgeon: turning the trepan brace in a slow test spin; checking its bit against the light",
+   "palette": [
+    [
+     "oxblood",
+     "#5e1a1d"
+    ],
+    [
+     "gilt",
+     "#d4af37"
+    ],
+    [
+     "charcoal",
+     "#2b2b2b"
+    ]
+   ],
+   "pose": "Sitting high with one long leg crossed over the other knee, he spins the gilt trepan brace idly upright on his right fingertip while his left hand holds an open scroll at arm's length, chin lifted, mouth curled in bored superiority.",
+   "shape": "sit",
+   "setting": "In the afternoon, in rain, in the dead files: burrow-like clay tunnels with contract scrolls pushed into grave-shaped slots, dented blank tags nailed below, a wheeled bier piled with folders, pale roots gripping papers, a single grave lantern. He perches on the folder-piled bier while rainwater drips through the roots; the grave lantern's pale yellow light glints on his gilt buttons and the wet clay.",
+   "faces": [
+    "Neutral: chin raised, heavy-lidded and unimpressed, eyes down the nose at the viewer.",
+    "Happy: a smug closed-lip grin, one brow arched, utterly pleased with himself, eyes on the viewer.",
+    "Angry: nostrils flared, lip curled in cold outrage, eyes narrowed at the viewer.",
+    "Shocked: monocle popped from the eye, mouth agape, ears shot straight up, gaping at the viewer."
+   ]
+  },
+  {
+   "id": "elf-man--doctor-4",
+   "name": "Grave-Light Knucklebone Anatomist",
+   "twist": "a soft-spoken anatomist who buys bodies from both sides of every war, tells each widow exactly what she wants to hear, and when a fight finds him goes silent and cuts until nothing moves",
+   "personality": "calm, courteous and always three moves ahead, reading everyone like a board of pieces; very quiet off the field and a red, wordless frenzy on it",
+   "archetypes": [
+    "manipulator",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a narrow elf face with long thin pointed ears, sunken cheeks, a fine pointed chin, pale green eyes with pinprick pupils, a thin unreadable smile, ash-pale skin, straight white-blond hair cut blunt at the jaw",
+   "bodyText": "slender build: long and lean with narrow shoulders and long fingers, sinewy wrists, ash-pale skin at the collar and hands",
+   "heightCm": 179,
+   "clothes": "a plain slate-grey wool coat, high-collared and buttoned to the throat, falling straight to mid-thigh, long sleeves, a plain linen shirt cuff at each wrist, straight dark trousers, soft grey boots",
+   "clothingSubtype": "plain scholar's anatomist coat",
+   "kit": "a rolled hide case of dissecting scalpels, a small white finger bone, a few loose knucklebones in a pouch",
+   "variant": "dissecting scalpel roll",
+   "work": "anatomist: laying out the scalpel roll; drawing a fine blade along a dry bone",
+   "palette": [
+    [
+     "bone ivory",
+     "#ddd3bd"
+    ],
+    [
+     "grave green",
+     "#4f7a4f"
+    ],
+    [
+     "slate",
+     "#53606b"
+    ]
+   ],
+   "pose": "Standing loose with his weight on one hip, he flicks a small white finger bone up into the air off his right thumb while his left hand holds the rolled scalpel case flat against his chest, chin low, a thin calculating smile at the viewer.",
+   "shape": "throw or toss",
+   "setting": "At night by grave-light, in dust, in the crypt: candles, grave-light and a circle on the floor; bone piles, broken grave markers, rusted shields, green grave-light. He stands inside the chalk circle among low bone piles with candle stubs at his boots; the green grave-light washes his pale face and coat sickly green, with warm candle-glow on one side and dust hanging in the air.",
+   "faces": [
+    "Neutral: still and unreadable, a faint thin smile, pale eyes fixed on the viewer.",
+    "Happy: a slow sly closed-mouth grin, eyes half-lidded and knowing, on the viewer.",
+    "Angry: face gone blank and white, pupils huge, lips parted on clenched teeth, staring the viewer down.",
+    "Shocked: brows jumped high, mouth a small round O, ears twitched back, caught off guard by the viewer."
+   ]
+  },
+  {
+   "id": "elf-man--doctor-5",
+   "name": "Frost-Vault Syringe Gentle",
+   "twist": "the bank's kindly house physician who treats every guard and porter for free, never says how he can afford it, and keeps the only other key to the vault",
+   "personality": "warm, generous and quick to help before anyone asks, yet soft-spoken, amused and always seeming to know more than he lets on",
+   "archetypes": [
+    "nice guy",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a gentle elf face with long softly drooping pointed ears, warm brown eyes with long lashes, a small knowing smile, a dusting of freckles over the nose, light olive-tan skin flushed pink with cold, long wavy chestnut hair tied low with a plum ribbon",
+   "bodyText": "slender build: long-limbed and lean with a flat stomach and fine collarbones, long bare thighs, light olive-tan skin goosebumped with cold",
+   "heightCm": 187,
+   "clothes": "a cropped sleeveless quilted jerkin in frost blue, open down the front over a bare chest and stomach, a brief wrapped plum hip-cloth over short tight linen breeches, bare thighs, fur-cuffed silver-grey ankle boots, a silver key on a cord at his throat",
+   "clothingSubtype": "skimpy physician, cropped quilted jerkin and hip-cloth",
+   "kit": "a brass syringe, a small crystal dosing bowl, a velvet roll of glass vials, a silver key on a neck cord",
+   "variant": "brass dosing syringe",
+   "work": "house physician: drawing a measured dose up into the syringe; weighing powders against coin weights on the vault scale",
+   "palette": [
+    [
+     "frost blue",
+     "#a9c7de"
+    ],
+    [
+     "vault silver",
+     "#c8ccd0"
+    ],
+    [
+     "plum",
+     "#6b3a6b"
+    ]
+   ],
+   "pose": "Standing up on the balls of his feet, he draws the brass syringe's plunger back with his right hand while his left steadies the barrel, its tip dipped into the crystal bowl, head tilted, his breath misting, a small kind smile at the viewer.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in cold, in the bank vault: a domed strongroom of polished steel, a round door wider than a wagon standing open, gold bars in pyramids, rows of small metal boxes, a coin scale. The crystal bowl and a row of vials sit on a stack of gold bars beside the coin scale; pale dawn light through the open door gleams cold on the steel dome and bounces gold up onto his bare skin.",
+   "faces": [
+    "Neutral: a soft patient half-smile, warm eyes on the viewer, cheeks pink with cold.",
+    "Happy: a bright warm grin, eyes crinkled kindly, head tipped, on the viewer.",
+    "Angry: smile gone, brows drawn in quiet cold disapproval, eyes steady on the viewer.",
+    "Shocked: eyes round, hand-flush on his cheeks, ears perked up and quivering, flustered at the viewer."
+   ]
+  }
+ ],
+ "tokens": 11177,
+ "secs": 115
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 lean: crystal miner propped on a glass mullion at dawn, holding a black geode to the light, smirking (quiet). 2 cast or channel: broke \"Night Queen\" tearing the bandage off her arm as a shadow hand rises from the well (combat). 3 kneel or crouch: big rain-soaked sergeant shearing a ram held by her own shadow hands (work). 4 overhead: penitent grave-robber driving an iron coffin spike into a writhing root with a raised mallet (combat). 5 power stance: armoured smith judging a fresh night-iron longsword set point-down (quiet). 6 side swing: short beekeeper bruiser sweeping a rot-black club as shadow bees stream off it (combat). The six shapes are all different. Cast and overhead are the table's least-used shapes (2 each), and sit, recline and the other shapes at 3 or more are avoided except where needed. With the scenery hidden the six stories still differ: a gem, a torn bandage, a ram, a spike, a sword and a swarm."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--dark-1",
+   "name": "Black-Geode Heartbreak Miner",
+   "twist": "a gem miner who grows black crystal out of her own shadow, gives one stone to every lover she leaves, and tells each of them exactly what was wrong with them on the way out",
+   "personality": "rude, vain and magnetic; always says the cruellest true thing first and somehow still gets kissed for it",
+   "archetypes": [
+    "jerk",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "warm tan skin, almond amber eyes, a sharp jaw, a beauty mark under the left eye, full smirking lips, wavy chestnut hair to the shoulders, tawny cat ears with dark tips",
+   "bodyText": "curvy: full bust and wide hips on a narrow waist, warm tan skin showing only at the throat and wrists, a long tawny cat tail",
+   "heightCm": 170,
+   "clothes": "a plum wool riding jacket fitted close to the curves and buttoned to a high collar, long sleeves, plum gloves, fitted moss-green wool breeches, tall black boots, a miner's belt with a chisel pouch",
+   "clothingSubtype": "fitted miner's riding habit",
+   "kit": "a black-iron geode hammer on a wrist strap, a fist-sized split geode of black crystal, a steel chisel at the belt",
+   "variant": "geode hammer, shadow crystal",
+   "work": "Mining: splitting a black crystal seam with short hammer blows; prying a loosened crystal free with the chisel",
+   "palette": [
+    [
+     "plum",
+     "#5b2a4e"
+    ],
+    [
+     "moss green",
+     "#6b7a3a"
+    ],
+    [
+     "pale gold",
+     "#d9c27a"
+    ]
+   ],
+   "pose": "Leaning one shoulder against an iron window mullion, hip cocked, ankles crossed, the left hand holding a split black geode up to the light, the right hand letting the black-iron hammer hang by its wrist strap, tail curled round her boots, a bored, superior smirk.",
+   "shape": "lean",
+   "setting": "At dawn, in drifting dust, in the glasshouse: a tower of glass with its plants loose; vines, giant blooms, spore clouds, thorn walls. A fresh black crystal seam juts from a cracked planter at her feet, chips scattered on the tiles. Pale dawn through the dusty glass lights her from behind and glints green off the crystal onto her cheek.",
+   "faces": [
+    "chin tilted up, half-lidded amber eyes on the viewer, unimpressed",
+    "a lopsided wicked grin, one brow raised, sure of her charm",
+    "lip curled, eyes narrowed to slits, ears flattened in contempt",
+    "eyes wide, cheeks flushed pink, mouth open mid-splutter, ears straight up"
+   ]
+  },
+  {
+   "id": "catkin-woman--dark-2",
+   "name": "Bandaged-Arm Bankrupt Night Queen",
+   "twist": "a self-crowned Queen of the Endless Night who spends every wage on gaudy rings for her costume, keeps her right arm bandaged to 'seal the demon', and when the bandage comes off really does raise a hand of shadow taller than a house",
+   "personality": "theatrical, broke and cheerful; cackles like a dark lord in public and is soft and kind to every stray in private",
+   "archetypes": [
+    "spendthrift",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "pale porcelain skin, a dramatic black wing of liner, bright violet eyes, a narrow pointed chin, glossy black hair in a high tail, black cat ears hung with gold hoops",
+   "bodyText": "slender: long legs, a flat stomach and narrow waist, pale porcelain skin at the face and left hand, a long black tail with a gold ring near the tip",
+   "heightCm": 174,
+   "clothes": "a skintight black knit hose-suit from throat to ankles, a boned purple velvet bodice laced tight over it, a short gold-lined stand-collared cape to the hip, gold chains across the chest, black heeled boots, the right arm wound in white bandage from fingers to shoulder",
+   "clothingSubtype": "skintight dark-lord costume",
+   "kit": "white sealing bandage on the right arm, gold rings on every finger, a gilt crown pin in her hair",
+   "variant": "sealed bandage arm",
+   "work": "Intimidation: looming over a debtor with the cape spread wide; pinching the bandage's loose end as if about to unwrap it",
+   "palette": [
+    [
+     "night black",
+     "#141018"
+    ],
+    [
+     "royal purple",
+     "#6a2fa0"
+    ],
+    [
+     "gaudy gold",
+     "#e0b23a"
+    ]
+   ],
+   "pose": "Feet set wide, the left arm flung forward with fingers splayed toward a huge clawed hand of black shadow rising before her, the right hand tearing the last loop of bandage off her raised forearm, cape flaring, mouth wide in a gleeful villain's laugh, violet eyes blazing.",
+   "shape": "cast or channel",
+   "setting": "At night by lamplight, in the cold, in the well court: a small sunken court in chipped orange and white tiles, a deep well under an iron cage lid, rows of yoke poles, dented pails, one fig tree growing through the floor. The giant shadow hand pours up out of the well between the bars, a pail knocked over on frosted tiles. Warm light from a wall lamp gilds her rings and throws her shadow long across the tiles.",
+   "faces": [
+    "chin up, one violet eye half-hidden by her fringe, a lofty dark-lord stare at the viewer",
+    "a huge triumphant grin, eyes squeezed bright, chin high",
+    "teeth bared, brows slammed down, ears pinned back in theatrical fury",
+    "eyes huge and teary, cheeks red, mouth wobbling open, ears drooping"
+   ]
+  },
+  {
+   "id": "catkin-woman--dark-3",
+   "name": "Rain-Coat Shadow-Hand Drill Sergeant",
+   "twist": "a big, simple new sergeant who only ever learned one spell, conjuring spare hands out of her own shadow, and uses it for everything: pinning rams, carrying the wounded, shaking every recruit's hand twice",
+   "personality": "earnest, slow and sunny; does every job the hard way in front of everyone so they can copy her, and never gives up",
+   "archetypes": [
+    "dumb muscle",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "rosy fair skin, freckles across a broad nose, round open grey eyes, a strong square jaw, ginger hair cropped short and rain-flattened, orange tabby cat ears",
+   "bodyText": "curvy and strong: broad shoulders, heavy arms, full bust and hips, rosy fair skin on the bare forearms, a ginger striped tail",
+   "heightCm": 167,
+   "clothes": "a charcoal-grey infantry coat with crimson facings buttoned snug over her bust, sleeves rolled to the elbow, a crimson cross-belt, a cream linen shirt at the collar, fitted grey breeches, black knee boots, all rain-darkened",
+   "clothingSubtype": "fitted infantry coat",
+   "kit": "iron sheep shears, a black drill cane at the belt",
+   "variant": "shadow hands, iron shears",
+   "work": "Leadership: pinning a ram on the floor to show the line how; pointing the drill cane down the row of recruits",
+   "palette": [
+    [
+     "charcoal grey",
+     "#3b3f46"
+    ],
+    [
+     "coat crimson",
+     "#a8202c"
+    ],
+    [
+     "fleece cream",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "Kneeling on one knee in the fleece, a big curly-horned ram held upright against her thigh by two hands of black shadow rising from her own shadow, her right hand running the iron shears down its flank, the left hand raised palm-out, brow knit in fierce concentration.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in the rain, in the shearing floor: a round shed floor buried under clouds of cream fleece, iron shears on a wheel-shaped rack, bulging wool sacks hanging from hoops, a raddle pot of red paint, curly-horned rams. Rain sheets past the open doorway beyond her. Grey rain-light from the doorway falls on her wet shoulders and warms where it bounces off the cream wool.",
+   "faces": [
+    "steady and open, grey eyes on the viewer, waiting for orders",
+    "a huge proud toothy grin, freckled cheeks bunched up",
+    "jaw set, brows down hard, ears flat, a stubborn glare",
+    "eyes popping, mouth dropped open, ears shot up, cheeks red"
+   ]
+  },
+  {
+   "id": "catkin-woman--dark-4",
+   "name": "Grave-Nail Penitent Flatterer",
+   "twist": "a grave-robber turned penitent who still bows and flatters every captain for a bigger share, and pays back the dead she robbed by nailing restless things back into the earth with iron coffin spikes",
+   "personality": "honey-tongued and bowing to anyone above her, grimly hard below the smile, and never forgives herself",
+   "archetypes": [
+    "penitent",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "deep brown skin, heavy-lidded hazel eyes, high cheekbones, a small scar through the right eyebrow, full lips, thick black braids, black cat ears with a notch in the left one",
+   "bodyText": "voluptuous: heavy bust, wide hips, a soft belly and strong thighs, deep brown skin bare at the shoulders, midriff and thighs, a long black tail",
+   "heightCm": 171,
+   "clothes": "a cropped deep-teal bodice strapped tight under the bust, a low-slung rust-red wrap skirt slit to the hip over fitted black shorts, a hip belt hung with lockpicks and iron spikes, thigh straps, wrapped ankle boots",
+   "clothingSubtype": "skimpy grave-robber's rig",
+   "kit": "a black iron mallet, long iron coffin spikes, a ring of lockpicks",
+   "variant": "coffin spike and mallet",
+   "work": "Roguery: easing a crypt lock open with two picks; slipping a ring from a pocket in the middle of a bow",
+   "palette": [
+    [
+     "deep teal",
+     "#1f4f52"
+    ],
+    [
+     "rust red",
+     "#b0502a"
+    ],
+    [
+     "grave brown",
+     "#2b1d16"
+    ]
+   ],
+   "pose": "Rising on her toes, the right arm raising the black iron mallet high above her head at the top of the swing, the left hand pinning a long black-glowing coffin spike against a thick writhing root at chest height, braids flung back, jaw set, eyes wet with grim resolve.",
+   "shape": "overhead",
+   "setting": "At dusk, in gloom, in the thorn castle: a castle crushed by roots; vines, giant blooms, spore clouds, thorn walls. A root as thick as a horse coils up through the cracked flagstones before her, already pierced by two black spikes. The last red dusk light under the gloom catches the iron spike and edges her brown skin in copper.",
+   "faces": [
+    "a soft deferential half-smile, hazel eyes on the viewer, ears tilted politely",
+    "a dazzling flattering grin, head tipped, eyes warm and knowing",
+    "smile gone, lips pressed thin, eyes hard and ears back",
+    "eyes wide, lips parted in a startled gasp, ears flicked flat, cheeks hot"
+   ]
+  },
+  {
+   "id": "catkin-woman--dark-5",
+   "name": "Night-Iron Sable Armouress",
+   "twist": "the last smith of a fallen great house, who forges blades of night-iron drawn out of shadow, sells them only to buyers she judges worthy, which is almost no one, and has never once smiled at a customer",
+   "personality": "cold, proud and exacting; speaks only in short corrections and quietly keeps every blade she refused to sell",
+   "archetypes": [
+    "ice queen",
+    "snob"
+   ],
+   "changed": "",
+   "face": "cool pale ivory skin, ice-grey eyes, a long straight nose, thin arched brows, silver-white hair in a severe crown braid, smoke-grey cat ears",
+   "bodyText": "slender: tall-seeming and narrow-hipped with a long neck, cool pale ivory skin at the throat and forearms, a slim smoke-grey tail",
+   "heightCm": 169,
+   "clothes": "a blackened fluted breastplate and pauldrons over a quilted bone-white arming doublet, a gunmetal mail skirt to the knee, plate greaves, the forearms bare of plate in tight leather smith's bracers",
+   "clothingSubtype": "smith's half-plate, dark",
+   "kit": "a freshly forged black longsword of night-iron, a smith's hammer, tongs at the belt",
+   "variant": "night-iron longsword",
+   "work": "Smithing: drawing a bar of black iron up out of her own shadow with the tongs; hammering it flat on a stump anvil",
+   "palette": [
+    [
+     "bone white",
+     "#e8e2d4"
+    ],
+    [
+     "gunmetal",
+     "#50535a"
+    ],
+    [
+     "frost blue",
+     "#8ec6e0"
+    ]
+   ],
+   "pose": "Planted square, chin raised, the point of a freshly forged black longsword set on the moss before her, the left hand resting on its pommel, the right hand tapping its guard with a smith's hammer, ice-grey eyes narrowed in cold judgement.",
+   "shape": "power stance",
+   "setting": "In the afternoon, in drifting dust, in the milkroot undergarden: a subterranean grove planted around an enormous white central taproot; silver moss tracers, living wicker gates, cream bark cups. A flat stump by the taproot serves as her anvil, black iron offcuts on it. Silver moss glow and pale dusty light from above fall cold on her blackened plate and turn her hair silver.",
+   "faces": [
+    "chin raised, ice-grey eyes level on the viewer, utterly unmoved",
+    "the faintest thin smile, one brow lifted, plainly pleased with herself",
+    "lips thinned, nostrils flared, ears flat, a freezing glare",
+    "eyes wide, a pink flush breaking through the ivory, mouth parted, ears twitched up"
+   ]
+  },
+  {
+   "id": "catkin-woman--dark-6",
+   "name": "Black-Hive Bruiser Sweetheart",
+   "twist": "a short, loud beekeeper who brews mead for the whole camp, hugs everyone twice and keeps hives of black shadow bees, which she sends after anyone who so much as frowns at the company cook she loves",
+   "personality": "jolly, loud and generous; loves a brawl and a drink, and is terrifyingly possessive of one man",
+   "archetypes": [
+    "yandere",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "golden olive skin, round dimpled cheeks, bright honey-amber eyes, a wide gap-toothed grin, wild auburn curls, calico cat ears",
+   "bodyText": "voluptuous and short: heavy bust, thick thighs, soft round arms with real muscle beneath, golden olive skin bare at the shoulders, cleavage and thighs, a calico tail",
+   "heightCm": 161,
+   "clothes": "a sleeveless maroon bodice laced low, a forest-green wrap skirt slit high over short fitted breeches, honey-amber beekeeper gauntlets to the elbow, bare legs in strapped sandals",
+   "clothingSubtype": "revealing beekeeper's garb",
+   "kit": "a heavy rot-black ironwood club, a brass bee smoker pot at the hip",
+   "variant": "rot-black ironwood club",
+   "work": "Nature: lifting a dripping comb from a straw skep; puffing the smoker over the bees",
+   "palette": [
+    [
+     "maroon",
+     "#6e1a2a"
+    ],
+    [
+     "honey amber",
+     "#e0a020"
+    ],
+    [
+     "forest green",
+     "#2f5a2e"
+    ]
+   ],
+   "pose": "Low and spun from the hips, front knee bent deep, both hands sweeping the rot-black ironwood club level across a hooded brigand's knees as a black swarm of shadow bees streams off its head, curls flung sideways, grin wide, eyes blazing with jealous fury.",
+   "shape": "side swing",
+   "setting": "At noon, under a clear sky, in the cliff monastery: a white and maroon monastery clinging to a bare cliff, tapering black-framed windows, golden roof finials, rows of brass wheels, long horns on a terrace. A brigand's dropped cudgel tumbles across the terrace flags, two straw skeps stand by the parapet. Hard noon sun blazes on the white walls and throws bright light back up onto her skin.",
+   "faces": [
+    "a warm easy smile, dimples showing, amber eyes on the viewer",
+    "a huge gap-toothed beaming grin, cheeks round and shining",
+    "smile still on but eyes flat and dead, ears pinned back, a chilling stare",
+    "eyes huge, cheeks bright red, mouth wide in a flustered squeak, curls bristling"
+   ]
+  }
+ ],
+ "tokens": 14983,
+ "secs": 145
+}

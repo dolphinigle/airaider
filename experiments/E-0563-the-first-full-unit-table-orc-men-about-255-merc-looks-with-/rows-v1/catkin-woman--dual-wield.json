@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 drowsy barefoot runner hurdling a toppled bed frame, double-ended daggers spread wide (leap) | 2 nervous spark-alchemist flinging salt over her shoulder with a spark jar held at arm's length (throw or toss) | 3 gown-maker twisting round to admire the silver thorn stitched on her own train (turn) | 4 beaming mountain guide dragging a hurt comrade clear by his pack strap while her parang turns a spear (haul carry or drag) | 5 haughty scholar punching both gauntlet-swords through a drumhead shield (thrust or lunge) | 6 strong, gentle crusader flat on her back under sleeping pigeons, afraid to move (recline or lie). Six different shapes, none of them power stance, kneel, lean or overhead. Without the scenery: a sleepy hurdle, a salt toss, a vain glance, a rescue, an experiment, a nap held still for birds."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--dual-wield-1",
+   "name": "Bed-Hurdling Drowsy Haladie Runner",
+   "twist": "a barefoot runner who has slipped out of every contract, betrothal and locked gate she ever met, naps in whatever bed she finds empty, and fights the dead with one eye still shut because they woke her",
+   "personality": "breezy, sleepy and impossible to pin down; cheerful about everything except being told to stay",
+   "archetypes": [
+    "free spirit",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a narrow heart-shaped face with warm beige skin, heavy-lidded sea-green eyes, a short straight nose, a pillow crease on one cheek and a lazy half-smile; tousled chin-length apricot hair flattened on one side, large apricot cat ears with cream tufts",
+   "bodyText": "slender adult build with long runner's legs, a narrow waist, small bust and lightly toned arms; warm beige skin at the bare arms, feet and open back; a long thin apricot cat tail with a cream tip",
+   "heightCm": 161,
+   "clothes": "a skintight teal knitted-silk bodysuit, sleeveless and open-backed, running unbroken into ankle-length hose; a short close-cut coral hide vest fastened over the bust with two bone toggles; a narrow chalk-white hip sash knotted at the side; bare feet with chalk-dusted soles",
+   "clothingSubtype": "skintight runner's body hose",
+   "kit": "a pair of haladie, each a short grip with a curved steel blade at both ends; two flat hide sheaths on the back of the sash",
+   "variant": "twin double-ended haladie",
+   "work": "Athletics: runs the company's hurdle course at dawn; beats: springing over a low rail with one leg long in front, then folding down into a deep stretch over one knee with a yawn",
+   "palette": [
+    [
+     "deep teal",
+     "#0f6e70"
+    ],
+    [
+     "coral",
+     "#f07a5a"
+    ],
+    [
+     "chalk white",
+     "#ede6d6"
+    ]
+   ],
+   "pose": "Caught in the air in a flat hurdler's stride, her left leg stretches long in front and her right knee folds out to the side. Both arms are flung wide, a double-ended haladie in each fist, the right blade slicing through a corpse's bandaged forearm. Her mouth is open in a yawn, one eye half shut.",
+   "shape": "leap",
+   "setting": "At noon, dusty, in the bleached infirmary: a derelict linen hospital with white tin patient tags, broken partition screens and blue bowl marks. A toppled iron bed frame lies beneath her, its sheet trailing, and two shambling corpses in loose linen wrappings reach up from either side. Hard white noon light falls through tall bare windows, turning the dust to pale shafts and edging her teal silk and bare shoulders with bright chalky light.",
+   "faces": [
+    "sleepy half-lidded eyes on the viewer, head tipped, a faint lazy smile",
+    "a broad, carefree grin with one fang showing, ears up, eyes bright and awake",
+    "brows drawn low, eyes narrowed and suddenly sharp, ears flat, jaw set",
+    "eyes wide open, hair puffed out, ears bolt upright, mouth in a startled wobble"
+   ]
+  },
+  {
+   "id": "catkin-woman--dual-wield-2",
+   "name": "Salt-Tossing Charm-Thief Sparkwright",
+   "twist": "the company's spark-alchemist, who picks pockets only for lucky charms, returns any that prove unlucky with a polite apology, and will not open a jar until the salt has gone over her left shoulder",
+   "personality": "smooth, sly and calm in company; privately ruled by omens, and kinder than a thief ought to be",
+   "archetypes": [
+    "superstitious",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a long elegant face with cool fair skin, slanted amber eyes, a thin arched nose, a beauty mark under the left eye and a crooked knowing mouth; sleek blue-black hair in a low tail with one white forelock, tall black cat ears, the left one hung with three tiny charms",
+   "bodyText": "tall slender adult build with long legs, a slim waist, modest bust and fine-boned hands; cool fair skin at the throat and the open neck of the jacket; a sleek black cat tail with a copper ring near the tip",
+   "heightCm": 174,
+   "clothes": "a waist-length Prussian-blue artillery officer's jacket worn unbuttoned, its copper braid and buttons mismatched from several regiments; a fitted pale-straw waistcoat cut low over a white shirt open at the throat; close-fitting pale-straw breeches; tall black riding boots; a copper-threaded sword belt",
+   "clothingSubtype": "open artillery officer's jacket",
+   "kit": "a pair of slim stiff estocs with copper-wired grips, sheathed at the left and right hips; a stoppered glass jar holding a blue spark; a small open salt pouch on the belt; a string of stolen charms: a horseshoe nail, a rabbit's foot and a holed coin",
+   "variant": "twin copper-gripped estocs",
+   "work": "Alchemy: bottles sparks for the company's powder; beats: easing a cork into a glowing jar at arm's length, then flicking a pinch of salt behind her",
+   "palette": [
+    [
+     "Prussian blue",
+     "#1f3a5f"
+    ],
+    [
+     "bright copper",
+     "#b87333"
+    ],
+    [
+     "pale straw",
+     "#e8dfa0"
+    ]
+   ],
+   "pose": "Her right hand has just flicked a pinch of salt back over her left shoulder, the fingers still spread and the white grains hanging in the air. Her left arm holds a stoppered jar with a blue spark far out to the side. She leans away from it on one long leg, biting her lip, one eyebrow raised.",
+   "shape": "throw or toss",
+   "setting": "At night by lamp, clear, in the lightning roof: a round tower top beneath a crown of tall copper spikes, a cage of coiled wire, glass jars with trapped blue sparks and a scorched star burned on the floor. A row of empty jars and corks stands by her boots, with a brass lantern among them. The lantern warms her breeches and boots from below while the blue sparks glint cold on her cheek, copper braid and sword hilts.",
+   "faces": [
+    "a cool sidelong tilt of the head, eyes on the viewer, one corner of the mouth lifted",
+    "a rakish grin with one brow raised, ear charms swinging",
+    "lips pressed thin, amber eyes hard, ears angled back",
+    "face drained pale, eyes huge, teeth clenched in dread, white forelock standing on end"
+   ]
+  },
+  {
+   "id": "catkin-woman--dual-wield-3",
+   "name": "Silver-Thorn Vendetta Couturiere",
+   "twist": "a gown-maker who stitches one silver thorn onto her own train for every insult she has been paid, unpicks it only when the debt is settled to the exact stitch, and has forgiven one man because his bow was beautiful",
+   "personality": "theatrical, exacting and icy; swoons over good drape and never forgets a slight",
+   "archetypes": [
+    "aesthete",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "an oval face with deep brown skin, pale silver-grey eyes lined in dark kohl, high sculpted cheekbones, a rounded nose and full wine-dark lips; thick ash-silver curls pinned up off the neck with two long steel pins, rounded ash-silver cat ears with dark edges",
+   "bodyText": "curvy adult build with a full bust, a defined waist, round hips and smooth strong thighs; deep brown skin bare across the whole back, shoulders, cleavage and one leg; a plush ash-silver cat tail with dark rings",
+   "heightCm": 169,
+   "clothes": "a black-cherry velvet gown with a structured boned bodice, plunging at the front and fully backless to the waist, slit to the hip over one thigh, its long train edged with a row of embroidered silver thorns; smoke-rose elbow gloves with bare fingertips; a slim silver chain belt; high-heeled velvet shoes",
+   "clothingSubtype": "backless couture gown",
+   "kit": "a pair of silvered harpes, short straight swords each with a hooked spur near the tip, hung crossed in hide loops low on the belt; a threaded needle with silver thread; a velvet pincushion on one wrist",
+   "variant": "twin hook-spurred harpes",
+   "work": "Tailoring: cuts and mends the company's finery; beats: drawing a silver thread out long from a hem, then shaking out a length of velvet to judge its fall",
+   "palette": [
+    [
+     "black cherry",
+     "#4a0e22"
+    ],
+    [
+     "cold silver",
+     "#c9ccd6"
+    ],
+    [
+     "smoke rose",
+     "#b5808c"
+    ]
+   ],
+   "pose": "Standing with her bare back three-quarters to the viewer, she twists at the waist to look down over her right shoulder at her own train. Her left hand lifts its edge high to show the silver thorns; her right holds a needle, its thread running taut to the newest one. Her lips curve in a small, satisfied smile.",
+   "shape": "turn",
+   "setting": "In the afternoon, cold, in the salt mine chapel: an underground chapel carved wholly from grey-pink rock salt, with salt-crystal chandeliers, carved saints worn smooth, a brine pool, glittering steps and votive candles. Her train spills down three of the steps, with an open sewing box beside it. Candlelight bounces rosy off the salt walls onto her bare back and silver hair, and the velvet drinks it down to deep red folds.",
+   "faces": [
+    "chin lifted, silver eyes cool and appraising, lips closed",
+    "a slow, dazzling smile with lowered lashes, thoroughly pleased with herself",
+    "a still, icy glare, nostrils flared, ears flattened into her curls",
+    "a scandalised gasp, brows shot up, one curl sprung loose across her nose"
+   ]
+  },
+  {
+   "id": "catkin-woman--dual-wield-4",
+   "name": "Hot-Stone Sweetheart Volcano Guide",
+   "twist": "a mountain guide hopelessly in love with one volcano, who wishes it good morning by name, fills every comrade's bedroll with its warm stones so they will love it too, and has never left anyone behind on its slopes",
+   "personality": "sunny, huggy and generous with everyone; utterly unreasonable on the subject of her mountain",
+   "archetypes": [
+    "deredere",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a round soft face with rosy tan skin, big honey-brown eyes, a broad freckled button nose, deep dimples and a smudge of ash on the chin; two thick chestnut braids with short bangs, small round-tipped tortoiseshell cat ears patched in black and orange",
+   "bodyText": "short voluptuous adult build with a very full bust, a soft waist, wide hips and heavy strong thighs; rosy tan skin at the face, throat and hands; a fluffy tortoiseshell cat tail",
+   "heightCm": 161,
+   "clothes": "a pine-green wool guide-corps tunic cut close over the bust and waist, double-breasted with marigold piping and horn buttons; snug cream wool trousers; knee-high laced canvas gaiters over nailed hide boots; a marigold neckerchief; fingerless knitted gloves",
+   "clothingSubtype": "fitted mountain-guide corps uniform",
+   "kit": "a pair of parangs with broad forward-weighted blades and carved wooden grips, one drawn and one sheathed at the left hip; a padded cream satchel of warm volcanic stones; a coil of rope on the belt",
+   "variant": "twin broad-bladed parangs",
+   "work": "Survival: leads marches over bad ground and warms the camp; beats: prodding the ground ahead with a sheathed parang, then tucking a wrapped hot stone into a bedroll",
+   "palette": [
+    [
+     "pine green",
+     "#2e5a3c"
+    ],
+    [
+     "marigold",
+     "#e3a022"
+    ],
+    [
+     "warm cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Leaning hard backward with both heels dug in, she drags a hurt comrade along the ground by his pack strap with her left fist. Her right arm reaches across him, the flat of her drawn parang pressed against a spear shaft and forcing its point wide. Her braids swing forward, and she beams through gritted teeth.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, cold, in the volcanic slope: a broken basalt shelf on a volcanic slope, with fresh stones tumbling down a distant scree. A bearded male mercenary in a grey cloak lies dragged at her feet, one hand on his bandaged knee, and an ash-smeared raider leans in behind his long spear. The low violet dusk cools her green tunic, while a dull orange glow from a crack in the basalt warms her cheeks, trousers and blade.",
+   "faces": [
+    "open friendly eyes, soft dimpled smile, ash on her chin",
+    "a huge beaming grin, cheeks round, ears perked forward",
+    "brows knotted, cheeks flushed with anger, teeth bared, ears pinned back",
+    "honey eyes round as coins, cheeks puffed, braids flying up, mouth a wavy line"
+   ]
+  },
+  {
+   "id": "catkin-woman--dual-wield-5",
+   "name": "Acid-Gauntlet Peerless Savant",
+   "twist": "a scholar who considers every war a badly run experiment, wears two gauntlet-swords that weep her own acid, and allows the company to be grateful that she tests her theories on their side",
+   "personality": "brilliant, tireless and regal; explains everything, thanks nobody and expects applause",
+   "archetypes": [
+    "mad scientist",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a sharp diamond-shaped face with porcelain skin, violet eyes with slit pupils behind small round brass spectacles, a high-bridged nose and a thin superior smile; waist-length straight platinum hair with blunt bangs, the ends stained acid green, long pointed white cat ears",
+   "bodyText": "tall voluptuous adult build with a heavy bust, a cinched waist, broad round hips and long full legs, all covered and closely outlined by the coat; porcelain skin at the face only; a long silky white cat tail with a green-stained tip",
+   "heightCm": 172,
+   "clothes": "a floor-sweeping aubergine scholar's coat with a high collar, long sleeves and a row of pewter clasps, tailored tight over the bust, waist and hips and split at the front below the waist; opaque dark-pewter wool hose beneath; a broad boned waist-cincher with vial loops; tall buttoned boots",
+   "clothingSubtype": "tailored high-collared scholar's coat",
+   "kit": "a pair of patas, steel gauntlet-swords each covering the forearm with a long straight grooved blade, a small glass vial of green acid clamped on each gauntlet; spare green vials in the waist loops",
+   "variant": "twin acid-fed patas",
+   "work": "Lore: studies the enemy's relics and keeps the company's findings; beats: peering at a carved bone through a lens, then sweeping an arm to lecture over an open book",
+   "palette": [
+    [
+     "aubergine",
+     "#4b2a5c"
+    ],
+    [
+     "acid green",
+     "#a8d52a"
+    ],
+    [
+     "pewter",
+     "#6f747c"
+    ]
+   ],
+   "pose": "Driving forward off her back foot with both arms punched out straight and level, she runs the two gauntlet-blades side by side through a round hide drumhead shield. Green acid smokes around both holes. Her chin is high, her hair streams behind her, and her violet eyes are wide with delight over a thin, superior smile.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, gloomy, in the hillfort: a palisade, a longhall and a totem gate, with hide huts, bone fetishes, war drums and painted poles. A burly tribesman in furs staggers backward behind the pierced drumhead shield, one heel off the muddy ground. Grey dawn light lies flat across the mud and dulls her coat to deep violet, while the green acid glows up onto her spectacles, pale face and steel gauntlets.",
+   "faces": [
+    "chin raised, looking down her nose through round spectacles, faint superior smile",
+    "a gleeful, triumphant grin, violet eyes shining, fangs showing",
+    "a cold, contemptuous stare over the rims, lips curled, ears back",
+    "spectacles knocked crooked, eyes bulging, soot on one cheek, hair frizzed on end"
+   ]
+  },
+  {
+   "id": "catkin-woman--dual-wield-6",
+   "name": "Pigeon-Pinned Oath-Sister Strongarm",
+   "twist": "an oath-sworn crusader strong enough to lift a gate off its hinges, who leads every charge bellowing her creed and then lies still for a whole watch because a messenger pigeon has fallen asleep on her",
+   "personality": "gentle, patient and slow to speak; immovable once her oath is touched",
+   "archetypes": [
+    "gentle giant",
+    "crusader"
+   ],
+   "changed": "the gentle giant's size is told as strength, not height, to keep the dealt 162 cm",
+   "face": "a broad square-jawed face with golden-bronze skin, calm pale-blue eyes, a strong straight nose with a small scar across the bridge, thick brows and a soft wide mouth; short wavy wheat-blonde hair shaved at one side, wide sand-coloured cat ears, one notched",
+   "bodyText": "compact, powerfully curvy adult build with a full bust, a thick firm waist, round hips, solid thighs and heavy shoulders; golden-bronze skin bare at the arms, midriff and legs; a thick sand-coloured cat tail with a dark tip",
+   "heightCm": 162,
+   "clothes": "a cropped ivory crusader's surcoat ending just under the bust, plain sky-blue trim at its edge, over a snug gold-washed mail bodice of the same length; very short fitted ivory linen shorts under a low sword belt; one gold-washed steel shoulder guard; sky-blue wrist wraps; sandals laced to the knee",
+   "clothingSubtype": "cropped crusader surcoat with mail",
+   "kit": "a pair of spathae, long straight double-edged swords with plain brass disc pommels, in ivory scabbards; a small pouch of seed at the belt",
+   "variant": "twin brass-pommelled spathae",
+   "work": "Animal Handling: keeps the company's messenger pigeons; beats: holding out a palm of seed for a landing bird, then easing a small tube onto a pigeon's leg",
+   "palette": [
+    [
+     "ivory",
+     "#f2ebdb"
+    ],
+    [
+     "sky blue",
+     "#7fb2d9"
+    ],
+    [
+     "old gold",
+     "#c99a3b"
+    ]
+   ],
+   "pose": "Flat on her back with one knee drawn up, she lies perfectly still under four sleeping pigeons: two on her bare midriff, one in the crook of her left arm, one on her raised knee. Her right hand hovers open above the nearest bird, not quite touching it. She holds her breath, cheeks pink, smiling down at them.",
+   "shape": "recline or lie",
+   "setting": "In the morning, stormy, in the letter wall: a tall corridor of pigeonholes stuffed with rolled blank letters, ribbons in five colours, a rolling ladder, brass message tubes and drifts of torn paper along the floor. She lies in the deepest drift, her two scabbarded swords propped against the ladder's foot, more wet pigeons perched on its rungs. Pale storm light from a rain-streaked window slides over the paper and lifts soft silver edges on her mail, bare stomach and the birds' feathers.",
+   "faces": [
+    "calm pale-blue eyes, relaxed brow, small patient smile",
+    "a wide warm grin, eyes crinkled but open, notched ear tipped outward",
+    "jaw squared, brows heavy, a steady burning stare, ears low",
+    "cheeks scarlet, eyes round, lips pressed tight, a grey feather stuck in her hair"
+   ]
+  }
+ ],
+ "tokens": 11586,
+ "secs": 108
+}

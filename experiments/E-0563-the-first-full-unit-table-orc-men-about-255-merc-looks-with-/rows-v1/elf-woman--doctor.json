@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 menagerie snow, curvy stingy-freeloader medic sweeping her iron-banded chest into a hyena's snout [side swing]; 2 volcano noon, voluptuous firebrand cauteriser cooling off against basalt with a glowing iron [lean]; 3 rain-dawn camp, slender sour veteran wringing boiled bandages and glaring back [turn]; 4 funeral road snow, tall shy sworn healer warming a ball of healing light in cupped hands [cast or channel]; 5 lamplit workshop, curvy showwoman apothecary striding the drawer wall with a vial tray held high [walk or stride]. No shape repeats; all avoid sit, throw and kneel, the table's heaviest (4 each); hide the scenery and it is a fight, a smug breather, a grudging chore, a hushed vigil and a strut."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--doctor-1",
+   "name": "Snow-Pit Stitch-Billing Medic",
+   "twist": "a cheerful company medic who eats from every comrade's mess tin and borrows their coin without shame, yet bills each of them by the stitch, and will not let go of her medicine chest even to fight",
+   "personality": "sunny, shameless and tight-fisted; treats everyone, forgives no debt but her own",
+   "archetypes": [
+    "freeloader",
+    "miser"
+   ],
+   "changed": "",
+   "face": "an elf face with round soft cheeks, pale freckled skin, long tapered ears, bright honey-brown eyes and a crumb caught at the corner of her smiling mouth",
+   "bodyText": "curvy build: full bust and wide hips under the coat, soft round arms, a narrow waist cinched by the apron strings",
+   "heightCm": 164,
+   "clothes": "a plain company surgeon's uniform: a buttoned slate wool coat cropped at the waist with brass buttons, a fitted grey linen shirt, a mustard bib apron tied tight, snug grey breeches and brown knee boots, a brick-red armband on the left sleeve",
+   "clothingSubtype": "plain field-surgeon uniform",
+   "kit": "an iron-banded oak medicine chest on a thick canvas strap, a tally of knots on a bandage roll at her belt, a half-eaten pie in her apron pocket",
+   "variant": "strapped medicine chest",
+   "work": "company surgeon: counts out each pill into a patient's palm one by one; ties off a bandage and knots one more tally onto her roll",
+   "palette": [
+    [
+     "slate grey",
+     "#5b6470"
+    ],
+    [
+     "mustard",
+     "#c9a227"
+    ],
+    [
+     "brick red",
+     "#a8442f"
+    ]
+   ],
+   "pose": "Mid-swing, feet planted wide and hips twisting, she sweeps the iron-banded chest on its strap in a low level arc with both fists, smashing it into the snapping muzzle of a lunging spotted hyena that jerks sideways; her cheeks puff with effort and her eyes glare, outraged.",
+   "shape": "side swing",
+   "setting": "In the morning, under snowfall, in the broken menagerie: a castle's beast pits broken open; dens, gnawed bones, claw-marked trees, tracks. Snow settles on a toppled den gate and a scatter of gnawed bones at her boots. The pale snow-light falls flat and cool across her coat, glinting on the chest's iron bands and her brass buttons.",
+   "faces": [
+    "calm, faintly amused, cheeks pink from the cold, eyes on the viewer",
+    "a broad cheeky grin, chin up, as if you owe her a copper",
+    "brows down, lips pressed thin, glaring like a creditor",
+    "eyes wide, mouth open, a crumb falling from her lip, ears shot straight up"
+   ]
+  },
+  {
+   "id": "elf-woman--doctor-2",
+   "name": "Lava-Forged Cautery Firebrand",
+   "twist": "a hot-headed surgeon who forges her own cautery irons in the lava falls and swears any wound sealed with them heals twice as fast, though half the camp still wears the marks of her trials",
+   "personality": "loud, brilliant and reckless; burns for every patient and every idea, her own skin first",
+   "archetypes": [
+    "mad scientist",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "an elf face with warm golden skin, sharp upswept ears, a wide confident mouth, amber eyes and a smudge of soot across one high cheekbone",
+   "bodyText": "voluptuous build: heavy bust, deep waist curve and full hips and thighs, faint pale burn scars dotting her strong forearms",
+   "heightCm": 168,
+   "clothes": "a body-hugging uniform: a fitted black quilted surgeon's doublet unbuttoned to the sternum showing deep cleavage, sleeves rolled to the elbow, ember-orange piping, skin-tight black breeches, tall brass-buckled boots and one scorched gauntlet on her right hand",
+   "clothingSubtype": "fitted surgeon's uniform, opened",
+   "kit": "a long cautery iron with a glowing spade tip, a brass case of spare irons on her hip",
+   "variant": "lava-forged cautery iron",
+   "work": "camp surgeon: thrusts the iron tip into molten rock until it glows; presses it to a wound in one sure stroke",
+   "palette": [
+    [
+     "obsidian black",
+     "#1e1a1d"
+    ],
+    [
+     "ember orange",
+     "#e2581f"
+    ],
+    [
+     "brass gold",
+     "#c79a3a"
+    ]
+   ],
+   "pose": "Leaning her back and one shoulder on a pillar, hips cocked, she holds the glowing cautery iron out at arm's length in her gauntleted right hand, her left hand tugging her open collar wider to cool her flushed chest, head tipped back with a wide, satisfied grin.",
+   "shape": "lean",
+   "setting": "At noon, under a clear sky, in the Dragonkin' home: a fortress carved into a volcano, with lava falls. A black basalt pillar beside a falling ribbon of lava, a stone rim glowing where she has quenched irons. The lava's orange glare blazes up her side and the white noon sun catches the brass on her boots.",
+   "faces": [
+    "steady and bright-eyed, soot on one cheek, eyes on the viewer",
+    "a wide fierce grin, teeth flashing, eyebrows up",
+    "brows slammed down, lips curled back, nostrils flared",
+    "eyes huge, mouth a startled 'oh', a wisp of smoke rising from her singed fringe"
+   ]
+  },
+  {
+   "id": "elf-woman--doctor-3",
+   "name": "Rain-Awning Bandage Grouch",
+   "twist": "a war-worn field medic who grumbles at every boiled bandage, every patient's whining and every sunrise, and still rises before them all to wash the linen because she remembers the winter they ran out",
+   "personality": "sour, grim and dependable; never pleased, never late, never says why",
+   "archetypes": [
+    "sourpuss",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "an elf face with cool ivory skin, long drooping ears, a narrow hawkish nose, deep-set grey eyes with shadows beneath, and a thin pale scar through one eyebrow",
+   "bodyText": "slender build: long lean limbs, flat stomach, sharp collarbones, wiry arms crossed with old pale scars",
+   "heightCm": 173,
+   "clothes": "skimpy camp wear: a short sleeveless moss wrap top tied at the ribs leaving her midriff bare, a low-slung short linen skirt slit at the side over fitted shorts, rope sandals, a plum cloth band tying back her wet hair",
+   "clothingSubtype": "skimpy camp wrap",
+   "kit": "a long boiled linen bandage, wooden bandage tongs hooked at her hip",
+   "variant": "boiled linen bandages",
+   "work": "field medic: lifts steaming bandages from the pot with the tongs; wrings them and snaps them out over a line",
+   "palette": [
+    [
+     "moss olive",
+     "#6b7a3a"
+    ],
+    [
+     "wet stone grey",
+     "#8c9196"
+    ],
+    [
+     "faded plum",
+     "#6e3f5a"
+    ]
+   ],
+   "pose": "Standing at the awning's edge, she wrings a long wet bandage between both fists, water streaming down her forearms, and has half-turned her head and shoulders back over her right shoulder to give the viewer a flat, sour glare.",
+   "shape": "turn",
+   "setting": "At dawn, in rain, in the roadside camp: a sheltered camp above a wagon road, with an awning pitched against a low bank. A steaming copper pot on a small fire under the awning, a sagging line of bandages beside it. Grey dawn light and the warm fire glow meet on her wet shoulders and bare midriff.",
+   "faces": [
+    "tired and unimpressed, mouth flat, eyes on the viewer",
+    "a grudging crooked half-smile, one brow up, the most she ever gives",
+    "lips pulled back, eyes narrowed to slits, a hard glare",
+    "eyes snapped wide, ears jerked back, mouth caught mid-grumble"
+   ]
+  },
+  {
+   "id": "elf-woman--doctor-4",
+   "name": "Vigil-Road Frost-Light Healer",
+   "twist": "the captain's sworn healer, who walks one step behind him everywhere and says not a word to anyone else, but whispers whole stories into the healing light she keeps warm between her palms",
+   "personality": "quiet, solemn and utterly devoted; warm and chattering only with the few she trusts",
+   "archetypes": [
+    "loyal retainer",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "an elf face with pale snow-white skin, long slender ears tipped pink with cold, large soft green eyes under long lashes and a small straight nose",
+   "bodyText": "slender build: tall and willowy, long bare legs, slim waist, delicate shoulders and a long neck",
+   "heightCm": 179,
+   "clothes": "a revealing healer's gown of frost-white silk with a plunging neckline to the waist, an open back, slits to the hip baring both legs, a short pine-green capelet lined with pale fur, silver-threaded wraps on her shins",
+   "clothingSubtype": "revealing healer's gown",
+   "kit": "a silver-capped birch wand at her hip, a small satchel of dried herbs, a palm-sized sphere of pale green healing light",
+   "variant": "healing light",
+   "work": "battle healer: lays glowing palms over a wound; pinches dried herbs into a steaming cup",
+   "palette": [
+    [
+     "frost white",
+     "#e8eef0"
+    ],
+    [
+     "pine green",
+     "#2f5d4a"
+    ],
+    [
+     "pale gold",
+     "#d6c27a"
+    ]
+   ],
+   "pose": "Standing still with her weight on one hip, she holds a small glowing sphere of green healing light cupped in both hands close under her chin, snowflakes melting into tiny sparks around it, and lifts her shy eyes up to the viewer over it.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, under snowfall, in the windfallen funeral road: an old cedar funeral path damaged by trees tipped over in flood; unlit bark vigil boards, split shroud pins, earth-stained bier stands. A fallen cedar trunk lies across the path behind her. The soft grey snowlight is cool on her gown, and the green glow lights her face and fingers from below.",
+   "faces": [
+    "quiet and composed, eyes lowered then lifted to the viewer",
+    "a small warm smile, cheeks pink, eyes crinkling",
+    "brows drawn sharply, lips firm, a cold protective stare",
+    "eyes wide, face blushing crimson, hands clutched up to her collar"
+   ]
+  },
+  {
+   "id": "elf-woman--doctor-5",
+   "name": "Lamplit Vial-Tray Showwoman",
+   "twist": "a flirt of a company apothecary who mixes every tonic as a stage act, winks at whoever is buying, and names each new remedy after whoever she is courting that week",
+   "personality": "flamboyant, shameless and charming; every dose is a performance and every customer an audience",
+   "archetypes": [
+    "lecher",
+    "showman"
+   ],
+   "changed": "",
+   "face": "an elf face with warm rosy skin, long elegant ears hung with tiny gold rings, heavy-lidded violet eyes, a beauty mark under her left eye and full painted wine lips",
+   "bodyText": "curvy build: full bust and hips, a deep waist, soft shapely thighs outlined by her hose",
+   "heightCm": 170,
+   "clothes": "skintight wine-red silk bodice laced down the front over a low neckline, skin-tight teal knit hose up to the hip, a short open cream tailcoat falling behind, buckled heeled shoes",
+   "clothingSubtype": "skintight showwoman's bodice and hose",
+   "kit": "a brass tray of stoppered glowing tonic vials, a silver measuring spoon tucked behind her ear",
+   "variant": "apothecary vial tray",
+   "work": "apothecary: tips a glowing drop from one vial into another with a flourish; corks it and spins it into a customer's palm",
+   "palette": [
+    [
+     "wine red",
+     "#7a1f3d"
+    ],
+    [
+     "deep teal",
+     "#2a8a8a"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Mid-stride along a wall of drawers, hips swinging, she balances the vial tray high on her left fingertips while her right hand pulls a drawer open in passing, her chin turned to the viewer with a slow wink and a sly smile.",
+   "shape": "walk or stride",
+   "setting": "At night by lamp, in the cold, in the guild workshop: a guild workshop with high windows, old oak beams and drawers built into the far wall. Frost rimes the dark high windows; an oil lamp burns on a workbench of glass alembics. The lamp's amber light gleams on her silk and makes the vials glow green and blue across her face.",
+   "faces": [
+    "poised and amused, lids low, eyes on the viewer",
+    "a sly confident grin with a wink",
+    "brows down, lips pursed sharply, an offended diva's glare",
+    "jaw dropped, eyes wide, one hand flown to her cheek, comically scandalised"
+   ]
+  }
+ ],
+ "tokens": 8675,
+ "secs": 92
+}

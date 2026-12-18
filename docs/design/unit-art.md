@@ -68,7 +68,7 @@ One look = one concept row, drawn as two images and cut into game files:
 
 ### How the table is written (pts 1717-1719; ruled after the E-0562 pilot)
 
-**This page is the writers' brief:** the writer's system prompt quotes sections 2 to 7 and 9 of this page word for word (E-0562 `pilot2.py`), so a rule written here reaches the writer; a rule anywhere else does not.
+**This page is the writers' brief:** the writer's system prompt quotes sections 2 to 7 and 9 of this page word for word (E-0563 `build.py`), so a rule written here reaches the writer; a rule anywhere else does not.
 
 The model is the first table (E-0208 concepts, E-0213 poses, E-0354 humans), which the designer calls the standard (E-0555): one character per style, a fresh reader comparing pairs, the colours checked as schemes. The new table differs in two ways: **five or six looks share each group**, so variety has to hold inside a group as well as across the table; and **every splash is a painted place** (D-1273), dealt from [places.md](places.md).
 
@@ -122,6 +122,7 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | Picture checks (size, separator, crop, magenta) | code |
 | The vision read (sheet height, effect anchors, egregious mistakes) | Haiku when Claude runs it, Luna when the designer runs Codex; never Opus, Sonnet or the session itself (pts 807, 1691) |
 | Re-rolls on the final set | Claude proposes, the designer picks |
+| Rewriting a written look's setting short (pt 1736; `build.py resettle`, one call a group) | Opus at medium |
 
 ## 3. Who is drawn
 
@@ -352,7 +353,7 @@ The designer, verbatim: "in particular add instruction if someone wants to add n
 **Always:**
 1. A designer's ruling first gets a point (`node tools/rec.mjs point`) with the words verbatim.
 2. The change goes to its one home on this page (or in the game's list, for archetypes, dispositions, races, styles and skills; or in [places.md](places.md) for places). This page is the writers' brief, so the writer sees it at once.
-3. Code that holds a list or a share (the builder's deal, the checker; today E-0562 `pilot2.py`) changes in the same commit, so the code and this page agree.
+3. Code that holds a list or a share (the builder's deal, the checker; today E-0563 `build.py`) changes in the same commit, so the code and this page agree.
 4. Deal and write only what is new; the group's existing looks go to the writer as siblings and count in the group's variety.
 5. Run the section 9 checks on every group touched and on the whole race and gender table, then the readers; a small sample for the designer before drawing (pt 1676).
 

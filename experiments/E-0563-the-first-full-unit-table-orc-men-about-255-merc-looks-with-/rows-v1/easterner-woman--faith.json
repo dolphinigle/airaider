@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 coin-sword river warden, a bun in her teeth, pouring spirit light from the blade on a storm barge (cast or channel, the table's least used shape); 2 cowardly Ming-brigandine staff-wielder flinching behind her ringed staff and sneering through it (brace or block); 3 self-proclaimed chosen shrine heroine perched on a giant shell, haggling with her named purification wand (sit); 4 smiling mudang sellsword crossing a rope bridge with a rescued eaglet (walk or stride); 5 whisk-carrying fence hauling a hay bale that hides a strongbox (haul carry or drag); 6 drowsy rookie flicking a fan of glowing talismans while she yawns (throw or toss). The group has six different shapes and none of the six-count shapes (turn, power stance, lean, kneel or crouch). With the scenery hidden, the stories are a glutton exorcist, a coward, a poser, a polite killer, a schemer and a sleepyhead."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--faith-1",
+   "name": "Chinese Bun-Biting Coin-Sword Warden",
+   "twist": "a river warden who exorcises the barges for the price of their galley stores, keeps a meat bun clamped in her teeth through every rite, and smiles as if she already knows how each haunting ends",
+   "personality": "soft-spoken, amused and cryptic, always chewing, and fiercely guarding the last bun",
+   "archetypes": [
+    "glutton",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm ivory skin, narrow single-lidded eyes with a lazy knowing look, a small rounded nose, full cheeks, a faint crumb at the corner of a sly closed-mouth smile; black hair in a long low braid with loose wet strands",
+   "bodyText": "slender build, narrow shoulders and long limbs, a flat stomach, warm ivory skin at the throat and wrists",
+   "heightCm": 166,
+   "clothes": "a Slavic river-watch uniform: a plain grey-green linen kosovorotka shirt buttoned at the side of the collar, belted tight at the waist with a red woven cord sash, fitted dark wool breeches tucked into tall soaked boots, sleeves rolled to the forearm",
+   "clothingSubtype": "plain uniform, Slavic watch dress",
+   "kit": "a coin sword of bronze cash coins strung on an iron rod and bound with red cord, a half-eaten meat bun, a brass-capped pouch of alchemical salts on the sash",
+   "variant": "strung coin sword",
+   "work": "Alchemy: grinding river-salt and cinnabar in a mortar, then tipping the red powder into a coin-sealed jar",
+   "palette": [
+    [
+     "river sage",
+     "#7d8f74"
+    ],
+    [
+     "cord red",
+     "#b32a2a"
+    ],
+    [
+     "coin bronze",
+     "#a8793a"
+    ]
+   ],
+   "pose": "Feet braced wide on a rocking deck, knees soft; her right hand holds the coin sword out level, its coins blazing white, a ribbon of white spirit light pouring from the blade; her left hand clutches a half-eaten bun to her chest; another bun clamped in her teeth, eyes calm, amused",
+   "shape": "cast or channel",
+   "setting": "At dusk, in a storm, on the river barges: barges poled in unison, deserted posts, empty armour, threads of dark light, a stranger's carved knot shape painted on a hull. Rain slants across the wet planks; an empty helmet rolls by her boot. The white blaze of the coin sword lights her face and shirt from below, cold against the bruised storm sky.",
+   "faces": [
+    "calm half-smile, chewing, eyes on the viewer",
+    "confident grin round a bun held in her teeth",
+    "narrowed eyes, mouth set, bun lowered and guarded",
+    "cheeks stuffed, eyes wide, caught mid-bite and flustered"
+   ]
+  },
+  {
+   "id": "easterner-woman--faith-2",
+   "name": "Chinese Flinching Ring-Staff Brigandier",
+   "twist": "a temple-trained staff fighter who enlisted for the steady pay, flinches at every claw and roar, and still sneers at her rescuers for doing it wrong",
+   "personality": "sarcastic, condescending and openly afraid, quick to run and quicker to complain",
+   "archetypes": [
+    "coward",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light golden skin, sharp upswept single-lidded eyes, a narrow high-bridged nose, a beauty mark under the left eye, a curled sneering lip; glossy black hair in a high bun stabbed through with a bronze pin",
+   "bodyText": "curvy build, full hips and bust, a narrow waist under the coat, light golden skin at the throat and hands",
+   "heightCm": 165,
+   "clothes": "a Ming-style dingjia brigandine coat in deep crimson cloth studded with brass rivets, fitted close to the waist and cut short at the hip, a high round collar, fitted black trousers tucked into black felt boots, padded cloth bracers",
+   "clothingSubtype": "military, Ming studded brigandine",
+   "kit": "a long ringed monk's staff of black iron with six rattling rings on its crown, a tinker's roll of pliers and wire on her belt",
+   "variant": "ringed monk's staff",
+   "work": "Crafting: bending fresh iron rings with pliers, then threading each onto a staff crown and tapping it shut",
+   "palette": [
+    [
+     "brigandine crimson",
+     "#9e1b24"
+    ],
+    [
+     "rivet brass",
+     "#c9a23f"
+    ],
+    [
+     "ash slate",
+     "#4a4b52"
+    ]
+   ],
+   "pose": "Flinching back on her heels, hips twisted away, both hands gripping the ringed staff crosswise above her head as a block, its rings glowing gold where a giant claw rakes the iron; eyes squeezed half shut, lips pulled back in a terrified sneer",
+   "shape": "brace or block",
+   "setting": "At noon, in falling ash, on the sky isles: floating islands of scorched rock, kobold huts, glints of gold, huge claw marks. A dragon's claw tip strikes her staff from the frame's edge. Grey ash drifts across a pale sky; the gold glow of the staff rings and the glinting gold below warm her crimson coat.",
+   "faces": [
+    "bored contempt, one brow raised, eyes on the viewer",
+    "smug grin, chin up",
+    "furious scowl, teeth bared",
+    "eyes huge, mouth open in a squeak, hair pin askew"
+   ]
+  },
+  {
+   "id": "easterner-woman--faith-3",
+   "name": "Japanese Chosen-Heroine Wand Haggler",
+   "twist": "a shrine maiden turned broker who swears she is the reborn heroine of the old wars, has named her purification wand Heaven-Splitter, and sells relics only to buyers she deems worthy of a duel",
+   "personality": "fierce, proud and theatrical, quick to declare a rival, honourable in every deal",
+   "archetypes": [
+    "proud warrior",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale peach skin, large almond eyes lined in red at the outer corners, a small straight nose, a strong chin raised high; black hair in a long tail tied with red and white cords, sidelocks framing her cheeks",
+   "bodyText": "voluptuous build, a full bust and wide hips under fitted silk, a soft waist, pale peach skin at the throat and hands",
+   "heightCm": 162,
+   "clothes": "a close-fitting white silk kosode wrapped high and tight to the throat, long sleeves tied back with a scarlet tasuki cord, a broad scarlet obi cinched at the waist, fitted scarlet hakama, white tabi and wooden zori",
+   "clothingSubtype": "body-hugging, fitted shrine dress",
+   "kit": "an onusa purification wand of white wood hung with folded white paper streamers, a bundle of string-tagged curios, a small abacus at the obi",
+   "variant": "paper-streamer onusa",
+   "work": "Negotiation: sliding beads across an abacus, then holding up a tagged relic to a buyer at arm's length",
+   "palette": [
+    [
+     "shrine white",
+     "#f2efe6"
+    ],
+    [
+     "torii scarlet",
+     "#c8272d"
+    ],
+    [
+     "lacquer black",
+     "#1c1a1d"
+    ]
+   ],
+   "pose": "Perched on the rim of a giant shell, one leg crossed over the other, back straight; her right hand plants the paper-streamer wand upright beside her like a banner, her left hand holds out a string-tagged tusk as if issuing a challenge; chin lifted, haughty smile",
+   "shape": "sit",
+   "setting": "At dawn, in the cold, in the curio room: a crammed little room of skulls, tusks, horned masks and giant shells, a two-headed calf, blank paper tags on strings everywhere, one winding path. Her breath shows in the chill air. Pale dawn light from a small high window falls across her white sleeves and glints on the polished shell.",
+   "faces": [
+    "proud, chin up, eyes on the viewer",
+    "triumphant grin, one eyebrow raised",
+    "fierce glare, jaw set for a duel",
+    "mouth open, cheeks red, sidelocks flying, caught mid-boast"
+   ]
+  },
+  {
+   "id": "easterner-woman--faith-4",
+   "name": "Korean Eaglet-Carrying Mudang Blade",
+   "twist": "a mudang shaman who sells spirit-rites and killings at a fixed rate, returns lost eaglets to their nests between contracts, and thanks her marks politely before she cuts them",
+   "personality": "courteous, warm and businesslike, never angry, utterly without mercy once paid",
+   "archetypes": [
+    "mercenary professional",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair skin with a pink flush from the rain, wide-set single-lidded eyes, broad high cheekbones, a soft rounded jaw and a gentle smile; black hair in a heavy low knot pinned with a bone comb, wet strands at the temples",
+   "bodyText": "curvy build, a full bust under the cuirass, round hips, strong thighs, fair skin at the neck and bare forearms",
+   "heightCm": 170,
+   "clothes": "a wolfkin-style cuirass of overlapping bone and hardened hide scales laced with sinew, a grey wolf-pelt mantle over the shoulders, a fitted hide skirt over fitted wool leggings, fur-wrapped boots, rows of brass shaman bells on the cuirass edge",
+   "clothingSubtype": "armored, bone-and-hide scale with wolf pelt",
+   "kit": "a pair of crescent shinkal shaman knives sheathed at the hips, a wet eaglet, a coil of nesting twine at the belt",
+   "variant": "paired crescent shinkal",
+   "work": "Nature: tucking moss and twine into a cliff nest, then setting a fledgling down inside it",
+   "palette": [
+    [
+     "wolf grey",
+     "#7a7a76"
+    ],
+    [
+     "bone ivory",
+     "#ddd3bd"
+    ],
+    [
+     "moss teal",
+     "#3f6b63"
+    ]
+   ],
+   "pose": "Mid-stride across a swaying rope bridge, steps unhurried and sure; her left arm cradles a wet eaglet against her cuirass, her right hand slides along the bridge rope; the crescent knives sit sheathed at her hips, the pelt dripping; she smiles warmly over the eaglet",
+   "shape": "walk or stride",
+   "setting": "At afternoon, in the rain, at the gargoyle cliff: a sheer dark cliff carved into giant snarling faces, a rope bridge leading from one open mouth, eagle nests in the eye sockets. Rain streams down the carved stone teeth. Grey daylight shines on the wet stone and gleams on her bone scales and brass bells.",
+   "faces": [
+    "pleasant composed smile, eyes on the viewer",
+    "bright friendly grin, rain on her cheeks",
+    "the smile kept, eyes cold and hard",
+    "startled wide eyes, wet hair plastered to her face, flustered laugh"
+   ]
+  },
+  {
+   "id": "easterner-woman--faith-5",
+   "name": "Chinese Hay-Hiding Whisk Fence",
+   "twist": "a Taoist-trained stable hand who fences stolen goods in the hay, smiles at every officer she outwits, and stands silent guard over the stable boys she took in",
+   "personality": "genial, patient and two moves ahead, quiet and immovable when her own are threatened",
+   "archetypes": [
+    "schemer",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm beige skin, heavy-lidded single-lidded eyes, a short broad nose, a wide soft mouth in a patient smile, a small scar through one brow; black hair in two coiled buns at the nape",
+   "bodyText": "voluptuous build, a full bust and heavy hips in skintight silk, a soft waist, warm beige skin at the throat and wrists",
+   "heightCm": 162,
+   "clothes": "a skintight black silk cross-collar jacket closed with knotted frog buttons, sleeves fitted to the wrist, skintight dark plum silk leggings bound at the ankle with cloth wraps, soft black cloth shoes, a narrow jade-green sash",
+   "clothingSubtype": "skintight, fitted Eastern silks",
+   "kit": "a horsetail fly-whisk with a peachwood handle tucked through the sash, a hay bale, a hook of lockpicks at her sleeve",
+   "variant": "horsetail fly-whisk",
+   "work": "Roguery: easing a lock open with a hooked pick, then sliding a strongbox deep into the hay",
+   "palette": [
+    [
+     "night silk",
+     "#191a24"
+    ],
+    [
+     "dusk plum",
+     "#5e2b4f"
+    ],
+    [
+     "jade sash",
+     "#3e9a72"
+    ]
+   ],
+   "pose": "Leaning into the work, she drags a tied hay bale along the floor by its twine with her right hand, an iron strongbox corner showing in the hay; her left hand rests on the horsetail whisk at her sash; head turned back, a patient knowing smile",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in fog, in the stable: a long stable along the inner wall, horses in stalls, hay bales up to the beams, saddles on pegs, a muck heap by the door, swallows' nests in the rafters. A horse watches over a stall door. Pale foggy light through the open door silvers the floating dust and the sheen of her black silk.",
+   "faces": [
+    "patient knowing smile, eyes on the viewer",
+    "sly confident grin",
+    "still, cold stare, lips pressed thin",
+    "caught off guard, eyes wide, straw in her hair, flustered laugh"
+   ]
+  },
+  {
+   "id": "easterner-woman--faith-6",
+   "name": "Chinese Yawning Talisman Rookie",
+   "twist": "a newly sworn exorcist sergeant who fell asleep at her own oath-taking, leads her squad on half-open eyes, and somehow throws her talismans straighter the sleepier she gets",
+   "personality": "drowsy, untroubled and earnestly trying, too tired to panic",
+   "archetypes": [
+    "nemuidere",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light tawny skin, heavy half-lidded single-lidded eyes with soft shadows under them, a small upturned nose, a faint dimple in one cheek; black hair in a loose messy topknot with strands falling over one eye",
+   "bodyText": "slender build, a flat bare midriff, long arms, light tawny skin on the bare stomach and shoulders",
+   "heightCm": 167,
+   "clothes": "southern dress: a short saffron cotton choli bodice tied at the back, bare midriff and arms, low-slung loose crimson harem trousers gathered at the ankles, a fringed sash at the hips, brass anklets and bare feet",
+   "clothingSubtype": "revealing, Indian-style choli and harem trousers",
+   "kit": "a fan of blank yellow paper talisman strips, a bundle of spare strips in the sash, a brass sergeant's whistle on a cord at the neck",
+   "variant": "paper talisman strips",
+   "work": "Leadership: blowing a halt on the brass whistle, then waving her squad forward with a talisman strip",
+   "palette": [
+    [
+     "saffron",
+     "#e0a12b"
+    ],
+    [
+     "courtroom crimson",
+     "#8e1f2a"
+    ],
+    [
+     "sleepy lavender",
+     "#9c8fc4"
+    ]
+   ],
+   "pose": "Mid-flick, right arm whipped across her body, a fan of glowing yellow talismans fanning out from her fingers, the lead strip already pinned blazing to a shadowy shape; her left hand covers a huge yawn, eyes half closed, hips slouched",
+   "shape": "throw or toss",
+   "setting": "At night by lamp and fire, clear, in the courtroom: a steep courtroom panelled in black oak, an iron-barred dock in the middle, a judge's bench high as a pulpit, huge gold scales, rising benches. A dark shadow figure stoops inside the dock. Hanging lamps throw warm gold across the oak, and the talismans' yellow glow lights her bare midriff and sleepy face.",
+   "faces": [
+    "sleepy half-lidded look, eyes on the viewer",
+    "drowsy lopsided grin",
+    "squinting frown, half awake and cross",
+    "jolted fully awake, eyes wide, hair flopping, mouth open"
+   ]
+  }
+ ],
+ "tokens": 9082,
+ "secs": 96
+}

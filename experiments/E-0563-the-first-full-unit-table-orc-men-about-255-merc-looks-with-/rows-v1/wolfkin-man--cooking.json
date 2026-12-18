@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 a grinning, scarred glutton hauling a brimming copper cauldron backward through the birches, a sausage in his teeth (haul carry or drag); 2 a black-cloaked \"dark lord\" sweeping a griddle scraper in a low arc with a hand over his patched eye (side swing); 3 a gold-furred miser flirt in a hammock between hull ribs, kissing a coin (recline or lie, in a hammock, unlike the other tables' recliners on ledges and caskets); 4 a braided barbarian retainer planted in the storm, axe grounded and a meal pail on his hip, laughing (power stance); 5 a plate-armoured musclegut down on one knee by a jetting pressure pot, bored, watching a sand-glass (kneel or crouch). All five shapes differ, and the table's crowded throw, walk and sit are avoided. With the scenery hidden the five stories still differ: hungry hauling, theatrical griddle duel, lazy seduction, storm-proud loyalty, and calm near-explosion."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--cooking-1",
+   "name": "Birch-Aisle Cauldron Glutton",
+   "twist": "a field cook who lived through a winter siege on boiled boots, now cooks double for every meal and hides a third portion in his pack, and still drops flat to the ground when a pot falls",
+   "personality": "Sunny, greedy and generous at once; feeds everyone and guards his own bowl with his life, and goes quiet and far-eyed when old memories catch him off guard.",
+   "archetypes": [
+    "glutton",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a broad slate-grey wolf face with a cream muzzle, a notched left ear, a pale old scar across the bridge of the muzzle, warm amber eyes, and a shaggy copper-red mop of hair falling over his brow",
+   "bodyText": "hunk furry build, slate-grey fur with a cream chest, broad shoulders, thick arms and clean, defined abs, a long bushy grey tail",
+   "heightCm": 185,
+   "clothes": "an open sleeveless moss-green hide jerkin cut short above the ribs, showing his bare chest and abs; low-slung rust-dyed linen breeches rolled to the shin; a cord belt hung with a ring of smoked sausages; bare paws",
+   "clothingSubtype": "revealing open jerkin, field-cook",
+   "kit": "a brimming copper stew cauldron with an iron bail, a horn spoon in his belt, a dented old soldier's tin cup on a thong at his hip, a ring of smoked sausages",
+   "variant": "copper stew cauldron",
+   "work": "field stew-cook: hauling the full cauldron to the fire; ladling double portions into tin cups",
+   "palette": [
+    [
+     "moss green",
+     "#4f6b3a"
+    ],
+    [
+     "bone",
+     "#e8dcc0"
+    ],
+    [
+     "rust",
+     "#a4532c"
+    ]
+   ],
+   "pose": "Hauling backward, knees bent and weight leaning hard away, both hands gripping the iron bail of the brimming copper cauldron low in front of him. A smoked sausage is clamped in his jaws, his tail lifted high, his eyes bright and greedy on the viewer.",
+   "shape": "haul carry or drag",
+   "setting": "At afternoon, under a clear sky, in the birch cathedral: perfect aisles of white birch trunks under golden leaves, black eye-shaped knots, ribbons tied at head height, a mossy altar log, drifting mist. A low cook-fire smokes beside the altar log. Gold light falls through the leaves in shafts, dappling his grey fur and flashing on the copper.",
+   "faces": [
+    "calm and slightly wary, amber eyes steady on the viewer, copper hair over his brow",
+    "a huge toothy grin, cheeks bunched, a sausage end poking from the corner of his mouth",
+    "ears pinned back, lips drawn off his fangs in an angry snarl, scar creased",
+    "eyes wide and ears shot straight up, jaw dropped, the sausage falling from his mouth"
+   ]
+  },
+  {
+   "id": "wolfkin-man--cooking-2",
+   "name": "Canyon Ash-Griddle Dark Lord",
+   "twist": "a griddle cook who calls himself the Ash Tyrant, wears a studded patch over a perfectly good eye, names every dish a curse, and has to beat the rival company's cook at every fair",
+   "personality": "Theatrical and fiercely competitive; laughs like a villain over the griddle and sulks for days over a lost cook-off, but quietly slips extra to the hungriest soldier.",
+   "archetypes": [
+    "chuunibyou villain",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a lean jet-black wolf face, a silver-studded black patch over his left eye, a narrow red right eye, long fangs, and swept-back snow-white hair with one crimson streak",
+   "bodyText": "hunk furry build, jet-black fur with a smoke-grey chest, long-limbed and broad-shouldered, a hard flat stomach, a sleek black tail",
+   "heightCm": 196,
+   "clothes": "a skintight black wool doublet laced up the front with long fitted sleeves, skintight black hose to the ankle, tall soft boots, and a crimson-lined midnight-violet half-cape on a high collar",
+   "clothingSubtype": "skintight dark-lord theatrical",
+   "kit": "a long-handled iron griddle scraper, a pouch of black pepper at his belt, a silver-studded eyepatch",
+   "variant": "griddle and scraper",
+   "work": "griddle cook: scraping and turning flatbread and meat across the great griddle; scattering black pepper",
+   "palette": [
+    [
+     "midnight violet",
+     "#2b1d45"
+    ],
+    [
+     "ember crimson",
+     "#c0262d"
+    ],
+    [
+     "tarnished silver",
+     "#9aa0a8"
+    ]
+   ],
+   "pose": "Mid-sweep, torso twisted hard left, his right hand driving the long iron scraper in a low level arc across the griddle. His left hand is splayed dramatically over his patched eye, the cape flaring out behind him, fangs bared in a villain's grin at the viewer.",
+   "shape": "side swing",
+   "setting": "At dusk, in drifting ashfall, in the noon nose stones: waybends around a canyon marked by tall seasonal scent stacks, dark scent plaits, ringed sandstone guideposts, square ochre hide panels. A great black iron griddle sits on hot stones, flatbreads and meat on it. Embers below light him red from beneath, ash flecks catching in his white hair.",
+   "faces": [
+    "cool and haughty, chin raised, his one red eye on the viewer",
+    "a sinister wide grin with every fang showing, eyebrow cocked",
+    "ears flat, muzzle wrinkled in a furious snarl, glaring at the viewer",
+    "flustered and caught out, ears drooping, his patch knocked askew"
+   ]
+  },
+  {
+   "id": "wolfkin-man--cooking-3",
+   "name": "Shipyard Hammock Coin-Kisser",
+   "twist": "a shipyard cook who feeds the carpenters at a copper a bowl, keeps every coin, and pays for nothing but with compliments, and has a sweetheart in every port who has never seen a gift",
+   "personality": "Smooth, lazy and tight-fisted; resigned to the world's greed and his own, charming everyone so he never has to spend a copper.",
+   "archetypes": [
+    "miser",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a handsome golden-tawny wolf face with a cream muzzle, heavy-lidded green eyes, a gold hoop in his right ear, and glossy dark chestnut hair slicked back",
+   "bodyText": "bara furry build, golden-tawny fur with a pale cream chest, huge pecs and sculpted abs, thick thighs, a full golden tail",
+   "heightCm": 193,
+   "clothes": "an open short deep-teal sailor's waistcoat over his bare chest and abs; low-slung fitted plum canvas short breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; bare legs and paws",
+   "clothingSubtype": "skimpy sailor's waistcoat and short breeches",
+   "kit": "a small brass coin tin, a single gold coin, a long wooden ladle hooked on his waistband",
+   "variant": "brass coin tin",
+   "work": "shipyard cook: ladling stew to the carpenters one copper at a time; counting each coin into the tin",
+   "palette": [
+    [
+     "deep teal",
+     "#1f5c63"
+    ],
+    [
+     "lamp amber",
+     "#e0a030"
+    ],
+    [
+     "plum",
+     "#6b2f4f"
+    ]
+   ],
+   "pose": "Lying back in a canvas hammock, one bare leg dangling over its edge, his left arm folded behind his head. His right hand holds a gold coin to his lips, the coin tin balanced on his chest, eyes half-lidded on the viewer with a slow, smug smile.",
+   "shape": "recline or lie",
+   "setting": "At night by lamplight, in fog, in the shipyard cradle: a half-built warship towering on its slip, pale curved ribs, steaming plank boxes, caulking pots, a giant unpainted eagle figurehead, shavings underfoot. A hammock is slung between two ribs, with a cooling stew pot on a caulking box below. A hanging ship's lantern turns his golden fur amber against the grey fog.",
+   "faces": [
+    "relaxed and knowing, heavy-lidded green eyes on the viewer",
+    "a confident crooked grin, the gold coin between his teeth",
+    "lips curled off his fangs, narrowed eyes, angry and stingy",
+    "ears shot up and eyes wide, mouth open, flustered, clutching his coin tin to his chest"
+   ]
+  },
+  {
+   "id": "wolfkin-man--cooking-4",
+   "name": "Lighthouse Storm-Laughing Retainer",
+   "twist": "a wild raider pulled half-drowned from a wreck by the lighthouse keeper, who swore himself to her on the spot and now cooks her every meal and carries it up the storm ramp himself, laughing at the waves",
+   "personality": "Loud, savage and laughing in a fight; solemn as a priest about his oath, and would carry her supper through a broadside.",
+   "archetypes": [
+    "wild barbarian",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a rugged rust-brown wolf face with a white muzzle and brows, wild pale-blue eyes, a fang chipped on the left, and long black hair in thick wind-whipped braids",
+   "bodyText": "bara furry build, rust-brown fur with a white chest, massive shoulders and pecs, sculpted abs under the cloth, a thick brush of a tail",
+   "heightCm": 191,
+   "clothes": "a body-hugging oxblood wool tunic with long fitted sleeves, belted at the waist with a brass-buckled hide belt; fitted storm-navy wool breeches; laced hide boots; an oilskin hood thrown back on his shoulders",
+   "clothingSubtype": "non-revealing body-hugging northern tunic",
+   "kit": "a bearded butcher's axe with an ash haft, a lidded brass meal-pail",
+   "variant": "bearded butcher's axe",
+   "work": "keeper's cook: splitting ribs and joints with the axe; carrying the covered pail up the outer ramp",
+   "palette": [
+    [
+     "storm navy",
+     "#1e2f4d"
+    ],
+    [
+     "oxblood",
+     "#6a1f1f"
+    ],
+    [
+     "brass",
+     "#b8893a"
+    ]
+   ],
+   "pose": "Planted wide on bent legs, the axe head grounded on the stone beside his right boot, his right hand resting on the haft. His left arm hugs the lidded brass meal-pail to his hip. His head is thrown back laughing, braids and tail whipping in the wind.",
+   "shape": "power stance",
+   "setting": "At noon, in a storm, in the great lighthouse: a three-tiered white lighthouse on a wave-beaten rock, a roaring fire in its crown, a polished bronze reflector, a spiral outer ramp, stone tritons blowing shells. He stands on the ramp with spray breaking over the rail. The fire overhead throws hot gold onto his rust fur against the cold grey storm light.",
+   "faces": [
+    "steady and solemn, pale eyes level on the viewer, braids at his shoulders",
+    "a wild, open-mouthed laughing grin, chipped fang showing",
+    "a ferocious snarl, ears flat, brows down, ready to kill",
+    "startled wide-eyed, ears up, a flustered gap-toothed gape"
+   ]
+  },
+  {
+   "id": "wolfkin-man--cooking-5",
+   "name": "Wing-Bastion Steam-Pot Tinker",
+   "twist": "a plate-armoured cook who builds ever-larger iron pressure pots that cook a whole goat in an hour, and stays perfectly calm when one of them tries to blow up the court",
+   "personality": "Unhurried and unimpressed by everything but his own next invention; works steadily and tirelessly, and would risk the camp for a tenderer joint.",
+   "archetypes": [
+    "cool guy",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a heavy blue-grey wolf face with a cream muzzle, lazy half-lidded gold eyes, soot on one cheek, and ash-blonde hair tied in a stubby tail",
+   "bodyText": "musclegut furry build, blue-grey fur with a pale cream chest, big arms and shoulders over a big round belly, a thick grey tail",
+   "heightCm": 188,
+   "clothes": "a blackened-steel breastplate strapped over his round belly, rounded pauldrons, articulated gauntlets, a mail skirt to mid-thigh, verdigris-green padded sleeves, and iron-shod boots",
+   "clothingSubtype": "armoured, blackened breastplate and mail",
+   "kit": "a brass valve key, a small sand-glass in a brass frame, an iron pressure pot with a weighted valve",
+   "variant": "iron pressure pot",
+   "work": "inventor-cook: tightening and easing the pressure pot's valve; timing each joint by the sand-glass",
+   "palette": [
+    [
+     "sooty iron",
+     "#3c3f44"
+    ],
+    [
+     "verdigris",
+     "#4fa08c"
+    ],
+    [
+     "mustard",
+     "#d6a92a"
+    ]
+   ],
+   "pose": "Down on one knee beside the shuddering iron pressure pot, his right gauntlet turning the brass valve key while a jet of steam bursts past his ear. His left hand holds the sand-glass up at eye level. His face is perfectly bored, eyes half-lidded on the viewer.",
+   "shape": "kneel or crouch",
+   "setting": "At morning, in rain, in the wing bastion: twin smooth white walls on a mountain ledge, held apart by huge wing-shaped braces, a narrow court between, blue doors, rows of nesting perches. The iron pot rests on a brazier in the court, steam billowing. Soft grey rain light gleams wet on his blackened breastplate.",
+   "faces": [
+    "unbothered, half-lidded gold eyes on the viewer, soot on his cheek",
+    "a lazy, confident lopsided grin, one brow raised",
+    "a cold, flat glare, ears back, muzzle tight",
+    "fur puffed and eyes huge, ears straight up, soot smudged across his startled face"
+   ]
+  }
+ ],
+ "tokens": 10934,
+ "secs": 112
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 the night-ruins idealist sits on a fallen column, pouring a glowing tincture into a row of vials across his knee (sit) · 2 the stern death-seeker wades a foggy pool, hauling a dripping copper pail of ooze in tongs (haul carry or drag) · 3 the chuunibyou bruiser kneels in snow, scraping violet glow-moss off a warped root into a jar with a heroic grin (kneel or crouch) · 4 the lusty gambler lobs a corked green firepot at a tin boar, dice cup in his other hand (throw or toss) · 5 the armoured psycho leans on porcelain, sipping his own dark brew from a tiny blue cup (lean). No shape repeats and none is overhead. With the scenery hidden there are five stories: a gentle pour, a grim haul, a showy forage, a cocky throw and an unsettling sip."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--alchemy-1",
+   "name": "Lamplight Tincture-Mender",
+   "twist": "A war-scarred orc who brews cures for anyone who asks, sure that every wound can still be mended, even the ones that wake him at night.",
+   "personality": "Warm, hopeful and soft-spoken, with sudden still silences when an old memory catches him.",
+   "archetypes": [
+    "idealist",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "A sage-green orc face with short lower tusks, a broad flat nose, a pale old sword scar across the left brow, kind amber eyes and a black topknot shaved at the sides.",
+   "bodyText": "Hunk build: broad shoulders, a big chest and defined abs on sage-green skin, with old pale scars over the ribs and forearms.",
+   "heightCm": 196,
+   "clothes": "An open sleeveless vest of faded wool that bares his chest and abs, low-slung loose linen breeches tied with a cord belt, a rag bound round one forearm, and sandals.",
+   "clothingSubtype": "revealing open vest, field healer",
+   "kit": "A brass travel still on a fold-up stand, a wooden rack of small glass vials, a dented copper flask of glowing amber tincture and a pouch of dried herbs.",
+   "variant": "brass travel still",
+   "work": "Alchemy: pours a tincture from the flask into a vial, then corks it and sets it back in the rack.",
+   "palette": [
+    [
+     "sage green",
+     "#8fa878"
+    ],
+    [
+     "lamp amber",
+     "#e0a040"
+    ],
+    [
+     "faded plum",
+     "#6a4a68"
+    ]
+   ],
+   "pose": "Sitting on a fallen stone, one knee raised with the vial rack balanced across his thigh. His right hand tips the copper flask and a thin amber stream runs into a vial held in his left. His shoulders are relaxed, his head tilted, his eyes soft and a small hopeful smile on his face.",
+   "shape": "sit",
+   "setting": "At night by lamp and fire, under a clear starry sky, in the ruins: a fallen hill fort with a broad paved court and nettles growing through the broken outer wall. A small campfire and a hanging oil lamp light the broken stone, and the brass still stands beside him. The warm firelight gilds his chest and the vials, with cool starlight on his back.",
+   "faces": [
+    "Calm and gentle, amber eyes on the viewer, tusks resting on his lower lip.",
+    "A broad, hopeful grin, eyes crinkled, one shoulder lifted.",
+    "Brow hard over the scar, jaw set, tusks bared in anger.",
+    "Eyes wide and ears flushed dark green, mouth open in a flustered gasp, head jerked back."
+   ]
+  },
+  {
+   "id": "orc-man--alchemy-2",
+   "name": "Tidepool Acid-Gatherer",
+   "twist": "A severe orc distiller who harvests acid slime barehanded where others wear gloves, demanding perfection of himself because he has stopped caring whether he survives it.",
+   "personality": "Clipped, exacting and joyless; fearless in the coldest way.",
+   "archetypes": [
+    "disciplinarian",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "An ash-grey orc face with long straight tusks, a square jaw, deep-set pale green eyes, a hooked broken nose and close-cropped iron-grey hair.",
+   "bodyText": "Bara build: massive shoulders, a huge squared chest and sculpted abs on ash-grey skin, with small pale acid-burn spots on his forearms.",
+   "heightCm": 191,
+   "clothes": "A skintight sleeveless sea-green waxed-linen top sealed at the throat, skintight oiled dark hide leggings whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, one long waxed glove on his left arm and a bare right arm, and tall wading boots.",
+   "clothingSubtype": "skintight waxed waders",
+   "kit": "A lidded copper pail, long iron tongs, a waxed left glove and a belt of stoppered stone jars.",
+   "variant": "copper pail and tongs",
+   "work": "Alchemy: lifts a clot of glistening ooze from the pool with the tongs, then drops it into the copper pail and seals the lid.",
+   "palette": [
+    [
+     "ash grey",
+     "#8a8c88"
+    ],
+    [
+     "sea green",
+     "#3f7a6a"
+    ],
+    [
+     "verdigris",
+     "#5fb8a0"
+    ]
+   ],
+   "pose": "Wading mid-stride, his weight on his front leg. His left gloved hand hauls the heavy copper pail low at his side, its sides dripping, and his right hand holds the iron tongs out with a clot of green ooze. His posture is rigid and his face is flat and stern.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in thin fog, in the tide pools: rock pools at low tide, dripping ooze, old bones half-dissolved, glistening pools and acid-eaten wood. Pale green slime glints in the shallows around his boots. The flat white fog light rims his grey shoulders, and a green glow from the pools rises under his jaw.",
+   "faces": [
+    "Expressionless, pale eyes on the viewer, mouth a hard line.",
+    "A rare, thin confident grin, one tusk showing, chin up.",
+    "Brows crushed down, a tusked snarl, a vein standing at the temple.",
+    "Eyes popped wide and grey cheeks flushed, mouth agape, shoulders hunched in shock."
+   ]
+  },
+  {
+   "id": "orc-man--alchemy-3",
+   "name": "Glowmoss Hero of Legend",
+   "twist": "A loud, jolly orc who calls himself the Chosen Brewer, gives every reagent a heroic name and forages in cursed woods because a legend would.",
+   "personality": "Booming, theatrical and fearless; loves a fight, a drink and an audience.",
+   "archetypes": [
+    "boisterous bruiser",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "A deep jade orc face with chunky upturned tusks, bushy black brows, bright gold eyes, a wide grinning mouth and a wild black mane tied back with a red cord.",
+   "bodyText": "Hunk build: broad shoulders, thick arms and a strong chest on deep jade skin, with a tapered waist under fitted cloth.",
+   "heightCm": 193,
+   "clothes": "A fitted long-sleeved crimson quilted doublet buttoned to a high collar, a long crimson scarf, fitted dark breeches, tall fur-cuffed boots and fingerless gloves, all close to the body.",
+   "clothingSubtype": "body-hugging quilted doublet, self-made hero costume",
+   "kit": "A silver scraping knife, a wide-mouthed glass jar, a heroic sash of named potion flasks and a satchel.",
+   "variant": "silver scraping knife",
+   "work": "Alchemy: scrapes glowing moss off a root with the knife, then tips it into the jar.",
+   "palette": [
+    [
+     "deep jade",
+     "#2f6a4a"
+    ],
+    [
+     "hero crimson",
+     "#b8242c"
+    ],
+    [
+     "violet glow",
+     "#9a5ae0"
+    ]
+   ],
+   "pose": "Crouched low on one knee in fresh snow, his scarf flaring behind him. His right hand drags the silver knife along a root, peeling off a strip of violet glowing moss, and his left holds the open jar beneath it. His chin is up and he wears a huge heroic grin.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, under falling snow, in the warped forest: trees grown wrong, branches bent into angles, tentacles curling from cracks, eyes staring from the bark, warped stone and a violet glow. Glowing moss crusts the twisted root in front of him. The violet glow lights his face and gloves from below, and cold white snow light falls on his shoulders.",
+   "faces": [
+    "A bold, proud look, gold eyes on the viewer, chin raised.",
+    "A huge toothy grin around his tusks, eyes sparkling, scarf at his shoulder.",
+    "Brows slammed down, a roaring scowl, tusks bared.",
+    "Eyes huge and cheeks flushed dark, jaw dropped, scarf askew in comic alarm."
+   ]
+  },
+  {
+   "id": "orc-man--alchemy-4",
+   "name": "Firepot Gambler",
+   "twist": "A bawdy, round-bellied orc firepot-maker who bets on every throw and flirts with anyone watching it land.",
+   "personality": "Frank, laughing and shameless; a sly risk-taker who always has a side wager going.",
+   "archetypes": [
+    "lusty",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "An olive-green orc face with short gold-capped tusks, a heavy-lidded wink, a thick black goatee, a ringed ear and a shaved head with one braid.",
+   "bodyText": "Musclegut build: big muscles with a big round belly on olive-green skin, thick arms, a heavy chest and rain beading on his bare skin.",
+   "heightCm": 194,
+   "clothes": "A short orange-dyed hide kilt slit at the thighs, a crossed vial bandolier over his bare chest and belly, brass arm rings and bare feet with ankle wraps.",
+   "clothingSubtype": "skimpy kilt and bandolier",
+   "kit": "Corked clay firepots of green fire on the bandolier, a horn dice cup and a slow-match cord.",
+   "variant": "clay firepots",
+   "work": "Alchemy: packs green powder into a clay pot, then corks and wires it shut.",
+   "palette": [
+    [
+     "olive green",
+     "#6f7a3a"
+    ],
+    [
+     "burnt orange",
+     "#d0661e"
+    ],
+    [
+     "brass gold",
+     "#c9a640"
+    ]
+   ],
+   "pose": "Mid-throw, his weight lunging onto his left foot, belly and shoulders twisted. His right arm is flung forward as a corked clay pot trailing a green spark leaves his fingers, and his left hand holds the horn dice cup out to the side. He wears a sly wink and a grin.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in rain, in the running targets: a shallow gully crossed by rails, painted tin deer, boars and dragons on little wheels, a crank hut and a brown earth bank bristling with arrows. A tin boar rolls along the rail towards him. The pink dawn light through the rain glazes his wet belly and arms, with green spark-light on his hand.",
+   "faces": [
+    "A heavy-lidded smirk, eyes on the viewer, cheeks warm.",
+    "A big gold-tusked grin and a wink, chin tipped up.",
+    "A sneering scowl, brows low, tusks bared.",
+    "Eyes bulging and cheeks flushed, mouth open in a flustered laugh-gasp."
+   ]
+  },
+  {
+   "id": "orc-man--alchemy-5",
+   "name": "Porcelain-Gallery Poison-Taster",
+   "twist": "A gleeful, unhinged orc poisoner who copies his dead master alchemist in every gesture, down to the goggles and the habit of tasting his own brews.",
+   "personality": "Giggly-calm and menacing; devoted to a memory and delighted by any excuse for violence.",
+   "archetypes": [
+    "psycho",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "A dark teal orc face with long curved tusks, a too-wide smile, pale violet eyes with tiny pupils, a split lower lip, and messy slate hair under brass goggles pushed up on his brow.",
+   "bodyText": "Bara build: huge shoulders, a broad squared chest and sculpted abs on dark teal skin, with veined arms.",
+   "heightCm": 193,
+   "clothes": "A blackened steel breastplate strapped on bare skin with its sides open, a single spiked pauldron on his left shoulder, fitted dark oxblood breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, steel greaves and bare forearms.",
+   "clothingSubtype": "armoured, breastplate on bare skin",
+   "kit": "Brass goggles, a tiny blue porcelain cup, a hip rack of black glass vials and a hooked steel dagger at his belt.",
+   "variant": "black glass vials",
+   "work": "Alchemy: measures a black drop from a vial into the cup, then swirls and sips it.",
+   "palette": [
+    [
+     "dark teal",
+     "#1f4a4e"
+    ],
+    [
+     "oxblood",
+     "#6a1a22"
+    ],
+    [
+     "porcelain blue",
+     "#4a78c8"
+    ]
+   ],
+   "pose": "Leaning his armoured shoulder back against a wall, one boot crossed over the other. His right hand lifts a tiny blue cup to his grinning lips and his left hand twirls an uncorked black vial. His violet eyes stare out, unblinking, over the cup's rim.",
+   "shape": "lean",
+   "setting": "In the afternoon, as a storm pours in through a crack above with lightning flashing, in the porcelain galleries: tiered galleries lined with smooth white porcelain, thin water threads falling into rows of small blue cups, cracked glaze and a slate channel. The cups line the ledge beside him. The pale bounced light of the porcelain wraps his steel and teal skin, and a white flash of lightning edges his tusks.",
+   "faces": [
+    "A fixed, too-wide smile, violet eyes on the viewer.",
+    "A gleeful toothy grin, goggles glinting, head tilted.",
+    "A snarling, wild-eyed glare, tusks bared, brows twisted.",
+    "Eyes huge and cheeks flushed, a flustered gasp, goggles slipping down his brow."
+   ]
+  }
+ ],
+ "tokens": 6355,
+ "secs": 65
+}

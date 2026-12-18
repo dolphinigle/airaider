@@ -33,3 +33,11 @@ E-0562 piloted the rules on four groups (36 looks); the designer: "ok looks good
 ## Verdict
 
 ## Next
+
+**Resume (waiting on the designer's go after the compaction; the designer: "short is better", "rewrite ALL the ones already written, just the settings though"):**
+
+1. `python3 build.py resettle` (log in `write.log`): the 302 groups written before point 1736 (`rows/`, a copy of `rows-v1/`) keep every field; one Opus medium call a group rewrites only the settings over 30 words, keeping the old one as `settingLong`. Six at a time, resumable.
+2. `nohup python3 build.py write --workers 6 > write.out 2>&1 &`: the other 886 groups, with the new brief (settings at most 30 words, everything reads as a fantasy RPG). Lanes skip groups already written.
+3. `python3 build.py check`: every section 9 target; then the two readers (Opus low), `render`, the zero-context read (Opus low) and its fixes, then the designer's read. The sheet poses, the mapping and the drawing after that.
+
+**Open, for the designer:** the 302 groups written before point 1736 still carry modern-reading clothes the checker flags (92 bodysuits, 75 leggings, 18 gunmetal, 5 catsuits); the designer asked for the settings only. The fix step after the zero-context read can reword them, if wanted. `rows-v2test/` holds the ten sample groups written whole under the new brief (not used).

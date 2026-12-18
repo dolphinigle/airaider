@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 night gate escape, a wolf-pelted storyteller sliding on his back under the dropping portcullis and shooting upward (recline or lie). 2 noon harbour quiet, a bird-master leaning on a mooring post hand-feeding his cormorant (lean). 3 storm hull-cave charge, a rower-champion lunging through black water firing a fork-rest arbalest from the hip (thrust or lunge). 4 dusk smugglers' tunnel, an old herb-man on one knee shooting one-handed while pressing yarrow to his own cut thigh (kneel or crouch). 5 morning mirror room, a scowling smith seated on the bowl rim filing a bolt-head (sit). 6 dawn snowfield, a blushing miner walking with a dug-up helm hugged to his chest (walk or stride). There are six different shapes and none of the table's heaviest (brace, draw, turn) or overhead. With the scenery hidden there are still six stories: an escape, a scheme, a charge, a sacrifice, a grudge and a vigil."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--crossbow-1",
+   "name": "Slavic Portcullis-Sliding Wolf-Pelt Skald",
+   "twist": "a wandering Slavic tale-teller in a wolf-mummer's pelt who tells every gate guard a different tale of the wolf no chain could hold, flirts with every one of them, and is always gone before any gate closes on him",
+   "personality": "sunny, shameless and restless; winks at anyone in reach, laughs off every danger, and treats any wall or rule as a dare",
+   "archetypes": [
+    "free spirit",
+    "lecher"
+   ],
+   "changed": "",
+   "face": "a Slavic face, ruddy fair skin with wind-reddened cheeks, a broad snub nose, heavy-lidded laughing grey eyes, a short curly chestnut beard and a wide mouth always half in a grin",
+   "bodyText": "musclegut build: big rounded shoulders and thick arms over a big round belly, fair ruddy skin bare down the chest and belly, a standard covering of curly chestnut chest and belly hair",
+   "heightCm": 189,
+   "clothes": "a wolf-mummer's costume: a grey wolf-pelt hood with upright ears and the muzzle shading his brow, the pelt hanging open down his back with no shirt under it, bare chest and belly, a bushy wolf tail pinned at the back of his belt, snug rust-dyed wool breeches cross-gartered with birch-white bands, fur-topped boots",
+   "clothingSubtype": "wolf-mummer costume, open-chested",
+   "kit": "a light sled-runner crossbow (its prod bent from a polished birch sled runner, the stock carved with running wolves), a fur belt quiver of rust-fletched bolts, a cord of carved story-bones at his hip, a rolled birch-bark tale scroll tucked in his belt",
+   "variant": "sled-runner crossbow",
+   "work": "Lore: unrolls a birch-bark scroll by the fire and traces its scratched pictures with a thumb; rattles his story-bones into his palm and reads the tale they fall into",
+   "palette": [
+    [
+     "rust orange",
+     "#b5562a"
+    ],
+    [
+     "wolf grey",
+     "#6e6a64"
+    ],
+    [
+     "birch white",
+     "#e8e0cf"
+    ]
+   ],
+   "pose": "He slides boots-first on his back across the paving, belly up, under the spiked edge of a dropping portcullis, and fires the crossbow straight upward one-handed from his right fist. His left hand holds the wolf hood on his head. Grinning, he winks at the viewer.",
+   "shape": "recline or lie",
+   "setting": "At night by torchlight, under a clear sky, in the main gate: twin drum towers of red sandstone flanking a deep arch, a black portcullis, a carved griffin over the keystone, wheel ruts worn in the paving. The black portcullis hangs half-lowered, its iron spikes a hand's breadth above him, two spent bolts on the ruts. Iron torch brackets in the arch throw warm orange light along his belly and the grey pelt.",
+   "faces": [
+    "calm and amused, heavy-lidded grey eyes on the viewer, the wolf hood's ears up over his brow",
+    "a wide wicked grin and a slow wink, chin tipped up, the wolf muzzle shading his forehead",
+    "teeth bared in a snarl, brows hard down, the pelt bristling around his thick neck",
+    "eyes wide and mouth open in a startled laugh, ruddy cheeks flaring redder, the hood sliding back off his curls"
+   ]
+  },
+  {
+   "id": "northerner-man--crossbow-2",
+   "name": "Nordic Pier-Post Cormorant Feud-Maker",
+   "twist": "a Nordic bird-master who trains the harbour's fishing cormorants for every crew in the bay, smiles warmly at every captain, and quietly sets crew against crew so there is always a brawl worth joining",
+   "personality": "genial, patient and pleasant to everyone, always a few moves ahead; restless and bored in peace, and his smile only reaches his eyes when blood is coming",
+   "archetypes": [
+    "blood knight",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a Nordic face, pale fair skin with a light sunburn across the nose, a long straight high-bridged nose, a square clean-shaven jaw, narrow ice-blue eyes and straight ash-blond hair tied in a low tail",
+   "bodyText": "bara build: broad heavy shoulders, a deep chest and thick arms, sculpted abs under the close cloth, pale fair skin at the throat and the wrists",
+   "heightCm": 181,
+   "clothes": "elven harbour dress: a high-collared sea-green doublet fitted close to the chest and arms, long sleeves, cut short and squared off at the waist and tucked into a narrow belt; close-fitted dove-grey trousers, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; soft grey knee boots; a coral silk cord knotted at the collar",
+   "clothingSubtype": "elven fitted harbour doublet",
+   "kit": "a narwhal-tusk crossbow (spiralled ivory stock, a short steel prod), a coral-fletched bolt case on the belt, a woven fish basket, a leather wrist cuff for the bird; companion: a glossy black cormorant at his side",
+   "variant": "narwhal-tusk crossbow",
+   "work": "Animal Handling: ties a loose cord ring round a cormorant's throat before it dives; whistles it back and coaxes the fish from its beak with two fingers",
+   "palette": [
+    [
+     "sea green",
+     "#2e7d6b"
+    ],
+    [
+     "dove grey",
+     "#9fa4ab"
+    ],
+    [
+     "coral",
+     "#e07a5f"
+    ]
+   ],
+   "pose": "He leans back against a mooring post with his ankles crossed. His left hand dangles a silver fish into the open beak of the black cormorant perched on a rope coil at his side. His right hand rests on the crossbow propped beside him. He wears a pleasant smile with cold eyes on the viewer.",
+   "shape": "lean",
+   "setting": "At noon, in a cold clear wind, in the Southerners' home: a tropical harbour town of white domes and stilt houses, boats in the bay. A sun-bleached plank pier, a tarred mooring post, a coil of rope, a fish basket at his boots. The high white sun bounces off the whitewashed domes and the bright bay onto his pale face and the green doublet.",
+   "faces": [
+    "a polite, composed smile, ice-blue eyes level on the viewer, collar crisp",
+    "a warm, generous grin that does not quite reach the narrow eyes, chin lifted",
+    "the smile gone, jaw set, eyes narrowed to cold slits, nostrils flared with eagerness",
+    "eyebrows shot up, mouth open in surprise, a cormorant feather stuck in his blond hair"
+   ]
+  },
+  {
+   "id": "northerner-man--crossbow-3",
+   "name": "Slavic Hull-Cave Rower Vanguard",
+   "twist": "a Slavic former river-rowing champion who leads every boarding by jumping in first, has never planned past 'go', and has never once left a man in the water behind him",
+   "personality": "big, loud and simple; bulls through every problem, and the whole crew follows him because he carries them all",
+   "archetypes": [
+    "born leader",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair weathered skin with flushed cheeks, a broken flattened nose, wide-set honest brown eyes, a heavy brow and a thick black horseshoe moustache",
+   "bodyText": "musclegut build: huge rower's shoulders and arms over a big round belly, fair weathered skin, light dark hair on the forearms and a faint line down the belly",
+   "heightCm": 187,
+   "clothes": "a rower's skintight striped knit wool vest, sleeveless and plastered wet to the chest and round belly, ending at the waist; skintight black knit wool rowing leggings to mid-calf, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a brick-red sash wound high round the belly only, tied at the side; bare wet feet",
+   "clothingSubtype": "skintight rower's knitwear",
+   "kit": "a heavy fork-rest swivel arbalest (an iron-bowed boat crossbow with a brass swivel fork under the stock), a tarred bolt bag strapped to the thigh, a brass oarlock hanging from the sash",
+   "variant": "fork-rest swivel arbalest",
+   "work": "Athletics: rows the company's flat-boat against the current alone; hauls the hull up the shingle by its bow rope",
+   "palette": [
+    [
+     "tar black",
+     "#1e1c1a"
+    ],
+    [
+     "brick red",
+     "#a3362a"
+    ],
+    [
+     "brass",
+     "#c99a3a"
+    ]
+   ],
+   "pose": "He lunges forward through knee-deep black water with his front knee bent deep and his back leg straight. He fires the swivel arbalest from his right hip, its brass fork braced in his right fist. His left arm is flung back behind him, palm open. Spray bursts at his shins, mouth wide in a roar.",
+   "shape": "thrust or lunge",
+   "setting": "At mid-afternoon, in a storm, in the hull cave: an upturned ship hull jammed between cave walls as a roof, barnacled ribs, hanging nets, a brass ship's wheel, black water beneath. Rain sheets past the cave mouth beyond, and broken crates float on the water. Grey storm light falls through the hull's gaps in thin shafts and gleams on his wet knitwear and the brass fork.",
+   "faces": [
+    "open and steady, brown eyes on the viewer, moustache dripping",
+    "a huge grin under the moustache, cheeks bunched, chin up",
+    "roaring, brow crushed down over the broken nose, teeth bared",
+    "eyes bulging, mouth an O, a strand of net caught over one ear"
+   ]
+  },
+  {
+   "id": "northerner-man--crossbow-4",
+   "name": "Slavic Yarrow-Thumb Tunnel Elder",
+   "twist": "a grey Slavic herb-gatherer who teaches every new recruit the forest's poisons the hard way, and who will kneel bleeding in front of the last one standing before he lets anyone through",
+   "personality": "soft-spoken, forgiving and endlessly patient, with an old soldier's dry humour; once he decides to protect someone he cannot be moved",
+   "archetypes": [
+    "old hand",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin lined and tanned at the brow, deep crow's feet round kind pale green eyes, a long straight nose, a neat salt-and-pepper beard and close-cropped grey hair",
+   "bodyText": "bara build: a broad weathered chest with sculpted abs and heavy arms crossed with old pale scars, fair skin tanned on the forearms and paler on the bare chest",
+   "heightCm": 188,
+   "clothes": "an open sheepskin vest, cream fleece turned out, sliding off his left shoulder and leaving the whole chest and abs bare; low-slung moss-green linen breeches cross-gartered with plum-dyed bands to the knee; birch-bark bast shoes; a plum cloth tied round the left upper arm",
+   "clothingSubtype": "revealing woodsman's sheepskin",
+   "kit": "a limewood bast-strung crossbow (pale lime-wood stock, a hazel prod strung with twisted bast), a birch-bark quiver of moss-fletched bolts, a satchel of herb bundles, a sprig of white yarrow",
+   "variant": "limewood bast-strung crossbow",
+   "work": "Nature: strips yarrow and wormwood from their stems into a sling bag; ties herb bundles and hangs them from a rafter to dry",
+   "palette": [
+    [
+     "moss green",
+     "#5d6b2f"
+    ],
+    [
+     "sheepskin cream",
+     "#e6d8b8"
+    ],
+    [
+     "plum",
+     "#6b3b5a"
+    ]
+   ],
+   "pose": "Dropped onto his right knee behind a low crate, he fires the crossbow one-handed from his right fist across the crate top. His left palm presses a wad of white yarrow to a fresh cut on his own thigh. His shoulders are squared and his gaze steady on the viewer, calm as a teacher.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in gloom, in the smugglers' caves: crates stacked in the tunnels; lean-tos, loot piles, plain paper sheets pinned to the rock, a cookfire. The low crate in front of him bristles with two stuck bolts, and a lean-to stands behind. The cookfire throws low orange light across his bare chest and the cream fleece, with the tunnel falling to dim blue-grey behind.",
+   "faces": [
+    "calm, kind green eyes on the viewer, the beard neat",
+    "a warm crinkle-eyed grin, a dry twist at one corner of the mouth",
+    "brows drawn hard, eyes cold and level, jaw set like stone",
+    "eyebrows up, mouth open in surprised laughter, a yarrow sprig stuck in his beard"
+   ]
+  },
+  {
+   "id": "northerner-man--crossbow-5",
+   "name": "Slavic Mirror-Bowl Grudge Smith",
+   "twist": "a Slavic company smith who forges every bolt-head the file shoots, curses each one as rubbish while he files it, and volunteers first for every hopeless sally because he expects nothing better",
+   "personality": "gruff, sour and blunt; complains about everything, cares about nothing for himself, and never once lets the company down",
+   "archetypes": [
+    "grump",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale fair skin smudged with soot, a heavy scowling brow, deep-set dark grey eyes, a hooked nose and a short rough black beard over a hard mouth",
+   "bodyText": "hunk build: broad shoulders, long powerful arms and a flat hard middle under the fitted tunic, pale fair skin bare on the forearms with old burn spots",
+   "heightCm": 190,
+   "clothes": "elven plain dress: a fitted charcoal linen tunic to mid-thigh with high slits up the sides and long sleeves rolled to the elbow, a plain leaf-stitched hem; narrow charcoal trousers; a scorched silver-grey canvas apron; soft tall boots",
+   "clothingSubtype": "plain elven smith's tunic",
+   "kit": "a riveted iron-bow crossbow (a short iron prod riveted to an oak stock), a hand vise, a flat file, a leather roll of fresh bolt-heads",
+   "variant": "riveted iron-bow crossbow",
+   "work": "Smithing: hammers a bolt-head to a point on a block anvil; quenches it hissing-hot in a pail and holds it up to glare at the edge",
+   "palette": [
+    [
+     "charcoal",
+     "#3a3d42"
+    ],
+    [
+     "silver grey",
+     "#c3c7cc"
+    ],
+    [
+     "candle gold",
+     "#e8b84a"
+    ]
+   ],
+   "pose": "He sits on the stone rim of the black bowl, knees apart, the crossbow laid across his thighs. His left hand grips a hand vise clamping a bolt-head. His right hand drags a flat file along its edge. Shoulders hunched, he scowls at the viewer as if the viewer had spoiled the bolt.",
+   "shape": "sit",
+   "setting": "At early morning, in the cold, in the bath of mirrors: a circular watchroom lined with tilted silver mirrors, one candle flame repeated from mirror to mirror, a shallow black reflecting bowl, velvet covers, a cracked mirror turned to the wall. Filings glint on the rim beside him and his breath shows. The candle's flame, multiplied in the mirrors, lights his face and the iron prod in warm gold points against the cold grey room.",
+   "faces": [
+    "a flat sour scowl, deep-set grey eyes on the viewer",
+    "a grudging crooked grin, one brow up, as if admitting the bolt is good",
+    "a furious glare, lip curled, soot-smudged brow knotted",
+    "startled wide eyes, mouth fallen open, beard bristling, a file shaving stuck to his cheek"
+   ]
+  },
+  {
+   "id": "northerner-man--crossbow-6",
+   "name": "Nordic Snowfield Helm-Bearer Corporal",
+   "twist": "a shy Nordic mine-company corporal who digs the old army's fallen out of the snow every winter dawn, utterly certain that each one he brings up is counted back to his own lost shaft crew, and who goes scarlet the moment anyone thanks him",
+   "personality": "friendly and quietly certain about everything but his own feelings; serene at any grave, tongue-tied the moment a kind word comes his way",
+   "archetypes": [
+    "hajidere",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a Nordic face, very pale fair skin flushing pink at the cheekbones, a long narrow nose, wide-set clear blue eyes under straight pale brows, and short straw-blond hair under a fur cap",
+   "bodyText": "hunk build: broad shoulders and a narrow waist under the fitted coat, long strong legs, pale fair skin at the face and bare hands",
+   "heightCm": 182,
+   "clothes": "a mine company's winter uniform: a deep navy double-breasted wool coat fitted close to the chest and waist with two rows of horn buttons, a high frost-white collar, short skirts at the hip; fitted navy wool trousers tucked into tall ice-blue felted boots; a white fur cap; an ice-blue sash across the chest",
+   "clothingSubtype": "fitted mine-company winter uniform",
+   "kit": "an ice-cleat crossbow (a short steel prod, a spiked iron stirrup for planting on ice) hanging by its stirrup strap from his right hand, a short miner's pick at his belt, a horn lantern on his belt",
+   "variant": "ice-cleat crossbow",
+   "work": "Mining: swings the short pick into a frozen seam; levers out the loosened ore and sorts it into a sledge",
+   "palette": [
+    [
+     "deep navy",
+     "#1f2a44"
+    ],
+    [
+     "frost white",
+     "#eef2f5"
+    ],
+    [
+     "ice blue",
+     "#7fb2d1"
+    ]
+   ],
+   "pose": "Mid-stride through deep snow, he walks slow and upright with a rusted dug-up helm hugged to his chest in his left arm. His right hand carries the crossbow low by its stirrup strap. His face is serene and solemn, cheeks pink, eyes on the viewer.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in falling snow, in the frozen battlefield: an old army's fallen half buried in the snow; bone piles, broken grave markers, rusted shields, green grave-light. His own fresh footprints trail behind him past a dug-out hollow. Pink dawn light from low on the horizon meets the faint green grave-light, warming one side of his navy coat and tinting the other green.",
+   "faces": [
+    "calm and serene, clear blue eyes on the viewer, snow on the fur cap",
+    "a bright shy smile, cheeks pink, eyes crinkled",
+    "jaw set and brows drawn, blue eyes hard and unblinking",
+    "scarlet to the ears, mouth open and stammering, eyes wide, cap knocked askew"
+   ]
+  }
+ ],
+ "tokens": 14768,
+ "secs": 154
+}

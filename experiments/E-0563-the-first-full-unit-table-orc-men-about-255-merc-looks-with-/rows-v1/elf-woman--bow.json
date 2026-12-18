@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 painter mother-hen sitting astride the pit's ox-hide drum, painting a dented helmet in the rain (sit); 2 gilt surgeon lunging to drive an arrow by hand like a lancet into an attacker's mail gap (thrust or lunge); 3 prim coast-watch ranger slinging a rope of glass floats at a foe's legs, bow low in her other fist (throw or toss); 4 grumbling thief hauling a strongbox through cursed snow by its chain, her bow folded at her hip (haul carry or drag); 5 knight-tailor on a boat prow flinging a finished cape open above her head for the crowd (overhead); 6 serene envoy at a calm full draw on a looming golem in thin fog (draw or aim). The six shapes are all different, and none uses the table's crowded shapes (leap, recline, brace, kneel, walk). With the scenery hidden they still tell six stories: painting, surgery, sneering, looting, showing off and poise."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--bow-1",
+   "name": "Mud-Pit Helmet-Painter Mother Hen",
+   "twist": "the company's painter who daubs every dented helmet in the squad with flowers and fierce faces, feeds whoever wears one, and starts a brawl with anyone who laughs at the paintwork",
+   "personality": "loud, warm and hot-headed; scolds and stuffs everyone with food, and swings first when her people or her art are mocked",
+   "archetypes": [
+    "loose cannon",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a round, rosy elven face with long swept-back ears, a strong snub nose, thick dark brows, a wide mouth quick to grin, a red paint smear across one cheekbone, auburn hair in a thick messy braid",
+   "bodyText": "curvy build: full bust and broad round hips under the steel, strong soft thighs, warm fair skin flecked with paint on the bare hands and forearms",
+   "heightCm": 173,
+   "clothes": "a dented steel half-plate breastplate cut low and fitted to the bust, painted with red poppies and a snarling face, over a quilted poppy-red arming doublet with sleeves rolled to the elbow; plate pauldrons; a short mail skirt over fitted marigold wool breeches; steel greaves to the knee over muddy boots",
+   "clothingSubtype": "painted half-plate over arming doublet",
+   "kit": "a painted maple war recurve, a hip quiver of red-fletched arrows, a tin box of paint pots and three brushes",
+   "variant": "painted maple recurve",
+   "work": "Artistry: dabbing bold flowers and faces onto dented helmets; holding a painted helmet up to the light to judge it",
+   "palette": [
+    [
+     "Poppy Red",
+     "#c8352b"
+    ],
+    [
+     "Burnished Steel",
+     "#8a8f96"
+    ],
+    [
+     "Marigold",
+     "#e8a628"
+    ]
+   ],
+   "pose": "Sitting astride the drum's rim, knees wide, boots planted in the mud. Her left hand holds a dented helmet upside down on her thigh by its rim, her right hand dabs a red poppy onto it with a fat brush, the painted recurve propped against her knee. Rain drips off her nose; a fierce, pleased grin.",
+   "shape": "sit",
+   "setting": "At noon, in the rain, in the melee pit: a round churned mud pit ringed by sharpened stakes, splintered shields trodden into puddles, a tall pole hung with dented helmets, a huge ox-hide drum, smoking torches around the rim. Open paint pots stand on the wet drumhead beside her. Flat grey rain light slicks her steel, and the torches throw orange glints across the wet plate and her cheek.",
+   "faces": [
+    "calm, brows level, a faint smirk, paint smear on her cheek, eyes on the viewer",
+    "a wide toothy grin, head tilted, cheeks bunched up, eyes on the viewer",
+    "brows crushed down, teeth bared in a snarl, chin thrust forward, eyes on the viewer",
+    "eyes huge, mouth dropped open, red paint smudged further across her nose, shoulders hunched up, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "elf-woman--bow-2",
+   "name": "Gilt-Bow Sick-Tent Surgeon",
+   "twist": "a field surgeon who runs the strictest sick-tent in the company, scrubbed and silent to the last bandage, then spends every coin of her fee on gold that same evening and hangs it on her bow",
+   "personality": "exacting and severe at work, giddy and reckless with money; lectures patients on discipline while wearing a month's pay",
+   "archetypes": [
+    "spendthrift",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a fine oval elven face with long elegant ears, sharp arched brows, heavy-lidded amber eyes lined in gold, a small straight nose, full lips painted wine, honey-blonde hair pinned up in a tight crown with gold pins",
+   "bodyText": "voluptuous build: heavy bust, deep cleavage, a narrow waist and wide full hips, soft strong arms, pale golden skin glinting with gold dust on the shoulders",
+   "heightCm": 176,
+   "clothes": "a short wine velvet bustier corset laced tight and cut very low; ivory silk sleeves slashed open along the arms; an ivory silk skirt slit to the hip on both sides over fitted ivory breeches; gold chains slung at the hips; long gold-cuffed gloves; heeled ankle boots",
+   "clothingSubtype": "gilded courtesan-surgeon",
+   "kit": "a gilt-chased recurve with gold-capped tips, a quiver of gold-banded arrows, a slim roll of surgeon's lancets at the hip",
+   "variant": "gilt-chased recurve",
+   "work": "Doctor: drawing a stitch through a gash with one sharp pull; snapping the thread with a tidy twist",
+   "palette": [
+    [
+     "Gilded Gold",
+     "#d4a937"
+    ],
+    [
+     "Wine Velvet",
+     "#6b1e3a"
+    ],
+    [
+     "Ivory Silk",
+     "#f2ead8"
+    ]
+   ],
+   "pose": "Lunging forward onto her front foot, back leg straight, her right fist driving a gold-banded arrow point-first like a lancet into the shoulder seam of a black-mailed attacker at the frame's edge. Her left hand holds the gilt recurve back and low. Lips pressed thin, eyes cold and precise.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in clear weather, in the contract chapel: a narrow chapel with walls of red and amber stained glass showing handshakes and daggers, an altar desk with a giant quill, a basin of sealing wax, one kneeling bench. The kneeling bench is knocked askew behind her, wax spilled across the floor. Sun through the stained glass lays red and amber patches over her gold, her skin and the velvet.",
+   "faces": [
+    "composed and severe, one brow arched, lips pressed, eyes on the viewer",
+    "a sly, delighted grin, chin lifted, a gold pin glinting, eyes on the viewer",
+    "a cold glare, nostrils flared, jaw set hard, eyes on the viewer",
+    "mouth open in a horrified gasp, a gold pin slipping loose from her crown, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "elf-woman--bow-3",
+   "name": "Storm-Cave Prim Float-Slinger",
+   "twist": "a starchy coast-watch ranger who sneers at every fisherman's sloppy knots and every rookie's questions, and keeps a little book of very admiring sketches of the fishermen she sneers at",
+   "personality": "prim, sarcastic and superior in public; privately has a very dirty mind and turns scarlet if anyone guesses it",
+   "archetypes": [
+    "secret pervert",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a narrow, sharp elven face with long swept ears, thin arched brows, cool grey-green eyes under heavy lids, a long straight nose, a small mole under the left eye, sea-wet black hair cut to the jaw",
+   "bodyText": "voluptuous build: full bust straining the buttoned coat, a cinched waist, wide hips and heavy thighs, pale cool skin beaded with sea spray on the throat",
+   "heightCm": 171,
+   "clothes": "a buttoned slate-navy coast-watch coat with a high collar and two rows of brass buttons, strained over the bust, cut short at the hip; kelp-olive canvas breeches fitted to the thigh; knee boots; an oilcloth shoulder cape; a plain belt with a sealed sketchbook pouch",
+   "clothingSubtype": "plain coast-watch uniform",
+   "kit": "a baleen-backed driftwood bow, a hip quiver of grey-fletched arrows, a coiled rope of green glass floats, a sealed sketchbook pouch",
+   "variant": "baleen-backed driftwood bow",
+   "work": "Survival: hauling a dripping crab trap up hand over hand; gutting a fish with two quick strokes of a knife",
+   "palette": [
+    [
+     "Slate Navy",
+     "#2f3e52"
+    ],
+    [
+     "Kelp Olive",
+     "#5f6b3a"
+    ],
+    [
+     "Sea-Glass Green",
+     "#7fc4a4"
+    ]
+   ],
+   "pose": "Mid-throw on a planted left foot, her right arm whipping forward to sling a rope of green glass floats spinning out level at an attacker's legs, the driftwood bow gripped low by her hip in her left fist. The coat flares, wet hair plastered to her cheek, lip curled in disdain.",
+   "shape": "throw or toss",
+   "setting": "At night by lamplight, in a storm, in the shell market: a sea cave with stalls built from giant scallop shells, glowing blue pools, coral counters, ropes of green glass floats, whale-jaw doorways; storm surf breaks white at the cave mouth. An overturned scallop stall lies at her feet. Blue pool-glow lights her from below and warm lamplight catches the brass buttons.",
+   "faces": [
+    "cool and unimpressed, brows slightly raised, lips thin, eyes on the viewer",
+    "a smug, superior grin, chin up, eyes half-lidded on the viewer",
+    "a sneering glare, brows down, lip curled back, eyes on the viewer",
+    "scarlet to the ears, mouth open in a strangled gasp, collar clutched shut, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "elf-woman--bow-4",
+   "name": "Hellfire-Snow Strongbox Shirker",
+   "twist": "the company thief who swears to the captain's face she will never set foot in a cursed city again, complains through the whole raid, drags out the one strongbox nobody else could reach, and sells his share behind his back",
+   "personality": "sweet and agreeable to your face, cutting behind your back; grumbles at every job, yet is always the one who finishes it",
+   "archetypes": [
+    "reluctant hero",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a long, fine-boned elven face with tall narrow ears, a pointed chin, hooded violet eyes with dark lashes, a thin high-bridged nose, a sweet small mouth, ash-white hair cropped short and tucked under a hood",
+   "bodyText": "slender build: tall and willowy, long legs and long arms, small bust, a flat narrow waist, pale cool skin flushed pink with cold at the cheeks and knuckles",
+   "heightCm": 180,
+   "clothes": "a fitted charcoal company scout jacket buttoned high and snug to the waist, frost-lilac piping down the front and cuffs; close-fitted charcoal breeches; soft knee boots; fingerless gloves; a short ash-white hooded capelet",
+   "clothingSubtype": "fitted scout uniform",
+   "kit": "a folding thief's bow collapsed at the hip, a short quiver of black arrows, a roll of lockpicks, an iron-bound strongbox on a chain",
+   "variant": "folding thief's bow",
+   "work": "Roguery: easing a lock with two picks, ear tilted close; palming the loot into a lined pocket",
+   "palette": [
+    [
+     "Charcoal",
+     "#36363b"
+    ],
+    [
+     "Frost Lilac",
+     "#b9a6d0"
+    ],
+    [
+     "Ash White",
+     "#e3e1dc"
+    ]
+   ],
+   "pose": "Hauling forward, body slanted low and heels dug in, both fists wrapped around a chain behind her that drags an iron-bound strongbox through the snow. The folded bow bumps at her hip. A long-suffering eye-roll and a small sly smirk.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in falling snow, in the cursed city: a ruined city of hellfire braziers, hanging chains, charred ground and red painted shapes on the broken walls. The strongbox ploughs a furrow through the fresh snow behind her. Red brazier glow lights one side of her face, cold pink dawn the other.",
+   "faces": [
+    "a pleasant, sweet half-smile that does not reach the eyes, eyes on the viewer",
+    "a bright, sugary grin, head tipped, eyes crinkled on the viewer",
+    "a flat, icy stare, mouth tight, brows drawn, eyes on the viewer",
+    "eyes wide, mouth caught mid-protest, cheeks pink, hood slipping back, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "elf-woman--bow-5",
+   "name": "Lagoon Cape-Unfurling Knight-Tailor",
+   "twist": "a lagoon tailor who swore a knight's oath to clothe every beggar in the market, and makes each gift a show, flinging the finished cloak open above her head for applause before she hands it over",
+   "personality": "brave, generous and theatrical; plays every good deed to the crowd and means every one of them",
+   "archetypes": [
+    "knight in shining armor",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a heart-shaped elven face with long upswept ears, bright teal eyes, a wide generous mouth, a strong straight nose, sun-freckled cheeks, rain-damp copper curls tied up with a saffron ribbon",
+   "bodyText": "curvy build: full bust, small soft waist and round hips, strong shapely legs, warm sun-browned skin wet with rain on the bare shoulders and midriff",
+   "heightCm": 174,
+   "clothes": "a saffron silk wrap top tied at the neck, baring the shoulders and midriff; a tiny peacock-teal sarong skirt slit high over short fitted teal shorts; a silver chain belt; a tailor's pincushion bracelet; bare feet with toe rings",
+   "clothingSubtype": "lagoon silk wrap, skimpy",
+   "kit": "a ribbon-streamered lemonwood bow slung across the back, a small quiver of teal-fletched arrows, a coral-pink silk cape, needle and thread",
+   "variant": "streamered lemonwood bow",
+   "work": "Tailoring: pulling an arm-long stitch through silk with a flourish; shaking a finished cape out to its full sweep",
+   "palette": [
+    [
+     "Peacock Teal",
+     "#127a7a"
+    ],
+    [
+     "Saffron",
+     "#f2b134"
+    ],
+    [
+     "Coral Pink",
+     "#f08a7a"
+    ]
+   ],
+   "pose": "Standing tall on a narrow prow, feet apart for balance, both arms flung high to hold a coral-pink silk cape open above her head like a sail, a thread still trailing from its hem. The lemonwood bow is slung across her back, its ribbons fluttering. A beaming showman's grin.",
+   "shape": "overhead",
+   "setting": "In the morning, in the rain, in the stilt market: a floating market of slim boats heaped with mangoes, limes and orchids between bamboo stilt houses, paper parasols, steaming noodle pots, green lagoon water. She stands on a boat piled with bolts of bright silk. Soft rain light glows green off the lagoon across her skin, and the parasols lay warm colours on the cape.",
+   "faces": [
+    "open and proud, chin raised, a gentle smile, eyes on the viewer",
+    "a huge stage-ready grin, eyes sparkling, one brow cocked, eyes on the viewer",
+    "brows hard and level, jaw set, nostrils flared in righteous anger, eyes on the viewer",
+    "mouth a startled O, ribbon fallen over one eye, shoulders jumped up, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "elf-woman--bow-6",
+   "name": "Fog-Lock Porcelain Envoy",
+   "twist": "a highborn envoy who holds every parley in perfect calm and never raises her voice, and when talks fail, looses a single arrow without spilling her tea",
+   "personality": "serene, haughty and unshakable; pampered and commanding, but brave when it counts",
+   "archetypes": [
+    "zen master",
+    "ojou-sama"
+   ],
+   "changed": "",
+   "face": "a small, perfectly composed elven face with long delicate ears, calm half-lidded silver eyes, finely drawn brows, a tiny straight nose, rosebud lips, a beauty mark at the chin, sleek platinum hair in a long high tail bound with rose-gold rings",
+   "bodyText": "slender build: small and slim, narrow shoulders, a small bust, a long neck and long legs for her size, porcelain-pale skin",
+   "heightCm": 165,
+   "clothes": "a midnight-plum silk sheath fitted skin-tight from a high collar to the ankle, laced up both sides with rose-gold cord and buttoned in rose-gold down the front; long white kid gloves; white heeled boots; a short white shoulder mantle",
+   "clothingSubtype": "noble silk sheath, skintight",
+   "kit": "a porcelain-white moonwood longbow, a slim quiver of white-fletched arrows, a folded white lace fan at the hip",
+   "variant": "white moonwood longbow",
+   "work": "Negotiation: sliding a sealed offer across a table with two fingertips; snapping her fan shut to end a parley",
+   "palette": [
+    [
+     "Porcelain White",
+     "#f4f4f0"
+    ],
+    [
+     "Midnight Plum",
+     "#3b1f4a"
+    ],
+    [
+     "Rose Gold",
+     "#c98f7a"
+    ]
+   ],
+   "pose": "Standing side-on, feet in one neat line, the white longbow at full draw, aimed up at a looming stone golem. The string touches the corner of her mouth, her left arm straight and still, her right elbow level. Her face is utterly calm, one loose strand of hair stirring.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in thin fog, in the tideweight lock: a weight station cut around dry casting docks and a river lock, cubical plumb weights, dried casting mud, square chain guides. A cube-bodied stone golem looms out of the fog before her. Last gold dusk light through the haze rims her white gloves and bow; the fog behind her is cool grey-violet.",
+   "faces": [
+    "serene and faintly bored, lids half-lowered, lips closed, eyes on the viewer",
+    "a small, superior smile, chin tipped up, eyes on the viewer",
+    "a cold, narrowed stare, brows faintly drawn, mouth tight, eyes on the viewer",
+    "eyes suddenly wide, cheeks pink, gloved fingertips flying to her lips, eyes on the viewer"
+   ]
+  }
+ ],
+ "tokens": 13907,
+ "secs": 143
+}

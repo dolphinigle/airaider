@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 Roman hippogriff-breaker leaning out from the ship's eagle figurehead to feed a colt (lean). 2 Frankish sled-hound penitent sitting on a sledge runner, a hound's head in her lap, tallowing its paw (sit). 3 Roman ferret noblewoman flicking a feather lure up the arrow racks for jewelled ferrets (throw or toss). 4 Saxon cheetah-courser kneeling to buckle a blinder cap on her cheetah (kneel or crouch). 5 Flemish shy panther-keeper striking a hero's pose in the rain, flushed (power stance). There are five different shapes, and none is overhead. Each shape the other tables already use appears once here, with a different animal and grip. With the scenery hidden there are five different stories: a reckless climber, guilty tenderness, a noble prank, exacting control, and shy theatre."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--animal-handling-1",
+   "name": "Roman Hippogriff-Breaker",
+   "twist": "A daredevil hippogriff-breaker who climbs anything tall to meet her colt halfway, and gives her own rations to every hungry stray in camp",
+   "personality": "Grinning, reckless and sunny; stubbornly honourable, always first to stand between a bully and the weak",
+   "archetypes": [
+    "thrill-seeker",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin with wind-pinked cheeks, a strong aquiline nose, heavy dark brows, a cleft chin; black hair cropped short with one long braided tail",
+   "bodyText": "slender build, long-limbed and wiry, fair skin, narrow waist, bare lean arms with rope-callused hands",
+   "heightCm": 170,
+   "clothes": "the shipyard handlers' plain issue tunic of undyed wool, belted, sleeves cut off at the shoulder, over close grey wool leggings; a wolfkin-style wolf-fur mantle over one shoulder pinned with a bone clasp, bead-strung hide wraps on both forearms, soft fur-cuffed boots",
+   "clothingSubtype": "plain handlers' issue with wolfkin fur mantle",
+   "kit": "a padded fish-lure gauntlet on the left hand, a wicker creel of herring at the hip, a coil of rope on the belt; companion: a tiger-sized dapple-grey hippogriff colt",
+   "variant": "fish-lure gauntlet",
+   "work": "hippogriff breaking: offering fish from a high perch to coax the colt up; laying her weight across its back a little more each day",
+   "palette": [
+    [
+     "Undyed oatmeal",
+     "#cdbf9f"
+    ],
+    [
+     "Wolf grey",
+     "#6e6a66"
+    ],
+    [
+     "Sea-glass teal",
+     "#3f8f88"
+    ]
+   ],
+   "pose": "Leaning far out from the carved eagle figurehead's neck, right elbow hooked around it and both boots braced on its breast, she stretches her gauntleted left hand out with a silver herring on the palm. The dapple-grey hippogriff colt cranes its beak toward it. Wide reckless grin, braid swinging free.",
+   "shape": "lean",
+   "setting": "At morning, in thin fog, in The shipyard cradle: half-built warship towering on its slip, pale curved ribs against the sky, steaming plank boxes, caulking pots, a giant unpainted eagle figurehead, shavings underfoot. A scaffold ladder leans against the figurehead and an open herring creel sits on a plank below. Pale fog-softened morning light wraps her in cool grey, warmed by amber glints from the caulking pots.",
+   "faces": [
+    "calm half-smile, brows level, braid over one shoulder, eyes on the viewer",
+    "wide fearless grin, chin up, eyes bright on the viewer",
+    "brows slammed down, jaw set, glaring at the viewer as if facing a bully",
+    "eyes huge, mouth open, braid flicked up by a startled jerk of the head, looking at the viewer"
+   ]
+  },
+  {
+   "id": "westerner-woman--animal-handling-2",
+   "name": "Frankish Sled-Hound Penitent",
+   "twist": "Once drove a sled-hound team to death to win a race; now keeps the frozen joust's dogs, and coldly breaks the hand of anyone who strikes one",
+   "personality": "Quiet, hard and unsmiling, with a frightening certainty about what is right; tender only with the dogs, and never forgives herself",
+   "archetypes": [
+    "knight templar",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a Frankish face, pale fair skin, a frost-reddened nose tip, deep-set grey eyes, a long straight nose, a thin scar through the left eyebrow; ash-blonde hair in a tight crown braid",
+   "bodyText": "curvy build, full bust and wide hips, soft strong thighs, fair skin flushed by cold at the throat",
+   "heightCm": 167,
+   "clothes": "a body-hugging midnight-blue wool joust-marshal's livery doublet laced tight from hip to high collar, silver frogging across the bust, fur-lined cuffs; fitted buff breeches, tall black riding boots, a short fur-lined cape",
+   "clothingSubtype": "fitted marshal's livery",
+   "kit": "a coiled braided sled whip at the hip, a tin of paw tallow, a brass marshal's whistle on a chain; companion: a heavy white sled-hound",
+   "variant": "sled whip and paw tallow",
+   "work": "sled-team keeping: working tallow into cracked paw pads; untangling and re-hitching traces at the sledge",
+   "palette": [
+    [
+     "Midnight blue",
+     "#1f2a4a"
+    ],
+    [
+     "Frost white",
+     "#e6ecef"
+    ],
+    [
+     "Tarnished brass",
+     "#b08d3a"
+    ]
+   ],
+   "pose": "Sitting sideways on a lance-sledge's runner, knees together, a heavy white sled-hound's head resting in her lap. Her left hand holds up its forepaw; her right thumb works tallow between the pads. The coiled whip hangs untouched at her hip. Her jaw is hard; her eyes are soft on the dog.",
+   "shape": "sit",
+   "setting": "At night by fire, in a blowing snowstorm, in The frozen joust: long frozen lake marked with blue dye lanes, sledges fitted with lances, bonfires in iron bowls at each end, snow-block stands, one jagged black hole fenced with rope. The lance-sledge sits beside her and an open tallow tin rests on the ice. Orange firelight from the nearest iron bowl warms the blue livery while white snow streaks across it.",
+   "faces": [
+    "still, unreadable stare at the viewer, lips pressed thin",
+    "a rare thin confident smile, one brow raised, eyes on the viewer",
+    "cold fury, nostrils flared, scarred brow lowered, glaring at the viewer",
+    "caught off guard, eyes wide, cheeks flaming red, mouth half open at the viewer"
+   ]
+  },
+  {
+   "id": "westerner-woman--animal-handling-3",
+   "name": "Roman Ferret-Mistress",
+   "twist": "A disinherited senator's daughter who keeps the arsenal's ratting ferrets, collars them in the last of her family jewels, and slips them into officers' bedrolls",
+   "personality": "Haughty, elegant and sly; schemes for the joy of it, sneers at danger and is braver than she lets on",
+   "archetypes": [
+    "ojou-sama",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair ivory skin, high-arched brows, a long aquiline nose, a beauty mark beside her lip, dark kohl-lined eyes; glossy black curls pinned high with a gold pin",
+   "bodyText": "slender build, small waist, narrow shoulders, long neck, fair ivory skin on bare slim back and arms",
+   "heightCm": 163,
+   "clothes": "a burgundy velvet Gothic gown with a structured corset-laced bodice, cut off-shoulder and very low, open at the back to the waist, its skirt slit high over black hose; close-laced ankle boots, long fingerless black lace gloves",
+   "clothingSubtype": "revealing Gothic court gown",
+   "kit": "a slim cane with a tuft of dyed feathers on a cord, a velvet treat pouch, a gold-buckled ferret leash; companions: two white ferrets in gilt jewelled collars",
+   "variant": "feather-tuft cane lure",
+   "work": "ratting with ferrets: flicking the lure to send them along the racks; scooping them back with a treat",
+   "palette": [
+    [
+     "Burgundy velvet",
+     "#7a1f33"
+    ],
+    [
+     "Old gold",
+     "#c9a23f"
+    ],
+    [
+     "Jet black",
+     "#1c1a1e"
+    ]
+   ],
+   "pose": "Up on her toes on a loft beam, her right wrist flicks the cane so the feather-tuft lure flies up toward the arrow racks; her left hand holds the skirt slit clear of her step. Two white ferrets in gilt collars streak after it along the rack. Smirking, chin high.",
+   "shape": "throw or toss",
+   "setting": "At afternoon, in bitter cold, in The arrow loft: steep triangular loft with tens of thousands of arrows racked point-out like bristles, fletchings sorted in scarlet, white and green bands, glue pots, feather bins, a swinging bowstave rack. An open feather bin sits by the beam. Cold slanting afternoon sun through a gable vent lays pale gold across her bare shoulders and the velvet.",
+   "faces": [
+    "cool aristocratic gaze down the nose at the viewer, lips faintly curved",
+    "sly triumphant smirk, beauty mark lifted, eyes on the viewer",
+    "haughty icy anger, nostrils flared, chin up, glaring at the viewer",
+    "scandalised gasp, gloved fingers at her lips, curls bouncing, cheeks pink, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "westerner-woman--animal-handling-4",
+   "name": "Saxon Cheetah-Courser",
+   "twist": "Crossed the deep desert alone with two cheetahs after her masters died; now runs the company's hunting cats to the minute and lets no one else touch a lead",
+   "personality": "Wry, hard and tireless; exacting to the point of obsession, at ease only once every strap is buckled",
+   "archetypes": [
+    "tough survivor",
+    "control freak"
+   ],
+   "changed": "",
+   "face": "a Saxon face, fair skin sunburnt pink over the nose with peeling tan lines, a broad square jaw, sharp pale-blue squinting eyes, a scatter of freckles; sun-bleached straw-blonde hair hacked off at the jaw",
+   "bodyText": "curvy build, full bust and hips, strong soft belly, sun-browned fair skin with pale tan lines, thick muscled thighs",
+   "heightCm": 172,
+   "clothes": "wolfkin-style desert garb: a sun-faded hide band top laced between the breasts, a short wrap of tawny jackal fur over a hide loincloth, strands of bone beads, rawhide shin wraps, bare midriff, shoulders and thighs",
+   "clothingSubtype": "skimpy wolfkin hide and fur",
+   "kit": "a stitched leather cheetah blinder cap, a short braided slip-lead, a water gourd; companions: two lean cheetahs",
+   "variant": "cheetah blinder cap",
+   "work": "coursing cheetahs: capping and slipping the cats for the hunt; calling them back and checking every paw",
+   "palette": [
+    [
+     "Jackal tawny",
+     "#b5793a"
+    ],
+    [
+     "Bleached bone",
+     "#e9e0c8"
+    ],
+    [
+     "Oasis green",
+     "#4a7a3c"
+    ]
+   ],
+   "pose": "Kneeling on one knee beside a crouched cheetah, she settles the leather blinder cap over its eyes with both hands, thumbs fastening the strap under its jaw, the slip-lead looped round her left wrist. Mouth set, eyes narrowed in concentration, sweat shining on her collarbone.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in clear sky, in The desert oasis: the sandstone ledge above an oasis, with palm crowns below and bare ochre ridges beyond. A second cheetah lies in a sliver of ledge shade beside a set-down water gourd. Hard white noon sun throws short shadows, and warm ochre light bounces up from the sandstone onto her skin.",
+   "faces": [
+    "level squint at the viewer, mouth a flat line",
+    "dry crooked grin, freckles creased, eyes on the viewer",
+    "furious bark, teeth showing, brows knotted, glaring at the viewer",
+    "startled, eyes wide, hacked hair flying, mouth open in a flustered yelp at the viewer"
+   ]
+  },
+  {
+   "id": "westerner-woman--animal-handling-5",
+   "name": "Flemish Panther-Keeper",
+   "twist": "Too shy to order her own ale, she keeps a black panther she has named the Shadow-Beast of Prophecy and proclaims its every yawn a legendary deed",
+   "personality": "Painfully shy with people, booming and theatrical with her panther; secretly gentle, and quietly feeds the town's strays",
+   "archetypes": [
+    "chuunibyou hero",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a Flemish face, pale fair skin with rosy cheeks, a snub nose, wide grey-green eyes, dark eyeliner smudged by rain; black hair with a dyed crimson streak, shaved on one side",
+   "bodyText": "athletic build, broad swimmer's shoulders, defined abs and thighs, fair skin beaded with rain",
+   "heightCm": 173,
+   "clothes": "orcish-style: a skintight sleeveless jerkin of oiled black hide laced up both sides, skintight black hide leggings, tusk-bone bracers, an iron-studded belt hung with bone charms, a hooded short cape of rough wolf pelt",
+   "clothingSubtype": "skintight orcish oiled hide",
+   "kit": "an iron-tipped goad with a crimson-wrapped grip, a hide treat pouch; companion: a sleek black panther",
+   "variant": "iron-tipped goad",
+   "work": "big-cat keeping: walking and feeding the panther; brushing its coat with her bare hands",
+   "palette": [
+    [
+     "Oiled black",
+     "#141416"
+    ],
+    [
+     "Crimson streak",
+     "#9e1b2c"
+    ],
+    [
+     "Wet slate",
+     "#5a6470"
+    ]
+   ],
+   "pose": "Planted wide on the market cross step, her left hand rests on the head of the black panther sitting at her side, her right fist set on her hip with the goad tucked under that arm. Chin lifted in a hero's pose, but her cheeks are flushed red and her mouth wavers.",
+   "shape": "power stance",
+   "setting": "At dusk, in rain, in The gabled square: square of tall dark-red brick houses with white stepped gables, a clock with knight figures, a stone market cross, red cobbles. Puddles spread across the cobbles at the cross's foot. Blue dusk with warm lamplit windows, the wet cobbles throwing gold reflections onto her slick black hide.",
+   "faces": [
+    "shy sidelong-tilted head, lips pressed, eyes on the viewer",
+    "big theatrical grin, one brow cocked heroically, eyes on the viewer",
+    "dramatic scowl, teeth bared, eyeliner streaked, glaring at the viewer",
+    "bright red, mouth wobbling open, eyes wide and teary at the viewer"
+   ]
+  }
+ ],
+ "tokens": 12579,
+ "secs": 128
+}

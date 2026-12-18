@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1) penitent captain lunging down a lamplit gallery with a blood estoc, thrust or lunge (the table has none yet). 2) a gloomy herald strolling an abandoned raider camp, sighing at her own grinning blood mask, walk or stride (none yet). 3) a protocol-minded princess raising a jewelled blood warhammer among the maps, overhead (1 so far, well under its cap). 4) a loyal envoy-knight dragging a ransom strongbox through a snowy burned city, haul carry or drag (1 so far). 5) a stolen-uniform gaoler-scholar lounging on a dungeon rack with a book, recline or lie (1 so far). 6) a merry, murderous vintner leaping from a hanging platform with a bottle and a blood glaive, leap (1 so far). No shape repeats in the group, and side swing (3) is avoided. With the scenery hidden the six still read apart: a grim lunge, a sulking walk, a regal raise, a heavy haul, a lazy sprawl and a tipsy leap."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--blood-1",
+   "name": "Name-Tag Estoc Penitent",
+   "twist": "a former captain whose first company died following her into a massacre, who now leads every charge from the front with their bone name-tags clicking at her belt and has never once let a recruit go first",
+   "personality": "Quiet, grave and unbending; gentle with the green ones, merciless with herself, keeps every oath she makes to the letter.",
+   "archetypes": [
+    "penitent",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with warm fair skin, heavy-lidded amber eyes with slit pupils, a fine scatter of dark crimson scales along the cheekbones, full lips, two swept-back obsidian horns through long loose oxblood hair",
+   "bodyText": "voluptuous build: full heavy bust, small waist, wide hips and thick strong thighs, fair skin with crimson scale patches on the shoulders and hips, a long thick oxblood dragon tail",
+   "heightCm": 169,
+   "clothes": "a skimpy oxblood silk halter bodice laced tight under the bust, a bare midriff, a short ivory wrap skirt split to the hip over fitted black shorts, a single gilt pauldron on the left shoulder, black thigh straps, knee-high laced boots",
+   "clothingSubtype": "skimpy duellist with a single pauldron",
+   "kit": "a long blood estoc of glowing red hardened blood, a silver lancet ring on her left thumb, a string of small bone name-tags at her belt",
+   "variant": "blood estoc",
+   "work": "Leadership: pacing the drill line correcting each recruit's guard with two fingers; clasping each soldier's forearm in turn before the march",
+   "palette": [
+    [
+     "oxblood",
+     "#5c1a1b"
+    ],
+    [
+     "ivory",
+     "#efe6d2"
+    ],
+    [
+     "antique gold",
+     "#b08d3c"
+    ]
+   ],
+   "pose": "Mid-lunge, front knee deep and back leg straight, her tail stretched out behind for balance, she drives the glowing red blood estoc straight forward in her right hand while her cut left palm is flung back, a ribbon of blood trailing from it; jaw set, eyes hard, sorrow under the resolve.",
+   "shape": "thrust or lunge",
+   "setting": "At night by lamplight, in a thin drifting fog, in the portrait gallery: corridor of crimson damask hung frame to frame with gilt portraits, a long padded bench down the middle, velvet ropes, small brass picture lamps. A velvet rope knocked loose and a brass stanchion toppled at her heel; the warm picture lamps glow gold through the haze along her skin and gleam red down the estoc.",
+   "faces": [
+    "calm and grave, amber eyes steady on the viewer, lips closed",
+    "a rare confident grin, chin up, eyes warm with pride",
+    "furious, brows down, teeth bared, horns tilted forward",
+    "flustered, eyes wide, cheeks pink, a hand-flap of protest at the edge of frame"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--blood-2",
+   "name": "Two-Mask Gloom Herald",
+   "twist": "the company's herald of terror, who stages dread grand entrances in a grinning blood-glass mask to make whole raider camps throw down their axes, then takes it off and sighs that no one ever claps",
+   "personality": "Sullen, theatrical and morose; plays every moment to an audience and is disappointed by every audience.",
+   "archetypes": [
+    "shundere",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a long elegant face with pale cool skin, deep-set grey eyes with dark rings under them, a sharp straight nose, small silver-grey scales at the temples, a downturned mouth, two long straight slate horns through a sleek black bob",
+   "bodyText": "slender build: long-limbed, narrow-waisted, small bust, a lean neck and long legs, pale skin with slate scale patches along the forearms, a long whip-thin slate tail",
+   "heightCm": 180,
+   "clothes": "a plain fitted dove-grey herald's doublet buttoned to the throat, a crisp white cravat, slim black breeches, tall black riding boots, sleeves pushed up to bare bandaged forearms, a slit at the back for the tail",
+   "clothingSubtype": "plain herald's uniform",
+   "kit": "two masks of hardened blood-glass, one grinning and one weeping, on hide straps; a folding straight razor",
+   "variant": "blood-glass masks",
+   "work": "Intimidation: settling the grinning mask on her face before a row of captives; leaning in close as her dripping blood hardens into spikes",
+   "palette": [
+    [
+     "dove grey",
+     "#9a9ca3"
+    ],
+    [
+     "ink black",
+     "#1c1d22"
+    ],
+    [
+     "mask crimson",
+     "#c0182b"
+    ]
+   ],
+   "pose": "Mid-stride, slow and slouched, right boot landing, she dangles the grinning blood-glass mask by its strap from her left hand and holds the weeping mask up before her face in her right, studying it, shoulders dropped, mouth turned down in a heavy sigh.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in a thin sea fog, in the raider beach: longboats dragged up the shingle round a driftwood fire; hide tents, skull totems, spiked logs, torn red banners. The fire burned down to embers and the camp deserted; the pale fog light lies soft and grey on her, the embers touching the red masks with orange.",
+   "faces": [
+    "gloomy and still, grey eyes heavy on the viewer",
+    "a sudden showy grin, one brow cocked, chin lifted for an audience",
+    "cold anger, eyes narrowed, lip curled over a fang",
+    "flustered, eyes wide, a pink flush up the cheeks, mouth open mid-protest"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--blood-3",
+   "name": "Protocol Warhammer Princess",
+   "twist": "an exiled princess and blood-gem jeweller who obeys every order the captain gives to the letter, provided it is addressed to her properly by title, and refuses to swing her jewelled warhammer at anyone who has not been formally announced",
+   "personality": "Prim, entitled and exact; expects royal treatment, gives perfect obedience, sulks at any breach of protocol.",
+   "archetypes": [
+    "himedere",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "a round-cheeked face with peach-fair skin, large violet eyes with long lashes, a small upturned nose, tiny rose-gold scales along the jaw, a rosebud mouth, two curling rose-gold horns ringed with thin gold bands through high-piled platinum curls",
+   "bodyText": "voluptuous build: a full bust, round wide hips and soft thick thighs under armour, peach-fair skin with rose-gold scale patches on the neck and wrists, a thick rose-gold dragon tail",
+   "heightCm": 173,
+   "clothes": "gilt half-plate: a rose-enamelled breastplate shaped over the bust, a plackart and short tassets over fitted burgundy breeches, armoured boots, articulated gauntlets, a short ermine-trimmed purple capelet at the collarbones",
+   "clothingSubtype": "gilt half-plate, royal",
+   "kit": "a blood-crystal warhammer set with blood garnets, a jeweller's loupe on a gold chain, a small gold setting punch",
+   "variant": "jewelled blood warhammer",
+   "work": "Crafting: tapping a blood garnet into its setting with the tiny punch; holding a finished ring up to the light through her loupe",
+   "palette": [
+    [
+     "royal purple",
+     "#5b2a86"
+    ],
+    [
+     "gilt",
+     "#d4af37"
+    ],
+    [
+     "rose enamel",
+     "#e58fa6"
+    ]
+   ],
+   "pose": "Up on her toes with her back arched and her tail lashed out, she holds the jewelled blood-crystal warhammer high over her head in both gauntleted hands at the top of the raise, chin lifted imperiously, lips pressed in a prim, exacting frown.",
+   "shape": "overhead",
+   "setting": "At dusk, in the cold, in the map tower: round room papered entirely with yellowed charts of blank coastlines, a huge painted globe in a cradle, red threads pinned across the charts, scroll tubes, brass compasses, candle stubs. Scroll tubes scattered at her feet, frost on the narrow window; the low red dusk and the candle stubs gild her plate and fire the hammer's gems.",
+   "faces": [
+    "composed and haughty, violet eyes looking down at the viewer",
+    "a smug confident grin, chin tipped up, one hand at her collar",
+    "offended fury, brows drawn, nostrils flared, a fang showing",
+    "shocked and flustered, mouth a round O, cheeks flaming, curls askew"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--blood-4",
+   "name": "Ransom-Sledge Envoy Knight",
+   "twist": "the captain's sworn envoy, who would sign any treaty he hands her without reading a word of it, then drags the ransom silver herself through any ruin to buy back the common folk taken there",
+   "personality": "Fiercely loyal, open-hearted and stubborn; certain the captain is right and that protecting the weak is simply what one does.",
+   "archetypes": [
+    "blind loyalist",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a strong square-jawed face with warm golden-fair skin, bright clear blue eyes, a straight nose with a small scar across the bridge, navy-blue scales flecked at the brow, two forward-curving navy horns through a thick silver-blonde braid",
+   "bodyText": "curvy build: a full bust, a cinched waist, broad rounded hips and strong thighs, golden-fair skin with navy scale patches on the shoulders, a long sturdy navy tail",
+   "heightCm": 180,
+   "clothes": "a skintight midnight-blue knit doublet laced in silver up the front over a structured bodice, skintight knit hose of the same blue, thigh-high black riding boots, a short white fur-lined mantle tied at the collarbones, gloves",
+   "clothingSubtype": "skintight envoy knight",
+   "kit": "a blood longsword of hardened red blood in a silver-chaped scabbard at her hip, a tow rope, an iron-banded strongbox on a plank sledge",
+   "variant": "blood longsword",
+   "work": "Negotiation: pressing her bleeding thumb to a treaty as its seal; counting ransom coin out onto a drumhead under a rival's eye",
+   "palette": [
+    [
+     "midnight blue",
+     "#1b2a52"
+    ],
+    [
+     "silver",
+     "#c7ccd4"
+    ],
+    [
+     "scarlet",
+     "#d2232a"
+    ]
+   ],
+   "pose": "Leaning forward on bent knees, both fists gripping the tow rope at her hip, she drags the heavy iron-banded strongbox on its plank sledge behind her, tail swept out for balance, the sheathed blood longsword swinging at her hip, jaw set, eyes fierce and certain.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in falling snow, in the burned city: a city put to the torch; pyres, gibbets, scorched banners, burned books. Charred pages half-buried in snow along the sledge's track; the pink dawn and the pyres' last glow warm her face and catch silver on her lacing.",
+   "faces": [
+    "earnest and steady, blue eyes straight on the viewer",
+    "a broad confident grin, chin high, braid over one shoulder",
+    "righteous anger, brows slammed down, teeth gritted",
+    "flustered and caught out, eyes wide, cheeks red, mouth stammering open"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--blood-5",
+   "name": "Rack-Lounging Gaoler Impostor",
+   "twist": "a dungeon-lore scholar who knows the history of every cell in the realm, talks her way past any guard in a stolen gaoler's uniform, and leaves a blood-glass caltrop in the boots of the real ones",
+   "personality": "Bright, chattering and sly; gushes about prison architecture to anyone, pranks everyone else.",
+   "archetypes": [
+    "nerd",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "a narrow foxish face with light olive skin, quick green eyes behind round brass spectacles, a pointed chin, a dusting of moss-green scales over the nose like freckles, a wide sly mouth, two short knobbly bronze horns through a messy chestnut bun",
+   "bodyText": "slender build: wiry and long-waisted, small bust, narrow hips and long thin legs, light olive skin with moss-green scale patches on the knuckles and ankles, a slim moss-green tail",
+   "heightCm": 175,
+   "clothes": "a stolen gaoler's uniform taken in skin-close: a fitted moss-green wool tunic with brass buttons, a broad belt, fitted brown breeches, knee boots, a gaoler's cap tipped back between her horns",
+   "clothingSubtype": "body-hugging stolen gaoler's uniform",
+   "kit": "a hide pouch of blood-glass caltrops, a fat lore tome, a ring of iron keys on her belt, a bone lancet",
+   "variant": "blood caltrops",
+   "work": "Lore: copying old prisoners' scratched wall records into her tome; sorting rusted rack-iron into piles by age",
+   "palette": [
+    [
+     "gaoler moss",
+     "#4a5a2a"
+    ],
+    [
+     "rust",
+     "#9c4a1e"
+    ],
+    [
+     "key iron",
+     "#6e6a64"
+    ]
+   ],
+   "pose": "Reclining full length on her back along a wooden rack, ankles crossed and tail hanging over the end, she holds the open tome above her face in both hands, a blood-glass caltrop balanced on her collarbone, spectacles slipping, a sly delighted grin.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in drifting dust, in the dungeons: cells and racks under the city; pyres, gibbets, scorched banners, burned books. A high iron grate, a stack of half-burned books beside the rack; the dusty afternoon beam falls gold across her and the open pages, the cells behind in cool grey.",
+   "faces": [
+    "curious and alert, green eyes over her spectacles at the viewer",
+    "a wide sly grin, one brow up, cap tipped back",
+    "irritated scowl, spectacles pushed up, lips pursed",
+    "flustered comic shock, spectacles askew, mouth open, cheeks pink"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--blood-6",
+   "name": "Bottle-and-Glaive Wild Vintner",
+   "twist": "a merry wild-vintner who grows her berries on her own blood, pours every enemy a polite cup before the fight, and cuts them down without spilling a drop of her own",
+   "personality": "Rumpled, warm and never sober; perfectly charming and perfectly ruthless.",
+   "archetypes": [
+    "drunkard",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a soft oval face with sun-warmed fair skin, a permanent tipsy flush on the cheeks, half-lidded honey-amber eyes, a beauty mark by the mouth, plum-dark scales at the corners of the eyes, two spiralling plum horns through tousled wine-red waves",
+   "bodyText": "curvy build: a full round bust, a soft waist, wide hips and full thighs, sun-warmed fair skin with plum scale patches on the hips and calves, a long plum-coloured tail",
+   "heightCm": 178,
+   "clothes": "a revealing vine-green silk wrap bodice open in a deep plunge and laced under the bust, a bare midriff, a high-slit wrap skirt over fitted plum shorts, sandals laced to the knee",
+   "clothingSubtype": "revealing forager's wrap",
+   "kit": "a hooked glaive of glowing red hardened blood, a green glass wine bottle, a pruning knife at her belt",
+   "variant": "blood hooked glaive",
+   "work": "Nature: stamping wild grapes in a tub with her skirts hitched up; pressing a bleeding fingertip to a vine's root",
+   "palette": [
+    [
+     "vine green",
+     "#4f7a3a"
+    ],
+    [
+     "wine plum",
+     "#5e2350"
+    ],
+    [
+     "honey amber",
+     "#e0a43a"
+    ]
+   ],
+   "pose": "Mid-leap through the air, knees tucked and tail flung out behind, she holds the glowing red hooked glaive back beside her right hip and tips the wine bottle to her lips with her left hand, honey eyes merry and cold over the glass.",
+   "shape": "leap",
+   "setting": "At noon, in rain, in the scroll spire: hollow tower with a spiral ramp, scrolls packed into wall holes all the way up, a round platform hanging on ropes, loose pages in mid-air, purple ladders. Rain falls in through the open top; the grey noon light from above silvers her wet skin, and the glaive's red glow lights the drifting pages.",
+   "faces": [
+    "relaxed and flushed, half-lidded eyes on the viewer",
+    "a warm tipsy grin, cheeks pink, a wink half-formed",
+    "polite menace, smile gone thin, eyes flat and cold",
+    "flustered hiccup, eyes wide, cheeks crimson, mouth open in surprise"
+   ]
+  }
+ ],
+ "tokens": 13747,
+ "secs": 137
+}

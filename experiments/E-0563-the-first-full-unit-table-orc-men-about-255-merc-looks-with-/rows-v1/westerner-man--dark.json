@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 barrow envoy sprawled on the wet mound, puffing shadow-smoke at the doorway (recline or lie, quiet). 2 grudge-tailor unspooling living black cloth onto a guild brute (cast or channel, a shape the table has used once). 3 showman forager dragging a shed gold-flecked dragon scale on a grapnel (haul carry or drag, work). 4 lofty moor smith leaping a turf butt with tongs clamping a black ingot (leap). 5 skimpy bear in the snow, braced behind a risen wall of old soldiers' bones (brace or block). 6 jittery armoured runner turning back at the tunnel mouth, pocketing a coin while his shadow peels off (turn). The six shapes are all different, and none is one of the table's crowded kneel, sit, lean, walk, overhead or draw. With the scenery hidden they still read apart: a dreamy reclining smoker, a cloth-caster, a grinning hauler, a leaping smith, a snow-bare shield-wall, a nervous glance back."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--dark-1",
+   "name": "European Barrow-Pipe Envoy",
+   "twist": "a stern company envoy who negotiates grazing rights with the dead of old barrows, demands perfect manners from every ghost, and drifts off into sunny daydreams halfway through his own terms",
+   "personality": "Starched, exacting and punctual about every courtesy, yet beaming, vague and lucky; he forgets the treaty's point mid-sentence and the dead sign anyway.",
+   "archetypes": [
+    "disciplinarian",
+    "airhead"
+   ],
+   "changed": "",
+   "face": "a European face, fair rosy skin, a square cleft jaw, a long straight nose, wide sunny grey eyes under level dark brows, black hair combed severely back and gleaming with rain",
+   "bodyText": "bara build, broad sculpted chest and hard ridged abs, thick arms, fair skin beaded with rain on the bare chest and belly",
+   "heightCm": 184,
+   "clothes": "dragonkin court dress cut open: a crimson lacquered scale-embroidered vest with no front, worn wide over the bare chest, a single horned dragon-scale pauldron on the left shoulder, a broad ivory sash knotted at the hip, a long wrapped crimson-and-ivory hip skirt slit high on both thighs, scaled greaves over bare feet; everything sharply pressed despite the rain",
+   "clothingSubtype": "revealing dragonkin court vest and slit wrap",
+   "kit": "a raven-skull smoking pipe on a long ebony stem, a slate treaty tablet on a cord at his sash, a small bowl of milk",
+   "variant": "raven-skull shadow pipe",
+   "work": "Negotiation: laying out terms on the slate tablet with a tap of the pipe stem; bowing precisely and offering the milk bowl across the table",
+   "palette": [
+    [
+     "rain sage",
+     "#8a9a86"
+    ],
+    [
+     "crimson lacquer",
+     "#9b1b30"
+    ],
+    [
+     "bone ivory",
+     "#e8dfc8"
+    ]
+   ],
+   "pose": "Lying back along a grassy slope on his right elbow, one knee raised, the left hand holding the raven-skull pipe to his lips as the black smoke curls away in the shape of an open hand; the right hand steadies a milk bowl on his belly, eyes half-lidded and smiling at nothing.",
+   "shape": "recline or lie",
+   "setting": "At morning, in light rain, in the barrow door: a long grassy burial mound with a low black doorway between tilted slabs, a spiral-carved kerbstone, offerings of milk bowls, dug soil spilling outward from within. He lies on the mound's flank beside the doorway, the slate tablet propped on the kerbstone; flat grey rain-light sheens his wet chest and the crimson lacquer.",
+   "faces": [
+    "level stern look, rain-wet combed hair, mouth set precisely",
+    "wide sunny grin, eyes crinkled, pipe stem at the corner of his mouth",
+    "brows slammed down, jaw squared, glaring as at a breach of etiquette",
+    "eyes huge and blinking, mouth open, cheeks pink, caught daydreaming"
+   ]
+  },
+  {
+   "id": "westerner-man--dark-2",
+   "name": "Roman Grudge-Stitch Tailor",
+   "twist": "a sour company tailor who stitches every slight he has ever suffered into the lining of his own coat and pays each one back to the stitch, with a bolt of living black cloth that wraps and binds whoever is owed",
+   "personality": "Gruff, complaining and blunt; forgets nothing, forgives nothing, and is still the one who mends everyone's coat before the march.",
+   "archetypes": [
+    "vengeful",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Roman face, warm fair skin, a strong hooked nose, a heavy brow over deep-set dark eyes, short dark curls, a permanent downturn at the mouth corners",
+   "bodyText": "hunk build, broad shoulders and a tight waist, every line of chest and arm drawn by the close cloth, fair skin at the throat and hands",
+   "heightCm": 186,
+   "clothes": "a fitted charcoal Gothic doublet buttoned to the throat with a high stiff collar and slashed sleeves showing violet lining, a row of tiny black-thread knots stitched down the inner lining, close-fitting black wool hose, tall soft boots, a leather tailor's belt",
+   "clothingSubtype": "body-hugging Gothic doublet and hose",
+   "kit": "a bolt of living shadow-cloth, a brass thimble on the right forefinger, a pair of chalk sticks and a pincushion at his belt",
+   "variant": "living shadow-cloth bolt",
+   "work": "Tailoring: snapping a length of cloth taut between both fists to judge it; chalking a hem line in one hard sweep",
+   "palette": [
+    [
+     "kiln-ash black",
+     "#26221f"
+    ],
+    [
+     "tarnished brass",
+     "#b8893a"
+    ],
+    [
+     "slate violet",
+     "#5d4a7a"
+    ]
+   ],
+   "pose": "Feet set wide, the left arm flung forward with fingers splayed as the bolt of black cloth unspools from his right fist and snaps around a crimson-aproned guild brute's chest, pinning his arms; the thimbled right hand holds the bolt's end, mouth curled in a scowl.",
+   "shape": "cast or channel",
+   "setting": "At night by kiln fire, in gloom, in the red potters' row: a pottery village of dragon guilds; kiln triangles, brass tap handles, crimson potter's aprons. Stacked unfired pots line the lane and the bound brute staggers against a kiln; orange kiln glow rakes up his doublet and gleams on the thimble and brass buttons.",
+   "faces": [
+    "flat sour stare, mouth turned down, chalk dust on the collar",
+    "a rare tight grin, one eyebrow cocked, satisfied",
+    "teeth bared, brows knotted, a cold glare that keeps count",
+    "eyes wide, mouth sputtering, red-faced and indignant"
+   ]
+  },
+  {
+   "id": "westerner-man--dark-3",
+   "name": "Roman Gilt-Scale Showman Forager",
+   "twist": "a booming ranger who scavenges shed dragon scales and kobold gold from temple ruins, plays every haul to an imaginary crowd, and is warmest to whoever pays his finder's share",
+   "personality": "Flamboyant and theatrical, bowing to empty air; affectionate exactly as far as the purse goes, and the purse never goes very far.",
+   "archetypes": [
+    "showman",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Roman face, sun-browned fair skin, a broad Roman nose, laughing dark eyes, a full trimmed black beard, a gold hoop in one ear",
+   "bodyText": "bear build, huge chest and thick arms with a solid round belly, sun-browned fair skin at the open collar and forearms",
+   "heightCm": 183,
+   "clothes": "a wolfkin border-ranger greatcoat in faded blue-grey with a thick fur collar, brass buttons undone to the belly, fringed epaulettes, crossed hide belts; rolled sleeves, buff breeches, tall dusty riding boots, a fur cap pushed back",
+   "clothingSubtype": "wolfkin ranger military coat, open",
+   "kit": "a shadow-wreathed iron grapnel on a heavy rope, an obsidian-headed hatchet at his belt, a bulging coin pouch",
+   "variant": "shadow-iron grapnel",
+   "work": "Survival: hooking and dragging salvage over rough ground; splitting kindling with the hatchet for the camp fire",
+   "palette": [
+    [
+     "dust ochre",
+     "#c9a15a"
+    ],
+    [
+     "ranger blue-grey",
+     "#4f6478"
+    ],
+    [
+     "kobold gold",
+     "#e0b23a"
+    ]
+   ],
+   "pose": "Leaning back hard with heels dug in, both fists hauling the grapnel rope hand over hand as a door-sized gold-flecked dragon scale scrapes behind him, black haze steaming from the hooks; head thrown back mid-boast, grinning wide at an audience only he sees.",
+   "shape": "haul carry or drag",
+   "setting": "At afternoon, in drifting dust, in the dragon idol: a temple to a golden dragon; scorched rock, kobold huts, glints of gold, huge claw marks. The scale gouges a trail across the blackened floor; hazy golden dust-light catches the brass buttons and glitters on the scale behind him.",
+   "faces": [
+    "easy showman's smile, beard trimmed, eyes sizing up the viewer's purse",
+    "huge booming grin, teeth flashing, chin high",
+    "beard bristling, eyes narrowed, jaw jutting at a bad bargain",
+    "eyes popping, mouth agape, hand-less double-take, cap askew"
+   ]
+  },
+  {
+   "id": "westerner-man--dark-4",
+   "name": "Roman High-Moor Shadow Smith",
+   "twist": "a tall moorland smith who mends every ploughshare and broken blade for the whole company before anyone asks, because frankly no one else could do it properly, and forges black-burning ingots out of shadow mid-fight",
+   "personality": "Warm, generous and helpful, and serenely certain he is the finest man present; he expects gratitude and gives his help anyway.",
+   "archetypes": [
+    "nice guy",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin flushed by the forge, a high-bridged aquiline nose, heavy-lidded haughty dark eyes, close-cropped dark hair, a cleft chin",
+   "bodyText": "hunk build, long and broad-shouldered with a hard flat stomach, fair skin at the bared forearms and open throat, soot on the knuckles",
+   "heightCm": 189,
+   "clothes": "a plain undyed linen shirt with sleeves rolled to the elbow, open at the throat, a buttoned oatmeal wool waistcoat, plain brown wool trousers tucked into hobnailed boots, a short leather smith's gauntlet on the right hand",
+   "clothingSubtype": "plain smith's shirt and waistcoat",
+   "kit": "long black-iron smith's tongs clamping a glowing black shadow-ingot, a small rounding hammer in his belt loop",
+   "variant": "smith's tongs, shadow-ingot",
+   "work": "Smithing: turning a bar on the anvil with the tongs; quenching it in a hiss of steam at the slack tub",
+   "palette": [
+    [
+     "heather purple",
+     "#7b4f86"
+    ],
+    [
+     "oatmeal linen",
+     "#d8ccb0"
+    ],
+    [
+     "ember orange",
+     "#e06a1f"
+    ]
+   ],
+   "pose": "Mid-leap over a turf mound, knees tucked, coat-less linen billowing, the left arm flung back for balance, the gauntleted right hand driving the long tongs forward so the black-burning ingot strikes a grey moor wolf's shoulder; his face calm and faintly bored.",
+   "shape": "leap",
+   "setting": "At dawn, in rain, in the heather moor: endless rolling purple heather beneath heavy cloud, a lonely stone cross leaning sideways, grouse butts of turf, a sheep skull, one white winding track. A grey wolf rears in the wet heather below him; cold dawn light pales his wet shirt while the ingot's ember glow lights his jaw from beneath.",
+   "faces": [
+    "serene half-lidded look, chin raised, rain on the cropped hair",
+    "generous confident grin, eyebrows lifted as if accepting thanks",
+    "nostrils flared, lips thin, a lordly offended glare",
+    "eyes wide, mouth dropped open, ears pink, dignity slipping"
+   ]
+  },
+  {
+   "id": "westerner-man--dark-5",
+   "name": "European Snow-Bare Bonewall Warden",
+   "twist": "a burly grave-warden of the frozen fields who raises the old army's bones into a wall around his friends, and strolls through blizzards half-naked just to watch the others shiver",
+   "personality": "Steady, level-headed and the one everyone leans on; teases without mercy and without malice, and never once loses his calm.",
+   "archetypes": [
+    "the reliable one",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a European face, ruddy fair skin pink with cold, a broad blunt nose, twinkling pale blue eyes, a wide mouth with a crooked smile, a short russet beard and tousled russet hair dusted with snow",
+   "bodyText": "bear build, massive barrel chest and heavy arms over a big solid belly, fair ruddy skin bare to the snow, flushed at chest and shoulders",
+   "heightCm": 179,
+   "clothes": "a black wool breechclout on a thick hide belt whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; nothing over its front; a short umber fur capelet pinned at the left shoulder, fur-lined boot wraps to the knee, bare chest, belly and thighs",
+   "clothingSubtype": "skimpy breechclout and fur capelet",
+   "kit": "a knotted blackthorn shillelagh crackling with green grave-light, a string of carved bone tokens at his belt",
+   "variant": "blackthorn shillelagh",
+   "work": "Nature: digging through snow for winter roots with the shillelagh's end; tying fallen birds' feathers into charms with thick fingers",
+   "palette": [
+    [
+     "frost white",
+     "#eef2f4"
+    ],
+    [
+     "grave green",
+     "#6fe08a"
+    ],
+    [
+     "bear umber",
+     "#6b4a30"
+    ]
+   ],
+   "pose": "Braced low behind a waist-high wall of old soldiers' bones risen from the snow, the left forearm raised behind it, two arrows caught in the ribs; the right hand plants the green-crackling shillelagh as anchor, weight sunk on the back leg, grinning sideways.",
+   "shape": "brace or block",
+   "setting": "At noon, in falling snow, in the frozen battlefield: an old army's fallen half buried in the snow; bone piles, broken grave markers, rusted shields, green grave-light. The bone wall rises along a drift with a rusted shield in it; flat white noon light off the snow fills his bare skin while green grave-light rims the bones.",
+   "faces": [
+    "calm steady look, snow in the russet beard, cheeks ruddy",
+    "broad crooked teasing grin, eyes twinkling",
+    "brows lowered, jaw hard, the grin gone, utterly steady",
+    "eyes wide, cheeks blazing, mouth an O, snow sliding off his hair"
+   ]
+  },
+  {
+   "id": "westerner-man--dark-6",
+   "name": "European Toll-Shadow Runner",
+   "twist": "a jittery armoured courier who sells his speed and his shadow-step to whichever side looks to be winning this week, and who checks behind him every ten paces because his own shadow sometimes walks off without him",
+   "personality": "Twitchy and anxious, always expecting the worst; quick to switch sides, quicker to run, and always paid in advance.",
+   "archetypes": [
+    "opportunist",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, a thin sharp nose, quick darting hazel eyes under raised brows, sharp cheekbones, short tousled ash-blond hair, a nervous half-bitten lip",
+   "bodyText": "bara build, compact and powerful, sculpted chest and ridged abs under the armour, pale fair skin on the bare right arm and shoulder",
+   "heightCm": 177,
+   "clothes": "a one-shouldered blackened brigandine studded with brass rivets, a fluted steel pauldron on the left shoulder only, the right arm and shoulder bare, a riveted fauld, fitted dark breeches, blackened greaves over light running boots",
+   "clothingSubtype": "one-shouldered brigandine runner's armour",
+   "kit": "a pair of shadow-wreathed iron climbing claws, a stamped courier's dispatch tube at his hip, a coin purse",
+   "variant": "shadow climbing claws",
+   "work": "Athletics: sprinting relays with dispatches between camps; vaulting walls on the climbing claws",
+   "palette": [
+    [
+     "blackened steel",
+     "#3a3d42"
+    ],
+    [
+     "fog teal",
+     "#6f9a98"
+    ],
+    [
+     "lantern amber",
+     "#f0a43a"
+    ]
+   ],
+   "pose": "Mid-step and turning back over his left shoulder, hunched, the right hand sliding a stolen coin into his purse, the left hand's climbing claws half-raised and smoking black; his shadow peels away on the ground behind him while his eyes dart to it.",
+   "shape": "turn",
+   "setting": "At dusk, in fog, in the toll tunnel: a mountain road swallowed by a horseshoe brick arch shaped as a screaming face, a coin chute in its tongue, a striped barrier, hanging lanterns, blank weathered plaques. He stands just past the barrier; amber lanterns glint on the brass rivets through teal fog.",
+   "faces": [
+    "wary darting look, lip half-bitten, brows lifted",
+    "sly quick grin, chin tilted, as if a deal just paid",
+    "teeth bared, brows down, cornered and snapping",
+    "eyes bulging, hair on end, mouth agape, flinching back"
+   ]
+  }
+ ],
+ "tokens": 10838,
+ "secs": 115
+}

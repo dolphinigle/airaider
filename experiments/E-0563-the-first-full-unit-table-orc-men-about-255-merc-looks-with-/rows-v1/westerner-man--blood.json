@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 grey-bearded tailor laughing behind a woven blood shield in the Veil, brace or block. 2 lanky trapper crouched, snapping a blood snare-wire taut through a falling wool bale, kneel or crouch. 3 armoured Roman haggler striding down a stair, a blood morning star smashing an orchid basket, walk or stride. 4 black-doubleted drillmaster seated by the vent, watching a blood drop float, sit. 5 gloomy tinsmith dragging a scrap-tin sheet uphill and sealing it with blood, haul carry or drag. 6 huge Roman miner looking back at a totem, laughing through tears, turn. There are six different shapes. None of them is a shape the table already has two of. With the scenery hidden they still read as six different stories: a protector, a trap, a brawl, a stillness, a labour and a grief."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--blood-1",
+   "name": "European Ash-Veil Shieldwright",
+   "twist": "a grey-bearded company tailor who has not spoken a word in years and mends everyone's torn cloaks by candlelight, and who roars with laughter the moment anything comes for the people he sews for, raising a shield woven from his own blood",
+   "personality": "Silent, watchful and patient at the needle; loud, wild and joyous in a fight, laughing like a boy.",
+   "archetypes": [
+    "silent protector",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a European face, weathered fair skin, a cropped iron-grey beard, deep crow's-feet round pale blue eyes, a nose broken once and set crooked, short silver hair swept back",
+   "bodyText": "mature build: broad, heavy-shouldered and still hard, a slight thickening at the waist, weathered fair skin over the bare chest and arms, old pale scars on the forearms, a fresh cut across the left palm",
+   "heightCm": 179,
+   "clothes": "bare chest; a short wrap kilt of patched grey and ochre wool belted low on the hips with a broad leather belt; one patchwork shoulder cape of mismatched scraps pinned at the left shoulder with a bone pin; a tailor's pincushion strapped to the left wrist; bare legs, laced sandal-boots to mid-calf",
+   "clothingSubtype": "skimpy patchwork barbarian",
+   "kit": "a round shield of woven glowing red blood-thread, a long iron sewing needle threaded with red, tailor's shears on the belt",
+   "variant": "woven blood shield",
+   "work": "Tailoring: drawing a long stitch through a torn cloak; biting off the thread",
+   "palette": [
+    [
+     "ash grey",
+     "#8a8580"
+    ],
+    [
+     "patch ochre",
+     "#b7862f"
+    ],
+    [
+     "blood red",
+     "#a3141c"
+    ]
+   ],
+   "pose": "Mid-block, feet planted wide and knees bent, he thrusts his left forearm forward behind the round shield of glowing red woven blood-thread, a burst of frost shards shattering off its face; his right hand holds the long needle back at his hip, its red thread running into the weave; he laughs open-mouthed.",
+   "shape": "brace or block",
+   "setting": "At dusk, under falling ash, in The Veil: the grey between worlds, pale lights drifting like snow; cold mist, toppled candles, frost on stone. Ash settles on the frosted flagstones round his sandals and the shattered frost glitters in the air; the shield's red glow lights his chest and beard from below while the cold grey mist rims his back and shoulders.",
+   "faces": [
+    "calm and watchful, mouth closed in the grey beard, pale eyes steady on the viewer",
+    "a huge open-mouthed laugh, crow's-feet deep, eyes bright on the viewer",
+    "jaw clenched, brows down hard, glaring at the viewer over a raised shoulder",
+    "eyes wide, beard bristling, mouth open in a startled silent gasp at the viewer, ears going red"
+   ]
+  },
+  {
+   "id": "westerner-man--blood-2",
+   "name": "European Snare-Wire Trapper",
+   "twist": "a cheerful, lanky trapper who feeds the whole company from his snares and has never forgiven himself for the winter he poached a starving village's stores bare, so he guards every larder with snare-wires of his own blood",
+   "personality": "Jolly, chatty and quick to share a bite; goes quiet and sad whenever anyone mentions a hungry winter.",
+   "archetypes": [
+    "foodie",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a European face, fair freckled skin, a long straight nose, a wide easy mouth, light brown eyes, shaggy sandy hair falling over the brow",
+   "bodyText": "lean build: long, wiry and ropy, fair freckled skin on the bare forearms and throat, a thin cut across both palms",
+   "heightCm": 183,
+   "clothes": "a plain buttoned company coat of undyed grey-brown wool fitted to the waist with a narrow belt, sleeves rolled to the elbow, a plain linen shirt collar open at the throat, fitted brown breeches, wool stockings, worn low boots",
+   "clothingSubtype": "plain company uniform",
+   "kit": "a coil of glowing red blood snare-wire, a short skinning knife on the belt, a game bag with a brace of rabbits",
+   "variant": "blood snare-wire",
+   "work": "Survival: setting a snare loop at a burrow; skinning a hare beside a cook fire",
+   "palette": [
+    [
+     "undyed wool",
+     "#8c7a62"
+    ],
+    [
+     "saffron",
+     "#d69a2a"
+    ],
+    [
+     "fleece teal",
+     "#2e8a8a"
+    ]
+   ],
+   "pose": "Crouched low on one knee, he hauls a glowing red snare-wire taut between both fists, his right fist yanked back past his hip and his left braced forward, the wire snapped straight and slicing a toppling wool bale clean in two, fleece bursting from the cut; teeth bared in a grin.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in a storm, in The wool hall: a soft canyon of bulging cream wool bales stacked to a timber-trussed roof, spilled fleeces dyed saffron and teal, a hanging steelyard, sheep-shaped stamp irons, a cat's nest in a gap between bales. Rain streams down the high windows; grey storm light falls onto his back while the red wire throws a hot line of light across his face.",
+   "faces": [
+    "easy and open, a faint friendly smile, eyes on the viewer",
+    "a wide toothy grin, freckled cheeks bunched, eyes crinkled at the viewer",
+    "grin gone, mouth set hard, brows drawn low, staring the viewer down",
+    "eyes wide, sandy hair flopping, mouth open in a comic yelp at the viewer"
+   ]
+  },
+  {
+   "id": "westerner-man--blood-3",
+   "name": "Roman Orchid-Stair Haggler",
+   "twist": "a soft-hearted Roman ex-street-fighter who forgives every swindler at the bargaining table, then wades in with a blood-iron morning star the moment anyone lays a hand on his crew",
+   "personality": "Warm, forgiving and rough-mouthed; cracks his knuckles while he smiles.",
+   "archetypes": [
+    "sweetheart",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair weathered skin, a strong hooked nose broken once, heavy dark brows, cropped curly salt-and-pepper hair, short grey stubble, warm brown eyes",
+   "bodyText": "mature build: thick-necked and barrel-chested, solid heavy arms, heavier through the middle, fair skin on the bare arms and thighs, a fresh cut on the right wrist",
+   "heightCm": 177,
+   "clothes": "a dented bronze muscle cuirass strapped over a short faded off-white tunic, leather pteruges strips at the shoulders and hips, bronze greaves, hobnailed sandals, bare forearms wrapped in old knuckle bindings",
+   "clothingSubtype": "armoured Roman bronze cuirass",
+   "kit": "a morning star of hardened glowing red blood on a short chain from a bronze haft, knuckle bindings, a waxed tablet on the belt",
+   "variant": "blood morning star",
+   "work": "Negotiation: tapping a clause on a waxed contract tablet; clasping a merchant's hand to seal it",
+   "palette": [
+    [
+     "bronze",
+     "#b07b38"
+    ],
+    [
+     "palm green",
+     "#3f6b3a"
+    ],
+    [
+     "chalk white",
+     "#ece6d6"
+    ]
+   ],
+   "pose": "Mid-stride down a step, right sandal landing, he swings the blood morning star low and forward on its chain from his right hand, the spiked red head smashing through a hanging orchid basket in a spray of petals and soil; his left palm raised open, a crooked grin under the broken nose.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in the cold, in The broken palm dome: a vast cracked glass dome on white iron ribs, jungle palms bursting through the panes, orchid baskets, a green spiral stair. Frost rims the broken panes; pale cold morning light pours through the glass onto his bronze cuirass and catches green off the palm leaves around him.",
+   "faces": [
+    "a kind, tired half-smile, warm brown eyes on the viewer",
+    "a broad crooked grin, stubbled cheeks creased, eyes twinkling at the viewer",
+    "teeth gritted, heavy brows knotted, glaring at the viewer like a street brawler",
+    "brows shot up, mouth dropped open in a sheepish comic gape at the viewer"
+   ]
+  },
+  {
+   "id": "westerner-man--blood-4",
+   "name": "European Sulphur-Pit Drillmaster",
+   "twist": "an unhurried drill captain who runs the company's night shifts at the sulphur pits, raised by a blood-cult to time every order by his own heartbeat, and who still does it without thinking, unbothered by anything else in the world",
+   "personality": "Cool, slow-spoken and impossible to rattle; obeys and commands in the same calm stock phrases.",
+   "archetypes": [
+    "cool guy",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, a square jaw, a long straight nose, heavy-lidded grey eyes, neat short dark hair and a trimmed dark beard, a faint fixed smile",
+   "bodyText": "bara build: massive sculpted chest and arms, sculpted abs, thick thighs, the cloth drawn tight over every muscle; pale fair skin at the throat and the bare right hand",
+   "heightCm": 183,
+   "clothes": "a high-collared black wool doublet fitted close to the chest and arms, buttoned to the throat, long tight sleeves; a dark grey officer's sash at the waist; close black breeches; tall black riding boots; one black glove on the left hand",
+   "clothingSubtype": "body-hugging officer's doublet",
+   "kit": "a long partisan with a blade of dark red blood-glass, a black glove, a brass whistle on a cord",
+   "variant": "blood-glass partisan",
+   "work": "Leadership: walking the line correcting a slack shoulder; raising one hand to halt the shift",
+   "palette": [
+    [
+     "pitch black",
+     "#1c1a1e"
+    ],
+    [
+     "sulphur yellow",
+     "#d9c22e"
+    ],
+    [
+     "vent blue",
+     "#3a6fd1"
+    ]
+   ],
+   "pose": "Seated upright on an upturned split basket, knees apart and boots planted, the blood-glass partisan laid across his thighs under his gloved left hand; he holds his bare right hand up at chin height, a single drop of glowing red blood hovering above the fingertip, and regards it with a small calm smile.",
+   "shape": "sit",
+   "setting": "At night by the fire of the vent, in thin fog, in The sulphur vent: a smoking crater crusted bright yellow, cracked clay pipes dripping molten orange sulphur, split baskets on shoulder poles, a chain handrail down the slope, sickly green fumes, blue flames. Blue flame light flickers up his black doublet from below and the orange drip of the pipes warms one side of his face.",
+   "faces": [
+    "a still, polite fixed smile, heavy-lidded eyes on the viewer",
+    "a slow, confident smile widening, eyes calm and amused on the viewer",
+    "smile gone flat, jaw set, cold grey eyes boring into the viewer",
+    "eyes suddenly wide, smile frozen and twitching, looking at the viewer as if a phrase has slipped"
+   ]
+  },
+  {
+   "id": "westerner-man--blood-5",
+   "name": "European Tin-Seam Gambler",
+   "twist": "a gloomy tinsmith who welds the shanties' scrap tin with his own blood for solder, bets his pay on whether each patch will hold through the storm, and has never once looked pleased when he wins",
+   "personality": "Dour, sly and sharp with odds; sighs at good luck and bad alike.",
+   "archetypes": [
+    "gambler",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, sharp cheekbones, hollow cheeks, a thin straight mouth, shadowed green eyes, rain-plastered black hair to the jaw",
+   "bodyText": "lean build: narrow-waisted and sinewy, rain-wet pale fair skin at the throat and forearms, small healed solder burns on the fingers, a cut across the left palm",
+   "heightCm": 179,
+   "clothes": "a fitted dark teal sapper's jacket with brass buttons and a high collar, cut close to the ribs, sleeves pushed up; tight buff breeches; black knee boots; a crossbody satchel strap",
+   "clothingSubtype": "fitted sapper's uniform",
+   "kit": "tin snips and a small riveting hammer on the belt, a leather dice cup, a coil of rope",
+   "variant": "tinsnips and blood solder",
+   "work": "Crafting: pressing his cut palm along a tin seam as it hardens red; snipping a new patch from a bent sheet",
+   "palette": [
+    [
+     "deep teal",
+     "#1f4f57"
+    ],
+    [
+     "buff",
+     "#c9b07c"
+    ],
+    [
+     "rust orange",
+     "#b4552a"
+    ]
+   ],
+   "pose": "Leaning back hard on bent knees, he drags a long buckled sheet of turquoise-painted scrap tin uphill by a rope wrapped round his right fist, his cut left palm pressed flat on its split seam where a glowing red line of blood seals it; rain runs off his chin, mouth set in a sullen frown.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in a storm, in The shanty hill: a steep hillside of shacks built from scrap tin and old doors, patches of turquoise paint, crooked ladders, water barrels, stovepipes. Rain sheets across the tin roofs and pours off the gutters; flat grey storm light washes his wet uniform while the seam's red glow lights his cheekbones from below.",
+   "faces": [
+    "flat and gloomy, mouth a thin line, green eyes on the viewer",
+    "a rare crooked half-grin, one brow raised, eyes glinting at the viewer",
+    "lips curled, brows pulled down, glowering sourly at the viewer",
+    "eyes popped wide, wet hair stuck to his face, mouth open in a dismayed gape at the viewer"
+   ]
+  },
+  {
+   "id": "westerner-man--blood-6",
+   "name": "Roman Hillfort Weeping Miner",
+   "twist": "a huge, trusting Roman miner who digs ore with a mattock of his own blood, believes every tale the hill clans tell him, and swings from roaring laughter to open tears in the same breath",
+   "personality": "Open-hearted and gullible, enormous in every mood; cries easily, laughs louder.",
+   "archetypes": [
+    "mood swinger",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair sun-touched skin, a strong straight nose, a heavy jaw, big dark long-lashed eyes, short black curls, clean-shaven, tear tracks on his cheeks",
+   "bodyText": "bara build: towering, huge sculpted chest and shoulders, sculpted abs, thick arms and thighs, bare fair skin across the chest, back and arms, a red cut across the left palm",
+   "heightCm": 188,
+   "clothes": "bare chest; a single dragon-style pauldron of red-lacquered bronze scales on the right shoulder held by a strap across the chest; a wide belt of overlapping scale plates; tight black breeches stitched with a scale pattern whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; scale-plated shin guards over laced boots",
+   "clothingSubtype": "revealing draconic scale dress",
+   "kit": "a heavy mattock of glowing red blood-crystal on an ironwood haft, a lump of raw silver ore, a miner's lamp hook on the belt",
+   "variant": "blood-crystal mattock",
+   "work": "Mining: splitting a seam with the mattock; prying out a lump of ore by hand",
+   "palette": [
+    [
+     "lacquer vermilion",
+     "#c23b22"
+    ],
+    [
+     "jet black",
+     "#18161a"
+    ],
+    [
+     "antler bone",
+     "#d8ccb0"
+    ]
+   ],
+   "pose": "Turned half away with his weight on his left leg, he looks back over his right shoulder at the viewer, laughing through fresh tears, the blood-crystal mattock hanging head-down from his right hand by his knee and a lump of silver ore cupped against his chest in his left.",
+   "shape": "turn",
+   "setting": "At dawn, under a heavy gloom, in The ancestral hillfort: an old clan fort on a hill; glowing wisps, totem poles, offerings, antlers in the trees. A carved totem pole rises before him with small offerings at its foot; the wisps' pale green glow lights his bare back while the grey dawn gloom softens his face.",
+   "faces": [
+    "soft and open, big dark eyes wide and trusting on the viewer",
+    "a huge beaming laugh, tears still wet on his cheeks, eyes shining at the viewer",
+    "face crumpled into a furious wet scowl, jaw thrust out, glaring at the viewer",
+    "mouth dropped open, eyes brimming, staring at the viewer in comic betrayed shock"
+   ]
+  }
+ ],
+ "tokens": 13903,
+ "secs": 133
+}

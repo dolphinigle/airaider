@@ -1,3 +1,5 @@
+# SUPERSEDED (D-1103 point 1736): this pilot's writer brief asked for a 40-90 word setting with a clause on the light; that over-wrote
+# the settings and lowered the pictures. Do not copy it: the brief is E-0563 build.py FIELDS (a setting of at most 30 words, no story, no light clause).
 # E-0562 round 2 (D-1103 point 1718): the variety rules, pose shapes, the restraint variety table, the first table's rules.
 #   python3 pilot2.py deal | write | render | check      -> deal2.json, rows2/, prompts2/ ; ./draw2.sh ID
 import json, os, sys, glob, random, concurrent.futures as cf

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 sprawled on his back in an ore cart of broken collars, holding one up to look at (recline or lie); 2 holding off a white bear's paw with two blade flats (brace or block); 3 pinning a raider's sleeve behind him without leaving his ham (turn); 4 blank-faced frenzy, one blade cocked high, the other dragging a shield down (overhead); 5 lugging a giant marble hand up steps on his back, lecturing (haul carry or drag); 6 shy painter against a pillar, sketching an empty suit of armour (lean). No shape repeats; the crowded sit, draw or aim, power stance, kneel and leap are avoided. Without scenery: rest after a rescue, an oath kept, a guarded supper, a frenzy, a happy lecture, a shy hour alone."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--dual-wield-1",
+   "name": "Desert Broken-Collar Breakout Captain",
+   "twist": "a roaring raid captain who once led a mine breakout an hour too early and was the only one to get out, and who now storms every thrall mine he hears of and keeps the first collar he breaks in each",
+   "personality": "loud, burning and fearless in front of his men, quiet and unforgiving toward himself once they are asleep",
+   "archetypes": [
+    "penitent",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a Desert face with deep brown skin, a strong hooked nose, thick straight brows, a square jaw and a pale nick through the upper lip; amber-brown eyes, black hair in a short wild mane tied off the brow with a rag",
+   "bodyText": "bara build, huge chest and shoulders, thick arms and sharply sculpted abs, all bare brown skin, smooth and hairless, with faint old shackle scars round both wrists",
+   "heightCm": 179,
+   "clothes": "a torn ochre half-cloak knotted over one shoulder, leaving the whole chest and stomach bare; low-slung ragged indigo sirwal trousers ripped open up both thighs; a frayed rust-red sash; strips of cloth wound round the shins and bare feet",
+   "clothingSubtype": "ragged desert raider",
+   "kit": "two nimcha sabres with curled knuckle guards in battered scabbards on the sash, a snapped iron collar, a ring of stolen keys",
+   "variant": "twin nimcha sabres",
+   "work": "Leadership: sweeps an arm forward to send a file off; hauls a fallen recruit to his feet by the wrist",
+   "palette": [
+    [
+     "burnt ochre",
+     "#c98a2b"
+    ],
+    [
+     "soot indigo",
+     "#2e3352"
+    ],
+    [
+     "rust red",
+     "#8a3f2a"
+    ]
+   ],
+   "pose": "He lies sprawled on his back, knees hooked over an iron rim and bare legs dangling, his torn half-cloak fallen open. His right arm is folded behind his head. His left hand holds a snapped iron collar up above his face, and he gazes at it with tired, softened eyes, both sheathed nimchas resting along his hip.",
+   "shape": "recline or lie",
+   "setting": "At dawn, gloom, in the thrall mines: deep mine tunnels, ore carts and overseers' posts; cage wagons with their doors hanging open, iron collars on a peg rack, a chained line of empty manacles. He lies in a low ore cart heaped with broken collars, its near side dropped open so his whole body shows. Pale dawn falls down a shaft onto his chest and raised arm, while a dying brazier warms his side with orange.",
+   "faces": [
+    "steady, heavy-lidded look, mouth closed, a trace of sorrow in the brows",
+    "broad roaring grin, all teeth, chin thrown up",
+    "brows slammed down, teeth bared, neck cords standing out",
+    "eyes wide and wet, mouth wobbling open, caught nearly crying"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-2",
+   "name": "Beach Bear-Oath Button Carver",
+   "twist": "a button carver who swore never to draw blood from the fort's white bears and has kept his word through every mauling, while he praises each bear keeper to his face and ruins him behind his back",
+   "personality": "sunny, polite and unbreakable in his oaths, poisonous the moment a door closes behind someone",
+   "archetypes": [
+    "honor-bound",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a Beach-coast face with fair skin, sun-pink across a straight freckled nose, wide cheekbones, a dimpled chin and sea-green eyes; salt-bleached sandy hair, wavy and cropped at the nape",
+   "bodyText": "hunk build, broad swimmer's shoulders, a firm chest and narrow waist under plain cloth, with fair, lightly freckled skin showing at the throat and strong bare forearms",
+   "heightCm": 179,
+   "clothes": "a plain oat-coloured linen wrap tunic, closed to the collarbones and belted, with its sleeves pushed to the elbows; a seafoam-green wool shawl crossed flat over the chest and tucked into the belt; straight oat trousers bound at the calf; simple hide boots; coral-red cord ties",
+   "clothingSubtype": "plain coastal craftsman",
+   "kit": "two broad leaf-shaped barong blades with carved bird-head hilts, a belt pouch of shell and bone buttons, a small carving knife",
+   "variant": "paired barong blades",
+   "work": "Crafting: saws a thin disc from a shed bear claw; twirls a hand drill to bore the button holes",
+   "palette": [
+    [
+     "oat linen",
+     "#d9cbb0"
+    ],
+    [
+     "seafoam green",
+     "#5fa693"
+    ],
+    [
+     "coral red",
+     "#e5654b"
+    ]
+   ],
+   "pose": "Knees bent and back foot dug in, he holds both barongs upright side by side, one in each fist, the flats turned outward to catch a white bear's huge paw. His shoulders strain and his boots plough two furrows. His jaw is clenched in a courteous smile, his eyes fixed on the bear.",
+   "shape": "brace or block",
+   "setting": "In the morning, fog, in the snow bear den: a deep white pit banked with packed snow, two huge white bears, a blue frozen pool with a round hole in the ice, a red feeding hook on a crane, claw grooves down the walls. One bear rears over him with its paw against his blades; the other watches from beside the pool. Thin fog glows in the morning light, and the snow throws soft blue-white light up onto his face and forearms.",
+   "faces": [
+    "pleasant, attentive half-smile, eyes a little too still",
+    "dazzling confident grin, dimples deep, one brow raised",
+    "smile gone, eyes narrowed cold, jaw set hard",
+    "caught out, brows shot up, smile frozen crooked, ears burning red"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-3",
+   "name": "Mediterranean Ham-Guarding Riddler",
+   "twist": "the company's bargainer, who closes every deal over a meal, answers questions only in riddles about the next course, and has never let a sword fight interrupt his supper",
+   "personality": "soft-spoken, amused and unreadable, and deadly serious about one thing only, his plate",
+   "archetypes": [
+    "glutton",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a long Roman nose, heavy-lidded dark eyes, full lips and a mole beneath the left eye; glossy black curls combed back, with a single silver streak",
+   "bodyText": "musclegut build, big muscles with a big round belly, thick arms and a heavy chest, olive skin bare over the whole belly, smooth and hairless",
+   "heightCm": 175,
+   "clothes": "a cropped brass scale-armour vest ending above the bare round belly, crescent-shaped brass shoulder plates, full aubergine silk sleeves gathered into brass vambraces, a paprika-red tasselled sash hung with small round bells, loose aubergine silk trousers tucked into plated greaves, soft split-toe boots",
+   "clothingSubtype": "catfolk-style brass scale half-armour",
+   "kit": "a long slender carving sword, a two-tined steel roasting fork as long as a forearm, a small ham in a net at the sash",
+   "variant": "carving sword and roasting fork",
+   "work": "Negotiation: lifts a dish lid a crack and slides it across the table; folds down one finger for each term agreed",
+   "palette": [
+    [
+     "polished brass",
+     "#c79a3f"
+    ],
+    [
+     "aubergine",
+     "#4b2347"
+    ],
+    [
+     "paprika red",
+     "#b8421f"
+    ]
+   ],
+   "pose": "Belly and hips still facing forward, he twists his head and shoulders to look behind him. His left arm is stretched back, the roasting fork pinning a raider's sleeve to a timber post. His right hand holds the carving sword level before his chin, a slice of ham speared on its tip. His smile is lazy, one cheek full.",
+   "shape": "turn",
+   "setting": "At night by lamplight, clear, in the grinding room: a narrow room of six tall sandstone wheels standing in water troughs, hide drive belts, bare blades laid on blue felt, wet grey grit up the walls. The raider strains at his pinned sleeve, his short sword dropped at his feet, and a carved ham sits on a board among the blades. An oil lamp hung overhead lights the brass scales and bare belly gold, with rippled glints from the troughs.",
+   "faces": [
+    "heavy-lidded, faint knowing smile, head slightly tilted",
+    "slow, satisfied grin, one cheek bulging with food",
+    "smile vanished, dark eyes flat and cold beneath lowered lids",
+    "mouth open in horror, eyes round, a crumb on his lip"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-4",
+   "name": "Mediterranean Purse-Courting Red Corporal",
+   "twist": "a pickpocket corporal who falls in love with whoever owned the last fat purse he lifted and courts them with their own silver, until somebody cuts his purse string and he goes silent and red-eyed until nothing stands",
+   "personality": "a warm, shameless flatterer with one eye on your rings, and a wordless horror in a fight",
+   "archetypes": [
+    "berserker",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a straight high-bridged nose, sharp cheekbones, a cleft chin and thick dark lashes round hazel eyes; dark chestnut hair swept back long on top and shaved at the sides",
+   "bodyText": "hunk build, broad hard chest, defined abs and strong thighs, olive skin bare from throat to waistband, smooth and hairless",
+   "heightCm": 176,
+   "clothes": "a cropped crimson officer's jacket, worn wide open over a bare chest, with bone toggles and a thick white wolf-fur collar; fitted slate-grey breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow belt with a silver buckle; tall grey boots topped with white fur",
+   "clothingSubtype": "open military jacket with wolfkin furs",
+   "kit": "two falcatas with forward-curving blades and horse-head hilts, a fat coin purse on a red cord at the hip, several stolen rings on his fingers",
+   "variant": "twin falcatas",
+   "work": "Roguery: lifts a purse from a belt with two fingers; works a bent pin in a padlock, ear tilted close",
+   "palette": [
+    [
+     "crimson",
+     "#9e1b2a"
+    ],
+    [
+     "slate grey",
+     "#68717c"
+    ],
+    [
+     "wolf white",
+     "#ece9e2"
+    ]
+   ],
+   "pose": "Weight thrown onto his front foot, he holds his right falcata cocked high above his head at the top of a chop, blood along its edge. His left falcata is hooked over the rim of a guard's round shield, dragging it down. His open jacket flares; his face is blank, his eyes bloodshot and unblinking.",
+   "shape": "overhead",
+   "setting": "At noon, dusty, in the porcelain rain galleries: a lacquer cistern workshop beneath terraced rice towns; glazed catch cups, black drain doors, blue wading mats. A guard in black lacquered armour buckles behind his dragged-down shield, and shattered porcelain cups lie on the wet mats. Hard noon light drops through a roof opening in dusty shafts, striking the raised blade and his bare chest, with blue reflections from the glaze along his side.",
+   "faces": [
+    "smooth, inviting look, lips just parted, lashes lowered a little",
+    "charming bright grin, head tipped, one brow raised",
+    "blank stare, bloodshot eyes wide, jaw locked",
+    "gaping, flushed to the ears, eyes huge with dismay"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-5",
+   "name": "Mediterranean Headless-Captain Lecturer",
+   "twist": "a lore-keeper who knows the name, the last speech and the boot size of every broken statue in the province, and performs all of them at full volume while he puts the pieces back",
+   "personality": "tireless, generous and theatrical, a true scholar who bows after every fact",
+   "archetypes": [
+    "nerd",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a broad strong nose, round cheekbones, a wide expressive mouth and bright grey eyes; thick honey-brown curls, wet and tumbling over the brow, and small gold hoops in both ears",
+   "bodyText": "bara build, massive shoulders and back, a heavy chest, sculpted abs and powerful thighs, nearly all of it bare olive skin, smooth, hairless and shining wet",
+   "heightCm": 181,
+   "clothes": "a tiny turquoise silk vest, open and cut off above the ribs; very short fuchsia wrapped silk shorts, high on the thighs, with gold tassels at each hip; a gold cord choker with one round bell; turquoise ribbons wound up the forearms; gold anklets and thin-soled sandals",
+   "clothingSubtype": "skimpy catfolk-style dancer's silks",
+   "kit": "two broad pugio daggers in gold-studded sheaths at the back of the hips, an oilcloth tube of drawings on a thin cross-strap, a stick of charcoal tucked behind one ear",
+   "variant": "twin pugio daggers",
+   "work": "Lore: rubs charcoal over paper pressed on a carving; sweeps an arm wide as he recites from an open book",
+   "palette": [
+    [
+     "turquoise",
+     "#1fb3b0"
+    ],
+    [
+     "fuchsia",
+     "#d12f7f"
+    ],
+    [
+     "bright gold",
+     "#f0c23c"
+    ]
+   ],
+   "pose": "Bent forward mid-climb with one thigh driving up onto the next step, he bears a giant broken marble hand on his back, as big as his torso. Both his hands reach up to grip the stone fingers curling over his shoulders. Rain streams down his straining arms; he beams, mouth open mid-speech, brows lifted.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, rain, in the statue forecourt: a wide white forecourt lined by giant marble captains with missing heads, the heads lying on the steps, dry leaves, a cracked basin. The nearest captain holds out an arm that ends in a broken wrist, with a timber ladder and a coil of rope ready at its foot. Silver afternoon light comes through the rain and bounces off the wet white marble, rimming his back, shoulders and thighs.",
+   "faces": [
+    "bright, curious look, lips parted as if about to explain",
+    "huge stage grin, chin high, eyes sparkling",
+    "scandalised scowl, brows knotted, lips pressed tight",
+    "jaw dropped, eyes bulging, curls fallen over one eye"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-6",
+   "name": "Desert Yes-Saying Portrait Painter",
+   "twist": "a company painter who cannot refuse anyone and owes portraits to half the camp, and who slips away to sketch empty armour because it is the only sitter that never asks for changes",
+   "personality": "silent and blushing with strangers, gently funny with the few he trusts, and unable to say no to either",
+   "archetypes": [
+    "dandere",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a Desert face with warm brown skin, a wide soft nose, full cheeks, a rounded jaw and large dark eyes under gentle sloping brows; black hair in short tight coils, a smudge of charcoal on one cheekbone",
+   "bodyText": "musclegut build, big muscles with a big round belly, thick arms and heavy shoulders filling out the cloth, warm brown skin showing only at the face, neck and hands",
+   "heightCm": 183,
+   "clothes": "a close-fitting lilac cotton tunic with long sleeves and a high neck, laced down both sides and stretched smooth over the chest and round belly; snug moss-green trousers; a sand-coloured scarf looped loosely round the neck; a wide sand sash; soft ankle boots flecked with paint",
+   "clothingSubtype": "body-hugging desert artisan wear",
+   "kit": "two parrying daggers made of long curved black antelope horns with steel tips, a small wooden sketch board with paper, a charcoal stick, a roll of brushes",
+   "variant": "paired antelope-horn parrying daggers",
+   "work": "Artistry: measures a sitter with a thumb held out at arm's length; smudges a charcoal shadow with the side of his hand",
+   "palette": [
+    [
+     "lilac",
+     "#9d86c4"
+    ],
+    [
+     "moss green",
+     "#55702f"
+    ],
+    [
+     "pale sand",
+     "#e0c592"
+    ]
+   ],
+   "pose": "He leans one heavy shoulder against a stone pillar, ankles crossed, the sketch board propped on the shelf of his round belly and steadied by his left hand. His right hand pauses with the charcoal on the paper. Both horn daggers sit crossed in his sash. He peeks up from the drawing with a small, bashful smile.",
+   "shape": "lean",
+   "setting": "At dusk, dusty, in the mesmerist's temple: a swaying congregation small in the distance; deserted posts, empty armour, threads of dark light, a ring of plain carved knotwork on the far wall. One empty suit of armour stands upright at its post a few steps before him, its helmet tilted like a patient sitter. Dusty rose light slants in through a high doorway across his face, belly and paper, and the dark threads lay faint violet shadows on the pillar.",
+   "faces": [
+    "shy, soft look from under his brows, lips closed",
+    "warm, open grin, cheeks round, finally at ease",
+    "hurt and angry, brows drawn tight, mouth firm and trembling",
+    "deep blush, eyes enormous, mouth a small wavering line"
+   ]
+  }
+ ],
+ "tokens": 13305,
+ "secs": 125
+}

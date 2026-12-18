@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 crouches and splits the lake ice under an armoured raider with a glowing chisel tip (kneel or crouch); 2 runs beside a rolling hoop of aurora light, smiling for nobody (walk or stride); 3 drags a web-wrapped soldier clear under one arm while blue fire rolls off his gauntlet (haul carry or drag); 4 makes a tiny battle of coloured spice dance above his palm (cast or channel); 5 lunges and drives a flowering branch through a stone hound (thrust or lunge); 6 sits in the prisoner's chair peeling a pear under hanging water drops (sit). No shape repeats, lean, turn and overhead are avoided, and with the scenery hidden they read as a trap, a lonely show, a rescue, a tale, a first fight and a polite threat."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--elemental-1",
+   "name": "Magma-Chisel Ice Tease",
+   "twist": "a hired seam-splitter who can find the one weak point in any rock, ice or man, taps it once, and grins up at his victim while he names the fee",
+   "personality": "smug, sassy and quick to needle, and perfectly cold the moment money is counted",
+   "archetypes": [
+    "smug tease",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a narrow foxlike elf face with fair, frost-pinked skin, long pointed ears with three small iron rings in the left, tilted amber eyes, a thin straight nose, a beauty mark under the lip, and choppy pale lilac hair falling over one eye",
+   "bodyText": "slender build, a long waist, narrow hips and light wiry muscle; fair bare chest, flat stomach and hips on show, faint orange-glowing veins running down the right forearm",
+   "heightCm": 184,
+   "clothes": "a cropped charcoal shearling jacket worn wide open on a bare chest, low-slung black suede breeches laced up the outer thighs with skin showing between the laces, a thin orange cord round the waist, spiked ice boots to the knee",
+   "clothingSubtype": "open winter miner, bare-chested",
+   "kit": "a short black-iron hand chisel with a molten orange tip, a small coin pouch at the hip",
+   "variant": "magma-tipped hand chisel",
+   "work": "Mining: taps along a rock face with the chisel tip, then levers the glowing split open",
+   "palette": [
+    [
+     "charcoal",
+     "#2f2d33"
+    ],
+    [
+     "molten orange",
+     "#f0621d"
+    ],
+    [
+     "frost lilac",
+     "#b9a9d9"
+    ]
+   ],
+   "pose": "Crouched low on the balls of his feet, his right fist presses the molten chisel tip into the ice, and a glowing orange crack runs from it to an armoured raider sunk to the waist in broken ice. His left hand is held out palm up, fingers curled for payment, his chin tipped up in a smug half-grin.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, clear, in the ice fishing hole: a frozen grey lake with a great sawn hole, a sealskin windbreak, a giant pike hanging from a tripod, bone hooks, a lantern on a pole, dark shadows under the ice. An armoured raider flounders among tilted ice slabs a few paces off. The violet sky cools his back and shoulders while the orange crack and the lantern light his face and bare chest from below.",
+   "faces": [
+    "one eyebrow raised, a lazy knowing half-smile, eyes on the viewer",
+    "a wide smug grin with one sharp tooth showing, head tipped, eyes on the viewer",
+    "smile gone, eyes flat and cold, jaw set, staring straight at the viewer",
+    "eyes wide, ears shot upright, cheeks red, mouth open in outrage at the viewer"
+   ]
+  },
+  {
+   "id": "elf-man--elemental-2",
+   "name": "Aurora-Hoop Morning Runner",
+   "twist": "the company's running master, last of a travelling circus, who bowls a hoop of aurora light round every camp at dawn and still finishes each lap with a bow to the troupe that is no longer there",
+   "personality": "dazzling, tireless and theatrical, cheerful at everyone, and careful never to be asked a second question",
+   "archetypes": [
+    "stepford smiler",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a bright heart-shaped elf face with warm golden skin, long ears tipped with tiny pearl studs, large sea-green eyes slightly shadowed beneath, a dimple in each cheek, a small painted white star on one cheekbone, and curly white hair tied up in a fuchsia ribbon",
+   "bodyText": "lean build, a runner's cut stomach, long defined thighs and calves, light sinewy arms; golden skin bare at the midriff, arms and legs, with a sheen of sweat",
+   "heightCm": 178,
+   "clothes": "a tiny fuchsia silk halter vest cropped above the ribs with mint piping, very short fitted fuchsia running trunks cut high on the thigh with a mint side stripe, white ankle wraps, soft flat white running shoes",
+   "clothingSubtype": "circus runner, cropped silks",
+   "kit": "a waist-high hoop of green and rose aurora light, a short white hoop stick with a mint tassel",
+   "variant": "aurora-light hoop",
+   "work": "Athletics: bowls the glowing hoop ahead at a run, then dives through it and rolls back to his feet",
+   "palette": [
+    [
+     "fuchsia",
+     "#d4307f"
+    ],
+    [
+     "aurora mint",
+     "#8fe0c0"
+    ],
+    [
+     "chalk white",
+     "#f4efe2"
+    ]
+   ],
+   "pose": "Caught in a full running stride, front knee high and back toes just leaving the ground, his right hand guides the rolling waist-high hoop of green and rose light with the short stick. His left arm is flung out wide with the palm open in a showman's flourish, his smile dazzling, his eyes wet.",
+   "shape": "walk or stride",
+   "setting": "At dawn, ashfall, in the blank: an empty camp, claw marks gouged in pale bare ground, drifting mist, shapes half-seen at its edges. Sagging tents stand open and a ring of vacant log seats faces him, soft grey ash flakes settling on all of it. The thin pearl dawn light leaves the camp pale and nearly colourless, so the hoop's green and rose glow washes up his legs, stomach and smile.",
+   "faces": [
+    "a pleasant polished smile that stops short of the tired eyes, looking at the viewer",
+    "a huge stage grin with both dimples, chin lifted, eyes sparkling at the viewer",
+    "the smile dropped completely, brows low, wet eyes burning at the viewer",
+    "mouth a round O, eyebrows high, ribbon slipping loose, blushing at the viewer"
+   ]
+  },
+  {
+   "id": "elf-man--elemental-3",
+   "name": "Blue-Flame Gauntlet Grouch",
+   "twist": "a huge smith who calls every soldier in the company a weakling to his face, then walks alone into the dark to fetch back each one who goes missing",
+   "personality": "blunt, looming and rude, a shover in the supper line, who never explains a kindness and leaves if thanked",
+   "archetypes": [
+    "kuudere",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a heavy square-jawed elf face with deep bronze skin, thick long ears with a notch torn from the right, pale grey half-lidded eyes, a broad straight nose, a burn scar across the chin, and short black hair shaved at the sides",
+   "bodyText": "bara build, enormous shoulders and chest, thick arms, sculpted abs clearly cut under the cloth, heavy thighs; bronze skin bare at the arms and throat, small spark scars on the forearms",
+   "heightCm": 192,
+   "clothes": "a sleeveless skintight blue-black ribbed knit suit moulded to the chest and abs and running down into matching skintight leggings, a wide rust-brown hide smith's belt, rust-brown knee guards, heavy iron-toed boots",
+   "clothingSubtype": "skintight forge knit",
+   "kit": "a right-hand steel gauntlet with flint plates on the thumb and fingertips, a small iron lantern hooked on the belt",
+   "variant": "flint-and-steel gauntlet",
+   "work": "Smithing: strikes blue flame from the gauntlet to heat a blade, then draws the edge out with steady hammer blows",
+   "palette": [
+    [
+     "forge blue-black",
+     "#1b2233"
+    ],
+    [
+     "rust brown",
+     "#9a4a2a"
+    ],
+    [
+     "flame blue",
+     "#3f9bff"
+    ]
+   ],
+   "pose": "Striding backward with his weight low, he drags a web-wrapped bearded soldier along, clamped under his thick left arm. His right arm is thrust out, the gauntlet's fingers spread as a broad sheet of blue flame pours from them over the face of a horse-sized spider rearing away. His own face is flat and bored.",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamp or fire, gloom, in the web caves: webs across every tunnel, pale egg sacs, dry husks, burrows in the rock. Torn strands trail from the bearded soldier's boots, and a horse-sized spider rears in the tunnel mouth. The blue fire throws hard cold light across his chest and abs through the knit and shines along every web, while the belt lantern warms his hip and the soldier's face.",
+   "faces": [
+    "half-lidded blank stare, mouth a flat line, eyes on the viewer",
+    "a crooked, shoving grin on one side of the mouth, eyes narrowed at the viewer",
+    "teeth bared, brows crushed low, blue light under the jaw, glaring at the viewer",
+    "eyes suddenly round, ears flat back, dark blush over the nose, caught by the viewer"
+   ]
+  },
+  {
+   "id": "elf-man--elemental-4",
+   "name": "Spice-Wind Battle Chronicler",
+   "twist": "a decorated champion turned loremaster who retells the company's battles as tiny armies of coloured spice dancing on the wind above his hand, and always gives the enemy the best lines",
+   "personality": "calm, warm and upright, proud of every scar, generous to the beaten, with a dry bawdy joke kept for the end",
+   "archetypes": [
+    "proud warrior",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a noble elf face with rich brown skin, long straight ears cuffed in brass, calm dark-gold eyes, a strong high-bridged nose, a thin pale scar through the left brow, full lips, and long black hair in one thick braid over the shoulder",
+   "bodyText": "hunk build, broad shoulders, full hard chest, narrow waist and defined abs, strong thighs; brown skin bare at the right arm, right side of the chest and the midriff",
+   "heightCm": 176,
+   "clothes": "one-shouldered polished brass half-plate covering the left chest, left shoulder and left arm, strapped across a bare right chest with a teal strap, a narrow teal-enamelled belt, fitted ivory breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, brass greaves over tall teal boots",
+   "clothingSubtype": "one-shouldered half-plate on bare skin",
+   "kit": "a round brass spice box with a pierced lid, a slim rolled chronicle in a teal case at the back of the belt",
+   "variant": "pierced brass spice box",
+   "work": "Lore: shakes a pinch of spice into the air and shapes it into marching figures, then writes the corrected tale into the chronicle",
+   "palette": [
+    [
+     "polished brass",
+     "#c99a3a"
+    ],
+    [
+     "peacock teal",
+     "#127a7a"
+    ],
+    [
+     "ivory",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "Standing at ease with one hip dropped, he holds the open brass spice box low in his armoured left hand. Above his raised right palm, at chest height, a small whirl of red, yellow and green spice forms finger-high horsemen charging a tiny tower. He watches them with a soft, proud smile.",
+   "shape": "cast or channel",
+   "setting": "At noon, storm, in the spice bazaar: a vaulted market lane under patterned carpets, cones of red, yellow and green spice in brass bowls, hanging dried peppers, hand scales, shafts of dusty light. The carpets belly in the gusts, rain streams past the far archway, and threads of spice lift from the nearest bowls toward his hand. A shaft of pale storm light falls on his bare shoulder and flares on the brass plate.",
+   "faces": [
+    "serene and level, the faintest smile, eyes resting on the viewer",
+    "a warm proud grin, chin high, eyes bright on the viewer",
+    "brows drawn, jaw hard, a champion's steady burning stare at the viewer",
+    "caught mid-sneeze with spice on the nose, eyes wide and watering at the viewer"
+   ]
+  },
+  {
+   "id": "elf-man--elemental-5",
+   "name": "Hawthorn-Branch Sorry Scarer",
+   "twist": "a sweet-natured newcomer hired to look frightening, who apologises to everyone he startles and has no idea that the flowering branch he carries can tear a fortress open",
+   "personality": "earnest, trusting and anxious to do well, polite to monsters, and believes every excuse a debtor gives him",
+   "archetypes": [
+    "innocent",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a long gentle adult elf face with pale freckled skin, very long ears that droop at the tips, round hazel eyes, a slightly crooked nose, a wide soft mouth, and wavy chestnut hair to the jaw with a few pink petals caught in it",
+   "bodyText": "slender build, tall and narrow with long arms and legs, a slim waist and a light graceful frame outlined by close-fitting clothes; only the pale freckled face, neck and hands show",
+   "heightCm": 188,
+   "clothes": "a moss-green quilted wool doublet buttoned to the throat and cut tight to the waist, long close sleeves, snug chestnut wool hose, a short blossom-pink scarf knotted at the neck, soft chestnut ankle boots",
+   "clothingSubtype": "close-cut woodland doublet and hose",
+   "kit": "a spear-length living hawthorn branch, thorned and thick with pink blossom, a folded list of debtors tucked in the belt",
+   "variant": "flowering hawthorn branch",
+   "work": "Intimidation: plants the branch at a debtor's door until thorns climb the frame, then bows and apologises for the mess",
+   "palette": [
+    [
+     "moss green",
+     "#5f7a3a"
+    ],
+    [
+     "blossom pink",
+     "#f2a3bd"
+    ],
+    [
+     "chestnut",
+     "#6b3a24"
+    ]
+   ],
+   "pose": "Deep in a long lunge, front knee bent and back leg stretched straight, both hands drive the hawthorn branch forward into the chest of a pouncing stone hound. Thorned shoots and pink blossom burst out through the splitting stone. His eyebrows are up and his mouth is open, astonished at his own strength.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, cold, in the stone village: a village square where everything is grey stone, stone bread on stone stalls, stone apple trees, a stone cat, stone washing on lines. A wolf-sized stone hound breaks apart at the branch's tip, pink petals scattering over frosted cobbles. Low pale sun comes between the houses and catches his freckled cheek, the green doublet and the blossom, the only strong colours in the square.",
+   "faces": [
+    "soft open look, lips slightly parted, ears drooping, eyes on the viewer",
+    "a broad delighted smile, freckled cheeks bunched, ears lifted, eyes on the viewer",
+    "trying hard to scowl, brows knotted, lower lip firm, eyes fixed on the viewer",
+    "eyes enormous, petals flying from the hair, mouth stretched in an apologetic grimace at the viewer"
+   ]
+  },
+  {
+   "id": "elf-man--elemental-6",
+   "name": "Pear-Peeling Cistern Colonel",
+   "twist": "a courteous old colonel who settles every negotiation from the prisoner's own chair, peeling fruit for his guest while the water waits above them both for his nod",
+   "personality": "genial, patient and beautifully mannered, fond of his juniors, and entirely willing to drown a man between two slices",
+   "archetypes": [
+    "affably evil",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a handsome seasoned elf face with cool ivory skin, long ears with a silver cuff on the right, pale blue eyes with laugh lines, a hawkish nose, a neat silver moustache, and swept-back steel-grey hair with one white streak",
+   "bodyText": "hunk build kept hard by long service, broad shoulders, deep chest, trim waist and strong thighs filling the uniform; ivory skin shows at the open collar and the rolled-back forearms, with old rope scars on the wrists",
+   "heightCm": 180,
+   "clothes": "a fitted oxblood officer's coat with silver frogging, open at the collar over a bare upper chest, cuffs turned back to the elbow, a slate-grey waist sash, tight slate-grey riding breeches, polished black knee boots",
+   "clothingSubtype": "fitted infantry officer's uniform, open collar",
+   "kit": "a slim black swagger cane with a silver drop-shaped head, a small folding fruit knife, a yellow pear",
+   "variant": "silver-drop swagger cane",
+   "work": "Negotiation: offers a slice of fruit across the table, then tips the cane's head until the water rises round the other man's boots",
+   "palette": [
+    [
+     "oxblood",
+     "#6d1a2a"
+    ],
+    [
+     "frogging silver",
+     "#b8bec6"
+    ],
+    [
+     "slate grey",
+     "#4a5563"
+    ]
+   ],
+   "pose": "Seated at ease with one boot crossed over the other knee, the swagger cane lying across his lap, he holds a yellow pear in his left hand and peels it with the fruit knife in his right, one long curl of skin hanging. Dozens of water drops hang still in the air above his head. He smiles kindly at the viewer.",
+   "shape": "sit",
+   "setting": "In the afternoon, rain, in the drip cistern: a flooded square cellar with a single stone chair on an island, a row of copper funnels dripping from above, black rippling water, a narrow causeway, a tall water clock. Rainwater beads along the funnels' rims, and the halted drops form a glittering canopy over the chair. Grey daylight falls through a grating high above, gleaming on the drops, his silver hair and the frogging, with ripples of light moving over his boots.",
+   "faces": [
+    "a mild courteous smile, laugh lines creased, pale eyes steady on the viewer",
+    "a charming full grin under the moustache, one brow lifted, eyes on the viewer",
+    "the courtesy gone, lips thin, pale eyes like ice on the viewer",
+    "a drop of water bursting on his nose, moustache askew, eyes wide at the viewer"
+   ]
+  }
+ ],
+ "tokens": 9960,
+ "secs": 92
+}

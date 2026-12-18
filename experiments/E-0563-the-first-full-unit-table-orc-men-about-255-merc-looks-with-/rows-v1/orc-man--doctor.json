@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 grey old surgeon grinning, leaning on a cursed room's clawed door, bone saw twirling: lean | 2 fat lecturing physician lunging a lancet-staff across cistern stones: thrust or lunge | 3 regal old doctor raising a cautery iron into the skull-gate's eye-socket torch: overhead | 4 lean field-chaplain surgeon in a narrow postern pulling a suture long from his own forearm: draw or aim | 5 armoured leech-doctor planted on storm-lashed steps, arms open to the rain: power stance. Five different shapes. Sit, kneel, haul, turn, recline, side swing and walk are all avoided. With the scenery hidden, each tells a different story: a dare, a lecture-fight, a coronation-like rite, a self-stitch and a storm-bather."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--doctor-1",
+   "name": "Haunted-Ward Bone-Saw Charmer",
+   "twist": "a grey old company surgeon who volunteers for every cursed bed and haunted ward for the thrill of it, and flatters whichever officer signs the danger pay",
+   "personality": "Breezy, reckless and oily-sweet to rank; he laughs at curses and bows low to purses.",
+   "archetypes": [
+    "thrill-seeker",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "a weathered sage-green orc face with short worn tusks, a hooked broken nose, deep laugh lines and pale amber eyes, a cropped iron-grey beard",
+   "bodyText": "mature build, broad and still strong under loosening skin, sage-green, grey hair on the head only, old surgical scars across the chest showing through the open vest",
+   "heightCm": 182,
+   "clothes": "an open-fronted sleeveless oxblood surgeon's vest hanging loose off a bare chest and belly, a bone-white linen apron tied low at the hip and tucked up on one side, fitted verdigris breeches, bare forearms, worn ankle boots",
+   "clothingSubtype": "revealing open surgeon's vest",
+   "kit": "a long-toothed bone saw, a hip roll of steel probes, a small salt pouch",
+   "variant": "amputation bone saw",
+   "work": "company surgeon: scrubbing a saw clean in a basin, then sawing a splint to length",
+   "palette": [
+    [
+     "oxblood",
+     "#6b1e23"
+    ],
+    [
+     "bone white",
+     "#e3d9c2"
+    ],
+    [
+     "verdigris",
+     "#3f7f6e"
+    ]
+   ],
+   "pose": "Leaning his shoulder blades back against a door, one boot crossed over the other, he spins the bone saw by its handle in his right hand while his left hand tips an imaginary hat; he wears a wide delighted grin, eyes bright, weight lazy on the wood.",
+   "shape": "lean",
+   "setting": "At noon, in fog, in The locked guest room: a single crooked bedroom with peeling mustard plaster, a four-poster bed nailed to the ceiling, claw marks around the door, salt across the sill, a rocking chair facing the corner. A medicine satchel open on the floor. Flat fogged noon light from the window greys his green skin and glints along the saw teeth.",
+   "faces": [
+    "calm amused look, iron-grey beard, eyes on the viewer",
+    "wide toothy grin, tusks showing, eyebrows raised in delight",
+    "jaw set, brow low and hard, the grin gone cold",
+    "eyes popped wide, beard bristling, mouth open in a comic yelp"
+   ]
+  },
+  {
+   "id": "orc-man--doctor-2",
+   "name": "Cistern Lecturer Physician",
+   "twist": "a vast, soft company physician who corrects everyone's anatomy mid-battle and charms his patients into paying for the lecture",
+   "personality": "Pedantic, warm-voiced and endlessly persuasive; diligent to the last stitch and never wrong for long.",
+   "archetypes": [
+    "know-it-all",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a round olive-green orc face with full cheeks, short neat tusks, small brass spectacles pushed up the nose, a waxed black moustache",
+   "bodyText": "chubby build: a big soft belly, full cheeks, little visible muscle, heavy olive-green arms, very tall",
+   "heightCm": 198,
+   "clothes": "a long plain oat-coloured wool physician's smock buttoned to the throat, sleeves rolled to the elbow, a slate-grey wool waistcoat strained over the belly, brick-red neckcloth, dark wool trousers, buckled shoes",
+   "clothingSubtype": "plain physician's smock",
+   "kit": "a shoulder-high ash walking staff tipped with a steel lancet blade, a satchel of rolled bandage",
+   "variant": "lancet-tipped staff",
+   "work": "camp physician: lancing a swollen boil with a flick, then tapping a patient's chest to listen",
+   "palette": [
+    [
+     "oat",
+     "#c9b48a"
+    ],
+    [
+     "slate",
+     "#4a5560"
+    ],
+    [
+     "brick",
+     "#9c4a2e"
+    ]
+   ],
+   "pose": "Mid-lunge on one stepping stone, his huge belly swinging forward, both hands drive the lancet-staff straight ahead, blade flashing at arm's length; his front foot splashes, spectacles slipping, mouth open mid-correction, one eyebrow arched in scholarly annoyance.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in the cold, in The pillared cistern: an underground forest of mismatched marble columns rising from black water, two bases carved as upside-down giant faces, stepping stones, pale blind fish, hanging oil lanterns. Thin breath-mist in the air. Warm lantern light gilds his smock and spectacles against the cold blue water.",
+   "faces": [
+    "mild superior look over brass spectacles, moustache neat",
+    "charming smile, cheeks round, a knowing wink of the eyes",
+    "brow furrowed, lips pursed, glaring as if at a wrong answer",
+    "spectacles askew, cheeks puffed, mouth an outraged little O"
+   ]
+  },
+  {
+   "id": "orc-man--doctor-3",
+   "name": "Skull-Gate Cautery Lord",
+   "twist": "a deposed orc court physician who still expects to be thanked on bended knee, and cauterises traitors as politely as he treats kings",
+   "personality": "Regal, gracious and perfectly ruthless; he heals as a favour and never forgets a debt.",
+   "archetypes": [
+    "kamidere",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a long dark moss-green orc face with tall polished tusks capped in gold, high cheekbones, a long grey braid of beard, heavy-lidded gold eyes",
+   "bodyText": "mature build, tall-held and lean-shouldered with a slight softness at the waist, dark moss-green skin, rain beading on his bare chest and arms",
+   "heightCm": 181,
+   "clothes": "a short black lacquered capelet over one shoulder, a broad gold collar of rank across the collarbones, bare chest, a purple silk loincloth with a gold-tipped belt, gold arm rings, bare legs, sandals",
+   "clothingSubtype": "skimpy court regalia",
+   "kit": "a long-handled iron cautery iron with a flat spade tip, a gold-capped vial of salve",
+   "variant": "cautery iron",
+   "work": "gate physician: heating the iron red in a torch, then pressing it to seal a wound",
+   "palette": [
+    [
+     "old gold",
+     "#c9a227"
+    ],
+    [
+     "black lacquer",
+     "#1a1416"
+    ],
+    [
+     "imperial purple",
+     "#5b2a6e"
+    ]
+   ],
+   "pose": "Standing tall on the wet road, he raises the cautery iron high above his head in his right hand, thrusting its tip into a torch; his left hand holds the salve vial at his chest; chin lifted, gold eyes half-closed in a serene, terrible smile.",
+   "shape": "overhead",
+   "setting": "At night by torchlight, in rain, in The dragon skull gate: an outer gateway formed by a colossal yellowed dragon skull, the road passing between its teeth, torches burning in both eye sockets, iron bands holding the cracked jaw. A folding surgeon's stool by the teeth. Orange torchfire from above rims his gold collar and wet green shoulders.",
+   "faces": [
+    "cool regal gaze, gold-capped tusks, braided grey beard",
+    "gracious smile with gold tusks gleaming, eyes heavy-lidded and pleased",
+    "lips drawn back from the tusks, a cold furious stare",
+    "eyebrows shot up, mouth agape, gold collar askew in comic affront"
+   ]
+  },
+  {
+   "id": "orc-man--doctor-4",
+   "name": "Postern Chaplain-Surgeon",
+   "twist": "a gaunt orc field-surgeon who leads the wounded out by the back door under fire, praying aloud while he stitches his own arm closed last of all",
+   "personality": "Calm as stone, fiercely protective and unbending; he believes every life he saves is a prayer answered.",
+   "archetypes": [
+    "born leader",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a narrow pale jade orc face with hollow cheeks, small sharp tusks, a long straight nose and dark steady eyes, black hair tied in a tight tail",
+   "bodyText": "slender build, long-limbed and wiry, pale jade skin, a fresh gash along one forearm",
+   "heightCm": 187,
+   "clothes": "a fitted black wool doublet laced close up the chest, a chalk-white stock at the throat, a cobalt sash tied tight at the waist, close black hose, high soft boots, one sleeve pushed up to the elbow",
+   "clothingSubtype": "body-hugging laced doublet",
+   "kit": "a curved surgeon's needle threaded with gut, a hip case of rolled bandages, a small iron lantern on the belt",
+   "variant": "suture needle and gut",
+   "work": "field surgeon: drawing a stitch through a wound, then binding it with a snapped-off bandage",
+   "palette": [
+    [
+     "black wool",
+     "#1d1d22"
+    ],
+    [
+     "chalk white",
+     "#ece9e2"
+    ],
+    [
+     "cobalt",
+     "#2c4fa3"
+    ]
+   ],
+   "pose": "Shoulder braced to a stone wall, wounded left forearm held up close, his right arm draws the needle out to full length, gut thread pulled taut across his chest; lips moving in prayer, eyes calm and level, no flinch at all.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in fog, in The postern: a small iron-bound back door in the thickness of the wall, a tight passage barely shoulder wide, a chain and padlock, a peephole, a rough path down the slope outside. The door ajar, a stack of folded bandages on a step. Pale fogged daylight through the open door silvers the taut thread and his black doublet.",
+   "faces": [
+    "steady solemn look, tight black tail, sharp small tusks",
+    "quiet certain smile, eyes warm and sure",
+    "hard furious stare, jaw tight, tusks bared",
+    "eyes wide, eyebrows high, mouth falling open in comic alarm"
+   ]
+  },
+  {
+   "id": "orc-man--doctor-5",
+   "name": "Storm-Step Leech Doctor",
+   "twist": "a lazy armoured leech-doctor who never hurries a cure, and wanders out into every storm because he loves the sting of rain on fresh stitches",
+   "personality": "Unbothered, sleepy-eyed and quietly delighted by every hurt; nothing rattles him except dryness.",
+   "archetypes": [
+    "laid-back",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a lean teal-green orc face with long drooping ears, slim curved tusks, a lazy half-lidded grin and a small gold ring in the lower lip, long wet black hair",
+   "bodyText": "slender build, long and loose-limbed, teal-green skin, a row of fresh black stitches along the ribs bared by the open-sided armour, rain running down his bare arms",
+   "heightCm": 182,
+   "clothes": "an open-sided lamellar cuirass of teal-lacquered plates laced at one shoulder, bare arms and ribs showing on the open side, a saffron sash knotted at the hip, rust-red fitted trousers tucked into lacquered greaves, bare feet",
+   "clothingSubtype": "armoured open-sided lamellar",
+   "kit": "a stoppered glass jar of leeches on the sash, a brass fleam on a cord, a flask of spirits",
+   "variant": "leech jar and fleam",
+   "work": "camp leech-doctor: setting leeches on a bruise, then slowly bottling them again",
+   "palette": [
+    [
+     "lacquer teal",
+     "#1f6f73"
+    ],
+    [
+     "saffron",
+     "#e0a12b"
+    ],
+    [
+     "rust",
+     "#8a3b1d"
+    ]
+   ],
+   "pose": "Planted barefoot on a wide stair, feet apart, he spreads both arms out to his sides with palms up to the downpour, head tipped back, eyes half-closed, a slow blissful grin as rain beats on his stitched ribs.",
+   "shape": "power stance",
+   "setting": "At dusk, in a storm, in The sunken court: a vast inverted stepped well of amber sandstone, thousands of crisscross stairs descending to a green square pool, carved elephants, marigolds afloat, tiny shaded balconies. Rain sheeting across the steps, a leech jar standing on the stair. Last amber dusk light off the wet sandstone warms his teal plates and streaming skin.",
+   "faces": [
+    "lazy half-lidded look, lip ring, wet black hair",
+    "slow blissful grin, tusks showing, eyes crinkled",
+    "eyes narrowed sharp, teeth bared in a rare cold snarl",
+    "eyes snapped wide, ears flared, mouth open in a comic gasp"
+   ]
+  }
+ ],
+ "tokens": 6762,
+ "secs": 72
+}

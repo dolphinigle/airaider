@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 shy tipsy fiddler sidling past a customs table, playing as he goes: walk or stride. 2 miser-gambler gilder flicking a gilded die over an open book of gold leaf: throw or toss. 3 showman bagpiper in half-plate, piping full-chested in the rain on a hill above a walled city: power stance. 4 lovesick miniaturist caught turning round, a tiny locket portrait and brush in hand: turn. 5 drowsy flirt glazier shouldering a stained-glass panel into a frame by firelight: brace or block. All five shapes differ. Each was used only once in the other tables, and I avoided overhead and the doubled lean, sit, kneel and recline. With the scenery hidden they still tell five stories: a fiddle on the move, a die in the air, pipes and plate, a locket, a glowing glass panel."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--artistry-1",
+   "name": "Bashful Border Fiddler",
+   "twist": "A fiddler too shy to look anyone in the eye sober, who plays like an angel after the third flask and hides behind his bow the moment anyone claps.",
+   "personality": "Timid, mumbling and apologetic, merry and loose-limbed once drunk; he would rather vanish than be thanked.",
+   "archetypes": [
+    "shrinking violet",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "A smoky-grey wolf muzzle with a cream underjaw, soft amber eyes under low brows, ears half folded back, a faint drunk-pink flush inside the ears and along the nose leather.",
+   "bodyText": "Hunk furry build, broad-shouldered and trim-waisted, smoky-grey fur with a cream chest and throat, a long bushy grey tail.",
+   "heightCm": 188,
+   "clothes": "A snug heather-purple knitted wool jerkin buttoned to a high collar and hugging his chest and arms, fitted tobacco-brown breeches, soft knee-high boots, a straw-coloured scarf wound loosely at the neck.",
+   "clothingSubtype": "body-hugging knitwear, travelling musician",
+   "kit": "A dark varnished fiddle and horsehair bow, a dented pewter flask on a cord at the hip.",
+   "variant": "fiddle and bow",
+   "work": "Camp musician: bow drawn long across the strings mid-tune; fingers dancing up the neck as the tune turns.",
+   "palette": [
+    [
+     "heather purple",
+     "#6b4a7a"
+    ],
+    [
+     "tobacco brown",
+     "#6e4a2e"
+    ],
+    [
+     "pale straw",
+     "#e6d59a"
+    ]
+   ],
+   "pose": "Mid-stride, sidling sideways with his shoulders hunched shy, the fiddle tucked under his chin, the left hand fingering high on the neck, the right drawing the bow in a long stroke, the flask swinging at his hip, his eyes peeking at the viewer over the fiddle with a sheepish, tipsy smile.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in fog, in the border post: a black and yellow barrier pole across a road of white sand, a tiny domed sentry box, two rival flags, opened trunks on a customs table. A sentry's lantern hangs from the barrier pole. Its warm light glows through the fog onto his fur and catches the fiddle's varnish, while the pale sand lights him softly from below.",
+   "faces": [
+    "Shy, ears half back, looking at the viewer from under his brows.",
+    "A loose, tipsy grin, ears up, nose flushed pink.",
+    "Ears pinned, lips pulled back from the fangs, a surprised sober glare.",
+    "Ears shot straight up, eyes wide, the flush spreading to the cheeks, mouth agape."
+   ]
+  },
+  {
+   "id": "wolfkin-man--artistry-2",
+   "name": "Crypt-Gilder Gambler",
+   "twist": "A gilder who saves every crumb of gold leaf he scrapes from old tombs, then stakes the lot on one throw of his own gilded dice.",
+   "personality": "Sly, calculating and tight-fisted, weary of the world, yet unable to refuse a wager.",
+   "archetypes": [
+    "gambler",
+    "miser"
+   ],
+   "changed": "",
+   "face": "A jet-black wolf face with a silver-grey muzzle and throat, narrow gold eyes, a crooked half-smile showing one fang, a slicked-back mane of copper-red hair.",
+   "bodyText": "Bara furry build: huge chest and arms, sculpted abs, thick thighs; jet-black fur with a silver-grey chest and belly, the bare chest and abs on show.",
+   "heightCm": 192,
+   "clothes": "An open sleeveless oxblood waistcoat with gilt buttons hanging off a bare chest, low-slung fitted black breeches, a wide gilt-fringed sash knotted at the hip, bare forearms and calves, short black boots.",
+   "clothingSubtype": "revealing gambler's waistcoat, bare chest",
+   "kit": "A small book of gold leaf, a pair of gilded bone dice, a gilder's squirrel-hair tip, a heavy coin pouch.",
+   "variant": "gold leaf and gilder's tip",
+   "work": "Gilder: lifting a sheet of gold leaf on the soft tip; pressing it flat onto a carved frame and burnishing.",
+   "palette": [
+    [
+     "jet",
+     "#1c1a1f"
+    ],
+    [
+     "gilt gold",
+     "#c9a23a"
+    ],
+    [
+     "oxblood",
+     "#6a1e22"
+    ]
+   ],
+   "pose": "Standing with his weight slung on one hip, his left hand holding a small open book of gold leaf against his chest, his right thumb just flicking a gilded die up into the air, the coin pouch heavy at his belt, and a sly sidelong grin at the viewer.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in dusty air, in the crypt: candles and green grave-light, a circle on the floor; bone piles, broken grave markers, rusted shields. Gilded flakes lie on a stone slab beside a half-gilt carved frame. The green grave-light rims his black fur, and the candles warm the gold in his hands, his chest and the drifting dust.",
+   "faces": [
+    "A cool, appraising look, mane slicked back, one ear cocked.",
+    "A crooked, toothy grin, gold eyes glinting, sure of the odds.",
+    "Ears flat, lips curled back over his fangs, eyes narrowed and hard.",
+    "Mouth dropped open, ears flung back, the copper mane falling forward in surprise."
+   ]
+  },
+  {
+   "id": "wolfkin-man--artistry-3",
+   "name": "Half-Plate Hill Piper",
+   "twist": "A bagpiper in polished half-plate who plays to whole cities from their own hills and swears he could pipe a siege into surrender.",
+   "personality": "Loud, theatrical and fearless; every tune is a battle cry and every crowd an army.",
+   "archetypes": [
+    "showman",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "A tawny-gold wolf face with a white muzzle, bright green eyes, a scar nicking one ear, a long black braid falling past the shoulder.",
+   "bodyText": "Hunk furry build, deep-chested and broad-backed; tawny-gold fur with a white chest, a thick gold tail.",
+   "heightCm": 193,
+   "clothes": "Polished half-plate: breastplate, pauldrons and vambraces over a fitted pine-green arming doublet, a pleated pine-and-saffron plaid kilt to the knee, steel greaves over hose, buckled boots.",
+   "clothingSubtype": "half-plate blended with a piper's plaid",
+   "kit": "Great bagpipes with a pine-green bag and three ivory-tipped drones.",
+   "variant": "great bagpipes",
+   "work": "Company piper: the blowpipe filling the bag; fingers rippling down the chanter.",
+   "palette": [
+    [
+     "pine green",
+     "#2f5a3c"
+    ],
+    [
+     "polished steel",
+     "#a7adb3"
+    ],
+    [
+     "saffron",
+     "#e0a52a"
+    ]
+   ],
+   "pose": "Planted wide-legged with his chest thrown out, the bag clamped under his left arm, both hands on the chanter mid-tune, the drones standing past his shoulder, his cheeks puffed hard on the blowpipe and his eyes blazing straight at the viewer over it.",
+   "shape": "power stance",
+   "setting": "In the afternoon, in rain, in the Westerners' home: a European walled city with a stone castle on a hill. He stands on a wet grassy rise outside the walls with the city spread behind him. The silver rain light sheens off his breastplate and greaves and darkens his wet fur and braid.",
+   "faces": [
+    "Chin high, braid over his shoulder, a proud level stare.",
+    "A huge, toothy show-off grin, ears up and eyes bright.",
+    "Snarling, fangs bared, ears forward, ready to fight anyone.",
+    "Ears straight back, eyes huge, braid flying, an indignant open-mouthed gape."
+   ]
+  },
+  {
+   "id": "wolfkin-man--artistry-4",
+   "name": "Lovesick Locket Miniaturist",
+   "twist": "A miniature painter who works with a single hair of his brush, has painted the same stranger's face into forty lockets, and redoes each one at a speck of dust.",
+   "personality": "Earnest, tireless and hopelessly romantic, plans weddings after one smile, and is never satisfied with his own work.",
+   "archetypes": [
+    "kekkondere",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "A sandy-buff wolf face with an ivory muzzle, soft blue eyes with a dreamy look, a loupe pushed up on his brow, ears perked forward.",
+   "bodyText": "Bara furry build: massive chest, sculpted abs, heavy arms; sandy-buff fur with an ivory chest, abs and inner arms bare.",
+   "heightCm": 189,
+   "clothes": "A short harness of crossed sky-blue straps over his bare chest, snug cream hide short breeches high on the thigh, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, coral-dyed wrist wraps, soft ankle boots.",
+   "clothingSubtype": "skimpy strap harness and short breeches",
+   "kit": "An open oval locket with a tiny painted face, a single-hair brush, a jeweller's loupe, a small palette dish on a cord.",
+   "variant": "single-hair miniature brush",
+   "work": "Miniaturist: dotting paint onto an ivory oval with a single hair; holding the locket up to the loupe to check.",
+   "palette": [
+    [
+     "sky blue",
+     "#8fbad6"
+    ],
+    [
+     "cream",
+     "#efe4cf"
+    ],
+    [
+     "coral",
+     "#d9694f"
+    ]
+   ],
+   "pose": "Caught turning back over his right shoulder, his torso half twisted, the open locket cupped in his left hand at his chest, the single-hair brush lifted in his right, his ears perked and a soft, dreamy, interrupted smile at the viewer.",
+   "shape": "turn",
+   "setting": "In the morning, in gloom, in the stone siege nursery: the remains of a military school; chipped miniature walls, bow scoring plaques, metal footbridge models. A stone sill beside him holds tiny paint pots and an unfinished locket. Grey morning light from a broken window falls soft on his buff fur and the straps, with a cool gleam off the models.",
+   "faces": [
+    "Dreamy and earnest, ears forward, loupe on his brow.",
+    "A shy, beaming grin, eyes crinkled, ears up.",
+    "A frustrated scowl, brows knotted, lips back from his fangs.",
+    "Ears shot up, eyes wide, a flustered gasp, the loupe slipping down his brow."
+   ]
+  },
+  {
+   "id": "wolfkin-man--artistry-5",
+   "name": "Drowsy Stained-Glass Flirt",
+   "twist": "A glazier who leads stained-glass panels for the command tent by firelight, half asleep, and still finds a wink for every passing soldier.",
+   "personality": "Sleepy, easygoing and unhurried, lightly teasing everyone just to watch them blush.",
+   "archetypes": [
+    "nemuidere",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "A russet-red wolf face with a fawn muzzle, heavy-lidded honey eyes, a lazy half-smile, a shaggy ash-blond mop of hair falling over one eye.",
+   "bodyText": "Musclegut furry build: big muscled arms and shoulders over a big round belly; russet-red fur with a fawn chest and belly.",
+   "heightCm": 183,
+   "clothes": "A long-sleeved oatmeal linen shirt with the cuffs rolled to the elbow, a navy wool waistcoat straining over the belly, loose russet trousers tucked into wool-wrapped boots, a thick navy scarf.",
+   "clothingSubtype": "plain workman's shirt and waistcoat",
+   "kit": "A large leaded stained-glass panel of a wolf in amber, blue and red, a lead-came knife, a roll of lead came on a hook at the belt.",
+   "variant": "stained glass and lead came",
+   "work": "Glazier: setting a leaded panel into a wooden frame; pressing the soft lead came tight with his thumb.",
+   "palette": [
+    [
+     "russet",
+     "#9a4a24"
+    ],
+    [
+     "oatmeal",
+     "#cbb894"
+    ],
+    [
+     "ink navy",
+     "#24304f"
+    ]
+   ],
+   "pose": "Bracing his left shoulder and forearm against the edge of the tall glass panel to hold it upright in its frame, his right thumb pressing the lead came along a seam, his weight leaned into it, eyes half lidded and a sleepy wink at the viewer.",
+   "shape": "brace or block",
+   "setting": "At night by firelight, in snowfall, in the fort: walls, barracks and a command tent; tents in rows, a palisade, company banners, weapon racks. A wooden frame stands at the command tent's door beside a brazier. The firelight shines through the stained glass and throws amber, blue and red patches across his fur and shirt, while snow catches on his shoulders.",
+   "faces": [
+    "Heavy-lidded and calm, ash-blond hair over one eye.",
+    "A lazy, flirty grin with a slow wink.",
+    "Ears back, lip curled from one fang, a grumpy just-woken glare.",
+    "Both eyes snapped wide open, ears straight up, a startled, flustered gape."
+   ]
+  }
+ ],
+ "tokens": 8501,
+ "secs": 89
+}

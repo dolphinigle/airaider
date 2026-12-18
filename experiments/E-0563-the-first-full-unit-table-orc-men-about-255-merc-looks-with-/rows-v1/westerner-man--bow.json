@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 Roman in elven leaf-scale armour drawing a swan-necked longbow on a storm-pitched ferry prow: draw or aim. 2 skimpy Roman omen-reader stalking through foggy surf, drawing a Cretan short bow as he wades: walk or stride. 3 bear miner in an open tunic, sitting in a sandstone doorway carving cheese for everyone: sit. 4 bear \"dark archivist\" in a fitted uniform leaning on the bread wall, reading a tally stick with his \"cursed\" eye: lean. 5 bara court-doctor in an orcish skinsuit, flung sideways in mid-leap and loosing a tusk-nocked war bow: leap. 6 bara exiled prince crouched at the kiln's hot iron door, picking its lock bare-handed: kneel or crouch. No shape repeats in the group. The table's heaviest shapes (overhead, side swing, recline) are avoided. With the scenery hidden, the six stories are still distinct: an affectionate cheapskate, a salt-tossing omen man, a feeding bear, a gleeful mock villain, a flirting surgeon and a prince who enjoys burns."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--bow-1",
+   "name": "Roman Leaf-Mail Arrow Miser",
+   "twist": "a warm, back-slapping archer who hugs every ferryman and calls every recruit friend, then swims into flood rivers after his own spent arrows because a new one costs three coppers",
+   "personality": "openly affectionate and easygoing with everyone, never jealous, and stingy to the bone: he counts his arrows, his coins and his crusts, and shares only his good mood freely",
+   "archetypes": [
+    "deredere",
+    "miser"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair sun-warmed skin, a strong high-bridged nose, a square cleft chin and warm hazel eyes under straight dark brows, short damp black curls, a ready open smile",
+   "bodyText": "hunk build, broad shoulders and a tapered waist, long powerful legs; fair skin shows on his bare upper arms and at his throat, wet with rain",
+   "heightCm": 188,
+   "clothes": "elven-made leaf-scale armour: a fitted cuirass of overlapping silver-green leaf plates riveted in copper, sleeveless so his bare arms show, a short scale skirt over fitted moss-green breeches, slim leaf-plated greaves over soft knee boots, a leaf-scale bracer on the left forearm",
+   "clothingSubtype": "elven leaf-scale armour, sleeveless",
+   "kit": "a tall swan-necked elven longbow of pale silverwood with carved leaf tips, a copper-capped hip quiver of green-fletched arrows, a waxed cord tally of arrow counts tied at the belt",
+   "variant": "swan-necked elven longbow",
+   "work": "Athletics: hauling hand over hand along a river guide rope; sprinting the camp ring with a full quiver as weight",
+   "palette": [
+    [
+     "Leaf Silver",
+     "#b8c2b0"
+    ],
+    [
+     "Deep Moss",
+     "#3f5a3a"
+    ],
+    [
+     "Copper Rivet",
+     "#b0683a"
+    ]
+   ],
+   "pose": "At full draw with his left boot up on a carved prow and his weight driving forward against the roll, the silverwood longbow bent in his left fist and his right hand anchored at his jaw. Rain runs off his leaf plates. He is grinning warmly even as he aims.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in a storm, in the cable ferry: a flat ferry pitching on a wide brown river, a thick guide rope running bank to bank, a painted cow-head prow, a bell post and tall reeds flattened by the wind. Brown water breaks over the deck planks. The grey storm dawn lights the wet silver of his armour cold, with a faint rose glow low on the horizon.",
+   "faces": [
+    "calm, friendly eyes on the viewer, rain on his curls",
+    "a wide warm grin, head tipped as if about to clap your shoulder",
+    "jaw set and brows down, eyes narrowed in anger over a wasted arrow",
+    "eyes wide and mouth open, clutching a broken arrow to his chest in comic grief"
+   ]
+  },
+  {
+   "id": "westerner-man--bow-2",
+   "name": "Roman Salt-Tossing Tide Stalker",
+   "twist": "a weathered survivor of three shipwrecks who will not loose a single arrow until he has thrown salt over his left shoulder and touched the bronze charm at his throat, and who is still standing when everyone else has drowned",
+   "personality": "calm, serene and wry; reads omens in every gull and wave, fears every unlucky sign, and talks quietly through every fight as if he expects it",
+   "archetypes": [
+    "superstitious",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin weathered pink by sun and salt, a long straight nose, deep-set grey eyes with crow's-feet, a short salt-crusted dark beard and a thin scar through one eyebrow",
+   "bodyText": "hunk build, compact and hard, broad chest and ridged stomach on show; fair, sun-reddened skin bare across his shoulders, chest and thighs, wet with sea spray",
+   "heightCm": 176,
+   "clothes": "a skimpy Roman sea-kit: a short plum linen subligar wrap knotted high on the hips, a single bronze-studded strap crossing his bare chest to the quiver, bronze greaves on bare shins, rope-soled sandals, and a bronze fish charm on a cord at his throat",
+   "clothingSubtype": "skimpy Roman sea-kit",
+   "kit": "a short Cretan horn bow, recurved and wrapped in plum cord, a bronze-capped back quiver, a small salt pouch at the hip strap",
+   "variant": "Cretan horn short bow",
+   "work": "Intimidation: staring a bound smuggler down at arm's length; snapping a looted spear across his knee in front of a line of prisoners",
+   "palette": [
+    [
+     "Salt White",
+     "#ece6d8"
+    ],
+    [
+     "Tyrian Plum",
+     "#6b2448"
+    ],
+    [
+     "Old Bronze",
+     "#9c7a3c"
+    ]
+   ],
+   "pose": "Mid-stride through knee-deep surf, front foot planting and his body angled sideways, the Cretan bow drawn to his cheek in his left fist and his right fingers at the string. A grain of salt still clings to those fingers. His face is still, narrowed and wary.",
+   "shape": "walk or stride",
+   "setting": "At noon, in fog, in the drowning cove: altars at the tideline, candle rings on the wet rock, chalked ritual circles and robed straw effigies standing in the shallows. Low waves curl round his legs. The white noon fog lights him flat and silver, the guttering candle rings warming his shins with gold.",
+   "faces": [
+    "level grey eyes on the viewer, salt in his beard",
+    "a crooked, knowing grin, touching the bronze charm at his throat",
+    "teeth bared and eyes hard, a wet scowl",
+    "eyes bulging and both brows up, shoulders hunched, staring at something unlucky just past the viewer"
+   ]
+  },
+  {
+   "id": "westerner-man--bow-3",
+   "name": "Roman Ladder-Cellar Cheese Miner",
+   "twist": "a huge, jolly mine-foreman who digs from first light to last and never shirks a seam, and who sneaks a sausage into every miner's pocket, believing no one can work hungry",
+   "personality": "generous, hungry and tireless; laughs at everything, never cuts a corner, and fusses over everyone's plate before his own",
+   "archetypes": [
+    "foodie",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair ruddy skin, a broad strong nose, round rosy cheeks, twinkling brown eyes and a thick curly chestnut beard flecked with orange stone dust",
+   "bodyText": "bear build, big and broad with a thick soft belly over heavy muscle and huge forearms; fair skin flushed pink, bare down the open chest and belly and along the thick arms",
+   "heightCm": 182,
+   "clothes": "a revealing short Roman work tunic of cream linen, sleeveless and unlaced to the belt so it hangs open over his chest and belly, cinched with a wide olive cloth belt, short and loose at the thighs, rough-laced hobnail sandal-boots",
+   "clothingSubtype": "open Roman work tunic",
+   "kit": "a cornel-wood longbow, a hide back quiver, a short iron pick on the belt, a paring knife and a wheel of cheese",
+   "variant": "cornel-wood longbow",
+   "work": "Mining: swinging the short pick into a sandstone face; shoving a laden ore barrow up a ramp",
+   "palette": [
+    [
+     "Olive Field",
+     "#6e7a3a"
+    ],
+    [
+     "Cream Linen",
+     "#efe2c4"
+    ],
+    [
+     "Rust Red",
+     "#a33f26"
+    ]
+   ],
+   "pose": "Sitting on a sill with his legs dangling and his belly forward, a cheese wheel balanced on one knee. His left hand steadies it while his right shaves a thick slice with the paring knife, ready to hand it on. The longbow rests propped against his thigh, and he is beaming.",
+   "shape": "sit",
+   "setting": "In the afternoon, in clear weather, in the keep of nine locks: a many-sided block of orange sandstone with small blue doors scattered at odd heights, outside ladders and nine round keyholes tall as windows. He sits in the sill of one of the blue doors, his pick and a loaf beside him. Warm afternoon sun bounces off the orange stone and glows on his skin.",
+   "faces": [
+    "a kind, easy look at the viewer, cheeks rosy",
+    "a huge beaming grin, beard crumbed with bread",
+    "brows thundering and his beard bristling, glaring as at a wasted meal",
+    "eyes wide and cheeks puffed, caught mid-bite"
+   ]
+  },
+  {
+   "id": "westerner-man--bow-4",
+   "name": "European Night-Archive Mock Lord",
+   "twist": "the company's record-keeper, who calls himself the Black Archivist of the Ninth Seal and wears a bandaged \"cursed\" eye, and who laughs far too happily whenever a fight finally starts",
+   "personality": "gleeful and theatrical; threatens everyone with an evil laugh and plainly enjoys violence, yet he files every soldier's letters home and never loses one",
+   "archetypes": [
+    "psycho",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, a long hooked nose, a wide wolfish grin, one bright green eye with a black linen band slanted over the other, unruly black hair and a close black beard",
+   "bodyText": "bear build, heavy and broad with a thick round belly, a barrel chest and big arms; pale skin shows at the open throat of his uniform and on his bare forearms",
+   "heightCm": 184,
+   "clothes": "a fitted black archivist's uniform: a tight short jacket of black wool with crimson piping and gold buttons, cropped at the waist and sleeves rolled to the elbow, close-cut black wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall black boots and a crimson cord sash at the waist, tied at the hip",
+   "clothingSubtype": "fitted archivist's uniform",
+   "kit": "a black bog-oak longbow with gold-bound nocks, a black hip quiver, and a bundle of notched tally sticks",
+   "variant": "bog-oak longbow",
+   "work": "Lore: sorting notched tallies into racks by lamplight; leafing through company rolls with an inked thumb",
+   "palette": [
+    [
+     "Raven Black",
+     "#1e1c22"
+    ],
+    [
+     "Blood Crimson",
+     "#8e1a24"
+    ],
+    [
+     "Old Gold",
+     "#b58e3c"
+    ]
+   ],
+   "pose": "Leaning one broad shoulder on a wall with his boots crossed, the unstrung longbow propped upright against him. His left hand rests on the bow, and his right holds a notched tally stick up to his single green eye. He is grinning far too wide.",
+   "shape": "lean",
+   "setting": "At night by lamp, in the rain, in the bread wall: a tall blank wall of cracked ochre plaster pierced by one small barred hatch, black loaves on a chute, a painted queue line, hanging notched tally sticks and crows' nests along the top. A small lamp hangs by the hatch. Its orange light rakes up his face and wet uniform, and blue rain glints behind him.",
+   "faces": [
+    "one green eye on the viewer, a thin smug smile",
+    "a huge villainous grin, head thrown back",
+    "a manic glare, teeth bared",
+    "eye wide and blushing hard, the black eye-band slipping askew"
+   ]
+  },
+  {
+   "id": "westerner-man--bow-5",
+   "name": "European Tusk-Bow Silver-Tongue Surgeon",
+   "twist": "a field surgeon who stitches officers while flattering them into promotions, seduces their spouses on the same night, and dresses in orcish war-skins because, he says, the orc chieftainesses never forgot him",
+   "personality": "smooth and confident; fawns on anyone with rank, collects hearts and keeps none, and has the steadiest hands in camp",
+   "archetypes": [
+    "casanova",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin, a fine straight nose, high cheekbones, heavy-lidded blue eyes, a neat golden goatee, swept-back golden hair, and an orange ochre stripe painted across both cheeks",
+   "bodyText": "bara build, massive sculpted chest and shoulders, deeply cut abs, thick arms and thighs; fair skin bare at the arms and shoulders, painted with ochre war stripes",
+   "heightCm": 180,
+   "clothes": "an orcish war skinsuit: a sleeveless charcoal hide bodysuit laced tight down the sides with bone toggles, skin-close from collar to ankle, bone tusk studs at the shoulders, wrapped hide arm-bands, soft bound hide foot-wraps",
+   "clothingSubtype": "orcish hide skinsuit with bone fittings",
+   "kit": "a heavy ironwood war bow with boar-tusk nocks, a bone-capped hip quiver, a rolled surgeon's kit of needles on the belt",
+   "variant": "tusk-nocked ironwood war bow",
+   "work": "Doctor: stitching a gash with a curved needle; setting a dislocated shoulder with one hard pull",
+   "palette": [
+    [
+     "Ochre War Paint",
+     "#c48a2a"
+    ],
+    [
+     "Bone",
+     "#e3d7bd"
+    ],
+    [
+     "Charcoal Hide",
+     "#3a3330"
+    ]
+   ],
+   "pose": "Flung sideways in mid-leap, his body stretched long and level, one knee tucked and the other leg trailing. The ironwood war bow is at full draw in his left fist, his right hand at his cheek. A rakish smile plays on his face.",
+   "shape": "leap",
+   "setting": "At dusk, in gloom, in the chalk sapper courts: a buried training ground following a ruled chalk grid, scarlet pegs, square chalk marks and copper screw posts. Straw sapper dummies stand on the grid. Dim lamplight from the high gratings catches the white chalk and gleams along his oiled skin and the bone fittings.",
+   "faces": [
+    "a heavy-lidded, appraising look at the viewer",
+    "a charming lopsided grin, one brow raised",
+    "lips curled back, cold blue eyes hard",
+    "flushed to the ears and mouth open, a hand-painted stripe smudged in the fluster"
+   ]
+  },
+  {
+   "id": "westerner-man--bow-6",
+   "name": "European Hot-Iron Exile Lockbreaker",
+   "twist": "a disowned prince of an eastern-desert court who lost his throne and found that he loves pain, now the company's lockbreaker, who picks red-hot iron padlocks bare-handed and thanks them for the burn",
+   "personality": "regal, distant and courteous to everyone and close to no one; he relishes every hardship and every burn with a quiet, private pleasure",
+   "archetypes": [
+    "masochist",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin, a narrow aquiline nose, a sharp jaw, cool amber eyes under level black brows, a trim black moustache and long black hair tied back, an old burn shine on one cheekbone",
+   "bodyText": "bara build, huge sculpted shoulders and chest with deeply cut abs beneath his clothes, thick forearms; fair skin shows on his hands and forearms, scarred with old burn marks",
+   "heightCm": 186,
+   "clothes": "a plain non-revealing southern court travelling dress: a long high-collared indigo cotton kurta to the knee, buttoned to the throat with ivory buttons and sleeves pushed to the forearm, fitted white trousers, a saffron cloth sash, and flat soft-soled boots",
+   "clothingSubtype": "plain southern kurta travelling dress",
+   "kit": "a rattan-wrapped steel recurve bow, a slim tooled hip quiver, and a ring of iron lockpicks and tension wires",
+   "variant": "rattan-wrapped steel bow",
+   "work": "Roguery: picking a padlock by feel; palming a key off a guard's belt",
+   "palette": [
+    [
+     "Court Indigo",
+     "#2b2f6b"
+    ],
+    [
+     "Saffron Sash",
+     "#e0a22a"
+    ],
+    [
+     "Ivory",
+     "#f1ead9"
+    ]
+   ],
+   "pose": "Crouched on one heel with his other knee down, his back straight as a courtier's. His bare left palm is pressed flat to a glowing iron padlock while his right hand turns a slim pick in its keyhole. The steel bow is slung across his back. His eyes are half-lidded and he wears a faint, pleased smile.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in the cold, in the bottle kiln: a bottle-shaped brick kiln as tall as a tower, scorched black around its iron doors, long stacks of fresh red bricks, a loading ramp and coal baskets. A heavy padlock hangs glowing on the iron door. Pale frosty morning light falls from one side, and the kiln door's red heat glows warm along his face and hands.",
+   "faces": [
+    "cool, composed amber eyes on the viewer",
+    "a small proud smile, chin lifted like a prince",
+    "icy cold anger, nostrils flared",
+    "eyes wide and cheeks flushed, blowing on his fingertips in comic surprise"
+   ]
+  }
+ ],
+ "tokens": 9860,
+ "secs": 105
+}

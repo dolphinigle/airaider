@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 Venetian heiress in a rope seat chiselling a granite banquet, rain at dusk: sit. 2 armoured harper picking at one string against a webbed pillar: lean. 3 tipsy dragoon embroiderer drawing gold thread mid-stride: walk or stride. 4 cold sellsword lying on a lighthouse parapet snipping a paper silhouette: recline or lie. 5 suspicious zealot kneeling on salt, scraping a plaster death mask: kneel or crouch. No two shapes repeat, and there is no overhead. Each shape already appears at most twice in the job, and none copies the other tables' takes: the sit is in a rope seat, the lean is armoured with a harp, the stride carries a hoop, the recline is on a parapet with scissors, the kneel holds a death mask. With the scenery hidden, the five read as a glutton carving, a picky hugger, a winking drunk, a cold critic and a paranoid mourner."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--artistry-1",
+   "name": "Venetian Banquet Sculptress",
+   "twist": "A Venetian merchant's heiress who rented a whole quarry to carve a colossal granite banquet, and feeds every quarryman from her own lacquered hampers.",
+   "personality": "Jolly, greedy for every pleasure, lavishly generous with food, and has never once heard no; she sulks only when a block cracks.",
+   "archetypes": [
+    "foodie",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a Venetian face, fair rosy skin, round dimpled cheeks, full soft lips, heavy-lidded hazel eyes, auburn hair pinned up with jade pins, rain-damp curls loose at her temples",
+   "bodyText": "curvy: a full bust, wide hips and a soft waist, fair rosy skin on her bare shoulders, back and midriff, flecked with pink granite dust and beaded with rain",
+   "heightCm": 170,
+   "clothes": "a stiff embroidered jade silk dudou breast-band tied at the neck and the small of the back, leaving shoulders, back and midriff bare; a short persimmon silk jacket with wide sleeves knotted at the elbows, hanging open; an ivory silk wrap skirt slit to the hip over fitted ivory silk shorts, rain-soaked to her thighs; embroidered cloth shoes",
+   "clothingSubtype": "revealing, Chinese silk dudou and wrap skirt",
+   "kit": "a steel point chisel, a round lump hammer, a tiered lacquered food box tied at her hip",
+   "variant": "point chisel and lump hammer",
+   "work": "Stone sculptor: tapping the point chisel along a scored line; brushing granite dust off a carved roast with her sleeve",
+   "palette": [
+    [
+     "jade green",
+     "#2e8b6e"
+    ],
+    [
+     "persimmon",
+     "#e8673a"
+    ],
+    [
+     "silk ivory",
+     "#f3ead6"
+    ]
+   ],
+   "pose": "Sitting in a swinging rope seat, knees spread around the stone face, she sets the point chisel to a half-carved granite roast pheasant with her left hand and taps it with the lump hammer in her right, cheeks full and chewing, beaming at her work.",
+   "shape": "sit",
+   "setting": "At dusk, in rain, in the open quarry: a sheer pink granite hillside sawn flat like cut cheese, squared blocks on rollers, a swing crane, dangling rope seats, long lines of iron wedges. Beside her on the cliff face, a colossal granite banquet relief is half cut, platters, pies and a roast pheasant emerging. The wet pink stone throws a warm rose glow onto her rain-slick skin and jade silk.",
+   "faces": [
+    "chewing idly, rosy cheeks, heavy-lidded eyes on the viewer, rain beading on her bare shoulders",
+    "a wide dimpled grin, cheeks lifted, eyes sparkling at the viewer",
+    "lips pressed into a spoilt scowl, nostrils flared, glaring at the viewer as if refused dessert",
+    "cheeks puffed full of food, eyes huge, crumbs on her lip, caught mid-bite"
+   ]
+  },
+  {
+   "id": "westerner-woman--artistry-2",
+   "name": "Breton Leaf-Plate Harper",
+   "twist": "A harper in leaf-chased elven plate who hugs every soldier in camp, then tells each one, warmly, exactly what was wrong with their singing.",
+   "personality": "Affectionate and easygoing with people, merciless about any music, her own most of all; she is never pleased with a tune.",
+   "archetypes": [
+    "deredere",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "a Breton face, pale cream skin, a straight nose sprinkled with freckles, a soft round chin, wide grey eyes, long wavy black hair with a single thin braid",
+   "bodyText": "voluptuous: a heavy bust, wide hips and soft full thighs, pale cream skin at her throat, cleavage and bared thighs",
+   "heightCm": 166,
+   "clothes": "a sculpted silver breastplate chased with climbing leaves, cut low to show deep cleavage; leaf-shaped silver pauldrons; a fauld of overlapping silver leaf plates over a plum silk underskirt slit high at both sides to bare her thighs; a honey-gold silk sash; tall boots with leaf-cut silver greaves",
+   "clothingSubtype": "armoured, elven leaf breastplate with silk underskirt",
+   "kit": "a small bow-harp of pale wood with gold strings, a brass tuning key on a cord at her sash",
+   "variant": "bow-harp and tuning key",
+   "work": "Harper: turning a string peg with the tuning key; plucking a test note with her ear bent close",
+   "palette": [
+    [
+     "pale silver",
+     "#cfd4dc"
+    ],
+    [
+     "plum",
+     "#6b2d5c"
+    ],
+    [
+     "honey gold",
+     "#d9a441"
+    ]
+   ],
+   "pose": "Leaning her armoured back against a rough pillar, one boot sole flat against it behind her, she hugs the small harp to her breastplate with her left arm while her right fingertip plucks a single string, head tipped close, brows knit in fond, picky disappointment.",
+   "shape": "lean",
+   "setting": "In the afternoon, in gloom, in the web caves: webs across every tunnel; webs, egg sacs, husks, burrows. She rests against a web-wrapped stone pillar, a lantern hung on a spike beside her and her cloak dropped at her feet. The lantern's amber light glints off the silver leaves of her breastplate while the webs around her glow a dim pale grey.",
+   "faces": [
+    "a soft fond look, head tipped slightly, grey eyes warm on the viewer",
+    "beaming open warmth, freckled cheeks lifted, a wide sunny smile",
+    "lips pursed, one brow arched in withering musical judgement at the viewer",
+    "mouth dropped open, both hands up at her cheeks, eyes round and scandalised"
+   ]
+  },
+  {
+   "id": "westerner-woman--artistry-3",
+   "name": "English Tipsy Colours Embroiderer",
+   "twist": "A cavalry regiment's colour-embroiderer who stitches battle honours tipsy and winking, and has sewn three rejected suitors into the colours as tiny donkeys.",
+   "personality": "Merrily tipsy, a shameless flirt and teaser, but stone-cold sober the moment a friend is in danger.",
+   "archetypes": [
+    "yottadere",
+    "tease"
+   ],
+   "changed": "",
+   "face": "an English face, fair skin flushed pink with drink, a snub nose dusted with freckles, a wide crooked mouth, sleepy green eyes, copper hair slipping loose from a soldier's queue",
+   "bodyText": "curvy: a full lifted bust, a nipped waist and round hips, fair pink-flushed skin at her open collar and throat",
+   "heightCm": 165,
+   "clothes": "a short-tailed scarlet dragoon coatee cut to the waist, unbuttoned to the breastbone over a laced navy bodice that lifts her bust, brass buttons and gold braid; a white crossbelt with a brass plate; tight cream doeskin riding breeches; tall black cavalry boots",
+   "clothingSubtype": "military fitted, cavalry dragoon",
+   "kit": "a round embroidery hoop stretched with a scarlet silk panel, a long steel needle, skeins of gold and navy thread at her belt, a pewter flask hooked on the crossbelt",
+   "variant": "embroidery hoop and needle",
+   "work": "Colours embroiderer: drawing a long thread taut through the hoop; biting off a thread end",
+   "palette": [
+    [
+     "dragoon scarlet",
+     "#b3202a"
+    ],
+    [
+     "regimental navy",
+     "#1f2a4d"
+    ],
+    [
+     "brass",
+     "#c89b3c"
+    ]
+   ],
+   "pose": "Mid-stride with a swaying hip, she holds the embroidery hoop up at her shoulder in her left hand and draws a long gold thread out to full arm's length with the needle in her right, cheeks pink, giving the viewer a lazy, flirting wink.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in gloom, in the forbidden library: shelves without end; tentacles from cracks, staring eyes, warped stone, violet glow. A long aisle of warped stone runs behind her, open tomes scattered at its edges, a tentacle curling from a cracked shelf over her shoulder. The violet glow washes her scarlet coat purple and catches on the brass buttons and the gold thread.",
+   "faces": [
+    "tipsy half-lidded look, pink cheeks, a lazy crooked smile at the viewer",
+    "a wide crooked grin and a wink, freckles bunched",
+    "suddenly sober, jaw set, green eyes hard on the viewer",
+    "mid-hiccup, eyes huge, cheeks scarlet, queue flopping loose"
+   ]
+  },
+  {
+   "id": "westerner-woman--artistry-4",
+   "name": "Flemish Silhouette Sellsword",
+   "twist": "A sellsword who cuts a black-paper silhouette of every mark before she takes the job, and will tell you, flatly, that every portrait of you ever painted got your nose wrong.",
+   "personality": "Cold, dry and businesslike, lecturing and correcting everyone, right just often enough to be unbearable.",
+   "archetypes": [
+    "heartless sellsword",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a Flemish face, pale porcelain skin, a long straight nose, thin precise lips, cool pale-blue eyes under straight fair brows, flaxen hair in a tight low knot",
+   "bodyText": "slender: long-limbed with a narrow waist and hips and a small bust, pale porcelain skin at her throat and wrists",
+   "heightCm": 171,
+   "clothes": "a close-fitted black wool doublet buttoned to the throat with a narrow white falling collar and long tight sleeves; close-fitted slate-blue breeches tucked into tall black riding boots; a slim black belt",
+   "clothingSubtype": "body-hugging, Flemish burgher's riding dress",
+   "kit": "small steel silhouette scissors, a sheaf of black paper in a belt pocketbook, a thin stiletto in her boot top",
+   "variant": "silhouette scissors",
+   "work": "Silhouette cutter: snipping a profile out of black paper in one long curl; holding the cut profile against the light to compare",
+   "palette": [
+    [
+     "ink black",
+     "#1a1a1f"
+    ],
+    [
+     "slate blue",
+     "#4a5d78"
+    ],
+    [
+     "pearl white",
+     "#ece9e2"
+    ]
+   ],
+   "pose": "Lying on her back along a broad stone parapet, one knee raised, the other boot hanging over the edge, she holds a half-cut black paper profile above her face in her left hand and snips its nose line with the scissors in her right, eyes narrowed, mouth flat.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in fog, at the great lighthouse: a three-tiered white lighthouse on a wave-beaten rock, a blazing fire in its crown, a polished bronze reflector, a spiral outer ramp, stone tritons blowing shells. She lies on the parapet of the spiral ramp beside a triton, curls of black paper scattered on the stone. The thin fog lets the fire's gold and the reflector's glare fall across her black doublet and pale face.",
+   "faces": [
+    "cool and level, unimpressed, pale eyes on the viewer",
+    "a thin knowing smirk, one fair brow raised",
+    "an icy glare, lips pressed thin, nostrils pinched",
+    "brows shot up, mouth open in affronted disbelief, flaxen strands come loose"
+   ]
+  },
+  {
+   "id": "westerner-woman--artistry-5",
+   "name": "Roman Death-Mask Zealot",
+   "twist": "A crusading death-mask maker who presses a plaster mask of every fallen comrade, then checks each face twice more that night in case it has changed.",
+   "personality": "Suspicious of everyone, fiercely loyal to her creed and her dead, defiant toward any order she has not checked herself.",
+   "archetypes": [
+    "paranoid",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a Roman face, light warm-beige skin, a strong aquiline nose, heavy dark brows, deep-set black eyes ringed with sleeplessness, short-cropped black hair",
+   "bodyText": "slender: wiry and narrow, long sinewy arms, light warm-beige skin on her bare arms and shoulders",
+   "heightCm": 172,
+   "clothes": "a skintight oxblood-dyed hide bodysuit stitched with sinew, high-necked and sleeveless, with a hardened hide bust-plate and bone toggles down the front; bone-bead cords wound round her upper arms; a tusk-buckled girdle; soft hide boots bound with sinew to the knee",
+   "clothingSubtype": "skintight, orcish hide-and-bone bodysuit",
+   "kit": "a fresh white plaster death mask, a flat wooden spatula, a clay bowl of wet plaster slung at her hip, a short iron-capped mace on her girdle",
+   "variant": "plaster and spatula",
+   "work": "Death-mask maker: smoothing wet plaster over a mould with the spatula; lifting a set mask to inspect its face",
+   "palette": [
+    [
+     "oxblood",
+     "#5c1a1b"
+    ],
+    [
+     "bone",
+     "#e2d6bd"
+    ],
+    [
+     "verdigris",
+     "#3f8f82"
+    ]
+   ],
+   "pose": "Down on one knee, back rigid, she holds a fresh white plaster death mask at chest height in her left hand and scrapes its rim clean with the spatula in her right, deep-set eyes fixed on it in hard, unblinking suspicion.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in ashfall, in the salt funeral loop: a ring of mirrored salt roads where shrouded dead walk in procession; white torus bridges, mirrored shrouds, stamped salt medallions. Shrouded figures file past behind her along the salt road, a row of finished masks laid on a cloth at her knee. The flat noon glare off the white salt and grey ash bleaches her skin and glints on the wet plaster.",
+   "faces": [
+    "guarded and watchful, heavy brows low, dark eyes on the viewer",
+    "a fierce, rare grin of conviction, chin up",
+    "teeth bared, brows crushed together, glaring hard at the viewer",
+    "eyes wide, recoiling with a start, ash on her cropped hair"
+   ]
+  }
+ ],
+ "tokens": 13948,
+ "secs": 136
+}

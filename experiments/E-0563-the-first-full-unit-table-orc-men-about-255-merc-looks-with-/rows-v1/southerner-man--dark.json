@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 jittery Indian tailor in a scale-quilted coat, raising a black goose iron to crush a kobold ambush in falling snow: overhead (table has 2). 2 vain Mediterranean card-painter on the tank rim, admiring a self-portrait card he has just inked in shadow: sit. 3 drowsy Tribal tracker lying on his back on a bookbinders' bench, a jar of shadow moths on his belly, one moth on his fingertip: recline or lie. 4 laughing olive horse-catcher in an open goatskin vest, whipping shadow bolas at a foe across the quarry blocks: throw or toss. 5 smirking Indian fright-maker in a langot, shaping a huge shadow tiger on an ice wall by lamplight: cast or channel (table has 2). 6 silent Desert cutthroat in laced orcish hide, dropping off a gargoyle's snout with twin shadow katars: leap. No shape repeats in the group, and turn and walk (4 each in the table) are avoided. With the scenery hidden, the six stories still differ: panic, vanity, sloth, joy, mischief and grim care."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--dark-1",
+   "name": "Indian Goose-Iron Fretting Tailor",
+   "twist": "the company tailor who is sure every march ends in disaster and frets aloud through every fitting, yet he is the one the whole camp leans on, and he presses ambushers flat with a goose iron heated black by shadow",
+   "personality": "jittery, apologetic and expecting the worst, but steady as stone the moment someone needs him",
+   "archetypes": [
+    "nervous wreck",
+    "the reliable one"
+   ],
+   "changed": "",
+   "face": "an Indian face, tanned skin, thick arched brows, a long straight nose, deep-set dark eyes with worried creases, a short neat black beard, black hair tied back",
+   "bodyText": "hunk build, broad shoulders and a strong chest under fitted cloth, tanned skin on the neck and wrists",
+   "heightCm": 188,
+   "clothes": "a long-sleeved fitted jacket of quilted silk stitched in overlapping copper scale shapes in the dragonkin manner, a high stiff collar with two small horn-shaped points, the jacket closed snug to the waist; fitted dark trousers tucked into tall soft boots; a tailor's tape and a pincushion cuff on the left wrist",
+   "clothingSubtype": "dragonkin scale-quilted tailor's coat, body-hugging",
+   "kit": "a heavy black-iron goose iron, its base smoking with shadow; a tailor's tape; a pincushion cuff",
+   "variant": "shadow goose iron",
+   "work": "Tailoring: smoothing a seam flat under the iron; biting off a thread at the collar",
+   "palette": [
+    [
+     "burnt copper",
+     "#b0562a"
+    ],
+    [
+     "slate night",
+     "#2e3440"
+    ],
+    [
+     "snow ivory",
+     "#ece6da"
+    ]
+   ],
+   "pose": "Feet braced wide in the snow, knees bent, both hands gripping the goose iron's handle high above his head at the top of the raise, black shadow pouring off its base like smoke; his brows are drawn up in alarm, teeth gritted, eyes fixed on the target below.",
+   "shape": "overhead",
+   "setting": "At dawn, in snowfall, in the scorched forest: burned trees, a nest in a lightning-struck oak, scorched rock, kobold huts, glints of gold, huge claw marks. A small kobold throws itself flat in the snow before him, its spear dropped. The pale dawn light falls through the snow and the charred trunks, cold on his face and warm copper on the scale-quilting.",
+   "faces": [
+    "neutral: brows slightly raised, lips pressed, a worried steady look at the viewer",
+    "happy: a relieved, confident grin breaking through, eyes crinkled at the viewer",
+    "serious: jaw set, brows down hard, an angry glare at the viewer",
+    "shocked: eyes wide, mouth open, shoulders jumped up to his ears, a pin clamped in his teeth"
+   ]
+  },
+  {
+   "id": "southerner-man--dark-2",
+   "name": "Mediterranean Self-Portrait Card Sharp",
+   "twist": "a court-trained card painter who inks his own handsome face onto every card in his deck with a quill of shadow, then bets the deck, and his own portrait, on one throw",
+   "personality": "vain, theatrical and reckless; sulks if no one praises the portrait and grins wider the higher the stake",
+   "archetypes": [
+    "narcissist",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin, a strong straight Roman nose, heavy-lidded dark eyes, a cleft chin, oiled black curls swept back, a thin groomed moustache",
+   "bodyText": "hunk build, broad chest and narrow waist shown off by a fitted jacket, olive skin at the throat and hands",
+   "heightCm": 182,
+   "clothes": "a short charcoal waist jacket cut close in the wolfkin pack-legion style, a thick grey wolf-fur collar, two rows of silver buttons, the jacket ending at the waist; fitted white breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall black riding boots; nothing hangs over the front",
+   "clothingSubtype": "wolfkin pack-legion uniform, body-hugging",
+   "kit": "a black quill dripping shadow ink; a deck of painted cards; a small silver ink cup",
+   "variant": "shadow-ink quill",
+   "work": "Artistry: drawing a face line by line in shadow ink; blowing the card dry",
+   "palette": [
+    [
+     "charcoal coat",
+     "#34363c"
+    ],
+    [
+     "crimson lacquer",
+     "#a3122f"
+    ],
+    [
+     "frost silver",
+     "#c9ccd2"
+    ]
+   ],
+   "pose": "Sitting sideways on a raised stone rim, one boot crossed over the other knee, the left hand holding a painted card out at arm's length to admire his own face on it, the right hand resting the black quill against his thigh; chin lifted, a small pleased smirk.",
+   "shape": "sit",
+   "setting": "At dusk, in the cold, in the salt road caravanserai: a square desert courtyard of patterned tan brick with two storeys of pointed arches, kneeling camels, grey salt slabs roped in pairs, a central raised water tank. The silver ink cup sits on the tank rim beside a fanned stack of cards with blank backs. The last amber dusk light slants through the arches onto his face and the silver buttons.",
+   "faces": [
+    "neutral: chin raised, heavy-lidded eyes on the viewer, faintly bored",
+    "happy: a dazzling confident grin, one brow arched at the viewer",
+    "serious: lip curled, eyes narrowed, an affronted angry stare at the viewer",
+    "shocked: mouth dropped open, a hand flying to his chest, cheeks red, eyes wide"
+   ]
+  },
+  {
+   "id": "southerner-man--dark-3",
+   "name": "Tribal Moth-Jar Idle Tracker",
+   "twist": "the company's trail-finder who releases moths of living shadow to sniff out every path through a wilderness, and who spends the rest of each day napping wherever the light is prettiest",
+   "personality": "drowsy and unbothered, rousing only for something beautiful; judges every road, meal and fight on whether it was lovely",
+   "archetypes": [
+    "aesthete",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a Tribal face, tanned skin, broad flat cheekbones, full lips, heavy-lidded sleepy eyes, close-cropped black hair with a single carved bone bead behind one ear",
+   "bodyText": "musclegut build, big arms and shoulders with a big round belly, tanned skin at the open collar and rolled sleeves",
+   "heightCm": 175,
+   "clothes": "a loose-sleeved undyed linen shirt, sleeves rolled, open at the throat and tucked in; fitted brown wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a plain hide belt; worn sandals",
+   "clothingSubtype": "plain tracker's linen and wool",
+   "kit": "a glass jar of black shadow moths with a cork stopper; a coil of snare cord at the belt; a short skinning knife",
+   "variant": "shadow-moth jar",
+   "work": "Survival: setting a snare cord by a trail; letting a moth go to find the way",
+   "palette": [
+    [
+     "moss green",
+     "#5b6b3a"
+    ],
+    [
+     "undyed linen",
+     "#d8cdb4"
+    ],
+    [
+     "moth violet",
+     "#5d3a7a"
+    ]
+   ],
+   "pose": "Lying on his back along a long bench, one knee raised, the glass jar of black moths resting on his belly under his left hand, the right hand held up with one shadow moth on the fingertip; he gazes at it, half-smiling.",
+   "shape": "recline or lie",
+   "setting": "At morning, clear, in the bookbinders' row: a crooked covered lane where walls are stacked with red, green and blue leather books, gilding tools on small stoves, hanging calfskins, a giant open atlas. The bench runs under the hanging calfskins. Clear morning light falls through gaps in the lane's roof in bright bands across his belly and the glass jar.",
+   "faces": [
+    "neutral: drowsy half-lidded eyes on the viewer, mouth relaxed",
+    "happy: a slow lazy confident grin, eyes warm at the viewer",
+    "serious: brows lowered, eyes sharpened, an annoyed glare at the viewer",
+    "shocked: eyes snapped wide open, a shadow moth sitting on his nose, mouth agape"
+   ]
+  },
+  {
+   "id": "southerner-man--dark-4",
+   "name": "Mediterranean Shadow-Bolas Horse Catcher",
+   "twist": "a laughing wild-horse catcher who will never sleep under a roof, brings down runaways with bolas weighted in shadow, and keeps a mental list of every man who ever whipped a horse in front of him",
+   "personality": "free, sunny and restless, until someone on the list turns up; then exact and merciless",
+   "archetypes": [
+    "free spirit",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin, a sun-creased broad grin line, a hooked nose, bright dark eyes, a short black beard, wind-tangled black curls",
+   "bodyText": "bara build, a broad sculpted chest and hard ridged abs bared by the open vest, thick arms, olive skin glistening with rain",
+   "heightCm": 177,
+   "clothes": "a short open goatskin vest worn on the bare chest, the chest and abs fully bare; a wide sea-blue sash round the waist; fitted knee breeches; laced sandals up the calves; a leather cuff on each forearm",
+   "clothingSubtype": "revealing open-vest herdsman",
+   "kit": "three-weighted black-iron bolas, the weights wrapped in shadow; a coiled horsehair halter at the hip",
+   "variant": "shadow-weighted bolas",
+   "work": "Animal Handling: slipping a halter over a horse's head; running a hand down its foreleg",
+   "palette": [
+    [
+     "goatskin tan",
+     "#a8794a"
+    ],
+    [
+     "storm teal",
+     "#1f5a63"
+    ],
+    [
+     "ash black",
+     "#262626"
+    ]
+   ],
+   "pose": "Twisting through the throw, weight driven onto the front foot, the right arm at full follow-through as the bolas spins away in a wheel of black shadow, the left arm flung back for balance; he is laughing, eyes locked on the target.",
+   "shape": "throw or toss",
+   "setting": "At afternoon, in a storm, in the open quarry: a sheer pink granite hillside sawn flat like cut cheese, squared blocks on rollers, a swing crane, dangling rope seats, long lines of iron wedges. He stands on top of a squared block; a foe's legs are already tangling in shadow below. Grey storm light and rain sheen the pink granite and gleam off his wet olive chest.",
+   "faces": [
+    "neutral: an easy open look at the viewer, a half smile",
+    "happy: a big confident laughing grin, eyes crinkled at the viewer",
+    "serious: smile gone cold, jaw tight, a hard angry stare at the viewer",
+    "shocked: eyes wide, eyebrows shot up, a rain-soaked curl stuck to his forehead"
+   ]
+  },
+  {
+   "id": "southerner-man--dark-5",
+   "name": "Indian Shadow-Tiger Fright Master",
+   "twist": "the company's fright master who never stops rehearsing, casting monstrous shadow beasts across the walls of enemy halls by lamplight, and who smirks at every prisoner until they beg to talk",
+   "personality": "cheeky, smug and teasing, but sincere and tireless, polishing every fright until it is perfect",
+   "archetypes": [
+    "smug tease",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "an Indian face, tanned skin, a sharp hooked nose, thick dark brows with one cocked, kohl-lined dark eyes, a curling black moustache, long black hair in a topknot",
+   "bodyText": "musclegut build, huge arms and chest over a big round belly, tanned skin bare from neck to thigh with a sheen of sweat despite the cold",
+   "heightCm": 185,
+   "clothes": "a vermilion langot loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a wide gold-studded belt above it; gold cuffs on both upper arms; bare chest, belly and legs; bare feet",
+   "clothingSubtype": "skimpy langot wrestler-showman",
+   "kit": "a brass oil lamp with a tall flame; gold arm cuffs",
+   "variant": "lamp shadow-casting",
+   "work": "Intimidation: shaping a shadow beast on a wall; leaning in close to a prisoner with a smirk",
+   "palette": [
+    [
+     "vermilion",
+     "#d1361f"
+    ],
+    [
+     "temple gold",
+     "#d4a537"
+    ],
+    [
+     "smoke indigo",
+     "#2b2a4a"
+    ]
+   ],
+   "pose": "Standing side-on, belly forward, the left hand holding the brass lamp low, the right arm raised with fingers curled into a claw as a huge black shadow tiger leaps out across the wall behind; he glances back with a smug cocked-brow smirk.",
+   "shape": "cast or channel",
+   "setting": "At night by lamp and fire, in thin fog, in the ice throne room: a soaring hall of clear blue ice, purple banners frozen inside the walls, a throne of icicles, a frosted stair, ice pillars like glass trees. The black tiger shadow sprawls across the ice wall. His lamp's warm gold light glows on his sweating tanned belly against the cold blue ice.",
+   "faces": [
+    "neutral: one brow cocked, a knowing look at the viewer",
+    "happy: a wide smug confident grin, eyes glinting at the viewer",
+    "serious: teeth bared, brows down, a menacing angry stare at the viewer",
+    "shocked: both brows shot up, moustache twitching, mouth an outraged O"
+   ]
+  },
+  {
+   "id": "southerner-man--dark-6",
+   "name": "Desert Gargoyle-Drop Katar Cutthroat",
+   "twist": "a lone cutthroat who works alone, trusts no one, and drops on his marks from high places with twin katars of shadow, but who once swore to guard the company's youngest scout and has never left the boy's side since",
+   "personality": "cold and silent with strangers; soft and stubbornly protective of the few he has decided are his",
+   "archetypes": [
+    "lone wolf",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a Desert face, brown skin, a narrow high-bridged nose, sharp cheekbones, deep-set amber-brown eyes, a thin scar through the left brow, shaved head",
+   "bodyText": "bara build, a broad sculpted chest and hard ridged abs under skintight hide, thick shoulders, brown skin bare on the arms",
+   "heightCm": 188,
+   "clothes": "a sleeveless black hide jerkin laced skintight up both sides in the orcish manner, bone toggles down the front; skintight black hide leggings laced up the outer seams; a tusk pendant on a cord; wrapped hide footwraps",
+   "clothingSubtype": "orcish laced-hide skintight",
+   "kit": "twin black-iron katars, blades wreathed in shadow; a tusk pendant",
+   "variant": "twin shadow katars",
+   "work": "Roguery: easing a lock open with a slim pick; slipping a pouch off a belt",
+   "palette": [
+    [
+     "bone",
+     "#e3d8c0"
+    ],
+    [
+     "soot black",
+     "#1b1b1e"
+    ],
+    [
+     "oxblood",
+     "#6e1f1f"
+    ]
+   ],
+   "pose": "Mid-leap from a high stone lip, knees tucked, body angled down, the right katar driving forward trailing black smoke, the left katar held back by the hip; his face is cold and fixed, eyes on the mark below.",
+   "shape": "leap",
+   "setting": "At noon, in the cold, at the gargoyle cliff: a sheer dark cliff carved into giant snarling faces, a rope bridge leading from one open mouth, eagle nests in the eye sockets. He drops from a carved stone snout toward the rope bridge, a foe's spear swinging wide beneath. Hard cold noon light falls from above, cutting sharp shadows across his brown shoulders.",
+   "faces": [
+    "neutral: flat and watchful, eyes level on the viewer",
+    "happy: a rare small confident grin, one corner of the mouth up",
+    "serious: lips drawn back, brows down, a cold angry stare at the viewer",
+    "shocked: eyes wide, brows flown up, a flustered breath, the scarred brow arched"
+   ]
+  }
+ ],
+ "tokens": 10640,
+ "secs": 107
+}

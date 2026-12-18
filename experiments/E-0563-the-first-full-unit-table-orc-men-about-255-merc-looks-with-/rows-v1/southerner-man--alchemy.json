@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: (1) Mediterranean ward-keeper mid-step through a candle ring, glancing back with a glowing caged flask, **turn**. (2) Vain colour-alchemist in lacquered brigandine, palm fanned over a molten channel while spooning pigment in, **cast or channel**. (3) Tipsy Island web-silk spinner on tiptoe, both arms up, winding a strand onto a glass rod, **overhead**. (4) Silent Desert bodyguard seated on a great bone, cradling a steaming soapstone pot, **sit**. (5) Gloomy, affectionate Tribal brewer airborne off the map edge with a hardwood paddle and a burst of red powder, **leap**."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--alchemy-1",
+   "name": "Mediterranean Candle-Ring Ward-Keeper",
+   "twist": "A proud Mediterranean ex-champion who walks the dreaming god's candle rings with a glowing ward-elixir, sure even a god can be talked out of a bad dream.",
+   "personality": "Chin-high, honour-bound and bright-eyed, he treats every cultist as a worthy rival who might yet be won over.",
+   "archetypes": [
+    "proud warrior",
+    "idealist"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with warm olive skin, a strong Roman nose, heavy dark brows, a square cleft chin and short black curls",
+   "bodyText": "a tall hunk build, broad shoulders and a trim waist, warm olive skin on his forearms and throat",
+   "heightCm": 188,
+   "clothes": "a plain long-sleeved undyed linen tunic to mid-thigh, belted with a wide terracotta wool sash, a sun-bleached linen himation draped over his left shoulder, fitted linen trousers and laced sandals; only hands, forearms and throat show",
+   "clothingSubtype": "plain southern linen, chiton and himation",
+   "kit": "a round glass flask of glowing amber elixir in a brass cage handle, a satchel of corked phials, a sheathed bronze short sword",
+   "variant": "caged glow-flask",
+   "work": "alchemy: tipping amber elixir onto ward circles; corking and racking warded phials",
+   "palette": [
+    [
+     "sun-bleached linen",
+     "#ECE2C8"
+    ],
+    [
+     "amber glow",
+     "#E3901F"
+    ],
+    [
+     "terracotta",
+     "#B5532F"
+    ]
+   ],
+   "pose": "Mid-step away from the viewer, his left foot forward and himation swinging. He twists his head and shoulders back over his right shoulder with a bright, fearless grin. His right hand holds the caged amber flask up beside his cheek, glowing; his left thumb is hooked in the sash beside the sheathed sword.",
+   "shape": "turn",
+   "setting": "At afternoon, in falling ash, in the dreaming god: a sky full of eyes and candles; candle rings, ritual circles, robed effigies, altars. Ash drifts over a ring of guttering candles around his sandals and a robed stone effigy looms behind. The flask's amber glow lights his face and linen from below, and the pale candlelight of the eyed sky rims his curls.",
+   "faces": [
+    "calm and level, chin raised, eyes steady on the viewer",
+    "a broad, warm, confident grin, brows lifted with hope",
+    "brows slammed down, jaw set, a proud glare straight at the viewer",
+    "eyes wide, mouth open in a startled O, an ash fleck on his nose"
+   ]
+  },
+  {
+   "id": "southerner-man--alchemy-2",
+   "name": "Mediterranean Bell-Gilding Dandy",
+   "twist": "A vain Mediterranean colour-alchemist who stains the foundry's bronze bells sunset gold because plain bronze offends him, and lets the founders think it could not be done faster.",
+   "personality": "Preening and theatrical, he judges every pour as art and quietly enjoys being needed.",
+   "archetypes": [
+    "aesthete",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with smooth olive skin, a long elegant nose, heavy-lidded dark eyes, a trimmed pointed beard and oiled black hair swept back",
+   "bodyText": "a hunk build, wide chest and narrow hips, olive skin glowing on his bare arms",
+   "heightCm": 185,
+   "clothes": "catfolk court fashion: a sleeveless midnight-lacquered brigandine studded with brass cat's-paw rivets, gilded scale pauldrons shaped like cat ears, a teal silk waist-cord with long tassels, fitted dark trousers tucked into gilt-cuffed boots; bare muscular arms",
+   "clothingSubtype": "lacquered brigandine in catkin court style",
+   "kit": "a long-handled gilded pigment spoon, a tooled box of coloured metal powders, a jewelled hand mirror at the belt",
+   "variant": "gilded pigment spoon",
+   "work": "alchemy: sifting pigment into molten bronze; judging the tint in a cooling sample",
+   "palette": [
+    [
+     "midnight lacquer",
+     "#1C2440"
+    ],
+    [
+     "burnished gold",
+     "#C9A23A"
+    ],
+    [
+     "peacock teal",
+     "#1F7A7A"
+    ]
+   ],
+   "pose": "Standing over a molten channel, legs set wide, torso leaning in with theatrical poise. His left hand tilts the gilded spoon, a thin stream of gold powder falling. His right hand hovers flat above the glow, fingers fanned like a conductor's. A smug half-smile, eyes on the pour.",
+   "shape": "cast or channel",
+   "setting": "At dusk, in fog, in the bell foundry pit: a square casting pit with one gigantic upturned bronze bell, rivers of orange molten metal in clay channels, tall crucibles, sooty chains, a cracked bell mould. His box of powders sits open on a crucible's rim. The molten river lights him from below in hot orange, flashing off the brass rivets and lacquer.",
+   "faces": [
+    "half-lidded, faintly bored, eyes appraising the viewer",
+    "a sly, self-satisfied grin, one brow cocked",
+    "lip curled in disgust, nostrils flared, glaring at the viewer",
+    "eyes huge, mouth agape, a smear of gold powder on his cheek"
+   ]
+  },
+  {
+   "id": "southerner-man--alchemy-3",
+   "name": "Island Web-Silk Tippler",
+   "twist": "A tipsy Island alchemist who gushes about spider silk to anyone in earshot, spools web from the hive village rooftops for his tonics, and turns stone sober the instant a friend is in danger.",
+   "personality": "Flirty, giddy and endlessly informative, with a sharp focus hiding under the wine.",
+   "archetypes": [
+    "nerd",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a Polynesian islander face with rich brown skin, broad high cheekbones, a wide flat-bridged nose, full lips, warm flushed cheeks and a black topknot",
+   "bodyText": "a bara build, sculpted abs and a huge chest, brown skin bare from the shoulders to the waist",
+   "heightCm": 177,
+   "clothes": "elven dress: a sheer leaf-green silk half-robe open to the waist and slipping off one shoulder, silver vine armlets, a hip-slung wrap of layered leaf-cut panels to mid-thigh with high slits, bare feet with silver toe rings",
+   "clothingSubtype": "revealing elven silk, open half-robe and leaf panels",
+   "kit": "a long glass spindle-rod, a bandolier of corked jars, a wineskin at the hip",
+   "variant": "glass spindle-rod",
+   "work": "alchemy: winding web silk onto a glass rod; soaking silk in a jar of tonic",
+   "palette": [
+    [
+     "leaf green",
+     "#5E9B3E"
+    ],
+    [
+     "web silver",
+     "#C9D3D6"
+    ],
+    [
+     "coral",
+     "#E2725B"
+    ]
+   ],
+   "pose": "Up on his toes, body stretched long, both arms raised overhead. His right hand twirls the glass spindle-rod, a gleaming web strand winding onto it; his left fingers pinch the strand taut above. Robe sliding off his shoulder, flushed and grinning mid-word.",
+   "shape": "overhead",
+   "setting": "At morning, in drifting dust, in the hive village: webs between the houses, husks in the well; webs, egg sacs, husks, burrows. A web sheet stretches between two thatched eaves above him and pale egg sacs hang from a gable. The dusty morning sun shines through the web, scattering silver light over his brown chest and green silk.",
+   "faces": [
+    "a lazy, flushed half-smile, eyes on the viewer",
+    "a wide, delighted grin, cheeks flushed, eyes sparkling",
+    "suddenly sober and hard, jaw set, glaring at the viewer",
+    "flustered and red-faced, mouth open, eyes wide and darting back to the viewer"
+   ]
+  },
+  {
+   "id": "southerner-man--alchemy-4",
+   "name": "Desert Snow-Brew Sellsword",
+   "twist": "A cold, fair-skinned Desert sellsword-alchemist who brews warming tonics for whoever pays the most, and never lets the client he guards out of his sight.",
+   "personality": "Silent, dry and businesslike, gentle only in the way he hands over a cup.",
+   "archetypes": [
+    "heartless sellsword",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a Desert face with fair, wind-reddened skin, a hawkish high-bridged nose, deep-set grey eyes, a close-cropped black beard and a loose indigo face-wrap around his neck",
+   "bodyText": "a bara build, sculpted abs under fitted cloth and thick arms, fair skin showing at his face and hands",
+   "heightCm": 185,
+   "clothes": "a waist-length fitted indigo quilted wool jerkin laced up the chest, fitted dark grey wool riding trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tall fur-lined boots, an indigo tagelmust scarf wrapped loose round the neck",
+   "clothingSubtype": "body-hugging desert quilted wool",
+   "kit": "a soapstone warming pot with a lid, a pouch of dried herbs, a curved desert dagger in a sheath",
+   "variant": "soapstone warming pot",
+   "work": "alchemy: melting snow into tonic over coals; crumbling dried herbs into the pot",
+   "palette": [
+    [
+     "indigo",
+     "#2E3A7A"
+    ],
+    [
+     "snow grey",
+     "#B8BEC4"
+    ],
+    [
+     "rust",
+     "#8A3B1E"
+    ]
+   ],
+   "pose": "Sitting on a great bone, knees apart, forearms resting on his thighs. Both hands cradle the soapstone pot close to his chest, steam curling up past his beard. The sheathed dagger rests at his hip. A flat, watchful stare over the pot's rim.",
+   "shape": "sit",
+   "setting": "At dawn, in falling snow, in the frost camp: hunters camped on the ice, great bones for tent poles; hide huts, bone fetishes, war drums, painted poles. A small coal brazier glows at his boots beside a painted pole. The pink dawn light catches the snow on his shoulders, and the brazier's orange glow warms his hands and jaw.",
+   "faces": [
+    "flat and unreadable, eyes level on the viewer",
+    "a rare, thin, confident smile at one corner of the mouth",
+    "a cold hard glare, brows low, jaw clenched",
+    "caught off guard, brows shot up, lips parted, steam on his breath"
+   ]
+  },
+  {
+   "id": "southerner-man--alchemy-5",
+   "name": "Tribal Paddle-Leap Brewer",
+   "twist": "A gloomy Tribal brewer who hugs everyone in the company, sighs that it is all hopeless and then leaps into the fray with the hardwood paddle he has stirred brews with for twenty years.",
+   "personality": "Melancholy and warm at once: quick to embrace, slow to smile, never quite giving up.",
+   "archetypes": [
+    "deredere",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a Tribal face with deep brown skin, a broad nose, heavy-lidded sad dark eyes, white chalk dots across his cheekbones and short twisted locks",
+   "bodyText": "a musclegut build, big arms and shoulders over a big round belly, deep brown skin bare to the hips",
+   "heightCm": 175,
+   "clothes": "dragonkin dress: a skimpy bronze-scaled breechclout on hip chains, a single scaled bronze pauldron with a horn crest, finned bronze bracers, a horned crest headband, bare feet; chest and belly bare",
+   "clothingSubtype": "skimpy dragonkin bronze scale, breechclout and pauldron",
+   "kit": "a broad hardwood brewing paddle, a pouch of red pepper powder on the hip chain",
+   "variant": "hardwood brewing paddle",
+   "work": "alchemy: stirring a brew vat with the paddle; scooping powder into a steaming pot",
+   "palette": [
+    [
+     "verdigris",
+     "#4A9A84"
+    ],
+    [
+     "oxblood",
+     "#6E1A1A"
+    ],
+    [
+     "brass",
+     "#B8912E"
+    ]
+   ],
+   "pose": "Airborne in a forward leap, belly first, both knees drawn up. Both hands drive the broad paddle down at a slant before him, a cloud of red pepper powder bursting off its blade. Pauldron and locks flying, mouth set in a sorrowful grimace.",
+   "shape": "leap",
+   "setting": "At noon, in the cold, in the war map floor: a sunken square floor of coloured sand shaped into mountains and coasts, tiny lead armies, long brass rakes, a viewing balcony all round, one lantern hung as the sun. He springs over a sand coastline, lead soldiers toppling beneath him. Cold noon light falls from above and the hanging lantern gilds his bronze scales and brown belly.",
+   "faces": [
+    "a quiet, mournful look, eyes heavy on the viewer",
+    "a sudden soft, confident grin, eyes crinkling warmly",
+    "brows knotted, teeth bared in a grim scowl at the viewer",
+    "eyes bulging, mouth wide, red powder dusting his nose"
+   ]
+  }
+ ],
+ "tokens": 10135,
+ "secs": 105
+}

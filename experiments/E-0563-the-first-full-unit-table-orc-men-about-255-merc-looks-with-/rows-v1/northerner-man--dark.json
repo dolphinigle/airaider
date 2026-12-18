@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 the spendthrift spire-runner, quiet, leaning in a high round doorway eating an apricot while his own shadow holds the rug he just bought (lean); 2 the ruined jarl's heir, quiet, sprawled on the dock rail with a shadow-smoking cane (sit); 3 the beast-tamer barbarian, combat, leaping onto a charging boar and roping its tusks with shadow nooses (leap); 4 the war-map lorekeeper, combat, backpedalling as he flings lead soldiers that swell into shadow spearmen (throw or toss); 5 the trusting chalk-pit miner, combat, sweeping a cursed spade at a barrow-wight (side swing); 6 the possessive physician, work, holding up a shroud while shadow streams from his fingers into the stain (cast or channel). No two shapes repeat in the group. Brace or block, draw or aim and turn (4 each in the table) are avoided, and overhead is not used. With the scenery hidden there are still six stories: a lazy shopper, a bored aristocrat, a joyful tackle, a panicked retreat, an apologetic digger and a tender obsessive."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--dark-1",
+   "name": "Nordic Spire-Runner Spendthrift",
+   "twist": "a spire-runner who races up the cave town's rock spires for prize purses, spends every win before he is back on the ground, and lets his own shadow carry home whatever he bought",
+   "personality": "easygoing and broke by choice, he meets every disaster with one dry line and an apricot",
+   "archetypes": [
+    "spendthrift",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair wind-reddened skin, a broad flat-bridged nose, heavy-lidded pale grey eyes, a short braided blond beard and a sunburnt brow",
+   "bodyText": "a big burly bear build, thick arms and shoulders, a big round belly and heavy thighs, fair wind-reddened skin on the bare arms and throat, no body hair",
+   "heightCm": 190,
+   "clothes": "a sleeveless brigandine vest of saffron cloth riveted with bronze scales, open at the throat and straining over the belly; loose sand-linen sirwal trousers gathered at the ankle; a wide teal sash; soft wrapped climbing boots; bare arms",
+   "clothingSubtype": "desert brigandine over runner's sirwal",
+   "kit": "a black-iron thumb ring that pours out his shadow, a slack empty silk purse on a cord, a short curved black-bladed climbing knife at the sash",
+   "variant": "shadow ring and climbing knife",
+   "work": "Athletics: hauling up a knotted rope hand over hand; vaulting from ledge to ledge",
+   "palette": [
+    [
+     "rust saffron",
+     "#c2702a"
+    ],
+    [
+     "sand linen",
+     "#e6d3a8"
+    ],
+    [
+     "deep teal",
+     "#1f5c5c"
+    ]
+   ],
+   "pose": "Leaning back against a round door frame, ankles crossed, belly forward, biting a dried apricot held in his right hand, left thumb hooked through his empty purse, while two black shadow-hands rising from his own shadow hold up a rolled red rug and a basket of apricots beside him; a flat, half-lidded deadpan look.",
+   "shape": "lean",
+   "setting": "At noon, in the cold, in the cave town: pale cone-shaped rock spires hollowed into homes, round doors at many heights, pigeon holes, knotted ropes, apricots drying on flat ledges, coloured rugs airing. A round door on a high ledge behind him, a rolled red rug and a basket of apricots, his breath faint in the air. Hard white noon light bounces off the pale rock onto his bronze scales and sunburnt brow.",
+   "faces": [
+    "half-lidded deadpan stare, mouth flat, beard neat",
+    "a broad lazy grin, a dried apricot held in his teeth",
+    "brows down, jaw set, a dry withering glare",
+    "eyes wide, cheeks puffed, cheeks gone pale in comic horror"
+   ]
+  },
+  {
+   "id": "northerner-man--dark-2",
+   "name": "Nordic Dock-Rail Disinherited Jarl",
+   "twist": "a jarl's heir who lost his lands in this very courtroom, still wears his torn dress uniform, and now hires out to sit in on trials and stare witnesses silent with eyes that pour shadow",
+   "personality": "arrogant, wry and unbreakable; he expects to be obeyed, and he has slept in ditches since the verdict",
+   "archetypes": [
+    "spoiled rich",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a Nordic face, pale ivory skin, a high-bridged narrow nose, sharp cheekbones, ice-blue eyes leaking thin black shadow at the corners, slicked-back ash-blond hair, a clean-shaven jaw",
+   "bodyText": "a tall-shouldered hunk build, broad chest, narrow waist, strong defined arms, pale ivory skin at the open collar and the bared shoulder, no body hair",
+   "heightCm": 181,
+   "clothes": "a fitted navy officer's tailcoat with tarnished gold braid, its left sleeve torn off at the shoulder, worn open over a tight white shirt ripped down the chest; fitted navy breeches with a gold stripe; scuffed, mud-spattered tall boots",
+   "clothingSubtype": "ragged noble guards' dress uniform",
+   "kit": "an ebony cane topped with a tarnished gold raven, curls of shadow at its tip; a signet ring on a thin chain",
+   "variant": "shadow-tipped ebony cane",
+   "work": "Intimidation: looming over a witness bench; snapping the cane against iron bars",
+   "palette": [
+    [
+     "tarnished navy",
+     "#232c4a"
+    ],
+    [
+     "old gold",
+     "#b08d3c"
+    ],
+    [
+     "claret",
+     "#6e1f2a"
+    ]
+   ],
+   "pose": "Sitting sprawled sideways on the rail of the iron dock, one boot up on the rail, left forearm on the raised knee with the signet ring dangling from his fingers on its chain, right hand resting the ebony cane across his thigh as thin black shadow coils from its tip; chin high, a bored cold stare.",
+   "shape": "sit",
+   "setting": "At dusk, in the rain, in the courtroom: steep courtroom panelled in black oak, an iron-barred dock in the middle, a judge's bench high as a pulpit, huge gold scales, rising benches. Rain streaming down the tall windows, candles burning low on the judge's bench, the benches empty. Grey dusk light through the rain-streaked glass and warm candlelight off the gold scales catch his braid and one cheek.",
+   "faces": [
+    "chin raised, cold bored stare, lips thin",
+    "a slow superior smirk, one brow lifted",
+    "teeth bared in a sneer, black shadow pouring from his eyes",
+    "mouth agape, brows shot up, flustered pink rising past the collar"
+   ]
+  },
+  {
+   "id": "northerner-man--dark-3",
+   "name": "Nordic Oak-Hollow Boar-Roping Tamer",
+   "twist": "a roaring beast-tamer who throws himself at every maddened animal barehanded, binds it with nooses of shadow so no one has to kill it, and then feeds it out of his own ration",
+   "personality": "huge-hearted and wild, he laughs through every fight and fixes his friends' troubles before they speak",
+   "archetypes": [
+    "nice guy",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a Nordic face, ruddy weathered fair skin, a broken crooked nose, a wide gap-toothed grin, bright green eyes, a wild red beard with two braids",
+   "bodyText": "a massive bara build with sculpted abs, a deep chest and bulging arms, ruddy fair skin, thick red hair on the chest and forearms",
+   "heightCm": 181,
+   "clothes": "a skintight moss-green knitted wool undershirt torn open across the chest and off one shoulder, skintight brown wool leggings ripped at both knees, cross-wrapped hide boot bindings, a wolf-tooth necklace",
+   "clothingSubtype": "ragged skintight northern knitwear",
+   "kit": "a pouch of acorns, a black bone whistle on a thong; nooses of black shadow from his bare hands",
+   "variant": "shadow-noose bare hands",
+   "work": "Animal Handling: coaxing a wild elk with an acorn on his open palm; scratching a calmed boar behind the ears",
+   "palette": [
+    [
+     "moss green",
+     "#4b6b3a"
+    ],
+    [
+     "bark brown",
+     "#5a3a22"
+    ],
+    [
+     "bone white",
+     "#e8e0cc"
+    ]
+   ],
+   "pose": "Mid-leap onto the back of a charging giant brown boar, knees tucked, braids flying, both arms flung down as two nooses of black shadow lash tight round its tusks and wrench its head up; mouth wide in a joyful roar.",
+   "shape": "leap",
+   "setting": "At afternoon, in thin fog, in the hollow oak: inside of a vast living oak, twisting brown walls like frozen smoke, acorn heaps, a carved owl face, a knot-hole window, amber sap dripping over old coins. A giant brown boar charging through the acorn heaps, acorns scattering. Grey foggy light through the knot-hole window and the amber glow of the sap lie warm on his bare chest.",
+   "faces": [
+    "open honest look, a soft half-smile in the red beard",
+    "a huge gap-toothed laugh, eyes creased",
+    "nostrils flared, teeth bared in a battle roar",
+    "eyes bulging, cheeks bright red, beard bristling in comic alarm"
+   ]
+  },
+  {
+   "id": "northerner-man--dark-4",
+   "name": "Slavic War-Map Lead-Soldier Hothead",
+   "twist": "the company's war-map keeper, who knows every famous battle by heart, charges into fights shouting the names of dead heroes, and backs off flinging his cursed lead soldiers the moment a real blade comes for him",
+   "personality": "loud, passionate and brave right up to the instant of danger, then frankly terrified and still yelling",
+   "archetypes": [
+    "hot-blooded",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair pink-toned skin, a wide snub nose, thick dark brows over round hazel eyes, high broad cheekbones, a short dark stubble and a messy dark topknot",
+   "bodyText": "a broad bara build with sculpted abs, a thick chest and heavy shoulders, fair pink-toned skin bare from throat to belt, no body hair",
+   "heightCm": 184,
+   "clothes": "a short black haori with vermilion lining worn open over a bare chest, its sleeves tied back with cord; a wide jade obi; loose black hakama; straw sandals with bare ankles",
+   "clothingSubtype": "open eastern scholar's robe, bare-chested",
+   "kit": "a lacquered vermilion box of black lead soldiers, a rolled battle scroll tucked in the obi",
+   "variant": "cursed lead soldiers",
+   "work": "Lore: raking coloured sand into a mountain range; setting out lead armies to replay an old battle",
+   "palette": [
+    [
+     "vermilion",
+     "#d13b2a"
+    ],
+    [
+     "ink black",
+     "#16141a"
+    ],
+    [
+     "jade",
+     "#3fa47a"
+    ]
+   ],
+   "pose": "Backpedalling onto the back foot, torso twisted, the right arm at full follow-through flinging a handful of lead soldiers that swell mid-air into black shadow spearmen, the left arm clutching the open soldier box to his bare chest; mouth open in a shout, eyes wide with fright.",
+   "shape": "throw or toss",
+   "setting": "At night by lantern light, in the cold, in the war map floor: a sunken square floor filled with coloured sand shaped into mountains and coasts, tiny lead armies, long brass rakes, a viewing balcony all round, one lantern hung as the sun. A toppled brass rake, sand kicked up, shadow spearmen rising out of it. The single hanging lantern throws warm gold straight down across his bare chest and shoulders.",
+   "faces": [
+    "earnest wide-eyed look, mouth set, brows raised",
+    "a fierce shouting grin, chin up",
+    "brows clenched, teeth gritted, a red-faced war cry",
+    "eyes huge, mouth wobbling, sweat on his brow in comic panic"
+   ]
+  },
+  {
+   "id": "northerner-man--dark-5",
+   "name": "Slavic Chalk-Pit Barrow-Spade Sweetheart",
+   "twist": "a sweet, trusting chalk miner who believes every treasure map he is sold, adores whoever pays him most, and whose cursed spade throws a black blade of shadow at anything that rises from the trench",
+   "personality": "soft, cheerful and easily fooled, his whole heart follows the gold",
+   "archetypes": [
+    "innocent",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair ruddy skin, a broad round nose, wide trusting blue eyes, full cheeks, a thick brown beard dusted white with chalk",
+   "bodyText": "a big burly bear build, thick arms, a broad chest and a big round belly, fair ruddy skin streaked with chalk dust, thick brown hair across the chest and belly",
+   "heightCm": 189,
+   "clothes": "a grey wolf-fur breechclout on a braided belt, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a short grey wolf-fur mantle round the shoulders, open over the bare chest and belly; fur-wrapped boots; an ochre gold arm ring",
+   "clothingSubtype": "skimpy northern fur breechclout and mantle",
+   "kit": "a long-handled iron barrow-digger's spade cut with black runes, a chalk-dusted gold coin on a thong round the neck",
+   "variant": "rune-cursed iron spade",
+   "work": "Mining: driving the spade into white chalk with a boot on the blade; heaving a block of chalk out of the trench",
+   "palette": [
+    [
+     "wolf grey",
+     "#7d7f84"
+    ],
+    [
+     "ochre gold",
+     "#d4a12a"
+    ],
+    [
+     "pine green",
+     "#1e3d2f"
+    ]
+   ],
+   "pose": "Low and spun from the hips, front knee bent, both hands driving the iron spade in a level sweep at shin height as a crescent of black shadow leaps off the blade and cuts the legs from a bony wight; belly forward, chalk dust flying, an apologetic startled face.",
+   "shape": "side swing",
+   "setting": "In the morning, under a clear sky, at the chalk giant: steep green hillside cut with a huge white chalk figure holding two clubs, raked edges, grazing ponies, a burial mound at its feet, fluttering skylarks. A fresh white trench dug at the mound's edge, a bony barrow-wight lurching out of it. Clear morning sun bounces off the white chalk up under him, lighting his belly and beard.",
+   "faces": [
+    "wide trusting eyes, a soft hopeful smile",
+    "a beaming grin, biting the gold coin",
+    "brows knotted, lower lip pushed out, a hurt glare",
+    "eyes round, mouth a startled O, chalk puffing off his beard"
+   ]
+  },
+  {
+   "id": "northerner-man--dark-6",
+   "name": "Slavic Storm-Gallery Shroud Physician",
+   "twist": "the captain's personal physician, who keeps a linen shroud cut to his patron's measure and draws each of the captain's wounds into it as a brown shadow-stain, while quietly making sure no other doctor is ever let near him",
+   "personality": "gentle-voiced and endlessly attentive, he plays everyone around the captain like pieces and would bury any rival for that one bedside",
+   "archetypes": [
+    "manipulator",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale cool skin, a long straight nose, deep-set dark eyes under heavy lids, a precise trimmed black beard, black hair combed neatly back",
+   "bodyText": "a tall lean-waisted hunk build, broad shoulders and a strong chest under fitted cloth, pale cool skin on the hands and throat, a light dusting of dark chest hair at the collar",
+   "heightCm": 190,
+   "clothes": "a fitted high-collared plum doublet buttoned to the throat, a white long-sleeved shirt with tight cuffs, close-fitting pewter-grey breeches, tall black riding boots, a pewter chain of keys at the belt",
+   "clothingSubtype": "buttoned-up court physician's doublet",
+   "kit": "a long linen shroud, a black silver lancet in a wrist sheath, a pewter key chain",
+   "variant": "shroud and black lancet",
+   "work": "Doctor: drawing a wound's shadow out with the lancet; folding the stained shroud into its case",
+   "palette": [
+    [
+     "plum",
+     "#5b2a6e"
+    ],
+    [
+     "pewter",
+     "#8a9096"
+    ],
+    [
+     "candle wax",
+     "#efe6cf"
+    ]
+   ],
+   "pose": "Standing straight, both hands holding a long linen shroud up and taut before him, threads of black shadow streaming from his fingertips into the cloth where a faint face darkens into the weave; head tilted, a tender, adoring smile, his eyes fixed and glinting.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in a storm, in the shroud gallery: a pale high gallery hung with rows of ancient linen shrouds, each stained with a faint brown face, grey light behind them, incense bowls on chains, one shroud bulging outward. Lightning flickers at the high windows behind the linen, incense smoke drifting. The storm-grey dawn through the hanging shrouds lies pale on him, with a white flash across his face.",
+   "faces": [
+    "a calm, attentive look, lips softly closed",
+    "a warm, tender smile, eyes adoring",
+    "smile gone, eyes cold and fixed, jaw tight",
+    "brows shot up, mouth open, a flustered flush over the beard"
+   ]
+  }
+ ],
+ "tokens": 13062,
+ "secs": 127
+}

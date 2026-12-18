@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1) a drifter-cook leaning on a shrine pillar, biting a stolen skewer while she hides a lifted bracelet behind her back: lean. 2) a tipsy fishwife-cook, suddenly sober, cocking a filleting knife back to throw, with her bottle still in hand: draw or aim. 3) a blushing, grumbling raven-tower pie cook seated on the ledge, crimping a crust: sit. 4) an armoured shipyard cook stirring the stew paddle and turning back over her shoulder, half laughing and half in tears: turn. 5) a scarred desert baker striding between statues with a bread peel and a fox kit tucked in her collar: walk or stride. No shape repeats in the group. Side swing and thrust are avoided, and so is overhead, which the same job already has twice. With the scenery hidden there are still five stories: a thief, a sobered drunk, a flustered grump, a weeping rule-keeper, and a soft-hearted brute."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--cooking-1",
+   "name": "Copper-Fingered Drifter Cook",
+   "twist": "a road cook who drifts from camp to camp, cooks a feast at every fire she joins, and leaves each one a little lighter in jewellery",
+   "personality": "sunny, footloose and light-fingered; she steals small, gives big, and is gone by morning",
+   "archetypes": [
+    "free spirit",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with warm tan skin, tall grey wolf ears with dark tips, a mischievous lopsided smile, a small gap between her front teeth, amber eyes, and a messy ash-blonde braid",
+   "bodyText": "curvy build with a soft waist, full hips and thighs and a generous bust; warm tan skin across bare shoulders, midriff and legs; a bushy grey wolf tail with a dark tip",
+   "heightCm": 160,
+   "clothes": "a knotted saffron cloth bandeau over a stiff laced bodice band, a bare midriff, a short wrapped hip skirt split at the side over snug linen shorts, a dozen mismatched bangles, and sandals laced to the calf",
+   "clothingSubtype": "skimpy wanderer's wrap",
+   "kit": "a long iron roasting skewer of charred meat, a battered tin frying pan hanging from a hip cord, a lifted copper bracelet",
+   "variant": "iron roasting skewer",
+   "work": "roadside fire-cook: turning skewers over coals; tossing chopped onions into a hot tin pan",
+   "palette": [
+    [
+     "saffron",
+     "#e8a520"
+    ],
+    [
+     "teal",
+     "#1f8a86"
+    ],
+    [
+     "sun-bleached cream",
+     "#efe4c8"
+    ]
+   ],
+   "pose": "Leaning one shoulder against a pillar, her ankles crossed and her hip cocked. Her right hand holds the meat skewer at her lips as she bites a chunk off; her left hand is tucked behind her back, closed on a copper bracelet. Her tail curls lazily and her eyes are bright and innocent.",
+   "shape": "lean",
+   "setting": "At noon, in a dusty haze, in The shrine of borrowed beats: a temple roofed like a drum; copper skin braces, red hide rings, crossed clubs in offering niches. A small offering fire smoulders in a niche beside her, with a plate of roast meat on the stone. Hard noon light falls through the dust in a shaft and gilds her skin and bangles, with copper glints along her arm.",
+   "faces": [
+    "calm and amused, the ears relaxed, a faint lopsided smile",
+    "a wide gap-toothed grin, chin up, the ears perked forward",
+    "the brows drawn hard, a bared fang, the ears pinned back",
+    "caught out, eyes huge, mouth open in a guilty gasp, the ears shot straight up"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--cooking-2",
+   "name": "Wine-Flushed Wharf Fishwife",
+   "twist": "a harbour fish-cook who is cheerfully drunk from dawn, kisses every sailor's cheek, and sobers in a blink to put a gutting knife in anyone who reaches for her people",
+   "personality": "flirty and sloshed by habit, sharp and suspicious underneath; she checks every stranger's hands before she pours",
+   "archetypes": [
+    "yottadere",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a round, soft face with fair rosy skin and a wine flush on her cheeks, heavy-lidded green eyes now sharp, a beauty mark by her lip, a full mouth, black wolf ears, and loose dark auburn curls under a kerchief",
+   "bodyText": "voluptuous build: a heavy bust, a narrow waist, broad hips and strong forearms from hauling fish; fair skin; a thick black wolf tail",
+   "heightCm": 169,
+   "clothes": "a high-necked oatmeal wool smock dress with long sleeves rolled to the elbow, laced at the waist by a broad canvas girdle, a stained sailcloth apron, a knotted red kerchief over her hair, and tall waxed boots",
+   "clothingSubtype": "plain fishwife's smock",
+   "kit": "a slim filleting knife, a corked green wine bottle, a gutting board slung at her hip",
+   "variant": "thrown filleting knife",
+   "work": "fish-cook: splitting and gutting the catch on her board; dropping fillets into a smoking pan",
+   "palette": [
+    [
+     "oatmeal",
+     "#cdbf9e"
+    ],
+    [
+     "kerchief red",
+     "#b8282f"
+    ],
+    [
+     "bottle green",
+     "#2e5a3a"
+    ]
+   ],
+   "pose": "Her weight is rocked back onto the rear foot, her right arm cocked behind her ear with the thin filleting knife pinched by the blade, and her left arm thrust out pointing past the viewer with the wine bottle still clutched in that fist. The flush on her face is gone to a cold, narrowed glare.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in grey gloom, in The harbour town: wharves and fish markets; nets, shell totems, wrecked boats, tide pools. Her gutting table stands behind her, piled with silver fish and an overturned basket. The flat, pale dawn light catches the wet planks and the knife edge and turns her face cool and colourless.",
+   "faces": [
+    "sleepy-eyed and flushed, a lazy half-smile",
+    "a tipsy beaming grin, cheeks pink, one ear flopped",
+    "sober and cold, eyes narrowed, lips pressed thin",
+    "a hiccup of shock, eyes wide, both ears flat, mouth a startled O"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--cooking-3",
+   "name": "Grumbling Raven-Tower Pie Cook",
+   "twist": "the messenger tower's pie cook, who complains at length about the birds, the stairs and the damp, and goes scarlet and wordless whenever the young courier thanks her for his pie",
+   "personality": "crotchety, wordy and contrary in general, tongue-tied the moment anyone is kind to her",
+   "archetypes": [
+    "hajidere",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a long face with pale olive skin, a strong straight nose, thick dark brows set in a permanent frown, a blush across her cheeks, slate-blue eyes, brindled brown wolf ears, and a heavy black bun stuck with a wooden pin",
+   "bodyText": "curvy build, full and soft at hip and bust with a round bottom; pale olive skin over bare shoulders, cleavage and thighs; a brindled brown wolf tail",
+   "heightCm": 172,
+   "clothes": "a low-cut plum laced bodice worn open over a sheer cream chemise slipping off one shoulder, a deep neckline, a long wrap skirt slit to the hip over short linen drawers, a flour-dusted half apron tied at the side, and bare feet",
+   "clothingSubtype": "revealing laced bodice and slit skirt",
+   "kit": "a wooden pie dish of raw-meat filling under dough, a bone crimping fork, a flour cloth",
+   "variant": "bone crimping fork",
+   "work": "pie cook: rolling and laying the crust; crimping the pie edge with a fork",
+   "palette": [
+    [
+     "plum",
+     "#6a2a55"
+    ],
+    [
+     "flour cream",
+     "#f1e7d3"
+    ],
+    [
+     "slate blue",
+     "#4d6680"
+    ]
+   ],
+   "pose": "Sitting sideways on a stone step with her knees together and the pie dish balanced on her lap. Her left hand steadies the rim while her right presses the bone fork into the crust edge. Her head is turned toward the viewer, cheeks scarlet, mouth half open on a grumble.",
+   "shape": "sit",
+   "setting": "At dusk, in rain, in The raven tower: hollow tower of white-streaked basalt ringed with hundreds of nesting holes, black feathers drifting down, tiny message capsules on a rack, a spiral ledge, a bowl of raw meat. A clay oven glows in a niche of the ledge, and ravens perch on the rim of the meat bowl. Warm oven light warms one side of her; cold rain light from the open top silvers the other.",
+   "faces": [
+    "a sour, put-upon frown, the ears half lowered",
+    "a reluctant proud grin, the blush deepening, the ears perked",
+    "a scowling lecture-glare, brows knotted, a fang bared",
+    "bright scarlet and flustered, mouth flapping wordlessly, the ears straight up"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--cooking-4",
+   "name": "Weeping Slipway Mess-Sergeant",
+   "twist": "the shipwrights' mess cook, who serves every ration to the regulation ounce in polished armour, and laughs, sobs and rages in turn over the same pot of stew",
+   "personality": "dutiful and proper in every rule, with her feelings crashing through her like a tide",
+   "archetypes": [
+    "by-the-book",
+    "mood swinger"
+   ],
+   "changed": "",
+   "face": "a narrow, fine-boned face with porcelain-fair skin, tear tracks on her cheeks, a wide laughing mouth, high arched brows, grey eyes, snow-white wolf ears, and a short white bob tucked under a padded coif",
+   "bodyText": "slender build, long-limbed and narrow-hipped with lean arms; fair skin at the throat and wrists; a slim white wolf tail",
+   "heightCm": 167,
+   "clothes": "a burnished steel lamellar cuirass laced over a sleeveless white cook's tunic, steel tassets over close-fitting grey breeches, a padded white coif, rolled linen sleeves on bare forearms, and tall hobnailed boots",
+   "clothingSubtype": "lamellar over cook's whites",
+   "kit": "a long oak stew paddle, a brass ration ladle on a chain at her belt, a slate tally tablet hanging at her hip",
+   "variant": "oak stew paddle",
+   "work": "mess cook: stirring the great stew pot with the paddle; ladling exact rations into bowls",
+   "palette": [
+    [
+     "burnished steel",
+     "#9aa3ab"
+    ],
+    [
+     "cook's white",
+     "#f4f2ec"
+    ],
+    [
+     "signal blue",
+     "#2a4e9c"
+    ]
+   ],
+   "pose": "Both hands are on the oak paddle sunk in the stewpot, her shoulders still driving the stir. She has turned her head and torso back over her left shoulder toward the viewer, laughing through tears, her white tail whipping out behind her.",
+   "shape": "turn",
+   "setting": "In the morning, in a storm, in The shipyard cradle: half-built warship towering on its slip, pale curved ribs against the sky, steaming plank boxes, caulking pots, a giant unpainted eagle figurehead, shavings underfoot. A great iron stewpot steams on a fire under a canvas lean-to, with stacked wooden bowls beside it. Storm-grey light flashes off her lamellar, and red firelight glows up on her chin and her wet cheeks.",
+   "faces": [
+    "proper and composed, chin level, a faint tremor in her lip",
+    "a huge teary laugh, eyes shining, the ears perked",
+    "furious and red-eyed, jaw clenched, the ears pinned flat",
+    "a gasp of horror, hands' worth of shock in her raised brows, mouth agape, the ears flung back"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--cooking-5",
+   "name": "Scarred Ash-Bread Baker",
+   "twist": "a scarred desert bread-baker who snarls at every soldier in the queue and keeps an orphaned fox kit in her collar, feeding it the first warm crust of every batch",
+   "personality": "glares, growls and threatens; she melts over anything small and furry, and lives for one word of praise from her captain",
+   "archetypes": [
+    "scary softie",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "an angular face with deep bronze-brown skin, a pale scar running from brow to jaw across one eye, a glare from heavy-lidded copper eyes, a crooked nose, torn black wolf ears, and a cropped shock of rust-red hair",
+   "bodyText": "slender build, long and wiry with sharp hips and a flat stomach; bronze-brown skin; a ragged black wolf tail",
+   "heightCm": 170,
+   "clothes": "a sleeveless jerkin of tight laced indigo suede moulded to her ribs, close-fitting sand-coloured hose wrapped tight to the calf with linen bands, an ash-grey scarf knotted loose at the throat, and fingerless leather bracers",
+   "clothingSubtype": "skintight desert hose and laced jerkin",
+   "kit": "a long wooden bread peel with a round flatbread on it, a leather flour bag on a hip strap, a tiny fennec fox kit in her scarf",
+   "variant": "wooden bread peel",
+   "work": "baker: slapping dough rounds onto the oven stone; drawing the loaves out on the peel",
+   "palette": [
+    [
+     "indigo",
+     "#2c3a78"
+    ],
+    [
+     "sand",
+     "#d6b27c"
+    ],
+    [
+     "rust red",
+     "#b24a24"
+    ]
+   ],
+   "pose": "Mid-stride, the long peel held low and level in her right hand with a steaming flatbread on its blade. With her left hand she tucks a torn crust into her scarf, where a fox kit's head pokes out to take it. Her scowl is cracking into a soft, crooked smile, and her tail swings.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in ashfall, in The valley of statues: stone figures lining a desert valley; cracked statues, empty plinths, stone rubble, carved wards. Behind her a domed clay oven glows on a broken plinth, with flatbreads cooling on the stone. Soft grey ash drifts through a hazy amber sun, which glows warm on her skin and on the bread.",
+   "faces": [
+    "a flat, scarred glare, the ears lowered",
+    "a crooked fierce grin of pride, the ears up, eyes bright",
+    "a snarl with fangs bared, the scar pulled tight, the ears pinned",
+    "caught cooing, eyes wide, cheeks flushed, mouth open mid-squeak, the ears straight up"
+   ]
+  }
+ ],
+ "tokens": 7836,
+ "secs": 85
+}

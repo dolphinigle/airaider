@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 lion-dance bodyguard braced behind a lion-head buckler while his spirit foo dog charges in the ash (brace or block). 2 wolf-hide doctor walking a foggy chimney street with a huge spirit tortoise (walk or stride). 3 genki gambler snapping a rope dart across the storm-tossed barge as a spirit koi coils (throw or toss). 4 chubby armoured lockpicker reaching up into a locker niche, his spirit weasel poking out (overhead, a quiet reach and the only overhead in the table). 5 frightened elf-silk hunter hauling a snare sapling back at the idol with a white spirit hare (haul carry or drag). 6 courtly gilt-pistol aiming with a two-tailed spirit cat in the white room (draw or aim). There are no repeats in the group, and none of the shapes are kneel or sit. With the scenery hidden there are six stories: a guard, a healer, a gambler, a thief, a coward and a dandy."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--animal-companion-1",
+   "name": "Chinese Lion-Dance Bodyguard",
+   "twist": "A lion dancer who swore himself to the captain after one kind word, now snarls at anyone who mentions it, and scolds his spirit foo dog while he feeds it his own rations.",
+   "personality": "Scowling, proud and touchy; does whatever the captain says without a second thought and insists he only does it because nobody else could do it right.",
+   "archetypes": [
+    "tsundere",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light-tan skin, sharp single-lidded eyes under heavy straight brows, a narrow high-bridged nose, a stubborn set jaw; black hair in a short tied-back tail with loose strands",
+   "bodyText": "lean build, long and wiry, ropey forearms and a flat hard stomach; light-tan skin shows at the bare arms and open collar",
+   "heightCm": 180,
+   "clothes": "a lion-dance costume cut down for fighting: a sleeveless vermilion silk jacket with gold-fringed shoulders, fitted black trousers wrapped at the calves with gold cord, black cloth shoes, a fringed gold sash at the hip",
+   "clothingSubtype": "costume: lion-dance troupe fighter",
+   "kit": "a round lacquered buckler carved as a roaring lion's head, a short straight jian, a spirit foo dog as big as a mastiff with a curled stone-like mane and a faint gold glow",
+   "variant": "lion-head buckler and jian",
+   "work": "Artistry: repaints the lion-head buckler's eyes in fresh gold; stitches new silk fringe onto the costume's shoulders",
+   "palette": [
+    [
+     "Vermilion",
+     "#d8322a"
+    ],
+    [
+     "Lion gold",
+     "#e0b030"
+    ],
+    [
+     "Black lacquer",
+     "#1c1a1a"
+    ]
+   ],
+   "pose": "Braced low with his left shoulder driven into the lion-head buckler, knees bent deep, back heel dug in, he holds the jian short and level in his right hand behind the rim. His glowing foo dog bursts past his hip, jaws wide. His face is set in a furious, protective scowl.",
+   "shape": "brace or block",
+   "setting": "At dusk, in falling ash, in Footprints in the sand: huge clawed footprints running across the dunes, an empty camp of torn tents and cold fire rings, claw marks raked through the canvas, thin mist and dark shapes half-seen behind it. The low red dusk burns through the grey ash, rims his fringe and the lacquered lion in orange, and the foo dog's gold glow lights his chest from below.",
+   "faces": [
+    "chest up, head turned slightly, brows down and mouth flat, eyes fixed on the viewer in a guarded glare",
+    "chest up, a reluctant cocky grin pulling one side of his mouth, chin lifted, eyes on the viewer",
+    "chest up, teeth bared in a snarl, brows knotted hard, eyes blazing at the viewer",
+    "chest up, face gone red to the ears, mouth open mid-protest, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--animal-companion-2",
+   "name": "Chinese Tortoise-Paced Bonesetter",
+   "twist": "A battlefield doctor who has set more bones than he can count and no longer flinches at any of them; he walks his rounds at the pace of the ancient spirit tortoise that carries his medicine chests.",
+   "personality": "Dry, unhurried and unshockable; gives grim news in a flat voice, takes every hard job himself, and has never once asked for help.",
+   "archetypes": [
+    "jaded",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a Chinese face, sun-browned light skin, heavy-lidded single-lidded eyes with deep tired creases, a broad flat-bridged nose, a short black beard trimmed close along a square jaw; black hair cropped short",
+   "bodyText": "hunk build, broad shoulders and a deep chest under a close fit, thick arms and a narrow waist; sun-browned skin at the throat and hands",
+   "heightCm": 182,
+   "clothes": "wolfkin trail dress: a fitted grey hide jerkin laced shut to the throat with long fitted sleeves, a short wolf-pelt mantle over the shoulders, fitted laced hide leggings, wrapped fur-trimmed boots, a wide bone-buckled belt",
+   "clothingSubtype": "body-hugging: wolfkin hide jerkin and pelt mantle",
+   "kit": "a bronze-capped walking staff, a rolled hide case of acupuncture needles at the belt, a spirit tortoise as big as a pony with a jade-green shell carrying two lashed medicine chests",
+   "variant": "needle roll and staff",
+   "work": "Doctor: pulls a dislocated shoulder back into place; slides a fine needle into a wrist",
+   "palette": [
+    [
+     "Wolf grey",
+     "#7a7d80"
+    ],
+    [
+     "Bone",
+     "#d9cfb8"
+    ],
+    [
+     "Old jade",
+     "#3f8f6a"
+    ]
+   ],
+   "pose": "Mid-stride, weight rolling onto his front foot, he plants the staff with his right hand and rests his left palm on the tortoise's shell beside him. The two of them walk slowly, step for step. His face is calm and weary, a faint dry half-smile in the beard.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in fog, in The chimney row: a black slope packed with bulging terracotta chimneys, pot-shaped doorways, a street paved in broken red glaze, clay handles for stair rails. The pale dawn turns the thin fog pearly and warms the terracotta, and a soft reddish glow comes up off the glazed street onto his legs and the tortoise's shell.",
+   "faces": [
+    "chest up, heavy-lidded and still, mouth flat, eyes level on the viewer",
+    "chest up, a slow crooked grin through the beard, eyes creased, looking at the viewer",
+    "chest up, jaw clenched, brows hard and low, a cold stare at the viewer",
+    "chest up, eyebrows shot up and mouth half open, a rare startled look straight at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--animal-companion-3",
+   "name": "Chinese Rope-Dart High Roller",
+   "twist": "A loud, bouncing gambler who runs every crew he joins as if it were his card table, bets on every brawl, and sneers at the losers while he hands them their stake back.",
+   "personality": "Bursting with energy and noise, sarcastic and condescending, quick to mock and quicker to lead the charge.",
+   "archetypes": [
+    "genki",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a Chinese face, pale golden skin, bright upturned single-lidded eyes, a small sharp nose, a wide mobile mouth with a dimple on one side; black hair shaved at the sides and gathered in a high topknot",
+   "bodyText": "slender build, long-limbed and light, a narrow chest and slim waist with clean lean muscle; pale golden skin bare across the chest, stomach and thighs",
+   "heightCm": 178,
+   "clothes": "skimpy gambler's silks: a short open plum silk vest with no shirt beneath, fitted plum silk shorts cut high on the thigh, a broad ivory sash knotted at the hip, wrapped ankle cords and bare feet",
+   "clothingSubtype": "skimpy: gambling-house silks",
+   "kit": "a rope dart with a teal silk-tasselled steel point on a long braided cord, a string of ivory counters at the sash, a spirit koi as long as a man, teal and white, swimming through the air",
+   "variant": "rope dart",
+   "work": "Leadership: slaps a card down and calls out the night's watch rota; claps a sulking recruit on the back to send him off",
+   "palette": [
+    [
+     "Plum silk",
+     "#7b2f5c"
+    ],
+    [
+     "Ivory",
+     "#efe6d0"
+    ],
+    [
+     "Storm teal",
+     "#1f8a8a"
+    ]
+   ],
+   "pose": "Up on the balls of his feet, hips twisted hard, he has just whipped his right arm forward and the rope dart's steel point streaks out straight at the viewer. His left hand pinches the cord's tail high. The spirit koi corkscrews round his waist. His face is a delighted, mocking grin.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in a storm, in The gambling barge: a low river barge hung with plum silk curtains, round card tables, towers of ivory counters, a spinning fortune wheel, a tiger on a gold chain. Rain lashes the tilting deck, the curtains whip and counters scatter across the tables. The flat grey storm light slides wet and silver over his bare skin, and the koi's teal glow lights his face.",
+   "faces": [
+    "chest up, chin tilted, a lazy sneer on one corner of the mouth, eyes on the viewer",
+    "chest up, a huge open grin, eyes bright and crinkled, looking at the viewer",
+    "chest up, lip curled, brows pinched in scorn, glaring at the viewer",
+    "chest up, mouth dropped open, eyebrows high, a comically caught-out stare at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--animal-companion-4",
+   "name": "Korean Weasel-Lock Burglar",
+   "twist": "A round, unsmiling burglar in studded armour who breeds locks the way others breed dogs, breaks them to learn them, and slips a mended blanket onto your cot without a word.",
+   "personality": "Cool, blunt and unreadable; obsessed with mechanisms, ready to wreck anything for a new trick, and kind only in silence.",
+   "archetypes": [
+    "kuudere",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair skin with a pink flush on round full cheeks, narrow single-lidded eyes, a short broad nose, small level mouth; black hair cut in a short bowl with a straight fringe",
+   "bodyText": "chubby build, a big soft belly and full cheeks, broad soft shoulders and thick arms with little visible muscle; fair skin at the bare forearms and neck",
+   "heightCm": 184,
+   "clothes": "Korean dujeong-gap studded armour: a knee-short slate-blue brigandine coat studded with brass rivets and belted under the belly, brick-red quilted sleeves rolled to the elbow, loose dark trousers tied above the ankle, soft leather boots",
+   "clothingSubtype": "armoured: Korean brigandine (dujeong-gap)",
+   "kit": "a roll of brass picklocks and torsion wrenches at the belt, a small padlock hung on a cord, a sleek spirit weasel as long as an arm with a silvery glow",
+   "variant": "lockpick roll",
+   "work": "Roguery: teases a stiff lock open with two picks; files a copied key smooth",
+   "palette": [
+    [
+     "Slate blue",
+     "#4a5560"
+    ],
+    [
+     "Brick red",
+     "#a33a2c"
+    ],
+    [
+     "Old brass",
+     "#b08a3e"
+    ]
+   ],
+   "pose": "Standing on his toes, belly against the bunk frame, both arms raised over his head into the locker niche: his left hand holds the niche's lid up, his right turns a pick in its lock. The spirit weasel pours out over his wrist. His face is blank and absorbed.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in clear weather, in The barracks vault: a low grey barrel vault like a tunnel, iron cots in two straight rows, red blankets folded square, a locker niche cut above every bed. Clear afternoon light falls in from the vault's open end in a long pale band down the aisle, warm on his brass studs and the red blankets, and the weasel's silver glow lights his raised hands.",
+   "faces": [
+    "chest up, round face still and expressionless, eyes level on the viewer",
+    "chest up, the smallest satisfied smile, eyes narrowed and pleased, on the viewer",
+    "chest up, cheeks set hard, brows flat, a cold heavy stare at the viewer",
+    "chest up, cheeks flushed deep pink, eyes round, mouth a small startled o, looking at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--animal-companion-5",
+   "name": "Japanese Hare-Snare Runaway",
+   "twist": "A hunter who flees every fight he can see coming and snares food at the edge of every camp, but who goes red-eyed and silent and cannot be stopped once a fight corners him, with his white spirit hare grown to the size of a bear.",
+   "personality": "Jumpy and quick to bolt, looks after himself first; quiet and watchful until cornered, then a frenzy that frightens his own side.",
+   "archetypes": [
+    "coward",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light warm-beige skin, wide-set single-lidded eyes that dart, a straight narrow nose, a soft full mouth, a small scar through one eyebrow; shaggy black hair falling past the ears",
+   "bodyText": "hunk build, broad chest, hard abs and big arms under a slim waist; light warm-beige skin bare across the chest, stomach and shoulders",
+   "heightCm": 177,
+   "clothes": "elven-cut silks worn open: a leaf-green silk wrap vest hanging open off the shoulders to bare the chest, a silver cord belt, fitted moss-green leggings slit up the outer thigh, wrapped silver-thread shin bands and soft boots",
+   "clothingSubtype": "revealing: elven leaf silks",
+   "kit": "a coil of snare cord, a short tanto skinning knife at the belt, a pouch of bone pegs, a white spirit hare as big as a dog with ember-orange eyes",
+   "variant": "snare cord and tanto",
+   "work": "Survival: bends a sapling down and pegs it as a spring snare; skins a rabbit with quick short cuts",
+   "palette": [
+    [
+     "Moss green",
+     "#5a7a3a"
+    ],
+    [
+     "Pale silver",
+     "#c8cdd2"
+    ],
+    [
+     "Ember orange",
+     "#e06a1e"
+    ]
+   ],
+   "pose": "Leaning back hard on his heels, chest straining, he hauls a bent sapling down with the snare cord wrapped twice round his right fist, his left hand jamming a bone peg into the ground. The spirit hare stands bolt upright beside him. His eyes dart sideways in a nervous, sweating grimace.",
+   "shape": "haul carry or drag",
+   "setting": "At night by firelight, in gloom, in The beast idol: an animal-headed temple of weathered stone, dark dens under its steps, gnawed bones scattered, claw-marked trees, tracks pressed into the mud. A small campfire burns at the temple's foot, its orange light flickering over his bare chest and the stone muzzle above, while the hare's pale glow lifts his face out of the gloom.",
+   "faces": [
+    "chest up, shoulders hunched, wary eyes on the viewer, lips pressed",
+    "chest up, a relieved boyish grin, eyes bright, looking at the viewer",
+    "chest up, eyes gone hard and burning, teeth bared, staring the viewer down",
+    "chest up, eyes huge, mouth open in a yelp, hair on end, looking straight at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--animal-companion-6",
+   "name": "Japanese Gilt-Pistol Courtier",
+   "twist": "A flawless courtier-alchemist who treats every prisoner and every patron with the same exquisite bow, brews his own spirit shot, and is devoted to whoever paid last, with his two-tailed cat to match.",
+   "personality": "Courteous, poised and correct to everyone, warmly attentive while the money lasts and politely gone the day it stops.",
+   "archetypes": [
+    "gentleman",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Japanese face, smooth pale ivory skin, long narrow single-lidded eyes with a lazy half-lid, a fine straight nose, a thin elegant mouth; glossy black hair swept back into a neat low tail",
+   "bodyText": "lean build, long and narrow with flat hard muscle; pale ivory skin at the throat, wrists and slim hands",
+   "heightCm": 180,
+   "clothes": "a fitted midnight-navy uniform coat cut close to the body and buttoned to the throat with gold buttons, a white silk cravat, fitted navy trousers, polished black boots to the knee, thin white gloves; rain beads on the shoulders",
+   "clothingSubtype": "uniform: courtly alchemist's fitted coat",
+   "kit": "a gilded flintlock pistol, a bandolier of small glass shot-phials glowing faint violet, a two-tailed spirit cat as big as a lynx, black with white tail tips",
+   "variant": "gilded flintlock pistol",
+   "work": "Alchemy: tips a violet powder into a glass phial; seals the phial with a twist of wax",
+   "palette": [
+    [
+     "Midnight navy",
+     "#1c2a4a"
+    ],
+    [
+     "Court gold",
+     "#c9a23a"
+    ],
+    [
+     "Glove white",
+     "#f2f2ee"
+    ]
+   ],
+   "pose": "Standing side-on, heels together, he aims the gilded flintlock at arm's length in his right hand, left hand folded neatly behind his back. A violet spirit flash bursts from the muzzle. The two-tailed cat crouches on the table edge beside him, fur up. His face holds a polite, untroubled smile.",
+   "shape": "draw or aim",
+   "setting": "At noon, in rain, in The question room: a bare white cube of a room, one iron lamp on a long folding arm, two chairs across a narrow table, a wall of small locked drawers. Rain-wet footprints cross the white floor from the door. The flat white noon light from the lamp and the pale walls lies cool and even on him, with the violet muzzle flash throwing a hard purple edge across his face and gloves.",
+   "faces": [
+    "chest up, a composed courteous half-smile, eyes calm on the viewer",
+    "chest up, a charming broad smile, one brow lifted, eyes warm on the viewer",
+    "chest up, smile gone thin and cold, eyes narrowed in contempt at the viewer",
+    "chest up, mouth open in a scandalised gasp, a gloved hand at his cravat, eyes wide on the viewer"
+   ]
+  }
+ ],
+ "tokens": 9673,
+ "secs": 103
+}

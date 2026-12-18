@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1) grey-templed loner shouldering the gate leaf open alone in the rain, **brace or block**; 2) big sweet klutz caught mid rope-swing across the ape tree, legs sweeping level, **side swing**; 3) showman tumbler in a split handstand on a war drum by firelight, **overhead** (inverted, no weapon swing); 4) smug runner-tinkerer crouched on an altar step timing his own pulse against a sand-glass, **kneel or crouch**; 5) drowsy, wary armoured swimmer planted in a hot-spring terrace, swim weight hanging, hand near his knife, **power stance**. The five shapes do not repeat. Brace, side swing, overhead, kneel and power stance are among the table's least-used shapes. I avoided leap, haul, lean, sit, recline, turn, walk and draw, which the table already has three of. With the scenery hidden the five still tell different stories: a loner pushing alone, a falling clown, a drum acrobat, a pulse-taker and a wary bather."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--athletics-1",
+   "name": "Grey-Templed Gate Shoulderer",
+   "twist": "an old gate-warden who opens the fort's great gate alone every morning instead of calling the crew, because he would rather strain than ask, and who has quietly carried more wounded men through it than anyone remembers",
+   "personality": "curt, private and tired of being needed, yet always the first at the gate when it matters",
+   "archetypes": [
+    "lone wolf",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a long, narrow elven face with weathered pale skin, fine lines at the eyes, sharp swept-back ears, a thin straight nose, heavy-lidded storm-grey eyes, iron-grey hair with silver temples tied back in a wet tail",
+   "bodyText": "a mature elven build, wiry and hard, rangy shoulders and a lean ridged back, pale skin slick with rain, ropy forearms and calves, faint grey at the chest",
+   "heightCm": 184,
+   "clothes": "a short sleeveless hide jerkin hanging open over his bare chest, short linen trunks rolled high on the thighs, a thick hide pad strapped over his right shoulder, wet linen wraps on both hands, bare muddy feet",
+   "clothingSubtype": "skimpy laborer's trunks and open jerkin",
+   "kit": "a strapped hide shoulder pad, linen hand wraps",
+   "variant": "shoulder-pushed gate leaf",
+   "work": "gate-warden strength training: driving the gate leaf open with his shoulder; dropping the bar back onto its brackets",
+   "palette": [
+    [
+     "slate grey",
+     "#5b6770"
+    ],
+    [
+     "oxblood",
+     "#6e1f24"
+    ],
+    [
+     "tallow",
+     "#e8d9a8"
+    ]
+   ],
+   "pose": "Braced low against the gate leaf, his padded right shoulder and both wrapped palms pressed flat to the wet oak, his body angled forward like a strut, his rear leg straight and driving, his front foot sunk in mud; his jaw is set and his eyes slide sideways, flat and unimpressed.",
+   "shape": "brace or block",
+   "setting": "In the morning, in rain, in the main gate: a double gate of iron-strapped oak under a stone arch, a wicket door cut in one leaf, the bar as thick as a man resting on its brackets, murder holes above, cart ruts brimming with muddy water. Grey morning light falls through the rain onto his wet shoulders, and the dark oak throws a brown sheen along his arm.",
+   "faces": [
+    "level grey stare, rain on his brow, mouth a thin line",
+    "a rare dry grin, one corner of the mouth higher, eyes creased",
+    "brows hard down, teeth bared, a cold glare",
+    "brows shot up, lips parted, a startled rain-soaked blink"
+   ]
+  },
+  {
+   "id": "elf-man--athletics-2",
+   "name": "Sweet-Faced Rope-Swing Climber",
+   "twist": "a huge gentle climber who trains on the ape island's rope tree to keep up with the captain he adores, falls off it constantly, and has quietly warned every rival suitor away",
+   "personality": "beaming, clumsy and eager to please, with a very still, very dark smile when his captain is crossed",
+   "archetypes": [
+    "klutz",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a soft-jawed elven face with fair rosy skin, long tapered ears, wide moss-green eyes, a dusting of freckles over a straight nose, tousled honey-blond hair with a wicker splinter caught in it",
+   "bodyText": "a hunk elven build, broad shoulders and a deep chest under fitted wool, thick arms, a narrow waist, powerful thighs, fair skin flushed with cold",
+   "heightCm": 192,
+   "clothes": "a long-sleeved moss-green knit climbing jersey fitted close over his chest and arms, laced at the throat, cream wool breeches tight to the knee, knit leg wraps, soft hide climbing slippers",
+   "clothingSubtype": "body-hugging knit climber's wear",
+   "kit": "a copper-clasped chalk pouch on his belt",
+   "variant": "rope-swing traverse",
+   "work": "climbing drill: swinging rope to rope across the tree; hauling himself up a hanging rope hand over hand",
+   "palette": [
+    [
+     "moss green",
+     "#4f6b3a"
+    ],
+    [
+     "cream wool",
+     "#efe6cf"
+    ],
+    [
+     "copper",
+     "#b8733a"
+    ]
+   ],
+   "pose": "Mid-swing on a hanging rope, both fists locked high on it, his body sweeping sideways through the air with both legs stretched out level, one slipper just missing the next rope; his cheeks are puffed, his eyes wide, his hair flying, cold breath streaming from his lips.",
+   "shape": "side swing",
+   "setting": "At dawn, in the cold, in the ape island: a round island of boulders in a wide blue moat, a bare climbing tree hung with ropes and wicker balls, brown apes watching from the boulders, a curved viewing wall. Frost glints on the ropes. Pale pink dawn light catches his face and arms, and the blue moat throws a cool sheen up under him.",
+   "faces": [
+    "a soft hopeful smile, eyes round and bright",
+    "a huge sunny grin, cheeks pink with cold",
+    "the smile still there but the eyes gone flat and dark",
+    "mouth a wide O, ears drooping, a smudge of chalk on his nose"
+   ]
+  },
+  {
+   "id": "elf-man--athletics-3",
+   "name": "Saffron Drum-Top Tumbler",
+   "twist": "a tumbler who swore he would perform for the hall-folk every night they shelter his company, and turns each night into a spectacle on top of their biggest war drum",
+   "personality": "flamboyant, vain and exact; he never breaks a promise and never misses a bow",
+   "archetypes": [
+    "showman",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a sharp, fine-boned elven face with warm golden skin, long ears hung with small gold rings, kohl-lined amber eyes, high arched brows, a knowing smile, glossy black hair in a high braided crest",
+   "bodyText": "a slender elven build, long and supple, flat ridged stomach, narrow hips, a lean bare chest and strong wrists, golden skin with a fine sheen of sweat",
+   "heightCm": 180,
+   "clothes": "a sleeveless saffron silk vest cut open to the navel and fitted to the ribs, black high-cut tumbler's breeches slit up the outer thigh, a scarlet sash knotted tight at the hip, bare feet with gold ankle bands",
+   "clothingSubtype": "revealing acrobat's silks",
+   "kit": "a scarlet sash, gold ankle bands",
+   "variant": "war-drum handstand",
+   "work": "nightly tumbling show: pressing into a handstand on the drum skin; walking on his hands around its rim",
+   "palette": [
+    [
+     "saffron",
+     "#e6a417"
+    ],
+    [
+     "ink black",
+     "#1a1a1a"
+    ],
+    [
+     "scarlet",
+     "#c0262d"
+    ]
+   ],
+   "pose": "In a straight-armed handstand on a war drum's skin, both palms flat, his body pressed upright, his legs split wide overhead with his toes pointed, his sash end streaming; his face is turned to the viewer upside down, eyes sparkling, his mouth a showman's grin.",
+   "shape": "overhead",
+   "setting": "At night by firelight, in dust, in the giants' halls: vast fallen halls lived in again; hide huts, bone fetishes, painted poles, a ring of war drums, a huge hide drum at the centre. Dust hangs gold in the air. The firelight paints his golden skin orange from below and glints along the silk.",
+   "faces": [
+    "a cool, poised half-smile, chin lifted",
+    "a dazzling grin, kohl eyes crinkling",
+    "brows down, lip curled, a dramatic glare",
+    "a scandalised gasp, hand-free shoulders hunched, eyes huge"
+   ]
+  },
+  {
+   "id": "elf-man--athletics-4",
+   "name": "Smirking Pulse-Timing Runner",
+   "twist": "a company runner who has turned his own heart into an experiment, timing his pulse after every lap against a sand-glass and dosing himself with tonics of his own brewing, and who loves to tell slower runners their numbers",
+   "personality": "cheeky, brilliant and reckless; teases everyone and trusts only his notes",
+   "archetypes": [
+    "smug tease",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a fine, angular elven face with cool ivory skin, swept-back pointed ears, sly ice-blue eyes behind small brass-rimmed spectacles, a crooked smirk, short tousled silver-white hair",
+   "bodyText": "a hunk elven build, broad and clean-cut, a deep chest and strong shoulders under a fitted tunic, firm thighs, ivory skin damp with sweat at the throat",
+   "heightCm": 189,
+   "clothes": "a plain navy wool runner's uniform tunic, short-sleeved and buttoned to the collarbone, a white cord at the shoulder, white wool breeches buttoned below the knee, navy stockings, low laced running shoes",
+   "clothingSubtype": "plain company runner's uniform",
+   "kit": "a brass sand-glass, a corked green tonic vial, a stub of chalk",
+   "variant": "pulse sand-glass and tonic",
+   "work": "running coach: timing laps with the sand-glass; tallying pulses in chalk",
+   "palette": [
+    [
+     "navy",
+     "#1f2f5a"
+    ],
+    [
+     "chalk white",
+     "#f4f2ec"
+    ],
+    [
+     "brass",
+     "#c9a227"
+    ]
+   ],
+   "pose": "Crouched on the edge of a stone altar step, knees wide, his left forearm on his knee with two fingers pressed to his own wrist, his right hand holding the brass sand-glass up beside his face; he is still breathing hard, eyebrow raised, smirking at the viewer.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in gloom, in the reclaimed temple: new candles on old stone; candle rings, ritual circles chalked on the floor, robed effigies, altars. A tally of chalk marks on the altar step, the green vial beside him. Candle rings light his face and brass from below in warm flecks against the grey afternoon gloom.",
+   "faces": [
+    "one eyebrow raised, a slight knowing smirk",
+    "a wide cocky grin, spectacles glinting",
+    "a sharp scowl, lips pressed, eyes narrowed",
+    "spectacles slipping down his nose, cheeks pink, a flustered sputter"
+   ]
+  },
+  {
+   "id": "elf-man--athletics-5",
+   "name": "Scale-Shirted Spring Swimmer",
+   "twist": "a long-distance swimmer who swims the hot-spring terraces in his scale shirt because he refuses to take it off anywhere, and is otherwise the most relaxed man in the company",
+   "personality": "slow, easy and unbothered, with eyes that never stop checking the treeline",
+   "archetypes": [
+    "laid-back",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a long, sleepy elven face with light olive-tinged elven skin, drooping half-lidded violet eyes, a slightly crooked nose, long pointed ears, wet loose plum-black hair plastered to his neck",
+   "bodyText": "a slender elven build, long-limbed and lean, a narrow waist, long lean legs bare and wet, steam beading on his skin",
+   "heightCm": 187,
+   "clothes": "a short-sleeved steel scale shirt fitted close to the ribs and ending at the hip, short plum linen swim trunks, a belt with a knife sheath, bare legs and feet",
+   "clothingSubtype": "scale shirt over swim trunks",
+   "kit": "a lead swim weight on a cord, a short knife on his belt",
+   "variant": "lead swim weight",
+   "work": "endurance swimming: swimming the pools with the weight on its cord; floating in his armour between laps",
+   "palette": [
+    [
+     "steel silver",
+     "#a9b4bd"
+    ],
+    [
+     "plum",
+     "#5e2a5c"
+    ],
+    [
+     "sea foam",
+     "#7fd1b9"
+    ]
+   ],
+   "pose": "Standing planted ankle-deep on a terrace rim, his weight sunk on one hip, the lead swim weight hanging from his left hand by its cord, his right hand resting loose on the knife hilt; his eyes are half-closed and lazy, with one brow cocked in quiet suspicion.",
+   "shape": "power stance",
+   "setting": "At noon, in a storm, in the terraced hot springs: white mineral terraces spilling bright turquoise pools down a hillside, thick steam, orange-stained rims, snow monkeys bathing, folded towels on a flat rock, dark storm clouds low overhead. Flat storm-grey noon light gleams on his wet scales, and the turquoise pools throw a cool glow up onto him.",
+   "faces": [
+    "drowsy half-lidded calm, a faint smile",
+    "an easy lopsided grin, eyes barely open",
+    "eyes suddenly sharp and narrowed, jaw tight",
+    "jolted wide awake, ears flicked up, mouth agape"
+   ]
+  }
+ ],
+ "tokens": 7662,
+ "secs": 80
+}

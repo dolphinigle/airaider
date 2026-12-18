@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 bowyer on one knee shaving a pale stave in the elf-tree storm, calm and fawning (kneel or crouch) | 2 sprawled on a tar-eaten log, dangling bait over a black pool with a wicked grin (recline or lie) | 3 ragged cook-showman striding a foggy pearl walkway at full draw, bell-hung bow (walk or stride) | 4 sneering smith on a cage-wagon roof at full draw, a fat purse swinging from his bow wrist (draw or aim) | 5 hairy musclegut bodyguard planted in pagoda rain, wrapped bow grounded, sealed orders to his chest (power stance) | 6 armoured bear alchemist glancing back bored while loosing a lit fire-arrow behind him (turn). The six shapes are all different, and brace or block, the table's most used shape, is avoided. With the scenery hidden they are a craftsman, a cruel idler, a performer, a mercenary, a guard and a cool gunner."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--bow-1",
+   "name": "Nordic Storm-Tower Flattering Bowyer",
+   "twist": "a Nordic bowyer who carves longbows for elven lords, praises each of them as the finest archer he has ever served, and keeps the same untroubled half-smile while a storm tears at his workbench",
+   "personality": "Serene and soft-spoken, endlessly agreeable to anyone with rank, quietly steering every compliment toward a better commission.",
+   "archetypes": [
+    "flatterer",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a Nordic face, pale rain-wet skin with a faint pink on the cheekbones, long straight nose, deep-set calm grey eyes, wheat-blond hair tied back in a wet tail, a short trimmed golden beard",
+   "bodyText": "hunk build, broad shoulders, defined chest and abs, long strong forearms, pale Nordic skin slick with rain, smooth chest",
+   "heightCm": 183,
+   "clothes": "bare chest under an open sleeveless sheepskin vest thrown back off the shoulders, low-slung brown wool trousers belted with braided rope, linen wrist wraps, fur-topped calf boots",
+   "clothingSubtype": "revealing northern craftsman, open vest on bare chest",
+   "kit": "a half-shaved pale ash longbow stave, a curved two-handled drawknife, a horn tillering gauge on a belt cord",
+   "variant": "pale ash longbow stave",
+   "work": "Crafting: drawing the knife down the stave's belly to peel a curl of ash; flexing the stave across his knee to read its bend",
+   "palette": [
+    [
+     "storm silver",
+     "#9aa7b0"
+    ],
+    [
+     "ash pale",
+     "#e6dcc4"
+    ],
+    [
+     "moss green",
+     "#4f6b3a"
+    ]
+   ],
+   "pose": "Down on his left knee, right foot planted, the long stave braced against his raised right thigh. Both hands pull the drawknife down its belly, a pale curl of ash peeling free. Rain streams over his bare chest; his eyes are half-lidded and calm, a faint pleased smile.",
+   "shape": "kneel or crouch",
+   "setting": "At morning, in a storm, in The Elves' home: a city of pale towers grown into giant trees. He kneels on a broad wet root beneath a carved archway, ash shavings heaped around his knee and a rack of finished pale bows under a leaf awning behind him. Grey stormlight and a silver sheen of rain run along his wet shoulders and the white wood.",
+   "faces": [
+    "calm half-lidded grey eyes on the viewer, lips at rest, rain on his brow",
+    "a warm, knowing grin, head tipped as if paying a compliment",
+    "brows drawn hard, jaw set, the calm gone cold",
+    "eyes wide, blond tail whipped across his cheek by wind, a startled flustered gape"
+   ]
+  },
+  {
+   "id": "northerner-man--bow-2",
+   "name": "Slavic Tar-Pit Bait Dangler",
+   "twist": "a Slavic survivalist who wanders the worst wastes for the thrill of it and spends his idle noons dangling bait over the tar pits, grinning as whatever bites sinks slowly in",
+   "personality": "Restless and gleeful, cruel in a lazy playful way, always eager for the next deadly place.",
+   "archetypes": [
+    "sadist",
+    "thrill-seeker"
+   ],
+   "changed": "",
+   "face": "a Slavic face, sun-browned fair skin dusted with grey ash, wide flat cheekbones, pale wolfish blue eyes, a crooked grin, shaggy ash-brown hair",
+   "bodyText": "hunk build, long lean-muscled torso, hard abs, broad back, sun-browned Slavic skin smudged with ash and a streak of tar on one forearm, smooth chest",
+   "heightCm": 181,
+   "clothes": "a short belted hide loin-wrap with fringed strips at the hips, bare chest crossed by a single quiver strap, bare thighs, grey fur wrapped round the calves, a bone-bead cord at the neck",
+   "clothingSubtype": "skimpy wasteland hunter, loin-wrap and strap",
+   "kit": "a pitch-blackened sinew bow, a hide quiver of crow-fletched arrows, a dead hare on a long string",
+   "variant": "pitch-blackened sinew bow",
+   "work": "Survival: skinning game with a flint knife; smoking strips of meat over a tar-wood fire",
+   "palette": [
+    [
+     "tar black",
+     "#1c1a1a"
+    ],
+    [
+     "ember orange",
+     "#d9622b"
+    ],
+    [
+     "bone",
+     "#d8cfb8"
+    ]
+   ],
+   "pose": "Sprawled on his belly along a fallen log, propped on his left elbow, chin tipped. His right hand dangles a dead hare on a string just above a black pool; the pitch-black bow lies along the log beside him. Ash speckles his back; a slow, wicked grin.",
+   "shape": "recline or lie",
+   "setting": "At noon, in falling ash, in The tar pits: black pools in the badlands; dripping ooze, dissolved bones, glistening pools, acid-eaten wood. His log juts out over a glossy black pool, bleached ribs half-sunk beside it. Flat white noon light glints off the tar and the ash-dusted sheen of his back.",
+   "faces": [
+    "pale eyes fixed on the viewer, a lazy amused tilt to the mouth, ash in his hair",
+    "a wide wolfish grin, eyes glittering with mischief",
+    "lip curled, teeth bared, a cold hungry glare",
+    "eyes bulging, ash blown in his face, mouth wide in a comic sputter"
+   ]
+  },
+  {
+   "id": "northerner-man--bow-3",
+   "name": "Slavic Bell-Bow Kitchen Drillmaster",
+   "twist": "a Slavic camp cook who runs his ragged field kitchen like a parade ground, inspects every bowl twice, and fights as if a crowd were watching, bowing after every hit",
+   "personality": "Severe and exacting with everyone in his kitchen, and a born showman the moment a fight gives him a stage.",
+   "archetypes": [
+    "disciplinarian",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair ruddy skin flushed from the stoves, a broken broad nose, heavy dark-blond brows, deep-set hazel eyes, a close-cropped dark-blond beard",
+   "bodyText": "bara build, massive chest and shoulders, sculpted abs under the cloth, thick arms, fair ruddy Slavic skin at the wrists and throat",
+   "heightCm": 190,
+   "clothes": "a long undyed linen wrap-tunic, high-necked and long-sleeved, belted with a knotted saffron sash; its knee hem torn and frayed, a sleeve ripped and patched; loose wrapped trousers, cloth shin wraps, rope sandals",
+   "clothingSubtype": "plain catkin wrap-tunic, deliberately ragged",
+   "kit": "a bell-hung birch recurve, a hip quiver of grey-fletched arrows, a dented copper ladle hooked at the sash",
+   "variant": "bell-hung birch recurve",
+   "work": "Cooking: ladling stew into lined-up bowls; tasting from the ladle and correcting the salt",
+   "palette": [
+    [
+     "saffron",
+     "#e0a526"
+    ],
+    [
+     "dusty plum",
+     "#6e4a5e"
+    ],
+    [
+     "pearl blue",
+     "#a9c3d6"
+    ]
+   ],
+   "pose": "Mid-stride forward, front heel landing, chin high like a man on parade. The birch recurve is at full draw in his left fist, the string at his cheek, small brass bells swinging on its limbs. His frayed saffron sash trails behind; a grand, proud set to his mouth.",
+   "shape": "walk or stride",
+   "setting": "At night, in fog, by lamplight, in The pearl horizon stations: tide-mark chapels by the far sea; pearl discs, pale blue flags, clean silver basins. He strides a wet stone causeway between them, hanging lamps glowing through the mist. Warm lamplight gilds his ragged linen and the bells, cool pearly fog behind.",
+   "faces": [
+    "stern hazel eyes on the viewer, beard trimmed square, brows level",
+    "a broad showman's grin, chin lifted to an unseen crowd",
+    "brows clamped down, roaring an order, veins in his neck",
+    "eyes wide, the ladle tipped, a bead of stew on his beard, a mortified gape"
+   ]
+  },
+  {
+   "id": "northerner-man--bow-4",
+   "name": "Nordic Quarry-Purse Smith-Archer",
+   "twist": "a Nordic smith-archer who forges his own bodkins, insults everyone in earshot, and turns warm and charming the instant someone shows him coin, and tonight the slavers' enemies paid better",
+   "personality": "Rude, abrasive and self-serving, with a sudden honeyed charm reserved for whoever holds the heaviest purse.",
+   "archetypes": [
+    "jerk",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Nordic face, pale skin reddened by cold and forge heat, a sharp hooked nose, narrow ice-blue eyes, a sneering mouth, copper-red hair shaved at the sides and braided on top",
+   "bodyText": "bara build, heavy chest and shoulders, sculpted abs, huge forge-hardened forearms, pale Nordic skin flushed at the hands, smooth chest",
+   "heightCm": 186,
+   "clothes": "a fitted long-sleeved charcoal wool tunic laced tight up both sides, a scorched hide forge apron tied at the waist, tight reindeer-hide breeches, high fur-cuffed boots",
+   "clothingSubtype": "body-hugging northern smith, laced tunic and forge apron",
+   "kit": "a black-oak longbow, a quiver of forged steel bodkin arrows, a fat coin purse tied to the bow wrist",
+   "variant": "black-oak longbow, forged bodkins",
+   "work": "Smithing: hammering a bodkin point on a field anvil; quenching it hissing-hot in snow",
+   "palette": [
+    [
+     "forge red",
+     "#a8321e"
+    ],
+    [
+     "iron grey",
+     "#4a4f55"
+    ],
+    [
+     "frost white",
+     "#eef2f5"
+    ]
+   ],
+   "pose": "Standing tall on a wagon roof, feet braced, at full draw aiming steeply down, the black-oak longbow bent in his left fist and a steel bodkin at his jaw. The fat purse swings from his bow wrist. Snow settles in his braid; his lip curls in a sneer.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in falling snow, in The frozen quarry: a snowbound quarry; cage wagons, iron collars on a peg rack, a chained line of empty manacles, a bare table with a blank board. He stands on an iron-barred cage wagon above the cut stone. Fading violet dusk and the orange glow of a brazier below light his face and the snow on his shoulders.",
+   "faces": [
+    "narrow ice-blue eyes on the viewer, mouth flat with contempt",
+    "a sudden sweet, gleaming grin, as if counting coin",
+    "teeth bared, nose wrinkled, a snarling insult mid-breath",
+    "eyes wide, braid flopped over his face, a flustered stammering gape"
+   ]
+  },
+  {
+   "id": "northerner-man--bow-5",
+   "name": "Slavic Rain-Eave Captain's Shadow",
+   "twist": "a huge silent Slavic bodyguard who takes his captain's word as his whole conscience and stands guard over the captain's sealed orders in any weather, saying nothing to anyone",
+   "personality": "Quiet, watchful and gentle, utterly obedient to his captain and frightening to anyone who comes too close.",
+   "archetypes": [
+    "silent protector",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair weathered skin, broad high cheekbones, a heavy square jaw, small steady dark-grey eyes, a thick black beard, rain-soaked black hair combed back",
+   "bodyText": "musclegut build, huge shoulders and arms, a big round hard belly, fair Slavic skin, a thick mat of dark chest hair showing at the laced neck and on the forearms",
+   "heightCm": 183,
+   "clothes": "a sleeveless fitted wool jerkin laced tight over the belly and open at the chest, tight dark wool hose, a wide black belt with an iron buckle, tall soaked riding boots",
+   "clothingSubtype": "skintight western guardsman, laced jerkin and hose",
+   "kit": "an oilcloth-wrapped wych-elm longbow, a capped arrow case on the belt, a sealed leather scroll case, a long belt knife",
+   "variant": "oilcloth-wrapped wych-elm longbow",
+   "work": "Intimidation: looming over a bargaining table; cracking his knuckles one by one",
+   "palette": [
+    [
+     "slate navy",
+     "#2b3550"
+    ],
+    [
+     "plum blossom pink",
+     "#e6a1b8"
+    ],
+    [
+     "rain grey-green",
+     "#7d8f86"
+    ]
+   ],
+   "pose": "Planted square with his feet wide, belly forward, rain streaming off his beard. The wrapped longbow is grounded upright in his left fist; his right hand holds the sealed scroll case flat against his chest. His shoulders are set, his eyes steady and unblinking.",
+   "shape": "power stance",
+   "setting": "At dawn, in rain, in The porcelain pagoda: a nine-storey octagonal pagoda faced in white and green porcelain, upturned eaves hung with tiny bells, bronze cranes, incense cauldron, pink plum blossom. He stands on the wet stone steps beside a bronze crane, petals stuck to the stone. Pale pink dawn light glows off the glazed tiles and the rain on his bare arms.",
+   "faces": [
+    "steady dark-grey eyes on the viewer, face impassive, rain in his beard",
+    "a slow, rare, warm grin under the beard",
+    "brows lowered, a silent thunderous glare",
+    "eyes wide, a plum petal on his nose, mouth half open in startled confusion"
+   ]
+  },
+  {
+   "id": "northerner-man--bow-6",
+   "name": "Slavic Fire-Arrow Hall Warden",
+   "twist": "a Slavic alchemist-archer who measures every powder charge exactly by the manual and has never once looked hurried, even with raiders pouring into the hall",
+   "personality": "Correct, obedient and utterly unflappable; follows his orders to the letter and finds nothing worth getting excited about.",
+   "archetypes": [
+    "by-the-book",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin with a dusting of soot, heavy-lidded bored brown eyes, a broad nose, a full brown beard trimmed close, short brown hair under a fur-edged cap",
+   "bodyText": "bear build, huge and heavy, broad soft-solid belly and chest, thick arms, fair Slavic skin, a dense pelt of brown hair on his forearms",
+   "heightCm": 184,
+   "clothes": "a mountain-pattern scale coat of interlocking bronze plates over a quilted teal robe-jacket, bare thick arms, broad lacquered shoulder guards, padded trousers tucked into felt boots, a fur-edged cap",
+   "clothingSubtype": "eastern mountain-pattern scale armour with bare arms",
+   "kit": "a short bow fitted with fire arrows, each with a bamboo powder tube at the head, a belt of stoppered powder flasks, a slow-match cord on a brass clip",
+   "variant": "fire-arrow short bow",
+   "work": "Alchemy: weighing powder on a small brass scale; packing a bamboo tube with a ramrod",
+   "palette": [
+    [
+     "bronze gold",
+     "#b08a3e"
+    ],
+    [
+     "jade teal",
+     "#2f7f73"
+    ],
+    [
+     "smoke charcoal",
+     "#3a3532"
+    ]
+   ],
+   "pose": "Twisted at the waist, looking back over his right shoulder with bored eyes. The short bow is at full draw aimed behind him, a fire arrow's lit fuse glowing at its head. His feet still point forward; the bronze scales shift across his heavy belly.",
+   "shape": "turn",
+   "setting": "At afternoon, in a storm, in The longhouse hall: a smoky hall shaped like an upturned ship, dragon-carved posts, a long central fire trench, round painted shields, drinking horns, white bearskins on broad benches. The great doors stand open on driving rain. Red firelight from the trench glints off his bronze scales, grey storm light at his back.",
+   "faces": [
+    "heavy-lidded brown eyes on the viewer, mouth flat, utterly unimpressed",
+    "a lazy, confident half-grin under the beard",
+    "brows drawn, a cold flat stare, jaw set",
+    "eyebrows shot up, soot smeared across his nose, a comic blink of surprise"
+   ]
+  }
+ ],
+ "tokens": 12594,
+ "secs": 129
+}

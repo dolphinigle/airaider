@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 oath-sworn novice on one knee, spare bolt in her teeth, loosing a shot (kneel or crouch); 2 laughing flatterer in mid-air with two hand crossbows (leap); 3 self-declared legend bent over her great crossbow, engraving a star on it (lean); 4 flushed turncoat warden sweeping an axe-butted crossbow low (side swing); 5 smiling, blank-eyed beauty in plate combing wet hair (sit); 6 scarred bruiser stretched on her side, feeding a stoat honey cake (recline or lie). No shape repeats, there is no overhead swing and only one plain shot. Without scenery they still read as vow, show-off, vanity project, dirty fighting, eerie poise and secret tenderness."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--crossbow-1",
+   "name": "Slavic Pack-Oath Novice",
+   "twist": "Taken in by a wolfkin pack, she swore their creed that no one is left behind, and she takes it more seriously than any wolf does",
+   "personality": "Earnest, stubborn and fiery; apologises to her friends, never to her enemies, and always volunteers first",
+   "archetypes": [
+    "crusader",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair rosy skin, broad high cheekbones, a short upturned nose, wide-set grey-green eyes, thick straight brows, a thick wheat-blonde braid pinned round the head like a crown with loose wisps",
+   "bodyText": "a curvy adult woman, full bust, soft narrow waist and round hips, fair rosy skin showing at the face and hands, the curves clear under close-fitted clothes",
+   "heightCm": 177,
+   "clothes": "a high-necked madder-red wool tunic cut close to the bust and waist and closed with bone toggles, a wide grey hide waist-cinch laced at the front, fitted grey hide breeches, knee boots wrapped in wolf fur, a short wolf-pelt mantle, a carved wolf-tooth pendant",
+   "clothingSubtype": "fitted wolfkin hide and wool",
+   "kit": "a wooden stirrup crossbow with a red cord-wrapped stock, a goat's-foot spanning lever hung at the belt, a fur-trimmed hip quiver of grey-feathered bolts",
+   "variant": "stirrup crossbow",
+   "work": "Animal Handling: brushes burrs from a war hound's coat; holds out a strip of dried meat on a flat palm",
+   "palette": [
+    [
+     "madder red",
+     "#9c2f2a"
+    ],
+    [
+     "wolf grey",
+     "#6d7278"
+    ],
+    [
+     "bone",
+     "#e4d8bd"
+    ]
+   ],
+   "pose": "Down on one knee, the other boot planted wide, she leans into the crossbow with its stock tight to her shoulder, left hand under the fore-end, right hand closed on the trigger lever. The bolt is just clear of the string. A spare bolt is clenched in her teeth, her brows drawn hard, eyes blazing.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in cold air, in the broken palm dome: cracked glass on white iron ribs, jungle palms through the panes, orchid baskets, a green spiral stair.",
+   "faces": [
+    "chin up, lips pressed firm, wide eyes steady and eager",
+    "a broad proud grin, cheeks bunched and rosy, brows high",
+    "brows slammed down, teeth bared in a righteous snarl, nose wrinkled",
+    "eyes huge, mouth a wobbling line, cheeks scarlet, a braid wisp sprung loose"
+   ]
+  },
+  {
+   "id": "northerner-woman--crossbow-2",
+   "name": "Nordic Twin-Bolt Flatterer",
+   "twist": "Compliments everyone she shoots at, means every word, and has been invited back by two of them",
+   "personality": "Sunny, loud and shameless; talks her way in, laughs her way out and cannot stand still between",
+   "archetypes": [
+    "smooth talker",
+    "genki"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair skin with a dense band of freckles, a straight narrow nose, bright sea-blue eyes, a wide mouth with a small gap in the front teeth, copper-red hair in two long flying braids",
+   "bodyText": "an athletic adult woman, toned shoulders, a defined flat stomach, strong runner's thighs, fair freckled skin bare at the shoulders, cleavage, midriff and thighs",
+   "heightCm": 173,
+   "clothes": "a cropped sunflower-yellow wool bodice laced low over the cleavage and edged in white fur, a bare midriff, short teal hide shorts under a hip-slung skirt of two open side panels, a broad belt with a bronze knotwork buckle, white fur cuffs, teal thigh-high boots with fur tops, bronze arm rings",
+   "clothingSubtype": "revealing Viking festival dress",
+   "kit": "a pair of small bronze-fitted hand crossbows, a bandolier of short bolts across the hips, three corked potion vials on the belt",
+   "variant": "twin hand crossbows",
+   "work": "Alchemy: swirls a glass flask over a small burner; drips a bright tincture from a pipette onto bolt tips",
+   "palette": [
+    [
+     "sunflower yellow",
+     "#e8b42c"
+    ],
+    [
+     "sea teal",
+     "#1f7f86"
+    ],
+    [
+     "snow white",
+     "#f1ece0"
+    ]
+   ],
+   "pose": "In mid-leap, front knee tucked high and the other leg stretched long behind, she thrusts her left hand crossbow straight out, its bolt just leaving the string. Her right hand holds the second crossbow, still loaded, low beside her hip. Both braids and the skirt panels fly, and she laughs open-mouthed.",
+   "shape": "leap",
+   "setting": "At night, rain on the tall windows, in the chandelier ballroom: dripping crystal chandeliers with candles, silver walls, a glossy black floor, a curved balcony.",
+   "faces": [
+    "a bright half-smile, one brow cocked, ready to talk",
+    "a huge gap-toothed grin, eyes sparkling, head tipped",
+    "smile gone, jaw tight, blue eyes narrowed to a hard stare",
+    "mouth a round O, brows shot up, freckles lost in a hot blush"
+   ]
+  },
+  {
+   "id": "northerner-woman--crossbow-3",
+   "name": "Slavic Star-Eyed Arbalester",
+   "twist": "Bills by the day like any hired bow, but insists in all seriousness that her covered eye holds a sealed star, though the eye is perfectly fine",
+   "personality": "Flat and businesslike about pay, gloriously theatrical about destiny; has given her crossbow a name, three titles and a birthday",
+   "archetypes": [
+    "mercenary professional",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale cool skin, a rounded jaw with full cheeks, a long straight nose, a beauty mark under the lip, one visible amber eye and one under a violet eyepatch sewn with a silver star, blunt-fringed black hair falling straight to the waist",
+   "bodyText": "a thick adult woman, heavy bust, soft strong waist, wide hips and big powerful thighs, pale cool skin bare at the upper back, shoulders and through the side lacing of the breeches",
+   "heightCm": 174,
+   "clothes": "a skintight midnight-violet hide bodice tooled with elven leaf veins, high-collared in front and open across the upper back, skintight violet hide breeches laced up the outer thighs with skin showing between the cords, long fingerless gloves, a silver leaf-shaped girdle, a narrow leaf-green silk scarf, pointed silver-tipped boots",
+   "clothingSubtype": "skintight elven laced hide",
+   "kit": "a massive great crossbow with a bright steel bow and a windlass at the butt, a case of long heavy bolts at the hip, a steel engraving tool, a small star-stamped book on a belt chain",
+   "variant": "windlass great crossbow",
+   "work": "Lore: turns the page of a huge old book with one gloved finger; copies a star chart with a sweeping quill",
+   "palette": [
+    [
+     "midnight violet",
+     "#3b2a63"
+    ],
+    [
+     "moon silver",
+     "#c3c9d4"
+    ],
+    [
+     "leaf green",
+     "#4f9a55"
+    ]
+   ],
+   "pose": "Bent deep at the waist over the great crossbow lying flat before her, hip cocked and weight on one leg, she pins its steel bow with her left palm while her right hand pushes the engraving tool through the last point of a star. Her hair spills over one shoulder, and she wears a smug, reverent little smile.",
+   "shape": "lean",
+   "setting": "At dawn, clear sky beyond the doors, in the great forge: anvils in a line, a ram's-head water hammer, tall bellows, white-hot blades; her crossbow across an anvil.",
+   "faces": [
+    "a cool flat look from the one amber eye, lips level",
+    "a grand smirk, chin raised, the visible brow arched high",
+    "glaring from under the fringe, teeth set, the amber eye burning",
+    "eyepatch slipped up to the brow, both healthy amber eyes round, cheeks crimson"
+   ]
+  },
+  {
+   "id": "northerner-woman--crossbow-4",
+   "name": "Slavic Turncoat Warden",
+   "twist": "Has worn the keys of three different masters, outlived them all, and flirts hardest with whoever looks likely to win",
+   "personality": "Wry, hungry and calculating; openly lusty, hard to shock, and always standing nearest the exit",
+   "archetypes": [
+    "opportunist",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair wind-chapped skin always flushed across the cheeks and nose, sharp high cheekbones, heavy-lidded pale blue eyes, a nose bent by an old break, a thin scar through the full upper lip, ash-brown hair in a rough chin-length cut",
+   "bodyText": "an athletic adult woman, broad shoulders, firm bust, corded forearms, a lean hard waist and strong legs, fair flushed skin showing at the open throat, upper chest and forearms",
+   "heightCm": 178,
+   "clothes": "a plain ochre wool warden's jacket with a slanted side-fastened collar, unbuttoned to the top of the cleavage, sleeves rolled above the elbow, a faded blue linen shirt beneath, a wide dark belt with an iron key ring, straight dark brown breeches, scuffed knee boots, one worn bracer",
+   "clothingSubtype": "plain prison warden's uniform, worn loose",
+   "kit": "a sturdy crossbow with a small bearded axe blade fixed to the butt of its stock, a plain box quiver at the back of the belt, a ring of iron keys",
+   "variant": "axe-butted crossbow",
+   "work": "Intimidation: leans in close with one fist on the table; slowly twirls the key ring round a finger",
+   "palette": [
+    [
+     "dusty ochre",
+     "#b58a4f"
+    ],
+    [
+     "dark peat",
+     "#33251d"
+    ],
+    [
+     "faded blue",
+     "#5c7fa3"
+    ]
+   ],
+   "pose": "Lunging low on a bent front leg, she sweeps the crossbow level at knee height, both hands gripping the stock near the bow so the axe-bladed butt leads. Her torso is twisted hard, the open jacket pulls across her chest and the keys swing out from her belt. Flushed, she bites her lower lip through a wicked grin.",
+   "shape": "side swing",
+   "setting": "In the morning, in dusty air, in the thrall prison: a walled yard, grim cell blocks, cage wagons, iron collars on a peg rack.",
+   "faces": [
+    "heavy-lidded, flushed, lips parted in a lazy measuring look",
+    "a crooked hungry grin, flushed cheeks, one brow raised",
+    "flushed and scowling, scarred lip curled, pale eyes like ice",
+    "blushing to the ears, eyes wide, a startled laugh half out"
+   ]
+  },
+  {
+   "id": "northerner-woman--crossbow-5",
+   "name": "Nordic Porcelain Shieldmaiden",
+   "twist": "Trained for years to be a jarl's perfect ornament and guard; the orders are long over, but the smile never switched off, and whole camps now obey it",
+   "personality": "Serene, gracious and chilling; speaks in polished stock phrases and ruins rivals without raising her voice",
+   "archetypes": [
+    "brainwashed",
+    "queen bee"
+   ],
+   "changed": "",
+   "face": "a Nordic face, flawless porcelain-fair skin, a long oval shape with a high smooth forehead, a fine high-bridged nose, glassy ice-blue eyes, a small full mouth painted deep rose, white-blonde hair loose to the hips with two thin gold-ringed temple braids",
+   "bodyText": "a tall curvy adult woman, generous bust, cinched waist and full round hips, porcelain-fair skin bare at the cleavage and upper thighs",
+   "heightCm": 180,
+   "clothes": "a polished pale steel breastplate shaped to the bust with an open keyhole at the cleavage and brass knotwork edging, round pauldrons, a short mail skirt split at both hips over deep blue fitted shorts, bare upper thighs, steel greaves and knee plates, a deep blue wool cloak with a brass brooch, a slim brass circlet",
+   "clothingSubtype": "ornate northern half-plate",
+   "kit": "a brass-inlaid crossbow with a toothed-rack hand winder, a blue enamelled quiver at the hip, a carved bone comb",
+   "variant": "rack-wound crossbow",
+   "work": "Mining: strikes a rock face with short, perfectly even pick blows; holds a raw gem up to a candle",
+   "palette": [
+    [
+     "pale steel",
+     "#cdd3d8"
+    ],
+    [
+     "deep sea blue",
+     "#1d3f73"
+    ],
+    [
+     "old brass",
+     "#c79a3c"
+    ]
+   ],
+   "pose": "Sitting perfectly upright with her legs crossed at the knee, the crossbow laid across her lap, she gathers a long wet fall of hair over one shoulder with her left hand and draws the bone comb through it with her right. Water beads on the breastplate. Her head tilts slightly, with a fixed, lovely smile and glassy eyes.",
+   "shape": "sit",
+   "setting": "At noon, in rain, in the harbour: a colossal rusty chain draped in weed, two squat towers, red-sailed galleys, a bronze sea-god; a broad stone mooring post.",
+   "faces": [
+    "a small fixed smile, glassy eyes, perfectly still",
+    "the smile widens, chin lifted, queenly and sure",
+    "still smiling, but the eyes gone cold and narrow, jaw tight",
+    "the smile cracked crooked, eyes wide and blinking, pink flooding the pale cheeks"
+   ]
+  },
+  {
+   "id": "northerner-woman--crossbow-6",
+   "name": "Nordic Stoat-Hearted Bruiser",
+   "twist": "Climbs walls and kicks in doors for a living, but every heist runs late because she stops to feed something small",
+   "personality": "Gruff, literal and easily led by anyone with cake; growls loudest when caught being gentle",
+   "archetypes": [
+    "scary softie",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair ruddy skin, a square jaw, a broad flat-bridged nose, deep-set dark blue eyes under heavy brows, three old claw scars across the left cheek, dirty-blonde hair shaved at the sides with a thick topknot tied in a pink ribbon",
+   "bodyText": "a thick adult woman, big round shoulders, heavy bust, solid soft waist, very broad hips and massive thighs, fair ruddy skin showing at the face, neck and scarred forearms",
+   "heightCm": 170,
+   "clothes": "a soot-black wool scout's doublet fitted tightly over the bust and waist with two rows of horn toggles, sleeves pushed to the elbow, a moss-green hooded shoulder cape with a plain iron scout's badge, close-fitted black wool breeches with hide-patched knees, fur-lined climbing boots with iron studs, a coiled rope on the belt",
+   "clothingSubtype": "body-hugging mountain scout's uniform",
+   "kit": "a squat heavy crossbow loaded with a three-clawed iron grapnel bolt, a honey cake in a cloth wrap, a tame white stoat",
+   "variant": "grapnel crossbow",
+   "work": "Roguery: works two picks in a padlock with her tongue between her teeth; eases a lid open a finger's width",
+   "palette": [
+    [
+     "soot black",
+     "#24211f"
+    ],
+    [
+     "moss green",
+     "#6a7a3a"
+    ],
+    [
+     "blush pink",
+     "#d98a96"
+    ]
+   ],
+   "pose": "Stretched out on her side, propped on her left elbow, one heavy thigh drawn up and the crossbow lying along her hip, she cradles the wrapped honey cake in her left hand and offers a crumb between two thick fingers of her right. The white stoat stretches up to take it. Her scowl is melting into a helpless, blushing smile.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in light snowfall, on the scorched peak: burned black rock, huge claw marks, kobold huts, glints of gold; a flat rock ledge.",
+   "faces": [
+    "a heavy-browed glower, mouth a flat hard line",
+    "a big lopsided grin, scarred cheek creased, eyes soft",
+    "teeth bared, brows crushed together, neck muscles tight",
+    "caught out, eyes round, lips pressed in a wobble, blushing under the scars"
+   ]
+  }
+ ],
+ "tokens": 10139,
+ "secs": 90
+}

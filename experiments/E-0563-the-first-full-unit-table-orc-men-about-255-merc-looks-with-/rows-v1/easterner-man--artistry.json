@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 Chinese opera hero lounging on a spiked log twirling a prop whip, reclining (recline or lie); 2 Chinese sugar painter leaning over a stone slab, drizzling a caramel dragon (lean); 3 Japanese uniformed ikebana master on one knee setting a pine branch into a bronze basin in the rain (kneel or crouch); 4 Japanese armoured flute player seated on the anvil rock, shakuhachi at his lips (sit); 5 Korean minhwa painter loosing a glowing ink tiger from a giant brush at a stone guardian (cast or channel). There are five shapes and none repeats. There is no overhead. Cast or channel is the one shape not yet used by this job anywhere. Recline, lean, kneel, sit and cast each appear once elsewhere, and those are different pictures (drummer, eagle carver, shield painter, busker). With the scenery hidden, the five stories still differ: a lazy show-off, a caretaker cook-artist, a blank-smiling soldier arranging flowers, an armoured seducer playing music, and a playful ink-mage fighting."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--artistry-1",
+   "name": "Chinese Opera Braggart",
+   "twist": "A Peking-opera warrior-hero who plays generals on stage, tells the camp he has slain a hundred, and naps through every real alarm.",
+   "personality": "Easygoing and boastful, he spins tall tales between yawns and never hurries for anything but applause.",
+   "archetypes": [
+    "laid-back",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light-tan skin, long upswept phoenix eyes, a strong straight nose and a lazy half-smile, a thin red line of stage paint sweeping up from each eye toward the temples",
+   "bodyText": "hunk build, broad shoulders, firm chest and flat defined abs, warm light-tan skin on the bare chest and arms",
+   "heightCm": 174,
+   "clothes": "an opera general's costume cut down for show: a short embroidered silk armour-coat in imperial yellow with peony-red cloud borders hanging open over a bare chest, wide padded shoulder flaps, fitted teal silk trousers, thick-soled black opera boots, a red-tasselled sash at the waist and a small crown with two long pheasant feathers sweeping back",
+   "clothingSubtype": "Peking opera general, worn open",
+   "kit": "an opera horse-whip with red silk tassels, a painted folding fan tucked in the sash",
+   "variant": "opera horse-whip",
+   "work": "stage performer: snapping open the fan into a pose; striding a slow circle with the whip held high",
+   "palette": [
+    [
+     "imperial yellow",
+     "#e8b923"
+    ],
+    [
+     "peony red",
+     "#c8243a"
+    ],
+    [
+     "kingfisher teal",
+     "#1f8a8a"
+    ]
+   ],
+   "pose": "Sprawled on his back along a fallen log, one knee raised, his left arm folded behind his head as a pillow, his right hand lazily twirling the tasselled horse-whip above his chest, the folded fan in his sash, the pheasant feathers bending against the bark, a smug bragging grin aimed at the viewer.",
+   "shape": "recline or lie",
+   "setting": "At noon, under falling ash, in the mushroom wild: a glowing toadstool forest; hide tents, skull totems, spiked logs, torn red banners. A spiked log lies toppled among giant glowing toadstool stems. Grey ash drifts down past the caps, and their soft blue and violet glow mixes with the pale noon light on the yellow silk and his bare chest.",
+   "faces": [
+    "calm half-lidded look at the viewer, red stage lines at the eyes, feathers framing the head",
+    "a wide swaggering grin, chin lifted, one eyebrow raised",
+    "brows slammed down, mouth set hard, glaring like an opera general",
+    "eyes wide and mouth open, a feather bent across his face, caught out mid-boast"
+   ]
+  },
+  {
+   "id": "easterner-man--artistry-2",
+   "name": "Chinese Sugar Painter",
+   "twist": "A sugar painter who drizzles caramel dragons for the whole company, scolds anyone who skips supper, and names every sweet after a terrible pun.",
+   "personality": "A warm, fussing camp father who hides every worry behind a joke and a sweet.",
+   "archetypes": [
+    "team mom/dad",
+    "joker"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light golden skin, round cheeks with deep smile creases, warm crescent eyes and a short neat moustache",
+   "bodyText": "hunk build, broad chest and thick arms, firm flat stomach, light golden skin shining with heat on the bare chest",
+   "heightCm": 179,
+   "clothes": "a sleeveless cream silk vest with frog buttons, all of them undone and the vest open to the waist over a bare chest and abs, a blue cloth tied round his brow, loose porcelain-blue cotton trousers bound at the ankle, cloth shoes, the sleeves of nothing, the arms bare to the shoulder",
+   "clothingSubtype": "open Qing street-vendor vest",
+   "kit": "a small copper ladle of molten amber sugar, a bamboo spatula, a flat marble slab, a bundle of bamboo sticks",
+   "variant": "sugar ladle and slab",
+   "work": "sugar painter: trickling a thin thread of hot sugar into a dragon's outline; pressing a bamboo stick onto the cooling figure and lifting it free",
+   "palette": [
+    [
+     "caramel amber",
+     "#c98a2e"
+    ],
+    [
+     "porcelain blue",
+     "#2c4f9e"
+    ],
+    [
+     "rice cream",
+     "#ece4d2"
+    ]
+   ],
+   "pose": "Leaning on his left forearm over the marble slab, weight forward on the table, his right hand tilting the copper ladle so a glowing amber thread loops into a half-drawn dragon's coiled tail, tongue tucked in concentration, eyes flicking up to the viewer with a teasing grin.",
+   "shape": "lean",
+   "setting": "At night, by lamplight under a gloomy sky, in the pavilion of suspended rain: rain hangs motionless in the air above a strange glazed palace; blue raindrop porcelain, blank paper scrolls, black rods. A low stall table with the marble slab and a charcoal brazier stands on the glazed terrace. Lamplight glints through the frozen raindrops and throws warm amber light on his face and bare chest.",
+   "faces": [
+    "kind steady look at the viewer, brow cloth tied on, moustache neat",
+    "a big beaming grin, eyes squeezed to crescents, plainly mid-pun",
+    "a stern fatherly scowl, brows down, lips pressed, the scolding look",
+    "eyes huge, cheeks puffed, a startled gasp as if the sugar slipped"
+   ]
+  },
+  {
+   "id": "easterner-man--artistry-3",
+   "name": "Japanese Ikebana Corporal",
+   "twist": "A conscript trained since boyhood to arrange the general's flowers before every battle, who still sets a perfect vase in each ruin the company takes, smiling, whoever lies around it.",
+   "personality": "Gentle, trusting and eerily serene, he answers everything with the same calm stock phrases.",
+   "archetypes": [
+    "brainwashed",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale ivory skin, soft single-lidded dark eyes, a straight narrow nose and a fixed polite smile, short black hair cut close under a peaked cap",
+   "bodyText": "bara build, massive shoulders and chest, sculpted abs, thick thighs, pale ivory skin across the chest and abs",
+   "heightCm": 177,
+   "clothes": "a short fitted indigo wool military jacket cut at the waist, brass-buttoned only at the collar and hanging open over the bare chest and abs, a peaked indigo cap, fitted white wool breeches tucked into tall black boots, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a black leather belt with a small pouch at the hip",
+   "clothingSubtype": "Bakumatsu infantry uniform, open jacket",
+   "kit": "a pair of iron ikebana shears, a wide bronze basin with a spiked holder, a bundle of pine branches and pink camellias",
+   "variant": "ikebana shears and basin",
+   "work": "flower arranger: snipping a pine branch to length with the shears; pressing the stem into the spiked holder and turning it to face the light",
+   "palette": [
+    [
+     "uniform indigo",
+     "#263a5c"
+    ],
+    [
+     "pine green",
+     "#3d6b3a"
+    ],
+    [
+     "camellia pink",
+     "#e07a95"
+    ]
+   ],
+   "pose": "Down on his right knee on the wet stones, back very straight, his left hand steadying the rim of the bronze basin while his right sets a long pine branch into the spiked holder, a pink camellia already in place, his calm fixed smile turned to the viewer through the rain.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, in the ruins: a fallen hill fort with a broad paved court and nettles growing through the broken outer wall. The bronze basin sits on the cracked paving of the court among puddles, cut pine twigs scattered beside it. Cool grey dawn light comes through the rain and gleams on the wet cap, the brass buttons and his rain-slick chest.",
+   "faces": [
+    "a serene polite smile, eyes soft and still, cap brim beaded with rain",
+    "a bright, open, trusting grin, eyes crinkled warmly",
+    "the smile gone flat, eyes hard and empty, jaw set like an order received",
+    "eyes wide, mouth open, cap knocked askew, completely bewildered"
+   ]
+  },
+  {
+   "id": "easterner-man--artistry-4",
+   "name": "Japanese Armoured Flautist",
+   "twist": "A grey-templed samurai who left his lord for a shakuhachi, plays under every lady's window in the land, and still draws his sword for any stranger in trouble.",
+   "personality": "Smooth, gallant and unhurried, a seducer with a real code who keeps every promise except the one to stay.",
+   "archetypes": [
+    "casanova",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Japanese face, warm beige skin, sharp high cheekbones, heavy-lidded knowing eyes with fine laugh lines, a trimmed salt-and-pepper beard, grey at the temples of a loose topknot",
+   "bodyText": "mature build, broad, solid shoulders and chest, a hard frame softened by age, warm beige skin at the open throat and bare forearms",
+   "heightCm": 175,
+   "clothes": "a black-lacquered samurai cuirass laced in vermilion cord, left half-unlaced at one side, broad lacquered shoulder guards, bare forearms, a gold-edged black haori thrown over one shoulder, dark hakama, straw sandals",
+   "clothingSubtype": "lacquered o-yoroi with haori, half-unlaced",
+   "kit": "a bamboo shakuhachi flute, a katana in a black lacquered scabbard at the hip, a red silk cord tied to the flute",
+   "variant": "shakuhachi flute",
+   "work": "musician: lifting the shakuhachi and setting it to his lips; bending his head into a long held note, fingers rolling over the holes",
+   "palette": [
+    [
+     "black lacquer",
+     "#1b1b1f"
+    ],
+    [
+     "vermilion lacing",
+     "#d9402b"
+    ],
+    [
+     "antique gold",
+     "#b8913a"
+    ]
+   ],
+   "pose": "Sitting on the edge of a black anvil, one sandal up on its base, the other leg stretched out, both hands holding the shakuhachi at his lips, fingers on the holes, the katana resting along his thigh, his heavy-lidded eyes sliding to the viewer above the flute with a slow knowing look.",
+   "shape": "sit",
+   "setting": "In the morning, under a storm glimpsed through the cavern mouth, in the lava forge: a volcanic cavern split by a river of bright lava, a black anvil on a rock island, a chain bridge, dragon-headed tongs, half-made greatswords stuck upright in cinders. Lightning flashes in the far cave opening. The lava's orange glow rises from below, glinting red-gold along the lacquer and lighting his face from beneath.",
+   "faces": [
+    "a cool half-lidded look at the viewer, beard trimmed, topknot loose",
+    "a slow charming grin, one brow raised, plainly flirting",
+    "a fierce glare, brows knit, mouth hard, the knight roused",
+    "eyebrows shot up, beard parted in an open-mouthed gape, flustered for once"
+   ]
+  },
+  {
+   "id": "easterner-man--artistry-5",
+   "name": "Korean Ink-Tiger Painter",
+   "twist": "A minhwa painter whose brush makes ink tigers that bite, who pranks the whole company with them and then begs the captain for praise like a puppy.",
+   "personality": "Mischievous, eager and adoring, he takes every scolding with a grin and every compliment like a feast.",
+   "archetypes": [
+    "inudere",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair warm skin, single-lidded bright eyes, high broad cheekbones and a mischievous wide mouth, black hair tied in a topknot under a black horsehair gat",
+   "bodyText": "bara build, huge chest and shoulders, sculpted abs, powerful thighs, fair warm skin across the chest, ink smudges on the forearms",
+   "heightCm": 183,
+   "clothes": "a cropped sleeveless saffron jeogori vest tied with one long ribbon, open over a bare chest and abs, short white hemp baji shorts rolled high on the thighs, a jade-green cloth belt, black horsehair gat with a bead strap, hemp sandals",
+   "clothingSubtype": "cropped Joseon hanbok, skimpy",
+   "kit": "a giant minhwa ink brush as long as his arm, a gourd of black ink at the belt, a rolled sheet of mulberry paper in the belt",
+   "variant": "giant ink brush",
+   "work": "folk painter: grinding ink on a stone; sweeping a tiger's stripes across paper in one long stroke",
+   "palette": [
+    [
+     "ink black",
+     "#151515"
+    ],
+    [
+     "minhwa saffron",
+     "#e8762b"
+    ],
+    [
+     "jade green",
+     "#5fae8c"
+    ]
+   ],
+   "pose": "Planted low with feet wide, he whips the giant brush through the air in his right hand, a glowing ribbon of black ink coiling off its tip into a snarling tiger's head whose jaws close on a stone guardian's arm, his left hand thrown out with ink-black fingers spread, grinning slyly at the viewer.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, in dusty air, in the carved underhall: a stone hall lined with guardians; cracked statues, empty plinths, stone rubble, carved knotwork wards. A stone guardian statue lurches at him, its arm cracking in the ink tiger's jaws. Dusty shafts of afternoon light slant down from cracks in the vault, lighting the saffron vest and catching the wet black sheen of the ink.",
+   "faces": [
+    "an eager bright-eyed look at the viewer, gat strap under the chin",
+    "a huge sly grin, eyes sparkling, a smudge of ink on one cheek",
+    "brows down, teeth bared, a fierce scowl with ink on his jaw",
+    "eyes enormous, mouth a round 'oh', gat knocked crooked, caught red-handed"
+   ]
+  }
+ ],
+ "tokens": 9101,
+ "secs": 96
+}

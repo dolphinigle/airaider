@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 Sun temple, Nordic-dressed battle-brewer lunging to plunge a glowing iron rod into a war-draught cauldron (thrust or lunge) | 2 Barge, sour ex-army powder-mixer sighting a brass hand balance level at eye height (draw or aim) | 3 Volcano hall, prim-smiling kimono alchemist kneeling in seiza, warming a phial at the lava glow, a scroll half-hidden (kneel or crouch) | 4 Colossus ruins, dreamy genius stretched up on tiptoe holding a glaze shard and crystal lens to the snowlight (overhead, the only overhead in the table so far) | 5 Bread ovens, grave household alchemist braced back, drawing a glowing crucible out on a long peel (brace or block). The five shapes are all different. Sit, recline, lean, walk, turn, cast, haul and throw are already in the table, so I avoided them. With the scenery hidden, the five still read as: a warrior brewing, a grumbling soldier, a coy seductress, a dreamer and a silent worker."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--alchemy-1",
+   "name": "Japanese Shieldmaiden War-Brewer",
+   "twist": "A Japanese woman raised among Nordic raiders who brews berserker draughts and swears every batch must be tested in her own next fight.",
+   "personality": "Fierce, devout to her war-oath, bored by peace and grinning whenever something burns.",
+   "archetypes": [
+    "blood knight",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a Japanese face, warm fair skin, sharp single-lidded dark eyes, a straight narrow nose, a small scar through one eyebrow, black hair in a long braid bound with bronze rings",
+   "bodyText": "curvy build, full bust, wide hips and strong thighs, warm fair skin bare at the shoulders, midriff and legs",
+   "heightCm": 170,
+   "clothes": "a low-cut laced red wool bodice holding the bust, bare midriff, a short pleatless wrap skirt of red wool over fitted hide shorts, a white fur mantle pinned with twin bronze oval brooches, wrapped fur-cuffed boots, bronze arm rings",
+   "clothingSubtype": "revealing Nordic raider dress",
+   "kit": "a long iron stirring rod, a squat iron-banded cauldron, a belt of bronze-capped draught flasks, a short seax at the hip",
+   "variant": "iron stirring rod",
+   "work": "brewing berserker draughts: plunging the hot rod into the brew; tipping a flask of red salts in",
+   "palette": [
+    [
+     "blood red",
+     "#9e1b22"
+    ],
+    [
+     "ash-white fur",
+     "#e8e2d6"
+    ],
+    [
+     "raider bronze",
+     "#b0793a"
+    ]
+   ],
+   "pose": "Lunging forward onto her bent front leg, back leg long, fur mantle swinging. Both hands grip the glowing iron rod and drive it down into the cauldron, red steam bursting up past her face; a fierce, delighted grin, braid whipping over one shoulder.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in thin fog, in the sun temple: a round temple plated in beaten gold, a huge rayed sun face above the altar, a fire bowl, obsidian knives, maize offerings, a blinding beam through the roof. The iron cauldron sits on the fire bowl's rim beside scattered maize. The gold walls throw warm reflected light across her skin and the beam rims her fur mantle.",
+   "faces": [
+    "level, hard stare at the viewer, braid over one shoulder, fur mantle at the collarbones",
+    "wide wolfish grin showing teeth, chin lifted, eyes bright on the viewer",
+    "teeth bared, brows down, eyes blazing at the viewer, shoulders squared",
+    "eyes wide, cheeks puffed, a smear of red soot across her nose, staring at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--alchemy-2",
+   "name": "Korean Powder-Sergeant Gone Sour",
+   "twist": "A Korean former army powder-mixer, now mixing fireworks for a gambling barge, who insults every customer and has never once got a measure wrong.",
+   "personality": "Crotchety, contrary and rude, long-winded about how things were done properly in her old regiment.",
+   "archetypes": [
+    "curmudgeon",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a Korean face, pale fair skin, flat single-lidded eyes with a permanent squint, high flat cheekbones, a thin down-turned mouth, a sleek black bob cut blunt at the jaw",
+   "bodyText": "slender build, narrow waist, long lean limbs, pale fair skin at the throat and wrists",
+   "heightCm": 167,
+   "clothes": "a fitted charcoal artillery coat in the catkin style, cut short at the waist, with teal braided cord frogging, a tiny brass bell at the high collar and a split tail at the back; fitted charcoal breeches, polished knee boots, a teal sash knotted at the hip",
+   "clothingSubtype": "military artillery coat, catkin fashion",
+   "kit": "a brass hand balance, a tin of black powder, twists of coloured firework salts, a tinderbox",
+   "variant": "brass hand balance",
+   "work": "firework and powder mixing: weighing powder on the balance; tamping salts into paper rockets",
+   "palette": [
+    [
+     "artillery charcoal",
+     "#3a3a3f"
+    ],
+    [
+     "sour teal",
+     "#1f7a7a"
+    ],
+    [
+     "bell brass",
+     "#c9a227"
+    ]
+   ],
+   "pose": "Standing side-on, weight on her back foot, her right hand raising the brass balance to eye level, sighting along the beam with one eye shut. Her left hand pinches powder over the pan. Her mouth is twisted in disgust at the reading.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in a storm, in the gambling barge: a low river barge hung with plum silk curtains, round card tables, towers of ivory counters, a spinning fortune wheel, a tiger on a gold chain. Rocket tubes and powder tins crowd a card table beside her, and rain lashes the open side. The lamplight glows on her brass and the lightning paints her coat edges blue.",
+   "faces": [
+    "flat, unimpressed squint at the viewer, collar bell at her throat",
+    "smug lopsided smirk, one brow raised at the viewer",
+    "teeth clenched, nostrils flared, glaring at the viewer",
+    "eyes popped wide, bob frizzed, a puff of soot on her cheek, gaping at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--alchemy-3",
+   "name": "Japanese Lava-Hall Perfume Alchemist",
+   "twist": "A prim Japanese alchemist who brews rare aphrodisiac perfumes for dragon lords, speaks in riddles and keeps an illustrated pillow scroll tucked behind her formula book.",
+   "personality": "Soft-spoken, faintly amused, perfectly mannered, with a filthy mind she lets slip only in her smile.",
+   "archetypes": [
+    "secret pervert",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Japanese face, porcelain-pale skin, long-lashed hooded eyes, a small rosebud mouth with a beauty mark beneath it, glossy black hair pinned up with lacquer sticks",
+   "bodyText": "slender build, long neck, slim waist, porcelain-pale skin bare along the shoulders, back and thighs",
+   "heightCm": 160,
+   "clothes": "a short violet silk kimono wrap slipped off both shoulders and tied with a wide gold brocade obi, a stiff gold breastband beneath, the hem cut high above the thigh over fitted black silk shorts, bare legs, black lacquer sandals",
+   "clothingSubtype": "skimpy off-shoulder short kimono",
+   "kit": "a slim glass phial of violet perfume, a black lacquer tray of scent bottles, a rolled silk scroll, a paper fan",
+   "variant": "perfume phial",
+   "work": "perfume alchemy: warming a phial over heat; dripping essence onto a fan to test it",
+   "palette": [
+    [
+     "night violet",
+     "#6b3fa0"
+    ],
+    [
+     "brocade gold",
+     "#d4af37"
+    ],
+    [
+     "lacquer black",
+     "#15131a"
+    ]
+   ],
+   "pose": "Kneeling in seiza, back very straight. Her right hand holds the violet phial up near her lips, warming it in the glow. Her left hand slides the rolled scroll behind the lacquer tray. A knowing half-smile, eyes slanted toward the viewer.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamp and lava glow, on a cold night, in the Dragonkin home: a fortress carved into a volcano, with lava falls. She kneels on a black stone ledge with a lacquer tray of scent bottles and a paper lantern beside her, and a lava fall pours behind. Orange lava light glazes her bare shoulders and shines through the violet phial onto her cheek.",
+   "faces": [
+    "serene half-smile, hooded eyes on the viewer, bare shoulders",
+    "a slow sly smile behind a half-open fan, eyes gleaming at the viewer",
+    "cold narrowed eyes, mouth flat, chin down at the viewer",
+    "face flushed scarlet, mouth a small round o, a hairpin slipping, staring at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--alchemy-4",
+   "name": "Korean Glaze-Chaser Genius",
+   "twist": "A brilliant Korean alchemist who believes the giant ceramic statues are a recipe written in colour and wanders their ruins talking to the glaze.",
+   "personality": "Cheerful, sharp, sure of herself and miles away, cracking ancient formulas in between baffling remarks.",
+   "archetypes": [
+    "genius",
+    "cloudcuckoolander"
+   ],
+   "changed": "",
+   "face": "a Korean face, light golden skin, round bright eyes with an inner fold, rosy wind-pinked cheeks, a tiny chipped front tooth, long black hair in a loose plait full of snowflakes",
+   "bodyText": "athletic build, toned arms and legs, flat strong stomach, light golden skin at the face, throat and hands",
+   "heightCm": 170,
+   "clothes": "a skintight quilted celadon silk under-suit from throat to ankle, a cropped white jeogori jacket tied with a long persimmon ribbon, padded ankle boots, fingerless knit wristlets",
+   "clothingSubtype": "skintight quilted suit under a jeogori",
+   "kit": "a ceramic glaze shard, a rock-crystal lens on a cord, a satchel of glaze samples, a small bronze mortar",
+   "variant": "rock-crystal lens",
+   "work": "glaze alchemy: grinding glaze shards in the mortar; matching colours through the lens",
+   "palette": [
+    [
+     "celadon",
+     "#9cc5a1"
+    ],
+    [
+     "snow white",
+     "#f2f0ea"
+    ],
+    [
+     "persimmon",
+     "#e07a3f"
+    ]
+   ],
+   "pose": "Up on her toes, body stretched long, both arms raised overhead. Her left hand holds a ceramic shard to the sky; her right hand holds the crystal lens before it. Her head is tipped back, mouth open in delighted wonder, the jacket ribbon streaming.",
+   "shape": "overhead",
+   "setting": "In the morning, in falling snow, in the pieced colossus: an abandoned city of giant ceramic statues salvaged by clay and stone golems, ceramic finger sections, blank glaze plates, mounds of black joint sand. She stands on a giant ceramic finger with her satchel at her feet. Pale snowlight catches the glaze around her and casts a soft celadon glow up onto her suit.",
+   "faces": [
+    "dreamy open look at the viewer, snowflakes in her plait",
+    "huge gap-toothed grin, cheeks pink, eyes crinkled at the viewer",
+    "puffed-cheek frown, brows knitted hard at the viewer",
+    "jaw dropped, eyes saucer-wide, the lens askew on its cord, gaping at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--alchemy-5",
+   "name": "Korean Oven-Borrowing Salt Calciner",
+   "twist": "A grave Korean household alchemist who borrows the castle bread ovens before dawn to burn her salts, and tosses a pinch over her shoulder before every firing.",
+   "personality": "Silent, disciplined and calm, reading omens in sparrows and smoke and never letting it show.",
+   "archetypes": [
+    "superstitious",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a Korean face, warm light skin, long almond monolid eyes, a broad smooth forehead, full straight brows, black hair coiled in a low knot under a linen kerchief",
+   "bodyText": "curvy build, full bust and hips, soft rounded arms, warm light skin flushed from the oven heat",
+   "heightCm": 162,
+   "clothes": "a plain dove-grey wool castle-household gown with a laced moss-green bodice, sleeves rolled to the elbow, a long white linen apron, a linen kerchief, wooden-soled shoes",
+   "clothingSubtype": "plain Western household uniform",
+   "kit": "a long flat iron oven peel, a clay crucible of calcining salts, a salt pouch, a knotted charm cord on the wrist",
+   "variant": "oven peel and crucible",
+   "work": "calcining salts: drawing the crucible from the oven; tipping the white-hot salts onto a stone to cool",
+   "palette": [
+    [
+     "dove grey",
+     "#8d8f94"
+    ],
+    [
+     "linen white",
+     "#efe9dc"
+    ],
+    [
+     "moss green",
+     "#5a6b3a"
+    ]
+   ],
+   "pose": "Braced back with her weight sunk on her rear foot, knees bent. Both hands grip the long peel low, drawing a white-glowing clay crucible out of an oven mouth. Her face is utterly calm, a sheen of sweat at her temples.",
+   "shape": "brace or block",
+   "setting": "At dawn, in rain, at the bread ovens: a row of five domed orange brick ovens along a wall, glowing mouths, very long flat peels, racks of round loaves, flour sacks, sparrows picking crumbs. A flat stone with cooling white salts sits by the flour sacks. Orange oven glow floods her front and apron while grey rain-light cools her back.",
+   "faces": [
+    "calm level gaze at the viewer, kerchief and gown collar",
+    "a small rare closed-mouth smile, eyes softened on the viewer",
+    "jaw set, brows pressed down, a cold hard stare at the viewer",
+    "eyes wide, kerchief knocked askew, flour on her nose, staring at the viewer"
+   ]
+  }
+ ],
+ "tokens": 8082,
+ "secs": 84
+}

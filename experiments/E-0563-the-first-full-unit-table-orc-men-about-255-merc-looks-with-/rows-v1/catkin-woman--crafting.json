@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 netmaker in snow hauling a dripping fish-trap net over bare shoulders, grinning at the cold (haul carry or drag) | 2 shy heiress gilder resting on a shrine step, blowing gold leaf off a fingertip (sit) | 3 dice-carver gambler whipping a bone-weighted bola at a barrow-mound thing, winking (throw or toss) | 4 self-proclaimed chosen hero pouring plaster into a giant claw print, crouched and scowling (kneel or crouch) | 5 vengeful shield-painter planted over a propped shield, brush poised over a grudge face (power stance). All five shapes differ; the table's crowded shapes (turn, draw or aim) are avoided; without scenery: a cold-loving glutton hauling, a shy rich girl resting, a flirt in a fight, a poser crouched over a cast, a grudge-painter at her easel."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--crafting-1",
+   "name": "Snow-Bitten Netmaker Glutton",
+   "twist": "A sea-fort netmaker who weaves the company's fish traps, eats the first catch of every one raw on the spot, and works bare-shouldered in the snow because the bite of the cold makes her laugh.",
+   "personality": "Jolly, loud and endlessly hungry; shares every meal she makes and treats frostbite, rope burn and salt sting as treats.",
+   "archetypes": [
+    "foodie",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a round, rosy face with full cheeks, wide grinning mouth, a small upturned nose and bright amber eyes; tawny-orange tabby cat ears with snow caught in the fur; thick copper hair in a messy top-knot",
+   "bodyText": "voluptuous: heavy full bust, soft round belly over wide hips and thick thighs, fair skin flushed pink with cold on the shoulders and arms, faint red rope marks across the forearms; a long tawny-orange striped tail",
+   "heightCm": 166,
+   "clothes": "a short coral-red wrap bodice knotted under the bust, bare shoulders and midriff; low-slung sea-glass-teal hip skirt slit high on both sides over cream knee wraps; bare feet in rope sandals; a cream net shawl tied round the hips",
+   "clothingSubtype": "skimpy fisherwoman's wrap",
+   "kit": "a bone netting needle and wooden mesh gauge on a cord at her hip, a coil of tarred twine, a half-finished fish-trap net",
+   "variant": "netting needle and gauge",
+   "work": "netmaker: knotting mesh after mesh over the gauge; hauling the finished trap net up out of the tide to test it",
+   "palette": [
+    [
+     "sea-glass teal",
+     "#3fa7a0"
+    ],
+    [
+     "coral red",
+     "#e0573f"
+    ],
+    [
+     "salt cream",
+     "#f2e6c9"
+    ]
+   ],
+   "pose": "Leaning hard back against the pull, bare heels dug in, knees bent, she hauls a dripping fish-trap net up by its rope, the rope over her bare right shoulder and gripped in both fists at her chest; one wriggling fish caught in the mesh, her head thrown back in a delighted grin.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in snowfall, in the sea fort: a fort on a rock, its gate open to the tide; nets, shell totems, wrecked boats, tide pools. Snow settles on the hung nets and the black wet rocks, a basket of silver fish at her feet; the flat white noon light off the snow and the sea lies cold and even over her flushed skin.",
+   "faces": [
+    "calm and content, snow on her ears, mouth soft",
+    "a huge toothy grin, cheeks round and rosy",
+    "brows down, lips pulled back in a fierce scowl",
+    "eyes wide, mouth open in a squeak, ears flattened, a fish-scale stuck to her cheek"
+   ]
+  },
+  {
+   "id": "catkin-woman--crafting-2",
+   "name": "Gold-Leaf Shrine Heiress",
+   "twist": "A merchant heiress who fled her betrothal to follow the company as its gilder, still expects someone else to carry her bags, and gilds votive niches in silence because she cannot bring herself to talk to strangers.",
+   "personality": "Pampered and quietly imperious, yet so shy she hides behind her own gilder's cushion when spoken to.",
+   "archetypes": [
+    "spoiled rich",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "a long, delicate face with high fine cheekbones, a narrow straight nose, heavy-lidded violet-grey eyes under long lashes and a small pursed mouth; tall silver-grey cat ears; sleek ash-blonde hair in a smooth low coil pinned with a gold comb",
+   "bodyText": "slender and long-limbed: narrow waist, small bust, long neck and wrists, pale porcelain skin; a long slim silver-grey tail with a darker tip",
+   "heightCm": 174,
+   "clothes": "a high-collared plum silk gown cut close from throat to ankle, long tight sleeves buttoned at the wrist, side-slit to the knee over dove-grey silk hose; a dove-grey quilted gilder's apron tied at the waist; soft plum slippers",
+   "clothingSubtype": "noblewoman's body-hugging silk gown",
+   "kit": "a gilder's suede cushion with a book of gold leaf, a squirrel-hair gilder's tip, a small agate burnisher",
+   "variant": "gilder's tip and burnisher",
+   "work": "gilder: lifting a sheet of gold leaf on the tip and laying it on the sized stone; burnishing it bright with the agate",
+   "palette": [
+    [
+     "gold leaf",
+     "#d4a72c"
+    ],
+    [
+     "dove grey",
+     "#b9b6b0"
+    ],
+    [
+     "deep plum",
+     "#5b2a4e"
+    ]
+   ],
+   "pose": "Sitting sideways on a low stone step, knees together and ankles crossed, tail curled round her feet; the gilder's cushion on her lap held by her left hand, she raises her right fingertip with a stuck flake of gold to her lips and blows it off, eyes lowered, ears half-tucked.",
+   "shape": "sit",
+   "setting": "At afternoon, in clear weather, in the shrine court: a hill shrine court with weathered votive niches and a narrow cypress grove beyond the wall. One niche shines freshly gilded beside her, a lacquered travelling case and a dropped parasol on the flagstones; warm slanting afternoon sun glints off the gold and gilds her cheek and ears.",
+   "faces": [
+    "composed and aloof, eyes cool, lips closed",
+    "a small proud closed-mouth smile, chin lifted",
+    "narrowed eyes and a cold, offended glare",
+    "cheeks blushing hot, ears pinned flat, mouth a startled little O"
+   ]
+  },
+  {
+   "id": "catkin-woman--crafting-3",
+   "name": "Loaded-Dice Barrow Charmer",
+   "twist": "A bone-carver who whittles the company's dice from whatever bones she can find, loads every pair she sells, and talks anyone out of a fight unless the odds are better swinging her bone bola.",
+   "personality": "Silky, teasing and always betting; flirts with marks and monsters alike and never shows a losing hand.",
+   "archetypes": [
+    "smooth talker",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with a sly crooked smile, a beauty mark under the left eye, arched dark brows and green almond eyes; black cat ears with white tufts and a gold ring in the left one; glossy black hair in a long side braid",
+   "bodyText": "curvy: full bust, a tight waist and round hips, lightly tanned skin; a sleek black tail with a white tip, a bone die tied to it on a red cord",
+   "heightCm": 162,
+   "clothes": "a skintight crimson knit bodysuit from collarbone to ankle, long-sleeved, laced up the front with bone toggles; a moss-green hip sash tied low with pockets of dice; bone-white knee boots",
+   "clothingSubtype": "gambler's skintight knit bodysuit",
+   "kit": "a bola of three carved bone weights on braided cords, a small bone-carving knife in the boot, a pouch of bone dice",
+   "variant": "bone-weighted bola",
+   "work": "bone-carver: shaving a die square with the knife; drilling and filling its pips",
+   "palette": [
+    [
+     "bone white",
+     "#e8e0cc"
+    ],
+    [
+     "blood crimson",
+     "#9e1b24"
+    ],
+    [
+     "moss green",
+     "#4f6b3a"
+    ]
+   ],
+   "pose": "Stepping forward onto her left foot, hips twisting, right arm whipped out level as the bone bola flies spinning from her fingers; left hand flicks a die up beside her face, a wink and a sly grin aimed past the throw.",
+   "shape": "throw or toss",
+   "setting": "At morning, in the cold, in the barrow door: a long grassy burial mound with a low black doorway between tilted slabs, a spiral-carved kerbstone, offerings of milk bowls, dug soil spilling outward from within. Frost whitens the grass and a bowl lies knocked over; the low cold morning sun throws a pale gold rim along her side and the spinning bone weights.",
+   "faces": [
+    "a knowing half-smile, eyes half-lidded",
+    "a bright wide grin with one brow raised, wink",
+    "lips curled in a snarl, ears flat back",
+    "eyes huge, a die in her teeth, cheeks pink in fluster"
+   ]
+  },
+  {
+   "id": "catkin-woman--crafting-4",
+   "name": "Chosen-Hero Plaster Caster",
+   "twist": "The company's plaster caster, who casts every monster's footprint for the scouts' map table, names each cast like a slain foe, and swears she only does it because nobody else would do it right.",
+   "personality": "Grandiose and prickly; announces her every pour like a hero's deed and snaps at anyone who thanks her, then sneaks the scouts extra casts.",
+   "archetypes": [
+    "chuunibyou hero",
+    "tsundere"
+   ],
+   "changed": "",
+   "face": "a narrow, sharp face with a pointed chin, fierce slanted gold eyes, a small scar across the right brow and a pouting set mouth; tall lynx-tufted cream cat ears; spiky short white hair with one long braid at the temple",
+   "bodyText": "slender and wiry: long legs, a flat toned belly, small bust, fair skin dusted with grey ash and white plaster on the hands and forearms; a long cream tail with brown banding",
+   "heightCm": 173,
+   "clothes": "a cobalt-blue cropped wrap vest bared at the midriff and open at the sides, a saffron half-cape flung over one shoulder, short cobalt breeches high on the thighs, saffron wraps from ankle to knee, bare toes",
+   "clothingSubtype": "hero's revealing cape and cropped vest",
+   "kit": "a wooden plaster bucket, a long-handled pouring jug, a broad plasterer's trowel she calls the Hand of Truth",
+   "variant": "pouring jug and trowel",
+   "work": "plaster caster: pouring wet plaster into a print; smoothing and lifting the set cast",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2a4fb8"
+    ],
+    [
+     "saffron",
+     "#f0a81c"
+    ],
+    [
+     "plaster white",
+     "#f4f1ea"
+    ]
+   ],
+   "pose": "Crouched low on her heels at the edge of a huge clawed footprint, knees wide, tail raised high behind her; her right hand tips the jug so a thick white stream pours into the print, her left hand braces the trowel flat on her knee, her chin up in a proud scowl.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in ashfall, in footprints in the sand: giant clawed footprints across the sand, an empty camp, claw marks, mist, shapes half-hidden in it. A row of finished white casts lies behind her, a torn tent sags; the pale pink dawn glows through the falling grey ash and lights the wet plaster and her cape.",
+   "faces": [
+    "chin lifted, a stern heroic stare",
+    "a fierce triumphant grin, one fist by her cheek",
+    "teeth bared, brows crushed down, ears back",
+    "blushing furiously, eyes darting, mouth open mid-protest"
+   ]
+  },
+  {
+   "id": "catkin-woman--crafting-5",
+   "name": "Grudge-Face Shield Painter",
+   "twist": "The longhouse's shield painter, who can name the clan of every pattern ever painted and lectures for hours on wolf-tooth borders, and who paints the face of every person who wronged her on the inside of a shield.",
+   "personality": "Earnest and gushing about paint and pattern, then cold and precise the moment a grudge comes up; never forgets, never forgives.",
+   "archetypes": [
+    "vengeful",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a broad, soft face with full lips, a strong straight nose, freckles across the cheeks and steady hazel eyes under thick brows; russet tabby cat ears with a notch in the left one; thick wavy auburn hair tied back with a black cord, a smear of ochre paint on one cheekbone",
+   "bodyText": "curvy: a full bust, a soft waist and wide hips, fair freckled skin, strong painter's forearms; a bushy russet tabby tail",
+   "heightCm": 170,
+   "clothes": "the hall crafters' plain black wool tunic dress belted at the waist with a madder-orange tablet-woven band, sleeves rolled to the elbow, an ochre linen overapron spattered with paint, black wool leg wraps and turnshoes",
+   "clothingSubtype": "plain hall-crafter's uniform dress",
+   "kit": "a round linden shield half-painted, a horn pot of ochre paint, a fine squirrel-hair brush and a broad hog-bristle brush",
+   "variant": "pigment pots and brushes",
+   "work": "shield painter: laying the broad base coat across the planks; picking out a face in fine lines on the inside of the shield",
+   "palette": [
+    [
+     "madder orange",
+     "#c8582a"
+    ],
+    [
+     "soot black",
+     "#1d1d1f"
+    ],
+    [
+     "ochre gold",
+     "#c9a046"
+    ]
+   ],
+   "pose": "Planted wide, her left boot up on a bench and the round shield propped against that knee, its inside facing her; the horn paint pot in her left hand, the fine brush raised in her right just off the painted face, her eyes narrowed and mouth set hard.",
+   "shape": "power stance",
+   "setting": "At dusk, in rain, in the longhouse hall: a smoky hall shaped like an upturned ship, dragon-carved posts, a long central fire trench, round painted shields, drinking horns, white bearskins on broad benches. Rain drips from the smoke hole into the trench's edge, finished shields lean against a post; the orange firelight from the trench lights her face and the shield from below.",
+   "faces": [
+    "calm and watchful, lips pressed together",
+    "an eager open grin, eyes alight",
+    "eyes cold and narrowed, jaw set, ears pinned",
+    "flustered and wide-eyed, a paint smear on her nose, ears straight up"
+   ]
+  }
+ ],
+ "tokens": 7059,
+ "secs": 76
+}

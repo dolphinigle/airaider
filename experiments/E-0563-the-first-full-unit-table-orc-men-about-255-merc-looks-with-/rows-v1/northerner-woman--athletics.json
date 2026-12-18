@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 bridge-diving loner, wet and steaming on a parapet after a dive, fists on hips (power stance) | 2 loud rookie sapper with an ore kettle weight at her feet, yawning a full stretch between shifts (overhead, a quiet stretch, not a swing) | 3 freeloading line-heaver sighting a far net pole by bonfire, weighted knot swung back (draw or aim, a heaving line, not a javelin, quoit or stone) | 4 gloomy girya juggler, the iron bell mid-flip above her shoulder (throw or toss, the flip and catch) | 5 timid sledge-hauler dragging a log sledge by a waist rope through the mud (haul carry or drag, a waist rope, not the orc's chest strap). Five shapes, none repeated. The table's crowded shapes (leap, kneel, recline, turn, walk, brace, thrust) are avoided. Without the scenery the five still read as five people: a wild show-off diver, a sleepy eager recruit, a sly drifter, a sullen juggler and a frightened plodder."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--athletics-1",
+   "name": "Slavic Bridge-Diving Loner",
+   "twist": "a wild loner who dives from the highest hoist beam of the house bridge into the winter river for coin, laughs at the watch who forbid it, and never dives with anyone",
+   "personality": "loud, fearless and untamed when she performs, cold and closed the moment anyone tries to befriend her",
+   "archetypes": [
+    "wild barbarian",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin flushed pink with cold, broad high cheekbones, wide-set storm-grey eyes, a strong straight nose, a thin scar through her left eyebrow, a wet ash-blonde braid",
+   "bodyText": "curvy: full bust, small waist, wide hips and thick strong thighs, fair skin goosebumped and pink at the shoulders, knees and knuckles",
+   "heightCm": 180,
+   "clothes": "a skintight sleeveless knitted wool diving suit cut high on the thigh and clinging wet to every curve, a laced sealskin bodice over the chest holding her bust, bare arms and long bare legs, bare feet",
+   "clothingSubtype": "skintight wet diving knit with a sealskin bodice",
+   "kit": "a sealskin wrap hanging from one elbow; a string of pierced coins tied at her hip",
+   "variant": "bare-body high dive",
+   "work": "bridge diving for coin: climbing the hoist beam hand over hand; diving feet-first into the river",
+   "palette": [
+    [
+     "Slate Black",
+     "#2b2d33"
+    ],
+    [
+     "Glacier Blue",
+     "#8fc3dc"
+    ],
+    [
+     "Cranberry",
+     "#9e1b3b"
+    ]
+   ],
+   "pose": "Standing planted wide on a narrow stone parapet, bare feet gripping the edge, dripping wet and steaming in the cold; both fists set on her hips, the sealskin wrap hanging from her left elbow; chin up, chest out, head thrown back in a wild open laugh, eyes on the viewer.",
+   "shape": "power stance",
+   "setting": "In the afternoon, cold, in The house bridge: a river bridge crowded with tall crooked plaster houses in ochre and white, upper floors hanging over the water, hoists, blank shop signboards, a tunnel street. A stone parapet under a jutting hoist beam, grey river far below, frost on the timbers; low pale winter sun bounces off the ochre plaster and warms one side of her wet skin.",
+   "faces": [
+    "level cold stare, wet braid over one shoulder, lips pressed flat",
+    "wild wide grin, head tipped back, teeth showing, cheeks flushed with cold",
+    "snarling scowl, brows down hard, jaw set, eyes on the viewer",
+    "eyes wide and cheeks red, mouth open mid-squawk, wet braid flung across her face"
+   ]
+  },
+  {
+   "id": "northerner-woman--athletics-2",
+   "name": "Nordic Ore-Bell Rookie",
+   "twist": "a first-season sapper recruit who trains with an ore-cast kettle weight between shifts, jokes and roars with every miner in the gallery, and is secretly terrified she will never make the company's strength mark",
+   "personality": "eager, loud and jolly, wants a fight and a drink and a friend, hides her nerves behind the biggest laugh in the tunnel",
+   "archetypes": [
+    "rookie",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a Nordic face, rosy fair skin, round apple cheeks, a wide snub nose, a dusting of freckles, bright blue eyes, thick strawberry-blonde hair in two short braids",
+   "bodyText": "voluptuous: heavy bust, soft round belly over a strong core, broad hips and thick thighs, rosy fair skin smudged with ore dust on the arms and collarbones",
+   "heightCm": 170,
+   "clothes": "a fitted leaf-green elven sapper's jacket with silver leaf-pattern piping and a high collar, worn open over a cropped linen bodice that holds her bust and bares her midriff, slim dove-grey breeches, knee boots with silver buckles",
+   "clothingSubtype": "elven-cut military sapper jacket, open",
+   "kit": "an iron-handled kettle weight cast round a lump of dark ore; a rolled sweat cloth tucked in her belt",
+   "variant": "ore-cast kettle weight",
+   "work": "mine-crew strength training: swinging the ore kettle weight between her knees; pressing it overhead one-handed",
+   "palette": [
+    [
+     "Moss Green",
+     "#4f6b3a"
+    ],
+    [
+     "Silver Birch",
+     "#d9d6cc"
+    ],
+    [
+     "Copper",
+     "#b36a3a"
+    ]
+   ],
+   "pose": "Mid-stretch after her set, up on her toes, back arched, both arms reaching straight overhead with fingers laced and palms pushed up; the open jacket rides up off her waist; the ore kettle weight rests on the ground between her boots; a huge sleepy grin, eyes half-lidded on the viewer.",
+   "shape": "overhead",
+   "setting": "At noon, in fog, in The mine gallery: a high mining gallery where an oil lamp picks out the grain of the ore in a supported wall. A thin haze of dust hangs between the timber props, a hung oil lamp swinging from a beam above her; the lamp's amber light glints on the ore seams and warms her face and bare midriff.",
+   "faces": [
+    "open friendly look, slight smile, braids on her shoulders",
+    "big loud grin, nose scrunched, cheeks round and pink",
+    "fierce frown, jaw out, fists raised to her collar, eyes on the viewer",
+    "freckled cheeks bright red, mouth a wide shocked O, one braid flung up"
+   ]
+  },
+  {
+   "id": "northerner-woman--athletics-3",
+   "name": "Nordic Freeloading Line-Heaver",
+   "twist": "a drifting heaving-line champion who wanders from fishing hall to fishing hall, wins her keep by landing a knotted line on the farthest pole every time, and slips away before anyone asks her to haul nets",
+   "personality": "cheerful, shameless and sly, eats at every table, sides with whoever is winning and never pays a debt",
+   "archetypes": [
+    "opportunist",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a Nordic face, sun-weathered fair skin, a long straight nose, sharp hooded pale-green eyes, a sly crooked mouth, a small gold ring in one ear, loose white-blonde hair shaved on one side",
+   "bodyText": "athletic: lean and strong, flat defined abs, broad swimmer's shoulders, long hard legs, fair skin weathered gold on the arms and face",
+   "heightCm": 174,
+   "clothes": "a short sleeveless sealskin vest laced loose over a linen breastband, baring her abs and sides, a hip-slung grey wool wrap kilt slit high at both thighs over close linen shorts, bare legs, fur-cuffed ankle boots",
+   "clothingSubtype": "revealing Norse fisher wear",
+   "kit": "a coiled tarred heaving line ending in a heavy monkey's-fist knot; a smoked fish tied at her belt",
+   "variant": "weighted heaving line",
+   "work": "line-heaving for the fishing crews: swinging the knot back low; slinging the line out to land on a far pole",
+   "palette": [
+    [
+     "Seal Brown",
+     "#5a3e2b"
+    ],
+    [
+     "Amber",
+     "#e0a030"
+    ],
+    [
+     "Bone White",
+     "#ece4d0"
+    ]
+   ],
+   "pose": "Side-on and sighting, weight sunk on her back foot; her left arm stretched straight forward pointing at the target, the spare coil looped over that forearm; her right arm swung back low at her hip, the monkey's-fist knot hanging from a short drop of line; one eye narrowed, a sly half-smile.",
+   "shape": "draw or aim",
+   "setting": "At night by lamp or fire, clear, in The grey netstead: silver-grey timber longhouses round a five-sided yard, shaggy turf roofs, hooped fish nets on poles, a gate made from whale jaws. A bonfire in the yard, a tall net pole across it, stars thick overhead; firelight paints her front in orange while the clear night rims her back in cold blue.",
+   "faces": [
+    "sly hooded look, crooked smile, hair falling over one eye",
+    "wide cheeky grin, chin tipped up, gold earring catching the light",
+    "cold narrow glare, lip curled, eyes on the viewer",
+    "caught out, eyes huge, cheeks red, a bit of smoked fish in her teeth"
+   ]
+  },
+  {
+   "id": "northerner-woman--athletics-4",
+   "name": "Slavic Moody Girya Juggler",
+   "twist": "a boyar's-troupe strongwoman who juggles iron girya bells for the company, sunk in gloom one breath and roaring with delight the next, and who swears the old iron is the only thing that has never disappointed her",
+   "personality": "melancholy and sullen, prone to sudden storms of laughter or tears, never quits a set however dark her mood",
+   "archetypes": [
+    "shundere",
+    "mood swinger"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale fair skin, a heavy brow, deep-set dark brown eyes with shadows beneath them, a wide full mouth, a broad flat-bridged nose, black hair in a thick crown braid",
+   "bodyText": "athletic: hard round shoulders, cut biceps, a strong tapered waist and powerful legs, pale fair skin with a sheen of sweat on the bare arms",
+   "heightCm": 172,
+   "clothes": "a fitted sleeveless crimson kaftan-cut tunic closed with gold frog loops from bust to hip, snug and short, black tight breeches tucked into red leather boots, a gold-embroidered belt sash, bare toned arms",
+   "clothingSubtype": "body-hugging boyar troupe uniform",
+   "kit": "a black iron girya kettlebell with a worn round handle",
+   "variant": "iron girya bell",
+   "work": "girya juggling for the company: flipping the bell end over end; catching it by the handle at the shoulder",
+   "palette": [
+    [
+     "Kalina Red",
+     "#c8202e"
+    ],
+    [
+     "Gold Thread",
+     "#d4af37"
+    ],
+    [
+     "Iron Black",
+     "#1a1a1a"
+    ]
+   ],
+   "pose": "The instant of the flip: the iron girya spinning in the air just above her right shoulder, handle turning over, her right hand open and rising beneath it to catch; her left fist set on her hip; knees soft, weight centred, a sullen frown of total concentration.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in gloom, in The summoning temple: a temple with a gate in its floor; hellfire braziers, chains, charred ground, red carved shapes. Cracked flagstones round the floor-gate, chains slung between pillars; the braziers' red-orange glow rakes across her bare arms and the turning iron, deep shadows behind her.",
+   "faces": [
+    "heavy-lidded gloomy stare, mouth turned down",
+    "sudden huge grin, eyes shining, head tipped back, braid crown askew",
+    "furious glare, brows knotted, teeth bared, eyes on the viewer",
+    "eyes brimming and wide, mouth wobbling open, cheeks blotched red"
+   ]
+  },
+  {
+   "id": "northerner-woman--athletics-5",
+   "name": "Slavic Timid Sledge-Hauler",
+   "twist": "a river-company runner who trains by dragging a log sledge along the beast banks every dawn, certain each ripple is a monster, and has never once skipped the route",
+   "personality": "timid, jumpy and self-effacing, apologises to everyone, expects the worst, and is far stronger than she will ever admit",
+   "archetypes": [
+    "shrinking violet",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin, soft round cheeks, large worried hazel eyes under straight brows, a small upturned nose, a light flush, damp honey-brown hair in a low loose braid",
+   "bodyText": "curvy: full bust and hips, a soft waist, thick strong thighs and calves, fair skin wet with rain on the arms and throat",
+   "heightCm": 178,
+   "clothes": "a plain ash-grey fitted tunic in the dragonkin cut, with a high stiff collar and a scale-pattern stitched hem, wide ember-orange belt cinching the waist, close breeches tucked into tall mud-caked boots, sleeves pushed to the elbow",
+   "clothingSubtype": "plain dragonkin-cut company tunic",
+   "kit": "a hemp hauling rope tied round her waist and running back to a small log sledge",
+   "variant": "waist-rope log sledge",
+   "work": "sledge-hauling for the river company: leaning into the waist rope; driving one boot deep into the mud step after step",
+   "palette": [
+    [
+     "Ash Grey",
+     "#8a8a88"
+    ],
+    [
+     "Ember Orange",
+     "#d9622b"
+    ],
+    [
+     "Jade",
+     "#3f8f75"
+    ]
+   ],
+   "pose": "Leaning hard forward into the waist rope mid-step, her front boot sunk ankle-deep in mud, rear leg straining; both fists gripping the rope at her hips, shoulders hunched up to her ears; her head turned sharply aside, wide frightened eyes darting toward the water.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in rain, in The river banks: muddy banks, eyes in the water; dens, gnawed bones, claw-marked trees, tracks. A small log sledge dragging a furrow behind her through the mud; grey dawn light under the rain leaves a wet sheen on her face and darkens her tunic.",
+   "faces": [
+    "shy lowered chin, eyes peeking up at the viewer, lips pressed",
+    "small brave proud smile, cheeks pink, braid tugged over one shoulder",
+    "trembling stubborn frown, jaw clenched, eyes wet but fixed on the viewer",
+    "eyes bulging, mouth wide in a squeak, hands clapped to her cheeks"
+   ]
+  }
+ ],
+ "tokens": 10614,
+ "secs": 108
+}

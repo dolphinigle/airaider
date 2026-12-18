@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 lean: cook-seductress leans on a sundial roasting arrow-skewered grouse over a brass pan (work). 2 turn: cellar broker weighs a turnip in each hand and twists to glare back over her shoulder (quiet). 3 overhead: tiny paladin in plate shoots straight up at the sky with a dramatic shout (combat; the table has only one overhead). 4 recline or lie: envoy dozes on a warm rock with the bow across her belly and peeks out from under her arm (quiet). 5 kneel or crouch: scout slides down a foaming sluice step on one knee while drawing (combat). 6 draw or aim: oath-guard stands calm and square in the open lane at full draw (combat). The six shapes are all different, and the table's crowded shapes (side swing, thrust) are not used. With the scenery hidden, the six stories are still distinct: a cook, a hoarder, a show-off, a napper, a daredevil and a mourner."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--bow-1",
+   "name": "Sundial Spit-Roast Seductress",
+   "twist": "a velvet-voiced company cook who shoots every bird for the pot herself, charms each guest to her table, and lets anyone she has judged a traitor go hungry without a word",
+   "personality": "slow, smiling and silky; certain of her own judgement and pitiless once it is passed",
+   "archetypes": [
+    "femme fatale",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a long oval face with pale ivory skin, heavy-lidded amber eyes, a beauty mark under the left eye, dark-painted lips, tall black wolf ears with silver-tipped fur, sleek jet-black hair pinned in a low twist",
+   "bodyText": "slender build, long-necked and narrow-waisted, pale ivory skin at the throat and wrists, a long black wolf tail with a silver tip",
+   "heightCm": 165,
+   "clothes": "a body-hugging ash-black wool cook's doublet buttoned from hip to high collar, fitted long sleeves, a narrow oxblood sash cinching the waist, slim black breeches tucked into knee boots, fine salt-white kid gloves",
+   "clothingSubtype": "body-hugging tailored cook's doublet",
+   "kit": "birch-bark-wrapped Scythian lip bow strung on her back, a slim black quiver at the hip, two grouse skewered on an arrow shaft, a small salt crock",
+   "variant": "Scythian lip bow",
+   "work": "Cooking: turning arrow-skewered birds over a brazier pan; pinching salt down onto the crackling skin",
+   "palette": [
+    [
+     "ash black",
+     "#2b2a2e"
+    ],
+    [
+     "oxblood",
+     "#6e1a24"
+    ],
+    [
+     "salt white",
+     "#e8e4da"
+    ]
+   ],
+   "pose": "Leaning one hip against the rim of a sundial, ankles crossed, the bow slung across her back. Her right hand turns an arrow skewered with two browned grouse over a brass pan; her left hand pinches salt above them. Her chin is tilted, with a heavy-lidded smile toward the viewer.",
+   "shape": "lean",
+   "setting": "At morning, in ashfall, in The house of light measures: an exposed salt observatory; sun brass sightplates, bent blue sight rods, bleached twin sundials. A small brass brazier pan with glowing coals rests on the sundial's rim beside a salt crock. Grey flakes drift through pale morning light, and the brass plates throw a warm gold glow up onto her face and gloves.",
+   "faces": [
+    "calm and appraising, lids low, lips closed, ears upright",
+    "a slow knowing grin, one brow raised, ears forward",
+    "cold and narrowed, lips pressed thin, ears flattened back",
+    "eyes wide and a gloved hand at her collar, a smudge of soot on her nose, ears jolted up"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--bow-2",
+   "name": "Turnip-Count Storeroom Broker",
+   "twist": "the company forager who knows every root in the stores by count, rearranges the cellar if anyone moves a sack, and quietly sells the surplus to whichever side is winning that month",
+   "personality": "brisk and exacting; fussy about order, coolly mercenary about loyalty",
+   "archetypes": [
+    "control freak",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a round face with warm peach skin dusted with freckles across the nose, sharp hazel eyes, a small cleft chin, chestnut-brown wolf ears, thick chestnut hair in a tight braided crown",
+   "bodyText": "voluptuous build, full bust and wide hips, soft strong arms, warm peach skin on bare shoulders and cleavage, a bushy chestnut tail",
+   "heightCm": 173,
+   "clothes": "a low-cut flax linen bodice laced loosely and open deep over the cleavage, sleeves pushed above the elbows, a short split turnip-purple hide skirt over fitted moss-green breeches, thigh showing at the split, low muddy boots",
+   "clothingSubtype": "revealing forager's laced bodice",
+   "kit": "antler-tipped hazel bow, a hip quiver of fletched arrows, a small brass hand scale on a cord, two purple turnips",
+   "variant": "antler-tipped hazel bow",
+   "work": "Nature: digging up roots with a short trowel; sorting them into stacked baskets by size",
+   "palette": [
+    [
+     "turnip purple",
+     "#6b2f6e"
+    ],
+    [
+     "flax",
+     "#d9c49a"
+    ],
+    [
+     "moss",
+     "#5a6b2e"
+    ]
+   ],
+   "pose": "Caught mid-tally between turnip heaps, weight on her front foot, twisting at the waist to look back over her shoulder. A purple turnip sits in each raised hand as if she is weighing them. The bow hangs off the handcart beside her, and her eyes are narrowed in suspicion.",
+   "shape": "turn",
+   "setting": "At night by lamplight, in a storm, in The turnip cellar: a dirt-walled cellar shaped like a tunnel, purple turnips piled to the roof, salt fish on strings, a handcart, pale roots poking through the ceiling, rainwater dripping from them. A hooded tin lamp hangs from a root and casts amber light on her bare shoulders, while the turnips glint violet.",
+   "faces": [
+    "level and assessing, lips pursed, ears forward",
+    "a smug satisfied grin, chin up, freckles bunched",
+    "a sharp scowl, nostrils flared, ears pinned flat",
+    "caught out, mouth agape, a turnip leaf stuck in her braid, ears askew"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--bow-3",
+   "name": "Moon-Oath Arrow Paladin",
+   "twist": "a tiny knight-archer who calls her bow Dawnpiercer, Judgement of the Silver Moon, shouts the name of every arrow she looses, and believes she was sworn by the moon itself to end every wrong",
+   "personality": "loud, grandiose and stubborn; never yields an inch, and never stops posing",
+   "archetypes": [
+    "chuunibyou hero",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with fair pink-cheeked skin, big bright blue eyes, a small upturned nose, a determined jaw, white wolf ears with grey inner fur, a long platinum ponytail tied with a blue ribbon",
+   "bodyText": "voluptuous build on a short frame, full bust and round hips, fair skin at the throat, a fluffy white tail swinging beneath her plate skirt",
+   "heightCm": 160,
+   "clothes": "polished silver half-plate with a moon-crescent embossed on the breastplate, gilt-edged pauldrons, a plate tasset skirt over fitted moon-blue breeches, steel greaves, gauntlets, a short moon-blue cape fastened at one shoulder",
+   "clothingSubtype": "silver half-plate, paladin",
+   "kit": "copper-sheathed recurve with gilt moon-crescent tips, a long blue-fletched arrow, a hip quiver with silver-capped arrows",
+   "variant": "copper-sheathed recurve",
+   "work": "Intimidation: glaring down prisoners eye to eye; slamming a gauntlet onto the table between them",
+   "palette": [
+    [
+     "polished silver",
+     "#c8ccd4"
+    ],
+    [
+     "moon blue",
+     "#3a5a9c"
+    ],
+    [
+     "gilt",
+     "#c9a227"
+    ]
+   ],
+   "pose": "Feet planted wide, back arched. Both arms are thrust above her head, the recurve at full draw aimed straight up at the sky, her right hand at her ear. Her mouth is wide open in a battle shout, eyes blazing, and the cape flares behind her.",
+   "shape": "overhead",
+   "setting": "At dusk, in ashfall, in The blank: an empty camp, claw marks on bare posts, mist, dark shapes half-seen at the edges. Overturned tents and a cold firepit lie around her. Violet dusk light and the falling ash dim everything except her silver plate, which catches the last red glow along every edge.",
+   "faces": [
+    "chin high, lips firm, a heroic stare, ears upright",
+    "a huge triumphant grin, one fist raised to her chin, ears perked",
+    "a furious glare, teeth bared, brows drawn hard, ears flat",
+    "blushing to the ears, mouth wobbling open, the ponytail askew, ears bent sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--bow-4",
+   "name": "Brazier-Warm Three-Word Envoy",
+   "twist": "the company's best negotiator, who cannot stand talking to people, so she says three words, names a price, and naps somewhere hot until the other side gives in",
+   "personality": "drowsy, curt and unbothered; awkward in company, quietly soft-hearted toward anyone who leaves her be",
+   "archetypes": [
+    "recluse",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a soft oval face with light golden-tan skin, sleepy half-lidded grey-green eyes, faint shadows under them, a slightly crooked nose, ash-grey wolf ears with dark tips, messy shoulder-length ash-grey hair falling over one eye",
+   "bodyText": "curvy build, soft waist and full hips, light golden-tan skin on bare arms and collarbones, a thick ash-grey tail draped over the rock",
+   "heightCm": 171,
+   "clothes": "a skintight sleeveless ember-orange knit jerkin hugging bust and waist, skintight sand-coloured laced doeskin leggings, soft wrapped ankle boots, a loose soot-grey scarf trailing from her neck",
+   "clothingSubtype": "skintight knit jerkin and laced leggings",
+   "kit": "unstrung osage hunting bow, a coiled bowstring, a small hip quiver, a folded grey scarf",
+   "variant": "unstrung osage bow",
+   "work": "Negotiation: sliding one price token across a table; folding her arms and waiting",
+   "palette": [
+    [
+     "ember orange",
+     "#d0622b"
+    ],
+    [
+     "soot grey",
+     "#4a4646"
+    ],
+    [
+     "sand",
+     "#c9a77a"
+    ]
+   ],
+   "pose": "Lying on her back along a warm black rock, one knee raised, the unstrung osage bow laid across her belly. Her left hand rests loosely on it; her right forearm lies across her brow, shading her eyes. She peeks out from beneath it with a sleepy, grudging look.",
+   "shape": "recline or lie",
+   "setting": "At afternoon, in blowing dust, in The ash waste: a burning rift, chains across the rocks; hellfire braziers, charred ground, jagged glowing red scratches on the stones. A slab of warm black basalt sits beside a low brazier. Dusty afternoon haze softens everything, and the braziers wash her tan skin and orange knit in a red-orange glow.",
+   "faces": [
+    "half-lidded and blank, mouth relaxed, ears drooping",
+    "a lazy lopsided grin, eyes barely open, ears tilting",
+    "a flat irritated glare, lips pressed, ears flattened",
+    "jolted awake, eyes wide, hair flopped over her face, ears straight up"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--bow-5",
+   "name": "Sluice-Sliding Grumbling Scout",
+   "twist": "a fort scout who complains about every cold morning and every wet boot, then volunteers first for every raid and rides the fort's sluices like a slide to get there faster",
+   "personality": "sour and griping out loud, reckless and grinning underneath; never misses a muster",
+   "archetypes": [
+    "grump",
+    "thrill-seeker"
+   ],
+   "changed": "",
+   "face": "a long angular face with cool pale skin pinked by cold, hooded dark brown eyes, a sharp hooked nose, a scar notched through one brow, dark brown wolf ears with a nick in the left, cropped dark brown hair under a small cap",
+   "bodyText": "slender build, long-legged and wiry, cool pale skin at the neck and wrists, a lean dark brown tail streaming behind her",
+   "heightCm": 175,
+   "clothes": "a fitted bottle-green scout's uniform jacket with brass buttons and a short standing collar, slate-grey tight breeches, tall wet boots, a brass-buckled cross-belt, a small bottle-green cap",
+   "clothingSubtype": "uniform, fitted fort scout",
+   "kit": "black ironwood shortbow, a back quiver of grey-fletched arrows, a sheathed rondel dagger at the belt",
+   "variant": "black ironwood shortbow",
+   "work": "Roguery: picking a padlock with two bent wires; easing a door open a crack",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4d3a"
+    ],
+    [
+     "brass",
+     "#b08d3c"
+    ],
+    [
+     "slate",
+     "#5d6670"
+    ]
+   ],
+   "pose": "Sliding down a foaming step on one bent knee and one heel, spray bursting off her boot, torso upright. The ironwood shortbow is drawn to her cheek in her left fist, her right hand at the anchor. A scowl clashes with a fierce grin tugging at one corner of her mouth.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in hard cold, in The bloodwash sluice: a foaming stepped waterfall channel running pink, stained surcoats pinned under its flow by iron grilles, long hooked poles, heaps of torn banners, a red-streaked wheel turning below. Frost rims the stone edges and her breath shows white. Pale blue-pink dawn light glints off the wet foam and her brass buttons.",
+   "faces": [
+    "a dour flat stare, mouth turned down, ears slanted back",
+    "a wild sharp grin despite herself, eyes glinting, ears forward",
+    "a snarling glower, teeth showing, scarred brow drawn down, ears pinned",
+    "soaked and spluttering, eyes huge, cap knocked crooked, ears flicked out sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--bow-6",
+   "name": "Last-Oath Spice Guard",
+   "twist": "the last sworn guard of a drowned merchant house who now guards the company's old spice-trader patron as if he were her lost master, and steps out first into every ambush because she means to die well",
+   "personality": "solemn, quiet and courteous; utterly loyal, utterly fearless, gently weary of living",
+   "archetypes": [
+    "loyal retainer",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a strong square face with warm olive-gold skin, deep-set calm black eyes, a straight broad nose, full unsmiling lips, russet-red wolf ears with cream inner fur, long russet hair in a single thick plait over one shoulder",
+   "bodyText": "curvy build, full bust and hips, firm toned arms, warm olive-gold skin bare at the midriff, shoulders and thighs, a long russet tail with a cream tip",
+   "heightCm": 166,
+   "clothes": "a skimpy crimson silk breast-wrap tied behind the neck, a low-slung saffron hip sash knotted over short fitted crimson silk shorts, bare midriff and thighs, a teal-dyed archer's bracer on the left forearm, soft wrapped sandals",
+   "clothingSubtype": "skimpy silk breast-wrap and hip sash, sworn guard",
+   "kit": "silk-wrapped flight bow, a teal-tasselled hip quiver, three spare arrows, a curved skinning knife at the sash",
+   "variant": "silk-wrapped flight bow",
+   "work": "Survival: skinning game with the curved knife; packing snow-dried meat into a satchel",
+   "palette": [
+    [
+     "crimson",
+     "#b3122e"
+    ],
+    [
+     "saffron",
+     "#e0a21b"
+    ],
+    [
+     "teal",
+     "#1f7a7a"
+    ]
+   ],
+   "pose": "Standing square and still in the open, feet planted, shoulders level. The flight bow is at full draw in her left fist, her right hand anchored at her jaw with two spare arrows pinched between her fingers. Her face is calm, almost serene, and her plait rests over the bracer arm.",
+   "shape": "draw or aim",
+   "setting": "At noon, in thin fog, in The spice bazaar: a vaulted market lane under patterned carpets, cones of red, yellow and green spice in brass bowls, hanging dried peppers, hand scales, shafts of dusty light. Spilled bowls and toppled stalls lie behind her. Noon light breaks through the fog in gold shafts that land across her bare shoulders and crimson silk.",
+   "faces": [
+    "quiet and composed, gaze steady, ears upright",
+    "a rare warm confident smile, eyes softening, ears forward",
+    "a cold, hard stare, jaw set, ears flattened back",
+    "flustered and pink at the cheeks, lips parted, plait flung over her shoulder, ears flicked back"
+   ]
+  }
+ ],
+ "tokens": 11252,
+ "secs": 115
+}

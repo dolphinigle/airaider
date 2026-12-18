@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 botany spendthrift trims his newest dwarf pine (sit); 2 smiling ice-guide drives one long knife straight out (thrust or lunge); 3 runaway prince flies with axes spread (leap); 4 honourable bruiser offers a cup of water (lean); 5 silver-templed captain lounges and flirts (recline or lie); 6 shy scout hides behind crossed blades (brace or block). No shape repeats, no overhead swings, and the weapons are sickles, seaxes, hatchets, maces, falchions, and rapier with dagger. With the scenery hidden: a hobby, an ambush, a joyride, a kindness, an invitation, a fright."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--dual-wield-1",
+   "name": "Sickle-Hand Plant Collector",
+   "twist": "A huge reaper who blows every wage on rare seedlings and can talk about moss until dawn",
+   "personality": "Sunny, broke and endlessly curious; gushes over leaves, forgets his dinner, and never regrets a purchase",
+   "archetypes": [
+    "spendthrift",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a broad, friendly orc face with warm moss-green skin, a wide flat nose, short blunt tusks, round brass spectacles, thick brows, and a full chestnut beard in two stubby braids; chestnut hair in a messy topknot with a twig stuck through it",
+   "bodyText": "a bear build: massive round shoulders, thick arms and a heavy solid belly under the cloth; only his moss-green forearms, neck and bare feet show",
+   "heightCm": 197,
+   "clothes": "a roomy oat-coloured quilted wrap jacket tied at the side, sleeves rolled to the elbow, over loose moss-green linen trousers gathered at the shin; a persimmon neckerchief; a cord necklace crowded with mismatched market trinkets; bare feet",
+   "clothingSubtype": "plain herb-gatherer's quilted jacket",
+   "kit": "two short harvest sickles with worn ash handles, a bulging seed pouch on a cord belt",
+   "variant": "twin harvest sickles",
+   "work": "Nature: cuts a handful of herbs low at the stem with one sickle, then lifts the bunch to his spectacles to study the leaves",
+   "palette": [
+    [
+     "moss green",
+     "#5f7a3a"
+    ],
+    [
+     "oat",
+     "#d9c9a0"
+    ],
+    [
+     "persimmon",
+     "#d0622b"
+    ]
+   ],
+   "pose": "He sits cross-legged, big shoulders hunched over a tiny dwarf pine in a blue pot. His left hand cups the trunk between two thick fingers; his right guides a sickle's tip against one small twig. The other sickle rests across his thigh. Spectacles low on his nose, he beams with delight.",
+   "shape": "sit",
+   "setting": "At night by lamplight, in a storm, in the paper lantern inn: glowing white paper walls, straw mats, sunken hearth, low black lacquer table. A dwarf pine in a blue pot.",
+   "faces": [
+    "mild curious look over the rim of his spectacles, beard braids resting on the neckerchief",
+    "a huge proud grin, tusks showing, cheeks pushing his spectacles up",
+    "brows knotted hard, jaw set, lower tusks jutting, glaring through the lenses",
+    "spectacles slipping crooked, mouth a round O, ears darkening with embarrassment"
+   ]
+  },
+  {
+   "id": "orc-man--dual-wield-2",
+   "name": "Smiling Ice Guide",
+   "twist": "The only guide who knows the glacier paths, trading each secret for one more step toward a chieftain's seat",
+   "personality": "Soft-spoken, amused and patient; answers questions with better questions and remembers every debt",
+   "archetypes": [
+    "ambitious",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a sharp, handsome orc face with cool blue-grey skin, a straight narrow nose, high hard cheekbones, slim polished tusks capped in silver and pale ice-blue eyes; long straight white hair, shaved at one side",
+   "bodyText": "a hunk build: wide shoulders, full chest, cut abs and a tight waist, blue-grey skin bare from throat to hips with a pale claw scar across the ribs",
+   "heightCm": 193,
+   "clothes": "an open sleeveless black hide vest with a thick bone-white fur collar, nothing beneath it, chest and abs bare; low-slung fitted black hide breeches laced up both hips with gaps of skin showing; glacier-blue cloth wraps on the forearms; tall fur-cuffed boots",
+   "clothingSubtype": "open-vested glacier hunter",
+   "kit": "two long single-edged seaxes with carved bone grips, a coil of thin rope at the belt",
+   "variant": "twin long seaxes",
+   "work": "Survival: kneels to read a track with two fingertips, then rises and marks the trail with a quick knife notch",
+   "palette": [
+    [
+     "glacier blue",
+     "#8fc3d6"
+    ],
+    [
+     "black hide",
+     "#1f2226"
+    ],
+    [
+     "bone white",
+     "#e6e0d0"
+    ]
+   ],
+   "pose": "He drives forward in a deep lunge, front knee bent, back leg stretched long. His right arm thrusts one seax straight out at chest height; his left holds the second low behind his hip in a reverse grip. The vest flares off his bare torso, white hair streams back, and he wears a small closed-lip smile.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in rain, in the mammoth ice hall: a shaggy red mammoth inside clear ice, curved tusks breaking through, melt channels, fur-covered benches, lanterns.",
+   "faces": [
+    "half-lidded calm, the faintest knowing curve at one corner of his mouth",
+    "a slow confident grin, silver-capped tusks gleaming, one brow lifted",
+    "smile gone, pale eyes narrowed to slits, jaw tight and cold",
+    "composure cracked, eyes wide, lips parted, white hair fallen across his nose"
+   ]
+  },
+  {
+   "id": "orc-man--dual-wield-3",
+   "name": "Runaway Axe Prince",
+   "twist": "A crown prince with flawless court manners who ran off because only a brawl ever made him laugh",
+   "personality": "Courteous and distant until the axes come out, then loud, reckless and gloriously happy",
+   "archetypes": [
+    "wild barbarian",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a regal orc face with vivid emerald skin, a strong arched nose, a square jaw, long upswept tusks ringed in gold, amber eyes and a thin scarlet stripe painted across the cheekbones; a wild crimson mane with small gold beads",
+   "bodyText": "a bara build: enormous chest and shoulders, thick arms, heavy thighs and sculpted abs, nearly all of his emerald skin bare",
+   "heightCm": 185,
+   "clothes": "a short crimson loincloth edged in gold thread on a broad gold-plated belt, hips and thighs bare; a narrow teal sash knotted at the back of the belt; wide gold arm rings on both biceps; a gold torc; strapped sandals laced to the knee; chest bare",
+   "clothingSubtype": "barbarian royal loincloth",
+   "kit": "two bearded hatchets with gold-inlaid heads and teal-wrapped hafts",
+   "variant": "twin bearded hatchets",
+   "work": "Crafting: taps gold wire into an axe head with a small hammer, then turns it to check the inlay",
+   "palette": [
+    [
+     "crimson",
+     "#b3202e"
+    ],
+    [
+     "royal gold",
+     "#d9a531"
+    ],
+    [
+     "deep teal",
+     "#1f8a86"
+    ]
+   ],
+   "pose": "He is caught mid-leap, whole body clear of the ground, one knee drawn up and the other leg trailing. Both arms are flung wide, a hatchet in each fist with its edge turned forward. His chest is thrust open, his crimson mane and teal sash fly behind him, and he is laughing with every tooth showing.",
+   "shape": "leap",
+   "setting": "In the afternoon, in clear weather, in the clerks' grilles: tall desks, curling brass grilles, green glass lamps on chains, coin scales. Gold coins scattered across the floor.",
+   "faces": [
+    "chin raised, cool amber gaze, mouth politely and perfectly still",
+    "a wild open grin, gold-ringed tusks bared, mane falling over one eye",
+    "teeth clenched in a snarl, nose wrinkled, painted stripe creasing",
+    "princely poise gone, brows shot up, jaw dropped, cheeks flushed dark"
+   ]
+  },
+  {
+   "id": "orc-man--dual-wield-4",
+   "name": "Gentle Mace Champion",
+   "twist": "An undefeated duellist who beats you fairly, then splints your arm and carries your pack home",
+   "personality": "Proud of his name and prouder of his word; looks terrifying, offers water first, and hates a dirty fight",
+   "archetypes": [
+    "proud warrior",
+    "nice guy"
+   ],
+   "changed": "",
+   "face": "a heavy, noble orc face with olive-brown skin, a twice-broken broad nose, one tusk snapped short, deep-set dark eyes with kind creases and a notched left ear; a shaved head with a short black braided chin beard",
+   "bodyText": "a bear build: barrel chest, sloping heavy shoulders, tree-trunk arms and a thick firm belly, every curve pressed against the cloth; only his olive-brown face, head and hands show",
+   "heightCm": 195,
+   "clothes": "a long-sleeved aubergine suede tunic laced tight down both sides, clinging to his chest, arms and belly, with a high closed collar; fitted dark aubergine breeches; a wide copper-studded belt; a saffron scarf wound at the neck; heavy copper-buckled boots",
+   "clothingSubtype": "side-laced suede duellist's tunic",
+   "kit": "two flanged copper-headed maces on belt loops, a waterskin, a carved wooden cup",
+   "variant": "twin flanged maces",
+   "work": "Intimidation: plants both fists on a table and leans in, then slowly straightens to his full height with folded arms",
+   "palette": [
+    [
+     "aubergine",
+     "#4a2450"
+    ],
+    [
+     "saffron",
+     "#e0a02c"
+    ],
+    [
+     "copper",
+     "#a8552f"
+    ]
+   ],
+   "pose": "He leans one heavy shoulder against a gatepost, ankles crossed, weight settled. His right hand holds a wooden cup of water out toward the viewer; his left thumb is hooked in his belt beside a hanging mace. The second mace hangs at his other hip. His battered face is softened by a small, patient smile.",
+   "shape": "lean",
+   "setting": "At noon, in light ashfall, in the desert caravanserai: a walled inn in the sand, black banners, sealed doors, blood-red candles. A weathered timber gatepost.",
+   "faces": [
+    "steady dark eyes, chin level, a quiet and dignified calm",
+    "a broad warm grin, snapped tusk showing, eyes creased nearly to crescents",
+    "brow lowered like a ram, nostrils flared, beard braid jutting forward",
+    "eyes popping, lips pressed in a wobbling line, blush spreading over his shaved head"
+   ]
+  },
+  {
+   "id": "orc-man--dual-wield-5",
+   "name": "Silver-Templed Falchion Captain",
+   "twist": "A stern captain who tucks blankets round his sleeping company, then winks at whoever is still awake",
+   "personality": "Firm, protective and shamelessly flirtatious; gives orders in a low voice and compliments in a lower one",
+   "archetypes": [
+    "daddy",
+    "lecher"
+   ],
+   "changed": "weather traded from snowfall to light rain: snow does not suit a jungle clearing",
+   "face": "a rugged orc face with deep forest-green skin, a strong straight nose, a heavy jaw, thick lower tusks, hooded golden eyes and a trimmed black beard streaked silver; swept-back black hair, silver at the temples",
+   "bodyText": "a bara build: huge rounded chest, boulder shoulders, sculpted abs and powerful thighs; one side of his chest, one arm and his whole midriff bare, deep forest-green skin crossed by old scars",
+   "heightCm": 190,
+   "clothes": "one-shouldered bronze half-plate: a layered pauldron, a plate over the left side of the chest and a full left arm guard, held by a wine-red strap across his bare torso; fitted dark green breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; bronze greaves over dark boots",
+   "clothingSubtype": "one-shouldered bronze half-plate on bare skin",
+   "kit": "two broad bronze-hilted falchions in wine-red scabbards",
+   "variant": "twin broad falchions",
+   "work": "Leadership: points out a position with a sheathed falchion, then claps a fist to his breastplate and nods",
+   "palette": [
+    [
+     "old bronze",
+     "#9a6a34"
+    ],
+    [
+     "jungle green",
+     "#1f4a36"
+    ],
+    [
+     "wine red",
+     "#6e1f33"
+    ]
+   ],
+   "pose": "He reclines on his side along a spread of furs, propped on his armoured left elbow with his cheek against his knuckles. One knee is raised, the other leg stretched long. His bare right hand rests open on the empty fur before him. Both sheathed falchions lie behind his back. He gives a slow, crooked smile, one brow raised.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in light rain, in the jungle village: hide huts in a clearing, bone fetishes, war drums, painted poles. Thick furs under a hide awning.",
+   "faces": [
+    "level, fatherly golden gaze, mouth firm, beard neatly framing his jaw",
+    "a lazy, roguish grin, one tusk showing, one brow cocked",
+    "a commander's hard glare, silver temples tense, teeth bared behind the beard",
+    "caught out, golden eyes round, a sheepish crooked mouth, dark blush to the ears"
+   ]
+  },
+  {
+   "id": "orc-man--dual-wield-6",
+   "name": "Wary Scout Fencer",
+   "twist": "A silent army scout who checks every lock twice and only chatters to the one comrade he trusts",
+   "personality": "Jumpy, watchful and painfully shy; suspects every gift, then keeps it forever",
+   "archetypes": [
+    "dandere",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a lean, good-looking orc face with pale sage-green skin, a short straight nose, small neat tusks, wide violet eyes with tired shadows and a thin scar through one eyebrow; tousled ash-blond hair falling over his brow",
+   "bodyText": "a hunk build: broad shoulders, firm full chest and strong thighs filling a trim uniform, narrow waist; pale sage-green skin showing at his face, throat and hands",
+   "heightCm": 182,
+   "clothes": "a waist-length slate-blue wool doublet, fitted close, with a high collar left unhooked at the throat and two rows of pewter buttons; crossed dove-grey shoulder belts; fitted dove-grey breeches; a primrose scarf bunched under his chin; scuffed black knee boots",
+   "clothingSubtype": "fitted light-infantry scout uniform",
+   "kit": "a slim rapier with a swept guard, a broad-guarded parrying dagger, a small roll of lockpicks on the belt",
+   "variant": "rapier and parrying dagger",
+   "work": "Roguery: eases a pick into a padlock with his head tilted close, then glances over his shoulder and slips the lock free",
+   "palette": [
+    [
+     "slate blue",
+     "#4f6480"
+    ],
+    [
+     "dove grey",
+     "#b4b6b8"
+    ],
+    [
+     "primrose",
+     "#e8d67a"
+    ]
+   ],
+   "pose": "He braces low, knees bent, back boot dug in. His left fist holds the parrying dagger crosswise before his collarbone; his right crosses the rapier against it, the two blades locked in a tight X at chest height. His shoulders are hunched, his scarf is knocked loose, and his wide violet eyes stare over the steel, lips pressed thin.",
+   "shape": "brace or block",
+   "setting": "At dawn, in gloom, in the emptied village: empty homes, broken doors, cage wagons in the square, iron collars on a peg rack, a chained line of empty manacles.",
+   "faces": [
+    "guarded sidelong tilt, violet eyes on the viewer, mouth half hidden in his scarf",
+    "a rare bright grin, small tusks showing, shoulders finally loose",
+    "eyes narrowed with suspicion, scarred brow low, teeth gritted",
+    "hair on end, eyes enormous, scarf clutched up to his chin, blushing furiously"
+   ]
+  }
+ ],
+ "tokens": 8625,
+ "secs": 76
+}

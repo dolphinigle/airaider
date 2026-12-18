@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 Desert lacquer snob flicking gold dust onto a wet black sign, throw or toss · 2 Mediterranean banner mender standing square with a mended lion banner over his arm, quiet, power stance · 3 Indian regimental carver, boot braced on a buttress root, pulling a drawknife through a carved tiger, brace or block · 4 Island tile painter striding with a wet platter on one palm, brushing a wave mid-step, walk or stride · 5 Island bear raising a bamboo nose flute and sighting down it, nervous, draw or aim. No shape repeats in the group; overhead is avoided and the shapes this job already uses four times (lean, sit, turn, kneel, recline, haul, side swing) are left out. With the scenery hidden: a sneering gilder, a grim mender, a cynical carver racing a rival, a loud tile painter and a jumpy mimic."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--artistry-1",
+   "name": "Desert Gold-Dust Lacquerer",
+   "twist": "A lacquer master who sneers at every inn he works for and charms the innkeeper into paying triple for the privilege.",
+   "personality": "Haughty, honey-voiced and vain; looks down his nose at everyone while flattering them out of their purses.",
+   "archetypes": [
+    "snob",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a Desert face, deep brown skin, a long high-bridged hooked nose, heavy-lidded kohl-lined dark eyes, a neatly trimmed black beard shaped to a point, one eyebrow always half raised",
+   "bodyText": "bara build, broad deep chest, sculpted abs and thick arms, deep brown skin bare across the chest and thighs",
+   "heightCm": 188,
+   "clothes": "an open sleeveless black-brocade vest with a stiff mandarin collar and frog clasps left undone, bare chest and abs, short vermilion silk shorts belted with a knotted gold sash, bare muscular thighs, embroidered silk slippers",
+   "clothingSubtype": "skimpy eastern silk, open vest and short shorts",
+   "kit": "a small gold-dust tube with a silk-wrapped end, a fine rat-hair lacquer brush, a lidded lacquer pot",
+   "variant": "maki-e gold sprinkle",
+   "work": "lacquer gilder: brushing a wet black lacquer coat, then sprinkling gold dust into it",
+   "palette": [
+    [
+     "lacquer black",
+     "#1a1416"
+    ],
+    [
+     "vermilion",
+     "#c8321e"
+    ],
+    [
+     "leaf gold",
+     "#d4a63a"
+    ]
+   ],
+   "pose": "Standing tall with his weight on one hip, chin lifted, he flicks a pinch of glittering gold dust from his raised right fingertips onto the wet sign below, the gold-dust tube held delicately in his left hand, lips curled in a superior half-smile.",
+   "shape": "throw or toss",
+   "setting": "At dusk, clear, in The turf inn: a roadside inn half buried in a green hill, a grass roof with a grazing goat, round yellow windows, a blank boot-shaped signboard, benches of cut sod, a crooked chimney. The boot sign lies glossy black on a sod bench beside an open lacquer pot. Low gold dusk light and the warm glow of the round windows catch the gold dust and gleam on his brown chest.",
+   "faces": [
+    "chest-up, eyebrow raised, cool appraising look at the viewer, kohl-lined eyes half-lidded",
+    "chest-up, a smug confident grin, chin tilted up, eyes on the viewer",
+    "chest-up, lip curled in disgust, nostrils flared, glaring at the viewer",
+    "chest-up, gold dust smudged on his nose, eyes wide and mouth open in offended shock at the viewer"
+   ]
+  },
+  {
+   "id": "southerner-man--artistry-2",
+   "name": "Mediterranean Banner Mender",
+   "twist": "The company's banner mender, whom everyone trusts with anything, and who would burn a village flat to win back one stolen banner.",
+   "personality": "Calm, steady and quietly certain he is right; gentle with silk, merciless with people.",
+   "archetypes": [
+    "the reliable one",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin, a strong straight nose, thick dark brows over steady deep-set brown eyes, a short greying black beard, a square jaw",
+   "bodyText": "bara build, heavy chest and shoulders filling the jacket, thick forearms, olive skin on the hands and neck",
+   "heightCm": 183,
+   "clothes": "a long-sleeved padded slate-indigo cotton jacket with a high collar and a row of cloth knot buttons, closed to the throat, loose wrap trousers tied at the ankle, felt-soled cloth boots, a plain rust-red cloth belt",
+   "clothingSubtype": "plain eastern padded jacket and wrap trousers",
+   "kit": "a long gold-thread needle, a spool of gold thread, a mended crimson lion banner, a thimble on one finger",
+   "variant": "gold-thread needle",
+   "work": "banner mender: stitching torn silk back together, then smoothing each seam flat with his thumb",
+   "palette": [
+    [
+     "slate indigo",
+     "#34405a"
+    ],
+    [
+     "oatmeal",
+     "#d6c9a8"
+    ],
+    [
+     "rust red",
+     "#9a3b28"
+    ]
+   ],
+   "pose": "Standing square with his feet planted and shoulders set, the mended lion banner draped over his left forearm, his right thumb smoothing a fresh gold seam along it, the needle pinched between two fingers, looking out with a calm, unreadable steadiness.",
+   "shape": "power stance",
+   "setting": "At morning, in the cold, in The banner loft: a high loft hung with hundreds of captured banners, torn silk lions, suns and serpents, burnt edges, a sewing table, spools of gold thread, slanting dusty light. His breath shows faintly. Shafts of pale dusty morning light fall through the hanging silk and lay crimson and gold tints across his shoulders and face.",
+   "faces": [
+    "chest-up, calm steady gaze at the viewer, mouth set",
+    "chest-up, a slow confident grin under the beard, eyes on the viewer",
+    "chest-up, brows down, jaw clenched, a cold hard glare at the viewer",
+    "chest-up, eyebrows shot up, mouth open in flustered surprise, looking at the viewer"
+   ]
+  },
+  {
+   "id": "southerner-man--artistry-3",
+   "name": "Indian Root-Totem Carver",
+   "twist": "A regimental carver who says no totem ever saved a soldier, and still carves every one bigger than his rival's in the next regiment.",
+   "personality": "Dry, sour and contemptuous of luck, except where his rival is concerned.",
+   "archetypes": [
+    "cynic",
+    "rival"
+   ],
+   "changed": "",
+   "face": "an Indian face, tanned brown skin, a prominent aquiline nose, thick black brows, dark sardonic eyes, a thick black moustache and stubble",
+   "bodyText": "hunk build, lean V-shaped torso, defined arms and shoulders, tanned skin on the arms and at the open collar",
+   "heightCm": 181,
+   "clothes": "a fitted sleeveless bottle-green regimental jacket with brass buttons, tiger-stripe orange facings and a tasselled bell-charm epaulette on one shoulder, collar open, fitted ivory breeches, wound puttees and sandals",
+   "clothingSubtype": "military jacket in catkin tiger-stripe dress",
+   "kit": "a two-handled drawknife, a wooden mallet and gouge hanging from his belt",
+   "variant": "two-handled drawknife",
+   "work": "totem carver: roughing out a tiger with the drawknife, then cutting the fine stripes with mallet and gouge",
+   "palette": [
+    [
+     "bottle green",
+     "#24513a"
+    ],
+    [
+     "tiger orange",
+     "#e07a26"
+    ],
+    [
+     "ivory",
+     "#efe6cf"
+    ]
+   ],
+   "pose": "One sandal braced high on a buttress root, leaning back, both hands gripping the drawknife handles and pulling it toward him, a long curl of pale wood peeling from the carved tiger's flank, rain dripping off his moustache, mouth twisted in a dry sneer of effort.",
+   "shape": "brace or block",
+   "setting": "At afternoon, in rain, in The jungle: a jungle clearing under enormous buttress roots, with shafts of light cutting through the canopy. A half-carved snarling tiger rises from one great root, wood shavings piled at its base. Green-filtered shafts of light pick out the wet brass buttons and glisten on his rain-soaked tanned arms.",
+   "faces": [
+    "chest-up, flat unimpressed look at the viewer, rain on his face",
+    "chest-up, a crooked confident grin under the moustache, eyes on the viewer",
+    "chest-up, teeth bared, brows knotted, an angry glare at the viewer",
+    "chest-up, eyes wide, moustache twitching, a startled flustered gape at the viewer"
+   ]
+  },
+  {
+   "id": "southerner-man--artistry-4",
+   "name": "Island Cobalt Tile Painter",
+   "twist": "A booming, cheerful tile painter who cannot keep still and cannot stand to see one tile in the fort painted by anyone else.",
+   "personality": "Loud, sunny and exhausting; laughs constantly while quietly repainting everybody's work.",
+   "archetypes": [
+    "control freak",
+    "genki"
+   ],
+   "changed": "",
+   "face": "an Island face, tanned golden-brown skin, a broad flat nose, wide bright dark eyes, a wide laughing mouth, curly black hair tied in a topknot",
+   "bodyText": "hunk build, broad shoulders, defined chest and abs, tanned golden-brown skin bare to the hips, blue glaze smudges on the forearms",
+   "heightCm": 185,
+   "clothes": "a hibiscus-print lavalava wrap knotted low on one hip and slit high up the thigh, bare chest and abs, a cord necklace of white shells, a woven palm armband, barefoot",
+   "clothingSubtype": "revealing island wrap, bare chest",
+   "kit": "a broad cobalt glaze brush, a small pot of cobalt glaze, a round white platter half painted with a wave",
+   "variant": "cobalt glaze brush",
+   "work": "tile and platter painter: brushing cobalt waves onto raw glaze, then setting each piece on the kiln shelf",
+   "palette": [
+    [
+     "cobalt blue",
+     "#1f4fae"
+    ],
+    [
+     "hibiscus pink",
+     "#e04a7a"
+    ],
+    [
+     "lagoon turquoise",
+     "#2fb5b0"
+    ]
+   ],
+   "pose": "Mid-stride with a bouncing step, the round platter balanced flat on his raised left palm, his right hand sweeping a cobalt wave across it with the broad brush, the lavalava swinging open at the thigh, grinning wide as he walks.",
+   "shape": "walk or stride",
+   "setting": "At noon, in a storm, in The pottery: a round mud-walled workshop, kick wheels, curved shelves of wet grey pots, a small domed kiln, strings of blue-glazed test tiles, buckets of slip. Through the open doorway rain lashes down under dark clouds. The orange kiln glow and the grey storm light from the door meet on his bare tanned chest.",
+   "faces": [
+    "chest-up, bright eager look at the viewer, eyebrows lifted",
+    "chest-up, a huge confident open-mouthed grin, eyes on the viewer",
+    "chest-up, brows furrowed, pointing glare at the viewer, mouth tight with annoyance",
+    "chest-up, cobalt splash on his cheek, eyes huge and mouth open in comic shock at the viewer"
+   ]
+  },
+  {
+   "id": "southerner-man--artistry-5",
+   "name": "Island Nose-Flute Mimic",
+   "twist": "A huge, jumpy nose-flute player who copies a dead navigator's every song and habit, down to his limp, and panics if he forgets a note.",
+   "personality": "Anxious, soft-hearted and devoted; always fretting he is not good enough to honour his hero.",
+   "archetypes": [
+    "nervous wreck",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "an Island face, fair sun-freckled skin, a wide rounded nose, soft worried pale-brown eyes, a full curly brown beard, thick brows tilted up anxiously",
+   "bodyText": "bear build, big thick chest and arms over a round heavy belly, fair freckled skin on the hands and neck",
+   "heightCm": 186,
+   "clothes": "a fitted long-sleeved sea-grey woven-fibre shirt tied at the cuffs and tucked in, skin-tight kelp-brown cotton breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, nothing over the front, a coral-red cord at the waist, bare feet",
+   "clothingSubtype": "body-hugging island shirt and breeches",
+   "kit": "a carved bamboo nose flute, a small coral-bead charm on a cord round one wrist",
+   "variant": "bamboo nose flute",
+   "work": "musician: playing a navigator's chant on the nose flute, then stopping to mouth the next verse to himself",
+   "palette": [
+    [
+     "sea grey",
+     "#7d8b8f"
+    ],
+    [
+     "kelp brown",
+     "#5a4a2e"
+    ],
+    [
+     "coral",
+     "#e8735a"
+    ]
+   ],
+   "pose": "Standing with his shoulders hunched and weight on his back foot, he holds the bamboo nose flute raised at eye level along his sightline in his right hand, testing it for a crack, his left hand clutching the coral charm at his chest, brows knotted in worry.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in fog, in The whalebone inn: a low turf-roofed coastal inn entered through a whale's jawbones, walls of packed vertebrae, an oil lamp in the window, net floats, smoked eels. He stands just inside the arching jawbones. Thin pale dawn fog softens the sea behind, while the window lamp's warm amber glow lights his freckled face and the bamboo flute.",
+   "faces": [
+    "chest-up, anxious wide eyes on the viewer, lips pressed together",
+    "chest-up, a shy but confident beaming grin through the beard, eyes on the viewer",
+    "chest-up, brows drawn down, a rare angry frown at the viewer, jaw clenched",
+    "chest-up, eyes huge, beard bristling, mouth open in a flustered comic yelp at the viewer"
+   ]
+  }
+ ],
+ "tokens": 9367,
+ "secs": 93
+}

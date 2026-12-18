@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 joker puppeteer hops down off a fallen wall block at dawn, glove puppet waving, **leap** (used once in the table, kept quiet, a playful landing). 2 smiling poisoner ribbon dancer, ribbons swept level at hip height, **side swing** (used once; only the glassblower has it, and a dancer reads nothing like her). 3 smug fresco painter hauling a pigment pail and long brushes up the ramp, **haul carry or drag** (used once, and the lantern maker's armful hug is a different picture). 4 stiff automaton maker holding a tiny clockwork knight up to eye level in the storm, **draw or aim** (used once; a figurine at eye level, not a brush held out to sight). 5 blustering mapmaker jabbing a pin into the wall map, **thrust or lunge** (used once; a pin jab, not the ice chisel). No shape repeats, overhead is avoided, and so are the shapes the table already has twice (lean, sit, turn, kneel, recline, walk, power stance, brace, throw). Hide the scenery and the five still tell five stories: a clown mid-hop, a dancer mid-spin, a painter climbing, an officer-like tinker inspecting, a flustered cartographer stabbing a pin."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--artistry-1",
+   "name": "Sneering Siege Puppeteer",
+   "twist": "A glove-puppeteer who gives every enemy general a squeaky voice and a terrible pun, and sneers at anyone who laughs too late.",
+   "personality": "Quick, rude and funny; clowns through the grimmest dawns, but her jokes always carry a little contempt.",
+   "archetypes": [
+    "joker",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with a sharp knowing smirk, heavy-lidded amber eyes, a small upturned nose, tousled ash-silver hair to the jaw, grey wolf ears, one ear flicked back",
+   "bodyText": "curvy build, full hips and bust, soft waist, smooth fair skin, a bushy ash-grey wolf tail",
+   "heightCm": 172,
+   "clothes": "a skintight plum-and-cream harlequin-diamond bodysuit with long sleeves, a laced cream corset bodice over it holding the bust, plum fingerless gloves, soft ankle boots, the tail out through a slit",
+   "clothingSubtype": "skintight jester motley",
+   "kit": "a glove puppet of a pompous general with a jade plumed helmet on her right hand, a small jade-painted puppet stage folded flat and strapped across her back",
+   "variant": "glove puppet",
+   "work": "puppeteer: working the puppet's head and arms with her fingers, voicing it from a crouch behind the folded stage",
+   "palette": [
+    [
+     "dusky plum",
+     "#5e2f52"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ],
+    [
+     "jade",
+     "#3fa58a"
+    ]
+   ],
+   "pose": "Mid-hop down from a waist-high block, both boots just off the ground, knees bent for the landing, tail flaring behind; her right hand thrusts the general puppet forward with its arms flung wide, her left hand pressed to her hip; a wide mocking grin, one eyebrow cocked.",
+   "shape": "leap",
+   "setting": "At dawn, in bitter cold, in the siege ruins: a shattered purple-brown brick city wall with a vast breach, a burnt siege tower leaning on it, zigzag trenches, stone shot embedded in masonry, wild roses. A tumbled block of wall below her, frost on the roses and bricks; the low pink dawn light rakes across her from the side and catches the rime on her ears and tail.",
+   "faces": [
+    "a lopsided half-smirk, ash-silver hair tousled, ears up, eyes on the viewer",
+    "a wide wicked grin showing a fang, ears perked, eyes on the viewer",
+    "a cold sneer, brows down, ears pinned flat, eyes on the viewer",
+    "mouth agape mid-squeak, cheeks pink, ears bolt upright, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--artistry-2",
+   "name": "Velvet-Voiced Ribbon Dancer",
+   "twist": "An embassy ribbon dancer who is kind to every servant in the house, and has smiled three envoys into confessing before the knife.",
+   "personality": "Warm, gracious and gentle to the weak; ruthless and always polite to anyone who threatens hers.",
+   "archetypes": [
+    "affably evil",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a soft oval face with a gentle closed-lip smile, dark-lashed honey-brown eyes, a beauty mark under the left eye, glossy black hair in a long braid wound with gold thread, black wolf ears",
+   "bodyText": "voluptuous build, heavy bust, wide hips, full thighs, a soft bare midriff, warm light-tan skin, a glossy black wolf tail",
+   "heightCm": 165,
+   "clothes": "a crimson beaded bra top with gold coin fringe, a low-slung crimson silk skirt split to both hips over fitted black dancer's shorts, gold armlets and anklets, barefoot, midriff and thighs bare",
+   "clothingSubtype": "skimpy court dancer",
+   "kit": "two short gilded wands, each trailing a long crimson silk ribbon, a slim black-lacquered fan tucked in her waistband",
+   "variant": "twin ribbon wands",
+   "work": "court dancer: spinning on one bare heel, sweeping the ribbons in wide level spirals round her body",
+   "palette": [
+    [
+     "crimson",
+     "#b01e2e"
+    ],
+    [
+     "coin gold",
+     "#d4a32a"
+    ],
+    [
+     "lacquer black",
+     "#151015"
+    ]
+   ],
+   "pose": "Mid-spin on her left heel, hips turned, right leg sweeping out low, both arms swinging the ribbon wands level past her waist so the crimson silk streams round her in one wide curve; her braid flying, a serene sweet smile, eyes half-lidded on the viewer.",
+   "shape": "side swing",
+   "setting": "At night by lamplight, in rain, in the flag hall: a long narrow hall with sixty bright flags hung in two tilted rows, a mirror-black floor, gilt chairs along the walls, a double door with two round gold seals. Rain streams down the tall dark windows; brass lamps along the walls throw warm gold light that glints on her coins and doubles her in the black floor.",
+   "faces": [
+    "a calm gentle smile, braid over one shoulder, eyes soft on the viewer",
+    "a sweet confident grin, head tilted, eyes bright on the viewer",
+    "the smile gone, lips thin, eyes cold and level on the viewer",
+    "lips parted in a startled 'oh', a hand-fan flick of blush on her cheeks, ears up, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--artistry-3",
+   "name": "Smug Lighthouse Fresco Painter",
+   "twist": "A fresco painter who paints every wave exactly to the harbourmaster's plan, then hides a tiny caricature of him on every single wall.",
+   "personality": "Correct to the letter and never late, and smug as a cat about the jokes she slips in between the rules.",
+   "archetypes": [
+    "smug tease",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "a round face with a sly sidelong smirk, freckles across her nose, bright green eyes, auburn hair tied in a neat low bun with loose strands, russet wolf ears",
+   "bodyText": "curvy build, full bust and hips, rounded arms, cold-pinked fair skin, a russet wolf tail with a cream tip",
+   "heightCm": 166,
+   "clothes": "a high-necked oatmeal linen shirt with rolled sleeves, a buttoned navy wool waistcoat close over the bust, an ankle-length navy wool skirt kirtled up at one side over thick stockings, sturdy laced boots, a rust-orange kerchief at her throat",
+   "clothingSubtype": "plain working painter",
+   "kit": "a heavy wooden pail of wet sea-blue pigment, a bundle of three long-handled fresco brushes, a palette board hung at her belt",
+   "variant": "fresco brushes, pigment pail",
+   "work": "fresco painter: carrying fresh pigment up to the wall, then laying broad wet strokes into the plaster",
+   "palette": [
+    [
+     "oatmeal",
+     "#d9c9a3"
+    ],
+    [
+     "navy wool",
+     "#1f3050"
+    ],
+    [
+     "rust orange",
+     "#c8622a"
+    ]
+   ],
+   "pose": "Mid-climb, leaning forward up a slope, her right arm straining down with the heavy pigment pail, her left arm hugging the long brushes against her shoulder blade, skirt hitched in her fist; she glances up at the viewer with a smug little smirk, tail swinging for balance.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in bitter cold, in the great lighthouse: a three-tiered white lighthouse on a wave-beaten rock, a roaring fire in its crown, a polished bronze reflector, a spiral outer ramp, stone tritons blowing shells. A half-painted fresco of blue waves along the ramp wall beside her; the hard white morning sun and the fire's glow from above light her face and the wet blue pail.",
+   "faces": [
+    "a sly closed smile, freckled cheeks, eyes on the viewer",
+    "a cocky grin, one eyebrow up, ears perked, eyes on the viewer",
+    "a tight-lipped frown, brows knit, ears flattened, eyes on the viewer",
+    "an embarrassed squeak, face red to the ears, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--artistry-4",
+   "name": "Clockwork Knight Maker",
+   "twist": "A guild automaton maker who builds tiny clockwork knights for princes and plans to sit on the guild's high council before she is forty.",
+   "personality": "Severe, tidy and tireless; judges every gear and every person by whether it serves her climb.",
+   "archetypes": [
+    "ambitious",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a narrow angular face with high cheekbones, cool pale-grey eyes, thin arched brows, a straight fine nose, sleek platinum-white hair in a tight high ponytail, white wolf ears",
+   "bodyText": "slender build, long limbs, narrow waist, very fair skin, a sleek white wolf tail",
+   "heightCm": 168,
+   "clothes": "a bottle-green guild tailcoat cut close to the body, high collar, double rows of brass buttons, fitted white breeches, black knee boots, white cravat, a brass watch-chain at the waistcoat, the coat-tails split round her tail",
+   "clothingSubtype": "fitted guild uniform",
+   "kit": "a palm-sized brass clockwork knight, a fine jeweller's screwdriver, a brass loupe on a chain",
+   "variant": "clockwork figurine",
+   "work": "automaton maker: winding the tiny knight's key, then tightening a gear with the jeweller's screwdriver",
+   "palette": [
+    [
+     "bottle green",
+     "#1e5a3c"
+    ],
+    [
+     "brass",
+     "#b58a3a"
+    ],
+    [
+     "chalk white",
+     "#f2f2ee"
+    ]
+   ],
+   "pose": "Standing very straight with her heels together, she holds the tiny brass knight up at eye level between her right finger and thumb, the left hand behind her back holding the screwdriver; one eye narrowed, lips pressed thin, rain dripping from her ears.",
+   "shape": "draw or aim",
+   "setting": "At noon, in a storm, in the gabled square: a square of tall dark-red brick houses with white stepped gables, a clock with moving brass knights, a stone market cross, red cobbles. Rain lashes the square and the cobbles shine wet; the grey storm light falls flat and cold on her, with a brass glint on the figurine.",
+   "faces": [
+    "a cool composed stare, ponytail neat, eyes on the viewer",
+    "a thin satisfied smile, chin raised, eyes on the viewer",
+    "a sharp scowl, nostrils flared, ears back, eyes on the viewer",
+    "a flustered gasp, a pink flush on her pale cheeks, ears straight up, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--artistry-5",
+   "name": "Blustering Map Illuminator",
+   "twist": "A mapmaker who paints the most beautiful coastlines in the realm and swears she'll gut anyone who spills on them, then hides when the captain raises his voice.",
+   "personality": "Loud, prickly and proud of her work; secretly soft, and folds the moment anyone stands up to her.",
+   "archetypes": [
+    "tsundere",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a fine-boned face with a stubborn pout-free scowl, big dark-brown eyes, a smudge of blue ink on one cheek, a pointed chin, messy sandy-blonde hair in a short shag, tawny wolf ears",
+   "bodyText": "slender build, long legs, small waist, light-tan skin, ink-stained fingertips, a tawny wolf tail",
+   "heightCm": 174,
+   "clothes": "a cobalt cropped bodice laced at the front with a deep neckline, bare shoulders and midriff, a short charcoal wrap skirt over fitted charcoal shorts, saffron thigh-high stockings, soft low boots, a saffron ribbon round one wrist",
+   "clothingSubtype": "revealing scholar",
+   "kit": "a brass pair of map dividers, a crow-quill pen behind one ear, a coil of red string, a fistful of coloured map pins",
+   "variant": "dividers and crow-quill",
+   "work": "cartographer: walking the brass dividers across a coastline, then inking it in fine quill strokes",
+   "palette": [
+    [
+     "cobalt",
+     "#2a4fbf"
+    ],
+    [
+     "saffron",
+     "#f0b431"
+    ],
+    [
+     "charcoal",
+     "#34343a"
+    ]
+   ],
+   "pose": "Lunging forward on her bent right knee, her right arm straight out jabbing a red-headed pin into the wall, red string trailing from it to the coil in her left hand; her tail bristled, teeth bared in a fierce scowl, ears flat back.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in fog, in the map wall: a tall narrow room papered floor to ceiling with overlapping maps of blank coastlines and rivers, red string between pins, a scaffold ladder, trays of coloured tacks, a huge magnifying lens. Pale fog fills the one high window; its soft grey light falls across her bare shoulders and the brass dividers at her belt.",
+   "faces": [
+    "a stubborn sulky frown, quill behind her ear, eyes on the viewer",
+    "a proud toothy grin, chin up, ears perked, eyes on the viewer",
+    "a furious snarl, brows down, ears pinned flat, eyes on the viewer",
+    "a panicked squeak, face bright red, ears straight up, eyes huge on the viewer"
+   ]
+  }
+ ],
+ "tokens": 9479,
+ "secs": 98
+}

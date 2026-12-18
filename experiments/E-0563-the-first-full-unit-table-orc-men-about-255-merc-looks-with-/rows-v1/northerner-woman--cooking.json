@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: (1) shy army tea-cook hauling a brass back-urn through a bug-eaten fort, holding out a cup: haul carry or drag. (2) a light-fingered hall cook crouched over a hide pot, dropping a red-hot stone in with tongs: kneel or crouch. (3) a blunt armoured dumpling cook sitting on an upturned cauldron in an ice storm, eating off her cutter: sit. (4) a paranoid sourdough keeper lying curled around her starter crock below the candle niches: recline or lie. (5) a self-crowned wreck-beach blubber cook sweeping a flensing spade through a giant crab's claw: side swing. No shape repeats in the group. Haul and recline are the table's rarest shapes. Leap, thrust and overhead are avoided. With the scenery hidden, the five still tell five different stories: a gift, a theft, a grudge, a fear and a show."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--cooking-1",
+   "name": "Nordic Back-Urn Tea Corporal",
+   "twist": "a company tea-cook who carries a brass urn of hot spiced tea strapped to her back into every ruin and outpost, and wordlessly hands a cup to every soldier, even the deserters, because she is sure each of them means well",
+   "personality": "silent and pink-eared with strangers, chattering warmly once trusted; believes the best of everyone far past sense",
+   "archetypes": [
+    "dandere",
+    "idealist"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair rosy skin with wind-reddened cheeks, a soft round chin, wide pale-grey eyes under straight wheat-blond brows, a dusting of freckles across a short nose; ash-blond hair in two thick braids looped and tied with striped tasselled cords",
+   "bodyText": "curvy build, full bust and wide hips under a fitted coat, soft strong arms; fair rosy skin on her throat and the bare strip of her calves",
+   "heightCm": 170,
+   "clothes": "a fitted deep-teal military coatee cut short at the waist, brass-buttoned to a high collar and shaped close over the bust, with catkin-style striped tassels hanging from the shoulder boards and a row of tiny brass bells along the cuffs; tight cream wool breeches; knee-high laced boots; a broad brass-buckled belt hung with tin cups",
+   "clothingSubtype": "military field coat with catkin bell-and-tassel trim",
+   "kit": "a tall brass tea urn on leather back-straps with a spigot hose at the hip, a stack of tin cups on the belt, a cloth bag of dried rosehips",
+   "variant": "brass back-urn",
+   "work": "camp tea and broth cook: tipping the spigot hose to fill a cup; walking the line handing cups out",
+   "palette": [
+    [
+     "deep teal",
+     "#1f5c5a"
+    ],
+    [
+     "urn brass",
+     "#b5893b"
+    ],
+    [
+     "cream wool",
+     "#efe3c6"
+    ]
+   ],
+   "pose": "Mid-step and leaning forward under the heavy brass urn on her back, her weight on the front boot. Her left hand grips the chest strap; her right holds out a steaming tin cup at arm's length. A shy half-smile, her ears pink, eyes lifted.",
+   "shape": "haul carry or drag",
+   "setting": "At afternoon, in falling snow, in the hollowed fort: walls eaten through with burrows; webs, egg sacs, husks. Snow drifts through the holes onto old ramparts, and a broken cookfire smoulders near a husk pile. The grey snowlight washes the stone, and the warm brass of her urn catches it and throws a gold glow up onto her face.",
+   "faces": [
+    "calm and quiet, lips pressed shyly, eyes on the viewer",
+    "a confident bright grin, cheeks round, braids swinging",
+    "brows down, jaw set, eyes hard on the viewer",
+    "ears flaming red, mouth an open O, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "northerner-woman--cooking-2",
+   "name": "Nordic Hot-Stone Pot Pilferer",
+   "twist": "a charming hall cook who moves into any tribe's camp, cooks their meat the old way by dropping fire-hot stones into hide pots, lifts a trinket from every chief, and stands between the camp children and any raider without a word",
+   "personality": "sly, easy-smiling and light-fingered; goes quiet and watchful when the young are near danger",
+   "archetypes": [
+    "rogue",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a Nordic face, lightly sun-browned fair skin, a long straight nose, sharp high cheekbones and a narrow sly mouth, ice-blue eyes; white-blond hair cropped short on the sides with a long fringe swept over one brow, thin beaded braids hanging at the temples",
+   "bodyText": "athletic build, long hard thighs, a flat ridged stomach and lean muscled arms; lightly sun-browned fair skin bare across the midriff, shoulders and legs",
+   "heightCm": 169,
+   "clothes": "a short wrapped breast-band of coral-red striped cloth knotted at the sternum, catkin-style tassels on its ends; a low-slung sand-coloured hide skirt split high on both thighs over fitted short hide drawers; beaded arm-bands on both biceps; bare feet with ankle cords of tiny bells; a lifted chief's bone gorget hung askew at her hip",
+   "clothingSubtype": "skimpy catkin wrap and split hide skirt",
+   "kit": "long green-wood stone tongs, a hide cooking pot slung in a wooden frame, a pouch of stolen trinkets at the hip",
+   "variant": "stone-boiling tongs",
+   "work": "hot-stone cook: lifting glowing stones from the fire with tongs; dropping them into the hide pot to boil the broth",
+   "palette": [
+    [
+     "coral red",
+     "#d9573f"
+    ],
+    [
+     "dry sand",
+     "#d8c39a"
+    ],
+    [
+     "smoke brown",
+     "#3a2a22"
+    ]
+   ],
+   "pose": "Crouched low on bare feet, knees wide, her left forearm across one knee. Her right hand lowers the long tongs, a glowing stone gripped at the tip, into a steaming hide pot. She looks up from under her fringe with a sidelong, conspiring smirk.",
+   "shape": "kneel or crouch",
+   "setting": "At morning, in dusty air, in the giants' halls: vast fallen halls lived in again; hide huts, bone fetishes, war drums, painted poles. A ring of fire-stones glows beside the hide pot in its frame. Shafts of dusty sun fall through the broken roof and gild the dust round her, and the fire-stones cast a red glow up her shins and jaw.",
+   "faces": [
+    "easy half-smile, one brow up, eyes on the viewer",
+    "a wide confident grin with a wink of teeth",
+    "smile gone, eyes narrowed and cold on the viewer, jaw tight",
+    "caught out, mouth open, eyes wide, a stolen bead necklace swinging at her throat"
+   ]
+  },
+  {
+   "id": "northerner-woman--cooking-3",
+   "name": "Slavic Ice-Storm Pelmeni Sergeant",
+   "twist": "a blunt armoured cook who complains about every cook-fire, cold hand and bad flour, and still sits out the worst storms beside the ice-cutters with a thousand hand-cut dumplings ready the moment they come down",
+   "personality": "cool, terse, grumbling under her breath, never once late with the food",
+   "archetypes": [
+    "kuudere",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale cool-toned skin reddened by wind at the nose, a broad flat brow, deep-set slate-grey eyes under heavy dark brows, a strong square jaw; thick black hair in one long plait wrapped once round her neck under the gorget",
+   "bodyText": "athletic build, broad shoulders, thick strong forearms and powerful thighs; pale cool-toned skin at her throat and bare forearms",
+   "heightCm": 177,
+   "clothes": "a steel-grey brigandine of riveted plates over a quilted oxblood kaftan, fitted close to her torso and cut at the hip; a steel gorget; fur-lined birch-white sleeves rolled to the elbow, bare forearms floured; fitted dark wool trousers tucked into tall felt-lined boots; an oxblood quilted hood thrown back",
+   "clothingSubtype": "brigandine over quilted kaftan",
+   "kit": "a floured birch pelmeni board with a brass cutting ring, a sack of dumplings at her side, a dented iron stockpot",
+   "variant": "pelmeni board and cutter",
+   "work": "dumpling cook: pressing the brass ring into rolled dough; pinching each dumpling shut",
+   "palette": [
+    [
+     "slate steel",
+     "#5d6b7a"
+    ],
+    [
+     "oxblood",
+     "#7a1f2b"
+    ],
+    [
+     "birch white",
+     "#e8e6df"
+    ]
+   ],
+   "pose": "Sitting heavily on an upturned iron stockpot, knees apart, the floured pelmeni board balanced across her thighs. Her left hand holds the board steady; her right lifts a single dumpling to her mouth on the brass cutting ring. A flat, unimpressed stare at the viewer.",
+   "shape": "sit",
+   "setting": "At noon, in a howling storm, in the ice-bound tower: a slim round tower sheathed in frozen waterfall ice, blue ridges and fangs, a door trapped behind it, pickaxes, small fires burning below. A dumpling sack and a steaming pot sit by the nearest fire. The cold blue glare off the ice lights her steel plates, and the fire beside her warms one cheek orange.",
+   "faces": [
+    "flat, unreadable, eyes level on the viewer",
+    "a rare dry confident grin, one corner higher",
+    "brows crushed down, lip curled, glaring at the viewer",
+    "eyes popped wide, cheeks puffed full of dumpling, caught chewing"
+   ]
+  },
+  {
+   "id": "northerner-woman--cooking-4",
+   "name": "Nordic Saga-Starter Bread Keeper",
+   "twist": "a lanky baker who keeps her dead mistress's sourdough starter alive in one clay crock, copies the old woman's every saying and knot of headscarf, and sleeps curled round the crock so no one can steal or sour it",
+   "personality": "devoted to a dead idol, suspicious of every helping hand, sniffs every loaf twice",
+   "archetypes": [
+    "hero worshipper",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a Nordic face, very pale milky skin with blue-shadowed eyes, a long narrow nose, a wide thin-lipped mouth, pale lashes over watchful green eyes; straight silver-blond hair under a knotted plum headscarf copied from an old woman's",
+   "bodyText": "slender build, very long limbs, narrow hips and a long elegant neck; very pale milky skin at her face and hands",
+   "heightCm": 180,
+   "clothes": "a skintight charcoal sealskin suit laced up the front from navel to throat and moulded close to her long legs and narrow waist; an ice-blue wool sash wrapped twice at the hips; a short plum knitted shawl round her shoulders; soft sealskin boots to the knee",
+   "clothingSubtype": "sealskin bodysuit with knitted shawl",
+   "kit": "a lidded clay sourdough crock bound with cord, a birch dough scraper at the sash, a rye loaf wrapped in linen",
+   "variant": "sourdough crock",
+   "work": "sourdough baker: feeding the starter from a flour pouch; shaping rye loaves by hand",
+   "palette": [
+    [
+     "sealskin charcoal",
+     "#2b2d30"
+    ],
+    [
+     "ice blue",
+     "#9fc6d8"
+    ],
+    [
+     "dusk plum",
+     "#6a3d6e"
+    ]
+   ],
+   "pose": "Lying on her side along a stone ledge, curled round the clay crock, her right arm hugged over its lid, knees drawn up. Propped on her left elbow, her head lifted. Wide, wary green eyes on the viewer, lips pressed tight.",
+   "shape": "recline or lie",
+   "setting": "At night, by candlelight, under a clear sky, at the shrine wall: a leaning cliff face carved with hundreds of palm-sized niches, each holding a stub candle or pebble doll, wax running down like white roots, faded ribbons, a chained offering box. A wrapped rye loaf lies by the crock on the ledge. Hundreds of small flames speckle her sealskin with gold and light her pale face from below.",
+   "faces": [
+    "guarded and still, eyes narrowed on the viewer",
+    "a proud confident grin, chin up, her mistress's knowing look",
+    "teeth bared, brows down, glaring as at a thief",
+    "flustered, mouth open, both cheeks flushed, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "northerner-woman--cooking-5",
+   "name": "Nordic Wreck-Crown Blubber Queen",
+   "twist": "the company's beach cook, who renders whale and crab on every wreck-shore, wears a crown of crab claws, calls herself the Drowned Queen of the Black Tide and her crew her Abyssal Court, and carries every one of them home on her own back when they fall",
+   "personality": "grand, laughing like a villain at her own titles, takes command in any crisis, soft and fussing over the wounded",
+   "archetypes": [
+    "born leader",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair skin flushed by cold, a strong straight nose, a wide full-lipped mouth painted dark, heavy-lidded dark-blue eyes; long wild dark-red hair blown loose under a crown of black crab claws",
+   "bodyText": "curvy build, tall and full-bodied with a heavy bust, broad hips, thick strong thighs and round muscular shoulders; fair skin bare at her cleavage, midriff and thighs",
+   "heightCm": 180,
+   "clothes": "a black studded hide corset bodice laced tight and holding a deep plunging neckline, bare midriff below it; a short crimson-lined black wool tabard-skirt slit to the hips over fitted black hide shorts; a short black bearskin cape clasped with gold at one shoulder; thigh-high black boots; gold wire arm rings",
+   "clothingSubtype": "revealing dark-queen corset and slit skirt",
+   "kit": "a long-shafted whaler's flensing spade with a broad crescent blade, a crown of crab claws, a gutting knife at the boot",
+   "variant": "flensing spade",
+   "work": "rendering cook: cutting blubber strips with the flensing spade; skimming the oil pot",
+   "palette": [
+    [
+     "tide black",
+     "#141414"
+    ],
+    [
+     "blood crimson",
+     "#a3121e"
+    ],
+    [
+     "claw gold",
+     "#d4a640"
+    ]
+   ],
+   "pose": "Mid-sweep, her hips twisted hard left and both hands low on the shaft as the flensing spade carves level through a giant shore crab's raised claw, the severed claw tumbling. Cape flaring, feet planted wide in wet sand, she throws her head back in a gleeful villain's laugh.",
+   "shape": "side swing",
+   "setting": "At dusk, in sharp cold, on the wreckers' beach: a grey crescent beach scattered with broken hulls, a ship's bow standing upright in the sand, a tall iron fire basket, rusted anchors, washed-up chests, gulls on ribs of timber. A blubber pot steams by the fire basket and the giant crab looms close. The fire basket's orange blaze lights her from the side, gold rimming the crown and the spade's wet blade against the violet dusk.",
+   "faces": [
+    "regal and composed, chin raised, eyes on the viewer",
+    "a big confident villain's grin, crown tilted",
+    "lips drawn back, brows down, a commander's furious glare",
+    "flustered, crown slipping over one eye, mouth open mid-squawk"
+   ]
+  }
+ ],
+ "tokens": 8798,
+ "secs": 99
+}

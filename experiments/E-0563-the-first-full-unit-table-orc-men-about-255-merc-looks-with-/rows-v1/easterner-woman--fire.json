@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 grumbling Chinese hire-broker in orc-trimmed company plain clothes, leaning over a barrel-head with a burning thumb pressed into contract wax (lean) | 2 tiny Japanese sarashi brawler, both blazing fists locked together at the top of a hammer-blow (overhead) | 3 drowsy Japanese dragoon alchemist sighting a brass flame-siphon at arm's length (draw or aim) | 4 flushed, boasting Chinese chandler in Slavic knit, lunging with a candelabrum spitting fire (thrust or lunge) | 5 Japanese grave-robber lore-reader in desert silks sprawled on a loot pile, lighting her pipe from a fingertip (recline or lie) | 6 suspicious Japanese armour-tailor in bell-riveted catkin brigandine, glancing back over her shoulder with a white-hot needle mid-stitch (turn). Six shapes, none repeated; sit and walk or stride avoided; overhead, draw or aim and recline are the table's lighter shapes. With the scenery hidden there are six stories: a seal, a smash, a shot, a boast, a smoke and a stare."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--fire-1",
+   "name": "Chinese Wax-Thumb Hire-Broker",
+   "twist": "the company's contract-broker, who haggles every lord down to the last copper with a scowl, seals each deal by melting the wax with her own burning thumb, then spends her whole cut on sweets and boots for the recruits and snaps that she just had spare coin",
+   "personality": "prickly, proud and loud in a haggle, secretly soft, cannot keep a coin past sundown",
+   "archetypes": [
+    "tsundere",
+    "spendthrift"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm ivory skin, a round face with full cheeks, almond eyes under straight heavy brows, a small firm mouth set in a scowl, a jade bead threaded on one ear",
+   "bodyText": "curvy build, full hips and bust, soft round arms, warm ivory skin at the open collar and bare forearms",
+   "heightCm": 165,
+   "clothes": "a plain undyed hemp company tunic in an orcish cut, sleeves torn off at the shoulder, laced closed across the bust with rawhide thongs and boar-tusk toggles, a wide hide belt hung with bone beads, fitted dark wool trousers tucked into fur-cuffed hide boots",
+   "clothingSubtype": "plain company uniform in orcish cut",
+   "kit": "a bronze signet ring on her right thumb, a rolled hire contract, a stick of rust-red sealing wax, an overstuffed money pouch with ribbons and a paper sweet poking out",
+   "variant": "burning signet thumb",
+   "work": "Negotiation: pressing a flaming thumb-signet into contract wax; slapping coins down one by one on a barrel-head in a haggle",
+   "palette": [
+    [
+     "undyed hemp",
+     "#8a7a62"
+    ],
+    [
+     "sealing-wax rust",
+     "#b03a2e"
+    ],
+    [
+     "bone bead",
+     "#e6dcc4"
+    ]
+   ],
+   "pose": "Leaning forward over a barrel-head on her left forearm, hip pushed out, she holds a contract flat with her left hand and presses her right thumb, burning with a small bright flame, into a puddle of red wax, glaring up from under her brows, cheeks puffed in a sulk.",
+   "shape": "lean",
+   "setting": "At dawn, clear, in the archery gallery: a very long gallery hung with painted cloth targets of dragons, kings and giants, arrows bristling from each, quivers in barrels, coloured distance stripes, padded mattresses at the far end. An upturned barrel serves as a desk, with an ink pot and a stack of coins on its lid; pale dawn light slants the length of the gallery, and her thumb flame paints her face and the wax gold.",
+   "faces": [
+    "level scowl, brows straight, lips pressed, eyes on the viewer",
+    "smug wide grin, chin up, one brow cocked, eyes on the viewer",
+    "furious glare, brows knotted, teeth bared, leaning into the viewer",
+    "caught flustered, cheeks scarlet, mouth open mid-denial, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--fire-2",
+   "name": "Japanese Wedding-Talk Ember Fists",
+   "twist": "a small, sunny squad leader who leads every charge by punching first with burning fists, and who is already planning her wedding to whichever officer last said thank you",
+   "personality": "simple, cheerful, fearless, hopelessly lovestruck, solves everything by hitting it",
+   "archetypes": [
+    "dumb muscle",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light golden skin, a heart-shaped face with a small upturned nose, single-lidded bright eyes, a wide easy mouth, short spiky black hair tied up in a tiny topknot",
+   "bodyText": "athletic build, compact and hard, defined shoulders and abs, strong thighs, light golden skin bare across the arms, midriff and legs",
+   "heightCm": 160,
+   "clothes": "a white sarashi binding wrapped tight round the bust, a sleeveless short indigo happi vest hanging open, a red cord belt over high-cut indigo fundoshi-style shorts, cloth wraps on the shins, bare feet",
+   "clothingSubtype": "skimpy festival brawler, eastern",
+   "kit": "a pair of iron tekko knuckle-dusters, linen hand wraps, a folded paper wedding charm tucked in the cord belt",
+   "variant": "iron tekko fists",
+   "work": "Leadership: shouting a squad into line with one raised burning fist; hauling a fallen squadmate up by the collar",
+   "palette": [
+    [
+     "festival indigo",
+     "#1f2f5a"
+    ],
+    [
+     "ember orange",
+     "#f07a1e"
+    ],
+    [
+     "sarashi white",
+     "#f2efe8"
+    ]
+   ],
+   "pose": "Up on her toes, back arched, both burning fists clasped together high above her head at the top of a hammer-blow, flames streaming off the iron knuckles, vest flaring open, mouth wide in a joyous battle grin.",
+   "shape": "overhead",
+   "setting": "At night, by lamp and fire, in a storm, in the hall of lanterns: a long black room with one bright hooded lantern over each of twelve floor plates, chains running from plate to plate through brass pulleys, the rest lost in the dark. Rain-light flickers at a far shutter; the hooded lantern overhead and her own blazing fists throw hard orange light down her shoulders and across the iron plate below.",
+   "faces": [
+    "easy open look, mouth relaxed, eyes bright on the viewer",
+    "huge toothy grin, nose scrunched, eyes on the viewer",
+    "jaw clenched, brows down, eyes blazing at the viewer",
+    "flustered and beet-red, hands half-raised to her cheeks at chest height, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--fire-3",
+   "name": "Japanese Half-Asleep Siphon Dragoon",
+   "twist": "an old dragoon alchemist who nods off between every shot and still never misses, because the war she cannot stop dreaming of taught her hands to aim alone",
+   "personality": "drowsy, unbothered, quietly grim, kind to anyone who lets her doze",
+   "archetypes": [
+    "haunted veteran",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale peach skin, heavy-lidded single-lidded eyes with dark shadows beneath, a long straight nose, a thin pale scar across the chin, a loose low bun of black hair coming down",
+   "bodyText": "curvy build, full bust and wide hips filling a fitted coat, pale peach skin at the throat and wrists",
+   "heightCm": 170,
+   "clothes": "a body-hugging bottle-green western dragoon's coat cut close to the waist, brass-buttoned to the bust and flaring over the hips, a high collar left half undone, tight buff riding breeches, tall black cuffed boots, a crossbelt of brass alchemist's vials",
+   "clothingSubtype": "western dragoon uniform, fitted",
+   "kit": "a brass flame-siphon pistol with a dragon-mouth muzzle and a glass reservoir of glowing oil, a crossbelt of corked brass vials, a dented canteen",
+   "variant": "brass flame-siphon",
+   "work": "Alchemy: tipping glowing oil from vial to siphon reservoir; stirring a crucible with a yawn",
+   "palette": [
+    [
+     "dragoon green",
+     "#2f5a3a"
+    ],
+    [
+     "siphon brass",
+     "#c8a040"
+    ],
+    [
+     "ash grey",
+     "#9a9a96"
+    ]
+   ],
+   "pose": "Standing side-on, right arm straight out sighting the flame-siphon, a thin jet of fire leaving the dragon muzzle, left hand cupping her elbow, head tilted against her shoulder, eyes half shut and calm, a yawn barely held back.",
+   "shape": "draw or aim",
+   "setting": "At noon, in ashfall, in the silk rain compasses: caravan outstations with frames of silk and bone, pink silk dials, brass water spoons, tall crossed well markers. Grey ash drifts past the pink dials; the flat noon light through the ash greys her coat, and the jet of fire throws a warm orange glow up her arm and cheek.",
+   "faces": [
+    "sleepy neutral, lids heavy, mouth soft, eyes on the viewer",
+    "slow lazy grin, one eye half shut, eyes on the viewer",
+    "sudden hard stare, lids wide awake, jaw set at the viewer",
+    "startled awake, hair sliding loose, mouth open, eyes round on the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--fire-4",
+   "name": "Chinese Candle-Tree Boaster",
+   "twist": "a Chinese chandler raised in a Slavic market town who brags in every tavern that she has burned down three dragons, flirts outrageously with anyone listening, and fights with the iron candle-tree from her own shop",
+   "personality": "bawdy, boastful, loud and fond of pleasure, much braver at a bar than at a battle",
+   "archetypes": [
+    "braggart",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a Chinese face, always flushed, warm honey skin, a broad round face with dimpled cheeks, wide almond eyes lined dark, a full laughing mouth, a heavy black braid wound round her head in the Slavic way",
+   "bodyText": "thick build, heavy thighs and wide hips, a soft full belly and big bust, strong round arms, warm honey skin flushed at the chest",
+   "heightCm": 162,
+   "clothes": "a skintight plum knit wool bodysuit in the Slavic style, low and laced at the bust, embroidered with rose and gold borders at the neckline and cuffs, tight to every curve, a short rose kerchief knotted at the throat, red felt boots",
+   "clothingSubtype": "skintight northern knitwear",
+   "kit": "a shoulder-high iron candelabrum with seven burning tapers, a pouch of tallow stubs, a brass snuffer at the hip",
+   "variant": "iron candelabrum staff",
+   "work": "Crafting: dipping a rack of wicks into hot tallow; rolling soft wax candles on a board",
+   "palette": [
+    [
+     "knit plum",
+     "#6a2a5a"
+    ],
+    [
+     "candle rose",
+     "#e8809a"
+    ],
+    [
+     "taper gold",
+     "#e0b030"
+    ]
+   ],
+   "pose": "Mid-lunge, front knee bent deep, she drives the candelabrum straight forward in both hands, seven tapers spitting a fan of flame ahead, her braid swinging, face flushed and half laughing, half alarmed at how big the fire came out.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, clear, in the archive: an archive room with tall latticed windows and recessed shelves of tied manuscripts. A tipped reading stool lies at her feet; bright afternoon sun falls in lattice squares across her, and the fan of flame lights her flushed face and the gold embroidery from below.",
+   "faces": [
+    "flushed and smug, lids low, lips curved, eyes on the viewer",
+    "flushed big laughing grin, head tossed, eyes on the viewer",
+    "flushed and scowling, lip curled, eyes hard on the viewer",
+    "flushed crimson, mouth wide, brows high, eyes darting to the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--fire-5",
+   "name": "Japanese Crypt-Smoke Lore Thief",
+   "twist": "a lore scholar who reads the old kings' tomb carvings for grave robbers at a fair cut, blows open any sealed door with fire the moment she is bored, and gives the best of the loot back to the village the robbers came from",
+   "personality": "reckless, charming, light-fingered, with a soft spot for the poor she hides behind a smirk",
+   "archetypes": [
+    "loose cannon",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a Japanese face, fair skin dusted with crypt soot, a narrow sharp face with a fine pointed chin, long single-lidded eyes, a beauty mark under the left eye, a choppy black bob",
+   "bodyText": "slender build, long and lean, narrow waist, fair skin bare across the shoulders, midriff and one long leg",
+   "heightCm": 168,
+   "clothes": "a southern desert outfit: a short saffron choli blouse with cut-out sleeves, bare midriff, a coin-fringed hip belt over low-slung sheer turquoise harem trousers slit to the thigh on one side, a black silk scarf at the throat, gold anklets, bare feet",
+   "clothingSubtype": "revealing desert silks",
+   "kit": "a long brass-and-bamboo kiseru pipe, a soot-stained rolled scroll with burnt edges, a small bag of temple rubbings",
+   "variant": "ember kiseru pipe",
+   "work": "Lore: tracing carved tomb lines with a sooty finger; unrolling a scroll on her knee to compare",
+   "palette": [
+    [
+     "desert saffron",
+     "#e8a81c"
+    ],
+    [
+     "crypt turquoise",
+     "#1a8a8a"
+    ],
+    [
+     "soot black",
+     "#1a1414"
+    ]
+   ],
+   "pose": "Sprawled on her back across a heap of loot, one knee up, the scroll open on her stomach under her left hand, the kiseru between her lips, her right fingertip burning with a small flame held to the pipe bowl, sly eyes sliding toward the viewer.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in gloom, in the robbed crypt: diggers in a royal crypt; lean-tos, loot piles, blank posters, a cookfire. Gold cups, a cracked crown and burial jars are piled under her, the stone coffin lid shoved aside behind; grey morning gloom fills the vault, and the cookfire and her fingertip flame throw warm light over her silks.",
+   "faces": [
+    "lazy half-smile, lids low, eyes on the viewer",
+    "sly toothy grin, pipe in teeth, eyes on the viewer",
+    "sharp narrowed glare, lips pulled back, eyes on the viewer",
+    "caught out, mouth open, pipe slipping, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "easterner-woman--fire-6",
+   "name": "Japanese Bell-Rivet Armour-Tailor",
+   "twist": "the company's armour tailor, who restitches every strap in the company with a white-hot needle, tells each owner exactly how badly they wore it, and sews her own pay into her lining because she is sure someone is going to rob her",
+   "personality": "rude, sharp-tongued, jumpy, trusts no one, unfailingly precise in her work",
+   "archetypes": [
+    "jerk",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a Japanese face, cool pale skin, a sharp narrow face with high cheekbones, wary hooded single-lidded eyes, a thin downturned mouth, long black hair tied back tight with a bell-tipped cord",
+   "bodyText": "slender build, small and narrow-shouldered, lean wiry arms, cool pale skin at the neck and bare upper arms",
+   "heightCm": 160,
+   "clothes": "catkin-style armour: a fitted oxblood-lacquered scale brigandine riveted with tiny brass bells, cut short at the waist, a high tasselled collar, bare upper arms with lacquer vambraces, a long tufted silk sash tied at the back like a tail, fitted grey trousers and soft split-toe boots",
+   "clothingSubtype": "catkin bell-riveted brigandine",
+   "kit": "a white-hot iron needle on a bone grip, a spool of waxed red thread, a half-mended leather pauldron, a shears-shaped knife at the hip",
+   "variant": "white-hot iron needle",
+   "work": "Tailoring: drawing a glowing needle through leather straps; biting off waxed thread",
+   "palette": [
+    [
+     "lacquer oxblood",
+     "#5a1a1e"
+    ],
+    [
+     "smoke grey",
+     "#6e6a66"
+    ],
+    [
+     "bell brass",
+     "#b89040"
+    ]
+   ],
+   "pose": "Mid-stitch, a pauldron held against her hip in her left hand, the glowing needle pinched in her right, thread drawn taut, she twists back sharply over her shoulder, bells jangling loose, glaring past the viewer's shoulder with narrowed suspicious eyes.",
+   "shape": "turn",
+   "setting": "At dusk, in ashfall, in the chalk mold terraces: chalk-cut balconies with blank cylindrical bodies in sun-baked moulds; broken chalk hoops, sawtooth cooling ribs, cream thumbprint bricks. A sewing kit lies open on a cream brick; the low red dusk light through the falling ash warms the chalk walls, and the needle's white glow sparks on her lacquer and brass bells.",
+   "faces": [
+    "flat wary stare, mouth downturned, eyes on the viewer",
+    "thin smug smirk, chin raised, eyes on the viewer",
+    "snarling glare, brows knotted, teeth showing at the viewer",
+    "jumping in alarm, shoulders hunched up, mouth open, eyes huge on the viewer"
+   ]
+  }
+ ],
+ "tokens": 9708,
+ "secs": 103
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1) bawdy snakebite doctor striding off with a basket of stolen shrine eggs, slurping one (walk or stride); 2) sleepy pushover bone-setter hauling everyone's splints and salve pots up quay steps mid-yawn (haul carry or drag); 3) lone camp-mother leaning on a barrel-sized wyvern egg with a hearing horn to the shell (lean); 4) pampered heiress planted in a storm, reading a urine flask against the sky with a kerchief at her nose (power stance); 5) sworn cellar surgeon flinging a wet bandage over a drying cord (throw or toss). The five shapes differ, and none is one the table already has 4-5 of (recline, kneel, sit, overhead, turn). The tools differ from the other doctors (no saw, lancet, cautery, suture, leeches). With the scenery hidden they are still five stories: thief, pushover, loner, snob, zealot."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--doctor-1",
+   "name": "Shrine-Egg Snakebite Doctor",
+   "twist": "a bawdy snakebite doctor who treats the shrine's bitten pilgrims for a fat fee and eats the offering eggs straight from the baskets whenever the priests look away",
+   "personality": "Loud, shameless and always hungry, she flirts with patients, priests and snakes alike and laughs off every scolding with her mouth full.",
+   "archetypes": [
+    "glutton",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a sage-green orc face with short ivory lower tusks, a wide wicked mouth, heavy-lidded amber eyes and a ringed brow piercing, cheeks always a little flushed, a thick black braid threaded with brass beads",
+   "bodyText": "slender build: long limbs, a flat bare stomach, narrow hips and lean arms, sage-green skin bare at the shoulders, back, midriff and one long leg",
+   "heightCm": 173,
+   "clothes": "a short coral silk halter bodice tied behind the neck, plunging at the front and open down the back; a hip-slung deep teal wrap skirt slit to the hip over short linen shorts; bare midriff, bare feet, stacked brass anklets",
+   "clothingSubtype": "revealing temple-healer halter and slit wrap",
+   "kit": "brass cupping cups strung on a cord at her hip, a small clay crock of snakebite poultice, a reed basket of offering eggs",
+   "variant": "brass cupping cups",
+   "work": "snakebite doctor: pressing a heated brass cup over a fresh bite, then smearing a thick green poultice over the mark",
+   "palette": [
+    [
+     "coral",
+     "#e8735a"
+    ],
+    [
+     "deep teal",
+     "#1f6f6b"
+    ],
+    [
+     "burnished gold",
+     "#c9a03a"
+    ]
+   ],
+   "pose": "Mid-stride, barefoot, hips swinging, she carries a reed basket of eggs tucked on her left hip while her right hand tips a cracked egg into her mouth. The brass cups swing at her belt. She grins around the shell with one brow cocked, unrepentant.",
+   "shape": "walk or stride",
+   "setting": "At noon, clear, in the snake shrine: lemon-yellow shrine with coiled plaster serpents winding up every pillar, live green snakes among milk saucers, eggs in baskets, brass bells, curling incense smoke. A half-emptied offering basket sits tipped on the floor behind her, with eggshells scattered beside it. Hard noon sun through the doorway bounces yellow off the walls onto her green skin and the brass at her hip.",
+   "faces": [
+    "calm half-smile, heavy lids, braid over one shoulder, eyes on the viewer",
+    "wide confident grin baring her tusks, a crumb of eggshell at her lip, eyes on the viewer",
+    "lip curled back from her tusks, brows down in a hard angry scowl, eyes on the viewer",
+    "eyes huge and cheeks bright red, caught with her mouth full, shoulders hunched up, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "orc-woman--doctor-2",
+   "name": "Melon-Barge Yes-Doctor",
+   "twist": "a drowsy quay bone-setter who cannot say no to any bargeman's ache, so she carries every half-finished cure at once and naps on the melon barges in between",
+   "personality": "Soft-spoken, sleepy and endlessly agreeable, she does exactly what is asked and not a stitch more, and somehow every bone she sets heals straight.",
+   "archetypes": [
+    "doormat",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a grey-green orc face with small blunt tusks, heavy sleepy lids over pale green eyes, a soft round chin, a sleep crease on one cheek, messy chopped silver-white hair falling over one eye",
+   "bodyText": "slender build: wiry and long-waisted, a flat bare belly, sharp collarbones and long thin legs, grey-green skin bare at the midriff, shoulder and thighs",
+   "heightCm": 174,
+   "clothes": "a cropped washed-mint linen wrap top knotted firmly over the bust, bare midriff, low-slung short slate-blue breeches cut high on the thigh, a thick faded plum wool shawl slipping off one shoulder, bare legs, felt slippers",
+   "clothingSubtype": "skimpy quayside crop and short breeches under a slipping shawl",
+   "kit": "an armful of willow splints and linen bandage rolls, a bulging net bag of clay salve pots",
+   "variant": "willow splints and bandages",
+   "work": "bone-setter: binding a willow splint tight along a limb, then knotting off the bandage end with her teeth",
+   "palette": [
+    [
+     "washed mint",
+     "#a9d8c0"
+    ],
+    [
+     "slate blue",
+     "#4b5d73"
+    ],
+    [
+     "faded plum",
+     "#7a4a68"
+    ]
+   ],
+   "pose": "Mid-step up a stone stair, she hugs an overstuffed armful of willow splints and bandage rolls to her chest with her right arm, while her left hand drags a bulging net bag of salve pots that bumps on the step below. A bandage end trails loose and the shawl is sliding off. She is mid-yawn, eyes half-lidded.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, cold, in the canal quay: canal lined by narrow pink, mint and cream houses, flat barges stacked with melons, a swing bridge, striped mooring poles, steps into the water. Frost rims the mooring poles, and an open crate on the nearest barge holds more splints. The last orange dusk light runs along the canal onto her bare midriff, with cool blue shadow on her shawl and the first lit windows behind her.",
+   "faces": [
+    "drowsy blank look, half-lidded, hair over one eye, eyes on the viewer",
+    "slow lazy grin, a small tusk showing, sleepy but pleased, eyes on the viewer",
+    "rare pout-free glare, brows knotted, tusks set, fed up at last, eyes on the viewer",
+    "eyes snapped wide awake, mouth open, shawl clutched up to her chin, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "orc-woman--doctor-3",
+   "name": "Wyvern-Ledge Egg Physician",
+   "twist": "the company's fussing camp-mother who doses every soldier by name, then climbs off alone at dawn to listen to wyvern eggs because she trusts no one else to fetch the shell she grinds for broken bones",
+   "personality": "Warm and bossy at the fire and cold as stone away from it, she mothers the whole company and confides in no one.",
+   "archetypes": [
+    "team mom/dad",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a deep olive-green orc face with long lower tusks capped in pewter, a strong hooked nose, dark steady eyes under thick brows, grey-streaked black hair pinned in a tight knot",
+   "bodyText": "curvy build: full bust and wide hips under a fitted coat, a soft waist, strong hands, deep olive-green skin at the throat and wrists",
+   "heightCm": 182,
+   "clothes": "a plain dove-grey company surgeon's wool coat, single-breasted and cut to the waist, buttoned with pewter buttons over a fitted linen shirt, a bottle-green neckcloth, plain dark breeches, tall worn saddle-brown boots",
+   "clothingSubtype": "plain company surgeon's uniform",
+   "kit": "a turned boxwood hearing horn, a canvas satchel of herbs and shed green scales, a small hand chisel",
+   "variant": "boxwood hearing horn",
+   "work": "physician: pressing the horn to a soldier's chest to listen, then grinding wyvern shell into a bone-mending paste",
+   "palette": [
+    [
+     "dove grey",
+     "#a7a9ab"
+    ],
+    [
+     "bottle green",
+     "#2e5a3c"
+    ],
+    [
+     "saddle brown",
+     "#7b4a2a"
+    ]
+   ],
+   "pose": "Leaning her weight into her left hand, spread flat on a barrel-sized speckled egg, hip cocked, she presses the wide end of a boxwood hearing horn to the shell with her right hand, her ear to the narrow end. The satchel strap crosses her chest and a small private smile softens her stern face.",
+   "shape": "lean",
+   "setting": "At dawn, clear, in the wyvern ledge: high cliff shelf with a nest of cattle bones and bent lances, three speckled eggs big as barrels, shed green scales, claw-raked rock, dizzying drop. Her satchel lies open on the rock with a few shed scales tucked inside. A low pink-gold dawn sun rising over the drop rim-lights her grey coat and the speckles of the egg under her hand.",
+   "faces": [
+    "level stern gaze, tusks capped in pewter, knot of hair tight, eyes on the viewer",
+    "broad motherly grin, crow's feet creasing, chin lifted, eyes on the viewer",
+    "hard cold glare, nostrils flared, jaw set, the scold coming, eyes on the viewer",
+    "brows shot up, mouth agape, hand at her neckcloth, flustered, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "orc-woman--doctor-4",
+   "name": "Silk-Glove Flask-Gazer",
+   "twist": "a pampered heiress-physician who diagnoses every illness by holding a urine flask up to the sky, is certain she has never been wrong, and keeps the hut-lane poor queuing in a storm while she judges the colour",
+   "personality": "Smug, spoiled and theatrical, she treats medicine as a stage for her own brilliance and has never once carried her own basket.",
+   "archetypes": [
+    "smug",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a smooth jade-green orc face with small dainty tusks polished white, a turned-up nose, painted violet lips, sharp gold-brown eyes, auburn ringlets spilling from under a hood",
+   "bodyText": "curvy build: full bust and round hips, a tightly cinched waist, smooth jade-green skin at the throat and face, every curve traced by wet silk",
+   "heightCm": 177,
+   "clothes": "a skintight wine-violet silk bodice and matching hose, laced tight from hip to throat with silver cord, long fitted ivory kid gloves, a short open oilskin cape with the hood up, heeled black riding boots",
+   "clothingSubtype": "skintight noble silk laced bodice and hose",
+   "kit": "a clear glass urine flask, a lace kerchief, a silver smelling-salt vial, a wicker flask-basket",
+   "variant": "glass urine flask",
+   "work": "physician: raising the flask to the light to read its colour, then swirling it and announcing the verdict",
+   "palette": [
+    [
+     "wine violet",
+     "#5e2350"
+    ],
+    [
+     "silver",
+     "#c0c4cc"
+    ],
+    [
+     "pearl ivory",
+     "#efe9dc"
+    ]
+   ],
+   "pose": "Planted with her boots wide in the mud, chin high, she holds the glass flask at eye level in her gloved right hand and squints at it with one eye shut. Her left hand presses a lace kerchief under her nose. Rain streaks her hood and her lips purse in a smug little smile.",
+   "shape": "power stance",
+   "setting": "In the afternoon, storm, in the hut lane: crooked lane of tiny whitewashed huts with bright blue doors, clay pots on window ledges, a shared washtub, a bell on a red striped pole. Rain sheets across the lane, the washtub is brimming over, and a wicker flask-basket full of glass flasks sits on its rim. Grey storm light and a white lightning flash glint through the glass flask and run along her wet silk.",
+   "faces": [
+    "cool superior look, hood up, ringlets dripping, eyes on the viewer",
+    "smug delighted grin, violet lips curled, chin tilted, eyes on the viewer",
+    "outraged glare, nostrils pinched, white tusks bared, eyes on the viewer",
+    "eyes wide and lips parted in horror, kerchief clutched to her cheek, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "orc-woman--doctor-5",
+   "name": "Cellar-Ward Bandage Boiler",
+   "twist": "the captain's sworn surgeon who turned the fort cellar into her ward and boils, hangs and rolls bandages all night, because the captain once said clean linen saves more men than steel",
+   "personality": "Earnest, tireless and utterly devoted, she takes the captain's every word as law and has never once left a bandage unwashed.",
+   "archetypes": [
+    "blind loyalist",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a dusky moss-green orc face with thick lower tusks, one of them chipped, round full cheeks, dark fierce eyes, chestnut braids pinned in a crown under a linen cap",
+   "bodyText": "voluptuous build: heavy bust and broad hips filling a fitted gown, strong round forearms bare to the elbow, dusky moss-green skin at the throat and arms",
+   "heightCm": 169,
+   "clothes": "a fitted long-sleeved high-collared oxblood wool gown buttoned to the throat, sleeves pushed to the elbow, a crisp bleached-linen bib apron tied tight at the waist, dark stockings, low wooden clogs, a linen cap",
+   "clothingSubtype": "body-hugging buttoned surgeon's gown and bib apron",
+   "kit": "a copper bandage pot, a wicker basket of wet linen bandages, bone-handled shears on a chain at her waist",
+   "variant": "boiled bandage linen",
+   "work": "surgeon: lifting steaming linen from the pot on a stick, then flinging each strip over the drying cord",
+   "palette": [
+    [
+     "oxblood",
+     "#6b1f1f"
+    ],
+    [
+     "bleached linen",
+     "#ece6d6"
+    ],
+    [
+     "burnished copper",
+     "#b8693a"
+    ]
+   ],
+   "pose": "Up on the ball of her right foot, she flings a long wet strip of linen up over a drying cord, her right arm fully extended and the strip arcing open in the air. Her left arm hugs a wicker basket of wet bandages to her hip. Sweat beads her brow under a fierce, focused frown.",
+   "shape": "throw or toss",
+   "setting": "At night by lamplight, fog, in the cellar: low vaulted brick cellar, barrels on their sides, hanging hams and onions, a dripping corner, a single lamp, steps worn to a dip in the middle. A copper pot steams on a small brazier, and a cord strung between ham hooks holds hanging linen strips. Thin fog curls down the steps from an open hatch. Warm orange from the lamp and brazier paints her apron and arms, with steam haloing her.",
+   "faces": [
+    "serious steady look, cap neat, chipped tusk showing, eyes on the viewer",
+    "proud earnest grin, cheeks round, braids gleaming, eyes on the viewer",
+    "fierce angry scowl, tusks bared, brows slammed down, eyes on the viewer",
+    "eyes wide, cheeks puffed, cap knocked askew, flustered, eyes on the viewer"
+   ]
+  }
+ ],
+ "tokens": 12410,
+ "secs": 120
+}

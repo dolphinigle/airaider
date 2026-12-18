@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 cerulean dock-gang boss mid low sweep of a shadow flensing spade [side swing]; 2 saffron klutz cook hauling a sloshing black-flame kettle by lamp, ash falling [haul carry or drag]; 3 oxblood cave bruiser bringing an obsidian club down overhead, shadow handprints flying [overhead]; 4 silver tipsy knight-archivist aiming an ebony spell-rod, flask in the other hand [draw or aim]; 5 magenta circus giant crouched on a scribe's desk, coaxing shadow juggling balls in the dawn cloister [kneel or crouch]; 6 seafoam cliff-forager strolling the foggy ledge with a gull egg held up like a ring [walk or stride]. No shape repeats in the group. The table's heavy shapes (lean, recline, throw) are avoided, and overhead, side swing and haul are its least used. With the scenery hidden: a sneering commander's sweep, a clumsy cook's spill, a brute's smash, a flirt's aimed shot, a giant's careful game, a lover's stroll."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--dark-1",
+   "name": "Cerulean Flensing-Spade Dock Boss",
+   "twist": "a cerulean dragon who was the youngest master the shipwrights' guild ever made, now runs the company's dock gang, insults every oarsman's knots before breakfast, and is infuriatingly right about all of them",
+   "personality": "Abrasive, brilliant and impatient; says the cruellest true thing first and fixes the problem while you are still smarting",
+   "archetypes": [
+    "jerk",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a long, sharp cerulean dragon muzzle with fine overlapping scales, swept-back black horns, narrow gold eyes under a heavy brow ridge, a permanent sneer curling one lip off a fang",
+   "bodyText": "bara scaled build, sculpted abs and a broad, heavy chest, cerulean scales over the whole body with pale whalebone-cream belly plates, thick neck, a long tapering tail",
+   "heightCm": 187,
+   "clothes": "a fitted black quilted arming doublet buttoned to a high collar, hugging the broad chest and narrow waist; close sealskin breeches; tall pitch-blackened knee boots; a whalebone toggle belt",
+   "clothingSubtype": "body-hugging shipwright's doublet",
+   "kit": "a long-hafted black-iron flensing spade whose broad blade trails living shadow, a whalebone measuring rule at the belt",
+   "variant": "shadow flensing spade",
+   "work": "Leadership: barking orders down a line of oarsmen while snapping his rule against a bad knot; marking each longboat's hull with a slash of black shadow as it passes inspection",
+   "palette": [
+    [
+     "Cerulean",
+     "#2a7fc1"
+    ],
+    [
+     "Pitch Black",
+     "#1b1a1f"
+    ],
+    [
+     "Whalebone Cream",
+     "#e8dcc2"
+    ]
+   ],
+   "pose": "Low and turning hard from the hips, front knee bent, both hands driving the flensing spade level at knee height as its blade tears a black crescent of shadow through the air, tail swung wide for balance, lip curled in a contemptuous sneer as if the foe insulted his work",
+   "shape": "side swing",
+   "setting": "At dusk, in dusty air, in the whalebone cold dock: a tide cave vault turned into a winter longboat store; whalebone ribs, fresh winter pitch, low pine sledges. A beached longboat on a sledge beside him, coils of rope, a knocked-over pitch pot. The last amber dusk light slants through the cave mouth in a dusty beam, rim-lighting his blue scales and glinting off the black blade.",
+   "faces": [
+    "chest up, cerulean muzzle tilted, gold eyes on the viewer, one brow ridge raised in cool judgement",
+    "a smug, fang-baring grin, chin lifted, eyes on the viewer as if he just won the argument",
+    "snarling, horns lowered, eyes narrowed hard on the viewer, nostrils flared",
+    "jaw dropped, eyes wide on the viewer, scales along the brow ridge flushed, utterly caught out for once"
+   ]
+  },
+  {
+   "id": "dragonkin-man--dark-2",
+   "name": "Saffron Ashfall Snow-Kettle Cook",
+   "twist": "a saffron dragon camp cook who melts snow for the whole way camp over a fire of black flame, trips over every kettle rope he ties, and greets each spill with one flat, bone-dry remark",
+   "personality": "Sweet and hopelessly clumsy, tries twice as hard as anyone, and deadpans through every disaster he causes",
+   "archetypes": [
+    "deadpan snarker",
+    "klutz"
+   ],
+   "changed": "",
+   "face": "a broad, round saffron dragon muzzle, short stubby cream horns, heavy-lidded amber eyes, a soot smudge across the snout, a dry flat set to the mouth",
+   "bodyText": "musclegut scaled build, big arms and a thick chest over a big round belly, saffron-gold scales with pale frost-white belly plates, a thick tail with a bandaged tip",
+   "heightCm": 181,
+   "clothes": "an open sleeveless sheepskin vest hanging wide off the shoulders, leaving the chest and round belly bare; low-slung grey wool breeches rolled to the shin; a short singed cook's apron tied under the belly; felt-lined boots",
+   "clothingSubtype": "revealing open-vest camp cook",
+   "kit": "a dented iron snow-kettle on a rope bail, a long ladle, a pouch of salt, his palm-fire of black flame",
+   "variant": "black-flame snow kettle",
+   "work": "Cooking: shovelling snow into the kettle and lighting it with a black flame from his palm; ladling steaming broth into bowls along the fire line",
+   "palette": [
+    [
+     "Saffron",
+     "#e8a317"
+    ],
+    [
+     "Soot Grey",
+     "#4a4744"
+    ],
+    [
+     "Frost White",
+     "#f2f1ec"
+    ]
+   ],
+   "pose": "Leaning hard into the haul, one boot skidding on a loose rope, both hands gripping the kettle's rope bail as he drags it off a fire of black flame, broth sloshing over the rim, belly forward, tail flung out, face set in a weary, deadpan look",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamp and fire, in ashfall, in the ash antler wells: a stark Jarldom way camp recovering meltwater under white ash mounds; sea-ivory plugs, hanging pale antlers, white waxed covers. A low fire pit of black flame, a tripod, stacked bowls in the ash. Warm lantern light from a hanging antler lamp catches the drifting ash and glows on his gold scales, the black fire throwing a cold violet edge underneath.",
+   "faces": [
+    "chest up, amber eyes half-lidded on the viewer, mouth flat, ash flecks on the snout",
+    "a lopsided, sheepish grin, eyes on the viewer, cheeks puffed proudly",
+    "brow ridges drawn down, glaring at the viewer, a deadpan scowl with one fang showing",
+    "eyes huge on the viewer, mouth open, a splash of broth dripping off his chin, scales flushed red"
+   ]
+  },
+  {
+   "id": "dragonkin-man--dark-3",
+   "name": "Oxblood Shadow-Handprint Bruiser",
+   "twist": "an oxblood dragon enforcer who slaps black handprints of living shadow on the men he means to break next, sweet-talks his own side into every fight, and loses his temper in a single breath",
+   "personality": "Cold and calculating until the moment he snaps, then pure explosive violence; enjoys being feared",
+   "archetypes": [
+    "manipulator",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a heavy, square oxblood dragon jaw, thick ochre-ringed eyes with slit pupils, curved black horns notched from old fights, a smile that never reaches the eyes",
+   "bodyText": "musclegut scaled build, massive arms and shoulders over a big round belly, deep oxblood scales with dull ochre belly plates, palms stained black with shadow, a thick club-tipped tail",
+   "heightCm": 196,
+   "clothes": "a skintight sleeveless jerkin of oiled black sealskin moulded over the chest and round belly; skintight ochre-dyed hide leggings whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; bare clawed feet; ochre pigment bands round both biceps",
+   "clothingSubtype": "skintight cave-raider hide",
+   "kit": "an obsidian-headed war club bound with sinew and smoking black shadow, palms coated in shadow that leaves black handprints",
+   "variant": "obsidian war club",
+   "work": "Intimidation: pressing a black handprint onto a debtor's door; looming over a seated bargainer, one palm flat on the table",
+   "palette": [
+    [
+     "Oxblood",
+     "#6e1f1c"
+    ],
+    [
+     "Cave Ochre",
+     "#c88a2c"
+    ],
+    [
+     "Charcoal",
+     "#2b2826"
+    ]
+   ],
+   "pose": "Rising onto the balls of his feet, back arched, both hands raising the obsidian war club high above his head at the peak of the swing, black handprints of shadow peeling off his palms into the air, belly forward, teeth bared in a wild grin",
+   "shape": "overhead",
+   "setting": "At afternoon, in thin fog, in the handprint passage: a narrow ochre cave covered in red and black handprints, a herd of painted elk, bowls of pigment on ledges, a hide drum. A tipped pigment bowl spilling black across the floor. Pale fog drifting in from the cave mouth softens the grey daylight into a haze that lights his oxblood scales from behind, the painted walls glowing warm ochre around him.",
+   "faces": [
+    "chest up, ochre eyes level on the viewer, a thin calculating smile, horns tilted",
+    "a broad, menacing grin full of fangs, eyes on the viewer, chin raised",
+    "roaring at the viewer, eyes blazing, black shadow smoking off his jaw",
+    "eyes wide on the viewer, mouth agape, scales flushed darker, caught completely off guard"
+   ]
+  },
+  {
+   "id": "dragonkin-man--dark-4",
+   "name": "Silver Flask-and-Rod Barbican Knight",
+   "twist": "a silver dragon knight who keeps the company's lore of old fortresses, reads the drowned barbican's stone shields half-drunk and flirting with the frogs, and turns stone-sober the instant a friend is in danger",
+   "personality": "Tipsy, flirtatious and gallant; noble to the bone underneath the wine",
+   "archetypes": [
+    "yottadere",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a fine silver dragon muzzle with a long noble bridge, a pair of sweeping pale horns, warm green eyes, a faint wine flush across the snout scales",
+   "bodyText": "bara scaled build, sculpted abs, very tall and broad-shouldered, silver scales with a pearly blue sheen and pale grey belly plates, a long elegant tail",
+   "heightCm": 199,
+   "clothes": "a plain bottle-green regimental coat buttoned to the throat with brass buttons, a white linen stock, plain grey breeches, tall black riding boots, a brass gorget at the collar",
+   "clothingSubtype": "plain regimental uniform",
+   "kit": "a slender ebony spell-rod tipped with a dark garnet, a pewter hip flask, a small rolled sketch of the barbican's shields in the coat",
+   "variant": "ebony spell-rod",
+   "work": "Lore: tracing the worn heraldry of a stone shield with one claw; reading aloud from an old roll, flask in hand",
+   "palette": [
+    [
+     "Silver",
+     "#b8bec6"
+    ],
+    [
+     "Bottle Green",
+     "#1f4d3a"
+    ],
+    [
+     "Brass",
+     "#b5892e"
+    ]
+   ],
+   "pose": "Standing side-on, weight on the front foot, the left arm fully extended aiming the ebony spell-rod as a bolt of black shadow streaks from its tip, the right hand holding the pewter flask back at his hip, tail lashing, green eyes suddenly hard and sober",
+   "shape": "draw or aim",
+   "setting": "In the morning, cold, in the drowned barbican: outer gatehouse sunk to its upper windows in a black mere, lilies around the battlements, a tilted portcullis top, plank causeway, frogs on stone shields. He stands at the end of the plank causeway. Low clear morning sun skims the black water, bouncing cold silver light up onto his scales and coat buttons, his breath steaming.",
+   "faces": [
+    "chest up, green eyes on the viewer, a lazy, charming half-smile, snout faintly flushed",
+    "a gallant, roguish grin and a wink at the viewer",
+    "jaw set, eyes hard and sober on the viewer, horns lowered",
+    "eyes wide on the viewer, snout flushed bright, a hiccup caught mid-breath"
+   ]
+  },
+  {
+   "id": "dragonkin-man--dark-5",
+   "name": "Magenta Cloister-Desk Tumbler",
+   "twist": "a towering magenta dragon who was a circus tumbler before he coached the company's drills, plays every lesson to an invisible crowd, and in the empty cloister at dawn practises slow, careful balance tricks so gently he never moves a single quill",
+   "personality": "Flamboyant and theatrical in company, soft-spoken and painstakingly gentle alone",
+   "archetypes": [
+    "showman",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "a long, expressive magenta dragon muzzle, soft blue-violet eyes, short curling ivory horns, a frill of fine scales along the jaw",
+   "bodyText": "hunk scaled build, long strong limbs, defined chest and shoulders, vivid magenta scales fading to pale rose belly plates, a long, careful tail curled for balance",
+   "heightCm": 194,
+   "clothes": "a loose cream linen shirt with full sleeves tied at the wrists, a fitted peacock-blue waistcoat, long dark wool trousers, soft black tumbler's slippers",
+   "clothingSubtype": "plain performer's shirt and waistcoat",
+   "kit": "three juggling balls of black shadow that float in a slow ring, a peacock quill tucked behind one horn",
+   "variant": "shadow juggling balls",
+   "work": "Athletics: walking the company's recruits through a handstand drill; springing over a bench in one long, slow vault",
+   "palette": [
+    [
+     "Magenta",
+     "#b0306e"
+    ],
+    [
+     "Peacock Blue",
+     "#1f6f8b"
+    ],
+    [
+     "Ink Black",
+     "#1a1c24"
+    ]
+   ],
+   "pose": "Crouched low and balanced on the slanted top of a writing desk on the balls of his slippered feet, knees deep, tail curled behind for balance, the left palm cupped open as three shadow juggling balls drift in a slow ring above it, the right hand steadying an inkwell, face soft and absorbed",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, clear, in the writing cloister: a very long hall of white ribbed arches, slanted desks in two ranks, inkwells of blue glass, peacock quills, one enormous open choir book on a stand. Clear pale-gold dawn pours through the arches in long bands, lighting his magenta scales from the side and catching blue glints from the inkwells.",
+   "faces": [
+    "chest up, blue-violet eyes on the viewer, a soft, patient look, jaw frill relaxed",
+    "a showman's dazzling grin at the viewer, chin up, one brow ridge arched",
+    "brows drawn, a rare hard frown at the viewer, jaw frill flared",
+    "eyes wide on the viewer, mouth in a round 'oh', a peacock quill sliding off his horn"
+   ]
+  },
+  {
+   "id": "dragonkin-man--dark-6",
+   "name": "Seafoam Gull-Egg Cliff Suitor",
+   "twist": "a seafoam dragon cliff-forager who has lived on the sea ledges for years without once being rattled, and who has already picked out the one perfect speckled egg to give the scout he met twice and means to marry",
+   "personality": "Unhurried and cool on every ledge, quietly and completely smitten",
+   "archetypes": [
+    "kekkondere",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a lean seafoam-green dragon muzzle, half-lidded silver-grey eyes, small swept-back dark horns, a calm faint smile",
+   "bodyText": "hunk scaled build, lean defined muscle, broad chest and tight waist, pale seafoam scales with almost-white belly plates, a long slim tail",
+   "heightCm": 182,
+   "clothes": "a short wrapped loincloth of salt-stained sailcloth knotted at one hip, a single sandstone-red rope harness crossing the bare chest, bare clawed feet",
+   "clothingSubtype": "skimpy sailcloth loincloth and rope harness",
+   "kit": "a night-glass sling, a pouch of black-glass shot, an egg basket on a short rope at the hip",
+   "variant": "night-glass sling",
+   "work": "Survival: climbing the cliff face barehanded to a gull nest; slinging a black-glass shot through the fog to bring down a seabird for supper",
+   "palette": [
+    [
+     "Seafoam",
+     "#8fd3c0"
+    ],
+    [
+     "Sandstone Red",
+     "#a8462e"
+    ],
+    [
+     "Gull White",
+     "#f4f2ea"
+    ]
+   ],
+   "pose": "Strolling unhurried along the narrow ledge, weight rolling onto the front foot, the right hand letting the night-glass sling dangle loose, the left hand holding a single speckled egg up before his eyes, tail swaying easily, a slow, dreamy smile",
+   "shape": "walk or stride",
+   "setting": "At noon, in thin sea fog, in the gull cliffs: layered red sandstone sea cliffs streaked white by thousands of nesting gulls, egg baskets on long ropes, a collapsed watch hut, green waves in sea caves below. A narrow ledge path. Bright noon light diffuses through the fog into a soft white glow, picking out the red cliff warmth on his pale seafoam scales.",
+   "faces": [
+    "chest up, silver-grey eyes calm on the viewer, the faintest smile",
+    "a slow, sure grin at the viewer, head tilted easily",
+    "eyes narrowed cold on the viewer, a quiet, dangerous stillness",
+    "eyes wide on the viewer, snout flushed pink, mouth half open as if just caught daydreaming"
+   ]
+  }
+ ],
+ "tokens": 10108,
+ "secs": 104
+}

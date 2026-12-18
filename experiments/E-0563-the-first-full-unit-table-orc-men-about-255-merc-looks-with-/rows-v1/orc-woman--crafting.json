@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 wandering mail-smith leaping off an ice slab, mandrel thrust out mid-air, grinning (leap) · 2 ragged siege-model carver sitting on a chipped miniature wall, whittling a tiny trebuchet arm (sit) · 3 grave-carver dragging a fresh-cut marker on a rope sledge across the bone shore (haul carry or drag) · 4 bladesmith holding a raw dagger blank up to the dawn between the stones, palm on the hot edge (cast or channel) · 5 shy ropemaker crouched by a cage wagon wheel, splicing an eye with a fid (kneel or crouch). The group has five shapes and none repeat. It avoids the table's crowded shapes (recline, lean, side swing, walk, brace, draw, throw, power, turn). With the scenery hidden there are still five stories: a flirt in mid-air, a hard survivor at rest, a devoted hauler, a theatrical masochist and a timid worker."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--crafting-1",
+   "name": "Ice-Slab Mail-Kisser",
+   "twist": "a wandering mail-smith who mends any soldier's armour in exchange for a kiss and is gone from the company before the rivets cool",
+   "personality": "Breezy, flirtatious and restless; she charms everyone, belongs to no one, and laughs her way out of every promise.",
+   "archetypes": [
+    "free spirit",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a narrow sage-green orc face with sharp high cheekbones, small neat lower tusks, a scattering of darker green freckles over the nose, heavy-lidded amber eyes and a crooked smirk; black hair shaved on one side and swept long over the other",
+   "bodyText": "slender build, long-limbed and lean with narrow hips and wiry arms, sage-green skin showing on her bare upper arms and throat",
+   "heightCm": 172,
+   "clothes": "a fitted cuirass of small overlapping steel scales riveted in brass like fish scales, shaped close to the waist; one arm sleeved in fine mail, the other bare to the shoulder; scale tassets over tight dark breeches; knee-high laced boots with steel toe caps",
+   "clothingSubtype": "armoured: scale cuirass, one-sleeved",
+   "kit": "a long tapered steel ring mandrel with a sharpened point, a riveting hammer on a belt loop, a pouch of loose mail rings",
+   "variant": "steel ring mandrel",
+   "work": "armourer: closes a split mail ring round the mandrel; taps the rivet flat with two quick hammer strokes",
+   "palette": [
+    [
+     "Tarnished steel blue",
+     "#5f7a8c"
+    ],
+    [
+     "Crab coral",
+     "#e0563f"
+    ],
+    [
+     "Pearl white",
+     "#ece6dc"
+    ]
+   ],
+   "pose": "Mid-leap, body stretched long through the air, right arm driving the long steel mandrel point-first ahead of her, left arm flung back for balance with the riveting hammer in that fist, back knee tucked, black hair streaming, mouth open in a delighted grin, amber eyes fixed on her target.",
+   "shape": "leap",
+   "setting": "At night by lamp and fire, with rain on the high windows, in the fish counters: a bright white tiled hall, slabs of crushed ice, silver fish, red crabs, a hanging octopus, blank chalk slates, gutters of running water. Below her, an ice slab with fish thrown up from her kick, and an overturned crab crate. Hanging oil lamps flash white on the wet tiles and glint on every scale of her cuirass.",
+   "faces": [
+    "Sage-green face at rest, heavy-lidded amber eyes on the viewer, a faint crooked smirk, the shaved side of her head toward us",
+    "A wide confident grin, one small tusk showing, an eyebrow cocked, chin tipped up at the viewer",
+    "Lips pulled back over her tusks, brows down hard, eyes narrowed and glaring at the viewer, shoulders squared",
+    "Eyes wide, mouth open in a squawk, ears flushed dark green, one shoulder hunched up in comic alarm"
+   ]
+  },
+  {
+   "id": "orc-woman--crafting-2",
+   "name": "Dust-Wall Siege Modeller",
+   "twist": "a siege-model carver who has lived through three real sieges and now builds the little ones for the sappers, each wall exact to the last stone, and asks nothing more than her fee",
+   "personality": "Dry, exact and unhurried; she does the job right, takes the coin, and has no patience for fuss or speeches.",
+   "archetypes": [
+    "consummate professional",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a broad olive-green orc face with a square jaw, thick lower tusks with one chipped, a pale scar through her left eyebrow, deep-set steady grey eyes; ash-brown hair in a thick braid with loose strands",
+   "bodyText": "curvy build, full bust and wide hips on a sturdy frame with strong forearms, olive-green skin showing at her cleavage, bare midriff and thighs",
+   "heightCm": 170,
+   "clothes": "a scorched and torn linen wrap top knotted under her bust, leaving cleavage and midriff bare; a ragged slashed skirt split to the hip on both sides over fitted short breeches, its hem burnt and frayed; one wrapped boot and one bare foot in a sandal",
+   "clothingSubtype": "revealing, deliberately ragged siege-survivor wraps",
+   "kit": "a short hooked carving knife, a pin vice, a small trebuchet model half finished, a roll of carving tools",
+   "variant": "hooked model knife",
+   "work": "siege-model maker: pares a sliver from a tiny timber beam; seats the beam into a miniature wall with the pin vice",
+   "palette": [
+    [
+     "Dust ochre",
+     "#c29a5b"
+    ],
+    [
+     "Slate grey",
+     "#5c6166"
+    ],
+    [
+     "Faded brick",
+     "#9a4a3c"
+    ]
+   ],
+   "pose": "Sitting astride a waist-high miniature wall, one leg hanging down and the other bent up, a tiny trebuchet arm held up close to her face in her left hand while her right pares it with the hooked knife, shoulders hunched, scarred brow drawn, completely absorbed.",
+   "shape": "sit",
+   "setting": "In the afternoon, in drifting dust, in the stone siege nursery: the remains of an old military school, chipped miniature walls, carved scoring plaques and metal footbridge models. Shavings around her and a half-built model siege engine beside her on the wall. Low golden sun slants through the dust and warms her skin and the frayed edges of her wraps.",
+   "faces": [
+    "Olive-green face calm and level, grey eyes steady on the viewer, chipped tusk showing, the brow scar pale",
+    "A short dry grin on one side of her mouth, one eyebrow lifted, confident and amused",
+    "Jaw set, tusks bared, scarred brow lowered over a hard grey stare at the viewer",
+    "Eyes popped wide, mouth open, a carving shaving stuck to her cheek, braid swinging in comic shock"
+   ]
+  },
+  {
+   "id": "orc-woman--crafting-3",
+   "name": "Grey-Shore Grave Carver",
+   "twist": "a grave carver who bows to every dead soldier she buries and carves them a new marker, and who breaks the jaw of anyone who mocks a grave",
+   "personality": "Soft-spoken, gracious and devoted to the dead, until something sets her off, and then she explodes without thinking.",
+   "archetypes": [
+    "yamato nadeshiko",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a soft round deep-moss-green orc face with full lips, short delicate tusks, long dark lashes over gentle hazel eyes, a small ring through one pointed ear; jet-black hair pinned up in a tidy knot with two wooden pins",
+   "bodyText": "curvy build, full hips, rounded bust and soft strong arms, deep-moss-green skin bare at the shoulders, midriff and legs",
+   "heightCm": 168,
+   "clothes": "a knotted bandeau of charcoal wool; a short wrap loincloth-skirt of grey linen over fitted black shorts; a thin rope belt hung with chisel loops; bare legs in wrapped sandals",
+   "clothingSubtype": "skimpy mason's wraps",
+   "kit": "a heavy wooden mason's mallet and point chisel on her belt, a tow rope, a low wooden sledge bearing a fresh-carved grave marker",
+   "variant": "mason's mallet",
+   "work": "grave carver: sets the point chisel to a spiral and taps it in; hauls the finished marker to its grave",
+   "palette": [
+    [
+     "Bone white",
+     "#e3ddcf"
+    ],
+    [
+     "Oxblood",
+     "#6e1f22"
+    ],
+    [
+     "Pewter",
+     "#8a8d8f"
+    ]
+   ],
+   "pose": "Hauling forward, the sledge rope over her right shoulder and gripped in both hands at her chest, body leaning hard into the pull, knees bent and one sandal dug in, mallet swinging at her hip, gentle face set in calm, quiet effort.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, under a grey gloom, on the grey shore: the land of the dead by a black sea, with bone piles, broken grave markers, rusted shields and green grave-light. Behind her the sledge carries a pale new marker carved with a spiral, and an empty grave waits ahead. Green grave-light picks out the edges of her moss skin and shines on the wet stone.",
+   "faces": [
+    "Soft moss-green face serene, hazel eyes gentle on the viewer, lips closed, hair pins neat",
+    "A warm confident smile with tusks showing, eyes creased, chin lifted proudly",
+    "Face suddenly hard, tusks bared, brows slammed down, hazel eyes blazing at the viewer",
+    "Eyes huge, mouth open in a squeak, one hair pin knocked askew, cheeks flushed darker green"
+   ]
+  },
+  {
+   "id": "orc-woman--crafting-4",
+   "name": "Sunrise-Stone Blade-Seer",
+   "twist": "a bladesmith who swears the standing stones have chosen her to forge a destiny-blade, and who tests every fresh edge on her own bare palm and shivers happily at the sting",
+   "personality": "Grandiose, theatrical and delighted by pain; she announces doom over breakfast and grins through every burn.",
+   "archetypes": [
+    "masochist",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a long angular jade-green orc face with a strong straight nose, long upswept tusks, kohl smudged dramatically under fierce gold eyes, a healed burn scar on one cheek; long silver-white hair loose and wind-tossed",
+   "bodyText": "athletic build, tall and broad-shouldered with long powerful legs and a flat strong waist, jade-green skin showing only at her face, throat and one bare scarred hand",
+   "heightCm": 184,
+   "clothes": "a high-necked, long-sleeved fitted doublet of quilted charcoal wool laced close up the side; fitted dark hose and tall riding boots; a long fitted smith's gauntlet on her right hand only, the left bare and scarred",
+   "clothingSubtype": "body-hugging smith's doublet",
+   "kit": "a raw dagger blade still dark from the forge, long smith's tongs, a small cross-peen hammer on her belt",
+   "variant": "tongs and blade blank",
+   "work": "bladesmith: draws the edge with quick hammer taps; quenches the blade in a hiss of steam",
+   "palette": [
+    [
+     "Charcoal",
+     "#2f2f35"
+    ],
+    [
+     "Ember orange",
+     "#e07a2b"
+    ],
+    [
+     "Frost lilac",
+     "#b9a9cf"
+    ]
+   ],
+   "pose": "Standing tall with feet planted wide, right arm raised high, the gauntleted hand holding the dagger blank up in the tongs, bare left palm pressed flat against the blade's edge, chin lifted, gold eyes wide and hungry, a shivering grin of delight.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in the cold, in the standing giants: a ring of nine towering blue-grey standing stones on cropped turf, spiral carvings filled with red ochre, one fallen slab, a burnt circle and grazing sheep. A small anvil and quench bucket stand on the fallen slab. The low rose-gold sunrise strikes the blade and lights her silver hair, and frost glitters on the turf.",
+   "faces": [
+    "Jade-green face composed and solemn, gold eyes on the viewer under smudged kohl, chin high",
+    "A wide theatrical grin, tusks gleaming, eyes glittering with doom-laden glee",
+    "Brows knotted, tusks bared, a fierce gold glare at the viewer, nostrils flared",
+    "Eyes bulging, mouth agape, silver hair flying up, cheeks flushed in comic dismay"
+   ]
+  },
+  {
+   "id": "orc-woman--crafting-5",
+   "name": "Wagon-Yard Shy Ropemaker",
+   "twist": "a timid ropemaker who hides among the cage wagons to work alone and believes every slaver who buys her rope is an honest carter",
+   "personality": "Shy, sweet and trusting; she barely speaks, thinks the best of everyone, and is kind in small secret ways.",
+   "archetypes": [
+    "recluse",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a heart-shaped ash-grey-green orc face with round cheeks, tiny lower tusks, a broad soft nose, wide shy brown eyes under a heavy fringe; thick chestnut hair in two long ropey plaits",
+   "bodyText": "voluptuous build, heavy bust, wide hips, full thighs and strong rounded arms, ash-grey-green skin showing at her neck, hands and the backs of her calves",
+   "heightCm": 178,
+   "clothes": "a skintight long-sleeved knitted wool top in mustard, laced at the front over her bust; skintight teal knit hose to the ankle; short soft boots; a ropemaker's hemp twine looped through her belt",
+   "clothingSubtype": "skintight knitwear",
+   "kit": "a smooth wooden splicing fid, a marline spike, a coil of new hemp rope",
+   "variant": "wooden splicing fid",
+   "work": "ropemaker: tucks a strand back through the lay with the fid; rolls the finished splice under her palm to smooth it",
+   "palette": [
+    [
+     "Mustard yellow",
+     "#d4a62a"
+    ],
+    [
+     "Deep teal",
+     "#1f6f6b"
+    ],
+    [
+     "Dusky rose",
+     "#c77f8a"
+    ]
+   ],
+   "pose": "Crouched low on her heels with knees together, back rounded, the rope end across her thighs; her left hand pries open the lay with the fid as her right tucks a strand through, plaits falling forward, shy brown eyes glancing up warily from beneath her fringe.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in a storm, in the cage wagon park: a gravel yard crowded with empty iron cage wagons in green and black paint, yellow spoked wheels, coils of rope, a flat weighing plate and feed buckets. She shelters by a wheel of the nearest wagon with a coil of new rope beside her. A flat storm light streaks with rain, and the wet paint shines green on her knit and skin.",
+   "faces": [
+    "Grey-green face soft and wary, brown eyes on the viewer under her fringe, lips pressed shut",
+    "A small brave smile growing wide, tiny tusks showing, cheeks rounding, eyes bright",
+    "Brows pinched, lip pushed out over a tusk, a fierce little glare at the viewer",
+    "Eyes wide as saucers, mouth an O, plaits jumping, face flushed dark with embarrassment"
+   ]
+  }
+ ],
+ "tokens": 7673,
+ "secs": 80
+}

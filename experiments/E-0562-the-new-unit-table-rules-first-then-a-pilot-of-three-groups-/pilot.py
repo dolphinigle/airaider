@@ -1,3 +1,5 @@
+# SUPERSEDED (D-1103 point 1736): this pilot's writer brief asked for a 40-90 word setting with a clause on the light; that over-wrote
+# the settings and lowered the pictures. Do not copy it: the brief is E-0563 build.py FIELDS (a setting of at most 30 words, no story, no light clause).
 # E-0562: the new unit table's pilot. Deal three groups (code), write each group in one Opus call (medium, pt 1707),
 # render the unit-format splash prompts (E-0559 write2.prompt), then ./draw.sh ID draws each on the Codex subscription.
 #   python3 pilot.py deal     -> deal.json            (the dealt inputs, seeded)

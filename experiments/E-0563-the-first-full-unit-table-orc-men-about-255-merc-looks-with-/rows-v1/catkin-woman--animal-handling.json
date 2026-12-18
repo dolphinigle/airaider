@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 night salt fair, a hot-headed hare-racer hoisting a kicking hound-sized hare into the pen (haul carry or drag) | 2 dawn bewitched town, a devoted cook-handler tossing dumplings to coax a horned war-toad home (throw or toss) | 3 afternoon catacombs, a scarred veteran sweeping a chained lantern lure for her giant bone-moth (side swing) | 4 dusk storm barge, a bored ex-pit-fighter perched on a card table with her fighting mongoose (sit) | 5 noon rain workshop, a reluctant porcupine nerd crouched pulling a shed quill (kneel or crouch). The five shapes are all different, and none is already in this table. With the scenery hidden there are still five stories: a race, a rescue, a war ghost, a gambler, a scholar. No animal repeats the other tables."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--animal-handling-1",
+   "name": "Ash-Night Hare-Race Bookmaker",
+   "twist": "A hot-tempered hare-racer who runs giant hares at every roadside fair, quietly fixes the odds with her own tricks, and will fight anyone who calls her hares slow.",
+   "personality": "Loud, fearless and grinning, heart-first in every quarrel, and always three moves ahead of the punters.",
+   "archetypes": [
+    "hot-blooded",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "A heart-shaped face with sun-browned skin, wide amber eyes, a small snub nose and a gap-toothed grin; short choppy copper hair; copper cat ears, the left one nicked.",
+   "bodyText": "Curvy build: full bust, soft round hips and thighs, a small waist, strong forearms from lifting; sun-browned skin; a long copper cat tail.",
+   "heightCm": 162,
+   "clothes": "A plain fair-warden's livery: a short-sleeved fawn wool doublet laced tight over the bust, sleeves rolled, an ember-orange sash belt knotted at the hip, fitted soot-brown knee breeches, wool gaiters and scuffed ankle boots.",
+   "clothingSubtype": "plain fair-warden livery",
+   "kit": "A braided race-harness lead, a pouch of carrots at the belt, brass race tokens on a cord round her neck, a giant tawny hare as big as a hound.",
+   "variant": "race harness lead",
+   "work": "Hare-racing groom: lifting a hare into the starting pen; brushing the ash out of its coat.",
+   "palette": [
+    [
+     "ember orange",
+     "#d9642b"
+    ],
+    [
+     "salt white",
+     "#ece6d6"
+    ],
+    [
+     "soot brown",
+     "#4a3a30"
+    ]
+   ],
+   "pose": "Hauling a giant tawny hare up against her chest, both arms locked under its forelegs, back arched under the weight and one boot stepping up; the hare's long hind legs kick loose below, her copper tail lashes, and her gap-toothed grin is wide and wild.",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamp or fire, in ashfall, in The mirage weighbacks: a stranded roadside salt fair between pink panes of wind-carved glass; tasseled sand ropes, coin cups shaded in silk, loose glass scale pans. A low wicker starting pen and a torch on a pole stand at her side; the torchlight glows orange through the pink glass and gleams on her cheek, arms and the hare's fur, grey ash flecks drifting past.",
+   "faces": [
+    "Level amber stare, mouth set, a fleck of ash on one copper ear.",
+    "A huge gap-toothed grin, chin up, ears pricked high.",
+    "Teeth bared and brows slammed down, ears pinned flat, glaring straight at the viewer.",
+    "Eyes popped wide, cheeks flushed red, ears shot straight up, mouth open in a squawk."
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-handling-2",
+   "name": "Smiling-Town Toad-Fetcher",
+   "twist": "A devoted cook-handler who walked alone into a bewitched town to bring her lady's war toads home, and is coaxing them back with a basket of her own dumplings.",
+   "personality": "Warm, steady and solemn about her duty, jolly about food, and never leaves anyone, or any toad, behind.",
+   "archetypes": [
+    "loyal retainer",
+    "foodie"
+   ],
+   "changed": "",
+   "face": "A round soft face with warm light-tan skin, a dusting of freckles, deep green eyes, full cheeks and a wide kind mouth; a long plum-black braid; black cat ears with gold-tipped tufts.",
+   "bodyText": "Voluptuous build: a big bust, wide hips, full heavy thighs and a soft belly curve under the knit; light-tan skin; a long black cat tail.",
+   "heightCm": 169,
+   "clothes": "A skintight long-sleeved moss-green knit bodice and knit hose to the hip, both clinging to every curve, under a gold-dyed boiled-leather bust corset laced at the front; plum ankle boots.",
+   "clothingSubtype": "skintight knit under a boiled corset",
+   "kit": "A wicker basket of steamed dumplings, a small bronze toad bell on a thong at the wrist, a giant gold-spotted horned toad as big as a dog.",
+   "variant": "dumpling basket and bell",
+   "work": "Beast-cook for the war toads: tossing feed to a toad; ringing the bell to call the herd.",
+   "palette": [
+    [
+     "moss green",
+     "#5e7a3a"
+    ],
+    [
+     "toad gold",
+     "#d4a52a"
+    ],
+    [
+     "plum",
+     "#6b2f5a"
+    ]
+   ],
+   "pose": "Up on her left foot mid-toss, her right arm flung forward just releasing a dumpling, her left arm hugging the basket against her hip; at her feet a gold-spotted horned toad lunges with its sticky tongue out; her black tail curls up and her face glows with a warm, coaxing smile.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in dusty air, in The smiling town: townsfolk far down the street frozen mid-wave in step; deserted posts, empty armour on the stones, threads of dark light, a stranger's mark as plain angular shapes on a door. A trail of dropped dumplings leads up the cobbles to her; the low gold dawn shines through the dust onto her face and the knit, the dark threads glinting violet at its edges.",
+   "faces": [
+    "A calm, patient look, mouth soft, braid over one shoulder.",
+    "A broad warm grin, cheeks round, eyes crinkled.",
+    "Brows drawn down hard, jaw set, ears flattened, a protective glare.",
+    "Mouth a startled O, ears straight up, cheeks flushed pink, braid flung over her shoulder."
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-handling-3",
+   "name": "Grave-Light Moth-Herald",
+   "twist": "A scarred war veteran who keeps a giant bone-white moth she calls the Pale Herald of the Last Dusk, names every move she gives it, and still freezes when an old memory catches her.",
+   "personality": "Grim and steady under fire, but grandly theatrical with her moth, posing as the chosen keeper of a legend.",
+   "archetypes": [
+    "haunted veteran",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "A strong angular face with pale ivory skin, a thin white scar through her right brow, heavy-lidded grey eyes lined in black and a sharp chin; long straight black hair with one white streak; black cat ears ringed with silver hoops.",
+   "bodyText": "Voluptuous build: a big bust, a narrow waist, broad hips and strong full thighs; old pale scars on her arms and bare midriff; ivory skin; a long black cat tail tipped white.",
+   "heightCm": 170,
+   "clothes": "A black lacquered half-cuirass shaped as a bustier, leaving the shoulders and midriff bare; an ivory silk loincloth-skirt slit high over fitted black shorts; black thigh boots and lacquered vambraces.",
+   "clothingSubtype": "revealing lacquered bustier-armour",
+   "kit": "A short pole with a caged green lantern-lure hanging on a chain, an eagle-sized ivory moth with feathery antennae.",
+   "variant": "chained lantern lure",
+   "work": "Moth-keeper: luring the moth through the tunnels; brushing the dust from its wings.",
+   "palette": [
+    [
+     "bone ivory",
+     "#e8dfc8"
+    ],
+    [
+     "grave-light green",
+     "#6fd08c"
+    ],
+    [
+     "black lacquer",
+     "#1c1a22"
+    ]
+   ],
+   "pose": "Twisting hard at the hips, weight on her front foot, both hands sweeping the pole so the chained green lantern swings in a low level arc; the huge ivory moth banks after the glow behind her; chin high, mouth open in a fierce cry, eyes blazing.",
+   "shape": "side swing",
+   "setting": "At afternoon, in dusty air, in The catacombs: bone-lined tunnels, skulls in every niche; bone piles, broken grave markers, rusted shields, green grave-light. A shaft of afternoon sun falls through a cracked vault onto the dust; the green lantern-glow washes up her bare midriff and face, the sunbeam catches the moth's pale wings and the lacquer of her cuirass.",
+   "faces": [
+    "A flat, haunted stare, lips pressed thin, scar pale.",
+    "A wide theatrical grin, chin raised, one hoop glinting.",
+    "Teeth bared, brows knotted over the scar, ears pinned back.",
+    "Eyes huge, ears straight up, cheeks flushed, mouth caught mid-yelp."
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-handling-4",
+   "name": "Card-Table Mongoose-Fighter",
+   "twist": "A retired pit-fighter who now trains fighting mongooses for the barge's snake bouts, bored stiff between matches and sneering at every punter who loses.",
+   "personality": "Cold, sarcastic and condescending; she only comes alive when a fight starts, and she sneers at the few people she likes too.",
+   "archetypes": [
+    "blood knight",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "A narrow, high-cheeked face with cool pale skin, a small scar splitting her upper lip, slanted pale-yellow eyes and dark arched brows; silver-white hair cut short on one side and long on the other; grey tabby cat ears.",
+   "bodyText": "Athletic build: long legs, hard flat stomach, broad shoulders, muscled arms that strain the sleeves; pale skin; a grey tabby tail.",
+   "heightCm": 174,
+   "clothes": "A high-collared oxblood doublet buttoned with brass to the throat, fitted close to the body with long tight sleeves; gunmetal-grey fitted breeches; tall black riding boots; nothing loose, nothing bare.",
+   "clothingSubtype": "buttoned body-hugging doublet",
+   "kit": "A brass-studded collar lead, a slim grey fighting mongoose, a purse of ivory counters, a sheathed knife at the belt.",
+   "variant": "studded collar lead",
+   "work": "Fight-beast trainer: drilling the mongoose on a dummy snake; stitching its scratches after a bout.",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1a22"
+    ],
+    [
+     "gunmetal",
+     "#4b5058"
+    ],
+    [
+     "brass",
+     "#b8913a"
+    ]
+   ],
+   "pose": "Sitting on the edge of a round card table, one boot up on a chair, right elbow on that knee as her fingers roll an ivory counter across her knuckles; her left hand rests on the slim grey mongoose draped around her shoulders; her tail hangs lazy and her eyes are half-lidded in a sneer.",
+   "shape": "sit",
+   "setting": "At dusk, in a storm, in The gambling barge: a low river barge hung with plum silk curtains, round card tables, towers of ivory counters, a spinning fortune wheel, a tiger on a gold chain. Rain blows past the half-open curtains; the warm lamplight over the tables gilds her brass buttons and pale face, while the storm's blue dusk lights her back.",
+   "faces": [
+    "A bored half-lidded stare, lip scar pale, mouth flat.",
+    "A sharp lopsided smirk, one brow up, chin tilted.",
+    "A cold snarl, eyes narrowed to slits, ears pinned flat.",
+    "Eyes wide, ears up, cheeks flushed pink, mouth open mid-stammer."
+   ]
+  },
+  {
+   "id": "catkin-woman--animal-handling-5",
+   "name": "Quill-Shed Porcupine Keeper",
+   "twist": "A porcupine-keeper who took the guild's job only for the pay, and now knows every quill on her giant porcupine by length and lectures the scribes about each one.",
+   "personality": "Sighing and reluctant about everything else, but bright-eyed and gushing about porcupines to anyone who stands still.",
+   "archetypes": [
+    "reluctant hero",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "An oval face with warm olive-beige skin, round spectacles on a long straight nose, dark brown eyes and a soft rounded chin; messy chestnut hair in a loose bun stuck with a quill; chestnut cat ears.",
+   "bodyText": "Curvy build: full bust, soft waist and rounded hips and thighs; bare midriff and shoulders; warm olive-beige skin; a fluffy chestnut tail.",
+   "heightCm": 170,
+   "clothes": "A cropped cream linen halter tied behind the neck, baring the midriff and shoulders; a short slate-blue wrap skirt over snug rust shorts; heavy rust gloves to the wrist; bare legs and sandals.",
+   "clothingSubtype": "skimpy linen halter and wrap skirt",
+   "kit": "Long quill tongs, a tray of sorted quills, a brass measuring rule, a giant brown porcupine the size of a big dog.",
+   "variant": "quill tongs",
+   "work": "Guild quill-keeper: drawing loose quills from the porcupine; sorting them on the tray by length.",
+   "palette": [
+    [
+     "slate blue",
+     "#5a7894"
+    ],
+    [
+     "quill cream",
+     "#e6d2a8"
+    ],
+    [
+     "rust",
+     "#a0522d"
+    ]
+   ],
+   "pose": "Crouched on her heels beside a giant porcupine asleep in straw, tail curled round her ankles; her left gloved hand gently parts its quills while her right hand lifts a long loose quill in the tongs up to her spectacles; a tired, delighted half-smile.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in rain, in The guild workshop: a guild workshop with high windows, old oak beams and drawers built into the far wall. A straw bed and a tray of sorted quills lie on the floorboards beside her; grey silver rainlight from the high windows falls on her bare shoulders, glints on her spectacles and runs along the porcupine's quills.",
+   "faces": [
+    "A mild, sleepy look over the spectacles, mouth neutral.",
+    "A wide excited grin, eyes bright behind the lenses.",
+    "A frown, spectacles pushed up, ears flat, glaring.",
+    "Spectacles askew, eyes huge, cheeks flushed, mouth open in a gasp."
+   ]
+  }
+ ],
+ "tokens": 9950,
+ "secs": 102
+}

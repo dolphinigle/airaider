@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 Margay klutz sprawled on his front on lamplit bridge planks after tripping, flask held up unspilled (recline or lie, quiet). 2 Fishing-cat bear bruiser side-arm hurling a smoking choke-pot, bow low in his other fist, face calm (throw or toss, combat). 3 Smoke-Persian armoured cook at full draw from his kettle cart's rim in snow (draw or aim, combat). 4 Turkish Van bara at dawn, arms high, testing a hand-plied bowstring (overhead, work). 5 Ragged jungle-cat sellsword lunging off a floating log in a storm, loosing a low hip shot (thrust or lunge, combat). 6 Somali regimental sergeant, palm raised to bind a dark-light thread, crying and smiling at once (cast or channel, quiet). The six shapes are all different, and all are among the table's least used. With the scenery hidden there are still six stories: a fall, a throw, a cook shooting, a tailor at work, a bored hireling's shot, and a weeping ward-reader."
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--bow-1",
+   "name": "Margay Swallow-Bridge Tumbler",
+   "twist": "a tipsy, sweet-talking bird-forager who knows every swallow nest on the river and trips over his own quiver at least twice a night, but turns stone-sober and dead-eyed the instant a friend is in danger",
+   "personality": "Flustered, flirty and endlessly cheerful; apologises to the planks he falls on, winks at whoever helps him up, and never misses when it matters.",
+   "archetypes": [
+    "klutz",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a margay's round feline face with huge dark-rimmed amber eyes, tawny-gold fur with small dark rosettes on the cheeks, a pink nose and a soft wine-warm flush across the muzzle",
+   "bodyText": "hunk furry build, broad shoulders and a trim waist, tawny-gold fur with dark rosettes, a pale cream chest, a long ringed tail",
+   "heightCm": 181,
+   "clothes": "a fitted wine-red wool doublet laced up the front and snug to the chest, close buckskin hose, soft ankle boots, a laced leather bracer on the left forearm",
+   "clothingSubtype": "body-hugging forager's doublet",
+   "kit": "a slender willow bow strung with gut, a hip quiver of grey-fletched arrows, a stoppered clay wine flask, a small canvas foraging satchel of herbs",
+   "variant": "slender willow bow",
+   "work": "Nature: parting reeds to check a nest, then tucking cut herbs into his satchel",
+   "palette": [
+    [
+     "rose wine",
+     "#8e2f4a"
+    ],
+    [
+     "swallow blue",
+     "#2e4a7a"
+    ],
+    [
+     "lamp amber",
+     "#e3a33c"
+    ]
+   ],
+   "pose": "Sprawled flat on his front after a trip, propped on both elbows with his tail curled up behind him. His left hand holds the wine flask upright, not a drop spilled; his right hand pins the willow bow to the boards. Arrows fan out around him, and he grins up, flushed and sheepish.",
+   "shape": "recline or lie",
+   "setting": "At night by lamplight, under a clear sky, in the covered bridge: a long roofed footbridge with diamond lattice sides painted red, worn planks, swallow nests in the rafters, the river glinting through the gaps. A hooded lamp hangs from a rafter hook, and spilled arrows lie across the boards. Warm amber lamplight pools on his golden fur and flushed muzzle, and cool river glints flicker on his doublet.",
+   "faces": [
+    "calm and a little sleepy-eyed, a soft flush across the muzzle",
+    "a wide lopsided grin, ears perked, cheeks flushed pink",
+    "suddenly sober, ears pinned back, pupils narrowed to slits, a hard stare",
+    "ears flung back, eyes huge, a startled embarrassed gape"
+   ]
+  },
+  {
+   "id": "catkin-man--bow-2",
+   "name": "Fishing-Cat Choke-Pot Bruiser",
+   "twist": "a former harbour gang boss who learned stillness from a hermit alchemist, now brews choke-powder pots and breaks slaver lines without raising his heartbeat, and will still knock out any man who insults his crew",
+   "personality": "Rough-mouthed and fist-quick with his own people, yet calm as still water in a fight; loyal to the bone.",
+   "archetypes": [
+    "delinquent",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a heavy fishing-cat face with a broad muzzle, olive-grey fur with dark streaks on the brow, a notched left ear, half-lidded green-gold eyes",
+   "bodyText": "bear furry build, huge and heavy with thick arms and a big round muscled belly, olive-grey fur with dark spots, a pale grey chest",
+   "heightCm": 194,
+   "clothes": "an open sleeveless hide vest hanging off a bare barrel chest and belly, fitted dark-grey breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a rope belt with clay pots slung at the hips, wrapped shins, scuffed boots",
+   "clothingSubtype": "open-vest bruiser",
+   "kit": "a bone-eared sinew short bow, a back quiver of black-fletched arrows, three wax-sealed clay choke-pots on the belt, a brass match-cord tin",
+   "variant": "bone-eared sinew bow",
+   "work": "Alchemy: grinding sulphur and ash in a stone mortar, then pouring the powder into clay pots",
+   "palette": [
+    [
+     "soot charcoal",
+     "#2b2a2a"
+    ],
+    [
+     "sulphur yellow",
+     "#d9c23a"
+    ],
+    [
+     "rust red",
+     "#9b3b22"
+    ]
+   ],
+   "pose": "Mid-throw on a planted front foot, his right arm whipping forward low and sidearm as a smoking clay pot leaves his fingers. His left fist holds the bone-eared bow low with an arrow pinned under his thumb, belly and chest turned into the throw, his face perfectly serene.",
+   "shape": "throw or toss",
+   "setting": "In the morning, under a heavy gloom, in the emptied village: empty homes, broken doors, cage carts in the square; cage wagons, iron collars on a peg rack, a chained line of empty manacles, a bare table with a blank board. A thrown clay pot trails grey smoke toward the wagons. Flat grey morning light lies dull on his olive fur, and the pot's sulphur glow lights his chest.",
+   "faces": [
+    "a calm, heavy-lidded stillness",
+    "a slow, crooked, cocky grin showing one fang",
+    "a cold, level glare, brow lowered, muzzle set",
+    "eyes wide and ears jerked up, his calm cracked into a startled gape"
+   ]
+  },
+  {
+   "id": "catkin-man--bow-3",
+   "name": "Smoke-Persian Kettle-Cart Archer",
+   "twist": "an armoured field cook who feeds the whole company from one huge kettle cart, quietly lifts the occupiers' best rations every night, and shoots from the cart's rim without ever letting the stew burn",
+   "personality": "Tireless, sincere about every meal and every shot, and charmingly crooked about where the meat came from.",
+   "archetypes": [
+    "workaholic",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a flat-faced smoke-Persian face with a short broad muzzle, smoky grey long fur, a silver cheek ruff and round copper eyes",
+   "bodyText": "bear furry build, heavy and broad with a thick soft-muscled belly, smoky grey long fur, a silver-white chest ruff, a plumed tail",
+   "heightCm": 191,
+   "clothes": "a studded steel-blue brigandine buckled over a thick quilted gambeson, round steel spaulders, padded sleeves, plated gauntlets, fitted wool trousers, greaves over tall boots, a ladle and a meat fork hooked at the belt",
+   "clothingSubtype": "brigandine field cook",
+   "kit": "an iron-capped lancewood longbow, a side quiver of goose-fletched arrows, a long iron ladle, a meat fork",
+   "variant": "iron-capped lancewood longbow",
+   "work": "Cooking: hauling a ladle through a vast kettle, then tossing in chopped onions by the fistful",
+   "palette": [
+    [
+     "steel blue-grey",
+     "#5f6e7c"
+    ],
+    [
+     "kettle copper",
+     "#b5652d"
+    ],
+    [
+     "oat cream",
+     "#efe3c6"
+    ]
+   ],
+   "pose": "Standing tall with one armoured boot raised on a rim and his belly braced forward, at full draw: the lancewood longbow bent in his left fist, the string pulled to his whiskers, aiming down and to the left. His ladle swings at his hip, and his copper eyes are fixed and patient.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in falling snow, in the occupied town: soldiers in the house doorways, a bell in a small tower; tents in rows, a palisade, company banners, weapon racks. A big copper kettle steams on a two-wheeled cart beside him. Pale snow-light silvers his grey fur and the brigandine's studs, and warm kettle steam curls up around his legs.",
+   "faces": [
+    "a placid, focused look, copper eyes steady",
+    "a broad, sly, satisfied grin",
+    "a scowl under a lowered brow, the flat muzzle wrinkled",
+    "eyes round, whiskers splayed, mouth open in alarm"
+   ]
+  },
+  {
+   "id": "catkin-man--bow-4",
+   "name": "Turkish-Van Bowstring Plier",
+   "twist": "a snow-white mountain tailor who plays a silent, all-knowing master of the bowstring with veiled hints and knowing smiles, and bolts behind the gong the moment anyone actually calls his bluff",
+   "personality": "Loud with cryptic threats and soft-spoken riddles, secretly terrified; his strings and leather tabs are, all the same, the finest in the company.",
+   "archetypes": [
+    "paper tiger",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Turkish Van face with snow-white fur, auburn patches over both ears, odd eyes (one blue, one amber) and a faint, knowing smirk",
+   "bodyText": "bara furry build, sculpted abs and a broad heavy chest, snow-white fur with an auburn ringed tail, a pale cream chest",
+   "heightCm": 193,
+   "clothes": "a short wrapped loincloth of undyed wool under a wide madder-red sash, a short slate-grey shoulder cape pinned open, fur-lined wrap boots, a leather finger tab on his right hand",
+   "clothingSubtype": "skimpy mountain loincloth with cape",
+   "kit": "a white bamboo-laminate bow, a plied linen bowstring, a cake of beeswax, a spool of sinew thread, a bone needle case",
+   "variant": "bamboo-laminate bow",
+   "work": "Tailoring: twisting and waxing linen into a bowstring, then stitching leather finger tabs",
+   "palette": [
+    [
+     "frost white",
+     "#eef1f2"
+    ],
+    [
+     "madder red",
+     "#a8322d"
+    ],
+    [
+     "slate",
+     "#3c4652"
+    ]
+   ],
+   "pose": "Standing tall with his feet apart and his chest lifted, both arms raised straight above his head, fists pulling a freshly plied linen bowstring taut between them to test it. The unstrung bamboo bow is tucked through his sash, and he wears a smug, mysterious half-smile with his eyes narrowed.",
+   "shape": "overhead",
+   "setting": "At dawn, in the hard cold, in the snow circle: a round terrace of trampled snow on a mountain shelf, black standing posts worn by fists, a half-frozen waterfall, buckets of hot gravel, a huge bronze gong rimmed with icicles. Steam rises from the gravel buckets. Low pink dawn light rims his white fur and the taut string, and the icy waterfall casts blue light along his flank.",
+   "faces": [
+    "an unreadable half-smile, odd eyes narrowed",
+    "a smug, toothy, all-knowing grin",
+    "a puffed-up snarl, fur bristling, trying hard to look dangerous",
+    "ears flat, eyes huge, the bluster gone in a panicked gulp"
+   ]
+  },
+  {
+   "id": "catkin-man--bow-5",
+   "name": "Jungle-Cat Flume Sellsword",
+   "twist": "a shabby hired bow who quotes a price per arrow before every fight, fights in the same torn shirt he was hired in, and looks bored even while he is winning",
+   "personality": "Easy-going and unhurried, dry as dust, loyal only to the coin; nothing rattles him, because nothing matters enough.",
+   "archetypes": [
+    "laid-back",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a lean jungle-cat face with long tufted ears, sandy brown fur, a shaggy black mop of hair falling over half-lidded yellow eyes, a straw between his teeth",
+   "bodyText": "bara furry build, sculpted abs and hard broad shoulders, sandy brown fur with a ringed tail, a pale buff chest showing through torn cloth",
+   "heightCm": 184,
+   "clothes": "a torn undyed linen shirt with one sleeve ripped off and the front split open, patched mud-brown breeches with frayed hems, a knotted rope belt, worn boots soaked through",
+   "clothingSubtype": "plain ragged hireling",
+   "kit": "a twine-splinted hazel hunting bow, a battered hip quiver of mismatched arrows, a small coin pouch on a thong",
+   "variant": "twine-splinted hazel bow",
+   "work": "Roguery: palming a lock pick into a strongbox, then sliding coins one by one into his pouch",
+   "palette": [
+    [
+     "mud brown",
+     "#6b4f36"
+    ],
+    [
+     "faded linen",
+     "#cfc3a5"
+    ],
+    [
+     "storm teal",
+     "#3d6a6b"
+    ]
+   ],
+   "pose": "Lunging forward onto a bent front leg with his back leg stretched long. His left arm pushes the splinted bow out low at hip height, and his right hand has just snapped open past his ribs, the arrow leaving the string. Rain streams from his black hair, his eyes are half-lidded, and the straw is still in his mouth.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in a storm, at the log slide: a steep flume of peeled yellow logs running down a hillside into a pond jammed with floating trunks, pike poles, a long saw frame. Driving rain slants across the pond, and the wet logs shine. Grey storm-noon light glistens on his soaked fur and the pale peeled logs under his feet.",
+   "faces": [
+    "a bored, heavy-lidded look, the straw drooping",
+    "a lazy, lopsided grin around the straw",
+    "a flat, cold stare through wet black hair, ears pinned back",
+    "the straw falling from his gaping mouth, eyes wide"
+   ]
+  },
+  {
+   "id": "catkin-man--bow-6",
+   "name": "Somali Ward-Reading Sergeant",
+   "twist": "a border regiment's archer-sergeant who reads the old warding sigils for the company, laughs and sobs out loud over every one of them, and is still the calmest hand in any dark place",
+   "personality": "Every feeling comes out huge, tears and roaring laughter in a single breath, yet his hands never shake and everyone leans on him.",
+   "archetypes": [
+    "mood swinger",
+    "the reliable one"
+   ],
+   "changed": "",
+   "face": "a Somali cat face with ruddy-orange ticked fur, big tufted ears, a silver-white swept-back mane of hair, warm green eyes, wet tear streaks through the cheek fur",
+   "bodyText": "hunk furry build, broad shoulders and a neat waist, ruddy-orange ticked fur, a pale cream chest, a full bushy tail",
+   "heightCm": 175,
+   "clothes": "a fitted bottle-green regimental archer's jacket with a row of brass buttons, a white leather crossbelt, buff breeches, polished black knee boots, a brass-buckled bracer",
+   "clothingSubtype": "fitted military archer's uniform",
+   "kit": "a brass-nocked regimental recurve, a back quiver of white-fletched arrows, a small brass-bound lore book, a stick of chalk",
+   "variant": "brass-nocked regimental recurve",
+   "work": "Lore: running a fingertip along carved sigils, then copying them into his lore book",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a33"
+    ],
+    [
+     "regiment brass",
+     "#c49a3a"
+    ],
+    [
+     "buff",
+     "#d8c49a"
+    ]
+   ],
+   "pose": "Standing square and steady, his right palm raised flat and open with its chalk-dusted fingertips spread, holding back a thread of dark light. His left hand holds the open lore book against his hip, and the recurve is slung across his back. Tears streak his cheeks while he smiles, warm and certain.",
+   "shape": "cast or channel",
+   "setting": "At dusk, in the gloom, in the thrall mines: miners digging in the dark below; deserted posts, empty armour, threads of dark light, a strange carved shape glowing faintly on the rock. A thread of dark light hangs in the air before his raised palm. The last dusk light falls from the shaft above onto his ruddy fur, and the dark threads cast a cold violet edge on his brass buttons.",
+   "faces": [
+    "a steady, kind look, eyes faintly wet",
+    "a huge, tearful, beaming grin, ears up",
+    "a fierce scowl with a trembling lip, ears pinned",
+    "eyes brimming and wide, mouth open between a sob and a laugh"
+   ]
+  }
+ ],
+ "tokens": 12522,
+ "secs": 129
+}

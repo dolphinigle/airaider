@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 musclegut Chinese schemer, steaming in the snow, sits on an abandoned camp chest pouring his own heat elixir like tea, smiling (sit) | 2 Korean gentle giant in a plain kurta, hunched at a gem wheel, turns back over his shoulder with a ruby in tweezers (turn) | 3 bored Japanese snob, kimono dropped to his waist, sweeps a long ladle of lime across an ooze pool (side swing) | 4 Korean bara flirt leaps between boat rails, bottling a coil of moon-water in mid-air (leap) | 5 Japanese bara suitor strides round the salt wheel pouring a salt line from an ox horn, grinning at the viewer (walk or stride). The five shapes are all different. No overhead. Leap and side swing are new to this job. With the scenery hidden: a tea host, a jeweller's glance, a chore done with contempt, a stunt, a courtship."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--alchemy-1",
+   "name": "Chinese Snow-Camp Elixir Host",
+   "twist": "A round, smiling Chinese alchemist who walks the frozen passes half-bare on his own heat elixir and pours a cup for every stranger, because a warm guest tells you everything.",
+   "personality": "Genial, patient and endlessly hospitable; always three questions and two plans ahead of whoever he is charming.",
+   "archetypes": [
+    "schemer",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm golden-beige skin, a broad smiling face with full cheeks, narrow single-lidded eyes creased with laugh lines, a thin long moustache and a neat black topknot",
+   "bodyText": "musclegut build: heavy broad shoulders, thick strong arms and a big round firm belly, warm golden-beige skin bare and faintly steaming in the cold",
+   "heightCm": 179,
+   "clothes": "a short sleeveless open silk jacket in crimson with jade frog-knot edging, hanging open over the bare chest and belly; a wide jade silk sash under the belly; short wrapped silk shorts to mid-thigh; bare legs; straw sandals with cloth ankle wraps",
+   "clothingSubtype": "skimpy Chinese silk, open jacket and wrapped shorts",
+   "kit": "a red lacquered gourd of heat elixir stoppered with jade, two small white porcelain cups, a belt pouch of folded paper powder packets",
+   "variant": "lacquered elixir gourd",
+   "work": "elixir brewing: measuring powder packets into the gourd, then swirling it slowly until it steams",
+   "palette": [
+    [
+     "lacquer crimson",
+     "#a3192b"
+    ],
+    [
+     "jade green",
+     "#3f8f6b"
+    ],
+    [
+     "porcelain white",
+     "#ece8de"
+    ]
+   ],
+   "pose": "Sitting easily on a closed chest, one leg tucked under him, belly relaxed over the sash. His right hand tips the red gourd, pouring a steaming stream into the porcelain cup held in his left. Faint steam rises off his bare shoulders. He smiles at the viewer, eyes knowing.",
+   "shape": "sit",
+   "setting": "At morning, in falling snow, in the empty pass: tracks in the snow that end; an empty camp, claw marks, mist, shapes half-seen. A deserted tent sags beside the closed wooden chest he sits on, a cold fire ring and a second cup waiting on the lid. Pale snow light falls flat and cool on him, his skin glowing warm against it.",
+   "faces": [
+    "a calm, pleasant half-smile, eyes on the viewer, snowflakes in his topknot",
+    "a broad confident grin, cheeks round, eyes creased nearly shut but still on the viewer",
+    "smile gone, mouth flat, eyes narrowed and cold on the viewer, moustache bristling",
+    "eyes wide, cheeks puffed, lips pursed like he has swallowed hot tea too fast, looking at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--alchemy-2",
+   "name": "Korean Gem-Vault Ruby Dissolver",
+   "twist": "A big, gentle Korean alchemist who melts flawed gems back into coloured glass for fun and has broken into four sealed vaults just to see what was inside.",
+   "personality": "Soft-spoken and careful with his hands, yet restless and bright-eyed for the next locked door.",
+   "archetypes": [
+    "thrill-seeker",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "a Korean face, light warm-ivory skin, a broad square jaw, gentle single-lidded eyes under straight thick brows, a small calm mouth, short black hair pushed back",
+   "bodyText": "hunk build: broad heavy shoulders, thick chest and arms filling the cotton, light warm-ivory skin at the open neck and the bare forearms",
+   "heightCm": 173,
+   "clothes": "a long-sleeved indigo cotton kurta to the knee, sleeves pushed to the elbow, closed to the collarbone with wooden buttons; a cloth sash of saffron cotton at the waist; loose cream salwar trousers gathered at the ankle; plain leather sandals",
+   "clothingSubtype": "plain Indian-style cotton, kurta and salwar",
+   "kit": "fine brass jeweller's tweezers, a small stoppered glass vial of clear dissolving acid, a magnifying lens on a cord at his neck",
+   "variant": "gem tweezers and acid vial",
+   "work": "gem dissolving: lowering a cut stone into the acid with the tweezers, then lifting the softened glass out to the light",
+   "palette": [
+    [
+     "deep indigo",
+     "#2b3a6e"
+    ],
+    [
+     "saffron",
+     "#e3a21a"
+    ],
+    [
+     "undyed cream",
+     "#efe4cc"
+    ]
+   ],
+   "pose": "Hunched forward on a stool at the grinding wheel, his broad back to the viewer, he turns his head and shoulders back over his left shoulder. His right hand holds the tweezers up with a tiny red ruby, his left cups the acid vial against his chest. A slow, delighted smile.",
+   "shape": "turn",
+   "setting": "At dawn, in a storm, in the gem cutters' vault: a low blue-domed cellar with foot-driven grinding wheels, heaps of rough rubies and emeralds, water-globe lamps scattering sparks of light, tiny tweezers, a three-lock iron chest standing open. Rainwater streams down a high iron grate. Blue lamp light and scattered red and green glints from the gem heaps fall across his face and shoulders.",
+   "faces": [
+    "a calm, mild look at the viewer, brows relaxed, lens resting on his chest",
+    "a wide boyish grin, eyes bright and crinkled, looking at the viewer",
+    "brows drawn hard together, jaw set, a slow heavy glare at the viewer",
+    "eyes huge, mouth a small round O, both brows shot up, staring at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--alchemy-3",
+   "name": "Japanese Spill-Town Lime Sweeper",
+   "twist": "A Japanese court alchemist hired to clean up a lesser alchemist's catastrophe, who neutralises a street of ooze half-dressed and visibly bored by everyone else's incompetence.",
+   "personality": "Aloof, unhurried and contemptuous; nothing frightens him and nothing is good enough.",
+   "archetypes": [
+    "snob",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a Japanese face, fair ivory skin, a long narrow face with a sharp high-bridged nose, heavy-lidded almond eyes, thin unimpressed lips, long black hair tied in a low tail",
+   "bodyText": "hunk build: broad shoulders, defined chest and abs, long muscled arms, fair ivory skin bare to the waist and dusted with grit",
+   "heightCm": 177,
+   "clothes": "a fine silver-grey silk kimono worn off both shoulders, the sleeves knotted round his hips under a black obi so his torso is bare; fitted charcoal hakama trousers tied at the calf; black tabi socks and lacquered geta",
+   "clothingSubtype": "revealing Japanese court dress, kimono dropped to the waist",
+   "kit": "a long-handled bronze scattering ladle, a lidded gourd of white neutralising lime at the hip, a folded silk cloth tucked in the obi",
+   "variant": "bronze lime ladle",
+   "work": "spill neutralising: scooping lime from the gourd, then flinging it level across the ooze in a wide arc",
+   "palette": [
+    [
+     "silver grey",
+     "#a7a9ad"
+    ],
+    [
+     "charcoal",
+     "#33353a"
+    ],
+    [
+     "lime white",
+     "#f2f0e2"
+    ]
+   ],
+   "pose": "Mid-sweep, his weight shifting onto his right foot, torso twisting. Both hands hold the long bronze ladle low and level, flinging a fan of white lime out across the ground. His eyes stay on the viewer, chin lifted, utterly bored.",
+   "shape": "side swing",
+   "setting": "At noon, in dust, in the spill town: an alchemist's works burst open over the streets; dripping ooze, dissolved bones, glistening green pools, acid-eaten wood. The white lime powder lands on a pool at his feet, turning the green crust chalky. Hard noon light through the hanging dust bleaches his bare shoulders, and the ooze casts green reflections up his chest.",
+   "faces": [
+    "a cool half-lidded stare at the viewer, mouth flat",
+    "a thin superior smirk, one brow raised, eyes on the viewer",
+    "lip curled in disgust, eyes sharp with contempt on the viewer",
+    "both brows jumped high, mouth slightly open, a rare crack in his composure, looking at the viewer"
+   ]
+  },
+  {
+   "id": "easterner-man--alchemy-4",
+   "name": "Korean Moon-Water Bottle Leaper",
+   "twist": "A Korean alchemist on the tide-callers' flotilla who bottles floating moon-water by leaping between the boats, sneers at their rites and winks at their sailors.",
+   "personality": "Sarcastic, flirty and showy; mocks everything he touches, and he touches everything.",
+   "archetypes": [
+    "hinedere",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a Korean face, light golden skin, a strong square jaw, upturned monolid eyes with a teasing glint, full lips set in a smirk, short black hair swept up off the forehead",
+   "bodyText": "bara build: huge rounded shoulders, a deep heavy chest and sculpted abs, thick thighs, light golden skin glowing on the bare muscled arms",
+   "heightCm": 174,
+   "clothes": "a sleeveless skin-tight black silk tunic in hanbok cut, the crossed collar tied with a long teal ribbon and clinging to every ridge of chest and abs; skin-tight black silk leggings tucked into soft knee boots; bare arms",
+   "clothingSubtype": "skintight Korean hanbok-cut silk",
+   "kit": "a long-necked clear glass bottle in a rope cradle, a cork on a string, a coil of thin rope at the hip",
+   "variant": "rope-cradled glass bottle",
+   "work": "moon-water bottling: tipping the bottle mouth into a floating water arc, then corking it with his teeth",
+   "palette": [
+    [
+     "ink black",
+     "#16171c"
+    ],
+    [
+     "moon teal",
+     "#2fb3a6"
+    ],
+    [
+     "pale gold",
+     "#e6c97a"
+    ]
+   ],
+   "pose": "Mid-leap, airborne, knees tucked, ribbon streaming. His right arm stretches out, the glass bottle's mouth sliding into a floating coil of water that pours in silver. His left hand grips the rope coil. He smirks back at the viewer with a wink.",
+   "shape": "leap",
+   "setting": "At mid-afternoon, in falling ash, in the low moon flotilla: boats with curved sails under coils of still water held high by a low, huge moon; hanging water arcs, green moon halyards, curved salt planchets on the decks. A gap of dark sea between two boat rails below him. Silver moonlight and grey ash light catch the wet arc and shine on his bare arms.",
+   "faces": [
+    "a lazy smirk at the viewer, one brow cocked, ash flecks in his hair",
+    "a cocky grin with a wink, eyes on the viewer",
+    "a sneering scowl, lip curled, eyes on the viewer",
+    "flustered, cheeks red, eyes wide on the viewer, mouth caught mid-protest"
+   ]
+  },
+  {
+   "id": "easterner-man--alchemy-5",
+   "name": "Japanese Salt-Wheel Suitor",
+   "twist": "A Japanese salt-ward alchemist in Nordic wool who falls in love with whoever watches him work and redraws the summoning wheel too fast, because he is already planning the wedding.",
+   "personality": "Ardent, impulsive and loud; swears devotion after one look and sets things off without thinking.",
+   "archetypes": [
+    "kekkondere",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light warm-beige skin, a broad square face with a strong jaw, wide-set dark eyes shining with eagerness, thick straight brows, a crooked grin, shaggy black hair bound with a leather thong",
+   "bodyText": "bara build: massive shoulders and chest, thick arms swelling the sleeves, a sculpted flat stomach under the clinging wool, light warm-beige skin at the throat and forearms",
+   "heightCm": 184,
+   "clothes": "a close-fitted moss-green wool Nordic tunic with tablet-woven russet trim at the neck and cuffs, hugging his chest and arms; a belt with a bronze buckle; fitted dark wool trousers with crossed leg bindings to the knee; turnshoes; a short grey fur collar",
+   "clothingSubtype": "body-hugging Nordic wool, fitted tunic and leg bindings",
+   "kit": "a big ox-horn salt pourer with a bronze spout, a belt bag of white salt, a small flint striker",
+   "variant": "ox-horn salt pourer",
+   "work": "warding: pouring a thin salt line from the horn, then pinching the curve true with his fingers",
+   "palette": [
+    [
+     "moss green",
+     "#4a6b3a"
+    ],
+    [
+     "russet",
+     "#9c4a24"
+    ],
+    [
+     "ash grey",
+     "#8d8b86"
+    ]
+   ],
+   "pose": "Striding forward along a curve, his left foot planted, body leaning into the walk. His right hand tilts the ox horn, a white thread of salt pouring to the floor; his left hand is lifted, palm open, toward the viewer. He beams at the viewer, eager and flushed.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in the cold, in the salt circle: a bare black-walled hall with a huge summoning wheel drawn in white salt, seven fat candles, a scorched centre, a silver rake leaning at the edge, claw marks stopping exactly at the salt line. One candle lies knocked over behind him. Warm candlelight lights him from below, his breath misting, the white salt glowing back up on his face.",
+   "faces": [
+    "an open, earnest look at the viewer, cheeks faintly pink, breath misting",
+    "a huge besotted grin, eyes shining at the viewer",
+    "teeth bared, brows slammed down, glaring hot at the viewer",
+    "face bright red, eyes wide, mouth open, flustered and staring at the viewer"
+   ]
+  }
+ ],
+ "tokens": 7704,
+ "secs": 78
+}

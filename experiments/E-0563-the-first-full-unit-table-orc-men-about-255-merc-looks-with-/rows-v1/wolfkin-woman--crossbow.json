@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 sit: a poised ranger-captain enthroned on an empty plinth, crossbow across her lap. 2 kneel or crouch: a lanky self-styled dark empress cowering behind a desk and shooting blind. 3 haul carry or drag: a beaming storm-boat warden hauling a grapnel line hand over hand. 4 leap: a grim oath-runner bounding a fallen vine on her morning run. 5 power stance: a rude new recruit planted with folded arms, staring down wolves. 6 brace or block: a delighted cellar siren catching a sabre on her crossbow stock. All six shapes differ, and none is one of the table's crowded shapes (draw or aim, lean, side swing, turn). With the scenery hidden the stories stay apart: throne, cowering, hauling, running, glaring and parrying."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--crossbow-1",
+   "name": "Ash-Throne Plinth Queen",
+   "twist": "a ranger-captain who seats herself on whatever stands highest, rules every scouting party with a smile and one cold word, and each night quietly beds down across the doorway of whoever is weakest",
+   "personality": "Poised, cutting and effortlessly in charge; gentle only where no one is looking.",
+   "archetypes": [
+    "queen bee",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a fine oval face with high sharp cheekbones, narrow silver-grey eyes, a straight nose and thin arched brows; silver-white hair swept back into a low knot, tall grey wolf ears pricked forward",
+   "bodyText": "slender build, long-limbed and narrow-waisted, fair skin, a long bushy grey wolf tail",
+   "heightCm": 169,
+   "clothes": "a fitted slate-green ranger's uniform coat buttoned to a high collar and cut close at the waist, a polished silver gorget at the throat, slim bone-white breeches tucked into tall black riding boots, plain black gloves",
+   "clothingSubtype": "plain officer's uniform",
+   "kit": "an ebony rolling-nut crossbow with silver fittings, a black bolt case on the belt, a flint-and-steel pouch",
+   "variant": "ebony rolling-nut crossbow",
+   "work": "Survival: shielding a kindling flame in her cupped gloves against the wind; pulling a snare cord tight round a stake",
+   "palette": [
+    [
+     "slate green",
+     "#4f5e55"
+    ],
+    [
+     "pale bone",
+     "#e6dfcf"
+    ],
+    [
+     "frost silver",
+     "#aeb6bd"
+    ]
+   ],
+   "pose": "She sits upright on top of a plinth, one long leg crossed over the other, tail curled down over its edge. The ebony crossbow lies across her lap, her left hand resting on its stock, and her gloved right hand brushes ash from the prod. Her chin is lifted and her small, cool smile looks down at the viewer.",
+   "shape": "sit",
+   "setting": "At night by firelight, in ashfall, in the petrified realm: a world turned to stone; cracked statues, empty plinths, stone rubble, carved wards. A small campfire burns among the rubble at the plinth's foot with grey flakes drifting through its light; the orange glow climbs her boots and coat from below and catches the silver gorget, and the cold stone around her stays grey-blue.",
+   "faces": [
+    "calm and appraising, chin slightly raised, ears upright",
+    "a sleek, superior grin, one brow arched",
+    "eyes narrowed to icy slits, lips thin, ears pinned back",
+    "caught off guard, cheeks pink, mouth open mid-protest, ears flicked sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--crossbow-2",
+   "name": "Paper-Crown Dark Empress",
+   "twist": "a lanky cutpurse who announces herself as the Empress of the Endless Night before every fight, and dives behind the nearest furniture the moment anyone shoots back",
+   "personality": "Grandiose, theatrical and a total coward underneath; sweet once the danger passes.",
+   "archetypes": [
+    "chuunibyou villain",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a long face with wide golden eyes, heavy black liner drawn into sharp wings, a pointed chin and a crooked eyetooth; jet-black hair with crimson-dyed tips falling to her jaw, black wolf ears",
+   "bodyText": "athletic build, tall and long-legged with a toned flat stomach and strong thighs, pale skin, a fluffy black wolf tail",
+   "heightCm": 176,
+   "clothes": "a black scale-stitched bandeau top, low-slung black hip shorts held by crossed garter straps down her bare thighs, black arm wraps, a tattered crimson half-cape pinned at one shoulder, and a gilt paper crown with tall spikes",
+   "clothingSubtype": "skimpy dark-lord costume",
+   "kit": "a skull-prow light crossbow plumed with raven feathers, a slim bolt quiver at the hip, a cutpurse's hook knife",
+   "variant": "skull-prow light crossbow",
+   "work": "Roguery: slitting a purse string with a flick of the hook knife; teasing a pick in a padlock with her ear pressed to it",
+   "palette": [
+    [
+     "jet black",
+     "#16131a"
+    ],
+    [
+     "lacquer crimson",
+     "#a3122a"
+    ],
+    [
+     "gilt paper",
+     "#d9b54a"
+    ]
+   ],
+   "pose": "Crouched deep with her knees folded up and her tail tucked flat behind her, she pokes the skull-prow crossbow over the desk edge in her right hand and shoots without aiming. Her left hand clamps the paper crown to her head between her flattened ears, and her golden eyes are huge above a wobbly grin.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, in the whispering dome: wide pale blue dome moulded with hundreds of white plaster ears and open mouths, a circular gallery, one ring-shaped desk below, listening horns on stands, silver candle branches. A bolt quivers in a toppled listening horn behind her, and rain streams down the high windows; cool pink dawn falls across the plaster and lies pale on her bare shoulders, and the candle branches gild her crown.",
+   "faces": [
+    "chin up, lips curled into a would-be sinister smile, eyes half-lidded",
+    "a huge triumphant grin showing the crooked eyetooth, one hand-shaped shadow on her collar",
+    "teeth bared and brows crushed down, trying very hard to look evil",
+    "eyes like saucers, ears flat, mouth a wavering zigzag, crown slipping sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--crossbow-3",
+   "name": "Lime-Boat Grapnel Smiler",
+   "twist": "a market-boat warden who smiles through every storm and every boarding, chirps that everything is lovely, and goes red and wordless the moment anyone asks how she really is",
+   "personality": "Relentlessly sunny and helpful on top, aching underneath, and flustered by any kindness.",
+   "archetypes": [
+    "stepford smiler",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a round soft face with big warm amber eyes, freckles over a small upturned nose and full rosy cheeks; honey-gold hair in two thick plaits, tawny wolf ears",
+   "bodyText": "curvy build, short and soft with a full bust, a nipped waist and round hips, sun-warm skin, a tawny wolf tail",
+   "heightCm": 160,
+   "clothes": "a rain-beaded jade-lacquered scale cuirass fitted over her bust and waist, bare arms with scale pauldrons, a lime-green wrapped hip skirt split to the thigh, scale greaves over bare feet in rope sandals",
+   "clothingSubtype": "scale armour with a wrapped sarong",
+   "kit": "a grapnel crossbow with a brass line reel under the stock and a three-pronged iron grapnel bolt, a coil of tarred line, an orchid tucked into one plait",
+   "variant": "grapnel reel crossbow",
+   "work": "Nature: lifting an orchid from the water by its root ball; sniffing and squeezing a lime before tossing it into a basket",
+   "palette": [
+    [
+     "lagoon jade",
+     "#2f9c8a"
+    ],
+    [
+     "lime zest",
+     "#b8d93a"
+    ],
+    [
+     "orchid pink",
+     "#d86fae"
+    ]
+   ],
+   "pose": "Feet braced wide on a rocking gunwale and leaning back hard, she hauls the tarred grapnel line hand over hand, right fist high and left low at her hip, and the taut line runs out of the picture. The spent crossbow swings from her belt hook and rain runs down her scales. Her smile is huge and bright, and her eyes glisten.",
+   "shape": "haul carry or drag",
+   "setting": "At afternoon, in a storm, in the stilt market: floating market of slim boats heaped with mangoes, limes and orchids between bamboo stilt houses, paper parasols, steaming noodle pots, green lagoon water. Her boat tilts with limes spilling, and a torn parasol rolls in the chop; the grey storm light washes everything cool, lightning pricks white highlights along her wet lacquered scales, and noodle steam glows behind her.",
+   "faces": [
+    "a polite, practised smile, ears up, eyes a little tired",
+    "a beaming sunny grin with crinkled eyes",
+    "the smile gone flat and hard, brows drawn, ears back",
+    "scarlet to the ears, mouth opening and closing on no words, plaits bouncing"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--crossbow-4",
+   "name": "Thorn-Wall Oath Runner",
+   "twist": "a crossbow-courier who swore an oath to carry her fallen captain's colours to the war's end, hates every mile of it, runs the jungle trails each morning cursing, and has never once turned back",
+   "personality": "Grim, griping and unbreakable; argues with fate and then obeys it.",
+   "archetypes": [
+    "reluctant hero",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a square-jawed face with deep-set hazel eyes under heavy straight brows, a scar nicking her upper lip and a strong nose; a thick copper-red braid, rust-red wolf ears",
+   "bodyText": "curvy build, full-hipped and heavy-thighed with strong calves and a firm waist, fair skin flushed with cold, a rust-red wolf tail",
+   "heightCm": 171,
+   "clothes": "a skintight long-sleeved knitted cream wool top hugging her bust and waist, matching ribbed wool hose to the ankle, stitched hide bracers and shin wraps, soft running boots, and a rust oath-sash in her captain's colour knotted at the hip",
+   "clothingSubtype": "skintight knitwear with an oath-sash",
+   "kit": "an ash-stocked Genoese crossbow on a diagonal back strap, a belt spanning hook, a short bolt bag, a waterskin",
+   "variant": "ash Genoese crossbow",
+   "work": "Athletics: sprinting the trail with her braid snapping; hauling herself up a hanging vine hand over hand",
+   "palette": [
+    [
+     "cream wool",
+     "#efe6d2"
+    ],
+    [
+     "rust oath",
+     "#a2481f"
+    ],
+    [
+     "pine shadow",
+     "#2c4434"
+    ]
+   ],
+   "pose": "Mid-bound over an arm-thick fallen vine, she has her front knee driving high and her rear leg trailing straight, with her braid and tail streaming. Her left fist pumps forward and her right arm swings back. The crossbow is strapped tight across her back. Her teeth are gritted and there is frost on her brows, and she glares ahead as if the trail insulted her.",
+   "shape": "leap",
+   "setting": "At morning, in snowfall, in the strangling jungle: vines thick as arms; vines, giant blooms, spore clouds, thorn walls. Snow settles on the huge red blooms and the thorn walls, and her footprints run back through the white. Soft white morning light filters through the canopy and the falling snow, lies cool on the cream wool, and catches the rust sash.",
+   "faces": [
+    "stoic, jaw set, lips pressed, ears level",
+    "a hard-won crooked grin, the lip scar pulling",
+    "snarling, brows slammed down, ears flat",
+    "eyes popped wide, cheeks blotched red, mouth open on a startled curse"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--crossbow-5",
+   "name": "Cold-Noon Greenhorn Sneerer",
+   "twist": "a brand-new recruit who has never shot anything alive, talks to veterans as if they were her servants, and is sent to stare down wolves because she is too rude to be afraid",
+   "personality": "Eager to prove herself, insufferably mouthy, and secretly memorising everything the veterans do.",
+   "archetypes": [
+    "rookie",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a narrow face with a sharp upturned nose, pale blue eyes under thick dark brows, a sneering curled lip and a mole on one cheek; dark brown hair cut short and ragged, dark brown wolf ears",
+   "bodyText": "athletic build, tall and broad-shouldered with long muscular legs, pale skin pinked by the cold, a dark brown wolf tail held stiff",
+   "heightCm": 176,
+   "clothes": "a brand-new quilted steel-blue gambeson buttoned to the throat and fitted close to her waist, close ochre wool breeches, new stiff black boots, fur-lined black gloves, a charcoal wool scarf",
+   "clothingSubtype": "body-hugging new recruit's gambeson",
+   "kit": "a brand-new munitions crossbow with its paper issue tag still tied to the stock, hanging from a belt hook; a full bolt quiver; a shiny unused hunting horn",
+   "variant": "issue munitions crossbow",
+   "work": "Intimidation: leaning in nose to nose to sneer at a cringing carter; snapping a bolt across her knee in front of a debtor",
+   "palette": [
+    [
+     "steel blue",
+     "#3f5a78"
+    ],
+    [
+     "ochre",
+     "#c48a2c"
+    ],
+    [
+     "charcoal",
+     "#2e2e33"
+    ]
+   ],
+   "pose": "She stands planted with her feet wide on the trampled sleeping roll, both arms folded tight across her chest and the new crossbow hanging from her belt hook at her hip, its paper tag fluttering. Her chin is high, her ears are flat and her tail is stiff, and she sneers with steam curling from her lips.",
+   "shape": "power stance",
+   "setting": "At noon, in hard cold, in the wolf pines: black pines bowed under heavy snow, yellow eyes between the trunks, a torn red sleeping roll, dying campfire, wide ring of paw prints. A thin smoke thread rises from the last embers beside her boots. A flat white noon light glares off the snow and lights her from below as well as above, and the pine shadows stay deep blue behind her.",
+   "faces": [
+    "bored and superior, lip curled, ears back",
+    "a smug toothy grin, one brow cocked",
+    "a full snarl, nose wrinkled, eyes blazing",
+    "eyes huge and mouth agape, ears shot straight up, a squeak of surprise"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--crossbow-6",
+   "name": "Still-Cellar Pick-Bow Siren",
+   "twist": "a mine-shaft sharpshooter who seduces rival crews' foremen out of their tunnel maps, then starts cellar brawls because a quiet evening bores her to tears",
+   "personality": "Silken, scheming and thrill-mad; laughs hardest when the blades come out.",
+   "archetypes": [
+    "femme fatale",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with heavy-lidded violet eyes, a beauty mark under the left eye, full dark-painted lips and sharp canines; inky blue-black hair in loose waves, black-tipped grey wolf ears",
+   "bodyText": "slender build, small-waisted and long-necked with lithe arms and a bare toned midriff, pale skin, a sleek grey wolf tail with a black tip",
+   "heightCm": 163,
+   "clothes": "a plunging midnight-plum leather corset vest laced loose over her cleavage, bare midriff and arms, a copper-studded hip belt slung low over a rust silk skirt slit to the hip on both sides, tall laced black boots, a copper miner's lamp clipped at her belt",
+   "clothingSubtype": "revealing corset with a miner's touch",
+   "kit": "a copper-bound crossbow whose butt ends in a steel pick head, a bandolier of verdigris-tipped bolts, a miner's lamp",
+   "variant": "pick-butt copper crossbow",
+   "work": "Mining: swinging the pick-butt into a seam and prising loose a chunk of ore; sweeping the lamp along a crack to read the vein",
+   "palette": [
+    [
+     "burnished copper",
+     "#b8693a"
+    ],
+    [
+     "verdigris",
+     "#5fa38d"
+    ],
+    [
+     "midnight plum",
+     "#3a1f3d"
+    ]
+   ],
+   "pose": "She catches a sabre's edge on the copper-bound stock held crosswise in both hands, left fist at the prod and right fist at the pick butt, her weight sunk on her back leg as she leans into the blow. Her hair swings forward, her skirt slit flares, and a wide delighted grin shows her canines.",
+   "shape": "brace or block",
+   "setting": "At dusk, in thin fog, in the copper still cellar: cellar packed with copper stills shaped like onions, looping coils across the ceiling, a glowing fire trench, green flasks under every spout, a brass pressure dial. Low fog curls at knee height and a green flask lies shattered by her boot. The fire trench throws hot orange up her legs and the copper, the green flasks tint her shoulders, and the fog softens the stills behind.",
+   "faces": [
+    "a slow, knowing half-smile, eyes heavy-lidded",
+    "a wide fanged grin, eyes alight with mischief",
+    "lips peeled back from her canines, violet eyes fierce, ears forward",
+    "lashes fluttering, mouth an open O, a hand-fan of hair across one cheek, ears akimbo"
+   ]
+  }
+ ],
+ "tokens": 12156,
+ "secs": 128
+}

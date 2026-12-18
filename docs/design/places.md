@@ -10,11 +10,11 @@ Every picture with a place in it deals its place from this list: unit splashes (
    - Each place's `family` is its key for the variety checker ([art.md section 4](art.md#4-variety-rules-for-every-art-set)); a set caps repeats.
    - An event uses a fort building only when its trigger names that building (pt 1688). A splash may use any place.
    - The list is inspiration, never a limit (pt 1693): a writer may set a picture somewhere new when the story needs it, and a good new place is added here.
-2. **Put its `words` in the prompt, as they are** (pt 1713: "in general the raw concept is better").
+2. **Put its `words` in the prompt, as they are** (pt 1713: "in general the raw concept is better"); a splash takes only a few of them (step 3, pt 1736).
    - `words` is the place's own text concept ("line; signs") where it has one, else its written look.
    - The look lines on this page are for reading and the variety reader. Their extra description drew about the same as the raw concept (E-0561 round 2).
    - "As they are" still drops what a picture cannot show (step 8): a sound ("singing in a chapel with no one in it" becomes "an empty chapel"), an event already over ("livestock killed"), a phrase said twice (E-0562).
-3. **Where the words go:** at the start of the scene, after the hour and the weather: "At {hour}, {weather}, in {name}: {words}." For an event this opens the Scene line. For a splash it opens the Setting line, followed by how the place's light falls on the figure. The style line and the background line come after (art.md section 5).
+3. **Where the words go:** at the start of the scene, after the hour and the weather: "At {hour}, {weather}, in {name}: {words}." For an event this opens the Scene line. **For a splash the whole Setting line is at most 30 words** (pt 1736: "it LOWERS the quality"): the hour, the weather, the place's name and three to six of its words, then at most the one or two props the moment needs; no story and no clause on the light (the prompt's fixed light line does that; [unit-art.md section 2 rule 8](unit-art.md#how-the-table-is-written-pts-1717-1719-ruled-after-the-e-0562-pilot)). The style line and the background line come after (art.md section 5).
 4. **Pick an hour and a weather that leave the place visible.**
    - A battle location takes its weather from its `weather` list.
    - Thin mist, rain or dusk are fine. Avoid a thick fog or a black night that hides the place's own objects; in a splash the place is half the picture.

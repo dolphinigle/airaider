@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 cooper, a cocky brindle bara hefting a fresh-hooped herring cask up onto an ice counter, grinning (haul carry or drag). 2 coin-die engraver, a dreamy sandy hunk lying back on a coin drift holding a new medal up to the lantern (recline or lie). 3 sculptor-duellist, a silver-grey showman vaulting off a plinth to bring a stone hammer down on an attacker (leap). 4 church-plate caster, a cold black-brown armourer planted wide and pouring melted silver into a bullet mould (power stance). 5 dugout boatwright, a gloomy oath-sworn musclegut sweeping a curved adze level through a log (side swing)."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--crafting-1",
+   "name": "Storm-Dawn Herring Cooper",
+   "twist": "a brawling dockside cooper who starts fights over his crew's honour and then lectures the loser for an hour on why his white-oak staves never leak",
+   "personality": "cocky, loud and quick to swing a fist, fiercely loyal to the fish-hall crew, and helplessly delighted by stave bevels, hoop tension and the grain of good oak",
+   "archetypes": [
+    "delinquent",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a broad dark brindle-brown wolf muzzle with a pale grey underjaw, a notched left ear, a healed split across the nose leather, amber eyes under heavy brows and a lopsided cocky smirk",
+   "bodyText": "bara furry build: dark brindle-brown fur, a pale ash-grey chest, huge rounded shoulders and arms, sculpted abs under the open shirt, thick thighs and a bushy brindle tail",
+   "heightCm": 187,
+   "clothes": "an oatmeal linen shirt with the sleeves rolled to the biceps, open to the sternum and tucked into high-waisted slate-blue wool breeches on rope braces, a tarred oak-brown work belt, and calf-high tarred boots",
+   "clothingSubtype": "plain dockside workwear",
+   "kit": "a fresh white-oak herring cask with four iron hoops, a cooper's hoop driver and short hammer hanging from the belt, a curved cooper's adze in a belt loop",
+   "variant": "cooper's hoop driver",
+   "work": "cooper: driving iron hoops down a barrel's staves with hoop driver and hammer, then shaving the stave ends level with the curved adze",
+   "palette": [
+    [
+     "tarred oak",
+     "#4a3320"
+    ],
+    [
+     "slate blue",
+     "#4f6378"
+    ],
+    [
+     "rope tan",
+     "#c9a26b"
+    ]
+   ],
+   "pose": "Mid-heave, he hugs a new-hooped oak cask to his chest in both arms. His knees are bent, his back is straight and his weight drives up through planted boots as he lifts it onto a counter. His tail is flagged high, his head is turned toward the viewer and he wears a gap-toothed cocky grin.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in a storm, in The fish counters: a bright white tiled hall with slabs of crushed ice, silver fish, red crabs, a hanging octopus, blank slate boards and gutters of running water, rain streaming down the tall windows behind. A row of empty casks waits by the counter. Cold storm-blue window light glints off the ice and the wet tiles and rims his fur in silver.",
+   "faces": [
+    "calm level stare, smirk at one corner, notched ear cocked toward the viewer",
+    "big lopsided grin showing a chipped fang, chin up, ears forward",
+    "snarling, brows crashed down, lips pulled back from bared fangs, hackles up",
+    "ears shot flat, eyes wide, muzzle dropped open mid-splutter, a slap of fish slime on his cheek"
+   ]
+  },
+  {
+   "id": "wolfkin-man--crafting-2",
+   "name": "Vault-Drift Medal Dreamer",
+   "twist": "a sunny, scatterbrained coin-die engraver who copies the old master minter he idolises down to his spectacles and his sayings, and whose best dies always seem to come out right by accident",
+   "personality": "dreamy, sweet and easily distracted, repeating his hero's sayings word for word, devoted and never once worried",
+   "archetypes": [
+    "airhead",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a long sandy-gold wolf muzzle with a cream underjaw, soft hazel eyes, a tousled mop of ink-black hair falling over one brow, round wire spectacles copied from his master sitting crooked, and a faraway smile",
+   "bodyText": "hunk furry build: sandy-gold fur, a cream chest, broad shoulders and a trim waist, long legs and a fluffy gold tail",
+   "heightCm": 195,
+   "clothes": "a close-fitting bottle-green wool doublet buttoned to the throat with seamed sleeves hugging the arms, a cream linen collar, tight green hose, a gold-braided belt and soft cream ankle boots",
+   "clothingSubtype": "body-hugging mintmaster's doublet",
+   "kit": "a steel coin die, a fine engraver's graver, a freshly struck gold medal on a green ribbon",
+   "variant": "engraver's graver and die",
+   "work": "die engraver: cutting a portrait into a steel die with the graver under a loupe, then turning the die to the light to check the line",
+   "palette": [
+    [
+     "bottle green",
+     "#2f6b4a"
+    ],
+    [
+     "coin gold",
+     "#d4a52c"
+    ],
+    [
+     "cream",
+     "#efe4c8"
+    ]
+   ],
+   "pose": "Lying on his back across a drift of gold coins, he holds a freshly struck medal up at arm's length in his right hand by its ribbon. His left hand rests the graver and die on his chest, one knee is raised and his tail is curled over the coins. His spectacles slip as he gazes at the medal, beaming dreamily.",
+   "shape": "recline or lie",
+   "setting": "At afternoon, in fog, in The coin vault: a round steel-plated vault behind a door thick as a wall, gold coins drifted like sand dunes, caged shelves of ingots, a balance taller than a horse and one green lantern, pale fog curling in through the open door. The single green lantern washes his fur and the gold drift beneath him in green-gold light.",
+   "faces": [
+    "soft hazel eyes on the viewer, lips parted in a vague drifting smile, spectacles askew",
+    "huge sunny grin, eyes crinkled shut-bright but still on the viewer, ears perked",
+    "brows knit in a puzzled frown that wants to be stern, lower lip pushed out, ears back",
+    "spectacles flying off his nose, black hair puffed up, jaw dropped, a gold coin stuck to his cheek"
+   ]
+  },
+  {
+   "id": "wolfkin-man--crafting-3",
+   "name": "Toppled-Plaza Marble Seducer",
+   "twist": "a sculptor who carves every lover into marble and then leaves them, and who swears that his statues are waiting for his signal to wake and fight",
+   "personality": "smooth, theatrical and vain, quoting his own legend mid-fight, collecting hearts and keeping none",
+   "archetypes": [
+    "casanova",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a sleek silver-grey wolf muzzle with a snowy underjaw, ice-blue eyes lined in dark fur, a rose-gold ring through the left ear and a knowing half-lidded smile",
+   "bodyText": "bara furry build: silver-grey fur, a snowy white chest, a massive bare chest and sculpted abs, heavy arms streaked with marble dust and a long plumed silver tail",
+   "heightCm": 185,
+   "clothes": "a sleeveless lapis-blue silk vest hanging open on the bare chest and abs, a rose-gold chain draped across the pecs, low-slung white linen trousers bound at the shins and a lapis sash knotted at the hip, barefoot with rose-gold toe rings",
+   "clothingSubtype": "revealing open-vest showman",
+   "kit": "a long-handled sculptor's stone hammer with a square iron head, a steel point chisel in the sash, a rose-gold signet ring",
+   "variant": "sculptor's stone hammer",
+   "work": "sculptor: roughing a block with the point chisel and hammer, then rasping a cheek smooth with the flat of a claw",
+   "palette": [
+    [
+     "lapis blue",
+     "#2a4d9b"
+    ],
+    [
+     "marble white",
+     "#e9e4da"
+    ],
+    [
+     "rose gold",
+     "#c9877a"
+    ]
+   ],
+   "pose": "Mid-leap off a plinth's edge, he is airborne with his body arched. Both hands bring the stone hammer down on a crouching attacker's raised shield, which cracks under the blow. His vest and sash stream behind him and his tail flares as he stares over the shield at the viewer with a theatrical smile.",
+   "shape": "leap",
+   "setting": "At noon, under a gloomy sky, in The statue plaza: the toppled statues of a fallen city, cracked statues, empty plinths, stone rubble and carved wards. A bandit in a rough hood crouches below, and a half-carved marble torso lies at a plinth's foot. Flat grey noon light glows on the pale stone and lifts the silver of his fur against the dark sky.",
+   "faces": [
+    "half-lidded ice-blue eyes on the viewer, a slow knowing smile, one brow arched",
+    "wide dazzling grin, chin tilted, a fang flashing, ear ring glinting",
+    "lips curled from long fangs, eyes narrowed to slits, ears pinned in fury",
+    "ears straight up, eyes huge, a puff of marble dust on his nose, muzzle open in an undignified yelp"
+   ]
+  },
+  {
+   "id": "wolfkin-man--crafting-4",
+   "name": "Saint-Silver Shot Caster",
+   "twist": "a dry, light-fingered caster who strips desecrated churches of their candlesticks and melts them into silver shot for hunters, charging double and keeping a cup or two for himself",
+   "personality": "cool, businesslike and unflappable, with a thief's sly charm, quietly decent to the hungry and indifferent to everything else",
+   "archetypes": [
+    "rogue",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a lean black-brown wolf muzzle with a tan muzzle patch, narrow gold eyes, a short swept-back crop of platinum-white hair, a thin scar through the upper lip and a dry, unimpressed look",
+   "bodyText": "hunk furry build: black-brown fur, a tan chest, broad shoulders and a tapering waist, strong forearms in the gauntlet cuffs and a long dark tail",
+   "heightCm": 190,
+   "clothes": "a soot-black riveted brigandine studded in tarnished silver over a dark oxblood arming shirt, steel vambraces, leather gauntlets scorched at the fingers, fitted black breeches and tall steel-capped boots",
+   "clothingSubtype": "dark brigandine armour",
+   "kit": "a long-handled iron crucible of molten silver, a two-cavity bullet mould on tongs, a sack of bent church candlesticks and a silver chalice",
+   "variant": "crucible and bullet mould",
+   "work": "silver caster: melting stripped church plate in a crucible over coals, then pouring it into bullet moulds and snapping out the shot",
+   "palette": [
+    [
+     "tarnished silver",
+     "#a7a9ac"
+    ],
+    [
+     "soot black",
+     "#232323"
+    ],
+    [
+     "oxblood",
+     "#5e1a1d"
+    ]
+   ],
+   "pose": "Planted wide in a steady stance, he tips the crucible in his right hand. A thin bright stream of molten silver runs into the bullet mould held level in his left fist on tongs. His tail hangs still and he looks up at the viewer over the pour, flat and bored.",
+   "shape": "power stance",
+   "setting": "At night, by fire, in drifting dust, in The desecrated cathedral: saints' faces scratched out, the altar broken, black banners, bats, coffins and blood-red candles. A small brazier of coals glows on the altar step, and a heap of bent candlesticks lies beside it. The orange glow of the brazier and the molten silver lights his muzzle and his brigandine studs from below, and red candlelight edges his back.",
+   "faces": [
+    "flat gold eyes on the viewer, muzzle closed, one ear tilted, unimpressed",
+    "a sly sidelong grin, one fang showing, white hair falling over a brow",
+    "a cold glare, lips peeled off his fangs, ears pinned flat back",
+    "eyes wide, muzzle crumpled, gauntlet fingertips smoking, mid-wince"
+   ]
+  },
+  {
+   "id": "wolfkin-man--crafting-5",
+   "name": "Cavern-Mouth Dugout Oathwright",
+   "twist": "a gloomy boatwright who swore over a drowned crew to hollow one dugout a season for any village that asks, and who keeps the oath in rain, plague or war without a single smile",
+   "personality": "melancholic, slow and stubborn, sighing at everything and keeping every vow to the letter, quietly resentful of a world that keeps asking",
+   "archetypes": [
+    "honor-bound",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a heavy wheat-and-grey agouti wolf muzzle with a pale underjaw, drooping ears, deep-set brown eyes under sagging brows and rain beading on the whiskers",
+   "bodyText": "musclegut furry build: wheat-and-grey agouti fur, a pale oat chest, big muscled arms and shoulders over a big round belly, thick legs and a rain-soaked drooping tail",
+   "heightCm": 187,
+   "clothes": "a peat-brown hide loincloth tied high at the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; bare chest and belly; a rust-orange cord knotted around his left biceps; bare feet",
+   "clothingSubtype": "skimpy hide loincloth",
+   "kit": "a long-handled curved boatwright's adze, a half-hollowed dugout log, a coil of rust-orange oath cord",
+   "variant": "curved boatwright's adze",
+   "work": "dugout boatwright: hollowing a log hull with level adze strokes, then smoothing the gunwales with a draw knife",
+   "palette": [
+    [
+     "lichen grey-green",
+     "#7d8a6e"
+    ],
+    [
+     "peat brown",
+     "#4b3a2a"
+    ],
+    [
+     "rust orange",
+     "#b5562a"
+    ]
+   ],
+   "pose": "Mid-stroke, he swings the curved adze level at hip height in both hands into the hollow of a log. His big belly and shoulders turn into the cut and his rear foot pivots, while wood chips leap off the blade. He scowls at the viewer from under his drooping brows.",
+   "shape": "side swing",
+   "setting": "At morning, in the rain, in The cavern mouth: the broad mouth of a limestone cavern, grey morning light falling on the stone floor from the valley, with rain sheeting past the opening behind. A half-hollowed dugout log rests on two stones, and pale wood chips are scattered around it. Cool rain-grey daylight from the valley rims his wet fur and the curve of his belly.",
+   "faces": [
+    "drooping ears, heavy-lidded brown eyes on the viewer, muzzle set in a tired line",
+    "a rare grudging grin, ears lifting a little, eyes still sad",
+    "brows crushed down, fangs bared, a low glare, ears pinned",
+    "ears flung up, eyes round, a wood chip stuck to his nose, mouth agape"
+   ]
+  }
+ ],
+ "tokens": 8744,
+ "secs": 91
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 Tribal curvy cook in a green regimental coat on the emperor's balcony, hip on the lion armrest, peeling a blood orange in one unbroken spiral and talking to it (lean). 2 Indian voluptuous den-store chai nerd, feet planted, pouring a long arc of spiced tea between a high pot and a low cup, gloomy (power stance). 3 Beach fair-skinned Nordic-knit fish zealot kneeling at a silver basin, scaling a huge silver fish with a knife held like a holy blade (kneel or crouch). 4 Mediterranean grumbler in a slit linen tunic, lying on her side on the bridge planks, fishing line through the gap, eating olives (recline or lie). 5 Mediterranean coward cook at night in the snow, thrusting a long toasting fork at full arm's length into a clay golem's shoulder, leaning as far back as she can (thrust or lunge). Shapes check: five different shapes; sit, haul and draw or aim are avoided, and thrust or lunge is the table's rarest. With the scenery hidden: a dreamy peeler, a sulking tea-puller, a kneeling zealot, a lazy grumbler and a terrified fighter."
+ ],
+ "rows": [
+  {
+   "id": "southerner-woman--cooking-1",
+   "name": "Tribal Orange-Spiral Balcony Cook",
+   "twist": "the emperor's fruit cook, who peels every orange in one unbroken spiral or throws it away, and calmly tells each orange which of the crowd it reminds her of",
+   "personality": "Sunny, dreamy and unshakeable; says baffling things about fruit that sometimes turn out to be right about people, and cares about nothing but the perfect peel.",
+   "archetypes": [
+    "cloudcuckoolander",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a Tribal face with tanned brown-gold skin, broad high cheekbones, a wide flat-bridged nose and full lips, dark eyes soft and far away, tight black coils tied up in an orange cloth",
+   "bodyText": "curvy build, full hips and bust, a soft waist pinched by the coat, tanned skin warm at the throat and wrists",
+   "heightCm": 161,
+   "clothes": "a fitted bottle-green regimental coat cut short at the waist with brass frogging across the bust, buttoned closed, high stand collar open at the throat; snug cream breeches; tall black riding boots; an orange silk sash knotted at one hip",
+   "clothingSubtype": "military, fitted cavalry coat",
+   "kit": "a small curved paring knife; a blood orange; a lacquered tray of peeled fruit",
+   "variant": "curved paring knife",
+   "work": "fruit cook: draws the paring knife round the orange in one slow turn; lifts the unbroken peel to the light",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4d3a"
+    ],
+    [
+     "blood orange",
+     "#e8742a"
+    ],
+    [
+     "brass",
+     "#c9a23f"
+    ]
+   ],
+   "pose": "Leaning her hip against a lion armrest, weight on her left leg, right boot toe resting crossed. Her left hand holds the half-peeled blood orange up at eye level; her right hand draws the paring knife round it, a long unbroken spiral of peel hanging down. She smiles at the orange, lips parted mid-word.",
+   "shape": "lean",
+   "setting": "At morning, on a cold clear day, in the emperor's box: a high balcony of purple marble, a gold throne beneath a shell canopy, lion armrests, a fruit bowl, a steep drop to distant seats. A lacquered tray of peeled fruit on the throne cushion. Low morning sun comes across the marble and catches gold off the throne onto her brass frogging and cheek.",
+   "faces": [
+    "calm and dreamy, a faint smile, eyes on the viewer",
+    "a wide, delighted confident grin, eyes bright",
+    "brows down, jaw set, glaring as if the viewer broke her peel",
+    "eyes wide, mouth open, flustered and flushed, the orange cloth slipping over one eye"
+   ]
+  },
+  {
+   "id": "southerner-woman--cooking-2",
+   "name": "Indian Pulled-Chai Den Lecturer",
+   "twist": "a den-store tea cook who knows forty spice blends by their grind and lectures on every one in a flat, gloomy voice while pulling the tea in arm-long ribbons",
+   "personality": "Earnest, melancholic and tireless; rarely smiles, resents being interrupted, and never stops explaining the cardamom.",
+   "archetypes": [
+    "nerd",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "an Indian face with tanned golden-brown skin, heavy-lidded dark eyes, thick straight brows, a long nose with a small gold stud, a heavy black braid",
+   "bodyText": "voluptuous build, heavy bust and wide hips, rounded arms and thighs under the clinging silk, tanned skin bare at the throat and hands",
+   "heightCm": 172,
+   "clothes": "a skintight long-sleeved bodysuit of plum silk in an elven cut, a fitted green-embroidered bodice panel stitched over the bust, leaf-vine embroidery winding down both sleeves and legs; a narrow saffron sash; soft knee-high wrap boots",
+   "clothingSubtype": "skintight, elven-cut silk bodysuit",
+   "kit": "a long-spouted brass tea pot; a brass tea cup; a spice pouch at the sash",
+   "variant": "brass chai pot and cup",
+   "work": "tea cook: raises the pot high and pours a long ribbon into the low cup; tips the cup back into the pot",
+   "palette": [
+    [
+     "plum",
+     "#5b2a4e"
+    ],
+    [
+     "saffron",
+     "#e0a526"
+    ],
+    [
+     "deep teal",
+     "#2a7b7a"
+    ]
+   ],
+   "pose": "Planted wide, hips set, chest square. Her right arm is raised high with the brass pot, pouring an arm-long ribbon of steaming tea down into the cup held low in her left hand at her hip. Her eyes are on the viewer, not the tea, mouth mid-sentence, utterly unimpressed.",
+   "shape": "power stance",
+   "setting": "At afternoon, in rain, in the basalt sleeping rings: a nest of dark slopes turned into interlocked winter den stores; antler plate stands, warm bark shelves, unfurled blue wraps. A small clay brazier with a steaming pot, spice jars on a bark shelf. Grey rain light falls over the dark basalt while the brazier lights her from below, warm on the silk.",
+   "faces": [
+    "flat and gloomy, heavy-lidded, eyes on the viewer",
+    "a rare confident grin, one brow raised, smug about the blend",
+    "brows knotted, lips pressed thin, glaring with sullen anger",
+    "eyes wide, mouth open, flustered, the braid flipped over her shoulder"
+   ]
+  },
+  {
+   "id": "southerner-woman--cooking-3",
+   "name": "Beach Pearl-Basin Fish Zealot",
+   "twist": "a beach-born fish cook who treats every catch as a holy rite, scales it with a knife she calls her blade, and means to be the duke's first cook before the year is out",
+   "personality": "Fierce, devout and calculating; preaches the creed of the clean fish to anyone near and remembers every useful name she meets.",
+   "archetypes": [
+    "crusader",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a Beach islander face with fair sun-freckled skin, a round face with a short upturned nose, wide grey-green eyes, wind-chapped cheeks, wet sandy-blonde hair in a thick plait",
+   "bodyText": "voluptuous build, deep bust and broad hips filling the knit, strong forearms, fair freckled skin pinked by the cold",
+   "heightCm": 174,
+   "clothes": "a body-hugging long-sleeved knitted wool dress in Nordic cut, high round neck, cabled from bust to hip, falling to the calf; a fitted hide bodice laced over it; sleeves pushed up to the elbow; sealskin boots",
+   "clothingSubtype": "body-hugging, Nordic knitted dress",
+   "kit": "a broad straight scaling knife with a silver crossguard; a large silver fish",
+   "variant": "broad scaling knife",
+   "work": "fish cook: drags the knife against the grain in a spray of scales; rinses the fish in the silver basin",
+   "palette": [
+    [
+     "slate blue",
+     "#4a5d78"
+    ],
+    [
+     "pearl white",
+     "#ece6da"
+    ],
+    [
+     "rust",
+     "#a8492a"
+    ]
+   ],
+   "pose": "Kneeling on her right knee before a silver basin, back straight. Her left hand pins a huge silver fish flat across the basin rim; her right hand drives the crossguarded scaling knife along it against the grain, a spray of glinting scales lifting. Her chin is high, eyes on the viewer, devout and fierce.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in rain, in the pearl horizon stations: tide-mark chapels facing the far sea; pearl discs, pale blue flags, clean silver basins. A wet stone ledge, a basket of catch at her knee. The last pearly dusk light glints off the silver basin and the wet scales onto her face and forearms.",
+   "faces": [
+    "level and solemn, chin high, eyes on the viewer",
+    "a bold confident grin, freckled cheeks lifted",
+    "jaw clenched, brows down, a zealot's hard glare",
+    "eyes wide, mouth open, flustered, a fish scale stuck on her nose"
+   ]
+  },
+  {
+   "id": "southerner-woman--cooking-4",
+   "name": "Mediterranean Bridge-Line Grumbler",
+   "twist": "a bridge-stall cook who catches the day's fish through the gaps in the planks, complains about the swallows, the fog and the river, and has outlived three bridges like this one",
+   "personality": "Crotchety, wry and self-reliant; contradicts everyone, eats half her own stock, and always knows where the fish are.",
+   "archetypes": [
+    "curmudgeon",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a strong aquiline nose, thick dark brows, heavy-lidded brown eyes with laugh lines, a wide mouth, dark curls pinned up loosely",
+   "bodyText": "curvy build, long-legged and tall, full hips and bust, a soft belly, olive skin bare on the shoulders, arms and one long thigh",
+   "heightCm": 177,
+   "clothes": "a short sleeveless lemon-yellow linen tunic slit high up one hip, open low at the back, worn over a laced olive bodice that holds the bust; linen shorts beneath; bare feet; a terracotta cord tied at the waist",
+   "clothingSubtype": "revealing, slit linen tunic over a bodice",
+   "kit": "a hazel fishing line on a wooden spool; a clay jar of olives",
+   "variant": "hand line and spool",
+   "work": "bridge cook: drops the line through the plank gap; flips the catch onto the brazier grill",
+   "palette": [
+    [
+     "lemon yellow",
+     "#e9d34a"
+    ],
+    [
+     "olive green",
+     "#6b7a2c"
+    ],
+    [
+     "terracotta",
+     "#b5532f"
+    ]
+   ],
+   "pose": "Lying on her side along the planks, propped on her left elbow, one long leg bent over the other, the slit falling open at her hip. Her right hand holds the fishing line taut through a gap in the planks; her left fingers hold an olive at her lips. She looks up at the viewer, unimpressed.",
+   "shape": "recline or lie",
+   "setting": "At noon, in light fog, in the covered bridge: a long roofed footbridge with diamond lattice sides painted red, worn planks, swallow nests in the rafters, river glinting through the gaps. A small iron brazier and a clay olive jar beside her. Pale foggy noon light falls through the lattice in soft diamonds across her skin.",
+   "faces": [
+    "sour and bored, one brow up, eyes on the viewer",
+    "a crooked, knowing confident grin",
+    "scowling hard, lips pressed, brows thunderous",
+    "eyes wide, mouth open, flustered, an olive half out of her mouth"
+   ]
+  },
+  {
+   "id": "southerner-woman--cooking-5",
+   "name": "Mediterranean Arm's-Length Fork Fighter",
+   "twist": "a shy roast cook who fights only with her longest toasting fork, held at full arm's length so the enemy stays as far away as she can keep it",
+   "personality": "Fearful, quiet and slow to trust; silent among strangers, warm and chattering with the few who earn it, and always first to run.",
+   "archetypes": [
+    "coward",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, large dark eyes, a long fine nose, a small pointed chin, snowflakes in loose black hair cut to the jaw",
+   "bodyText": "slender build, long narrow limbs, a small bust and slim hips, olive skin bare at the midriff and thighs, goosebumped in the cold",
+   "heightCm": 168,
+   "clothes": "a cropped coral bandeau bodice; a short charcoal wrap skirt over snug linen shorts; a cream wool shawl wound round her shoulders; laced sandals with wool foot-wraps",
+   "clothingSubtype": "skimpy, cropped bodice and wrap skirt",
+   "kit": "a long iron two-tined toasting fork; a sausage on a string at her belt",
+   "variant": "long toasting fork",
+   "work": "roast cook: turns sausages on the fork over the coals; slides them off onto bread",
+   "palette": [
+    [
+     "charcoal",
+     "#2b2a2f"
+    ],
+    [
+     "coral",
+     "#e26a52"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Thrusting the long toasting fork out at full arm's length in both hands, tines sunk into a clay golem's cracked shoulder, while her hips and head lean as far back as her body allows. Her front foot is planted, back heel lifting. Her eyes are wide on the viewer, terrified, teeth gritted.",
+   "shape": "thrust or lunge",
+   "setting": "At night by fire, in snowfall, in the marl kiln wood: a claywork wood where casting forms ring shallow marl pits; scarred brick moulds, glaze test tiles, striped drying frames. A hulking cracked clay golem at the frame's edge, a low ember-glowing kiln. Orange kiln light rakes across her from one side, snowflakes bright in it.",
+   "faces": [
+    "shy and wary, chin tucked, eyes on the viewer",
+    "a small surprised confident grin, cheeks pink",
+    "brows down, lips tight, angry and trembling",
+    "eyes huge, mouth open in a squeak, flustered, snow on her nose"
+   ]
+  }
+ ],
+ "tokens": 8383,
+ "secs": 88
+}

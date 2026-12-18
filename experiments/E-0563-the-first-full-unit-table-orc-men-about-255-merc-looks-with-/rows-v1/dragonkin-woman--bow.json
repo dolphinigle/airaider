@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 kneels at a tomb knight in the rain-lit nave, stitching a torn regimental colour; shape kneel or crouch, quiet. 2 strolls the dusty dead quarter, a bald vulture on her gauntlet, mid-pitch with an open hand; walk or stride, quiet. 3 rears up in the snowy plaza at night, laughing, clubbing a gargoyle overhead with her spiked horn bow; overhead, combat. 4 stands planted on a nest-cliff ledge at dusk, holding up a smoking scent-censer to bargain with the hive; power stance, work. 5 hangs in a quarry rope seat at dawn, boots braced on the granite, drawing sideways in terror; brace or block, combat. 6 lunges low out of a haunted bedroom doorway, drowsy-eyed, bow drawn flat at hip; thrust or lunge, combat. No shape repeats in the group. None uses sit, draw or aim, turn, lean, leap, throw, haul or recline, which the table already has three or four of each. With the scenery hidden, the six stories still differ: a seer at prayer-like needlework, a broker with a bird, a joyful brute, an eager inventor, a terrified climber, a sleepy guardian."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--bow-1",
+   "name": "Colour-Mending Tomb Seer",
+   "twist": "a colour-sergeant who mends the regiment's battle flags and stitches into each hem the name of whoever will fall next, only smiles when asked how she knows, and always takes the front rank herself",
+   "personality": "soft-spoken, amused and cryptic, answers every question with a question, and is unbending on honour: she has never turned down a worthy challenge",
+   "archetypes": [
+    "mysterious",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a long narrow face with high sharp cheekbones edged in small slate-grey scales, heavy-lidded silver eyes, a thin knowing smile, swept-back black horns, black hair in a tight braided crown",
+   "bodyText": "slender build, long-waisted and narrow-hipped, pale cool skin, a line of slate-grey scales down the side of her neck and over the backs of her hands, a long slate-scaled dragon tail",
+   "heightCm": 169,
+   "clothes": "a fitted scarlet regimental officer's coat buttoned to the throat with a high stiff collar and tarnished gilt frogging across the chest, tails split to let her tail through; close slate-navy breeches; black knee boots; a crimson silk sash knotted at the hip; white gauntlet cuffs",
+   "clothingSubtype": "military, fitted officer's coat (colour-sergeant)",
+   "kit": "a blackthorn longbow wired with silver, a slate-leather quiver of grey-fletched arrows, a torn scarlet-and-gilt regimental colour, a silver needle case, a spool of gilt thread",
+   "variant": "silver-wired blackthorn longbow",
+   "work": "Tailoring: drawing the needle up on a long gilt thread; biting the thread off at the hem",
+   "palette": [
+    [
+     "regimental scarlet",
+     "#a3202a"
+    ],
+    [
+     "slate navy",
+     "#2b3a55"
+    ],
+    [
+     "tarnished gilt",
+     "#b8973e"
+    ]
+   ],
+   "pose": "Kneeling on her right knee, back straight as a parade, the torn regimental colour draped over her left thigh. Her left hand pinches the hem flat; her right hand draws a silver needle up high on a long gilt thread. The longbow leans against her shoulder. Her eyes are lowered to the stitch, a faint private smile on her lips.",
+   "shape": "kneel or crouch",
+   "setting": "At morning, in rain, in the cathedral nave: an immense pale nave with branching pillars like trees, one great rose window streaming with rain, a forest of candles, a swinging silver censer, carved tomb knights, an empty nave. A carved stone knight lies on his tomb beside her, a candle stand at his feet. Rose-window light falls in red and blue patches across her scarlet coat, and the candles warm her face from below.",
+   "faces": [
+    "calm, heavy-lidded silver eyes on the viewer, a faint closed-lip smile",
+    "a slow sly grin, one brow raised, as if she knows your future",
+    "eyes narrowed, jaw set, horns tilted forward in cold challenge",
+    "eyes wide, cheeks pink, a needle pinched in her lips, caught off guard"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-2",
+   "name": "Vulture-Broker of the Dead Quarter",
+   "twist": "a bird-dealer who sells half-trained carrion birds to vain nobles as rare falcons, charms every buyer down to the last coin, then grumbles for an hour about each of them, and keeps for herself the one bald old vulture nobody would buy",
+   "personality": "honey-voiced and winking while she sells, crotchety and long-winded once the buyer is gone, and shrewder than her complaints let on",
+   "archetypes": [
+    "smooth talker",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with full painted lips and a beauty mark, sleepy-lidded amber eyes, glossy obsidian scales at the temples, short curved black horns, sleek dark-plum hair pinned up with loose curls at the nape",
+   "bodyText": "curvy build, full hips and bust, a narrow waist, warm tan skin, obsidian scales scattered over her shoulders and along her collarbones, a thick black dragon tail with a glossy sheen",
+   "heightCm": 180,
+   "clothes": "a skin-tight plum kid-skin hunting suit laced up both sides from ankle to ribs, under a structured dusty-rose laced corset-bodice that lifts her bust and leaves the shoulders bare; a heavy brass-studded falconer's gauntlet on her left forearm; tall heeled riding boots",
+   "clothingSubtype": "skintight hunting suit with corset-bodice",
+   "kit": "a gazelle-horn recurve, a plum quiver of short arrows, a brass-studded falconer's gauntlet, a hooded bird lure on a cord, a bald lappet-faced vulture companion",
+   "variant": "gazelle-horn recurve",
+   "work": "Animal Handling: coaxing the vulture onto her gauntlet with a scrap of meat; smoothing its ruffled neck feathers with two fingers",
+   "palette": [
+    [
+     "plum black",
+     "#3a2033"
+    ],
+    [
+     "dusty rose",
+     "#c98b8f"
+    ],
+    [
+     "falconer's brass",
+     "#b5893b"
+    ]
+   ],
+   "pose": "Strolling mid-stride, hips swaying, her front heel landing. A big bald vulture rides on her raised left gauntlet, wings half-spread. Her right hand is held out palm up in an easy salesman's offer, the recurve slung across her back. She is turned toward the viewer, lips parted in a silky smile, one brow raised.",
+   "shape": "walk or stride",
+   "setting": "At noon, in dusty haze, in the old noble quarter: the ruined mansions of a dead city; black banners, bats, coffins, blood-red candles. A cracked marble stair and a lidless coffin stand behind her, and bats hang from a broken balcony. Harsh noon light through the drifting dust bleaches the stone, gleams on her kid-skin and casts the vulture's shadow across her hip.",
+   "faces": [
+    "composed, chin tilted, amber eyes on the viewer, a hint of a smirk",
+    "a dazzling sales grin, lashes lowered, utterly confident",
+    "lips pursed, eyes rolled half-shut in long-suffering irritation, scowling",
+    "eyes wide, mouth dropped open, a vulture feather stuck in her hair"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-3",
+   "name": "Snowfall Horn-Club Bellower",
+   "twist": "a hulking camp racer who can barely whisper her name to a stranger, then laughs like a rockslide in any fight, and clubs whatever her arrows bounce off with the spiked shed-horn bow she grew herself",
+   "personality": "silent and pink-cheeked with newcomers, warm and chattering with her squad, and wild, loud and joyful when she fights, with no use for rules",
+   "archetypes": [
+    "dandere",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a broad strong face with a wide mouth and gap-toothed grin, copper scales over her cheekbones and brow ridge, big round green eyes, thick copper-red horns curling back past her ears, a mane of wild auburn hair",
+   "bodyText": "voluptuous build, heavy bust, wide hips and powerful thighs, a soft belly over strong muscle, golden-brown skin, copper scales across her shoulders and down her outer arms, a long thick copper dragon tail",
+   "heightCm": 175,
+   "clothes": "a hide halter bound with hammered bronze plates over the breasts, leaving her midriff bare; a short fur-edged war-kilt slit at the hip over snug hide shorts; fur-wrapped boots; bronze arm rings on both biceps; a teal-dyed wool scarf knotted at the throat",
+   "clothingSubtype": "revealing barbarian halter and war-kilt",
+   "kit": "a spiked shed-horn warbow with a bronze spike capping the lower limb, a fur quiver of heavy arrows, bronze arm rings",
+   "variant": "spiked shed-horn warbow",
+   "work": "Athletics: sprinting the camp hurdles; heaving a training stone up onto her shoulder",
+   "palette": [
+    [
+     "glacier teal",
+     "#46b3b0"
+    ],
+    [
+     "bloodstone red",
+     "#8e1f2c"
+    ],
+    [
+     "pale gold",
+     "#e8c871"
+    ]
+   ],
+   "pose": "Rearing up on her toes, back arched and belly stretched, tail lashed out behind her for balance. Both fists grip the warbow by its middle high above her head, the bronze-spiked limb aimed down at a gargoyle's cracked skull below her. Her quiver hangs half-empty at her hip. She is laughing wide, eyes blazing, snow catching in her hair.",
+   "shape": "overhead",
+   "setting": "At night by firelight, in falling snow, in the statue plaza: the toppled statues of a fallen city; cracked statues, empty plinths, stone rubble, carved wards. A winged stone gargoyle crouches broken-winged at her feet, spent arrows snapped against its hide. A burning brazier on a plinth throws orange light up her copper scales and bronze, and the snow glows gold around her.",
+   "faces": [
+    "shy and quiet, eyes on the viewer, cheeks faintly pink, lips pressed together",
+    "a huge gap-toothed laughing grin, eyes squeezed bright",
+    "teeth bared in a roar, brows down, horns lowered",
+    "beet-red, eyes huge, both cheeks puffed out in flustered panic"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-4",
+   "name": "Hive-Parley Scent Inventor",
+   "twist": "the company's envoy to the insect hives, who invented her own scent-language to bargain with giant wasps, climbs the worst nest cliffs for the thrill of it, and has twice set her own fringe alight testing a new blend",
+   "personality": "bright, restless and reckless, she grins at every new danger and treats every experiment as a worthy risk; she never quite stops scribbling notes",
+   "archetypes": [
+    "thrill-seeker",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a round rosy face with a snub nose and a scatter of freckles, jade-green scales at the jaw, bright eager hazel eyes, a singed, uneven fringe of chestnut hair under her hood, short stubby jade horns poking through it",
+   "bodyText": "curvy build, soft round hips and full bust, rosy fair skin, small jade scales over her knuckles and along her wrists, a jade-green dragon tail with a pale belly stripe",
+   "heightCm": 177,
+   "clothes": "a thick quilted oatmeal wool coat buttoned high to the chin and belted at the waist; a moss-green wool hood and long wrapped scarf; heavy wool trousers wrapped in puttees from knee to ankle; fingerless mittens; sturdy hobnailed boots",
+   "clothingSubtype": "plain quilted winter coat and puttees",
+   "kit": "a brass-sighted tamarisk bow, a moss-green quiver, a clay scent-censer on a short chain, a folding paper fan, a wax tablet on a cord",
+   "variant": "brass-sighted tamarisk bow",
+   "work": "Negotiation: holding the smoking scent-offering out toward the hive; fanning the scent into the nest mouth",
+   "palette": [
+    [
+     "moss green",
+     "#5d6b3c"
+    ],
+    [
+     "oatmeal",
+     "#d4c4a0"
+    ],
+    [
+     "kiln rust",
+     "#9b4a26"
+    ]
+   ],
+   "pose": "Planted feet wide on a narrow ledge, knees soft, weight square. Her left hand holds a smoking clay censer out at arm's length by its short chain; her right hand flicks a paper fan behind it. The bow is strapped across her back. Her eyes are wide and shining, and her grin is huge.",
+   "shape": "power stance",
+   "setting": "At dusk, in falling snow, in the nest cliffs: paper nests the size of houses; webs, egg sacs, husks, burrows. A grey papery nest mouth gapes before her, a giant wasp's head just emerging. Pale green smoke curls from the censer. Low violet dusk light catches the snowflakes, and the smoke glows green on her rosy cheeks.",
+   "faces": [
+    "bright and curious, hazel eyes on the viewer, lips quirked",
+    "a wide reckless grin, freckled cheeks bunched up, eyes sparkling",
+    "brows knotted, mouth tight, jabbing a frown at a failed result",
+    "fringe smoking, eyes huge, mouth a shocked O"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-5",
+   "name": "Rope-Seat Quarry Lookout",
+   "twist": "a jumpy quarry lookout who tells every worker to his face exactly how this cliff will kill him, flinches at every falling pebble, and has outlived all of them by eating whatever she can catch on the rock",
+   "personality": "blunt to the bone and never softens a word, yet jittery and certain the worst is coming; she resents everyone who laughs at her warnings",
+   "archetypes": [
+    "blunt",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a thin angular face with hollow cheeks and dark rings under wide pale-blue eyes, silver-white scales at the temples, a sharp pointed chin, small swept-back silver horns, cropped ash-blonde hair sticking up",
+   "bodyText": "slender build, wiry and narrow, freckled pale skin, silver-white scales along her forearms and down her spine, a thin whip-like silver dragon tail",
+   "heightCm": 173,
+   "clothes": "the quarry guard's plain cornflower-blue wool watch-coat with brass buttons, cut short at the hip; a chalk-white linen shirt under it; snug graphite wool breeches; a rope sit-harness looped round her thighs; laced hobnailed boots",
+   "clothingSubtype": "plain quarry-guard watch uniform with climbing harness",
+   "kit": "a rawhide-backed larch shortbow, a stiff hip quiver, a coil of rope, a snare wire pouch",
+   "variant": "rawhide-backed larch shortbow",
+   "work": "Survival: setting a wire snare in a rock crack; skinning a rock hare with a small knife",
+   "palette": [
+    [
+     "chalk white",
+     "#f1efe8"
+    ],
+    [
+     "cornflower",
+     "#5b7fc0"
+    ],
+    [
+     "graphite",
+     "#3b3d42"
+    ]
+   ],
+   "pose": "Hanging in a rope seat, both boots braced flat against the sheer cut stone, knees bent, leaning back hard against the ropes. Her body is twisted sideways and down, the shortbow at full draw in her left fist, the right knuckle at her jaw. Her tail is wrapped tight round the rope, her eyes wide, her teeth gritted.",
+   "shape": "brace or block",
+   "setting": "At dawn, in hard cold, in the open quarry: a sheer pink granite hillside sawn flat like cut cheese, squared blocks on rollers, a swing crane, dangling rope seats, long lines of iron wedges. A grey cliff-crawler lizard scrambles up the sawn face below her, frost on the iron wedges. The low pink dawn sun rakes across the granite and gilds her silver scales, her breath fogging white.",
+   "faces": [
+    "wary, pale eyes on the viewer, mouth flat, shoulders hunched",
+    "a tight, shaky grin of relief, eyes still too wide",
+    "eyes narrowed, lip curled, glaring a hard blunt warning",
+    "shrieking, eyes huge, horns flat back, hair on end"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--bow-6",
+   "name": "Ceiling-Bed Sleepy Warder",
+   "twist": "the company's sign-painter, who naps through every alarm, paints sleepy little faces on everything she owns, and will not budge an inch once she has decided someone is hers to guard",
+   "personality": "drowsy, soft and kind to everyone, forgives every slight, but turns stubborn as stone over anyone she has chosen to protect",
+   "archetypes": [
+    "nemuidere",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a soft oval face with plump cheeks, heavy-lidded drowsy violet eyes, a sleepy half-smile, rose-gold scales dusting the cheekbones, small rounded rose-gold horns, long tousled lilac hair with a pillow crease",
+   "bodyText": "voluptuous build, full bust and generous hips, a soft waist, warm cream skin, rose-gold scales over her shoulders and the backs of her thighs, a plush rose-gold dragon tail",
+   "heightCm": 171,
+   "clothes": "a lavender wool uniform jacket tailored tight to the waist with cream braid frogging and a stiff collar, sleeves pushed up, paint-flecked; cream fitted breeches; glossy black riding boots; a black-cherry neck ribbon",
+   "clothingSubtype": "body-hugging tailored uniform jacket and breeches",
+   "kit": "a gesso-painted lime-wood recurve painted with tiny sleepy faces, a lavender quiver, a paint-stained brush tucked behind one horn",
+   "variant": "gesso-painted lime-wood recurve",
+   "work": "Artistry: dabbing a sleepy face onto a shop sign; leaning back to squint at the brushwork",
+   "palette": [
+    [
+     "lavender",
+     "#9d86c4"
+    ],
+    [
+     "cream",
+     "#f3e6c8"
+    ],
+    [
+     "black cherry",
+     "#4c1a2b"
+    ]
+   ],
+   "pose": "Lunging forward low from a doorway, front knee bent deep, back leg straight. The painted recurve is at full draw held nearly flat at her hip, the right hand pulled back past her ribs. Her tail is braced on the floor behind her. Her eyes are still heavy-lidded, but her jaw is set hard.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in clear weather, in the locked guest room: a single crooked bedroom with peeling mustard plaster, a four-poster bed nailed to the ceiling, claw marks around the door, salt across the sill, a rocking chair facing the corner. A pale clawed hand reaches from behind the rocking chair. Clear afternoon light slants through a dusty window across the salt line, warming her lavender jacket and rose-gold scales.",
+   "faces": [
+    "drowsy and gentle, violet eyes half-lidded on the viewer, a soft smile",
+    "a sweet sleepy beam, cheeks round, eyes crinkled",
+    "heavy-lidded but glaring, mouth set firm, stubbornly angry",
+    "jolted awake, eyes wide, hair sticking up, a paint smudge on her nose"
+   ]
+  }
+ ],
+ "tokens": 15645,
+ "secs": 160
+}

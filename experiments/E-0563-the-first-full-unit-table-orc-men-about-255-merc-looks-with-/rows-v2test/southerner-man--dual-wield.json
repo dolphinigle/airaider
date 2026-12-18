@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 penitent ex-overseer on one knee, gripping a planted sickle-sword and a broken collar (kneel or crouch); 2 sweet-smiling islander holding a crossed-hatchet guard (brace or block); 3 armoured glutton sweeping two cleavers level, flatbread in his teeth (side swing); 4 greedy officer in a red frenzy, sabre driven forward (thrust or lunge); 5 bespectacled show-off brushing grime from a carved brow (lean); 6 shy giant embroidering someone else's sash (sit). No shape repeats, and there is no overhead swing or leap. With the scenery hidden they still read as guilt, false courtesy, appetite, greed, enthusiasm and shyness."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--dual-wield-1",
+   "name": "Desert Chainbreaker in Rags",
+   "twist": "Once drove thrall caravans across the dunes; now he carries half of the first collar he ever broke open, and charges first at anyone who still sells people.",
+   "personality": "Fiery, blunt and generous, loud for every cause but silent about his own guilt.",
+   "archetypes": [
+    "penitent",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a desert nomad face, warm brown skin, a strong hooked nose, deep-set amber eyes under heavy straight brows, a short black beard along a square jaw, a thin pale scar through the lower lip, wild shoulder-length black curls",
+   "bodyText": "bara build, huge shoulders and chest, thick arms, sculpted hard abs and a narrow waist, smooth warm brown skin, bare from the neck to the hips",
+   "heightCm": 179,
+   "clothes": "a torn rust-red desert headcloth worn loose round the neck and off one bare shoulder, no shirt, frayed ash-linen wrapped trousers slung low on the hips and ripped open along both thighs, a wide cracked black belt, linen strips wound round the forearms, worn sandals",
+   "clothingSubtype": "ragged desert wanderer, bare-chested",
+   "kit": "two bronze-hilted sickle-swords with nicked dark blades, half of a broken iron collar on a belt cord",
+   "variant": "twin sickle-swords",
+   "work": "Leadership: walks the line of recruits correcting their stances; slams a fist to his chest to rally them",
+   "palette": [
+    [
+     "rust red",
+     "#9c4a2c"
+    ],
+    [
+     "ash linen",
+     "#cbbfa6"
+    ],
+    [
+     "char black",
+     "#2b2624"
+    ]
+   ],
+   "pose": "Down on one knee, broad back bowed, his right hand gripping the hilt of one sickle-sword planted point-down before him, the second hooked through his belt. His left hand holds the broken half collar against his bare chest. His head is lifting, jaw clenched, eyes wet and burning.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in gloom, in the thrall mines: deep mine tunnels, ore carts, cage wagons, iron collars on a peg rack, a chained line of empty manacles.",
+   "faces": [
+    "steady heavy-browed look, lips closed, a trace of sorrow in the amber eyes",
+    "broad fierce grin, teeth bared, brows high, chin thrust up",
+    "brows slammed down, nostrils flared, teeth clenched in open fury",
+    "eyes huge, mouth fallen open, cheeks darkly flushed, curls sticking out"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-2",
+   "name": "Beach Oathkeeper with Boarding Axes",
+   "twist": "Has never broken an oath in his life, because he words each one himself and smiles while you miss the loophole.",
+   "personality": "Warm, courteous and patient to your face, a spiteful gossip behind your back, yet truly bound by his given word.",
+   "archetypes": [
+    "honor-bound",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a southern beach islander face, fair sun-flushed skin, freckles across a straight short nose, pale sea-green eyes with a slight droop, a dimpled chin, a clean-shaven jaw, sun-bleached sandy hair tied in a short tail",
+   "bodyText": "hunk build, broad swimmer's shoulders, a firm full chest and a trim waist showing through the cloth, smooth fair skin with sun-flushed forearms and throat",
+   "heightCm": 179,
+   "clothes": "a plain cream canvas pullover shirt laced at the throat with the sleeves rolled to the elbow, a sea-blue sleeveless wool jerkin buttoned over it, straight cream sailcloth trousers, a tarred rope belt, a knotted blue neckerchief, sturdy brown ankle boots",
+   "clothingSubtype": "plain harbour sailor",
+   "kit": "two short boarding axes with ash handles and back-spikes, a string of carved shell oath-tokens at the belt",
+   "variant": "twin boarding axes",
+   "work": "Crafting: whittles a new axe handle in long curls; binds the grip tight with tarred cord",
+   "palette": [
+    [
+     "sea-washed blue",
+     "#5f86a3"
+    ],
+    [
+     "cream canvas",
+     "#e6dcc3"
+    ],
+    [
+     "tarred brown",
+     "#4a3525"
+    ]
+   ],
+   "pose": "Sunk low in a wide guard, back heel dug in, front knee bent, an axe in each fist with the hafts crossed and locked before his chest. His forearms strain, the shell tokens swing out from his belt, and above the crossed axe heads he wears a perfectly sweet, polite smile with cold eyes.",
+   "shape": "brace or block",
+   "setting": "In the morning, in thin fog, in the snow bear den: a deep white pit banked with packed snow, a blue frozen pool, claw grooves down the walls.",
+   "faces": [
+    "mild pleasant look, lips softly curved, sea-green eyes measuring",
+    "charming dimpled grin, one brow raised, too friendly to trust",
+    "the sweetness gone, lips thin, eyes flat and icy, jaw tight",
+    "caught out, eyes wide, crooked frozen smile, freckled cheeks bright pink"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-3",
+   "name": "Mediterranean Cleaver Gourmand",
+   "twist": "Can tell from one sniff what you ate, where you ate it and who you ate it with, and only hints at it, between bites.",
+   "personality": "Soft-spoken, amused and unreadable, until someone reaches for his plate.",
+   "archetypes": [
+    "glutton",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin, a long high-bridged Roman nose, half-lidded dark brown eyes with thick lashes, full cheeks, a curled black moustache and a small pointed beard, glossy black hair slicked back",
+   "bodyText": "musclegut build, massive arms and chest with a big round firm belly pushing forward, smooth olive skin bare across the belly, one shoulder and both upper arms",
+   "heightCm": 175,
+   "clothes": "a cropped bronze scale vest open down the front over the bare round belly, one large layered bronze shoulder guard on the left, an aubergine silk sash with small brass bells, loose saffron silk trousers gathered into bronze greaves, bronze bracers, soft pointed boots",
+   "clothingSubtype": "one-shouldered scale armour over bazaar silks",
+   "kit": "two broad square-tipped war cleavers with brass-ringed spines, a folded flatbread, a spice pouch at the sash",
+   "variant": "twin war cleavers",
+   "work": "Negotiation: slides a dish across the table as he names a price; taps one finger on the scales and waits",
+   "palette": [
+    [
+     "saffron",
+     "#d99a1e"
+    ],
+    [
+     "old bronze",
+     "#8c6a35"
+    ],
+    [
+     "deep aubergine",
+     "#3f2346"
+    ]
+   ],
+   "pose": "Mid-spin on the ball of one foot, both arms flung out to the same side, the two cleavers sweeping level at waist height one behind the other. His sash and saffron trousers whip round his legs, his bare belly leads the turn, and a folded flatbread is clamped in his teeth under calm, half-lidded eyes.",
+   "shape": "side swing",
+   "setting": "At night by lamplight, under a clear sky, in the grinding room: tall sandstone wheels in water troughs, bare blades laid on blue felt, wet grey grit up the walls.",
+   "faces": [
+    "half-lidded knowing look, a faint smile under the curled moustache",
+    "slow smug grin, full cheeks lifted, a crumb at the corner of the mouth",
+    "heavy lids narrowed to slits, moustache bristling, lips pressed hard",
+    "cheeks stuffed full, eyes popping, brows shot up, face red"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-4",
+   "name": "Mediterranean Wolf-Fur Sabre Captain",
+   "twist": "Flirts with whoever pays the company, then sees red in battle and later bills for every stroke of it.",
+   "personality": "Silky, flattering and shamelessly greedy off the field, silent and terrifying on it.",
+   "archetypes": [
+    "berserker",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin, a straight Greek nose, sharp high cheekbones, hazel-gold eyes, a beauty mark under the left eye, dark stubble on a cleft chin, dark brown wavy hair swept back with one loose lock, a gold ring in one ear",
+   "bodyText": "hunk build, wide shoulders, a deep firm chest, defined abs and strong thighs, smooth olive skin showing down the open front of the jacket",
+   "heightCm": 176,
+   "clothes": "a waist-length wine-crimson officer's jacket with gold braid worn open over the bare chest, a thick grey wolf-fur collar, a wolf-fang cord at the throat, fitted wolf-grey breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow hide belt, tall black riding boots with fur cuffs",
+   "clothingSubtype": "cavalry officer in wolf furs, open jacket",
+   "kit": "a curved cavalry sabre with a gilt guard, a long parrying dagger with a matching hilt, gold rings on the fingers",
+   "variant": "sabre and parrying dagger",
+   "work": "Roguery: eases a lock open with two thin picks; palms a coin and rolls it across his knuckles",
+   "palette": [
+    [
+     "wine crimson",
+     "#7d1530"
+    ],
+    [
+     "wolf grey",
+     "#8d8f92"
+    ],
+    [
+     "gold braid",
+     "#d4af4a"
+    ]
+   ],
+   "pose": "Stretched in a deep forward lunge, front knee bent hard, back leg straight, the blood-streaked sabre driven out at full reach in his right hand. His left hand holds the parrying dagger reversed behind his hip. The open jacket flies back from his bare chest, eyes blazing, teeth bared in a wild snarl.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in drifting dust, in the porcelain rain galleries: a lacquer cistern workshop, glazed catch cups, black drain doors, blue wading mats.",
+   "faces": [
+    "cool appraising look, one brow slightly lifted, lips relaxed",
+    "dazzling flirtatious grin, eyes narrowed with greed, loose lock over the brow",
+    "eyes wide and bloodshot, teeth bared, neck cords standing out",
+    "jaw dropped in horror, brows high, flushed to the ears"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-5",
+   "name": "Mediterranean Antiquary Blade-Dancer",
+   "twist": "Fights with two ancient short swords he dug up himself, and performs the life story of their first owner whether or not you asked.",
+   "personality": "Sunny, theatrical and endlessly informed; every fact deserves a flourish.",
+   "archetypes": [
+    "nerd",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin, a broad nose with a small bump, large bright grey-green eyes behind round brass spectacles, thick expressive brows, a wide mouth, clean-shaven with deep smile lines, short tousled chestnut curls",
+   "bodyText": "bara build, very broad shoulders, a heavy sculpted chest, big arms and crisp carved abs over powerful bare thighs, smooth olive skin almost entirely on show",
+   "heightCm": 181,
+   "clothes": "a tiny turquoise silk wrap skirt knotted at one hip and baring both thighs, a coral sash with brass coin trim, a short ivory shoulder cape pinned at one side and leaving the chest bare, brass armlets, an ankle bracelet with little bells, laced sandals",
+   "clothingSubtype": "skimpy bazaar dancer with a scholar's touch",
+   "kit": "two antique leaf-bladed short swords in scabbards at the hips, a bristle brush, round brass spectacles, a small satchel of scrolls",
+   "variant": "twin leaf-bladed short swords",
+   "work": "Lore: brushes dirt from an old carving; unrolls a scroll and follows the line with a fingertip",
+   "palette": [
+    [
+     "turquoise",
+     "#1fa39a"
+    ],
+    [
+     "coral",
+     "#e8694a"
+    ],
+    [
+     "ivory",
+     "#f3ead7"
+    ]
+   ],
+   "pose": "Leaning far over a fallen marble head, his left palm spread on its cheek to take his weight, his right hand scrubbing the carved brow with a bristle brush. One foot is kicked up behind him and his wet cape clings to one shoulder. He beams outward over slipping spectacles, mouth open mid-speech.",
+   "shape": "lean",
+   "setting": "In the afternoon, in rain, in the statue forecourt: a wide white forecourt, giant marble captains with missing heads, the heads lying on the steps, a cracked basin.",
+   "faces": [
+    "bright curious look over the spectacles, lips slightly parted",
+    "huge stage grin, brows dancing, chin tipped up for applause",
+    "spectacles low on the nose, brows knotted, mouth set in stern outrage",
+    "spectacles askew, eyes round, mouth a big O, cheeks glowing red"
+   ]
+  },
+  {
+   "id": "southerner-man--dual-wield-6",
+   "name": "Desert Gentle Giant with Crescent Knives",
+   "twist": "Cannot refuse a favour, so he mends and embroiders for the whole company, and hides a tiny flower in every piece for the people he trusts.",
+   "personality": "Silent, blushing and obliging with strangers; chatty, funny and tender once he feels safe.",
+   "archetypes": [
+    "dandere",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a desert oasis face, deep brown skin, a wide soft nose, large round dark eyes with long lashes, full lips, rounded cheekbones, a neat short black beard, black hair in many thin braids gathered at the nape",
+   "bodyText": "musclegut build, heavy rounded shoulders, thick arms and a big muscled chest above a big round belly, all plain to see under close-fitted cloth, smooth brown skin at the face, throat and hands",
+   "heightCm": 183,
+   "clothes": "a long-sleeved indigo wrapped linen shirt bound snugly round the chest and big belly, a broad sand-coloured waist wrap with embroidered edges, fitted indigo breeches tucked into soft sand suede boots, a dusty-rose scarf folded close round the neck",
+   "clothingSubtype": "close-wrapped desert traveller, fully covered",
+   "kit": "two crescent-bladed knives in carved horn sheaths at the waist wrap, a needle with rose thread, a half-embroidered dusty-rose sash",
+   "variant": "twin crescent knives",
+   "work": "Artistry: draws a long stitch through stretched cloth; holds the piece up and smooths it with his thumb",
+   "palette": [
+    [
+     "night indigo",
+     "#2f3c7e"
+    ],
+    [
+     "dusty rose",
+     "#c98a8a"
+    ],
+    [
+     "warm sand",
+     "#c9a877"
+    ]
+   ],
+   "pose": "Sitting cross-legged with shoulders hunched to look smaller, a half-embroidered sash spread over his big knees. His left hand holds the cloth taut while his right draws a tiny needle and rose thread up to chest height. The sheathed crescent knives rest at his waist. He glances up, caught, with a small bashful smile.",
+   "shape": "sit",
+   "setting": "At dusk, in dusty air, in the mesmerist's temple: an empty temple hall, deserted posts, empty armour, threads of dark light.",
+   "faces": [
+    "shy soft look, chin tucked toward the scarf, lips closed",
+    "warm open grin, round cheeks lifted, eyes shining with sudden confidence",
+    "brows drawn together, full lips pressed tight, hurt and anger in the eyes",
+    "eyes enormous, lips wobbling, blushing hard, scarf bunched up to the chin"
+   ]
+  }
+ ],
+ "tokens": 8813,
+ "secs": 78
+}

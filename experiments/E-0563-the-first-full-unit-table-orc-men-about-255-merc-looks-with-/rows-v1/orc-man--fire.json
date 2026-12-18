@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 sourpuss field-doctor crouched in a burrow doorway, drying soaked bandages over a palm flame while the storm pours (kneel or crouch). 2 prim armoured negotiator lunging a furnace-gauntlet fist through chalk circles (thrust or lunge). 3 jolly crusader leaping a pontoon gap, his broadsword trailing fire (leap). 4 gentle miner standing planted in fog, his fire-pick grounded, holding out a palm flame as a lamp (power stance). 5 vain glass-artist blowing a bauble at a spice stall while his flame shapes the glass (cast or channel). 6 loud slacker aiming a huge brass fire-bellows at something he daren't face (draw or aim). No two shapes repeat. The group avoids haul, side swing and lean, the most-used shapes, and avoids overhead and the staff variant, which the existing Ember Brute uses. With the scenery hidden there are still six stories: a grumbling medic, a courteous duellist, a feasting zealot, a kind lamp-bearer, an artist at work and a bluffer losing his nerve."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--fire-1",
+   "name": "Burrow-Door Cautery Grouch",
+   "twist": "a company field-doctor who seals wounds with a fingertip flame, complains about every patient's thanks, and flinches at every thunderclap of a war long over",
+   "personality": "Sour, fault-finding and grimly steady; he scowls through kindness, and his hands never shake until the sky flashes.",
+   "archetypes": [
+    "sourpuss",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a moss-green orc face, short chipped lower tusks, a heavy scowling brow with a burn-puckered scar through the left eyebrow, deep-set amber eyes ringed with tired shadow, black hair shaved at the sides into a short wet crest",
+   "bodyText": "hunk build, broad shoulders, defined chest and abs, moss-green skin slick with rain, a lattice of old pale burn scars over the forearms",
+   "heightCm": 182,
+   "clothes": "a short sleeveless hooded rain-cape of oiled slate wool thrown open over a bare chest, a rust-brown wrap loincloth knotted low on the hips over bare thighs, wet bone-linen shin wraps and sandals",
+   "clothingSubtype": "skimpy field-healer rain-cape",
+   "kit": "a rolled bundle of linen bandages, a pair of slim iron cautery knives in a hip sheath, a small brass salve tin",
+   "variant": "flame cautery knives",
+   "work": "Doctor: pressing a fingertip flame to seal a stitched cut; wringing and drying bandages over his palm",
+   "palette": [
+    [
+     "Rust brown",
+     "#8a4b2a"
+    ],
+    [
+     "Storm slate",
+     "#5b6470"
+    ],
+    [
+     "Bone linen",
+     "#e2d6bf"
+    ]
+   ],
+   "pose": "Crouched low on his heels in a doorway, knees wide, forearms resting on them, he holds a wet bandage stretched between both hands just above a small flame burning in his upturned left palm, steam rising off the linen, his scowl turned sideways at the rain, the cautery knives at his hip.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in a storm, in The earth burrows: a grassy mound riddled with round burrow doors, smoke curling from clay pipes in the turf, woven door mats, a ring ditch full of spikes, strings of rag charms. He sits under the turf lintel of one round door on a woven mat, rain sheeting past the opening, a rolled stack of bandages beside him; the grey storm light washes the wet mound, while the warm flame in his palm lights his chest and face orange from below.",
+   "faces": [
+    "flat scowl, eyes on the viewer, rain beading on the brow",
+    "a grudging crooked grin, one tusk showing, eyebrow raised",
+    "teeth bared, brow crushed down, glaring straight at the viewer",
+    "eyes wide, shoulders jerked up, mouth half-open as if a thunderclap just caught him"
+   ]
+  },
+  {
+   "id": "orc-man--fire-2",
+   "name": "Prim Furnace-Fist Envoy",
+   "twist": "the company's silk-mannered treaty negotiator, who once burned a village over a bad bargain, now makes every deal fair to atone, and hides a very filthy imagination behind perfect etiquette",
+   "personality": "Courtly and precise in speech, privately lewd in thought, and haunted enough to apologise to every foe before he hits them.",
+   "archetypes": [
+    "secret pervert",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a deep olive-green orc face, long polished lower tusks capped in brass rings, a neat trimmed black goatee, heavy-lidded knowing grey eyes, slicked-back black hair in a tight low knot",
+   "bodyText": "musclegut build, huge armoured arms and chest over a big round hard belly, thick neck, deep olive-green skin",
+   "heightCm": 198,
+   "clothes": "a blackened-steel breastplate with crimson-lacquered edging and broad pauldrons, a short steel fauld cut high at the hips that leaves the groin clear, fitted crimson wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, steel greaves over tall black boots",
+   "clothingSubtype": "dark half-plate envoy, open-front fauld",
+   "kit": "a pair of heavy brass furnace gauntlets with vented knuckles, a sealed treaty scroll tube on a baldric",
+   "variant": "brass furnace gauntlets",
+   "work": "Negotiation: sliding a contract across a table with two fingers; bowing low while sealing it with a warm thumb of wax-melting heat",
+   "palette": [
+    [
+     "Blackened steel",
+     "#2b2d33"
+    ],
+    [
+     "Gauntlet brass",
+     "#c9a03c"
+    ],
+    [
+     "Treaty crimson",
+     "#a3182b"
+    ]
+   ],
+   "pose": "Mid-lunge, his front knee driving forward and his belly leading, he punches his right gauntlet straight at the viewer wreathed in a roaring fist of white-orange flame; his left gauntlet is drawn back at the hip and glowing, the scroll tube swinging, his face politely regretful.",
+   "shape": "thrust or lunge",
+   "setting": "At afternoon, in the cold, in The tank laboratory: a round room of tall glass tanks holding red, violet and lime liquids, spiral tubes overhead, a black table covered in chalk circles, a crocodile skeleton. He lunges across the chalk-circled floor beside the table, frost fogging the tank glass behind him; the tanks throw red, violet and lime glows on his steel, and his own fist-fire floods the front of his armour gold.",
+   "faces": [
+    "composed, courteous half-smile, eyes on the viewer",
+    "a sly confident grin, one brow arched over a knowing look",
+    "jaw set, eyes hard, a quiet furious stare at the viewer",
+    "flushed to the tusks, eyes darting back to the viewer, mouth open mid-'I beg your pardon'"
+   ]
+  },
+  {
+   "id": "orc-man--fire-3",
+   "name": "Feast-Crusade Flamebrand",
+   "twist": "a booming crusader-captain of the company's line who swears every holy war ends in a feast and cooks it himself on his burning blade, and leads the charge with a sausage still in his teeth",
+   "personality": "Jolly, generous and hungry for food and for faith alike; he never retreats, and he never lets a recruit go to bed unfed.",
+   "archetypes": [
+    "foodie",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a bright jade-green orc face, thick upturned tusks, a wide laughing mouth, round full cheeks, a broken flattened nose, warm brown eyes, a thick braided black topknot",
+   "bodyText": "bara build, sculpted heavy pecs, shoulders and abs, thick thighs, bright jade-green skin",
+   "heightCm": 195,
+   "clothes": "a high-collared fitted quilted arming doublet of deep navy, sleeves to the wrist, buttoned snug to the waist and ending there, fitted navy wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a wax-white sash knotted at the side hip, knee-high black boots",
+   "clothingSubtype": "body-hugging crusader arming doublet",
+   "kit": "a broad crusader broadsword with flame-etched runes along the fuller, a round ration satchel on a cross-strap",
+   "variant": "flame-etched broadsword",
+   "work": "Leadership: waving a file of recruits forward with the burning blade; handing out roasted sausages down the line after",
+   "palette": [
+    [
+     "Deep navy",
+     "#1d2b4f"
+    ],
+    [
+     "Wax white",
+     "#f1ead6"
+    ],
+    [
+     "Ember orange",
+     "#e8692a"
+    ]
+   ],
+   "pose": "Airborne mid-leap over a gap, knees tucked, he holds the broadsword in both hands angled low before him, the blade sheathed in a long ribbon of orange flame trailing behind; a sausage clenched in his grin, the satchel flying out on its strap.",
+   "shape": "leap",
+   "setting": "At night by lamp and fire, in a storm, in The tidewake pontoons: floating funerary platforms slowly breaking loose from a drowned quay; tarcloth shrouds, half-sunk lamp cages, rust-ringed wake bells. He leaps between two tilting platforms over black rain-pocked water, shrouded biers and a rusty bell frame below him; the cold green-white of the lamp cages rims his back, and his blade-fire lights his chest and grin hot orange.",
+   "faces": [
+    "easy cheerful look, cheeks full, eyes on the viewer",
+    "a huge tusky grin, chin up, beaming",
+    "brow down, roaring a battle cry straight at the viewer",
+    "cheeks puffed, eyes bulging, caught with a whole sausage halfway in"
+   ]
+  },
+  {
+   "id": "orc-man--fire-4",
+   "name": "Fog-Lamp Pick Giant",
+   "twist": "a huge, careful company miner who cracks hard seams with a pick he heats white-hot, and stands every fog-bound night watch as a living lamp so no one loses the path",
+   "personality": "Warm, slow-spoken and unshakably kind; fixes your boots before you notice the hole and only ever raises his voice to say 'mind the step'.",
+   "archetypes": [
+    "nice guy",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "a dusty grey-green orc face, short blunt tusks, a broad flat nose, soft heavy-lidded hazel eyes, a gentle half-smile, a short clipped black beard and short cropped hair",
+   "bodyText": "hunk build, tall and broad, defined chest and arms, grey-green skin, rock dust on the knuckles",
+   "heightCm": 197,
+   "clothes": "an undyed oatmeal linen shirt with sleeves rolled to the elbow, tucked into fitted moss-green wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a charcoal rope belt, heavy charcoal miner's boots",
+   "clothingSubtype": "plain miner's shirt and breeches",
+   "kit": "a long-hafted iron miner's pick with a soot-blackened head, a canvas ore bag at the hip",
+   "variant": "heated miner's pick",
+   "work": "Mining: heating a stubborn seam with his palm before the strike; levering a cracked slab loose with the pick",
+   "palette": [
+    [
+     "Oatmeal linen",
+     "#cbbd9c"
+    ],
+    [
+     "Fen moss",
+     "#5d6b3a"
+    ],
+    [
+     "Coal charcoal",
+     "#3a3633"
+    ]
+   ],
+   "pose": "Planted square with feet wide, his right hand resting on the pick's haft with its head grounded beside his boot, he holds his left palm out level at chest height with a small steady flame burning in it like a lantern, his head tipped kindly toward the viewer.",
+   "shape": "power stance",
+   "setting": "At dusk, in thin fog, in The reed spoor causeway: a track of causeways, hide screens and otter observation hides; long reed braids, grey scent cups, blue corner wraps. He stands on the plank causeway between a hide screen and a reed hide, the reeds and blue-wrapped posts fading softly into the fog; the dusk fog lights him cool and pale, and his palm flame paints a warm gold circle across his shirt and face.",
+   "faces": [
+    "calm, kind look at the viewer",
+    "a broad gentle grin, eyes crinkled",
+    "brow lowered, a quiet steady anger, jaw set",
+    "eyebrows shot up, mouth in a startled O, a huge sheepish shrug of the shoulders"
+   ]
+  },
+  {
+   "id": "orc-man--fire-5",
+   "name": "Saffron-Bazaar Glassfire Artist",
+   "twist": "a gifted, insufferable glass-artist who blows lamp-glass with his own breath and flame, refuses any order he finds ugly, and judges every customer by their taste in colour",
+   "personality": "Brilliant, theatrical and certain he is right about beauty, and he works himself to the bone to prove it.",
+   "archetypes": [
+    "genius",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "a warm ochre-green orc face, slim elegant tusks, high sharp cheekbones, a narrow arched nose, kohl-lined gold eyes, a long glossy black braid over one shoulder",
+   "bodyText": "bara build, sculpted pecs and abs, big shoulders and arms, ochre-green skin with a sheen of heat-sweat",
+   "heightCm": 187,
+   "clothes": "an open sleeveless teal vest edged in saffron embroidery, worn on a bare chest and abs, loose plum silk sirwal trousers gathered at the ankle, a saffron sash wound at the waist, bare feet",
+   "clothingSubtype": "revealing bazaar artisan vest",
+   "kit": "a long iron glassblower's blowpipe, a pair of jacks tucked in the sash",
+   "variant": "blowpipe and fire-palms",
+   "work": "Artistry: blowing a bulb of glowing glass on the pipe; heating the gather with flame from his own palm",
+   "palette": [
+    [
+     "Saffron",
+     "#e5a823"
+    ],
+    [
+     "Lagoon teal",
+     "#1f7a7a"
+    ],
+    [
+     "Plum silk",
+     "#6b2a55"
+    ]
+   ],
+   "pose": "Standing with one hip cocked, he holds the blowpipe to his lips with his right hand while his left palm cups a tongue of flame around the glowing amber bulb at its end, shaping it; brows knit in concentration, chest swelled with breath.",
+   "shape": "cast or channel",
+   "setting": "At dawn, clear, in The spice bazaar: a vaulted market lane under patterned carpets, cones of red, yellow and green spice in brass bowls, hanging dried peppers, hand scales, shafts of dusty light. He works beside a stall of brass bowls, a row of finished coloured glass lamps hanging among the peppers; low dawn shafts slant in gold through the dust onto his back, and the glowing glass lights his face and chest amber.",
+   "faces": [
+    "cool appraising look at the viewer, one brow arched",
+    "a proud dazzling grin, chin raised",
+    "lips curled, eyes narrowed in offended fury",
+    "eyes huge, cheeks puffed as if a breath went wrong, a hand at his braid"
+   ]
+  },
+  {
+   "id": "orc-man--fire-6",
+   "name": "Bellows-Blast Bluffer",
+   "twist": "the company's laziest runner, who naps through every drill, then roars that he will burn any foe to ash, and pumps out his biggest, loudest flames when he is most terrified",
+   "personality": "Drowsy and unbothered until danger shows up, then loud and bluffing, and visibly ready to bolt the moment anyone calls the bluff.",
+   "archetypes": [
+    "slacker",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a pale sage-green orc face, small stubby tusks, a round soft jaw with stubble, sleepy droopy blue-grey eyes, a scruffy mop of black hair tied up with a cord",
+   "bodyText": "musclegut build, thick strong arms and shoulders over a big round belly, sage-green skin",
+   "heightCm": 184,
+   "clothes": "a tight sleeveless tangerine knitted wrestling singlet clinging to the chest and belly, skintight cobalt knit hose to the ankle, cream cloth wrist wraps, soft cream running shoes",
+   "clothingSubtype": "skintight athlete's singlet and hose",
+   "kit": "a big brass-bound fire bellows with a long brass flame nozzle, a waterskin on a cord",
+   "variant": "brass fire-bellows",
+   "work": "Athletics: sprinting messages along the wall-walk; hurdling a fallen beam without breaking stride",
+   "palette": [
+    [
+     "Tangerine",
+     "#f28c28"
+    ],
+    [
+     "Cobalt",
+     "#2f4fb0"
+    ],
+    [
+     "Cream",
+     "#efe3c4"
+    ]
+   ],
+   "pose": "Leaning back with his feet braced wide, he clamps the bellows under his left arm and aims the brass nozzle forward with his right hand, a huge plume of flame roaring out; his belly is thrust forward and his mouth is open in a bellow while his eyes are wide with panic.",
+   "shape": "draw or aim",
+   "setting": "At morning, in dusty air, in The asylum keep: a fortress madhouse; tentacles from cracks, staring eyes, warped stone, violet glow. He stands in a warped stone corridor, pale tentacles curling from a cracked wall and painted staring eyes ahead of him, dust hanging in the morning shafts; the violet glow rims his back cold, and his flame plume floods his front bright orange.",
+   "faces": [
+    "sleepy half-lidded look at the viewer, mouth slack",
+    "a cocky toothy grin, chin jutting, puffed up",
+    "bellowing straight at the viewer, brow scrunched, nostrils flared",
+    "eyes popping, mouth agape, cheeks pale, shoulders hunched up to his ears"
+   ]
+  }
+ ],
+ "tokens": 9116,
+ "secs": 96
+}

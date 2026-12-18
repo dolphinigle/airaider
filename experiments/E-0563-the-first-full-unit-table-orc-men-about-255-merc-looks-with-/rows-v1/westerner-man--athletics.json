@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 barbarian strongman hiding pain, elbow on an upright sand barrel, laughing in a madhouse yard: lean. 2 sneering hussar gambler sighting an iron quoit at a peg in a greenhouse: draw or aim. 3 oath-bound stair runner airborne up a jungle ziggurat with a ring-hung staff: leap. 4 death-seeking armoured wader lunging knee-deep through a basin with two full buckets: thrust or lunge. 5 drowsy lecher pillowed on an anchor in foggy sand, winking: recline or lie. The five shapes differ from each other. I avoided the job's crowded shapes (haul, sit, kneel, walk, brace, turn) and kept off the overhead and throw shapes already in the table. With the scenery hidden, the five stories still differ: hidden grief, a wager, an oath, indifference to death, and idle flirting."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--athletics-1",
+   "name": "European Grinning Pelt Strongman",
+   "twist": "a barbarian strongman who laughs louder the worse things get, and who keeps rewrapping the same wrist that never healed, where no one is looking",
+   "personality": "booming, reckless and joyful in a fight, with a bright grin that never quite reaches his eyes",
+   "archetypes": [
+    "stepford smiler",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a European face, fair weathered skin ruddy across the cheeks, a broad once-broken nose, deep-set pale blue eyes a little too bright, a braided copper beard and wild copper hair tied back with a bronze ring",
+   "bodyText": "bara build: huge sculpted chest and shoulders, hard sculpted abs, thick arms and trunk-like thighs, fair skin bare from neck to belt and across the thighs",
+   "heightCm": 189,
+   "clothes": "a grey wolf-pelt cape tied at one shoulder and slipping off the other, chest bare; a short woad-blue checked wool kilt belted high with a wide hide belt and bronze buckle; bronze armlets on both biceps; fur-wrapped calf boots",
+   "clothingSubtype": "revealing, barbarian pelt and kilt",
+   "kit": "an upright iron-hooped oak training barrel packed with sand; a frayed linen bandage on the right wrist",
+   "variant": "sand-filled lifting barrel",
+   "work": "athletics, stone-and-barrel strongman: heaving the sand barrel up to his chest, then walking it the length of the yard",
+   "palette": [
+    [
+     "Woad Blue",
+     "#2f4f8f"
+    ],
+    [
+     "Wolf Grey",
+     "#8a8580"
+    ],
+    [
+     "Burnished Bronze",
+     "#b0793a"
+    ]
+   ],
+   "pose": "Leaning his right elbow on top of the upright iron-hooped barrel, hip cocked, weight on his left leg; his left hand absently rubbing the bandage on his right wrist; a huge open-mouthed laugh, eyes too bright, the pelt cape sliding off one bare shoulder.",
+   "shape": "lean",
+   "setting": "At noon, in gloom, in the asylum keep: a fortress madhouse of warped stone, tentacles curling from cracks, staring eyes in the walls, a violet glow. A cracked flagstone yard, a second sand barrel tipped on its side, drag marks scuffed through the dust. The violet glow from the cracks rims his bare shoulders and the wolf pelt and glints on the bronze armlets.",
+   "faces": [
+    "calm with a faint fixed smile, pale eyes on the viewer, braided beard over bare collarbones",
+    "a huge confident grin, head thrown slightly back, eyes crinkled at the viewer",
+    "teeth bared in a furious snarl, brows crushed down, glaring straight at the viewer",
+    "caught off guard, eyes wide and ears red, a startled laugh choking in his throat"
+   ]
+  },
+  {
+   "id": "westerner-man--athletics-2",
+   "name": "European Sneering Quoit Hussar",
+   "twist": "a cavalry officer cashiered for debts who pitches iron quoits for wagers at dawn, wins nearly every time, and tells the loser precisely why",
+   "personality": "sardonic, cold and condescending, always calculating the odds, and quietly fond of the few who can beat him",
+   "archetypes": [
+    "gambler",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a European face, fair pale skin, a high-bridged hooked nose, heavy-lidded grey eyes, a thin dark moustache over a curled lip, slicked-back black hair with one loose strand",
+   "bodyText": "hunk build: broad shoulders, flat hard stomach and long powerful legs, fair skin showing at the open shirt across his chest",
+   "heightCm": 185,
+   "clothes": "a short fitted navy hussar dolman with rows of gold frogging, worn unbuttoned over a damp white linen shirt unlaced to the sternum; fitted white doeskin breeches; tall black riding boots to the knee",
+   "clothingSubtype": "military fitted, cavalry",
+   "kit": "three iron throwing quoits; a silver wager coin",
+   "variant": "iron quoits",
+   "work": "athletics, wager pitching and footraces: sighting down his arm at the peg, then flicking the quoit low and spinning",
+   "palette": [
+    [
+     "Regiment Navy",
+     "#1c2a4a"
+    ],
+    [
+     "Doeskin White",
+     "#ece6d6"
+    ],
+    [
+     "Braid Gold",
+     "#c9a227"
+    ]
+   ],
+   "pose": "Standing side-on, weight on his back foot, left arm stretched forward as a sight line, a silver coin pinched between its thumb and forefinger; his right hand holds an iron quoit flat at eye height, ready to pitch; one eyebrow raised in a bored sneer.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in rain, in the glasshouse garden: a long leaning greenhouse of small green-tinted panes, lemon trees in terracotta pots, purple nightshade climbing lead frames, a warm tiled stove, cracked watering jars. Down the aisle an iron peg is driven into a big pot's soil, two quoits already ringed on it, rain streaming down the panes. Green-tinted dawn through the wet glass washes over his white breeches, and the stove glows warm on his near side.",
+   "faces": [
+    "cool and unimpressed, heavy-lidded grey eyes on the viewer, collar of the dolman open",
+    "a smug confident grin under the moustache, chin tilted up at the viewer",
+    "a cold angry glare, lip curled, nostrils flared at the viewer",
+    "flustered, eyes wide, moustache twitching, a flush rising up his pale neck"
+   ]
+  },
+  {
+   "id": "westerner-man--athletics-3",
+   "name": "European Oath-Bound Stair Runner",
+   "twist": "a sworn knight-runner who vowed to climb every great stair he passes a hundred times over and has not broken a single oath in twenty years",
+   "personality": "stern, steadfast and blunt, carries his code into every fight and will not bend it for anyone",
+   "archetypes": [
+    "honor-bound",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a European face, fair sun-reddened skin, a strong square jaw with a cleft chin, a straight Roman nose, steady hazel eyes under heavy brows, close-cropped ash-blond hair",
+   "bodyText": "hunk build: broad back and chest, powerful thighs and calves, fair skin showing at the face, neck and hands",
+   "heightCm": 180,
+   "clothes": "a close-fitting black quilted jacket of eastern cut with a high standing collar and jade frog buttons, buttoned to the throat, sleeves bound tight at the wrist; fitted black trousers wrapped at the shins in jade-green bands; black cloth shoes; a vermilion sash knotted at the waist",
+   "clothingSubtype": "body-hugging, eastern martial jacket",
+   "kit": "a waist-length hardwood training staff hung with heavy iron rings",
+   "variant": "ring-weighted staff",
+   "work": "athletics, stair and hill running: driving up the steps two at a time, then turning at the summit to run them again",
+   "palette": [
+    [
+     "Jade Green",
+     "#2f7d5b"
+    ],
+    [
+     "Ink Black",
+     "#1a1a1e"
+    ],
+    [
+     "Vermilion",
+     "#d0402a"
+    ]
+   ],
+   "pose": "Airborne mid-bound up a stair, rear leg trailing straight, front knee driven high toward the next step; both hands grip the ring-hung staff crosswise at chest height, iron rings swinging; jaw set, stern eyes fixed ahead, sweat on his brow.",
+   "shape": "leap",
+   "setting": "In the morning, under a clear sky, in the vine ziggurat: a steep stepped pyramid choked by jungle creepers, jaguar heads along the stair, a dark doorway at the summit, bright parrots, a stained round sacrifice stone. The worn stair rises steep behind and above him, creepers trailing across the steps. Clear morning sun through the canopy dapples his black jacket and flashes on the iron rings.",
+   "faces": [
+    "level and grave, hazel eyes on the viewer, high collar buttoned to the throat",
+    "a rare confident grin, square jaw lifted, eyes warm on the viewer",
+    "brows crushed down in righteous anger, teeth set, glaring at the viewer",
+    "taken aback, eyebrows shot up, a dull red flush across his sunburnt cheeks"
+   ]
+  },
+  {
+   "id": "westerner-man--athletics-4",
+   "name": "European Armoured Basin Wader",
+   "twist": "an endurance man who drills in full armour in deep water because he no longer cares whether it drags him under, and who still never loses count of a single lunge",
+   "personality": "flat, precise and unflinching; does every task exactly right and walks away without a word",
+   "archetypes": [
+    "death seeker",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a European face, fair pale skin, a long scar along the left cheekbone, a narrow straight nose, flat grey-green eyes, a short dark beard, wet dark hair plastered to his brow",
+   "bodyText": "bara build: massive chest and shoulders, sculpted abs showing below the cuirass, thick muscled thighs, fair pale skin on the bare arms and stomach",
+   "heightCm": 177,
+   "clothes": "an elven half cuirass of leaf-shaped silver scales fitted over the chest and ending at the ribs, scalloped pauldrons, engraved vambraces and greaves, upper arms and stomach bare; fitted teal breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, with nothing over the front",
+   "clothingSubtype": "armoured, elven breastplate on bare skin",
+   "kit": "two iron-banded wooden buckets brimming with water",
+   "variant": "water-weighted buckets",
+   "work": "athletics, armoured endurance drill: lunging the length of the basin with the full buckets, then hauling himself out to start again",
+   "palette": [
+    [
+     "Moonsilver",
+     "#c8ccd4"
+    ],
+    [
+     "Sea Teal",
+     "#2e8c8a"
+    ],
+    [
+     "Dusk Violet",
+     "#6a4b8c"
+    ]
+   ],
+   "pose": "Mid-lunge through knee-deep water, front knee bent deep, rear leg stretched long behind; each fist hangs a brimming iron-banded bucket at arm's length, water slopping over the rims; shoulders square, face flat and calm, rain-wet hair on his brow.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in rain, in the wash arcade: an open arcade of pale limestone, sloping scrubbing slabs round a long basin of milky blue water, flat paddles, soap cakes in shell dishes, a carved fish spout. Rain sheets off the arcade roof into the basin around his knees. The milky water throws a pale cool light up onto his silver scales under the last violet dusk.",
+   "faces": [
+    "expressionless, flat grey-green eyes on the viewer, silver pauldrons at the shoulders",
+    "a thin, controlled confident grin, one corner of the mouth up, eyes on the viewer",
+    "a cold furious stare, jaw clenched, the scar pulled tight",
+    "jolted, eyes wide, mouth half open, a flush breaking through the composure"
+   ]
+  },
+  {
+   "id": "westerner-man--athletics-5",
+   "name": "European Dozing Anchor Flirt",
+   "twist": "a beach strongman who lifts ship anchors all morning and spends every afternoon half asleep in the sand, winking at anyone who walks past",
+   "personality": "sleepy, unhurried and shamelessly flirtatious; nothing rattles him, and he charms everyone without ever getting up",
+   "archetypes": [
+    "nemuidere",
+    "lecher"
+   ],
+   "changed": "",
+   "face": "a European face, fair freckled skin pink across the nose, round full cheeks, a dimpled chin, heavy-lidded sleepy blue eyes, tousled sandy curls and stubble",
+   "bodyText": "musclegut build: big muscles with a big round belly, thick arms and shoulders, heavy thighs, fair freckled skin bare on the arms, shoulders and calves",
+   "heightCm": 184,
+   "clothes": "a skintight sleeveless knitted wool bathing suit in wine-red and cream stripes, clinging over his chest and round belly and ending at mid-thigh in fitted legs, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; bare arms and calves, barefoot",
+   "clothingSubtype": "skintight, striped bathing costume",
+   "kit": "a small rusted iron boat anchor",
+   "variant": "boat anchor lift",
+   "work": "athletics, anchor lifting and sea swimming: hoisting the anchor to his chest by its crown, then wading out past the wrecks for a long swim",
+   "palette": [
+    [
+     "Wine Stripe Red",
+     "#8e2433"
+    ],
+    [
+     "Sailcloth Cream",
+     "#e8dcc0"
+    ],
+    [
+     "Tar Black",
+     "#2a2522"
+    ]
+   ],
+   "pose": "Lying back in the sand, propped on his left elbow, head tipped onto the anchor's crown like a pillow; right hand resting on his round belly, one knee raised; eyes heavy-lidded, one of them winking, a slow lazy grin.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in fog, on the wreckers' beach: a grey crescent beach scattered with broken hulls, a ship's bow standing upright in the sand, a tall iron fire basket, rusted anchors, washed-up chests, gulls on ribs of timber. A washed-up chest lies beside his raised knee in a shallow hollow of sand. Thin silver fog softens the light, and the fire basket's orange glow warms his striped suit and belly.",
+   "faces": [
+    "drowsy and relaxed, heavy-lidded blue eyes on the viewer, striped straps on freckled shoulders",
+    "a slow confident grin with a wink, dimples deep, eyes on the viewer",
+    "an annoyed scowl, brows down, sleepy eyes narrowed at the viewer",
+    "startled awake, eyes flown wide, cheeks flushing pink, curls askew"
+   ]
+  }
+ ],
+ "tokens": 11391,
+ "secs": 112
+}

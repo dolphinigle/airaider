@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 combat, a flushed camp-cook retainer whips a pepper-smoke censer low across the cave mouth (side swing). 2 quiet, a smug guild assayer stands planted in the rain holding up a blackened test tube (power stance). 3 work, a deadpan tribal brewer hauls a steaming kettle off the bonfire with a hook-rod (haul carry or drag). 4 quiet, a showy schemer perches on a felt gaming table, tonging a dosed sugar cube toward a glass (sit). 5 work, a brisk armoured sap-tapper drives a brass spike into a beech (thrust or lunge). No shape repeats in the group. Overhead, recline, lean and turn, which the other tables already have, are avoided. With the scenery hidden the five still read as a fighter, a smug inspector, a grim cook, a poisoner and a labourer."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--alchemy-1",
+   "name": "Pepper-Smoke Camp Retainer",
+   "twist": "A devoted wolfkin cook-alchemist who guards her lady's cave camp, feeds everyone twice and drives off intruders with a censer of burning pepper smoke.",
+   "personality": "Warm, hungry, flirtatious and fiercely loyal; laughs through every fight and serves seconds after.",
+   "archetypes": [
+    "loyal retainer",
+    "foodie"
+   ],
+   "changed": "",
+   "face": "Oval face, always flushed pink across the cheeks and ears, wide warm amber eyes, a full lower lip, grey wolf ears with darker tips perked high, ash-grey hair in a loose braid over one shoulder",
+   "bodyText": "Slender build, long-limbed and narrow-waisted, light peach skin; bare shoulders, a long bare midriff and long bare legs, a bushy grey wolf tail",
+   "heightCm": 170,
+   "clothes": "A low-cut cropped red linen bodice laced open down the sides with a deep plunge, a short wrap skirt slit at both hips over fitted black shorts, a narrow belt of vial loops, thigh-high soft brown boots",
+   "clothingSubtype": "revealing camp cook",
+   "kit": "A brass censer on a long chain trailing red pepper smoke, a corked spice vial, a belt of small clay vials",
+   "variant": "brass chain-censer",
+   "work": "Camp cook-alchemist brewing spice smoke and stews: grinding peppers into the censer bowl, stirring a reeking pot with a long spoon",
+   "palette": [
+    [
+     "pepper red",
+     "#c0302a"
+    ],
+    [
+     "smoke grey",
+     "#8a8a90"
+    ],
+    [
+     "saffron gold",
+     "#e0a52a"
+    ]
+   ],
+   "pose": "Mid low sweep, weight driven onto her bent right leg, hips twisted. Her right arm whips the chain level at knee height, the brass censer at its end trailing a wide red smoke arc. Her left hand is held back gripping a corked spice vial. Tail flared, a flushed fierce grin.",
+   "shape": "side swing",
+   "setting": "At night by lamp and fire, in thin fog, in The cavern mouth: the broad mouth of a limestone cavern, its stone floor running out toward a dark valley. A cookfire under an iron stewpot and rolled bedrolls behind her, red smoke curling into the fog. Orange firelight from below warms her skin and glints on the brass censer.",
+   "faces": [
+    "Calm and attentive, flushed cheeks, ears up, amber eyes on the viewer",
+    "A big flushed confident grin, eyes crinkled, braid tossed",
+    "Teeth bared, ears pinned back, flushed and furious, glaring at the viewer",
+    "Ears shot straight up, flushed scarlet, mouth open in a comic squeak"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--alchemy-2",
+   "name": "Rain-Bazaar Guild Assayer",
+   "twist": "A proud ex-duellist wolfkin who now assays merchants' potions for the alchemists' guild and smirks every time a fake turns black in her tube.",
+   "personality": "Proud, combative and teasing; treats every failed sample as a won duel and says so.",
+   "archetypes": [
+    "proud warrior",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "Heart-shaped face, sharp arched brows, half-lidded green eyes, a smirking mouth with a beauty mark, black wolf ears with white inner fur, short glossy black bob",
+   "bodyText": "Curvy build, full bust and hips, a narrow waist cinched by the uniform, light tan skin; a sleek black wolf tail",
+   "heightCm": 166,
+   "clothes": "A fitted dark teal guild coat buttoned close with brass buttons to the waist, high collar, cuffed sleeves, flaring short skirts at the hip; tight cream breeches; tall black riding boots; a crimson guild sash across the chest",
+   "clothingSubtype": "body-hugging guild uniform",
+   "kit": "A bandolier of glass test tubes in brass clips, a brass assay spoon, a lidded brass sample case",
+   "variant": "assay test tubes",
+   "work": "Guild assayer testing potions: dripping a sample into a reagent tube, holding it up to read the colour",
+   "palette": [
+    [
+     "guild teal",
+     "#1f5f5f"
+    ],
+    [
+     "brass",
+     "#b8913a"
+    ],
+    [
+     "sash crimson",
+     "#a8203a"
+    ]
+   ],
+   "pose": "Planted with feet wide and hip cocked, chin raised. Her right fist rests on her hip, the sample case hanging from it by its strap. Her left hand holds up a test tube of blackened liquid at shoulder height. Rain beads on her coat; ears forward, a smug sidelong smirk at the viewer.",
+   "shape": "power stance",
+   "setting": "At morning, in steady rain, in The Catfolk' home: a domed oasis city of sandstone and silk awnings. A market stall of potion bottles behind her, rain sheeting off a striped awning edge. Grey rain-light mutes the sandstone and shines wet on her brass buttons and the glass tube.",
+   "faces": [
+    "Composed, chin up, half-lidded green eyes on the viewer, faint smirk",
+    "A wide smug grin, one brow cocked, ears forward",
+    "Brows slammed down, teeth showing, glaring hard at the viewer",
+    "Ears flat in surprise, cheeks pink, mouth an indignant comic O"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--alchemy-3",
+   "name": "Bonfire Bitter-Brew Matron",
+   "twist": "A deadpan tribal wolfkin brewer whose cures work perfectly and taste vile, and who stands over each patient to watch them swallow.",
+   "personality": "Dry, unbothered and quietly cruel; her humour is someone else's grimace.",
+   "archetypes": [
+    "deadpan snarker",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "Broad face with high cheekbones, heavy-lidded pale blue eyes, a flat unimpressed mouth, a thin scar through one brow, russet wolf ears, long rust-brown hair in thick wet braids with bone beads",
+   "bodyText": "Curvy build, heavy bust and wide hips, soft strong arms, fair skin wet with rain; bare shoulders and midriff, a thick russet wolf tail",
+   "heightCm": 172,
+   "clothes": "A fur-edged hide bandeau top, a low-slung hide loincloth skirt slit high at both thighs, bare midriff, cord-bound arm wraps, bone-bead necklace, bare feet",
+   "clothingSubtype": "skimpy tribal brewer",
+   "kit": "A black iron kettle with a bail handle, a long hooked iron rod, a gourd of green bitter tonic at her belt",
+   "variant": "iron kettle and hook-rod",
+   "work": "Tribal cure-brewer: hauling the kettle off the coals, ladling bitter tonic into horn cups",
+   "palette": [
+    [
+     "hide umber",
+     "#6b4428"
+    ],
+    [
+     "bitter green",
+     "#5f8a2e"
+    ],
+    [
+     "bone white",
+     "#e8dfc8"
+    ]
+   ],
+   "pose": "Leaning back against the weight, knees bent, heels dug in. Both hands grip the hooked iron rod, lifting the steaming black kettle off the coals by its bail, steam pouring past her. Rain runs on her shoulders; ears flat, a bored half-lidded stare at the viewer.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in falling rain, in The Wolfkin' home: a ring of fur-hung lodges around a great bonfire among snowy pines. Coals spill at her feet, a rack of horn cups on a stump beside her. The bonfire lights her from one side in deep orange against the blue dusk, steam glowing around her.",
+   "faces": [
+    "Flat and unimpressed, heavy-lidded pale eyes on the viewer",
+    "A slow thin confident grin, one corner higher, eyes glinting",
+    "Lip curled, brow scar creased, a cold angry glare at the viewer",
+    "Ears shot up, eyes wide, a startled comic grimace with rain on her nose"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--alchemy-4",
+   "name": "Felt-Table Sleep-Draught Hostess",
+   "twist": "A theatrical wolfkin hostess who runs the fort's gaming tables and doses the luckiest player's wine with a sleeping draught, smiling while she does it.",
+   "personality": "Genial, flamboyant and patient; plays to the room and is always two hands ahead.",
+   "archetypes": [
+    "schemer",
+    "showman"
+   ],
+   "changed": "",
+   "face": "Round face, full cheeks, long-lashed violet-grey eyes, painted dark plum lips in a knowing smile, silver-white wolf ears with gold cuff rings, silver hair piled high with loose curls",
+   "bodyText": "Thick build, broad hips, heavy thighs and a full soft middle, a generous bust, pale cool skin; a plush silver wolf tail",
+   "heightCm": 176,
+   "clothes": "A skintight dark plum silk sheath from high collar to ankle, long sleeves, clinging over every curve, slit to the hip on one side; a cropped gold-embroidered velvet bolero; heeled black ankle boots",
+   "clothingSubtype": "skintight salon hostess",
+   "kit": "Silver sugar tongs, a gold-chased flask of sleeping draught, a crystal wine glass",
+   "variant": "silver sugar tongs",
+   "work": "Salon alchemist mixing cordials and draughts: dropping a dosed sugar cube into a glass, swirling it with a showy flourish",
+   "palette": [
+    [
+     "plum silk",
+     "#4e1f4a"
+    ],
+    [
+     "felt emerald",
+     "#1e7a4c"
+    ],
+    [
+     "gold thread",
+     "#d4a840"
+    ]
+   ],
+   "pose": "Perched on the edge of a felt table, one heavy leg crossed over the other through the slit, weight on her left hand. Her right hand holds the silver tongs dangling a sugar cube over a crystal glass. Tail curled across the felt; she winks at the viewer with a knowing smile.",
+   "shape": "sit",
+   "setting": "At noon, cold, in The gaming room: a square room in midnight blue silk, three round tables covered in emerald felt, ivory counters in stacks, a spinning number wheel, low fringed lamps. A gold-chased flask beside her on the felt, cards fanned. Warm lamplight under the fringes gilds her silk and throws a green felt glow up onto her face.",
+   "faces": [
+    "Serene and knowing, painted smile, violet-grey eyes on the viewer",
+    "A broad dazzling stage grin, chin tilted, gold ear cuffs glinting",
+    "Smile gone, eyes narrowed to slits, a cold angry stare at the viewer",
+    "Ears up and lashes wide, a hand-free gasp, cheeks pink and comic"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--alchemy-5",
+   "name": "Storm-Dell Sap Tapper",
+   "twist": "A small, loud wolfkin in brigandine who taps rare tree saps for a living, works storms through without stopping and shoves aside anyone slower.",
+   "personality": "Precise and blunt; does the job right, then sneers at whoever got in the way.",
+   "archetypes": [
+    "consummate professional",
+    "bully"
+   ],
+   "changed": "",
+   "face": "Narrow sharp face, a pointed chin, hard yellow eyes, a jutting jaw with a crooked fang showing, cream wolf ears with a torn notch, short choppy blonde hair plastered by rain",
+   "bodyText": "Slender build, wiry and narrow-shouldered with lean strong forearms, fair rosy skin; a rain-darkened cream wolf tail",
+   "heightCm": 162,
+   "clothes": "A fitted blue-grey brigandine of riveted plates over a short linen shirt, steel vambraces, a short mail skirt over tight brown breeches, steel greaves over laced boots",
+   "clothingSubtype": "brigandine field alchemist",
+   "kit": "A long brass tapping spike with a T-grip, a glass sap bulb on a copper hook, a belt of corked sample flasks",
+   "variant": "brass tapping spike",
+   "work": "Sap tapper and distiller: driving the spike into a trunk, swapping full sap bulbs for empty ones",
+   "palette": [
+    [
+     "brigandine slate",
+     "#4a5a6e"
+    ],
+    [
+     "bluebell violet",
+     "#6a4fc0"
+    ],
+    [
+     "copper",
+     "#b8622a"
+    ]
+   ],
+   "pose": "Lunging forward onto her bent left leg, back leg long, shoulders behind the thrust. Both hands drive the brass spike's T-grip into a beech trunk, a glass bulb hooked below filling with pale blue sap. Rain streams off her vambraces; ears back, jaw set in a scowl at the viewer.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, under a storm sky with driving rain, in The bluebell dell: a shaded hollow carpeted in vivid bluebells beneath fresh green beeches, a ring of tiny stone chairs, a white stag, silver bells hung on low branches. A rack of full sap bulbs at the beech roots. Cold dawn light through the storm glints on her wet plates and the glowing blue sap.",
+   "faces": [
+    "Hard and level, hard yellow eyes on the viewer, jaw set",
+    "A crooked-fanged confident grin, chin jutted",
+    "Snarling, ears pinned, glaring furiously at the viewer",
+    "Ears bolt upright, eyes huge, rain dripping, a comic flustered gape"
+   ]
+  }
+ ],
+ "tokens": 8149,
+ "secs": 84
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 Nordic armoured snob-brute in the sunken library, tearing a chained lectern free above her head (overhead, at 2 in the table, so under its cap). 2 Scheming prison doctor sprawled on an iron gallery by lamplight, reading a poppy vial against the flame (recline or lie). 3 Sneering, soft-hearted quay doctor leaning on a mooring pole, smearing honey on a dressing (lean). 4 Lecturing head physician crouched at a claw-marked tree, scraping bog moss into her satchel (kneel or crouch). 5 Silent, possessive battle-medic leaping a loom beam, driving a steel trocar down (leap). No shape repeats in the group, and draw or aim and sit (4 each) are avoided. With the scenery hidden, the five still tell five different stories: a brute rips furniture overhead, a schemer lounges, a grump tends honey, a scholar forages, a guardian kills."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--doctor-1",
+   "name": "Nordic Lectern-Ripping Jarl Surgeon",
+   "twist": "a jarl-born surgeon who can barely read, yet insists that only noble anatomy atlases are fit for her, and fetches every drowned one by tearing its whole chained lectern out of the floor",
+   "personality": "haughty and simple, she treats commoners only under protest and meets every locked door, stuck bone and stubborn chain with the same brute heave",
+   "archetypes": [
+    "snob",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair rosy skin, a high-bridged straight nose, heavy-lidded pale grey eyes, a strong square jaw, wheat-blonde hair in a thick crown braid",
+   "bodyText": "curvy and powerful, a full bust and wide hips over thick strong thighs, bare fair-skinned upper arms corded with muscle",
+   "heightCm": 171,
+   "clothes": "a fluted Gothic steel breastplate shaped over the bust, strapped on over a sleeveless ivory linen chemise, bare arms, steel couters only at the elbows, a short riveted mail skirt over fitted oxblood breeches, steel greaves and pointed sabatons, an oxblood half-cape pinned at the left shoulder with a gold brooch",
+   "clothingSubtype": "breastplate on bare arms, Gothic western noble armour",
+   "kit": "a hartshorn smelling-salt flask on a gold chain at her belt, a folded bronze traction splint strapped to her right thigh, an oak shoulder-setting lever slung at her hip",
+   "variant": "oak shoulder-setting lever",
+   "work": "field surgeon: she levers a dislocated shoulder back into its socket with the oak lever and one shove, then wakes the fainted patient under a whiff of the salts",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1a24"
+    ],
+    [
+     "burnished steel",
+     "#9aa3ad"
+    ],
+    [
+     "jarl gold",
+     "#c9a23a"
+    ]
+   ],
+   "pose": "Standing on a toppled shelf, knees bent and back arched, she heaves a whole wooden lectern above her head in both fists, its snapped chain swinging free and a fat swollen atlas still clasped to it, water pouring down her breastplate, chin lifted in bored disdain.",
+   "shape": "overhead",
+   "setting": "At dusk, under a clear sky, in the sunken library: a flooded library of leaning shelves, swollen pages floating on brown water, chained lecterns, purple tentacles wrapped round the gallery rails. A long toppled shelf makes a ridge above the water at her feet. Low gold dusk light slants through a high broken window and flashes off her wet steel, and the brown water throws dim ripples of light up her legs.",
+   "faces": [
+    "chin raised, lids half lowered, looking down her nose at the viewer, mouth flat",
+    "a broad, satisfied grin, chin still high, as if the viewer should thank her",
+    "brows slammed down, jaw thrust forward, nostrils flared, a snarl of offended rank",
+    "eyes huge, mouth fallen open, cheeks red, braid knocked crooked, utterly lost for a reply"
+   ]
+  },
+  {
+   "id": "northerner-woman--doctor-2",
+   "name": "Nordic Poppy-Ledger Cell Doctor",
+   "twist": "the cell block's night doctor who doses every guard's aches with poppy syrup so that each one owes her a favour, and turns scarlet and mute the one time a prisoner thanks her kindly",
+   "personality": "smiling, patient and always two moves ahead, until real feeling comes near her, when she stammers and hides behind a joke",
+   "archetypes": [
+    "schemer",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a Nordic face, pale skin with a dusting of freckles over the nose, long-lashed ice-blue eyes, a wide soft mouth, high cheekbones, loose ash-blonde waves over one shoulder",
+   "bodyText": "tall and curvy, a full bust and soft rounded belly over wide hips and long thick legs, pale freckled skin bare across the shoulders, midriff and thighs",
+   "heightCm": 179,
+   "clothes": "a short white wolf-fur-edged bandeau tied over the bust, a tablet-woven teal belt low on the hips holding a wrap of midnight teal wool cut short above the knee, close wool shorts beneath, tall fur-cuffed reindeer-hide boots, a ring of amber beads round one ankle",
+   "clothingSubtype": "skimpy Nordic fur and wool",
+   "kit": "a stoppered blue glass bottle of poppy syrup, a horn measuring spoon on a cord at her belt, a brass hand lamp, a ring of borrowed cell keys",
+   "variant": "poppy-syrup bottle",
+   "work": "night doctor: she measures one spoon of poppy syrup into a guard's ale, then stirs it slowly with the horn spoon while she smiles",
+   "palette": [
+    [
+     "midnight teal",
+     "#1f4a52"
+    ],
+    [
+     "lamp amber",
+     "#e0a43a"
+    ],
+    [
+     "snow white",
+     "#eef0f2"
+    ]
+   ],
+   "pose": "Lying back along the iron grating on her shoulder blades, one knee drawn up, the brass lamp set by her hip, she holds the blue poppy bottle up at arm's length in her right hand to read its level against the flame, left hand idly jingling the key ring on her stomach, a small private smile.",
+   "shape": "recline or lie",
+   "setting": "At night by lamplight, in a storm, in the cell block: a three-storey shaft of iron galleries and barred doors, a spiral iron stair at the centre, blank brass plates by each door, one giant spoked iron wheel with rods running to every lock. Rain streams down a high barred window and lightning whitens it. The warm amber lamp at her hip lights her face and freckles from below, against the cold blue flash on the iron.",
+   "faces": [
+    "a calm, pleasant half-smile, eyes level and warm on the viewer",
+    "a sly, confident grin, one brow lifted, as if she already knows the viewer's next move",
+    "the smile gone cold, eyes narrowed and hard, jaw set",
+    "face flooding scarlet to the ears, eyes wide, lips pressed shut, hair falling half across her cheek"
+   ]
+  },
+  {
+   "id": "northerner-woman--doctor-3",
+   "name": "Nordic Honey-Pot Quay Grouch",
+   "twist": "a quay doctor who calls every bargeman an idiot to his face, dresses his wounds with honey from her own hives, and has never once let a patient pay",
+   "personality": "sarcastic and sneering even to the people she loves, and immovable once she decides someone is hers to protect",
+   "archetypes": [
+    "sweetheart",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a Nordic face, milky skin flushed pink at the cheeks, a short upturned nose, full lips, round sea-green eyes under straight dark-gold brows, a honey-blonde bob tucked behind one ear",
+   "bodyText": "voluptuous, a heavy bust, a narrow waist flaring into very wide hips and soft full thighs, milky skin bare over the shoulders, cleavage and one long leg",
+   "heightCm": 174,
+   "clothes": "a low square-necked rose-pink bodice laced tight in front over a sheer gathered chemise slipping off both shoulders, a full mint-green skirt with a slit up to the hip over short cream drawers, a honey-stained linen half-apron tied at one side, low buckled clogs",
+   "clothingSubtype": "revealing western townswoman's bodice",
+   "kit": "a glazed honey crock on a cord, a roll of clean linen pads, a flat wooden spreading paddle",
+   "variant": "honey wound dressings",
+   "work": "quay doctor: she spreads a thick layer of honey across a linen pad with the paddle, then presses it flat over a gash on a bargeman's arm",
+   "palette": [
+    [
+     "canal rose",
+     "#e38aa0"
+    ],
+    [
+     "quay mint",
+     "#9fd8c0"
+    ],
+    [
+     "dark honey",
+     "#d99a2b"
+    ]
+   ],
+   "pose": "Leaning her hip and shoulder against a striped mooring pole, one clog crossed over the other, she holds a linen pad flat on her left palm and spreads golden honey across it with the paddle in her right, the crock swinging at her wrist, glancing up with a sideways sneer.",
+   "shape": "lean",
+   "setting": "In the afternoon, in fog, at the canal quay: a canal lined by narrow pink, mint and cream houses, flat barges stacked with melons, a swing bridge, striped mooring poles, steps into the water. A thin fog softens the far houses while the barges stay clear. Pale diffuse light wraps her softly, and the pink house walls cast a warm blush onto her bare shoulders.",
+   "faces": [
+    "lips pursed, one brow up, a bored, unimpressed look at the viewer",
+    "a crooked, superior grin, chin tilted, plainly pleased with herself",
+    "lip curled, eyes narrowed to slits, a full contemptuous scowl",
+    "eyes wide, jaw dropped, cheeks hot pink, a smear of honey on her chin"
+   ]
+  },
+  {
+   "id": "northerner-woman--doctor-4",
+   "name": "Nordic Moss-Lore Forage Captain",
+   "twist": "the company's head physician who leads every foraging party into beast country herself, and lectures anyone in earshot on the healing powers of each moss she scrapes, giant tracks or not",
+   "personality": "takes charge without thinking and carries everyone's load, and cannot stop gushing about bog moss, lichen and bark once she starts",
+   "archetypes": [
+    "born leader",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a Nordic face, sun-pinked fair skin, a broad freckled nose bridge, bright cornflower-blue eyes, a wide eager mouth, copper-blonde hair in two thick plaits pinned up",
+   "bodyText": "voluptuous, a full bust and broad hips on a short, solid frame, strong rounded arms, fair sun-pinked skin at the throat and hands",
+   "heightCm": 169,
+   "clothes": "a long close-fitted moss-green elven riding coat buttoned to the throat and cut to the waist, a high collar embroidered with silver leaves, fitted birch-white wool breeches, soft knee-high rust-brown boots laced up the sides, rust-brown gloves",
+   "clothingSubtype": "elven-style fitted riding coat, body-hugging",
+   "kit": "a horn-handled crescent moss knife, a large birch-bark satchel stuffed with pale bog moss, a bundle of dried lichen tied at her belt",
+   "variant": "bog-moss dressings",
+   "work": "field physician: she scrapes a thick pad of bog moss from bark with the knife, then wrings it dry and packs it into a wound as a dressing",
+   "palette": [
+    [
+     "moss green",
+     "#4f6b2e"
+    ],
+    [
+     "birch white",
+     "#e8e2d0"
+    ],
+    [
+     "rust",
+     "#b5562a"
+    ]
+   ],
+   "pose": "Crouched on her heels at the foot of a tree, knees wide, she scrapes a thick pale strip of moss loose with the crescent knife in her right hand, her left hand holding the satchel open beneath it, head turned up mid-lecture, eyes bright and eager.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in gloom, in the primal wilds: giant beasts under a huge sun; dens, gnawed bones, claw-marked trees, tracks. A huge pale sun glows low behind a grey veil, and distant giant beasts stand dim between the trunks. A giant paw print sinks the mud beside her. Grey-gold dawn light falls flat and soft over her, lifting the silver leaves on her collar.",
+   "faces": [
+    "attentive and open, brows slightly raised, eyes steady on the viewer",
+    "a wide delighted grin, cheeks round, mid-explanation and loving it",
+    "brows knitted, mouth tight, a stern commanding glare",
+    "eyes popping, mouth an open O, plaits sprung loose, a twig stuck in her hair"
+   ]
+  },
+  {
+   "id": "northerner-woman--doctor-5",
+   "name": "Nordic Cot-Warden Trocar Medic",
+   "twist": "a towering, silent battle-medic who chooses one wounded soldier each campaign as hers alone, and kills anything that comes near his cot",
+   "personality": "watchful, quiet and gentle with her patient, then cold, sudden and merciless toward anyone who threatens him",
+   "archetypes": [
+    "silent protector",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a Nordic face, very fair cool-toned skin, a long straight nose, deep-set pale silver-grey eyes, sharp hollow cheekbones, a thin scar through the left brow, platinum hair shaved at the sides and braided down the back",
+   "bodyText": "athletic and long-limbed, wide shoulders, a hard flat stomach and powerful thighs, cool fair skin pale over her bare shoulders and arms",
+   "heightCm": 180,
+   "clothes": "a skintight black kidskin bodysuit laced up both sides from hip to armpit, sleeveless and high-necked, a grey wolf-pelt shoulder mantle with the wolf head hanging at her back, fang-and-bone beads at the throat, red-dyed rawhide wraps round forearms and shins, soft fur-lined boots",
+   "clothingSubtype": "skintight bodysuit under a wolfkin-style pelt mantle",
+   "kit": "a long steel trocar with a pointed shaft and a brass grip, a roll of red-dyed linen bandage at her hip, a bone needle case on a thong",
+   "variant": "steel trocar",
+   "work": "battle-medic: she slides the trocar between a patient's ribs to drain a flooded chest, then binds the wound tight with the red linen",
+   "palette": [
+    [
+     "wolf grey",
+     "#6f7378"
+    ],
+    [
+     "blood red",
+     "#9e1b1b"
+    ],
+    [
+     "pitch black",
+     "#1c1c1e"
+    ]
+   ],
+   "pose": "Mid-leap over a loom's front beam, both feet off the ground and her body stretched long, she drives the steel trocar down point-first in her right fist, left arm flung out for balance, the wolf-pelt mantle streaming behind her, face blank and utterly cold.",
+   "shape": "leap",
+   "setting": "In the morning, in the cold, in the weaving mill: an endless mill floor between sooty yellow brick walls, ranks of iron looms, leather belts up to ceiling shafts, drifts of white lint. Frost rims the tall windows, and lint hangs in the air below her. Hard white morning light pours through the frosted panes and catches the platinum of her braid and the steel point of the trocar.",
+   "faces": [
+    "expressionless and still, pale eyes fixed unblinking on the viewer",
+    "a small, sweet, slightly unsettling smile, eyes soft and fond",
+    "eyes gone flat and pale, lips drawn thin, a silent killing stare",
+    "eyes wide, cheeks blotched red, mouth open on a startled gasp, one hand-sized tuft of lint stuck to her braid"
+   ]
+  }
+ ],
+ "tokens": 12254,
+ "secs": 134
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: (1) Roman cage-wagon wheelwright, scarred and smiling too brightly, caught hiding a carved wooden songbird: **turn**. (2) Roman flattering filigree-smith holding a silver circlet up to the dawn to look for flaws: **overhead** (only 1 in the table so far). (3) European queen of the drain gangs, a lead pipe braced on her hip while she solders and lectures: **brace or block**. (4) Roman bawdy bootmaker strolling the hall with new boots and a raised horn: **walk or stride**. (5) Roman lanternmaker standing guard, inspecting a lit pierced lantern: **power stance**. No shape repeats in the group, and none uses the crowded kneel, sit, lean or recline shapes. With the scenery hidden there are still five stories: a secret softie, a sly perfectionist, a scornful tradeswoman, a flirt, and a sentinel."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--crafting-1",
+   "name": "Roman Songbird Wheelwright",
+   "twist": "A scarred, glaring wheelwright who mends the company's cage wagons with a bright fixed smile, and hides a tiny carved wooden songbird in every wagon she fixes",
+   "personality": "Rough-spoken and menacing until she sees a small or pretty thing, then all soft hands and badly hidden delight; her cheer is a wall over old pain she never names",
+   "archetypes": [
+    "scary softie",
+    "stepford smiler"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin, a pale scar from left brow to cheekbone, a high-bridged aquiline nose, heavy dark brows over narrow dark eyes, short-cropped black hair",
+   "bodyText": "curvy build, full hips and bust, a soft waist and strong forearms, fair skin bare at the arms and shoulders",
+   "heightCm": 161,
+   "clothes": "a skintight smoke-grey hide bodysuit, sleeveless, laced up the front over a fitted hide bodice that covers the bust, clinging close down the hips and legs into wrapped hide boots; a short wolf-pelt mantle over the shoulders, bone-bead cords at the hips, claw-token earrings",
+   "clothingSubtype": "wolfkin hide bodysuit",
+   "kit": "a spokeshave, a half-shaved ash wagon spoke, a whittling knife in a hide sheath at the hip, a tiny carved wooden songbird",
+   "variant": "spokeshave and spoke",
+   "work": "wheelwright for the cage wagons: drawing the spokeshave down a spoke in long curls; driving a fresh spoke into the hub with a mallet",
+   "palette": [
+    [
+     "smoke grey",
+     "#6e6a64"
+    ],
+    [
+     "wolf tan",
+     "#a57a4b"
+    ],
+    [
+     "faded rose",
+     "#c98a8f"
+    ]
+   ],
+   "pose": "Caught turning back over her left shoulder, body three-quarters away, weight on her right hip, a wide bright smile pasted over a glare; her right hand hides the tiny carved songbird behind her back, her left hand holds the half-shaved spoke and spokeshave against her thigh.",
+   "shape": "turn",
+   "setting": "At dusk, in thin fog, in the cage wagon park: a gravel yard crowded with empty iron cage wagons in green and black paint, yellow spoked wheels, coils of rope, a flat weighing plate, feed buckets. A wagon wheel tipped against a cage beside her with one spoke missing, curls of pale wood shavings on the gravel; the low dusk glow through the fog warms one side of her face, and the yellow wheels throw soft gold onto her grey hide.",
+   "faces": [
+    "a flat, heavy-browed glare, scar catching the light, mouth set hard",
+    "a wide, too-bright grin that does not reach her eyes, chin up",
+    "teeth bared in a snarl, brows crushed down, scar pulled tight",
+    "caught out, mouth open, cheeks flushing pink, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "westerner-woman--crafting-2",
+   "name": "Roman Barrow-Silver Filigree-Smith",
+   "twist": "A filigree silversmith who sweet-talks every lord into a commission, then melts the finished piece in front of the buyer if one wire sits out of place",
+   "personality": "Honeyed and fawning toward anyone with power and coin, ice-cold and tireless at the bench, where nothing she makes is ever quite good enough",
+   "archetypes": [
+    "perfectionist",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin pinked by the cold, a long straight Roman nose, high arched brows, a small pointed chin, dark hair pinned up with silver leaf pins",
+   "bodyText": "slender build, long-limbed and narrow-waisted, fine wrists, fair skin bare at the shoulders, midriff and thighs",
+   "heightCm": 174,
+   "clothes": "a skimpy elven wrap of pale silver-grey silk: a leaf-cut halter top bound close over the bust with a fitted silk band beneath, bare midriff, a low hip-slung skirt of long silk leaf panels split to the hip over fitted silk shorts, silver leaf armlets, soft knee-high wrap boots",
+   "clothingSubtype": "elven leaf-silk wrap",
+   "kit": "fine round-nose pliers, a silver filigree circlet, a spool of silver wire on a cord at the hip",
+   "variant": "filigree pliers and circlet",
+   "work": "filigree silversmith: coiling silver wire into lace with the pliers; holding each finished piece up to the light to hunt for a flaw",
+   "palette": [
+    [
+     "polished silver",
+     "#c9ccd3"
+    ],
+    [
+     "frost blue",
+     "#9fc3d9"
+    ],
+    [
+     "dark plum",
+     "#5b2a52"
+    ]
+   ],
+   "pose": "Up on her toes, right arm raised straight overhead holding the silver filigree circlet against the sky, one eye narrowed as she peers up through its lace of wire; her left hand holds the round-nose pliers at her chest with one loose wire pinched in their tips; lips pressed thin.",
+   "shape": "overhead",
+   "setting": "At dawn, in falling snow, in the barrow woods: burial mounds among the roots; bone piles, broken grave markers, rusted shields, green grave-light. A folding jeweller's bench on a mound's edge with a small spirit lamp, wire spools and a little crucible; the pale dawn and the green grave-light catch the silver in her hand and glint off her armlets, with snow settling on her bare shoulders.",
+   "faces": [
+    "a cool, appraising look down the long nose, lips neat",
+    "a sweet, practised courtier's smile, eyes bright and calculating",
+    "lips thinned, brows knit sharp, eyes cold with contempt",
+    "flustered, brows shot up, a hand fluttering to her chin, cheeks pink"
+   ]
+  },
+  {
+   "id": "westerner-woman--crafting-3",
+   "name": "European Drain-Court Plumber",
+   "twist": "The castle's master plumber, who rules the drain gangs like a royal court, crushes rival guildswomen with one sweet smile, and tells every lord to his face that his privies stink",
+   "personality": "Poised, imperious and vicious to rivals, and blunt to the bone: she never softens a word for anyone, least of all the people paying her",
+   "archetypes": [
+    "queen bee",
+    "blunt"
+   ],
+   "changed": "",
+   "face": "a European face, fair rosy skin, a strong straight nose, full lips set in a smug line, heavy-lidded grey eyes, chestnut hair in one long braid",
+   "bodyText": "curvy build, full bust and wide hips under fitted cloth, strong shoulders, fair skin showing only at the hands and face",
+   "heightCm": 167,
+   "clothes": "a body-hugging long-sleeved saffron kurta fitted close to the waist and hips, high round collar, side slits to the hip over fitted teal churidar trousers bunched at the ankle; a copper-studded work belt, copper bangles, a jewelled hair chain across her parting, wooden pattens strapped under her slippers",
+   "clothingSubtype": "southern fitted kurta and churidar",
+   "kit": "a hot soldering iron, a bent lead pipe-elbow, a solder stick tucked in the belt",
+   "variant": "lead pipe and soldering iron",
+   "work": "plumber of the castle drains: seating lead pipe into the outflow; running hot solder round each joint",
+   "palette": [
+    [
+     "saffron",
+     "#e0a030"
+    ],
+    [
+     "deep teal",
+     "#1f5f63"
+    ],
+    [
+     "burnished copper",
+     "#b0623a"
+    ]
+   ],
+   "pose": "Braced with her feet staggered on slick stones, a heavy bent lead pipe-elbow levered against her left hip, her left forearm hooked over it to hold it level; her right hand presses the smoking soldering iron to the joint; chin up, lips curled, sharp eyes on the viewer.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in grey gloom, in the moat and drains: a castle's moat and its outflows; dripping ooze, bleached bones in the shallows, glistening pools, acid-eaten wood. A stone outflow mouth with a broken lead pipe, a brazier and solder pot on a dry ledge, a coil of lead sheet; the dull afternoon light and the brazier's orange glow pick out the saffron of her kurta and the wet sheen on the stones.",
+   "faces": [
+    "a smug, heavy-lidded look, lips pressed in judgement",
+    "a queenly, cutting grin, one brow raised",
+    "brows slammed down, mouth open mid-insult, nostrils flared",
+    "shocked and affronted, jaw dropped, cheeks red, braid swinging"
+   ]
+  },
+  {
+   "id": "westerner-woman--crafting-4",
+   "name": "Roman Bawdy Bootmaker",
+   "twist": "A bootmaker who measures every soldier's foot herself, slowly, praising each one out loud, and makes the whole company new boots whether they ordered them or not",
+   "personality": "Warm, easygoing and openly affectionate with everyone, bawdy and unashamed about it, and never jealous of whoever else catches her eye",
+   "archetypes": [
+    "deredere",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin always flushed across the cheeks, a high-bridged aquiline nose, full parted lips, dark eyes, dark wavy hair spilling loose",
+   "bodyText": "slender build, slim waist and long neck, fair skin bare at the shoulders, upper bust and one thigh",
+   "heightCm": 162,
+   "clothes": "a burgundy laced corset bodice cut low over the bust, worn over a cream chemise slipping off both shoulders; a short black riding skirt slit to the hip over fitted black breeches; thigh-high black boots of her own make with burgundy laces",
+   "clothingSubtype": "western corset and riding skirt",
+   "kit": "a pair of new thigh-high boots tied by their laces, a drinking horn, a measuring cord tucked in the bodice lacing",
+   "variant": "new boots and measuring cord",
+   "work": "bootmaker: pulling the leather tight over the last; driving tacks round the sole",
+   "palette": [
+    [
+     "burgundy",
+     "#7a1f2e"
+    ],
+    [
+     "chemise cream",
+     "#f1e6cf"
+    ],
+    [
+     "soot black",
+     "#1b1715"
+    ]
+   ],
+   "pose": "Strolling mid-step, hips swaying, weight on her front boot; her left hand dangles the new pair of boots low by their laces, her right hand lifts the drinking horn in a toast; head tipped back mid-laugh, cheeks flushed, eyes heavy-lidded on the viewer.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in a storm, in the longhouse hall: a smoky hall shaped like an upturned ship, dragon-carved posts, a long central fire trench, round painted shields, drinking horns, white bearskins on broad benches. Rain sheets past the open doors at the far end, and a cobbler's last and a dish of tacks sit on a bench by the fire; the trench fire lights her front gold-red while the grey storm light from the doors rims her back.",
+   "faces": [
+    "a flushed, lazy half-smile, eyes warm and heavy-lidded",
+    "a broad bawdy grin, flushed, one brow cocked",
+    "flushed and fierce, brows down, lips pulled back",
+    "flushed scarlet, mouth a startled O, hair tumbling over one eye"
+   ]
+  },
+  {
+   "id": "westerner-woman--crafting-5",
+   "name": "Roman Lantern-Star Warden",
+   "twist": "A guild lanternmaker who pierces every lantern into a pattern of stars, judges each soldier by how beautifully they carry one, and stands silent guard over the company's lamp-bearers on every night march",
+   "personality": "Quiet, watchful and gentle, she sees beauty or its lack in everything; she says little until someone threatens her lamp-bearers, and then she is terrible",
+   "archetypes": [
+    "aesthete",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin, a strong aquiline nose, a calm wide mouth, large dark almond eyes under straight brows, black hair in a smooth low knot",
+   "bodyText": "voluptuous build, full bust and wide hips filling a tailored coat, strong thighs, fair skin at the face, throat and hands",
+   "heightCm": 170,
+   "clothes": "a fitted midnight-navy lamplighters' guild uniform: a short double-breasted coatee tailored tight to the waist, closed over the bust, with a high standing collar, brass buttons, crimson piping and cuffs; fitted navy breeches tucked into tall polished black boots; a brass guild gorget at the throat",
+   "clothingSubtype": "guild uniform coatee",
+   "kit": "a lit pierced-brass lantern, a steel piercing awl, a small tack hammer at the belt",
+   "variant": "pierced brass lantern and awl",
+   "work": "lanternmaker: punching star patterns through brass sheet with the awl; bending the pierced sheet round the lantern frame",
+   "palette": [
+    [
+     "midnight navy",
+     "#1d2747"
+    ],
+    [
+     "lantern brass",
+     "#c79a3e"
+    ],
+    [
+     "guild crimson",
+     "#a3202c"
+    ]
+   ],
+   "pose": "Planted square, feet wide, the lit pierced-brass lantern raised in her left hand at chin height, turned so its star pattern falls across her face; her right hand holds the steel awl point-down at her side; lips softly parted, eyes calm and appraising on the viewer.",
+   "shape": "power stance",
+   "setting": "At night, by candlelight, in falling ash, in the dreaming god: a sky full of eyes and candles; candle rings, ritual circles, robed effigies, altars. A low altar beside her used as a bench, scattered brass blanks and a row of finished lanterns along its edge; the candle rings light her from below, and her lantern's pierced stars scatter points of gold across her navy coat.",
+   "faces": [
+    "calm and watchful, dark eyes steady, mouth soft",
+    "a slow, satisfied smile, as if the viewer were beautiful",
+    "a cold, still stare, jaw set, brows low",
+    "taken aback, lips parted, brows high, a faint blush under the lantern glow"
+   ]
+  }
+ ],
+ "tokens": 11760,
+ "secs": 114
+}

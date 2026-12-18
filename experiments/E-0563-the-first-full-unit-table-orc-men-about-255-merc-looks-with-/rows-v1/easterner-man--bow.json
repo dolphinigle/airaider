@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 chubby Korean smith on a storm ledge, umbrella over his bow, not over himself, deadpan: power stance | 2 musclegut Korean rookie bowyer in bronze scale, showing off his first crooked stave over his shoulder: turn | 3 musclegut Japanese school-heir in kyudo whites, shooting as he strides down a stepwell stair: walk or stride | 4 Chinese hunk in open Nordic furs, firing a pellet bow mid-lunge in snow by pyre-light, winking: thrust or lunge | 5 slender Korean hussar-falconer casting his goshawk off his fist in an archive: throw or toss | 6 Korean hunk in a wolf-pelt costume, a slaver's whip snared on his horn bow, bracing back: brace or block. No shape repeats in the group. The table's crowded shapes (kneel or crouch, leap, lean, sit) are avoided. With the scenery hidden there are still six stories: deadpan storm patience, rookie bragging, snobbish solo discipline, flirt-lunge, theatrical falconry, a sneering rescue."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--bow-1",
+   "name": "Korean Umbrella-Ledge Riveter",
+   "twist": "a deadpan company smith who rivets forged iron into every bow he owns, believes every bandit can be talked into honest work, and says so in the flattest voice in camp",
+   "personality": "Dry, unhurried, quietly hopeful; meets each disaster with one sarcastic line and then helps anyway",
+   "archetypes": [
+    "deadpan snarker",
+    "idealist"
+   ],
+   "changed": "",
+   "face": "a Korean face, warm light-tan skin, single-lidded heavy-lashed eyes under thick straight brows, round full cheeks, a small flat nose bridge, rain-flattened black hair tied in a short topknot",
+   "bodyText": "chubby build: a big soft belly, full cheeks, little visible muscle, broad soft shoulders and thick arms, warm light-tan skin at his wrists and throat",
+   "heightCm": 183,
+   "clothes": "a snug slate-blue quilted jeogori jacket tied high with a rust ribbon, hugging his round belly and arms, fitted padded baji trousers bound at the shins with rust leg-wraps, soot-marked hide work gloves tucked in a wide sash, straw-soled boots",
+   "clothingSubtype": "body-hugging Korean quilted workwear",
+   "kit": "a riveted iron-and-bamboo bow, unstrung; a quiver of iron-headed arrows at the hip; an oiled-paper umbrella; a small forging hammer hung from the sash",
+   "variant": "riveted iron-bamboo bow",
+   "work": "Smithing: hammering arrowheads flat on a stake anvil, quenching them in a hissing bucket",
+   "palette": [
+    [
+     "slate blue",
+     "#4a5a6a"
+    ],
+    [
+     "rust orange",
+     "#b5562a"
+    ],
+    [
+     "bone white",
+     "#e6dcc8"
+    ]
+   ],
+   "pose": "Planted square on wet stone, belly forward, rain streaming off his chin. His right hand tilts an oiled-paper umbrella over the unstrung bow instead of himself; his left hand holds the bow upright against his hip, iron rivets dry. His face is utterly flat, one brow barely raised.",
+   "shape": "power stance",
+   "setting": "In the morning, in a storm, in the hanging coffins: a sheer grey river cliff with dozens of weathered coffins resting on pegs above the void, faded red paint, trailing vines, bats, a cracked lid dangling. He stands on a narrow rock ledge with the coffins above him and a rope rail at his side; grey storm light falls flat on his wet quilted jacket and glints off the iron rivets.",
+   "faces": [
+    "level deadpan stare at the viewer, rain on his round cheeks",
+    "a small dry grin, one cheek dimpling, eyes warm",
+    "brows down hard, jaw set, a flat cold glare",
+    "eyes huge, umbrella handle jammed under his chin, cheeks puffed in alarm"
+   ]
+  },
+  {
+   "id": "easterner-man--bow-2",
+   "name": "Korean Bronze-Scale Rookie Bowyer",
+   "twist": "a fresh-hired bowyer who has finished exactly one bow, a slightly crooked jujube stave, and shows it to everyone as the finest weapon the company owns",
+   "personality": "Eager, earnest and insufferably pleased with himself; learns fast but would never admit he needs to",
+   "archetypes": [
+    "rookie",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a Korean face, pale honey skin, a broad flat-bridged nose, wide single-lidded eyes, plump lips in a ready smirk, a fuzz of new beard along the jaw, cropped black hair with a bronze headband",
+   "bodyText": "musclegut build: big muscles with a big round belly, thick chest and heavy arms, pale honey skin at his neck and bare forearms",
+   "heightCm": 178,
+   "clothes": "a green-bronze scale cuirass laced at the sides, its lowest scales riding up over his round belly, short quilted charcoal sleeves ending above the elbow, a scale skirt of bronze tassets over fitted charcoal trousers, wrapped hide boots",
+   "clothingSubtype": "Korean bronze scale armour",
+   "kit": "an unstrung jujube-wood bow, its stave raw at one tip; a coiled hemp bowstring; a carving knife and a pot of glue in a belt pouch; a short arrow quiver",
+   "variant": "raw jujube stave",
+   "work": "Crafting: shaving a bow limb with a drawknife, testing its bend over his knee",
+   "palette": [
+    [
+     "verdigris green",
+     "#3f8f7a"
+    ],
+    [
+     "bronze gold",
+     "#b8862f"
+    ],
+    [
+     "charcoal",
+     "#2b2a2e"
+    ]
+   ],
+   "pose": "Mid-step, twisting back over his right shoulder with a wide smug grin. His left hand holds the unstrung jujube stave out to the side, slightly crooked, as if it were a prize; his right thumb jabs back at it. Belly forward, scales tilting, chin lifted.",
+   "shape": "turn",
+   "setting": "In the afternoon, under a clear sky, on the glass slipway: a quay of flooded annealing channels cooling stamped bronze hulls; green bronze scutes, hexagonal vent grilles, black charred hull frames. A shaving horse and curls of pale wood lie at the channel edge; clear afternoon sun bounces off the bronze hulls and water, laying green-gold glints across his scales.",
+   "faces": [
+    "open, pleased neutral look, chin slightly raised",
+    "a smug wide grin, eyebrows up, so proud of himself",
+    "scowling, lower lip pushed out, offended glare",
+    "mouth agape, eyes wide, a flustered red flush up to his ears"
+   ]
+  },
+  {
+   "id": "easterner-man--bow-3",
+   "name": "Japanese Stepwell School Heir",
+   "twist": "the disinherited heir of a great archery school who still wears its plain whites, runs a thousand stairs a day alone, and will not share a fire with anyone he calls a commoner",
+   "personality": "Cold, proud and precise; speaks only to correct others, and trusts nothing he has not done himself",
+   "archetypes": [
+    "lone wolf",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light ivory skin, long narrow single-lidded eyes, a high straight nose, a thin severe mouth, sharp cheekbones on a full jaw, black hair in a tight topknot",
+   "bodyText": "musclegut build: big muscles with a big round belly, a thick bare left shoulder and arm, light ivory skin on the bared shoulder",
+   "heightCm": 176,
+   "clothes": "a plain white keikogi with the left sleeve slipped off, baring his left shoulder and arm, the cloth snug over his round belly, a black chest guard strapped over the right breast, pleated indigo hakama, white tabi and straw sandals",
+   "clothingSubtype": "Japanese archery-school uniform, one shoulder bared",
+   "kit": "a lacquered hankyu half-bow; a deep quiver of crimson-fletched arrows at the right hip; a deerskin three-finger shooting glove on the right hand",
+   "variant": "hankyu half-bow",
+   "work": "Athletics: sprinting stair flights with stone weights tied to his ankles, then holding a full draw until his arms shake",
+   "palette": [
+    [
+     "deep indigo",
+     "#263a6b"
+    ],
+    [
+     "rice white",
+     "#f2efe8"
+    ],
+    [
+     "dark crimson",
+     "#a8202c"
+    ]
+   ],
+   "pose": "Striding down a steep stair, front foot landing a step lower, back straight. The hankyu is at full draw in his left fist, angled down, string at his cheek, right gloved hand anchored at the jaw. His face is calm and contemptuous.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in a storm, in the sunken court: a vast inverted stepped well of amber sandstone, thousands of crisscross stairs descending to a green square pool, carved elephants, marigolds afloat, tiny shaded balconies. Rain sheets down the stairs he descends; storm-dusk light and wet amber stone throw a warm glow onto his white keikogi and bare shoulder.",
+   "faces": [
+    "cool, aloof stare, eyes half-lidded",
+    "a thin superior smile, one corner of the mouth only",
+    "lips pressed, eyes narrowed to a contemptuous glare",
+    "eyes wide, mouth open in an undignified yelp, a flush on his cheeks"
+   ]
+  },
+  {
+   "id": "easterner-man--bow-4",
+   "name": "Chinese Fur-Collar Pellet Suitor",
+   "twist": "a towering bounty-man who scares deserters back to the colours, falls for every one of them by the second day, and proposes to them laughing between pellet shots",
+   "personality": "Teasing, cocky and openly besotted; loves making someone blush, and stays loyal to anyone who blushes back",
+   "archetypes": [
+    "kekkondere",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm golden skin, upturned almond eyes with a cheeky gleam, thick arched brows, a strong square jaw, black hair in a long loose braid with a snow-dusted fur band",
+   "bodyText": "hunk build: broad muscled chest and shoulders, defined abs, thick arms, warm golden skin bare across his chest and stomach",
+   "heightCm": 185,
+   "clothes": "an open sleeveless wolf-grey fur-collared vest with no shirt, leaving his chest and abs bare, a wide belt with a silver knotwork buckle, plum wool trousers cross-gartered with ember-orange bands, fur-topped hide boots",
+   "clothingSubtype": "Nordic revealing furs",
+   "kit": "a Chinese pellet bow with a double string and a hide pellet pouch; a belt bag of iron pellets; a knotted iron ring on a cord at his neck",
+   "variant": "double-string pellet bow",
+   "work": "Intimidation: looming over a sullen deserter, flexing a forearm; then cracking his knuckles slowly",
+   "palette": [
+    [
+     "ember orange",
+     "#d9622b"
+    ],
+    [
+     "wolf grey",
+     "#8a8f96"
+    ],
+    [
+     "deep plum",
+     "#4a2340"
+    ]
+   ],
+   "pose": "Lunging forward onto his bent front knee, back leg straight. His left fist pushes the pellet bow forward, both strings drawn; his right hand pulls the pouch to his ear, an iron pellet in it. Snow on his bare chest, he winks and smirks.",
+   "shape": "thrust or lunge",
+   "setting": "At night by firelight, in snowfall, on the penitents' road: a mountain road of shrines; pyres, gibbets, holy banners, burned books. Snow piles on a shrine roof behind him and a pyre blazes at the roadside; its orange light runs hot along his bare chest and fur collar while the snow catches the glow.",
+   "faces": [
+    "a relaxed half-smile, eyes on the viewer, snow in his braid",
+    "a big confident grin and a wink",
+    "brows down, teeth bared, a looming glare",
+    "eyes wide, mouth falling open, a hot blush across golden cheeks"
+   ]
+  },
+  {
+   "id": "easterner-man--bow-5",
+   "name": "Korean Hussar Hawk-Herald",
+   "twist": "a grey-streaked veteran falconer who calls his goshawk the Herald of the Last Day, trains every recruit hard, and quietly keeps their first feathers in his coat",
+   "personality": "Stern and theatrical; teaches with grand pronouncements of doom, and is privately proud of every student",
+   "archetypes": [
+    "old hand",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a Korean face, cool pale skin, sharp monolid eyes with fine crow's feet, a long straight nose, a narrow chin, a neat moustache, black hair streaked silver and swept back",
+   "bodyText": "slender build: lean, long-limbed and narrow-waisted, wiry forearms, cool pale skin at his throat and wrists",
+   "heightCm": 174,
+   "clothes": "a fitted forest-green hussar jacket with brass frogging across the chest, a buckled cross belt, tight buff breeches, tall black riding boots, a high collar, a slate-violet sash at the waist",
+   "clothingSubtype": "Western hussar military, fitted",
+   "kit": "a slim cane-backed short hunting bow; a narrow quiver at the hip; a heavy falconer's gauntlet on the left hand; a goshawk",
+   "variant": "cane-backed hunting bow",
+   "work": "Animal Handling: casting the goshawk off his fist, then calling it back to the lure",
+   "palette": [
+    [
+     "forest green",
+     "#2f5a3a"
+    ],
+    [
+     "brass gold",
+     "#c9a24a"
+    ],
+    [
+     "slate violet",
+     "#6b5f8a"
+    ]
+   ],
+   "pose": "Rising onto his toes, his left gauntleted arm flung high and forward, the goshawk just leaving the glove with wings spread wide. His right hand holds the cane bow low at his side. His chin is lifted and his eyes are wild with grand ceremony.",
+   "shape": "throw or toss",
+   "setting": "At noon, in the cold, in the archive: an archive room with tall latticed windows and recessed shelves of tied manuscripts. A perch stands by a reading table scattered with feathers; pale cold noon light falls through the lattice in barred squares across his green jacket and the hawk's wings.",
+   "faces": [
+    "stern, measuring gaze, moustache neat",
+    "a grand theatrical grin, one brow arched",
+    "eyes blazing, lips drawn back, a commander's glare",
+    "mouth agape, silver hair askew, a feather stuck to his cheek"
+   ]
+  },
+  {
+   "id": "easterner-man--bow-6",
+   "name": "Korean Wolf-Pelt Pen-Breaker",
+   "twist": "a sneering wilds hunter in a wolf-head mantle who breaks open every thrall pen he finds and insults the freed for running too slowly, all the way to safety",
+   "personality": "Sarcastic, condescending and fearlessly decent; never says a kind word, never leaves anyone behind",
+   "archetypes": [
+    "hinedere",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Korean face, sun-browned skin, sharp hooded single-lidded eyes, a high-bridged nose, a thin cynical mouth with a scar through the upper lip, black hair shaggy under a wolf-head hood",
+   "bodyText": "hunk build: broad muscled chest and shoulders, defined abs, strong thighs, sun-browned skin bare across his chest and arms",
+   "heightCm": 185,
+   "clothes": "a costume wolf-pelt mantle with the wolf's head worn as a hood, open over a bare chest crossed by a hide strap harness, fur-cuffed bracers, a wolf-tooth necklace, fitted dark hide trousers, wrapped feet in hide boots",
+   "clothingSubtype": "wolfkin costume, pelt mantle over bare chest",
+   "kit": "a Korean horn gakgung with a wolf-fur grip; a hip quiver of teal-fletched arrows; a hunting knife; a pouch of herbs",
+   "variant": "horn gakgung",
+   "work": "Nature: reading tracks in dry ground with his fingertips, then pulling roots for a poultice",
+   "palette": [
+    [
+     "ash grey",
+     "#c8c3ba"
+    ],
+    [
+     "deep teal",
+     "#1f7f86"
+    ],
+    [
+     "dark brown",
+     "#3a2a22"
+    ]
+   ],
+   "pose": "Planted wide, leaning back hard, both fists gripping the horn gakgung crossways at chest height, a whip's lash wound tight around its middle. His arm and chest muscles strain, heels digging in, wolf hood slipping back, lip curled in a sneer.",
+   "shape": "brace or block",
+   "setting": "At dawn, in ashfall, in the slavers' camp: a camp of tents and thrall pens round a desert well; cage wagons, iron collars on a peg rack, a chained line of empty manacles, a bare table and a blank board. A cage wagon door hangs open behind him; dawn light through the falling ash glows rose-grey on his bare chest and the wolf pelt.",
+   "faces": [
+    "a cool, half-lidded stare under the wolf hood",
+    "a lopsided sneering grin, scarred lip curled",
+    "teeth bared, brows crushed down, a murderous glare",
+    "eyes popping wide, mouth open, a blush he is furious about"
+   ]
+  }
+ ],
+ "tokens": 11106,
+ "secs": 119
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 oasis glutton-medic guarding her supper under a dripping awning, testing it with a bezoar: lean. 2 prim trap-wound matron forcing a cart-wide trap's jaws apart: brace or block. 3 green surgeon breathing a jet of fire down a stairwell, knife cocked: cast or channel (the table's least-used shape). 4 lazy storm-loving salts doctor sprawled on flour sacks, grinning at the gale: recline or lie. 5 armoured arena sponge-bearer with a fixed smile, kneeling and wringing vinegar sponges: kneel or crouch. Five different shapes, no sit, no overhead. With the scenery hidden they still tell five stories: eating, prying, fire, lazing and wringing."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--doctor-1",
+   "name": "Bezoar-Dipping Oasis Glutton",
+   "twist": "a rangy caravan doctor who lived through a famine siege, now drops her bezoar stone into every dish anyone offers so she can eat absolutely anything, and coils her tail round her food satchel like a dragon on its hoard",
+   "personality": "cheerful, wry and unshockable; shares her cures freely and her supper never",
+   "archetypes": [
+    "glutton",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a long sun-browned face with sharp cheekbones, a wide grinning mouth, bright amber slit-pupilled eyes, a few saffron scales along her jawline, two swept-back bronze horns through short tousled black hair",
+   "bodyText": "slender build, long and wiry with lean hips and long legs, warm sun-browned skin, a scatter of saffron scales on her shoulders and hip bones, a long saffron-scaled dragon tail",
+   "heightCm": 180,
+   "clothes": "a turquoise silk halter bodice laced snug over the bust and leaving her midriff and back bare, a low-slung saffron sash skirt slit to the hip over fitted short drawers, bare arms ringed with copper bangles, bare feet",
+   "clothingSubtype": "revealing desert healer silks",
+   "kit": "a polished grey bezoar stone on a copper chain, a brass wine cup, a skewer of roast lamb, a fat date-brown hide satchel of remedies and snacks",
+   "variant": "bezoar poison stone",
+   "work": "caravan doctor: dips the bezoar into a patient's suspect draught to test it; presses a cooling date-paste poultice onto a heat-sick drover",
+   "palette": [
+    [
+     "date brown",
+     "#5a3a22"
+    ],
+    [
+     "saffron",
+     "#e8a317"
+    ],
+    [
+     "turquoise",
+     "#2fa8a0"
+    ]
+   ],
+   "pose": "Leaning her shoulder blades on a column, hips cocked, she bites a chunk off the lamb skewer in her right hand while her left hand dangles the bezoar by its chain into the brass cup; her tail curls tight round the satchel at her feet, amber eyes sliding sideways, chewing with a smug grin.",
+   "shape": "lean",
+   "setting": "At night by lamplight, in rain, in the Catfolk home: a domed oasis city of sandstone and silk awnings. She stands under a sagging striped awning beside a carved sandstone column, rain streaming off its fringe, a low brass lamp and a plate of dates on a stool beside her; the lamp's warm gold light glows on her skin and scales against the blue wet dark of the domes behind.",
+   "faces": [
+    "calm, chewing, amber eyes level on the viewer",
+    "a wide toothy grin, a date held up between two fingers",
+    "eyes narrowed, lips curled back, guarding her plate with a low glare",
+    "cheeks stuffed full, eyes wide, caught mid-bite"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--doctor-2",
+   "name": "Prim Trap-Jaw Matron",
+   "twist": "the fort's starched trap-wound matron, who frees every man caught in the cellar traps with her own bare hands, does not care in the least if the jaws snap shut on her, and reads the lewdest anatomy plates in the fort with a perfectly straight face",
+   "personality": "crisp, proper and courteous; fearless to the point of not caring, with a wicked private imagination she never voices",
+   "archetypes": [
+    "death seeker",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a soft heart-shaped face with pale rosy skin, a small prim mouth, heavy-lidded grey-green eyes behind round wire spectacles, a few oxblood scales at the temples, two short curled oxblood horns before a tight pinned bun of chestnut hair",
+   "bodyText": "voluptuous build, full bust and wide hips, a soft waist and strong arms, pale rosy skin, oxblood scales along her forearms, a thick oxblood-scaled dragon tail",
+   "heightCm": 169,
+   "clothes": "a starched slate-grey matron's dress with a fitted boned bodice buttoned high to a white collar, sleeves rolled to the elbow, a white bib apron pinned on, the skirt kilted up over sturdy grey stockings and buckled shoes",
+   "clothingSubtype": "plain hospital matron's uniform",
+   "kit": "an iron trap-jaw spreader with long wooden grips, a roll of white linen bandage tucked in her apron band, a small brass-cornered anatomy book in her apron pocket",
+   "variant": "iron jaw spreader",
+   "work": "trap-wound surgeon: forces sprung trap jaws apart with the spreader; packs and binds the torn leg in clean linen",
+   "palette": [
+    [
+     "slate grey",
+     "#5b6770"
+    ],
+    [
+     "starch white",
+     "#eeeae0"
+    ],
+    [
+     "oxblood",
+     "#6e1f24"
+    ]
+   ],
+   "pose": "One buckled shoe braced on a sprung iron trap's spring, she leans her whole weight into the spreader, both hands on its long grips forcing the toothed jaws apart; her hip juts, her tail stiff for balance, her face serene and composed as the teeth gape inches from her shins.",
+   "shape": "brace or block",
+   "setting": "At dusk, in clear weather, in the trap cellar: cellar walls crowded with toothed iron traps, from rat-sized up to one jaw wide as a cart, coils of snare wire, bait jars, a grease pot, warning bells. A sprung cart-wide trap lies on the flagstones at her feet; low amber dusk light from a grated window high in the wall lies across her and the iron, catching the steel teeth and her spectacles.",
+   "faces": [
+    "composed and prim, grey-green eyes steady through her spectacles",
+    "a demure closed-lip smile with a knowing gleam",
+    "lips pressed thin, eyes cold, coldly offended",
+    "cheeks flaming red, spectacles askew, mouth open in a scandalised gasp"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--doctor-3",
+   "name": "Green Fire-Breath Stair Surgeon",
+   "twist": "a green field surgeon on her first campaign, who heats her amputation knife with her own breath and keeps a scratched list of every veteran who laughed at her shaking hands, ready to pay each one back exactly",
+   "personality": "earnest and over-eager, terrified of getting it wrong, and colder than ice about a grudge",
+   "archetypes": [
+    "vengeful",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a round soft face with freckled cream skin, a short upturned nose, big determined ice-blue eyes, rose-pink scales fanning from her cheekbones, two straight rose-pink horns rising from a messy pink-blonde bob",
+   "bodyText": "curvy build, generous bust and hips, a narrow waist and soft strong thighs, freckled cream skin, rose-pink scales on her shoulders and the backs of her calves, a long rose-pink dragon tail",
+   "heightCm": 179,
+   "clothes": "a charcoal linen bandeau wrapped tight across the bust, a short charcoal wrap skirt over fitted drawers, a cropped ice-blue fur-lined shoulder cape, bare midriff and thighs, soft knee boots",
+   "clothingSubtype": "skimpy campaign surgeon's wrap",
+   "kit": "a long steel amputation knife blackened near the hilt, a belt of rolled instruments, a scratched slate of names at her hip",
+   "variant": "breath-heated amputation knife",
+   "work": "field surgeon: breathes on her knife until the blade glows; sears a cut vessel shut with its flat",
+   "palette": [
+    [
+     "rose pink",
+     "#d9708a"
+    ],
+    [
+     "charcoal",
+     "#2e2e33"
+    ],
+    [
+     "ice blue",
+     "#a9d3e6"
+    ]
+   ],
+   "pose": "Braced on a hollowed step, her left hand gripping the red rope rail, she leans down the stair and breathes a roaring jet of orange flame from her open jaws, her right hand holding the amputation knife back by her hip, its edge glowing; cape flared, tail lashing, brows set in fierce focus.",
+   "shape": "cast or channel",
+   "setting": "At noon, in the cold, on the spiral stair: a tight spiral stair seen from below like the inside of a shell, whitewashed walls, hollowed steps, a thick red rope handrail, thin slit windows. A dropped shield lies on the steps below her; cold white noon light slants through a slit window across her back while her own flame throws hot orange light up her face and down the curving walls.",
+   "faces": [
+    "earnest and serious, ice-blue eyes fixed on the viewer",
+    "a bright eager grin, a wisp of smoke at her lips",
+    "eyes narrowed, jaw tight, cold and vengeful",
+    "eyes huge, cheeks red, a cough of smoke puffing from her mouth"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--doctor-4",
+   "name": "Storm-Napping Salts Doctor",
+   "twist": "a sleepy camp doctor who naps through every alarm and only shoves her smelling salts under a fainted nose in her own good time, until a patient says he is ready to die, when she roars him back to his feet",
+   "personality": "lazy, warm and unbothered by anything; furious and fearless the instant anyone gives up",
+   "archetypes": [
+    "laid-back",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a full oval face with light olive skin, lazy half-lidded gold eyes, a wide soft mouth, a beauty mark under the left eye, plum scales tracing her brow, two long backswept plum horns in loose wind-tossed wavy dark plum hair",
+   "bodyText": "voluptuous build, heavy bust and wide hips, a soft belly line and round thighs, light olive skin, plum scales down her spine and over her hips, a thick plum-scaled dragon tail",
+   "heightCm": 175,
+   "clothes": "a skintight plum knit bodysuit with long sleeves, a deep scooped neckline under a laced mint corset holding the bust, a thick gold sash at the hips, bare feet",
+   "clothingSubtype": "skintight lounging doctor's knit",
+   "kit": "a gold-capped ram's-horn flask of smelling salts on a cord, a rolled linen bandage",
+   "variant": "horn smelling-salts flask",
+   "work": "camp doctor: uncaps the salts horn under a fainted soldier's nose; hauls him upright by the collar once he stirs",
+   "palette": [
+    [
+     "plum",
+     "#5e2a5a"
+    ],
+    [
+     "mint",
+     "#9ad3b0"
+    ],
+    [
+     "gold",
+     "#c99a2e"
+    ]
+   ],
+   "pose": "Sprawled back across a heap of flour sacks, one knee up and her tail draped off the edge, she props her head on her left arm and lazily swings the salts horn by its cord from her right fingers, her hair whipping across her face, grinning drowsily into the gale.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in a storm, at the windmill: a short round mill on a grassy hump, four enormous red canvas sails filling the view, sacks on a hoist, a spare millstone at the door. She lies on the sack heap beside the millstone as the grass bends flat in the wind; pale pink dawn light breaks under heavy grey storm clouds and washes her skin and the red sails with a cool glow.",
+   "faces": [
+    "half-lidded and relaxed, a faint smile, gold eyes on the viewer",
+    "a lazy wide grin, one eyebrow cocked",
+    "eyes blazing wide, teeth bared, roaring",
+    "hair blown across her face, gold eyes wide, mouth open in an undignified squawk"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--doctor-5",
+   "name": "Smiling Sponge-Bearer of the Pits",
+   "twist": "the arena's sponge-bearer, raised under the sand floor by the arena masters to mop and patch whoever is thrown back down, who greets every one of them with the same fixed smile and the same line, and will stand in front of the beast ramp for the one fighter she has decided to keep alive",
+   "personality": "serene, polite and blankly obedient; soft to everyone, immovable for the one she protects",
+   "archetypes": [
+    "brainwashed",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a soft rounded face with warm tan skin, a fixed sweet smile, wide still sky-blue eyes, bronze scales dusting her cheekbones, two short curved bronze horns through a neat ivory-blonde braid crown",
+   "bodyText": "curvy build, full bust and hips, a narrow waist, sturdy rounded arms and thighs, warm tan skin, bronze scales over her knuckles and knees, a long bronze-scaled dragon tail",
+   "heightCm": 176,
+   "clothes": "a polished bronze scale cuirass shaped over the bust and waist, bronze shoulder guards, a short sky-blue pleated linen kilt of strips over fitted drawers, bronze greaves, bare arms",
+   "clothingSubtype": "arena scale-armour attendant",
+   "kit": "a brass pail of vinegar water, three fat sea sponges, a coil of ivory linen strips at her belt",
+   "variant": "vinegar wound sponges",
+   "work": "arena medic: wrings a sponge of vinegar into an open cut to clean it; packs the wound with a fresh sponge and binds it",
+   "palette": [
+    [
+     "bronze",
+     "#a5682a"
+    ],
+    [
+     "sky blue",
+     "#6fa8dc"
+    ],
+    [
+     "ivory",
+     "#f4efe2"
+    ]
+   ],
+   "pose": "Kneeling on one armoured knee beside the brass pail, she twists a dripping sponge hard between both fists, vinegar streaming back into the pail, her shoulders flexed, tail curled flat behind her, her face lifted toward the viewer with the same unblinking sweet smile.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in a storm, in the lifts under the arena: a maze of narrow brown brick passages, huge winches, rope lifts, trapdoors in the ceiling trickling sand, animal ramps, big painted arch numbers shown as plain painted shapes. She kneels at the foot of a rope lift beside a spare stretcher; grey storm-morning light falls in shafts through an open trapdoor overhead, glinting on her bronze scales and the wet sponges.",
+   "faces": [
+    "a fixed gentle smile, wide still sky-blue eyes on the viewer",
+    "a broad sunny grin that does not reach the eyes",
+    "the smile gone, eyes hard and level, stubborn and protective",
+    "eyes blinking wide, mouth a startled little o, the smile slipping"
+   ]
+  }
+ ],
+ "tokens": 10316,
+ "secs": 110
+}

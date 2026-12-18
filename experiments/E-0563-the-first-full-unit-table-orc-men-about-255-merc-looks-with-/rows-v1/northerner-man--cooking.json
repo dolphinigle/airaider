@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: (1) Slavic musclegut joker standing on an empty statue plinth in the rain, posing as the missing statue and eating pierogi: power stance (this table has none). (2) Nordic hunk in a black doublet pulling a chestnut pan back out of a dying pyre's coals in falling snow, racing a rival cook to feed freed villagers: draw or aim (a pulling-back draw). (3) Slavic hunk with his bare chest and back set against a storm-shoved cathedral door, calmly stirring his oath-kept cauldron: brace or block. (4) Slavic hairy bara in one-sided scale armour leaping at an ember-imp with a spiked tenderising maul swung low across his body, never overhead: leap (this table has only one). (5) Slavic bara in a plain quilted eastern jacket in a frosty kitchen garden, driving an oak tamper down into a sour-cabbage crock with a sweet false smile: thrust or lunge, a downward tamp rather than the horizontal spits used elsewhere. Five different shapes, none of the table's crowded ones (throw, turn, side swing) and no overhead. With the scenery hidden the five stories still differ: a clowning poser, a racing rival, a patient oath-keeper, a lazy leaper and a smiling schemer."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--cooking-1",
+   "name": "Slavic Plinth-Posing Pierogi Clown",
+   "twist": "a camp cook who climbs every empty statue plinth he finds, strikes the missing hero's pose and eats his own pierogi up there, shouting down at the crew to guess who he is",
+   "personality": "Loud, restless and endlessly cheerful, he can't pass a chance to show off, and his favourite sport is teasing the grumpiest man in camp until he cracks a smile.",
+   "archetypes": [
+    "genki",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin flushed pink from the cold rain, broad high cheekbones, a snub upturned nose, round laughing hazel eyes under thick straight brows, a short rain-wet chestnut beard and shaggy chestnut hair plastered to his forehead",
+   "bodyText": "musclegut build: big rounded shoulders and thick arms over a big round hard belly, fair skin with no body hair, glistening wet with rain across the bare chest and belly",
+   "heightCm": 181,
+   "clothes": "an open cropped sheepskin vest with the fleece turned in, hanging wide off his chest and belly; a short undyed wool loincloth with a red woven edge on a braided red belt; red wool leg wraps bound with bark cord to the knee over bark-woven lapti shoes; thighs, chest and belly bare",
+   "clothingSubtype": "skimpy northern peasant: sheepskin vest and loincloth",
+   "kit": "a glazed clay crock of steaming pierogi and a long carved wooden fork",
+   "variant": "pierogi crock and fork",
+   "work": "camp dumpling cook: pinching the dough crescents shut along his thumb; dropping them by the dozen into a boiling pot",
+   "palette": [
+    [
+     "Poppy Red",
+     "#c8323a"
+    ],
+    [
+     "Moss Green",
+     "#5a7a3a"
+    ],
+    [
+     "Birch White",
+     "#e8e2d0"
+    ]
+   ],
+   "pose": "Planted wide on bent legs, belly thrust proudly out, chin lifted in a mock-heroic statue pose. His left hand props the clay crock on his hip, his right hand holds a fat pierogi on the wooden fork at his open grinning mouth, and one eye is squeezed shut in a cheeky wink.",
+   "shape": "power stance",
+   "setting": "At noon, in rain, in the statue garden: a lost estate's statues swallowed by the forest; cracked statues, empty plinths, stone rubble, carved knotwork wards. He stands on top of a mossy empty plinth among headless stone heroes, a cracked marble arm lying in the ferns below. Flat grey rain light slicks his wet skin and gives the green stone a soft sheen.",
+   "faces": [
+    "chin up, a lopsided self-satisfied smile, rain dripping from his beard, eyes on the viewer",
+    "a huge open-mouthed grin with cheeks bunched, mid-laugh, eyes crinkled at the viewer",
+    "brows slammed down, cheeks puffed, glaring at the viewer as if someone stole his last pierogi",
+    "eyes wide, mouth a round O, ears and cheeks bright red, caught mid-pose"
+   ]
+  },
+  {
+   "id": "northerner-man--cooking-2",
+   "name": "Nordic Pyre-Coal Chestnut Rival",
+   "twist": "a hired cook who follows the witch hunters' camps to roast chestnuts on their cooling pyres for the villagers they let go, sworn to feed every one of them before the inquisitors' smug court cook can hand out his first bowl",
+   "personality": "Warm and helpful to everyone, he quietly patches boots and finds blankets without being asked, but he cannot stand to lose one single race to that one rival.",
+   "archetypes": [
+    "nice guy",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair skin reddened at the cheeks by frost, a long straight high-bridged nose, pale ice-blue eyes, a square cleft chin under close-trimmed ash-blond stubble, ash-blond hair tied back at the nape",
+   "bodyText": "hunk build: broad shoulders, a deep chest and a narrow waist drawn tight by a fitted doublet, long strong legs; fair skin with light golden hair on the forearms where the cuffs are turned back",
+   "heightCm": 190,
+   "clothes": "a waist-length black wool doublet fitted close to the chest and waist, buttoned with pewter buttons to a high collar, sleeves turned back at the forearm; slim fitted charcoal wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall black riding boots to the knee; a short mustard-lined black cape on one shoulder, falling down his back",
+   "clothingSubtype": "Gothic fitted doublet and breeches",
+   "kit": "a long-handled perforated iron chestnut pan and a stack of tin plates",
+   "variant": "chestnut roasting pan",
+   "work": "chestnut roaster: shaking the pan over the coals so the nuts jump and split; scraping the blackened chestnuts out onto tin plates",
+   "palette": [
+    [
+     "Midnight Blue",
+     "#1f2a4a"
+    ],
+    [
+     "Pewter",
+     "#8a8f96"
+    ],
+    [
+     "Mustard Gold",
+     "#c99a2e"
+    ]
+   ],
+   "pose": "Rocked back onto his rear foot, his right arm drawn back to the shoulder like an archer's draw, pulling the long chestnut pan out of the glowing coals with split nuts smoking in it. His left arm stretches forward holding a tin plate level, and his jaw is set in a fierce competitive grin.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in falling snow, in the witch hunt: pyres at the forest's edge; pyres, gibbets, holy banners, burned books. A burnt-out pyre's iron hoops and charred stakes ring a bed of glowing coals at his feet, scorched book pages half-buried in the snow. The orange ember glow lights his face and doublet from below while blue dawn snowlight rims his shoulders.",
+   "faces": [
+    "calm and friendly, a faint warm smile, snowflakes on his stubble, eyes on the viewer",
+    "a broad triumphant grin, chin lifted, eyes bright at the viewer as if he has just won",
+    "brows drawn hard, jaw clenched, a cold glare at the viewer with his nostrils flared",
+    "eyes wide, mouth falling open, frost-red cheeks flushing redder, a stray chestnut stuck in his collar"
+   ]
+  },
+  {
+   "id": "northerner-man--cooking-3",
+   "name": "Slavic Storm-Door Cauldron Oathkeeper",
+   "twist": "a company cook who swore to his dying captain that the night watch would never go without a hot pot, and has kept it every night for nine years, through sieges, floods and a cathedral storm that tried to blow his fire out",
+   "personality": "Big, slow-spoken and soft-hearted, he moves carefully around anything smaller than him, and he cannot be argued, bribed or frightened out of a promise once he has given it.",
+   "archetypes": [
+    "honor-bound",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin, broad flat high cheekbones, deep-set patient grey eyes, a nose with a crooked broken bridge, a short full flaxen beard and close-cropped flaxen hair",
+   "bodyText": "hunk build: wide shoulders, heavy rounded pecs and sharply cut abs, thick forearms; fair skin bare and lightly sheened with sweat down the open chest and stomach",
+   "heightCm": 181,
+   "clothes": "a sleeveless undyed linen shirt unlaced to the belt and hanging open off both shoulders, chest and abs bare; fitted oxblood wool breeches; brown knee boots; a broad brown leather belt with a folded cook's cloth tucked at the left hip",
+   "clothingSubtype": "revealing open shirt and breeches",
+   "kit": "a long oak stirring paddle and a copper ladle hanging from his belt",
+   "variant": "oak cauldron paddle",
+   "work": "cauldron cook: stirring the stew in slow deep circles; ladling it into the watch's bowls one by one",
+   "palette": [
+    [
+     "Oxblood",
+     "#6e1e22"
+    ],
+    [
+     "Candle Ivory",
+     "#f1e6c8"
+    ],
+    [
+     "Slate Teal",
+     "#3e6b6e"
+    ]
+   ],
+   "pose": "His broad bare back is set flat against a great oak door the storm is shoving inward, heels dug in and knees bent. His left palm presses back against the door's iron bands, his right hand keeps the oak paddle turning in the cauldron beside him, and his face stays patient and calm.",
+   "shape": "brace or block",
+   "setting": "At dusk, in a storm, in the cathedral nave: immense pale nave with branching pillars like trees, one great rose window, a forest of candles, a hanging silver censer, carved tomb knights. An iron cauldron steams on a tripod over a brazier beside the great west door, rain blowing through its gap. Warm candle and brazier light gilds his chest while cold storm light falls through the rose window behind him.",
+   "faces": [
+    "steady and quiet, a gentle half-smile, grey eyes resting on the viewer",
+    "a wide warm grin that crinkles his eyes, chin dipped, beaming at the viewer",
+    "brows lowered, jaw set like stone, a heavy silent glare straight at the viewer",
+    "eyes wide and startled, mouth half open, his big shoulders hunched up to his ears"
+   ]
+  },
+  {
+   "id": "northerner-man--cooking-4",
+   "name": "Slavic Lava-Rock Steak Idler",
+   "twist": "a company grill cook who sears steaks on lava rocks between demon fights, never hurries for anything, and will only move fast when something threatens a steak not yet seared to the exact shade he wants",
+   "personality": "Lazy, easy-going and hard to rattle, he naps through alarms and shrugs off insults, but his cooking has to be exactly right, and he will throw out a whole grill for one steak cooked a breath too long.",
+   "archetypes": [
+    "laid-back",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin warmed and dusted with ash, a broad flat nose, heavy-lidded lazy dark brown eyes, wide high cheekbones, a thick dark brown beard braided at the chin and a shaved head",
+   "bodyText": "bara build: huge sculpted shoulders and arms, a broad chest and a hard flat stomach of cut abs; fair skin with a dark pelt of hair across the bared right side of the chest, down the stomach and along the forearms",
+   "heightCm": 184,
+   "clothes": "a bronze scale pauldron on the left shoulder joined to a scale panel strapped over the left side of the chest, the right shoulder, right pec and abs bare; fitted soot-black wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; iron greaves over black boots; a wide belt of bronze plates",
+   "clothingSubtype": "one-shouldered scale armour on a bare chest",
+   "kit": "a spiked iron meat-tenderising maul on a long ash haft and a horn of rock salt at his belt",
+   "variant": "spiked tenderising maul",
+   "work": "grill cook: laying thick steaks on the hot lava rock; pressing each one flat with the maul's face to sear it",
+   "palette": [
+    [
+     "Ember Orange",
+     "#d9622b"
+    ],
+    [
+     "Soot Black",
+     "#26201e"
+    ],
+    [
+     "Scale Bronze",
+     "#9c7a3c"
+    ]
+   ],
+   "pose": "Airborne mid-leap with his knees tucked, he swings the spiked maul low and level across his body from right hip to left, its head striking a horned ember-imp's skull. His left hand slides up the haft, his right grips its end, and he wears a sleepy half-lidded smile.",
+   "shape": "leap",
+   "setting": "In the afternoon, in blowing dust, in the volcano: a caldera, rivers of fire; hellfire braziers, chains, charred ground, red carved marks on black rock. A slab of glowing lava rock with steaks seared on it sits on the charred ground behind him, iron chains slung between two braziers. Red firelight from the lava rivers below catches the bronze scales and the ridges of his chest.",
+   "faces": [
+    "drowsy and relaxed, heavy-lidded eyes on the viewer, a faint lazy smile in the beard",
+    "a slow wide grin with half-closed eyes, unbothered, looking at the viewer",
+    "eyes suddenly open and hard, brows knotted, a cold flat glare at the viewer as if his steak was ruined",
+    "eyes popped wide, beard braid flying, mouth agape in comic alarm, ash puffing off his cheeks"
+   ]
+  },
+  {
+   "id": "northerner-man--cooking-5",
+   "name": "Slavic Cloche-Garden Sour-Cabbage Smiler",
+   "twist": "a ferment cook who lives for one thing, his sour cabbage, grown in the kitchen garden and packed by hand into the same old crock, who is sweet as honey to every gardener and quietly salts the beds of anyone whose cabbages grow bigger than his",
+   "personality": "Soft-voiced, smiling and endlessly helpful to your face, he thinks of nothing but his cabbage, and behind your back he plans exactly how to ruin you for touching it.",
+   "archetypes": [
+    "obsessive",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin pinked by the cold, a round soft jaw, a short straight nose, pale green eyes set wide, a neat short auburn beard and auburn hair combed flat to one side",
+   "bodyText": "bara build: heavy sculpted shoulders and arms, a broad chest, a hard flat stomach of cut abs under the fitted jacket; fair skin on the forearms bared where the padded sleeves are rolled to the elbow",
+   "heightCm": 186,
+   "clothes": "a short quilted undyed hemp jacket in the Chinese cut, closed with plum cloth frog buttons to the throat and ending at the waist, padded sleeves rolled to the elbow; fitted hemp trousers bound at the ankle with plum ties, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; black cloth shoes",
+   "clothingSubtype": "plain eastern quilted jacket and bound trousers",
+   "kit": "a heavy oak cabbage tamper and a small curved harvest knife at his belt",
+   "variant": "oak cabbage tamper",
+   "work": "ferment cook: shredding cabbage into salted layers; tamping each layer down hard until the brine rises",
+   "palette": [
+    [
+     "Cabbage Green",
+     "#8fb85a"
+    ],
+    [
+     "Plum",
+     "#6a3a5c"
+    ],
+    [
+     "Undyed Hemp",
+     "#cbb894"
+    ]
+   ],
+   "pose": "Lunging over a waist-high clay crock with his front knee bent and his back leg long, both fists drive the oak tamper straight down into the packed shredded cabbage, forearms and shoulders straining. His face tips toward the viewer with a sweet, broad, utterly false smile.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in the cold, in the kitchen garden: a walled kitchen garden with cloches, espalier trees and a narrow gravel walk. The big clay crock stands on the gravel beside a bed of huge frosted cabbages under glass cloches, a basket of cut heads at his feet. Pale frosty morning light glints off the cloches and lies clean and cool on his face and arms.",
+   "faces": [
+    "a mild pleasant smile, head slightly tilted, green eyes calm on the viewer",
+    "a sweet beaming grin, cheeks round, eyes crinkled warmly at the viewer",
+    "the smile gone flat, eyes narrowed to slits, a cold venomous stare at the viewer",
+    "eyes wide, mouth open in a squeak, his cheeks blotched red, a cabbage leaf stuck to his beard"
+   ]
+  }
+ ],
+ "tokens": 13788,
+ "secs": 144
+}

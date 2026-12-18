@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 penitent smiler in the bone chapel, blood ribbon spun from a cut palm (cast or channel); 2 jolly armoured miner hugging a blood-split slab off the cliff (haul carry or drag); 3 bara flirt lunging with a conjured blood spear by firelight (thrust or lunge); 4 self-styled dark lord leaping down a rubble slope in a storm, blood claws out (leap); 5 dutiful cook seated tasting broth among hooded falcons (sit); 6 grinning brute leaning on a war ram, stitching his own arm (lean). The six shapes are all different, and none is overhead. With the scenery hidden there are still six stories: remorse, feeding, seduction, theatre, duty and pain."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--blood-1",
+   "name": "Orc Gentle Mourner",
+   "twist": "a soft-spoken orc blood mage who apologises sweetly to every foe he bleeds dry, and lights a candle for each one afterward",
+   "personality": "courteous, warm-voiced and merciless, carrying an old massacre he never names",
+   "archetypes": [
+    "affably evil",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a handsome orc face, sage-green skin, two short ivory tusks over a full lower lip, heavy brow softened by gentle amber eyes, a thin old scar through one eyebrow, black hair in a loose low knot",
+   "bodyText": "hunk build, sage-green skin, broad shoulders, carved chest and abs bare, long muscled thighs, fresh thin cuts across both palms",
+   "heightCm": 191,
+   "clothes": "a deliberately ragged skimpy outfit: a torn bone-white linen loin wrap knotted at the hip, a frayed maroon stole hanging off one shoulder, rope sandals, bare chest and legs",
+   "clothingSubtype": "ragged mourner's wraps",
+   "kit": "a slim tin-hilted ritual knife, a string of tin prayer tabs at the wrist",
+   "variant": "ritual palm knife",
+   "work": "Lore: copying funeral rites by candle; turning brittle pages with a careful thumb",
+   "palette": [
+    [
+     "bone ivory",
+     "#e6dccb"
+    ],
+    [
+     "dried-blood maroon",
+     "#5a1a1e"
+    ],
+    [
+     "tarnished tin",
+     "#8a8f8c"
+    ]
+   ],
+   "pose": "Mid-cast, stepping forward on his left foot, he sweeps his cut right palm outward and a ribbon of glowing red blood spirals from it toward the viewer; his left hand holds the ritual knife low at his hip. He smiles kindly, with eyes full of regret.",
+   "shape": "cast or channel",
+   "setting": "At dusk, in gloom, in the chapel of shut mouths: a flood-proof bone-white chapel; closed terracotta mourning faces, weighted cloth fringes, tin shroud tabs. Rows of shrouded biers line the nave and low candles burn on the steps. Dim grey dusk falls through high slits, and the red glow of the blood ribbon washes his green skin and the white stone around him.",
+   "faces": [
+    "calm and polite, a faint courteous smile, amber eyes on the viewer",
+    "a warm confident grin, tusks showing, head tilted graciously",
+    "brow lowered, smile gone, cold anger in his steady eyes",
+    "eyes wide, shoulders jumping, an embarrassed apologetic grimace"
+   ]
+  },
+  {
+   "id": "orc-man--blood-2",
+   "name": "Orc Cliff-Splitter",
+   "twist": "a big-bellied orc who cracks quarry stone with a few drops of his own blood and shares his lunch with whoever is hauling beside him",
+   "personality": "jolly, quiet and steady, cheerfully hungry and watchful over his crew",
+   "archetypes": [
+    "foodie",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a round-cheeked orc face, olive-green skin, broad flat nose, thick lower tusks, small crinkled hazel eyes, a short brown beard dusted with stone grit",
+   "bodyText": "musclegut build, olive-green skin, huge arms and shoulders over a big round belly, thick legs, blood smeared on one palm",
+   "heightCm": 189,
+   "clothes": "rust-red scale half-plate laced over a padded slate-grey gambeson that strains around the belly, iron vambraces, mustard wool breeches, heavy hobnailed boots",
+   "clothingSubtype": "scale half-plate quarry armour",
+   "kit": "a hooked bloodletting lancet on a cord, an iron pry bar at the belt, a mustard cloth lunch bundle",
+   "variant": "hooked lancet, pry bar",
+   "work": "Mining: pressing a blood-wet palm into a seam; hauling the split block free",
+   "palette": [
+    [
+     "rust copper",
+     "#b0603a"
+    ],
+    [
+     "slate grey",
+     "#5c6470"
+    ],
+    [
+     "mustard",
+     "#c9a227"
+    ]
+   ],
+   "pose": "Mid-haul, leaning back on bent knees, he drags a split stone block up off the ground and hugs it against his belly with both arms; dim red blood runes still glow along its crack. He puffs out his cheeks with a satisfied grin.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in dusty air, in the carved cliffs: faces carved into the cliffs above a gorge; cracked statues, empty plinths, stone rubble, carved wards. A freshly split cliff seam sits beside him, with a rubble pile and a wooden sledge. Low pink dawn light slants through the dust and warms his scale armour and green skin.",
+   "faces": [
+    "placid and patient, a slight content smile, eyes on the viewer",
+    "a big cheek-puffing grin, tusks out, eyes crinkled shut-bright",
+    "jaw set, brows hard, a protective glare",
+    "eyes bulging, cheeks flushed, mouth open in a startled gulp"
+   ]
+  },
+  {
+   "id": "orc-man--blood-3",
+   "name": "Orc Fireside Flirt",
+   "twist": "a shameless orc blood mage who winks at his opponents mid-fight and corrects their footwork while he skewers them",
+   "personality": "flirty, smug and lecturing, right just often enough to be infuriating",
+   "archetypes": [
+    "lecher",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a rakish orc face, deep pine-green skin, a strong square jaw with short jutting tusks, a sly half-lidded leer in bright yellow eyes, a shaved head with a long braided black topknot",
+   "bodyText": "bara build, deep green skin, massive chest and shoulders, sculpted abs, thick arms with a fresh cut along the left forearm",
+   "heightCm": 185,
+   "clothes": "a plain fitted pine-green wool shirt laced high at the throat and tucked in, sleeves to the wrist, fitted oxblood wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, wolf-grey fur boots, a narrow belt",
+   "clothingSubtype": "plain fitted winter wool",
+   "kit": "a conjured spear of hardened red blood crystal, a small bone bloodletting hook on the belt",
+   "variant": "blood-crystal spear",
+   "work": "Survival: setting snares in snow; skinning a hare with quick flicks",
+   "palette": [
+    [
+     "pine green",
+     "#2e5a3f"
+    ],
+    [
+     "oxblood",
+     "#7a1f1f"
+    ],
+    [
+     "wolf grey",
+     "#9a9a96"
+    ]
+   ],
+   "pose": "Mid-lunge, his front knee deep and his back leg straight, he drives the glowing red blood-crystal spear forward two-handed, with his bleeding forearm along the shaft. He winks at the viewer, mouth crooked in a cocky leer.",
+   "shape": "thrust or lunge",
+   "setting": "At night, by firelight, in snowfall, in the giants' halls: vast fallen halls lived in again; hide huts, bone fetishes, war drums, painted poles. A bonfire burns between toppled pillars and snow drifts across broken flagstones. Orange firelight glances off his green skin, and the spear's red glow lights his chest from below.",
+   "faces": [
+    "a smug lidded look, one brow up, eyes on the viewer",
+    "a wide wolfish grin and a wink, tusks showing",
+    "a sneering scowl, nostrils flared, glare locked on",
+    "eyes wide, ears and cheeks flushed dark, mouth open mid-excuse"
+   ]
+  },
+  {
+   "id": "orc-man--blood-4",
+   "name": "Orc Self-Crowned Blood Lord",
+   "twist": "a surgeon-trained orc who styles himself the Crimson Sovereign with a painted cursed eye and a rehearsed laugh, and stitches up the losers kindly afterward",
+   "personality": "grandiose, scheming and theatrical, soft-hearted under the act",
+   "archetypes": [
+    "ambitious",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a sharp-featured orc face, grey-green skin, high cheekbones and a narrow nose, slim upturned tusks, one red eye ringed in painted black sigil lines, the other gold, swept-back long black hair with a crimson streak",
+   "bodyText": "hunk build, grey-green skin, lean defined muscle, sharp shoulders, long legs, every line shown by the suit",
+   "heightCm": 192,
+   "clothes": "a violet-black skintight dyed-hide bodysuit with a single crimson sleeve and a tall stiff high collar, gold buckle straps across the chest, fitted knee boots, a short tattered crimson half-cape at one shoulder",
+   "clothingSubtype": "dark-lord skintight with cape",
+   "kit": "curved crimson blood claws over the fingers of both hands, a gold-clasped surgeon's scalpel roll at the thigh",
+   "variant": "blood claws, scalpels",
+   "work": "Doctor: cleaning a wound with steady fingers; stitching it closed with a curved needle",
+   "palette": [
+    [
+     "violet black",
+     "#2a1838"
+    ],
+    [
+     "crimson",
+     "#c0142a"
+    ],
+    [
+     "burnished gold",
+     "#d4af37"
+    ]
+   ],
+   "pose": "Mid-leap down a rubble slope, knees tucked, the half-cape flaring behind him, both hands spread wide with long crimson blood claws streaming from his fingertips. His mouth is open in a dramatic villain's laugh and his red eye is fixed on the viewer.",
+   "shape": "leap",
+   "setting": "In the morning, in a storm, at the fallen tower: a half-collapsed round tower with its floors open like a cut cake, a fireplace hanging in mid-air, a rubble slope, young birches. Wet stone and loose rubble fill the foreground and the birches bend in the wind. Grey storm light flashes white across his glossy suit, with red claw-glow on his face.",
+   "faces": [
+    "a haughty chin-up stare, eyes on the viewer",
+    "a theatrical grin, tusks bared, one eyebrow cocked",
+    "teeth clenched, painted eye narrowed, furious glare",
+    "flustered, eyes huge, hair flopped loose, a squeaky startled mouth"
+   ]
+  },
+  {
+   "id": "orc-man--blood-5",
+   "name": "Orc Steward-Cook",
+   "twist": "a sworn household cook who tastes every dish against poison with a drop of his own blood, and is forever trying to outdo the rival kitchen's chef",
+   "personality": "solemn, dutiful and proud, quietly fierce about winning",
+   "archetypes": [
+    "loyal retainer",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a stern orc face, mossy jade skin, heavy square jaw, blunt lower tusks, deep-set dark brown eyes under thick brows, a neat greying black beard, hair tied in a tidy short tail",
+   "bodyText": "musclegut build, mossy jade skin, thick powerful arms and chest over a big firm round belly, sturdy short legs",
+   "heightCm": 181,
+   "clothes": "a fitted teal quilted doublet buttoned to the throat and snug over the belly, cream linen cuffs at the wrists, fitted brick-red wool hose, tall soft boots, a cream neckcloth",
+   "clothingSubtype": "fitted household livery",
+   "kit": "a small silver blood chalice, a bone-handled ladle, a brick-red lidded crock of broth",
+   "variant": "silver blood chalice",
+   "work": "Cooking: stirring a stockpot slowly; tasting from the ladle with a judging squint",
+   "palette": [
+    [
+     "deep teal",
+     "#1f6f6a"
+    ],
+    [
+     "cream",
+     "#f0e6c8"
+    ],
+    [
+     "brick red",
+     "#a23b2a"
+    ]
+   ],
+   "pose": "Seated upright on a low stool with his knees apart, he holds the lidded crock steady on one thigh with his left hand and raises the ladle to his lips with his right, taking a careful sip; the silver chalice rests by his boot. He looks into the distance with a grave, critical look.",
+   "shape": "sit",
+   "setting": "At noon, in clear weather, in the falcon mews: a narrow lime-washed hall with tall arched openings, hooded falcons on padded green perches, rows of tiny feathered hoods, bells, hanging lures, a streaked white floor. A low stool and a small brazier sit beside him. Bright noon sun pours through the arches onto his teal doublet and jade skin.",
+   "faces": [
+    "composed and dignified, a level gaze at the viewer",
+    "a proud satisfied grin, tusks showing, chin lifted",
+    "brows crushed down, jaw clenched, affronted glare",
+    "cheeks puffed, eyes bulging, a scandalised flustered gape"
+   ]
+  },
+  {
+   "id": "orc-man--blood-6",
+   "name": "Orc Grinning Stitchback",
+   "twist": "a huge simple orc who powers his blood spells by tearing his own skin and loves the sting, and sews his own wounds shut like mending a sack",
+   "personality": "placid, cheerful and dim, delighted by every bruise",
+   "archetypes": [
+    "masochist",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a broad blunt orc face, dark khaki-green skin, wide flat nose, big chipped tusks, small friendly black eyes, a heavy brow, a scruffy short black mohawk",
+   "bodyText": "bara build, dark khaki-green skin, enormous chest and shoulders, sculpted abs, slabby arms criss-crossed with neat old stitch scars",
+   "heightCm": 187,
+   "clothes": "an open black fur-trimmed vest hanging off his bare chest and abs, a short raw-umber hide kilt slung low on the hips, steel-blue wool wraps on the shins, heavy boots",
+   "clothingSubtype": "revealing camp brute",
+   "kit": "a thorn-wrapped iron gauntlet on the right hand, a bone sewing needle with waxed thread",
+   "variant": "thorned gauntlet, bone needle",
+   "work": "Tailoring: stitching torn tent hide; biting off the thread",
+   "palette": [
+    [
+     "soot black",
+     "#1c1c1c"
+    ],
+    [
+     "raw umber",
+     "#6b4a2b"
+    ],
+    [
+     "steel blue",
+     "#4a6a8a"
+    ]
+   ],
+   "pose": "Leaning his back and one shoulder against a heavy timber frame with one boot crossed over the other, he holds a fresh-cut forearm up in his gauntleted right hand and pulls a bone needle and thread through the cut with his left, grinning happily down at it.",
+   "shape": "lean",
+   "setting": "In the afternoon, in the cold, in the siege camp: an orderly war camp of black leather pavilions in a muddy grid, a sharpened palisade, stacked pikes, a red command tent, a covered ram with an iron wolf head. His back rests on the ram's timbers in churned mud. Pale cold afternoon light falls flat across his bare green chest, with a dull gleam off the iron wolf head.",
+   "faces": [
+    "a blank, mild, friendly look at the viewer",
+    "a huge goofy grin, tusks out, eyes squeezed happy",
+    "a heavy-browed growl, nostrils wide, glowering",
+    "eyes popped wide, mouth hanging open, a baffled flustered gape"
+   ]
+  }
+ ],
+ "tokens": 7459,
+ "secs": 77
+}

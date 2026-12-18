@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 bazaar fortune-teller leaning on hanging rugs, fanning bone tiles while a shadow fox steps off his fingers (lean) · 2 gleeful surgeon leaping over a tin boar, black-flame fist and bone-saw (leap) · 3 courteous tailor in a deep fencing lunge with smoking black shears (thrust or lunge) · 4 smiling, blank vault guard swelling a void ball that pulls in gold (cast or channel) · 5 old cavalry horse-doctor bracing a wounded mule and drawing its pain out as smoke (brace or block) · 6 shy peat-miner looking back on a bog track, offering a cupped ghost-light (turn). No shape repeats in the group. Four of the shapes (leap, cast or channel, thrust or lunge, lean) are among the table's least used, and the other two sit at 3. None of the 4-count shapes is used. With the scenery hidden there are still six stories: a trickster's sleight, a gleeful brawl, a gentleman's duel, a hollow guard, a gentle healer and a shy gift."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--dark-1",
+   "name": "Bazaar Bone-Tile Trickster",
+   "twist": "a punning bazaar fortune-teller who reads cursed bone tiles for whoever is winning this week, sells the same doom to both sides of a feud, and lets his shadow fox steal the tip jar",
+   "personality": "Never stops joking even when the knives come out; quietly counts who is ahead and smiles at them first.",
+   "archetypes": [
+    "joker",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a broad tawny-sable wolf muzzle with cream cheek fur, bright amber eyes, a notched left ear, a gap-toothed grin with one chipped fang",
+   "bodyText": "bara furry build, a deep chest and thick arms filling out his clothes, sculpted abs under the cloth, tawny-sable fur with a cream chest",
+   "heightCm": 183,
+   "clothes": "a close-fitted quilted wool doublet buttoned to the throat, snug long sleeves, fitted wool hose, soft knee boots, a knitted scarf wound twice round his neck against the cold, a velvet pouch on the belt",
+   "clothingSubtype": "body-hugging merchant's doublet",
+   "kit": "five carved bone fortune tiles, a velvet tile pouch, a small brass tip cup on the belt",
+   "variant": "cursed bone tiles",
+   "work": "Lore: laying the bone tiles out in a row on a rug; tapping a chosen tile against his nose with a knowing look",
+   "palette": [
+    [
+     "deep teal",
+     "#1f5c5a"
+    ],
+    [
+     "saffron",
+     "#e0a43a"
+    ],
+    [
+     "soot black",
+     "#232026"
+    ]
+   ],
+   "pose": "Leaning one broad shoulder against a stack of hanging rugs, ankles crossed, the left hand fanning five carved bone tiles, the right hand raised with two fingers in a fox shape whose small smoke-black shadow fox steps off his fingertips into the air; one eye winking, a wide joker's grin.",
+   "shape": "lean",
+   "setting": "At afternoon, cold and clear, in the bazaar lane: a narrow lane beneath overlapping orange and magenta awnings, cones of bright spice, stacked brass pots, strings of slippers, rugs hanging to the ground. A brass tip cup sits on a stool beside him. Warm light filters down through the awnings in orange and magenta patches across his fur and doublet, with brass glints from the pots on his side.",
+   "faces": [
+    "calm, one ear cocked, a faint sly smile, eyes on the viewer",
+    "a wide gap-toothed grin, one eye winking, scarf askew",
+    "ears flat, lips curled off his fangs, a hard glare at the viewer",
+    "jaw dropped, ears shot up, scarf slipping, staring wide-eyed at the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dark-2",
+   "name": "Storm-Noon Bone-Saw Surgeon",
+   "twist": "a roaring camp surgeon who swears every cut saves a life, saws off anything rotten, enemy limbs included, and charges into every fight before the wounded can be carried out",
+   "personality": "Loud, passionate and fearless, with a grin that goes much too wide once blood is in the air.",
+   "archetypes": [
+    "hot-blooded",
+    "psycho"
+   ],
+   "changed": "",
+   "face": "a heavy dark-chocolate wolf muzzle with tan cheeks, wild yellow eyes, a scar across the nose, a shaggy flame-red mane swept back from his brow",
+   "bodyText": "musclegut furry build, big arms and shoulders over a big round belly, dark-chocolate fur with a tan chest and belly",
+   "heightCm": 193,
+   "clothes": "an undyed linen shirt with the sleeves rolled to the elbow and buttoned to the chest, a brown wool waistcoat straining over his belly, belted canvas breeches, scuffed knee boots",
+   "clothingSubtype": "plain camp surgeon's shirt and waistcoat",
+   "kit": "a shadow-blackened bone-saw, a rolled leather pouch of black-handled surgeon's knives at the belt",
+   "variant": "shadow-burning bone-saw",
+   "work": "Doctor: pulling a bandage tight round a soldier's arm; sawing through a splint board on a crate",
+   "palette": [
+    [
+     "blood red",
+     "#9e2a2b"
+    ],
+    [
+     "linen",
+     "#e6dcc6"
+    ],
+    [
+     "rust brown",
+     "#7a4a2a"
+    ]
+   ],
+   "pose": "Leaping high over a painted tin boar, both knees tucked, belly forward, the right fist wreathed in black flame and drawn back to slam down, the left hand flinging the bone-saw out wide for balance; mouth wide open in a gleeful roar, red mane streaming.",
+   "shape": "leap",
+   "setting": "At noon, in a storm, in the running targets: a shallow gully crossed by rails, painted tin deer, boars and dragons on little wheels, a crank hut, a brown earth bank bristling with arrows. A painted tin boar on its rail below him, black flame lapping down onto its back. Flat storm light and rain sheen his fur, and the black flame casts dark violet edges over his arms.",
+   "faces": [
+    "steady stare at the viewer, red mane damp, a faint smirk",
+    "a huge grin showing every fang, eyes wide and gleeful",
+    "snarling, mane bristling, ears pinned, eyes burning at the viewer",
+    "yelping with ears straight up, mane frazzled, a smear of soot on his nose, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dark-3",
+   "name": "Pagoda-Dusk Shear Duelist",
+   "twist": "a guild master tailor who bows to every opponent, fights with a pair of shadow-edged shears, and stops a duel mid-lunge to straighten a stranger's collar",
+   "personality": "Courteous, poised and correct to friend and foe; demands perfect seams and perfect posture, his own first.",
+   "archetypes": [
+    "gentleman",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a narrow charcoal-black wolf muzzle with silver-grey cheeks, pale ice-blue eyes, neatly trimmed whiskers, slicked-back silver-white hair",
+   "bodyText": "hunk furry build, broad shoulders tapering to a narrow waist, long muscled legs, charcoal-black fur with a silver-grey chest",
+   "heightCm": 191,
+   "clothes": "a high-collared guild livery tailcoat cut close to the body and buttoned to the chest, a white silk cravat, fitted midnight trousers with a sharp crease, white gloves, polished low boots, a measuring tape folded at the lapel",
+   "clothingSubtype": "tailor guild livery",
+   "kit": "a pair of long black-steel tailor's shears smoking with shadow, a pincushion cuff on the left wrist",
+   "variant": "shadow tailor's shears",
+   "work": "Tailoring: snipping a long bolt of cloth in one clean cut; pinning a hem with a pin held in his teeth",
+   "palette": [
+    [
+     "midnight navy",
+     "#1c2541"
+    ],
+    [
+     "ivory",
+     "#efe9dc"
+    ],
+    [
+     "celadon green",
+     "#7fb59a"
+    ]
+   ],
+   "pose": "A deep fencing lunge, weight driven onto the bent front leg, the back leg straight, the right gloved hand driving the open black shears forward like a blade with shadow trailing off their edges, the left hand folded neatly at the small of his back; chin level, a courteous, severe stare.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, clear, in the porcelain pagoda: a nine-storey octagonal pagoda faced in white and green porcelain, upturned eaves hung with tiny bells, bronze cranes, an incense cauldron, pink plum blossom. Plum petals cut in half drift in front of the shear blades. Low rose-gold dusk light glances off the porcelain onto his black fur and catches a green sheen on his coat.",
+   "faces": [
+    "composed, ears upright, a polite neutral gaze at the viewer, cravat perfect",
+    "a confident gentleman's smile, one brow raised, eyes on the viewer",
+    "teeth bared under a severe frown, ears flat, a cold glare at the viewer",
+    "flustered, ears wide, cravat askew, a petal stuck on his nose, staring at the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dark-4",
+   "name": "Vault-Keeper Void Hound",
+   "twist": "a strongroom guard conditioned by the bankers' guild to smile, swallow thieves into a ball of void, and recite the opening hours, who still slips a dry one-liner in between the stock phrases",
+   "personality": "Calm, blank and perfectly obedient, with a fixed smile and a deadpan wit that surfaces when nobody expects it.",
+   "archetypes": [
+    "brainwashed",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a broad white wolf muzzle with pale grey cheeks, glassy pale-gold eyes, a black nose, cropped jet-black hair on the crown",
+   "bodyText": "bara furry build, huge sculpted pecs and abs, thick arms, a bare chest, white fur with a pale grey chest",
+   "heightCm": 193,
+   "clothes": "a black leather harness crossing his bare chest to a brass ring at the sternum, fitted black leather shorts whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, brass-studded bracers, tall black boots, a brass vault key on a chain at the hip",
+   "clothingSubtype": "skimpy vault-guard harness",
+   "kit": "a black iron orb-cage on a short chain, a brass vault key on a hip chain",
+   "variant": "void orb-cage",
+   "work": "Intimidation: looming silently over a nervous clerk at the coin scale; closing the round vault door with one arm",
+   "palette": [
+    [
+     "jet black",
+     "#121212"
+    ],
+    [
+     "brass gold",
+     "#c9a227"
+    ],
+    [
+     "slate steel",
+     "#6c7a89"
+    ]
+   ],
+   "pose": "Planted with one foot forward, bare chest squared, the right arm thrust out with the palm open as a fist-sized ball of swallowing black void swells above it, the left hand holding the black iron orb-cage on its short chain; a fixed pleasant smile and blank, unblinking eyes.",
+   "shape": "cast or channel",
+   "setting": "In the morning, in the rain, in the bank vault: a domed strongroom of polished steel, a round door wider than a wagon standing open, gold bars in pyramids, numbered boxes, a coin scale. Rain blows in through the open door onto the floor, and loose gold coins slide toward the void ball. Cold grey light from the door and gold glints from the bars play over his white fur and brass.",
+   "faces": [
+    "a fixed pleasant smile, glassy eyes on the viewer",
+    "a wide, too-perfect smile, head tilted, eyes on the viewer",
+    "the smile gone flat, ears pinned, a dead cold stare at the viewer",
+    "ears shot up, mouth open in a stammer, the smile cracking, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dark-5",
+   "name": "Fog-Lamp Pain-Drawing Dragoon",
+   "twist": "an old cavalry sergeant who draws the pain out of wounded war-horses and mules as black smoke, makes the recruits hold the halter while he does it, and tells them filthy jokes so the beasts stay calm",
+   "personality": "Serene and gentle with any animal, hard and patient with the young, and quietly proud when they stop flinching.",
+   "archetypes": [
+    "old hand",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a grizzled grey wolf muzzle with white-tipped cheeks, warm hazel eyes with crow's-feet folds, a torn right ear, a grey-white beard ruff",
+   "bodyText": "musclegut furry build, powerful arms and shoulders over a big round belly, grizzled grey fur with a pale cream chest",
+   "heightCm": 182,
+   "clothes": "a faded blue dragoon coat, fitted and buttoned, with tarnished brass buttons and the sleeves turned back, a cream waist sash, buff riding breeches, tall cavalry boots, a horse brush tucked in the sash",
+   "clothingSubtype": "faded cavalry dragoon coat",
+   "kit": "a black glass bowl for drawn pain, a horse brush, a coiled halter rope",
+   "variant": "pain-drawing glass bowl",
+   "work": "Animal Handling: steadying a wounded mule by the halter; drawing its pain out as smoke into the black bowl",
+   "palette": [
+    [
+     "faded dragoon blue",
+     "#3b5878"
+    ],
+    [
+     "tarnished brass",
+     "#b08d57"
+    ],
+    [
+     "cream",
+     "#ded3bd"
+    ]
+   ],
+   "pose": "Braced with both boots wide, his shoulder pressed to a wounded mule's tossing neck, the left hand gripping its halter short, the right palm flat on its bandaged flank as a ribbon of black smoke curls off it; ears back, a calm half-smile, eyes steady.",
+   "shape": "brace or block",
+   "setting": "At night by lamplight, in the fog, in the field hospital: a white field-hospital awning with a line of folded linen, lamplight glowing through the canvas. A bandaged grey mule, and the black smoke curling into a black glass bowl set on a stool. Warm lamplight through the canvas lights his grizzled fur amber against the fog.",
+   "faces": [
+    "calm and patient, a faint smile, eyes on the viewer",
+    "a broad knowing grin, beard ruff lifted, eyes twinkling at the viewer",
+    "ears pinned, brows down, a hard drill-sergeant glare at the viewer",
+    "ears up and torn ear twitching, mouth open, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--dark-6",
+   "name": "Bog-Dawn Ghost-Light Peat Miner",
+   "twist": "a near-silent bog miner who digs peat and old buried iron by moving through his own shadow, catches the bog's ghost-lights in his hands, and gives one to anyone who has been kind to him",
+   "personality": "Shy and wordless with strangers, warm, chatty and openly affectionate once he trusts you.",
+   "archetypes": [
+    "dandere",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a long smoky blue-grey wolf muzzle with silver cheeks, soft violet-grey eyes, ears often half-flattened, a small nick on the lip",
+   "bodyText": "hunk furry build, broad shoulders, a defined chest and abs, long legs, bare chest, smoky blue-grey fur with a pale silver chest",
+   "heightCm": 194,
+   "clothes": "an open sleeveless hide vest slipping off his shoulders, bare chest and abs, low-slung fitted canvas trousers rolled at the calf, peat-stained wading boots, a wide belt with a hanging tool loop",
+   "clothingSubtype": "revealing peat miner's vest",
+   "kit": "a black-iron miner's pick whose hollow eye pools with darkness, a caught ghost-light",
+   "variant": "shadow-eyed miner's pick",
+   "work": "Mining: cutting a peat block free with the pick; stacking the cut peat in a neat pile",
+   "palette": [
+    [
+     "moss green",
+     "#4e6b3a"
+    ],
+    [
+     "peat brown",
+     "#4a3426"
+    ],
+    [
+     "ghost blue",
+     "#9cc9e6"
+    ]
+   ],
+   "pose": "Walking away along a log track and turning back over his right shoulder, the left hand letting the shadow-eyed pick hang at his side, the right hand held out cupping a small pale-blue ghost-light like a gift; ears half-flattened, a shy, warm smile.",
+   "shape": "turn",
+   "setting": "At dawn, in the fog, in the black bog: a flat peat bog of ink-dark pools and cottongrass tufts, pale blue ghost-lights, a sinking split-log track, antlers rising from the mud, cut peat stacks. Low pearl dawn light through thin fog silvers his fur, and the ghost-light in his hand throws a cool blue glow up his chest and muzzle.",
+   "faces": [
+    "quiet and shy, ears half-flattened, eyes on the viewer",
+    "a sudden warm open grin, ears lifting, eyes on the viewer",
+    "ears pinned, a low frowning stare at the viewer",
+    "flustered, ears straight up, mouth open, a blush under the fur, eyes on the viewer"
+   ]
+  }
+ ],
+ "tokens": 11399,
+ "secs": 117
+}

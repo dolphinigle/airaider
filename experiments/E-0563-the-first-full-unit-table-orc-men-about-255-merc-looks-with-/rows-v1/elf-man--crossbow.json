@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 tailor lying on his back on mats, holding a cloak hem up to the light, needle in his teeth (recline or lie, quiet) · 2 chubby drill-master planted under a parasol, firing a pistol crossbow one-handed and bored (power stance, combat) · 3 half-bare trapper lunging low across a molten channel, shooting from the hip (thrust or lunge, combat) · 4 dolman cup-thief striding off with stolen silver, twisting to shoot back one-handed (turn, combat) · 5 prim griffin keeper perched on a cartwheel, twirling a bronze feather and smirking (sit, quiet) · 6 skimpy cook flipping a wok of noodles in the air, chopsticks ready to taste (throw or toss, work). All six shapes differ. The table's heaviest shapes (kneel, walk, lean) are avoided, and recline and thrust, two of its lightest, are used. With the scenery hidden the stories still differ: a homebody tailor, a cold officer, a wild noble, a loyal thief, a lecherous keeper and a poison-wary cook."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--crossbow-1",
+   "name": "Crane-Room Patch-Stitcher",
+   "twist": "a booming, bouncing company tailor who chatters nonstop while he mends everyone's cloaks, and goes utterly silent and still the instant a stranger steps near the youngest recruits",
+   "personality": "loud, warm and restless, then quiet and immovable as a door when someone he guards is threatened",
+   "archetypes": [
+    "genki",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a broad cheerful elf face with long pointed ears, sun-browned cheeks, a wide gap-toothed grin, thick dark brows, short bristly chestnut hair with a row of pins stuck behind one ear",
+   "bodyText": "musclegut build: heavy rounded shoulders, thick strong forearms, a big round firm belly pushing at his shirt, warm tan skin on his bare forearms and throat",
+   "heightCm": 189,
+   "clothes": "a plain oatmeal linen shirt with sleeves rolled to the elbows, tucked into fitted walnut-brown wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a short unbuttoned slate-grey wool waistcoat ending at the waist, grey wool stockings and felt slippers",
+   "clothingSubtype": "plain workshop wear",
+   "kit": "an embroidered-sling yew crossbow, a hide pouch of bolts, a needle case, iron shears, a sewing basket",
+   "variant": "embroidered-sling yew crossbow",
+   "work": "Tailoring: snips a thread with the iron shears; draws a long stitch down a cloak hem",
+   "palette": [
+    [
+     "oatmeal",
+     "#d8c8a8"
+    ],
+    [
+     "walnut brown",
+     "#5a3e2b"
+    ],
+    [
+     "slate grey",
+     "#6e7378"
+    ]
+   ],
+   "pose": "Lying on his back with his knees bent up, he holds a long cloak hem stretched taut above his face in both fists and squints at his stitches against the light. A threaded needle is clamped in his grin, his belly is high, and the crossbow lies by his hip.",
+   "shape": "recline or lie",
+   "setting": "At morning, clear, in The crane screen room: low square room of sliding paper screens painted with white cranes, straw mats, a sunken hearth with an iron kettle, one branch in a vase. A sewing basket spills spools across the mats beside him, and the yew crossbow lies within reach. Morning sun glows through the paper screens and lays soft white light across his belly and the raised cloak.",
+   "faces": [
+    "calm and open, brows relaxed, eyes bright on the viewer",
+    "huge gap-toothed grin, cheeks bunched, pins bristling behind his ear",
+    "jaw set and mouth shut, eyes flat and hard on the viewer",
+    "eyes popping and mouth wide, a needle dropping from his lips"
+   ]
+  },
+  {
+   "id": "elf-man--crossbow-2",
+   "name": "Parasol Drill-Master",
+   "twist": "a soft, round drill-master who knows every recruit's private fear and plays them against each other until his file marches in perfect step, and who stands at its head in any downpour without once wetting his cuffs",
+   "personality": "purring, exacting and patient; never raises his voice, never forgets a weakness",
+   "archetypes": [
+    "manipulator",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a round soft elf face with full cheeks, a small pursed mouth, heavy-lidded pale grey eyes, long ears and slick black hair parted dead centre and tied at the nape",
+   "bodyText": "chubby build: a big soft belly, full cheeks, soft rounded arms and thighs, little visible muscle, pale skin",
+   "heightCm": 173,
+   "clothes": "a tight plum regimental coat buttoned to the throat and straining over his belly, close-fitting chalk-white breeches, polished black knee boots, white gloves and a small silver gorget",
+   "clothingSubtype": "regimental officer's uniform",
+   "kit": "a gilt pistol crossbow, an oiled-paper parasol, a slim bolt case at the hip",
+   "variant": "gilt pistol crossbow",
+   "work": "Leadership: taps a recruit's crooked stance straight with the folded parasol; checks the file down its length with one raised finger",
+   "palette": [
+    [
+     "plum",
+     "#5b2a4a"
+    ],
+    [
+     "chalk white",
+     "#eeeae0"
+    ],
+    [
+     "silver",
+     "#b8bcc2"
+    ]
+   ],
+   "pose": "Planted foot to foot with his belly forward, he holds the oiled-paper parasol perfectly upright in his left hand and fires the gilt pistol crossbow one-handed at arm's length with his right, the bolt just leaving the groove. His mouth is pursed and his eyes are bored.",
+   "shape": "power stance",
+   "setting": "At dawn, rain, in The herb spiral: snail-shaped mound of dark earth planted with silver sage, red poppies and blue borage, blank slate tags, a sundial at the top, buried clay bottles. He stands on the curving path just below the sundial, rain beading on the sage around his boots. Grey dawn light makes the parasol and the wet coat shine, and the poppies cast a faint red onto his white breeches.",
+   "faces": [
+    "placid and composed, lips pursed, eyes half-lidded on the viewer",
+    "a small satisfied smile, cheeks plumped, chin lifted",
+    "lips thinned and nostrils pinched, a cold stare at the viewer",
+    "cheeks puffed and eyes round, a raindrop on his nose, gorget askew"
+   ]
+  },
+  {
+   "id": "elf-man--crossbow-3",
+   "name": "Foundry-Pit Antler-Prod Trapper",
+   "twist": "a wild-country trapper of fallen noble blood who calls the company soft fools and refuses their fire, then leaves skinned hares outside their tents every frozen night",
+   "personality": "proud, prickly and cool-mannered, caring hard underneath and furious if anyone notices",
+   "archetypes": [
+    "tsundere",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a proud long elf face with high sharp cheekbones, a set scowl, narrow amber eyes, long ears, ash-blond hair in one thick braid, a smudge of soot on one cheek",
+   "bodyText": "musclegut build: huge heavy chest and arms, thick neck, a big round firm belly, fair skin flushed by heat and shining with sweat across the bare chest and belly",
+   "heightCm": 194,
+   "clothes": "an open sleeveless black wolf-hide jerkin hanging off the shoulders over a bare chest and belly, low-slung hide trousers bound at the shins with cord, forearms wrapped in frost-blue linen strips, fur-topped boots",
+   "clothingSubtype": "revealing trapper hides",
+   "kit": "an antler-prod trapper crossbow, bone-tipped bolts in a hide quiver, a skinning knife, a coil of snare wire",
+   "variant": "antler-prod trapper crossbow",
+   "work": "Survival: bends a wire snare into a loop; skins a hare in one long pull",
+   "palette": [
+    [
+     "midnight hide",
+     "#2b2622"
+    ],
+    [
+     "bone",
+     "#e6dcc6"
+    ],
+    [
+     "frost blue",
+     "#8fb3c9"
+    ]
+   ],
+   "pose": "He lunges deep across a gap with his front knee bent hard and his back leg straight, firing the antler-prod crossbow low from the hip with his right hand on the trigger. His left arm is flung back for balance, his braid whips sideways and his teeth are bared in a scowl.",
+   "shape": "thrust or lunge",
+   "setting": "At night by lamp and molten glow, cold, in The bell foundry pit: square casting pit with one gigantic upturned bronze bell, rivers of orange molten metal in clay channels, tall crucibles, sooty chains, a cracked bell mould. He lunges across a narrow glowing channel, his breath steaming. The molten orange light from below gilds his belly and chest, and the cold blue night rims his back.",
+   "faces": [
+    "chin raised, lips pressed, a cool superior look at the viewer",
+    "a reluctant crooked smirk, one brow up, very pleased with himself",
+    "a bared-teeth snarl, brows slammed down, amber eyes blazing",
+    "cheeks scarlet and mouth open, caught out and flustered"
+   ]
+  },
+  {
+   "id": "elf-man--crossbow-4",
+   "name": "Cropped-Dolman Cup-Thief",
+   "twist": "a dry pickpocket who swears loyalty is for fools, yet copies his old sergeant's jacket, braid and swagger exactly, and steals a silver keepsake for that sergeant from every court they pass",
+   "personality": "dry, bored and sarcastic about everything except the one man he would die imitating",
+   "archetypes": [
+    "cynic",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a lean handsome elf face with a sardonic lopsided mouth, narrow green eyes under drooping lids, a nicked left ear, dark copper hair cropped at the sides with one long forelock",
+   "bodyText": "hunk build: broad shoulders, a defined chest under the open shirt, a flat hard stomach, long strong legs, pale skin",
+   "heightCm": 178,
+   "clothes": "a short fitted dark-teal dolman jacket with gold cord frogging, cropped at the waist and worn open over a fitted white shirt, tight buff breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall black riding boots, a fur-trimmed pelisse hanging down his back from one shoulder",
+   "clothingSubtype": "hussar cavalry uniform",
+   "kit": "a black-lacquered dragoon crossbow, a stolen silver cup, a ring of slim picklocks",
+   "variant": "black-lacquered dragoon crossbow",
+   "work": "Roguery: works a lock with two slim picks; palms a coin into his cuff",
+   "palette": [
+    [
+     "dark teal",
+     "#1f4f55"
+    ],
+    [
+     "gold cord",
+     "#c9a03a"
+    ],
+    [
+     "buff",
+     "#c8b08a"
+    ]
+   ],
+   "pose": "Walking away with a silver cup gripped in his left fist, he twists at the waist to look back over his right shoulder and fires the short crossbow one-handed behind him with his right, without breaking stride. He wears a bored half-smile, and his forelock swings across one eye.",
+   "shape": "turn",
+   "setting": "At afternoon, cold, in The felt tent court: huge round white felt tent, orange lattice frame, a smoke ring of sky overhead, layered red rugs, horsehair standards, a silver milk-tree fountain. Silver cups lie tipped across the rugs behind him. Pale afternoon sky through the smoke ring drops a cool shaft onto his shoulders, and the red rugs throw a warm glow up his breeches and boots.",
+   "faces": [
+    "flat, unimpressed, half-lidded eyes on the viewer",
+    "a lopsided grin with one corner up and a wink-ready eye",
+    "lip curled and eyes narrowed, a cold warning look",
+    "brows shot up and mouth dropped open, his forelock flopped over his face"
+   ]
+  },
+  {
+   "id": "elf-man--crossbow-5",
+   "name": "Griffin-Crag Feather Keeper",
+   "twist": "a prim, soft-spoken griffin keeper who notes every insult paid to him and repays each one to the day, and who watches the stablehands' bathing hour from the crag a little too closely",
+   "personality": "proper, polite and patient in public, petty and filthy-minded behind the polish",
+   "archetypes": [
+    "vengeful",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a wide heavy-jawed elf face with a small prim mouth, half-lidded violet eyes, a thin white scar through one brow, long ears, silver hair slicked flat and tied back",
+   "bodyText": "bear build: a big heavy frame, thick arms and thighs, a solid round belly under soft weight, broad back, ruddy skin on face and hands",
+   "heightCm": 191,
+   "clothes": "a close-fitting quilted ochre riding doublet laced shut to the throat with a stiff high collar and fitted long sleeves, snug charcoal wool hose, knee-high falconer's boots, a thick oxblood gauntlet on the left arm",
+   "clothingSubtype": "fitted beastmaster doublet",
+   "kit": "a recurve steel-prod crossbow, a long meat fork, a hide bucket of mutton strips, a shed bronze griffin feather",
+   "variant": "recurve steel-prod crossbow",
+   "work": "Animal Handling: holds out a mutton strip on the long fork; smooths a griffin's neck feathers into line",
+   "palette": [
+    [
+     "ochre",
+     "#b8862e"
+    ],
+    [
+     "charcoal",
+     "#34312e"
+    ],
+    [
+     "oxblood",
+     "#6e1f22"
+    ]
+   ],
+   "pose": "Perched on a cartwheel rim with his knees apart, he twirls a long bronze feather beneath his nose with his gauntleted left hand. His bare right hand rests on the crossbow propped against his thigh, and his small knowing smirk goes with eyes slid sideways.",
+   "shape": "sit",
+   "setting": "At noon, storm, in The griffin crag: jagged red rock spire beneath a vast dome of iron netting, a nest of whole branches and cartwheels, a golden griffin crouched on top, picked sheep bones, shed bronze feathers. He sits on the nest's edge below the griffin with the meat bucket at his boot, and the wind tugs his hair loose. Hard noon light under the storm clouds throws lattice shadows from the netting across him, with gold glints off the griffin on his doublet.",
+   "faces": [
+    "prim and polite, lips together, a level look at the viewer",
+    "a sly closed-mouth smirk, eyes heavy-lidded and amused",
+    "a thin cold smile with flat violet eyes, the scarred brow lowered",
+    "face gone red, mouth flapping, collar suddenly too tight"
+   ]
+  },
+  {
+   "id": "elf-man--crossbow-6",
+   "name": "Plum-Blossom Wok Taster",
+   "twist": "a laughing street cook who tastes every dish twice before anyone else may touch it, certain someone is poisoning him, and teases each customer that tonight it might be them",
+   "personality": "jumpy and suspicious underneath, breezy and teasing on top, never ruffled where anyone can see",
+   "archetypes": [
+    "paranoid",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a bright handsome elf face with foxy narrow dark eyes, a quick crooked grin, a beauty mark under the lip, long ears, black hair in a high topknot",
+   "bodyText": "hunk build: broad chest, sculpted shoulders, ridged abs, lean strong legs, smooth warm golden skin bare from chest to thigh",
+   "heightCm": 181,
+   "clothes": "a white cotton head-wrap round the topknot, a short open lacquer-red sleeveless vest, a fitted jade-edged black loincloth wrapped high on the hips, bare legs, straw sandals",
+   "clothingSubtype": "skimpy street-cook wrap",
+   "kit": "an iron wok, long bamboo chopsticks, a cord-wrapped short bird crossbow slung across his back",
+   "variant": "cord-wrapped bird crossbow",
+   "work": "Cooking: tosses noodles high from the wok; tastes a strand off the chopsticks",
+   "palette": [
+    [
+     "lacquer red",
+     "#b3261e"
+    ],
+    [
+     "jade green",
+     "#3f8a66"
+    ],
+    [
+     "rice white",
+     "#f2ede2"
+    ]
+   ],
+   "pose": "His weight is rocked onto his back foot as he flips noodles and greens in a high arc from the iron wok in his right fist. The chopsticks are raised in his left hand to snatch a strand, one eyebrow is cocked and his grin is sly.",
+   "shape": "throw or toss",
+   "setting": "At dusk, fog, in The porcelain pagoda: nine-storey octagonal pagoda faced in white and green porcelain, upturned eaves hung with tiny bells, bronze cranes, incense cauldron, pink plum blossom. A charcoal brazier glows beside the cauldron under drifting petals. Fog softens the upper storeys, and the brazier's orange flare lights his abs and the wok from below against the cool green porcelain behind.",
+   "faces": [
+    "easy half-smile, eyes narrowed in mild suspicion at the viewer",
+    "wide crooked grin, a teasing glint, the beauty mark lifted",
+    "eyes slitted and lips peeled back, deeply suspicious",
+    "eyes bulging and cheeks puffed, as if he just tasted something wrong"
+   ]
+  }
+ ],
+ "tokens": 15114,
+ "secs": 150
+}

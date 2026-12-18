@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 grey-templed dark-lord archivist lunging with a sword-cane, smoke wyrm spiralling down the blade (thrust or lunge) | 2 storm-belfry rookie riveter hauling a bell rope with a bun in his teeth, a copper drake on his shoulder (haul carry or drag) | 3 prim illustrator perched on the apothecary counter, sketching while his ink wyrm creeps out of the pot (sit) | 4 grumbling marsh trapper crouched on the stilt porch gutting an eel, a jealous moss wyrm draped like a scarf (kneel or crouch) | 5 loyal armoured medic at the top of a maul stroke, a gold dragon arching behind him (overhead; the table has only 2) | 6 silent amber-miner zealot airborne with a khopesh, amber spirit wings flaring (leap). Six shapes, none repeated in the group. I avoided turn, brace and lean, which the table already has at 5. With the scenery hidden, the six still read as a villain's flourish, a hungry hauler, a sly artist, a sour crouch, a dutiful strike and a shy man's leap."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--draconic-1",
+   "name": "Grudge-Ledger Wyrm-Eye Archivist",
+   "twist": "a grey-templed company archivist who records every slight against him in red ink and repays each one with interest, styles himself the Wyrm-Eyed Lord behind a red dragon-glass monocle, and still brings the clerks tea",
+   "personality": "theatrical and petty in public, with a rehearsed cackle and dark titles; precise, patient and secretly kind to anyone who has never crossed him",
+   "archetypes": [
+    "vengeful",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a lined, handsome mature face with fair skin, a neat silver-streaked dark beard, sharp grey eyes, a red dragon-glass monocle over the left eye, swept-back grey-templed hair between tall grey wolf ears",
+   "bodyText": "a lean mature build, broad-shouldered with a little softness at the waist; fair skin at the throat and hands, grey wolf ears and a long grey brush tail",
+   "heightCm": 190,
+   "clothes": "a high-collared fitted black wool doublet buttoned to the throat and close along the chest and arms, slim oxblood breeches, tall black riding boots, close black kid gloves; covered and body-hugging",
+   "clothingSubtype": "scholar's dark-lord doublet",
+   "kit": "a slim wyrm-headed sword-cane with a black dragon-skull handle, a red dragon-glass monocle on a silver chain, a small black grudge ledger at the belt",
+   "variant": "wyrm-headed sword-cane",
+   "work": "Lore: archivist; sorting pinned notices by seal, inking a new grudge into his ledger",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1a24"
+    ],
+    [
+     "ink black",
+     "#1c1b22"
+    ],
+    [
+     "tarnished silver",
+     "#9aa0a6"
+    ]
+   ],
+   "pose": "Lunging deep off his right foot, he drives the slim sword-cane blade straight forward in his right hand, a coil of smoky black spirit dragon spiralling down its length toward the point; his left hand is splayed dramatically beside the monocled eye, his mouth open in a wide villain's grin, his tail lashing out behind.",
+   "shape": "thrust or lunge",
+   "setting": "At afternoon, in the cold, in the notice passage: an open passage with both walls layered in hundreds of pinned blank paper notices, red wax seals, torn corners, a hand-shaped signpost and an ink stand. A few torn sheets flutter loose along the flagstones. Pale, cold afternoon light falls down the length of the passage and glints on the red monocle and the silver chain.",
+   "faces": [
+    "calm and appraising, one brow lifted above the red monocle, ears upright",
+    "a wide theatrical villain's grin, chin raised, monocle glinting",
+    "a cold glare with lips peeled back, ears flat, the monocle catching red light",
+    "eyes wide and the monocle popping loose, mouth agape, ears shot straight up"
+   ]
+  },
+  {
+   "id": "wolfkin-man--draconic-2",
+   "name": "Belfry Bun-Chewing Bell-Riveter",
+   "twist": "a green young bell-mender desperate to prove he can rehang every bell in the province, whose little copper spirit drake heats his rivets in its breath and is paid in pastry",
+   "personality": "eager, earnest and never discouraged; always hungry, guards his lunch fiercely and shares it with no one but the drake",
+   "archetypes": [
+    "earnest rookie",
+    "glutton"
+   ],
+   "changed": "",
+   "face": "a broad, round-cheeked wolf muzzle in tawny brown fur with a cream throat, bright amber eyes, a black nose, a shaggy mop of black hair falling over his brow between his ears",
+   "bodyText": "a heavy musclegut furry build: thick arms and shoulders over a big round belly, tawny brown fur with a cream chest and belly, a bushy tail",
+   "heightCm": 183,
+   "clothes": "an undyed linen shirt with the sleeves rolled to the elbow and the collar open, plain brown wool breeches, a broad leather tool belt, scuffed work boots; plain and practical",
+   "clothingSubtype": "plain craftsman's linen",
+   "kit": "a pair of drake-jaw riveting tongs, a short riveting hammer at the belt, a half-eaten bun, a palm-sized copper spirit drake",
+   "variant": "drake-jaw riveting tongs",
+   "work": "Crafting: bell-mender; hauling a bell clapper into place, setting a glowing rivet with the tongs",
+   "palette": [
+    [
+     "verdigris bronze",
+     "#4f8f7a"
+    ],
+    [
+     "flour cream",
+     "#efe3c8"
+    ],
+    [
+     "brick orange",
+     "#c4622d"
+    ]
+   ],
+   "pose": "Leaning back with his whole weight, his belly pushed forward and boots braced, he hauls a thick striped rope hand over hand with both fists; a half-eaten bun is clamped in his teeth, eyes squeezed in effort but bright, while the copper spirit drake on his shoulder breathes an orange glow onto the tongs at his belt.",
+   "shape": "haul carry or drag",
+   "setting": "At morning, in a storm, in the belfry: an open stone-arched belfry holding three green bronze bells of different sizes, thick striped ropes, owl pellets, and rooftops tiny beneath. Rain lashes slantwise through the arches under dark rolling clouds, and a loose bronze clapper hangs on the rope. Grey storm light pours through the arches, wet sheen on his fur, the drake's orange glow warming his cheek.",
+   "faces": [
+    "open and eager, ears pricked, a crumb on his muzzle",
+    "a big toothy grin, cheeks puffed, ears up",
+    "teeth bared over a guarded bun, brows down, ears pinned",
+    "eyes huge and jaw dropped, a bun falling from his mouth, ears flung back"
+   ]
+  },
+  {
+   "id": "wolfkin-man--draconic-3",
+   "name": "Apothecary Prim Inkwyrm Illustrator",
+   "twist": "a mannerly botanical illustrator who paints the apothecary's herbals with perfect calm, sketches handsome customers in the margins, and lets his ink-black spirit wyrm swap the jars just to watch the apothecary panic",
+   "personality": "prim, polite and composed on the surface, with a filthy mind and a prankster's patience underneath",
+   "archetypes": [
+    "secret pervert",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "a narrow, refined wolf muzzle in tan fur with a black saddle over the crown, a cream throat, half-lidded green eyes, a neat black nose, one ear tipped slightly forward",
+   "bodyText": "a bara furry build with sculpted abs, deep pecs and thick arms, tan fur with a black saddle across the back and shoulders and a pale cream chest, a long black-tipped tail",
+   "heightCm": 186,
+   "clothes": "an open-fronted sleeveless plum silk vest worn with no shirt, framing a bare chest and abs, slim green breeches low on the hips, gold arm cuffs, soft black slippers",
+   "clothingSubtype": "revealing open silk vest",
+   "kit": "a dragon-claw quill, a small sketchbook, a brass inkpot, twin wyrm-scale chakrams hung at the hips",
+   "variant": "twin wyrm-scale chakrams",
+   "work": "Artistry: illustrator; inking a root drawing stroke by stroke, blotting the page with a fingertip",
+   "palette": [
+    [
+     "apothecary green",
+     "#5c8a3a"
+    ],
+    [
+     "plum silk",
+     "#6b2f5a"
+    ],
+    [
+     "leaf gold",
+     "#d4a640"
+    ]
+   ],
+   "pose": "Seated on the edge of the counter with one leg crossed over the other, he props the sketchbook on his knee in his left hand while the dragon-claw quill in his right is mid-stroke; a thin ink-black spirit wyrm curls out of the inkpot onto his wrist, and he wears a prim little smile with one brow raised.",
+   "shape": "sit",
+   "setting": "At dawn, in the cold, in the apothecary shop: a snug shop lined with hundreds of glass jars with blank paper tags, leeches, roots and snakes inside, tiny drawers, a brass mortar, a stuffed pelican, and green window light. A brass inkpot and scattered loose drawings sit on the counter. Cool green dawn light through the glass washes over his fur and catches the gold cuffs.",
+   "faces": [
+    "composed and polite, eyes half-lidded, a faint prim smile",
+    "a sly sidelong grin with one brow arched high",
+    "a cold, narrow-eyed sneer, ears flattened",
+    "caught out, eyes wide and muzzle flushed under the fur, ears straight up"
+   ]
+  },
+  {
+   "id": "wolfkin-man--draconic-4",
+   "name": "Marsh-Stilt Wyrm-Scarf Trapper",
+   "twist": "a crotchety marsh trapper who complains about the damp, the toads and the witch's cooking at every meal, and who has quietly drowned two men for looking at her the wrong way",
+   "personality": "grumbling, contrary and long-winded, wiser than he lets on; tender to one person only and frighteningly possessive of her",
+   "archetypes": [
+    "curmudgeon",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a heavy, scarred wolf muzzle in dark brown fur with a fawn throat, deep-set yellow eyes under a scowling brow, a notched left ear, a knot of ash-white hair tied up high",
+   "bodyText": "a bara furry build with sculpted abs, broad back and heavy arms, dark brown fur with a fawn chest, a ragged dark tail",
+   "heightCm": 183,
+   "clothes": "a sleeveless seal-hide jerkin laced tight down the chest, skintight dark hide leggings moulded to the thighs, wrapped shins and bare clawed feet; skintight and practical",
+   "clothingSubtype": "skintight seal-hide trapper",
+   "kit": "a dragon-jawbone sickle, a withy eel trap, a braided lock of dark hair on a cord round the wrist, a moss-green spirit wyrm",
+   "variant": "dragon-jawbone sickle",
+   "work": "Survival: marsh trapper; lifting a dripping eel trap, gutting the catch with the sickle",
+   "palette": [
+    [
+     "marsh olive",
+     "#5b6136"
+    ],
+    [
+     "bleached bone",
+     "#d8ccb0"
+    ],
+    [
+     "peat rust",
+     "#8a4a2a"
+    ]
+   ],
+   "pose": "Crouched low on his heels, knees wide, he grips a writhing eel by the head in his left hand and slits it with the jawbone sickle in his right, his muzzle twisted mid-grumble; a moss-green spirit wyrm drapes round his shoulders like a scarf, its slitted eyes fixed outward.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, under a clear sky, at the witch's stilts: a round hut of stitched hides raised on three crooked stilts above a marsh, smoke from a horn chimney, jars of eyes, hanging dolls and toads. He crouches on the plank porch beside a dripping withy eel trap and a gut bucket. Low orange dusk light slants across the reeds and rims his fur and the wyrm in gold.",
+   "faces": [
+    "sour and unimpressed, brow heavy, ears half back",
+    "a gruff lopsided grin baring one fang, eyes narrowed",
+    "a snarling glare, hackles up, the green wyrm's head beside his cheek",
+    "startled, ears shot up, jaw dropped, white topknot askew"
+   ]
+  },
+  {
+   "id": "wolfkin-man--draconic-5",
+   "name": "Rotunda Gold-Wyrm Maul Medic",
+   "twist": "the company's steady field medic who stitches anyone who limps to him, never once questions his captain, and brings a dragon-skull maul down on whoever she points at",
+   "personality": "calm, dependable and unhurried, the one everyone leans on; his captain's word is his conscience and he never asks why",
+   "archetypes": [
+    "the reliable one",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a strong, square wolf muzzle in glossy black fur with a smoke-grey throat, steady pale blue eyes, a scar across the bridge of the nose, upright ears",
+   "bodyText": "a hunk furry build, broad-shouldered and trim-waisted with solid arms, glossy black fur with a smoke-grey chest, a thick black tail",
+   "heightCm": 191,
+   "clothes": "a gilt dragon-scale lamellar cuirass laced over a dark blue padded arming coat, steel vambraces and greaves, fitted dark breeches, a blue silk armband of his captain's colour on the left arm",
+   "clothingSubtype": "gilt lamellar over arming coat",
+   "kit": "a two-handed dragon-skull war maul, a surgeon's satchel of bandages and needles at the hip, a blue captain's armband",
+   "variant": "dragon-skull maul",
+   "work": "Doctor: field medic; threading a curved needle, binding a splinted forearm",
+   "palette": [
+    [
+     "dragon gold",
+     "#c9a227"
+    ],
+    [
+     "midnight blue",
+     "#23355a"
+    ],
+    [
+     "bandage white",
+     "#f0eee6"
+    ]
+   ],
+   "pose": "Weight on his front foot, he heaves the dragon-skull maul up over his head in both hands at the top of the stroke, while a vast golden spirit dragon rears behind him in the same arched pose, wings flung wide; his jaw is set, his ears flat, his eyes calm.",
+   "shape": "overhead",
+   "setting": "At noon, in fog, in the exchange rotunda: a round hall of black marble veined with gold, a wide turntable platform, curtained viewing boxes, a giant blank ledger on an eagle stand, and a chalk-streaked wall. Thin fog drifts in across the floor. Pale noon light falls through the high oculus, and the gold veins of the marble and the spirit dragon's glow gleam on his lamellar.",
+   "faces": [
+    "level and calm, ears upright, steady eyes",
+    "a quiet, confident grin, chin lifted",
+    "a hard, cold glare, ears pinned, fangs just showing",
+    "flustered, ears askew, eyes wide, muzzle open mid-stammer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--draconic-6",
+   "name": "Amber-Vault Wing-Khopesh Zealot",
+   "twist": "a near-silent amber miner who will not say a word to strangers, keeps a dragon creed carved into his khopesh, and opens up warmly to anyone who has bled beside him",
+   "personality": "shy and closed with strangers, fierce and unbending in his faith once a fight starts, warm and talkative with the few he trusts",
+   "archetypes": [
+    "dandere",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a lean, handsome wolf muzzle in steel-grey fur with a charcoal brow and a pale ash throat, guarded dark gold eyes, a small amber stud in one ear",
+   "bodyText": "a hunk furry build, broad chest and defined abs, long strong legs, steel-grey fur with a charcoal saddle and a pale ash chest, a long grey tail",
+   "heightCm": 188,
+   "clothes": "a short tan hide loincloth on a wide belt, a single crossed hide strap over the bare chest, wrapped miner's knee guards, hide bracers; skimpy, chest and thighs bare",
+   "clothingSubtype": "skimpy miner's loincloth and strap",
+   "kit": "a curved dragon-wing khopesh with an amber pommel, a miner's chisel and mallet on the belt, a lump of raw amber on a thong",
+   "variant": "dragon-wing khopesh",
+   "work": "Mining: amber miner; prying a lump of amber from the seam, tapping it clean with the mallet",
+   "palette": [
+    [
+     "wyrm amber",
+     "#e08a1e"
+    ],
+    [
+     "velvet black",
+     "#1a1414"
+    ],
+    [
+     "hide tan",
+     "#a87a4f"
+    ]
+   ],
+   "pose": "Airborne, both feet off the floor, knees tucked, he sweeps the curved khopesh forward at chest height in his right hand, his left arm flung back for balance; broad amber spirit wings flare from his shoulders, and his shy eyes have gone fierce, his muzzle tight.",
+   "shape": "leap",
+   "setting": "At night by candlelight, in the rain, in the amber merchant: a narrow shop panelled in glowing amber, insects and a tiny frog trapped in polished lumps, magnifying lenses, black velvet trays, honey-coloured candlelight and a locked iron grille. Rain streams down the dark window behind the grille, and a velvet tray tips beneath him. Honey candlelight and the amber walls bathe his grey fur and bare chest in warm gold.",
+   "faces": [
+    "guarded and quiet, eyes lowered slightly but on the viewer, ears half back",
+    "a rare, warm grin, ears relaxed, eyes crinkled",
+    "a fierce zealot's glare, fangs bared, ears pinned",
+    "flustered, eyes wide, muzzle flushed under the fur, ears straight up"
+   ]
+  }
+ ],
+ "tokens": 11952,
+ "secs": 119
+}
