@@ -4,7 +4,7 @@ title: The unit character table v5: the E-0208 method, every race and gender, me
 date: 2026-12-18
 status: running           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
-question: Can the whole unit character table (6,489 looks; 4,599 mercs, 1,890 thralls) be made the way the original table was (E-0208, E-0354, E-0359), character first, before any pose, place or picture?
+question: Can the whole unit character table (5,481 looks; 3,591 mercs, 1,890 thralls) be made the way the original table was (E-0208, E-0354, E-0359), character first, before any pose, place or picture?
 verdict:                  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
@@ -102,7 +102,7 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The pilot is done and liked (pt 1754). Go given for the first full race and gender table (pt 1757), text only; the designer reads it before the other 17.**
 
-1. **The table:** wolfkin men (Claude's pick), all its groups: 17 work skills x 5 looks (Intimidation 2 or 3 more), 28 fighting styles x 6, 21 thrall skills x 5, about 360 looks. The slots come from E-0563 `build.py` `jobs(race, gender)` (a list, no dealing).
+1. **The table:** wolfkin men (Claude's pick), all its groups: 17 work skills x 5 looks (Intimidation 2 or 3 more), 28 fighting styles x 4 (pt 1758), 21 thrall skills x 5: 306 looks. No archetype family twice in a group (pt 1758). The slots come from E-0563 `build.py` `jobs(race, gender)` (a list, no dealing).
 2. **The method is `pilot.py table`'s** (the AI chooses everything, the person first, the batch planned side by side), at table size:
    - **Draft:** one Opus medium call writes one short line per look for the whole table (who, archetype, disposition for thralls, body, clothing family, colours, weapon or tool variant), reads them against each other and fixes. It gets the slots, the shares as counts for this race (bodies and clothing from `quotas-v4.json` for the race, archetypes from `distribution-proposal.json`) and the pool. **The distribution is a guide: close, not exact** (pt 1757).
    - **Write out:** one Opus medium call a group, from its draft lines, seeing the whole draft and the group's neighbours; the pilot's fields (`pilot/table.json`). No pose, no place.
