@@ -1,0 +1,204 @@
+{
+ "stats": {
+  "events": 52,
+  "variations": 208,
+  "with faults": 12,
+  "stars": {
+   "1": 52
+  },
+  "good": 39,
+  "good share of value %": 81,
+  "triggers per event": {
+   "0": 4,
+   "1": 15,
+   "2": 30,
+   "3": 3
+  },
+  "trigger kinds": {
+   "personality": 13,
+   "workplace": 9,
+   "race": 8,
+   "calendar": 8,
+   "background": 6,
+   "buildings": 6,
+   "disposition": 6,
+   "on the quest": 4,
+   "relationship": 4,
+   "captives and thralls": 4,
+   "factions": 4,
+   "need item": 3,
+   "body": 2,
+   "kin": 2,
+   "prestige": 2,
+   "toggle": 1,
+   "idle": 1,
+   "time in the company": 1
+  },
+  "cast": {
+   "A": 25,
+   "A+B": 15,
+   "nobody named": 12
+  },
+  "effect rows": {
+   "36": 16,
+   "5": 13,
+   "38": 7,
+   "3": 7,
+   "1": 5,
+   "6": 2,
+   "2": 1,
+   "17": 1,
+   "34": 1
+  },
+  "morale-only": 22,
+  "text words min/avg/max": [
+   27,
+   33,
+   40
+  ],
+  "title words used 3+": [
+   "long",
+   "first",
+   "last",
+   "before",
+   "breakfast",
+   "after",
+   "good",
+   "list",
+   "more",
+   "asleep",
+   "shade",
+   "back",
+   "with",
+   "from",
+   "wall",
+   "again",
+   "everyone",
+   "table",
+   "better",
+   "blanket",
+   "home",
+   "lesson",
+   "legs",
+   "quiet",
+   "stove",
+   "apple",
+   "supper",
+   "song",
+   "year"
+  ],
+  "story words in 15%+": [
+   "work",
+   "each"
+  ],
+  "openings used 3+": [
+   "{a} and",
+   "{a} was",
+   "{a} had",
+   "{a} lay",
+   "the squad",
+   "diligent {a}",
+   "{a} spent",
+   "the company",
+   "{a} is",
+   "{a} sat",
+   "it was",
+   "{b} had",
+   "{a}, an"
+  ]
+ },
+ "faults": {
+  "none-2": [
+   "variation 4: a child in the text (the pictures are adults only)"
+  ],
+  "job-2": [
+   "the title \"One Long Table\" is used elsewhere in the table"
+  ],
+  "quest-2": [
+   "variation 1: the title has 6 words, 2-5 wanted"
+  ],
+  "quest-3": [
+   "variation 2: the title has 6 words, 2-5 wanted",
+   "variation 3: the title has 6 words, 2-5 wanted"
+  ],
+  "trait-2": [
+   "the title \"A Place for Everything\" is used elsewhere in the table"
+  ],
+  "need-2": [
+   "the title \"First One In\" is used elsewhere in the table"
+  ],
+  "mercthrall-1": [
+   "the title \"Lift With the Legs\" is used elsewhere in the table"
+  ],
+  "thrall-1": [
+   "the title \"A Place for Everything\" is used elsewhere in the table",
+   "the title \"Lift With the Legs\" is used elsewhere in the table"
+  ],
+  "company-4": [
+   "the title \"First One In\" is used elsewhere in the table"
+  ],
+  "factions-2": [
+   "trigger race \"{A} is of {faction}'s people, {B} is of {other}'s people\" is not one of the game's"
+  ],
+  "factions-3": [
+   "trigger race \"{A} is of {faction}'s people\" is not one of the game's"
+  ],
+  "factions-4": [
+   "the title \"One Long Table\" is used elsewhere in the table"
+  ]
+ },
+ "values": {
+  "none-1": 3.0,
+  "none-2": 0,
+  "none-3": 0,
+  "none-4": 3.0,
+  "job-1": 0,
+  "job-2": 0,
+  "job-3": 2.6,
+  "job-4": 2.6,
+  "quest-1": 2.6,
+  "quest-2": 3.0,
+  "quest-3": 0,
+  "quest-4": 0,
+  "trait-1": 0,
+  "trait-2": 3.0,
+  "trait-3": 0,
+  "trait-4": 3.0,
+  "people-1": 0,
+  "people-2": 2.8,
+  "people-3": 2.6,
+  "people-4": 2.6,
+  "need-1": 0,
+  "need-2": 2.6,
+  "need-3": 0,
+  "need-4": 2.3,
+  "pair-1": 0,
+  "pair-2": 3.0,
+  "pair-3": 0,
+  "pair-4": 3.0,
+  "mercthrall-1": 3.0,
+  "mercthrall-2": 0,
+  "mercthrall-3": 0,
+  "mercthrall-4": 0,
+  "thrall-1": 3.0,
+  "thrall-2": 0,
+  "thrall-3": 2.6,
+  "thrall-4": 2.8,
+  "company-1": 0,
+  "company-2": 3.0,
+  "company-3": 3.0,
+  "company-4": 3.0,
+  "captives-1": 3.0,
+  "captives-2": 3.0,
+  "captives-3": 2.6,
+  "captives-4": 0,
+  "factions-1": 3.0,
+  "factions-2": 0,
+  "factions-3": 0,
+  "factions-4": 3.0,
+  "rare-1": 0,
+  "rare-2": 2.6,
+  "rare-3": 2.3,
+  "rare-4": 3.0
+ }
+}

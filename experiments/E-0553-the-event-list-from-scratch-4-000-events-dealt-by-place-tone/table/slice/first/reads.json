@@ -1,0 +1,1153 @@
+{
+ "none": {
+  "cards": {
+   "none-1 1": {
+    "card": "none-1 1",
+    "ok": true
+   },
+   "none-1 2": {
+    "card": "none-1 2",
+    "ok": true
+   },
+   "none-1 3": {
+    "card": "none-1 3",
+    "ok": true
+   },
+   "none-1 4": {
+    "card": "none-1 4",
+    "ok": true
+   },
+   "none-2 1": {
+    "card": "none-2 1",
+    "ok": true
+   },
+   "none-2 2": {
+    "card": "none-2 2",
+    "ok": true
+   },
+   "none-2 3": {
+    "card": "none-2 3",
+    "ok": true
+   },
+   "none-2 4": {
+    "card": "none-2 4",
+    "ok": true
+   },
+   "none-3 1": {
+    "card": "none-3 1",
+    "ok": true
+   },
+   "none-3 2": {
+    "card": "none-3 2",
+    "ok": true
+   },
+   "none-3 3": {
+    "card": "none-3 3",
+    "ok": true
+   },
+   "none-3 4": {
+    "card": "none-3 4",
+    "ok": true
+   },
+   "none-4 1": {
+    "card": "none-4 1",
+    "ok": true
+   },
+   "none-4 2": {
+    "card": "none-4 2",
+    "ok": false,
+    "why": "no reason given why a peddler pays good gold for bent pans and broken stools"
+   },
+   "none-4 3": {
+    "card": "none-4 3",
+    "ok": true
+   },
+   "none-4 4": {
+    "card": "none-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "none-1": {
+    "event": "none-1",
+    "distinct": false,
+    "why": "all four are the same story: better rest, so more work done; only the means of resting changes"
+   },
+   "none-2": {
+    "event": "none-2",
+    "distinct": true
+   },
+   "none-3": {
+    "event": "none-3",
+    "distinct": true
+   },
+   "none-4": {
+    "event": "none-4",
+    "distinct": false,
+    "why": "all four are the same story: the company tidies up, finds something forgotten and gets gold from it"
+   }
+  }
+ },
+ "job": {
+  "cards": {
+   "job-1 1": {
+    "card": "job-1 1",
+    "ok": true
+   },
+   "job-1 2": {
+    "card": "job-1 2",
+    "ok": true
+   },
+   "job-1 3": {
+    "card": "job-1 3",
+    "ok": true
+   },
+   "job-1 4": {
+    "card": "job-1 4",
+    "ok": true
+   },
+   "job-2 1": {
+    "card": "job-2 1",
+    "ok": true
+   },
+   "job-2 2": {
+    "card": "job-2 2",
+    "ok": true
+   },
+   "job-2 3": {
+    "card": "job-2 3",
+    "ok": true
+   },
+   "job-2 4": {
+    "card": "job-2 4",
+    "ok": true
+   },
+   "job-3 1": {
+    "card": "job-3 1",
+    "ok": true
+   },
+   "job-3 2": {
+    "card": "job-3 2",
+    "ok": true
+   },
+   "job-3 3": {
+    "card": "job-3 3",
+    "ok": true
+   },
+   "job-3 4": {
+    "card": "job-3 4",
+    "ok": true
+   },
+   "job-4 1": {
+    "card": "job-4 1",
+    "ok": true
+   },
+   "job-4 2": {
+    "card": "job-4 2",
+    "ok": false,
+    "why": "does not say why brushed animals make the Pasture produce 35% more"
+   },
+   "job-4 3": {
+    "card": "job-4 3",
+    "ok": true
+   },
+   "job-4 4": {
+    "card": "job-4 4",
+    "ok": false,
+    "why": "only a restful noon scene; calm animals do not plainly explain 35% more output"
+   }
+  },
+  "events": {
+   "job-1": {
+    "event": "job-1",
+    "distinct": true
+   },
+   "job-2": {
+    "event": "job-2",
+    "distinct": true
+   },
+   "job-3": {
+    "event": "job-3",
+    "distinct": true
+   },
+   "job-4": {
+    "event": "job-4",
+    "distinct": true
+   }
+  }
+ },
+ "quest": {
+  "cards": {
+   "quest-1 1": {
+    "card": "quest-1 1",
+    "ok": true
+   },
+   "quest-1 2": {
+    "card": "quest-1 2",
+    "ok": true
+   },
+   "quest-1 3": {
+    "card": "quest-1 3",
+    "ok": true
+   },
+   "quest-1 4": {
+    "card": "quest-1 4",
+    "ok": true
+   },
+   "quest-2 1": {
+    "card": "quest-2 1",
+    "ok": true
+   },
+   "quest-2 2": {
+    "card": "quest-2 2",
+    "ok": true
+   },
+   "quest-2 3": {
+    "card": "quest-2 3",
+    "ok": true
+   },
+   "quest-2 4": {
+    "card": "quest-2 4",
+    "ok": true
+   },
+   "quest-3 1": {
+    "card": "quest-3 1",
+    "ok": true
+   },
+   "quest-3 2": {
+    "card": "quest-3 2",
+    "ok": true
+   },
+   "quest-3 3": {
+    "card": "quest-3 3",
+    "ok": true
+   },
+   "quest-3 4": {
+    "card": "quest-3 4",
+    "ok": true
+   },
+   "quest-4 1": {
+    "card": "quest-4 1",
+    "ok": true
+   },
+   "quest-4 2": {
+    "card": "quest-4 2",
+    "ok": true
+   },
+   "quest-4 3": {
+    "card": "quest-4 3",
+    "ok": true
+   },
+   "quest-4 4": {
+    "card": "quest-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "quest-1": {
+    "event": "quest-1",
+    "distinct": false,
+    "why": "1 and 3 are both the dragonkin sleeping well on warm ground and coming home rested"
+   },
+   "quest-2": {
+    "event": "quest-2",
+    "distinct": true
+   },
+   "quest-3": {
+    "event": "quest-3",
+    "distinct": true
+   },
+   "quest-4": {
+    "event": "quest-4",
+    "distinct": true
+   }
+  }
+ },
+ "trait": {
+  "cards": {
+   "trait-1 1": {
+    "card": "trait-1 1",
+    "ok": true
+   },
+   "trait-1 2": {
+    "card": "trait-1 2",
+    "ok": false,
+    "why": "nobody else can reach their washing, a nuisance; only she is shown cheerful, so morale up for everyone does not follow"
+   },
+   "trait-1 3": {
+    "card": "trait-1 3",
+    "ok": true
+   },
+   "trait-1 4": {
+    "card": "trait-1 4",
+    "ok": false,
+    "why": "she blocks the path and people step over her; nothing shows why everyone's morale rises"
+   },
+   "trait-2 1": {
+    "card": "trait-2 1",
+    "ok": true
+   },
+   "trait-2 2": {
+    "card": "trait-2 2",
+    "ok": true
+   },
+   "trait-2 3": {
+    "card": "trait-2 3",
+    "ok": true
+   },
+   "trait-2 4": {
+    "card": "trait-2 4",
+    "ok": true
+   },
+   "trait-3 1": {
+    "card": "trait-3 1",
+    "ok": true
+   },
+   "trait-3 2": {
+    "card": "trait-3 2",
+    "ok": true
+   },
+   "trait-3 3": {
+    "card": "trait-3 3",
+    "ok": false,
+    "why": "last line is clumsy: 'so did the argument' says the argument sat untouched, so the player must reread it"
+   },
+   "trait-3 4": {
+    "card": "trait-3 4",
+    "ok": true
+   },
+   "trait-4 1": {
+    "card": "trait-4 1",
+    "ok": true
+   },
+   "trait-4 2": {
+    "card": "trait-4 2",
+    "ok": true
+   },
+   "trait-4 3": {
+    "card": "trait-4 3",
+    "ok": true
+   },
+   "trait-4 4": {
+    "card": "trait-4 4",
+    "ok": false,
+    "why": "a whole fat boar is far more than 'a little extra Meat'"
+   }
+  },
+  "events": {
+   "trait-1": {
+    "event": "trait-1",
+    "distinct": true
+   },
+   "trait-2": {
+    "event": "trait-2",
+    "distinct": true
+   },
+   "trait-3": {
+    "event": "trait-3",
+    "distinct": true
+   },
+   "trait-4": {
+    "event": "trait-4",
+    "distinct": true
+   }
+  }
+ },
+ "people": {
+  "cards": {
+   "people-1 1": {
+    "card": "people-1 1",
+    "ok": true
+   },
+   "people-1 2": {
+    "card": "people-1 2",
+    "ok": true
+   },
+   "people-1 3": {
+    "card": "people-1 3",
+    "ok": true
+   },
+   "people-1 4": {
+    "card": "people-1 4",
+    "ok": true
+   },
+   "people-2 1": {
+    "card": "people-2 1",
+    "ok": true
+   },
+   "people-2 2": {
+    "card": "people-2 2",
+    "ok": true
+   },
+   "people-2 3": {
+    "card": "people-2 3",
+    "ok": true
+   },
+   "people-2 4": {
+    "card": "people-2 4",
+    "ok": true
+   },
+   "people-3 1": {
+    "card": "people-3 1",
+    "ok": true
+   },
+   "people-3 2": {
+    "card": "people-3 2",
+    "ok": true
+   },
+   "people-3 3": {
+    "card": "people-3 3",
+    "ok": true
+   },
+   "people-3 4": {
+    "card": "people-3 4",
+    "ok": false,
+    "why": "half her work undone does not match 30% less; 'dried off' reads as if she towelled off the water she needed"
+   },
+   "people-4 1": {
+    "card": "people-4 1",
+    "ok": true
+   },
+   "people-4 2": {
+    "card": "people-4 2",
+    "ok": true
+   },
+   "people-4 3": {
+    "card": "people-4 3",
+    "ok": true
+   },
+   "people-4 4": {
+    "card": "people-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "people-1": {
+    "event": "people-1",
+    "distinct": true
+   },
+   "people-2": {
+    "event": "people-2",
+    "distinct": true
+   },
+   "people-3": {
+    "event": "people-3",
+    "distinct": true
+   },
+   "people-4": {
+    "event": "people-4",
+    "distinct": true
+   }
+  }
+ },
+ "need": {
+  "cards": {
+   "need-1 1": {
+    "card": "need-1 1",
+    "ok": true
+   },
+   "need-1 2": {
+    "card": "need-1 2",
+    "ok": true
+   },
+   "need-1 3": {
+    "card": "need-1 3",
+    "ok": false,
+    "why": "reading nights never plainly shown; unclear which of the two is the quiet one who left the note"
+   },
+   "need-1 4": {
+    "card": "need-1 4",
+    "ok": true
+   },
+   "need-2 1": {
+    "card": "need-2 1",
+    "ok": true
+   },
+   "need-2 2": {
+    "card": "need-2 2",
+    "ok": true
+   },
+   "need-2 3": {
+    "card": "need-2 3",
+    "ok": true
+   },
+   "need-2 4": {
+    "card": "need-2 4",
+    "ok": true
+   },
+   "need-3 1": {
+    "card": "need-3 1",
+    "ok": true
+   },
+   "need-3 2": {
+    "card": "need-3 2",
+    "ok": true
+   },
+   "need-3 3": {
+    "card": "need-3 3",
+    "ok": true
+   },
+   "need-3 4": {
+    "card": "need-3 4",
+    "ok": false,
+    "why": "she can see their faces, so greeting the wrong person over a scent is hard to believe"
+   },
+   "need-4 1": {
+    "card": "need-4 1",
+    "ok": true
+   },
+   "need-4 2": {
+    "card": "need-4 2",
+    "ok": true
+   },
+   "need-4 3": {
+    "card": "need-4 3",
+    "ok": false,
+    "why": "contradictory: grog comes after the last cart and they finish early, yet they fill more carts"
+   },
+   "need-4 4": {
+    "card": "need-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "need-1": {
+    "event": "need-1",
+    "distinct": true
+   },
+   "need-2": {
+    "event": "need-2",
+    "distinct": false,
+    "why": "1 and 2 are both a hot bath every evening that leaves {A} fresh for work; 3 only moves the daily bath to morning"
+   },
+   "need-3": {
+    "event": "need-3",
+    "distinct": true
+   },
+   "need-4": {
+    "event": "need-4",
+    "distinct": true
+   }
+  }
+ },
+ "pair": {
+  "cards": {
+   "pair-1 1": {
+    "card": "pair-1 1",
+    "ok": true
+   },
+   "pair-1 2": {
+    "card": "pair-1 2",
+    "ok": true
+   },
+   "pair-1 3": {
+    "card": "pair-1 3",
+    "ok": false,
+    "why": "order is muddled: she eats her half while he still seems to be cutting, so a player reads it twice"
+   },
+   "pair-1 4": {
+    "card": "pair-1 4",
+    "ok": true
+   },
+   "pair-2 1": {
+    "card": "pair-2 1",
+    "ok": true
+   },
+   "pair-2 2": {
+    "card": "pair-2 2",
+    "ok": true
+   },
+   "pair-2 3": {
+    "card": "pair-2 3",
+    "ok": true
+   },
+   "pair-2 4": {
+    "card": "pair-2 4",
+    "ok": false,
+    "why": "never says the spared chores gave her rest; the crooked sleeve 'but she slept well' is a clumsy non sequitur"
+   },
+   "pair-3 1": {
+    "card": "pair-3 1",
+    "ok": true
+   },
+   "pair-3 2": {
+    "card": "pair-3 2",
+    "ok": false,
+    "why": "unclear who 'she' and 'hers' are, so who left or owned what must be read twice"
+   },
+   "pair-3 3": {
+    "card": "pair-3 3",
+    "ok": true
+   },
+   "pair-3 4": {
+    "card": "pair-3 4",
+    "ok": true
+   },
+   "pair-4 1": {
+    "card": "pair-4 1",
+    "ok": true
+   },
+   "pair-4 2": {
+    "card": "pair-4 2",
+    "ok": true
+   },
+   "pair-4 3": {
+    "card": "pair-4 3",
+    "ok": true
+   },
+   "pair-4 4": {
+    "card": "pair-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "pair-1": {
+    "event": "pair-1",
+    "distinct": true
+   },
+   "pair-2": {
+    "event": "pair-2",
+    "distinct": true
+   },
+   "pair-3": {
+    "event": "pair-3",
+    "distinct": true
+   },
+   "pair-4": {
+    "event": "pair-4",
+    "distinct": false,
+    "why": "1 and 4 are both parent and son sparring daily until he improves; only the time of day and the bowls differ"
+   }
+  }
+ },
+ "mercthrall": {
+  "cards": {
+   "mercthrall-1 1": {
+    "card": "mercthrall-1 1",
+    "ok": true
+   },
+   "mercthrall-1 2": {
+    "card": "mercthrall-1 2",
+    "ok": false,
+    "why": "being a laborer plays no part; anyone could make this bet"
+   },
+   "mercthrall-1 3": {
+    "card": "mercthrall-1 3",
+    "ok": true
+   },
+   "mercthrall-1 4": {
+    "card": "mercthrall-1 4",
+    "ok": true
+   },
+   "mercthrall-2 1": {
+    "card": "mercthrall-2 1",
+    "ok": true
+   },
+   "mercthrall-2 2": {
+    "card": "mercthrall-2 2",
+    "ok": true
+   },
+   "mercthrall-2 3": {
+    "card": "mercthrall-2 3",
+    "ok": false,
+    "why": "ends on the audience's laughs, so nothing shows the two growing friendlier; the goose comes unexplained"
+   },
+   "mercthrall-2 4": {
+    "card": "mercthrall-2 4",
+    "ok": true
+   },
+   "mercthrall-3 1": {
+    "card": "mercthrall-3 1",
+    "ok": true
+   },
+   "mercthrall-3 2": {
+    "card": "mercthrall-3 2",
+    "ok": true
+   },
+   "mercthrall-3 3": {
+    "card": "mercthrall-3 3",
+    "ok": true
+   },
+   "mercthrall-3 4": {
+    "card": "mercthrall-3 4",
+    "ok": true
+   },
+   "mercthrall-4 1": {
+    "card": "mercthrall-4 1",
+    "ok": true
+   },
+   "mercthrall-4 2": {
+    "card": "mercthrall-4 2",
+    "ok": true
+   },
+   "mercthrall-4 3": {
+    "card": "mercthrall-4 3",
+    "ok": true
+   },
+   "mercthrall-4 4": {
+    "card": "mercthrall-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "mercthrall-1": {
+    "event": "mercthrall-1",
+    "distinct": false,
+    "why": "1, 3 and 4 are all the old laborer teaching a work trick that speeds the thrall up; only the bet differs"
+   },
+   "mercthrall-2": {
+    "event": "mercthrall-2",
+    "distinct": true
+   },
+   "mercthrall-3": {
+    "event": "mercthrall-3",
+    "distinct": true
+   },
+   "mercthrall-4": {
+    "event": "mercthrall-4",
+    "distinct": true
+   }
+  }
+ },
+ "thrall": {
+  "cards": {
+   "thrall-1 1": {
+    "card": "thrall-1 1",
+    "ok": true
+   },
+   "thrall-1 2": {
+    "card": "thrall-1 2",
+    "ok": true
+   },
+   "thrall-1 3": {
+    "card": "thrall-1 3",
+    "ok": true
+   },
+   "thrall-1 4": {
+    "card": "thrall-1 4",
+    "ok": true
+   },
+   "thrall-2 1": {
+    "card": "thrall-2 1",
+    "ok": true
+   },
+   "thrall-2 2": {
+    "card": "thrall-2 2",
+    "ok": true
+   },
+   "thrall-2 3": {
+    "card": "thrall-2 3",
+    "ok": true
+   },
+   "thrall-2 4": {
+    "card": "thrall-2 4",
+    "ok": false,
+    "why": "unclear at first who 'he' and 'she' are; ends on a neat haircut, with no sign of the two growing closer"
+   },
+   "thrall-3 1": {
+    "card": "thrall-3 1",
+    "ok": true
+   },
+   "thrall-3 2": {
+    "card": "thrall-3 2",
+    "ok": true
+   },
+   "thrall-3 3": {
+    "card": "thrall-3 3",
+    "ok": true
+   },
+   "thrall-3 4": {
+    "card": "thrall-3 4",
+    "ok": false,
+    "why": "'longing to tell it' is clumsy, and makes the longing about telling rather than about home"
+   },
+   "thrall-4 1": {
+    "card": "thrall-4 1",
+    "ok": true
+   },
+   "thrall-4 2": {
+    "card": "thrall-4 2",
+    "ok": false,
+    "why": "never mentions winter or cold, so why the card came and why they needed wraps is not plain"
+   },
+   "thrall-4 3": {
+    "card": "thrall-4 3",
+    "ok": true
+   },
+   "thrall-4 4": {
+    "card": "thrall-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "thrall-1": {
+    "event": "thrall-1",
+    "distinct": true
+   },
+   "thrall-2": {
+    "event": "thrall-2",
+    "distinct": true
+   },
+   "thrall-3": {
+    "event": "thrall-3",
+    "distinct": true
+   },
+   "thrall-4": {
+    "event": "thrall-4",
+    "distinct": true
+   }
+  }
+ },
+ "company": {
+  "cards": {
+   "company-1 1": {
+    "card": "company-1 1",
+    "ok": true
+   },
+   "company-1 2": {
+    "card": "company-1 2",
+    "ok": true
+   },
+   "company-1 3": {
+    "card": "company-1 3",
+    "ok": true
+   },
+   "company-1 4": {
+    "card": "company-1 4",
+    "ok": true
+   },
+   "company-2 1": {
+    "card": "company-2 1",
+    "ok": true
+   },
+   "company-2 2": {
+    "card": "company-2 2",
+    "ok": true
+   },
+   "company-2 3": {
+    "card": "company-2 3",
+    "ok": true
+   },
+   "company-2 4": {
+    "card": "company-2 4",
+    "ok": true
+   },
+   "company-3 1": {
+    "card": "company-3 1",
+    "ok": true
+   },
+   "company-3 2": {
+    "card": "company-3 2",
+    "ok": true
+   },
+   "company-3 3": {
+    "card": "company-3 3",
+    "ok": true
+   },
+   "company-3 4": {
+    "card": "company-3 4",
+    "ok": true
+   },
+   "company-4 1": {
+    "card": "company-4 1",
+    "ok": true
+   },
+   "company-4 2": {
+    "card": "company-4 2",
+    "ok": true
+   },
+   "company-4 3": {
+    "card": "company-4 3",
+    "ok": true
+   },
+   "company-4 4": {
+    "card": "company-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "company-1": {
+    "event": "company-1",
+    "distinct": true
+   },
+   "company-2": {
+    "event": "company-2",
+    "distinct": true
+   },
+   "company-3": {
+    "event": "company-3",
+    "distinct": false,
+    "why": "1 and 4 are the same incident: too hot by noon, smiths leave the forge and idle somewhere cool"
+   },
+   "company-4": {
+    "event": "company-4",
+    "distinct": false,
+    "why": "1, 2 and 3 are all one incident: a new year promise made and kept every day this week"
+   }
+  }
+ },
+ "captives": {
+  "cards": {
+   "captives-1 1": {
+    "card": "captives-1 1",
+    "ok": true
+   },
+   "captives-1 2": {
+    "card": "captives-1 2",
+    "ok": false,
+    "why": "only one captive changes, and speaking is not plainly obedience for all the captives"
+   },
+   "captives-1 3": {
+    "card": "captives-1 3",
+    "ok": true
+   },
+   "captives-1 4": {
+    "card": "captives-1 4",
+    "ok": false,
+    "why": "only one captive is calmed, by wanting to get back to a game; does not explain all captives gaining Obedience"
+   },
+   "captives-2 1": {
+    "card": "captives-2 1",
+    "ok": true
+   },
+   "captives-2 2": {
+    "card": "captives-2 2",
+    "ok": true
+   },
+   "captives-2 3": {
+    "card": "captives-2 3",
+    "ok": true
+   },
+   "captives-2 4": {
+    "card": "captives-2 4",
+    "ok": true
+   },
+   "captives-3 1": {
+    "card": "captives-3 1",
+    "ok": true
+   },
+   "captives-3 2": {
+    "card": "captives-3 2",
+    "ok": true
+   },
+   "captives-3 3": {
+    "card": "captives-3 3",
+    "ok": false,
+    "why": "never mentions summer or heat, so the player must guess why everyone queues for water"
+   },
+   "captives-3 4": {
+    "card": "captives-3 4",
+    "ok": true
+   },
+   "captives-4 1": {
+    "card": "captives-4 1",
+    "ok": true
+   },
+   "captives-4 2": {
+    "card": "captives-4 2",
+    "ok": true
+   },
+   "captives-4 3": {
+    "card": "captives-4 3",
+    "ok": true
+   },
+   "captives-4 4": {
+    "card": "captives-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "captives-1": {
+    "event": "captives-1",
+    "distinct": true
+   },
+   "captives-2": {
+    "event": "captives-2",
+    "distinct": true
+   },
+   "captives-3": {
+    "event": "captives-3",
+    "distinct": true
+   },
+   "captives-4": {
+    "event": "captives-4",
+    "distinct": true
+   }
+  }
+ },
+ "factions": {
+  "cards": {
+   "factions-1 1": {
+    "card": "factions-1 1",
+    "ok": true
+   },
+   "factions-1 2": {
+    "card": "factions-1 2",
+    "ok": true
+   },
+   "factions-1 3": {
+    "card": "factions-1 3",
+    "ok": false,
+    "why": "'always welcome here' shows the company likes them, not that they like the company; the bet has no clear reason"
+   },
+   "factions-1 4": {
+    "card": "factions-1 4",
+    "ok": true
+   },
+   "factions-2 1": {
+    "card": "factions-2 1",
+    "ok": true
+   },
+   "factions-2 2": {
+    "card": "factions-2 2",
+    "ok": true
+   },
+   "factions-2 3": {
+    "card": "factions-2 3",
+    "ok": true
+   },
+   "factions-2 4": {
+    "card": "factions-2 4",
+    "ok": true
+   },
+   "factions-3 1": {
+    "card": "factions-3 1",
+    "ok": true
+   },
+   "factions-3 2": {
+    "card": "factions-3 2",
+    "ok": true
+   },
+   "factions-3 3": {
+    "card": "factions-3 3",
+    "ok": true
+   },
+   "factions-3 4": {
+    "card": "factions-3 4",
+    "ok": true
+   },
+   "factions-4 1": {
+    "card": "factions-4 1",
+    "ok": true
+   },
+   "factions-4 2": {
+    "card": "factions-4 2",
+    "ok": true
+   },
+   "factions-4 3": {
+    "card": "factions-4 3",
+    "ok": true
+   },
+   "factions-4 4": {
+    "card": "factions-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "factions-1": {
+    "event": "factions-1",
+    "distinct": true
+   },
+   "factions-2": {
+    "event": "factions-2",
+    "distinct": true
+   },
+   "factions-3": {
+    "event": "factions-3",
+    "distinct": false,
+    "why": "1, 2 and 4 are all one incident: passing people from home snub the merc; only the letter differs"
+   },
+   "factions-4": {
+    "event": "factions-4",
+    "distinct": true
+   }
+  }
+ },
+ "rare": {
+  "cards": {
+   "rare-1 1": {
+    "card": "rare-1 1",
+    "ok": true
+   },
+   "rare-1 2": {
+    "card": "rare-1 2",
+    "ok": true
+   },
+   "rare-1 3": {
+    "card": "rare-1 3",
+    "ok": true
+   },
+   "rare-1 4": {
+    "card": "rare-1 4",
+    "ok": true
+   },
+   "rare-2 1": {
+    "card": "rare-2 1",
+    "ok": true
+   },
+   "rare-2 2": {
+    "card": "rare-2 2",
+    "ok": true
+   },
+   "rare-2 3": {
+    "card": "rare-2 3",
+    "ok": true
+   },
+   "rare-2 4": {
+    "card": "rare-2 4",
+    "ok": true
+   },
+   "rare-3 1": {
+    "card": "rare-3 1",
+    "ok": true
+   },
+   "rare-3 2": {
+    "card": "rare-3 2",
+    "ok": true
+   },
+   "rare-3 3": {
+    "card": "rare-3 3",
+    "ok": true
+   },
+   "rare-3 4": {
+    "card": "rare-3 4",
+    "ok": true
+   },
+   "rare-4 1": {
+    "card": "rare-4 1",
+    "ok": true
+   },
+   "rare-4 2": {
+    "card": "rare-4 2",
+    "ok": true
+   },
+   "rare-4 3": {
+    "card": "rare-4 3",
+    "ok": false,
+    "why": "never says the company's fame has grown; no reason a singer would have Wine to pay with"
+   },
+   "rare-4 4": {
+    "card": "rare-4 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "rare-1": {
+    "event": "rare-1",
+    "distinct": true
+   },
+   "rare-2": {
+    "event": "rare-2",
+    "distinct": true
+   },
+   "rare-3": {
+    "event": "rare-3",
+    "distinct": true
+   },
+   "rare-4": {
+    "event": "rare-4",
+    "distinct": true
+   }
+  }
+ }
+}
