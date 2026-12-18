@@ -50,6 +50,7 @@ def brief():
 PLAN8 = {'none': '1g 1b 1g 1b 2g 2b 2g 3g', 'job': '1g 1b 2g 2b 2g 3g 3b 3g', 'quest': '1g 2g 2b 2g 3b 3g 3g 1b', 'trait': '1g 1b 1g 2g 2b 2g 3g 1g', 'people': '1g 1g 1b 2g 2b 2g 1g 3g',
          'need': '1g 1g 1b 1g 1b 2g 1g 2b', 'pair': '1g 1b 2g 2b 2g 1g 3g 3b', 'mercthrall': '1b 2g 2b 1g 2g 3g 1b 3b', 'thrall': '1b 1g 2b 1g 2g 1b 2g 3g', 'company': '2g 3b 4g 2b 3g 4b 3g 2g',
          'captives': '1g 2b 3g 1b 2g 3g 1g 2b', 'factions': '2g 3b 4g 3g 4b 2b 3g 4g', 'rare': '4b 5g 5b 5g 4g 5g 4b 5b'}
+# TABLE_PLAN=slice: four 1★ slots a category, the pilot of the slice-of-life rule (point 1782).
 # The full table (TABLE_PLAN=full): 2,000 / 1,000 / 500 / 300 / 200 at 1-5★ (events.md, "What the list holds"), split by category; each (category, star) cell is 60% good, 40% bad,
 # so the good side is 60% of the value. The slots are interleaved by a fixed shuffle, so every call gets a mix of stars and sides.
 FULL = {'none': (490, 180, 80, 30, 10), 'job': (200, 110, 70, 25, 5), 'quest': (120, 110, 80, 40, 10), 'trait': (250, 120, 55, 20, 5), 'people': (100, 40, 10, 0, 0), 'need': (200, 50, 0, 0, 0),
@@ -59,7 +60,7 @@ def full_plan(cat):
     for st, n in enumerate(FULL[cat], 1):
         g = round(n * .6); out += [f'{st}g'] * g + [f'{st}b'] * (n - g)
     r.shuffle(out); return ' '.join(out)
-PLAN = PLAN8 if os.environ.get('TABLE_PLAN') == '8' else {c: full_plan(c) for c in CATS} if os.environ.get('TABLE_PLAN') == 'full' else {c: v[1] for c, v in CATS.items()}
+PLAN = {c: '1g 1g 1b 1g' for c in CATS} if os.environ.get('TABLE_PLAN') == 'slice' else PLAN8 if os.environ.get('TABLE_PLAN') == '8' else {c: full_plan(c) for c in CATS} if os.environ.get('TABLE_PLAN') == 'full' else {c: v[1] for c, v in CATS.items()}
 import threading; GATE = threading.Semaphore(int(os.environ.get('TABLE_CALLS', '4')))  # calls at once, over every category
 def gated(*a, **k):
     from llm import ask
