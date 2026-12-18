@@ -250,7 +250,7 @@ Then reply with one JSON object per look to write, each on ONE line. Fields:
  thralls only: "before": the old life, "keepsake": one thing from it in its old colour, "jobPiece": one light touch of the job, "restraint": the dealt pieces as worn, each named, on the body ("none" when none),
  "pose": the splash moment, 30-60 words: one instant, the person mid-moment, weight, both hands, gear, face; no scenery, no sound, no purpose,
  "shape": one of """ + ', '.join(SHAPES) + """,
- "setting": opens "At {hour}, {weather}, in {place name}: {place words, minus what a picture cannot show}." then the props the moment needs, then one clause on how the place's light falls on the figure; 40-90 words,
+ "setting": AT MOST 30 WORDS (pt 1736: long settings lower the picture): "At {hour}, {weather}, in {place name}: {three to six of the place's words that read as a fantasy RPG}." then at most the one or two props the moment needs; no story, no foe's action, no second person, no light clause,
  "faces": [neutral, happy confident grin, serious angry, shocked flustered comic]: four short lines inside a chest-up crop, eyes on the viewer}"""
 RACE_W = {'northerner': 'Northern human', 'westerner': 'Western human', 'easterner': 'Eastern human', 'southerner': 'Southern human', 'elf': 'elf', 'orc': 'orc', 'wolfkin': 'wolfkin', 'catkin': 'catkin', 'dragonkin': 'dragonkin'}
 def gfile(gid): return f'{HERE}/rows/{gid.replace("/", "--")}.json'
@@ -311,6 +311,11 @@ def write_group(gid, D, sysm):
 def write():
     D = json.load(open(HERE + '/deal.json')); os.makedirs(HERE + '/rows', exist_ok=True); sysm = system()
     args = sys.argv[2:]; maxn = int(args[args.index('--max') + 1]) if '--max' in args else 10 ** 6; workers = int(args[args.index('--workers') + 1]) if '--workers' in args else 6
+    if '--only' in args:
+        only = args[args.index('--only') + 1].split(',')
+        with cf.ThreadPoolExecutor(workers) as ex:
+            for gid, msg in zip(only, ex.map(lambda g: write_group(g, D, sysm), only)): log(f'{gid} {msg}')
+        return
     lanes = defaultdict(list)
     for t in TABLES:
         for gid in D['groups']:
@@ -329,7 +334,7 @@ def write():
 
 # ---- check: section 9's count targets at every level, and the word rules of sections 3 to 5 (code; the readers see the rest) ----
 YOUTH = re.compile(r"\b(loli\w*|shota\w*|child(?!hood home)\w*|kids?(?![ -](gloves?|skin|goat|leather|boots?))|teen\w*|schoolgirl\w*|schoolboy\w*|little (girl|boy)|underage|minor|petite)\b", re.I)  # pt 1731: only what reads as a child, and petite
-MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans)\b", re.I)
+MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans|bodysuit\w*|catsuit\w*|leggings|gunmetal|sleek|tiled|chrome|neon|steel table)\b", re.I)  # pt 1736: everything reads as a fantasy RPG
 FRONT = re.compile(r"\b(tabard|apron|sash end|front flap|long tunic|knee coat|robe|hakama|kimono|skirt)\b", re.I)
 SHOULDER = re.compile(r"\b(slung|resting|rests|propped|balanced|carried|carries|hoisted|laid|lies|braced) (back )?(over|on|across) (his|her|one|the|a) (broad |left |right |bare )?shoulders?\b|\bshouldered\b", re.I)
 BULGE = 'bulges, hiding a large genital'
@@ -392,6 +397,7 @@ def check(quiet=False):
                 if not re.match(r"an? [\w-]+( [\w-]+)? face", u.get('face', ''), re.I): bad('words', u['id'], 'face does not open with the heritage ("a Korean face")')  # a people word ("Saxon", "Island") opens the name; the readers judge it
                 if re.match(r'western', u.get('name', ''), re.I): bad('words', u['id'], 'name opens "Western"')
             if g['kind'] == 'thrall' and re.search(r'\bleather\b', u.get('restraint', ''), re.I): bad('words', u['id'], '"leather" in the restraints')
+            if len(u.get('setting', '').split()) > 32: bad('words', u['id'], f"setting {len(u['setting'].split())} words (max 30, pt 1736)")
             if l['hour'].split(' by ')[0].split()[-1] not in u.get('setting', '').lower()[:40]: bad('words', u['id'], f'setting does not open with the hour "{l["hour"]}"')
     # the race and gender table, the gender, the whole table (only on tables written in full)
     full = [t for t in TABLES if all(gid in have for gid in G if gid.startswith(t + '/'))]
