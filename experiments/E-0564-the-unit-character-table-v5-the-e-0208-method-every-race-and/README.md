@@ -1,0 +1,74 @@
+---
+id: E-0564
+title: The unit character table v5: the E-0208 method, every race and gender, mercs and thralls, character first (no poses or places)
+date: 2026-12-18
+status: planned           # planned | running | done | abandoned
+type: sim                 # sim | playtest | lab | judge | research
+question: Can the whole unit character table (6,489 looks; 4,599 mercs, 1,890 thralls) be made the way the original table was (E-0208, E-0354, E-0359), character first, before any pose, place or picture?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+E-0563 dealt the place, hour, weather and moment before the character and dealt every game archetype equally. The designer stopped it at 723 groups (D-1103 points 1740, 1741): "pls pls pls just mimic how that table was created". The original table (E-0208 concepts, E-0354 human races, E-0359 thralls; the designer's standard) made the CHARACTER first: archetype, body, outfit, colour scheme. Poses (E-0213) came after, and pictures after that. This experiment makes the character table only. The first deliverable is the table plus an artifact of its distributions: how many looks per body, archetype family, clothing family and subtype, bulge, fur and colour.
+
+## Plan (approved before any code; each stage ends at the designer)
+
+**How the original was made (learned 2026-12-18):**
+1. **Counts per table** (`E-0208 quotas-v3.json`, `E-0354 quotas-v4.json`): body and clothing family counts, plus bulge counts for the human races, from E-0048's ideal scaled to 45 rows, with race leanings and military at 5%. The designer: "distribution looks ok".
+2. **Archetypes are a pool, not a quota** (E-0048, E-0208 rules 4 and 7): E-0048 families with their twists. "Hot, not varied": popular families common, unpopular ones about once. At most 6 of one family in a 45-row table, and one key's family in at most 2 races (3 of 9 after E-0354). What the writers did, measured on the 1,260 kept rows:
+   - **Men:** stoic warrior 7%, gentle giant 6.5%, genki 5%, bad boy 5%, daddy 4%, showman 4%, Bishop cynic 4%; 42 families in all.
+   - **Women:** genki 8%, onee-san 6%, kuudere 5%, ojou-sama 5%, stoic warrior 4%, sweetheart 4%; 34 families in all.
+3. **One writer brief** (`E-0208 brief.md`; `E-0354 brief.md` and `character-brief.md` for the human races; `E-0359 brief.md` for thralls). The row fields are key, name, body, archetype_family, twist, personality, expression, clothing_family, clothing_subtype (the E-0048 `ideal-clothing.csv` variants), clothing, three colours, fur, gear, work (the camp trade, from the persona), transform (beast form), height. The human races add heritage, skin, dress and face.
+4. **Opus writers** check their own work with `table-check.mjs` until it prints ok. It checks counts ±1, fur, no mature kemono, youth words, the persona cap, unique twists and the spread.
+5. **A fresh Opus auditor per gender** (`E-0208 audit-brief.md`) compares every pair inside each archetype family and every same-key and same-subtype outfit pair, and fixes them in place. This caught 254 rows the code had passed.
+6. **The colour check** (`color-check.mjs`: whole three-colour schemes, at least 35 apart within a table and 30 across a gender; scarce colours used) and a recolour pass.
+7. **Small passes:** lusty (one lusty woman per race, the lusty sadist, openly thirsty lechers), heights. A review page at every step.
+8. **Thralls** (E-0359): code deals the fixed fields (body, bulge, heritage, fur, and the archetype family from the merc table's own mix, at most 3 per family per table, mapped to temperaments), then writers and a check.
+
+**Stage 0: rules.** `unit-art.md` sections 2-7 and 9 (the writer's brief) are rewritten from those briefs, adapted only where a later ruling says so:
+- Five or six looks per job instead of one (pt 1692, D-1250, D-1253, D-1265).
+- Adults only: petite never; young adults, cute, pout and giggle fine (pt 1731).
+- Everything reads as a fantasy RPG (pt 1736); bodysuits and leggings fine but few (pt 1740).
+- The bulge wording (D-0838 and later).
+- Every character-stage gap in `audit-original-rules.md` comes back, among them:
+  - mature dragonkin men banned;
+  - the `transform` field;
+  - body leaning by style;
+  - the style definitions (E-0208 rule 8);
+  - the human-race looks (cold Northern and warm Western hair, eye colours, beards, dress lists);
+  - the furry-hair rules (E-0213 `furry-hair.md`);
+  - lusty and lechers;
+  - Blood magic without self-harm;
+  - work as the trade's real job.
+- Moments, places, settings and poses leave the character stage: they come later, chosen to fit the character (pt 1741).
+- The E-0048 focus areas were never in the original table, so they stay out.
+- The designer gets the list of what changed against the E-0208 brief.
+
+**Stage 1: counts and deal, no writing.**
+- `quotas-v5.json`: the original quotas (v3 for the non-human races, v4 for the human races) scaled from 45 to each table's looks by largest remainder, as E-0359 scaled 45 to 21.
+- Code deals the counted fields to the looks: body, clothing family, bulge, fur, heritage and skin, own or other dress, and the archetype family, weighted by the original writers' mix above, with the cap scaled (6 per 45, so about 13% of a table) and one job's family in at most 3 races. The writer still picks the twist, and may blend families (E-0208 audit).
+- Nothing about place, hour, weather or moment is dealt.
+- **Artifact tab 1:** every distribution against its target, per table and overall. Designer gate.
+
+**Stage 2: ten sample characters** (the designer's ask): text only, written on the new brief. They go on the same artifact as tab 2. Designer gate.
+
+**Stage 3: the whole table.**
+- One Opus medium call per group (5-6 looks; unit-art section 2), with the group's dealt fields, its table siblings and the same job in other tables.
+- Then the code check (the E-0208, E-0354 and E-0359 checks, scaled), the colour check, and the E-0208 pairwise auditor per gender, run in chunks by family and job, two agents at a time.
+- Then the lusty pass, the recolour pass and heights.
+- **Artifact:** final distributions plus the searchable table. Designer gate.
+
+**After the character table (not now):** poses, with the E-0213 pose chart and E-0206 rules given to the writer; then places, chosen by the writer to fit the character (pt 1741); then pictures.
+
+## Setup
+
+`audit-original-rules.md`: the fresh agent's audit (2026-12-18) of every rule of E-0048, E-0208, E-0213, E-0354 and E-0206 against `unit-art.md` and E-0563 `build.py`: what was carried, partial, missing or contradicted. E-0563's 723 groups stay in its `rows/` (git) as history; nothing is reused.
+
+## Result
+
+## Verdict
+
+## Next

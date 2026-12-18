@@ -424,6 +424,7 @@ Rules:
 - **Order-sensitive strings can suppress a valid sprite-height review after JSON key sorting.** One saved merc report had the expected standing candidates, but serialized role order made eligible() return none, so its first Luna call never ran. Compare structured role/value evidence independent of key order; retain the original hold until the correction is tested. (E-0508)
 - **A rough event list written star by star leaves each family stuck at one or two stars (pairs only at 1★, quests stop at 3★); plan the list by family across the stars, and size it by eligibility, since a company sees only 57-87% of it** (E-0515)
 - **An obvious-defects sprite review can miss an opaque retained magenta pocket.** The E-0530 pilot had one strict hit across 112 exported sprites, from a native component that exceeded the keyer cap. Keep a strict retained-key gate before the first combined review and preserve prior receipts. (E-0530)
+- **A new unit table built from the rules in mind instead of the original table's method (E-0208 brief, quotas, pairwise audit) drifts: archetypes were dealt flat against E-0048's popularity mix, and places dealt before the character made forced backgrounds; mimic how the original was made, character first** (E-0563)
 
 ## Open
 

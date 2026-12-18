@@ -2,10 +2,10 @@
 id: E-0563
 title: The whole unit table: every race and gender, mercs and thralls (6,489 looks), with the real builder and the section 9 checker
 date: 2026-12-18
-status: running           # planned | running | done | abandoned
+status: abandoned           # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the ruled table rules (unit-art.md sections 2, 5, 9, 12), run as one builder over all 18 race and gender tables, give 6,489 merc and thrall looks that pass every section 9 target at group, table, gender and whole-table level?
-verdict:                  # one line, filled in when done: the answer
+verdict: Stopped at 723 of 1,188 groups. The deal put places, hours, weather and moments before the character and dealt every archetype equally, not by E-0048 popularity; the designer asked for the original table's method. Replaced by E-0564 (D-1103 points 1740, 1741)
 decisions: [D-1103]       # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -36,10 +36,5 @@ E-0562 piloted the rules on four groups (36 looks); the designer: "ok looks good
 
 ## Next
 
-**Resume (the designer's go 2026-12-18; the designer: "short is better", "rewrite ALL the ones already written, just the settings though"):**
+**Abandoned 2026-12-18, replaced by E-0564.** The run was stopped at 723 of 1,188 groups. The designer found two problems. The archetype leads ignored E-0048's popularity mix ("is that respected"). The backgrounds were forced, because places were dealt before the character ("most background images feels forced / and makes no sense on the chracter"). The designer's direction: "pls pls pls just mimic how that table was created". The lesson: the deal was built from the rules I had in mind, not from the original table's method. A later system's spreading rule (the events' place list) replaced a ruled lesson (D-1254: scenery comes from the character's work). The 723 groups stay in `rows/` as history. E-0564 starts again from the character, by the E-0208 method. The earlier resume steps are void.
 
-1. **Done 2026-12-18:** `build.py resettle` rewrote the 1,686 settings of the 302 groups (0 failed, 0 over 32 words; old ones kept as `settingLong`). My `At {hour}` template gave 203 "At afternoon/morning"; `render_one` now writes "In the afternoon" (`hour_fix`). The checker's "tiled" no longer flags tiled roofs.
-2. `nohup python3 build.py write --workers 6 > write.out 2>&1 &`: the other 886 groups, with the new brief (settings at most 30 words, everything reads as a fantasy RPG). Lanes skip groups already written.
-3. `python3 build.py check`: every section 9 target; then the two readers (Opus low), `render`, the zero-context read (Opus low) and its fixes, then the designer's read. The sheet poses, the mapping and the drawing after that.
-
-**Clothes (D-1103 point 1740):** bodysuits and leggings are fine, few of them; the 302 groups are not reworded for their clothes ("no need to fix retroactively"). The writer was restarted at 542 groups so the rest are written with the amended rule 7. `rows-v2test/` holds the ten sample groups written whole under the new brief (not used).
