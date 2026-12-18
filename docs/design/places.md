@@ -25,7 +25,7 @@ Every picture with a place in it deals its place from this list: unit splashes (
 4. **Pick an hour and a weather that leave the place visible.**
    - A battle location takes its weather from its `weather` list.
    - Thin mist, rain or dusk are fine. Avoid a thick fog or a black night that hides the place's own objects; in a splash the place is half the picture.
-   - **In an event picture the people and their one action are the picture and the place is its setting** (pt 1734): the scene names the place by what it is and one material, not its whole `words` ([art.md](art.md), "One read").
+   - Choose details that support the main action in any illustration ([art.md](art.md), “One read”, pt 1789).
 5. **A spot for a second picture at the same place.** A battle location's `spots` (its rooms) and its `lair` (the boss's room) give another corner of the place: "in {spot}, in {name}: {words}". A spot is the same family, never a new one.
 6. **Holders' signs, not holders.** A battle location's words carry who holds it (banners, totems, cages). The picture shows those signs; the holders appear only when the story puts them in.
 7. **Watch the `lettering` flag.** A flagged place has words that may draw as writing (signs, sigils, ledgers, price boards). In the prompt, say them as plain shapes ("a blank signboard", "carved knotwork") or leave them out. The style line's "No text, letters or numbers anywhere" stays.

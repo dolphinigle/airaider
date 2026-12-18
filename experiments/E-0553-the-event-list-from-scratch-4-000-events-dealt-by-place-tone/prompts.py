@@ -1,15 +1,19 @@
-# E-0553: the picture prompts of the pilot (docs/design/scene-art.md, E-0565 C, point 1785). python3 prompts.py ID-TELLING ... -> prompts/<id>.txt
+# E-0553: the picture prompts of the pilot (docs/design/scene-art.md, E-0565 C, point 1789). python3 prompts.py ID-TELLING ... -> prompts/<id>.txt
+from pathlib import Path
 import json, sys, os, glob
 here = os.path.dirname(os.path.abspath(__file__)); D = {x['id']: x for f in ('deals.jsonl', 'deals-gifts.jsonl', 'out-thralls/deals-t.jsonl') for x in map(json.loads, open(f'{here}/{f}'))}
 E = {x['id']: x for f in glob.glob(here + '/out/*.jsonl') + glob.glob(here + '/out-thralls/t*.jsonl') for x in map(json.loads, open(f))}
-STYLE = "Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow; a clear composition that reads at a glance, the figures and their one action standing out from a simple background; bright Japanese mobile RPG anime art. Smooth clean digital colouring, crisp controlled linework, hard-edged cel shadows, glossy highlights and a clear rim of light. Richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows. The light and colours fit this scene's mood, weather and hour. No text, letters or numbers anywhere."
+# Point 1789. The art guide owns the illustration line for every event prompt.
+guide = (Path(here).parents[1] / "docs/design/art.md").read_text(encoding="utf-8")
+STYLE, = (s[2:] for s in guide.splitlines() if s.startswith("> Style: "))
+FRAME = "A 1536 × 1024 (3:2) landscape illustration for a fantasy mercenary-company event card."
 # "like the cast of a gacha game" drew a cast: 5-6 strangers behind a lone cook (12 of the first 20); so the line closes the list of people.
 PEOPLE = "The only people in the picture are the ones described above; the rest of the place is empty. They are striking, attractive adults, drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for the weather and the work in worn leather, wool and linen, and every face shows plainly what that person feels about what is happening to them at this very moment. "
 DARK = " Staged as dark fantasy: a bold, dynamic pose, deep shadows, one hard light cutting the figures out of the dark, real danger in the air."  # point 1663: dark is the look
 BEAST = {'man': {'wolfkin': 'a furry wolfman', 'catfolk': 'a furry catman', 'dragonkin': 'a scaled dragonman'}, 'woman': {'wolfkin': 'a wolf-eared woman', 'catfolk': 'a catgirl', 'dragonkin': 'a horned woman'}}
 BEASTS = "Wolfkin and catfolk men are furry anthro beast men (kemono): a real wolf's or cat's head with a muzzle, fur over the whole body; never a mask, a hood or a pelt worn by a human. Dragonkin men are scaled anthro dragons with a dragon's head. Wolfkin, catfolk and dragonkin women are human women with animal ears and a tail, like catgirls, or with small horns and a few scales; never furry. "  # D-1103 point 1696: a \"wolf's head\" alone was drawn as a mask
 def prompt(d, t, dark):  # d: the dealt telling, t: the written one, dark: a thrall event; point 1750: the mood is the written story's, the dark staging only on a grim story or a thrall event
-    return '\n\n'.join(['A wide landscape event illustration (3:2, wider than tall) for a fantasy mercenary-company management game, shown on the event\'s card: one clear moment, read at a glance, the main action in the middle third.', t['scene'], (PEOPLE if d['people'] else '') + (BEASTS if any(p['race'] in BEAST['man'] for p in d['people']) else '') + f"The mood of the place and the light is {t.get('mood') or d['tone']}." + (DARK if (t.get('mood') or d['tone']) in ('menacing', 'grim', 'eerie') or dark else ''), STYLE]) + '\n'
+    return '\n\n'.join([FRAME, t['scene'], (PEOPLE if d['people'] else '') + (BEASTS if any(p['race'] in BEAST['man'] for p in d['people']) else '') + f"The mood of the place and the light is {t.get('mood') or d['tone']}." + (DARK if (t.get('mood') or d['tone']) in ('menacing', 'grim', 'eerie') or dark else ''), STYLE]) + '\n'
 if __name__ == '__main__':
     for a in sys.argv[1:]:
         i, k = a.split('-'); d, t = D[i]['tellings'][int(k) - 1], E[i]['tellings'][int(k) - 1]

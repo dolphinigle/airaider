@@ -2,7 +2,7 @@
 
 Event pictures, quest (battle location) rooms, the fort's building rooms and any other scene drawn later. The finish, the rules for every picture and the general variety rules are in [art.md](art.md) (D-1103 point 1689); this page keeps what is particular to scenes. Merc and thrall splashes: [unit-art.md](unit-art.md). Event writing and its picture concepts: [events.md](events.md), [event-sop.md](event-sop.md).
 
-**The finish** is [hand-inked cel C](art.md#2-the-finishes) with the event composition adjustment for cards (pts 1734, 1785). Event illustrations fill the entire frame and use opaque output. Transparency around dialogue portraits applies only to a separate portrait column (pt 1787). For an empty room, replace “depth behind the figures” with “depth”. Existing rooms wait for their own redo (FT-108).
+**The finish** is [hand-inked cel C](art.md#2-the-finishes) for every scene, including events (pts 1785, 1789). Event illustrations fill the entire frame and use opaque output. Transparency around dialogue portraits applies only to a separate portrait column (pt 1787). For an empty room, replace “depth behind the figures” with “depth”. Existing rooms wait for their own redo (FT-108).
 
 ## The rules for scenes
 

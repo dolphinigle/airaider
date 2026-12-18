@@ -30,13 +30,12 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 
 ### Prompt lines
 
-**Illustration** (pts 1654, 1667, 1676, 1687, 1785). Use this line for all new illustrations, with the scene adjustments below.
+**Illustration** (pts 1654, 1667, 1676, 1687, 1785). Use this same line for all new illustrations, including event cards (pt 1789).
 
 > Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; bright Japanese mobile RPG anime art. Smooth clean digital colouring, crisp controlled linework, hard-edged cel shadows, glossy highlights and a clear rim of light. Richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows. The light and colours fit this scene's mood, weather and hour. No text, letters or numbers anywhere.
 
 - For a picture with nobody in it, "depth behind the figures" becomes "depth".
-- **Event pictures read at a glance** (pt 1734; the designer on the E-0553 samples: some are "hard to parse", "probably overspeccing the prompt"): an event card's picture takes "a clear composition that reads at a glance, the figures and their one action standing out from a simple background" in place of "depth behind the figures and small props that tell whose place this is", and its scene is one action of 40-80 words, the place in one clause with one material (not two or three props).
-- In code: `EVENT_STYLE` (`v6/tools/merc-looks/event-finish.mjs`) and `LIVE_SPLASH_STYLE` (`v5/src/unitart/prompts.ts`) hold this exact line. E-0553 `prompts.py` uses the event composition above.
+- E-0553 `prompts.py` reads this line directly for events. `EVENT_STYLE` in `v6/tools/merc-looks/event-finish.mjs` and `LIVE_SPLASH_STYLE` in `v5/src/unitart/prompts.ts` use the same wording for units.
 - Light and colour follow the picture's own place, hour and weather, never a house mood (pt 1645).
 - "High quality" means crisp, no blur from the style; never more pixels (pt 1600).
 
@@ -103,7 +102,7 @@ Use section 2’s illustration line for splashes, portraits and scenes, flat cel
 
 | # | Line | What it says | Source |
 |---|---|---|---|
-| 1 | Frame | the picture's kind and use, the exact pixel size and aspect ratio, one clear moment read at a glance, the main action in the middle third | E-0547, E-0559 |
+| 1 | Frame | the picture's kind and use, the exact pixel size and aspect ratio | E-0547, E-0559 |
 | 2 | Scene | 60 to 130 words: the hour and a plain place ("a big castle kitchen": what it is in a few common words, never its specific look; [places.md](places.md), pt 1762); each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
 | 3 | People | only the people described; striking attractive adults; dressed for the weather and the work; every face shows what that person feels now | scene-art rule 1 |
 | 4 | Mood | the mood of the place and light; a dark story adds the dark-fantasy staging (bold dynamic pose, deep shadows, one hard light, real danger) | E-0559, E-0560 |
@@ -112,8 +111,8 @@ Use section 2’s illustration line for splashes, portraits and scenes, flat cel
 
 **What made pictures look good, and what spoiled them:**
 
-- **One read** (pt 1734; the designer on event pictures: "hard to parse", "probably overspeccing the prompt"). A picture is understood in one look: one subject and one action, everything else setting. Each added prop, second action or listed feature of the place costs that read. The more people and the smaller the picture is shown, the fewer things the prompt names: an event picture (2 to 6 people, card size) names the place by what it is and one material, and props only where the action uses them. A unit splash's setting is at most 30 words: hour, weather, the place in a few words, the props the pose needs, no story (pt 1736: the designer, "i think just the settings in general are over written", "it LOWERS the quality").
-- **Materials and objects nobody else has.** Name the place's stone, tile, cloth or metal, and in a splash two or three props that say whose place it is; with nothing named the picture comes out plain wood (pt 1647). The [place list](places.md) gives each place these: a splash takes them, an event takes one material.
+- **One read** (pts 1734, 1736, 1789). Make every picture understandable at a glance. Give the subject one clear action and let the setting support it. The more people and the smaller the display, the fewer details the prompt needs to name. Keep the whole setting painted. A unit splash’s setting takes at most 30 words for the hour, weather, place and any props the pose needs.
+- **Materials and objects** (pts 1647, 1789). Name the materials that distinguish the place, such as stone, tile, cloth or metal. The [place list](places.md) supplies ideas. Without a material the model tends to draw plain wood.
 - **Light from the place.** One hour, one weather, one light source that fits them, said by naming the hour and weather; the prompt's fixed light line does the rest, so a setting adds no sentence about the light (pt 1736); a hard key light cutting the figures out of the dark makes the drama (pt 1645, E-0559).
 - **A story moment, not a pose.** Mood comes from the story first and the mood line second (E-0551); write the most physical instant (pt 1658). People standing and looking read as flat.
 - **Words only.** An attached picture cut fine detail by 40% and got copied (E-0551, pt 1650).

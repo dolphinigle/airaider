@@ -5,10 +5,9 @@
 #   D: C plus a generic place ("a big castle kitchen"), never the place list's specific look
 # The framing line and the style line are the same in all three. python3 art_pilot.py -> prompts/ap-*.txt
 import json, os
-from prompts import STYLE, PEOPLE, BEASTS, BEAST
+from prompts import FRAME, STYLE, PEOPLE, BEASTS, BEAST
 here = os.path.dirname(os.path.abspath(__file__))
 P = {x['id']: x for x in map(json.loads, open(f'{here}/places.jsonl'))}
-FRAME = "A wide landscape event illustration (3:2, wider than tall) for a fantasy mercenary-company management game, shown on the event's card: one clear moment, read at a glance, the main action in the middle third."
 CARDS = {  # phase 1's variation and phase 2's row; {A} and {B} named for the text-only prompts
     '11': dict(title='Sat in the Soup', names={'A': 'Tobin'}, roles={'the clumsy cook': 'Tobin'},
                text="{A}, who is clumsy, tripped while carrying the soup pot and sat down in it. He served dinner with his trousers soaked in soup, and the men laughed all evening.",
