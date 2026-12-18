@@ -1,5 +1,5 @@
 # E-0553 (the designer 2026-12-18: "having an event for EACH needs / toggles sounds like a good idea too for 1* events"): a new family, one
-# 1★ slice of life for each need item (the mercs' seven needs, the thralls' three) and each building toggle, read from the game's ledger.
+# 1★ event, 60% of its tellings slices of life and the rest any kind (point 1727), for each need item (the mercs' seven needs, the thralls' three) and each building toggle, read from the game's ledger.
 # The event comes while that item is served or that toggle is on; its first two tellings are at the building that serves or runs it.
 # python3 deal_upkeep.py -> deals-upkeep.jsonl, and its batches (u01..) added to raw/plan.json. Seeded; run once.
 import json, os, random, collections
@@ -18,7 +18,9 @@ for i, (trig, b, th) in enumerate(rows):
     T = []; tones = R.sample(GENTLE, 4); s = ('merc and thrall', 'the company has a thrall') if th else ('building', trig, b)
     for k, w in enumerate(ns['WHO']):
         c = ns['pick'](ns['casts']['mixed' if w == 'mixed' else 'alone or not'], {t['cast'] for t in T} | {ns['NOBODY'], ns['BEAST']})
-        T.append({'who': w, 'place': ns['place']('building', b, k, [t['place'] for t in T]), 'tone': tones[k], 'kind': 'a slice of life',
+        sl = R.random() < .6  # the designer: "VARIETY is good in general. 1* is less important so slice of life things gets a major focus there"
+        kt = {'tone': tones[k], 'kind': 'a slice of life'} if sl else {f: ns['pick'](bg, {t[f] for t in T}) for f, bg in (('tone', ns['tones']), ('kind', ns['shapes']))}
+        T.append({'who': w, 'place': ns['place']('building', b, k, [t['place'] for t in T]), **kt,
                   **{f: ns['pick'](bg, {t[f] for t in T}) for f, bg in (('light', ns['lights']), ('frame', ns['frames']))}, 'cast': c, 'people': ns['people'](w, k, c, s)})
     out.append({'id': f'U{i + 1:03d}', 'star': 1, 'side': 'good' if R.random() < .75 else 'bad', 'source': 'upkeep: a need item or a toggle', 'trigger': trig, 'tellings': T})
 from check import allowed, P as PLACES
