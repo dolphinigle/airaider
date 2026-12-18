@@ -60,7 +60,7 @@ if sys.argv[1:] == ['page']:  # raw/samples/site/index.html + img/*.jpg, for pub
         if not os.path.exists(src): return ''
         if not os.path.exists(f'{site}/img/{n}.jpg'): im = Image.open(src).convert('RGB'); im.thumbnail((1200, 1200)); im.save(f'{site}/img/{n}.jpg', quality=84)
         return f'<img src="img/{n}.jpg" alt="" loading="lazy">'
-    e_ = html.escape; cats = {}; TG = {(x['id'], x['k']): x['tags'] for x in map(json.loads, open(S + '/tags.jsonl'))} if os.path.exists(S + '/tags.jsonl') else {}
+    e_ = html.escape; cats = {}; TG = {}  # tags ditched (D-1103 point 1732)
     for s, x in json.load(open(S + '/ids.json')):
         i, j = x.rsplit('-', 1); e = SW.get(i)
         if not e or not e['tellings'][int(j) - 1]: continue
