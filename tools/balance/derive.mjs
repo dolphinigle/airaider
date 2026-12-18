@@ -871,7 +871,11 @@ function deriveOnce(C) {
       spreadAll(dreadItems, c.thralls * dreadItems.length * th.inc[3]);
       const presT = C.buildings.filter(b => b.prestige && b.jobs.some(j => j.who !== 'merc')).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
       spreadAll(presT, r.pGoods); spreadAll(moraleToggles(t), r.dGoods);
-      const tc = C.buildings.find(b => b.name === 'Torture Chamber'); spreadAll((tc?.nodes ?? []).filter(n => n.kind === 'toggle' && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]), c.masters * th.togGoods[L - 1]);
+      const tc = C.buildings.find(b => b.name === 'Torture Chamber');
+      // D-1103 point 1786: C.controlToggles (the Production Chains page's, from balance-chains.mjs) = one list of toggle goods a Control building,
+      // the masters split evenly over them; without it the engine's one building
+      const ctl = C.controlToggles ?? [(tc?.nodes ?? []).filter(n => n.kind === 'toggle' && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0])];
+      for (const gs of ctl) spreadAll(gs, (c.masters * th.togGoods[L - 1]) / ctl.length);
       const thrallAt = placesOf(L, at0), mercAt = placesOf(L), rnd = o => Object.fromEntries(Object.entries(o).map(([b, x]) => [b, Math.round(x * 100) / 100]));
       D.workers21 = { L, merc: { at: rnd(mercAt), total: sum(Object.values(mercAt)), have: r.producers + r.sqWork - mo.staffN[L - 1], people: r.m, mercs: r.m, thralls: 0, masters: 0 },
         thrall: { at: rnd(thrallAt), total: sum(Object.values(thrallAt)), have: c.producers + r.sqWork - mo.staffN[L - 1], people: r.m, mercs: c.mercs, thralls: c.thralls, masters: c.masters } }; }

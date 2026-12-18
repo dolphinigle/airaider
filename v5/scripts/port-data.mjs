@@ -86,6 +86,8 @@ const plain = v => JSON.parse(JSON.stringify(v, (_, x) => (x === Infinity ? 'Inf
 // Quarters' fixed goods and pools, the toggles, the building materials and their lines, notMade. BLD: every building card (D-1135).
 const P = plain(load('production-chains.html', ['PLAN', 'PERISHABLE', 'DEFAULT', 'BLD']));
 const PC = 'production-chains.html';
+// D-1103 point 1786: the buildings the page designs ahead of the game (DEFAULT.notBuilt) stay out, with their toggles
+{ const off = new Set(P.DEFAULT.notBuilt ?? []); P.DEFAULT.toggles = P.DEFAULT.toggles.filter(x => !off.has(x[0])); for (const g of P.BLD) g[2] = g[2].filter(c => !off.has(c[0])); }
 const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
 
 // the goods: one entry a good, its one maker (PLAN lists each good once)
