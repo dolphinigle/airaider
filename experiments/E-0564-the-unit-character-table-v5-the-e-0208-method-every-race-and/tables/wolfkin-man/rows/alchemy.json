@@ -6,8 +6,8 @@
   "id": "alchemy-1",
   "name": "Wolfkin explosive alchemist",
   "archetypeFamily": "genius scientist",
-  "twist": "Self-declared greatest mind alive, missing both eyebrows, whose explosions are always described as results",
-  "personality": "Talks faster than he thinks, bows to his own craters, and generously forgives everyone for being less brilliant than he is",
+  "twist": "A boastful wolfkin alchemist who blows things up often and is proud of it every time.",
+  "personality": "boastful, brilliant, excitable, reckless",
   "expression": "wild fanged grin, one bare brow cocked",
   "face": "light grey wolf face with a paler muzzle singed sooty at the tip, two smooth bare patches where his eyebrows burned off, bright teal eyes with pinpoint pupils, a long sharp muzzle, a nick in the left ear; a wild upswept shock of white hair with acid-green tips growing out of his crown fur, ears clear",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a leather bandolier of round corked flasks bubbling with teal and yellow brews",
   "variant": "flask bandolier",
-  "work": "Alchemy: invents and brews new potions at the laboratory's distilling bench"
+  "work": "Alchemy: invents and brews new potions at the laboratory"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "alchemy-2",
   "name": "Wolfkin court perfumer",
   "archetypeFamily": "smiling schemer",
-  "twist": "His scents make lords agreeable; he calls it ambience and smiles until you agree as well",
-  "personality": "Soft-spoken and endlessly patient, he compliments your taste while quietly choosing it for you",
+  "twist": "A smooth wolfkin perfumer who uses his scents and his smile to get his way at court.",
+  "personality": "smooth, scheming, patient, soft-spoken",
   "expression": "serene closed-lip smile, eyes half shut",
   "face": "cream wolf face with a slim, elegant muzzle and pale gold ears, narrow honey-gold eyes under long lashes, a faint gold smudge of fur at each outer eye corner, a fine gold chain linking two rings in the right ear; long straight rose-gold hair growing out of his crown fur and falling to his waist, the upper half tied back behind the ears",
   "body": "slender",
@@ -69,7 +69,7 @@
   ],
   "kit": "a faceted crystal perfume bottle with a silk-tasselled stopper, and a belt of smaller scent bottles",
   "variant": "crystal perfume bottles",
-  "work": "Alchemy: distils flower oils and blends perfumes at the laboratory"
+  "work": "Alchemy: distils flower oils and blends perfumes"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "alchemy-3",
   "name": "Wolfkin festival soap-maker",
   "archetypeFamily": "genki",
-  "twist": "Believes bubbles solve wars, sings in the soap vats, and smells better than any prince",
-  "personality": "Loud, warm and tireless, he hands a fresh bar of soap to friends, strangers and prisoners of war alike",
+  "twist": "A cheerful wolfkin soap-maker who sings while he works and shares his soap with everyone he meets.",
+  "personality": "cheerful, loud, tireless, generous",
   "expression": "huge open-mouthed laugh, sparkling eyes",
   "face": "honey-blond wolf face with a white muzzle and fluffy white cheeks, big round sky-blue eyes, a broad blunt muzzle with a pink nose, thick cheerful brows, one ear flopping at the tip; a bouncy wet-look tuft of brighter blond hair springing from his crown fur, a few damp strands over his forehead",
   "body": "bara",
@@ -105,7 +105,7 @@
   ],
   "kit": "a long wooden soap-stirring paddle and a small clay bubble pipe",
   "variant": "soap paddle",
-  "work": "Alchemy: boils, stirs and cuts scented soap at the laboratory's vats",
+  "work": "Alchemy: boils, stirs and cuts scented soap",
   "lowerGarment": "a snug bubblegum-pink cotton fundoshi"
  },
  {
@@ -115,8 +115,8 @@
   "id": "alchemy-4",
   "name": "Wolfkin copper-beaked apothecary",
   "archetypeFamily": "masked mystery",
-  "twist": "Nobody has seen beneath his copper beak mask; his remedies arrive at doors before the illness does",
-  "personality": "Answers questions with a slow tilt of the beak, never gives a name, and always knows yours",
+  "twist": "A mysterious wolfkin apothecary in a copper beak mask who brews his remedies and says very little.",
+  "personality": "mysterious, silent, watchful, helpful",
   "expression": "unreadable behind the mask, calm glowing amber stare",
   "face": "a polished copper beaked mask covering his whole muzzle and brow, long and curved with riveted seams, steady amber eyes glowing through its round open eyeholes; black wolf fur around it, tall black ears standing clear above the mask, thick dark grey ruff at the jaw and throat; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -152,8 +152,8 @@
   "id": "alchemy-5",
   "name": "Wolfkin cauldron salve maker",
   "archetypeFamily": "craftsman",
-  "twist": "Third-generation salve maker who stirs for nine hours, trusts no shortcut, and duels quacks with his paddle",
-  "personality": "Blunt, steady and proud of his hands, he will explain the correct stirring speed to anyone who stands still",
+  "twist": "A steady wolfkin salve maker who learned the family trade and does everything the proper, slow way.",
+  "personality": "steady, blunt, proud, hard-working",
   "expression": "level stare, small stubborn smirk",
   "face": "tan wolf face with a cream muzzle and cream brow spots, steady moss-green eyes, a wide square muzzle, heavy straight brows, a shiny old burn mark across the bridge of the nose, strong jaw with thick cheek ruffs; short sleek fur over his crown, no head hair",
   "body": "musclegut",
@@ -179,6 +179,6 @@
   ],
   "kit": "a hand-hammered copper cauldron of golden salve and a long, worn beechwood paddle",
   "variant": "cauldron and paddle",
-  "work": "Alchemy: cooks and pots healing salves at the laboratory's cauldrons"
+  "work": "Alchemy: cooks and pots healing salves at the laboratory"
  }
 ]

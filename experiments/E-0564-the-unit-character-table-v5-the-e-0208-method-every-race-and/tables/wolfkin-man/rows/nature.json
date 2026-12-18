@@ -6,8 +6,8 @@
   "id": "nature-1",
   "name": "Wolfkin gentle orchard keeper",
   "archetypeFamily": "gentle giant",
-  "twist": "Whispers to his seedlings, apologises to every weed he pulls, and carries tired farmhands home two at a time",
-  "personality": "Soft-spoken and careful with his strength; he ducks his head when thanked and always notices who is tired first",
+  "twist": "A gentle wolfkin who looks after the fruit trees with slow and careful hands.",
+  "personality": "gentle, soft-spoken, careful, shy",
   "expression": "a small bashful smile, eyes lowered",
   "face": "a broad wolf face with chocolate-brown fur and a cream muzzle, a wide dark nose, rounded cheeks with thick cheek ruffs, warm hazel eyes under heavy soft brows, large ears that tip outward; a shaggy near-black mop of head hair growing out of his crown fur, bangs falling over one eye, ears clear",
   "body": "bear",
@@ -33,7 +33,7 @@
   ],
   "kit": "a long-handled pruning hook no taller than his shoulder and a woven basket of red apples",
   "variant": "pruning hook",
-  "work": "Nature: prunes, grafts and picks the farm's fruit trees and raises the new saplings"
+  "work": "Nature: prunes and picks the fruit trees and raises saplings"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "nature-2",
   "name": "Wolfkin sunny beekeeper",
   "archetypeFamily": "innocent sweetheart",
-  "twist": "Hums back at his hives in their own key, gets honey all over himself, and never understands why everyone stares",
-  "personality": "Open, trusting and cheerful; he offers a taste of honey to friends and enemies alike and takes every compliment as praise for the bees",
+  "twist": "A sunny wolfkin beekeeper who loves his bees and shares his honey with everyone.",
+  "personality": "cheerful, trusting, open, innocent",
   "expression": "a bright, guileless open smile",
   "face": "a handsome young adult wolf face with golden-tan fur and a clean white muzzle, a neat black nose with a smear of honey beside it, round sky-blue eyes with pale lashes, upright ears with white tufts; a fluffy caramel head tuft swept up and to one side out of his crown fur",
   "body": "hunk",
@@ -69,7 +69,7 @@
   ],
   "kit": "a small round clay bee smoker and a carved wooden honey dipper, with a few friendly honeybees around him",
   "variant": "bee smoker",
-  "work": "Nature: tends the farm's beehives, gathers the honeycomb and keeps the bees on the blossoming crops"
+  "work": "Nature: tends the beehives and gathers the honeycomb"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "nature-3",
   "name": "Wolfkin rice-terrace ploughman",
   "archetypeFamily": "stoic warrior",
-  "twist": "Broke his own sword into a plough blade, and guards his rice fields as fiercely as he once held any fort",
-  "personality": "Silent, patient and immovable; he answers with a nod, works until the row is done, and lets no one trample a seedling",
+  "twist": "A silent wolfkin warrior who now ploughs the rice fields and guards them with the same patience.",
+  "personality": "silent, patient, steady, protective",
   "expression": "a level, steady stare, mouth closed",
   "face": "a strong square-jawed wolf face with iron-grey fur and a pale grey muzzle, a straight scar across the bridge of the nose, one notched ear, narrow pale amber eyes under stern dark brow markings; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -106,7 +106,7 @@
   ],
   "kit": "a wooden ox-plough handle fitted with a broad steel blade reforged from his sword, the old sword guard still set at its base",
   "variant": "sword-blade plough",
-  "work": "Nature: ploughs and floods the farm's grain fields and rebuilds the terrace banks"
+  "work": "Nature: ploughs and floods the grain fields and rebuilds terrace banks"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "nature-4",
   "name": "Wolfkin drowsy vineyard hand",
   "archetypeFamily": "lazy slacker",
-  "twist": "Found asleep under every trellis, yet his grapes win the fair each year and he honestly cannot explain it",
-  "personality": "Slow, warm and shameless; he talks his way out of chores with a yawn and a grin, and shares his grapes with whoever comes to scold him",
+  "twist": "A lazy wolfkin who grows wonderful grapes and naps among the vines whenever he can.",
+  "personality": "lazy, warm, easygoing, shameless",
   "expression": "half-lidded eyes and a lazy, lopsided grin",
   "face": "a full-cheeked wolf face with sandy-brown fur and a cream muzzle faintly stained purple at the lips, a blunt brown nose, drowsy leaf-green eyes with heavy lids, one ear flopped over; a messy umber mop of bed hair sticking out in all directions from his crown fur, a small vine leaf caught in it",
   "body": "musclegut",
@@ -143,7 +143,7 @@
   ],
   "kit": "a small hooked grape knife and a wicker back-basket heaped with dark grapes",
   "variant": "grape knife",
-  "work": "Nature: trains, trims and harvests the farm's grapevines, between naps"
+  "work": "Nature: trains, trims and harvests the grapevines"
  },
  {
   "kind": "merc",
@@ -152,8 +152,8 @@
   "id": "nature-5",
   "name": "Wolfkin forgotten harvest god",
   "archetypeFamily": "divine entity",
-  "twist": "A harvest god nobody prays to any more, who gardens for bread, is baffled by wages, and leaves clover in his footprints when pleased",
-  "personality": "Grand, generous and puzzled by small mortal things; he blesses turnips with full ceremony and treats a warm loaf as a worthy offering",
+  "twist": "A forgotten wolfkin harvest god who tends the garden beds with grand and generous care.",
+  "personality": "grand, generous, kind, puzzled by mortals",
   "expression": "a serene, regal half-smile with a curious tilt of the brows",
   "face": "a noble long-muzzled wolf face with pale gold fur and a white muzzle, a dark bronze nose, softly glowing gold eyes with green rims, fine leaf-shaped green markings beneath them, tall elegant ears; a long flowing mane of leaf-green hair growing from his crown fur, ripe wheat ears braided into it",
   "body": "bara",
@@ -179,6 +179,6 @@
   ],
   "kit": "a curved sickle of living wood, its handle sprouting small green leaves",
   "variant": "living-wood sickle",
-  "work": "Nature: sows and reaps the farm's garden beds and coaxes failing crops back to life"
+  "work": "Nature: sows and reaps the garden beds and revives failing crops"
  }
 ]

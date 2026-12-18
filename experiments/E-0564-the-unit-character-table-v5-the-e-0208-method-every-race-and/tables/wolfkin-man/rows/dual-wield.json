@@ -6,8 +6,8 @@
   "id": "dual-wield-1",
   "name": "Wolfkin twin-axe berserker",
   "archetypeFamily": "berserker",
-  "twist": "Gentle kennel hand who begs friends to stand well back, then becomes a screaming whirlwind of axes",
-  "personality": "Soft-voiced and careful with anything smaller than he is; once the fury takes him he howls and spins until nothing stands, then apologises to everyone in turn",
+  "twist": "A soft-spoken wolfkin kennel hand who fights with two axes in a wild, howling rage.",
+  "personality": "gentle, careful, apologetic, furious in battle",
   "expression": "worried brows, a small apologetic smile, one fang showing",
   "face": "a wolf's face with storm-grey fur, a white muzzle and white cheeks, a broad blunt muzzle, heavy dark brows over warm amber eyes, a nick in the left ear; an untamed black mane of hair growing out of his crown fur and falling to mid-back, his ears standing clear of it",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "a pair of broad bearded axes with pale ash hafts and red-corded grips",
   "variant": "paired bearded axes",
-  "work": "Animal Handling: feeds, brushes and beds down the company's hounds in the kennels",
+  "work": "Animal Handling: feeds, brushes and beds down the company's hounds",
   "lowerGarment": "fitted matte dark slate hide breeches"
  },
  {
@@ -43,8 +43,8 @@
   "id": "dual-wield-2",
   "name": "Wolfkin twin-cutlass pirate",
   "archetypeFamily": "sly rogue",
-  "twist": "Boisterous former pirate who robs you with one hand, shakes yours with the other, and returns the wedding ring",
-  "personality": "Loud, quick-fingered and impossible to stay angry at; he tells you exactly what he stole, lies about why, and never keeps anything given for love",
+  "twist": "A boisterous wolfkin pirate with two cutlasses, quick fingers and a good heart.",
+  "personality": "loud, sly, charming, soft-hearted",
   "expression": "a wide crooked grin with one gold fang, one eyebrow up",
   "face": "a wolf's face with sun-faded brown fur, a cream muzzle, a long narrow muzzle, sly sea-green eyes with dark rims, a notch through one eyebrow, one gold fang and two gold hoops in the right ear; dark brown dreadlocks strung with old coins, growing out of his crown fur and falling behind his ears to the shoulders",
   "body": "lean",
@@ -70,7 +70,7 @@
   ],
   "kit": "a pair of broad cutlasses with brass shell guards and red-wrapped grips",
   "variant": "paired cutlasses",
-  "work": "Roguery: the Salon's loudest courtier, charming guests with sleight of hand and tall sea stories"
+  "work": "Roguery: charms Salon guests with sleight of hand and sea stories"
  },
  {
   "kind": "merc",
@@ -79,8 +79,8 @@
   "id": "dual-wield-3",
   "name": "Wolfkin sabre dancer",
   "archetypeFamily": "showman",
-  "twist": "Sabre dancer who books ambushes like performances, complete with entrance, finale, and a rose for survivors",
-  "personality": "Grand, flirtatious and tireless; he rehearses every ambush, fishes for applause from his enemies, and sulks for a day if anyone misses the finale",
+  "twist": "A flirtatious wolfkin dancer who fights with twin sabres as if he were on stage.",
+  "personality": "grand, flirtatious, tireless, vain",
   "expression": "a sultry half-lidded gaze, a dazzling stage smile",
   "face": "a wolf's face with glossy cinnamon-gold fur, a white muzzle and white brow spots, an elegant tapered muzzle, long-lashed golden eyes lined with black kohl, a small turquoise stud in each ear; long sleek black hair growing out of his crown fur, banded with gold rings and falling between and behind his ears to the waist",
   "body": "hunk",
@@ -106,7 +106,7 @@
   ],
   "kit": "twin slim, deeply curved dancing sabres with gilded hilts and short ruby tassels, and one red silk rose tucked into his belt",
   "variant": "twin dancing sabres",
-  "work": "Artistry: the tavern's star dancer, performing veil and drum dances for the evening crowd"
+  "work": "Artistry: performs veil and drum dances in the tavern"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "dual-wield-4",
   "name": "Wolfkin sword-and-dagger sellsword",
   "archetypeFamily": "heartless sellsword",
-  "twist": "Cold blade who refuses to learn your name until you outlive the contract, and has learned two",
-  "personality": "Curt, exact and unmoved by pleading or praise; he calls comrades by their number on the payroll and ties one knot in a green cord for each name he has bothered to learn",
+  "twist": "A cold wolfkin sellsword who fights with sword and dagger and keeps his distance from everyone.",
+  "personality": "cold, curt, exact, distant",
   "expression": "a flat, cold stare, mouth closed, chin slightly lowered",
   "face": "a wolf's face with sleek ash-grey fur, a sharp black mask marking over the muzzle and around the eyes, piercing pale venom-green eyes, a straight narrow muzzle with one thin old scar across the bridge, tall black-tipped ears; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -142,6 +142,6 @@
   ],
   "kit": "a plain straight longsword with a blackened crossguard, and a parrying dagger with long swept side-guards and a venom-green wrapped grip",
   "variant": "longsword and parrying dagger",
-  "work": "Intimidation: the Training Pit's trainer, who drills new thralls into obedience with a stare and very few words"
+  "work": "Intimidation: drills new thralls into obedience at the Training Pit"
  }
 ]

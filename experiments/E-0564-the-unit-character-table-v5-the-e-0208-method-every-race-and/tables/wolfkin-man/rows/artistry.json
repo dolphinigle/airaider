@@ -6,8 +6,8 @@
   "id": "artistry-1",
   "name": "Wolfkin golden-maned tavern singer",
   "archetypeFamily": "showman",
-  "twist": "Barrel-chested tavern singer whose love songs make mercenaries sob, always taking one encore nobody asked for",
-  "personality": "Big-hearted and shamelessly vain about his voice; he sings to the saddest person in the room and takes every sniffle as applause",
+  "twist": "A big-hearted wolfkin singer who fills the tavern with love songs and enjoys every bit of applause.",
+  "personality": "big-hearted, vain, warm, showy",
   "expression": "broad dazzling grin, one brow raised",
   "face": "a handsome wolf face with cream fur, a white muzzle and white cheek ruffs, a strong square jaw, warm amber eyes with dark rims, thick golden brows and a small gold hoop in the left ear; a huge swept-back golden mane of hair growing out of his crown fur, falling behind upright cream ears to his shoulders",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "a gilded round-backed lute with a carved rose sound hole and a magenta ribbon tied at its neck",
   "variant": "gilded lute",
-  "work": "Artistry: sings love ballads to his own lute as the tavern's headline act"
+  "work": "Artistry: sings love ballads to his own lute"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "artistry-2",
   "name": "Wolfkin moonrise fan dancer",
   "archetypeFamily": "aloof prince",
-  "twist": "Masterly dancer who performs only at moonrise, refuses applause, and secretly counts who stayed to the end",
-  "personality": "Haughty, exact and sparing with words; he dismisses praise with a glance, yet remembers every face that stayed for the last step",
+  "twist": "A proud, distant wolfkin who dances with silk fans beneath the rising moon.",
+  "personality": "proud, aloof, graceful, quiet",
   "expression": "cool half-lidded gaze, chin slightly lifted",
   "face": "an elegant narrow wolf face with white fur shading to blue-grey over the brow and ears, a long slim white muzzle, pale ice-blue eyes with long silver lashes, a small dark blue-grey crescent marking under each eye; waist-long straight silver hair growing out of his crown fur, loosely tied low with an ink-blue cord, two long strands framing his cheeks",
   "body": "slender",
@@ -69,7 +69,7 @@
   ],
   "kit": "a pair of silver-ribbed folding fans, each trailing long moon-blue silk ribbons",
   "variant": "ribbon fans",
-  "work": "Artistry: dances the solemn moonrise fan dance that closes the evening's performances"
+  "work": "Artistry: dances the moonrise fan dance that closes the evening"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "artistry-3",
   "name": "Wolfkin big-bellied motley jester",
   "archetypeFamily": "joker",
-  "twist": "Tumbling pun-slinger whose worst jokes come out in the worst ambushes, because frightened men march better laughing",
-  "personality": "Quick-tongued, warm and impossible to embarrass; he watches who looks afraid and aims the next terrible pun at them",
+  "twist": "A jolly, big-bellied wolfkin jester who keeps everyone laughing even in the worst of times.",
+  "personality": "funny, warm, quick-witted, shameless",
   "expression": "lopsided toothy smirk, one eye winking",
   "face": "a broad, roguishly handsome wolf face in piebald brown and white fur, a brown patch over the right eye and a white blaze running down into a wide white muzzle, one brown ear and one white ear, bright hazel-green eyes with deep laugh creases, a short gap in one eyebrow; short sleek fur over his crown, no head hair",
   "body": "musclegut",
@@ -105,7 +105,7 @@
   ],
   "kit": "three lime-and-purple wooden juggling clubs and a jester's short stick with an inflated bladder tied to its end",
   "variant": "juggling clubs",
-  "work": "Artistry: juggles, tumbles and tells dreadful jokes between the main acts",
+  "work": "Artistry: juggles, tumbles and tells jokes between the main acts",
   "lowerGarment": "fitted two-tone wool hose with one lime leg and one purple leg"
  },
  {
@@ -115,8 +115,8 @@
   "id": "artistry-4",
   "name": "Wolfkin caravan flute player",
   "archetypeFamily": "innocent sweetheart",
-  "twist": "Wide-eyed flute player who followed a caravan by mistake and thinks every crowd came to meet him personally",
-  "personality": "Trusting, affectionate and easily delighted; he thanks each listener by name and has no idea that half of them came to look at him",
+  "twist": "A sweet, wide-eyed wolfkin who plays the flute and is happy to meet everyone who listens.",
+  "personality": "sweet, trusting, affectionate, easily delighted",
   "expression": "soft open-mouthed smile, faint blush, bright eyes",
   "face": "a friendly young adult wolf face with light brown fur, a white muzzle and white brow spots, a clean strong jawline, large warm honey-brown eyes, a pink-brown nose, softly tilted ears with cream tufts; a fluffy strawberry-blond swept tuft of hair growing out of his crown fur between the ears, one lock falling across his forehead",
   "body": "hunk",
@@ -142,7 +142,7 @@
   ],
   "kit": "a long reed flute bound with mint thread, and a pair of ankle bells",
   "variant": "reed flute",
-  "work": "Artistry: plays cheerful caravan tunes for the crowd, keeping time with his ankle bells"
+  "work": "Artistry: plays cheerful caravan tunes for the crowd"
  },
  {
   "kind": "merc",
@@ -151,8 +151,8 @@
   "id": "artistry-5",
   "name": "Wolfkin violet-mohawk war drummer",
   "archetypeFamily": "bad boy",
-  "twist": "Drummer thrown out of four courts for insulting the hosts in rhythm, now louder, richer and entirely unsorry",
-  "personality": "Insolent, magnetic and proud of every banishment; he never apologises, flirts by insult and plays hardest for people who dislike him",
+  "twist": "A rebellious wolfkin who plays his war drums loudly and never says sorry to anyone.",
+  "personality": "insolent, bold, proud, magnetic",
   "expression": "cocky fanged sneer, heavy-lidded stare",
   "face": "a sharp, rakish wolf face with dark grey fur and a pale grey muzzle, vivid violet eyes rimmed in black, a thin scar across the bridge of the nose, a notched right ear with three pewter rings, one long fang showing; a jagged violet mohawk of hair growing out of his crown fur, sides cropped close",
   "body": "hunk",
@@ -178,7 +178,7 @@
   ],
   "kit": "a pair of squat black war drums with violet rope lacing and pewter rims, and two carved bone drumsticks",
   "variant": "war drums",
-  "work": "Artistry: drums thunderous, mocking rhythms for feasts, shows and paying crowds",
+  "work": "Artistry: drums loud, mocking rhythms for feasts and shows",
   "lowerGarment": "close-fitted matte black hide trousers laced with violet cord down the outer legs"
  }
 ]

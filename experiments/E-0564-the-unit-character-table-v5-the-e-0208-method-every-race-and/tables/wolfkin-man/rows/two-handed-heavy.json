@@ -43,8 +43,8 @@
   "id": "two-handed-heavy-2",
   "name": "Wolfkin iron-maul berserker",
   "archetypeFamily": "berserker",
-  "twist": "Placid mule-driver until blood is spilled, then an avalanche with a maul; afterwards he asks who was hurt",
-  "personality": "Slow-spoken and patient as his mules; one drop of blood turns him into a roaring landslide, and he is sheepish and helpful once it stops",
+  "twist": "A placid wolfkin mule-driver who fights with a huge iron maul and goes wild at the sight of blood.",
+  "personality": "placid, patient, helpful, savage when roused",
   "expression": "calm, heavy-lidded, a faint ember in the eyes",
   "face": "a wide, square-jawed wolf face with dark brindle fur striped in black and umber, a brown muzzle, heavy-lidded amber eyes with a thin red ring around the iris, a broad black nose, one lower fang showing over the lip, thick cheek ruffs; short sleek fur over his crown, no head hair; his rounded ears stand clear through gaps in an open-faced helm",
   "body": "musclegut",
@@ -70,7 +70,7 @@
   ],
   "kit": "a massive iron siege maul with a blunt block head and a thick red-wrapped haft, a small brass mule bell tied to his belt",
   "variant": "siege maul",
-  "work": "Mining: breaks stone at the quarry face and drives the mule carts of rubble out"
+  "work": "Mining: breaks stone and drives the quarry's mule carts"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "two-handed-heavy-4",
   "name": "Wolfkin warhammer troublemaker",
   "archetypeFamily": "bad boy",
-  "twist": "Runaway quarry hand who smashes toll gates for fun and scrawls rude drawings on whatever survives",
-  "personality": "Cocky, restless and allergic to orders; picks fights with anything that has a lock on it and laughs at his own jokes first",
+  "twist": "A cocky wolfkin troublemaker who swings a long warhammer and loves to smash things.",
+  "personality": "cocky, restless, rebellious, rowdy",
   "expression": "a crooked fanged grin, one brow raised",
   "face": "a lean, rakish wolf face with reddish brown fur, a tan muzzle, narrow bright green eyes with a wicked slant, a dark slash of fur across the bridge of the nose, long fangs, a notched right ear with two iron rings; bleached straw-white hair growing out of his crown fur in messy upright spikes, the sides shaved short below his ears",
   "body": "hunk",
@@ -143,6 +143,6 @@
   ],
   "kit": "a long two-handed warhammer with a spiked steel head and a lime-daubed haft, and a stub of green chalk tucked behind one ear",
   "variant": "spiked warhammer",
-  "work": "Artistry: sings filthy ballads and juggles hammers for the evening crowd on the tavern stage"
+  "work": "Artistry: sings bawdy songs and juggles hammers in the tavern"
  }
 ]

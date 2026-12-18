@@ -6,8 +6,8 @@
   "id": "polearm-1",
   "name": "Wolfkin threshold halberdier",
   "archetypeFamily": "loyal retainer",
-  "twist": "Has held his lady's threshold for nineteen years without one lapse, and still blushes to the ears when she says thank you",
-  "personality": "Formal, immovable and endlessly patient; turns away lords without blinking, then loses his words at the smallest kindness",
+  "twist": "A devoted wolfkin halberdier who has guarded his lady's door faithfully for many years.",
+  "personality": "loyal, formal, patient, shy",
   "expression": "composed and dutiful, a faint blush over the muzzle",
   "face": "light grey wolf face with a clean white muzzle and white cheeks, a straight noble snout, a strong square jaw, calm sky-blue eyes under level dark grey brows, tall upright ears with white inner fur, a faint pink blush across the bridge of the nose; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "a shoulder-high ceremonial halberd with an engraved silver axe blade, a navy-wrapped shaft and a small sky-blue tassel",
   "variant": "ceremonial halberd",
-  "work": "Leadership: house steward who sets the guard rota, receives guests and keeps the household running to the hour"
+  "work": "Leadership: sets the guard rota and runs the household"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "polearm-2",
   "name": "Wolfkin pitchfork-partisan recruit",
   "archetypeFamily": "earnest rookie",
-  "twist": "Had his own pitchfork reforged into a partisan, and inks every lesson on his bracers as tiny drawings until there is no room left",
-  "personality": "Eager, honest and tireless; asks one question too many, thanks everyone who knocks him over, and gets up already practising",
+  "twist": "An eager young wolfkin farmhand who trains every day with a partisan made from his old pitchfork.",
+  "personality": "eager, honest, tireless, grateful",
   "expression": "bright, determined grin, ears pricked",
   "face": "wheat-tan wolf face with a white muzzle and white brow spots, a short broad snout, big warm hazel eyes, a small nick in the left ear, a young adult's firm jaw, one fang showing in his grin; springy light-brown head hair growing out of his crown fur, pushed up by a barn-red cloth headband, the ears clear",
   "body": "hunk",
@@ -69,7 +69,7 @@
   ],
   "kit": "a shoulder-high partisan reforged from a pitchfork, a broad leaf blade between two shortened outer tines, on a worn hay-polished ash shaft",
   "variant": "pitchfork partisan",
-  "work": "Nature: farmhand who ploughs, sows and brings in the hay on the farm"
+  "work": "Nature: ploughs, sows and brings in hay on the farm"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "polearm-3",
   "name": "Wolfkin last-of-the-regiment pikeman",
   "archetypeFamily": "haunted veteran",
-  "twist": "The last pikeman of a regiment lost in a river flood, who still leaves a gap in the line where his friend stood",
-  "personality": "Quiet, gentle and watchful; speaks of the dead as if they were late for supper, and never lets a new comrade cross water alone",
+  "twist": "A gentle wolfkin pikeman, the last of his regiment, who quietly watches over his new comrades.",
+  "personality": "quiet, gentle, watchful, mournful",
   "expression": "soft, faraway gaze, a tired half-smile",
   "face": "grey-brown wolf face with a paler muzzle crossed by two thin white scars, a long handsome snout, heavy-lidded amber eyes with dark fur shadows beneath them, a torn tip on the right ear; overgrown near-black head hair growing out of his crown fur, tied in a loose low tail with strands falling beside one eye, the ears clear",
   "body": "bara",
@@ -105,7 +105,7 @@
   ],
   "kit": "an ash pike cut down to shoulder height, with a narrow steel point, long iron cheek straps and a strip of faded green regimental cloth tied below the head",
   "variant": "cut-down ash pike",
-  "work": "Crafting: ropewalk hand who twists mooring ropes and planes planks for boats and bridges"
+  "work": "Crafting: twists ropes and planes planks for boats and bridges"
  },
  {
   "kind": "merc",
@@ -114,8 +114,8 @@
   "id": "polearm-4",
   "name": "Wolfkin boar-hunting warlord",
   "archetypeFamily": "wild barbarian",
-  "twist": "Proposes marriage to anyone who knocks him down, means it every time, and has three answers still pending",
-  "personality": "Loud, generous and shameless; loves a feast, a brawl and a worthy rival, and takes every refusal as a date to try again",
+  "twist": "A loud wolfkin warlord who hunts with a boar spear and falls in love with anyone strong.",
+  "personality": "loud, generous, shameless, passionate",
   "expression": "huge fanged grin, eyes alight with challenge",
   "face": "dark rust wolf face with a cream muzzle and cream cheek ruffs, a thick blunt snout, fierce golden-yellow eyes, bushy dark brows, big lower fangs, one orange paint stripe under each eye; a wild auburn mane of head hair growing out of his crown fur down past his shoulders, locks threaded through carved tusk rings, the ears clear",
   "body": "musclegut",
@@ -141,7 +141,7 @@
   ],
   "kit": "a heavy shoulder-high boar spear with a wide leaf blade, two iron stopping lugs and a thick shaft bound in boar hide",
   "variant": "lugged boar spear",
-  "work": "Survival: hunter who tracks boar for the company's meat and cures the hides",
+  "work": "Survival: hunts boar for meat and cures the hides",
   "lowerGarment": "a short fitted boar-hide loincloth in dark bristled brown"
  }
 ]

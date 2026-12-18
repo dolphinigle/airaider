@@ -6,8 +6,8 @@
   "id": "mining-1",
   "name": "Wolfkin tunnel-prop miner",
   "archetypeFamily": "gentle giant",
-  "twist": "Once held up a collapsed roof for an hour on his shoulders, and his only question afterwards was whether everyone had eaten",
-  "personality": "Slow-spoken, patient and endlessly kind; shares his lunch before opening it and moves carefully around anyone smaller, which is everyone",
+  "twist": "A big, kind wolfkin miner who keeps the tunnels safe and looks after everyone in them.",
+  "personality": "kind, patient, slow-spoken, careful",
   "expression": "warm, sleepy-eyed smile",
   "face": "a broad wolf face with mole-grey fur, a pale grey muzzle and cheeks, a wide blunt nose, large soft ears that tip outward, thick gentle brows over warm hazel eyes, and a smudge of coal dust across the bridge of the nose; short sleek fur over his crown, no head hair",
   "body": "musclegut",
@@ -33,7 +33,7 @@
   ],
   "kit": "a heavy broad-headed iron pick and a pair of short, stout timber pit props",
   "variant": "heavy pick",
-  "work": "Mining: digs coal and sets the timber props that keep the coal seams safe",
+  "work": "Mining: digs coal and sets the timber props",
   "lowerGarment": "snug ochre wool work breeches"
  },
  {
@@ -43,8 +43,8 @@
   "id": "mining-2",
   "name": "Wolfkin granite-breaker berserker",
   "archetypeFamily": "berserker",
-  "twist": "Hums lullabies until the first hammer blow lands, then roars through solid granite red-eyed and comes back to himself mid-verse",
-  "personality": "Soft-spoken and dreamy between shifts, a thundering fury once the stone answers back; shyly offers to sweep up the rubble",
+  "twist": "A soft-spoken wolfkin who breaks granite with a huge hammer in a wild fury.",
+  "personality": "dreamy, shy, gentle, furious at work",
   "expression": "dreamy half-lidded calm, a fang just showing",
   "face": "a rugged wolf face with dark russet fur, a tan muzzle, a strong square jaw, one ear notched at the edge, a pale scar through the left brow, and heavy-lidded garnet-red eyes; a wild crimson-brown mane growing out of his crown fur, tumbling past his shoulders behind clear upright ears",
   "body": "bara",
@@ -70,7 +70,7 @@
   ],
   "kit": "a massive double-headed rock hammer with a wrapped ash-wood haft",
   "variant": "double-headed rock hammer",
-  "work": "Mining: breaks granite and ore-bearing rock into loads for the carts"
+  "work": "Mining: breaks granite and ore-bearing rock for the carts"
  },
  {
   "kind": "merc",
@@ -79,8 +79,8 @@
   "id": "mining-3",
   "name": "Wolfkin gem-cutter cynic",
   "archetypeFamily": "bishop cynic",
-  "twist": "Swears every diamond is only overpriced gravel, yet the finest stones keep going missing and turning up in widows' letterboxes",
-  "personality": "Dry, exact and unimpressed by riches or romance; blames clumsy bookkeeping whenever anyone thanks him for a gift",
+  "twist": "A cynical wolfkin gem cutter who scoffs at riches and quietly gives to those in need.",
+  "personality": "dry, cynical, precise, secretly generous",
   "expression": "one brow raised, a faint wry smirk",
   "face": "a handsome, narrow wolf face with smoky grey fur, a silver muzzle, a long straight nose, dark fur lining sharp amethyst-violet eyes, neat silver cheek ruffs, and tall pointed ears with one small amethyst stud; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -106,7 +106,7 @@
   ],
   "kit": "a fine steel gem chisel with a small brass mallet, and a brass eye loupe on a thin cord",
   "variant": "gem chisel",
-  "work": "Mining: frees raw gems from the rock, then sorts and cuts them"
+  "work": "Mining: digs out raw gems, then sorts and cuts them"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "mining-4",
   "name": "Wolfkin cave-in rescue foreman",
   "archetypeFamily": "hot-blooded hero",
-  "twist": "Answers every cave-in by bellowing the buried men's names, and has worn out two shovels a month keeping his promise that nobody stays buried",
-  "personality": "Loud, fearless and first into any danger; makes impossible promises at the top of his voice and then digs until they are true",
+  "twist": "A fearless wolfkin foreman who rushes in to dig out anyone trapped by a cave-in.",
+  "personality": "loud, fearless, hot-blooded, determined",
   "expression": "blazing eyes, wide fanged grin",
   "face": "a bold young adult wolf face with rust-red fur, a cream muzzle, fierce dark brows, bright golden eyes, a small nick across the nose, one prominent fang, and alert forward-turned ears; upright flame-red hair spikes growing out of his crown fur between the ears, pushed up by a knotted headband",
   "body": "bara",
@@ -142,7 +142,7 @@
   ],
   "kit": "a big broad-bladed iron shovel with a brass-bound grip, and a coil of thick rescue rope",
   "variant": "big rescue shovel",
-  "work": "Mining: leads the ore-digging crew and clears fallen rock from blocked tunnels",
+  "work": "Mining: leads the ore crew and clears blocked tunnels",
   "lowerGarment": "tight soot-black wool breeches"
  },
  {
@@ -152,8 +152,8 @@
   "id": "mining-5",
   "name": "Wolfkin deep-shaft guardian",
   "archetypeFamily": "stoic warrior",
-  "twist": "Speaks twice a day, once to count the crew down and once to count them back up, and the two numbers have always matched",
-  "personality": "Silent, watchful and immovable; taps every beam in passing, trusts its sound over any man's word, and shows affection by standing closer",
+  "twist": "A silent wolfkin miner who works the deepest shafts and watches over his crew.",
+  "personality": "silent, watchful, steady, loyal",
   "expression": "level, unreadable stare",
   "face": "a stern, heavy-jawed wolf face with black-brown fur, a grey muzzle, high strong cheekbones, a straight scar down one cheek, deep-set pale teal eyes that catch the light, and thick upright ears with a bronze ring in one; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -179,6 +179,6 @@
   ],
   "kit": "a long-hafted spiked war-pick with a bronze-bound head and a small flat tapping hammer on the back",
   "variant": "spiked war-pick",
-  "work": "Mining: cuts ore from the deepest seams and tests the beams before each crew goes down"
+  "work": "Mining: cuts ore from the deepest seams and tests the beams"
  }
 ]

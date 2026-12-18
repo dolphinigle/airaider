@@ -6,8 +6,8 @@
   "id": "spirit-nature-1",
   "name": "Wolfkin oak-spirit hermit",
   "archetypeFamily": "ancient sage",
-  "twist": "Has argued with the oak spirits about the proper size of an acorn since the old kingdom, and has lost every round",
-  "personality": "Merry, stubborn and endlessly wise about everything except when to drop an argument; gives superb advice between grumbles at his own staff",
+  "twist": "A merry old wolfkin hermit who tends the forest with an oak spirit at his side.",
+  "personality": "merry, stubborn, wise, grumbling",
   "expression": "wry half-smile, one brow raised",
   "face": "an ageless, handsome wolf face with grey-brown fur, a broad white muzzle tinged faintly moss green and full white cheek ruffs; warm amber eyes with laughter creases, heavy expressive brows, a small nick in the left ear; a long silver mane growing out of his crown fur, swept back behind clear ears with a few oak leaves caught in it",
   "body": "musclegut",
@@ -33,7 +33,7 @@
   ],
   "kit": "a gnarled shoulder-high oak staff with a small grumpy oak spirit's face in its knotted head and a few living leaves",
   "variant": "oak-spirit staff",
-  "work": "Nature: tends the orchard and plants oak saplings at the farm"
+  "work": "Nature: tends the orchard and plants oak saplings"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "spirit-nature-2",
   "name": "Wolfkin storm-stag clan champion",
   "archetypeFamily": "wild barbarian",
-  "twist": "Asks the forest's permission before every raid, is refused surprisingly often, and trudges his whole warband home without complaint",
-  "personality": "Loud, proud and quick to laugh, fearless before any army yet scrupulously polite to trees; brags about his stag more than himself",
+  "twist": "A loud, proud wolfkin champion who charges into battle beside the stag spirit of his forest.",
+  "personality": "loud, proud, fearless, quick to laugh, respectful of nature",
   "expression": "broad fanged grin, eyes bright",
   "face": "a rugged wolf face with dark tan fur, a cream muzzle and a strong square jaw; vivid green eyes, a bold stripe of bright green spirit paint across the bridge of his nose, one notched ear with a bone ring; a thick wild brown mane growing out of his crown fur, with narrow braids holding striped hawk feathers behind his ears",
   "body": "bara",
@@ -69,7 +69,7 @@
   ],
   "kit": "a small glowing green stag spirit, hip-high, with tiny sparks of storm light between its antlers, and a carved antler calling charm",
   "variant": "small stag spirit",
-  "work": "Survival: hunts game and brings in meat and hides for the camp",
+  "work": "Survival: hunts game for meat and hides",
   "lowerGarment": "a snug deerhide breechclout on a plain braided belt with nothing hanging from it"
  },
  {
@@ -79,8 +79,8 @@
   "id": "spirit-nature-3",
   "name": "Wolfkin wild river god",
   "archetypeFamily": "divine entity",
-  "twist": "A river bound into wolf form who flirts with every rain cloud and takes each drought as a personal rejection",
-  "personality": "Vain, playful and fickle as water, lavish with charm while adored and magnificently sulky when ignored; still puzzled that mortals need to sleep",
+  "twist": "A vain and playful river god in wolfkin form who fights with the water of his own river.",
+  "personality": "vain, playful, fickle, charming, sulky",
   "expression": "sultry lidded gaze, teasing smirk",
   "face": "a sleek, beautiful wolf face with teal-grey fur and a slim white muzzle; luminous pale aqua eyes with dark-lined lids, small wave-shaped deep blue markings beneath them, long tapered ears with silver hoops; long blue-green hair growing out of his crown fur and flowing like a current past his shoulders, glossy as if always wet",
   "body": "hunk",
@@ -106,7 +106,7 @@
   ],
   "kit": "an arm-long serpent of clear living water with reed-green fins, his own river in spirit form",
   "variant": "living water serpent",
-  "work": "Animal Handling: waters, washes and grooms the horses and cattle in the stables",
+  "work": "Animal Handling: waters, washes and grooms the horses and cattle",
   "lowerGarment": "fitted deep-blue wool trousers with a woven fish-scale pattern"
  },
  {
@@ -116,8 +116,8 @@
   "id": "spirit-nature-4",
   "name": "Wolfkin thorn-crowned druid",
   "archetypeFamily": "scary softie",
-  "twist": "His dreadful scowl is only bad eyesight; he has been squinting fondly at people for years and cannot think why they run",
-  "personality": "Gruff, shy and sparing with words; he leans in nose to nose to see who is speaking, then goes silent with embarrassment when it turns out to be a friend",
+  "twist": "A frightening wolfkin druid with poor eyesight and a kind heart, guided everywhere by his bramble spirit.",
+  "personality": "gruff, shy, quiet, kind",
   "expression": "dark squinting scowl, softly worried eyes",
   "face": "a heavy, brooding wolf face with black-brown fur and a blunt cream muzzle crossed by two old claw scars; deep-set wild-rose-pink eyes under a stern brow, thick dark cheek ruffs, a torn right ear; short sleek fur over his crown, no head hair, with a low crown of woven thorns and one small wild rose resting between his ears",
   "body": "bear",
@@ -141,8 +141,8 @@
     "#8fbf5a"
    ]
   ],
-  "kit": "a knee-high bramble spirit, a fox-shaped tangle of thorny vines with wild-rose blossoms and glowing fern-green eyes, which steers him round trees and tells him friend from foe",
+  "kit": "a knee-high bramble spirit, a fox-shaped tangle of thorny vines with wild-rose blossoms and glowing fern-green eyes, which guides him and tells him friend from foe",
   "variant": "bramble fox spirit",
-  "work": "Crafting: twists rope and weaves willow baskets in the workshop, entirely by touch"
+  "work": "Crafting: twists rope and weaves willow baskets by touch"
  }
 ]

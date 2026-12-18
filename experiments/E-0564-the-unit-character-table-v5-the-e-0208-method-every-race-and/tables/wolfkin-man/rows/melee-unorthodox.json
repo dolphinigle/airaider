@@ -6,8 +6,8 @@
   "id": "melee-unorthodox-1",
   "name": "Wolfkin frying-pan recipe hunter",
   "archetypeFamily": "foodie",
-  "twist": "Signs on only for wars in countries whose cooking he has not yet tasted, and marches home with the recipes",
-  "personality": "Curious, cheerful and shameless about his appetite; he questions prisoners about their grandmothers' dumplings and has never asked one about troop numbers",
+  "twist": "A cheerful wolfkin cook who travels from war to war with his frying pan, collecting new recipes.",
+  "personality": "curious, cheerful, hungry, friendly",
   "expression": "hungry, delighted grin, one brow raised",
   "face": "a broad wolf face with golden brown fur, a white muzzle and white cheek ruffs, full cheeks, a wide black nose, warm amber eyes under thick dark brows, a small nick in the left ear; curly dark brown hair growing out of his crown fur, gathered into a springy topknot behind upright ears, two loose curls at the temple",
   "body": "musclegut",
@@ -33,7 +33,7 @@
   ],
   "kit": "a huge, long-handled cast-iron frying pan, its black rim dented from battle, and a fat little recipe book with a plain leather cover strapped shut at his belt",
   "variant": "cast-iron frying pan",
-  "work": "Cooking: fries foreign dishes for the mess hall, a different country's supper each night"
+  "work": "Cooking: fries foreign dishes for the mess hall"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "melee-unorthodox-2",
   "name": "Wolfkin anchor-swinging whaler",
   "archetypeFamily": "haunted veteran",
-  "twist": "Sole survivor of a lost whaler, he fights with its anchor because it was the only thing he could save",
-  "personality": "Quiet, gentle and slow to sit with his back to a door; he knows every lost crewmate's favourite song and hums them when he thinks he is alone",
+  "twist": "A quiet wolfkin whaler who lost his ship and crew and now fights with its anchor.",
+  "personality": "quiet, gentle, wary, sorrowful",
   "expression": "distant, tender eyes and a faint tired smile",
   "face": "a strong, handsome wolf face with sea-grey fur and a white muzzle, a long straight snout, a pale scar through the right brow, deep-set sea-green eyes with dark rims, a small silver ring in one ear; long blue-black hair with a wet sheen growing out of his crown fur, falling behind the ears to his chest, with three thin braids bound in tarred rope",
   "body": "bara",
@@ -69,7 +69,7 @@
   ],
   "kit": "a barnacled iron ship's anchor, as long as his arm, on a short heavy chain",
   "variant": "chained ship's anchor",
-  "work": "Survival: nets and smokes fish for the camp stores and cures sealskins into waterproof hides",
+  "work": "Survival: nets and smokes fish and cures sealskins",
   "lowerGarment": "tight deep-grey wool sailor breeches"
  },
  {
@@ -79,8 +79,8 @@
   "id": "melee-unorthodox-3",
   "name": "Wolfkin carnival-mallet builder",
   "archetypeFamily": "genki",
-  "twist": "Builds carnival rides by trade and shouts a sincere compliment with every swing, so beaten foes leave feeling rather handsome",
-  "personality": "Tireless, loud and generous; he notices everybody's new boots, good posture and best side, and means every word",
+  "twist": "A lively wolfkin carnival builder who swings a giant mallet and has a kind word for everyone.",
+  "personality": "energetic, loud, generous, sincere",
   "expression": "huge open-mouthed grin, sparkling eyes",
   "face": "a lively, handsome wolf face with strawberry-tan fur, a white muzzle and white brow spots, a short neat snout, bright teal eyes, a dusting of darker freckle spots across the cheeks, one ear tipped forward; a swept-up tuft of hair growing out of his crown fur between the ears, warm brown at the roots and carnival pink at the ends",
   "body": "hunk",
@@ -106,7 +106,7 @@
   ],
   "kit": "a giant wooden carnival mallet with a barrel-sized head painted in pink and white stripes, bound with brass bands",
   "variant": "giant carnival mallet",
-  "work": "Crafting: saws planks and turns pegs, wheels and wooden bowls in the workshop"
+  "work": "Crafting: saws planks and turns wheels and bowls in the workshop"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "melee-unorthodox-4",
   "name": "Wolfkin war-scythe gravedigger",
   "archetypeFamily": "stoic warrior",
-  "twist": "Reaps with a war scythe, then digs each foe a proper resting place by hand and lays his own cloak pin on the unnamed ones",
-  "personality": "Unhurried, courteous and nearly silent; he bears no grudges, keeps every promise made to the dying, and is oddly comforting to stand beside",
+  "twist": "A silent wolfkin gravedigger who fights with a war scythe and buries every fallen enemy with respect.",
+  "personality": "silent, courteous, unhurried, comforting",
   "expression": "calm, steady gaze, mouth closed",
   "face": "a heavy, noble wolf face with black fur and a silver-tipped muzzle, a broad blunt snout, pale violet eyes under a strong brow, thick silver-tipped cheek ruffs, upright black ears through slits in his hood; short sleek black fur over his crown, no head hair",
   "body": "bear",
@@ -142,6 +142,6 @@
   ],
   "kit": "a shoulder-high war scythe with a dark ash shaft and a broad silver-grey blade, and a short iron grave spade strapped at his belt",
   "variant": "war scythe",
-  "work": "Mining: cuts stone blocks and hauls coal from the deep seams"
+  "work": "Mining: cuts stone blocks and hauls coal from deep seams"
  }
 ]

@@ -6,8 +6,8 @@
   "id": "crafting-1",
   "name": "Wolfkin master shipwright",
   "archetypeFamily": "craftsman",
-  "twist": "Talks to timber, refuses nails on principle, and has signed every hull with one perfect pawprint",
-  "personality": "Proud, hearty and stubborn about joinery; flatters a good oak plank more warmly than most people, and takes a sloppy joint as a personal insult",
+  "twist": "A proud wolfkin shipwright who loves good timber and builds everything to last.",
+  "personality": "proud, hearty, stubborn, skilled",
   "expression": "proud, easy grin with one fang showing",
   "face": "a handsome wolf face with umber fur, a tan muzzle and tan brow spots; a strong square muzzle, a small nick in the left ear, bright sea-green eyes under thick dark brows; sun-bleached straw-blond hair growing out of his crown fur, tied back in a rough knot behind upright ears",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "a broad-bladed shipwright's adze with a long ash handle and a round wooden mallet branded with a plain pawprint",
   "variant": "adze and mallet",
-  "work": "Crafting: hews and joins planks and ship timbers in the workshop, fitting them with wooden pegs",
+  "work": "Crafting: shapes and joins planks and ship timbers with wooden pegs",
   "lowerGarment": "snug pine-resin-yellow sailcloth trousers"
  },
  {
@@ -43,8 +43,8 @@
   "id": "crafting-2",
   "name": "Wolfkin gentle toymaker",
   "archetypeFamily": "gentle giant",
-  "twist": "Reads while he whittles, and hides behind his workbench, which covers about a third of him, when a customer praises him",
-  "personality": "Soft-spoken, bookish and endlessly patient; gives every toy a name and a history, and loses all his words at the first compliment",
+  "twist": "A big, shy wolfkin toymaker who carves each wooden toy with great patience.",
+  "personality": "gentle, shy, bookish, patient",
   "expression": "bashful small smile, faint blush, eyes glancing aside",
   "face": "a gentle, handsome wolf face with silver-grey fur, a white muzzle and white cheeks; a long soft muzzle, big ears that tip outward, warm honey-brown eyes behind small round brass spectacles; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -70,7 +70,7 @@
   ],
   "kit": "a small hooked carving knife and a half-finished wooden toy horse with a cherry-red saddle",
   "variant": "carving knife",
-  "work": "Crafting: carves toys, spoons and bowls for the workshop's woodenware shelves"
+  "work": "Crafting: carves wooden toys, spoons and bowls"
  },
  {
   "kind": "merc",
@@ -79,8 +79,8 @@
   "id": "crafting-3",
   "name": "Wolfkin village handyman",
   "archetypeFamily": "nice guy",
-  "twist": "Fixes your roof before mentioning it leaked, refuses coin, and accepts pie",
-  "personality": "Easygoing, observant and helpful to a fault; notices every wobbling chair in a room and cannot sit down until it is mended",
+  "twist": "A kind wolfkin handyman who is always glad to fix whatever is broken.",
+  "personality": "easygoing, helpful, observant, modest",
   "expression": "warm, open smile with relaxed ears",
   "face": "a fresh, friendly wolf face with tawny fur, a white muzzle and a white blaze between the brows; a neat medium muzzle, perky dark-tipped ears, clear sky-blue eyes with light laugh creases; a neat short nut-brown crop growing out of his crown fur, brushed forward",
   "body": "hunk",
@@ -106,7 +106,7 @@
   ],
   "kit": "a wooden brace drill with a steel bit and a small wooden smoothing plane",
   "variant": "brace drill, plane",
-  "work": "Crafting: makes and mends doors, shutters, stools and roof shingles for the camp's buildings"
+  "work": "Crafting: makes and mends doors, shutters, stools and roof shingles"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "crafting-4",
   "name": "Wolfkin coffin carpenter",
   "archetypeFamily": "jaded cynic",
-  "twist": "Has measured kings and beggars alike and finds the difference is about two planks",
-  "personality": "Deadpan, unhurried and impossible to impress; guesses your height at a glance, tells you, and sands the lid smooth all the same",
+  "twist": "A weary wolfkin coffin maker who has seen it all and does his work calmly and well.",
+  "personality": "deadpan, calm, jaded, thorough",
   "expression": "half-lidded eyes, one brow raised, dry crooked smirk",
   "face": "a rugged, handsome wolf face with ashen-grey fur, an off-white muzzle and dark smudges around the eyes; a broad blunt muzzle, thick cheek ruffs, a notch torn from the right ear with a small iron ring beside it, heavy-lidded pale violet eyes; short sleek fur over his crown, no head hair",
   "body": "musclegut",
@@ -142,7 +142,7 @@
   ],
   "kit": "a folding wooden measuring rule marked only with plain notches and a long wooden jointer plane",
   "variant": "folding rule, plane",
-  "work": "Crafting: saws, planes and joins pine planks into coffins, chests and crates in the workshop"
+  "work": "Crafting: builds coffins, chests and crates from pine planks"
  },
  {
   "kind": "merc",
@@ -151,8 +151,8 @@
   "id": "crafting-5",
   "name": "Wolfkin siege-veteran ropemaker",
   "archetypeFamily": "haunted veteran",
-  "twist": "A former siege engineer who builds only bridges and cradles now, and flinches whenever a rope snaps",
-  "personality": "Quiet, exact and kind in small ways; tests every knot three times and turns down good money for anything that throws stones",
+  "twist": "A quiet wolfkin veteran who once built siege engines and now makes rope with steady care.",
+  "personality": "quiet, careful, kind, haunted",
   "expression": "tired, watchful gaze with a faint soft smile",
   "face": "a lean, handsome wolf face with dun fur and a paler muzzle flecked with grey; a long straight muzzle, an old pale rope-burn scar across the bridge of the nose, deep-set amber eyes; tousled ash-brown hair growing out of his crown fur, long bangs falling over the right eye, ears clear",
   "body": "hunk",
@@ -178,6 +178,6 @@
   ],
   "kit": "an iron rope hook with a wooden grip, a polished steel marlinspike and a neat coil of hemp rope",
   "variant": "rope hook, marlinspike",
-  "work": "Crafting: twists and splices rope and fits it to footbridges, hoists and cradles in the workshop"
+  "work": "Crafting: makes rope and fits it to footbridges, hoists and cradles"
  }
 ]

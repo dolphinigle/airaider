@@ -6,8 +6,8 @@
   "id": "single-weapon-1",
   "name": "Wolfkin duelling cavalier",
   "archetypeFamily": "gentleman",
-  "twist": "Apologises before he draws, and his perfect manners grow terrifyingly softer the angrier he gets",
-  "personality": "Gracious, attentive and unhurried; he remembers every title, forgives every clumsy insult once, and lowers his voice to a murmur for the second",
+  "twist": "A courteous wolfkin duellist who fights with a rapier and keeps his perfect manners even when angry.",
+  "personality": "gracious, attentive, unhurried, proud",
   "expression": "a courteous half-smile, eyes a little too calm",
   "face": "a handsome wolf's face with silver-fawn fur, a white muzzle and white cheeks, a long refined snout, warm hazel eyes with dark lash lines and a small nick in the left ear; wavy chestnut hair growing out of his crown fur, falling between and behind his clear upright ears and tied at the nape with a teal ribbon",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a slender rapier with a swept silver basket hilt and a teal silk sword knot",
   "variant": "basket-hilted rapier",
-  "work": "Negotiation: brokers contracts and settles disputed prices at the trading house"
+  "work": "Negotiation: brokers contracts and settles prices at the trading house"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "single-weapon-2",
   "name": "Wolfkin road-gang falchion rowdy",
   "archetypeFamily": "bad boy",
-  "twist": "Races anything on legs, smashes half the road doing it, and turns up weeks later with a purse to pay for the damage",
-  "personality": "Loud, reckless and impossible to embarrass; he picks the fight, buys the drinks, and keeps a surprisingly honest count of what he owes",
+  "twist": "A reckless wolfkin rowdy who loves racing and brawling with his falchion, and always pays his debts.",
+  "personality": "loud, reckless, shameless, honest",
   "expression": "a cocky, lopsided grin showing one chipped fang",
   "face": "a rugged wolf's face with dark brown fur, a rust muzzle and rust brow spots, a heavy square jaw, bright amber eyes, one chipped fang, a scar through the right eyebrow and two steel rings in the left ear; a tall black quiff growing out of his crown fur, swept back between his clear ears",
   "body": "bara",
@@ -79,8 +79,8 @@
   "id": "single-weapon-3",
   "name": "Wolfkin easygoing sword teacher",
   "archetypeFamily": "daddy",
-  "twist": "Quit the fencing hall early to eat properly; he still beats every recruit one-handed, a sandwich in the other, then hands over half",
-  "personality": "Warm, teasing and endlessly patient; he corrects your grip, asks when you last ate, and has never needed to raise his voice",
+  "twist": "An easygoing wolfkin sword teacher who trains recruits patiently and makes sure they are well fed.",
+  "personality": "warm, teasing, patient, fatherly",
   "expression": "a lazy, fond smile with half-lidded eyes",
   "face": "a broad, friendly wolf's face with brown-grey fur, a cream muzzle and thick cream cheek ruffs, a wide blunt snout, sleepy honey-gold eyes, heavy dark brows and one softly folded ear tip; short sleek fur over his crown, no head hair",
   "body": "musclegut",
@@ -106,7 +106,7 @@
   ],
   "kit": "a well-worn arming sword with a smooth-rubbed leather grip and a round brass pommel, and a thick crusty sandwich in a linen cloth",
   "variant": "worn arming sword",
-  "work": "Cooking: bakes the bread and serves hearty plates in the mess hall"
+  "work": "Cooking: bakes bread and serves meals in the mess hall"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "single-weapon-4",
   "name": "Wolfkin battlefield surgeon swordsman",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "Sorts a battlefield at a glance into wounds that can wait and enemies that cannot, and is never wrong about either",
-  "personality": "Blunt, exact and unshakeable; he wastes no words, bandage or sword stroke, and treats gratitude as a delay",
+  "twist": "A blunt wolfkin surgeon who treats the wounded and cuts down enemies with the same steady hand.",
+  "personality": "blunt, exact, unshakeable, practical",
   "expression": "a level, assessing stare, mouth set firm",
   "face": "a lean-cheeked, striking wolf's face with sandy grey fur, a clean white muzzle, a straight narrow snout, piercing pale blue eyes ringed in dark grey, a thin scar across the bridge of the nose and tall, sharply pointed ears; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -142,6 +142,6 @@
   ],
   "kit": "a long single-edged messer with a plain steel crossguard and a riveted wooden grip, and a flat leather roll of surgeon's tools",
   "variant": "single-edged messer",
-  "work": "Doctor: sets bones, stitches wounds and orders the beds by urgency in the infirmary"
+  "work": "Doctor: sets bones and stitches wounds in the infirmary"
  }
 ]

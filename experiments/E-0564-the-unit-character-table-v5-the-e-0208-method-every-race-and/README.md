@@ -128,7 +128,9 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**First: the descriptions (pt 1761).** The designer found the twists cheesy and wants one plain, warm sentence each. Only the five drawn rows are rewritten ("instead of doing 305, just try with the five drawn", "until i ok u"); **wait for the ok**, then the other 300 with `unit_table.py plain TABLE [IDS]` (looks untouched). The draft and write prompts already ask for the plain sentence.
+**Descriptions done (pt 1761; the designer: "yes the plain desc is good").** All 305 are plain now; no look changed, no two sentences alike.
+
+**Open: thralls copy the mercs of their trade.** The second repeat read (`audit.json`, stopped before its fixes) found 43 repeats, 36 of them a thrall against a merc, 29 in the same trade. Cause: both drafts use the same archetype mix, so 50 of 85 working thralls have an archetype that the merc options of that skill also have, 25 with the same body too. Fix (Claude's, not yet approved): a thrall's archetype differs from every merc option of the same skill; redraft the thralls that clash, and put the rule in the draft's check for every table. The ten picture samples are picked (`sample10.txt`) but not drawn.
 
 **The first full table (wolfkin men) and its five pictures are liked (pt 1760). The designer will say when to draft more.**
 

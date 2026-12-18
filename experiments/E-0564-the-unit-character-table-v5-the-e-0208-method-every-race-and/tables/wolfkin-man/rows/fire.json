@@ -6,8 +6,8 @@
   "id": "fire-1",
   "name": "Wolfkin wildfire berserker",
   "archetypeFamily": "berserker",
-  "twist": "Burns hotter with every insult, so his comrades spend the march to battle lovingly calling him names",
-  "personality": "Loud, proud and gloriously short-fused; he rates each insult out of ten, roars into the fight ablaze on the best one, and buys its author supper",
+  "twist": "A hot-tempered wolfkin berserker who charges into battle roaring, with his arms wreathed in flame.",
+  "personality": "loud, proud, short-tempered, good-hearted",
   "expression": "fierce fanged grin, eyes blazing",
   "face": "a broad handsome adult wolf face, charcoal fur with ember-orange tips on the cheek ruffs and ears, a soft grey muzzle, heavy dark brows, warm molten-gold eyes, a small nick in the left ear; a wild mane-like head of hair growing out of his crown fur, deep red at the roots and flame-gold at the ends, falling between and behind his clear upright ears",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "wildfire that wreathes his own arms and shoulders in gold and crimson flame, channelled through his heavy iron bracers",
   "variant": "body-wreathing wildfire",
-  "work": "Smithing: tends the forge fires, smelting ore while the smiths insult him to the right heat",
+  "work": "Smithing: tends the forge fires and smelts the ore",
   "lowerGarment": "a snug scorched crimson wool loincloth with singed edges"
  },
  {
@@ -43,8 +43,8 @@
   "id": "fire-2",
   "name": "Wolfkin ballad-hero fire mage",
   "archetypeFamily": "hero otaku",
-  "twist": "Ballad fan who shouts the name of every fireball and practises dramatic poses until his sleeves catch",
-  "personality": "Knows every hero ballad by heart, quotes them at the worst moments, and is far braver than he realises",
+  "twist": "An eager wolfkin fire mage who loves hero ballads and fights as if he were in one.",
+  "personality": "eager, dramatic, excitable, brave",
   "expression": "dazzling cocky grin, eyes alight",
   "face": "a clean-cut handsome young adult wolf face, orange-tan fur with a crisp white muzzle and white brow spots, bright sky-blue eyes, a strong jaw, one snaggled fang showing in his grin, a smudge of soot on the bridge of the nose; red-gold hair gelled into bold swept-up spikes growing out of his crown fur, the tall ears clear on either side",
   "body": "hunk",
@@ -70,7 +70,7 @@
   ],
   "kit": "one oversized brass-and-red storybook hero's gauntlet with a fire ruby in the palm, which throws round blazing fireballs",
   "variant": "fireball gauntlet",
-  "work": "Cooking: runs the roasting spits and flame-sears the meat for the mess hall"
+  "work": "Cooking: runs the roasting spits for the mess hall"
  },
  {
   "kind": "merc",
@@ -79,8 +79,8 @@
   "id": "fire-3",
   "name": "Wolfkin candle-cult host",
   "archetypeFamily": "smiling schemer",
-  "twist": "Candle-lit cult host whose gentle smile invites you closer, while every candle in the room leans toward you",
-  "personality": "Tender, patient and endlessly attentive, he never asks for anything, and people find they have already promised it",
+  "twist": "A smiling wolfkin cult host who wins people over by candlelight with gentle words.",
+  "personality": "gentle, patient, attentive, scheming",
   "expression": "gentle closed-lip smile, half-lidded knowing eyes",
   "face": "an elegant, narrow adult wolf face, pale cream fur with tawny ears and a fine tawny line from brow to nose, a slim white muzzle, long dark lashes, half-lidded amber eyes with a candle-bright gleam, a small beauty mark under the right eye, a thin gold hoop in one ear; short sleek fur over his crown, no head hair",
   "body": "slender",
@@ -106,7 +106,7 @@
   ],
   "kit": "a loose ring of small drifting candle flames that follow his fingertips, and a slim gold candle snuffer",
   "variant": "drifting candle flames",
-  "work": "Roguery: the Salon's courtier, hosting intimate candlelit suppers and charming guests into confidences"
+  "work": "Roguery: hosts candlelit suppers at the Salon and charms guests"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "fire-4",
   "name": "Wolfkin volcano sentinel",
   "archetypeFamily": "stoic warrior",
-  "twist": "Volcano sentinel who keeps one coal alive from his vanished village, and has never let it go out",
-  "personality": "Says little, wakes every few hours to feed the coal, and quietly lets cold or grieving comrades sit beside it",
+  "twist": "A quiet wolfkin sentinel from the volcano who guards the last burning coal of his lost village.",
+  "personality": "silent, steadfast, watchful, kind",
   "expression": "calm level stare, jaw set",
   "face": "a rugged, square-jawed adult wolf face, ash-grey fur darkening to a near-black muzzle, deep-set burnt-orange eyes under a heavy brow, an old pale burn scar across the left cheek, the tip of the right ear missing, thick cheek ruffs; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -142,6 +142,6 @@
   ],
   "kit": "a pierced iron censer on a short heavy chain, holding one undying red coal that pours out slow, molten flame",
   "variant": "undying coal censer",
-  "work": "Mining: cuts coal in the deep seams and checks the shafts for heat and bad air"
+  "work": "Mining: cuts coal in the deep seams and checks shafts"
  }
 ]

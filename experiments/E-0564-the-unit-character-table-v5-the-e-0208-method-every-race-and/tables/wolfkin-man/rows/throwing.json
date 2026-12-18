@@ -6,8 +6,8 @@
   "id": "throwing-1",
   "name": "Wolfkin blindfold knife-thrower",
   "archetypeFamily": "showman",
-  "twist": "Splits apples blindfolded and winks before lifting the blindfold, which is sheer enough to see through",
-  "personality": "Plays to the back row even in a skirmish, flirts with hecklers, and confesses the trick only to people he truly likes",
+  "twist": "A charming wolfkin showman who throws knives blindfolded and loves to please a crowd.",
+  "personality": "showy, flirtatious, confident, playful",
   "expression": "cocky half-grin, one brow raised, one eye winking",
   "face": "sleek silver wolf face with a white muzzle and white brows, a narrow dark stripe down the bridge of the nose, bright cyan eyes with dark-rimmed lids, a small silver hoop in the left ear; glossy blue-black hair growing out of his crown fur, swept back and to one side between clear ears",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a matched set of slim balanced steel throwing knives with red-wrapped grips, spares in a black forearm sheath",
   "variant": "balanced throwing knives",
-  "work": "Artistry: performs knife juggling and apple-splitting tricks for the evening crowd on the tavern stage",
+  "work": "Artistry: performs knife juggling and throwing tricks in the tavern",
   "lowerGarment": "tight high-waisted black wool trousers"
  },
  {
@@ -43,8 +43,8 @@
   "id": "throwing-2",
   "name": "Wolfkin forest axe-thrower",
   "archetypeFamily": "scary softie",
-  "twist": "Has a murderer's stare, yet pulls his axes out of the trees and bandages the bark with an apology",
-  "personality": "Gruff and nearly wordless, frightens strangers by looking at them, and goes shy when caught being gentle",
+  "twist": "A scary-looking wolfkin axe-thrower with a soft heart who takes good care of the forest.",
+  "personality": "gruff, quiet, shy, gentle",
   "expression": "heavy murderous glare, ears tipped shyly back",
   "face": "broad dark brown wolf face with a blunt square muzzle, three pale claw scars raked across it, a nick in the right ear, thick low brows over small amber eyes, full dark cheek ruffs; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -70,7 +70,7 @@
   ],
   "kit": "six light one-handed throwing axes with silver heads and pale ash handles, and a roll of clean linen for the trees",
   "variant": "light throwing axes",
-  "work": "Tailoring: mends torn blankets and work clothes at the needle bench, adding a lilac patch wherever one will fit",
+  "work": "Tailoring: mends torn blankets and work clothes with patches",
   "lowerGarment": "snug pitch-brown wool trousers with neat lilac patches on the knees and thighs"
  },
  {
@@ -80,8 +80,8 @@
   "id": "throwing-3",
   "name": "Wolfkin poison-dart contractor",
   "archetypeFamily": "heartless sellsword",
-  "twist": "Quotes by distance, declines by silence, and has never once asked what the target did",
-  "personality": "Quiet, exact and unbothered, treats murder as a delivery trade, and finds small talk more tiring than the work",
+  "twist": "A cold wolfkin killer for hire who works with poisoned darts and never asks questions.",
+  "personality": "cold, quiet, exact, unbothered",
   "expression": "flat, half-lidded, coolly appraising",
   "face": "lean greenish-grey wolf face with a long narrow ashy muzzle, a dark smudge under each eye, pale violet eyes with thin pupils, tall sharp ears with charcoal tips; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -107,7 +107,7 @@
   ],
   "kit": "weighted steel hand darts with bone flights and purple-stained tips, and a tiny stoppered poison vial",
   "variant": "weighted poison darts",
-  "work": "Alchemy: distils oils and brews antidotes and numbing salves in the alchemy workshop, each dose measured to the drop"
+  "work": "Alchemy: brews antidotes and numbing salves in the alchemy workshop"
  },
  {
   "kind": "merc",
@@ -116,8 +116,8 @@
   "id": "throwing-4",
   "name": "Wolfkin harbour-festival javelin champion",
   "archetypeFamily": "genki",
-  "twist": "Throws javelins, barrels and occasionally friends, and cheers hardest for the friends",
-  "personality": "Loud, warm and tireless, turns any chore into a contest, and gives his prizes to whoever came last",
+  "twist": "A cheerful wolfkin javelin champion who throws with all his heart and cheers for everyone.",
+  "personality": "loud, warm, tireless, generous",
   "expression": "huge open-mouthed grin, eyes bright",
   "face": "round friendly light brown wolf face with a short broad white muzzle, white cheek fluff, sea-blue eyes, a pink-brown nose and one snaggly fang; springy brown hair bouncing up from his crown fur over a twisted blue headband, ears clear",
   "body": "bear",
@@ -143,6 +143,6 @@
   ],
   "kit": "a bundle of short shoulder-high javelins with blue-corded grips, tied with orange rope",
   "variant": "corded javelins",
-  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard, tossing the light ones up to the top of the pile"
+  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard"
  }
 ]

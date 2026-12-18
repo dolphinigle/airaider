@@ -6,8 +6,8 @@
   "id": "blood-1",
   "name": "Wolfkin blood-needle bounty mage",
   "archetypeFamily": "heartless sellsword",
-  "twist": "Reads a target's pulse through walls and bills by the heartbeat, yet nobody has ever managed to read his own",
-  "personality": "Quotes a price before a greeting, never haggles, never gloats, and finds other people's racing hearts mildly useful",
+  "twist": "A cold wolfkin bounty hunter who fights with needles of blood magic and cares only for his pay.",
+  "personality": "cold, businesslike, precise, detached",
   "expression": "cool half-lidded stare, mouth flat and unimpressed",
   "face": "a handsome adult wolf face with pale grey fur, a clean white muzzle and white cheeks, a long narrow muzzle with a black nose, thin dark grey brow marks, piercing light crimson eyes with dark rims, tall sharp ears with one small steel ring in the left; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a set of long floating needles made of glowing crimson light, and a slim brown leather needle case at his belt",
   "variant": "floating crimson needles",
-  "work": "Doctor: takes pulses and finds hidden fevers at the infirmary bedsides, faster than any other healer there"
+  "work": "Doctor: takes pulses and finds hidden fevers at the infirmary"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "blood-2",
   "name": "Wolfkin blood-bound bodyguard",
   "archetypeFamily": "loyal retainer",
-  "twist": "His blood oath makes him feel his master's every bruise, so he now inspects staircases, rugs and low beams like enemy ground",
-  "personality": "Gruff, devoted and endlessly fussing; would face an army without blinking but goes pale at a loose carpet",
+  "twist": "A devoted wolfkin bodyguard, bound to his master by blood, who worries over his every step.",
+  "personality": "gruff, devoted, fussy, fearless",
   "expression": "worried scowl, brows drawn together, ears alert",
   "face": "a rugged adult wolf face with dark brown fur, a natural black fur marking over his muzzle and around his eyes, a broad heavy muzzle, a strong square jaw with thick cheek ruffs, warm amber-gold eyes, a small notch in his right ear; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -69,7 +69,7 @@
   ],
   "kit": "a web of thin glowing crimson threads spun from his fingertips, strong enough to bind a blade, and a blue-grey iron thread spool at his belt",
   "variant": "glowing binding threads",
-  "work": "Tailoring: sews padded linings and reinforced seams at the loom house, adding extra padding at the knees and elbows"
+  "work": "Tailoring: sews padded linings and strong seams at the loom house"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "blood-3",
   "name": "Wolfkin decadent blood-mage sleuth",
   "archetypeFamily": "lecher",
-  "twist": "Deduces anyone's secret crush from their heartbeat and always reaches the same deadpan verdict: it is him",
-  "personality": "Openly thirsty yet perfectly dry about it, flirts in the tone of a case report, and takes a no with an approving nod",
+  "twist": "A lustful wolfkin sleuth who reads heartbeats with blood magic and flirts with a straight face.",
+  "personality": "lustful, deadpan, observant, respectful",
   "expression": "deadpan bedroom eyes, one brow raised, the barest smirk",
   "face": "a roguish adult wolf face with reddish-black fur, a tan muzzle and tan spots above the eyes, a broad soft muzzle, full cheeks, heavy-lidded rose-red eyes, a gold-rimmed monocle over the left eye, two gold hoops in one ear; a tousled chin-length mop of dark wine-red hair growing out of his crown fur, falling behind his ears and loosely over his brow",
   "body": "musclegut",
@@ -105,7 +105,7 @@
   ],
   "kit": "a palm-sized orb of glowing red light that throbs in time with the nearest heartbeat",
   "variant": "heartbeat orb",
-  "work": "Roguery: entertains the Salon's guests as a courtier, guessing their secret admirers by pulse for a charming fee",
+  "work": "Roguery: entertains the Salon's guests by guessing their secret admirers",
   "lowerGarment": "fitted maroon wool knee breeches"
  },
  {
@@ -115,8 +115,8 @@
   "id": "blood-4",
   "name": "Wolfkin samurai blood-shield warden",
   "archetypeFamily": "stoic warrior",
-  "twist": "Turned his family's blood curse into a shield that only ever covers others, and will not speak of the hunger it feeds on",
-  "personality": "Silent, patient and immovable; stands between danger and strangers, and leaves the room quietly when the hunger stirs",
+  "twist": "A silent wolfkin samurai who turned his family's blood curse into a shield to protect others.",
+  "personality": "silent, patient, steadfast, protective",
   "expression": "grave steady gaze, jaw set, a trace of sorrow",
   "face": "a noble adult wolf face with mid-grey fur, a white muzzle and white brow spots, a long straight muzzle, high strong cheeks with swept white ruffs, calm deep-set garnet eyes, one thin old scar line through the left brow; long straight black hair growing out of his crown fur, tied in a high warrior's tail with a vermilion cord, his ears clear",
   "body": "bara",
@@ -142,6 +142,6 @@
   ],
   "kit": "a broad hexagonal shield of hardened translucent crimson light, projected from a bone-white bracer on his forearm",
   "variant": "crimson light shield",
-  "work": "Alchemy: brews calming tonics and healing salves in the alchemy house, the same quiet recipe that keeps his curse asleep"
+  "work": "Alchemy: brews calming tonics and healing salves"
  }
 ]

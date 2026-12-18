@@ -6,8 +6,8 @@
   "id": "intimidation-1",
   "name": "Wolfkin orchid-growing overseer",
   "archetypeFamily": "sadistic villain",
-  "twist": "Names a new orchid after everyone he breaks, and sends each of them a fresh bloom on the anniversary",
-  "personality": "Patient, fastidious and quietly delighted by fear; he talks of people as he talks of flowers, in terms of pruning, and he never hurries a season",
+  "twist": "A cruel wolfkin overseer who grows orchids and breaks in new captives with slow, quiet patience.",
+  "personality": "cruel, patient, fastidious, soft-spoken",
   "expression": "half-lidded, dreamy, cruel smile",
   "face": "silvery white fur with a paler white muzzle, pink-toned inner ears, a long refined muzzle, narrow rose-pink eyes with dark lashes, one fang showing at the corner of his smile; sleek black hair growing out of his crown fur, falling smoothly over one eye, ears clear",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a coiled braided leather riding whip with an orchid-rose grip, and small silver flower shears in a belt sheath",
   "variant": "coiled riding whip",
-  "work": "Intimidation: overseer for the thrall master, training new captives to obey one patient season at a time"
+  "work": "Intimidation: trains new captives to obey the thrall master"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "intimidation-2",
   "name": "Wolfkin pot-bellied pit jailer",
   "archetypeFamily": "bishop cynic",
-  "twist": "Says nobody is worth saving, and leaves one cell door unlocked exactly once each winter",
-  "personality": "Grumbling and unimpressed by every sob story; he remembers all of them, and denies it when asked",
+  "twist": "A grumpy, pot-bellied wolfkin jailer who growls at his captives and secretly feels sorry for them.",
+  "personality": "grumpy, cynical, gruff, secretly kind",
   "expression": "flat, sceptical stare, one brow raised",
   "face": "wolf-grey fur with an off-white muzzle and bushy cheek ruffs, a blunt heavy muzzle, a notched left ear, thick dark brows over weary amber eyes; short rough fur over his crown, no head hair",
   "body": "musclegut",
@@ -69,7 +69,7 @@
   ],
   "kit": "a big iron ring of cell keys and a short iron-banded wooden cudgel",
   "variant": "key ring, cudgel",
-  "work": "Intimidation: jailer of the Training Pit, keeping the captives in line with a growl and a rattle of keys",
+  "work": "Intimidation: guards the captives in the Training Pit cells",
   "lowerGarment": "fitted rough grey wool breeches"
  },
  {
@@ -79,8 +79,8 @@
   "id": "intimidation-3",
   "name": "Wolfkin black-maned debt collector",
   "archetypeFamily": "scary softie",
-  "twist": "Carries a sleeping kitten inside his coat and whispers his threats so they will not wake it",
-  "personality": "Looks like the end of the world and talks in a rumbling hush; debtors pay at once, and he asks whether they have any milk",
+  "twist": "A frightening wolfkin debt collector with a soft heart who carries a kitten in his coat.",
+  "personality": "frightening, quiet, gentle, soft-hearted",
   "expression": "fearsome scowl with worried, gentle eyes",
   "face": "black fur with a scarred grey muzzle, a pale scar slanting over the nose and another through one brow, a massive square muzzle, large lower fangs, round soft teal eyes; a thick shaggy black mane growing out of his crown fur down to his shoulders, ears clear",
   "body": "bear",
@@ -106,7 +106,7 @@
   ],
   "kit": "a spiked wooden club with a dried-blood red grip, and a tiny grey kitten asleep in the fold of his coat collar",
   "variant": "spiked club",
-  "work": "Intimidation: debt collector for the thrall master, sent to the buyers who have stopped paying",
+  "work": "Intimidation: collects unpaid debts for the thrall master",
   "lowerGarment": "fitted tan wool trousers"
  },
  {
@@ -116,8 +116,8 @@
   "id": "intimidation-4",
   "name": "Wolfkin white-furred gatekeeper",
   "archetypeFamily": "stoic warrior",
-  "twist": "Three armed gangs have apologised and gone home without ever hearing him speak",
-  "personality": "Immovable, unhurried and courteous; he gives one slow nod for yes and nothing at all for no",
+  "twist": "A silent white-furred wolfkin who guards the gate with a heavy staff and never loses his calm.",
+  "personality": "silent, calm, courteous, immovable",
   "expression": "calm, unblinking, unreadable",
   "face": "ash-white fur with grey ears and a grey blaze running back from the brow, a long straight noble muzzle, strong jaw, thick white cheek ruffs, pale ice-grey eyes rimmed in black; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -143,7 +143,7 @@
   ],
   "kit": "a thick dark-wood staff shod in iron at both ends, shoulder high",
   "variant": "iron-shod staff",
-  "work": "Intimidation: gatekeeper of the thrall master's house, turning away raiders and rescuers by presence alone"
+  "work": "Intimidation: guards the gate of the thrall master's house"
  },
  {
   "kind": "merc",
@@ -152,8 +152,8 @@
   "id": "intimidation-5",
   "name": "Wolfkin gold-toothed dockland enforcer",
   "archetypeFamily": "bad boy",
-  "twist": "Shakes down only bullies, spends it all on drinks for the street, and calls the arrangement community spirit",
-  "personality": "Loud, cheeky and generous with other people's money; he flirts mid-threat and knows every dockhand by name",
+  "twist": "A cheeky wolfkin enforcer who roughs up bullies on the docks and buys drinks for everyone else.",
+  "personality": "cheeky, loud, flirtatious, generous",
   "expression": "lopsided gold-toothed grin",
   "face": "brown fur with a tan muzzle, a short broad muzzle with a crooked, once-broken nose, one gold fang, a small gold hoop in one ear, heavy-lidded green eyes full of mischief; greasy black hair slicked straight back from his crown fur, ears clear",
   "body": "musclegut",
@@ -179,7 +179,7 @@
   ],
   "kit": "a pair of polished brass knuckles",
   "variant": "brass knuckles",
-  "work": "Intimidation: dockside enforcer for the thrall master, seeing that crooked dealers and rough handlers pay what they owe",
+  "work": "Intimidation: makes crooked dealers on the docks pay up",
   "lowerGarment": "tight dark-plum wool breeches"
  },
  {
@@ -189,8 +189,8 @@
   "id": "intimidation-6",
   "name": "Wolfkin grey-coated interrogator",
   "archetypeFamily": "ruthless pragmatist",
-  "twist": "Finds threats inefficient; he calmly describes what tomorrow looks like, and you start talking",
-  "personality": "Precise, dry and never angry; he keeps every promise he makes, which is exactly the problem",
+  "twist": "A cold wolfkin interrogator who gets his answers calmly, without ever raising his voice.",
+  "personality": "cold, precise, calm, ruthless",
   "expression": "cool, level, faintly bored gaze",
   "face": "taupe fur with a pale cream muzzle, a lean angular muzzle, dark lines running down from the inner eyes, sharp upright ears, narrow sulphur-yellow eyes with faint shadows beneath; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -216,7 +216,7 @@
   ],
   "kit": "a small brass hourglass with sulphur-yellow sand and a thin, plain-hilted dagger",
   "variant": "hourglass, thin dagger",
-  "work": "Intimidation: interrogator for the thrall master, getting true names and old trades out of new captives"
+  "work": "Intimidation: questions new captives for the thrall master"
  },
  {
   "kind": "merc",
@@ -225,8 +225,8 @@
   "id": "intimidation-7",
   "name": "Wolfkin white-gloved bodyguard",
   "archetypeFamily": "loyal retainer",
-  "twist": "Smells lies, and cracks one knuckle for each one told to his master",
-  "personality": "Silent, spotless and utterly devoted; he pours the wine, holds the door and counts your lies",
+  "twist": "A devoted wolfkin bodyguard in white gloves who stands silently by his master and watches for liars.",
+  "personality": "loyal, silent, spotless, watchful",
   "expression": "composed, lowered gaze, jaw set",
   "face": "deep brown fur darkening to near-black on the muzzle, a smooth heavy muzzle with a broad black nose, neat close-lying cheek fur, tall ears with one small silver stud, deep-set bright cyan eyes; short brushed fur over his crown, no head hair",
   "body": "bara",
@@ -252,7 +252,7 @@
   ],
   "kit": "a small silver hand bell, and otherwise only his bare strength in white gloves",
   "variant": "silver bell, fists",
-  "work": "Intimidation: the thrall master's bodyguard, keeping buyers honest at every sale"
+  "work": "Intimidation: guards the thrall master and keeps buyers honest"
  },
  {
   "kind": "merc",
@@ -261,8 +261,8 @@
   "id": "intimidation-8",
   "name": "Wolfkin braided pit trainer",
   "archetypeFamily": "gentle giant",
-  "twist": "Rehearses his terrible roar in private, and afterwards checks that nobody was actually frightened",
-  "personality": "Booming in the pit and soft-spoken out of it; he learns every trainee's name and saves them his pudding",
+  "twist": "A big, gentle wolfkin trainer who roars at new fighters in the pit and looks after them kindly.",
+  "personality": "gentle, booming, caring, encouraging",
   "expression": "warm, slightly sheepish smile",
   "face": "light grey fur with a white muzzle and white brow spots, a wide friendly muzzle, soft rounded ear tips, big honey-brown eyes, a small nick on the nose; long ash-blond hair growing out of his crown fur in thick braids with wooden beads, falling behind his ears",
   "body": "bara",
@@ -288,7 +288,7 @@
   ],
   "kit": "a big two-handed training maul, its head padded in stitched blue and yellow cloth",
   "variant": "padded training maul",
-  "work": "Intimidation: trainer of the Training Pit, teaching new fighters to stand firm against a charge and a roar",
+  "work": "Intimidation: teaches new fighters to stand firm in the pit",
   "lowerGarment": "snug champion-blue wool breeches cut short at mid-thigh"
  }
 ]

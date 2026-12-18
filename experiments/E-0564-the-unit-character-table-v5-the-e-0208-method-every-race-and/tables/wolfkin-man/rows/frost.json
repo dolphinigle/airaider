@@ -6,8 +6,8 @@
   "id": "frost-1",
   "name": "Wolfkin frost duke",
   "archetypeFamily": "aloof prince",
-  "twist": "Turns down every invitation in flawless frost-script, then keeps a second chair ready and waits to see who comes anyway",
-  "personality": "Formal, cutting and impossible to impress, yet he remembers exactly who ignored his refusals and quietly favours them",
+  "twist": "A proud wolfkin duke who fights with an ice sabre and keeps everyone at a distance.",
+  "personality": "formal, cold, proud, secretly lonely",
   "expression": "cool lowered gaze, chin high, the faintest hopeful smile",
   "face": "a refined wolf face with pure white fur and a soft silver muzzle, a long straight muzzle line, tall slim ears with silver inner fur, narrow violet eyes under pale lashes; long pale-gold hair growing out of his crown fur, swept back between the ears and tied low with a royal violet velvet ribbon, one loose lock beside his cheek",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a slender cavalry sabre with a silver hilt and a clear blade of frost-forged ice, trailing cold mist",
   "variant": "ice sabre",
-  "work": "Lore: the company's scribe, copying letters, treaties and records in a perfect hand"
+  "work": "Lore: copies the company's letters, treaties and records"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "frost-2",
   "name": "Wolfkin ice-fisher snow mage",
   "archetypeFamily": "gentle giant",
-  "twist": "Makes a snow figure for everyone he misses, shaped as the animal they reminded him of, and keeps them all frozen through summer",
-  "personality": "Slow-spoken and endlessly patient, he introduces his snow spirits by name and gives the warmest seat to whoever looks lonely",
+  "twist": "A big, gentle wolfkin ice-fisher who fights alongside the little snow spirits he made himself.",
+  "personality": "gentle, patient, slow-spoken, caring",
   "expression": "soft shy smile, warm crinkled eyes",
   "face": "a broad, round-cheeked wolf face with thick snowy white fur and a cream muzzle, fluffy cheek ruffs, small rounded ears, a wide dark nose, gentle honey-brown eyes under heavy white brows; short plush fur over his crown, no head hair",
   "body": "bear",
@@ -69,7 +69,7 @@
   ],
   "kit": "three knee-high snow spirits of packed ice, a round seal, a long-eared hare and a plump owl, with pebble eyes and a faint blue glow inside",
   "variant": "snow-animal spirits",
-  "work": "Animal Handling: feeds and grooms the livestock, and carries fresh fish to the strange beasts at the zoo"
+  "work": "Animal Handling: feeds and grooms the livestock and zoo beasts"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "frost-3",
   "name": "Wolfkin frostbound veteran",
   "archetypeFamily": "haunted veteran",
-  "twist": "Walked out of a winter retreat that swallowed his whole column, then learned frost magic so that the cold would finally obey someone",
-  "personality": "Quiet, watchful and dry-humoured, he counts heads at every halt and gives his own blanket away before anyone asks",
+  "twist": "A haunted wolfkin veteran who survived a deadly winter retreat and now commands the frost himself.",
+  "personality": "quiet, watchful, dry-humoured, selfless",
   "expression": "tired steady stare, jaw set, a guarded kindness in the eyes",
   "face": "a rugged, handsome wolf face with blue-grey fur and a frost-white muzzle, a strong square jaw, an old pale scar across the bridge of his nose, one notched ear, pale ice-blue eyes with dark shadowed rims; a heavy dark slate mane growing out of his crown fur, streaked with white and falling rough to his shoulders",
   "body": "bara",
@@ -105,7 +105,7 @@
   ],
   "kit": "creeping frost that spreads from his gauntlets and a ring of jagged floating ice shards",
   "variant": "frost and shards",
-  "work": "Doctor: treats frostbite and fevers in the infirmary, making cold compresses and rewarming numb hands and feet"
+  "work": "Doctor: treats frostbite and fevers in the infirmary"
  },
  {
   "kind": "merc",
@@ -114,8 +114,8 @@
   "id": "frost-4",
   "name": "Wolfkin ice-merchant frost mage",
   "archetypeFamily": "bishop cynic",
-  "twist": "Declares that warm hearts spoil the goods, then delivers free ice to the fever ward every night and records it as melted stock",
-  "personality": "Sardonic and shrewd, he haggles over every copper, scoffs at charity and gets flustered when anyone thanks him",
+  "twist": "A grumpy wolfkin ice merchant who talks only of money but quietly helps the sick.",
+  "personality": "sardonic, shrewd, stingy, secretly kind",
   "expression": "half-lidded smirk, one brow raised",
   "face": "a stout, sly-handsome wolf face with mid-grey fur and an off-white muzzle, full cheek ruffs, a short broad muzzle with one fang showing at the lip, heavy-lidded pale yellow-green eyes, a small silver ring in the left ear; short sleek fur over his crown, no head hair, ears poking out beside his fur hat",
   "body": "musclegut",
@@ -141,6 +141,6 @@
   ],
   "kit": "a pair of long iron ice tongs and several clear, square-cut ice blocks floating in cold cyan light",
   "variant": "ice blocks and tongs",
-  "work": "Negotiation: the company's trader, brokering ice, salt and winter stores and beating down suppliers' prices"
+  "work": "Negotiation: trades in ice, salt and winter stores"
  }
 ]

@@ -4,6 +4,8 @@
   python3 unit_table.py audit TABLE        -> audit.json: the same guy or outfit again (Opus low reads, Opus medium rewrites the lesser one)
   python3 unit_table.py recolour TABLE     -> fixes schemes under 35 apart (one Opus medium call)
   python3 unit_table.py pics TABLE ID..    -> tables/TABLE/pics/  (pose, place, faces and the prompts for a few chosen rows)
+  python3 unit_table.py plain TABLE ID..   -> the descriptions made plain (pt 1761)
+  python3 unit_table.py lean TABLE FOLDER ID.. -> tables/TABLE/FOLDER/prompts/  (the lean picture prompts, pts 1764-1768)
   python3 unit_table.py check TABLE        -> counts against the guide
 The slots are E-0563 build.py jobs() (a plain list, no dealing), a fighting style at 4 looks (pt 1758)."""
 import csv, glob, importlib.util, json, os, re, sys, time, concurrent.futures as cf
@@ -172,7 +174,7 @@ def check():
     print('schemes under 35:', tooNear(rows('merc')))
 def audit():
     """the audit reader (Opus low, unit-art section 9) lists looks that read as the same man or the same outfit; one Opus medium call rewrites the lesser of each pair"""
-    R = rows(); by = {x['id']: x for x in R}; keep = {k + '-1' for t, k in KEEP if t == T}
+    R = rows(); by = {x['id']: x for x in R}; keep = {k + '-1' for t, k in KEEP if t == T} | {os.path.basename(f)[:-4] for f in glob.glob(D + '/*/prompts/*.txt')}  # liked or already drawn looks stay
     sysm = ('You audit the unit character table of a fantasy mercenary game: one race and gender, every look a collectible character. The designer wants no two characters alike.\n'
             '- PERSONA: two looks are the same when a player who met both would say "that\'s the same guy again": the same archetype in the same kind of job with the same build and look. The sentences are plain on purpose, so similar wording alone is no repeat. Compare every pair inside each archetype family first, then across families.\n'
             '- OUTFIT: two outfits are the same when they draw as the same main garments in the same cut, recoloured (two open sleeveless vests over bare abs with tight breeches). Compare every pair of the same job first, then inside each clothing family. Shared garment types are fine; the silhouette, main garment, cut and accents must differ.\nReport only real repeats, the ones a player would notice, never a shared theme.')
@@ -180,6 +182,7 @@ def audit():
     txt, tok = ask(sysm, msg, effort='low'); F = [x for x in P_lines(txt) if x.get('change') in by and x.get('like') in by]
     for x in F:
         if x['change'] in keep: x['change'], x['like'] = x['like'], x['change']
+    F = [x for x in F if x['change'] not in keep]
     json.dump(F, open(D + '/audit.json', 'w'), indent=1, ensure_ascii=False); print(len(F), 'repeats', tok, 'tokens'); [print(' ', x['what'], x['change'], '~', x['like'], '|', x['why']) for x in F]
     ch = defaultdict(list); [ch[x['change']].append(x) for x in F]
     def fix(kind):
@@ -221,9 +224,40 @@ def pics(want):
     R = {x['id']: x for x in rows()}; P.OUT = D + '/pics'; os.makedirs(P.OUT + '/prompts', exist_ok=True); pick = [R[i] for i in want]
     json.dump(pick, open(P.OUT + '/table.json', 'w'), indent=1, ensure_ascii=False); P.UNITS[:] = [(T, x['kind'], x['job']) for x in pick]
     P.ask = lambda s, u, effort: ask(s, u, effort='low'); P.stage(); P.render()
+BODY = {'bara': 'a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs', 'hunk': 'an athletic hunk build: hard muscle, sculpted abs, strong shoulders, a narrow waist',
+        'musclegut': 'a heavy musclegut build: big muscles with a big round belly, heavy shoulders, thick forearms', 'bear': 'a huge bear build: a broad barrel chest, thick arms, a heavy soft middle',
+        'chubby': 'a chubby build: a big soft belly, full cheeks, little visible muscle', 'lean': 'a lean build: wiry muscle, long limbs', 'slender': "a slender build: long legs, a narrow waist, a dancer's light muscle"}  # never trimmed (pt 1767)
+KINW = {'wolfkin': 'a furry anthro wolf', 'catkin': 'a furry anthro cat', 'dragonkin': 'a fully scaled anthro dragon'}
+def lean(folder, want):
+    """the picture prompts for chosen rows, lean (pts 1762, 1764, 1766-1768): one Opus low call writes the short lines from the full rows, code builds the prompt; draw with P=tables/T/FOLDER/prompts O=T-FOLDER ./pilot-draw.sh ID. Men only so far."""
+    R = {x['id']: x for x in rows()}; pick = [R[i] for i in want]; O = f'{D}/{folder}'; os.makedirs(O + '/prompts', exist_ok=True)
+    sysm = (f'You write the short lines of splash-art prompts for finished characters of {WORLD}. An image model draws each from your words alone. Short, plain words draw best: say only what makes this person recognisable and let the model compose the rest.\n'
+            '- "out": the outfit in about 20 words, read after "He wears": the main garments with their colours. A bare chest is said as "nothing over his bare chest but ...", or "... over his bare chest". If the bulge is large, the lower garment is a plain fitted one and nothing hangs over it.\n'
+            '- "lower": only for a large bulge, the lower garment\'s words exactly as they stand in "out"; else "".\n- "res": the restraints in under 20 words, every piece named, or "".\n- "kit": the weapon, tool or companion in under 10 words, read after "He has".\n'
+            '- "look": fur colours, eyes, hair, under 20 words, read after "a furry anthro wolf:". No build: the code adds it.\n'
+            '- "pose": ONE sentence, 12 to 22 words. The set leans dynamic: most open with "Dynamic action shot:" and name one big movement and what flies with it, for fighters, workers and thralls alike ("Dynamic action shot: he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold." / a cook tossing a pan of flames / a smith mid-blow, sparks flying). A quiet person may have a calm moment, with no "Dynamic action shot:". The movement comes from who he is and what he does, uses the kit he has, and no two in the batch move alike. A restrained man can only do what his restraints allow.\n'
+            '- "place": the hour, the weather if outdoors, and a PLAIN place in common words, 6 to 14 words ("At dusk, in rain, in a war camp in the woods."). Never its specific look. It fits the moment; no place twice.\n'
+            '- "faces": four, each 2 to 5 words: neutral, happy, angry, shocked, in this person\'s own way ("a cold, bored look", "a thin, sure smirk").\nEveryone is a grown adult. No text or numbers in the picture.')
+    msg = '\n'.join(json.dumps({k: x[k] for k in ('id', 'name', 'twist', 'personality', 'job', 'disposition', 'face', 'clothes', 'bulge', 'kit', 'restraint', 'keepsake', 'body') if x.get(k)}, ensure_ascii=False) for x in pick) + '\n\nRead the poses and places against each other, then reply with one JSON object per character, each on ONE line: {"id", "out", "lower", "res", "kit", "look", "pose", "place", "faces"}.'
+    def go():
+        r = P.lastjson(ask(sysm, msg, effort='low')[0], len(want)); assert [x['id'] for x in r] == want
+        for x in r: assert len(x['faces']) == 4 and (by(x)['bulge'] != 'large' or x['out'].count(x['lower']) == 1 and x['lower']), x['id']
+        return r
+    by = lambda x: R[x['id']]; L = tries(go, 'lean'); json.dump(L, open(O + '/lean.json', 'w'), indent=1, ensure_ascii=False)
+    style = next(l for l in open(HERE + '/tables/wolfkin-man/pics/prompts-lean/cooking-2.txt') if l.startswith('Style:')).strip(); dot = lambda s: s.strip().rstrip('.') + '.'
+    for x in L:
+        r = by(x); out = x['out'].strip().rstrip('.')
+        if r['bulge'] == 'large': out = out.replace(x['lower'], x['lower'] + P.BULGE); out = re.sub(re.escape(P.BULGE) + r'(?= )', lambda m: m.group(0) + ',', out)
+        p = (f'A square 1024 × 1024 anime game splash{", kemono" if RACE in KINW else ""}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.\n'
+             f'Left: a full painted scene to every edge, with his whole figure from head to feet. An attractive {r["name"]}, a {RACE} man, {KINW[RACE]}: {x["look"].strip().rstrip(".")}; {BODY[r["body"]]}. He is a grown adult with a mature adult face and adult proportions. He wears {out}.'
+             + (f' Restraints: {dot(x["res"])}' if x['res'] else '') + f' He has {dot(x["kit"])} {dot(x["pose"])} {dot(x["place"])}\n'
+             'In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. The background behind them is flat magenta (#FF00FF). A thin horizontal cyan line separates each square from the next. Top to bottom: '
+             + '; '.join(f.strip().rstrip('.') for f in x['faces']) + f'.\n{style}\n')
+        open(f'{O}/prompts/{x["id"]}.txt', 'w').write(p); bad = re.findall(r'\b(petite|child\w*|teen\w*|slave|latex|denim)\b', p, re.I); print(x['id'], len(p.split()), 'words', bad or '', '\n  ', x['pose'], '\n  ', x['place'], '|', x['faces'])
 if __name__ == '__main__':
     a = sys.argv[3:]; c = sys.argv[1]
     if c == 'write': lanes = int(a[-1]) if a and a[-1].isdigit() else 3; write([x for x in a if not x.isdigit() and x != 'all'], lanes)
     elif c == 'pics': pics(a)
+    elif c == 'lean': lean(a[0], a[1:])
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
     else: {'draft': draft, 'audit': audit, 'recolour': recolour, 'check': check}[c]()

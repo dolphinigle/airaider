@@ -6,8 +6,8 @@
   "id": "lightning-1",
   "name": "Wolfkin thunderstruck lightning mage",
   "archetypeFamily": "genki",
-  "twist": "Lost his whole memory to a thunderbolt, kept the thunderbolt, and greets every morning as the best one he has ever had, since he can hardly remember another",
-  "personality": "Bounds up to strangers as if they were old friends, in case they are, and gives everyone a cheerful little static shock with his handshake",
+  "twist": "A sunny wolfkin lightning mage who lost his memory to a thunderbolt and greets everyone like a friend.",
+  "personality": "sunny, friendly, energetic, forgetful",
   "expression": "huge open grin, bright wide eyes",
   "face": "a handsome adult wolf face with pale yellow-tan fur and a white muzzle, a thin branching white blaze running from his brow down over his left cheek, sparkling amber-gold eyes, thick blond brows, one ear tip flopped over; a thick head of blond hair growing out of his crown fur, lifted by static into a soft floating burst with the ears standing clear",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a pair of forearm-long copper rods with navy leather grips, small yellow lightning crackling between their tips",
   "variant": "twin copper rods",
-  "work": "Athletics: splits and stacks the Work Yard's firewood, delighted by each log",
+  "work": "Athletics: splits and stacks the Work Yard's firewood",
   "lowerGarment": "tight electric-yellow wool breeches cut low on the hips"
  },
  {
@@ -43,8 +43,8 @@
   "id": "lightning-2",
   "name": "Wolfkin storm-chasing scoundrel",
   "archetypeFamily": "bad boy",
-  "twist": "Shocks door handles for a laugh, once restarted a dying man's heart by accident, and is furious that the man sends him a thank-you ham every year",
-  "personality": "Teases, dares and swaggers his way into trouble, rides toward every black cloud, and changes the subject fast when anyone calls him a lifesaver",
+  "twist": "A swaggering wolfkin scoundrel who chases storms and fights with a chain wrapped in lightning.",
+  "personality": "cocky, teasing, daring, secretly soft-hearted",
   "expression": "crooked fanged smirk, one brow raised",
   "face": "a rugged adult wolf face with dark blue-grey fur and a pale grey muzzle, heavy brow, strong square jaw, hooded hot-pink eyes, a notch torn from his right ear with two small steel rings below it, one long fang showing; a tall black mohawk crest growing out of his crown fur, its tips bright pink, the sides short and sleek",
   "body": "bara",
@@ -70,7 +70,7 @@
   ],
   "kit": "a long heavy steel chain with a hooked end, wrapped in jagged pink lightning",
   "variant": "lightning-wrapped chain",
-  "work": "Roguery: the Salon's wicked courtier, whose flirting and tingling fingertips keep guests coming back",
+  "work": "Roguery: flirts with the Salon's guests as a courtier",
   "lowerGarment": "fitted ash-grey wool breeches"
  },
  {
@@ -80,8 +80,8 @@
   "id": "lightning-3",
   "name": "Wolfkin clockmaker turned storm mage",
   "archetypeFamily": "earnest rookie",
-  "twist": "Left his clockmaker's bench because thunder was the only thing that ever ran late on him, and now counts aloud from flash to thunder, determined to be exactly on time",
-  "personality": "Polite, diligent and early for everything, he practises each spell until the count is perfect and apologises to his opponents when it is not",
+  "twist": "An earnest young wolfkin who left clockmaking to study storm magic and practises it every day.",
+  "personality": "polite, diligent, punctual, earnest",
   "expression": "determined, earnest eyes, lips parted mid-count",
   "face": "a clean-cut adult wolf face with light grey-brown fur and a white muzzle, round clear sky-blue eyes, straight serious white brow spots, a broad nose, neat fluffy cheek ruffs, tall upright ears with cream insides; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -107,7 +107,7 @@
   ],
   "kit": "a shoulder-high ash staff capped with a forked brass lightning rod, its white glass insulator rings glowing, white-blue sparks at the fork",
   "variant": "lightning rod staff",
-  "work": "Crafting: turns wooden gears, pulleys and bowls at the workshop lathe, every piece finished on the minute"
+  "work": "Crafting: turns wooden gears, pulleys and bowls at the lathe"
  },
  {
   "kind": "merc",
@@ -116,8 +116,8 @@
   "id": "lightning-4",
   "name": "Wolfkin thunder-drum mage",
   "archetypeFamily": "cool guy",
-  "twist": "A wandering drummer who lets the thunder play percussion, and gives it one slight nod when it manages to keep up",
-  "personality": "Unhurried and sparing with words, he taps a rhythm on anything near him, and his single nod is worth more than another man's speech",
+  "twist": "A cool wolfkin drummer who wanders from town to town and calls down thunder with his drums.",
+  "personality": "calm, cool, unhurried, sparing with words",
   "expression": "calm half-lidded gaze, faint closed-mouth smile",
   "face": "a sleek adult wolf face with glossy black fur and a steel-grey muzzle, a long elegant snout, narrow luminous green eyes, a slim silver cuff on his left ear, a fine grey stripe under each eye; smooth asymmetrical near-black hair streaked storm green growing out of his crown fur, long over the right eye and cropped short on the left, falling clear of the ears",
   "body": "hunk",
@@ -143,6 +143,6 @@
   ],
   "kit": "two hoop-shaped hand drums of black lacquer and grey hide, each ringed with crackling green lightning, and a pair of short drumsticks",
   "variant": "thunder drum-rings",
-  "work": "Artistry: drums for the evening crowd, with a low roll of real thunder as his second player"
+  "work": "Artistry: plays the drums for the evening crowd"
  }
 ]

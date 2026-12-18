@@ -6,8 +6,8 @@
   "id": "holy-1",
   "name": "Wolfkin sunburst strongman healer",
   "archetypeFamily": "golden himbo",
-  "twist": "Radiant bodybuilder who heals by flexing, sincerely thinks the light comes from his chest, and may be right",
-  "personality": "Greets every wound as a chance to show his best side, praises his patients for healing so well, and has never understood a sarcastic remark",
+  "twist": "A cheerful, simple-hearted wolfkin strongman who heals his friends with the holy light of his muscles.",
+  "personality": "cheerful, proud, sincere, simple-hearted",
   "expression": "huge open grin, bright trusting eyes",
   "face": "a wolf's face with cream-gold fur, a white muzzle and white cheeks, a broad strong jaw, a honey-brown nose, round amber eyes under thick golden brows, one small notch in the left ear; a luminous golden head of hair growing out of his crown fur, swept up and back between his clear upright ears",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "no weapon: warm golden light shining from his bare forearms and fists",
   "variant": "radiant bare arms",
-  "work": "Athletics: splits and stacks the company's firewood in the Work Yard and hauls the water barrels",
+  "work": "Athletics: splits firewood and hauls water in the Work Yard",
   "lowerGarment": "a snug holy-white wool loincloth wrapped close around his hips"
  },
  {
@@ -43,8 +43,8 @@
   "id": "holy-2",
   "name": "Wolfkin white-plate judge-paladin",
   "archetypeFamily": "stoic warrior",
-  "twist": "Judge-paladin who hears both sides, gives one verdict, and serves the sentence beside you if it seems harsh",
-  "personality": "Listens without blinking, speaks once and means it, and takes the heavier half of any punishment he hands out",
+  "twist": "A solemn wolfkin paladin who carries a great hammer and judges everyone fairly.",
+  "personality": "solemn, fair, patient, honourable",
   "expression": "calm level stare, mouth closed and firm",
   "face": "a wolf's face with cool blue-silver fur, a clean white muzzle, a darker slate stripe running from brow to nose, a long straight muzzle, narrow ice-blue eyes, a thin old scar through the right brow, tall pointed ears; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -70,7 +70,7 @@
   ],
   "kit": "a long-hafted steel judgment hammer with a square head, white light burning in its seams",
   "variant": "radiant judgment hammer",
-  "work": "Leadership: serves as the company's steward, settling quarrels over pay, bunks and duty turns"
+  "work": "Leadership: settles company quarrels over pay, bunks and duties"
  },
  {
   "kind": "merc",
@@ -79,8 +79,8 @@
   "id": "holy-3",
   "name": "Wolfkin lantern-bearing pilgrim guardian",
   "archetypeFamily": "daddy",
-  "twist": "Pilgrim-road guardian who blesses wounded knees, blisters and broken hearts with the same warm paw",
-  "personality": "Carries your pack before you admit it is heavy, teases you gently until you eat, and turns immovable when anyone threatens his travellers",
+  "twist": "A fatherly wolfkin guardian who lights the road for pilgrims and takes care of every traveller.",
+  "personality": "fatherly, warm, teasing, protective",
   "expression": "warm crooked smile, soft half-lidded eyes",
   "face": "a wolf's face with rich brown fur, a broad white muzzle and white brow spots, full cheek ruffs, a wide dark nose, deep-set hazel eyes with laughing creases, one ear tipped slightly forward; a wavy blond-brown mane growing out of his crown fur, gathered behind his ears into a low tail with a few loose strands at the cheek",
   "body": "bear",
@@ -106,7 +106,7 @@
   ],
   "kit": "a stout bronze mace whose caged head is a lantern glowing with steady golden light",
   "variant": "glowing lantern mace",
-  "work": "Doctor: tends the infirmary's long-stay beds and soaks sore feet and stiff backs in the bathhouse"
+  "work": "Doctor: tends the infirmary's long-stay beds and soaks sore feet"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "holy-4",
   "name": "Wolfkin village-chosen novice paladin",
   "archetypeFamily": "earnest rookie",
-  "twist": "Village's chosen paladin whose light flickers when he fibs, so he has become painfully honest",
-  "personality": "Blurts out compliments and confessions alike, checks his sword's glow after every sentence, and trains twice as hard because a whole village paid for his boots",
+  "twist": "An honest young wolfkin paladin who trains hard to make his village proud.",
+  "personality": "earnest, honest, hardworking, easily flustered",
   "expression": "eager, slightly flustered smile, ears pricked",
   "face": "a young adult wolf's face with warm fawn fur, a white muzzle, a russet smudge across the bridge of the nose, a sturdy square jaw, wide leaf-green eyes, straight earnest brows, large upright ears with cream insides; short upswept golden-brown hair growing out of his crown fur, one stubborn lock falling forward",
   "body": "bara",
@@ -142,6 +142,6 @@
   ],
   "kit": "a blunt steel training sword with a worn leather grip, its edges lined with pale golden light",
   "variant": "light-edged training sword",
-  "work": "Smithing: pumps the forge bellows, hammers out nails and buckles, and polishes the armoury's plate"
+  "work": "Smithing: pumps the bellows, hammers nails and polishes plate"
  }
 ]

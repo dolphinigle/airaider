@@ -6,8 +6,8 @@
   "id": "cooking-1",
   "name": "Wolfkin master baker",
   "archetypeFamily": "foodie",
-  "twist": "Tastes everything six times, weeps at good butter, and ranks whole kingdoms by their bread",
-  "personality": "Blissful, generous and greedy in equal parts; presses warm rolls on strangers and turns deadly serious only about crust",
+  "twist": "A happy wolfkin baker who loves good food and loves sharing it even more.",
+  "personality": "cheerful, generous, greedy, serious about bread",
   "expression": "blissful, teary-eyed smile, cheeks full",
   "face": "an adult wolf face with soft fawn fur, a short white muzzle and very full, round white cheeks; warm honey-brown eyes under heavy, contented lids; thick, expressive brows; a broad brown nose; big fawn ears with folded tips; a mane-like mop of floppy toffee-brown curls growing out of his crown fur, falling between the ears and onto his forehead",
   "body": "chubby",
@@ -33,7 +33,7 @@
   ],
   "kit": "a long wooden rolling pin and a round wicker proofing basket holding a plump loaf",
   "variant": "rolling pin, proofing basket",
-  "work": "Cooking: bakes the company's bread, pies and butter buns in the kitchen"
+  "work": "Cooking: bakes the company's bread, pies and butter buns"
  },
  {
   "kind": "merc",
@@ -79,8 +79,8 @@
   "id": "cooking-3",
   "name": "Wolfkin sauce master",
   "archetypeFamily": "strict perfectionist",
-  "twist": "Throws out a whole pot over one grain of salt, and the second pot always proves him right",
-  "personality": "Exacting, clipped and impossible to fool; his rarest praise is a single silent nod, and cooks live for it",
+  "twist": "A strict wolfkin cook who makes fine sauces and accepts nothing less than perfect.",
+  "personality": "strict, exacting, curt, sharp-eyed",
   "expression": "cool, appraising stare, lips pressed thin",
   "face": "a sleek, sharp-cut wolf face with pure white fur, a long, narrow pale grey muzzle and upright pale grey ears; piercing emerald-green eyes, narrow and dark-rimmed; thin, slanted grey brow marks; a neat black nose; crisply groomed cheek fur; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -106,7 +106,7 @@
   ],
   "kit": "a matched set of slim carving knives with black handles in an emerald-lined leather roll, and a small silver tasting spoon",
   "variant": "fine carving knives",
-  "work": "Cooking: head of sauces and carving in the kitchen, and the last taste before any dish is served"
+  "work": "Cooking: makes the sauces, carves the meat and tastes every dish"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "cooking-4",
   "name": "Wolfkin one-eyed butcher",
   "archetypeFamily": "scary softie",
-  "twist": "His growl empties the mess hall, yet whoever had a bad day finds a marzipan duckling by their plate, and he denies it",
-  "personality": "Gruff, short on words and alarming by accident; notices every sad face and is mortified when thanked",
+  "twist": "A scary-looking one-eyed wolfkin butcher who makes sweets for anyone feeling sad.",
+  "personality": "gruff, quiet, caring, easily embarrassed",
   "expression": "menacing scowl, ears betraying embarrassment",
   "face": "a rugged, heavy-browed wolf face with dark grey fur and a lighter ash-grey muzzle crossed by three pale scars; a black leather patch over the left eye, the right eye a pale ice-blue; a heavy jaw with one lower fang showing; a torn right ear; a short black mohawk crest growing out of his crown fur between the ears",
   "body": "bara",
@@ -142,7 +142,7 @@
   ],
   "kit": "a broad steel meat cleaver and a tiny cloth piping bag with a brass tip",
   "variant": "cleaver, piping bag",
-  "work": "Cooking: cuts and cures the meat for the kitchen, and shapes marzipan sweets after hours"
+  "work": "Cooking: cuts and cures the meat and makes marzipan sweets"
  },
  {
   "kind": "merc",
@@ -151,8 +151,8 @@
   "id": "cooking-5",
   "name": "Wolfkin festival grill star",
   "archetypeFamily": "showman",
-  "twist": "Flips steaks behind his back and takes his bow before anyone has tasted a thing, because he already knows",
-  "personality": "Loud, flirtatious and tireless; plays every supper to the back row and gives the biggest cut to the loudest cheer",
+  "twist": "A flashy wolfkin grill cook who turns every supper into a show for the crowd.",
+  "personality": "loud, flirtatious, confident, tireless",
   "expression": "dazzling fanged grin, one eye winking",
   "face": "a bold, striking wolf face with orange-brown fur brindled in dark brown stripes, a cream muzzle and cream cheeks; bright golden eyes with dark, flared outer corners like stage paint; a strong, straight muzzle with gleaming fangs; a gold ring in the right ear; long, bright red hair growing out of his crown fur, pulled up between the ears into a thick, high topknot with a few loose strands",
   "body": "bara",
@@ -178,7 +178,7 @@
   ],
   "kit": "a pair of long iron grill tongs and a wide iron pan licked by tall orange flames",
   "variant": "grill tongs, flaming pan",
-  "work": "Cooking: works the open grill for the mess hall and turns every supper into a show",
+  "work": "Cooking: works the open grill for the mess hall",
   "lowerGarment": "a snugly wrapped scarlet cotton fundoshi"
  }
 ]

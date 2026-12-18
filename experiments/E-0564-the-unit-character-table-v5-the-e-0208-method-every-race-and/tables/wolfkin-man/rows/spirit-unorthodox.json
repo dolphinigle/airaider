@@ -6,8 +6,8 @@
   "id": "spirit-unorthodox-1",
   "name": "Wolfkin ancestor-bone reader",
   "archetypeFamily": "ancient sage",
-  "twist": "His ancestors bicker in rattles, so he casts the bones twice and follows the politest great-grandmother",
-  "personality": "Unhurried and dryly funny, he apologises to the living for what the dead just said and gives alarmingly accurate advice",
+  "twist": "A wise old wolfkin who casts the bones of his ancestors and passes on their advice.",
+  "personality": "unhurried, wise, dryly funny, polite",
   "expression": "knowing half-smile, one brow raised",
   "face": "a handsome, ageless adult wolf face with ash-grey fur, a white muzzle and white cheek ruffs; heavy-lidded amber eyes, a long straight muzzle, two ancestral-blue paint stripes under each eye and a small bone ring in the left ear; thick iron-grey dreadlocks growing out of his crown fur and falling behind his ears to his shoulders, threaded with carved bone beads",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "a set of carved ancestor bones strung on blue cord, rattling with faint blue spirit light, and a hide casting pouch",
   "variant": "ancestor bones",
-  "work": "Lore: keeps the company's family histories as curator, recording old tales and sorting relics in the archive"
+  "work": "Lore: records family histories and sorts relics in the archive"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "spirit-unorthodox-2",
   "name": "Wolfkin fox-puppet showman",
   "archetypeFamily": "showman",
-  "twist": "His fox-spirit puppet heckles him onstage, and nobody knows which of them writes the jokes",
-  "personality": "Loud, warm and shamelessly vain about his belly, he sets up every joke and beams when the puppet steals the laugh",
+  "twist": "A big, loud wolfkin showman who makes every crowd laugh with his fox-spirit puppet.",
+  "personality": "loud, warm, vain, good-humoured",
   "expression": "broad gap-fanged grin, eyes sparkling",
   "face": "a jolly, handsome wolf face with reddish-tan fur, a white muzzle and full white cheeks; bright green eyes, thick expressive dark brows, a short broad muzzle and one slightly crooked fang; glossy chocolate-brown hair growing out of his crown fur, swept to one side between his ears into a big ringmaster's curl, with whisker tufts curled to match",
   "body": "musclegut",
@@ -69,7 +69,7 @@
   ],
   "kit": "a small cloth-and-wood fox hand puppet with a mint ruff, a fox spirit glowing softly in its button eyes",
   "variant": "fox-spirit puppet",
-  "work": "Artistry: performs comic puppet shows for the tavern stage and the mess hall crowd",
+  "work": "Artistry: performs comic puppet shows in the tavern",
   "lowerGarment": "snug puppet-orange and purple patchwork wool shorts cut high on the thigh"
  },
  {
@@ -79,8 +79,8 @@
   "id": "spirit-unorthodox-3",
   "name": "Wolfkin wind-kite binder",
   "archetypeFamily": "cool guy",
-  "twist": "He binds wind spirits to paper and leans into gales half asleep, yet has never once been blown over",
-  "personality": "Easygoing and nearly impossible to startle, he answers panic with a yawn and has the right kite aloft before anyone finishes shouting",
+  "twist": "An easygoing wolfkin who flies wind spirits on paper kites and stays calm in any storm.",
+  "personality": "easygoing, calm, sleepy, dependable",
   "expression": "drowsy, lopsided smirk",
   "face": "a sleek, good-looking wolf face with light blue-grey fur and a white muzzle; half-lidded golden-orange eyes, a slim tapering muzzle, a darker slate stripe down the bridge of the nose and tall ears with two small saffron cord loops in the right one; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -106,7 +106,7 @@
   ],
   "kit": "three small diamond-shaped paper kites in saffron and mint, each carrying a wisp of wind spirit, on strings from a wooden hand reel",
   "variant": "paper spirit-kites",
-  "work": "Crafting: splits bamboo, shapes light wooden frames and twists cord and rope in the workshop"
+  "work": "Crafting: makes light wooden frames, cord and rope"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "spirit-unorthodox-4",
   "name": "Wolfkin ghost-court marshal",
   "archetypeFamily": "strict perfectionist",
-  "twist": "He summons dead soldiers' helmets to fight beside him, and still marks them down for rust",
-  "personality": "Exacting, clipped and scrupulously fair, he holds the living and the dead to one standard and himself to a higher one",
+  "twist": "A strict wolfkin marshal who commands the ghosts of dead soldiers and expects perfect order from them.",
+  "personality": "strict, exacting, clipped, fair",
   "expression": "cool, appraising stare, jaw set",
   "face": "a stern, strikingly handsome wolf face with dark silver fur and a crisp white muzzle; piercing ice-blue eyes, a strong square muzzle, sharp black brow markings, neatly groomed cheek ruffs and a clean notch in the right ear; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -142,6 +142,6 @@
   ],
   "kit": "three empty spectral soldiers' helmets of translucent blue light, floating, and a short white marshal's baton",
   "variant": "spectral helmets",
-  "work": "Leadership: steward of the company's musters, setting duty rosters and training new recruits in drill"
+  "work": "Leadership: sets duty rosters and drills new recruits"
  }
 ]

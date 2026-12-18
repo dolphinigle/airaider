@@ -6,8 +6,8 @@
   "id": "dark-1",
   "name": "Wolfkin shadow-bound black knight",
   "archetypeFamily": "blind loyalist",
-  "twist": "Shadow-bound champion who would walk off a cliff if his master asked, pausing only to fold his cloak for him first",
-  "personality": "Answers every order with 'yes' before it is finished, never asks why, and glows with quiet pride at the smallest word of thanks",
+  "twist": "A devoted wolfkin black knight who fights with living shadows and obeys his master without question.",
+  "personality": "obedient, devoted, silent, proud to serve",
   "expression": "calm, unquestioning devotion, eyes wide and steady",
   "face": "a pitch-black wolf face with a dark grey muzzle, a broad square jaw and a blunt strong snout, tall straight ears, heavy level brows, large glowing cyan eyes with a soft trusting look; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -33,7 +33,7 @@
   ],
   "kit": "thick shadow tendrils edged in cyan light, pouring from his clawed gauntlets",
   "variant": "gauntlet shadow tendrils",
-  "work": "Intimidation: serves the thrall master as his silent enforcer, carrying out each order to the letter and keeping the thralls in line"
+  "work": "Intimidation: keeps the thralls in line for the thrall master"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "dark-2",
   "name": "Wolfkin curse-doll hexer",
   "archetypeFamily": "bishop cynic",
-  "twist": "Sells curses at insulting discounts, and quietly lifts, free of charge, any curse laid on someone too poor to pay",
-  "personality": "Sneers at saints, customers and himself alike, haggles for sport, and turns viciously rude when anyone catches him being kind",
+  "twist": "A bitter wolfkin hexer who sells curses with a sneer and quietly lifts them for the poor.",
+  "personality": "cynical, rude, shrewd, secretly kind",
   "expression": "crooked smirk, one brow raised, unimpressed",
   "face": "a dark lilac-grey wolf face with a pale muzzle, a lean angular snout and sharp cheek fur, one notched ear with a small ivory ring, one visible narrow curse-green eye with a dark smudge beneath it, a fang showing at the corner of his mouth; messy black hair growing out of his crown fur and falling over the other eye, ears clear",
   "body": "hunk",
@@ -69,7 +69,7 @@
   ],
   "kit": "three palm-sized curse dolls of black smoke, stitched with glowing green thread and stuck with bone pins",
   "variant": "smoke curse dolls",
-  "work": "Alchemy: brews salves and bitter potions in the alchemist's workshop, slipping the curse-lifting ones to the poor unbilled"
+  "work": "Alchemy: brews salves and bitter potions in the alchemist's workshop"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "dark-3",
   "name": "Wolfkin shadow-cursed gardener",
   "archetypeFamily": "reluctant hero",
-  "twist": "Gardener cursed with a shadow that fights his battles for him, so he apologises to opponents in advance and to the flowerbeds afterwards",
-  "personality": "Wants only to get his beans in before the frost, scolds his shadow like a badly trained dog, and steps forward anyway when someone is in danger",
+  "twist": "A peaceful wolfkin gardener with a cursed shadow who fights only when someone is in danger.",
+  "personality": "peaceful, reluctant, apologetic, brave",
   "expression": "sheepish, apologetic half-smile, brows tilted up",
   "face": "a soft brown wolf face with a cream muzzle, a wide rounded snout and full fluffy cheeks, large ears drooping out to the sides, warm hazel eyes under worried pale brow spots, a smudge of soil on his nose; short plush fur over his crown, no head hair",
   "body": "bear",
@@ -105,7 +105,7 @@
   ],
   "kit": "a pair of huge ragged claws of dim violet shadow rising from his own shadow, a small garden trowel in his belt",
   "variant": "living shadow claws",
-  "work": "Nature: sows, weeds and harvests the vegetable beds in the garden, with his shadow grudgingly pulling the deep roots"
+  "work": "Nature: sows, weeds and harvests the vegetable beds"
  },
  {
   "kind": "merc",
@@ -114,8 +114,8 @@
   "id": "dark-4",
   "name": "Wolfkin entombed sun-king",
   "archetypeFamily": "aloof prince",
-  "twist": "Entombed king who woke hungry, finds this century badly decorated, and expects his throne back by spring",
-  "personality": "Speaks to everyone as a courtier who has arrived late, criticises curtains in the middle of a battle, and secretly adores modern pastries",
+  "twist": "A haughty wolfkin king who woke from his tomb and still expects everyone to bow to him.",
+  "personality": "haughty, regal, critical, easily tempted by sweets",
   "expression": "haughty, heavy-lidded, faintly bored",
   "face": "a glossy black wolf face with a gold-dusted muzzle, a long slender regal snout, very tall pointed ears with gold hoops, almond-shaped lapis-blue eyes lined in gold, high elegant cheekbones; straight black shoulder-length hair growing out of his crown fur, cut blunt at the ends and bound in gold cuffs, falling behind his ears",
   "body": "bara",
@@ -141,6 +141,6 @@
   ],
   "kit": "a floating black sun disc the size of a shield, rimmed in gold fire and drinking in the light",
   "variant": "black sun disc",
-  "work": "Lore: curates the museum's relics, correcting every label about his own dynasty and rearranging the displays to his taste"
+  "work": "Lore: looks after the museum's relics and corrects their labels"
  }
 ]

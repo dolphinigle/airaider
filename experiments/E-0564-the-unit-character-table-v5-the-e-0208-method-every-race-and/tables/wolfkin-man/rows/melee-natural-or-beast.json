@@ -6,8 +6,8 @@
   "id": "melee-natural-or-beast-1",
   "name": "Wolfkin pit-brawler scrapper",
   "archetypeFamily": "bad boy",
-  "twist": "Thrown out of every honest fighting ring for biting, he wins dirty, grins about it, then buys the loser a drink and means it",
-  "personality": "Cocky, rowdy and quick to bare his teeth; breaks rules for sport but has never left a packmate behind",
+  "twist": "A rowdy wolfkin brawler who fights dirty with claws and fangs and always stands by his friends.",
+  "personality": "cocky, rowdy, unruly, loyal",
   "expression": "crooked fanged smirk",
   "face": "a wolf's head with slate-grey fur, a silver-white muzzle and cheeks, a nicked left ear with two bone rings, a scar across the bridge of the muzzle and bright yellow eyes; a black mohawk crest of hair growing out of his crown fur, swept back between the ears",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "his own long black claws and bared fangs, with a carved bone ring on each thumb",
   "variant": "claws and fangs",
-  "work": "Intimidation: trainer at the Training Pit, where he snarls the fight into recruits and the laziness out of them"
+  "work": "Intimidation: snarls recruits into shape at the Training Pit"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "melee-natural-or-beast-2",
   "name": "Wolfkin silver-claw hunter",
   "archetypeFamily": "kuudere",
-  "twist": "His face has never once given him away, but his tail wags fiercely whenever somebody says he did well, and he blames the wind",
-  "personality": "Cool, precise and sparing with words; finishes a hunt without a sound, then lingers nearby until someone praises it",
+  "twist": "A cool, silent wolfkin hunter with silver-tipped claws who is secretly happy to be praised.",
+  "personality": "cool, precise, quiet, secretly affectionate",
   "expression": "cool blank stare, ears pricked",
   "face": "a wolf's head with snow-white fur, a slim elegant muzzle, pale blue-grey fur on the ears and down the nape, narrow violet eyes with long white lashes and a small dark plum nose; straight chin-length ice-blue hair growing out of his crown fur, falling over his right eye and parting cleanly around the tall ears",
   "body": "slender",
@@ -69,7 +69,7 @@
   ],
   "kit": "his own slim curved claws, each tipped with a fitted point of polished silver",
   "variant": "silver-tipped claws",
-  "work": "Tailoring: cutter and seamster at the tailor's workshop, slicing cloth to the line with one claw and sewing the company's winter scarves"
+  "work": "Tailoring: cuts cloth and sews scarves at the tailor's workshop"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "melee-natural-or-beast-3",
   "name": "Wolfkin iron-mantled berserker",
   "archetypeFamily": "berserker",
-  "twist": "A hedge witch took his fear as payment for his brother's cure, and nothing inside him has said stop since",
-  "personality": "Blunt, calm and eerily curious; he asks friends whether a thing is dangerous, thanks them for the answer, and walks into it anyway, laughing low once the claws are out",
+  "twist": "A calm wolfkin berserker who lost his fear to a witch and walks into any fight with bare claws.",
+  "personality": "blunt, calm, curious, fearless",
   "expression": "unblinking heavy-lidded stare, a faint fanged smile",
   "face": "a wolf's head with jet-black fur, a heavy square muzzle in dark blood-brown, strong brows, burning orange eyes, one long lower fang showing over the lip and a torn right ear; a ragged white mane of hair growing out of his crown fur, falling in rough locks behind the ears to his shoulders",
   "body": "bara",
@@ -105,7 +105,7 @@
   ],
   "kit": "his own thick hooked claws, filed to a bright edge, and a crushing bite",
   "variant": "hooked claws, bite",
-  "work": "Smithing: striker at his brother's forge, beating out plough blades and armour plates while his brother reminds him which end is hot"
+  "work": "Smithing: hammers plough blades and armour plates at his brother's forge"
  },
  {
   "kind": "merc",
@@ -114,8 +114,8 @@
   "id": "melee-natural-or-beast-4",
   "name": "Wolfkin big-hearted bruiser",
   "archetypeFamily": "innocent sweetheart",
-  "twist": "He honestly believes every battle is rough play that got a bit loud, and goes round afterwards helping up everyone he flattened",
-  "personality": "Warm, trusting and endlessly cuddly; hugs first, charges second, and cannot understand why the enemy never wants another round",
+  "twist": "A sweet, big-hearted wolfkin who fights with his heavy paws and thinks it is all rough play.",
+  "personality": "warm, trusting, cuddly, innocent",
   "expression": "wide, open-hearted smile",
   "face": "a wolf's head with fluffy cinnamon-brown fur, a broad cream muzzle and round cream cheek ruffs, soft ears that flop at the tips, big warm honey-brown eyes, two cream brow spots and a wide black nose; short sleek fur over his crown, no head hair",
   "body": "bear",
@@ -141,7 +141,7 @@
   ],
   "kit": "his own heavy padded paws with short blunt claws, and the full weight of his shoulders",
   "variant": "heavy paws, shoulder",
-  "work": "Nature: farmhand at the farm, turning the vegetable beds with his bare paws and carrying in the pumpkin harvest",
+  "work": "Nature: digs vegetable beds and carries in the pumpkin harvest",
   "lowerGarment": "snug tan wool breeches rolled at the knee"
  }
 ]

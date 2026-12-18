@@ -6,8 +6,8 @@
   "id": "leadership-1",
   "name": "Wolfkin clerk-turned-commander",
   "archetypeFamily": "born leader",
-  "twist": "Quartermaster's clerk who took command in one rout, got everyone home, and has been obeyed ever since",
-  "personality": "Quick, warm and certain; gives orders as if sharing good news, knows every soldier's boot size, and still seems faintly surprised when a whole yard falls silent for him",
+  "twist": "A warm and confident wolfkin commander who started as a clerk and is trusted by every soldier.",
+  "personality": "warm, confident, quick, humble",
   "expression": "bright, confident half-grin, steady gaze",
   "face": "a handsome wolf face with grey-brown fur, a clean white muzzle and white cheek ruffs, a strong square jaw, a small nick in the left ear, thick dark brows over clear amber-gold eyes; a windswept mane-like head of near-black brown hair growing out of his crown fur, blown back between upright ears",
   "body": "bara",
@@ -34,7 +34,7 @@
   ],
   "kit": "a short gold-capped command baton and a rolled field map drawn with little ink hills and rivers",
   "variant": "command baton",
-  "work": "Leadership: steward of the company stores, sets the duty roster and shares out supplies"
+  "work": "Leadership: runs the stores, sets duties and shares out supplies"
  },
  {
   "kind": "merc",
@@ -43,8 +43,8 @@
   "id": "leadership-2",
   "name": "Black wolfkin drillmaster",
   "archetypeFamily": "strict perfectionist",
-  "twist": "Drill trainer who can hear a loose buckle at sixty paces and inspects the cook's onions for alignment",
-  "personality": "Clipped, exacting and dry; never shouts because he never needs to, corrects a crooked collar with two gloved fingers, and gives one rare nod that recruits treasure for weeks",
+  "twist": "A strict black wolfkin who drills recruits with a quiet voice and misses nothing.",
+  "personality": "strict, exacting, dry, composed",
   "expression": "cool narrowed stare, one brow raised",
   "face": "a sleek, sharp-cut wolf face with glossy jet black fur and a dark grey muzzle, a long straight nose bridge, tall perfectly upright ears, piercing ice-silver eyes with heavy lids, a thin pale scar through the right brow; short sleek fur over his crown, no head hair",
   "body": "hunk",
@@ -70,7 +70,7 @@
   ],
   "kit": "a slim black drill cane with a silver tip and a small silver whistle on a cord",
   "variant": "drill cane",
-  "work": "Leadership: drill trainer, teaches recruits marching, formations and kit inspection"
+  "work": "Leadership: teaches recruits marching, formations and kit inspection"
  },
  {
   "kind": "merc",
@@ -79,8 +79,8 @@
   "id": "leadership-3",
   "name": "Silver wolfkin shield-line captain",
   "archetypeFamily": "stoic warrior",
-  "twist": "Captain who eats last and speaks least, carrying the rings of every soldier he failed to bring back",
-  "personality": "Grave, patient and immovable; answers with a nod, takes the coldest watch himself, and touches the rings once before every march",
+  "twist": "A grave silver wolfkin captain who speaks little and always puts his soldiers before himself.",
+  "personality": "grave, patient, steadfast, selfless",
   "expression": "calm, solemn, quietly tender eyes",
   "face": "a noble, long-muzzled wolf face with silver-grey fur and a white muzzle, darker grey markings sweeping back from the eyes, a deep old sword scar across the bridge of the nose, deep-set moss-green eyes; long straight iron-grey hair growing out of his crown fur, tied back low with a leather cord, two loose strands framing the cheeks",
   "body": "bara",
@@ -106,7 +106,7 @@
   ],
   "kit": "a captain's longsword with a worn leather grip, and the broken-off spearhead of his old company's banner sheathed at his belt",
   "variant": "captain's longsword",
-  "work": "Leadership: drill trainer for new squads, teaches them to hold a line and bring each other home"
+  "work": "Leadership: trains new squads to hold a shield line"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "leadership-4",
   "name": "Wolfkin hearthside recruiter",
   "archetypeFamily": "daddy",
-  "twist": "Recruiter who hires strays over a warm meal, then lies awake worrying whether they packed socks",
-  "personality": "Deep-voiced, unhurried and shamelessly caring; listens to your whole story before mentioning pay, flirts by fussing, and has never turned away anyone hungry",
+  "twist": "A fatherly wolfkin recruiter who welcomes every newcomer with a warm meal and a kind ear.",
+  "personality": "fatherly, caring, unhurried, flirtatious",
   "expression": "warm crinkle-eyed smile, slightly worried brows",
   "face": "a broad, friendly wolf face with reddish brown fur, a wide cream muzzle and thick cream cheek ruffs like a short beard, rounded soft-tipped ears, a blunt nose, gentle honey-brown eyes with laugh creases; soft brown hair growing out of his crown fur, combed back into a short low tail with one lock falling loose",
   "body": "bear",
@@ -142,7 +142,7 @@
   ],
   "kit": "a thick enlistment ledger with a blank leather cover, a quill tucked in its strap, and a steaming clay mug",
   "variant": "enlistment ledger",
-  "work": "Leadership: recruiter, interviews newcomers over supper and signs them on"
+  "work": "Leadership: interviews newcomers over supper and signs them on"
  },
  {
   "kind": "merc",
@@ -151,8 +151,8 @@
   "id": "leadership-5",
   "name": "Wolfkin reluctant steward",
   "archetypeFamily": "reluctant hero",
-  "twist": "Steward elected while he was in the bath, who resigns weekly and then fixes everything before anyone answers",
-  "personality": "Grumbling, soft-hearted and alarmingly competent; sighs at every knock, announces he is quitting, and has solved the problem by the end of the sentence",
+  "twist": "A grumbling wolfkin steward who never wanted the job but takes good care of everyone.",
+  "personality": "grumbling, soft-hearted, capable, reluctant",
   "expression": "weary lopsided smirk, half-lidded eyes",
   "face": "a blunt, charming wolf face with warm beige fur and a white muzzle, one ear upright and one flopped at the tip, faint tan smudges under sleepy sea-blue eyes, a stubby nose, a single fang showing at the lip; a rumpled shaggy mop of brown hair growing out of his crown fur, sticking up at the back and falling over the brows",
   "body": "musclegut",
@@ -178,6 +178,6 @@
   ],
   "kit": "a huge iron ring of mismatched keys and a bundle of notched wooden tally sticks",
   "variant": "key ring",
-  "work": "Leadership: steward of the company house, hands out rooms and chores and settles quarrels"
+  "work": "Leadership: hands out rooms and chores and settles quarrels"
  }
 ]

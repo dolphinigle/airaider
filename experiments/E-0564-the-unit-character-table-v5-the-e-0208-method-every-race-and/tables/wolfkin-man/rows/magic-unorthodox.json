@@ -6,8 +6,8 @@
   "id": "magic-unorthodox-1",
   "name": "Wolfkin mirror magician",
   "archetypeFamily": "smiling schemer",
-  "twist": "Shows you what you want in his mirrors, notes it down, and sells it to you later",
-  "personality": "Warm, attentive and endlessly agreeable; he remembers every wish you let slip and has a price ready for each",
+  "twist": "A smiling wolfkin magician who shows people their wishes in his mirrors and sells them for a price.",
+  "personality": "warm, attentive, agreeable, calculating",
   "expression": "soft closed-mouth smile, narrowed knowing eyes",
   "face": "wolf head with silver-fawn fur, a white muzzle and white cheeks, a long elegant muzzle, slim upright ears with pale inner fur, narrow teal eyes under fine dark lids; smooth pale-brown hair growing out of his crown fur, parted in the centre and falling to his jaw, ears clear",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "five small silver-framed hand mirrors floating in orbit around him, their glass filled with plain teal light, and a slim coral-bound notebook with a blank cover",
   "variant": "orbiting hand mirrors",
-  "work": "Negotiation: brokers deals at the trading house, matching each buyer to the thing they secretly want"
+  "work": "Negotiation: matches buyers and sellers at the trading house"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "magic-unorthodox-2",
   "name": "Wolfkin card mage trickster",
   "archetypeFamily": "sly rogue",
-  "twist": "His aces explode and his jokers flirt, and he always leaves the loser one free escape card",
-  "personality": "Quick, flirtatious and shameless at cheating; he likes a good loser far too much to ruin one",
+  "twist": "A sly wolfkin trickster who fights with enchanted cards and cheats with a charming smile.",
+  "personality": "sly, quick, flirtatious, good-natured",
   "expression": "crooked grin with one fang showing, one brow raised",
   "face": "wolf head with russet fur, black ears, a cream muzzle and throat, bright green eyes with black-rimmed lids, a small nick in the left ear, a gold stud in the right; tousled black hair growing out of his crown fur, falling between his ears, one picture card tucked behind the right ear",
   "body": "hunk",
@@ -69,7 +69,7 @@
   ],
   "kit": "a deck of enchanted playing cards with painted pictures and no writing, a few of them floating with ruby sparks at their edges",
   "variant": "enchanted playing cards",
-  "work": "Roguery: charms guests at the Salon's card tables as its favourite courtier",
+  "work": "Roguery: charms guests at the Salon's card tables",
   "lowerGarment": "fitted cream wool trousers with thin green stripes"
  },
  {
@@ -79,8 +79,8 @@
   "id": "magic-unorthodox-3",
   "name": "Wolfkin hurdy-gurdy music mage",
   "archetypeFamily": "innocent sweetheart",
-  "twist": "Lost track of his oldest friend on the road, and plays their old tune in every town in case it is heard",
-  "personality": "Trusting, gentle and easily moved; he thanks every listener and believes the next town will be the one",
+  "twist": "A sweet wolfkin musician who plays his enchanted hurdy-gurdy in every town, hoping to find his old friend.",
+  "personality": "trusting, gentle, hopeful, easily moved",
   "expression": "shy hopeful smile, shining eyes",
   "face": "wolf head with light brown fur, a cream muzzle and full cream cheeks, a broad short muzzle with a big dark nose, large warm violet eyes, soft ears that tip outward; long fluffy brown hair growing out of his crown fur, its fringe sweeping low over one eye, ears clear",
   "body": "bear",
@@ -106,7 +106,7 @@
   ],
   "kit": "an enchanted hurdy-gurdy of honey-coloured wood with a gold crank and a violet strap, soft ribbons of golden light rising from its strings",
   "variant": "enchanted hurdy-gurdy",
-  "work": "Artistry: plays songs and dance tunes for the evening crowd in the performance hall"
+  "work": "Artistry: plays songs and dance tunes in the performance hall"
  },
  {
   "kind": "merc",
@@ -115,8 +115,8 @@
   "id": "magic-unorthodox-4",
   "name": "Wolfkin living-ink mage",
   "archetypeFamily": "jaded cynic",
-  "twist": "Draws his monsters as tired as he is, and they slouch into battle sighing and win anyway",
-  "personality": "Dry, unhurried and impossible to impress; he expects the worst, paints it, and complains about the brushwork",
+  "twist": "A tired wolfkin painter who brings ink beasts to life and sends them to fight with a sigh.",
+  "personality": "dry, weary, unhurried, hard to impress",
   "expression": "heavy-lidded deadpan stare, one corner of the mouth pulled down",
   "face": "wolf head with clean white fur, ears solid ink-black as if dipped, a strong square muzzle with a black nose, half-lidded vermilion eyes with smudged black fur beneath them, a single ink fleck on one cheek, thick white cheek ruffs; short sleek fur over his crown, no head hair",
   "body": "bara",
@@ -142,6 +142,6 @@
   ],
   "kit": "a huge shoulder-high ink brush with a black lacquered shaft and vermilion binding, a round ink pot, and one dog-sized droopy-eyed beast of living black ink",
   "variant": "giant living-ink brush",
-  "work": "Lore: copies and illustrates old books as a scribe in the library"
+  "work": "Lore: copies and illustrates old books in the library"
  }
 ]

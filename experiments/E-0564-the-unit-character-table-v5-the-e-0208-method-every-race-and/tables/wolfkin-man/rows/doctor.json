@@ -6,8 +6,8 @@
   "id": "doctor-1",
   "name": "Wolfkin madcap surgeon",
   "archetypeFamily": "genius scientist",
-  "twist": "Reckless surgeon who invents the cure mid-operation, narrating with delight, and has not lost a patient yet",
-  "personality": "Talks at a gallop, treats every strange ailment as a present, and forgets meals, names and his own safety but never a patient",
+  "twist": "A brilliant, reckless wolfkin surgeon who takes on the hardest operations with great delight.",
+  "personality": "brilliant, reckless, talkative, devoted",
   "expression": "wide thrilled grin, fangs showing, eyes alight",
   "face": "ash-blond wolf face with a white muzzle and white cheek ruffs, a long narrow snout, bright seafoam-green eyes with one brow cocked high, tall ears with one tip bent over; a frizzy, wild head of darker ash-blond hair streaked with seafoam, bursting up from his crown fur between the ears and held back by a lens headband",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a polished surgical bow saw with a wooden grip and a leather case of round glass lenses",
   "variant": "surgical saw",
-  "work": "Doctor: performs the difficult operations at the infirmary"
+  "work": "Doctor: performs difficult operations at the infirmary"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "doctor-2",
   "name": "Wolfkin repentant poisoner",
   "archetypeFamily": "penitent",
-  "twist": "Former poisoner who treats the poor without payment and visits forty-one graves on the same morning each year",
-  "personality": "Soft-voiced and patient, tastes every remedy before he gives it, and turns thanks aside as if it belonged to somebody else",
+  "twist": "A remorseful wolfkin who was once a poisoner and now heals the poor for free.",
+  "personality": "remorseful, soft-voiced, patient, humble",
   "expression": "lowered gaze, gentle sorrowful half-smile",
   "face": "dark grey wolf face with a white-flecked muzzle, a strong square jaw, heavy brows over deep-set pale violet eyes, a thin pale streak of fur running down from each eye like a tear track; short sleek fur over his crown, no head hair, both ears showing through slits in his hood",
   "body": "bara",
@@ -69,7 +69,7 @@
   ],
   "kit": "a worn green herb satchel and a dark stone antidote bowl with its pestle",
   "variant": "antidote bowl",
-  "work": "Doctor: gives antidotes and treats fevers at the infirmary, free to the poor"
+  "work": "Doctor: gives antidotes and treats fevers at the infirmary"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "doctor-3",
   "name": "Wolfkin bathhouse bonesetter",
   "archetypeFamily": "gentle giant",
-  "twist": "Bathhouse healer whose enormous paws set bones so softly that patients ask whether he has started",
-  "personality": "Unhurried and warm, hums low in his chest while he works, and distracts nervous patients by asking about their mothers",
+  "twist": "A huge, gentle wolfkin who sets bones and eases sore muscles with a very soft touch.",
+  "personality": "gentle, warm, unhurried, reassuring",
   "expression": "sleepy warm smile, eyes half closed",
   "face": "dark brown wolf face with a broad cream muzzle and full cream cheek ruffs, a wide blunt snout, a big dark nose, soft amber eyes under round cream brow spots, small rounded ears with fluffy cream insides; short sleek fur over his crown, no head hair",
   "body": "bear",
@@ -114,8 +114,8 @@
   "id": "doctor-4",
   "name": "Wolfkin infirmary chief",
   "archetypeFamily": "strict perfectionist",
-  "twist": "Infirmary chief who boils everything twice, schedules your recovery by the hour, and expects you to comply",
-  "personality": "Clipped, exact and impossible to argue with; scolds patients back into bed and is quietly proud when they walk out on time",
+  "twist": "A strict wolfkin doctor who runs a spotless infirmary and expects his patients to do as they are told.",
+  "personality": "strict, exact, stern, quietly proud",
   "expression": "cool appraising stare, one brow raised",
   "face": "silver wolf face with a clean white muzzle, a slim straight snout, sharp high cheek lines, narrow ice-blue eyes with dark rims like drawn liner, a small black beauty mark beside the muzzle, upright pointed ears; short black hair growing from his crown fur, combed into a precise side parting with not a strand loose",
   "body": "hunk",
@@ -141,7 +141,7 @@
   ],
   "kit": "a slim plum leather case of matched scalpels and a brass pocket watch",
   "variant": "scalpel case",
-  "work": "Doctor: runs the infirmary ward, its rounds and its boiled instruments"
+  "work": "Doctor: runs the infirmary ward and its daily rounds"
  },
  {
   "kind": "merc",
@@ -150,8 +150,8 @@
   "id": "doctor-5",
   "name": "Wolfkin battlefield bonesetter",
   "archetypeFamily": "haunted veteran",
-  "twist": "Battlefield bonesetter who still hears the tents at night, so he sits up with whoever cannot sleep",
-  "personality": "Gruff, dry and steady under shouting; goes quiet at sudden noises, then makes a bad joke so nobody worries about him",
+  "twist": "A gruff wolfkin war veteran who mends broken bones and sits up with the wounded at night.",
+  "personality": "gruff, steady, haunted, caring",
   "expression": "tired kind eyes, crooked half-smile",
   "face": "grizzled brown wolf face with an early-greying muzzle, a thick rugged snout crossed by an old pale scar, steady hazel eyes with soft shadows beneath, shaggy brown cheek ruffs, a ragged notch torn from the left ear; short rough fur over his crown, no head hair",
   "body": "musclegut",
@@ -177,6 +177,6 @@
   ],
   "kit": "a bundle of wooden splints tied with linen strips and a battered leather field kit",
   "variant": "splints",
-  "work": "Doctor: splints broken limbs and keeps the night watch at the infirmary"
+  "work": "Doctor: splints broken limbs and keeps the infirmary night watch"
  }
 ]

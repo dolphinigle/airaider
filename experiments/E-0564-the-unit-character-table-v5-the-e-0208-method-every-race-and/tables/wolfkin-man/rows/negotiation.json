@@ -6,8 +6,8 @@
   "id": "negotiation-1",
   "name": "Wolfkin silk-robed broker",
   "archetypeFamily": "smiling schemer",
-  "twist": "His smile never moves, and he lets you win every point except the one that mattered",
-  "personality": "Soft-spoken, flattering and endlessly patient; he concedes with a sigh, thanks you warmly, and has already sold what you just signed away",
+  "twist": "A smiling wolfkin broker who speaks softly and always gets the better of the deal.",
+  "personality": "smooth, patient, flattering, cunning",
   "expression": "serene closed-eye smile, one brow faintly raised",
   "face": "a handsome wolf face with pale cream fur, a white muzzle and cheeks, a long refined snout, narrow upturned amber eyes usually curved shut, a thin darker cream line along each eyelid, tall neat ears; smooth glossy black hair growing from his crown fur, parted between the ears and tied in a low tail down his back",
   "body": "hunk",
@@ -33,7 +33,7 @@
   ],
   "kit": "a lacquer red wooden abacus with ivory beads and a plain ivory folding fan",
   "variant": "abacus and fan",
-  "work": "Negotiation: brokers the company's trade deals at the market, settling prices between buyers and sellers"
+  "work": "Negotiation: brokers trade deals between buyers and sellers"
  },
  {
   "kind": "merc",
@@ -42,8 +42,8 @@
   "id": "negotiation-2",
   "name": "Wolfkin gentleman hostage broker",
   "archetypeFamily": "gentleman",
-  "twist": "He pours the tea himself at every parley, and his sudden silence has ended two sieges",
-  "personality": "Grave, gallant and unhurried; he offers the enemy the better chair, never interrupts, and simply stops talking when someone threatens a captive",
+  "twist": "A courteous wolfkin gentleman who bargains for the freedom of captives with calm and patience.",
+  "personality": "courteous, grave, calm, gallant",
   "expression": "calm, courteous half-smile with a steady, weighty gaze",
   "face": "a noble, strong-jawed wolf face with charcoal fur, a silver muzzle and silver brows, deep-set pale grey eyes, thick silver-edged cheek ruffs brushed smooth, a small nick in the left ear; short sleek charcoal fur over his crown, no head hair",
   "body": "bara",
@@ -69,7 +69,7 @@
   ],
   "kit": "a dark wooden walking cane with a heavy silver wolf-head top and a small porcelain teapot",
   "variant": "silver-topped cane",
-  "work": "Negotiation: bargains ransoms and prisoner exchanges as the company's broker"
+  "work": "Negotiation: bargains ransoms and prisoner exchanges"
  },
  {
   "kind": "merc",
@@ -78,8 +78,8 @@
   "id": "negotiation-3",
   "name": "Wolfkin upstart silk trader",
   "archetypeFamily": "ambitious",
-  "twist": "Once a barefoot dockside errand runner, he has already chosen which palace he will buy, and its curtains",
-  "personality": "Quick, charming and shamelessly hungry for more; he haggles for sport, tips every errand runner double, and treats each sale as one more palace stair",
+  "twist": "An ambitious young wolfkin who trades in silk and means to become very rich.",
+  "personality": "ambitious, quick, charming, generous",
   "expression": "bright, confident grin with a gleam in his eyes",
   "face": "a young, striking adult wolf face with caramel fur, a cream muzzle and cream spots above the brows, vivid turquoise eyes, a sharp jaw, one gold-capped fang, three small gold rings in the right ear; glossy dark brown hair growing from his crown fur, slicked back between the ears and curling at the nape",
   "body": "hunk",
@@ -105,7 +105,7 @@
   ],
   "kit": "small brass coin scales and a ring of bright sample silks",
   "variant": "coin scales and silks",
-  "work": "Negotiation: trades silks and fine goods for the company, buying cheap off the ships and selling dear"
+  "work": "Negotiation: buys silks and fine goods cheap and sells dear"
  },
  {
   "kind": "merc",
@@ -114,8 +114,8 @@
   "id": "negotiation-4",
   "name": "Wolfkin mercenary contract broker",
   "archetypeFamily": "heartless sellsword",
-  "twist": "He prices lives to the copper, keeps every bargain exactly, and mourns only unpaid invoices",
-  "personality": "Dry, exact and unmoved by tears or threats; he will not cheat you by a single coin, nor forgive you one",
+  "twist": "A cold wolfkin broker who puts a price on every fight and always keeps his bargains.",
+  "personality": "cold, dry, exact, unforgiving",
   "expression": "cold, level stare, mouth flat, faintly bored",
   "face": "a hard, handsome wolf face with steel grey fur and an ashy muzzle, heavy-lidded copper eyes, a broad blunt snout crossed by one old pale scar, dark grey fur around the eyes, a dull copper ring in the left ear; short sleek steel grey fur over his crown, no head hair",
   "body": "bara",
@@ -141,7 +141,7 @@
   ],
   "kit": "a bundle of rolled blank parchments closed with copper-coloured wax seals, and a broad-bladed dagger in a belt sheath",
   "variant": "sealed scrolls, broad dagger",
-  "work": "Negotiation: sets the fees and terms of the company's mercenary contracts and collects what is owed"
+  "work": "Negotiation: sets mercenary contract terms and collects what is owed"
  },
  {
   "kind": "merc",
@@ -150,8 +150,8 @@
   "id": "negotiation-5",
   "name": "Wolfkin honest spice trader",
   "archetypeFamily": "nice guy",
-  "twist": "He talks customers out of things they cannot afford, and somehow still finishes the day ahead",
-  "personality": "Hearty, frank and generous with samples; he remembers what your mother cooks, rounds every price down, and is puzzled that the whole town shops with him",
+  "twist": "An honest wolfkin spice trader who treats every customer like a friend and charges fair prices.",
+  "personality": "honest, hearty, generous, friendly",
   "expression": "wide, warm smile with crinkled eyes",
   "face": "a broad, friendly wolf face with warm brown fur, a cream muzzle and full cream cheek ruffs, round honey-brown eyes, a big dark nose, one ear that flops at the tip; a tousled ginger crop of hair growing out of his crown fur between the ears",
   "body": "bear",
@@ -177,6 +177,6 @@
   ],
   "kit": "brass hand scales and a cluster of small drawstring spice pouches on a belt cord",
   "variant": "hand scales and spices",
-  "work": "Negotiation: runs the company's market stall, weighing out spices and haggling fair prices with the townsfolk"
+  "work": "Negotiation: runs the market stall and sells spices at fair prices"
  }
 ]
