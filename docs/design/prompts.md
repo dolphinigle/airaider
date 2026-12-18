@@ -1,6 +1,6 @@
-# Prompts: how this game's AI writing is prompted (the core prompt document)
+# Prompts: the stories and texts the AI writes (the core prompt document)
 
-**The one document on writing prompts for AI text in this game:** the offline writers that write the game's content once (events, pools, bios), and the calls the game makes while it runs (bubbles, reports, flavor lines). Read it before writing or changing any prompt or sample pool. Image prompts follow the core art document, [art.md](art.md); a picture's scene that a text writer writes follows art.md's "One read".
+**The one document on prompting the STORY and the TEXT the AI writes in this game** (the designer: "core document for prompt is DIFFERENT than from art. here we're talking about the STORY behind them. eg the texts."): the offline writers that write the game's content once (events, pools, bios), and the calls the game makes while it runs (bubbles, reports, flavor lines). Read it before writing or changing any text prompt or sample pool. Everything about pictures, image prompts and the picture's scene line included, is the core art document's, [art.md](art.md), not this page's.
 
 The designer, 2026-12-18, verbatim: "i think you should create a core PROMPT document, about how to write good writing promtps for this game, and these events are excellent. This should be the core PROMPT document and there should be no other documents about this -- pls ocnsolidate anything esle to just this. this is useful for eg when we later design how ai writes flavors for events etc." (D-1103 point 1737). Moved in: the Samples SOP (Part 2, from `samples.md`), the merc dialogue tone sheet (Part 3), the event writing rules (from [events.md](events.md)) and the prompt rules of AGENTS.md. Those pages now point here.
 
@@ -56,7 +56,7 @@ The first round of the same events, written before the rules below, is kept unde
 4. **Variety:** the dealt fields' spread and code counts (title and story words, openings, repeated phrasing), plus the reader. Tags read after writing were tried and ditched (points 1729-1732).
 5. **Samples to the designer before any bulk run:** two of every category, in two different tones, written as they would be final, with their pictures; small loops, about five at a time (E-0553 `samples.py`).
 6. **Judges confirm, never lead:** blind judge rounds only confirm a direction the designer already likes (AGENTS.md history; E-0041).
-7. **Lab models:** Opus medium writes, Opus low reads, Sonnet writes pools, Haiku stands in for the game's cheap model in tests (never OpenAI), any image check on Haiku (AGENTS.md).
+7. **Lab models:** Opus medium writes, Opus low reads, Sonnet writes pools, Haiku stands in for the game's cheap model in tests (never OpenAI).
 
 ### Writing events
 
@@ -70,7 +70,7 @@ The event writers' rules, moved from [events.md](events.md) (its Part 2 keeps ho
 6. **Who {A} and {B} can be:** any merc or thrall unless the trigger says otherwise; a part only a free merc could play is marked `free` (point 1636). A captive is never {A} or {B}.
 7. **Thrall stories live in a hard world** (points 1666, 1679, 1683, 1727, 1729): rags and an iron collar; chains, cages, guards and hunger are allowed, never required, and vary; realistic cruelty is fine, never gore or excess, never sexual; most are tense, about one in five a small relief inside that world.
 8. **A 1★ event is low stakes,** mostly a slice of life (points 1723-1724); a need item or a toggle is a random day with it, never its arrival (point 1727); a Prestige event is our name spreading and who gives or comes because of it (points 1726, 1733).
-9. **The scene is the picture's prompt** (point 1734): one moment of 40 to 80 words that reads at a glance, the place in one clause by what it is and one material, each person once with the one thing the body does, one action everyone is in; show the act, not people looking at it (point 1658). The picture's own rules are in [art.md](art.md).
+9. **The picture:** an event's writer also writes its picture's scene line; how to write it is the art document's ([art.md](art.md), "One read"; the E-0553 `BRIEF.md` rule 7), not this page's.
 
 ## Part 2: Samples: every example the game gives its AI, and the offline text
 
@@ -130,7 +130,7 @@ A label example ("as "Stoic himbo"", "as "blunt, few words"") was copied under 1
 
 ### 3b. Art pools
 
-Art pools (thrall looks, expressions, work poses) carry the unit-art rules: `ART_RULES` in `specs.mts`, from AGENTS.md's art section and the art tables (hot but safe for work, adults only, the opaque structural covers, no fetish gear, no readable writing, the furry and scaled races), and for poses the pose writer rules in full (E-0206 `pose-writer-rules.md`: the feet first, one cell, hands at head height or below, the weapon placed, the same clothes, no effects, the trade's real job). The designer, 2026-12-09: "for the art, do ensure the guideline for making them from the table, eg "must be hot" and stufs".
+Pools that feed pictures (thrall looks, expressions, work poses) are the art document's: [art.md](art.md#pools-that-feed-pictures) (point 1737).
 
 ## 4. Showing samples in a prompt
 

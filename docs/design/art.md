@@ -110,6 +110,10 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 - **Read for contradictions before drawing.** A reader with no context reads the full rendered prompt: E-0559's caught a hood hiding the face the prompt asked to show, a bare chest in a blizzard and "held gear" with nothing held (D-1214).
 - **Variety comes from the dealt inputs** (place, people, body, archetype, framing, light, beat), never from wording (E-0552, E-0555).
 
+### Pools that feed pictures
+
+Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the pool tool and method; point 1737). Art pools (thrall looks, expressions, work poses) carry the unit-art rules: `ART_RULES` in `specs.mts`, from AGENTS.md's art section and the art tables (hot but safe for work, adults only, the opaque structural covers, no fetish gear, no readable writing, the furry and scaled races), and for poses the pose writer rules in full (E-0206 `pose-writer-rules.md`: the feet first, one cell, hands at head height or below, the weapon placed, the same clothes, no effects, the trade's real job). The designer, 2026-12-09: "for the art, do ensure the guideline for making them from the table, eg "must be hot" and stufs".
+
 ## 6. Who writes what (pts 1705, 1707, 1720)
 
 **Art writing runs on Opus at medium effort; variety reading on Opus at low** (pt 1707; the designer, after trying low: "actually i take it back. put opus medium", "opus low is ok for variety checking i think"): concept tables, picture concepts, place lines and prompt readers alike, unless a step's own page names another effort.
