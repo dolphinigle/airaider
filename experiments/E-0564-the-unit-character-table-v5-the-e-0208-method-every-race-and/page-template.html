@@ -39,7 +39,7 @@ footer{margin:40px 0 30px;color:var(--mut);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}.r{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.6em}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <div class="w">
-<nav><a href="#distribution">1. Mercs: the mix (round 2)</a><a href="#thralls">2. Thralls: dispositions and clothes (round 2)</a></nav>
+<nav><a href="#distribution">1. Mercs: the mix (round 2)</a><a href="#thralls">2. Thralls: dispositions and clothes (round 3)</a></nav>
 <section id="distribution">
 <h1>Archetypes follow the research's ideal, with your adjustments</h1>
 <p class="lede">This is the proposed mix for the new unit character table (E-0564), before anything is written. Each archetype family's share comes from the E-0048 popularity census ideal. The 16 archetypes the game gained after the original table get looks of their own. Bodies and clothing keep the original table's quotas.</p>
@@ -70,12 +70,12 @@ footer{margin:40px 0 30px;color:var(--mut);font-size:14px}
 <div class="ask"><b>Your calls:</b><ol>
 <li><b>Dispositions:</b> the 20 temperaments come from the merc mix on tab 1, through each archetype's temperament. Every temperament gets at least about 2%, as in E-0359. Masochistic and Fearful have no merc archetype behind them, so they sit at that floor.</li>
 <li><b>Captivity dispositions, round 2 (pt 1745):</b> perfectly trained, content in slavery, blind loyalty and violent are raised to Serene's share. That is 2.5% for men; for women Serene sits at the 1.8% floor, so they only rise from 1.5% to 1.8%. Broken will, longing, brainwashed and willing stay at 1.5% (my number). Gagged defiant and gagged obedient draw no gag, so they use Defiant's and Docile's looks.</li>
-<li><b>Clothes, round 2 (pt 1745):</b> no longer all rags. 40% wear their old job's clothes, worn rugged and battered: a gladiator in their old arena armor, a guard in a torn uniform. The other 60% wear rags with a light job piece, like a cook's apron. The 40/60 split is mine. The keepsake is now optional. The cut (bare, open, fitted, covered) follows the merc clothing for both kinds.</li>
+<li><b>Clothes, round 3 (pt 1746):</b> half wear rags and half wear worn-out clothes. The worn-out half takes its clothing family from the merc clothing table, then the outfit is made rugged, used and battered: a gladiator's old arena armor, for example. The rags half is cut bare, open, fitted or covered, and may carry a light job piece, like a cook's apron. The keepsake is optional.</li>
 <li><b>Restraints</b> keep the table you already ruled (pts 1718, 1719), shown at the bottom. The heaviest restraints in a group go to its heaviest-leaning dispositions.</li>
 </ol></div>
 <div class="cols" id="tdisp"></div>
-<h2>Clothes: rags or the old job's clothes, worn</h2>
-<p class="lede">Rags are undyed or dull-dyed, with a light job piece. Worn job clothes keep their old colours, faded and dirtied. A keepsake from the old life is optional, on some looks only. Sexy is fine for some (D-0861).</p>
+<h2>Clothes: half rags, half worn-out clothes</h2>
+<p class="lede">Rags are undyed or dull-dyed, with a light job piece. Worn-out clothes keep their old colours, faded and dirtied. A keepsake from the old life is optional, on some looks only. Sexy is fine for some (D-0861).</p>
 <div class="cols" id="tclothes"></div>
 <div class="cols" id="trags"></div>
 <h2>Restraints: the ruled table</h2>
@@ -106,8 +106,9 @@ document.getElementById('bc').innerHTML=['bodies','clothing'].flatMap(s=>Object.
 
 const T=D.thralls;
 document.getElementById('tdisp').innerHTML=['man','woman'].map(g=>`<div class="panel"><h3>${G[g]}: ${T[g].dispositions.length} dispositions</h3><p class="key"><span><i style="background:var(--bar)"></i>from the merc mix</span><span><i style="background:var(--new)"></i>captivity disposition</span></p>${T[g].dispositions.map(x=>`<div class="r ${x.kind==='captivity'?'new':''}" tabindex="0"><span class="n">${esc(x.name)}</span><span class="t"><span class="p" style="width:${x.share/12*100}%"></span></span><span class="v">${x.share.toFixed(1)}%</span></div><div class="d">About ${x.looks} thrall looks. ${x.from.length?'From: '+esc(x.from.join(', ')):'Only from the player\'s pick on the card'+(x.name==='Brainwashed'?' and the brainwashed archetype':'')+'.'}</div>`).join('')}</div>`).join('');
-document.getElementById('trags').innerHTML=['man','woman'].map(g=>`<div class="panel"><h3>${G[g]}: the cut</h3>${Object.entries(T[g].rags).map(([k,v])=>`<div class="r"><span class="n">${esc(k)}</span><span class="t"><span class="p" style="width:${v/40*100}%"></span></span><span class="v">${v.toFixed(1)}%</span></div>`).join('')}</div>`).join('');
+document.getElementById('trags').innerHTML=['man','woman'].map(g=>`<div class="panel"><h3>${G[g]}: the rags half, by cut</h3>${Object.entries(T[g].rags).map(([k,v])=>`<div class="r"><span class="n">${esc(k)}</span><span class="t"><span class="p" style="width:${v/40*100}%"></span></span><span class="v">${v.toFixed(1)}%</span></div>`).join('')}</div>`).join('');
 document.getElementById('tclothes').innerHTML=`<div class="panel"><h3>Both genders: kind of clothes</h3>${Object.entries(T.man.clothes).map(([k,v])=>`<div class="r"><span class="n">${esc(k)}</span><span class="t"><span class="p" style="width:${v}%"></span></span><span class="v">${v}%</span></div>`).join('')}</div>`;
+document.getElementById('trags').innerHTML+=['man','woman'].map(g=>`<div class="panel"><h3>${G[g]}: the worn-out half, by merc clothing family</h3>${T[g].worn.map(x=>`<div class="r"><span class="n">${esc(x.label)}</span><span class="t"><span class="p" style="width:${x.proposed/40*100}%"></span></span><span class="v">${x.proposed.toFixed(1)}%</span></div>`).join('')}</div>`).join('');
 document.getElementById('trest').innerHTML=[['none',20,'rags only'],['very light',18,'a cord round one wrist, a thin hide collar'],['light',22,'one piece, no chain'],['middle',24,'chained or roped wrists, a collar half the time'],['heavy',16,'a signature piece plus one or two more']].map(([k,v,w])=>`<div class="r"><span class="n">${k}</span><span class="t"><span class="p" style="width:${v/30*100}%"></span></span><span class="v">${v}%</span></div><div class="d" style="display:block">${w}</div>`).join('');
 const show=()=>{const h=location.hash.slice(1)==='thralls'?'thralls':'distribution';for(const id of ['distribution','thralls'])document.getElementById(id).hidden=id!==h;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h))};
 addEventListener('hashchange',show);show();

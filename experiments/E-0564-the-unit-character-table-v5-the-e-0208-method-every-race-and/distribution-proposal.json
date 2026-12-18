@@ -1509,9 +1509,61 @@
     "bare": 17.3
    },
    "clothes": {
-    "rags": 60,
-    "worn job clothes": 40
-   }
+    "rags": 50,
+    "worn-out clothes": 50
+   },
+   "worn": [
+    {
+     "label": "revealing",
+     "proposed": 22.2,
+     "ideal": 22.7
+    },
+    {
+     "label": "skimpy",
+     "proposed": 17.3,
+     "ideal": 17.8
+    },
+    {
+     "label": "non-revealing, body-hugging",
+     "proposed": 14.8,
+     "ideal": 13.8
+    },
+    {
+     "label": "armored",
+     "proposed": 12.8,
+     "ideal": 13.8
+    },
+    {
+     "label": "non-revealing, plain",
+     "proposed": 11.4,
+     "ideal": 10.9
+    },
+    {
+     "label": "skintight",
+     "proposed": 9.9,
+     "ideal": 12.8
+    },
+    {
+     "label": "military",
+     "proposed": 5.4,
+     "ideal": 0
+    },
+    {
+     "label": "uniform, plain",
+     "proposed": 3.0,
+     "ideal": 4.0
+    },
+    {
+     "label": "uniform, body-hugging",
+     "proposed": 2.2,
+     "ideal": 3.0
+    },
+    {
+     "label": "costume",
+     "proposed": 1.0,
+     "ideal": 1.2
+    }
+   ]
   },
   "woman": {
    "dispositions": [
@@ -1784,9 +1836,61 @@
     "bare": 15.6
    },
    "clothes": {
-    "rags": 60,
-    "worn job clothes": 40
-   }
+    "rags": 50,
+    "worn-out clothes": 50
+   },
+   "worn": [
+    {
+     "label": "revealing",
+     "proposed": 25.2,
+     "ideal": 26.2
+    },
+    {
+     "label": "skintight",
+     "proposed": 21.2,
+     "ideal": 22.7
+    },
+    {
+     "label": "skimpy",
+     "proposed": 15.6,
+     "ideal": 16.6
+    },
+    {
+     "label": "uniform, plain",
+     "proposed": 9.1,
+     "ideal": 11.1
+    },
+    {
+     "label": "non-revealing, body-hugging",
+     "proposed": 7.2,
+     "ideal": 6.0
+    },
+    {
+     "label": "armored",
+     "proposed": 7.2,
+     "ideal": 4.5
+    },
+    {
+     "label": "uniform, body-hugging",
+     "proposed": 6.7,
+     "ideal": 8.1
+    },
+    {
+     "label": "military",
+     "proposed": 5.7,
+     "ideal": 0
+    },
+    {
+     "label": "non-revealing, plain",
+     "proposed": 2.0,
+     "ideal": 3.5
+    },
+    {
+     "label": "costume",
+     "proposed": 0.2,
+     "ideal": 1.3
+    }
+   ]
   }
  }
 }

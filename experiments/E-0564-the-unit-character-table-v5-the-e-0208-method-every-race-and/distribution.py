@@ -110,7 +110,7 @@ FLOOR = 2.1
 CAPTIVITY = {'Broken will': 1.5, 'Perfectly trained': 1.5, 'Content in slavery': 1.5, 'Longing': 1.5, 'Brainwashed': 1.5,
              'Willing': 1.5, 'Blind loyalty': 1.5, 'Violent': 1.5}
 CAPT_AS_SERENE = ('Perfectly trained', 'Content in slavery', 'Blind loyalty', 'Violent')  # pt 1745: "around serene level"
-CLOTHES = {'rags': 60, 'worn job clothes': 40}  # pt 1745: not all rags; Claude's split
+CLOTHES = {'rags': 50, 'worn-out clothes': 50}  # pts 1745, 1746 (the designer's split)
 CAPT_SHARED = {'Gagged defiant': 'Defiant', 'Gagged obedient': 'Docile'}
 cut_of = {'revealing': 'open', 'skimpy': 'bare', 'skintight': 'fitted', 'non-revealing, body-hugging': 'fitted', 'uniform, body-hugging': 'fitted'}
 out['thralls'] = {'looks': THRALLS, 'per_table': 105, 'floor': FLOOR, 'captivity_shared': CAPT_SHARED, 'near': NEAR}
@@ -140,7 +140,8 @@ for g in ('man', 'woman'):
             for k, c2 in v['clothing'].items(): c[cut_of.get(k, 'covered')] += c2
             n += 45
     out['thralls'][g] = {'dispositions': sorted(rows, key=lambda r: -r['share']),
-                         'rags': {k: round(100 * v / n, 1) for k, v in c.most_common()}, 'clothes': CLOTHES}
+                         'rags': {k: round(100 * v / n, 1) for k, v in c.most_common()}, 'clothes': CLOTHES,
+                         'worn': out['clothing'][g]}  # pt 1746: the worn-out half takes its family from the merc clothing table
 json.dump(out, open(os.path.join(HERE, 'distribution-proposal.json'), 'w'), indent=1)
 for g in ('man', 'woman'):
     a = out['archetypes'][g]; print(g, 'sum', a['sum'], 'new', a['new_share'], 'original-only', a['original_only'])
