@@ -143,6 +143,8 @@ The first women's table: 304 looks (199 mercs, 105 thralls), `tables/elf-woman/`
 - **Samples:** `sample5/` (one-eyed greatblade veteran, tattooed street boss, baker, fire dancer, anvil-striker thrall).
   Five of five at the first draw, three cyan lines each, faces 99% wide and 96% high. Haiku's read: all match their rows, nothing clearly broken, no nudity, no text; the eyepatch is in all five views (which eye: unsure), the tattoo shows peonies but no waves on the skin, and it was unsure whether the baker's face reads old enough (the others read as adults). On the artifact, tab 5, version 1797602246-85b3.
 
+**Hair (pt 1776):** of 304, about 78 long and loose, 39 braided, 36 in a bun or updo, 35 short (11 of them with shaved sides, a mohawk or a close crop), 30 in a ponytail, 26 bobs, 25 twin tails or braids, 20 curls, the rest between. Cropped to the scalp: two, now one (the anvil-striker thrall got white curls and a new picture). `shares()` and `check` hold the rule for every women's table.
+
 ## Next
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.

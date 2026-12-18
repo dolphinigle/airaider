@@ -66,6 +66,7 @@ def shares(n, kind):
     nc = n if kind == 'merc' else round(n / 2); out.append(f'Clothing families{" of the worn-out half" if kind == "thrall" else ""}: {say(counts({k: v for k, v in q["clothing"].items() if v}, nc))}.')
     if GEN == 'man': out.append(f'Bulge large: about {round(n * q["bulge"]["large"] / 45)} of the bara, musclegut, bear and chubby, and {round(n * q["bulge"].get("large_hunk", 0) / 45)} hunks; the rest none.')
     if GEN == 'woman': k = 2.2 * n / 100; out.append(f'Lusty women: about {round(k)}, always flushed' + (', one of them a lusty sadist.' if kind == 'merc' else '.'))
+    if GEN == 'woman': out.append('Hair: varied in length, cut and texture, and nearly every woman has plenty of it. Bald or cropped to the scalp: ' + ('at most one in this table.' if kind == 'merc' else 'none here.') + f' Mohawks and shaved sides: about {round(2 * n / 100)}.')
     if RACE in B.HAIR and GEN == 'man': out.append(f'Head hair in its own style and colour: about {round(n * B.HAIR[RACE])}; the rest only short fur over the crown. Every one a furry anthro.' if RACE != 'dragonkin' else f'Head hair: about {round(n * B.HAIR[RACE])}.')
     tw = {x['family']: x['twists'] for x in csv.DictReader(open(glob.glob(X + 'E-0048-*/samples/ideal-archetypes.csv')[0])) if x['gender'] == GEN}; tw = {k: ' · '.join(y for y in v.split(' · ') if not re.search(YOUNG, y)) for k, v in tw.items()}; fam = sorted(MIX['archetypes'][GEN]['families'], key=lambda x: -x['proposed'])
     if kind == 'thrall':
@@ -246,6 +247,7 @@ def check():
             for v, k in Counter(x[f] for x in R).items():
                 if k > 1: print('  twice', f, v)
     print('schemes under 35:', tooNear(rows('merc')))
+    if GEN == 'woman': print('bald or cropped to the scalp (at most 1):', [x['id'] for x in rows() if re.search(r'\bbald\b|shaven head|buzz|cropped very short|close-cropped', x['face'])])
 def asdraft(x):
     """a finished row as a draft line, its real clothes in full"""
     th = x['kind'] == 'thrall'; r = x.get('restraint') or ''
