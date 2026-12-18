@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Orc smoke-hive beekeeper",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A caustic orc beekeeper who throws smoking hives and cares only for the bees.",
+  "personality": "caustic, blunt, stubborn, secretly caring",
+  "expression": "curled lip, one brow raised in scorn",
+  "face": "khaki green skin, a messy black crop falling over the forehead, sharp amber eyes under thick angled brows, a strong hooked nose, a curled lip over two medium tusks, a trim black goatee on a square jaw, long pointed ears",
+  "body": "bara",
+  "bodyText": "massive bara build, khaki green skin, huge chest and shoulders, sculpted abs, thick forearms, narrow waist",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work jacket straining over the chest and arms",
+  "clothes": "close-fitting honey-brown canvas beekeeper's jacket buttoned to a short stand collar and straining over the chest and arms, cuffs tied tight with smoke-white cord, smoke-white linen neckcloth, wide bee-black leather belt, fitted bee-black trousers tucked into bee-black boots",
+  "palette": [
+   [
+    "hive brown",
+    "#a46f2a"
+   ],
+   [
+    "smoke white",
+    "#dfe0dc"
+   ],
+   [
+    "bee black",
+    "#24211c"
+   ]
+  ],
+  "kit": "round clay hives trailing pale smoke, slung on a thick throwing rope, with a few honeybees around them",
+  "variant": "clay smoke hives",
+  "work": "Nature: keeps the farm's beehives and harvests the honey and wax"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Orc stone-disc thrower",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet orc who sends heavy stone discs across the valley with perfect calm.",
+  "personality": "quiet, calm, focused, patient",
+  "expression": "level gaze, closed mouth, perfectly composed",
+  "face": "grey-green skin, long straight black hair parted in the centre and falling past the shoulders, quiet grey eyes, straight dark brows, high cheekbones, a long straight nose, a clean-shaven firm jaw, short neat tusks, pointed ears",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk build, grey-green skin, wide throwing shoulders, firm chest, defined abs, powerful long arms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "broad wool robe",
+  "clothes": "broad ankle-length slate-violet wool robe with a deep folded collar closed high on the chest, wide sleeves ending at the elbow, forearms wrapped in pale stone-coloured linen, broad ochre sash wound around the waist, plain pale stone-coloured felt boots",
+  "palette": [
+   [
+    "slate violet wool",
+    "#7d78a0"
+   ],
+   [
+    "ochre sash",
+    "#c99532"
+   ],
+   [
+    "pale stone",
+    "#d3dbd6"
+   ]
+  ],
+  "kit": "heavy, smoothly ground stone throwing discs, each as wide as a dinner plate, with a leather carrying strap",
+  "variant": "stone throwing discs",
+  "work": "Lore: curates the museum's carved stones and old tablets"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Orc cannonball bowler",
+  "archetypeFamily": "genki",
+  "twist": "A jolly orc who bowls cannonballs down hillsides and cheers when they knock rows over.",
+  "personality": "jolly, loud, tireless, friendly",
+  "expression": "huge open grin, bright eyes, flushed cheeks",
+  "face": "light green skin with rosy cheeks, short bouncy ginger curls, a huge curly ginger beard, sparkling green eyes, bushy ginger brows, a broad round nose, a wide grin between two stout blunt tusks, pointed ears",
+  "body": "bear",
+  "bodyText": "big, heavy bear build, light green skin, broad soft chest, large round bare belly, thick strong arms and thighs",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, knotted checked shirt",
+  "clothes": "a cherry-red checked shirt buttoned over the chest and knotted tight just below it, with short turned-up sleeves, his large round belly fully bare, a lawn-green neckerchief, tight navy wool breeches on a plain belt with nothing hanging from it, lawn-green knee socks, sturdy brown shoes",
+  "palette": [
+   [
+    "cherry check",
+    "#e8364f"
+   ],
+   [
+    "bowling navy",
+    "#1e2d5b"
+   ],
+   [
+    "lawn green",
+    "#8fd04a"
+   ]
+  ],
+  "kit": "large polished iron cannonballs in a stout rope carrying net",
+  "variant": "bowled iron cannonballs",
+  "work": "Athletics: rolls and stacks heavy logs in the Work Yard",
+  "lowerGarment": "tight navy wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Orc net-throwing hunter",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A devoted orc who copies a legendary hunter's throwing nets, gear and slow, steady walk.",
+  "personality": "devoted, admiring, earnest, determined",
+  "expression": "shining, admiring eyes and a hopeful half-smile",
+  "face": "sage green skin, a young adult man's handsome face, dark brown hair in one thick braid over the shoulder with small bone beads, loose strands at the temples, wide admiring green eyes, soft straight brows, a short broad nose, a clean-shaven jaw, small even tusks, pointed ears",
+  "body": "hunk",
+  "bodyText": "athletic, muscular hunk build, sage green skin, full chest, firm abs, strong bare upper arms, sturdy legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered leather armour with fishbone",
+  "clothes": "moulded chest plate of wine-dyed boiled leather over a sleeveless dark brown tunic, a single large shoulder guard of layered pale fishbone, long marigold scarf wound around the neck with its ends down the back, bare upper arms, wine leather bracers, fitted dark brown trousers, laced hunting boots with fishbone toggles",
+  "palette": [
+   [
+    "fishbone",
+    "#e9e6da"
+   ],
+   [
+    "wine leather",
+    "#7a2440"
+   ],
+   [
+    "idol marigold",
+    "#f2a81d"
+   ]
+  ],
+  "kit": "weighted rope throwing nets edged with small iron sinkers, one spare net folded in a hide bag",
+  "variant": "weighted throwing nets",
+  "work": "Survival: nets river fish and wildfowl for the company's stores"
+ }
+]

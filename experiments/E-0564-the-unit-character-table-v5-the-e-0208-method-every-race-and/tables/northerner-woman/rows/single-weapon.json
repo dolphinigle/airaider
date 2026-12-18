@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Nordic broadsword raider",
+  "archetypeFamily": "genki",
+  "twist": "A joyful Nordic raider who greets every foe loudly and swings her broadsword with both cheeks glowing.",
+  "personality": "joyful, loud, tireless, brave, friendly",
+  "expression": "a wide open grin, bright eyes, glowing cheeks",
+  "face": "a Nordic face, an adult woman with fair skin and freckles over a short straight nose, broad high cheekbones with a rosy glow, wide blue eyes, full golden brows, a big white smile; golden-blond hair in two thick bouncy braids to the chest with a full fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm legs; fair skin with freckles over the bare shoulders and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short battle dress with a keyhole neckline and bare shoulders",
+  "clothes": "a short bright teal wool battle dress, fitted to the waist and flaring to mid-thigh over teal shorts, with a keyhole neckline, bare shoulders and fox-orange woven trim, a wide brown leather belt with a bronze buckle, separate cream wool sleeves from the upper arm to the wrist, knee-high boots topped with fox-orange fur, bare thighs",
+  "palette": [
+   [
+    "bright teal",
+    "#17a08c"
+   ],
+   [
+    "fox orange",
+    "#e67f2c"
+   ],
+   [
+    "cream wool",
+    "#f3e6cb"
+   ]
+  ],
+  "kit": "a broad straight one-handed Viking sword with a bronze ring on its hilt, and a fur-edged leather scabbard",
+  "variant": "ring-hilted broadsword",
+  "work": "cooking: stirs the big stew pots and serves the mess hall",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Slavic wandering swordswoman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solitary Slavic swordswoman in a long coat who protects villages and leaves before morning.",
+  "personality": "solitary, calm, dutiful, quiet, kind",
+  "expression": "a solemn, level gaze, lips closed",
+  "face": "a Slavic face, an adult woman with pale cool skin, a long oval shape, high wide cheekbones, a slim straight nose, deep-set solemn silver-grey eyes under straight dark brows, pale lips; long straight dark-ash hair parted at the side, falling past the chest from under her hood",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders and forearms; pale cool skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hooded travelling kaftan",
+  "clothes": "an ankle-length rain-grey wool travelling kaftan with a straight loose cut, crossed over at the front and edged in birch white, a deep soft hood, a long deep maroon scarf wrapped around the neck, a narrow maroon cloth sash, plain dark grey trousers, worn black leather boots and fingerless gloves",
+  "palette": [
+   [
+    "rain grey",
+    "#8d99a3"
+   ],
+   [
+    "deep maroon",
+    "#551a28"
+   ],
+   [
+    "birch white",
+    "#ece9e0"
+   ]
+  ],
+  "kit": "a plain straight arming sword with a simple steel crossguard and a maroon-wrapped grip, and an undecorated dark scabbard",
+  "variant": "plain arming sword",
+  "work": "crafting: shapes planks and pegs for doors, shutters and fences in the woodworking shop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Slavic star-queen swordswoman",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A loud, gracious Slavic swordswoman who calls herself an exiled star queen and fights for her throne.",
+  "personality": "theatrical, proud, gracious, loud, fearless",
+  "expression": "a grand, confident smile, chin high",
+  "face": "a Slavic face, an adult woman with porcelain-pale skin, sculpted high cheekbones, a proud high-bridged nose, sharply arched black brows, one gold eye and one blue eye with long dark lashes, deep rose lips; glossy black hair in a thick high tail that falls to the waist, two long locks framing the face, a slim bronze circlet low on the brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong sword arms; smooth porcelain-pale skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale hauberk with a cape",
+  "clothes": "a burnished bronze scale hauberk shaped to the waist and ending at mid-thigh, large overlapping dragon-like scales on the shoulders, a pale starlight silk collar and split underskirt, a sweeping star-blue cape lined in pale starlight and held by two bronze clasps, star-blue leggings, bronze plated gauntlets and knee-high plated boots",
+  "palette": [
+   [
+    "burnished bronze",
+    "#b5793a"
+   ],
+   [
+    "star blue",
+    "#1c2f7a"
+   ],
+   [
+    "pale starlight",
+    "#e9e4f5"
+   ]
+  ],
+  "kit": "a long-bladed one-handed sword of plain steel with a simple bronze guard, and a star-blue scabbard",
+  "variant": "plain long-bladed sword",
+  "work": "smithing: rivets scales and mends mail in the armoury",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Nordic hand-axe farmer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kindly Nordic farmer, strong and steady, who protects her neighbours with one trusty hand axe.",
+  "personality": "kind, steady, hard-working, protective, modest",
+  "expression": "a soft, warm smile, gentle eyes",
+  "face": "a Nordic face, an adult woman with fair clear skin and rosy cheeks, a soft heart shape with broad cheekbones, a rounded nose, warm blue eyes with laugh lines, light brows, full pink lips; long loose wavy wheat-blond hair to the waist, parted in the centre, with one small braid beside the face",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, firm shoulders and capable arms from farm work; fair, rosy skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit dress with sheepskin shoulders",
+  "clothes": "a snug heather-purple ribbed wool knit dress with a high neck and long sleeves, close from shoulder to hip and ending at the knee, a short cream sheepskin mantle over the shoulders tied with a leather cord, a broad hay-coloured leather belt with an axe loop, thick cream wool stockings, sturdy laced brown leather boots",
+  "palette": [
+   [
+    "heather",
+    "#a886b8"
+   ],
+   [
+    "sheepskin",
+    "#ecdcbf"
+   ],
+   [
+    "hay",
+    "#cda64a"
+   ]
+  ],
+  "kit": "a single bearded hand axe with a well-worn ash handle and a hay-coloured leather grip",
+  "variant": "bearded hand axe",
+  "work": "nature: ploughs, sows and brings in the barley on the farm",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

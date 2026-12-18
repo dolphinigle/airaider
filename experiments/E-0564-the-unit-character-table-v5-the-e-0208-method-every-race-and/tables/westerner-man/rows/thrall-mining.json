@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "European tunnel-propper thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightful European tunnel propper who snarls at everyone and shelters the pit ponies tenderly.",
+  "personality": "gruff, fierce, protective, secretly tender",
+  "expression": "a low snarl, his one open eye glaring",
+  "face": "a European face with fair, soot-streaked skin, a heavy brow, a broad straight nose and a wide square jaw under thick black stubble; a black mohawk with shaved sides; one hazel eye, the left eye scarred shut by a bold vertical cut from brow to cheek",
+  "body": "bara",
+  "bodyText": "towering and hugely muscled, a massive chest, sculpted abs and thick arms, fair skin streaked with soot",
+  "mark": "eye: left eye scarred shut by a vertical cut",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug coal-dark brown hide loincloth with frayed edges, a tan rope belt with nothing hanging from it, dust-grey cloth knee pads, chest, belly and thighs bare, bare feet",
+  "palette": [
+   [
+    "coal brown",
+    "#3b322d"
+   ],
+   [
+    "rope tan",
+    "#a38a5f"
+   ],
+   [
+    "dust grey",
+    "#85807a"
+   ]
+  ],
+  "kit": "a short, thick timber prop",
+  "variant": "timber prop",
+  "work": "Mining: sets the timber props that hold up the coal tunnels",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A tunnel propper who tended the pit ponies",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, taut against his bare chest, with a spiked iron collar round his neck and a heavy iron manacle on each wrist.",
+  "jobPiece": "a short timber prop",
+  "keepsake": "",
+  "lowerGarment": "a snug coal-dark brown hide loincloth with frayed edges"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Roman sulphur-miner thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary Roman sulphur miner who lost everything and no longer expects the sun to help.",
+  "personality": "weary, bitter, quiet, resigned",
+  "expression": "a tired, empty look, his mouth set flat",
+  "face": "a Roman face with fair, sallow skin, a high-bridged nose, deep-set eyes with dark shadows beneath and strong cheekbones; limp dark brown hair falling over the brow, an unkempt dark brown beard; dull grey eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy sloping shoulders and thick forearms, fair, sallow skin dusted with yellow",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose ash-grey sackcloth gown down to the shins, blotched with sulphur-yellow stains and patched in umber, a torn grey cowl lying round the shoulders, wide frayed sleeves to the elbow, feet bound in umber rags",
+  "palette": [
+   [
+    "sulphur stain",
+    "#b3a653"
+   ],
+   [
+    "ash grey",
+    "#8a867c"
+   ],
+   [
+    "umber",
+    "#5d4b3a"
+   ]
+  ],
+  "kit": "a cracked wicker ore basket with lumps of yellow sulphur",
+  "variant": "ore basket",
+  "work": "Mining: gathers and hauls broken ore out of the mine",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Broken will",
+  "before": "A sulphur miner who lost his home and family",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, joined by a short dark chain, and a rough flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a cracked ore basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "European rock-driller thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A sociable European rock driller who enjoys hard work and cheers on the men beside him.",
+  "personality": "friendly, hearty, tireless, encouraging",
+  "expression": "a broad, sweaty, satisfied grin",
+  "face": "a European face with fair skin sunburnt across the nose, a friendly broad shape, a rounded nose, a strong chin and smile lines; short, messy wheat-brown hair, clean-shaven; bright blue eyes",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and well muscled, a full chest, firm abs and strong thighs, fair skin with sunburnt shoulders",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with work breeches",
+  "clothes": "snug faded blue canvas breeches rolled high on the thighs, scuffed and patched in stone white, worn brown hide braces over a bare chest, scuffed brown ankle boots, arms and legs bare",
+  "palette": [
+   [
+    "faded blue",
+    "#647f95"
+   ],
+   [
+    "stone white",
+    "#cdc8ba"
+   ],
+   [
+    "hide brown",
+    "#7b593b"
+   ]
+  ],
+  "kit": "a long iron drilling rod with a chisel tip",
+  "variant": "drilling rod",
+  "work": "Mining: drills holes in the rock face to split stone",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Masochistic",
+  "before": "A rock driller in a hillside stone quarry",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thick, rough iron cuff sits tight on each wrist, with no chain between them.",
+  "jobPiece": "a long iron drilling rod",
+  "keepsake": "",
+  "lowerGarment": "snug faded blue canvas breeches rolled high on the thighs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Roman catacomb-digger thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A serene Roman catacomb digger who believes that patient work in the dark is prayer.",
+  "personality": "serene, devout, patient, steadfast",
+  "expression": "a calm, steady gaze with a faint smile",
+  "face": "a Roman face with fair, cave-pale skin, a long straight nose, high cheekbones and a smooth, broad forehead; head hair cropped to dark fuzz, a long, full black beard; calm light grey eyes",
+  "body": "bara",
+  "bodyText": "massive and statuesque, a deep chest, sculpted abs and heavy round shoulders, fair, cave-pale skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close, long-sleeved jacket of candle-smoked buff sackcloth, fitted to the deep chest and waist and tied down the front with a row of fat wax-white cord knots, a small pointed hood lying back on the shoulders, an earth-brown patch at each elbow, a frayed hem at the hip, narrow earth-brown trousers frayed at the knee, bare calves, simple earth-brown rag shoes",
+  "palette": [
+   [
+    "smoked buff",
+    "#b49d76"
+   ],
+   [
+    "wax white",
+    "#dfd5bd"
+   ],
+   [
+    "earth",
+    "#6a5140"
+   ]
+  ],
+  "kit": "a small lit clay oil lamp and a broad iron digging trowel",
+  "variant": "lamp and trowel",
+  "work": "Mining: digs out narrow side tunnels and clears loose stone",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "A catacomb digger who carved tombs for the poor",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a clay oil lamp and trowel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "European pick-champion thrall",
+  "archetypeFamily": "rival",
+  "twist": "A driven European pick champion who must break more rock than any man in the tunnel.",
+  "personality": "competitive, proud, stubborn, fiery",
+  "expression": "a hard glare with a challenging sneer",
+  "face": "a European face with fair skin smudged with rock dust, a sharp jaw, a narrow straight nose, angular brows and a nick in one ear; spiked dark red hair, clean-shaven; blazing green eyes",
+  "body": "hunk",
+  "bodyText": "compact and hard-muscled, a defined chest, tight waist and powerful forearms, fair, dusty skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide",
+  "clothes": "a one-piece faded-orange work hide, skintight from chest to ankle, held by two wide scuffed-black straps buckled over the bare shoulders, a square-cut neckline showing the upper chest, ore-grey patches at the knees and one hip, arms bare, battered black boots",
+  "palette": [
+   [
+    "faded orange",
+    "#b5693a"
+   ],
+   [
+    "scuffed black",
+    "#38363a"
+   ],
+   [
+    "ore grey",
+    "#85888c"
+   ]
+  ],
+  "kit": "a double-pointed miner's pick with a worn ash handle",
+  "variant": "double-pointed pick",
+  "work": "Mining: breaks hard rock at the ore face",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A champion of the miners' rock-breaking contests",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden wrist stock bound in rough iron holds both wrists in front of him, and a broad riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a double-pointed miner's pick",
+  "keepsake": ""
+ }
+]

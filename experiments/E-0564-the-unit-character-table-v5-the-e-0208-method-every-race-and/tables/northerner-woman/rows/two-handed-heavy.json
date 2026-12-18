@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Slavic great-mace captain",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding Slavic captain whose great flanged mace leads the charge and steadies every soldier.",
+  "personality": "commanding, steady, brave, fair-minded",
+  "expression": "level, confident gaze with a slight, assured smile",
+  "face": "a Slavic face, fair skin with a little colour from the wind, broad high cheekbones, a straight strong nose, full lips, level dark-gold brows, resolute blue eyes, a long thick wheat-gold braid falling from under her helm",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, strong soft thighs, firm shoulders, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mirror-plate over mail",
+  "clothes": "a gilded mirror-plate cuirass with a large round polished chest plate, worn over a knee-length steel mail coat with elbow-length sleeves, gilded forearm guards, a broad red leather belt, a war-red wool cloak clasped at both shoulders, close red trousers, steel-plated knee boots and a low steel helm with a short gilded spire and an open face",
+  "palette": [
+   [
+    "burnished gold",
+    "#cc9a35"
+   ],
+   [
+    "war red",
+    "#a81e26"
+   ],
+   [
+    "steel",
+    "#9aa3ab"
+   ]
+  ],
+  "kit": "a great two-handed mace with a long red-wrapped steel haft and a heavy head of gilded flanges",
+  "variant": "great flanged mace",
+  "work": "Leadership: drills the company's new recruits as drill trainer",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Nordic Dane-axe sellsword",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, practical Nordic sellsword whose long Dane axe finishes the work she was paid for.",
+  "personality": "cold, practical, disciplined, blunt",
+  "expression": "flat, measuring stare, mouth set straight",
+  "face": "a Nordic face, weathered fair skin, a long narrow face with hard cheekbones, a high-bridged nose, thin straight brows, a firm jaw, flat grey eyes, ash-brown hair pulled back into one hard, tight braid",
+  "body": "athletic",
+  "bodyText": "lean and toned, firm square shoulders, strong forearms, a flat hard stomach, long powerful thighs, weathered fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted felt war tunic",
+  "clothes": "a tight, high-collared war tunic of hardened gravel-grey felt, hip length with long close sleeves and dried-blood red stitching along the seams, a wide belt of linked black iron plates, black iron wrist guards, plain close-fitting dark red wool hose and heavy black hide boots with iron toe caps",
+  "palette": [
+   [
+    "gravel",
+    "#7d7467"
+   ],
+   [
+    "dried blood",
+    "#6e2a24"
+   ],
+   [
+    "iron black",
+    "#2a2d2f"
+   ]
+  ],
+  "kit": "a long Dane axe with a plain ash haft and a broad, thin, dark iron blade, a small whetstone pouch at her belt",
+  "variant": "long Dane axe",
+  "work": "Athletics: fells, splits and stacks logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Slavic greatsword hussar",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-cheeked Slavic officer who guards her comrades with a heavy greatsword and denies worrying.",
+  "personality": "proud, prickly, protective, easily flustered",
+  "expression": "indignant frown with a hot blush across her cheeks",
+  "face": "a Slavic face, an adult heart-shaped face with fair skin that flushes easily, wide cheekbones, a slightly upturned nose, arched brows drawn together, bright green eyes, strawberry-blond twin braids looped up behind her ears and tied with blush-red ribbons",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, toned arms and strong thighs, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "hussar cavalry uniform",
+  "clothes": "a short, fitted hussar-blue dolman jacket buttoned to a high collar, with rows of silver cord across the front, a blush-red waist sash, a blue pelisse jacket edged in silver-grey fur hanging from her left shoulder on a silver cord, a pleated white wool skirt to mid-thigh over opaque dark blue leggings, white gloves and black knee boots with silver tassels",
+  "palette": [
+   [
+    "hussar blue",
+    "#2c4fb0"
+   ],
+   [
+    "silver cord",
+    "#cfd6dc"
+   ],
+   [
+    "blush red",
+    "#d4525f"
+   ]
+  ],
+  "kit": "a broad, heavy greatsword with a straight double-edged blade, a wide silvered crossguard and a blue leather grip",
+  "variant": "broad heavy greatsword",
+  "work": "Tailoring: mends and fits the company's uniforms with needle and thread",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Nordic warhammer arena star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glorious Nordic arena favourite who swings a huge warhammer and salutes the roaring stands.",
+  "personality": "dazzling, bold, proud, generous, fearless",
+  "expression": "wide, dazzling grin with bright, daring eyes",
+  "face": "a Nordic face, sun-kissed fair skin with a warm glow, a strong oval face, high wide cheekbones, a bold straight nose, full crimson-painted lips, dazzling blue eyes, a huge mass of flame-red curls swept up high from her brow and tumbling past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, a strong bare waist, wide hips, soft strong thighs, muscular arms, sun-kissed fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "spiked arena two-piece",
+  "clothes": "a short, moulded dark iron breastplate studded with blunt spikes and held by crossed crimson leather straps, bare shoulders and a bare midriff, a wide iron trophy belt hung with ivory tusks and round medals, a short ivory fur kilt over crimson hide shorts, one spiked iron shoulder plate, crimson forearm wraps and fur-topped iron-shod boots",
+  "palette": [
+   [
+    "hot crimson",
+    "#e11d48"
+   ],
+   [
+    "trophy ivory",
+    "#eadfc6"
+   ],
+   [
+    "dark iron",
+    "#3b3d44"
+   ]
+  ],
+  "kit": "an oversized two-handed warhammer with a huge square dark iron head, ivory-inlaid sides and a crimson-wrapped haft",
+  "variant": "oversized warhammer",
+  "work": "Artistry: performs rousing songs and strongwoman juggling on the company's stage",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "orcish"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Nordic violin maker",
+  "archetypeFamily": "kuudere",
+  "twist": "A reserved, exact Nordic violin maker who hears the smallest flaw and says nothing about it.",
+  "personality": "reserved, exact, patient, observant",
+  "expression": "cool, level gaze, lips closed, one brow very slightly raised",
+  "face": "a Nordic face, a grown woman's, long and fine-boned, with pale, cool-toned skin, high flat cheekbones, a straight narrow nose and thin pale brows; cool light-blue eyes under straight lashes; ice-blond hair combed smooth from a side parting into a sleek low ponytail",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, pale smooth skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted instrument maker's uniform",
+  "clothes": "a narrow ink-aubergine wool waistcoat with a close row of small horn buttons, cut tight to the waist, over a crisp fresh-celadon blouse with a high collar and sleeves held above the wrist by varnish-orange leather bands; a slim calf-length aubergine wool skirt with a short back slit, dark stockings and varnish-orange laced ankle boots",
+  "palette": [
+   [
+    "varnish orange",
+    "#d4561c"
+   ],
+   [
+    "fresh celadon",
+    "#8ecfa0"
+   ],
+   [
+    "ink aubergine",
+    "#3a1f4d"
+   ]
+  ],
+  "kit": "an unstrung, half-varnished violin body and a tiny brass finger plane",
+  "variant": "violin making",
+  "work": "crafting: builds and repairs wooden instruments in the workshop",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Slavic catapult builder",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm, unshakable Slavic who builds catapults and tests every beam with her own weight.",
+  "personality": "calm, steadfast, practical, brave",
+  "expression": "steady, serious look, jaw set, quietly confident",
+  "face": "a Slavic face, a grown woman's, strong and handsome, with fair, weathered skin, broad high cheekbones, a square jaw, a firm straight nose and thick dark brows; deep-set grey-green eyes; dark ash-brown hair drawn back into one tight, thick braid",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm wide shoulders, strong arms, a flat hard stomach, powerful thighs, fair weathered skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar vest over work clothes",
+  "clothes": "a short sleeveless vest of gunsteel-blue lamellar plates laced with dark brown cord, ending at the waist, over an ochre linen work tunic with the sleeves rolled above the elbow; plain steel forearm guards, a broad dark brown belt set with steel plates, fitted dark brown wool trousers and heavy iron-toed boots",
+  "palette": [
+   [
+    "gunsteel blue",
+    "#56687a"
+   ],
+   [
+    "ochre",
+    "#c58b2c"
+   ],
+   [
+    "dark brown",
+    "#3a281d"
+   ]
+  ],
+  "kit": "a great iron wood auger with a wooden crossbar handle, and a heavy beechwood mallet",
+  "variant": "siege engine building",
+  "work": "crafting: cuts, bores and joins heavy timber for siege engines in the workshop",
+  "heritage": "slavic",
+  "skin": "fair, weathered",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Nordic tankard carver",
+  "archetypeFamily": "lusty",
+  "twist": "A merry, flushed Nordic who carves tankards and flirts frankly with everyone who drinks from them.",
+  "personality": "merry, frank, flirtatious, generous",
+  "expression": "deeply flushed cheeks, heavy-lidded eyes, a warm open-mouthed grin",
+  "face": "a Nordic face, a grown woman's, full and sensual, with rosy skin deeply flushed over the cheeks and nose, wide rounded cheekbones, a short straight nose and a broad full-lipped mouth; heavy-lidded blue eyes; strawberry-blond hair in thick tousled waves falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs, rounded shoulders, rosy fair skin flushed at the chest and shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "backless leather one-piece",
+  "clothes": "a short burgundy leather carver's one-piece with a sturdy stitched bib front and high thigh-length legs, the back fully bare but for two wide mead-gold straps crossing between the shoulder blades; a narrow mead-gold belt with a brass buckle, bare arms and legs, and burgundy ankle boots with thick turned-down cuffs of pale fur",
+  "palette": [
+   [
+    "mead gold",
+    "#e2a32b"
+   ],
+   [
+    "burgundy",
+    "#7b1c34"
+   ],
+   [
+    "pale fur",
+    "#eadfcd"
+   ]
+  ],
+  "kit": "a big wooden tankard carved with leaping stags, and a small hooked carving knife",
+  "variant": "tankard carving",
+  "work": "crafting: hollows and carves wooden tankards and cups in the workshop",
+  "heritage": "nordic",
+  "skin": "fair, rosy",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Slavic sleigh painter",
+  "archetypeFamily": "brat",
+  "twist": "A smug Slavic sleigh painter who thinks no artist matches her and demands that everyone agree.",
+  "personality": "smug, proud, demanding, talented",
+  "expression": "smug half-smile, chin lifted, eyes narrowed in challenge",
+  "face": "a Slavic face, a grown woman's, sharply pretty, with clear fair skin, high slanting cheekbones, a pointed chin, a slim upturned nose and arched brows; sharp blue eyes with long dark lashes; pale pink-blond hair in two high ponytails that fall in thick curls, tied with carmine ribbons",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear narrow waist, round hips, slim arms, clear fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open jacket over a low bodice",
+  "clothes": "a short turquoise felt jacket painted with gold-leaf scrolls and flowers and edged in white fur, worn open over a low-cut carmine laced bodice that shows her collarbones and cleavage; a flounced knee-length carmine skirt with a turquoise hem band, white stockings and turquoise heeled boots with gold-leaf trim",
+  "palette": [
+   [
+    "turquoise",
+    "#1fa6a6"
+   ],
+   [
+    "carmine",
+    "#c21f3a"
+   ],
+   [
+    "gold leaf",
+    "#e6bd4a"
+   ]
+  ],
+  "kit": "a wide soft gilding brush and a small wooden carrier of open paint pots",
+  "variant": "sleigh painting",
+  "work": "crafting: paints and gilds carved sleighs and woodenware in the workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Nordic ski maker",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Nordic ski maker who fits each pair herself and gives advice with a wink.",
+  "personality": "warm, teasing, capable, attentive",
+  "expression": "warm, knowing smile with a playful glint in the eyes",
+  "face": "a Nordic face, a grown woman's, soft and oval, with fair skin, rosy cheeks, broad gentle cheekbones, dimples and a slightly rounded nose; warm green eyes with faint laugh lines; light ash-blond hair in a loose, thick fishtail braid over one shoulder, with soft strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm legs, capable hands, fair rosy skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knitted dress",
+  "clothes": "a close-knit raspberry wool dress to mid-thigh with a band of snow-white eight-pointed stars across the shoulders and cuffs, a high folded collar and long snug sleeves; thick lake-teal wool leggings, a wide teal woven sash with loops for small tools, and snow-white felt boots with raspberry lacing",
+  "palette": [
+   [
+    "raspberry",
+    "#b5315e"
+   ],
+   [
+    "snow",
+    "#f3f6f4"
+   ],
+   [
+    "lake teal",
+    "#3f9db0"
+   ]
+  ],
+  "kit": "a two-handled drawknife and a shoulder-high pair of pale birch skis with curved tips",
+  "variant": "ski making",
+  "work": "crafting: shaves, bends and fits birch skis in the workshop",
+  "heritage": "nordic",
+  "skin": "fair, rosy",
+  "dress": "northern"
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Orc tomb-gate guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A resolute orc tomb-gate guard whose stone-lion spirit protects whoever his master names.",
+  "personality": "resolute, silent, loyal, steady",
+  "expression": "level, unmoving stare, firm closed mouth",
+  "face": "a strong, square adult orc face with stone-grey green skin, solid squared tusks, a straight broad nose and a clean heavy jaw; long black hair bound in a straight column down his back; straight black brows over unmoving bronze eyes",
+  "body": "bara",
+  "bodyText": "towering bara build, huge square shoulders, thick chest and sculpted abs, heavy arms, smooth stone-grey green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a padded shirt straining over the arms and chest",
+  "clothes": "faded granite-blue padded guard tunic stretched tight over the chest and arms, high collar, tight sleeves with patched sandstone elbows, scuffed aged-bronze buckles down one side, fitted sandstone trousers, battered hide greaves, worn boots",
+  "palette": [
+   [
+    "granite blue",
+    "#5f6d7d"
+   ],
+   [
+    "sandstone",
+    "#b89d78"
+   ],
+   [
+    "aged bronze",
+    "#86704a"
+   ]
+  ],
+  "kit": "a fist-sized carved stone-lion seal, with a grey stone-lion spirit the size of a large dog at his side",
+  "variant": "stone-lion seal",
+  "work": "Spirit: gladiator drills, training his stone-lion spirit to guard and block for the arena",
+  "disposition": "Blind loyalty",
+  "before": "A guard at the gate of an old royal tomb",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "carved stone-lion seal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Orc beekeeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A soft-hearted orc beekeeper whose golden bee spirits hum around him and calm every bout.",
+  "personality": "gentle, patient, soft-hearted, obedient",
+  "expression": "soft, sleepy smile with warm eyes",
+  "face": "a broad, kind adult orc face with warm pear-green skin, soft short tusks, a wide rounded nose and full cheeks; fuzzy light-brown hair and a thick fuzzy light-brown beard; sweet honey-brown eyes with smile lines",
+  "body": "bear",
+  "bodyText": "big, heavy bear build, wide soft chest and solid belly, thick strong arms, warm pear-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "round, roomy honey-grey sacking tunic to the shins with a wide neckline and wide elbow-length sleeves, big pollen-yellow patches at the hem and one shoulder, a braided straw-brown belt, bare feet",
+  "palette": [
+   [
+    "honey grey",
+    "#b0a07c"
+   ],
+   [
+    "pollen yellow",
+    "#cfa944"
+   ],
+   [
+    "straw brown",
+    "#846745"
+   ]
+  ],
+  "kit": "a small woven straw hive lantern glowing gold, with a few golden bee spirits humming around it",
+  "variant": "woven hive lantern",
+  "work": "Spirit: gladiator drills, guiding his bee spirits to surround and slow a sparring partner",
+  "disposition": "Docile",
+  "before": "A beekeeper with hives beside a village orchard",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A pair of rawhide cuffs tied with cord, one on each wrist and not joined.",
+  "jobPiece": "small woven hive lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Orc gravedigger thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A dreadful-looking orc graveyard digger who adores his hedgehog spirit and his kind trainer.",
+  "personality": "gruff, tender, devoted, protective",
+  "expression": "fearsome heavy scowl with fond, warm eyes",
+  "face": "a rugged, brooding adult orc face with gloomy blackish-green skin, snaggled fierce tusks, a hooked nose, hollow cheekbones and a bare strong chin; stringy black hair to the waist with a few strands across the face; heavy black brows over warm ruby eyes",
+  "body": "musclegut",
+  "bodyText": "massive musclegut build, big muscles with a big round belly, thick forearms and digger's shoulders, gloomy blackish-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged grave-black burial shroud wound in wide slanting bands round his chest and down the whole of one arm to the wrist, a torn end trailing behind the shoulder, the other shoulder and arm and his big round belly bare, loose dirt-brown trousers with dull-lilac patches at the knees and a knotted rag waistband, a dull-lilac cloth strip wrapped round the bare palm, bare feet",
+  "palette": [
+   [
+    "grave black",
+    "#38353a"
+   ],
+   [
+    "dirt brown",
+    "#67503f"
+   ],
+   [
+    "dull lilac",
+    "#8a7b97"
+   ]
+  ],
+  "kit": "a worn iron digging spade with a wooden shaft, and a small glowing lilac hedgehog spirit beside him",
+  "variant": "iron grave spade",
+  "work": "Spirit: gladiator drills, practising spade blows while his hedgehog spirit throws glowing quills",
+  "disposition": "Devoted",
+  "before": "A gravedigger who tended a poor town's graveyard",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, one closed over the shroud cloth, joined by a short dark chain, and a thick rough-hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "iron digging spade",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Orc river-elder thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A tranquil old orc river elder who asks his salmon spirit's blessing before every fight.",
+  "personality": "tranquil, wise, respectful, patient",
+  "expression": "calm, faint smile with lowered lids",
+  "face": "a handsome, dignified old orc face with wrinkled blue-sage skin, long river-smoothed tusks, high cheekbones and deep laugh lines; white hair in many thin braids past the shoulders and a long braided white beard; white brows over serene pale-aqua eyes",
+  "body": "mature",
+  "bodyText": "mature build, still broad-shouldered and firm, lean strong arms, weathered blue-sage skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robes",
+  "clothes": "long, loose shaman's robe in faded river blue with wide sleeves and a water-stained, mended hem, a frayed reed-coloured shawl with a reed fringe round the shoulders, a faded salmon-pink cloth sash, bare feet",
+  "palette": [
+   [
+    "river blue",
+    "#57788e"
+   ],
+   [
+    "reed",
+    "#b4a16a"
+   ],
+   [
+    "salmon pink",
+    "#c98a77"
+   ]
+  ],
+  "kit": "a shoulder-high driftwood staff, with a glowing salmon-pink fish spirit swimming round its top",
+  "variant": "driftwood spirit staff",
+  "work": "Spirit: gladiator drills, teaching calm breathing and striking with water from his salmon spirit",
+  "disposition": "Serene",
+  "before": "The elder of a fishing clan on a great river",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided reed cord tied round one wrist.",
+  "jobPiece": "driftwood staff",
+  "keepsake": "a small carved wooden salmon charm in faded pink, on a neck cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Orc volcano-priest thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A burning-hearted orc volcano priest whose ember hawk spirit carries his unshaken prayers.",
+  "personality": "fervent, unbending, proud, enduring",
+  "expression": "burning, intense gaze with a set jaw",
+  "face": "a sharp, striking adult orc face with volcanic dark-olive skin, ash-whitened tusks, a strong straight nose and hard cheekbones; a smooth bald head and a narrow black chin braid; angled black brows over glowing ember-orange eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad bare chest, carved abs, strong thighs, volcanic dark-olive skin with a sheen of sweat",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "fitted ash-white linen loincloth knotted at the hips, with singed ember-orange edges, a soot-dark cord belt with nothing hanging from it, bare chest, bare legs and bare feet",
+  "lowerGarment": "fitted ash-white linen loincloth knotted at the hips",
+  "palette": [
+   [
+    "ash white",
+    "#cfc8bb"
+   ],
+   [
+    "soot",
+    "#3d3735"
+   ],
+   [
+    "ember orange",
+    "#c2693a"
+   ]
+  ],
+  "kit": "a small smoking clay censer on a short cord, with an ember hawk spirit of glowing orange fire above it",
+  "variant": "smoking clay censer",
+  "work": "Spirit: gladiator drills, sending his ember hawk spirit to dive at practice targets",
+  "disposition": "Enduring",
+  "before": "A priest who kept the fire shrine of a volcano",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden wrist stock holds both wrists in front of his bare chest, his forearms flexed against it, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "smoking clay censer",
+  "keepsake": ""
+ }
+]

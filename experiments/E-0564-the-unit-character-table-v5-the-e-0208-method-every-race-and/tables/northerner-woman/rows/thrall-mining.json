@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Nordic mine-rescue captain thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A silent Nordic mine-rescue captain who lost her crew and now loads coal without hope.",
+  "personality": "silent, grieving, dutiful, gentle",
+  "expression": "empty, distant stare, lips slightly parted",
+  "face": "a Nordic face, adult and finely boned, pallid fair skin with a smudge of coal dust, high broad cheekbones over hollow cheeks, a straight nose, tired shadows under empty pale blue eyes, dull ash-blond hair, long, loose and tangled, falling past her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, pallid fair skin, coal-dusted forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose coal-dark blanket-wool tunic falling to the shins, drooping shoulder seams, wide elbow-length sleeves, a ragged neckline where the hood was torn away, a faded orange band stitched round the frayed hem, dust-grey cloth wraps on her feet",
+  "palette": [
+   [
+    "coal",
+    "#3C3B3D"
+   ],
+   [
+    "dust grey",
+    "#86827B"
+   ],
+   [
+    "faded orange",
+    "#A8714A"
+   ]
+  ],
+  "kit": "a deep wicker basket of coal",
+  "variant": "coal basket",
+  "work": "Mining: loads and carries coal in the mine",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Broken will",
+  "before": "A mine-rescue captain who lost her crew",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters on both ankles joined by a short chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wicker coal basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Slavic malachite-digger thrall",
+  "archetypeFamily": "genki",
+  "twist": "A hearty Slavic malachite digger, once a quarry singer, who joined this household gladly and never hurries.",
+  "personality": "hearty, cheerful, easygoing, friendly",
+  "expression": "broad, open grin with bright eyes",
+  "face": "a Slavic face, adult and lively, fair skin with a warm flush, wide cheekbones, a short rounded nose, a broad grin, bright green eyes under thick fair brows, apricot-blond hair in one thick braid over the shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm working arms, fair skin with a warm flush on the shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short sleeveless sackcloth tabard in dull malachite green, open down both sides over a snug pale-dust chest wrap and roped at the waist, short cuffed sack-brown breeches, pale cloth bound round the knees, worn brown ankle boots, her arms, sides and thighs bare",
+  "palette": [
+   [
+    "dull malachite",
+    "#5F8A74"
+   ],
+   [
+    "sack brown",
+    "#8C7252"
+   ],
+   [
+    "pale dust",
+    "#CFC8B4"
+   ]
+  ],
+  "kit": "a short-handled iron miner's pick",
+  "variant": "short-handled pick",
+  "work": "Mining: digs malachite and other gemstones out of the rock",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Willing",
+  "before": "A quarry singer who led the work songs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short-handled pick",
+  "keepsake": "a polished green malachite pendant on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Nordic silver-miner thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Nordic silver miner who curses her captors and quietly carries the weakest worker's load.",
+  "personality": "prickly, proud, stubborn, secretly caring",
+  "expression": "sullen scowl with flushed cheeks",
+  "face": "a Nordic face, adult and sharp-eyed, fair flushed skin, freckles across a straight narrow nose, a firm chin, stormy blue eyes under drawn copper brows, red-gold hair in a long side tail with loose strands at the cheeks",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat hard stomach and strong thighs, fair flushed skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight work jersey and fitted trousers",
+  "clothes": "a close-fitting grey-blue knitted wool pit jersey with a round neck and tight long sleeves, patched in soot-dark cloth at the elbows and ribs, snug soot-dark trousers with scuffed hide knees, a worn belt with a tarnished silver buckle, battered low boots",
+  "palette": [
+   [
+    "grey blue",
+    "#64788C"
+   ],
+   [
+    "soot",
+    "#454347"
+   ],
+   [
+    "tarnished silver",
+    "#A7A9AB"
+   ]
+  ],
+  "kit": "a short iron miner's hammer and a steel splitting wedge",
+  "variant": "hammer and wedge",
+  "work": "Mining: splits silver ore from the rock face",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A silver miner who worked her family's claim",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff on each ankle over the boots, the two cuffs separate with no chain.",
+  "jobPiece": "a miner's hammer and wedge",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Nordic tunnel-blaster thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Nordic tunnel blaster who weighs every risk exactly and spares nobody's feelings.",
+  "personality": "cold, exact, blunt, fearless",
+  "expression": "cool, measuring stare, mouth set straight",
+  "face": "a Nordic face, adult and severe, pale skin, sharp high cheekbones, a long narrow nose, thin straight brows, flinty grey eyes, steel grey-blond hair slicked back and cut at the nape",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "iron-plated vest with one armoured sleeve",
+  "clothes": "a fitted burnt-umber blasting vest covered in riveted, scorched iron plates, a high padded collar, one arm in an overlapping iron-plated sleeve and the other in a close umber cloth sleeve, faded sulphur-yellow stitching and waist sash, slim dark umber trousers, scuffed tall boots",
+  "palette": [
+   [
+    "scorched iron",
+    "#55504E"
+   ],
+   [
+    "burnt umber",
+    "#6B4630"
+   ],
+   [
+    "sulphur",
+    "#BBA84F"
+   ]
+  ],
+  "kit": "a coil of unlit slow-match cord",
+  "variant": "slow-match coil",
+  "work": "Mining: sets black-powder charges to open new stone and ore tunnels",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "orcish",
+  "disposition": "Cold",
+  "before": "A tunnel blaster hired to breach fortress walls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A short straight iron bar with a cuff at each end holds her wrists apart in front of her, a broad flat iron collar sits over the padded neck with its front smooth and plain all the way round, and iron fetters on both ankles are joined by a short chain.",
+  "jobPiece": "a coil of slow match",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Slavic gem-fair queen thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous Slavic gem-fair queen who sorts rubies as though a crowd were still watching.",
+  "personality": "glamorous, dramatic, proud, charming",
+  "expression": "grand, dazzling smile with lifted brows",
+  "face": "a Slavic face, adult and glamorous, fair powder-smooth skin, high wide cheekbones, a small straight nose, full rose lips with a beauty mark beside them, dramatic blue eyes with long dark lashes, platinum hair in big sculpted side waves held by a tarnished gilt hairpiece",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips, soft strong thighs, fair smooth skin across a bare back and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open bolero over a low blouse with a ruffled skirt",
+  "clothes": "a dusty, faded ruby satin fairground bolero with puffed elbow sleeves and a stiff standing collar in tarnished gold, its jewel settings empty, worn open over a thin dust-rose blouse with a low gathered neckline showing cleavage, a wide tarnished-gold waist sash, a knee-length skirt of faded ruby ruffles in four tiers with one tier coming loose, darned dust-rose stockings and scuffed ruby slippers",
+  "palette": [
+   [
+    "faded ruby",
+    "#943543"
+   ],
+   [
+    "dust rose",
+    "#BF9A94"
+   ],
+   [
+    "tarnished gold",
+    "#A88B4A"
+   ]
+  ],
+  "kit": "a shallow wooden sorting tray of rough rubies",
+  "variant": "gem-sorting tray",
+  "work": "Mining: sorts and grades the rough gems brought up from the mine",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Dramatic",
+  "before": "A gem-fair queen who showed famous jewels",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar with one small blank wooden tag at the front.",
+  "jobPiece": "a sorting tray of rough rubies",
+  "keepsake": "a tarnished gilt hairpiece from her fair costume"
+ }
+]

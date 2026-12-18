@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Wolfkin lamp-carrier thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious wolfkin lamp carrier who fears the dark tunnels and never lets a light go out.",
+  "personality": "anxious, careful, clumsy, dutiful, kind",
+  "expression": "wide-eyed and uneasy, brows raised, lower lip caught in her teeth",
+  "face": "an adult woman's slim oval face with pale freckled skin, a narrow straight nose, defined cheekbones and soft full lips; a messy mousy-brown bob with a crooked fringe; mouse-brown wolf ears held low; wide amber eyes",
+  "body": "slender",
+  "bodyText": "tall-limbed and willowy, a narrow waist, long legs, light muscle; pale skin freckled over the shoulders and forearms; a soft mouse-brown wolf tail, tucked close",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized lamp-smoke grey hooded tunic of coarse wool falling to mid-thigh, the hood lying back, its wide sleeves bunched at the forearms with dull saffron cord, over loose quilted clay-brown trousers with patched knees and frayed cuffs; only her neck, hands and ankles show",
+  "palette": [
+   [
+    "lamp smoke",
+    "#6d6a68"
+   ],
+   [
+    "dull saffron",
+    "#bd9a4e"
+   ],
+   [
+    "clay",
+    "#94705a"
+   ]
+  ],
+  "kit": "a brass-framed miner's oil lantern with a steady warm flame",
+  "variant": "oil lantern",
+  "work": "Mining: lights the coal tunnels for the crew and gathers the loose coal",
+  "disposition": "Fearful",
+  "before": "A lamp keeper at an old lead mine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "One riveted band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a miner's oil lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Wolfkin ore-finder thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A secretive wolfkin ore finder who listens to the stone and tells nobody what she hears.",
+  "personality": "secretive, cool, observant, patient",
+  "expression": "a level, distant gaze, lips closed, giving nothing away",
+  "face": "a long, elegant adult face with dusky brown skin, high sharp cheekbones, a slim high-bridged nose and full closed lips; silver hair, centre parted and bound in one loose rope that reaches the floor; tall silver wolf ears; heavy-lidded pale violet eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth dusky brown skin; a long, sleek silver wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "overlapping slate-grey cloth bands wound snugly from the base of the throat to the hip as a close bodice, narrow dust-violet sleeves to the wrist, and a long slate skirt lapped over and tied at one side with pale quartz-coloured cord, its frayed hem at the ankle; the shape shows through the close winding, the skin stays covered",
+  "palette": [
+   [
+    "slate",
+    "#596270"
+   ],
+   [
+    "dust violet",
+    "#857b94"
+   ],
+   [
+    "pale quartz",
+    "#cdc7cc"
+   ]
+  ],
+  "kit": "a small slim-handled listening hammer with a rounded steel head",
+  "variant": "listening hammer",
+  "work": "Mining: taps the rock to find ore seams and marks where the crew should dig",
+  "disposition": "Cold",
+  "before": "A prospector who found silver for rival lords",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord is tied close round her neck as a collar, plain and without a ring.",
+  "jobPiece": "a small listening hammer",
+  "keepsake": "a clear quartz pendant on a long cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Wolfkin coal-hewer thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fierce wolfkin coal hewer who swings hard, snarls at guards and fears no punishment.",
+  "personality": "fierce, fearless, quick-tempered, proud, tireless",
+  "expression": "a hard glare and a bared-teeth snarl, brows driven down",
+  "face": "a strong, striking adult face with coal-smudged tan skin, a firm square jaw, a straight nose, thick dark brows and small sharp fangs; spiky crimson hair pulled into a short rough tail, loose spikes over the forehead; crimson wolf ears with black tips, laid back; blazing yellow eyes",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, firm shoulders, strong arms, a flat defined midriff, powerful thighs; tan skin smudged with coal dust; a bristling crimson-black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped chest guard with short breeches",
+  "clothes": "a cropped, sleeveless chest guard of cracked flame-red hide, thick and moulded, buckled at both sides, over coal-black wool breeches cut high on the thigh, with a broad singed ash-grey belt and worn ash-grey cloth wraps round the knees; bare shoulders, arms, midriff and thighs",
+  "palette": [
+   [
+    "cracked flame red",
+    "#a8432f"
+   ],
+   [
+    "coal",
+    "#34312f"
+   ],
+   [
+    "ash",
+    "#9a948a"
+   ]
+  ],
+  "kit": "a heavy double-pointed coal pick with a thick ash-wood handle",
+  "variant": "heavy coal pick",
+  "work": "Mining: hews coal from the hardest seams",
+  "disposition": "Violent",
+  "before": "A coal hewer who fought the mine guards",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A straight bar of rough dark iron holds her wrists apart in a cuff at each end, tight against her flexed forearms, with a riveted iron collar round her neck and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a heavy coal pick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Wolfkin opal-miner thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned wolfkin opal miner who teaches every newcomer which ceilings can be trusted.",
+  "personality": "steady, experienced, patient, plain-spoken, protective",
+  "expression": "a calm, knowing look with a faint, tired half-smile",
+  "face": "a handsome mature face with weathered olive skin, fine lines at the eyes, a strong curved nose, broad cheekbones and a wide warm mouth; dark hair with one broad grey streak sweeping back from the brow into a low knot; dark wolf ears grizzled with grey; steady hazel eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, sturdy forearms; weathered olive skin, darker on the arms and throat; a full, thick wolf tail of dark fur grizzled with grey",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded blue coarse-linen work blouse unlaced to the breastbone over a snug opal-white cloth band, sleeves rolled above the elbow, tucked under a broad umber hide belt, with a heavy umber wool skirt split at the front to mid-thigh over rough knee breeches; open neckline, cleavage and bare forearms show",
+  "palette": [
+   [
+    "worn blue",
+    "#6c8199"
+   ],
+   [
+    "umber",
+    "#6b5038"
+   ],
+   [
+    "opal white",
+    "#d5dcd8"
+   ]
+  ],
+  "kit": "a short steel chisel and a small wooden mallet",
+  "variant": "chisel and mallet",
+  "work": "Mining: cuts opals whole from the rock and checks the tunnel props",
+  "disposition": "Enduring",
+  "before": "An opal miner who trained every new crew",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff closes round each ankle, the two joined by a short dark chain, and a wide belt of thick rope is knotted round her waist.",
+  "jobPiece": "a short chisel and mallet",
+  "keepsake": "a ring set with an opal chip, on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Wolfkin turquoise-digger thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, fashionable wolfkin turquoise digger who finds gossip and good company in every tunnel.",
+  "personality": "chatty, stylish, friendly, confident, cheerful",
+  "expression": "a bright, flirty grin with one eyebrow raised",
+  "face": "a glamorous adult face with deep bronze skin, arched brows, long lashes, a soft rounded nose and full glossy lips; big honey-blond waves past the shoulders with darker brown roots; golden wolf ears; lively aqua eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, shapely legs; smooth deep bronze skin; a glossy, well-brushed golden wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-cutout wrap dress",
+  "clothes": "a dusty turquoise cotton wrap minidress with a crossed neckline, its open sides laced with hot coral cord over a fitted sand-coloured slip, the faded hem patched and frayed at mid-thigh, with scuffed sand hide boots rolled down at the calf; bare shoulders, cleavage and legs show",
+  "palette": [
+   [
+    "dusty turquoise",
+    "#6fb0aa"
+   ],
+   [
+    "sand",
+    "#cdb48a"
+   ],
+   [
+    "hot coral",
+    "#d1705c"
+   ]
+  ],
+  "kit": "a round wooden sieve of rough blue turquoise stones",
+  "variant": "gem sieve",
+  "work": "Mining: digs out turquoise, then sieves and sorts the stones",
+  "disposition": "Cheerful survivor",
+  "before": "A market jeweller who dug her own turquoise",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a sieve of blue stones",
+  "keepsake": "a pair of hot coral bead earrings"
+ }
+]

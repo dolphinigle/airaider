@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "European glacier warden",
+  "archetypeFamily": "scary softie",
+  "twist": "A grim European glacier warden who terrifies raiders and builds ice houses for stranded families.",
+  "personality": "gruff, protective, dependable, secretly tender",
+  "expression": "heavy-browed glare, mouth set hard, kind eyes",
+  "face": "a European face, pale skin wind-reddened over the cheeks and nose, a broad straight nose, thick low brows, deep-set blue eyes, long dark brown hair loose past the shoulders, a full dark beard white with frost at the ends",
+  "body": "bear",
+  "bodyText": "huge, heavy-set bear build, thick arms, broad chest and a solid round belly, pale skin reddened by wind at the neck and hands",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar with a fur mantle",
+  "clothes": "knee-length coat of ice-grey iron lamellar, its plates rimmed with pale ice, belted under the belly over a deep fjord-blue wool tunic, a thick white bearskin mantle across both shoulders clasped with an iron ring, heavy iron gauntlets, deep blue wool trousers, fur-topped boots; only the face and neck show",
+  "palette": [
+   [
+    "ice iron",
+    "#7f97a8"
+   ],
+   [
+    "bear white",
+    "#f2f3ee"
+   ],
+   [
+    "deep fjord",
+    "#183a55"
+   ]
+  ],
+  "kit": "frost magic that raises thick walls and rounded domes of clear blue ice, no weapon",
+  "variant": "ice walls, domes",
+  "work": "Nature: tends the farm's winter cabbages and covers the garden beds against frost",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "European court frost mage",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A flawless European court mage whose snowflakes are all symmetrical and whose orders are exact.",
+  "personality": "exacting, disciplined, proud, composed",
+  "expression": "cool, appraising look, one brow slightly raised",
+  "face": "a European face, very fair clear skin, high cheekbones, a narrow straight nose, a clean-shaven square jaw, sharp dark brows over bright blue eyes, short black hair in an immaculate side parting",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned hunk build, broad square shoulders, firm chest, trim waist, very fair smooth-toned skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted court officer's uniform",
+  "clothes": "waist-length ice-violet winter uniform jacket fitted close over the chest, two straight rows of silver buttons fastened to a stiff standing collar, crisp white piping on every seam, plain white epaulettes, a deep wine silk sash wound flat at the waist, pressed ice-violet trousers with a white side stripe, white gloves, polished deep wine boots; fully covered",
+  "palette": [
+   [
+    "ice violet",
+    "#8f8fe0"
+   ],
+   [
+    "winter white",
+    "#fbfcfd"
+   ],
+   [
+    "deep wine",
+    "#5c1a33"
+   ]
+  ],
+  "kit": "a set of floating geometric ice lances, six-sided and perfectly matched, with large symmetrical snowflakes",
+  "variant": "geometric ice lances",
+  "work": "Negotiation: trade broker who settles the company's supply contracts in the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "European ice-dagger mercenary",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold European mercenary who freezes breath in the air and charges double in summer.",
+  "personality": "cold, greedy, unhurried, professional",
+  "expression": "flat, half-lidded stare, faint bored smirk",
+  "face": "a European face, pale cool-toned skin, a strong heavy jaw with light stubble, a slightly crooked nose, hooded grey eyes, straight thick brows, short ash-brown hair swept back from the forehead",
+  "body": "bara",
+  "bodyText": "massive bara build, huge round shoulders, thick arms and chest, sculpted abs, narrow hips, powerful thighs, pale skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit",
+  "clothes": "sleeveless midnight-blue suit of soft matt hide, tight over the chest, abs and thighs, laced up the front and down both sides with dull copper cord, a thick pale breath-blue fur lining turned out at the high collar, bare shoulders and upper arms, long midnight-blue hide gloves past the elbow with copper buckles, a copper-studded belt, knee-high laced boots",
+  "palette": [
+   [
+    "frost midnight",
+    "#14284b"
+   ],
+   [
+    "breath blue",
+    "#b6e0ee"
+   ],
+   [
+    "dull copper",
+    "#a5643d"
+   ]
+  ],
+  "kit": "a pair of long clear ice daggers and a low curl of freezing mist",
+  "variant": "mist, ice daggers",
+  "work": "Intimidation: the Training Pit's trainer, who keeps unruly thralls in line with a look",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Roman snow mage",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed Roman snow mage who steps lightly over deep drifts and never seems cold.",
+  "personality": "composed, easy-going, observant, quietly confident",
+  "expression": "relaxed, steady gaze with a slight closed-mouth smile",
+  "face": "a Roman face, fair skin with a warm tint, a high-bridged aquiline nose, a defined clean-shaven jaw, full lips, long-lashed calm green eyes, dark brown hair in a loose nape tail with wavy strands falling by the cheeks",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, firm rounded chest, defined abs, strong smooth-lined shoulders, long legs, fair skin with a warm tint",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder kimono with hakama",
+  "clothes": "pale mint silk kimono slipped off the right shoulder, baring that arm, the shoulder and most of the chest, its one wide sleeve patterned with small white snow petals, tucked into high-waisted pleated indigo hakama, a braided camellia-red cord tied at the waist, white split-toed socks, straw sandals with red straps",
+  "palette": [
+   [
+    "snow mint",
+    "#cdeee0"
+   ],
+   [
+    "hakama indigo",
+    "#2c3a78"
+   ],
+   [
+    "camellia red",
+    "#c8323c"
+   ]
+  ],
+  "kit": "a drifting stream of snow petals that cut like blades, no weapon",
+  "variant": "snow petals",
+  "work": "Lore: scribe who copies old chronicles and keeps the library's scrolls in order",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

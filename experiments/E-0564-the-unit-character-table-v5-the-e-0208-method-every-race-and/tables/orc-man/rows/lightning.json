@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Orc storm-sailor berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A restless, loud orc, once a storm sailor, who laughs as the thunder takes him over.",
+  "personality": "restless, loud, fearless, wild, warm-hearted",
+  "expression": "a wide, wild laughing grin, eyes blazing",
+  "face": "a rugged adult orc face with dark pine-green skin, glowing violet eyes under thick black brows, a broad flat nose, a heavy square jaw with short black stubble, long ivory tusks, pointed ears, and thick black hair standing straight up on end with faint violet sparks at the tips",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, sculpted abs, rope-hauler's shoulders and thick forearms, dark pine-green skin faintly lit violet by sparks",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a hide kilt",
+  "clothes": "a heavy storm-grey hide kilt to the knee with a raw-cut hem, held by a wide grey sailor's rope belt, a stack of copper neck rings over a fully bare chest, plain copper bands on both wrists, bare legs and worn dark grey sea boots",
+  "palette": [
+   [
+    "storm grey",
+    "#606a78"
+   ],
+   [
+    "copper ring",
+    "#c9733a"
+   ],
+   [
+    "spark violet",
+    "#a56bff"
+   ]
+  ],
+  "kit": "bare fists wrapped in wild, crackling violet storm lightning",
+  "variant": "storm-wrapped fists",
+  "work": "mining: breaks coal loose at the coal face and hauls it out by the cartload"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Orc thunderclap wrestling star",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling orc wrestler who enters on a thunderclap and poses inside his own lightning.",
+  "personality": "dazzling, confident, playful, generous, proud",
+  "expression": "a brilliant, confident smile with one brow raised",
+  "face": "a strikingly handsome adult orc face with bright jade skin, electric-blue eyes, high cheekbones, a straight strong nose, a clean-shaven chiselled jaw, short polished tusks capped in silver, small silver hoops in his pointed ears, and vivid blue-dyed hair in tall swept-back spikes with black roots",
+  "body": "hunk",
+  "bodyText": "tall, show-ready hunk build with a full round chest, carved abs, a narrow waist and powerful thighs, smooth-toned bright jade skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, short wrestler's entrance robe",
+  "clothes": "a short electric-blue entrance robe ending at the waist, worn wide open over a bare chest, with broad black quilted lapels and wide silver-edged sleeves, tight silver wool breeches, a plain black belt with nothing hanging from it, and black knee-high laced wrestling boots",
+  "palette": [
+   [
+    "electric blue",
+    "#1f8bff"
+   ],
+   [
+    "stage silver",
+    "#dfe4ea"
+   ],
+   [
+    "thunder black",
+    "#15151f"
+   ]
+  ],
+  "kit": "bright blue lightning arcing between black-wrapped hands, with rings of thunderclap force",
+  "variant": "showy thunderclaps",
+  "work": "artistry: performs strongman feats and tricks of light for the evening crowd",
+  "lowerGarment": "tight silver wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Orc storm-corps officer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A rigid orc battery officer who times his lightning to the second and repeats nothing.",
+  "personality": "exact, strict, disciplined, dry, dependable",
+  "expression": "a stern, level stare with a firmly closed mouth",
+  "face": "a lean, severe adult orc face with cool grey-green skin, stern yellow eyes under straight black brows, a narrow high-bridged nose, hollow cheeks, a clean-shaven angular jaw, small neat even tusks, and short black hair combed flat in a tight, exact side part",
+  "body": "hunk",
+  "bodyText": "trim, upright hunk build with square shoulders, a firm chest and a flat hard stomach, cool grey-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted buttoned artillery uniform",
+  "clothes": "a fitted charcoal storm-corps tunic to the hip, double-breasted and buttoned to a high stiff collar, with deep signal-yellow turned-back cuffs, white cuff edges and white shoulder cords, a black leather belt, straight charcoal trousers, white gloves and thick black hide boots to the knee",
+  "palette": [
+   [
+    "storm charcoal",
+    "#363a42"
+   ],
+   [
+    "signal yellow",
+    "#f5d90a"
+   ],
+   [
+    "cuff white",
+    "#eceff1"
+   ]
+  ],
+  "kit": "a round brass pocket watch with a blank face and a short brass signal baton tipped with yellow lightning",
+  "variant": "timed lightning baton",
+  "work": "lore: scribe who copies and corrects the company's records in the archive"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Orc heroic thunderbolt thrower",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited orc who shouts old heroes' battle cries before every bright bolt he throws.",
+  "personality": "excited, sincere, brave, talkative, loyal",
+  "expression": "a beaming open-mouthed smile, eyes shining",
+  "face": "a broad, friendly adult orc face with light moss-green skin, big shining brown eyes, thick expressive brows, a wide rounded nose, full ruddy-green cheeks, a short dark brown beard, stubby blunt tusks, and round fluffy dark brown hair down to his ears",
+  "body": "musclegut",
+  "bodyText": "stocky musclegut build with big muscles and a big round belly, thick arms and wide shoulders, light moss-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "home-painted breastplate with bare arms",
+  "clothes": "a rounded steel breastplate hand-painted bright red with visible brush strokes and a bold yellow lightning-bolt crest, curving over his belly, small red shoulder plates over bare upper arms, a long hero-blue wool scarf trailing behind, quilted blue padded hose, yellow-strapped leather bracers and sturdy red-painted greaves over brown boots",
+  "palette": [
+   [
+    "crest red",
+    "#e23b3b"
+   ],
+   [
+    "hero blue",
+    "#2d55d6"
+   ],
+   [
+    "bolt yellow",
+    "#ffe95c"
+   ]
+  ],
+  "kit": "a bright yellow thunderbolt shaped like a javelin, crackling in his hand",
+  "variant": "thrown thunderbolts",
+  "work": "artistry: sings old heroic ballads for the company in the evenings"
+ }
+]

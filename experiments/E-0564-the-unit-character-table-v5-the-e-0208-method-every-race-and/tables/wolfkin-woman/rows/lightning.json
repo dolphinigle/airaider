@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Wolfkin lightning-kick fighter",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fearless wolfkin who leaps into the thick of battle with lightning crackling down her legs.",
+  "personality": "fearless, fiery, loyal, impatient",
+  "expression": "a fierce, eager grin, brows drawn low",
+  "face": "a bold adult face with warm brown skin, a strong jaw, a straight broad nose and thick dark brows; spiky near-black hair swept up and back, both sides shaved short; upright dark wolf ears; electric-yellow eyes and a small fang in her grin",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with warm brown skin, firm shoulders, a defined stomach and powerful thighs and calves; a thick dark wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped chest guard with short armoured kilt",
+  "clothes": "a cropped, sleeveless electric-violet hide chest guard crossed by two lightning-yellow bands, bare midriff and arms, a short storm-grey kilt of overlapping hide and steel plates over fitted dark shorts, violet wrist wraps, knee-high storm-grey plated boots with yellow straps",
+  "palette": [
+   [
+    "lightning yellow",
+    "#ffe13c"
+   ],
+   [
+    "electric violet",
+    "#823cd7"
+   ],
+   [
+    "storm grey",
+    "#464650"
+   ]
+  ],
+  "kit": "steel-plated kicking boots with yellow lightning crackling around her shins and feet",
+  "variant": "lightning-charged kicks",
+  "work": "athletics: splits logs and stacks the firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Wolfkin storm-sceptre shipping heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud wolfkin shipping heiress who commands lightning with a gold sceptre and expects prompt obedience.",
+  "personality": "proud, commanding, refined, generous to her own",
+  "expression": "a haughty half-smile, chin high, one brow raised",
+  "face": "a regal adult face with deep brown skin, high rounded cheekbones, a broad elegant nose and full lips painted dark plum; glossy black hair braided into a thick crown; tall black wolf ears with small gold earrings; bright violet eyes under long lashes",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque with deep brown skin, a very full bust, a clear waist, wide hips and soft strong thighs; a full, glossy black wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered brocade tunic over a pleated skirt",
+  "clothes": "a hip-length storm-gold brocade tunic fixed on one shoulder with a violet crystal brooch, the other shoulder and arm bare, a slanted cutout baring one side of the waist, a single long thunder-violet sleeve lined in gold, over a floor-length rain-blue silk skirt in fine sharp pleats with a violet border, a heavy gold armlet on the bare arm, violet heeled sandals",
+  "palette": [
+   [
+    "thunder violet",
+    "#5a3fa0"
+   ],
+   [
+    "storm gold",
+    "#f0c63f"
+   ],
+   [
+    "rain blue",
+    "#8cb9d7"
+   ]
+  ],
+  "kit": "a forearm-long gold sceptre topped with a violet crystal, fine branches of gold lightning running from its tip",
+  "variant": "gold lightning sceptre",
+  "work": "negotiation: bargains over cargo prices and shipping contracts for the company's trade"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Wolfkin copper-rod beacon keeper",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A worried, careful wolfkin beacon keeper who guides leaping lightning with her trusty copper rod.",
+  "personality": "anxious, careful, kind, dependable",
+  "expression": "a nervous, hopeful smile, brows tilted up, cheeks flushed",
+  "face": "a soft, heart-shaped adult face with tan skin, a slightly upturned nose, full cheeks with a faint blush and a small beauty spot under one eye; a wide cloud of frizzy light-brown curls to the shoulders, strands lifted by static; light brown wolf ears tilted back; large, anxious turquoise eyes",
+  "body": "curvy",
+  "bodyText": "a womanly hourglass figure with smooth tan skin, a full bust, a clear waist and round hips; a light brown wolf tail puffed up with static",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted beacon keeper's watch tunic",
+  "clothes": "a fitted signal-blue wool watch tunic with a double row of copper buttons, off-white stand collar and turned-back cuffs, long close sleeves, a brown leather belt, a knee-length signal-blue pleated skirt with an off-white hem band, opaque off-white stockings, sturdy copper-buckled brown boots",
+  "palette": [
+   [
+    "signal blue",
+    "#5aa5e0"
+   ],
+   [
+    "copper",
+    "#cf7a42"
+   ],
+   [
+    "off-white",
+    "#f4f1e6"
+   ]
+  ],
+  "kit": "a shoulder-high copper rod with a coiled head and a leather-wrapped grip, small blue-white sparks jumping from it",
+  "variant": "sparking copper rod",
+  "work": "crafting: twists rope and planes planks in the workshop, measuring everything twice"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Wolfkin storm-planning staff officer",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling wolfkin staff officer who studies the weather reports and arranges storms for her rivals.",
+  "personality": "calculating, patient, courteous, ruthless",
+  "expression": "a small, knowing smile, eyes narrowed",
+  "face": "a sleek, narrow adult face with olive skin, a long, fine nose, sharp cheekbones, thin arched brows and a pointed chin; smooth dark-violet hair parted to one side and drawn into a long, low side tail; neat dark grey wolf ears; calculating cyan eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with olive skin, long legs, a narrow waist and light muscle; a smooth dark grey wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "hussar pelisse and braided waistcoat",
+  "clothes": "a short rich-plum hussar pelisse edged in pearl-grey fur, slung from one shoulder on a silver cord, over a close pearl-grey waistcoat crossed with rows of electric-cyan braid, narrow pearl-grey sleeves with pointed braided cuffs, a flat barrel sash in cyan and plum, a straight ankle-length plum riding skirt buttoned down one side, short black spurred boots",
+  "palette": [
+   [
+    "pearl grey",
+    "#b9bdc7"
+   ],
+   [
+    "rich plum",
+    "#6b2558"
+   ],
+   [
+    "electric cyan",
+    "#58d5f0"
+   ]
+  ],
+  "kit": "a set of slim silver storm-marker spikes in a plum leather belt case, each tipped with a waiting cyan spark",
+  "variant": "delayed marker lightning",
+  "work": "negotiation: brokers supply deals and settles terms with rival traders"
+ }
+]

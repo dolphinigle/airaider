@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Wolfkin fairy-tale storyteller thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively wolfkin storyteller who acts out every fairy tale and gets the whole hall listening.",
+  "personality": "lively, warm, expressive, tireless",
+  "expression": "a wide, bright smile with eager, shining eyes",
+  "face": "an adult woman's face with light tan skin, high round cheekbones, a short straight nose and a wide expressive mouth with one small fang; bright violet eyes under lively brows; peach-pink hair in shaggy shoulder-length layers with a feathered fringe; upright peach wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm legs; smooth light tan skin; a fluffy peach wolf tail with a cream tip",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted jacket-dress with odd stockings",
+  "clothes": "a faded raspberry wool jacket-dress, buttoned and cut close from shoulder to thigh, then flared at the knee, with worn straw-yellow star stitching on the lapels and hem, scuffed elbows, a faded navy collar and cuffs, one navy stocking and one straw-yellow stocking, and scuffed ankle boots",
+  "palette": [
+   [
+    "faded raspberry",
+    "#b4566d"
+   ],
+   [
+    "faded navy",
+    "#4d5878"
+   ],
+   [
+    "straw",
+    "#d8bd78"
+   ]
+  ],
+  "kit": "a large old picture book with painted pages of castles and dragons and no writing",
+  "variant": "picture book",
+  "work": "Lore: tells the old tales to the hall and looks after the library's picture books",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling storyteller who performed at market fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain hemp cord is tied loosely round her left wrist.",
+  "jobPiece": "a large picture book without writing",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Wolfkin codebreaker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An icy wolfkin codebreaker who solves every cipher and keeps the answers strictly to herself.",
+  "personality": "cold, brilliant, guarded, precise",
+  "expression": "a level, unreadable stare with closed lips",
+  "face": "a sharp adult face with cool brown skin, high cut cheekbones, a narrow straight nose and a fine pointed chin; frost-green eyes with long silver lashes and thin, straight brows; a short silver pixie cut with one long side lock falling past the jaw; tall silver-grey wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the shoulders; smooth cool brown skin; a slim silver-grey wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a blue-black sleeveless column shift of coarse cloth, cut narrow and straight to the ankle with a frayed side slit to the knee, paper-coloured straps crossed at the neck leaving the shoulders bare, separate close sleeves from upper arm to wrist blotted with blue-grey ink stains, and flat cloth shoes",
+  "palette": [
+   [
+    "blue-black",
+    "#39424f"
+   ],
+   [
+    "ink stain",
+    "#5b6480"
+   ],
+   [
+    "paper",
+    "#d8d0bb"
+   ]
+  ],
+  "kit": "a brass cipher wheel of nested plain rings, unmarked",
+  "variant": "cipher wheel",
+  "work": "Lore: deciphers old coded records as a scribe in the library",
+  "disposition": "Cold",
+  "before": "A codebreaker in a border lord's secret chancery",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists over the ends of her sleeves, joined by a short iron chain.",
+  "jobPiece": "an unmarked brass cipher wheel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Wolfkin cellar-keeper thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going wolfkin cellar keeper who pours slowly and tells old tales even slower.",
+  "personality": "easy-going, unhurried, friendly, hard to upset",
+  "expression": "a slow, lazy smile with half-lidded eyes",
+  "face": "a soft, mature oval face with warm golden skin, full lips, a broad gentle nose and a faint dimple in one cheek; heavy-lidded soft brown eyes under relaxed brows; long dark-blond hair, loose and rumpled, tumbling past the shoulders; wheat-coloured wolf ears tilted lazily outward",
+  "body": "voluptuous",
+  "bodyText": "a tall, generous figure with a very full bust, wide hips and soft strong thighs; warm golden skin on bare shoulders; a thick, sleepy wheat-coloured wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder dress with an open bodice and cleavage window",
+  "clothes": "a faded oak-brown barmaid's dress slipping off both shoulders, its bodice unlaced with loose ale-gold cords over a low-necked cream chemise that shows cleavage, the patched full skirt hitched up at one side to the thigh over a cream underskirt, and worn low hide shoes",
+  "palette": [
+   [
+    "faded oak",
+    "#8a6747"
+   ],
+   [
+    "ale gold",
+    "#c79a4b"
+   ],
+   [
+    "chemise cream",
+    "#e0d5bd"
+   ]
+  ],
+  "kit": "a dented pewter tankard of foaming ale",
+  "variant": "pewter tankard",
+  "work": "Lore: keeps the bar, pours the ale and tells the old tales to its guests",
+  "disposition": "Unruffled",
+  "before": "A cellar keeper at an old hillside tavern",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pewter tankard",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Wolfkin war-chronicler thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave wolfkin war chronicler who writes down every fallen comrade so that none is forgotten.",
+  "personality": "grave, steadfast, dutiful, quietly kind",
+  "expression": "a sombre, steady gaze with a firmly set mouth",
+  "face": "a handsome, tired adult face with fair skin, faint shadows under the eyes, a strong straight nose, hollowed cheeks and a firm jaw; deep-set, shadowed blue eyes under heavy dark brows; shoulder-length dark grey hair tied loosely at the nape with strands falling free; thick iron-grey wolf ears",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and firm soldier's shoulders; fair skin; a heavy iron-grey wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long trench-brown cloak-dress sewn from an old army cloak, double-fronted and closed from throat to shin, with a wide upturned storm-grey collar, storm-grey hide elbow patches, a broad cloth belt, loose sleeves with ink-marked cuffs and a ragged hem over bare ankles and flat worn shoes",
+  "palette": [
+   [
+    "trench brown",
+    "#6c5a49"
+   ],
+   [
+    "storm grey",
+    "#7d8288"
+   ],
+   [
+    "faded crimson",
+    "#96454a"
+   ]
+  ],
+  "kit": "a thick hide-bound chronicle with a blank cover and a grey goose quill",
+  "variant": "chronicle and quill",
+  "work": "Lore: writes the chronicle and copies old war records as a scribe in the library",
+  "disposition": "Enduring",
+  "before": "A regiment's chronicler through a long border war",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A dark riveted iron collar sits round her neck inside the open upturned collar, its front smooth and plain all the way round, and rope is bound round each ankle with a short rope lead between them.",
+  "jobPiece": "a thick chronicle and a goose quill",
+  "keepsake": "a faded crimson regiment ribbon pinned to her chest"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Wolfkin hymn-keeper thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful wolfkin keeper of old hymns who forgives her captors and teaches anyone who asks.",
+  "personality": "peaceful, forgiving, patient, generous",
+  "expression": "a soft, calm smile with gentle eyes",
+  "face": "a serene adult face with deep brown skin, smooth high cheekbones, a softly rounded nose and full lips; gentle gold eyes with long pale lashes under arched brows; white-gold hair in long soft coils falling past the chest; cream wolf ears with pale gold inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy with a long neck, a narrow waist, long legs and light muscle; smooth deep brown skin; a long flowing cream wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered hooded robes",
+  "clothes": "layered hymn keeper's robes worn thin with age, a loose floor-length aged-cream under-robe beneath a faded azure open over-robe with wide elbow-length sleeves and darned edges, a broad dove-grey hood resting back on the shoulders, the waist gathered with a plain dove-grey cord, and simple sandals",
+  "palette": [
+   [
+    "aged cream",
+    "#e0d6bf"
+   ],
+   [
+    "faded azure",
+    "#8fb0c4"
+   ],
+   [
+    "dove",
+    "#a8a5a0"
+   ]
+  ],
+  "kit": "a rolled music scroll of plain aged parchment tied with a thread",
+  "variant": "music scroll",
+  "work": "Lore: curates the old hymn scrolls in the library and teaches the songs to others",
+  "disposition": "Serene",
+  "before": "Keeper of the hymn scrolls at a mountain sanctuary",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A cuff of rough hide tied with cord sits round each wrist, the two cuffs separate and unchained.",
+  "jobPiece": "a rolled music scroll",
+  "keepsake": ""
+ }
+]

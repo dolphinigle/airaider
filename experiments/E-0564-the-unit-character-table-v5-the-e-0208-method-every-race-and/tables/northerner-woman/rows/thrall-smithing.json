@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Nordic stove-maker thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Nordic stove maker who finds fault with everything and never turns out bad iron.",
+  "personality": "grumpy, blunt, exacting, resentful, reliable",
+  "expression": "a deep frown, lips pressed tight, unimpressed eyes",
+  "face": "a Nordic face with fair skin reddened by heat across the cheeks and nose, a strong straight nose, a broad jaw, thick low copper brows drawn into a deep frown, grey-green eyes, dull copper hair in one short blunt braid at the nape with a few singed wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working forearms, fair skin flushed red from the heat on the arms and throat",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-knit wool pullover with a hide apron-skirt",
+  "clothes": "a close-knit singed burgundy wool pullover with a round neck, small burn holes along the hem and the sleeves shoved up past the elbows, a stiff stove-black hide apron-skirt buckled at the waist and falling to mid-calf, ash-grey wool stockings and scuffed black ankle boots",
+  "palette": [
+   [
+    "singed burgundy",
+    "#6E3A41"
+   ],
+   [
+    "stove black",
+    "#3D3A3A"
+   ],
+   [
+    "ash",
+    "#A6A198"
+   ]
+  ],
+  "kit": "a small cast-iron stove door with a plain raised border",
+  "variant": "stove door",
+  "work": "Smithing: casts and fits stove doors and grates at the forge",
+  "heritage": "nordic",
+  "skin": "fair, heat-reddened",
+  "dress": "northern",
+  "disposition": "Resentful",
+  "before": "A stove maker with her own busy workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron sits round her neck over the pullover's collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small cast-iron stove door",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Slavic samovar-maker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy, smiling Slavic samovar maker who drops her tools and still finishes gleaming work.",
+  "personality": "cheerful, clumsy, skilled, eager, easily flustered",
+  "expression": "a bright, apologetic smile with raised brows",
+  "face": "a Slavic face of a grown woman with fair skin, high wide cheekbones, a soft rounded nose smudged with soot, a wide smiling mouth, wide light brown-green eyes, pinkish blond hair in a curly jaw-length bob pinned askew on one side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a neat waist and soft round hips, smooth fair arms with copper smudges at the wrists",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "laced rag vest with a knee skirt",
+  "clothes": "a snug dull turquoise-grey rag vest smudged with copper and laced crookedly up the front, over a close smoke-grey undershirt with frayed elbow sleeves, a gathered smoke-grey knee skirt with a scorched uneven hem and one copper-brown patch, bare calves and soft cloth shoes",
+  "palette": [
+   [
+    "dull turquoise",
+    "#6C9391"
+   ],
+   [
+    "copper",
+    "#B0714A"
+   ],
+   [
+    "smoke",
+    "#77726C"
+   ]
+  ],
+  "kit": "a small tinning hammer with a round polished head and a short wooden handle",
+  "variant": "tinning hammer",
+  "work": "Smithing: beats and tins copper kettles and samovars at the forge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A samovar maker in a market town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A narrow band of rough hide is tied with cord round her left ankle.",
+  "jobPiece": "a small tinning hammer",
+  "keepsake": "a little copper tea spoon tucked into the vest's lacing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Nordic bog-iron smelter thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy Nordic bog-iron smelter who enjoys fierce heat and always reaches for the heaviest hammer.",
+  "personality": "hardy, tireless, proud, plain-spoken, glad of hard work",
+  "expression": "a tough, satisfied half-grin with steady eyes",
+  "face": "a Nordic face with flushed fair skin, a square jaw, a strong neck, a short straight nose, high broad cheekbones, pale red brows, tough blue eyes, ember-red hair in a rough crop with the back tied in a short stub tail",
+  "body": "athletic",
+  "bodyText": "toned, strong muscle, broad firm shoulders, hard arms, a defined flat stomach and powerful thighs, fair skin flushed pink and streaked with soot",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "backless hide bib apron with short breeches",
+  "clothes": "a ragged smelter's bib apron of stiff charred-brown hide, high and wide across the chest and wrapped round to the sides, its neck strap and waist tie of bog-rust cord crossing a fully bare back, the scorched lower edge torn off at mid-thigh, over short grey linen breeches frayed above the knee with one bog-rust patch, bare arms and lower legs and thick grey linen foot wraps",
+  "palette": [
+   [
+    "charred brown",
+    "#4A3C34"
+   ],
+   [
+    "bog rust",
+    "#9C5A36"
+   ],
+   [
+    "grey linen",
+    "#A8A396"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer with a heavy square iron head",
+  "variant": "sledgehammer",
+  "work": "Smithing: smelts bog iron and hammers the raw blooms into bars",
+  "heritage": "nordic",
+  "skin": "fair, flushed",
+  "dress": "northern",
+  "disposition": "Masochistic",
+  "before": "A bog-iron smelter from a poor marsh village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A wide rough iron cuff on each wrist is joined to the other by one long slack chain, and a plain iron band sits round each ankle, the two ankle bands unchained.",
+  "jobPiece": "a long-handled sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Slavic sabre-polisher thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, bold Slavic sabre polisher who admires strong arms openly and laughs at her own blushes.",
+  "personality": "bold, flirtatious, merry, frank, confident",
+  "expression": "deeply flushed cheeks, parted smiling lips, a warm admiring gaze",
+  "face": "a Slavic face of a grown woman with fair skin deeply flushed over high wide cheekbones, full parted lips, a straight nose, soft arched brows, bright green-gold eyes, champagne blond hair in a long tousled mane falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin flushed pink at the throat and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "military-cloth bustier with short breeches",
+  "clothes": "a structured bustier cut from faded scarlet cavalry cloth with rows of dull steel-grey braid and a firm laced front, bare shoulders and midriff, tan short breeches rolled high on the thigh with a patched seat and a wide steel-buckled belt, scuffed tan knee boots with worn turned-down tops",
+  "palette": [
+   [
+    "faded scarlet",
+    "#B3433F"
+   ],
+   [
+    "polished-steel grey",
+    "#9CA2A7"
+   ],
+   [
+    "tan",
+    "#B58E65"
+   ]
+  ],
+  "kit": "a curved sabre blade with no hilt fitted and a soft polishing cloth",
+  "variant": "sabre blade, cloth",
+  "work": "Smithing: polishes and finishes sabre blades for the armoury",
+  "heritage": "slavic",
+  "skin": "fair, deeply flushed",
+  "dress": "northern",
+  "disposition": "Charmer",
+  "before": "A sabre polisher who travelled with a cavalry regiment",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a sabre blade and polishing cloth",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Slavic cannon-founder thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calculating Slavic cannon founder who sold guns to both armies and regrets nothing.",
+  "personality": "calculating, cold, exact, unrepentant, composed",
+  "expression": "a level, measuring stare with a closed, unsmiling mouth",
+  "face": "a Slavic face with pale skin, gaunt high cheekbones, a narrow high-bridged nose, thin straight brows, a thin firm mouth, colourless grey eyes, graphite-grey hair drawn back into a straight tail that reaches the shoulder blades",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and lean wiry arms, pale cool skin on the throat and bare upper arm",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale apron with a single plated shoulder",
+  "clothes": "a blackened founder's apron of small overlapping iron scales from collarbone to knee, cinched at the waist by a wide belt, over a sleeveless faded slate high-necked tunic and slim slate trousers, one dented dull bronze plate on the left shoulder, the right upper arm bare, heat-cracked black hide gloves to the elbow, heavy black boots",
+  "palette": [
+   [
+    "cannon black",
+    "#3F4145"
+   ],
+   [
+    "dull bronze",
+    "#85693F"
+   ],
+   [
+    "faded slate",
+    "#697480"
+   ]
+  ],
+  "kit": "a pair of long iron casting tongs",
+  "variant": "casting tongs",
+  "work": "Smithing: pours and finishes bronze and iron castings at the forge",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A cannon founder who supplied two warring armies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy riveted iron bracer is locked over the glove on each forearm, the two bracers joined by a short thick chain, and an iron band round her right ankle is chained to the forge block.",
+  "jobPiece": "long iron casting tongs",
+  "keepsake": ""
+ }
+]

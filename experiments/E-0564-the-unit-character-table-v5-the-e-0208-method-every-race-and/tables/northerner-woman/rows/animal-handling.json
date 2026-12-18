@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Nordic reindeer herder",
+  "archetypeFamily": "onee-san",
+  "twist": "A tender Nordic reindeer herder who mothers her herd, her helpers and any tired traveller.",
+  "personality": "warm, patient, teasing, protective",
+  "expression": "a soft, knowing smile with gentle eyes",
+  "face": "a Nordic face, a mature adult beauty with fair skin and wind-rosy cheeks, broad high cheekbones, a straight nose and full lips; gentle grey eyes under soft brows; light brown-blond hair in a thick braid over one shoulder, loose strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, fair rosy skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted belted felt tunic with leggings",
+  "clothes": "a close-cut felt-blue wool tunic to mid-thigh with a high collar, bands of braided yellow ribbon at the collar, cuffs and hem, a wide tan leather belt drawn in at the waist, snug reindeer-cream fur leggings and soft curl-toed hide boots tied with yellow ribbon",
+  "palette": [
+   [
+    "felt blue",
+    "#285fa8"
+   ],
+   [
+    "ribbon yellow",
+    "#f5cb3c"
+   ],
+   [
+    "reindeer cream",
+    "#e6d6bd"
+   ]
+  ],
+  "kit": "a coiled braided herding lasso and an embroidered salt pouch",
+  "variant": "herding lasso",
+  "work": "animal handling: herds, milks and feeds the reindeer at the livestock barn",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Slavic strange-beast scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shy-mannered Slavic expert who studies strange beasts all night and records their every habit.",
+  "personality": "shy, curious, absorbed, gentle",
+  "expression": "wide-eyed fascination with a small, shy smile",
+  "face": "a Slavic face, a fine-boned adult woman with pale freckled skin, high wide cheekbones, a slim slightly upturned nose and a long jaw; large green eyes behind round brass spectacles; frizzy ginger hair in a loose knot, curls escaping around her ears and neck",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "zookeeper's coat-dress",
+  "clothes": "a loose calf-length field-grey wool coat-dress buttoned down the front, deep patch pockets, an ink-blue collar and cuffs, an orange neckerchief, thick elbow-length ink-blue leather gloves and sturdy dark laced boots",
+  "palette": [
+   [
+    "field grey",
+    "#7a8378"
+   ],
+   [
+    "ink blue",
+    "#2b3a59"
+   ],
+   [
+    "orange peel",
+    "#ee8a3a"
+   ]
+  ],
+  "kit": "long iron feeding tongs and a leather-bound sketchbook of ink beast drawings",
+  "variant": "feeding tongs",
+  "work": "animal handling: feeds and observes the strange beasts at the zoo",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Slavic show-pony groom",
+  "archetypeFamily": "gyaru",
+  "twist": "A glamorous Slavic groom who decorates show ponies with ribbons and gossips while she brushes.",
+  "personality": "chatty, fashionable, confident, generous",
+  "expression": "a bright, flirty grin with one raised brow",
+  "face": "a Slavic face, a glamorous adult woman with sun-tanned skin, wide cheekbones, a short straight nose and glossy full lips; flashy blue eyes with long lashes and pink-painted lids; long blond waves with bright pink ends, big gold coin earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth sun-tanned arms, belly and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "silk choli with a low short skirt",
+  "clothes": "a short-sleeved bubblegum-pink silk choli edged with small gold coins, a bare midriff, a low-slung short azure silk skirt tied at one side with pink ribbons over fitted azure shorts, stacked gold bangles, a thin gold waist chain and tan leather ankle boots",
+  "palette": [
+   [
+    "bubblegum",
+    "#f58ab8"
+   ],
+   [
+    "gold coin",
+    "#e8b83e"
+   ],
+   [
+    "azure",
+    "#2f8fd8"
+   ]
+  ],
+  "kit": "a pair of soft grooming brushes and a painted box of coloured ribbons",
+  "variant": "grooming brushes",
+  "work": "animal handling: brushes, braids and grooms the ponies at the stable",
+  "heritage": "slavic",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Nordic bear keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Nordic bear keeper who steadies the great beasts with one hand and no words.",
+  "personality": "calm, fearless, quiet, steady",
+  "expression": "a level, unblinking gaze with closed lips",
+  "face": "a Nordic face, a strong handsome adult woman with fair skin, a firm square jaw, deep-set eyes and a high-bridged nose; level amber-grey eyes under straight brows; long ash-blond dreadlocks tied with carved bone rings, half gathered back",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a firm waist, round hips, solid shoulders and thighs, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "hide corset over a snug shirt with knee breeches",
+  "clothes": "a thick bear-brown hide corset from bust to hip, drawn tight with two rows of bone toggles, over a snug dark red wool shirt with an open laced neck and sleeves pushed to the elbow, close-cut bear-brown hide breeches ending at the knee, shaggy frost-grey fur gaiters strapped over heavy flat boots, and one frost-grey fur cuff on the feeding arm",
+  "palette": [
+   [
+    "bear brown",
+    "#5b3d28"
+   ],
+   [
+    "frost grey",
+    "#c7cfd1"
+   ],
+   [
+    "dark red",
+    "#7e2320"
+   ]
+  ],
+  "kit": "a stout shoulder-high wooden feeding pole with an iron hook and an iron whistle on a cord",
+  "variant": "feeding pole",
+  "work": "animal handling: feeds and tends the bears at the zoo",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Slavic ferret trainer",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning Slavic ferret trainer whose clever little animals steal hats and bring them back.",
+  "personality": "playful, quick-witted, cheeky, fond of animals",
+  "expression": "a sly, lopsided grin with bright eyes",
+  "face": "a Slavic face, a lively adult woman with fair freckled skin, sharp cheekbones, a narrow pointed chin and a long slim nose; quick green eyes with arched brows; tousled chin-length strawberry-blond curls swept to one side, one small brass hoop earring",
+  "body": "slender",
+  "bodyText": "lean and long-limbed, a narrow waist, light muscle on a bare midriff, fair skin freckled over the arms and shoulders",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff vest over full-length trousers",
+  "clothes": "a sleeveless patchwork silk vest in paprika, pistachio and purple, buttoned snugly and cut short above a bare waist, a knotted pistachio sash, loose full-length purple silk trousers with rows of tiny brass bells at the hems and soft paprika slippers",
+  "palette": [
+   [
+    "paprika",
+    "#d1502a"
+   ],
+   [
+    "pistachio",
+    "#bcd78f"
+   ],
+   [
+    "purple ink",
+    "#4e2f7a"
+   ]
+  ],
+  "kit": "a small wooden training hoop and two tame ferrets, one cream and one dark brown",
+  "variant": "hoop and ferrets",
+  "work": "animal handling: feeds, trains and cares for the ferrets and small beasts at the zoo",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

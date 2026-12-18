@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Roman legionary shield-wall veteran",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady Roman legionary who locks his great shield in place and has never broken formation.",
+  "personality": "steady, disciplined, quiet, dependable",
+  "expression": "calm, level gaze, mouth closed and firm",
+  "face": "a Roman face with fair skin, a high-bridged straight nose, a strong square jaw and a broad chin, clean-shaven; dark brown hair in a short cut with a straight fringe; steady grey eyes under heavy straight brows",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge chest and shoulders, hard defined abs, thick fair-skinned arms and powerful thighs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "banded legionary cuirass with bare arms",
+  "clothes": "a banded blued-iron cuirass closely shaped to his broad chest and waist, over a short-sleeved wine-red wool tunic that leaves his thick forearms bare, a long saffron wool cloak pinned at one shoulder, a skirt of brown leather strips to mid-thigh, bare knees, blued-iron greaves and strapped leather sandals",
+  "palette": [
+   [
+    "legion saffron",
+    "#f0a030"
+   ],
+   [
+    "blued iron",
+    "#3c5a78"
+   ],
+   [
+    "tunic wine",
+    "#7a2036"
+   ]
+  ],
+  "kit": "a short broad-bladed gladius and a tall curved rectangular scutum, wine red with a round iron boss and a plain saffron border",
+  "variant": "gladius and scutum",
+  "work": "Athletics: hauls water barrels and stacks heavy logs in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "European spiked-flail shield bearer",
+  "archetypeFamily": "scary softie",
+  "twist": "A terrifying European shield bearer with a spiked flail who tucks frightened villagers safely behind him.",
+  "personality": "gruff, protective, tender-hearted, stubborn",
+  "expression": "a fearsome scowl with soft, worried eyes",
+  "face": "a European face with ruddy fair skin, a broad strong nose, full cheeks and a heavy brow; black hair cropped at the sides with a thick shaggy top falling toward his brow, a big full black beard; warm hazel eyes under thick lowered brows",
+  "body": "musclegut",
+  "bodyText": "enormous shoulders and thick heavy arms, big muscles with a big round belly, ruddy fair skin, legs like tree trunks",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "rough iron belly plate with spiked collar",
+  "clothes": "a rough dark iron plate hammered to the curve of his big round belly, a wide spiked iron collar, thick dusty-rose quilted padding showing at the neck, shoulders and hips, tight olive hide sleeves straining over his arms, heavy olive hide trousers with iron knee plates, and broad iron-toed boots",
+  "palette": [
+   [
+    "raw iron",
+    "#3d3f42"
+   ],
+   [
+    "dusty rose",
+    "#c98a8a"
+   ],
+   [
+    "hide olive",
+    "#8a8440"
+   ]
+  ],
+  "kit": "a short-hafted flail with one spiked iron ball, and a wide round wooden shield covered in olive hide with a heavy iron boss and rim",
+  "variant": "spiked flail, bossed shield",
+  "work": "Tailoring: weaves thick wool blankets and sews quilted winter bedding at the loom house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "European village militia swordsman",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind European militia man who carries a plain sword and shield for his neighbours.",
+  "personality": "kind, helpful, modest, brave",
+  "expression": "a warm, open smile with friendly eyes",
+  "face": "a European face with fair skin, freckles over the nose and cheeks, a straight, slightly upturned nose, a clean jaw and smile lines, clean-shaven; honey-brown hair in loose short waves over his forehead; bright blue eyes",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled build with a firm full chest, trim waist and strong farm-worker's arms, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted arming doublet",
+  "clothes": "a close leaf-green quilted arming doublet laced down the front and snug over his chest and arms, an oat linen shirt collar open at the throat, two saddle-brown leather belts at his trim waist, fitted oat wool hose, brown leather gloves and soft knee-high brown boots",
+  "palette": [
+   [
+    "leaf green",
+    "#6fae4b"
+   ],
+   [
+    "oat",
+    "#e6d6b0"
+   ],
+   [
+    "saddle brown",
+    "#7c4f2f"
+   ]
+  ],
+  "kit": "a plain straight arming sword with a brown leather grip, and a wooden heater shield painted half leaf green and half oat",
+  "variant": "arming sword, heater shield",
+  "work": "Nature: hoes, sows and harvests the barley and bean fields on the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Roman sica gladiator",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A hot-headed Roman gladiator who throws himself and his buckler between friends and danger.",
+  "personality": "passionate, reckless, loyal, proud",
+  "expression": "a fierce, eager grin, brows drawn down",
+  "face": "a Roman face with flushed fair skin, a strong high-bridged nose, sharp cheekbones and a lean, firm jaw, clean-shaven; short spiky auburn hair swept up from the brow; blazing green eyes under angled auburn brows",
+  "body": "hunk",
+  "bodyText": "athletic, hard-muscled build with a deep chest, cut abs, a narrow waist and strong legs, fair skin flushed over the chest and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gladiator strap harness with short breeches",
+  "clothes": "two black leather straps crossed over his bare chest and joined by a round bronze disc, bare abs and arms, a wide black belt with a plain bronze buckle and nothing hanging from it, short fitted flame-red wool breeches, bare thighs, bright bronze greaves over black leg wraps, a black leather wrap on his sword arm and strapped sandals",
+  "palette": [
+   [
+    "flame red",
+    "#e63b24"
+   ],
+   [
+    "strap black",
+    "#2a2422"
+   ],
+   [
+    "bright bronze",
+    "#cf9440"
+   ]
+  ],
+  "kit": "a hooked, sharply curved sica sword and a small round bronze-faced shield with a flame-red rim",
+  "variant": "sica and small shield",
+  "work": "Smithing: hammers out helmets and shield rims at the armoury forge",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "short fitted flame-red wool breeches"
+ }
+]

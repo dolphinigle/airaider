@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Slavic midnight cellist",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic Slavic cellist who announces that every song she plays brings the night closer.",
+  "personality": "dramatic, proud, passionate, sincere",
+  "expression": "a grand, knowing half-smile with a burning gaze",
+  "face": "a Slavic face, adult and striking, with porcelain-pale skin, high wide cheekbones, a straight narrow nose and full dark-rose lips; very long glossy black hair falling past her waist with a straight fringe; long-lashed crimson-brown eyes under fine arched brows",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a defined waist, wide hips and soft strong thighs; smooth porcelain-pale shoulders and back",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed gown with side slit",
+  "clothes": "a floor-length raven-black velvet gown with a plunging bare back and a structured sweetheart bodice, one shoulder covered in layered black feathers, the trailing skirt split at one side to mid-thigh over an ultramarine silk lining, candle-gold cord at the waist, black heeled shoes",
+  "palette": [
+   [
+    "raven",
+    "#1b1a22"
+   ],
+   [
+    "ultramarine",
+    "#2b2fd0"
+   ],
+   [
+    "candle gold",
+    "#f2d48a"
+   ]
+  ],
+  "kit": "a black-lacquered cello with gold tuning pegs and a long dark bow",
+  "variant": "black cello",
+  "work": "Artistry: plays the cello in evening concerts on the tavern stage",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Nordic stage acrobat",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing Nordic acrobat who tumbles across the stage and waves between every leap.",
+  "personality": "cheerful, energetic, friendly, fearless",
+  "expression": "a wide, bright open-mouthed grin",
+  "face": "a Nordic face, adult and lively, with fair glowing skin, broad high cheekbones, a short straight nose, dimples and a strong rounded jaw; short fluffy golden-blond hair swept up off her brow; merry blue eyes with thick golden brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a lightly defined stomach and strong thighs; fair skin with a healthy glow on the arms and waist",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a tangerine silk crop top with wide shoulder straps and small brass bells along the hem, bare waist, close-fitted tumbling shorts in cyan and white stripes, a long tangerine sash knotted low at one side with trailing ends, white ankle wraps and soft cyan slippers",
+  "palette": [
+   [
+    "tangerine",
+    "#ff8c2e"
+   ],
+   [
+    "cyan",
+    "#2fb6d9"
+   ],
+   [
+    "white",
+    "#fdfaf2"
+   ]
+  ],
+  "kit": "a painted wooden tumbling hoop wound with cyan and white ribbons",
+  "variant": "tumbling hoop",
+  "work": "Artistry: performs tumbling and hoop tricks on the tavern stage",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Slavic balalaika veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary Slavic soldier who plays old marching songs on her balalaika and remembers every friend.",
+  "personality": "weary, loyal, gentle, quiet",
+  "expression": "a faint, wistful smile with faraway eyes",
+  "face": "a Slavic face, mature and handsome, with fair skin, broad cheekbones, a softly rounded nose, a wide gentle mouth and light shadows beneath the eyes; dark blond hair in a loose knot at the nape with soft strands at the temples; distant, heavy-lidded blue-grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, with a soldier's firm shoulders and forearms; fair skin on the hands and throat",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted soldier's tunic dress",
+  "clothes": "a close-fitted faded-olive wool tunic dress to the knee, buttoned down the front, with a short standing collar and washed-red piping, a parchment linen undershirt showing at the collar and cuffs, a broad brown leather belt, thick parchment stockings and worn brown knee boots",
+  "palette": [
+   [
+    "faded olive",
+    "#7c7a52"
+   ],
+   [
+    "washed red",
+    "#a85a50"
+   ],
+   [
+    "parchment",
+    "#e9dcbd"
+   ]
+  ],
+  "kit": "an old triangular balalaika of honey-brown wood on a washed-red woven strap",
+  "variant": "triangular balalaika",
+  "work": "Artistry: plays marching songs and old ballads in the tavern at night",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Nordic ice dancer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, graceful Nordic who dances on skates and leaves the crowd breathless without a smile.",
+  "personality": "cool, graceful, disciplined, reserved",
+  "expression": "calm and unsmiling, with a level, cool gaze",
+  "face": "a Nordic face, adult and elegant, with snow-pale skin, a long oval shape, high sculpted cheekbones, a fine high-bridged nose and pale pink lips; platinum hair in a smooth braided chignon; pale aqua eyes with white-blond lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and a dancer's light muscle; snow-pale skin at the neck and collarbones",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "leotard with stockings",
+  "clothes": "a glacier-blue silk leotard with long fitted sleeves and a wide neckline, silver-leaf embroidery climbing from the waist to one shoulder, opaque deep-teal stockings, a floating glacier gauze half-skirt open at the front and fastened by a silver leaf belt, laced white leather ankle boots",
+  "palette": [
+   [
+    "glacier",
+    "#b7e0ea"
+   ],
+   [
+    "silver leaf",
+    "#cfd3cc"
+   ],
+   [
+    "deep teal",
+    "#0f4c55"
+   ]
+  ],
+  "kit": "dancing skates with slim curled steel blades strapped beneath her laced boots",
+  "variant": "bladed dancing skates",
+  "work": "Artistry: performs skating dances for paying crowds",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Nordic ballad singer",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing Nordic ballad singer whose low voice and gentle teasing settle the rowdiest table.",
+  "personality": "warm, soothing, teasing, confident",
+  "expression": "a soft, teasing smile with lowered lashes",
+  "face": "a Nordic face, adult and warm, with fair skin, a soft heart shape, full cheeks, a straight nose with a slightly upturned tip and full coral lips; rose-blond hair pinned up with a plain gold hairpin, loose wavy strands falling at her neck; soft green eyes with a gentle droop at the corners",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; smooth fair shoulders and upper chest",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder kimono",
+  "clothes": "a plum silk kimono with a silver-blue wave pattern at the hem, worn off both shoulders with a low crossed neckline over a fitted silver-blue under-bodice, a broad apricot-gold sash patterned in plum and tied at the back, long hanging sleeves, the ankle-length skirt parted at the shin, flat silk sandals",
+  "palette": [
+   [
+    "plum",
+    "#6d2a58"
+   ],
+   [
+    "silver blue",
+    "#a9c6d8"
+   ],
+   [
+    "apricot gold",
+    "#e8a04a"
+   ]
+  ],
+  "kit": "a small curved hand lyre of pale wood with apricot-gold fittings",
+  "variant": "hand lyre",
+  "work": "Artistry: sings ballads to the lyre for the tavern's evening guests",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

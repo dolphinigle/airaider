@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Nordic blunderbuss innkeeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A welcoming Nordic innkeeper who offers supper first and fetches her blunderbuss for bad guests.",
+  "personality": "warm, teasing, capable, protective, unflappable",
+  "expression": "a warm, knowing smile with one brow slightly raised",
+  "face": "a Nordic face, a grown woman in her thirties with fair skin and rosy cheeks, broad high cheekbones, a softly rounded jaw, a straight nose and full smiling lips; inviting hazel eyes with light lashes; thick copper-blond hair in a loose updo, wavy strands falling at her temples and nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, rosy skin on her shoulders and chest, firm working forearms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a cleavage window",
+  "clothes": "a low, wide-necked tavern dress in cream linen with copper stripes, showing cleavage and collarbones, full sleeves pushed up above the elbows; a tavern-green velvet waist-cincher laced at the front with copper cord; a full ankle-length skirt hitched up at one side to the knee over a green petticoat; a brown leather belt with a powder flask, sturdy brown ankle boots",
+  "palette": [
+   [
+    "tavern green",
+    "#2c6e49"
+   ],
+   [
+    "stripe cream",
+    "#f5e8cc"
+   ],
+   [
+    "copper",
+    "#c8733a"
+   ]
+  ],
+  "kit": "a short, heavy flintlock blunderbuss with a wide flared brass mouth and a worn walnut stock, a copper powder flask and a pouch of shot",
+  "variant": "brass-mouthed blunderbuss",
+  "work": "cooking: cooks stews and roasts in the kitchen and serves supper in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Slavic winter-retreat musket veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow-eyed Slavic rifle veteran who survived a winter retreat and still shoots without missing.",
+  "personality": "quiet, watchful, enduring, dutiful, melancholy",
+  "expression": "a tired, distant gaze with closed lips",
+  "face": "a Slavic face, a grown woman in her thirties with very pale skin, wide high cheekbones over lean cheeks, a slim straight nose and pale, finely cut lips; deep-set, hollow blue eyes with faint shadows beneath them; limp pale-blond hair, parted at the side, hanging straight to her shoulders",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle; very pale skin with a cold pink tint at the shoulders and knuckles",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry greatcoat",
+  "clothes": "a long frostbitten-violet infantry greatcoat, frayed at the calf-length hem and cuffs, double-breasted with dull buttons, cut straight and belted at the narrow waist with a mud-brown leather cartridge belt; a thick old-sulphur-yellow wool scarf wrapped loosely around an open collar that shows her throat; close mud-brown wool trousers, tall grey felt boots, a low brown fur cap with the ear flaps tied up, fingerless old-sulphur-yellow gloves",
+  "palette": [
+   [
+    "frostbitten violet",
+    "#82709c"
+   ],
+   [
+    "old sulphur",
+    "#c9b23a"
+   ],
+   [
+    "frozen mud",
+    "#4a3a2a"
+   ]
+  ],
+  "kit": "a long flintlock musket with a dark, worn stock and a cloth-wrapped lock, with a leather cartridge box and a small powder horn",
+  "variant": "long flintlock musket",
+  "work": "survival: hunts winter game and brings in meat and hides for the camp stores",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Nordic carbine musketeer",
+  "archetypeFamily": "tomboy",
+  "twist": "A laid-back Nordic musketeer who shoots, drinks and arm-wrestles with the lads until closing.",
+  "personality": "easy-going, sporty, frank, loyal, good-humoured",
+  "expression": "a broad, lopsided grin",
+  "face": "a Nordic face, a grown woman in her late twenties with fair skin and freckles across her nose and cheeks, a strong square jaw, a short broad nose, thick straight brows and a wide mouth; bright, grinning blue eyes; tousled wheat-blond hair to the jaw, pushed back from her forehead in uneven waves",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft, strong thighs, with sturdy shoulders and firm upper arms; fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight leathers",
+  "clothes": "a snug sleeveless buff leather jerkin laced from waist to breastbone, open at the collar over a feather-white linen undershirt with its short sleeves rolled to the shoulder, arms bare; tight musketeer-blue wool breeches laced at the sides, a wide brown belt, folded-top buff leather boots to the knee; a wide-brimmed blue felt hat with a white feather lying low along the brim",
+  "palette": [
+   [
+    "buff",
+    "#d6b37a"
+   ],
+   [
+    "musketeer blue",
+    "#2767b8"
+   ],
+   [
+    "feather white",
+    "#faf8f1"
+   ]
+  ],
+  "kit": "a short flintlock cavalry carbine with a steel saddle ring and a pale ash-wood stock, with a bandolier of small wooden powder bottles",
+  "variant": "short cavalry carbine",
+  "work": "athletics: chops firewood and stacks logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Slavic wheellock intelligence officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "An icy Slavic intelligence officer who ends long arguments with one shot from her wheellock.",
+  "personality": "cold, precise, decisive, patient, unsentimental",
+  "expression": "a level, merciless stare with a faint, cool curl of the lips",
+  "face": "a Slavic face, a grown woman in her mid-thirties with smooth pale skin, sharply cut high cheekbones, a narrow high-bridged nose, a pointed chin and thin arched dark brows; merciless grey eyes under heavy lids, deep red lips; smooth dark ash hair drawn back from the forehead into a long queue tied with a black ribbon",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a tightly drawn-in waist and round hips, long legs and an upright back; smooth pale skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's frock coat",
+  "clothes": "an officer's-plum wool frock coat tailored close through the waist and flaring to the knee, with ink-black lapels, cuffs and two rows of black buttons, fastened to the throat over a black silk neckcloth; a long black riding skirt split at the front to mid-thigh over tight black breeches; polished black knee boots with a low heel, glove-red leather gauntlets, a flat black tricorne edged in plum braid",
+  "palette": [
+   [
+    "officer's plum",
+    "#5e2750"
+   ],
+   [
+    "ink black",
+    "#16181d"
+   ],
+   [
+    "glove red",
+    "#c41b2b"
+   ]
+  ],
+  "kit": "a long-barrelled wheellock pistol with a blackened steel lock and a dark ebony grip, with a winding key on a red cord and a slim black leather holster",
+  "variant": "long-barrelled wheellock pistol",
+  "work": "lore: sorts, copies and cross-checks reports and maps as a scribe in the archive",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

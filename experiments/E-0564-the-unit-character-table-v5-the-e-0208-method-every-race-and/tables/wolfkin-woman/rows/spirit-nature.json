@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Wolfkin hare-spirit meadow druid",
+  "archetypeFamily": "onee-san",
+  "twist": "A nurturing wolfkin druid whose great stag-horned hare spirit and healing meadows follow wherever she walks.",
+  "personality": "nurturing, warm, teasing, patient",
+  "expression": "a soft, knowing smile with warm, lowered eyes",
+  "face": "light brown skin, a mature oval face with full lips, soft cheekbones and gently arched brows; spring-green eyes with long lashes; long dark-honey hair in a loose braid threaded with small white and blue flowers, a few wavy strands free at the temples; upright honey-coloured wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth light brown skin, soft arms, a long fluffy honey wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "tied blouse with a tiered skirt",
+  "clothes": "a cream cotton blouse with short loose sleeves, its wide neckline edged in embroidered cornflower-blue blossoms and its tails tied in a knot below the bust, a bare midriff, a full meadow-green skirt in three gathered tiers to the ankle, each tier bordered with blue flowers, a braided cornflower-blue belt hung with small seed pouches, bare feet with a clover-green cord at one ankle",
+  "palette": [
+   [
+    "meadow",
+    "#7cb85a"
+   ],
+   [
+    "cornflower blue",
+    "#5b7fd1"
+   ],
+   [
+    "cream",
+    "#f8f1da"
+   ]
+  ],
+  "kit": "a hound-sized hare spirit of pale green light with branching stag antlers hung with blossoms, and a healing magic of glowing clover and meadow flowers",
+  "variant": "antlered hare spirit",
+  "work": "Nature: sows and tends the healing-flower beds in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Wolfkin squirrel-spirit mistress",
+  "archetypeFamily": "brat",
+  "twist": "A conceited wolfkin whose squirrel spirits fetch, carry and fight for her while she gives directions.",
+  "personality": "conceited, spoiled, sharp-tongued, confident",
+  "expression": "a smug, one-sided smirk with a raised brow",
+  "face": "golden skin, a sharp adult face with high cheekbones, a pointed chin and a small straight nose; narrow lime eyes with upturned corners; glossy maple-red hair in two short, tightly curled tails with a side-swept fringe; tall red-brown wolf ears with dark tips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth golden skin over a bare midriff, a sleek, full red-brown wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with a long cape",
+  "clothes": "a maple-red suede two-piece: a firm laced halter top with leaf-cut edges and matching high-cut trunks on an acorn-brown belt, bare midriff and legs, a long cape of layered red and brown suede leaves hanging behind from the shoulders, pale lime ribbons wound round the ankles above soft acorn-brown slippers",
+  "palette": [
+   [
+    "maple red",
+    "#d84a27"
+   ],
+   [
+    "acorn",
+    "#8f5f34"
+   ],
+   [
+    "pale lime",
+    "#d6e88a"
+   ]
+  ],
+  "kit": "a troop of five small, glowing red squirrel spirits with huge curling tails, armed with sharp acorns, and a belt pouch of nuts to pay them",
+  "variant": "red squirrel spirits",
+  "work": "Negotiation: trades nuts, honey and fine timber at the market stall and drives a hard bargain"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Wolfkin newt-spirit pond scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shy-living wolfkin who studies pond life with her newt spirit and forgets the war around them.",
+  "personality": "curious, absorbed, shy, gentle",
+  "expression": "wide-eyed fascination, lips slightly parted",
+  "face": "fair skin with a light flush, a soft heart-shaped adult face with a rounded nose, full lower lip and straight, thick brows; large, curious orange eyes; damp dark-green hair to the shoulders, clinging in loose wavy locks with an uneven parting; dark brown wolf ears, one tipped sideways",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft thighs, smooth fair skin, a thick dark brown wolf tail with damp, ruffled fur",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit tunic with tall stockings",
+  "clothes": "a snug pond-green ribbed wool tunic with a high neck and long sleeves, ending at mid-thigh, a mud-brown belt with small corked jars, a short waxed mud-brown cape with a newt-orange lining, tall opaque brown wool stockings and greased leather ankle boots",
+  "palette": [
+   [
+    "pond green",
+    "#5c7a4a"
+   ],
+   [
+    "newt orange",
+    "#f0803a"
+   ],
+   [
+    "mud brown",
+    "#5b4938"
+   ]
+  ],
+  "kit": "a cat-sized, glowing orange newt spirit with a frilled crest, a long-handled pond net, and a round glass flask of living pond water",
+  "variant": "glowing newt spirit",
+  "work": "Alchemy: brews skin salves from pondweed and clean pond water in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Wolfkin burnt-forest pine shaman",
+  "archetypeFamily": "tough survivor",
+  "twist": "A scarred-hearted wolfkin of the burnt forest whose old pine spirit taught her to endure.",
+  "personality": "tough, guarded, stubborn, loyal",
+  "expression": "a hard, level stare with a set jaw",
+  "face": "brown skin, a strong adult face with a square jaw, broad cheekbones, a straight nose and heavy, low brows; hard resin-gold eyes; short, rough-cut black hair with a deep green sheen, pushed back from the brow; black wolf ears with thick, coarse fur",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle with firm shoulders, defined bare arms and strong thighs, smooth brown skin, a rough-furred black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "pine-bark breastplate with bare arms",
+  "clothes": "a fitted breastplate of layered charred pine bark with amber resin sealing the cracks, laced at the sides over a sleeveless pine-green wool undershirt, arms bare, a knee-length kilt of dark hide panels over short pine-green breeches, charred bark greaves strapped over sturdy hide boots",
+  "palette": [
+   [
+    "charred bark",
+    "#3a302b"
+   ],
+   [
+    "pine needle",
+    "#3f7050"
+   ],
+   [
+    "resin",
+    "#e09a35"
+   ]
+  ],
+  "kit": "an old pine spirit in the form of a shoulder-high, fire-blackened young trunk with fresh green shoots and glowing resin, bristling with needles as long as spears",
+  "variant": "regrowing pine spirit",
+  "work": "Survival: gathers pine resin, bark and wild herbs in the forest for the camp's stores"
+ }
+]

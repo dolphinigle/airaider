@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "European masked twin-blade assassin",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked European assassin whose two slim blades speak for him and whose name nobody knows.",
+  "personality": "silent, watchful, precise, secretive",
+  "expression": "cool, steady stare over the mask",
+  "face": "a European face, pale fair skin, short feathery black hair falling in light wisps over the brow, deep-set grey eyes with long dark lashes, straight dark brows, a high narrow nose bridge, sharp cheekbones, a smooth black lacquered half-mask covering the nose, mouth and jaw",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a narrow waist, defined shoulders and flat tight abs, pale fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth ninja garb",
+  "clothes": "deep violet cloth bands wrapped close over the chest, arms and waist with a crossed collar, tight deep violet leggings bound with black cord below the knee, a flat black sash, black fingerless hand wraps with small moon-silver plates, soft black split-toed boots; only the eyes, brow, throat and fingers show",
+  "palette": [
+   [
+    "deep violet",
+    "#3f2a63"
+   ],
+   [
+    "lacquer black",
+    "#18161c"
+   ],
+   [
+    "moon silver",
+    "#c9cfdb"
+   ]
+  ],
+  "kit": "a matched pair of slim, straight short swords with square silver guards and black-corded grips",
+  "variant": "paired straight shortswords",
+  "work": "tailoring: sews fine, nearly invisible seams at the needle bench",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "European sword-and-hatchet mercenary",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering European mercenary with sword and hatchet who mocks every cause and defends the hopeless ones.",
+  "personality": "sardonic, stubborn, blunt, secretly principled",
+  "expression": "crooked sneer, one brow raised",
+  "face": "a European face, fair ruddy skin, dark brown hair in a rough uneven crop, a thick full dark brown beard, narrowed green eyes under heavy brows, a broad slightly crooked nose, wide flushed cheeks",
+  "body": "bear",
+  "bodyText": "big, burly bear build with a thick chest, heavy arms and a solid round belly, fair ruddy skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "leather jerkin straining over the belly",
+  "clothes": "worn mulberry leather jerkin buckled tight over the chest and round belly with tin buckles, oatmeal linen shirt sleeves rolled over thick forearms, two worn-brown belts crossed over the chest, close worn-brown wool hose, scuffed brown folded-top boots; only the forearms and throat show",
+  "palette": [
+   [
+    "mulberry",
+    "#7c3555"
+   ],
+   [
+    "worn brown",
+    "#6a513d"
+   ],
+   [
+    "tin",
+    "#a9adb0"
+   ]
+  ],
+  "kit": "a plain basket-hilted broadsword and a short boarding hatchet with a spiked back",
+  "variant": "broadsword and hatchet",
+  "work": "negotiation: haggles over supply prices and contracts at the trading counter",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Roman twin-axe arena berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A loud Roman arena favourite who loves battle and laughs wildly behind his twin axes.",
+  "personality": "loud, fearless, wild, good-humoured",
+  "expression": "wild, open-mouthed laughing grin, eyes wide",
+  "face": "a Roman face, fair skin, a clean-shaven head, a thick squared black beard, bright hazel eyes, bold black brows, a strong aquiline nose, a heavy square jaw, small bone rings in both ears",
+  "body": "bara",
+  "bodyText": "massive bara build with huge shoulders, a broad heavy chest, sculpted abs and thick thighs, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fur and breechclout",
+  "clothes": "a shaggy grey wolf-fur wrap over one shoulder held by a bone-buckled chest strap, bare chest and abs, a fitted dark blood-red wool breechclout laced with bone toggles at both bare hips, a narrow hide belt with nothing hanging from it, dark red cloth forearm wraps, grey fur shin wraps over hide sandals; the torso, hips and thighs show",
+  "lowerGarment": "a fitted dark blood-red wool breechclout laced with bone toggles at both bare hips",
+  "palette": [
+   [
+    "dark blood red",
+    "#74161c"
+   ],
+   [
+    "grey fur",
+    "#9c9892"
+   ],
+   [
+    "bone",
+    "#efe6ce"
+   ]
+  ],
+  "kit": "twin broad-bladed hand axes with short bone-inlaid hafts",
+  "variant": "twin broad axes",
+  "work": "survival: scrapes and tans hides at the hunters' lodge",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "European twin-rapier duellist",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely proud European duellist who trains with twin rapiers to defeat his old fencing partner.",
+  "personality": "proud, competitive, disciplined, fiery",
+  "expression": "confident, challenging half-smile",
+  "face": "a European face, fair skin, shoulder-length auburn hair in loose swept-back waves, a small neat auburn goatee, vivid blue eyes, arched auburn brows, a straight refined nose, a lifted firm chin",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with broad shoulders, a firm chest, a trim waist and strong fencer's thighs, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cropped cavalier jacket",
+  "clothes": "cropped emerald military jacket fitted to the shoulders and buttoned to a short stand collar, slashed sleeves showing white linen, white frogging across the chest, a broad bright-violet silk sash around the waist, close white breeches, long white leather gauntlets with emerald cuffs, tall dark green riding boots; fully covered, the build showing through the fit",
+  "palette": [
+   [
+    "cavalier emerald",
+    "#12a06a"
+   ],
+   [
+    "bright violet",
+    "#7048c8"
+   ],
+   [
+    "white",
+    "#f9f6ef"
+   ]
+  ],
+  "kit": "a matched pair of long slender rapiers with swept steel hilts and violet-wrapped grips",
+  "variant": "twin rapiers",
+  "work": "athletics: splits and stacks firewood in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

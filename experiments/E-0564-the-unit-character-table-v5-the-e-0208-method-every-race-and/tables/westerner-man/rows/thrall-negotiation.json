@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "European banker thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious European banker who wins every bargain politely and means to buy back his freedom.",
+  "personality": "ambitious, polite, calculating, patient",
+  "expression": "a composed half-smile with keen, measuring eyes",
+  "face": "a European face with fair skin, sharp high cheekbones, a straight narrow nose and a clean-shaven, well-cut jaw; slicked-back dark brown hair; keen blue eyes under level dark brows",
+  "body": "hunk",
+  "bodyText": "a trim, muscular build with a firm chest, flat stomach and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless ink-blue sack tunic pinned close down the front like a waistcoat, snug over the chest and waist with bare arms, a folded copper-coloured neckcloth tucked in at the open neck, narrow patched sack-tan trousers and plain worn shoes",
+  "palette": [
+   [
+    "ink blue",
+    "#43526e"
+   ],
+   [
+    "sack tan",
+    "#b09a75"
+   ],
+   [
+    "copper",
+    "#a0653f"
+   ]
+  ],
+  "kit": "a wooden abacus with copper-coloured beads",
+  "variant": "wooden abacus",
+  "work": "Negotiation: broker who settles loans and prices at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A city banker who lent money to nobles",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "He wears a plain, dark iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden abacus",
+  "keepsake": "a single worn copper coin, its face rubbed smooth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "European book-dealer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A biting European book dealer who scorns rich collectors and lowers his price for students of life.",
+  "personality": "sarcastic, well-read, weary, secretly generous",
+  "expression": "a tired, unimpressed look with one brow raised",
+  "face": "a European face with fair skin, a broad nose, heavy expressive brows and faint lines under the eyes; untidy salt-and-pepper curls and a wild, thick beard to match; tired hazel eyes",
+  "body": "bear",
+  "bodyText": "a big, broad, heavy-set build with thick arms, a wide chest and a solid round belly, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long dusty-maroon gown sewn from old curtain cloth, loose and heavy to the ankles with wide sleeves and two sagging paper-tan patch pockets, a frayed grey shawl round the shoulders and cloth-wrapped feet",
+  "palette": [
+   [
+    "dusty maroon",
+    "#6e4242"
+   ],
+   [
+    "paper tan",
+    "#c3ae85"
+   ],
+   [
+    "grey",
+    "#807c78"
+   ]
+  ],
+  "kit": "a stack of old books with blank covers, tied with string",
+  "variant": "tied book stack",
+  "work": "Negotiation: trader who values and sells old books at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A book dealer with a crowded old shop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron manacle on each wrist, the two joined by a short dark chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a tied stack of old books",
+  "keepsake": "a pair of cracked reading spectacles with thin brass rims"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Roman amber-trader thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise Roman caravan trader of the amber road who bargains calmly and deals fairly with everyone.",
+  "personality": "wise, calm, fair, patient",
+  "expression": "a serene, knowing look with a faint smile",
+  "face": "a Roman face with fair, wind-lined skin, a proud hawk nose, strong cheekbones and a clean-shaven, firm jaw; long iron-grey hair in one thick braid; gentle grey eyes with fine lines at the corners",
+  "body": "mature",
+  "bodyText": "a tall, well-kept older man's build with square shoulders, a firm chest and lean strong arms, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long travelling coat",
+  "clothes": "a long, faded amber travelling coat to the calves with deep wide sleeves and worn olive trim, closed over a yellowed-white high-necked shirt, loose yellowed-white trousers and scuffed olive felt boots",
+  "palette": [
+   [
+    "yellowed white",
+    "#d6ccb1"
+   ],
+   [
+    "amber",
+    "#b97f35"
+   ],
+   [
+    "olive",
+    "#797546"
+   ]
+  ],
+  "kit": "a small pair of brass hand scales with two shallow pans",
+  "variant": "brass hand scales",
+  "work": "Negotiation: trader who weighs goods and sets fair prices at the trading house",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Serene",
+  "before": "A caravan trader on the amber road",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small pair of brass hand scales",
+  "keepsake": "a golden drop of amber on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Roman fish-trader thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Roman fish-market trader who teaches the newcomers sharp bargaining and likes his settled life.",
+  "personality": "seasoned, shrewd, good-humoured, contented",
+  "expression": "a broad, satisfied grin under his moustache",
+  "face": "a Roman face with fair, weather-reddened skin, a strong aquiline nose, a wide square jaw and deep smile lines; iron-grey brush-cut hair and a broad grey moustache; bright blue-green eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick forearms, fair skin reddened by sea wind",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a boxy cropped pullover of salt-faded coral sackcloth, its wide slit neck torn down to the breastbone and slipping toward one shoulder, loose elbow-length sleeves with salt-white whipstitched edges, its ragged hem ending above the bare round belly, snug worn-navy breeches patched at the knees, bare calves and feet",
+  "palette": [
+   [
+    "faded coral",
+    "#c1776b"
+   ],
+   [
+    "worn navy",
+    "#46536a"
+   ],
+   [
+    "salt white",
+    "#d9d4c6"
+   ]
+  ],
+  "kit": "a flat wooden tally board marked with plain chalk strokes",
+  "variant": "chalk tally board",
+  "work": "Negotiation: trader who sells the day's catch and trains new sellers at the trading house",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Content in slavery",
+  "before": "A fish-market trader with the busiest harbour stall",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "He wears a thin rope belt round his waist with one small blank wooden tag tied at the side of his hip, nothing hanging in front.",
+  "jobPiece": "a wooden tally board with plain chalk strokes",
+  "keepsake": "",
+  "lowerGarment": "snug worn-navy breeches patched at the knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "European button-seller thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A trusting European button seller who tells every customer the truth and adores his master's household.",
+  "personality": "honest, trusting, affectionate, sunny",
+  "expression": "a warm, open smile with a light blush",
+  "face": "a European face with fair, easily blushing skin, a strong adult jaw, a soft straight nose and deep dimples, clean-shaven; golden-brown hair in a parted curtain fringe; round, clear blue eyes",
+  "body": "bara",
+  "bodyText": "a huge, powerful build with a massive chest, sculpted abs, very broad shoulders and thick arms, fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted jacket straining over the chest and arms",
+  "clothes": "a faded mint knitted cardigan-jacket buttoned up tight, straining over the chest and upper arms, with mismatched rose and beige buttons and darned elbows, tight worn beige trousers and scuffed brown ankle boots",
+  "palette": [
+   [
+    "faded mint",
+    "#94b39c"
+   ],
+   [
+    "beige",
+    "#c5b08a"
+   ],
+   [
+    "rose",
+    "#b87f83"
+   ]
+  ],
+  "kit": "a shallow wooden tray of assorted buttons",
+  "variant": "button tray",
+  "work": "Negotiation: trader who sells buttons and small wares at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A button seller with a small market stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a soft, rough-hide cuff tied with cord on each wrist, with no chain between them.",
+  "jobPiece": "a shallow wooden tray of buttons",
+  "keepsake": "a mother-of-pearl button on a rose thread"
+ }
+]

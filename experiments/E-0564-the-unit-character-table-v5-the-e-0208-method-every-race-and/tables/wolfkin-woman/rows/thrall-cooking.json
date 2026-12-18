@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Wolfkin soup-house keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, teasing wolfkin soup-house keeper who fills every bowl and settles every quarrel.",
+  "personality": "calm, teasing, motherly, unshakable",
+  "expression": "a slow, knowing smile with relaxed, half-lowered eyes",
+  "face": "smooth olive skin, a soft oval adult face with full lips and a gently rounded chin; long dark-brown waves falling over one shoulder; tall dark-brown wolf ears with lighter brown inner fur; warm amber eyes under thick, calm brows",
+  "body": "voluptuous",
+  "bodyText": "olive skin, a very full bust, a soft waist, wide hips and soft strong thighs, rounded arms firm from lifting soup pots, a heavy dark-brown wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's kitchen dress",
+  "clothes": "a worn-out, faded leek-green kitchen dress, calf-length and softly gathered, with a rounded linen-white yoke, elbow-length sleeves with turned-up white cuffs, a long linen-white apron with straps crossed at the back, broth-stained and patched in faded carrot cloth at the hem, flat scuffed brown shoes",
+  "palette": [
+   [
+    "faded leek green",
+    "#8b9c74"
+   ],
+   [
+    "linen white",
+    "#ddd5c0"
+   ],
+   [
+    "carrot",
+    "#c47a3e"
+   ]
+  ],
+  "kit": "a long-handled wooden soup ladle with a deep bowl",
+  "variant": "long soup ladle",
+  "work": "Cooking: simmers the soups and stews and serves them in the mess hall",
+  "disposition": "Unruffled",
+  "before": "The keeper of a busy crossroads soup house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is knotted round her waist over the apron, with one small blank wooden tag hanging at her side.",
+  "jobPiece": "a long soup ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Wolfkin contest-cook thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive wolfkin contest cook who refuses to bow and means to outcook the whole kitchen.",
+  "personality": "competitive, proud, sharp-tongued, stubborn",
+  "expression": "a fierce glare with a mocking, one-sided sneer",
+  "face": "light tan skin, a lean adult face with high cheekbones, a pointed chin and a straight narrow nose; a glossy jet-black asymmetrical bob, jaw-length on one side and reaching the collarbone on the other; sharp black wolf ears tilted back; fierce orange eyes under slim angled brows, a small fang showing at the lip",
+  "body": "slender",
+  "bodyText": "light tan skin, tall and lean with long legs, a narrow waist, a flat toned stomach and wiry forearms, a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "open wrap jacket over bindings",
+  "clothes": "a ragged, grease-marked dull-mustard wrap jacket with both sleeves ripped off at the shoulder, hanging open over broad, firmly wound soot-grey chest bindings and a bare midriff, narrow soot-grey knee breeches with a frayed mustard patch on one thigh, bare calves and flat cloth shoes",
+  "palette": [
+   [
+    "dull mustard",
+    "#b08c3c"
+   ],
+   [
+    "soot",
+    "#4b4541"
+   ],
+   [
+    "faded scarlet",
+    "#b5483e"
+   ]
+  ],
+  "kit": "a broad, square-bladed kitchen cleaver with a worn wooden grip",
+  "variant": "broad kitchen cleaver",
+  "work": "Cooking: chops the meat and vegetables and cooks the main dishes in the kitchen",
+  "disposition": "Defiant",
+  "before": "A champion cook of the city cooking contests",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron collar, riveted shut, sits round her neck, and from its front ring two chains run down, one to the iron manacle on her left wrist and one to the iron manacle on her right wrist.",
+  "jobPiece": "a broad kitchen cleaver",
+  "keepsake": "a faded scarlet contest sash tied round one upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Wolfkin cheese-house heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled wolfkin cheese-house heiress who smiles slyly until someone else does her peeling.",
+  "personality": "spoiled, sly, flirtatious, self-assured",
+  "expression": "a sly, grown-up smile with one brow raised",
+  "face": "peachy fair skin, a mature heart-shaped face with defined cheekbones, a small straight nose and full rosy lips; strawberry-blond hair in one thick rolled wave over the shoulder; soft cream wolf ears with pale pink inner skin; teal eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "peachy fair skin, an hourglass figure with a full bust, a clear waist and round hips, smooth shoulders and shapely legs, a fluffy cream wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with cutout neckline",
+  "clothes": "a worn-out, faded butter-yellow satin dress with a fitted boned bodice, a wide cutout baring the collarbones beneath a narrow ivory neckband, puffed cap sleeves trimmed in dusty rose ribbon, a full skirt torn unevenly above the knee over a frayed ivory petticoat, wrinkled ivory stockings and scuffed dusty-rose heeled shoes",
+  "palette": [
+   [
+    "faded butter yellow",
+    "#dcc67c"
+   ],
+   [
+    "dusty rose",
+    "#bf8588"
+   ],
+   [
+    "ivory",
+    "#e6dcc5"
+   ]
+  ],
+  "kit": "a small paring knife and a wedge of pale yellow cheese",
+  "variant": "paring knife",
+  "work": "Cooking: peels vegetables and cuts the cheese boards for the mess hall",
+  "disposition": "Charmer",
+  "before": "Heiress to a wealthy family cheese house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim rough-hide collar fits closely round her neck above the dress's neckband, its front smooth and plain all the way round.",
+  "jobPiece": "a paring knife and a wedge of cheese",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Wolfkin flatbread-baker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent wolfkin flatbread baker who lights the first oven and leaves every board scrubbed.",
+  "personality": "diligent, sincere, tidy, modest",
+  "expression": "a bright, attentive look with a small, earnest smile",
+  "face": "warm brown skin with a light dusting of flour on one cheek, a long, graceful adult face with a softly arched nose, wide-set eyes and a generous mouth; dark curls pinned up under a knotted smoke-blue headscarf, a few loose at the temples; umber wolf ears standing clear of the scarf; clear honey eyes",
+  "body": "slender",
+  "bodyText": "warm brown skin, tall and willowy with a narrow waist, long legs and light muscle in the shoulders and forearms from kneading, an umber wolf tail curled upward at the tip",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted tunic with ankle skirt",
+  "clothes": "a patched, floury clay-pink tunic fitted close to the body, with a plain round neck and snug elbow sleeves, the waist wound with a broad smoke-blue cloth band, a small flour-sack apron with a frayed edge, a straight flour-sack ankle skirt mended in clay pink, a knotted smoke-blue headscarf and simple rope sandals",
+  "palette": [
+   [
+    "clay pink",
+    "#b98a77"
+   ],
+   [
+    "flour sack",
+    "#d8cbae"
+   ],
+   [
+    "smoke blue",
+    "#7a8894"
+   ]
+  ],
+  "kit": "a flat wooden dough board with rounds of flatbread dough on it",
+  "variant": "wooden dough board",
+  "work": "Cooking: kneads and bakes the daily flatbread in the kitchen",
+  "disposition": "Earnest worker",
+  "before": "A village baker who sold flatbread at dawn",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a flat wooden dough board",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Wolfkin butcher thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening-looking wolfkin butcher who is quietly kind about the newer kitchen hands' mistakes.",
+  "personality": "intimidating, quiet, patient, secretly kind",
+  "expression": "a heavy, level stare with a hard, unsmiling mouth",
+  "face": "pale skin, a strong adult face with a square jaw, deep-set eyes and a firm wide mouth with the tips of two fangs showing; thick, wild iron-grey hair swept back from the forehead to the middle of her back; large dark-grey wolf ears with ragged fur edges; red-brown eyes under heavy dark brows",
+  "body": "curvy",
+  "bodyText": "pale skin, a tall hourglass figure with a full bust, a clear waist, round hips and strong thighs, broad shoulders and firm upper arms, a bristling dark-grey wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hides",
+  "clothes": "a worn-out, sleeveless one-piece butcher's suit of scarred oxblood hide, cut close to the body, with a high collarless neck, a row of cold-grey iron buckles down the front, short fitted legs ending above the knee, bone-coloured stitching and patches along the sides, bare arms, thick cold-grey wool stockings and heavy scuffed oxblood ankle boots",
+  "palette": [
+   [
+    "scarred oxblood",
+    "#74363a"
+   ],
+   [
+    "bone",
+    "#d2c5ab"
+   ],
+   [
+    "cold grey",
+    "#65676a"
+   ]
+  ],
+  "kit": "a long butcher's bone saw with a steel blade and a wooden handle",
+  "variant": "butcher's bone saw",
+  "work": "Cooking: butchers the carcasses and prepares the cuts of meat for the kitchen",
+  "disposition": "Menacing",
+  "before": "The butcher of a rough harbour market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Heavy dark iron manacles close round both her wrists, joined by a short thick chain, and a broad riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a butcher's bone saw",
+  "keepsake": "a plain carved bone button on a cord round her neck, hanging below the collar"
+ }
+]

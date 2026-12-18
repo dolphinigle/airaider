@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Orc uniform-cutter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A disciplined orc uniform cutter who works in silence and follows every sign at once.",
+  "personality": "disciplined, silent, exact, attentive",
+  "expression": "calm and composed, eyes straight ahead, mouth closed",
+  "face": "cool slate-green skin, even short tusks, blue-black hair pulled into a tight warrior's knot, still dark eyes under straight brows, a strong straight nose, a clean-shaven square jaw",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build, square shoulders, firm chest, defined arms, narrow waist, cool slate-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted tie-front tunic",
+  "clothes": "a plain flax-grey sleeveless tunic fitted close to the chest and waist, closed down the front by a straight row of muted-indigo cloth ties, narrow charcoal trousers pressed flat and neatly patched at one knee, plain charcoal cloth shoes, arms bare",
+  "palette": [
+   [
+    "flax grey",
+    "#b3ac9b"
+   ],
+   [
+    "charcoal",
+    "#47474a"
+   ],
+   [
+    "muted indigo",
+    "#56608a"
+   ]
+  ],
+  "kit": "a pair of heavy iron cloth shears with long blades",
+  "variant": "heavy cloth shears",
+  "work": "Tailoring: cuts cloth for the household's uniforms at the tailor's shop",
+  "disposition": "Perfectly trained",
+  "before": "A uniform cutter for an orc army",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of dark rough iron is closed round his neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "heavy cloth shears",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Orc wool-merchant thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful orc wool merchant who mocks all fine lords and spins warm yarn for servants.",
+  "personality": "scornful, sharp-tongued, weary, quietly generous",
+  "expression": "a dry, tired smirk with one brow raised",
+  "face": "yellow-green skin, crooked lower tusks, brown hair balding at the crown, bushy brown side whiskers down to a bare chin, narrow copper eyes with deep laugh lines, a broad hooked nose",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick neck, heavy shoulders and forearms, yellow-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fringed wool poncho",
+  "clothes": "a bulky heather-brown wool poncho hanging wide over the shoulders and belly to mid-thigh, its ragged fringe uneven and its holes darned in faded moss yarn, loose undyed wool trousers, thick faded-moss felt foot wraps, only the forearms bare",
+  "palette": [
+   [
+    "heather brown",
+    "#7c655f"
+   ],
+   [
+    "undyed wool",
+    "#cfc3a9"
+   ],
+   [
+    "faded moss",
+    "#7a7f5a"
+   ]
+  ],
+  "kit": "a wooden drop spindle wound with undyed wool yarn",
+  "variant": "drop spindle",
+  "work": "Tailoring: spins wool into yarn for the servants' winter clothes at the tailor's shop",
+  "disposition": "Resigned",
+  "before": "A wool merchant who sold to noble houses",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle padded with cloth sits on each wrist, the two joined by a short iron chain, and a wide rough-hide collar tied with cord is round his neck.",
+  "jobPiece": "drop spindle with undyed wool",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Orc doll-clothes tailor thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A nervous, tender orc doll-dress sewer who startles easily and makes every tiny stitch perfect.",
+  "personality": "nervous, tender, careful, kind",
+  "expression": "wide worried eyes and a small unsure smile",
+  "face": "pale mint skin, tiny rounded tusks, soft wavy cream-blond hair to the ears, large violet eyes under thick worried brows, a broad flat nose, a wide grown man's jaw with short cream-blond stubble",
+  "body": "bear",
+  "bodyText": "broad, heavy bear build, thick soft-edged chest and arms, a solid round belly, pale mint skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "a shrunken faded-lilac knitted cardigan buttoned tight over the chest and belly, its wooden buttons pulling and its cuffs unravelling, a worn soft-white linen shirt collar folded over the neckline, snug fawn wool trousers rubbed thin at the knees, scuffed fawn cloth slippers",
+  "palette": [
+   [
+    "faded lilac",
+    "#a593b5"
+   ],
+   [
+    "fawn",
+    "#b79f7c"
+   ],
+   [
+    "soft white",
+    "#e1d9c9"
+   ]
+  ],
+  "kit": "a small round pincushion and a threaded sewing needle",
+  "variant": "needle and pincushion",
+  "work": "Tailoring: does the finest hand sewing, hems and lace repairs at the tailor's shop",
+  "disposition": "Fearful",
+  "before": "A maker of dresses for collectors' dolls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "small pincushion and needle",
+  "keepsake": "a little soft-white handkerchief edged with lace"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Orc dress-designer thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined, slender orc dress designer who mourns plain cloth and drapes it beautifully anyway.",
+  "personality": "refined, dramatic, proud, sensitive",
+  "expression": "a wistful, lofty look with lowered lashes and a faint pout",
+  "face": "pale celadon skin, delicate polished tusks, straight plum-black hair falling to the waist, pierced ears with small old-gold hoops, long-lashed lilac eyes, high cheekbones, a fine narrow nose, a slim adult jaw",
+  "body": "slender",
+  "bodyText": "tall, slender build with long limbs, light muscle, a slim waist and elegant shoulders, pale celadon skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, off-shoulder robe",
+  "clothes": "a threadbare faded peacock-blue satin robe slipping from one shoulder, open over half the chest and down one bare side, its old-gold embroidered hem frayed and coming loose, a thin old-gold cloth sash at the waist, slim dove-grey trousers worn shiny at the knees, flat dove-grey slippers",
+  "palette": [
+   [
+    "faded peacock",
+    "#3f7386"
+   ],
+   [
+    "dove grey",
+    "#a9a7a8"
+   ],
+   [
+    "old gold",
+    "#b3934f"
+   ]
+  ],
+  "kit": "a bolt of plain dove-grey cloth",
+  "variant": "bolt of cloth",
+  "work": "Tailoring: designs and drapes gowns and robes at the tailor's shop",
+  "disposition": "Dramatic",
+  "before": "A dress designer for noble ladies at court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord is tied round his left wrist.",
+  "jobPiece": "bolt of plain cloth",
+  "keepsake": "a tarnished gold thimble on one finger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Orc sail-thief thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A bitter orc sail thief who scrubs his master's laundry and hates each shirt of it.",
+  "personality": "bitter, rebellious, proud, hot-tempered",
+  "expression": "a sullen glare with a curled lip",
+  "face": "dark jade skin with a wet sheen, long curved tusks, a bleached-white undercut falling wet over one brow, pierced ears with small iron rings, red-brown eyes under heavy dark brows, a hard angular jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms, dark jade skin gleaming with water",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "bare-chested in cut-off breeches",
+  "clothes": "tight dull-indigo cut-off breeches with frayed edges at mid-thigh, a washed-red patch on one hip and a flat wet-grey cloth waistband with nothing hanging from it, wet-grey rag wraps round the shins, bare feet, the chest, belly and arms bare and wet",
+  "palette": [
+   [
+    "dull indigo",
+    "#4a5472"
+   ],
+   [
+    "wet grey",
+    "#7f8587"
+   ],
+   [
+    "washed red",
+    "#96534c"
+   ]
+  ],
+  "kit": "a ridged wooden washboard",
+  "variant": "wooden washboard",
+  "work": "Tailoring: scrubs and wrings the household's clothes at the laundry",
+  "disposition": "Resentful",
+  "before": "A thief who stole sails from harbour ships",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit, pressing into the muscle and meeting at an iron ring between his shoulder blades, with a rough iron manacle on each wrist and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "wooden washboard",
+  "keepsake": "",
+  "lowerGarment": "tight dull-indigo cut-off breeches"
+ }
+]

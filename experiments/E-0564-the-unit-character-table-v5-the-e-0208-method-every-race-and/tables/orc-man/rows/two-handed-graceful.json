@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Orc royal sword dancer",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud orc, once a royal sword dancer, who wields his long curved blade with distant grace.",
+  "personality": "proud, reserved, graceful, disciplined",
+  "expression": "cool, level gaze with a slightly raised chin",
+  "face": "deep teal skin, a long elegant face with high cheekbones and a straight narrow nose, slim polished tusks, long pointed ears with small gold rings, thin arched brows, cool red eyes, clean-shaven, copper hair in a long straight high tail",
+  "body": "hunk",
+  "bodyText": "tall, balanced muscular build with a firm chest, defined abs, a narrow waist and long strong legs, smooth deep teal skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long surcoat over wide hakama",
+  "clothes": "long sleeveless court-turquoise surcoat falling straight to the shins, worn over a loose persimmon shirt with full sleeves gathered at the wrists, wide pleated pale-shell hakama, a flat persimmon waist cord, soft turquoise cloth boots; only the face, throat and hands show",
+  "palette": [
+   [
+    "court turquoise",
+    "#117c8a"
+   ],
+   [
+    "persimmon",
+    "#e5702e"
+   ],
+   [
+    "pale shell",
+    "#f3dccb"
+   ]
+  ],
+  "kit": "a slender, very long nodachi with a persimmon-wrapped grip and a turquoise lacquered scabbard",
+  "variant": "slender nodachi",
+  "work": "Lore: scribe who records court dances and ceremonies for the library"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Orc weary duellist",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired orc swordsman who has won too many duels and draws his zweihander with a sigh.",
+  "personality": "weary, dry, blunt, unshakable",
+  "expression": "heavy-lidded, unimpressed look with a faint crooked frown",
+  "face": "grey-green skin, a rugged square face with a wide jaw and a strong blunt nose, thick worn-down tusks, heavy straight brows, tired dull-gold eyes with shadows beneath them, dark grey stubble, dark grey hair cut unevenly to the shoulders with loose strands over the forehead",
+  "body": "bara",
+  "bodyText": "massive, broad-shouldered build with huge pecs, sculpted abs, thick arms and a strong neck, grey-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, robe off one shoulder",
+  "clothes": "faded tan knee-length duelling robe of heavy worn cotton with frayed hems and a storm-blue lining, slipped off one shoulder to bare one arm and half the chest, held at the waist by a wide dark-wine leather belt, loose storm-blue trousers tucked into scuffed dark-wine boots",
+  "palette": [
+   [
+    "faded tan",
+    "#c2a37c"
+   ],
+   [
+    "storm blue",
+    "#3e5573"
+   ],
+   [
+    "dark wine",
+    "#4d1a2b"
+   ]
+  ],
+  "kit": "a long plain steel zweihander with a wide straight crossguard, side rings and a worn dark-wine leather grip",
+  "variant": "straight zweihander",
+  "work": "Negotiation: broker who settles contracts and payment disputes at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Orc gentle glaive guardian",
+  "archetypeFamily": "gentle giant",
+  "twist": "A mild, towering orc whose sweeping glaive keeps enemies away without harming them.",
+  "personality": "mild, patient, protective, thoughtful",
+  "expression": "soft, reassuring closed-mouth smile",
+  "face": "deep jade skin, a broad open face with full cheeks, a wide soft nose and a rounded strong chin, short blunt tusks, thick gently sloping brows, soft brown eyes, clean-shaven, black hair combed back into one thick braid that falls to the waist",
+  "body": "bara",
+  "bodyText": "towering, heavily muscled build with a very broad chest, sculpted abs, powerful shoulders and thick thighs, smooth deep jade skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wrap jacket and tight trousers",
+  "clothes": "soft-jade cotton wrap jacket fitted tight across the chest and upper arms, hip length, with a narrow walnut-brown collar and close sleeves to the wrists, a plain white sash tied behind the waist, close cloud-grey trousers, walnut-brown leather shin wraps and flat shoes; covered from neck to ankle with the muscle showing through the cloth",
+  "palette": [
+   [
+    "soft jade",
+    "#6bb58d"
+   ],
+   [
+    "cloud grey",
+    "#bfc3c8"
+   ],
+   [
+    "warm walnut",
+    "#6d4b35"
+   ]
+  ],
+  "kit": "a broad-bladed glaive on a smooth walnut shaft with a cloud-grey cloth wrap below the blade",
+  "variant": "broad glaive",
+  "work": "Doctor: infirmary attendant who lifts, washes and bandages the wounded"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Orc silver sabre master",
+  "archetypeFamily": "daddy",
+  "twist": "A charming old orc sword master who teaches calmly and catches every falling student.",
+  "personality": "charming, calm, fatherly, confident",
+  "expression": "warm, knowing half-smile",
+  "face": "olive green skin, a handsome mature face with laugh lines, a firm jaw and a strong hooked nose, medium curved tusks with thin bronze bands, warm amber eyes under silver brows, a neatly trimmed short silver beard, silver hair in a loose half-knot with the rest falling to the collar",
+  "body": "mature",
+  "bodyText": "solid, well-kept older build with a full firm chest, strong forearms and a thick sturdy waist, olive green skin with light lines of age",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-sleeve lamellar over a skirted tunic",
+  "clothes": "aged-bronze lamellar cuirass of small laced plates with half sleeves to the elbows, laced with indigo cord, over a long indigo tunic with a full skirt to the shins, a silver-white inner collar open at the throat and upper chest, bare forearms with short bronze wrist guards, dark indigo trousers and tall soft boots",
+  "palette": [
+   [
+    "aged bronze",
+    "#9c7238"
+   ],
+   [
+    "indigo",
+    "#35407a"
+   ],
+   [
+    "silver hair white",
+    "#e8e8ea"
+   ]
+  ],
+  "kit": "a long, gently curved two-handed sabre with a bronze disc guard, an indigo-wrapped grip and an indigo scabbard",
+  "variant": "long two-handed sabre",
+  "work": "Leadership: drill trainer who teaches new recruits at the training hall"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Wolfkin hairpin assassin",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive wolfkin who throws poisoned hairpins and is gone before her admirer notices.",
+  "personality": "seductive, patient, elusive, elegant, cold-blooded",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "an adult woman's face with smooth pale golden skin, a slim oval shape, high cheekbones, a narrow straight nose and full wine-tinted lips; long, languid wine-red eyes with dark lashes; glossy black hair swept up into a high twisted knot held by long steel pins, two thin strands loose at the cheeks; tall, sleek black wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth pale golden skin, bare shoulders and slim arms; a long, sleek black wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked silk sheath dress",
+  "clothes": "an ankle-length burgundy silk sheath dress cut close from its high collar to the hem, shoulders and arms bare, one side slit to mid-thigh over an opaque black-pearl stocking, a narrow antique-rose sash at the waist, black-pearl silk wrist cuffs lined with pins and low black heeled shoes",
+  "palette": [
+   [
+    "burgundy silk",
+    "#65122c"
+   ],
+   [
+    "black pearl",
+    "#2e2c36"
+   ],
+   [
+    "antique rose",
+    "#d9a19b"
+   ]
+  ],
+  "kit": "a set of long, needle-sharp steel hairpins with small antique-rose enamel heads, and a tiny stoppered poison vial at her sash",
+  "variant": "poisoned steel hairpins",
+  "work": "roguery: a courtier in the Salon who charms guests over wine and quiet conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Wolfkin coin-throwing gambler",
+  "archetypeFamily": "trickster",
+  "twist": "A sly wolfkin gambler who throws razor-edged coins and lets her victims guess which hand.",
+  "personality": "sly, playful, quick-witted, bold",
+  "expression": "a crooked, teasing grin with one eyebrow raised",
+  "face": "an adult woman's face with warm brown skin, a heart shape, a short rounded nose, a wide mobile mouth and strong arched brows; sly, bright golden eyes; springy dark brown curls to the jaw, tumbling from under a tilted flat green cap; dark brown wolf ears standing clear on either side of the cap; small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; warm brown skin, a smooth bare back and soft, firm arms; a fluffy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed waistcoat with loose trousers",
+  "clothes": "a fitted gaming-green wool waistcoat buttoned in front and cut fully open across the bare back, held by two crossed laces, arms bare, a coin-gold sash sewn with small blank coins, loose cream trousers with thin green stripes gathered at the ankle, a flat green cap and soft gold-brown leather shoes",
+  "palette": [
+   [
+    "gaming green",
+    "#1e7a46"
+   ],
+   [
+    "coin gold",
+    "#e3bb45"
+   ],
+   [
+    "cream stripe",
+    "#f3ead0"
+   ]
+  ],
+  "kit": "a handful of large, blank gold coins with razor-sharp edges, and a flat leather coin pouch at her sash",
+  "variant": "razor-edged throwing coins",
+  "work": "negotiation: a broker at the trading post who haggles over goods and closes the company's deals"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Wolfkin boulder hurler",
+  "archetypeFamily": "airhead",
+  "twist": "A beaming wolfkin who throws boulders from a sling basket and claps at the loud noise.",
+  "personality": "cheerful, carefree, friendly, absent-minded, strong",
+  "expression": "a wide, beaming open-mouthed smile",
+  "face": "an adult woman's face with light tan skin, broad soft cheeks with a warm flush, a strong rounded jaw, a button-tipped nose and full lips; large, cheerful clear-blue eyes with a faraway look; enormous fluffy golden-blonde hair billowing past the shoulders like a mane, loose fringe brushed to both sides; thick, fluffy cream wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall and generously built with a very full bust, wide hips, soft strong thighs and powerful rounded shoulders; light tan skin, bare arms and a soft bare midriff; a huge, fluffy cream wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "shaggy fur two-piece",
+  "clothes": "a shaggy pink fur band top with one broad shoulder strap, matching shaggy pink fur shorts, bare midriff and thighs, a wide honey-leather belt with a big plain buckle, honey-leather wrist guards, chunky grass-green knitted leg warmers and sturdy leather ankle boots",
+  "palette": [
+   [
+    "shaggy pink",
+    "#faaabe"
+   ],
+   [
+    "grass green",
+    "#6eb446"
+   ],
+   [
+    "honey leather",
+    "#e6a53c"
+   ]
+  ],
+  "kit": "a leather-strapped wicker sling basket loaded with smooth, round stones as big as melons",
+  "variant": "hand-hurled round stones",
+  "work": "mining: a quarry hand who breaks loose stone and hauls the heaviest blocks to the carts"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Wolfkin throwing-spear hunter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A taciturn wolfkin who hunts with heavy throwing spears and needs only one per target.",
+  "personality": "taciturn, focused, self-reliant, steady",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "an adult woman's face with deep dark brown skin, a long, strong shape, sharp high cheekbones, a broad straight nose and firm full lips; composed light-brown eyes under straight brows; long black locs drawn back from a high forehead and tied behind with a pale sage cord; upright black wolf ears",
+  "body": "athletic",
+  "bodyText": "tall and toned with sporty muscle, firm broad shoulders, a strong throwing arm, a flat stomach and powerful thighs; deep dark brown skin; a thick black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close wool hunting shirt and leggings",
+  "clothes": "a close-fitting dun wool hunting shirt with a short laced neck and long sleeves snug over the arms, a black-brown leather spear harness buckled across the chest and waist, fitted pale sage wool leggings, black-brown hide knee guards and soft laced hunting boots",
+  "palette": [
+   [
+    "dun",
+    "#a08c6c"
+   ],
+   [
+    "black-brown",
+    "#332823"
+   ],
+   [
+    "pale sage",
+    "#b7c2a0"
+   ]
+  ],
+  "kit": "three heavy throwing spears, no taller than her shoulder, with thick ash shafts and broad barbed iron heads, and a leather spear harness",
+  "variant": "heavy barbed spears",
+  "work": "survival: a hunter who brings in large game and dresses the hides for the camp"
+ }
+]

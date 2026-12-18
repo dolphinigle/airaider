@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "European lance captain",
+  "archetypeFamily": "born leader",
+  "twist": "A blunt European field captain, risen from the ranks, who leads every lance charge himself.",
+  "personality": "blunt, brave, commanding, fair",
+  "expression": "a firm, level stare with a confident half-smile",
+  "face": "a rugged European face with fair, wind-reddened skin, cropped black hair, a short black beard along a square jaw, sharp hazel eyes under straight heavy brows, a strong straight nose and a cleft chin",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk build, broad shoulders, firm chest, defined abs, long strong legs, fair skin reddened by wind at the neck and hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a riding coat",
+  "clothes": "dark-edged silver half-plate with a fluted breastplate, layered pauldrons and steel gauntlets, over a fitted knee-length riding coat quartered in scarlet and gold yellow, close black breeches, tall black riding boots, collar open at the throat",
+  "palette": [
+   [
+    "shining silver",
+    "#d3dae1"
+   ],
+   [
+    "scarlet",
+    "#d3222a"
+   ],
+   [
+    "gold yellow",
+    "#f0c64a"
+   ]
+  ],
+  "kit": "a stout war lance cut down for fighting on foot, with a scarlet shaft, a flared steel hand guard and a narrow steel point",
+  "variant": "war lance",
+  "work": "leadership: drill trainer who teaches recruits to march and hold a line in the Training Pit",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Roman spear instructor",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An icy, graceful Roman spear instructor who corrects the smallest fault with a single quiet word.",
+  "personality": "exacting, cold, graceful, disciplined",
+  "expression": "a cool, appraising look with one brow slightly raised",
+  "face": "a handsome Roman face with smooth fair skin, long chestnut hair pulled into a tight knot at the nape, clean-shaven, narrow hazel eyes, a high-bridged aquiline nose, high cheekbones and a firm, finely cut mouth",
+  "body": "bara",
+  "bodyText": "towering bara build, huge rounded shoulders, heavy chest, sculpted abs, thick bare arms, powerful thighs, smooth fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "dragon-teal cloth bindings wrapped tight around the chest and waist, every muscle showing through, a broad collar of polished brass scales over the shoulders, bare arms with one brass cuff at each wrist, close dark garnet breeches, teal-wrapped shins and flat leather sandals",
+  "palette": [
+   [
+    "dragon teal",
+    "#1f7a6c"
+   ],
+   [
+    "polished brass",
+    "#d8b04a"
+   ],
+   [
+    "dark garnet",
+    "#4f1426"
+   ]
+  ],
+  "kit": "a slender hasta spear with a leaf-shaped brass-edged blade, a dark garnet shaft and a pointed brass butt",
+  "variant": "leaf-bladed hasta",
+  "work": "intimidation: the Training Pit's trainer, who keeps unruly thralls in order with a quiet word",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "European baggage-train guard",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle European baggage-train guard who walks beside the slowest wagon with his poleaxe ready.",
+  "personality": "gentle, patient, dependable, protective",
+  "expression": "a soft, kindly smile with warm, crinkled eyes",
+  "face": "a broad European face with fair skin and rosy cheeks, thick short black waves, a full drooping black moustache over a shaven round chin, gentle dark hazel eyes, a wide blunt nose and soft thick brows",
+  "body": "musclegut",
+  "bodyText": "massive musclegut build, big muscles with a big round belly, very wide shoulders, thick forearms, tree-trunk legs, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over padded clothes",
+  "clothes": "a rounded worn-steel breastplate curving over the big belly, a buttercup-yellow padded jacket with full quilted sleeves rolled to the elbow, a wide brown leather belt with a tin cup and bread pouch, sturdy meadow-green marching breeches, yellow wool stockings and heavy brown shoes",
+  "palette": [
+   [
+    "buttercup",
+    "#f0cf55"
+   ],
+   [
+    "worn steel",
+    "#8f979e"
+   ],
+   [
+    "meadow green",
+    "#56913f"
+   ]
+  ],
+  "kit": "a sturdy poleaxe with a broad curved blade, a blunt hammer back and a thick ash shaft banded in steel",
+  "variant": "broad-bladed poleaxe",
+  "work": "cooking: stew cook who fills the big pots and serves in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "European town watchman",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly European town watchman who walks his rounds with a bill and knows everybody.",
+  "personality": "friendly, honest, helpful, easy-going",
+  "expression": "an open, welcoming grin",
+  "face": "a friendly, handsome European face with clear fair skin, short chestnut hair swept to one side, clean-shaven, bright green eyes, a straight nose with a rounded tip, a strong wide jaw and dimples",
+  "body": "bara",
+  "bodyText": "compact, thick-set bara build, wide chest, bulky shoulders and arms, sculpted abs, strong thighs, even fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight buttoned jacket",
+  "clothes": "a snug waist-length watch-navy wool jacket with a short stand collar and a double row of brass buttons pulled taut across the chest, sleeves tight over the arms, fitted warm-grey wool trousers, a black belt with a brass buckle and a small brass whistle on a cord, black ankle boots",
+  "palette": [
+   [
+    "watch navy",
+    "#2a3a63"
+   ],
+   [
+    "brass yellow",
+    "#d2ab4c"
+   ],
+   [
+    "warm grey",
+    "#a49b92"
+   ]
+  ],
+  "kit": "a watchman's bill with a hooked steel blade, a short top spike and a plain oak shaft with brass rivets",
+  "variant": "hooked watchman's bill",
+  "work": "crafting: plank sawyer and joiner who makes doors, benches and shutters in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

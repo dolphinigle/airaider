@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Nordic masquerade-hostess thrall",
+  "archetypeFamily": "genki",
+  "twist": "A sparkling Nordic masquerade hostess who draws the shyest Salon guests into every game.",
+  "personality": "cheerful, lively, welcoming, quick to laugh",
+  "expression": "a bright open smile, eyes sparkling",
+  "face": "a Nordic face, a grown woman's, with fair skin and rosy cheeks, high wide cheekbones, a small straight nose and a wide smiling mouth; light champagne-pink hair pinned high in tumbling curls, a few loose at the neck; sparkling aqua eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, rosy-tinted skin on her shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt, masquerade",
+  "clothes": "a faded lemon boned bodice cropped above the midriff, its neckline trimmed with thinning pearl-white feathers, a short puffed lemon skirt over dusty lilac shorts, patched pearl silk stockings tied with lilac ribbon, scuffed low dancing shoes; shoulders, midriff and upper thighs bare",
+  "palette": [
+   [
+    "faded lemon",
+    "#DCC56A"
+   ],
+   [
+    "dusty lilac",
+    "#A394B8"
+   ],
+   [
+    "pearl",
+    "#DDD8D0"
+   ]
+  ],
+  "kit": "a small round tray of painted party masks",
+  "variant": "party masks",
+  "work": "Roguery: a Salon courtier who hosts masked games and draws guests into them",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A hostess of masked balls in a northern port",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small round tray of painted party masks",
+  "keepsake": "a lilac half-mask from her old masquerades, worn on a ribbon at her hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Slavic night-burglar thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A nimble Slavic burglar who now delights Salon guests with card tricks and watches every window.",
+  "personality": "clever, playful, observant, patient",
+  "expression": "a sly half-smile, eyes glancing sideways",
+  "face": "a Slavic face, a grown woman's, with light cool skin, broad high cheekbones, a pointed chin, a slim nose and thin arched brows; smoky black hair in a feathery pixie cut with one long lock falling beside her cheek; quick silver-green eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle; light cool skin at her throat, collarbones and hands",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "cropped doublet with a corset belt and tight hose",
+  "clothes": "a tight, cropped night-blue hide doublet with a pointed collar open to the collarbones, slim sleeves worn pale at the elbows and a row of dull brass hooks, a broad worn-grey corset belt laced at the back, close high-waisted hose with one night-blue leg and one worn-grey leg, patched at the knees, and soft flat-soled night-blue ankle boots",
+  "palette": [
+   [
+    "night blue",
+    "#2F3A52"
+   ],
+   [
+    "worn grey",
+    "#8B8D92"
+   ],
+   [
+    "dull brass",
+    "#A38A50"
+   ]
+  ],
+  "kit": "a worn deck of hand-painted picture cards",
+  "variant": "picture cards",
+  "work": "Roguery: a Salon courtier who charms guests with card tricks and sleight of hand",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A burglar who robbed rich merchants' town houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by a short dark chain, and a narrow iron collar padded with grey cloth, its front smooth and plain all the way round.",
+  "jobPiece": "a worn deck of hand-painted picture cards",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Nordic poetry-reader thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful Nordic poetry reader whose soft voice makes the noisiest Salon guests fall silent.",
+  "personality": "shy, gentle, thoughtful, sincere",
+  "expression": "a small shy smile, blushing, eyes lowered",
+  "face": "a Nordic face, a grown woman's, with milky skin and a constant blush over the cheeks and nose, a soft oval jaw, a fine straight nose and full pale-pink lips; pale moon-blond hair in very long soft waves, a slim plait at one side; lowered blue eyes under long fair lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; smooth milky skin, flushed pink at the shoulders and collarbones",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "the remnants of a dove-blue muslin gown, high-waisted and bound snugly with a faded primrose sash, a wide square neckline, narrow silver-grey sleeves tied on at the shoulder with tape, a slim skirt clinging down to a frayed ankle hem, flat cloth slippers; neck, collarbones and the gaps at her shoulders show",
+  "palette": [
+   [
+    "dove blue",
+    "#94A5B6"
+   ],
+   [
+    "faded primrose",
+    "#D6C88F"
+   ],
+   [
+    "silver grey",
+    "#A9AAAD"
+   ]
+  ],
+  "kit": "a slim poetry book with a plain blank cover",
+  "variant": "poetry book",
+  "work": "Roguery: a Salon courtier who reads love poems to guests and keeps them quiet company",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A paid reader of verse to a widowed lady",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A ribbon-thin collar of soft rawhide round her neck, its front smooth and plain.",
+  "jobPiece": "a slim poetry book with a plain blank cover",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Slavic confidante thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A tranquil Slavic confidante who listens to every Salon guest's troubles and judges nobody.",
+  "personality": "serene, kind, patient, discreet",
+  "expression": "a calm, soft smile with a steady gaze",
+  "face": "a Slavic face, a grown woman's, with luminous fair skin, broad smooth cheekbones, a calm high brow, a gently rounded nose and a soft full mouth; snow-blond hair that falls loose almost to her ankles, tied low with a strip of sage cloth; peaceful grey-blue eyes",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque, with a very full bust, wide hips and soft strong thighs; luminous fair skin on her neck, chest and bare arms",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless faded cream linen tunic, pinned at both shoulders and draped in a deep folded neckline over a dusty sage underbodice, a loose rope girdle low on the waist, a trailing uneven skirt patched in pale clay and torn open to the knee on one side, plain sandals; arms, cleavage and one calf show",
+  "palette": [
+   [
+    "faded cream",
+    "#DDD1BA"
+   ],
+   [
+    "dusty sage",
+    "#8F9B84"
+   ],
+   [
+    "pale clay",
+    "#BC9480"
+   ]
+  ],
+  "kit": "a round clay pot of steaming herb tea",
+  "variant": "herb tea",
+  "work": "Roguery: a Salon courtier who pours tea, hears guests' troubles and earns their trust",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "A trusted confidante to a provincial governor's household",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of smooth rawhide round her neck, its front plain all the way round, with no chain.",
+  "jobPiece": "a round clay pot of steaming herb tea",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Slavic marriage-swindler thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered Slavic marriage swindler who insults every admirer and blushes at each compliment.",
+  "personality": "proud, hot-tempered, sharp-tongued, secretly soft-hearted",
+  "expression": "an angry glare with flushed cheeks",
+  "face": "a Slavic face, a grown woman's, with fair skin and angry pink cheeks, high broad cheekbones, a short straight nose, sharply drawn brows and full lips pressed tight; vivid orange-red hair worn half-up, the rest in loose ringlets past her shoulders; fierce emerald eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair skin, flushed pink across her bare shoulders and upper chest",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a short front, bridal",
+  "clothes": "a torn wedding dress of yellowed ivory lace over opaque satin, off the shoulders, with a structured taupe-laced corset bodice coming loose at the top, the skirt ripped short above the knee in front and trailing ragged behind, scuffed taupe heeled ankle boots; shoulders, cleavage and legs show",
+  "palette": [
+   [
+    "yellowed ivory",
+    "#DACDB0"
+   ],
+   [
+    "faded coral",
+    "#C5796B"
+   ],
+   [
+    "dull taupe",
+    "#85766A"
+   ]
+  ],
+  "kit": "a dented pewter wine tray with a jug and two cups",
+  "variant": "wine tray",
+  "work": "Roguery: a Salon courtier who serves wine and keeps admirers guessing with her sharp tongue",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A swindler who married rich men for their gold",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain wound several times round her torso and upper arms, pinning them to her sides and pulled taut above and below her chest, a riveted iron collar with a plain front, and a separate rough iron cuff on each wrist.",
+  "jobPiece": "a dented pewter wine tray with a jug and two cups",
+  "keepsake": "a coral silk garter ribbon from her last wedding, tied round one wrist above the cuff"
+ }
+]

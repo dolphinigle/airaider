@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Orc war-chief thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage orc war chief who roars at new captives and strikes at every trainer near him.",
+  "personality": "savage, proud, fearless, hot-tempered",
+  "expression": "a furious glare with bared teeth",
+  "face": "a rugged, handsome adult orc face with hard pine-green skin, massive forward-jutting tusks, a heavy brow, a broad flat nose and a strong jaw; a wild blood-red mane falling past his shoulders, a thick red beard in one braid, pointed ears, burning yellow eyes",
+  "body": "bara",
+  "bodyText": "hugely muscled bara build, massive chest and shoulders, sculpted abs, thick arms and thighs, pine-green skin with broad black tribal bands tattooed over the chest and both shoulders",
+  "mark": "tattoo: broad black tribal bands over the chest and both shoulders",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, barbarian",
+  "clothes": "bare chest and abs, a torn strip of black bear fur over the left shoulder, tight scarred brown hide breeches worn low on the hips and scuffed pale at the knees, a plain hide belt with nothing hanging from it, a carved bone armband on the right upper arm, bare feet",
+  "palette": [
+   [
+    "bear black",
+    "#332e2c"
+   ],
+   [
+    "scarred hide brown",
+    "#7b573f"
+   ],
+   [
+    "bone",
+    "#cfc1a0"
+   ]
+  ],
+  "kit": "a coil of heavy dark iron chain",
+  "variant": "heavy chain coil",
+  "work": "Intimidation: breaks in new captives for the thrall master at the Training Pit",
+  "disposition": "Violent",
+  "before": "A war chief who led mountain clans into battle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough hide harness with dark iron rings straps tight across his chest and round his shoulders, a spiked iron collar sits at his neck, and a short iron chain joins the iron cuffs on his two wrists.",
+  "jobPiece": "a coil of heavy iron chain",
+  "keepsake": "",
+  "lowerGarment": "tight scarred brown hide breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Orc debt-guard thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold orc debt guard who frightens captives for his keep and feels nothing about it.",
+  "personality": "cold, detached, practical, resigned",
+  "expression": "a flat, empty stare with a closed mouth",
+  "face": "a lean, hard-cut adult orc face with dull grey-green skin, short tusks filed flat, high cheekbones, a straight nose and a clean-shaven square jaw; a shaved head with one short black tail at the crown, pointed ears, thin black brows, dead-calm black eyes",
+  "body": "hunk",
+  "bodyText": "solid hunk build, firm chest, defined abs, strong forearms, a trim waist, dull grey-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "studded hide cuirass",
+  "clothes": "a close-fitting cracked brown hide cuirass set with rows of dull iron studs, mended at the sides with mismatched cord, over a faded mustard wool shirt with frayed full sleeves, worn dark slate trousers with patched knees, scuffed brown hide boots",
+  "palette": [
+   [
+    "cracked brown",
+    "#5a4233"
+   ],
+   [
+    "faded mustard",
+    "#a98e4b"
+   ],
+   [
+    "dark slate",
+    "#444b52"
+   ]
+  ],
+  "kit": "a short wooden cudgel bound with iron bands",
+  "variant": "iron-bound cudgel",
+  "work": "Intimidation: guards the thrall master's pens and frightens new captives into order",
+  "disposition": "Resigned",
+  "before": "A hired guard who collected debts for moneylenders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron sits round his neck as a collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "an iron-bound cudgel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Orc drawbridge-porter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gigantic, mild orc drawbridge porter whose size alone quiets captives he would never hurt.",
+  "personality": "gentle, obedient, patient, quiet",
+  "expression": "a mild, soft-eyed look with a small smile",
+  "face": "a broad, kind adult orc face with soft grey-olive skin, huge ivory tusks curling outward, a wide rounded nose, round shaven cheeks and a heavy chin; short thick black curls, large pointed ears, soft black brows, mild green eyes",
+  "body": "musclegut",
+  "bodyText": "gigantic musclegut build, big muscles with a big round belly, huge sloping shoulders, arms like tree trunks, soft grey-olive skin",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an enormous faded-brown blanket smock with a round neck and wide elbow-length sleeves, hanging loose over his belly to the thighs, big dull plum patches at the shoulder and side sewn on with thick linen thread, wide undyed linen trousers with frayed hems, bare feet",
+  "palette": [
+   [
+    "blanket brown",
+    "#7d6552"
+   ],
+   [
+    "dull plum",
+    "#6f5063"
+   ],
+   [
+    "linen",
+    "#c8bda3"
+   ]
+  ],
+  "kit": "a heavy wooden door bar of plain dark oak",
+  "variant": "wooden door bar",
+  "work": "Intimidation: minds the Training Pit's gate and keeps captives calm by his size alone",
+  "disposition": "Docile",
+  "before": "A porter who raised a castle's drawbridge by hand",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a heavy wooden door bar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Orc gang-captain thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A jeering orc street-gang captain who stares newcomers down and dares the guards to fight him.",
+  "personality": "defiant, cocky, rowdy, stubborn",
+  "expression": "a mocking sneer with one tusk bared",
+  "face": "a roguish, handsome adult orc face with bright green skin, jagged tusks pierced with small iron rings, a crooked broken nose and a wide sneering mouth; spiky platinum-dyed hair with black roots, black brows, pointed ears with several iron earrings, sharp orange eyes, the left eye half-closed under an old healed cut",
+  "body": "bara",
+  "bodyText": "big brawny bara build, thick heavy chest, sculpted abs, bulky shoulders and arms, bright green skin",
+  "mark": "eye: left eye half-closed under an old healed cut",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless brigand's jacket",
+  "clothes": "a battered cobalt-blue brigand's jacket with the sleeves torn off and the collar turned up, dull iron buttons half missing, hanging wide open on his bare chest and abs and ending at the waist, tight ripped tan breeches torn open at one thigh and both knees, a plain belt with nothing hanging from it, worn black ankle boots",
+  "palette": [
+   [
+    "battered cobalt",
+    "#3f5680"
+   ],
+   [
+    "ripped tan",
+    "#a98b62"
+   ],
+   [
+    "iron grey",
+    "#74777a"
+   ]
+  ],
+  "kit": "a thick training rope with a big knot at each end",
+  "variant": "knotted training rope",
+  "work": "Intimidation: toughens up new fighters as a trainer at the Training Pit",
+  "disposition": "Defiant",
+  "before": "A street-gang captain who ruled a harbour quarter",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a broad flat iron collar, plain at the front, and a rough iron manacle on each wrist, each with a short end of snapped chain hanging from it.",
+  "jobPiece": "a knotted training rope",
+  "keepsake": "",
+  "lowerGarment": "tight ripped tan breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Orc cell-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, expressionless orc cell keeper who silences quarrels with one look and wastes no words.",
+  "personality": "cool, composed, silent, watchful",
+  "expression": "a calm, blank face with a level gaze",
+  "face": "a fine-cut, elegant adult orc face with pale slate skin, slim straight white tusks, a long narrow nose, smooth hollow cheeks and a clean-shaven pointed chin; smooth silver-blue hair cut straight at the jaw and parted in the middle, long pointed ears, straight silver brows, ice-grey eyes",
+  "body": "hunk",
+  "bodyText": "tall, streamlined hunk build, broad square shoulders, a firm chest, a narrow waist, long legs, pale slate skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close frost-blue tunic of coarse linen with long sleeves and a high neck wrapped in the same cloth, belted snug to show his chest and waist, its hem frayed at the hip, narrow charcoal trousers patched at one knee and ending above the ankles, pale ash cloth strips wound round both forearms, flat cloth shoes",
+  "palette": [
+   [
+    "frost blue",
+    "#8799a8"
+   ],
+   [
+    "charcoal",
+    "#3f4246"
+   ],
+   [
+    "pale ash",
+    "#bdbab2"
+   ]
+  ],
+  "kit": "an unlit iron lantern with a ring handle",
+  "variant": "iron lantern",
+  "work": "Intimidation: keeps the captives' cells quiet for the thrall master",
+  "disposition": "Cold",
+  "before": "A night keeper of cells in a mountain prison",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A thin hammered iron ring sits as a collar over the wrapped neck of his tunic, and a short iron chain joins the iron cuffs on his two ankles.",
+  "jobPiece": "an unlit iron lantern",
+  "keepsake": ""
+ }
+]

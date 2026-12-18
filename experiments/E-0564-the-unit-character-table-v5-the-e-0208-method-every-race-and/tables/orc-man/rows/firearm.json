@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Orc hand-cannon grenadier",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling orc grenadier with a hand cannon who knits little gloves for the drummers.",
+  "personality": "gruff, soft-hearted, protective, shy about praise",
+  "expression": "a deep scowl with gentle eyes",
+  "face": "dark moss-green skin, cropped black hair, thick black sideburns down to a heavy square jaw, scowling yellow eyes under low straight brows, a broad flat nose, large blunt tusks",
+  "body": "bara",
+  "bodyText": "massive bara build, dark moss-green skin, huge chest, sculpted abs, thick neck and arms",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted grenadier coat",
+  "clothes": "dark mulberry wool grenadier coat buttoned to the collar and straining across the chest, straw-yellow cross-belts with a powder pouch, mint-green knitted wool cuffs, dark mulberry breeches, tall straw-yellow boots",
+  "palette": [
+   [
+    "grenadier mulberry",
+    "#5a2048"
+   ],
+   [
+    "belt straw",
+    "#e6c878"
+   ],
+   [
+    "wool mint",
+    "#7fe0b0"
+   ]
+  ],
+  "kit": "a short, thick bronze hand cannon on a wooden stock, with a powder horn",
+  "variant": "bronze hand cannon",
+  "work": "Tailoring: knits gloves, socks and blankets for the company in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Orc swivel-gun sailor",
+  "archetypeFamily": "golden himbo",
+  "twist": "A happy orc who carries a ship's swivel gun by himself and loves the loud bang.",
+  "personality": "cheerful, simple, generous, fearless",
+  "expression": "a wide, delighted grin",
+  "face": "deep sun-browned green skin, a smooth shaved head, a big bushy black moustache, merry dark brown eyes with laugh lines, a round strong nose, full cheeks, short thick white tusks",
+  "body": "bara",
+  "bodyText": "powerful bara build, deep sun-browned green skin, heavy round shoulders, big chest, bare sculpted abs, thick thighs",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped sailor top",
+  "clothes": "sleeveless blue-and-white striped sailor top cut short above the bare stomach, bright yellow neckerchief, tight white cotton trousers, plain rope belt with nothing hanging from it, bare arms, flat brown deck shoes",
+  "lowerGarment": "tight white cotton trousers",
+  "palette": [
+   [
+    "sailor stripe blue",
+    "#2a69c9"
+   ],
+   [
+    "sailcloth",
+    "#f4efe1"
+   ],
+   [
+    "bang yellow",
+    "#ffcf1f"
+   ]
+  ],
+  "kit": "a ship's iron swivel gun with a long wooden tiller handle, and a small bag of shot",
+  "variant": "ship's swivel gun",
+  "work": "Animal Handling: feeds, brushes and waters the draught oxen in the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Orc four-pistol smuggler",
+  "archetypeFamily": "sly rogue",
+  "twist": "A smiling orc smuggler with four hidden pistols and a friendly answer for every guard.",
+  "personality": "charming, quick-witted, cunning, relaxed",
+  "expression": "an easy, knowing half-smile",
+  "face": "smooth olive-green skin, dark brown curly hair in a high ponytail with loose curls at the temples, playful amber eyes, one raised eyebrow, a straight narrow nose, a clean-shaven pointed chin, small neat tusks, gold hoop earrings",
+  "body": "hunk",
+  "bodyText": "fit hunk build, smooth olive-green skin, broad shoulders, firm chest, narrow waist, long strong legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide coat-vest",
+  "clothes": "oiled brown hide coat-vest laced close from chest to hip with slim inner pistol pockets and brass hooks, tight cyan-and-white striped shirt sleeves, open collar showing the throat, close black breeches, soft brown knee boots",
+  "palette": [
+   [
+    "oiled brown",
+    "#573522"
+   ],
+   [
+    "striped cyan",
+    "#57c4d6"
+   ],
+   [
+    "pistol brass",
+    "#c99f4e"
+   ]
+  ],
+  "kit": "four small brass-fitted flintlock pistols in hidden pockets of the coat-vest",
+  "variant": "four pocket pistols",
+  "work": "Negotiation: haggles over cargo prices and closes sales at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Orc musket captain",
+  "archetypeFamily": "born leader",
+  "twist": "A fearless orc captain who fires the first musket himself and knows every soldier's name.",
+  "personality": "brave, commanding, warm, steady",
+  "expression": "a proud, confident smile",
+  "face": "moss-green skin, curled black shoulder-length hair, a full, well-combed black beard, one bright gold left eye, a dark green patch embroidered with gold thread over the right eye, a strong hooked nose, high cheekbones, long tusks with gold caps",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, moss-green skin, wide shoulders, thick arms, sturdy legs",
+  "mark": "eye: embroidered patch over the right eye",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry captain's greatcoat",
+  "clothes": "deep green captain's greatcoat with gold epaulettes and wide turned-back cuffs, worn open over a white waistcoat buttoned snugly across the round belly, white cravat, gold sash knotted at the back, dark green breeches, polished black riding boots",
+  "palette": [
+   [
+    "captain green",
+    "#17503a"
+   ],
+   [
+    "captain gold",
+    "#dcae3c"
+   ],
+   [
+    "waistcoat white",
+    "#f0ede4"
+   ]
+  ],
+  "kit": "a long officer's flintlock musket with gold-inlaid walnut stock, and a cartridge box",
+  "variant": "long officer's musket",
+  "work": "Leadership: drills new recruits and leads musket training on the drill ground"
+ }
+]

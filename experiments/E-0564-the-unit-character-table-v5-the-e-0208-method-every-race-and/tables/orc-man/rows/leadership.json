@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Orc chieftain drillmaster",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thunderous orc chieftain who drills recruits like his own clan and loves them loudly.",
+  "personality": "loud, fierce, big-hearted, proud, protective",
+  "expression": "a wide, roaring grin under fierce brows",
+  "face": "a broad, rugged adult orc face with deep green skin, a heavy square jaw, a wide flat nose and thick black brows; large upward-curving tusks capped with dark iron; fierce orange eyes; black hair in a high warrior's topknot, and a full black beard in two thick braids held by iron rings",
+  "body": "bara",
+  "bodyText": "a towering bara build with massive shoulders, thick bare arms, a deep chest and sculpted abs, deep green skin all over",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian fur and chain",
+  "clothes": "spiked dark iron shoulder plates joined by a broad riveted iron band across the chest, arms and abs bare, a knee-length dark iron chain skirt lined with thick tawny fur, a wide war-teal hide belt hung with carved bone trophies, dark iron bracers and tawny fur-topped boots",
+  "palette": [
+   [
+    "dark iron",
+    "#43474c"
+   ],
+   [
+    "tawny fur",
+    "#c8843c"
+   ],
+   [
+    "war teal",
+    "#1fa08a"
+   ]
+  ],
+  "kit": "a curved war horn bound in iron and a short, heavy iron command mace with a flanged head",
+  "variant": "war horn and mace",
+  "work": "Leadership: drill trainer, teaching new recruits to fight and hold together as one company"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Orc officer paymaster",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious orc paymaster who rose from the ranks and wants the general's chair.",
+  "personality": "ambitious, sharp, confident, disciplined, charming",
+  "expression": "a cool, knowing half-smile with one brow raised",
+  "face": "a handsome, sharp-cut young adult orc face with smooth sage skin, high cheekbones, a straight nose and a clean-shaven narrow chin; small, neat, polished tusks; sharp gold eyes under slim arched brows; glossy black hair in a slick side sweep with shaved temples",
+  "body": "hunk",
+  "bodyText": "a trim, athletic hunk build with square shoulders, a firm chest, a narrow waist and long strong legs, smooth sage skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's tailcoat",
+  "clothes": "a sharply tailored royal purple officer's tailcoat with a high collar, brass braid across the chest and small brass epaulettes, a close white waistcoat beneath, slim white breeches, white gloves and knee-high polished black boots",
+  "palette": [
+   [
+    "royal purple",
+    "#54308a"
+   ],
+   [
+    "white",
+    "#f5f4f0"
+   ],
+   [
+    "brass",
+    "#cda349"
+   ]
+  ],
+  "kit": "a thick purple leather pay ledger with a plain brass clasp and a large brass strongbox key on a chain",
+  "variant": "ledger and strongbox key",
+  "work": "Leadership: steward, keeping the company's pay chest and paying out the soldiers' wages"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Orc fortress castellan",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave old orc castellan who keeps the fortress in order with very few words.",
+  "personality": "grave, quiet, steady, just, dutiful",
+  "expression": "a calm, level stare with a closed mouth",
+  "face": "a long, dignified, mature orc face with dark slate green skin, hollow cheeks, a strong hooked nose and deep lines beside the mouth; thick straight tusks, yellowed like old ivory; steady grey eyes under heavy white brows; long, straight white hair falling past the shoulders and a thick white beard cut square",
+  "body": "mature",
+  "bodyText": "a tall, mature, still powerful build with broad straight shoulders, a solid chest and large weathered hands, dark slate green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe and mantle",
+  "clothes": "a heavy floor-length stone green wool mantle fastened at both shoulders with square granite clasps, over a plain, loose dark umber robe with long sleeves and a high neck, a wide granite grey belt and plain dark umber boots",
+  "palette": [
+   [
+    "stone green",
+    "#6f7f72"
+   ],
+   [
+    "granite",
+    "#9a9a9a"
+   ],
+   [
+    "dark umber",
+    "#3d2b1f"
+   ]
+  ],
+  "kit": "a shoulder-high dark wood steward's staff with a granite knob and a heavy iron ring of fortress keys",
+  "variant": "steward's staff and keys",
+  "work": "Leadership: steward, running the fortress household, its stores, its gates and its daily duties"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Orc gentleman recruiting officer",
+  "archetypeFamily": "gentleman",
+  "twist": "A polite orc recruiting officer who pours tea and tells every volunteer the truth.",
+  "personality": "polite, honest, patient, warm",
+  "expression": "a gentle, courteous smile with attentive eyes",
+  "face": "a round-cheeked, handsome adult orc face with light olive skin, a broad soft nose and a dimpled chin; short, rounded, clean white tusks; soft brown eyes with laugh lines; chestnut hair in a neat parting and a full chestnut moustache curled at the tips",
+  "body": "musclegut",
+  "bodyText": "a stout musclegut build with big muscles and a big round belly, thick arms and heavy shoulders, light olive skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry coat",
+  "clothes": "a buttoned old rose cavalry coat cut round over the big belly, with deep forest green lapels, cuffs and turned-back tails, a tidy ivory cravat, ivory gloves, roomy forest green riding breeches and brown riding boots",
+  "palette": [
+   [
+    "old rose",
+    "#b8606e"
+   ],
+   [
+    "forest facing",
+    "#2a5e48"
+   ],
+   [
+    "glove ivory",
+    "#f3eee0"
+   ]
+  ],
+  "kit": "a green cloth-bound recruiting book with a blank cover and a small round silver teapot",
+  "variant": "recruiting book and teapot",
+  "work": "Leadership: recruiter, receiving volunteers, explaining the soldier's life and signing on those who still want it"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Orc parade master",
+  "archetypeFamily": "showman",
+  "twist": "A grand orc parade master who struts ahead of the columns and makes marching exciting.",
+  "personality": "theatrical, proud, energetic, generous",
+  "expression": "a dazzling, open smile with gleaming eyes",
+  "face": "a striking, smooth adult orc face with bright jade skin, a strong cleft chin, full lips and a bold straight nose, clean-shaven; medium tusks with slim gold rings; bright amber eyes with dark lashes; green-black hair brushed up into a tall glossy quiff with short sides",
+  "body": "bara",
+  "bodyText": "a huge, sculpted bara build with a wide bare chest, sharply cut abs, rounded shoulders and powerful thighs, smooth jade skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "military, open chest",
+  "clothes": "a waist-length parade scarlet jacket worn fully open over a bare chest and abs, peacock green cuffs and collar, low sprays of snow white plumes on both shoulders, a peacock green waist sash, fitted snow white trousers with a scarlet side stripe and white boots",
+  "palette": [
+   [
+    "parade scarlet",
+    "#ee2a2a"
+   ],
+   [
+    "snow white",
+    "#ffffff"
+   ],
+   [
+    "peacock green",
+    "#0c8a7d"
+   ]
+  ],
+  "kit": "a long white parade baton with a gold ball head and peacock green tassels",
+  "variant": "tasselled parade baton",
+  "work": "Leadership: drill trainer, teaching the columns to march in step and keeping their spirits high"
+ }
+]

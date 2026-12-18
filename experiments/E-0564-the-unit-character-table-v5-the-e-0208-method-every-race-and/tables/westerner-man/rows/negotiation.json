@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Roman olive oil broker",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A silver-tongued Roman olive oil broker who smiles at everyone and quietly owns their debts.",
+  "personality": "charming, patient, calculating, unhurried",
+  "expression": "a warm closed-lip smile with sharp, knowing eyes",
+  "face": "a Roman face with fair skin, a high-bridged aquiline nose, smooth high cheekbones and a full lower lip; hooded hazel eyes under arched brows; dark brown hair in combed, glossy waves swept off the forehead; a thin, precisely trimmed beard along the jaw",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscular build, broad shoulders and firm chest, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robe with mantle",
+  "clothes": "a flowing floor-length terracotta-pink desert robe with wide sleeves and a closed neckline, a broad olive-gold silk sash wrapped at the waist, a deep lapis-blue mantle draped over both shoulders, soft tan leather slippers; only his face, throat and hands show",
+  "palette": [
+   [
+    "terracotta pink",
+    "#dd8f78"
+   ],
+   [
+    "oil gold",
+    "#b5a52c"
+   ],
+   [
+    "lapis",
+    "#24479a"
+   ]
+  ],
+  "kit": "a sealed glass flask of golden olive oil and a small set of bronze hand scales",
+  "variant": "oil flask and scales",
+  "work": "negotiation: brokers bulk oil and food contracts and arranges credit for the company",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "European treaty prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant European prince who signs treaties without small talk and never repeats an offer.",
+  "personality": "reserved, proud, exact, self-controlled",
+  "expression": "cool and level, chin slightly raised, lips closed",
+  "face": "a European face with clear fair skin, a long straight nose, a narrow fine jaw and sharp cheekbones; pale blue, long-lashed eyes under straight black brows; sleek black hair falling straight to the jaw, parted to one side; clean-shaven",
+  "body": "lean",
+  "bodyText": "lean, upright build with long legs, a trim waist and light, defined muscle, fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted diplomat's dress uniform",
+  "clothes": "a fitted ivory diplomat's uniform coat with a high stiff collar, buttoned from throat to waist with antique-gold buttons, looped gold cords at the right shoulder, a pale blue silk sash crossing the chest, slim ivory trousers with a narrow gold side stripe, polished black shoes; fully covered, cut close to his narrow waist",
+  "palette": [
+   [
+    "ivory",
+    "#f2ead8"
+   ],
+   [
+    "pale blue",
+    "#9cc0dc"
+   ],
+   [
+    "antique gold",
+    "#b08d3e"
+   ]
+  ],
+  "kit": "a slim pale-blue leather treaty case with gold corners and a gold-handled signet stamp",
+  "variant": "treaty case and signet",
+  "work": "negotiation: settles treaties and formal contracts with noble houses",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "European wine merchant",
+  "archetypeFamily": "lecher",
+  "twist": "A bold European wine merchant who flirts through every bargain and enjoys losing a little.",
+  "personality": "flirtatious, bold, generous, pleasure-loving",
+  "expression": "flushed cheeks, half-lidded eyes and a hungry, lopsided grin",
+  "face": "a European face with fair skin flushed warm across the cheeks and nose, a strong square jaw, a cleft chin and a wide, full mouth; heavy-lidded green eyes under thick auburn brows; tousled auburn waves falling over the forehead and ears; short auburn stubble",
+  "body": "bara",
+  "bodyText": "massive, powerful build with a huge chest, sculpted abs, thick arms and heavy thighs, fair skin with a warm flush over the chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a claret silk shirt unbuttoned low over his bare chest and upper abs, full sleeves turned back in peacock silk, the hem tucked into tight cream wool breeches with a plain narrow brown belt with nothing hanging from it, tall brown riding boots with peacock turned-down tops, gold rings set with peacock-blue stones",
+  "palette": [
+   [
+    "claret",
+    "#8a1c3b"
+   ],
+   [
+    "cream",
+    "#f5ead2"
+   ],
+   [
+    "peacock",
+    "#1f7f86"
+   ]
+  ],
+  "kit": "a dark green wine bottle with a blank wax seal and a shallow silver tasting cup",
+  "variant": "bottle and tasting cup",
+  "work": "negotiation: buys and sells wine by the barrel and wins over new trading partners",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "tight cream wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "European hide trader",
+  "archetypeFamily": "scary softie",
+  "twist": "A menacing European hide trader whose glare halts every argument and whose prices favour widows.",
+  "personality": "gruff, intimidating, fair, secretly kind",
+  "expression": "a heavy, brooding glare with a firmly set mouth",
+  "face": "a European face with ruddy fair skin, a broad, blunt nose, heavy brows and wide, strong cheekbones; steel-grey eyes, the left one half-closed under an old pale scar across the lid; rough black hair hanging to the shoulders; a big, thick black beard",
+  "body": "bear",
+  "bodyText": "huge, heavy-set build with a barrel chest, a solid round belly and massive forearms, ruddy fair skin",
+  "mark": "eye: left eye half-closed under an old lid scar",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted side-fastened hide kaftan",
+  "clothes": "a close charcoal hide kaftan to the knee, shaped over the barrel chest and round belly and fastened down the right side with a long row of carved bone toggles, long fitted sleeves, a deep fox-orange fur collar, a narrow fox-orange stitched border at the cuffs and hem, close charcoal wool trousers, fur-topped dark boots",
+  "palette": [
+   [
+    "charcoal",
+    "#38363a"
+   ],
+   [
+    "fox orange",
+    "#c96a2c"
+   ],
+   [
+    "bone",
+    "#e9dfc6"
+   ]
+  ],
+  "kit": "a roped bundle of fox and deer pelts and a wooden tally stick cut with plain notches",
+  "variant": "pelts and tally stick",
+  "work": "negotiation: trades hides, furs and leather with trappers and market buyers",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "European ducal envoy",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal European envoy who bargains hard for his duke and never takes a coin himself.",
+  "personality": "loyal, honest, firm, courteous",
+  "expression": "an attentive, steady gaze with a small, sincere smile",
+  "face": "a European face with fair skin, a straight, slightly broad nose, a firm rounded jaw and faint dimples; bright, wide-set hazel eyes under soft honey-brown brows; honey-brown hair, short at the back and sides with a neatly brushed top; clean-shaven",
+  "body": "hunk",
+  "bodyText": "fit, muscular build with square shoulders, a full chest, a trim waist and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted herald's jacket",
+  "clothes": "a waist-length royal-blue wool herald's jacket fitted tight over the chest and arms, a single row of silver buttons, scarlet piping and scarlet turned-back cuffs, a low scarlet collar over a white neckcloth, spotless white gloves, slim dove-grey trousers close on the thighs, black ankle boots",
+  "palette": [
+   [
+    "royal blue",
+    "#2b4fae"
+   ],
+   [
+    "dove grey",
+    "#b4b5b8"
+   ],
+   [
+    "scarlet",
+    "#c9302f"
+   ]
+  ],
+  "kit": "a flat brown leather dispatch case with a brass clasp and a stick of scarlet sealing wax",
+  "variant": "dispatch case and wax",
+  "work": "negotiation: carries offers between houses and bargains for supplies at a fair price",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

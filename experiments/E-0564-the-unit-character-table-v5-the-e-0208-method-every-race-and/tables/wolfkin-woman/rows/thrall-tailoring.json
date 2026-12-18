@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Wolfkin pocket-sewer thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A nimble wolfkin pickpocket turned pocket sewer who smiles politely and watches every key ring.",
+  "personality": "clever, patient, polite, watchful",
+  "expression": "a polite closed-mouth smile, eyes sliding sideways",
+  "face": "golden-tan skin, a narrow adult face with a pointed chin, high cheekbones and a thin straight nose; choppy teal-black hair to the jaw with a long fringe swept to one side; upright slate-grey wolf ears; sharp citrine eyes under slim angled brows",
+  "body": "slender",
+  "bodyText": "lean and long-legged, a narrow waist, light muscle, slim quick hands, golden-tan skin, a slim slate-grey wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "open sleeveless coat",
+  "clothes": "a ragged dusty-aubergine sleeveless coat to mid-thigh, covered in mismatched hessian pockets and hanging open over a wide pewter-and-hessian striped cloth band, bare midriff and arms, baggy hessian trousers tied with cord at the calves, flat cloth shoes",
+  "palette": [
+   [
+    "dusty aubergine",
+    "#6b4f66"
+   ],
+   [
+    "hessian",
+    "#b39c72"
+   ],
+   [
+    "pewter",
+    "#8e9091"
+   ]
+  ],
+  "kit": "a long sewing needle with pewter thread and a folded hessian pocket cloth",
+  "variant": "needle and pocket",
+  "work": "Tailoring: sews pockets and linings into the household's coats",
+  "disposition": "Schemer",
+  "before": "A market pickpocket with very quick fingers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope tied round both wrists with a short slack length of rope between them, and a thin hammered dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a folded pocket cloth with a threaded needle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Wolfkin silk-painter thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined wolfkin silk painter who suffers ugly curtains dramatically and makes glorious cloth.",
+  "personality": "refined, dramatic, proud, passionate",
+  "expression": "a pained, elegant sigh with one brow raised",
+  "face": "light beige skin, a long oval adult face with a fine high-bridged nose, a full lower lip and thin arched brows; silky wisteria-purple hair to the waist, parted in the centre; tall lilac-grey wolf ears with pale inner fur; long-lashed plum eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long neck, graceful shoulders, a narrow waist and long legs, light beige skin, a long silky lilac-grey wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe with a bare back",
+  "clothes": "a faded iris silk painter's robe, worn thin, sliding off both shoulders and open down the back, held by a wide frayed ink-blue sash over a plum-blossom inner wrap, loose elbow-length sleeves, a trailing hem covered in old plum-blossom and ink-blue brush strokes, worn flat silk slippers",
+  "palette": [
+   [
+    "faded iris",
+    "#8579a6"
+   ],
+   [
+    "plum blossom",
+    "#d0a4ae"
+   ],
+   [
+    "ink blue",
+    "#3f4a66"
+   ]
+  ],
+  "kit": "a fine long-handled silk brush, its tip wet with ink-blue dye",
+  "variant": "silk brush",
+  "work": "Tailoring: paints and dyes silk for the household's curtains and gowns",
+  "disposition": "Dramatic",
+  "before": "A silk painter who supplied noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A silk-thin plain cord tied round one wrist.",
+  "jobPiece": "a fine silk brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Wolfkin felt-maker thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet wolfkin felt maker from the northern camps who accepts her fate and works on.",
+  "personality": "quiet, steady, hardy, accepting",
+  "expression": "a calm, tired gaze, lips closed",
+  "face": "wind-reddened tan skin, a broad adult face with wide flat cheekbones, a short straight nose, strong dark brows and a firm mouth; dark brown hair in two long braids looped up behind the ears; thick wolf-grey ears with pale inner fur; steady brown-black eyes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, round hips, firm forearms from rolling felt, tan skin reddened by wind at the shoulders, a dense wolf-grey tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted felt bodice and skirt",
+  "clothes": "a thick bodice pieced from felt-grey and dull-ochre scraps, stitched flat across the front with heavy peat thread and snug to the waist, close grey sleeves bound with cloth strips from elbow to wrist, bare collarbones, a straight peat-brown felt skirt to the shin with a frayed hem, patched felt boots",
+  "palette": [
+   [
+    "felt grey",
+    "#85837c"
+   ],
+   [
+    "dull ochre",
+    "#a98548"
+   ],
+   [
+    "peat",
+    "#544538"
+   ]
+  ],
+  "kit": "a ridged wooden felting roller as long as her forearm",
+  "variant": "felting roller",
+  "work": "Tailoring: rolls wool into felt for boots, blankets and linings",
+  "disposition": "Resigned",
+  "before": "A felt maker in the northern herding camps",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a short hanging iron chain.",
+  "jobPiece": "a wooden felting roller",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Wolfkin sock-knitter thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy wolfkin sock knitter who hums over her needles and keeps the whole workroom warm.",
+  "personality": "cheerful, lively, generous, tireless",
+  "expression": "a wide, bright grin with one small fang showing",
+  "face": "warm ivory skin with freckles over the nose and cheeks, a round-cheeked adult face with a strong jaw, a slightly upturned nose and a wide mouth; bright orange hair in two thick coiled buns high on her head, loose wisps at the temples; fluffy orange wolf ears; large leaf-green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a soft clear waist, round hips and strong thighs, warm ivory skin with freckled shoulders, a fluffy orange tail with a white tip",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knit crop top with a short skirt",
+  "clothes": "a faded knit crop top striped in tangerine, mint and berry with short stretched sleeves and darned elbows, bare midriff, a short faded-tangerine knitted skirt with a loose ravelled hem over mint cloth bloomers, two odd long socks, one berry and one mint-striped, worn wooden clogs",
+  "palette": [
+   [
+    "faded tangerine",
+    "#d08a52"
+   ],
+   [
+    "faded mint",
+    "#93b79f"
+   ],
+   [
+    "berry",
+    "#a14f6b"
+   ]
+  ],
+  "kit": "a half-knitted striped sock on wooden needles with a small ball of mint yarn",
+  "variant": "knitting needles",
+  "work": "Tailoring: knits socks and stockings for the whole household",
+  "disposition": "Cheerful survivor",
+  "before": "A sock knitter with a busy market stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a half-knitted sock on its needles",
+  "keepsake": "a berry-red yarn bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Wolfkin garter-maker thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, frank wolfkin garter maker who praises pretty legs and enjoys every fitting.",
+  "personality": "bold, flirtatious, frank, merry, warm",
+  "expression": "deeply flushed cheeks, heavy-lidded eyes and a slow, inviting smile",
+  "face": "flushed bronze skin, a full-cheeked mature face with a rounded jaw, a soft broad nose, plump lips and a blush from cheek to cheek; glossy burgundy hair in heavy waves to the waist; burgundy wolf ears with dark tips; heavy-lidded golden eyes with slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, warm bronze skin flushed at the shoulders, a lush burgundy wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet corset-jacket with a moulded skirt",
+  "clothes": "a faded ruby velvet corset-jacket, rubbed bare at the seams, boned and tightly hooked down the front with a deep scooped neckline edged in torn black lace, close elbow-length sleeves, a moulded ruby velvet skirt to the knee, laced up the back with blush ribbon, darned black stockings, scuffed heeled ankle boots",
+  "palette": [
+   [
+    "faded ruby",
+    "#9d3f4c"
+   ],
+   [
+    "black lace",
+    "#35303a"
+   ],
+   [
+    "blush",
+    "#d9a9a0"
+   ]
+  ],
+  "kit": "a blush silk garter trimmed with black lace and long ribbons",
+  "variant": "ribboned garter",
+  "work": "Tailoring: sews and fits garters, stockings and underclothes",
+  "disposition": "Charmer",
+  "before": "A garter maker with a shop beside a theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord on each wrist, the two cuffs separate, with no chain.",
+  "jobPiece": "a ribboned silk garter",
+  "keepsake": ""
+ }
+]

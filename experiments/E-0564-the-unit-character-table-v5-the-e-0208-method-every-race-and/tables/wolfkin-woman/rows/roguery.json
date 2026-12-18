@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Wolfkin silent courtesan",
+  "archetypeFamily": "femme fatale",
+  "twist": "A magnetic wolfkin courtesan who says very little and makes every guest eager to fill the silence.",
+  "personality": "poised, seductive, observant, patient",
+  "expression": "a slow, closed-lip half smile under lowered lashes",
+  "face": "an adult face with smooth ivory skin, black hair in a glossy finger-waved bob ending at the jaw, sleek black wolf ears, long scarlet eyes with heavy black lashes, thin arched brows, sharp cheekbones, full scarlet lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, ivory skin, a long neck, elegant shoulders, a narrow waist, long legs with light muscle, a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered satin column gown",
+  "clothes": "a floor-length jet-black satin column gown cut close from chest to ankle, one shoulder and arm bare, a thin scarlet edge along the slanted neckline, a scarlet-lined split at the back hem, long smoke-silver satin gloves, silver drop earrings, black heeled shoes",
+  "palette": [
+   [
+    "jet",
+    "#17151a"
+   ],
+   [
+    "scarlet",
+    "#d11f33"
+   ],
+   [
+    "smoke silver",
+    "#b4b4bb"
+   ]
+  ],
+  "kit": "a folding black lace fan with silver ribs and a tall glass of red wine",
+  "variant": "lace fan",
+  "work": "Roguery: courtesan of the Salon, drawing guests into conversation and keeping their company through the evening"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Wolfkin sweet-natured Salon beauty",
+  "archetypeFamily": "airhead",
+  "twist": "A blissful wolfkin beauty who forgets every name in the Salon and adores everyone in it.",
+  "personality": "affectionate, carefree, forgetful, trusting",
+  "expression": "a wide, delighted smile with bright, dreamy eyes",
+  "face": "an adult face with warm golden skin, huge fluffy platinum-blonde hair falling in a soft cloud past the shoulders, fluffy white-blonde wolf ears, large sparkling aqua eyes, soft rounded cheeks with a rosy glow, a small beauty spot under the left eye, full glossy peach lips",
+  "body": "voluptuous",
+  "bodyText": "a lush adult figure with warm golden skin, a very full bust, a soft waist, wide hips, soft strong thighs, a big fluffy white-blonde wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "silk two-piece under an open sheer robe",
+  "clothes": "a peach silk bandeau with a firm ivory band and a rose ribbon knot, matching opaque peach silk shorts under a short ruffled rose hip drape, bare midriff and legs, a sheer ivory robe open and slipping off both shoulders, a rose ribbon choker, flat ivory silk slippers",
+  "palette": [
+   [
+    "peach",
+    "#fbbf9b"
+   ],
+   [
+    "rose",
+    "#ea7f9a"
+   ],
+   [
+    "ivory",
+    "#fdf5ea"
+   ]
+  ],
+  "kit": "a wide glass bowl of sugared grapes",
+  "variant": "sugared grapes",
+  "work": "Roguery: pleasure hostess of the Salon, welcoming guests with sweets, warmth and cheerful company"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Wolfkin regal ballroom courtesan",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal wolfkin who receives the Salon's guests like subjects and rewards perfect manners with a dance.",
+  "personality": "proud, gracious, exacting, confident",
+  "expression": "a lifted chin and a small, approving smile",
+  "face": "an adult face with fair skin, golden hair in an elaborate braided updo with two loose curls at the temples, neat golden wolf ears, clear sapphire eyes, a straight, fine nose, high, curved brows, rose-pink lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with fair skin, a full bust, a clear waist, round hips, straight proud shoulders, a well-brushed golden wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder ball gown with an open-front skirt",
+  "clothes": "a royal-blue silk ball gown with a structured gold-embroidered bodice and bare shoulders, a jewelled gold waist belt, a full blue overskirt open at the front over a ruffled white knee-length underskirt, white stockings, short white gloves, a sapphire necklace, gold heeled shoes",
+  "palette": [
+   [
+    "royal blue",
+    "#2740a8"
+   ],
+   [
+    "gold",
+    "#e2b84a"
+   ],
+   [
+    "white",
+    "#faf7f0"
+   ]
+  ],
+  "kit": "a jewelled gold folding fan and a small blank dance card on a blue ribbon",
+  "variant": "jewelled fan",
+  "work": "Roguery: courtly companion of the Salon, receiving noble guests and leading the chosen ones in the dance"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Wolfkin languid lounge companion",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid wolfkin who entertains guests from the softest couch and calms the busiest minds.",
+  "personality": "relaxed, easy-going, soothing, quietly perceptive",
+  "expression": "a sleepy, contented smile with half-closed eyes",
+  "face": "an adult face with smooth brown skin, long loose black-brown waves parted to one side and falling to the waist, dark brown wolf ears tilted slightly outward, half-lidded lilac eyes, thick soft brows, a broad, softly rounded nose, full plum-tinted lips, small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with brown skin, a full bust, a soft, clear waist, round hips, relaxed smooth shoulders, a thick dark brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-collared lounging robe over silk trousers",
+  "clothes": "a loose lavender silk lounging robe with a deep open collar sliding off one shoulder, held by a loosely tied olive-gold sash, a dark plum silk band top beneath, wide dark plum silk trousers gathered at the ankle, a thin gold anklet, bare feet",
+  "palette": [
+   [
+    "lavender",
+    "#b8a4e0"
+   ],
+   [
+    "olive gold",
+    "#a8963f"
+   ],
+   [
+    "dark plum",
+    "#402a4c"
+   ]
+  ],
+  "kit": "a long-stemmed brass and plum-glass water pipe and a pair of tasselled silk cushions",
+  "variant": "water pipe",
+  "work": "Roguery: lounge companion of the Salon, easing tired guests with quiet talk and unhurried company"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Wolfkin midnight countess courtesan",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical wolfkin who greets her admirers as the exiled countess of midnight and stays in character.",
+  "personality": "dramatic, imaginative, courteous, unshakeable",
+  "expression": "a grand, knowing smirk with one brow raised",
+  "face": "an adult face with very pale skin, long, perfectly straight white hair streaked with black and parted in the centre, tall black wolf ears, mismatched eyes, one green and one orange, with dark shadowed lids, a long, slim nose, a pointed chin, dark blood-orange lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, very pale skin, long arms, a narrow waist, slim hips, long legs with light muscle, a long-furred white wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet trumpet gown with a lace collar",
+  "clothes": "a midnight-green velvet gown with a black-laced bodice, fitted to mid-thigh and then flaring to the floor with blood-orange lining, a tall, stiff black lace collar framing the neck, long tight velvet sleeves with pointed cuffs, a blood-orange glass brooch at the throat, black heeled ankle boots",
+  "palette": [
+   [
+    "midnight green",
+    "#123a33"
+   ],
+   [
+    "blood orange",
+    "#e2542a"
+   ],
+   [
+    "black",
+    "#1d1b1d"
+   ]
+  ],
+  "kit": "a three-armed black iron candelabrum and a small bundle of blank invitations sealed with plain blood-orange wax",
+  "variant": "candelabrum",
+  "work": "Roguery: character courtesan of the Salon, hosting private candlelit evenings for guests in her countess role"
+ }
+]

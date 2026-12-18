@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Wolfkin crimson-crescent duelling champion",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose wolfkin duelling champion who calls herself the crimson moon's heir and fights with glowing crescents.",
+  "personality": "theatrical, proud, fearless, warm-hearted",
+  "expression": "a grand, confident smirk with one brow raised",
+  "face": "tan skin, an adult heart-shaped face with a pointed chin and high arched brows; short crimson hair swept back from the forehead, a few loose strands at the temples; dark red wolf ears; bright silver eyes with dark lashes, a small fang in her smile",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm duellist's thighs, smooth tan skin, a bushy dark red wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset with fitted breeches, duellist's",
+  "clothes": "a structured eclipse-violet brocade corset laced up the front in moon scarlet, tight high-waisted violet breeches with scarlet side lacing, a short silver-lilac cape fastened over one shoulder, the other shoulder and both upper arms bare, violet wrist-length gloves, knee-high violet leather boots with scarlet heels",
+  "palette": [
+   [
+    "moon scarlet",
+    "#c81932"
+   ],
+   [
+    "eclipse violet",
+    "#461e78"
+   ],
+   [
+    "silver lilac",
+    "#cdc3e6"
+   ]
+  ],
+  "kit": "a pair of large, sharp-edged crescents of crimson light, and a slim silver duelling ring on each gloved forefinger",
+  "variant": "crimson light crescents",
+  "work": "artistry: performs dramatic duelling tales and stage tricks for the evening crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Wolfkin blood-lance officer",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry, tireless wolfkin officer who earned her rank with blood magic and wants the next one.",
+  "personality": "driven, disciplined, sharp, tireless",
+  "expression": "a keen, level stare with a slight, hungry smile",
+  "face": "light golden skin, a lean adult face with sharp cheekbones, a straight nose and a firm jaw; dark brown hair pulled into a smooth high tail that falls to her shoulder blades; upright dark brown wolf ears; burning red-brown eyes under straight dark brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, trained muscle, light golden skin, a well-brushed dark brown wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's coat with a narrow skirt",
+  "clothes": "a sharp officer-wine wool coat cut close to the waist and falling to the knee behind, broad black lapels, two rows of medal-gold buttons, gold braid on the shoulders and cuffs, a high black stock at the throat, a straight narrow black wool skirt to the knee, opaque black stockings, polished black heeled boots, black leather gloves",
+  "palette": [
+   [
+    "officer wine",
+    "#7c1a30"
+   ],
+   [
+    "black",
+    "#27242a"
+   ],
+   [
+    "medal gold",
+    "#dfb24d"
+   ]
+  ],
+  "kit": "three long, straight lances of hardened red light, and a short black officer's baton capped in gold",
+  "variant": "red light lances",
+  "work": "leadership: drills the new recruits and picks out the ones fit for promotion"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Wolfkin heartbeat enchantress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A beguiling wolfkin whose red glow follows her fingertips and makes hearts beat to her wishes.",
+  "personality": "seductive, patient, self-assured, perceptive",
+  "expression": "a slow, inviting half-smile under lowered lashes",
+  "face": "bronze skin, a soft oval adult face with full lips, a rounded nose and a beauty spot below one eye; thick dark wine curls falling loose past her shoulders; dark brown wolf ears with small gold earrings; inviting ruby eyes with long lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, glowing bronze skin, a thick, silky dark brown wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap gown with a side slit",
+  "clothes": "a satin-rose wrap gown crossed over a structured smoky-brown satin bodice, the collar resting open below both bare shoulders, loose elbow-length sleeves, a gold chain belt at the waist, a long draped skirt slit to mid-thigh on one side with a smoky-brown lining, gold bangles, smoky-brown heeled sandals",
+  "palette": [
+   [
+    "satin rose",
+    "#c93a55"
+   ],
+   [
+    "smoky brown",
+    "#4a3434"
+   ],
+   [
+    "gold",
+    "#e5bd63"
+   ]
+  ],
+  "kit": "a soft red glow that trails from her fingertips in pulsing ripples, and slender gold finger rings that catch its light",
+  "variant": "heartbeat-charming glow",
+  "work": "roguery: the Salon's courtier, who charms important guests and wins their confidence"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Wolfkin crimson-bond warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn wolfkin warden who lends her own strength to the wounded through a steady red light.",
+  "personality": "solemn, steadfast, protective, quiet",
+  "expression": "a calm, grave look with steady eyes and closed lips",
+  "face": "brown skin, a strong adult face with broad cheekbones, a wide straight nose and thick dark brows; dark grey hair drawn back from the forehead into one long, heavy braid; dark grey wolf ears; solemn, deep-set garnet eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong arms, smooth brown skin, a thick dark grey wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "warden's long robe and tabard",
+  "clothes": "a loose ankle-length garnet wool robe with a plain round collar and wide sleeves turned back to the forearm, a straight warden-slate tabard hanging to the knee front and back, a plain mint-grey rope belt knotted at one side, mint-grey linen undersleeves, flat slate leather boots",
+  "palette": [
+   [
+    "garnet",
+    "#911e32"
+   ],
+   [
+    "warden slate",
+    "#465f87"
+   ],
+   [
+    "mint grey",
+    "#afc8b4"
+   ]
+  ],
+  "kit": "broad, steady bonds of crimson light that link her open palms to her allies, and a plain iron warden's ring hung from her belt",
+  "variant": "strength-sharing bonds",
+  "work": "doctor: tends the weakest patients in the infirmary and steadies their pulse through recovery"
+ }
+]

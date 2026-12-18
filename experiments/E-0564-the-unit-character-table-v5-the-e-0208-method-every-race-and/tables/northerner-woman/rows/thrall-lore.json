@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Slavic script-scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Slavic script scholar who loves forgotten alphabets and whispers whenever somebody visits.",
+  "personality": "shy, bookish, curious, gentle",
+  "expression": "a shy, blinking look with a small uncertain smile",
+  "face": "a Slavic woman's adult face, pale indoor skin with a smudge of ink on one cheek, high wide cheekbones, a soft rounded nose, large blinking green eyes under straight brows, muddy strawberry-blond hair in a frizzy bun that has half fallen down around her ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft arms, pale skin all over",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose moss-green sackcloth house gown in two frayed layers down to the shins, a mismatched faded ink-blue collar, deep patched paper-tan pockets full of quills, ink-blue knitted fingerless mitts, flat cloth slippers; only her fingers and ankles show",
+  "palette": [
+   [
+    "moss",
+    "#74795A"
+   ],
+   [
+    "faded ink blue",
+    "#4F5E7A"
+   ],
+   [
+    "paper tan",
+    "#CDBC98"
+   ]
+  ],
+  "kit": "a palm-wide old clay tablet pressed with rows of worn wedge-shaped dents",
+  "variant": "clay tablet",
+  "work": "Lore: scribe, copies and sorts ancient tablets for the archive",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Shy",
+  "before": "A private scholar who deciphered ancient alphabets",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A single rough dark iron cuff sits round her left ankle, with no chain.",
+  "jobPiece": "an old clay tablet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Nordic saga-reciter thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A grand Nordic saga reciter who makes every old battle live again before the hall.",
+  "personality": "grand, passionate, proud, generous",
+  "expression": "a commanding, theatrical smile with flashing eyes",
+  "face": "a Nordic woman's striking adult face, fair skin, broad high cheekbones, a straight strong nose, full lips, bold arched auburn brows, flashing blue eyes, auburn-red hair in heavy waves to the waist with a few slim braids strung with bronze beads",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, wide hips and soft strong thighs, fair bare arms and shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a plunging neckline",
+  "clothes": "a faded violet wool skald's gown, sleeveless, its plunging collar edged in worn, moth-eaten silver fur and showing cleavage, closely shaped at the waist under a broad old-bronze plaque belt, the long skirt falling in heavy folds to a scuffed and patched hem, soft grey ankle boots",
+  "palette": [
+   [
+    "faded violet",
+    "#67548A"
+   ],
+   [
+    "worn silver fur",
+    "#B7B4AF"
+   ],
+   [
+    "old bronze",
+    "#8F7245"
+   ]
+  ],
+  "kit": "a large old saga book bound in wood and worn hide with plain bronze corners, its cover blank",
+  "variant": "large saga book",
+  "work": "Lore: curator, keeps the saga collection and teaches the old histories",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Dramatic",
+  "before": "A celebrated skald who recited sagas for jarls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a large bound saga book",
+  "keepsake": "a bronze skald's arm ring round her upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Slavic letter-forger thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-voiced Slavic letter forger who copies any handwriting and keeps several secrets for herself.",
+  "personality": "clever, discreet, patient, sly",
+  "expression": "a small knowing smile with a cool sidelong look",
+  "face": "a Slavic woman's elegant adult face, fair skin, high cheekbones, a slim straight nose, narrow arched brows, long pale green eyes, cool mid-brown hair in a sleek side-parted bob that curls under at the jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin, a long neck and slim ink-touched fingers",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted jacket bodice with a trumpet skirt",
+  "clothes": "a faded tobacco-brown satin jacket bodice fitted to every line, with a high neck, a row of ink-black hooks down the front and long close sleeves shiny at the elbows, over a matching narrow skirt that hugs the hips and thighs and flares below the knee, a thin pale jade ribbon trim coming loose at the cuffs and hem, worn black low shoes",
+  "palette": [
+   [
+    "faded tobacco",
+    "#7E5F43"
+   ],
+   [
+    "ink black",
+    "#34333A"
+   ],
+   [
+    "pale jade",
+    "#9DB5A2"
+   ]
+  ],
+  "kit": "a long grey goose quill and a small squat glass inkpot",
+  "variant": "quill and inkpot",
+  "work": "Lore: scribe, writes fair copies of letters and contracts",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A forger who sold false letters to nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough cord binds her ankles together with a short walking slack between them, and a thin dark iron collar sits over the high neck of her jacket, its front smooth and plain all the way round.",
+  "jobPiece": "a quill and a small inkpot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Nordic bookbinder thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind Nordic bookbinder who mends torn pages for her household with quiet devotion.",
+  "personality": "kind, devoted, patient, careful",
+  "expression": "a soft, warm smile with attentive eyes",
+  "face": "a Nordic woman's gentle adult face, fair skin with a light natural blush, broad soft cheekbones, a small straight nose, soft blue eyes with pale lashes, light golden hair in a loose low braid with fine wisps round the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair skin and deft, capable hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded peach linen kirtle worn thin and darned at the seams, its snug bodice threaded up the front with a soft white ribbon, a shallow round neckline showing the collarbones, close sleeves frayed at the wrist, a patched tea-brown overskirt tied snugly at the waist and open at the front over the peach skirt, simple cloth shoes",
+  "palette": [
+   [
+    "faded peach",
+    "#CFA389"
+   ],
+   [
+    "tea brown",
+    "#86684F"
+   ],
+   [
+    "soft white",
+    "#DED6C8"
+   ]
+  ],
+  "kit": "a smooth flat bone folder for creasing paper and a small old book with a loose spine and blank cover",
+  "variant": "bone folder and book",
+  "work": "Lore: library keeper, mends and rebinds the household's old books",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Devoted",
+  "before": "A bookbinder with a small town workshop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin linen cord is tied round her left wrist.",
+  "jobPiece": "a bone folder and an old book",
+  "keepsake": "a pressed-flower bookmark tucked at her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Slavic barrow-digger thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Slavic barrow digger who carries up old treasures and swaps stories over a drink.",
+  "personality": "easy-going, cheerful, sturdy, sociable",
+  "expression": "a wide, laughing grin",
+  "face": "a Slavic woman's lively adult face, sun-pinked fair skin with freckles over a slightly upturned nose, wide cheekbones, a firm chin, laughing grey eyes, rusty-blond hair in short shaggy layers held back by a clay-orange bandanna",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a flat strong midriff and strong thighs, sun-pinked fair skin and freckled forearms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged dusty-green digging shirt worn as a dress, unbuttoned low to show her collarbones and cleavage, sleeves rolled above the elbows, a canvas breast pocket stuffed with small brushes, belted with a twisted clay-orange cloth, the frayed knee-length skirt knotted up on one side to bare the thigh over short canvas under-shorts, canvas strips wrapped round the shins and scuffed short boots",
+  "palette": [
+   [
+    "dusty green",
+    "#7B8264"
+   ],
+   [
+    "clay orange",
+    "#B0764F"
+   ],
+   [
+    "canvas",
+    "#C9BD9F"
+   ]
+  ],
+  "kit": "a round-bellied old burial urn, clay-caked, with a simple worn zigzag band",
+  "variant": "ancient clay urn",
+  "work": "Lore: curator, cleans and sorts unearthed relics for the collection",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A digger who opened old burial mounds",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a clay-caked old urn",
+  "keepsake": ""
+ }
+]

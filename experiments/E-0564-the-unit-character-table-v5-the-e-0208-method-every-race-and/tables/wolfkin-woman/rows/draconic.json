@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Wolfkin rose-dragon priestess",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful wolfkin priestess whose rose-coloured dragon spirit coils around the innocent and harms nobody.",
+  "personality": "peaceful, merciful, patient, quietly brave",
+  "expression": "a serene, tender smile with softly lowered eyes",
+  "face": "light golden skin, a soft oval adult face with high cheekbones, a small straight nose and full rose lips; long pearl-pink hair falling loose and straight to her hips, parted in the middle; tall white wolf ears with pale pink insides; peaceful golden eyes under long pale lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth light golden skin, a long soft white wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "temple robe with open shoulders and front slit",
+  "clothes": "a floor-length pale jade silk temple robe hanging from a stiff collar of overlapping dragon-rose scales, shoulders and upper arms bare, loose detached jade sleeves from the elbow, a broad dusk-blue sash wound at the waist, the skirt slit in front to mid-thigh over a dusk-blue silk underskirt, flat rose silk slippers",
+  "palette": [
+   [
+    "dragon rose",
+    "#e1829b"
+   ],
+   [
+    "pale jade",
+    "#aad7b9"
+   ],
+   [
+    "dusk blue",
+    "#5a69a0"
+   ]
+  ],
+  "kit": "a slender, translucent rose-coloured serpent dragon spirit with petal-shaped scales and a pale mane, whose glowing coils form a shield; a small plain jade offering bell",
+  "variant": "shielding rose dragon",
+  "work": "doctor: tends the infirmary's weakest patients, changing dressings and bringing down fevers"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Wolfkin golden-dragon brawler",
+  "archetypeFamily": "lusty",
+  "twist": "A boisterous, flushed wolfkin who shares her body heat with a golden dragon and welcomes every admirer.",
+  "personality": "boisterous, lusty, frank, generous, fearless",
+  "expression": "deeply flushed cheeks, half-closed eyes and a wide, inviting grin",
+  "face": "bronze skin always flushed across the cheeks and nose, a bold adult face with a strong jaw, a broad nose and full parted lips showing a small fang; a huge fiery auburn mane, thick and wavy, swept back and tumbling past her shoulder blades; large auburn wolf ears; half-closed molten-gold eyes under heavy dark lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft, strong thighs, firm shoulders, warm bronze skin with a light sheen, a thick bushy auburn wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut scaled leather leotard with stockings",
+  "clothes": "a high-cut sleeveless leotard of supple leather covered in small gold scales, closed down the front with dark red lacing over a dark red leather panel, opaque dark red stockings held by bronze thigh cuffs, bronze-brown leather fingerless gloves and ankle boots, a short dark red half-cape pinned at one shoulder, the other shoulder and both arms bare",
+  "palette": [
+   [
+    "scale gold",
+    "#d9a22f"
+   ],
+   [
+    "dark red",
+    "#7d1b22"
+   ],
+   [
+    "bronze brown",
+    "#6d4a2c"
+   ]
+  ],
+  "kit": "bare fists wreathed in golden dragon fire; a stocky, translucent golden dragon spirit the size of a large hound, with curled horns and hot glowing breath",
+  "variant": "golden fire fists",
+  "work": "athletics: splits and stacks the heavy logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Wolfkin sea-dragon captain",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard wolfkin captain who bargained with a sea dragon for power and reads the terms daily.",
+  "personality": "hard, exact, calculating, unsentimental, true to her word",
+  "expression": "a cold, level stare with a firmly closed mouth",
+  "face": "ash-brown skin, a long angular adult face with sharp cheekbones, a high narrow nose and thin, well-shaped dark lips; straight, glossy blue-black hair cut sharply level at the shoulder and tucked behind one side; upright blue-black wolf ears; narrow cold teal eyes under straight dark brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light, hard muscle, cool ash-brown skin, a sleek blue-black wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale half-plate with one finned pauldron",
+  "clothes": "a close-fitted half-plate of deep-sea blue scales with a smooth steel-edged breastplate, one large red coral pauldron edged with sharp fins and the other arm bare down to a scaled blue bracer, a narrow ankle-length kelp-gold war skirt split at one side over dark blue leggings, a coral-red belt, slim blue plated boots",
+  "palette": [
+   [
+    "deep-sea blue",
+    "#143c82"
+   ],
+   [
+    "red coral",
+    "#eb6455"
+   ],
+   [
+    "kelp gold",
+    "#a5963c"
+   ]
+  ],
+  "kit": "a long-finned, translucent dark blue sea dragon spirit, lean as an eel and no longer than a tiger, breathing a drowning torrent of seawater; a sealed coral scroll case holding the pact",
+  "variant": "drowning sea dragon",
+  "work": "mining: cuts the deep ore seams and keeps the flooded shafts drained"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Wolfkin cloud-dragon shepherd",
+  "archetypeFamily": "airhead",
+  "twist": "A merry, trusting wolfkin, once a shepherd, who fights beside a small cloud dragon spirit she loves dearly.",
+  "personality": "merry, trusting, affectionate, dreamy, loyal",
+  "expression": "a bright, open smile with wide, happy eyes",
+  "face": "light skin with rosy cheeks, a heart-shaped adult face with a soft chin, a slightly upturned nose and a wide smiling mouth; pastel-aqua hair in thick loose waves to just below the shoulders, with a full side-swept fringe; fluffy white wolf ears that tip outward; trusting mint-green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a soft clear waist, round hips and sturdy walker's legs, light rosy skin, a very fluffy white wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapped chest band with a long open wrap skirt",
+  "clothes": "a firm mint chest band woven in a dragon-scale pattern beneath two broad white fleece straps crossing from shoulder to rib, bare shoulders, arms and midriff, a low-slung ankle-length cloud-blue wool wrap skirt lapped over and left open at one hip above short white trunks, its edge trimmed in curly white fleece, a braided mint cord with a small wooden sheep bell, flat white fleece slippers",
+  "palette": [
+   [
+    "cloud blue",
+    "#b5dbf7"
+   ],
+   [
+    "puff white",
+    "#ffffff"
+   ],
+   [
+    "dragon mint",
+    "#83d6b0"
+   ]
+  ],
+  "kit": "a small, cat-sized cloud dragon spirit with a woolly white mane, stubby mint horns and gusting wind breath; a plain wooden shepherd's crook, shoulder-high",
+  "variant": "gusting cloud dragon",
+  "work": "animal handling: feeds, grooms and shears the camp's sheep"
+ }
+]

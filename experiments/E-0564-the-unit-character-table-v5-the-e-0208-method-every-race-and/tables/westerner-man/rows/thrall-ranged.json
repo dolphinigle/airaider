@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "European castle-archer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent European castle archer who draws his longbow on command and never wastes an arrow.",
+  "personality": "silent, patient, disciplined, steady",
+  "expression": "calm, level gaze, lips closed",
+  "face": "a European face with fair skin, a strong square jaw, a straight nose and high cheekbones; still grey-green eyes under straight brows; long light brown hair drawn back into one plain thick braid; clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build with a drawn-in waist, fair skin, a powerful back and thick, defined archer's arms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "wrapped one-armed tunic",
+  "clothes": "a dull forest-teal sackcloth tunic bound snug round the chest and waist with crossed hide-brown cords, the right arm and shoulder bare, the left sleeve tied close at the forearm, close oat linen trousers with frayed hems, plain hide shoes",
+  "palette": [
+   [
+    "forest teal",
+    "#456762"
+   ],
+   [
+    "oat",
+    "#c0ad86"
+   ],
+   [
+    "hide brown",
+    "#735339"
+   ]
+  ],
+  "kit": "a tall yew longbow with a worn grip and a plain hip quiver of arrows",
+  "variant": "yew longbow",
+  "work": "Ranged: gladiator drills, longbow shooting for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A castle archer who kept the north wall",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rope cord is knotted round his right wrist, with nothing hanging from it.",
+  "jobPiece": "a tall yew longbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "European coast-fort sentry thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A dry, pessimistic European coast-fort sentry who doubts every promise but always shares his food.",
+  "personality": "dry, pessimistic, generous, weary",
+  "expression": "a doubtful squint, one corner of the mouth pulled down",
+  "face": "a European face with fair, wind-reddened skin, a broad nose, heavy brows and creases at the eyes; squinting blue eyes; thick black hair to the collar and a full black beard; one small brass ear ring",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with a thick chest, a solid round belly and strong, meaty arms, fair skin reddened at the neck and hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "naval gunner's coat",
+  "clothes": "a long salt-bleached navy gunner's coat with torn white facings, wide turned-back cuffs and a few dull brass buttons, strained shut over the belly, a limp bleached-white neckcloth, loose off-white canvas trousers with patched knees, scuffed buckled shoes",
+  "palette": [
+   [
+    "salt navy",
+    "#485873"
+   ],
+   [
+    "bleached white",
+    "#d4cdbc"
+   ],
+   [
+    "brass",
+    "#a38645"
+   ]
+  ],
+  "kit": "a short flintlock carbine with a brass-bound stock and a small powder horn at the belt",
+  "variant": "flintlock carbine",
+  "work": "Ranged: gladiator drills, carbine loading and shooting for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A coast-fort sentry who manned the sea guns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists are joined by a slack chain, and a plain iron band sits round each ankle.",
+  "jobPiece": "a short flintlock carbine",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "European hill-shepherd thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A nervous, towering European shepherd who hates hurting anyone and slings his stones very carefully.",
+  "personality": "nervous, gentle, careful, kind",
+  "expression": "wide, worried eyes and a small, unsure smile",
+  "face": "a European face with fair, heavily freckled skin, a broad soft nose, full cheeks and a wide adult jaw; wide anxious blue eyes under raised brows; curly light auburn hair falling over the forehead and ears, a downy short beard",
+  "body": "bara",
+  "bodyText": "towering bara build with huge rounded shoulders, a massive chest, sculpted abs and thick arms, fair skin freckled over the shoulders and forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fleece-patched blanket tunic",
+  "clothes": "a thick sheep-brown blanket tunic to the shins, patched over the shoulders and hem with shaggy off-white fleece, its wide sleeves pushed up to the elbows, a rope belt at the waist, a faded sky-blue cloth tucked round the neck, rag-wrapped feet",
+  "palette": [
+   [
+    "fleece white",
+    "#d3c9b3"
+   ],
+   [
+    "sheep brown",
+    "#7c6149"
+   ],
+   [
+    "faded sky",
+    "#8ca2b0"
+   ]
+  ],
+  "kit": "a long braided wool sling and a pouch of smooth round stones",
+  "variant": "shepherd's sling",
+  "work": "Ranged: gladiator drills, sling throwing for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Fearful",
+  "before": "A hill shepherd who drove wolves from his flock",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A soft rough-hide cuff tied with cord sits round each wrist, with no chain between them.",
+  "jobPiece": "a wool sling and a stone pouch",
+  "keepsake": "a small dull brass sheep bell tied to his rope belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "European forest-outlaw thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A jeering European forest outlaw who shoots his heavy crossbow brilliantly and mocks the master's box.",
+  "personality": "mocking, bold, rebellious, sharp",
+  "expression": "a crooked, jeering sneer and an angry, challenging stare",
+  "face": "a European face with fair skin, a lean sharp jaw, a narrow straight nose and hollow cheeks; mocking hazel eyes; dark auburn hair shaved on the left side and swept long over the right, a small iron ring in one brow, one nicked ear; clean-shaven",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with square shoulders, a firm chest, hard abs and corded forearms, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "slashed studded brigandine",
+  "clothes": "a close dark-leaf-green hide brigandine set with dull iron studs, slashed across the ribs to show skin and missing its left sleeve so the arm is bare, a dull-purple padded sleeve on the right arm, a frayed purple sash at the waist, tight tan hose ripped at the thigh and knee, scuffed low boots",
+  "palette": [
+   [
+    "dark leaf",
+    "#46533a"
+   ],
+   [
+    "ripped tan",
+    "#a68960"
+   ],
+   [
+    "dull purple",
+    "#67506e"
+   ]
+  ],
+  "kit": "a heavy crossbow with a thick steel bow and a scratched walnut stock, a short case of bolts at the hip",
+  "variant": "heavy steel crossbow",
+  "work": "Ranged: gladiator drills, crossbow shooting for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A forest outlaw who robbed tax wagons",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rigid dark iron bar holds his two wrist cuffs a forearm's length apart, a broad flat iron collar sits round his neck, its front smooth and plain all the way round, and iron fetters with a short chain join his ankles.",
+  "jobPiece": "a heavy crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Roman javelin-thrower thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A brooding Roman javelin thrower who waits quietly until the gate opens and his fury begins.",
+  "personality": "brooding, intense, fierce, quiet",
+  "expression": "a dark, lowered stare with a clenched jaw",
+  "face": "a Roman face with fair skin, a high-bridged nose, a heavy brow and a wide, hard jaw; shadowed light-brown eyes; thick black hair falling in loose locks over the brow, dark stubble",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep, heavy chest, sculpted abs, boulder shoulders and powerful thighs, fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered gladiator armour",
+  "clothes": "a cracked bronze guard of layered plates over the right shoulder, held by two wide worn-black hide straps crossing the bare chest, a dented bronze belt plate, a torn black tunic skirt to mid-thigh with a ragged dried-red hem, dried-red cloth bound round the shins, strapped sandals",
+  "palette": [
+   [
+    "cracked bronze",
+    "#8f6b3b"
+   ],
+   [
+    "worn black",
+    "#39373a"
+   ],
+   [
+    "dried red",
+    "#7d3a33"
+   ]
+  ],
+  "kit": "three barbed iron javelins with ash-wood shafts, no taller than his shoulder",
+  "variant": "barbed javelins",
+  "work": "Ranged: gladiator drills, javelin throwing for the arena",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A legion skirmisher who always charged too far",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades, with a short-spiked iron collar round his neck and a thick iron cuff on each wrist.",
+  "jobPiece": "three barbed javelins",
+  "keepsake": ""
+ }
+]

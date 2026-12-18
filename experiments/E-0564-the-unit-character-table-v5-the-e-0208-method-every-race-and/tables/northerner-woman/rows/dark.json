@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Nordic shadow-ribbon dancer",
+  "archetypeFamily": "genki",
+  "twist": "A giggling Nordic shadow dancer who makes the darkness skip along beside her.",
+  "personality": "cheerful, tireless, friendly, bold",
+  "expression": "a wide, bright grin with laughing eyes",
+  "face": "a Nordic face, a grown woman in her mid-twenties with fair skin and rosy high cheekbones, a straight nose, a defined jaw and full smiling lips; cheerful violet-blue eyes with pale lashes; bright platinum hair in two long, wavy high tails with loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and long toned dancer's legs; fair, lightly rosy skin on the shoulders, waist and thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short dance dress with waist cutouts",
+  "clothes": "a black silk dance dress with a structured, violet-laced bodice, wide ribbon shoulder straps and open cutouts at both sides of the waist, a flared mid-thigh skirt lined in lemon cream and trimmed with small bells, fitted black shorts beneath, long violet ribbons tied at the upper arms, and soft black ankle boots; bare shoulders, waist sides and legs",
+  "palette": [
+   [
+    "playful black",
+    "#24212d"
+   ],
+   [
+    "neon violet",
+    "#b04bf0"
+   ],
+   [
+    "lemon cream",
+    "#fbf0b0"
+   ]
+  ],
+  "kit": "long ribbons of living shadow edged with violet light",
+  "variant": "skipping shadow ribbons",
+  "work": "artistry: dances for the crowd on the tavern stage",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Slavic shadow-armoured survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A dogged Slavic who walked out of a cursed fortress carrying its shadows as her armour.",
+  "personality": "dogged, guarded, blunt, dependable",
+  "expression": "a tired, level stare with a set jaw",
+  "face": "a Slavic face, a woman in her thirties with pale skin, broad high cheekbones, a strong straight nose, a square chin and full unsmiling lips; tired deep-set green eyes under thick dark brows; rough black-brown hair to the shoulder blades, tied half back with a leather cord, uneven locks falling beside the face",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, with a very full bust, wide hips, strong heavy thighs and firm shoulders; pale skin on the bare midriff and upper arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "cracked half-plate over ragged hide",
+  "clothes": "a cracked black iron breastplate ending above a bare midriff, with teal light glowing in the cracks, one huge jagged shoulder plate, heavy black iron gauntlets, a torn bruised-mauve cloth wound at the neck, a wide iron-plated belt, ragged dark hide trousers with split knees, and iron-shod boots; bare waist and upper arms",
+  "palette": [
+   [
+    "cracked black",
+    "#27282c"
+   ],
+   [
+    "cursed teal",
+    "#1fb59a"
+   ],
+   [
+    "bruised mauve",
+    "#a07a98"
+   ]
+  ],
+  "kit": "heavy iron gauntlets sheathed in solid shadow plates with teal glowing seams",
+  "variant": "shadow-forged gauntlets",
+  "work": "mining: breaks ore from the deepest rock face of the mine",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Slavic shadow-hand baroness",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Slavic baroness who sends her shadow to fetch things and mocks slower servants.",
+  "personality": "spoiled, sharp-tongued, confident, demanding",
+  "expression": "a smug half-smile with one raised brow",
+  "face": "a Slavic face, a mature woman of about thirty with porcelain-fair skin, sharp high cheekbones, a slim high-bridged nose, a pointed chin and a beauty mark below the left eye; mocking blue eyes with dark lashes and deep red lips; glossy black hair in a high swept roll with one long curl falling over the shoulder",
+  "body": "curvy",
+  "bodyText": "a grown hourglass figure with a full bust, a tightly drawn waist, round hips and shapely calves; smooth porcelain-fair skin at the collarbones and shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "lace-layered corset dress",
+  "clothes": "a black satin corset dress layered with black lace, boned and laced tight in sugar-pink ribbon, cut straight across the chest and close to the knee with a short back pleat, a blood-red velvet choker, long black lace gloves, black-and-pink striped stockings, and heeled, buttoned black boots; bare collarbones and shoulders",
+  "palette": [
+   [
+    "gothic black",
+    "#18141c"
+   ],
+   [
+    "sugar pink",
+    "#f6a5c0"
+   ],
+   [
+    "blood velvet",
+    "#6f0f2a"
+   ]
+  ],
+  "kit": "long-fingered black shadow hands that grab and fetch at her command",
+  "variant": "grabbing shadow hands",
+  "work": "tailoring: sews fine lace and velvet trim at the tailor's workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Nordic sleep-shadow night porter",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy Nordic night porter of a great inn whose soft darkness helps every guest sleep.",
+  "personality": "drowsy, kind, unhurried, patient",
+  "expression": "half-closed eyes and a small, sleepy smile",
+  "face": "a Nordic face, a woman in her late twenties with pale skin, a long oval shape, soft high cheekbones, a narrow straight nose and a wide gentle mouth; half-shut grey eyes with heavy lids and pale lashes; long sleep-mussed ash-blond hair to the waist, parted at the side, with stray locks across the brow",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, a modest bust and light muscle; pale, cool-toned skin at the throat and hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "inn porter's long coat",
+  "clothes": "a loose, calf-length navy wool porter's coat with a wide folded collar, two rows of plain brass buttons and deep cuffs turned back to a clay-pink lining, a thick butter-yellow scarf knotted at the neck, a leather belt with a large iron key ring, straight navy trousers, and soft clay-pink felt shoes; only the face, throat and hands show",
+  "palette": [
+   [
+    "drowsy navy",
+    "#26305a"
+   ],
+   [
+    "moon butter",
+    "#f2dc8c"
+   ],
+   [
+    "clay pink",
+    "#c78f86"
+   ]
+  ],
+  "kit": "a soft, quilt-like blanket of darkness that brings sleep",
+  "variant": "sleep-bringing dark blanket",
+  "work": "leadership: serves as steward, keeping the keys and assigning the beds",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

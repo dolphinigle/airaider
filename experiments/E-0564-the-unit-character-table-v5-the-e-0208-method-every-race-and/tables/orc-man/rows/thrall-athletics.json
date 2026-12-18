@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Orc lock-gate keeper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc lock-gate keeper who cranks, hauls and lifts until the last load is done.",
+  "personality": "silent, steady, dutiful, tireless",
+  "expression": "calm and set, mouth closed, a level gaze",
+  "face": "slate-grey orc skin with a green cast, a cleanly shaved head, a heavy square-cut black beard, thick short tusks, steel-blue eyes under a strong straight brow, a broad flat nose, a wide jaw",
+  "body": "bara",
+  "bodyText": "towering bara build, massive chest and shoulders, sculpted abs, thick corded forearms, slate-grey skin with a green cast",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "bare chest and arms, fitted salt-faded navy canvas breeches cut off at the knee, a wide cracked tan hide kidney belt with a plain iron buckle and nothing hanging from it, bare calves, worn rope-beige cord sandals",
+  "palette": [
+   [
+    "faded navy",
+    "#46546b"
+   ],
+   [
+    "cracked tan",
+    "#9a7a55"
+   ],
+   [
+    "rope beige",
+    "#c2b08a"
+   ]
+  ],
+  "kit": "a heavy wooden water bucket with iron hoops and a rope handle, full to the brim",
+  "variant": "water bucket",
+  "work": "Athletics: hauling water for the Work Yard",
+  "disposition": "Enduring",
+  "before": "A lock-gate keeper on a busy canal",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each thick wrist, the two joined by a short iron chain, and a flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a full wooden water bucket in one hand",
+  "keepsake": "",
+  "lowerGarment": "fitted salt-faded navy canvas breeches cut off at the knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Orc porter thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager young adult orc porter who asks for heavier loads and learns from every mistake.",
+  "personality": "eager, honest, hard-working, hopeful",
+  "expression": "bright and attentive, an open, willing smile",
+  "face": "fresh leaf-green orc skin, a handsome clean-shaven adult face with a firm square chin, short spiky dark-brown hair, small clean white tusks, warm brown eyes, thick straight eyebrows, a straight nose",
+  "body": "hunk",
+  "bodyText": "compact hunk build, firm round chest, flat hard stomach, strong arms and thighs, smooth leaf-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short-sleeved oat sackcloth tunic laced with cord at both shoulders and belted snug to the waist with a strip of oat cloth, close oat breeches with faded-rust patches at the knees and thighs, frayed cuffs, bare feet; his arms and calves show",
+  "palette": [
+   [
+    "oat",
+    "#c3b38f"
+   ],
+   [
+    "faded rust",
+    "#96583c"
+   ],
+   [
+    "dull blue",
+    "#62728a"
+   ]
+  ],
+  "kit": "a bundle of fresh sawn planks tied with rope",
+  "variant": "plank bundle",
+  "work": "Athletics: carrying and stacking sawn planks in the Work Yard",
+  "disposition": "Willing",
+  "before": "A market porter who carried crates for merchants",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a roped bundle of sawn planks under one arm",
+  "keepsake": "a woven dull-blue wristband from his sister"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Orc tavern-brawler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering orc tavern brawler who splits logs loudly and laughs at every threat.",
+  "personality": "cocky, loud, rebellious, fearless",
+  "expression": "a mocking sneer, chin up, an angry glint in the eyes",
+  "face": "jade-green orc skin, a crimson mohawk with short-stubbled sides, sharp upturned tusks, narrow yellow eyes, slanted dark-red eyebrows, high hard cheekbones, a lean clean-shaven jaw, small steel rings in both pierced ears",
+  "body": "hunk",
+  "bodyText": "hard-cut hunk build, wide shoulders, defined chest, narrow waist, veined muscular arms, jade-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide vest and tight trousers",
+  "clothes": "a sleeveless scuffed-plum hide vest laced tight up the front to the neck and moulded to his chest and waist, close worn-black trousers ripped at the knees and one thigh, dull steel eyelets, battered black ankle boots; his whole arms are bare",
+  "palette": [
+   [
+    "scuffed plum",
+    "#5e3d55"
+   ],
+   [
+    "worn black",
+    "#2f2c30"
+   ],
+   [
+    "dull steel",
+    "#8d9196"
+   ]
+  ],
+  "kit": "a short split log with rough pale wood and dark bark",
+  "variant": "split firewood log",
+  "work": "Athletics: splitting logs for firewood in the Work Yard",
+  "disposition": "Defiant",
+  "before": "A tavern brawler who fought for wagers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden wrist stock bound with iron holds both wrists a hand apart in front of him, with a spiked dark iron collar round his neck and a rough iron cuff on each ankle, the two cuffs not joined.",
+  "jobPiece": "a short split log held in both hands",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Orc ferry-hand thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly orc ferry hand who stacks timber for his master and thanks everyone who helps.",
+  "personality": "friendly, grateful, loyal, helpful",
+  "expression": "a warm, broad smile with soft eyes",
+  "face": "clay-brown orc skin warming to green at the neck, shaggy light-brown hair over the ears, a full light-brown beard, rounded blunt tusks, kind hazel eyes with laugh lines, a wide soft nose, full cheeks",
+  "body": "bear",
+  "bodyText": "big heavy bear build, thick chest and solid round middle, powerful sloping shoulders, clay-brown skin turning moss green over the shoulders",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose river-grey sackcloth smock to mid-thigh, its wide neck showing his green-tinged collarbones, with big square tan patches and elbow-length sleeves, roomy dirt-brown trousers rolled to the shin, bare feet",
+  "palette": [
+   [
+    "river grey",
+    "#7f8a8c"
+   ],
+   [
+    "patch tan",
+    "#a88a64"
+   ],
+   [
+    "dirt brown",
+    "#5b4736"
+   ]
+  ],
+  "kit": "a sturdy wooden sawhorse with worn, notched beams",
+  "variant": "wooden sawhorse",
+  "work": "Athletics: stacking timber and setting up the sawhorses in the Work Yard",
+  "disposition": "Devoted",
+  "before": "A ferry hand on a wide river crossing",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of soft brown rawhide sits loosely round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden sawhorse under one arm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Orc barge-sailor thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A sleepy, good-humoured orc barge sailor who saws wood slowly and lets no scolding hurry him.",
+  "personality": "easy-going, sleepy, good-humoured, unhurried",
+  "expression": "half-lidded eyes and a slow, lazy smile",
+  "face": "pale olive-green orc skin, long loose sandy-blond dreadlocks falling past the shoulders, half-lidded turquoise eyes, medium tusks with one slightly shorter, a rounded clean-shaven jaw, a broad nose, relaxed sandy eyebrows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick arms and sturdy legs, pale olive-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, cropped rowing top",
+  "clothes": "a faded-coral sleeveless knitted rowing top with a very deep scooped neck and huge armholes, edged in dull teal and cut short above his big round belly, his arms, flanks and belly bare, snug sun-bleached tan trousers with frayed ankles, a flat dull-teal cloth belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded coral",
+    "#bd7a68"
+   ],
+   [
+    "bleached tan",
+    "#b9a27c"
+   ],
+   [
+    "dull teal",
+    "#56767a"
+   ]
+  ],
+  "kit": "a wooden-framed bow saw with a long toothed iron blade",
+  "variant": "bow saw",
+  "work": "Athletics: sawing logs to length in the Work Yard",
+  "disposition": "Unruffled",
+  "before": "A barge sailor who carried grain downriver",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single rough iron cuff sits on each wrist, the two not joined and with no chain.",
+  "jobPiece": "a bow saw in one hand",
+  "keepsake": "",
+  "lowerGarment": "snug sun-bleached tan trousers with frayed ankles"
+ }
+]

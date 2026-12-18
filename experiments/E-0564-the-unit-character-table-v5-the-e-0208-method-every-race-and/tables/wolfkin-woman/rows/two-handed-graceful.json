@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Wolfkin longsword swordswoman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm wolfkin swordswoman whose long straight greatsword moves only when there is no other choice.",
+  "personality": "calm, patient, principled, reserved",
+  "expression": "composed, level gaze, closed lips",
+  "face": "a grown woman's long oval face with light skin, high cheekbones, a straight narrow nose and straight dark brows; quiet blue-grey eyes with a dark rim; long black hair in a loose low tail, a few strands falling beside her cheeks; upright dark grey wolf ears with paler grey inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders and forearms, light skin; a dark grey wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth battle dress",
+  "clothes": "a sleeveless storm-indigo battle dress of firm overlapping cloth wraps, close from the high neck to the ankle, the hem split twice to mid-thigh over opaque indigo leggings; a wide weathered-gold sash knotted flat at the waist, rose-brown leather forearm guards and soft rose-brown ankle boots, upper arms bare",
+  "palette": [
+   [
+    "storm indigo",
+    "#414b82"
+   ],
+   [
+    "weathered gold",
+    "#be9b5f"
+   ],
+   [
+    "rose brown",
+    "#965a55"
+   ]
+  ],
+  "kit": "a slim two-handed longsword with a long straight blade, a plain gold-toned crossguard and a rose-brown leather grip, with a dark indigo scabbard",
+  "variant": "two-handed longsword",
+  "work": "leadership: drill trainer who teaches the company's recruits to hold a line and keep their heads"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Wolfkin willow-leaf glaive dancer",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined wolfkin who wields a willow-leaf glaive and believes even a battle should be beautiful.",
+  "personality": "refined, romantic, exacting, gracious",
+  "expression": "soft, dreamy smile, lowered lashes",
+  "face": "a grown woman's soft heart-shaped face with fair skin, a small rounded nose, full rose-tinted lips and fine arched brows; soft rose eyes with long lashes; pale lavender hair falling loose and smooth to her waist, swept back from one temple with slim silver pins; slender lavender-grey wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and graceful arms; a long, silky lavender-grey wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe-gown",
+  "clothes": "a cherry-blossom pink silk robe-gown worn off both shoulders over a structured ink-dark bodice, shoulders and collarbones bare; a high willow-green sash, a floating ankle-length skirt with one slit to mid-thigh, separate sleeves ending in long trailing blossom ribbons, and flat ink silk slippers",
+  "palette": [
+   [
+    "blossom",
+    "#f2bccb"
+   ],
+   [
+    "willow green",
+    "#a3b877"
+   ],
+   [
+    "ink",
+    "#2c2a3a"
+   ]
+  ],
+  "kit": "a glaive with a narrow blade shaped like a willow leaf, an ink-lacquered shaft and a short willow-green silk tassel below the blade",
+  "variant": "willow-leaf glaive",
+  "work": "artistry: dancer who performs slow fan and ribbon dances for the company's evening audience"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Wolfkin scimitar duellist",
+  "archetypeFamily": "brat",
+  "twist": "A smug wolfkin who twirls a slender two-handed scimitar and announces how easily she is winning.",
+  "personality": "smug, sharp-tongued, vain, competitive, playful",
+  "expression": "smug smirk, one brow raised, small fang showing",
+  "face": "a grown woman's angular face with warm caramel skin, sharp cheekbones, a pointed chin, a slightly upturned nose and glossy lips; narrow gold-violet eyes with sweeping dark lashes; glossy violet-black hair in long, sleek, high twin tails with side-swept bangs, tied with emerald ribbons; pointed black wolf ears, one small fang",
+  "body": "curvy",
+  "bodyText": "a mature hourglass figure, a full bust, a trim waist, round hips, strong toned thighs, warm caramel skin; a glossy, full black wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-cutout duelling dress",
+  "clothes": "a fitted candy-rose duelling frock with a firm boned bodice, a square neckline and diamond cutouts baring both sides of the waist; a flared mid-thigh skirt over fitted candy-rose shorts, bright emerald ribbon lacing down the sides, short puffed sleeves, opaque buttercup-yellow stockings above the knee and emerald heeled ankle boots",
+  "palette": [
+   [
+    "candy rose",
+    "#ff6e96"
+   ],
+   [
+    "bright emerald",
+    "#00a078"
+   ],
+   [
+    "buttercup",
+    "#fad750"
+   ]
+  ],
+  "kit": "a slender two-handed scimitar with a long, deeply curved bright blade, a gilded guard and an extended grip wrapped in emerald cord",
+  "variant": "two-handed scimitar",
+  "work": "roguery: Salon courtier who entertains guests with teasing wit and flirtatious parlour games"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Wolfkin crescent-glaive guardian",
+  "archetypeFamily": "mysterious",
+  "twist": "A soft-spoken wolfkin, once a shrine guardian, who wields an ancient crescent glaive and keeps her secrets.",
+  "personality": "soft-spoken, secretive, observant, gentle",
+  "expression": "faint closed-lip smile, distant knowing eyes",
+  "face": "a grown woman's broad, serene face with dusky brown skin, wide cheekbones, a softly curved nose and full dark lips; large, heavy-lidded, luminous lilac eyes; dark copper hair parted in the middle and woven into a long, loose plait that reaches her hips; large dark copper wolf ears with cream inner fur",
+  "body": "voluptuous",
+  "bodyText": "a stately, full figure, a very full bust, wide hips, soft strong thighs, rounded shoulders, dusky brown skin; a heavy, thick dark copper wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robe with pleated trousers",
+  "clothes": "a loose bronze-green outer robe, knee-length with very wide hanging sleeves, crossed over a moon-white under-robe that shows at the collar and cuffs; full, deeply pleated black-cherry trousers to the ankle, a broad black-cherry cloth belt tied flat, moon-white split-toed socks and plain straw sandals; only her face, throat and hands show",
+  "palette": [
+   [
+    "bronze green",
+    "#626a35"
+   ],
+   [
+    "moon white",
+    "#e9ebf1"
+   ],
+   [
+    "black cherry",
+    "#40131f"
+   ]
+  ],
+  "kit": "an ancient glaive with a broad crescent-moon blade of pale, time-darkened steel, a worn bronze collar and a dark cherrywood shaft",
+  "variant": "crescent-bladed glaive",
+  "work": "lore: curator who tends the company's old relics and records where each one came from"
+ }
+]

@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Orc twin-axe woodcutter",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome, soft-voiced orc, once a woodcutter, who fights with two axes and protects the weak.",
+  "personality": "gentle, protective, soft-spoken, brave",
+  "expression": "a heavy frown with soft, kind eyes",
+  "face": "deep moss-green skin, a smooth bald head, a full rust-red beard down to the collarbones, thick rust-red brows over deep-set pale red eyes, a broad flat nose, a heavy square jaw and two large thick ivory tusks",
+  "body": "bara",
+  "bodyText": "massive bara build, deep moss-green skin, huge round shoulders, a broad heavy chest, sculpted abs, thick forearms and powerful thighs",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a fur shoulder wrap",
+  "clothes": "a thick black fur wrap over both shoulders, a bare chest and abs, a snug oxblood-dyed wolf-hide breechclout on a plain black belt with nothing hanging from it, bare thighs, and tall oxblood leather boots cross-laced to the knee with pale yellow cord",
+  "palette": [
+   [
+    "oxblood",
+    "#6a1a1c"
+   ],
+   [
+    "lacing yellow",
+    "#f9e07a"
+   ],
+   [
+    "black fur",
+    "#211e20"
+   ]
+  ],
+  "kit": "two bearded axes with long ash-wood hafts and broad, well-worn steel heads",
+  "variant": "twin bearded axes",
+  "work": "animal-handling: bottle-feeds the orphaned lambs and shears the sheep in the livestock barn",
+  "lowerGarment": "a snug oxblood-dyed wolf-hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Orc twin-falchion cynic",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering orc who mocks every hero and always guards their backs with twin falchions.",
+  "personality": "sarcastic, sharp, watchful, secretly loyal",
+  "expression": "a crooked sneer with one raised brow",
+  "face": "slate-green skin, dark brown hair half tied up with the rest loose to the shoulders, a thin dark beard along a sharp jaw, narrow mocking gold eyes, a long crooked nose, high cheekbones and two medium tusks, the right one capped in dull iron",
+  "body": "hunk",
+  "bodyText": "muscular hunk build, slate-green skin, wide shoulders, a firm full chest, a narrow waist and long strong legs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted buckled jerkin with tight hose",
+  "clothes": "a long-sleeved grey-violet leather jerkin buckled close down the chest so it follows his pecs and narrow waist, a moss-dark green wool scarf wound high around the neck, tight dark charcoal hose, a double sword belt and plain black ankle boots",
+  "palette": [
+   [
+    "grey violet",
+    "#74698c"
+   ],
+   [
+    "scarf green",
+    "#3b7353"
+   ],
+   [
+    "dark hose",
+    "#26242c"
+   ]
+  ],
+  "kit": "twin falchions with broad single-edged blades and dark leather grips, in two plain belt scabbards",
+  "variant": "twin falchions",
+  "work": "alchemy: boils cough syrup and wound salve for the company in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Orc twin-club strongman",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming orc who fights with two big clubs and compliments everybody's effort.",
+  "personality": "cheerful, simple, generous, encouraging",
+  "expression": "a wide, beaming grin",
+  "face": "warm olive-green skin, thick dark brown curls tied up in a full bunch on the crown, big bright brown eyes, soft straight brows, a short broad nose, a clean-shaven dimpled chin and two short blunt white tusks in a wide smile",
+  "body": "bara",
+  "bodyText": "big bara build, warm olive-green skin, a very broad chest, sculpted abs, thick bare arms, strong bare flanks and heavy thighs",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, open laced sides",
+  "clothes": "a sleeveless white linen tunic cut off at the waist, its sides fully open and loosely laced with sunny gold cord over bare flanks, tight sky-blue wool trousers, a broad gold-yellow leather belt with nothing hanging from it, white wrist wraps and soft tan ankle boots",
+  "palette": [
+   [
+    "clean white",
+    "#fdfbf4"
+   ],
+   [
+    "happy blue",
+    "#3fa0f0"
+   ],
+   [
+    "sunny gold",
+    "#ffcb3d"
+   ]
+  ],
+  "kit": "two big, smooth wooden war clubs, thick at the head, with gold-yellow cord grips",
+  "variant": "twin wooden clubs",
+  "work": "athletics: hauls water barrels and stacks split logs in the Work Yard",
+  "lowerGarment": "tight sky-blue wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Orc twin-sabre duellist",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, wordless orc with two slim sabres who treasures praise and never shows it.",
+  "personality": "quiet, composed, precise, privately tender",
+  "expression": "a cool, level stare with the faintest blush",
+  "face": "pale grey-green skin, sleek white hair in a straight chin-length bob with a blunt fringe, long narrow pale blue eyes with white lashes, fine straight brows, a slim straight nose, a smooth clean-shaven jaw and two small, slender, polished tusks",
+  "body": "hunk",
+  "bodyText": "sleek hunk build, pale grey-green skin, square shoulders, a defined chest and abs, a trim waist and long muscular legs",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide suit with a split back panel",
+  "clothes": "a pale frost-blue suit of soft hide bands wrapped close from a high collar to the wrists and ankles, every muscle line showing through, pointed garnet-red lacquered finger guards on both hands, a narrow garnet belt, a long grey cloth panel split in two behind the legs, and close grey split-toed boots",
+  "palette": [
+   [
+    "frost blue",
+    "#bcd6f0"
+   ],
+   [
+    "garnet",
+    "#7a1f3f"
+   ],
+   [
+    "sabre grey",
+    "#8c95a0"
+   ]
+  ],
+  "kit": "two slim, gently curved sabres with grey steel guards and garnet silk grips, in a matched pair of grey scabbards",
+  "variant": "twin slim sabres",
+  "work": "artistry: plays slow, clear melodies on a long-necked fiddle for the evening audience in the performance hall"
+ }
+]

@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "European lavender-grower thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle European lavender grower who carries whole harvests in his arms and never complains.",
+  "personality": "gentle, patient, obedient, quiet",
+  "expression": "a soft, mild look with a small closed-mouth smile",
+  "face": "a European face, fair skin flushed by the sun, honey-brown hair in a soft bowl cut, a short full beard of the same colour, calm grey eyes under straight brows, a broad straight nose, a wide strong jaw",
+  "body": "bara",
+  "bodyText": "very broad, heavily muscled build with sculpted abs, huge rounded shoulders and thick forearms, fair sun-flushed skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered sack gown",
+  "clothes": "a calf-length lavender-grey sackcloth gown, roomy and straight-cut, frayed at the hem, with short wide flax-trimmed sleeves that bare his big forearms, drawn in at the waist by a stem-green twine belt, bare calves and feet",
+  "palette": [
+   [
+    "lavender grey",
+    "#8d879f"
+   ],
+   [
+    "flax",
+    "#c3b48f"
+   ],
+   [
+    "stem green",
+    "#6f7a55"
+   ]
+  ],
+  "kit": "a large sheaf of cut lavender tied with twine",
+  "variant": "lavender sheaf",
+  "work": "Nature: grows, cuts and bundles lavender on the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A lavender grower on a hillside farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round his left wrist.",
+  "jobPiece": "a sheaf of cut lavender",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Roman melon-field foreman thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Roman melon-field foreman who looks after his crew and is proud of their work.",
+  "personality": "fatherly, steady, proud, protective",
+  "expression": "a warm, steady gaze with a proud half-smile",
+  "face": "a Roman face, fair skin with a warm glow, short chestnut hair brushed back from a broad forehead, a full rounded chestnut beard, kind hazel eyes with light laugh lines, a strong arched nose, thick brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms, fair warm-toned skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "open wrap jacket",
+  "clothes": "a waist-length rind-yellow linen wrap jacket hanging open over his bare chest and round belly, sleeves pushed to the elbow and patched in leaf green, with fitted earth-brown wool trousers rolled to the calf, a plain cord belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded lemon",
+    "#c9b65a"
+   ],
+   [
+    "earth brown",
+    "#6b5138"
+   ],
+   [
+    "leaf green",
+    "#5d7a45"
+   ]
+  ],
+  "kit": "a wide wicker basket of ripe melons",
+  "variant": "melon basket",
+  "work": "Nature: tends the melon beds on the farm and brings in the crop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A foreman who ran a villa's melon fields",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle sits on each wrist, the two joined by a short dark chain, and a thin hammered iron collar, its front smooth and plain all the way round, circles his neck.",
+  "jobPiece": "a basket of melons",
+  "keepsake": "a melon seed sealed in a small glass bead, worn on a neck cord",
+  "lowerGarment": "fitted earth-brown wool trousers rolled to the calf"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "European orange-tree baron thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous European baron who cares for orange trees now and keeps his perfect manners.",
+  "personality": "courteous, dignified, composed, kind",
+  "expression": "a polite, composed smile with the chin held high",
+  "face": "a handsome mature European face, fair skin with fine lines at the eyes and mouth, thick silver hair combed straight back, a neatly trimmed silver goatee, clear blue eyes, high cheekbones, a long refined nose",
+  "body": "mature",
+  "bodyText": "a trim, well-kept older man's build with square shoulders, a firm chest and a straight back, fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long frock coat",
+  "clothes": "a long faded-teal garden frock coat to the knee, loosely cut, with rubbed elbows, wide turned-back cuffs and a few faded orange cloth-covered buttons, over a yellowed cream shirt with a limp cream cravat, loose cream trousers stained at the knees, scuffed buckled shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#547d7c"
+   ],
+   [
+    "cream",
+    "#d8ccb0"
+   ],
+   [
+    "orange",
+    "#c9793a"
+   ]
+  ],
+  "kit": "a long-spouted copper watering can",
+  "variant": "watering can",
+  "work": "Nature: waters, prunes and picks the orange trees in the garden",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A baron who kept a famous orange garden",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain riveted iron collar, rough and dark, its front smooth all the way round, sits just above his cravat.",
+  "jobPiece": "a long-spouted watering can",
+  "keepsake": "a tarnished silver signet ring with a worn blank face"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "European heath-clansman thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce European heath clansman who rips out brambles and fights every hand that commands him.",
+  "personality": "fierce, violent, proud, untamed",
+  "expression": "a furious glare with teeth bared in a snarl",
+  "face": "a rugged European face, fair weathered skin, a wild dark auburn mane past the shoulders with two thin braids at each side, rough auburn stubble, blazing green eyes under low heavy brows, a hard square jaw, a blunt strong nose",
+  "body": "hunk",
+  "bodyText": "a tall, powerful, athletic build with a broad chest, defined abs, corded arms and strong thighs, fair weathered skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "breechclout",
+  "clothes": "a snug torn bracken-rust wool breechclout fitted close at the front and ragged at the hips, a braided dry-grass belt with nothing hanging from it, peat-brown rag strips wound round his hands and shins, chest, arms and thighs bare",
+  "palette": [
+   [
+    "bracken rust",
+    "#8a5232"
+   ],
+   [
+    "peat",
+    "#43362b"
+   ],
+   [
+    "dry grass",
+    "#a89a62"
+   ]
+  ],
+  "kit": "a heavy bramble hook with a curved iron blade and a short ash handle",
+  "variant": "bramble hook",
+  "work": "Nature: clears brambles and roots from new fields on the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A heath clansman who cleared wild land",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut against his bare chest muscles, with a rough iron cuff on his left wrist, another on his right wrist, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy bramble hook",
+  "keepsake": "",
+  "lowerGarment": "a snug torn bracken-rust wool breechclout fitted close at the front and ragged at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Roman strawberry-grower thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet Roman strawberry grower who loves his garden rows and wishes for nothing else.",
+  "personality": "sweet, sincere, contented, trusting",
+  "expression": "a bright, contented smile with warm cheeks",
+  "face": "a handsome young adult Roman face, fair skin with rosy cheeks, light brown loose curls falling over the ears, big warm hazel eyes with dark lashes, a straight classical nose, a clean-shaven, clearly cut jaw",
+  "body": "lean",
+  "bodyText": "a lean, toned grown man's build with neat shoulders, a flat stomach and wiry gardener's arms, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted tunic and hose",
+  "clothes": "a shrunken faded berry-red knitted tunic stretched close over his chest and arms, hip-length, with straw-coloured darning at the elbows and collar, snug faded moss-green hose patched at the knees, worn straw-coloured cloth shoes",
+  "palette": [
+   [
+    "faded berry",
+    "#b0525a"
+   ],
+   [
+    "moss green",
+    "#738058"
+   ],
+   [
+    "straw",
+    "#d1bd83"
+   ]
+  ],
+  "kit": "a shallow wooden tray of ripe strawberries",
+  "variant": "strawberry tray",
+  "work": "Nature: plants, weeds and picks the strawberry rows in the garden",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Content in slavery",
+  "before": "A strawberry grower who sold at village markets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a shallow tray of strawberries",
+  "keepsake": ""
+ }
+]

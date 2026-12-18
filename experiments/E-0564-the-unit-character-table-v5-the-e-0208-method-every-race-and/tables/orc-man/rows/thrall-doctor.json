@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Orc herb-healer thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene old orc herb healer who sits beside the dying and welcomes his own fate.",
+  "personality": "serene, wise, gentle, accepting",
+  "expression": "a faint peaceful smile, soft half-lowered eyes",
+  "face": "a handsome old orc face with translucent pale-sage skin, high cheekbones, a long straight nose and fine lines round the eyes; worn smooth medium tusks; long snow-white hair falling loose past the shoulders, thick white brows and a flowing white beard to the chest; peaceful lavender eyes; long pointed ears",
+  "body": "mature",
+  "bodyText": "tall, upright older build with broad shoulders, a firm chest and lean strong forearms, pale-sage skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long layered birch-white linen robe to the ankles, frayed at the hem and patched in dried lavender cloth, its wide sleeves tied back with cord to bare the forearms, a soft shawl-grey wool shawl round the shoulders, plain cloth shoes",
+  "palette": [
+   [
+    "birch white",
+    "#d5cdb9"
+   ],
+   [
+    "shawl grey",
+    "#9b9a98"
+   ],
+   [
+    "dried lavender",
+    "#8d819e"
+   ]
+  ],
+  "kit": "a wooden bowl of green herb salve",
+  "variant": "herb salve bowl",
+  "work": "Doctor: tends the dying and dresses sores with herb salve in the infirmary",
+  "disposition": "Serene",
+  "before": "A village herb healer who sat with the dying",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden bowl of herb salve",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Orc shepherd bone-setter thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A frightened orc shepherd who learned to set bones and stays whenever someone needs him.",
+  "personality": "anxious, humble, caring, dependable",
+  "expression": "worried raised brows, lips pressed tight, wide watchful eyes",
+  "face": "a handsome young adult orc face with dusky basil-green skin, a strong square jaw, a broad nose and soft full lips; modest clean tusks; thick curly dark-brown hair tumbling over the forehead and a thin chin beard; anxious pale-green eyes under heavy dark brows; pointed ears",
+  "body": "bara",
+  "bodyText": "massive muscular build with a deep broad chest, sculpted abs, thick arms and strong thighs, dusky basil-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a shirt straining over the arms",
+  "clothes": "a tight faded-pine knitted wool pullover stretched over the chest and upper arms, thin at the elbows and darned at the collar, a wide belt of wound bandage-white cloth, snug sheepskin-brown wool trousers with patched knees, scuffed hide ankle boots",
+  "palette": [
+   [
+    "faded pine",
+    "#5d7560"
+   ],
+   [
+    "sheepskin brown",
+    "#8f7052"
+   ],
+   [
+    "bandage white",
+    "#dcd5c4"
+   ]
+  ],
+  "kit": "a flat wooden splint and a roll of white bandage",
+  "variant": "splint and bandage",
+  "work": "Doctor: sets and splints broken bones in the infirmary",
+  "disposition": "Fearful",
+  "before": "A hill shepherd who set bones for his neighbours",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a pair of wide rawhide cuffs tied with cord, one snug round each wrist over the sleeve ends, not joined to each other.",
+  "jobPiece": "a wooden splint and a bandage roll",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Orc bath-house stoker thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumpy orc bath-house stoker who berates lazy physicians and scrubs every beggar clean himself.",
+  "personality": "grumpy, blunt, cynical, fair, secretly kind",
+  "expression": "a tired scowl, one brow raised, mouth pulled down at a corner",
+  "face": "a rugged, handsome adult orc face with flushed olive-green skin, a heavy jaw, a wide strong nose and deep-set eyes; stout stained tusks; a smooth bald head, thick black brows and a bristling full black beard; scowling copper eyes; pointed ears",
+  "body": "bear",
+  "bodyText": "big, heavy, powerful build with a thick chest, a solid round belly and huge forearms, flushed olive-green skin damp with sweat",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a steam-damp brick-brown cloth robe top with frayed short sleeves, hanging open over the bare chest and belly, a twisted towel-grey cloth as a belt, rough damp-slate trousers rolled to the knee, bare feet",
+  "palette": [
+   [
+    "brick brown",
+    "#875646"
+   ],
+   [
+    "towel grey",
+    "#b4aea2"
+   ],
+   [
+    "damp slate",
+    "#586067"
+   ]
+  ],
+  "kit": "a wooden pail of steaming water with a rope handle",
+  "variant": "steaming water pail",
+  "work": "Doctor: heats the water and washes the sick and the poor in the bathhouse",
+  "disposition": "Resigned",
+  "before": "A bath-house stoker who washed the city's beggars",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron cuff on each bare ankle, joined by a short iron chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a pail of steaming water",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Orc poison-surgeon thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent masked orc poison surgeon who saves any life assigned and explains nothing.",
+  "personality": "silent, cold, precise, secretive",
+  "expression": "a level, unreadable stare above the mask",
+  "face": "a sharp, striking adult orc face with cold blue-grey skin, a narrow high-bridged nose and hard cheekbones; a smooth mask-white cloth half-mask over the mouth and chin, the tips of two thin tusks showing above its edge; short ash-white hair swept back from the brow; slim white brows over unreadable silver eyes; pointed ears",
+  "body": "hunk",
+  "bodyText": "tall, trim muscular build with square shoulders, a defined chest and a narrow waist, cold blue-grey skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a close stained-teal hide coat to the hips, laced tight up the back, scuffed at the seams and moulded to the chest and waist, with a low stiff throat guard, narrow stained-teal trousers with patched knees, long worn glove-black hide gloves to the elbow, a mask-white cloth half-mask, flat black boots",
+  "palette": [
+   [
+    "stained teal",
+    "#2f5558"
+   ],
+   [
+    "glove black",
+    "#303033"
+   ],
+   [
+    "mask white",
+    "#d4d0c6"
+   ]
+  ],
+  "kit": "a slim open wooden case of curved steel surgical needles",
+  "variant": "surgical needle case",
+  "work": "Doctor: draws out poison and stitches wounds in the infirmary",
+  "disposition": "Cold",
+  "before": "A surgeon who treated poisoned nobles in secret",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "He wears a broad dark iron collar over the throat guard and an iron manacle on each gloved wrist, with two chains running from the collar down across his chest, one to each manacle.",
+  "jobPiece": "a case of surgical needles",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Orc night-nurse thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy, caring orc night nurse who tucks in his patients and blushes when thanked.",
+  "personality": "shy, caring, gentle, attentive",
+  "expression": "a small bashful smile, blushing cheeks, eyes glancing aside",
+  "face": "a sweet, handsome adult orc face with soft celery-green skin and a rosy blush over the cheeks and nose, a strong rounded jaw, a short broad nose and a full lower lip; small neat tusks; light-brown hair tied in a short fluffy tail with loose strands at the temples; timid rose-brown eyes with long lashes; pointed ears",
+  "body": "bara",
+  "bodyText": "towering, heavily muscled build with a huge chest, sculpted abs, thick arms and big gentle hands, soft celery-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-butter cotton wrap shirt with short frayed sleeves, crossed snugly over the chest and tied at the hip, a soft-rose patch on one shoulder, close mended-grey trousers ending above the ankles, bare feet",
+  "palette": [
+   [
+    "washed butter",
+    "#d6c183"
+   ],
+   [
+    "mended grey",
+    "#8e8f8e"
+   ],
+   [
+    "soft rose",
+    "#bd8b86"
+   ]
+  ],
+  "kit": "a thick folded wool blanket",
+  "variant": "folded blanket",
+  "work": "Doctor: watches over the patients at night in the infirmary and keeps them warm",
+  "disposition": "Shy",
+  "before": "A night nurse in a small town hospice",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "He wears one thin plain cord tied round his bare left ankle.",
+  "jobPiece": "a folded blanket on one arm",
+  "keepsake": ""
+ }
+]

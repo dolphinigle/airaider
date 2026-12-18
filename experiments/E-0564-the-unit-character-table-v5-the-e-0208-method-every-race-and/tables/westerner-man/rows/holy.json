@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "European dawn-shield paladin",
+  "archetypeFamily": "born leader",
+  "twist": "A radiant European paladin who carries the dawn on his shield and everyone's hopes with it.",
+  "personality": "brave, warm, confident, inspiring",
+  "expression": "bright, steady smile",
+  "face": "a European face with fair skin and a light glow on the cheeks, honey-brown hair flowing in thick waves to the shoulders, clear blue eyes, straight nose, strong clean-shaven jaw with a cleft chin, open friendly brows",
+  "body": "hunk",
+  "bodyText": "tall, athletic muscular build, broad shoulders, firm chest, defined abs, narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, white-and-gold paladin",
+  "clothes": "fitted white enamelled full plate with dawn-gold edges and a rising-sun relief on the breastplate, gold-trimmed pauldrons, a long sunrise-red cape fading to gold at the hem, an open-faced white helm with small gold wings swept back at the sides, his face and hair showing",
+  "palette": [
+   [
+    "dawn gold",
+    "#f3c95b"
+   ],
+   [
+    "paladin white",
+    "#fdfcf7"
+   ],
+   [
+    "sunrise red",
+    "#e8674d"
+   ]
+  ],
+  "kit": "a straight longsword blazing with golden light and a round white shield with a glowing gold sunrise",
+  "variant": "blazing sword, dawn shield",
+  "work": "leadership: drill trainer who teaches new recruits to hold a line together",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Roman censer bishop",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Roman bishop who despises rich pilgrims and spends his holy light on poor ones.",
+  "personality": "cynical, sharp-tongued, stubborn, secretly kind",
+  "expression": "sour half-sneer, one brow raised",
+  "face": "a Roman face with fair, lined skin, short grey hair brushed forward at the temples, narrow hazel eyes under heavy dark-grey brows, a hawkish high-bridged nose, hollow cheeks, clean-shaven with a firm thin mouth, handsome and severe",
+  "body": "mature",
+  "bodyText": "lean, upright older man's build, square shoulders, firm flat chest, wiry arms, fair skin with fine lines",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robes, bishop's cope",
+  "clothes": "a heavy floor-length altar-green cope with a wide tarnished-gold border, closed at the chest by a plain round gold clasp, over a loose plain white robe with long straight sleeves, a low simple white mitre with a gold band, dark leather shoes, only face and hands showing",
+  "palette": [
+   [
+    "altar green",
+    "#2f7a5a"
+   ],
+   [
+    "altar white",
+    "#f9f5e9"
+   ],
+   [
+    "tarnished gold",
+    "#9f8338"
+   ]
+  ],
+  "kit": "a tarnished gold censer on a short chain, burning with soft white-gold healing light",
+  "variant": "burning censer",
+  "work": "alchemy: salve maker who prepares healing balms and plain soap for the infirmary",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Roman sunrise preacher",
+  "archetypeFamily": "zealot",
+  "twist": "A joyful Roman sunrise preacher who heals with golden light and greets every morning with thanks.",
+  "personality": "joyful, fervent, generous, tireless",
+  "expression": "blissful, beaming smile with shining eyes",
+  "face": "a Roman face with glowing fair skin, long loose golden-brown hair falling past the shoulders, vivid green eyes with long lashes, a broad straight nose, high cheekbones, full lips, a wide clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "massive, sculpted build, huge pecs, thick arms, sharply cut abs, heavy thighs, glowing fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso, pleated kilt",
+  "clothes": "a radiant-gold harness of small scale-edged sun discs crossed over a bare chest, a short white pleated kilt to mid-thigh held by a wide sun-crimson belt, dark bronze scale-patterned armlets and wrist cuffs, dark bronze strapped sandals, bare arms, abs and thighs showing",
+  "palette": [
+   [
+    "sun crimson",
+    "#d1382c"
+   ],
+   [
+    "radiant gold",
+    "#ffce4a"
+   ],
+   [
+    "dark bronze",
+    "#6d4a24"
+   ]
+  ],
+  "kit": "a round polished bronze hand mirror with a gold rim, pouring out golden sunfire",
+  "variant": "sunfire mirror",
+  "work": "athletics: water hauler who fills the Work Yard's barrels and stacks its logs",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "European shield-wall templar",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet European templar who kneels before battle and rises as an unmoving wall of light.",
+  "personality": "quiet, steadfast, humble, protective",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "a European face with fair skin, short dark brown hair pushed back from a broad brow, a full, neatly kept dark brown beard, deep-set grey eyes, thick straight brows, a strong slightly crooked nose, a heavy square jaw",
+  "body": "bara",
+  "bodyText": "very broad, powerful build, thick neck, massive shoulders and chest, hard abs, heavy forearms, fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail with a tabard",
+  "clothes": "a long-sleeved grey mail hauberk stretched over a huge chest and arms, a plain templar-white knee-length tabard belted in grey leather, mail leggings with plain steel knee plates, a prayer-blue wool cloak, a square flat-topped grey helm hanging at the hip, head bare",
+  "palette": [
+   [
+    "templar white",
+    "#f0f0ea"
+   ],
+   [
+    "mail grey",
+    "#757b80"
+   ],
+   [
+    "prayer blue",
+    "#3a63a8"
+   ]
+  ],
+  "kit": "a flanged steel mace shining with white light and a tall plain white kite shield rimmed in the same light",
+  "variant": "radiant mace, kite shield",
+  "work": "smithing: armourer who rivets and mends mail in the armoury",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

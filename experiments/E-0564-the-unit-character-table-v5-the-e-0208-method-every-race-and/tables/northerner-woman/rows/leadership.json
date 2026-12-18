@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Nordic hall steward",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Nordic steward who remembers every soldier's name and quietly keeps the hall running.",
+  "personality": "gentle, attentive, dependable, quietly firm",
+  "expression": "a soft, welcoming smile",
+  "face": "a Nordic face with fair, rosy skin, a soft oval shape, broad high cheekbones, a small straight nose and full pink lips; kind blue eyes under pale straight brows; pale blond hair in two looped braids pinned behind the ears, with a few fine strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, rosy skin on soft arms and shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's apron dress",
+  "clothes": "an ankle-length soft blue wool steward's dress with a square neck and wide shoulder straps over a white linen underblouse with full sleeves gathered at the wrist, a long linen apron tied at the waist, a bronze key-shaped brooch on one strap, a brown leather belt and brown ankle boots",
+  "palette": [
+   [
+    "soft blue",
+    "#8fb0d0"
+   ],
+   [
+    "linen",
+    "#f2ebdc"
+   ],
+   [
+    "bronze brown",
+    "#8a5f34"
+   ]
+  ],
+  "kit": "a large bronze ring of iron keys and a leather-bound supply ledger with a plain cover",
+  "variant": "keys and ledger",
+  "work": "Leadership: steward of the great hall, assigning the household's duties, rooms and supplies",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Slavic recruiting general",
+  "archetypeFamily": "onee-san",
+  "twist": "A charming Slavic general who recruits with a warm smile and looks after every soldier herself.",
+  "personality": "charming, caring, confident, teasing",
+  "expression": "a warm, amused smile with one brow slightly raised",
+  "face": "a Slavic face with pale, smooth skin, a long oval shape, high wide cheekbones, a high-bridged nose and full red lips; amused, slightly upturned blue eyes with long lashes; long silver-blond waves falling past the shoulders from under a white fur hat",
+  "body": "voluptuous",
+  "bodyText": "tall and stately, with a very full bust, a firm waist, wide hips and soft strong thighs; pale, smooth skin at the throat and hands",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "military",
+  "clothingSubtype": "general's greatcoat",
+  "clothes": "a calf-length snow white wool greatcoat with gold epaulettes, gold buttons and red lapels, worn open over a fitted royal red officer's tunic with gold braid and a high collar, a knee-length fitted white skirt, a red waist sash, a low round white fur hat, white gloves and knee-high black boots",
+  "palette": [
+   [
+    "snow white",
+    "#f7f7f5"
+   ],
+   [
+    "royal red",
+    "#b5162a"
+   ],
+   [
+    "gold",
+    "#d8b04a"
+   ]
+  ],
+  "kit": "a red leather scroll case with gold caps and a gold-hilted dress sabre in a white scabbard",
+  "variant": "scroll case and sabre",
+  "work": "Leadership: recruiting general, interviewing volunteers and placing them in their squads",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Nordic war-kilted drill trainer",
+  "archetypeFamily": "genki",
+  "twist": "A booming Nordic drill trainer who runs beside her recruits and praises every honest effort.",
+  "personality": "loud, tireless, encouraging, honest",
+  "expression": "a wide, open-mouthed grin",
+  "face": "a Nordic face with tanned, freckled skin, a strong square jaw, broad cheekbones, a short sturdy nose and a wide mouth; lively bright blue eyes under thick copper brows; orange-red hair in two thick war braids bound with hide cord, with a short rough fringe",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined abs and strong thighs; tanned skin with freckles over the shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "training band with battle kilt",
+  "clothes": "a thick umber hide chest band with iron studs and one broad shoulder strap, a bare midriff, a short grass green wool battle kilt with a bone-tooth trim over snug umber shorts, a wide studded belt, bone-coloured hide forearm wraps and heavy umber boots with green lacing",
+  "palette": [
+   [
+    "grass green",
+    "#5aa832"
+   ],
+   [
+    "bone",
+    "#e8dcc0"
+   ],
+   [
+    "umber",
+    "#5a3a22"
+   ]
+  ],
+  "kit": "a heavy wooden drill sword with a hide-wrapped grip and a curved signal horn on a green cord",
+  "variant": "drill sword and horn",
+  "work": "Leadership: drill trainer, teaching recruits to march, hold formation and answer horn signals",
+  "heritage": "nordic",
+  "skin": "tanned",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Slavic captain's adjutant",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Slavic adjutant who scolds her captain daily and works late on her behalf.",
+  "personality": "sharp-tongued, proud, diligent, secretly devoted",
+  "expression": "a cross little frown with flushed cheeks",
+  "face": "a Slavic face with pale, easily flushed skin, high sharp cheekbones, a slim pointed chin, a narrow straight nose and thin, pressed lips; narrow green eyes under fine arched brows; long dark red hair in a sleek side ponytail, with a side-swept fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; pale skin that flushes pink at the neck and ears",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "secretary's tailcoat",
+  "clothes": "a bottle-green wool tailcoat cut close through the waist and arms with two rows of small covered buttons, a high pale-lilac lace cravat and pale-lilac lace cuffs, a slim knee-length old-olive skirt with narrow pressed pleats, opaque pale-lilac stockings and heeled bottle-green leather ankle boots",
+  "palette": [
+   [
+    "bottle green",
+    "#1c4a38"
+   ],
+   [
+    "pale lilac",
+    "#cdb6ee"
+   ],
+   [
+    "old olive",
+    "#8f8a2e"
+   ]
+  ],
+  "kit": "a flat brown leather dispatch case with a brass clasp and a long lilac-dyed quill",
+  "variant": "dispatch case and quill",
+  "work": "Leadership: company steward at headquarters, drawing up duty rosters and sending out the captain's orders",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Nordic silk-clad recruiter",
+  "archetypeFamily": "femme fatale",
+  "twist": "An alluring Nordic recruiter whose quiet smile fills the sign-up sheet before supper.",
+  "personality": "alluring, composed, perceptive, persuasive",
+  "expression": "a slow, closed-lip smile under half-closed eyes",
+  "face": "a Nordic face with fair, clear skin, a heart shape, high rounded cheekbones, a slim, slightly upturned nose and full rose-brown lips; half-closed green eyes with dark lashes; platinum hair in a sleek low twist with a deep side part, held by one turquoise lacquer pin",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs; fair, clear skin on bare arms and shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "qipao with a cleavage window",
+  "clothes": "an ankle-length sleeveless silk qipao, close-fitted, with a turquoise body and iris-violet side panels, a high collar, a keyhole opening at the chest showing cleavage, blush piping and knotted buttons, one side slit to mid-thigh showing a bare leg, and iris-violet heeled silk shoes",
+  "palette": [
+   [
+    "turquoise lacquer",
+    "#12808a"
+   ],
+   [
+    "iris violet",
+    "#6b35a8"
+   ],
+   [
+    "blush",
+    "#f3c9cf"
+   ]
+  ],
+  "kit": "a rolled blank enlistment scroll tied with a violet cord and a blush silk folding fan with turquoise lacquer ribs",
+  "variant": "scroll and fan",
+  "work": "Leadership: recruiter, winning over skilled newcomers and signing them to the company",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

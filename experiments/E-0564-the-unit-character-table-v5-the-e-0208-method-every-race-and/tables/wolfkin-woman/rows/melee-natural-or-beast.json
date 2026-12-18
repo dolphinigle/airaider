@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Wolfkin white-maned claw berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A polite, soft-voiced wolfkin whose claws tear through a battle once the fury takes hold.",
+  "personality": "polite, gentle, soft-spoken, furious in battle",
+  "expression": "a mild, courteous half-smile with long fangs showing",
+  "face": "light skin, a strong adult face with high cheekbones, a straight nose and thick white brows; pale ice-blue eyes with dark rims; long white fangs; a wild, wind-tangled white mane of hair falling down her back; tall white wolf ears",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm shoulders, defined arms, a hard flat stomach and strong thighs; light skin; three long, healed claw scars across her bare stomach; a thick white wolf tail",
+  "mark": "body scar: three long claw scars across her bare stomach",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged, open fur vest over bindings",
+  "clothes": "a ragged, sleeveless fur-grey vest hanging open over tightly wound dried-red chest bindings, bare arms and bare midriff, long grey hide trousers torn at the knees and hems, an ice-blue woven cord belt and dried-red ankle wraps",
+  "palette": [
+   [
+    "fur grey",
+    "#8e8a86"
+   ],
+   [
+    "dried red",
+    "#7f2a24"
+   ],
+   [
+    "ice blue",
+    "#a9d3e3"
+   ]
+  ],
+  "kit": "her own long, iron-hard dark claws and fangs, no other weapon",
+  "variant": "iron-hard fury claws",
+  "work": "crafting: shaves and shapes wooden bowls and tool handles in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Wolfkin bronze-clawed guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A proud, quiet wolfkin guardian who plants her feet and meets steel with fangs and bronze-tipped claws.",
+  "personality": "proud, quiet, steadfast, protective",
+  "expression": "a level, unshaken stare with closed lips",
+  "face": "brown skin, a broad, handsome adult face with a strong jaw, a wide nose, full lips and heavy straight brows; steady gold eyes; short, sturdy fangs; heavy dark-brown hair drawn back into one thick war braid with bronze rings; dark brown wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips, soft strong thighs and solid shoulders; smooth brown skin; a heavy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bronze partial plate over bindings",
+  "clothes": "large bronze gauntlets with clawed fingertips, a plated bronze collar over the shoulders and a broad plated bronze girdle, worn over close night-indigo cloth bindings that cover the chest, bare upper arms, a knee-length sage-grey hip wrap over fitted indigo leggings, and bronze-capped boots",
+  "palette": [
+   [
+    "clawed bronze",
+    "#af7841"
+   ],
+   [
+    "night indigo",
+    "#32326e"
+   ],
+   [
+    "sage grey",
+    "#96aa8c"
+   ]
+  ],
+  "kit": "heavy gauntlets that tip her own claws with bronze, and her strong fangs",
+  "variant": "bronze-tipped guardian claws",
+  "work": "smithing: casts and hammers bronze fittings for the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Wolfkin ice-plains survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A scrappy wolfkin raised on the ice plains who bites, claws and kicks until she is safe.",
+  "personality": "scrappy, wary, stubborn, resourceful",
+  "expression": "a guarded sidelong look with one fang bared",
+  "face": "fair skin reddened by cold across the cheeks and nose, a lean adult face with sharp cheekbones, a narrow chin and slightly hollow cheeks; wary yellow eyes with slit pupils; sharp, slim fangs; unevenly cut silver-brown hair to the shoulders; silver-brown wolf ears with pale inner fur",
+  "body": "slender",
+  "bodyText": "lean and wiry, long legs, a narrow waist and light, tight muscle; fair skin flushed pink by cold at the shoulders and knees; a long, bushy silver-brown wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece laced sealskin hide",
+  "clothes": "a close-fitting one-piece of stitched seal-grey sealskin with a straight, high-cut front, bare shoulders and short legs ending at mid-thigh, frost-teal sinew lacing down both sides, a bone-white toggle belt, bone-white fur shin wraps and soft hide boots",
+  "palette": [
+   [
+    "seal grey",
+    "#5f6a73"
+   ],
+   [
+    "bone white",
+    "#e8e2d2"
+   ],
+   [
+    "frost teal",
+    "#5fa4a8"
+   ]
+  ],
+  "kit": "her own short hooked claws, sharp fangs and strong sweeping tail, no other weapon",
+  "variant": "claws, fangs, tail",
+  "work": "survival: hunts and skins game and cures the hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Wolfkin pouncing claw fighter",
+  "archetypeFamily": "genki",
+  "twist": "A laughing wolfkin who tumbles through enemy lines on her quick claws and howls after each win.",
+  "personality": "cheerful, loud, fearless, friendly",
+  "expression": "a wide, open-mouthed laugh with bright eyes",
+  "face": "golden skin, a lively adult face with rounded cheekbones, a short straight nose, dimples and a wide mouth; bright honey eyes under arched brows; small white fangs; short, fluffy caramel hair swept off her forehead; upright caramel wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and springy, strong legs; smooth golden skin; a fluffy caramel wolf tail with a cream tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tied crop top with fringed skirt over shorts",
+  "clothes": "a snug bright-turquoise cloth top knotted at the front, bare shoulders and bare midriff, a short tangerine hip skirt with long swinging fringe over fitted berry-brown shorts, a braided berry-brown belt, turquoise-beaded anklets and light open-toed leather sandals",
+  "palette": [
+   [
+    "bright turquoise",
+    "#3cc8be"
+   ],
+   [
+    "tangerine",
+    "#ff8c28"
+   ],
+   [
+    "berry brown",
+    "#6e3232"
+   ]
+  ],
+  "kit": "her own quick, curved, cream-coloured claws, no other weapon",
+  "variant": "quick pouncing claws",
+  "work": "animal handling: feeds, brushes and milks the goats in the livestock barn"
+ }
+]

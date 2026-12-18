@@ -1,0 +1,205 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Roman bronze shieldsmith",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman shieldsmith who hammers with perfect patience and speaks only to the fire.",
+  "personality": "silent, patient, steady, exacting",
+  "expression": "calm, level gaze, closed mouth",
+  "face": "a Roman face with fair, soot-marked skin, a strong high-bridged nose, a heavy straight brow and a square jaw; short black curls, a close black beard, deep-set grey eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders and thick forearms, heavy pecs and sculpted abs, fair skin smudged with soot",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale chest guard with one plated arm",
+  "clothes": "a forge-bronze scale-patterned chest guard strapped over bare skin, the sides and abs showing, one arm in overlapping bronze plates with verdigris edges, the other arm bare, a wide soot-brown belt, straight soot-brown wool trousers, heavy bronze-capped boots",
+  "palette": [
+   [
+    "forge bronze",
+    "#a86f2d"
+   ],
+   [
+    "soot brown",
+    "#33261f"
+   ],
+   [
+    "verdigris",
+    "#4f9c88"
+   ]
+  ],
+  "kit": "a bronze-headed shield hammer and a round bronze shield boss",
+  "variant": "shield hammer",
+  "work": "smithing: hammers out shields and shield bosses for the armoury",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "European apprentice nailsmith",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager European apprentice who makes horseshoe nails all day and proudly counts each good one.",
+  "personality": "eager, diligent, proud, good-natured",
+  "expression": "bright, hopeful smile, eyebrows raised",
+  "face": "a handsome young adult European face with fair, freckled skin, a straight nose, a firm clean-shaven jaw and a dimpled chin; honey-brown hair with a floppy fringe, wide-set bright blue eyes",
+  "body": "hunk",
+  "bodyText": "fit hunk build, firm chest, defined arms and a trim waist, fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a snug cornflower-blue linen work shirt buttoned to the collar and tight over the chest and arms, sleeves rolled to the elbow, a short apricot leather apron tied at the waist, fitted soot-brown wool trousers rolled above sturdy ankle boots",
+  "palette": [
+   [
+    "cornflower blue",
+    "#6f9af0"
+   ],
+   [
+    "apricot leather",
+    "#f7b877"
+   ],
+   [
+    "soot brown",
+    "#4a2f28"
+   ]
+  ],
+  "kit": "a light nail hammer, slim tongs and a pouch of horseshoe nails",
+  "variant": "nail hammer",
+  "work": "smithing: forges horseshoe nails and rivets at the small anvil",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "European cannon founder",
+  "archetypeFamily": "daddy",
+  "twist": "A warm European cannon founder who teaches his crew patiently and sends nobody home hungry.",
+  "personality": "warm, patient, generous, dependable",
+  "expression": "broad, fatherly smile, crinkled eyes",
+  "face": "a European face with fair, ruddy skin, full cheeks, a broad blunt nose and laugh lines; short auburn hair greying at the temples, a broad auburn beard streaked with grey, kind hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, a heavy chest and a broad back, fair skin ruddy from the furnace",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, studded vest",
+  "clothes": "a sleeveless iron-black hide vest with rows of iron studs and molten-orange stitching, hanging open over the bare chest and round belly, iron-ringed leather wristguards, tight rough-brown wool breeches, a plain iron-buckled belt with nothing hanging from it, heavy black boots",
+  "lowerGarment": "tight rough-brown wool breeches",
+  "palette": [
+   [
+    "iron black",
+    "#303236"
+   ],
+   [
+    "molten orange",
+    "#f07a22"
+   ],
+   [
+    "rough brown",
+    "#7a5a3c"
+   ]
+  ],
+  "kit": "a long-handled iron casting ladle and thick founder's gloves",
+  "variant": "casting ladle",
+  "work": "smithing: casts cannon barrels and iron shot at the foundry furnace",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "European rival bladesmith",
+  "archetypeFamily": "rival",
+  "twist": "A competitive European bladesmith who tests every sword against his rival's and demands a rematch.",
+  "personality": "competitive, proud, driven, fair",
+  "expression": "challenging smirk, narrowed eyes",
+  "face": "a European face with clear fair skin, sharp cheekbones, a narrow straight nose, a clean-cut jaw and strong angled eyebrows; spiky short black hair, piercing blue eyes, clean-shaven",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad shoulders, hard cut arms, a tight waist and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide jerkin and fitted breeches",
+  "clothes": "a sleeveless hot-crimson hide jerkin laced tight down the front and fitted to every muscle, waist-length with a short stand collar, bare arms, one black forge glove, tight black wool breeches, a slim belt with a bright steel buckle and nothing hanging from it, knee-high black boots",
+  "lowerGarment": "tight black wool breeches",
+  "palette": [
+   [
+    "hot crimson",
+    "#d62839"
+   ],
+   [
+    "black",
+    "#202024"
+   ],
+   [
+    "bright steel",
+    "#cdd5db"
+   ]
+  ],
+  "kit": "a swordsmith's hammer and a bright unhilted test blade",
+  "variant": "swordsmith's hammer",
+  "work": "smithing: forges and tests sword blades for the armoury",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Roman forge bellows man",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful Roman bellows man who pumps the great forge all day and praises everyone's work.",
+  "personality": "cheerful, simple, tireless, kind",
+  "expression": "wide, beaming grin",
+  "face": "a Roman face with fair, glowing skin, a bold aquiline nose, a wide mouth, a cleft chin and thick eyebrows; black hair pulled into a short tail at the nape, thick black stubble, dark hazel eyes",
+  "body": "bara",
+  "bodyText": "towering bara build, enormous shoulders and arms, huge round pecs, deeply sculpted abs and thick thighs, fair skin with a warm sheen of sweat",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a loincloth",
+  "clothes": "bare chest, arms and thighs, a wide sunset-orange leather kidney belt high on the waist with nothing hanging from it, a low snug white linen loin-wrap wound close around the hips, bright-blue cloth wraps on both forearms, strapped leather sandals",
+  "lowerGarment": "a low snug white linen loin-wrap wound close around the hips",
+  "palette": [
+   [
+    "white linen",
+    "#f7f4ea"
+   ],
+   [
+    "sunset orange",
+    "#f29a4a"
+   ],
+   [
+    "bright blue",
+    "#3c8fd6"
+   ]
+  ],
+  "kit": "huge two-handled leather forge bellows with a bronze nozzle",
+  "variant": "forge bellows",
+  "work": "smithing: pumps the great bellows and keeps the forge at heat",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

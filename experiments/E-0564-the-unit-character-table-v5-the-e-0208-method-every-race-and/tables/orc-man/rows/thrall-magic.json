@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Orc moss-mage thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, kind orc moss mage who grows soft walls between fighters and hates bruises.",
+  "personality": "kind, patient, obedient, soft-spoken",
+  "expression": "a soft, gentle smile with lowered eyes",
+  "face": "a broad, handsome adult orc face with velvety moss-green skin, a wide flat nose, a strong rounded jaw and heavy soft brows; large drooping ivory tusks; long green-brown hair with a few loose plaits; long pointed ears; gentle moss-gold eyes",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build, huge shoulders and thick arms, deep chest and sculpted abs, velvety moss-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad leaf-green dyed wool poncho to the knees with fringed, fraying edges and mushroom-beige patches, his thick forearms showing below it, loose bark-brown trousers worn thin at the knees, bare feet",
+  "palette": [
+   [
+    "leaf dye",
+    "#6b7f4d"
+   ],
+   [
+    "bark brown",
+    "#5f4a38"
+   ],
+   [
+    "mushroom",
+    "#b5a48d"
+   ]
+  ],
+  "kit": "a tall living root staff, shoulder-high, with fresh moss and small leaves growing from its twisted head",
+  "variant": "living root staff",
+  "work": "Magic: arena drills, raising thick moss walls to shield and separate fighters",
+  "disposition": "Docile",
+  "before": "A forest mage who mended riverbanks with moss",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thick rough-hide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "living root staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Orc steam-mage thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A seething orc steam mage whose temper boils the arena pools whenever anyone taunts him.",
+  "personality": "furious, proud, threatening, fearless",
+  "expression": "a burning glare with bared teeth",
+  "face": "a rugged, square adult orc face with red-brown green skin flushed across the cheeks, a blunt nose, heavy angry brows and a wide jaw; thick hooked tusks; short bristling maroon hair and rough maroon sideburns; white-hot orange eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick arms and powerful thighs, red-brown green skin shining with steam and sweat",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "fitted steam-bleached rust cotton trunks torn at the upper thigh, a broad flat vapour-grey cloth waistband with nothing hanging from it, dark brown hide wraps round the forearms, his chest, round belly and legs bare",
+  "lowerGarment": "fitted steam-bleached rust cotton trunks",
+  "palette": [
+   [
+    "steam-bleached rust",
+    "#a5694c"
+   ],
+   [
+    "wet hide",
+    "#5a4538"
+   ],
+   [
+    "vapour grey",
+    "#aeb1b0"
+   ]
+  ],
+  "kit": "a round copper kettle-shaped focus on a short copper chain, hot white steam pouring from its spout",
+  "variant": "copper kettle focus",
+  "work": "Magic: arena drills, striking with jets of scalding steam",
+  "disposition": "Menacing",
+  "before": "A steam mage who fought in mountain spring pits",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A wide rawhide harness with rough iron rings crosses his bare chest and frames his heavy shoulders, with a riveted iron collar round his neck and a thick iron cuff on each wrist above the hide wraps.",
+  "jobPiece": "copper kettle focus on a chain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Orc fog-mage thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A solemn orc fog mage who once hid whole regiments and still listens for their footsteps.",
+  "personality": "solemn, watchful, steadfast, quiet",
+  "expression": "a tired, steady, faraway look",
+  "face": "a weathered, handsome adult orc face with misty grey-green skin, deep-set eyes, a strong hooked nose and faint lines under the eyes; broad, worn tusks; thick dark-grey hair swept back and a long full dark-grey beard; haunted lilac-grey eyes",
+  "body": "bear",
+  "bodyText": "big, heavy, thickset build with a broad chest, thick arms and a solid soft belly, misty grey-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry officer's long coat, ragged",
+  "clothes": "a faded grey-violet regimental long coat buttoned over his broad belly, with torn pewter-grey epaulettes, ragged sleeve ends and a few missing buttons, loose muddy-buff breeches, old scuffed boots",
+  "palette": [
+   [
+    "grey violet",
+    "#77718a"
+   ],
+   [
+    "muddy buff",
+    "#a8946f"
+   ],
+   [
+    "pewter",
+    "#878b8f"
+   ]
+  ],
+  "kit": "a silver hand bell with a dark wooden grip, pale fog spilling from its mouth",
+  "variant": "silver fog bell",
+  "work": "Magic: arena drills, covering the fighting floor in thick fog",
+  "disposition": "Enduring",
+  "before": "A regimental mage who hid marching armies in fog",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles on both wrists are joined by a short chain, and a thin hammered iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "silver fog bell",
+  "keepsake": "a pewter regimental button on a neck cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Orc iron-mage thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked orc iron mage who has no past left and raises metal shards when told.",
+  "personality": "blank, obedient, silent, calm",
+  "expression": "an empty, calm stare through the mask, lips still",
+  "face": "an adult orc face half hidden by a plain dull-iron mask over the brow, eyes and nose; muted clay-green skin on a strong clean-shaven jaw, full still lips and straight medium tusks showing below the mask; hair fully covered by a dark hood; faint glowing white eyes",
+  "body": "bara",
+  "bodyText": "massive, sharply cut muscles, wide shoulders, big bare upper arms, a narrow waist and sculpted abs showing through the close wraps, muted clay-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide with a hood and mask",
+  "clothes": "a scraped copper-brown hide body wrap wound close round the chest and waist and patched in faded clay pink, big upper arms bare, close copper-brown hide leggings scuffed at the knees, a short dark-brown hood, a plain dull-iron mask over the upper face, soft worn boots",
+  "palette": [
+   [
+    "copper brown",
+    "#80543c"
+   ],
+   [
+    "dull iron",
+    "#63676b"
+   ],
+   [
+    "clay pink",
+    "#b58a78"
+   ]
+  ],
+  "kit": "a ring of jagged dark iron shards that floats in the air at his command",
+  "variant": "floating iron shards",
+  "work": "Magic: arena drills, raising and throwing iron shards on command",
+  "disposition": "Brainwashed",
+  "before": "An iron mage whose old life is forgotten",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin hammered iron ring sits round his left wrist, with no chain.",
+  "jobPiece": "ring of floating iron shards",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Orc flame-boxer thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A blazing orc flame boxer who fights for every captive and shouts his challenge to the masters.",
+  "personality": "brave, fiery, stubborn, protective",
+  "expression": "an angry glare with a fierce, daring grin",
+  "face": "a striking, sharp-jawed adult orc face with vivid kelly-green skin, a straight nose, high cheekbones and thick slanted red brows; proud sharp upright tusks; upswept flame-red hair; long pointed ears; burning gold-orange eyes",
+  "body": "hunk",
+  "bodyText": "athletic, well-muscled fighter's build with a firm broad chest, defined abs, strong shoulders and a trim waist, vivid kelly-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, burnt-through high-necked fighting top",
+  "clothes": "a sleeveless scorched-scarlet quilted fighting top with a high neck, closed at the collar and tucked in at the waist, a wide ragged-edged hole burnt through its front to bare his chest and upper abs, faded flame-yellow stitching round the armholes, tight faded-charcoal wool breeches with mended knees, a plain flat cloth belt with nothing hanging from it, worn ankle boots",
+  "lowerGarment": "tight faded-charcoal wool breeches",
+  "palette": [
+   [
+    "scorched scarlet",
+    "#a8443a"
+   ],
+   [
+    "faded charcoal",
+    "#4a484a"
+   ],
+   [
+    "flame yellow",
+    "#d0a042"
+   ]
+  ],
+  "kit": "a pair of heavy iron knuckle guards wrapped in bright gold-orange flame",
+  "variant": "flaming knuckle guards",
+  "work": "Magic: arena drills, boxing with fire-wrapped fists",
+  "disposition": "Defiant",
+  "before": "A prize boxer who freed captives from slave wagons",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff grips each wrist with a short piece of snapped chain hanging from it, and a broad flat iron collar sits round his neck over the top's high cloth neck, its front smooth and plain all the way round.",
+  "jobPiece": "flaming iron knuckle guards",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Wolfkin gate-smith thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rough wolfkin gate smith who once broke prisoners free and still bows to no master.",
+  "personality": "rebellious, tough, blunt, loyal to her own",
+  "expression": "a hard glare with a mocking sneer, one fang showing",
+  "face": "sooty olive skin, a strong adult face with a sharp jaw, a straight nose and thick angled brows; long violet hair swept over to one side, the other side shaved short; dark violet wolf ears, rough-furred; narrow ember-orange eyes",
+  "body": "athletic",
+  "bodyText": "toned, hard-working build, firm shoulders, strong arms, a flat muscled midriff and strong thighs; sooty olive skin; a rough dark violet wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "chest strap and torn shorts",
+  "clothes": "a broad burnt-canvas sailcloth strap wrapped firmly round the chest, torn soot-black shorts with a scorched hide front panel and faded ember-orange side stitching, one long scorched canvas sleeve tied on at the shoulder with ember-orange cord, worn soot-black ankle boots; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "burnt canvas",
+    "#a08a68"
+   ],
+   [
+    "soot black",
+    "#383432"
+   ],
+   [
+    "ember orange",
+    "#c0633a"
+   ]
+  ],
+  "kit": "a pair of long iron forge tongs",
+  "variant": "long tongs",
+  "work": "Smithing: forges gates, hinges and iron bars at the forge",
+  "disposition": "Defiant",
+  "before": "A gate smith who broke prisoners out of jail",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is locked round her bare waist and runs in one long length to the forge ring, with a heavy iron cuff on her left wrist, a heavy iron cuff on her right wrist, and a riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "long iron tongs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Wolfkin skillet-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A glowing, hardy wolfkin skillet maker who loves the hardest hammering and asks for more.",
+  "personality": "tireless, cheerful, hardy, loud, eager",
+  "expression": "a wide, proud grin, bright-eyed and sweaty from good work",
+  "face": "sun-kissed tan skin with a healthy glow, a lively adult face with full cheekbones, a short straight nose and a wide smiling mouth; chin-length fiery copper hair tied in two stubby low tails with loose strands at the brow; upright copper wolf ears with pale inner fur; cheerful green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm hammer-swinging arms; sun-kissed tan skin; a fluffy copper wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "hook-laced corsage and breeches",
+  "clothes": "a sleeveless copper-brown corsage cut from an old blanket, laced snugly up the front through iron hooks, with scorched hide patches over both shoulders, snug faded-green knee breeches with darned knees, a short iron-grey work apron split down the middle, flat hide shoes; arms and calves bare",
+  "palette": [
+   [
+    "copper brown",
+    "#9b6a48"
+   ],
+   [
+    "faded green",
+    "#748a68"
+   ],
+   [
+    "iron",
+    "#5b5c5e"
+   ]
+  ],
+  "kit": "a round-faced forge hammer with a short ash handle",
+  "variant": "round forge hammer",
+  "work": "Smithing: hammers out skillets, pans and pot lids at the forge",
+  "disposition": "Masochistic",
+  "before": "A skillet maker from a busy market town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron shackle is closed round her left ankle and a matching one round her right ankle, with no chain between them.",
+  "jobPiece": "round forge hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Wolfkin gunsmith thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shy wolfkin gunsmith who adores fine flintlocks and forgets her fear when explaining them.",
+  "personality": "shy, clever, absorbed, precise, gentle",
+  "expression": "a bashful sideways look with a faint blush and a small smile",
+  "face": "pale skin, a fine-boned adult face with a long slim nose, soft lips and slightly tired eyes; frizzy dark-brown hair in two loose braids with wisps escaping all round; round brass-rimmed spectacles; dark-brown wolf ears tilted back; large hazel eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and slim, nimble hands; pale skin; a puffed-up dark-brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "baggy workshop gown",
+  "clothes": "a baggy powder-grey wool workshop gown falling loose to mid-calf, with a thick rolled collar worn low on the neck, deep walnut-brown patch pockets heavy with small tools, wide sleeves tied in at the forearms with walnut cord, small dull brass buttons down the front, soft walnut felt slippers; only neck, hands and ankles show",
+  "palette": [
+   [
+    "powder grey",
+    "#8c8d90"
+   ],
+   [
+    "walnut",
+    "#77573f"
+   ],
+   [
+    "brass",
+    "#b8954c"
+   ]
+  ],
+  "kit": "a steel flintlock pistol lock and a slim hand file",
+  "variant": "pistol lock and file",
+  "work": "Smithing: files and fits flintlock locks, triggers and springs in the armoury",
+  "disposition": "Shy",
+  "before": "A gunsmith who built fine pistols in a back workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "flintlock pistol lock and slim file",
+  "keepsake": "a brass flintlock screw on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Wolfkin armour-mender thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A sour wolfkin armour mender who curses the chain, the heat and every badly made rivet.",
+  "personality": "grumpy, stubborn, skilled, blunt, hard to impress",
+  "expression": "a sour scowl, brows low, lips pressed to one side",
+  "face": "ruddy tan skin, a broad, handsome mature face with strong cheekbones, a wide nose, full lips and heavy dark brows; pepper-brown hair streaked with grey, piled in a messy topknot with loose ends at the neck; grizzled brown wolf ears angled back; narrow brown eyes",
+  "body": "thick",
+  "bodyText": "heavy-set and soft over real strength, with a round belly, broad hips and thighs, wide shoulders and thick forearms; ruddy tan skin; a thick grizzled brown wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining work shirt with braces",
+  "clothes": "a faded olive-and-black striped linen work shirt stretched tight and buttoned to the collarbone, patched at one elbow, sleeves rolled above the forearms, wide burnt-sienna cloth braces, thick black wool trousers fitted over the legs with scorched burnt-sienna knee patches, battered black work boots; only neck and forearms bare",
+  "palette": [
+   [
+    "faded olive",
+    "#78794f"
+   ],
+   [
+    "black",
+    "#3a3835"
+   ],
+   [
+    "burnt sienna",
+    "#9a5b3b"
+   ]
+  ],
+  "kit": "a dented steel breastplate waiting for new rivets",
+  "variant": "dented breastplate",
+  "work": "Smithing: beats out dents and replaces rivets on armour in the armoury",
+  "disposition": "Resentful",
+  "before": "An armour mender who followed a losing army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A heavy iron manacle is locked round her left wrist and another round her right wrist, joined by a short rough iron chain, with a broad flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "dented steel breastplate",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Wolfkin arms-house heiress thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A refined wolfkin arms-house heiress who engraves blades beautifully and looks down on plain iron.",
+  "personality": "proud, refined, exacting, sharp-tongued, artistic",
+  "expression": "a cool, haughty look down her nose, chin raised, lips faintly curved",
+  "face": "smooth ivory skin, an elegant adult face with high cheekbones, a slender high-bridged nose, arched brows and full lips; long mauve hair in an elegant half-up braid, the rest falling smooth down her back; silky mauve-grey wolf ears; long-lashed amethyst eyes",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, a narrow waist, wide hips and soft strong thighs, graceful hands; ivory skin; a long silky mauve-grey wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned satin sheath gown",
+  "clothes": "a faded steel-violet satin gown cut close from shoulder to knee, with a boned and seamed waist, a deep square neckline filled in with aged cream lace, long tight sleeves singed brown at the cuffs, small tarnished rose-gold buttons down one side, a narrow ankle-length skirt with a short frayed kick pleat at the back hem, scuffed violet heeled shoes",
+  "palette": [
+   [
+    "steel violet",
+    "#756f94"
+   ],
+   [
+    "aged lace",
+    "#d9cdb9"
+   ],
+   [
+    "rose gold",
+    "#b98570"
+   ]
+  ],
+  "kit": "a fine steel engraving needle and a slim unfinished dagger blade with a leaf pattern",
+  "variant": "engraving needle and blade",
+  "work": "Smithing: engraves leaf and scroll patterns on blades and guards in the armoury",
+  "disposition": "Captured noble",
+  "before": "The heiress of a noble house of weapon makers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "fine engraving needle and slim dagger blade",
+  "keepsake": "a small rose-gold family locket, its front plain, on a thin chain"
+ }
+]

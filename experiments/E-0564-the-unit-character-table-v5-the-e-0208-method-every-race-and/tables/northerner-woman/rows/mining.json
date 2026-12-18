@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Slavic stone-cutter forewoman",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Slavic stone cutter who scolds her whole crew and always takes the hardest wall.",
+  "personality": "grumpy, blunt, hard-working, protective",
+  "expression": "a deep scowl with a grudging softness in the eyes",
+  "face": "a Slavic face with ruddy fair skin, full round cheeks, broad high cheekbones, a short strong nose and a firm chin; thick dark brows drawn low over scowling blue eyes; short thick grey-brown hair pushing out from under a brick-red kerchief; a handsome grown woman in her forties",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with real strength beneath, a round belly, broad hips and thighs, thick strong arms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining quilted work jacket",
+  "clothes": "a coal-black quilted work jacket pulled tight over her arms and belly, its toggles straining, brick-dust patches at the elbows and sleeves shoved to the forearm, a very wide mustard leather belly belt with two iron buckles, heavy coal-black wool trousers snug over the thighs, a brick-red kerchief and blunt iron-capped boots",
+  "palette": [
+   [
+    "coal",
+    "#2b2a2c"
+   ],
+   [
+    "mustard",
+    "#c9992b"
+   ],
+   [
+    "brick dust",
+    "#b06a52"
+   ]
+  ],
+  "kit": "a broad stone chisel and a square-headed iron club hammer, with spare wedges in a belt loop",
+  "variant": "chisel and club hammer",
+  "work": "Mining: cuts building stone from the hardest faces of the quarry",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Nordic mine inspector",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict Nordic mine inspector who checks every prop and permits no careless step below ground.",
+  "personality": "strict, precise, composed, responsible",
+  "expression": "a level, piercing look with one brow slightly raised",
+  "face": "a Nordic face with clear fair skin, high wide cheekbones, a straight narrow nose, a sharp jaw and firm rose-pink lips; piercing ice-blue eyes under fine straight brows; pale blond hair rolled into a tight smooth bun at the nape beneath a peaked cap; an elegant grown woman in her thirties",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, upright shoulders, smooth fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted inspector's coat with riding breeches",
+  "clothes": "a short spruce-green double-breasted wool coat cut close at the waist, two rows of plain brass buttons, a stiff standing collar with brass piping, close white riding breeches, white gloves, a spruce-green peaked cap with a plain brass band and polished knee-high black boots",
+  "palette": [
+   [
+    "spruce green",
+    "#1f4d3a"
+   ],
+   [
+    "brass",
+    "#c79a3d"
+   ],
+   [
+    "white",
+    "#f5f3ec"
+   ]
+  ],
+  "kit": "a brass oil lamp and a brass-tipped wooden measuring rod marked with plain notches",
+  "variant": "lamp and measuring rod",
+  "work": "Mining: inspects props, shafts and coal seams and directs safe digging",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Slavic river-gold panner",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, scatterbrained Slavic who pans river gold and smiles even when she finds only pebbles.",
+  "personality": "sweet, scatterbrained, optimistic, trusting",
+  "expression": "a bright, open smile with a slightly dreamy gaze",
+  "face": "a Slavic face with fair skin turned sun-pink across the nose and cheeks, soft wide cheekbones, a small upturned nose, full lips and a dimple in one cheek; wide blue eyes with long lashes; light golden-brown curls falling past her shoulders, tied back loosely with an aqua ribbon; a lovely grown woman in her twenties",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, a soft waist and soft strong thighs, fair skin sun-pink on the shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "buttoned linen one-piece with short rolled legs",
+  "clothes": "a loose sleeveless one-piece of thick opaque river-aqua linen, with a deep round neckline showing cleavage, small clay buttons from breast to waist and short legs rolled high on the thigh, wide shoulder straps embroidered with gold ripples, a thin clay leather cord at the waist with a loop for a pouch, bare arms and legs and soft clay-brown leather river shoes",
+  "palette": [
+   [
+    "river aqua",
+    "#7fd0cf"
+   ],
+   [
+    "gold",
+    "#f2c230"
+   ],
+   [
+    "clay",
+    "#a8684a"
+   ]
+  ],
+  "kit": "a wide shallow gold pan and a small drawstring pouch of river pebbles and gold flakes",
+  "variant": "wide gold pan",
+  "work": "Mining: washes river gravel for gold and small gems",
+  "heritage": "slavic",
+  "skin": "fair, sun-pink",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Nordic crystal scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive Nordic crystal expert who talks to nobody until someone asks about rock formations.",
+  "personality": "reclusive, absorbed, knowledgeable, awkward",
+  "expression": "a distracted, half-lidded look that sharpens with interest",
+  "face": "a Nordic face with very pale skin, a long oval shape, fine high cheekbones, a slim straight nose and a small thoughtful mouth; violet eyes with faint tired shadows behind round bronze-rimmed spectacles; messy lavender-grey hair to the shoulder blades, strands falling over her forehead; a delicate-featured grown woman in her late twenties",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, very pale skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded scale-stitched coat-dress over padded leggings",
+  "clothes": "a matt amethyst hide coat-dress moulded close from shoulder to hip and ending at the knee, stitched in a raised scale pattern, fastened off-centre by a line of dark bronze buckles, with long tight sleeves and a broad engraved dark-bronze collar, close frost-white leggings with quilted padded knees, a slim specimen belt with small crystal pouches and dark bronze-buckled ankle boots",
+  "palette": [
+   [
+    "amethyst",
+    "#8a5bc0"
+   ],
+   [
+    "dark bronze",
+    "#6b4a24"
+   ],
+   [
+    "frost",
+    "#dcebf0"
+   ]
+  ],
+  "kit": "a small bronze-headed mineral pick and a round magnifying lens on a cord, with raw crystals in the belt pouches",
+  "variant": "mineral pick and lens",
+  "work": "Mining: finds crystal veins and frees gems whole from the rock",
+  "heritage": "nordic",
+  "skin": "fair, very pale",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Nordic sledge-swinging ore breaker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken Nordic ore breaker whose swings grow wilder until the whole wall comes down.",
+  "personality": "soft-spoken, intense, fearless, wild when roused",
+  "expression": "a quiet, closed-lipped smile under burning eyes",
+  "face": "a Nordic face with ruddy fair skin and dense freckles over the nose and cheeks, strong angular cheekbones, a straight bold nose, a square jaw and wide lips; intense pale green eyes beneath heavy copper brows; a wild flame-red mane to the middle of her back, thick and unbrushed; a striking grown woman in her late twenties",
+  "body": "athletic",
+  "bodyText": "toned, hard-worked muscle, broad firm shoulders, strong arms, a defined stomach and powerful thighs, freckled ruddy skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided bib-front work trousers",
+  "clothes": "heavy blood-orange canvas work trousers with a high square bib front held by two thick black-brown hide straps and iron rings, the sides open to the hip and the back bare below the straps, over a thin, low-necked sleeveless ash-grey shirt cut short in the body, black-brown hide patches on both knees, one spiked iron shoulder cap on the left strap, bare arms and thick iron-shod boots",
+  "palette": [
+   [
+    "blood orange",
+    "#d4491e"
+   ],
+   [
+    "ash",
+    "#a9a7a2"
+   ],
+   [
+    "black brown",
+    "#2c1f1a"
+   ]
+  ],
+  "kit": "a huge long-handled two-handed ore sledge with a battered iron head",
+  "variant": "two-handed ore sledge",
+  "work": "Mining: breaks down ore walls and smashes the rock for the carts",
+  "heritage": "nordic",
+  "skin": "fair, ruddy and freckled",
+  "dress": "orcish"
+ }
+]

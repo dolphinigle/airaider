@@ -1,0 +1,170 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "European aurochs clan champion",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud European clan champion who becomes a great aurochs bull and charges with joyful fury.",
+  "personality": "loud, fearless, joyful, generous",
+  "expression": "a huge open grin, eyes bright with excitement",
+  "face": "a European face with fair, wind-flushed skin, a strong straight nose, a broad square jaw and heavy brows; bright green eyes; a long wild auburn mane swept back from the forehead and a thick auburn beard in two short braids",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled build with a massive chest, sculpted abs and thick arms and thighs; fair skin with blue tribal spirals over the chest and right arm",
+  "mark": "tattoo: blue tribal spirals over the chest and right arm",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare painted chest, a snug bull-brown hide loincloth under a broad leather belt studded with horn-cream fangs with nothing hanging from it, shaggy brown fur calf wraps tied with blue cord, plain hide wristbands, bare thighs",
+  "palette": [
+   [
+    "bull brown",
+    "#5a3420"
+   ],
+   [
+    "war blue",
+    "#2d5fa8"
+   ],
+   [
+    "horn cream",
+    "#e8d9b0"
+   ]
+  ],
+  "kit": "bare fists; a great horned aurochs bull beast form",
+  "variant": "aurochs bull form",
+  "work": "survival: hunts big game for the larder and cures the hides at the hunting lodge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "transform": "a towering, powerfully muscled aurochs bull-man with short glossy dark brown hide, a pale muzzle, long forward-curving cream horns, an auburn mane, the same blue spirals glowing on his chest and blazing green eyes, his loincloth, fang belt and calf wraps stretched to fit",
+  "lowerGarment": "a snug bull-brown hide loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "European badger-form miller",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A peaceful European miller who dislikes his badger form but changes whenever the village needs him.",
+  "personality": "peaceful, modest, kind, dependable",
+  "expression": "a small, uneasy smile with kind, worried eyes",
+  "face": "a European face with fair, rosy skin, full cheeks, a broad rounded nose and soft laugh lines; warm hazel eyes under thick brows; short dark brown hair brushed forward and a full, trimmed dark brown beard with one pale streak down the chin",
+  "body": "bear",
+  "bodyText": "big, broad and heavy build with thick rounded shoulders, a wide chest, a solid soft belly and strong forearms; fair, rosy skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "a cornmeal-yellow linen work shirt stretched tight over the chest, arms and belly, sleeves rolled to the elbow, wide millpond-teal braces with horn buttons, thick lavender-grey wool trousers fitted at the thighs, sturdy dark leather ankle boots",
+  "palette": [
+   [
+    "cornmeal yellow",
+    "#eec96a"
+   ],
+   [
+    "millpond teal",
+    "#14808c"
+   ],
+   [
+    "lavender grey",
+    "#8f8aa8"
+   ]
+  ],
+  "kit": "bare hands; a stout badger beast form with long digging claws",
+  "variant": "badger form",
+  "work": "nature: sows, reaps and threshes the grain at the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "transform": "a broad, barrel-chested badger-man with dense silver-grey fur, dark arms and chest, a handsome black-and-white striped face, long pale digging claws and gentle hazel eyes turned fierce, his blue shirt and plum braces stretched to fit",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Roman griffin patrician",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty Roman patrician who becomes a golden griffin beast and considers all battle beneath him.",
+  "personality": "haughty, elegant, cool, proud",
+  "expression": "a cool, half-lidded look with one brow slightly raised",
+  "face": "a Roman face with fair, smooth skin, a high-bridged aquiline nose, high cheekbones, a full, unsmiling mouth and a clean-shaven chiselled jaw; pale grey eyes; short dark gold classical curls falling neatly over the brow",
+  "body": "hunk",
+  "bodyText": "tall, statuesque muscular build with a broad firm chest, defined abs, a trim waist and long strong legs; fair, even skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a fine toga-cream wool toga with a wide imperial-purple border, draped over the left shoulder and falling to mid-calf, the right side of the chest, shoulder and arm bare, held by a round griffin-gold shoulder clasp and a slim purple waist sash, a gold upper-arm band, purple-laced leather sandals",
+  "palette": [
+   [
+    "imperial purple",
+    "#5f2483"
+   ],
+   [
+    "toga cream",
+    "#f7f1e1"
+   ],
+   [
+    "griffin gold",
+    "#cf9f3e"
+   ]
+  ],
+  "kit": "bare hands with a gold signet ring; a golden griffin beast form with talons and wings",
+  "variant": "griffin form",
+  "work": "lore: curates the family records and old treaties in the archive",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "transform": "a regal, muscular griffin-man with a golden eagle's head, a cream-feathered chest, tawny lion legs and tail, curved dark talons, broad golden wings folded close to the back and piercing grey eyes, his purple-edged toga stretched to fit",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "European wolverine-form tinker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-voiced European tinker who becomes a raging wolverine beast that no shield can stop.",
+  "personality": "soft-spoken, polite, tense, ferocious when roused",
+  "expression": "a quiet, guarded look with an intense stare",
+  "face": "a European face with fair skin, a narrow straight nose, hollow cheeks, a sharp jaw and straight dark brows; deep-set hazel eyes with faint shadows beneath; short, jagged black hair falling unevenly over the forehead, clean-shaven",
+  "body": "hunk",
+  "bodyText": "compact, hard-muscled build with broad shoulders, a firm chest, corded arms and powerful thighs; fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over bare skin",
+  "clothes": "a riveted scrap-iron chest plate patched from dark mismatched pieces and worn over bare skin, loose umber hide straps buckled across the back and bare upper arms, a short armoured skirt of iron-plated umber leather over dark hide shorts, a hazard-red cloth knotted round the neck, heavy iron-toed boots",
+  "palette": [
+   [
+    "scrap iron",
+    "#6a625c"
+   ],
+   [
+    "wolverine umber",
+    "#42291c"
+   ],
+   [
+    "hazard red",
+    "#c2331f"
+   ]
+  ],
+  "kit": "bare fists in umber hide hand wraps; a raging wolverine beast form with hooked claws",
+  "variant": "wolverine form",
+  "work": "mining: breaks and sorts iron ore at the mine",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish",
+  "transform": "a thickset, muscular wolverine-man with shaggy dark umber fur, a pale golden stripe along each flank, a dark muzzle with bared fangs, long hooked claws and burning amber-hazel eyes, his scrap-iron plate held on by the loosened hide straps and his armoured skirt stretched to fit",
+  "lowerGarment": ""
+ }
+]

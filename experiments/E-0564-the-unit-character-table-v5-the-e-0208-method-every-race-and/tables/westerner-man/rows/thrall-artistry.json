@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "European tightrope-walker thrall",
+  "archetypeFamily": "showman",
+  "twist": "A daring European tightrope walker who makes every small performance feel like opening night.",
+  "personality": "daring, theatrical, proud, warm",
+  "expression": "a bright stage smile with one brow raised",
+  "face": "a European face with fair skin, high cheekbones and a straight, narrow nose; springy auburn curls swept up off the brow, a neat curled auburn moustache over a clean chin, small gold rings in both pierced ears, lively hazel eyes",
+  "body": "hunk",
+  "bodyText": "tall, muscular build with a broad fair chest, a trim waist, firm shoulders and powerful long legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "acrobat's tights with a laced top",
+  "clothes": "worn-out stage costume: a close sleeveless faded-scarlet top laced with dull-gold cord, its low neck showing the upper chest, over snagged skintight tights in faded scarlet and cream diamonds, with bare patches where gold sequins have fallen off and soft scuffed cream slippers",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b04a45"
+   ],
+   [
+    "cream",
+    "#e2d6bb"
+   ],
+   [
+    "dull gold",
+    "#b3924a"
+   ]
+  ],
+  "kit": "a short wooden balancing pole with worn scarlet-painted ends",
+  "variant": "balancing pole",
+  "work": "Artistry: walks the tightrope and performs balancing tricks for the household's evening shows",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "The star tightrope walker of a travelling circus",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One flat iron collar with a few worn traces of gilt sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a short balancing pole",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Roman arena-trumpeter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn Roman arena trumpeter who plays the same clear call each evening without fail.",
+  "personality": "solemn, steady, disciplined, dignified",
+  "expression": "a calm, level gaze with a firmly closed mouth",
+  "face": "a Roman face with fair skin, a strong hooked nose, a heavy straight brow and a square clean-shaven jaw; close-cut black curls, deep-set deep grey eyes",
+  "body": "bara",
+  "bodyText": "massive sculpted build with huge fair shoulders, thick arms, a deep chest, carved abs and heavy thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "embossed parade cuirass",
+  "clothes": "worn-out parade armour: a dented aged-bronze cuirass shaped to the chest and abs, its embossed laurel pattern rubbed smooth, over a short-sleeved faded-red tunic with a frayed skirt ending above the knee, dust-coloured cloth wraps round the shins and scuffed sandals; thick arms and thighs bare",
+  "palette": [
+   [
+    "aged bronze",
+    "#94703f"
+   ],
+   [
+    "faded red",
+    "#95443b"
+   ],
+   [
+    "dust",
+    "#b7aa92"
+   ]
+  ],
+  "kit": "a large curved bronze horn with a wooden crossbar grip",
+  "variant": "curved bronze horn",
+  "work": "Artistry: sounds the horn calls and plays the solemn marches at the household's performances",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "The trumpeter who opened the arena games",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on his left wrist is joined by a short chain to a ring on the side of a wide rawhide belt, and a plain iron anklet sits on each ankle.",
+  "jobPiece": "a curved bronze horn",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "European lute-minstrel thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A bold European lute minstrel who flirts in every verse and warmly means each line.",
+  "personality": "flirtatious, bold, warm, confident",
+  "expression": "a flushed, hungry half-smile with heavy-lidded eyes",
+  "face": "a European face with fair skin flushed across the cheeks, a full lower lip, a slim straight nose and dark arched brows; long wavy chestnut hair falling past the shoulders, a trimmed chestnut chin beard, smouldering green eyes, one gold hoop earring",
+  "body": "hunk",
+  "bodyText": "muscular, graceful build with a full fair chest, defined abs, round shoulders and a narrow waist",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, off-shoulder poet's shirt",
+  "clothes": "worn-out minstrel's clothes: a loose faded-cherry poet's shirt unlaced to the waist and slipping off one shoulder, baring most of the chest, its full sleeves patched at the elbows, tucked into tight pearl-grey trousers with worn knees and low scuffed black boots",
+  "palette": [
+   [
+    "faded cherry",
+    "#a84f5c"
+   ],
+   [
+    "pearl grey",
+    "#a6a5a5"
+   ],
+   [
+    "black",
+    "#343136"
+   ]
+  ],
+  "kit": "a pear-shaped wooden lute with a worn, scratched soundboard",
+  "variant": "pear-shaped lute",
+  "work": "Artistry: sings love songs and plays the lute for the household and its guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A minstrel who sang at noble ladies' suppers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, smooth cord is tied once round his right wrist.",
+  "jobPiece": "a pear-shaped lute",
+  "keepsake": "a black garter ribbon tied round his upper sleeve"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Roman tambourine-dancer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A boisterous Roman tambourine dancer who gets the whole yard clapping with his happy energy.",
+  "personality": "boisterous, cheerful, generous, tireless",
+  "expression": "a wide open-mouthed laugh with crinkled eyes",
+  "face": "a Roman face with fair skin, rosy round cheeks, a broad strong nose and thick lively brows; a mass of dark honey ringlets to the ears, a thick curly honey-brown beard, merry brown-green eyes",
+  "body": "bear",
+  "bodyText": "big, broad, heavy build with thick fair arms, a wide soft chest, a large round belly and sturdy legs",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long-sleeved patchwork tunic of faded-grape and vine-green scraps, torn into two big ragged windows that bare the middle of the chest and the round belly, full sleeves gathered at the wrists with vine-green ribbon, the hem tucked into snug tan wool breeches torn at the knee, a narrow rope belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "faded grape",
+    "#75557a"
+   ],
+   [
+    "tan",
+    "#b08d62"
+   ],
+   [
+    "vine green",
+    "#74824f"
+   ]
+  ],
+  "kit": "a wide wooden tambourine with small brass jingles and short vine-green ribbons",
+  "variant": "ribboned tambourine",
+  "work": "Artistry: dances with the tambourine and leads the clapping songs at the household's feasts",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A dancer at the yearly grape harvest festivals",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tambourine with ribbons",
+  "keepsake": "",
+  "lowerGarment": "snug tan wool breeches torn at the knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "European village-piper thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick European village piper who plays softly and remembers the green hills he left.",
+  "personality": "gentle, homesick, modest, brave when needed",
+  "expression": "a soft, faraway look with a faint sad smile",
+  "face": "a European face with fair skin, a freckled rounded nose, a wide forehead and soft full cheeks; straight russet hair to the shoulders, a full soft russet beard, wistful blue eyes under sloping brows",
+  "body": "musclegut",
+  "bodyText": "big, powerful build with heavy fair shoulders, thick forearms, a big round belly and strong bare calves",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "rags: a thick hill-green wool blanket wrapped round the whole body as a knee-length tunic, its loose end drawn over one shoulder as a short cloak and held by a plain wooden pin, over a coarse oat-coloured undershirt with frayed sleeves; knees bare above oat cloth foot wraps",
+  "palette": [
+   [
+    "hill green",
+    "#5f7050"
+   ],
+   [
+    "heather",
+    "#8b7288"
+   ],
+   [
+    "oat",
+    "#c8b88f"
+   ]
+  ],
+  "kit": "a set of old bagpipes with a patched oat-coloured bag and dark wooden pipes",
+  "variant": "patched bagpipes",
+  "work": "Artistry: plays slow airs and country dances on the pipes for the household",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Longing",
+  "before": "A village piper who led neighbours against raiders",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron fetter sits on each ankle with a short chain between them, and a plain rawhide cord collar is tied round his neck.",
+  "jobPiece": "a set of patched bagpipes",
+  "keepsake": "a pressed sprig of purple heather tucked behind the wooden pin"
+ }
+]

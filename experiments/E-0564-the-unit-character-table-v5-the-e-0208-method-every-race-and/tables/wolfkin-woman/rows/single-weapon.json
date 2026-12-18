@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Wolfkin estoc countess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An elegant wolfkin countess who duels with a jewelled estoc and corrects her opponent's manners.",
+  "personality": "proud, refined, exacting, gracious in victory",
+  "expression": "a poised, superior smile with one brow lifted",
+  "face": "a grown woman's soft oval face with light golden skin, a small straight nose, full rose-tinted lips and a beauty spot under one eye; long-lashed jade eyes; long rose-gold hair in loose waves, the upper half braided into a crown; tall pale gold wolf ears with cream inner fur, small jade drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs; smooth light golden skin; a long, brushed pale gold wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with an open front skirt",
+  "clothes": "ivory brocade duelling gown with a structured off-shoulder bodice and bare shoulders, a stiff gold corset belt set with jade, a full ivory skirt open at the front over fitted ivory breeches, old-rose silk lining and ribbon bows, long ivory gloves, heeled old-rose boots to the knee",
+  "palette": [
+   [
+    "ivory",
+    "#f8f0dc"
+   ],
+   [
+    "jade green",
+    "#2f9d78"
+   ],
+   [
+    "old rose",
+    "#bf6c79"
+   ]
+  ],
+  "kit": "a long, stiff, narrow-bladed estoc with a gilded hilt set with jade stones, and a slim ivory scabbard",
+  "variant": "jewelled estoc",
+  "work": "Lore: curator who catalogues the museum's noble heirlooms and court treasures"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Wolfkin backsword cavalry officer",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely driven wolfkin cavalry officer who trains her backsword daily to beat one old comrade.",
+  "personality": "competitive, disciplined, intense, honest",
+  "expression": "a burning, level stare with a tight, confident half-smile",
+  "face": "a grown woman's sharp, angular face with olive skin, high cheekbones, a firm jaw, a strong straight nose and thick dark brows; intense blue eyes; dark brown hair pulled into a tight high tail with a few short strands loose at the brow; upright dark brown wolf ears, small sharp fangs",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat hard stomach, long strong rider's thighs; warm olive skin; a sleek dark brown wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry uniform",
+  "clothes": "waist-length bright green cavalry jacket cut close and fully buttoned, with sky-blue cuffs, stand collar and braid loops, a sky-blue waist sash, snug burgundy riding breeches, one dark leather sword gauntlet, tall black riding boots with steel spurs",
+  "palette": [
+   [
+    "cavalry green",
+    "#3c913c"
+   ],
+   [
+    "clear sky",
+    "#8cc8f5"
+   ],
+   [
+    "burgundy",
+    "#781932"
+   ]
+  ],
+  "kit": "a straight single-edged backsword with a steel basket hilt lined in burgundy leather, and a plain steel-tipped scabbard on a sword belt",
+  "variant": "basket-hilted backsword",
+  "work": "Animal Handling: grooms, feeds and exercises the company's riding horses in the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Wolfkin arming-sword laundress",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant wolfkin laundress who hates fighting but lifts her father's arming sword when others need her.",
+  "personality": "modest, caring, worried, brave when needed",
+  "expression": "a worried frown with steady, determined eyes",
+  "face": "a grown woman's gentle heart-shaped face with fair skin, freckles thick over the nose and cheeks, a softly rounded nose and full, natural lips; large worried grey eyes under soft auburn brows; light auburn hair in a loose messy bun with curling wisps at the cheeks and neck; light auburn wolf ears tilted slightly back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, forearms firm from washing; fair skin freckled over the shoulders and arms; a fluffy light auburn wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "washhouse tunic and rolled trousers",
+  "clothes": "a baggy faded-blue linen washhouse tunic to the upper thigh with a wide slit neckline, dropped shoulders and big sleeves tied up above the elbow with soap-green cords, a russet leather sword belt slung aslant over one side, wide soap-green linen trousers rolled to mid-calf, bare ankles and sturdy russet clogs",
+  "palette": [
+   [
+    "faded blue",
+    "#556e8c"
+   ],
+   [
+    "soap green",
+    "#a5cda5"
+   ],
+   [
+    "russet",
+    "#be6446"
+   ]
+  ],
+  "kit": "an old straight double-edged arming sword with a plain steel crossguard, round pommel and worn russet leather grip, and a scuffed scabbard",
+  "variant": "old arming sword",
+  "work": "Tailoring: washes, presses and mends the company's clothes in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Wolfkin one-eyed sabre road guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A weathered, silent wolfkin who guards the road with one heavy sabre and speaks only when necessary.",
+  "personality": "silent, steadfast, watchful, fair",
+  "expression": "a calm, unreadable one-eyed gaze, mouth closed and firm",
+  "face": "a mature adult woman's long, lean face with weathered light tan skin, hollowed cheeks, a high-bridged nose and thin, firm lips; one calm golden eye, the left eye closed under an old pale blade scar running from brow to cheek; waist-long straight steel-grey hair, tied loosely low at the back, long strands framing the face; steel-grey wolf ears with darker tips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light wiry muscle in the arms and shoulders; weathered light tan skin; a thick steel-grey wolf tail",
+  "mark": "eye: left eye scarred shut by an old blade",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar with one armoured sleeve",
+  "clothes": "dark pine-green lacquered lamellar chest plate laced with faded mulberry cord, one full lamellar sleeve on the sword arm, the other arm in a close mulberry cloth sleeve with a leather bracer, a wide mulberry waist sash, a long dun wool riding skirt split at the sides over dark fitted trousers, worn brown travel boots",
+  "palette": [
+   [
+    "pine lacquer",
+    "#1e413c"
+   ],
+   [
+    "dun",
+    "#aa8c6e"
+   ],
+   [
+    "faded mulberry",
+    "#8c3250"
+   ]
+  ],
+  "kit": "a heavy, broad-bladed single-edged sabre with a gentle curve, a plain iron guard and a mulberry cord-wrapped grip, and a dark lacquered scabbard",
+  "variant": "broad heavy sabre",
+  "work": "Survival: hunts game and prepares the hides for the company's stores"
+ }
+]

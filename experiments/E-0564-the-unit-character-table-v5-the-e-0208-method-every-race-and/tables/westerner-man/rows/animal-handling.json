@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Roman high-pasture shepherd",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Roman shepherd who walks the high pastures alone and has never lost a lamb.",
+  "personality": "quiet, steadfast, watchful, patient",
+  "expression": "calm, level gaze, mouth closed and steady",
+  "face": "a Roman face, weathered fair skin with wind-reddened cheeks, short curly black hair, a full curly black beard, deep-set grey eyes under straight heavy brows, a strong high-bridged nose, a broad square jaw",
+  "body": "bara",
+  "bodyText": "massive sculpted build, broad weathered-fair chest, defined abs, thick shoulders and forearms, heavy thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "heavy felted cloak over a long tunic",
+  "clothes": "a heavy damson-purple felted wool cloak with a thick silver-grey fur collar, closed at one shoulder by a large carved bone pin, over a loose, rough-woven lichen-green tunic to the knee with long sleeves, a wide silver-grey leather belt with a bone buckle, legs wrapped in silver-grey wool bands, sturdy hide boots; only the face and hands show",
+  "palette": [
+   [
+    "damson purple",
+    "#4a2f4f"
+   ],
+   [
+    "lichen green",
+    "#b3c24e"
+   ],
+   [
+    "silver-grey fur",
+    "#b5afa8"
+   ]
+  ],
+  "kit": "a tall ash-wood shepherd's crook with a curled horn head, iron sheep shears in a belt sheath",
+  "variant": "horn-headed crook",
+  "work": "animal handling: herds and shears the company's sheep",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "European duck keeper",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly European duck keeper who runs with his flock and laughs through every muddy morning.",
+  "personality": "cheerful, energetic, friendly, warm-hearted",
+  "expression": "wide open laugh, bright eyes",
+  "face": "a European face, an adult man with fair skin and freckles thick over the nose and cheeks, wild copper-auburn curls springing in every direction, big bright blue eyes, a straight, slightly upturned nose, a clean-shaven strong jaw, dimples beside a broad smile",
+  "body": "hunk",
+  "bodyText": "athletic muscular build, fair freckled shoulders, firm chest, flat defined stomach, strong runner's legs",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted jumper with braces",
+  "clothes": "a snug duck-yellow ribbed wool jumper stretched over the chest and upper arms, sleeves pushed to the elbows, wide cornflower-blue braces with horn buttons, fitted pond-green wool trousers rolled to mid-calf, short brown leather boots; bare forearms and calves show",
+  "palette": [
+   [
+    "duck yellow",
+    "#f6d13a"
+   ],
+   [
+    "pond green",
+    "#3e8f6a"
+   ],
+   [
+    "cornflower",
+    "#5a86d8"
+   ]
+  ],
+  "kit": "a wooden feed pail full of grain, a small reed whistle on a blue neck cord",
+  "variant": "pail and reed whistle",
+  "work": "animal handling: feeds the ducks and gathers their eggs at the poultry yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "European cavalry riding master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe European riding master who grooms each stallion to a shine and corrects every posture.",
+  "personality": "strict, precise, proud, disciplined",
+  "expression": "cool, critical stare, one brow slightly raised",
+  "face": "a European face, smooth fair skin, dark brown hair combed slick from an exact side parting, narrow steel-grey eyes, sharp arched brows, a long straight nose, high cheekbones, a clean-shaven chiselled jaw, thin firm lips",
+  "body": "hunk",
+  "bodyText": "tall upright muscular build, fair skin, broad square shoulders, trim waist, long powerful rider's thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry uniform",
+  "clothes": "a sharply fitted chestnut-brown riding-school coat, double-breasted and buttoned to the throat, with a stiff cobalt-navy collar, navy cuffs and small navy epaulettes, a white waist sash, close-cut spotless white riding breeches, white gloves, knee-high black boots polished mirror-bright, small steel spurs; fully covered, with the shoulders, waist and thighs clearly shaped",
+  "palette": [
+   [
+    "chestnut brown",
+    "#7a4325"
+   ],
+   [
+    "white",
+    "#f6f3ee"
+   ],
+   [
+    "cobalt navy",
+    "#22346a"
+   ]
+  ],
+  "kit": "a long slim dressage whip, an oval bristle grooming brush with a leather hand strap",
+  "variant": "dressage whip",
+  "work": "animal handling: grooms and schools the warhorses at the stables",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "European boar wrangler",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering European boar wrangler who bets on himself and always wins back the herd.",
+  "personality": "cocky, reckless, competitive, charming",
+  "expression": "lopsided smirk, chin up, daring eyes",
+  "face": "a European face, fair skin sunburnt across the nose and cheekbones, a rough dark gold mohawk with short-cropped sides, half-lidded hazel eyes, thick slanted brows, a broad, slightly crooked nose, a heavy jaw with a cleft chin, light dark-gold stubble",
+  "body": "bara",
+  "bodyText": "huge sculpted build, fair chest and shoulders flushed with sunburn, heavy pecs, hard defined abs, thick arms and thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ripped hide shirt",
+  "clothes": "a ripped ochre hide shirt hanging open down the front over the bare chest and abs, sleeves torn off at the shoulders, tusk-cream boar tusks stitched along the collar, broad iron-studded leather bracers, a wide iron-plated belt with nothing hanging from it, tight bramble-purple wool trousers, heavy iron-capped brown boots",
+  "palette": [
+   [
+    "ochre hide",
+    "#c07f22"
+   ],
+   [
+    "bramble purple",
+    "#6a2a6a"
+   ],
+   [
+    "tusk cream",
+    "#ead9b8"
+   ]
+  ],
+  "kit": "a stout wooden capture pole with a rope noose, a spiked iron boar collar on a short chain",
+  "variant": "capture noose pole",
+  "work": "animal handling: herds and pens the war boars at the livestock yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish",
+  "lowerGarment": "tight bramble-purple wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Roman lion keeper",
+  "archetypeFamily": "scary softie",
+  "twist": "A grim Roman lion keeper whose roar silences the menagerie and whose hands brush manes tenderly.",
+  "personality": "gruff, intimidating, tender, protective",
+  "expression": "fierce glower with soft, kind eyes",
+  "face": "a Roman face, fair skin, thick black hair swept back from the brow to the nape, a dense squared black beard, intense hazel eyes under low heavy brows, a big aquiline nose, broad cheekbones, a deep crease between the brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, fair skin, massive bare shoulders and arms, thick neck, a broad healed lion-bite scar over the left shoulder",
+  "mark": "body scar: broad healed lion-bite scar over the bare left shoulder",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless studded leather armour",
+  "clothes": "a sleeveless lion-tan leather cuirass set with rows of round brass studs, shaped over the chest and big round belly, cut wide at the shoulders to leave both arms and the scarred shoulder bare, a broad saffron silk sash wound around the waist and knotted at the hip, wide dark-maroon cotton trousers gathered at the ankle, thick tan leather wrist guards, strapped leather sandals",
+  "palette": [
+   [
+    "saffron",
+    "#eaa126"
+   ],
+   [
+    "lion tan",
+    "#c08a4e"
+   ],
+   [
+    "dark maroon",
+    "#511e2a"
+   ]
+  ],
+  "kit": "a long two-pronged iron feeding fork with a wooden shaft, a large wooden mane brush with stiff bristles",
+  "variant": "long feeding fork",
+  "work": "animal handling: feeds and brushes the lions at the zoo",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

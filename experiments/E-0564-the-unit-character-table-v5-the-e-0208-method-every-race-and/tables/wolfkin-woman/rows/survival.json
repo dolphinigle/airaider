@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Wolfkin truffle forager",
+  "archetypeFamily": "onee-san",
+  "twist": "A comfortable, capable wolfkin who finds the best truffles and cooks half of them for her friends.",
+  "personality": "warm, teasing, capable, generous",
+  "expression": "a warm, knowing smile with laughing eyes",
+  "face": "light tan skin, a soft oval adult face with full cheeks, a rounded nose and full lips; laughing brown eyes under thick soft brows; long toffee-brown hair in a thick fishtail braid with loose strands at the temples; upright toffee wolf ears with cream inner fur",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, smooth light tan skin, a thick toffee wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted belted tunic dress",
+  "clothes": "a close-fitting acorn-brown suede tunic dress to the knee with long sleeves and a pine-green laced collar, a wide brown leather belt with a small pouch, a cranberry wool neckerchief, thick pine-green knitted stockings and sturdy brown ankle boots; only her face and hands are bare",
+  "palette": [
+   [
+    "acorn",
+    "#9a6a3c"
+   ],
+   [
+    "pine",
+    "#2f5a44"
+   ],
+   [
+    "cranberry",
+    "#a32a3e"
+   ]
+  ],
+  "kit": "a short narrow-bladed truffle spade with a wooden handle and a round wicker foraging basket of dark truffles",
+  "variant": "truffle spade",
+  "work": "Survival: finds truffles and wild roots in the woods for the camp's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Wolfkin bear tracker",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent wolfkin tracker who follows bears for weeks and warns the villages before trouble arrives.",
+  "personality": "silent, patient, watchful, steadfast",
+  "expression": "a level, steady gaze with a closed, calm mouth",
+  "face": "ruddy light skin, a strong adult face with high wide cheekbones, a straight nose and a firm jaw; pale amber wolf eyes under straight dark brows; long straight dark-ash hair, loose behind, with two narrow braids framing the face; tall dark grey wolf ears",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a clear waist, round hips, firm shoulders and a toned bare back, ruddy light skin, a heavy dark grey wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed tunic with a fur shoulder cape",
+  "clothes": "a short, shaggy bear-brown bearskin cape over the shoulders, a sleeveless snow-grey hide tunic to the upper thigh with a high neck and a fully open back crossed by two leather cords, a broad bear-brown belt, long fitted spruce-green wool leggings and fur-topped hide boots; her arms and back are bare",
+  "palette": [
+   [
+    "bear brown",
+    "#5a3d2b"
+   ],
+   [
+    "snow grey",
+    "#c8ccce"
+   ],
+   [
+    "spruce",
+    "#22473e"
+   ]
+  ],
+  "kit": "a plain shoulder-high ash-wood tracking staff bound with hide and a broad curved skinning knife in a leather sheath",
+  "variant": "tracking staff",
+  "work": "Survival: tracks and hunts large game, then skins it and brings in the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Wolfkin cliff-herb gatherer",
+  "archetypeFamily": "tsundere",
+  "twist": "A huffy wolfkin herb gatherer who claims the spare medicine bundles at your tent are not hers.",
+  "personality": "proud, prickly, caring, easily flustered",
+  "expression": "a sharp frown and a small pout over blushing cheeks",
+  "face": "fair skin with freckles across the nose and cheeks, a slim adult face with a pointed chin, a fine straight nose and arched ginger brows; bright violet eyes with long lashes; light ginger hair with a side-swept fringe, gathered in one side braid to the chest; pointed ginger wolf ears with pale inner fur",
+  "body": "slender",
+  "bodyText": "lean and willowy, long legs, a narrow waist, light climber's muscle, fair skin with freckled shoulders, a slim ginger wolf tail with a fluffed tip",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced climbing dress with fitted hose",
+  "clothes": "a tightly fitted clover-green felt climbing dress to mid-thigh with violet lacing down both sides, a small stand collar and narrow elbow-length sleeves, a slim tan belt with herb loops, close tan hide hose cross-gartered with violet ribbon to the thigh, and soft tan climbing shoes; her forearms are bare",
+  "palette": [
+   [
+    "clover green",
+    "#45944c"
+   ],
+   [
+    "violet",
+    "#7c4bb0"
+   ],
+   [
+    "tan",
+    "#cfae7e"
+   ]
+  ],
+  "kit": "a small hooked herb sickle with a wooden grip and several bundles of drying mountain herbs tied with violet string",
+  "variant": "hooked herb sickle",
+  "work": "Survival: gathers wild mountain herbs and dries them in bundles for the healers"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Wolfkin tidewater eel fisher",
+  "archetypeFamily": "free spirit",
+  "twist": "An untroubled wolfkin eel fisher who follows the tide along the coast and sleeps beside her boat.",
+  "personality": "easy-going, independent, patient, content",
+  "expression": "a relaxed, lopsided smile with eyes slightly narrowed",
+  "face": "deeply tanned skin, a long adult face with a broad nose bridge, a wide mouth and a small fang showing in her smile; clear sea-green eyes with sun-pale lashes; salt-bleached brown curls to the shoulder blades, lighter at the ends and threaded with shell beads; relaxed sandy brown wolf ears",
+  "body": "slender",
+  "bodyText": "tall and lithe, long arms and legs, a narrow waist, a flat toned stomach, smooth deeply tanned skin, a sandy brown wolf tail with sun-bleached fur",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "net top over a chest band with a short wrapped skirt",
+  "clothes": "a loose, cropped, sleeveless kelp-green net top over a solid tide-blue cloth chest band, a short shell-cream sailcloth skirt wrapped and knotted at one hip over tide-blue shorts, a kelp-green rope belt and a plaited cord anklet; her stomach, arms, legs and feet are bare",
+  "palette": [
+   [
+    "tide blue",
+    "#2f86b7"
+   ],
+   [
+    "shell",
+    "#f3dccb"
+   ],
+   [
+    "kelp",
+    "#5b5e2f"
+   ]
+  ],
+  "kit": "two long wicker eel traps on a rope and a short wooden gaff with an iron hook",
+  "variant": "wicker eel traps",
+  "work": "Survival: traps eels and shore fish and smokes the catch for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Wolfkin moss and nut gatherer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender wolfkin who gathers healing moss and nuts and leaves the best trees for the squirrels.",
+  "personality": "gentle, kind, attentive, quietly determined",
+  "expression": "a soft, open smile with tender eyes",
+  "face": "light brown skin, a heart-shaped adult face with smooth round cheekbones, a small soft nose and a gentle bow-shaped mouth; large mossy green eyes under fine russet brows; long wavy russet hair, loose to the waist, with one white woodland flower above the ear; soft-furred russet wolf ears",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, smooth light brown shoulders and arms, a full russet wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered wrap dress",
+  "clothes": "a daffodil-yellow linen wrap dress with bare shoulders, a crossed neckline and short loose sleeves set below the shoulder, the waist cinched with a broad band of leaf-green lacing, a flowing calf-length skirt with a side slit to the knee, and soft warm-brown laced boots; her shoulders, collarbones and upper back are bare",
+  "palette": [
+   [
+    "daffodil",
+    "#f5d04c"
+   ],
+   [
+    "leaf green",
+    "#6ca34a"
+   ],
+   [
+    "warm brown",
+    "#815638"
+   ]
+  ],
+  "kit": "a small blunt-tipped moss knife with a warm-brown wooden handle and a leaf-green cloth gathering sling of moss and hazelnuts",
+  "variant": "moss knife",
+  "work": "Survival: gathers healing moss, nuts and wild plants for the infirmary and the kitchen"
+ }
+]

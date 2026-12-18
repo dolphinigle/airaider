@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Wolfkin rain-priestess thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A caring wolfkin rain priestess who cools scorched fighters and adores the household she serves.",
+  "personality": "caring, devoted, gentle, steadfast",
+  "expression": "a tender, adoring smile with soft eyes",
+  "face": "a gentle, mature oval face with fair skin, softly arched brows, a straight nose and full rosy lips; deep blue eyes; long pale-blue waves to the waist, loosely tied near the ends with a lilac ribbon; upright blue-grey wolf ears with white inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair smooth skin, soft arms, a fluffy blue-grey wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple priestess's robe dress",
+  "clothes": "a faded raincloud-blue ankle-length temple robe dress with a high crossed neckline edged in cloud white, wide elbow-length sleeves with washed-out wave embroidery, a broad soft-lilac sash mended with pale stitches, a frayed hem and worn straw sandals",
+  "palette": [
+   [
+    "faded rain blue",
+    "#87a0b3"
+   ],
+   [
+    "cloud white",
+    "#dedbd0"
+   ],
+   [
+    "soft lilac",
+    "#a999b9"
+   ]
+  ],
+  "kit": "a round glass bowl filled with clear water, a few raindrops floating above it",
+  "variant": "rain magic, water bowl",
+  "work": "Magic: drills rain and water spells for arena bouts",
+  "disposition": "Devoted",
+  "before": "A priestess who called rain for a farming valley",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round her left wrist.",
+  "jobPiece": "a water-filled glass bowl",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Wolfkin star-mage thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming wolfkin star mage who proclaims herself the last comet and expects the heavens to agree.",
+  "personality": "theatrical, proud, loud, fearless",
+  "expression": "a grand, blazing grin with one brow raised",
+  "face": "a striking, sharp-boned adult face with brown skin, high cheekbones, a long straight nose, strong dark brows and a wide mouth; star-gold eyes; white hair in sharp layers to the shoulders, every tip golden; tall white-gold wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth brown skin, a toned midriff, a big flaring white-gold wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "one-sleeved plunging drape",
+  "clothes": "a ragged midnight-blue cloth drape plunging at the front over snug ash-violet chest bindings, with one huge torn sleeve and the other arm bare, a dull-gold cord belt, a jagged midnight hip cloth over patched ash-violet leggings and cloth foot wraps",
+  "palette": [
+   [
+    "midnight",
+    "#37405f"
+   ],
+   [
+    "dull gold",
+    "#b39650"
+   ],
+   [
+    "ash violet",
+    "#7c7288"
+   ]
+  ],
+  "kit": "a dark wooden staff, shoulder high, topped with a brass star that gives off small golden sparks",
+  "variant": "star magic, brass-star staff",
+  "work": "Magic: drills falling-star spells for arena bouts",
+  "disposition": "Dramatic",
+  "before": "A wandering star mage who preached from market squares",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a staff topped with a brass star",
+  "keepsake": "a dull gold star medallion on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Wolfkin sand-mage thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy, cheerful wolfkin sand mage who trips often and still raises splendid walls of dunes.",
+  "personality": "cheerful, clumsy, hopeful, hard-working",
+  "expression": "a bright, sheepish smile with warm cheeks",
+  "face": "a friendly, round-cheeked adult face with tan skin and freckles over the nose and cheeks, a short broad nose, full lips and a small fang showing in her smile; bright amber-green eyes; sandy-pink hair in two lopsided buns with loose strands at the neck; wide sand-coloured wolf ears",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a clear waist and round hips, freckled tan shoulders, sturdy calves, a fluffy sand-coloured wolf tail",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "knotted wrap vest and trousers",
+  "clothes": "a snug dune-coloured sleeveless wrap vest with a frayed edge, knotted crookedly at the front, a faded-aqua scarf wound round the waist, close terracotta trousers with patched knees, one leg rolled to the knee and the other at the ankle, and flat rope sandals",
+  "palette": [
+   [
+    "dune",
+    "#cfae79"
+   ],
+   [
+    "terracotta",
+    "#b06c4c"
+   ],
+   [
+    "faded aqua",
+    "#87b0ac"
+   ]
+  ],
+  "kit": "a large dried gourd full of golden sand, with a thin curl of sand rising from its neck",
+  "variant": "sand magic, sand gourd",
+  "work": "Magic: drills sand walls and dune spells for arena bouts",
+  "disposition": "Cheerful survivor",
+  "before": "A caravan mage who cleared sand from desert roads",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a gourd full of sand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Wolfkin smoke-mage thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive wolfkin smoke mage who draws the whole arena close before she disappears.",
+  "personality": "seductive, poised, clever, dangerous",
+  "expression": "a slow, knowing smile under a heavy-lidded gaze",
+  "face": "a sultry, mature face with deep golden-brown skin, sculpted cheekbones, a slim high-bridged nose and full dark-red lips; heavy-lidded garnet eyes with slit pupils; long, smooth ash-violet hair falling over one eye and down to the waist; sleek smoke-dark wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a drawn-in waist, wide hips and soft strong thighs, gleaming deep golden-brown skin, a long smoke-dark wolf tail with a slow curl",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered gown with side cutouts and a slit",
+  "clothes": "a faded smoke-grey silk gown draped off one shoulder over a firm garnet bodice lining, open at the ribs on both sides, a tarnished pale-gold clasp at the shoulder, a long scuffed skirt with a frayed hem and one slit to mid-thigh, and worn garnet slippers",
+  "palette": [
+   [
+    "smoke grey",
+    "#77747c"
+   ],
+   [
+    "faded garnet",
+    "#8d3f4d"
+   ],
+   [
+    "pale gold",
+    "#cdb37c"
+   ]
+  ],
+  "kit": "a long-stemmed brass censer trailing a ribbon of violet-grey smoke",
+  "variant": "smoke magic, brass censer",
+  "work": "Magic: drills smoke and vanishing spells for arena bouts",
+  "disposition": "Charmer",
+  "before": "A smoke mage who spied on rich nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a smooth dark iron cuff on each wrist, with no chain between them.",
+  "jobPiece": "a long-stemmed brass censer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Wolfkin light-mage thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid wolfkin palace light mage who smiles gently and shines whenever she is told.",
+  "personality": "placid, obedient, gentle, distant",
+  "expression": "a fixed, gentle smile with a calm, faraway gaze",
+  "face": "a serene, beautiful adult face with dark brown skin, a smooth high forehead, wide cheekbones, a broad soft nose and full lips set in a gentle smile; bright gold eyes with a distant look; long loose black curls past the shoulder blades; still, upright black wolf ears",
+  "body": "slender",
+  "bodyText": "slim and long-limbed with a graceful neck, a narrow waist and light muscle, smooth dark brown skin, a straight, still black wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "long straight shift-robe",
+  "clothes": "a long, unadorned dull-ivory sackcloth shift-robe falling straight to the ankles, with a high plain neck, wide straight sleeves lined in pale yellow, flat white-grey ties down the back, a thin worn hem and bare feet",
+  "palette": [
+   [
+    "dull ivory",
+    "#ddd3bb"
+   ],
+   [
+    "pale yellow",
+    "#d8c88d"
+   ],
+   [
+    "white grey",
+    "#bdbab2"
+   ]
+  ],
+  "kit": "a plain clear crystal orb glowing with soft golden light",
+  "variant": "light magic, crystal orb",
+  "work": "Magic: drills dazzling light spells for arena bouts",
+  "disposition": "Brainwashed",
+  "before": "A palace mage who lit the royal halls",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough iron manacle on each wrist, joined by a short chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a plain crystal orb",
+  "keepsake": ""
+ }
+]

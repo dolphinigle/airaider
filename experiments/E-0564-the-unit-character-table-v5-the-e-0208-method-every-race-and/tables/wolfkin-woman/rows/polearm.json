@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Wolfkin parade halberdier",
+  "archetypeFamily": "genki",
+  "twist": "A booming, happy wolfkin who leads the parade with her halberd and the charge right afterwards.",
+  "personality": "loud, cheerful, tireless, brave",
+  "expression": "a wide open-mouthed grin, bright eyes",
+  "face": "light skin with warm pink cheeks; a bouncing strawberry-red bob curling in at the jaw, short swept fringe; upright red-brown wolf ears with cream inner fur; large lively green eyes, thick expressive brows, a rounded adult face with a strong chin and a broad smile",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm marching thighs, light skin, a bushy red-brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "cropped parade uniform, infantry",
+  "clothes": "fitted parade-green wool tunic ending at the waist, rows of magenta cord frogging, magenta cuffs and a standing collar, short canary-yellow shorts with a green side stripe, bare thighs above tall black leather marching boots with canary turn-down tops",
+  "palette": [
+   [
+    "parade green",
+    "#1e965a"
+   ],
+   [
+    "canary",
+    "#ffd73c"
+   ],
+   [
+    "magenta",
+    "#e13c8c"
+   ]
+  ],
+  "kit": "a polished halberd with a broad axe blade, a back hook and a thick magenta-and-gold tassel below the head",
+  "variant": "tasselled halberd",
+  "work": "artistry: beats the marching drum and leads songs and dances for the camp's evening shows"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Wolfkin gatekeeper spearwoman",
+  "archetypeFamily": "dandere",
+  "twist": "A shy wolfkin gatekeeper who hides behind her tall spear and never lets a friend be hurt.",
+  "personality": "shy, gentle, loyal, quietly brave",
+  "expression": "a small shy smile, a faint blush",
+  "face": "fair skin with a faint blush; straight dark-blonde hair to the shoulder blades, a long fringe falling over her eyes with one eye showing clearly; soft dark-blonde wolf ears tilted slightly back; timid blue-green eyes with long lashes, a slim oval adult face, a straight narrow nose and soft lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin, a smooth dark-blonde wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gatekeeper's coat-dress",
+  "clothes": "long grey-green wool coat-dress buttoned from collar to waist, its straight skirt falling to the ankle, maroon piping and a maroon belt with a plain iron gate key, a wide wheat-coloured knitted scarf wrapped high around the neck, soft maroon gloves, flat brown ankle boots",
+  "palette": [
+   [
+    "grey-green",
+    "#7f9484"
+   ],
+   [
+    "wheat",
+    "#e3cf9e"
+   ],
+   [
+    "maroon",
+    "#6b2a33"
+   ]
+  ],
+  "kit": "a tall ash spear with a long, plain leaf-shaped steel blade and a maroon cloth grip",
+  "variant": "leaf-bladed spear",
+  "work": "tailoring: weaves blankets and scarves at the camp loom"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Wolfkin caravan captain",
+  "archetypeFamily": "onee-san",
+  "twist": "A flirtatious wolfkin caravan captain who sweeps her long war scythe-spear and calls everyone darling.",
+  "personality": "flirtatious, warm, confident, protective",
+  "expression": "a slow teasing smile, half-lowered eyes",
+  "face": "bronze skin; thick black hair in a long loose braid, wavy strands free at the temples; tall black wolf ears, small turquoise drop earrings; warm honey eyes under arched brows, high cheekbones, full lips, a mature and graceful adult face",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, firm shoulders, smooth bronze skin, a thick glossy black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open riding coat over a laced bodice",
+  "clothes": "burnt-orange suede riding coat with wide lapels and turned-back cuffs, worn open over a low-necked espresso leather bodice laced in turquoise cord, bare collarbones and cleavage, a turquoise sash at the waist, long espresso leather skirt split at one side to mid-thigh, heeled brown riding boots",
+  "palette": [
+   [
+    "burnt orange",
+    "#cc5f1f"
+   ],
+   [
+    "espresso",
+    "#3c2a22"
+   ],
+   [
+    "turquoise",
+    "#3bb0ae"
+   ]
+  ],
+  "kit": "a fauchard with a long curved single-edged blade, a sharp hook on its back and a dark shaft bound in turquoise cord",
+  "variant": "hooked fauchard",
+  "work": "negotiation: bargains with merchants over caravan goods and prices at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Wolfkin pike mercenary",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold wolfkin mercenary whose plain steel pike reaches first and whose fee is paid in advance.",
+  "personality": "cold, practical, disciplined, blunt",
+  "expression": "a flat, measuring stare, closed lips",
+  "face": "dark brown skin; black hair braided in tight rows back from the forehead into a short tail at the nape; straight black wolf ears; flat amber eyes, low straight brows, a broad nose, a square jaw and strong cheekbones on a handsome adult face",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle, firm shoulders, defined bare arms and strong thighs, dark brown skin, a short-furred black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate and tassets over a sleeveless jerkin",
+  "clothes": "plain dull-steel breastplate with steel tassets over the upper thighs, buckled with buff-orange leather straps over a sleeveless dark petrol jerkin, arms bare from shoulder to wrist, buff-orange leather wrist guards, close dark petrol wool breeches, steel knee guards, worn dark leather boots",
+  "palette": [
+   [
+    "dull steel",
+    "#878f96"
+   ],
+   [
+    "dark petrol",
+    "#194146"
+   ],
+   [
+    "buff orange",
+    "#e6a56e"
+   ]
+  ],
+  "kit": "a plain ahlspiess, a long pike with a slim four-sided steel spike and a small round steel hand guard at its base",
+  "variant": "long ahlspiess",
+  "work": "intimidation: drills new fighters in the Training Pit as its trainer"
+ }
+]

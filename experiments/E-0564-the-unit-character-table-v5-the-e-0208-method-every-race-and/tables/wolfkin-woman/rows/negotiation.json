@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Wolfkin candied-fruit hawker",
+  "archetypeFamily": "genki",
+  "twist": "A loud, joyful wolfkin hawker who sells candied fruit and makes friends with the entire market.",
+  "personality": "joyful, loud, friendly, generous, tireless",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "an adult heart-shaped face with peach-toned skin, a dusting of freckles over a short rounded nose, full cheeks and a wide mouth with one small fang; large spring-green eyes under thick ginger brows; ginger hair in two short, thick braids with loose wisps at the forehead; upright ginger wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft strong arms, peach-toned skin with freckled shoulders, a fluffy ginger wolf tail with a white tip",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "square-necked dress with bare arms and a short flared skirt",
+  "clothes": "a sleeveless cherry-and-cream striped market dress with a low square neckline and a front-laced fitted bodice, arms and collarbones bare, a full flared skirt ending above the knee over a cream petticoat edge, a wide mint sash tied in a big bow at the back, mint ribbons on the braids, cherry-red leather boots to mid-calf with a strip of bare leg above",
+  "palette": [
+   [
+    "cherry",
+    "#d8344a"
+   ],
+   [
+    "mint",
+    "#a8dcc0"
+   ],
+   [
+    "cream",
+    "#fff3dc"
+   ]
+  ],
+  "kit": "a shallow wooden neck-strap tray of glossy candied cherries, pears and plums on sticks, and small brass hand scales",
+  "variant": "candied-fruit tray",
+  "work": "Negotiation: trader, sells candied fruit at the market stall and haggles with the crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Wolfkin old-map trader",
+  "archetypeFamily": "mysterious",
+  "twist": "A soft-spoken wolfkin who trades in strange old maps and never says where she finds them.",
+  "personality": "soft-spoken, secretive, patient, observant",
+  "expression": "a faint closed-lip smile, a steady knowing gaze",
+  "face": "an adult long oval face with dusky brown skin, high cheekbones, a straight narrow nose and full dark lips; almond-shaped jade eyes with long pale lashes and fine silver-white brows; long, straight silver-white hair, parted in the middle and falling forward out of the hood; pale grey wolf ears standing through slits in the hood",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, slim long-fingered hands, smooth dusky brown skin, a long pale grey wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe with a layered travelling mantle",
+  "clothes": "a layered midnight-blue wool travelling mantle with a deep draped hood, falling in two long tiers past the knee over a loose ankle-length sand robe with wide sleeves, a folded jade scarf at the throat, a jade cord belt wound twice round the waist, jade border stitching along the mantle's edge, soft midnight-blue boots; only her face, hair and hands show",
+  "palette": [
+   [
+    "midnight",
+    "#1d2547"
+   ],
+   [
+    "sand",
+    "#cbb78e"
+   ],
+   [
+    "jade",
+    "#4f9a82"
+   ]
+  ],
+  "kit": "a long sand-coloured leather map case with rolled old maps of inked coastlines and mountains, and a lidded brass compass",
+  "variant": "old maps",
+  "work": "Negotiation: trader, sells rare maps and brokers route rights for caravans at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Wolfkin mountain-pass medicine trader",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened wolfkin trader who brings medicine through dangerous passes and bargains with nobody's pity.",
+  "personality": "tough, wary, stubborn, fair, self-reliant",
+  "expression": "a level, watchful stare, jaw set",
+  "face": "an adult angular face with weathered tan skin, a strong jaw, a slightly crooked nose, wind-chapped lips and faint sun lines beside the eyes; narrow hazel eyes under straight dark-blonde brows; rough-cut dark-blonde hair to the jaw, uneven at the ends and pushed behind one side; rugged grey-brown wolf ears with thick fur at the base",
+  "body": "slender",
+  "bodyText": "lean and wiry with long legs, a narrow waist, firm shoulders and light, hard muscle from the road, weathered tan skin, a thick grey-brown wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight patched caravan coat-dress over leggings",
+  "clothes": "an olive-green felt caravan coat-dress cut tight from a folded stand collar to the knee, its front lapped aslant and closed with bone buttons from one shoulder to the opposite hip, a rawhide-tan yoke and mismatched rawhide patches at the elbows and ribs, narrow sleeves, the skirt split front and back for riding over close-fitted dull-red wool leggings, a flat rawhide coin belt, laced rawhide ankle boots",
+  "palette": [
+   [
+    "olive",
+    "#69703a"
+   ],
+   [
+    "rawhide",
+    "#c09a6b"
+   ],
+   [
+    "dull red",
+    "#8d382f"
+   ]
+  ],
+  "kit": "a wooden pack frame loaded with corked medicine bottles, herb bundles and rolled blankets, and a battered plain leather trade ledger",
+  "variant": "medicine pack frame",
+  "work": "Negotiation: trader, brings in medicine by caravan and bargains its price with towns and camps"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Wolfkin wool merchant",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind wolfkin wool merchant who pays the shepherds fairly and serves warm milk with every contract.",
+  "personality": "kind, honest, patient, warm, quietly firm",
+  "expression": "a soft, welcoming smile, relaxed brows",
+  "face": "an adult soft oval face with fair skin, a natural pink on the cheeks, a small straight nose, a gentle full mouth and a dimple in the chin; calm, downturned blue eyes with light-brown lashes; fluffy light-brown hair in loose layers to the shoulders with a side-swept fringe; rounded cream wolf ears with long downy fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft arms and thighs, smooth fair skin, a very bushy cream wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knitted dress with a bolero",
+  "clothes": "a soft cream cable-knit wool dress fitted closely from its rolled high neck to mid-calf, long snug sleeves, a short open bolero of fluffy lilac wool ending above the waist, a broad chestnut leather belt with a round wooden buckle, lilac knitted stockings, chestnut ankle boots with cream wool cuffs",
+  "palette": [
+   [
+    "cream",
+    "#f2e8d2"
+   ],
+   [
+    "lilac",
+    "#b9a0d6"
+   ],
+   [
+    "chestnut",
+    "#7d4b30"
+   ]
+  ],
+  "kit": "a ring of soft dyed wool samples, a raw fleece roll and a small wooden abacus",
+  "variant": "wool samples",
+  "work": "Negotiation: trader, buys fleeces from the shepherds and sells wool and cloth at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Wolfkin pearl dealer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty wolfkin pearl dealer who wears her finest stock and lets buyers compete for her attention.",
+  "personality": "haughty, elegant, shrewd, demanding, proud",
+  "expression": "a raised chin, half-lowered eyes, a cool superior smile",
+  "face": "an adult sculpted face with pale skin, high cheekbones, a slim aristocratic nose, arched platinum brows and full deep-rose lips; sharp garnet-red eyes with heavy dark lashes; platinum hair in a tall coiled updo wound with small pearls, one long curl loose at the side of her neck; sleek white wolf ears with pearl drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a statuesque figure with a very full bust, a drawn-in waist, wide hips and soft strong thighs, smooth pale skin, a groomed, silky white wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "satin mermaid gown",
+  "clothes": "a lagoon-blue satin mermaid gown with a structured boned bodice and a straight neckline, shoulders bare, fitted smoothly to the knee and flaring into a floor-length fishtail lined in pearl white, long black-pearl satin gloves past the elbow, layered strands of white and black pearls from a close collar down over the bodice, a pearl-studded black belt, black heeled shoes",
+  "palette": [
+   [
+    "pearl",
+    "#eee2e8"
+   ],
+   [
+    "lagoon",
+    "#2896a0"
+   ],
+   [
+    "black pearl",
+    "#322d3c"
+   ]
+  ],
+  "kit": "a flat black velvet-lined case of sorted pearls and slim silver pearl tongs",
+  "variant": "pearl case",
+  "work": "Negotiation: broker, sells pearls to rich buyers and sets them bidding against each other at the trading post"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Slavic trapeze-queen thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A magnificent Slavic trapeze queen who performs every practice as if for a full tent.",
+  "personality": "proud, theatrical, fearless, generous to an audience",
+  "expression": "a dazzling stage smile, chin high, one brow raised",
+  "face": "a Slavic face, an adult woman with fair skin, high wide cheekbones, bold dark arched brows, a straight nose and full red lips; vivid blue eyes; cherry-red hair in a high rolled ponytail with long curls falling from it",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "circus corset-jacket with striped tight breeches",
+  "clothes": "a faded sapphire-blue circus ringmistress's jacket boned and laced like a corset, with a low heart-shaped neckline, wide lapels covered in dulled silver spangles, some missing, short capped sleeves and a small pointed tail behind, skintight full-length old-ivory breeches with dulled silver stripes down the legs, darned at one knee, and scuffed soft ivory ankle boots",
+  "palette": [
+   [
+    "faded sapphire",
+    "#3F5E96"
+   ],
+   [
+    "dulled silver",
+    "#B3B5B8"
+   ],
+   [
+    "old ivory",
+    "#DCD1B8"
+   ]
+  ],
+  "kit": "a wooden trapeze bar with its two ropes coiled at the ends",
+  "variant": "trapeze bar",
+  "work": "Artistry: performs trapeze and acrobatic shows for the household",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "The star trapeze artist of a travelling circus",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a slim, rough dark iron cuff on her left wrist and a matching one on her right wrist, with no chain between them.",
+  "jobPiece": "a wooden trapeze bar with coiled ropes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Nordic travelling-skald thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful Nordic travelling skald who plays her lyre softly and dreams of distant fjords.",
+  "personality": "wistful, gentle, independent, imaginative",
+  "expression": "a faint, wistful smile, her gaze far away",
+  "face": "a Nordic face, an adult woman with fair skin, a long oval shape, broad high cheekbones, a slim straight nose and soft pale lips; dreamy sea-green eyes under light brows; light ash hair, long, loose and windblown, with two thin braids framing her face",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and graceful arms, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed fjord blue-grey wool travel tunic ending at the upper thigh, with short torn sleeves, wrapped snugly crosswise from chest to waist with sand and dull plum scarf strips; close sand-coloured leggings tied with cloth at the calves and worn soft hide shoes",
+  "palette": [
+   [
+    "fjord blue-grey",
+    "#667F8C"
+   ],
+   [
+    "sand",
+    "#C5B28E"
+   ],
+   [
+    "dull plum",
+    "#6E5064"
+   ]
+  ],
+  "kit": "a small plain wooden lyre with gut strings",
+  "variant": "small wooden lyre",
+  "work": "Artistry: plays the lyre and sings old songs for the household in the evening",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Longing",
+  "before": "A travelling skald who sang from fjord to fjord",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "She wears a dark iron cuff lined with rough hide on each wrist, the two joined by one long, slack iron chain.",
+  "jobPiece": "a small wooden lyre",
+  "keepsake": "a carved bone ring on a thong round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Nordic hurdy-gurdy player thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, merry Nordic hurdy-gurdy player who plays bold dances and flirts with every listener.",
+  "personality": "merry, flirtatious, frank, warm-hearted",
+  "expression": "deeply flushed cheeks, a bold, parted-lip smile and an inviting look",
+  "face": "a Nordic face, an adult woman with pink-flushed fair skin, broad cheekbones, full cheeks, a softly rounded nose and full, smiling lips; glittering hazel-green eyes with heavy lashes; tawny red hair in thick, loose curls to the shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin flushed pink at the shoulders and chest",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked dress with a pinned-up skirt",
+  "clothes": "a faded marigold wool festival dress with a deep scooped neckline, a wine-red laced bodice front and loose sleeves slipping off both shoulders; the full, patched skirt is pinned up to mid-thigh on one side over a frayed cream petticoat, with worn wine-red ankle boots",
+  "palette": [
+   [
+    "faded marigold",
+    "#C68F3C"
+   ],
+   [
+    "wine",
+    "#74323F"
+   ],
+   [
+    "cream",
+    "#E2D5BB"
+   ]
+  ],
+  "kit": "a round-bellied wooden hurdy-gurdy with a crank handle",
+  "variant": "hurdy-gurdy",
+  "work": "Artistry: plays lively dance tunes for the household's feasts and evenings",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Charmer",
+  "before": "A musician who played at harvest dances and weddings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden hurdy-gurdy",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Slavic knife-juggler thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A snappish Slavic knife juggler who scolds her audience and secretly treasures their applause.",
+  "personality": "prickly, proud, stubborn, secretly soft-hearted",
+  "expression": "an angry sideways glare and a tight scowl, with a quick blush",
+  "face": "a Slavic face, an adult woman with fair skin that blushes easily, sharp high cheekbones, a small straight nose, a pointed chin and a firm mouth; narrowed amber-green eyes under dark ash brows; silver-ash hair in twin low tails with an uneven fringe",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, with firm shoulders, defined arms, a flat hard midriff and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged sleeveless motley waistcoat in dull teal and dusty orange diamond patches, hanging open over a tightly wrapped ink-grey chest band, the midriff and arms bare; ink-grey trousers loose at the thigh and bound tight at the ankles with orange cloth strips, and flat worn cloth shoes",
+  "palette": [
+   [
+    "dull teal",
+    "#4C7272"
+   ],
+   [
+    "dusty orange",
+    "#B87A4E"
+   ],
+   [
+    "ink grey",
+    "#44444C"
+   ]
+  ],
+  "kit": "three blunt juggling knives with plain wooden grips",
+  "variant": "blunt juggling knives",
+  "work": "Artistry: juggles blunt knives and performs tricks for the household",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A knife juggler who worked crowded market squares",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs taut over her right shoulder, across her chest and under her left arm to close at her back, and she wears a heavy dark iron cuff on each wrist, with no chain between the cuffs.",
+  "jobPiece": "three blunt juggling knives",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Nordic court-handbell-player thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid Nordic court handbell player who smiles faintly and plays whatever she is told.",
+  "personality": "placid, obedient, quiet, precise",
+  "expression": "a faint, blank smile and an unfocused gaze",
+  "face": "a Nordic face, an adult woman with porcelain-fair skin, smooth high cheekbones, a long straight nose, a slender jaw and pale rose lips; unfocused light blue eyes under fine pale brows; pale gold hair in a smooth pageboy cut to the collar with a straight fringe",
+  "body": "slender",
+  "bodyText": "tall and slim, with a long neck, narrow waist, long legs and light muscle, smooth porcelain-fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court musician's gown",
+  "clothes": "a long, loose, faded white court musician's gown falling straight to the ankles, with a pale sky-blue yoke, a small round collar, full sleeves gathered into sky-blue cuffs, dull bronze buttons down the front and a neatly mended hem; plain worn white slippers",
+  "palette": [
+   [
+    "faded white",
+    "#DEDBD3"
+   ],
+   [
+    "pale sky",
+    "#A6BACB"
+   ],
+   [
+    "dull bell bronze",
+    "#94794C"
+   ]
+  ],
+  "kit": "a pair of dull bronze handbells with wooden handles",
+  "variant": "pair of handbells",
+  "work": "Artistry: plays handbell music for the household's meals and ceremonies",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Brainwashed",
+  "before": "A handbell player in a northern royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin white cord tied round her left wrist.",
+  "jobPiece": "a pair of bronze handbells",
+  "keepsake": ""
+ }
+]

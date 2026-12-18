@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Roman cudgel pit-fighter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A raging Roman pit fighter who frightens new captives silent and attacks any trainer within reach.",
+  "personality": "furious, fearless, proud, untamed",
+  "expression": "a burning glare with bared teeth",
+  "face": "a Roman face with fair, heat-flushed skin, a strong high-bridged nose, a heavy brow and a wide square jaw under thick black stubble; a ragged black mane falls to the neck; burning amber-hazel eyes; three healed claw scars run across the nose and one cheek",
+  "body": "bara",
+  "bodyText": "massive bara build, huge fair-skinned chest and shoulders flushed with heat, sculpted abs, thick arms and powerful bare thighs",
+  "mark": "face scar: three healed claw marks across the nose and one cheek",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn blood-brown wool trunks, fitted close and frayed high on the thighs, a cracked rope belt with nothing hanging from it, dark grey rags wrapped round both forearms, chest, belly and legs bare, barefoot",
+  "palette": [
+   [
+    "blood brown",
+    "#6b332d"
+   ],
+   [
+    "rope",
+    "#a18a63"
+   ],
+   [
+    "dark grey",
+    "#4a4848"
+   ]
+  ],
+  "kit": "a thick wooden cudgel bound with rough iron bands",
+  "variant": "iron-bound cudgel",
+  "work": "Intimidation: the Training Pit's trainer, who hardens new fighters by facing them down",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A pit fighter no arena owner could control",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain runs over his left shoulder and under his right arm, taut across his bare chest and back, with a broad iron collar, its front smooth and plain all the way round, and a heavy iron manacle on each wrist joined by a short chain.",
+  "jobPiece": "a thick iron-bound cudgel",
+  "keepsake": "",
+  "lowerGarment": "torn blood-brown wool trunks, fitted close and frayed high on the thighs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "European old-gaoler thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A stern, fatherly European gaoler who keeps order with one look and worries over every captive.",
+  "personality": "stern, fatherly, patient, protective",
+  "expression": "a firm, level look with kind eyes",
+  "face": "a European face with fair skin, a broad straight nose, thick brows, a lined forehead and full cheeks; thick grey-brown hair combed back; a great full grey-brown beard; firm, kind blue eyes",
+  "body": "bear",
+  "bodyText": "big bear build, broad heavy shoulders, thick strong arms, a wide chest and a solid round belly, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long storm-grey coat made from a rough wool blanket, wrapped closed over the belly and tied with rope, a wide turned-down collar, faded mustard patches on the elbows, heavy loam-brown trousers and cloth-bound feet",
+  "palette": [
+   [
+    "storm grey",
+    "#676d75"
+   ],
+   [
+    "loam",
+    "#5d4837"
+   ],
+   [
+    "faded mustard",
+    "#a98d48"
+   ]
+  ],
+  "kit": "a dented iron lantern with a ring handle",
+  "variant": "dented lantern",
+  "work": "Intimidation: the thrall master's night keeper, who settles new captives and stops their quarrels",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "The head gaoler of a town prison",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round his left wrist.",
+  "jobPiece": "a dented iron lantern",
+  "keepsake": "a small wooden toy soldier in faded mustard paint, on a string round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Roman camp-prefect thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe Roman camp prefect who enforces every rule exactly because his master ordered it.",
+  "personality": "severe, exact, disciplined, loyal",
+  "expression": "an unblinking, disapproving stare",
+  "face": "a Roman face with fair skin, a long aquiline nose, high cheekbones, deep lines down the cheeks and a clean-shaven, squared chin; short silver-black hair combed neatly forward; straight dark brows over unblinking dark grey eyes",
+  "body": "mature",
+  "bodyText": "trim mature build, upright and firm, square shoulders, a flat waist, lean hard forearms, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull dark red linen tunic folded into exact pleats and drawn close to the body, short straight sleeves, a worn hem just above the knee, a wide sand-coloured cloth belt wrapped flat, black-brown cloth bindings wound evenly round the calves, plain worn sandals",
+  "palette": [
+   [
+    "dark red",
+    "#7a3a36"
+   ],
+   [
+    "sand",
+    "#bda77e"
+   ],
+   [
+    "black brown",
+    "#3e342e"
+   ]
+  ],
+  "kit": "a straight, polished vine-wood rod as long as his forearm",
+  "variant": "vine-wood rod",
+  "work": "Intimidation: the thrall master's inspector, who lines up the captives and enforces the rules",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "The prefect of a legion's marching camp",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a straight vine-wood rod",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "European fallen-count thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel European count who smiles at frightened captives and enjoys breaking their confidence slowly.",
+  "personality": "cruel, elegant, patient, arrogant",
+  "expression": "a thin, amused smile under half-lowered eyes",
+  "face": "a European face with fair, pale skin, a narrow straight nose, sharp cheekbones, a pointed clean-shaven chin and a thin smile; long, sleek wine-dark hair tucked behind one ear; finely arched brows over narrow pale green eyes",
+  "body": "hunk",
+  "bodyText": "tall hunk build, pale fair skin, a defined chest and hard abs, broad shoulders tapering to a narrow waist, long legs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, torn court coat",
+  "clothes": "a torn bottle-green velvet court coat hanging open over a bare chest and abs, its high collar frayed, velvet rubbed thin at the elbows and one cuff ripped, tight faded-black breeches and scuffed black knee boots",
+  "palette": [
+   [
+    "bottle green",
+    "#2f4d43"
+   ],
+   [
+    "black",
+    "#2f2d31"
+   ],
+   [
+    "dull ruby",
+    "#85323e"
+   ]
+  ],
+  "kit": "a short riding crop of braided black hide",
+  "variant": "braided riding crop",
+  "work": "Intimidation: the thrall master's questioner, who wears down stubborn new captives with words",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A count whose own vassals finally overthrew him",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar is joined by a chain down his bare chest to an iron manacle on each wrist, and a barred iron muzzle hangs loose on its rawhide strap just below the collar, leaving his face clear.",
+  "jobPiece": "a short braided riding crop",
+  "keepsake": "a dull ruby cufflink on his one whole cuff"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "European fortress-sentry thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow European fortress sentry who guards the cells silently and still hears the old siege.",
+  "personality": "silent, hollow, dutiful, gentle underneath",
+  "expression": "a vacant, faraway look",
+  "face": "a European face with fair skin, a strong jaw, a straight blunt nose and tired shadows under deep-set, vacant blue eyes; shorn light brown hair growing out unevenly; a patchy light brown beard; a smooth healed burn scar covers one cheek and the jaw below it, where no beard grows",
+  "body": "bara",
+  "bodyText": "towering bara build, very broad shoulders, a deep chest and sculpted abs, one huge fair-skinned arm bare",
+  "mark": "face scar: a healed burn over one cheek and the jaw",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, ragged coat",
+  "clothes": "a faded grey-blue infantry coat, scorched brown along the hem and tight across the chest, dull brass buttons hanging by threads, the right sleeve ripped away to bare the whole arm, muddy scorched-brown wool trousers and cracked marching boots",
+  "palette": [
+   [
+    "grey blue",
+    "#62718a"
+   ],
+   [
+    "scorched brown",
+    "#56453a"
+   ],
+   [
+    "dull brass",
+    "#a08646"
+   ]
+  ],
+  "kit": "a heavy iron-capped oak bar for a cell door",
+  "variant": "cell-door bar",
+  "work": "Intimidation: the thrall master's cell guard, whose silent size keeps the captives quiet",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Broken will",
+  "before": "A sentry who outlived his fortress's long siege",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron cuff on each wrist joined by a short chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy oak cell-door bar",
+  "keepsake": "a bent brass regimental button on a cord round his neck"
+ }
+]

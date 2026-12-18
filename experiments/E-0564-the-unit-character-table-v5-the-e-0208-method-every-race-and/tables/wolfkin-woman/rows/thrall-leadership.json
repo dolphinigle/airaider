@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Wolfkin harbourmistress thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed, motherly wolfkin harbourmistress who directs the loading crews without ever raising her voice.",
+  "personality": "relaxed, motherly, capable, gently teasing, unhurried",
+  "expression": "a warm, half-lidded smile, completely at ease",
+  "face": "a mature, handsome adult face with sun-tanned skin, high round cheekbones, full lips and fine laugh lines; soft blue eyes under relaxed dark brows; long sea-brown waves falling past her shoulders from under a knotted sailcloth headscarf; big brown wolf ears with cream inner fur standing clear of the scarf",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs and firm rounded arms; sun-tanned skin, a little deeper on the shoulders and forearms; a big, thick brown wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a remnant of a faded navy wool boat cloak wrapped across the body as a sleeveless bodice with a plunging shawl collar, showing cleavage and bare shoulders, tied at the side with rope-gold cord; a wide ankle-length sailcloth skirt with a row of mismatched wooden buttons down one side and a frayed hem; flat rope-soled sandals",
+  "palette": [
+   [
+    "faded navy",
+    "#505f7c"
+   ],
+   [
+    "sailcloth",
+    "#cdbf9f"
+   ],
+   [
+    "rope gold",
+    "#b5935a"
+   ]
+  ],
+  "kit": "a wooden harbour tally board marked only with plain chalk strokes",
+  "variant": "harbour tally board",
+  "work": "Leadership: steward who directs the loading crews and shares out the day's work",
+  "disposition": "Unruffled",
+  "before": "A harbourmistress who ran a busy river port",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough dark iron cuff is closed round each wrist, with no chain between them.",
+  "jobPiece": "a wooden tally board with chalk strokes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Wolfkin route-planner thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bashful wolfkin route planner who avoids meetings and arranges every journey perfectly from her desk.",
+  "personality": "bashful, precise, clever, solitary, gentle",
+  "expression": "a shy sideways glance with a faint blush and a small, uncertain smile",
+  "face": "a fine-boned adult face with indoor-pale skin, a long straight nose, a slim jaw and a faint blush over the cheekbones; periwinkle eyes half covered by an overgrown fringe; long, untidy lavender-brown hair spilling over both shoulders; soft taupe wolf ears tilted low to the sides",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, a narrow waist, light muscle, graceful neck and slender hands; smooth indoor-pale skin; a fluffy, unbrushed taupe wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rumpled full-length gown cut from a dull olive wool blanket, loose and shapeless, with a deep sagging collar that bares the neck and collarbones, and oversized biscuit cuffs folded back over the hands; two faded blue cloth map pouches tied at the hips on a biscuit cord; worn biscuit felt slippers",
+  "palette": [
+   [
+    "dull olive",
+    "#7f8058"
+   ],
+   [
+    "biscuit",
+    "#cbb389"
+   ],
+   [
+    "faded blue",
+    "#7690a6"
+   ]
+  ],
+  "kit": "a large folded route map drawn in ink pictures of hills, rivers and dotted trails, with no writing",
+  "variant": "folded route map",
+  "work": "Leadership: steward who plans the supply runs and the crews' journeys",
+  "disposition": "Shy",
+  "before": "A route planner for a large caravan house",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar is tied round her neck, plain and without a ring.",
+  "jobPiece": "a folded route map",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Wolfkin army-quartermaster thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A stern wolfkin quartermaster who counts every sack twice and lets no sentiment change the sum.",
+  "personality": "stern, exact, unsentimental, proud, controlled",
+  "expression": "a cold, level stare with her mouth set in a firm line",
+  "face": "a striking, severe adult face with deep brown skin, sharp high cheekbones, a strong straight nose and full, unsmiling lips; cold grey eyes under straight black brows; black hair in a severe cropped bob that ends at the cheekbones, with a blunt, exact edge; upright, sleek black wolf ears",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure, a full bust, a clear waist, round hips and strong forearms, held very straight; smooth deep brown skin; a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry supply officer's jacket",
+  "clothes": "a patched mustard-grey wool supply officer's jacket, closely fitted and buttoned to a stiff collar, its dull red epaulettes torn and one hanging by threads, sleeves cut off at the elbow; a wide dull red cloth belt buttoned at the waist; a long, straight iron-grey skirt with a scuffed hem and a short back slit; worn black ankle boots",
+  "palette": [
+   [
+    "mustard grey",
+    "#94875f"
+   ],
+   [
+    "iron",
+    "#5f6265"
+   ],
+   [
+    "dull red",
+    "#8f4742"
+   ]
+  ],
+  "kit": "a thick supply ledger with a plain, blank cover",
+  "variant": "supply ledger",
+  "work": "Leadership: steward who controls the stores and sets each crew's rations",
+  "disposition": "Cold",
+  "before": "An army quartermaster who supplied a long siege",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy, rough dark iron bracer encloses each bare forearm from wrist to mid-forearm, the two joined by a short thick chain, and a riveted iron collar sits round her neck over the jacket collar, its front smooth and plain all the way round.",
+  "jobPiece": "a thick supply ledger with a blank cover",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Wolfkin expedition-guide thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively wolfkin expedition guide who gets every work crew moving before the sun is up.",
+  "personality": "lively, tireless, encouraging, loud, brave",
+  "expression": "a wide, bright grin with one small fang showing",
+  "face": "a lively adult face with caramel skin, a strong jaw, a broad, short nose, deep dimples and thick expressive brows; bright hazel eyes; fluffy brown hair in a windswept high tail with loose strands at the temples; perked tawny wolf ears with pale inner fur; one small fang in her grin",
+  "body": "curvy",
+  "bodyText": "a fit hourglass figure, a full bust, a clear waist with light muscle on the stomach, round hips and sturdy walker's thighs; warm caramel skin; a fluffy tawny wolf tail, always wagging",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short breeches",
+  "clothes": "a faded sunflower wool riding waistcoat cropped at the ribs and worn open over a snug saddle-brown cloth chest wrap, arms and midriff bare; short saddle-brown breeches ending high on the thigh, patched in sunflower cloth and fastened with two buckles at the waist; scuffed brown knee-high boots with folded tops",
+  "palette": [
+   [
+    "faded sunflower",
+    "#d1a94a"
+   ],
+   [
+    "saddle brown",
+    "#7d5a3c"
+   ],
+   [
+    "signal red",
+    "#bb4b3d"
+   ]
+  ],
+  "kit": "a brass hand bell with a worn wooden handle",
+  "variant": "brass hand bell",
+  "work": "Leadership: crew leader who wakes, gathers and drills the work crews",
+  "disposition": "Cheerful survivor",
+  "before": "A guide who led expeditions over the mountains",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a brass hand bell",
+  "keepsake": "a signal-red neckerchief from her guiding days"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Wolfkin council-clerk thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry wolfkin council clerk who volunteers for every duty and quietly counts each promotion.",
+  "personality": "ambitious, polite, observant, calculating, hard-working",
+  "expression": "a polite, closed-lipped smile with sharp, measuring eyes",
+  "face": "an elegant, angular adult face with fair skin, a narrow chin, a slim, slightly pointed nose and arched copper brows; keen amber eyes; copper-brown hair in a neat French twist with one thin strand loose at the cheek; trim, pointed copper wolf ears turned forward",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle and straight shoulders; smooth fair skin; a trim, well-brushed copper wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted clerk's tailcoat",
+  "clothes": "a faded plum-grey wool clerk's cutaway coat, tight through the waist with short worn tails behind, dull brass buttons with one missing, elbows neatly patched; a chalk-white linen shirt with a high neckband under it; fitted long plum-grey trousers with thin chalk stripes, shiny with wear at the knees; scuffed black buckled shoes",
+  "palette": [
+   [
+    "plum grey",
+    "#6f6073"
+   ],
+   [
+    "chalk stripe",
+    "#d2ccc6"
+   ],
+   [
+    "brass",
+    "#ad8a45"
+   ]
+  ],
+  "kit": "a bundle of iron and brass storeroom keys on a large ring",
+  "variant": "bundle of keys",
+  "work": "Leadership: under-steward who holds the storeroom keys and hands out the duties",
+  "disposition": "Schemer",
+  "before": "A council clerk who rose fast at city hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles close round both wrists with a short chain between them, and a thin hammered iron collar circles her neck above the neckband, its front smooth and plain all the way round.",
+  "jobPiece": "a bundle of storeroom keys on a ring",
+  "keepsake": "a brass seal ring with a blank face, worn on a string round her neck"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Wolfkin silver-weigher thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless wolfkin silver weigher who serves each buyer exactly and never shows an opinion.",
+  "personality": "composed, exact, obedient, discreet",
+  "expression": "a calm, level gaze with closed, neutral lips",
+  "face": "fair, clear skin; a refined adult oval face with high cheekbones, a straight slim nose and pale, fine brows; cool silver eyes with slit pupils under long white lashes; pearl-white hair in a sleek low tail with a straight fringe; upright white wolf ears with pale grey inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; fair skin; a smooth, well-groomed white wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a pearl-grey sacking tunic-dress pressed as neatly as fine cloth, with flat pleats down the front, a small graphite stand-up neckline, narrow wrist-length sleeves and hidden side ties drawing it close to the waist; a straight knee-length hem with a thin worn edge, bare calves and plain graphite cloth shoes",
+  "palette": [
+   [
+    "pearl grey",
+    "#b3b2ae"
+   ],
+   [
+    "graphite",
+    "#55585e"
+   ],
+   [
+    "dull silver",
+    "#9aa0a5"
+   ]
+  ],
+  "kit": "a small pair of brass hand scales with two shallow pans",
+  "variant": "brass hand scales",
+  "work": "Negotiation: weighs silver and settles fair payment for buyers at the trading house",
+  "disposition": "Perfectly trained",
+  "before": "A silver weigher at a royal mint",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of dark, rough iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "small brass hand scales",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Wolfkin silk-dealer thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced wolfkin silk dealer who makes each customer feel like her only one.",
+  "personality": "seductive, attentive, confident, persuasive",
+  "expression": "a slow, inviting half-smile under lowered lashes",
+  "face": "smooth bronze skin; a striking mature face with sculpted cheekbones, a softly arched nose, full lips and one finely arched brow; jade-green eyes with slit pupils and dark lashes; long green-black hair in deep waves swept over one side; sleek black wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs; smooth bronze shoulders, arms and back; a sleek, glossy black wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk halter sheath dress",
+  "clothes": "a faded emerald silk halter sheath with black silk side panels, its wide straps crossed at the base of the throat, shoulders and arms bare, cut close down to the knee and ending in a fluted black hem; copper-thread seams snagged and rubbed dull, one side neatly mended; worn black cloth slippers",
+  "palette": [
+   [
+    "faded emerald",
+    "#3f6b5a"
+   ],
+   [
+    "black silk",
+    "#2f3034"
+   ],
+   [
+    "copper",
+    "#b0724a"
+   ]
+  ],
+  "kit": "a folded bolt of copper-coloured silk",
+  "variant": "bolt of silk",
+  "work": "Negotiation: sells silk and fine cloth to wealthy buyers at the trading house",
+  "disposition": "Charmer",
+  "before": "A silk dealer who supplied noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A slender collar of dark rawhide sits high on her neck above the crossed straps, its front smooth and plain all the way round.",
+  "jobPiece": "a folded bolt of silk",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Wolfkin scrap-trader thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A brash wolfkin scrap trader who led a market gang and laughs at every command.",
+  "personality": "brash, defiant, streetwise, loyal to her own",
+  "expression": "a hard glare over a mocking, gold-fanged sneer",
+  "face": "tan skin; a tough, handsome adult face with a strong jaw, a broad straight nose and thick dark brows; burning orange eyes with slit pupils; bleached-blond hair with dark roots in a rough, choppy wolf cut to the neck; scruffy brown wolf ears; one upper fang capped in gold",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders, hard arms, a defined stomach and strong thighs; tan skin; a scruffy brown wolf tail",
+  "mark": "fang or ear: one upper fang capped in gold",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oil-black sleeveless market vest with its collar ripped away, hanging open over tight faded-orange cloth bindings round the chest, her arms and stomach bare; wide rust-brown work trousers held up by a single strap, patched at the knees and frayed over heavy scuffed hide boots",
+  "palette": [
+   [
+    "oil black",
+    "#3f3d3c"
+   ],
+   [
+    "faded orange",
+    "#bd7446"
+   ],
+   [
+    "rust brown",
+    "#7c4c36"
+   ]
+  ],
+  "kit": "a small, heavy sack of scrap iron, bent hinges and broken horseshoes poking from its neck",
+  "variant": "scrap-iron sack",
+  "work": "Negotiation: haggles over scrap iron and salvaged goods at the trading house",
+  "disposition": "Defiant",
+  "before": "A scrap trader who led a market gang",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough, dark iron chain is wound twice round her torso, pulled taut across her upper chest and ribs and pinning both flexed upper arms to her sides, with one thick iron cuff on her left wrist and another on her right.",
+  "jobPiece": "a sack of scrap iron",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Wolfkin flower-seller thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, trusting wolfkin flower seller who charms every customer simply by being honest.",
+  "personality": "sunny, trusting, honest, easily distracted",
+  "expression": "a wide, open smile with bright, friendly eyes",
+  "face": "peach-fair skin with warm rosy cheeks; a soft, pretty adult face with defined cheekbones, a gently rounded nose and a generous mouth; bright blue eyes; fluffy pale lemon hair to the shoulders with a loose side parting; lemon-cream wolf ears with white inner fur",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure, a full bust, a clear waist and round hips; peach-fair skin; a very fluffy, rounded lemon-cream wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, loose pinafore smock unevenly dyed petal pink with flower juice, with a wide ruffled neckline showing the collarbones, gathered elbow-length sleeves and two big leaf-grey patch pockets; the mended hem falls to mid-calf over a leaf-grey underskirt and simple woven straw shoes",
+  "palette": [
+   [
+    "petal pink",
+    "#d0a0a0"
+   ],
+   [
+    "leaf grey",
+    "#93a08a"
+   ],
+   [
+    "daisy yellow",
+    "#d9b84f"
+   ]
+  ],
+  "kit": "a shallow wicker basket of freshly cut daisies, poppies and cornflowers",
+  "variant": "cut-flower basket",
+  "work": "Negotiation: sells cut flowers and garden goods to customers at the trading house",
+  "disposition": "Cheerful survivor",
+  "before": "A flower seller in a busy cathedral town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of cut flowers",
+  "keepsake": "a daisy-yellow ribbon bow tied at the side of her hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Wolfkin land-agent thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A gracious wolfkin land agent who smiles over every contract and always knows its weak clause.",
+  "personality": "gracious, shrewd, patient, calculating",
+  "expression": "a polite, knowing smile with sharp, watchful eyes",
+  "face": "light olive skin; an elegant adult face with a high-bridged nose, a pointed chin, angled dark brows and a small, precise mouth; sharp olive-green eyes; dark chestnut hair in a braided crown with a loose tail falling behind; neat chestnut wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; light olive shoulders and arms; a smooth chestnut wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered robe-dress with a waist window and side slit",
+  "clothes": "a faded teal damask robe-dress that leaves one shoulder bare and covers the other with a long, draped sleeve, with a narrow window at one side of the waist edged in old-brass braid; a long skirt with a parchment-pleated side slit to mid-thigh, its damask rubbed thin and its hem frayed; flat scuffed teal shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#4f8087"
+   ],
+   [
+    "old brass",
+    "#a98a4c"
+   ],
+   [
+    "parchment",
+    "#d9cba8"
+   ]
+  ],
+  "kit": "a blank rolled parchment contract tied with a plain cord",
+  "variant": "rolled contract",
+  "work": "Negotiation: brokers land leases and supply contracts at the trading house",
+  "disposition": "Schemer",
+  "before": "A land agent for rival noble estates",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle closes round each wrist, the two joined by a fine iron chain, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a blank rolled contract",
+  "keepsake": ""
+ }
+]

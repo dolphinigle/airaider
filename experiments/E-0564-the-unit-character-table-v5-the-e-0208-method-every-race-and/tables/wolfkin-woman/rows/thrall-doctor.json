@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Wolfkin eye-healer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed wolfkin eye healer whose hands never tremble and whose face never gives bad news.",
+  "personality": "composed, precise, distant, quietly caring",
+  "expression": "cool, level gaze, lips closed, no hint of feeling",
+  "face": "an adult, fine-boned oval face with porcelain skin, high cheekbones, a straight narrow nose and thin pale brows; clear aquamarine eyes with slit pupils; pale mint-blond hair smoothed into a low chignon, one fine strand loose at the temple; upright pale mint-cream wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, porcelain skin, a tidy pale mint-cream wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "healer's fitted tunic",
+  "clothes": "a faded mint oculist's tunic cut close to the waist, a diagonal row of dull steel buttons from shoulder to hip, a tall stiff collar and long narrow sleeves with frayed cuffs, over a narrow clinic-white skirt to mid-calf with a mended hem, worn grey cloth shoes",
+  "palette": [
+   [
+    "faded mint",
+    "#a3bdab"
+   ],
+   [
+    "clinic white",
+    "#dfdbcd"
+   ],
+   [
+    "steel",
+    "#77808a"
+   ]
+  ],
+  "kit": "a round magnifying lens in a steel rim with a short handle",
+  "variant": "magnifying lens",
+  "work": "Doctor: examines and treats eyes in the infirmary",
+  "disposition": "Cold",
+  "before": "An eye healer who served a wealthy city",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits close above her tunic collar, its front smooth and plain all the way round.",
+  "jobPiece": "a round steel-rimmed magnifying lens",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Wolfkin ward-nurse thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A devoted wolfkin ward nurse who sits with the recovering and loves her household like family.",
+  "personality": "devoted, gentle, patient, steadfast",
+  "expression": "a tender, close-lipped smile with soft eyes",
+  "face": "an adult, softly rounded face with warm brown skin, full lips, a broad soft nose and a faint natural blush; tender amber eyes under thick dark lashes; wavy dark-brown hair gathered in a thick side tail over one shoulder; large dark-brown wolf ears with tan inner fur",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded arms, warm brown skin, a plush dark-brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "nurse's dress",
+  "clothes": "a faded cornflower-blue nurse's dress with a small round collar, short cuffed sleeves and a full pleated skirt below the knee, a wide white apron with two deep mended pockets, a short plain white cap set between her ears, darned white stockings and scuffed brown shoes",
+  "palette": [
+   [
+    "faded cornflower",
+    "#8ca3c4"
+   ],
+   [
+    "apron white",
+    "#e1dccd"
+   ],
+   [
+    "soft coral",
+    "#cf8f7e"
+   ]
+  ],
+  "kit": "a wooden tray of folded clean linen",
+  "variant": "linen tray",
+  "work": "Doctor: tends recovering patients on the infirmary ward",
+  "disposition": "Devoted",
+  "before": "A night nurse in a town hospital",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden tray of folded linen",
+  "keepsake": "a soft coral knitted bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Wolfkin barber-surgeon thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical wolfkin barber-surgeon who declares war on every fever and usually wins.",
+  "personality": "theatrical, fearless, proud, skilled",
+  "expression": "a grand, daring smirk with one brow raised",
+  "face": "an adult, striking face with light tan skin, a pointed chin, a slim arched nose and sharp dark brows; intense violet eyes; long layered black hair with one bold white forelock falling beside her cheek; tall black wolf ears and a small fang showing in her smirk",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light tan skin, a huge bushy black wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tattered dark-red surgeon's mantle with a high torn collar and ragged knee-length edges, worn open over snug grey-linen chest bindings, her midriff bare, above a long midnight-blue skirt with a frayed hem held by a wide cloth belt, grey foot wraps",
+  "palette": [
+   [
+    "tattered dark red",
+    "#7e3a3c"
+   ],
+   [
+    "grey linen",
+    "#a5a199"
+   ],
+   [
+    "midnight",
+    "#3d3f52"
+   ]
+  ],
+  "kit": "a slim, plain brass lancet case with a hinged lid",
+  "variant": "lancet case",
+  "work": "Doctor: treats fevers and performs small surgery in the infirmary",
+  "disposition": "Dramatic",
+  "before": "A travelling barber-surgeon who treated fevers at fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single frayed cord is knotted round her left wrist.",
+  "jobPiece": "a slim brass lancet case",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Wolfkin wound-washer thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working wolfkin wound washer who boils every cloth herself and is always last to bed.",
+  "personality": "hard-working, thorough, modest, kind",
+  "expression": "an eager, focused look with a small willing smile",
+  "face": "an adult, open square-jawed face with deep tan skin flushed from steam, a short straight nose, strong brows and dimpled cheeks; bright brown eyes; short practical brown curls pushed back under an oatmeal cloth headband; brown wolf ears with darker tips",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, a full bust, a clear waist, round hips, firm working forearms, sturdy calves, deep tan skin, a medium-length brown wolf tail",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a steam-grey sackcloth apron dress tied at both shoulders, its snug bodice belted with a twisted soap-blue cloth over a short-sleeved oatmeal undershirt, the knee-length skirt patched in soap blue and damp along the frayed hem, bare calves and plain rope sandals",
+  "palette": [
+   [
+    "steam grey",
+    "#a9adab"
+   ],
+   [
+    "soap blue",
+    "#8199a8"
+   ],
+   [
+    "oatmeal",
+    "#cfc1a2"
+   ]
+  ],
+  "kit": "a wide tin basin of warm water with a clean cloth over the rim",
+  "variant": "washing basin",
+  "work": "Doctor: washes wounds and boils dressings in the infirmary",
+  "disposition": "Earnest worker",
+  "before": "A laundress who washed wounds at a pilgrim hospice",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Dark, rough iron fetters close round both ankles, joined by a short iron chain.",
+  "jobPiece": "a wide tin basin of warm water",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Wolfkin shoulder-setter thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An unshakable wolfkin shoulder-setter, once a wrestling trainer, who jokes patients through the worst.",
+  "personality": "unshakable, easy-going, good-humoured, direct",
+  "expression": "a relaxed, lopsided grin with steady eyes",
+  "face": "an adult, handsome face with golden-tan skin, a strong jaw, a broad straight nose and a wide mouth; easy orange-brown eyes under thick straight brows; short, thick, tousled dark-teal hair with a cowlick over the forehead; dark grey wolf ears with pale inner fur",
+  "body": "athletic",
+  "bodyText": "tall, with toned, sporty muscle, broad firm shoulders, strong arms, a defined stomach, powerful thighs, golden-tan skin, a strong dark grey wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "an open-front top",
+  "clothes": "a faded sea-blue wrestling trainer's robe, hip-length with the sleeves torn away, hanging open down to a broad red-clay cloth belt over a tight sand-coloured chest wrap, bare arms and stomach showing, with loose sand trousers patched at the knees and gathered at the ankles, bare feet",
+  "palette": [
+   [
+    "faded sea blue",
+    "#5f8ba0"
+   ],
+   [
+    "sand",
+    "#cdb78d"
+   ],
+   [
+    "red clay",
+    "#a25d46"
+   ]
+  ],
+  "kit": "a squat clay jar of muscle balm with a cloth-tied lid",
+  "variant": "muscle-balm jar",
+  "work": "Doctor: sets joints and eases strained muscles in the bathhouse",
+  "disposition": "Unruffled",
+  "before": "A wrestling trainer who set her fighters' shoulders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough hide cuff is tied round each wrist, the two joined by a length of rope, and a riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a squat clay jar of muscle balm",
+  "keepsake": ""
+ }
+]

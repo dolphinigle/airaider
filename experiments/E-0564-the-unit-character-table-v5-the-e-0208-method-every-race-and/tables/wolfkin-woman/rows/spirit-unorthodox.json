@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Wolfkin burial-shroud saint",
+  "archetypeFamily": "holy saint",
+  "twist": "A tranquil wolfkin who carries the lost dead in her glowing shroud and guides them home.",
+  "personality": "tranquil, compassionate, patient, unafraid",
+  "expression": "a soft, peaceful smile with calm, lowered eyes",
+  "face": "a serene adult face with fair skin, a gentle oval shape, full soft lips and long dark lashes; luminous pale-blue eyes; long dark-grey hair in gentle waves, parted to one side and falling past her shoulders; upright mid-grey wolf ears with paler inner fur",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, a soft waist, wide hips and soft strong thighs; smooth fair skin; a long, thick mid-grey wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "burial sister's robe",
+  "clothes": "a long dusk-blue wool burial sister's robe with wide sleeves and a modest round neckline, a candle-cream mantle resting over both shoulders, a knotted moss-green cord at the waist, soft dusk-blue cloth shoes; only her face, throat and hands show",
+  "palette": [
+   [
+    "dusk blue",
+    "#555a78"
+   ],
+   [
+    "grave moss",
+    "#96aa78"
+   ],
+   [
+    "candle cream",
+    "#f5e1b9"
+   ]
+  ],
+  "kit": "a long, softly glowing cream burial shroud with small pale ghost lights sheltered in its folds",
+  "variant": "glowing ghost shroud",
+  "work": "tailoring: washes, mends and hems the company's linen and blankets in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Wolfkin ghost-contract notary",
+  "archetypeFamily": "schemer",
+  "twist": "A discreet wolfkin notary who signs contracts with ghosts and knows what each of them still wants.",
+  "personality": "discreet, shrewd, patient, courteous",
+  "expression": "a faint, knowing smile with steady, measuring eyes",
+  "face": "a refined adult face with pale olive skin, a narrow jaw, high cheekbones, a straight nose, thin arched brows and plum-tinted lips; patient ghost-green eyes, slightly narrowed; glossy black hair parted exactly in the middle and drawn into a low knot at the nape; neat, pointed dark grey wolf ears",
+  "body": "slender",
+  "bodyText": "slim and upright, a long neck, a narrow waist, long legs and light muscle; smooth pale olive skin; a sleek, well-brushed dark grey wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "notary's fitted jacket and pencil skirt",
+  "clothes": "a tight black wool notary's jacket with a nipped waist, narrow sleeves and small ghost-green glass buttons, a plum silk cravat folded high at the throat, a long black pencil skirt to mid-calf with a short slit behind, black stockings and low-heeled buckled shoes; covered from neck to ankle with every line fitted",
+  "palette": [
+   [
+    "notary black",
+    "#2b2a30"
+   ],
+   [
+    "ghost green",
+    "#a7e3bf"
+   ],
+   [
+    "plum",
+    "#6d3157"
+   ]
+  ],
+  "kit": "a white bone quill with a ghost-green glowing tip and a slim black leather case of blank parchment scrolls sealed in plum wax, thin wisps of green spirit light curling from the seals",
+  "variant": "ghost-binding contracts",
+  "work": "negotiation: brokers the company's hiring terms and trade agreements at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Wolfkin road-spirit wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming wolfkin who sings to the spirits of old roads and lets them choose her direction.",
+  "personality": "carefree, curious, trusting, independent",
+  "expression": "an easy half-smile with a faraway look",
+  "face": "a warm, open adult face with sun-tanned skin, a light dusting of freckles, broad cheekbones, a slightly upturned nose and a wide mouth; wandering teal eyes under straight, thick brows; long dark-brown hair in many thin braids tied with bits of red thread, falling loose around her shoulders; grey-brown wolf ears, one tipping outward",
+  "body": "slender",
+  "bodyText": "lean and long-legged from years of walking, a narrow waist, light muscle in the calves and shoulders; sun-tanned skin; a shaggy grey-brown wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "patched travelling cloak",
+  "clothes": "a loose, road-dust-coloured wool travelling cloak with large hand-sewn patches of red cloth, over a plain long-sleeved sand-coloured shirt, very wide road-dust linen trousers gathered into worn ankle boots, and a long twilight-teal scarf wound once round the neck with its ends trailing behind; only her face, throat and hands show",
+  "palette": [
+   [
+    "road dust",
+    "#b39b78"
+   ],
+   [
+    "patch red",
+    "#b8483a"
+   ],
+   [
+    "twilight teal",
+    "#3e7483"
+   ]
+  ],
+  "kit": "a long braided cord strung with smooth, humming spirit stones, each lit from within by a soft teal glow",
+  "variant": "humming spirit stones",
+  "work": "survival: gathers wild herbs, roots and berries for the camp's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Wolfkin ghost-mask theatre star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A bewitching wolfkin theatre star whose painted masks hold famous actresses' ghosts that fight beside her.",
+  "personality": "charismatic, passionate, proud, generous",
+  "expression": "a bold, captivating smile with one brow raised",
+  "face": "a striking adult face with light brown skin, a heart-shaped outline, strong dark brows, a small beauty spot beside her full burgundy-painted lips and a fine line of gold paint on her eyelids; large, expressive green eyes; glossy black-cherry hair swept into a grand side roll, the rest curling over one shoulder; velvety dark brown wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and graceful arms; smooth light brown skin; a full, glossy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front stage doublet",
+  "clothes": "a burgundy velvet stage doublet with curtain-gold braid, open in a deep V to the waist over a boned, fully lined bodice of cream lace, one long puffed sleeve and the other arm and shoulder bare, a gold sash belt, and full, pleated powder-cream theatre trousers over heeled burgundy shoes; her collarbones, cleavage and one whole arm show",
+  "palette": [
+   [
+    "theatre burgundy",
+    "#8e1f3f"
+   ],
+   [
+    "curtain gold",
+    "#cfa445"
+   ],
+   [
+    "powder cream",
+    "#f9ead9"
+   ]
+  ],
+  "kit": "a set of three painted theatre masks with gold ribbons, one laughing, one weeping and one furious, pale golden ghost light glowing behind their empty eyes",
+  "variant": "haunted theatre masks",
+  "work": "artistry: sings and acts the leading roles on the tavern stage"
+ }
+]

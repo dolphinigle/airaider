@@ -1,0 +1,153 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Orc hot-tempered boxer",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered orc boxer who helps beaten opponents up and insists he only tripped.",
+  "personality": "hot-tempered, proud, easily flustered, secretly kind",
+  "expression": "an embarrassed scowl, cheeks flushed, eyes glancing aside",
+  "face": "a handsome adult orc face with light moss-green skin and a dark flush over the cheeks and pointed ears; short spiky dark red hair, sharp angled dark red brows, amber eyes, a straight strong nose, a clean-shaven square jaw and two small neat white tusks",
+  "body": "hunk",
+  "bodyText": "athletic, muscular hunk build with broad shoulders, firm pecs, a defined stomach and a trim waist, light moss-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped boxer's jacket",
+  "clothes": "a cropped quilted coral training jacket ending just under the chest, with a padded stand collar, blush-red piping and sleeves pushed to the elbows, the whole stomach bare; fitted white wool breeches laced at the knee, under a plain narrow red belt with nothing hanging from it; blush-red cloth hand wraps up to mid-forearm; soft white ankle boots with red laces",
+  "palette": [
+   [
+    "coral",
+    "#ff7f5c"
+   ],
+   [
+    "boxer white",
+    "#f6f4f2"
+   ],
+   [
+    "blush red",
+    "#b8233f"
+   ]
+  ],
+  "kit": "no weapon, only his fists bound in thick blush-red cloth wraps",
+  "variant": "bandaged boxing fists",
+  "work": "Cooking: kneads the heavy bread dough in the camp kitchen",
+  "lowerGarment": "fitted white wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Orc belt-wrestling novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest orc wrestling novice who loses often, learns quickly and always bows politely.",
+  "personality": "earnest, polite, eager, persistent",
+  "expression": "a bright, determined smile, eyes wide open and attentive",
+  "face": "a friendly young adult orc face with warm jade-green skin; black hair pulled up into a small neat topknot, thick straight black brows, eager brown eyes, a broad soft nose, full clean-shaven cheeks, a strong wide jaw and short blunt tusks",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick arms and massive thighs, smooth jade-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling loincloth",
+  "clothes": "bare-chested and bare-bellied; a snug leaf-green cotton wrestling loincloth wound thick around the hips as a grip belt and knotted at the back, with nothing hanging from it; wide brick-pink cloth wristbands; white linen tape around the ankles and insteps, toes bare",
+  "palette": [
+   [
+    "novice leaf",
+    "#4c9a3a"
+   ],
+   [
+    "tape white",
+    "#ece9e2"
+   ],
+   [
+    "brick pink",
+    "#e0705a"
+   ]
+  ],
+  "kit": "no weapon, only his bare hands and the thick grip belt of his wrestling loincloth",
+  "variant": "belt-grip wrestling",
+  "work": "Cooking: stirs the great porridge pots and serves in the mess hall",
+  "lowerGarment": "a snug leaf-green cotton wrestling loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Orc silent pit champion",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc pit champion who waits, steps in once and ends it with an elbow.",
+  "personality": "silent, patient, disciplined, fearless",
+  "expression": "a level, unreadable stare, mouth closed",
+  "face": "a hard, handsome orc face with dark pine-green skin; a smooth shaved head, a short dense black beard trimmed square, heavy straight brows, deep-set still grey eyes, high sharp cheekbones, a broad flat-bridged nose and long thick ivory tusks",
+  "body": "bara",
+  "bodyText": "towering bara build with huge pecs, sculpted abs, a thick neck, massive shoulders and powerful thighs, dark pine-green skin; four long, healed, paler claw scars slant across the chest",
+  "mark": "body scar: four claw scars across the chest",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fight trunks",
+  "clothes": "bare scarred chest and bare legs; braided dull-red cord armbands tight around both upper arms; short fitted ochre cotton fight trunks with broad black side panels and a flat black waistband with nothing hanging from it; black cloth wraps over the elbows and knees; bare feet",
+  "palette": [
+   [
+    "fight ochre",
+    "#c98a2b"
+   ],
+   [
+    "pit black",
+    "#1e1d1f"
+   ],
+   [
+    "dull red",
+    "#8b2f2a"
+   ]
+  ],
+  "kit": "no weapon, only his elbows and knees bound in hard black cloth wraps",
+  "variant": "elbow and knee strikes",
+  "work": "Mining: breaks and hauls heavy stone blocks in the quarry",
+  "lowerGarment": "short fitted ochre cotton fight trunks with broad black side panels"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Orc peaceful porter",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A peaceful orc porter who hates brawling but stands up whenever someone smaller is pushed.",
+  "personality": "peaceful, modest, protective, dependable",
+  "expression": "a worried, gentle look with raised brows and a small uncertain smile",
+  "face": "a kind, rugged orc face with olive-green skin; short flat dark brown hair, a thick full dark brown beard, bushy brows tilted up in the middle, worried hazel eyes with soft creases, a large rounded nose and short wide tusks half hidden in the beard",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with a wide, thick chest, a solid soft belly, very broad back and shoulders and thick forearms, olive-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "thick sweater straining over the arms and belly",
+  "clothes": "a thick blue-grey cable-knit wool porter's sweater stretched over the chest, belly and upper arms, sleeves rolled above the forearms, with a ticket-cream linen shirt collar and cream turned-back cuffs showing; sturdy crate-brown wool trousers fitted at the thighs; a wide brown leather back-support belt; heavy brown work boots",
+  "palette": [
+   [
+    "porter blue",
+    "#64809b"
+   ],
+   [
+    "crate brown",
+    "#7c5536"
+   ],
+   [
+    "ticket cream",
+    "#f3e9cf"
+   ]
+  ],
+  "kit": "no weapon, only his huge bare open hands",
+  "variant": "open-handed shoves",
+  "work": "Athletics: carries crates and stacks logs in the Work Yard"
+ }
+]

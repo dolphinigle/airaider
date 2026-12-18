@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Wolfkin battle-hymn leader",
+  "archetypeFamily": "idol / diva",
+  "twist": "A commanding wolfkin hymn leader whose deep voice carries a whole army through its darkest hour.",
+  "personality": "commanding, passionate, generous, proud",
+  "expression": "a proud, radiant smile with a steady gaze",
+  "face": "dark brown skin, a mature oval face with high rounded cheekbones, a broad soft nose and full plum-tinted lips; radiant amber eyes under strong arched brows; voluminous black curls to the shoulders held back by a smooth gold band; tall black wolf ears",
+  "body": "voluptuous",
+  "bodyText": "tall voluptuous build, a very full bust, a defined waist, wide hips and soft strong thighs, smooth dark brown skin, a thick black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown",
+  "clothes": "a plum-red velvet choir gown cut close from shoulder to knee and flaring into a mermaid hem, a deep square neckline over a firm structured bodice, a peach-gold satin stole with plain embroidered edges, long fluted pale blue sleeves, plum heeled shoes",
+  "palette": [
+   [
+    "choir plum-red",
+    "#961955"
+   ],
+   [
+    "peach gold",
+    "#fac382"
+   ],
+   [
+    "morning blue",
+    "#a0c8eb"
+   ]
+  ],
+  "kit": "a short gilded choir baton with a glowing amber tip, its warm golden light swelling with her battle hymns",
+  "variant": "battle hymns",
+  "work": "Artistry: sings and leads the evening chorus on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Wolfkin prophet of the final dawn",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic wolfkin who calls herself the prophet of the final dawn and preaches loudly in battle.",
+  "personality": "dramatic, fervent, fearless, loud, sincere",
+  "expression": "a wide, blazing-eyed grin of total conviction",
+  "face": "tan skin, a striking adult heart-shaped face with a pointed chin, a straight narrow nose and a wide expressive mouth; fervent dawn-pink eyes lined in dark red; long wild white-blonde hair in windswept layers, uneven strands over the brow; pale cream wolf ears with ruffled fur",
+  "body": "curvy",
+  "bodyText": "hourglass figure, a full bust, a clear waist, round hips and firm legs, warm tan skin, a big shaggy pale cream wolf tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged robe with open sides",
+  "clothes": "a ragged prophet's robe in broad red and aged-ivory panels, bare shoulders, sides open from underarm to hip and laced with dawn-pink cords over a fitted ivory bandeau and short red breeches, frayed calf-length hem, a wide flat gilded collar of sun rays lying on the collarbones, strapped sandals",
+  "palette": [
+   [
+    "prophet red",
+    "#c63a2b"
+   ],
+   [
+    "aged ivory",
+    "#eee0bd"
+   ],
+   [
+    "dawn pink",
+    "#f2a08f"
+   ]
+  ],
+  "kit": "a shoulder-high wooden staff topped with a small gilded sun disc that flares with dawn-pink light at her prophecies",
+  "variant": "thundering prophecies",
+  "work": "Lore: keeps the company's chronicle and copies old prophecies as a scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Wolfkin temple servant",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid wolfkin temple servant who smiles, obeys and repeats the same soft blessing to all.",
+  "personality": "placid, obedient, gentle, tireless",
+  "expression": "a soft, fixed smile with calm, empty eyes",
+  "face": "fair, even skin, a smooth, slender adult face with a long delicate nose, fine level brows and pale rose lips; blank lilac eyes with heavy lashes and little shine; perfectly straight pale-grey hair to the mid-back, parted in the centre and tucked behind the shoulders; neat pale grey wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair unblemished skin, a sleek, well-brushed pale grey wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted temple tunic dress",
+  "clothes": "a spotless shell-pink temple tunic dress fitted smoothly from shoulder to hip, long narrow sleeves, a high stiff cool-grey collar, a muted green sash wound flat at the waist, a straight knee-length skirt, cool-grey gloves and stockings, soft pink slippers",
+  "palette": [
+   [
+    "shell pink",
+    "#f5d7d7"
+   ],
+   [
+    "cool grey",
+    "#a5afb4"
+   ],
+   [
+    "muted green",
+    "#6e9669"
+   ]
+  ],
+  "kit": "a small silver offering bowl filled with pale, softly glowing water for her repeated blessings",
+  "variant": "offering-bowl blessings",
+  "work": "Cooking: ladles out soup and bread in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Wolfkin siege-survivor pilgrim guard",
+  "archetypeFamily": "tough survivor",
+  "twist": "A stubborn wolfkin who outlived a long siege on prayer alone and still guards pilgrims with it.",
+  "personality": "stubborn, enduring, protective, blunt",
+  "expression": "a firm, level stare with a set jaw",
+  "face": "dark tan, sun-weathered skin, a lean, handsome adult face with a square jaw, hollow cheeks, a strong straight nose and thick brows; unbroken grey eyes; sandy-brown hair dragged into a rough short tail, loose ends at the temples; sandy grey wolf ears",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, firm shoulders, defined arms, a flat strong stomach and strong thighs, dark tan skin, a coarse sandy grey wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate with bare arms",
+  "clothes": "a dented dull-iron chest plate buckled over a sleeveless dark grey padded vest, bare muscular arms with plain iron wrist guards, a long frayed yellow vow-scarf wound at the neck, loose dusty violet wool trousers tucked into worn iron-capped boots",
+  "palette": [
+   [
+    "siege iron",
+    "#646469"
+   ],
+   [
+    "vow yellow",
+    "#e6be32"
+   ],
+   [
+    "dusty violet",
+    "#7d5a8c"
+   ]
+  ],
+  "kit": "a shoulder-high iron staff hung with small relic cases and yellow vow ribbons, glowing faintly with her whispered vows",
+  "variant": "relic-hung iron staff",
+  "work": "Mining: breaks and hauls building stone in the quarry"
+ }
+]

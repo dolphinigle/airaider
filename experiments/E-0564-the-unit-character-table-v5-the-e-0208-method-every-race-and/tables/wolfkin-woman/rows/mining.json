@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Wolfkin deep-tunnel digger",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, dependable wolfkin who digs the deepest tunnels and always stands nearest the dark.",
+  "personality": "silent, dependable, brave, patient",
+  "expression": "calm, level gaze, lips closed",
+  "face": "dark brown skin, a strong adult face with high cheekbones, a broad straight nose and full lips; short black braids tied back at the nape; upright black wolf ears; steady copper eyes under straight brows",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm round shoulders, strong defined arms, a flat hard stomach and powerful thighs; dark brown skin; a thick black wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece laced work hide",
+  "clothes": "close-fitting charcoal one-piece digging hide with full-length legs, held by a single broad shoulder strap that leaves the other shoulder and both arms bare, rust lacing down each side, rust cloth bindings from wrist to elbow, a lamp-yellow cord knotted at the waist, heavy charcoal boots",
+  "palette": [
+   [
+    "charcoal",
+    "#3a3a3d"
+   ],
+   [
+    "rust",
+    "#9a4a26"
+   ],
+   [
+    "lamp yellow",
+    "#f1cf5d"
+   ]
+  ],
+  "kit": "a long-handled tunnelling shovel with a worn steel blade and a small iron lantern with a warm yellow flame",
+  "variant": "long tunnelling shovel",
+  "work": "mining: digs and clears the deepest coal tunnels of the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Wolfkin tin-miner rival",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive wolfkin tin miner who counts every basket and hates finishing second.",
+  "personality": "competitive, proud, restless, hard-working",
+  "expression": "a sharp, challenging half-smile",
+  "face": "light skin with a warm flush over the cheeks, a lean adult face with a pointed chin, a narrow nose and sharply angled brows; spiky shoulder-length auburn hair pushed up by a signal-red headband; russet wolf ears tipped forward; sharp yellow eyes",
+  "body": "slender",
+  "bodyText": "lean and long-legged, a narrow waist, light wiry muscle on the arms and stomach; light skin; a slim russet wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "rope-and-leather harness with open chaps",
+  "clothes": "a climbing harness of dark brown leather straps and signal-red rope meeting at a large pewter ring on the breastbone, worn over a plain signal-red chest band, bare shoulders and midriff, long dark brown hide chaps open at the front and inner thigh over signal-red trunks, their outer seams fastened with rows of pewter rings that count her baskets, dark brown palm guards, pewter-capped boots",
+  "palette": [
+   [
+    "signal red",
+    "#cf2e2e"
+   ],
+   [
+    "pewter",
+    "#8f969b"
+   ],
+   [
+    "dark brown",
+    "#43302a"
+   ]
+  ],
+  "kit": "a matched pair of short steel picks and a woven ore basket filled with dark tin ore",
+  "variant": "twin short picks",
+  "work": "mining: picks tin ore from the seams and fills the ore baskets"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Wolfkin mine-song star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A shining wolfkin whose strong voice keeps the picks in rhythm and lifts every weary miner.",
+  "personality": "radiant, confident, generous, spirited",
+  "expression": "a dazzling open smile, bright eyes",
+  "face": "golden-brown skin, a glamorous heart-shaped adult face with rounded cheekbones, a soft nose and full rose-tinted lips; big voluminous honey-blonde curls falling past the shoulders; gold wolf ears rising clear of the curls; brilliant blue eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and shapely strong legs; smooth golden-brown skin; a full, glossy gold wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leotard with stockings",
+  "clothes": "sapphire-blue leotard of sturdy quilted cloth, gold lacing up the closed front, a neat sweetheart neckline and short capped sleeves, opaque quartz-pink stockings dusty at the knees, a wide gold belt studded with blue and pink gems, sapphire leather gloves and gold-buckled knee boots",
+  "palette": [
+   [
+    "sapphire",
+    "#2450a6"
+   ],
+   [
+    "quartz pink",
+    "#f0c1cf"
+   ],
+   [
+    "gold",
+    "#d8a83a"
+   ]
+  ],
+  "kit": "a brightly polished pickaxe with a gold-banded handle and a glowing brass hand lamp",
+  "variant": "polished pickaxe",
+  "work": "mining: cuts gemstones from the rock and leads the crew's working songs"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Wolfkin gold-vein prospector",
+  "archetypeFamily": "lusty",
+  "twist": "A merry, flushed wolfkin who chases gold veins and openly enjoys strong arms and stronger ale.",
+  "personality": "merry, bold, flirtatious, frank, warm-hearted",
+  "expression": "deeply flushed, heavy-lidded, an inviting grin",
+  "face": "warm tan skin with a deep blush across the cheeks and nose, a ripe, handsome adult face with a rounded jaw, a wide mouth and plush lips; long tumbling mahogany hair loose around the face; dark red-brown wolf ears tilted outward; heavy-lidded gold eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rounded capable arms; warm tan skin flushed at the shoulders; a bushy dark red-brown wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with hitched skirt",
+  "clothes": "amber work blouse worn off both shoulders, its low neckline laced over a linen under-bodice, loose sleeves pushed to the elbow, a broad oxblood leather waist belt, a long oxblood leather skirt hitched up on one side to mid-thigh over a linen petticoat, sturdy laced oxblood boots",
+  "palette": [
+   [
+    "amber",
+    "#d58a1e"
+   ],
+   [
+    "oxblood",
+    "#6e2226"
+   ],
+   [
+    "linen",
+    "#efe2c6"
+   ]
+  ],
+  "kit": "a square-headed rock hammer, a steel chisel and a wide shallow gold pan with a few bright nuggets",
+  "variant": "hammer and gold pan",
+  "work": "mining: follows gold veins, chisels out the ore and pans the gold from the grit"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Wolfkin obsidian-pit convict",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy wolfkin convict who breaks obsidian in the pit and protects the weaker prisoners beside her.",
+  "personality": "rowdy, defiant, tough, loyal, protective",
+  "expression": "a scornful smirk, chin up",
+  "face": "light brown skin, a bold square-jawed adult face with a short strong nose, thick dark brows and a crooked smirk; choppy jaw-length black hair with white tips, falling unevenly over the forehead; black wolf ears angled back; scornful amber eyes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a firm waist, round hips and strong working shoulders; light brown skin; a black wave-pattern tattoo over the left shoulder and upper arm; a rough-furred black wolf tail",
+  "mark": "tattoo: a black wave pattern over the left shoulder and upper arm",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "ragged cropped vest with trousers",
+  "clothes": "torn prison-grey sleeveless vest of thick coarse cloth, cropped high with a frayed hem over an obsidian-black chest band, bare arms and midriff, loose obsidian-black work trousers slung low on an acid-yellow rope belt, acid-yellow rag wraps around the palms, scuffed grey boots",
+  "palette": [
+   [
+    "prison grey",
+    "#77797c"
+   ],
+   [
+    "obsidian",
+    "#1b1c22"
+   ],
+   [
+    "acid yellow",
+    "#d9d23c"
+   ]
+  ],
+  "kit": "a heavy long-hafted iron sledge and a set of thick iron splitting wedges",
+  "variant": "sledge and wedges",
+  "work": "mining: splits obsidian blocks out of the pit with sledge and wedges"
+ }
+]

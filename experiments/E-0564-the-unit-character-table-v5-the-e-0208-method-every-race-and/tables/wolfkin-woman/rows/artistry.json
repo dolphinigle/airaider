@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Wolfkin forgotten-song composer",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shy-living wolfkin composer who collects forgotten songs and leaves her room only to play them.",
+  "personality": "reclusive, absorbed, gentle, knowledgeable",
+  "expression": "sleepy, faraway half-smile",
+  "face": "a soft oval adult face with fair skin, sleepy bright blue eyes under long pale lashes, a straight slim nose and full, slightly parted lips; long untidy pale-blue waves gathered loosely by a silver pin, stray locks falling over her cheeks; large white wolf ears with pale grey inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth fair skin, soft arms, a bare back and a long fluffy white wolf tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless dress",
+  "clothes": "a soft azure wool-crepe dress with a fitted waist and calf-length skirt, the back bare to the waist; a loosely tied white ribbon collar, wide white linen sleeves slipping off both shoulders, a thin silver cord belt and flat white slippers",
+  "palette": [
+   [
+    "azure",
+    "#3d8fd9"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ],
+   [
+    "silver",
+    "#bfc6d0"
+   ]
+  ],
+  "kit": "an antique silver lyre with scrolled arms and a small leather folder of old songs, its cover blank",
+  "variant": "antique silver lyre",
+  "work": "Artistry: plays and sings rediscovered old songs for the tavern's evening guests"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Wolfkin panpipe minstrel",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful wolfkin who plays the panpipes softly and hides her smile when the applause begins.",
+  "personality": "shy, gentle, attentive, sincere",
+  "expression": "lowered gaze, faint blush, small hidden smile",
+  "face": "a slim, fine-boned adult face with freckled fair skin, high cheekbones, a narrow chin and soft green-grey eyes; straight light-brown hair cut at the chin, its long fringe brushing her lashes; fawn wolf ears, paler at the tips, on either side of her cap",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; fair skin freckled over the shoulders and forearms, and a slim fawn wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "minstrel's livery",
+  "clothes": "a loose sage-green wool minstrel's tunic dress falling to mid-calf, with a wide cream linen collar, full sleeves gathered into cream cuffs and a narrow heather sash; a soft, flat heather cap, cream stockings and simple brown ankle shoes",
+  "palette": [
+   [
+    "sage",
+    "#9db08a"
+   ],
+   [
+    "cream",
+    "#f4ecd6"
+   ],
+   [
+    "heather",
+    "#8f6f9e"
+   ]
+  ],
+  "kit": "a set of reed panpipes bound with heather cord and a small cloth pipe pouch",
+  "variant": "reed panpipes",
+  "work": "Artistry: plays quiet panpipe airs for the mess hall and the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Wolfkin castanet dancer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A passionate wolfkin who stamps, whirls and snaps her castanets until the whole stage shakes.",
+  "personality": "passionate, proud, fierce, generous",
+  "expression": "burning stare, chin high, daring smile",
+  "face": "a striking angular adult face with olive skin, strong arched black brows, a proud high-bridged nose, magenta-painted lips and fiery orange eyes; glossy black hair drawn back into a low knot pinned with one magenta silk rose; sharp black wolf ears with small gold hoops",
+  "body": "slender",
+  "bodyText": "a long, lithe dancer's build with a narrow waist, light muscle in the arms and firm long legs; warm olive skin and a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted dance dress",
+  "clothes": "a peacock-teal satin dance dress cut close from the square neckline to the upper thigh, with tight elbow-length sleeves; below it the skirt breaks into deep tiers of hot-orange and magenta ruffles, ending at the calf in front and lower behind; magenta leather shoes with sturdy heels",
+  "palette": [
+   [
+    "peacock teal",
+    "#00788c"
+   ],
+   [
+    "hot orange",
+    "#fa6e32"
+   ],
+   [
+    "magenta",
+    "#c81e6e"
+   ]
+  ],
+  "kit": "a pair of polished dark wooden castanets on orange cords, and hard-heeled stamping shoes",
+  "variant": "wooden castanets",
+  "work": "Artistry: performs stamping castanet dances on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Wolfkin rolling-ball acrobat",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny wolfkin who balances on a rolling ball and waves happily at every face she sees.",
+  "personality": "sunny, carefree, trusting, friendly",
+  "expression": "wide, beaming, open smile",
+  "face": "a heart-shaped adult face with light skin, rosy cheeks, a softly upturned nose, full smiling lips and bright pink-brown eyes; peach-coloured hair in two fluffy buns set low behind her wolf ears, with loose wisps at the temples; thick peach ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure with a full bust, a clear waist, round hips and strong acrobat's thighs; light skin, a bare midriff and a big fluffy peach wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece tumbling costume",
+  "clothes": "a lilac two-piece tumbling costume dotted in white: a structured sleeveless top with a wide lime-edged neckline and snug high-waisted shorts ringed by a short, stiff lime frill, the midriff bare between them; opaque coral thigh-high stockings, lime wrist ruffles and soft lilac tumbling shoes",
+  "palette": [
+   [
+    "lilac",
+    "#bea0e6"
+   ],
+   [
+    "fresh lime",
+    "#a5dc50"
+   ],
+   [
+    "coral",
+    "#ff7d64"
+   ]
+  ],
+  "kit": "a large wooden balancing ball painted with lilac and coral stripes",
+  "variant": "painted balancing ball",
+  "work": "Artistry: performs ball-balancing and tumbling tricks for the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Wolfkin hanging-silk dancer",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry wolfkin who dances high on hanging silks and leaves the whole audience holding its breath.",
+  "personality": "sultry, poised, daring, patient",
+  "expression": "slow, knowing smile, lowered lids",
+  "face": "a mature, sculpted adult face with rich brown skin, high cheekbones, a broad elegant nose, full copper-rose lips and smouldering copper eyes lined in black; sleek wine-black hair falling long and smooth over one shoulder; tall black wolf ears, one with a pale gold cuff",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, with an aerialist's firm shoulders and arms; glowing brown skin and a long glossy black wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer-sleeved dancing jacket with draped trousers",
+  "clothes": "a short copper-rose dancing jacket with sheer full sleeves caught at the wrist, open in front over an opaque pale-gold silk chest band, a bare midriff with a fine gold waist chain, low-slung petrol-blue silk trousers draped in deep folds at the sides and gathered tight at the ankle, a pale-gold embroidered hip band, bare feet with thin gold anklets",
+  "palette": [
+   [
+    "petrol",
+    "#0c4b5f"
+   ],
+   [
+    "copper rose",
+    "#cd6e5f"
+   ],
+   [
+    "pale gold",
+    "#ebcd96"
+   ]
+  ],
+  "kit": "two long copper-rose dance silks joined at a brass hanging ring",
+  "variant": "hanging dance silks",
+  "work": "Artistry: performs aerial silk dances as the tavern's late-evening show"
+ }
+]

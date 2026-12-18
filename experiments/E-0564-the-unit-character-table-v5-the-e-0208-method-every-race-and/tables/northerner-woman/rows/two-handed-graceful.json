@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Nordic frost-calm longsword swordswoman",
+  "archetypeFamily": "kuudere",
+  "twist": "A frost-calm Nordic swordswoman whose slender longsword moves as quietly as falling snow.",
+  "personality": "calm, reserved, precise, quietly loyal",
+  "expression": "cool, level gaze, lips softly closed",
+  "face": "a Nordic face, adult and fine-boned, snow-pale skin with a faint cool pink at the cheeks, high wide cheekbones, a straight narrow nose, pale sapphire eyes under light straight brows, straight platinum hair to the hip with a centre part, tucked behind the ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms and back, snow-pale skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted sheath sword dress",
+  "clothes": "a pearl-white high-necked sword dress of heavy matt silk, cut close from throat to knee, with silver-green leaf embroidery along every seam, long tight sleeves ending in points over the hands, a slim sapphire-frost sash at the waist, an ankle-length skirt split at both sides to mid-thigh over opaque pearl stockings, and soft silver-green ankle boots",
+  "palette": [
+   [
+    "pearl",
+    "#f0efe9"
+   ],
+   [
+    "sapphire frost",
+    "#7fa8dd"
+   ],
+   [
+    "silver green",
+    "#a8b9a4"
+   ]
+  ],
+  "kit": "a slender two-handed longsword with a long narrow blade, a leaf-shaped silver crossguard and a pale blue leather grip, with a slim white scabbard",
+  "variant": "slender longsword",
+  "work": "Lore: copies old sword manuals and chronicles as a scribe in the library",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Slavic gentle glaive guardian",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Slavic who wields a long curved glaive beautifully and prays nobody needs to fall.",
+  "personality": "gentle, devoted, patient, brave",
+  "expression": "soft, tender smile with warm eyes",
+  "face": "a Slavic face, adult and softly rounded, fair skin with a light natural blush, broad high cheekbones, a small straight nose with a rounded tip, full lips, large tender hazel-blue eyes, light brown hair in a low tail tied with a plum-pink ribbon, loose strands framing the cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft but steady arms, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shrine attendant's uniform",
+  "clothes": "a warm-white crossed-collar shrine attendant's jacket of crisp cotton with wide sleeves tied back by an ink-blue cord so the forearms show, long high-waisted pleated hakama in plum-blossom pink fastened with a neat front bow, an ink-blue under-collar at the neck, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "warm white",
+    "#fbf7ee"
+   ],
+   [
+    "plum blossom",
+    "#d883a8"
+   ],
+   [
+    "ink blue",
+    "#2f4a78"
+   ]
+  ],
+  "kit": "a long curved glaive with a slim polished blade, a small round guard and an ink-blue lacquered shaft tied with a plum-pink cord",
+  "variant": "long curved glaive",
+  "work": "Doctor: washes, feeds and bandages patients in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Slavic cavalry sabre fencing instructor",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern Slavic fencing instructor who corrects posture first and wins with a two-handed sabre afterwards.",
+  "personality": "strict, exacting, composed, fair",
+  "expression": "severe, appraising stare with one brow slightly raised",
+  "face": "a Slavic face, adult and commanding, pale skin, sharp high cheekbones, a high-bridged nose, a firm jaw, deep-set ice-blue eyes under dark arched brows, muted rose lips, near-black brown hair drawn smoothly back into a perfect coiled bun",
+  "body": "voluptuous",
+  "bodyText": "a tall, upright figure with a very full bust, a firm waist, wide hips and strong soft thighs, pale skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry officer's coat",
+  "clothes": "a knee-length parade-black wool cavalry coat tailored close through the waist, with rows of silver frogging across the front, cavalry-yellow collar, cuffs and turned-back skirt facings, the coat skirts cut open in front over close silver-grey riding breeches, a black sword belt with a silver buckle, white gloves and polished black knee boots",
+  "palette": [
+   [
+    "parade black",
+    "#1c1d22"
+   ],
+   [
+    "silver",
+    "#c5c9cf"
+   ],
+   [
+    "cavalry yellow",
+    "#e6cf3a"
+   ]
+  ],
+  "kit": "a long two-handed sabre with a gently curved blade, a plain silver guard and a long black wire-bound grip, with a black steel-tipped scabbard",
+  "variant": "two-handed sabre",
+  "work": "Leadership: drills recruits in stance and formation as the company's drill trainer",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Nordic odachi gang leader",
+  "archetypeFamily": "delinquent",
+  "twist": "A swaggering Nordic gang leader who handles a stolen odachi with surprising elegance and a grin.",
+  "personality": "cocky, bold, rowdy, loyal to her own",
+  "expression": "insolent, lopsided grin with a lifted chin",
+  "face": "a Nordic face, adult and boldly handsome, fair skin with freckles across the nose and cheeks, a strong square jaw, a short straight nose, a wide mouth, insolent bright blue eyes under thick blond brows, long golden-blond hair swept over to one side with the other side shaved short, small gold hoop earrings",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms, a flat hard stomach, strong thighs, fair freckled skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open long vest over a chest wrap",
+  "clothes": "a sleeveless knee-length electric-purple silk vest embroidered with prowling marigold-orange cats, worn fully open over a thick white cotton chest wrap, bare arms and midriff, baggy white silk trousers gathered at the ankle, a broad marigold sash with two small brass bells knotted at one hip, and flat black cloth shoes",
+  "palette": [
+   [
+    "electric purple",
+    "#7b35d0"
+   ],
+   [
+    "marigold",
+    "#f3a52b"
+   ],
+   [
+    "white",
+    "#f7f2ea"
+   ]
+  ],
+  "kit": "a very long odachi with a sweeping curved blade, a brass guard and a white-wrapped grip, with a long purple-lacquered scabbard",
+  "variant": "very long odachi",
+  "work": "Intimidation: trains fighters and keeps them in line at the Training Pit",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

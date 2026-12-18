@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Nordic salmon fisher",
+  "archetypeFamily": "genki",
+  "twist": "A laughing Nordic who catches river salmon by hand and shares them around a big fire.",
+  "personality": "cheerful, tireless, generous, bold",
+  "expression": "a wide open laugh, eyes bright",
+  "face": "a Nordic face with fair skin tanned by the wind, dense freckles over the nose and cheeks, broad high cheekbones, a short straight nose and a wide smiling mouth; shining blue eyes under thick fair brows; messy orange-blond hair to the shoulders, choppy and windblown, with two grey river-bird feathers tied in at one side",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, strong arms, a flat muscled waist and strong thighs; wind-tanned fair skin, freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided sleeveless tunic",
+  "clothes": "a sleeveless salmon-pink hide tunic to mid-thigh with a thick silver fur collar, its sides open from underarm to hip and held by two hide ties, showing bare waist and arms; a wide belt of bone and blue beads, fitted river-blue wool leggings, and soft silver-fur ankle boots",
+  "palette": [
+   [
+    "salmon",
+    "#f28b70"
+   ],
+   [
+    "river blue",
+    "#2d7aa0"
+   ],
+   [
+    "silver fur",
+    "#cdd2d0"
+   ]
+  ],
+  "kit": "a short three-pronged fish spear and a woven willow creel full of salmon",
+  "variant": "salmon fishing",
+  "work": "Survival: catches, guts and smokes river fish for the camp's stores",
+  "heritage": "nordic",
+  "skin": "fair, wind-tanned and freckled",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Slavic shore gatherer",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling, absent-minded Slavic who gathers seaweed and shellfish along cold beaches in every season.",
+  "personality": "dreamy, sweet, forgetful, contented",
+  "expression": "a soft, faraway smile with slightly parted lips",
+  "face": "a Slavic face with fair skin, light freckles and a cold pink flush on the cheeks, wide soft cheekbones, a small rounded nose and full lips; large, vague green eyes with pale lashes; light brown hair in two long, thick rope braids to the waist, loose wisps at the forehead, small shell earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth full thighs; fair skin, lightly freckled on the shoulders and knees",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short sleeveless one-piece",
+  "clothes": "a short sleeveless one-piece of soft milk-white sealskin with a modest scooped neck and short cuffed legs, laced down both sides with shell-coral cord over narrow strips of bare skin; a kelp-green rope belt, bare arms and legs, and sturdy kelp-green hide shore boots to mid-calf with coral ties",
+  "palette": [
+   [
+    "shell coral",
+    "#e0604f"
+   ],
+   [
+    "kelp green",
+    "#7fae4b"
+   ],
+   [
+    "sea-foam milk",
+    "#fbf4e6"
+   ]
+  ],
+  "kit": "a long-toothed wooden shore rake and a wide wicker basket of mussels and seaweed",
+  "variant": "shellfish and seaweed",
+  "work": "Survival: gathers shellfish, seaweed and sea salt for food and medicine",
+  "heritage": "slavic",
+  "skin": "fair, freckled",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Nordic moonlit wolf hunter",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Nordic wolf hunter who declares the winter moon her only rightful queen.",
+  "personality": "dramatic, proud, fearless, sincere",
+  "expression": "a grand, knowing half-smile with a burning stare",
+  "face": "a Nordic face with moon-pale skin, a long elegant shape, sharp high cheekbones, a high-bridged narrow nose and thin arched dark brows; intense violet eyes lined in black; straight white hair to the waist, parted at the side, with one broad black streak falling beside her face; silver crescent earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms; smooth moon-pale skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long gown with a fur cloak",
+  "clothes": "a sweeping floor-length cloak of night-black wolf fur with a deep ruffed collar, closed by a silver crescent clasp, over a loose long-sleeved moonlight-white wool gown to the ankle; a broad frost-violet belt with silver studs, frost-violet embroidery at the cuffs and hem, black hide gloves and black boots",
+  "palette": [
+   [
+    "night black",
+    "#1a1d2b"
+   ],
+   [
+    "moonlight",
+    "#dfe6f2"
+   ],
+   [
+    "frost violet",
+    "#8f86c9"
+   ]
+  ],
+  "kit": "a shoulder-high hunting spear with a broad silvered blade, and two iron jaw traps on a chain",
+  "variant": "wolf hunting",
+  "work": "Survival: hunts and traps wolves that threaten the herds and brings in their pelts",
+  "heritage": "nordic",
+  "skin": "very fair, moon-pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Slavic sable trapper",
+  "archetypeFamily": "femme fatale",
+  "twist": "A beguiling Slavic fur trapper who wears her finest sables and lets buyers come to her.",
+  "personality": "seductive, patient, shrewd, self-assured",
+  "expression": "a slow, inviting smile under lowered lashes",
+  "face": "a Slavic face with fair, creamy skin, broad high cheekbones, a slim straight nose, a small firm chin and full dark-red lips; seductive, slightly tilted green eyes with heavy dark lashes; long, deep red hair in thick glossy waves over both shoulders beneath a low round sable hat; amber drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a trim waist, wide hips and soft strong thighs; smooth, creamy fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede coat-dress",
+  "clothes": "a close-cut coat-dress of soft white suede to mid-thigh, long-sleeved and moulded to every line, fastened down the front with carved amber toggles and laced tight at the back, with a small keyhole below the high collar; thick sable-black fur at the hem and cuffs, a narrow amber-brown belt, and fitted black suede thigh-high boots",
+  "palette": [
+   [
+    "soft white suede",
+    "#ede3d2"
+   ],
+   [
+    "sable black",
+    "#2a201d"
+   ],
+   [
+    "amber",
+    "#d0832a"
+   ]
+  ],
+  "kit": "a coil of fine snare lines, an amber-handled skinning knife and a bundle of sable pelts",
+  "variant": "sable trapping",
+  "work": "Survival: traps fur animals, then skins and cures the pelts for the stores",
+  "heritage": "slavic",
+  "skin": "fair, creamy",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Nordic elk tracker",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent Nordic who tracks elk on skis and returns through any storm without hurry.",
+  "personality": "quiet, composed, patient, dependable",
+  "expression": "a calm, unreadable gaze with closed lips",
+  "face": "a Nordic face with pale skin and a faint wind-kissed pink across the nose and cheeks, an oval shape with a strong smooth jaw, a straight nose and a small, level mouth; cool pale grey eyes under straight ash-fair brows; ice-blond hair in one short, neat braid at the nape, with a few straight strands at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong skier's thighs; smooth pale skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket and breeches",
+  "clothes": "a close-fitting hip-length jacket of pale glacier-blue quilted wool, high-necked and fastened with bone toggles, with a white-fur-lined hood; an alarm-orange woven sash tied tight at the waist, snug storm-navy wool breeches, orange-banded knee socks, navy mittens and stout turned-up hide ski boots",
+  "palette": [
+   [
+    "pale glacier",
+    "#c9dce6"
+   ],
+   [
+    "storm navy",
+    "#2b4057"
+   ],
+   [
+    "alarm orange",
+    "#e8702a"
+   ]
+  ],
+  "kit": "a pair of short carved wooden skis and a shoulder-high iron-tipped hunting spear",
+  "variant": "elk tracking",
+  "work": "Survival: tracks and hunts elk through the winter for meat and hides",
+  "heritage": "nordic",
+  "skin": "pale, wind-kissed",
+  "dress": "northern"
+ }
+]

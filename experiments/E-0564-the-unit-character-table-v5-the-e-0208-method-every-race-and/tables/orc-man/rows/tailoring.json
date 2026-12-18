@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Orc felt-hat maker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, tender orc who felts warm hats and fits each one with careful hands.",
+  "personality": "tender, patient, careful, soft-spoken",
+  "expression": "a soft, warm, close-lipped smile",
+  "face": "an adult orc face with jade green skin, a broad flat nose, a heavy square jaw, full cheeks, thick soft brows, medium blunt ivory tusks, gentle hazel eyes, long soft brown waves falling past the shoulders, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive, broad-shouldered build with a deep heavy chest, sculpted abs, thick arms and very large hands, smooth jade green skin",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized felt long coat",
+  "clothes": "an oversized knee-length mulberry felt coat with a wide fleece-white collar and big round wooden buttons, closed over a fleece-white wool shirt, loose moss green wool trousers, soft moss green felt boots, a small round mulberry felt cap; only the face, throat and hands show",
+  "palette": [
+   [
+    "mulberry",
+    "#7c2f5a"
+   ],
+   [
+    "fleece white",
+    "#f3ece0"
+   ],
+   [
+    "moss",
+    "#77803e"
+   ]
+  ],
+  "kit": "a wooden felting board with rolls of fleece-white and moss green wool",
+  "variant": "felting board",
+  "work": "Tailoring: felts wool and shapes warm hats for the company in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Orc battle-flag mender",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet orc soldier who mends torn battle flags and remembers who carried each one.",
+  "personality": "quiet, loyal, sombre, steady",
+  "expression": "a distant, thoughtful look with a faint sadness",
+  "face": "an adult orc face with grey-green skin, high hard cheekbones, a straight strong nose, hollow cheeks, a lean clean-shaven jaw, short straight tusks, deep-set pale blue eyes, prematurely grey hair in a short soldier's crop",
+  "body": "hunk",
+  "bodyText": "fit soldier's build with a firm square chest, defined abs, a narrow waist and strong forearms, smooth grey-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, open-backed soldier's tunic",
+  "clothes": "a faded blue wool soldier's tunic buttoned to its standing collar with tarnished old-gold buttons, long sleeves with worn old-gold piping, its whole back cut away from shoulders to waist and crossed by old-gold lacing over his bare skin, straight dull grey wool trousers, a plain grey cloth belt, scuffed dark grey boots",
+  "palette": [
+   [
+    "faded blue",
+    "#6d83a6"
+   ],
+   [
+    "old gold",
+    "#b08d3f"
+   ],
+   [
+    "dust grey",
+    "#77736c"
+   ]
+  ],
+  "kit": "a long curved sail needle with old-gold thread and a folded, torn battle flag without lettering",
+  "variant": "sail needle",
+  "work": "Tailoring: mends the company's torn flags and banners in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Orc wrestling-costume tailor",
+  "archetypeFamily": "showman",
+  "twist": "A flamboyant orc who sews costumes for wrestlers and models every one of them proudly.",
+  "personality": "flamboyant, proud, generous, lively",
+  "expression": "a wide, dazzling grin with one raised brow",
+  "face": "an adult orc face with bright lime-tinted green skin, a round strong jaw, full cheeks, a wide mouth, a broad short nose, thick upcurved tusks with silver caps, sparkling violet eyes under arched brows, purple hair in a high curled pompadour with short sides, silver hoop earrings, clean-shaven",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms, smooth lime-tinted green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped beaded jacket",
+  "clothes": "a short magenta jacket covered in silver beadwork, ending at the ribs and open over a bare chest and round belly, long silver fringe on the cuffs, very wide high-waisted turquoise satin trousers, a broad silver sash, pointed magenta shoes",
+  "palette": [
+   [
+    "magenta",
+    "#d4268c"
+   ],
+   [
+    "turquoise",
+    "#24b8bf"
+   ],
+   [
+    "silver",
+    "#d4d8de"
+   ]
+  ],
+  "kit": "a pair of big silver tailor's shears and a small open case of sequins and beads",
+  "variant": "shears and sequins",
+  "work": "Tailoring: designs and sews bright costumes for wrestlers and performers in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Orc uniform-pressing master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict old orc who runs the pressing room and allows no crease in any uniform.",
+  "personality": "strict, exact, disciplined, dignified",
+  "expression": "a cool, appraising stare with a firm mouth",
+  "face": "a handsome older orc face with slate grey skin, a long narrow nose, sharp cheekbones, fine lines at the eyes and brow, small neat polished tusks, steel grey eyes, silver hair in a sharp side parting, a closely trimmed silver moustache",
+  "body": "mature",
+  "bodyText": "trim, well-kept older build with a firm chest, straight square shoulders, a flat waist and wiry forearms, slate grey skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted steward's tunic",
+  "clothes": "a crisp white high-collared tunic buttoned down one side and cut close to the chest and waist, steam grey sleeve bands above the elbows, a slim navy belt, narrow navy trousers with a sharp front crease, polished navy ankle boots; only the face and hands show",
+  "palette": [
+   [
+    "crisp white",
+    "#fafafa"
+   ],
+   [
+    "navy",
+    "#1d2b52"
+   ],
+   [
+    "steam grey",
+    "#b4bec6"
+   ]
+  ],
+  "kit": "a heavy black charcoal pressing iron with a wooden handle and a folded steam grey pressing cloth",
+  "variant": "charcoal iron",
+  "work": "Tailoring: presses and finishes the company's uniforms in the laundry's pressing room"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Orc cloth-beater himbo",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple orc who pounds wet cloth all day and loves how strong it makes him.",
+  "personality": "cheerful, simple, hard-working, friendly",
+  "expression": "a big, open, beaming smile",
+  "face": "a handsome adult orc face with bright moss green skin, a strong cleft chin, a wide jaw, a short straight nose, dimples, large gleaming white tusks, bright sky blue eyes, thick blond brows, long blond hair in a high ponytail with loose strands at the temples, clean-shaven",
+  "body": "bara",
+  "bodyText": "huge sculpted build with a massive chest, deeply cut abs, enormous shoulders and arms and powerful thighs, smooth glossy bright moss green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi with a short happi",
+  "clothes": "a short lime cotton happi jacket with bright blue edging, ending above the waist and hanging wide open over a bare chest and abs, a snug linen-white wrapped cotton fundoshi with nothing hanging over the front, a twisted bright blue cloth headband, bare thighs, straw sandals",
+  "palette": [
+   [
+    "lime",
+    "#b4e04a"
+   ],
+   [
+    "linen white",
+    "#f5f1e2"
+   ],
+   [
+    "bright blue",
+    "#2f78e0"
+   ]
+  ],
+  "kit": "a big long-handled wooden cloth beater",
+  "variant": "cloth beater",
+  "work": "Tailoring: pounds and softens newly woven cloth at the laundry",
+  "lowerGarment": "a snug linen-white wrapped cotton fundoshi"
+ }
+]

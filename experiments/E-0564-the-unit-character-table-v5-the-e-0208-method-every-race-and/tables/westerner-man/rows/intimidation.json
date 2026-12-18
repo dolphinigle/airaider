@@ -1,0 +1,283 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "European bell-trained cell attendant",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm European cell attendant, conditioned long ago, who smiles softly and obeys every bell.",
+  "personality": "calm, obedient, soft-spoken, unshakeable",
+  "expression": "a soft, empty smile and an unblinking gaze",
+  "face": "a handsome European face with very fair skin, a straight narrow nose, high even cheekbones and full pale lips; honey-brown hair in a smooth centre parting, curving to the cheekbones; wide, blank light-blue eyes under level brows; clean-shaven",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm full chest and a trim waist, very fair skin with a faint pink warmth",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted attendant's jacket",
+  "clothes": "a spotless pale apricot attendant's jacket, hip-length and cut tight over the chest and arms, fastened down one side with covered buttons, a close turquoise stand collar and turquoise cuffs, close graphite-plum trousers with a pressed crease, polished plum ankle boots",
+  "palette": [
+   [
+    "pale apricot",
+    "#f6cfae"
+   ],
+   [
+    "turquoise",
+    "#5cc8c0"
+   ],
+   [
+    "graphite plum",
+    "#4a3d55"
+   ]
+  ],
+  "kit": "a small polished brass handbell and a brass ring of cell keys",
+  "variant": "handbell and keys",
+  "work": "Intimidation: thrall master's attendant, drilling captives to rise, eat and sleep by the bell",
+  "heritage": "european",
+  "skin": "very fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "European black-hooded executioner",
+  "archetypeFamily": "masked mystery",
+  "twist": "A silent European executioner in a black hood whose mere footsteps end every disturbance.",
+  "personality": "silent, patient, imposing, unreadable",
+  "expression": "a steady, unreadable stare through the mask",
+  "face": "a European face with pale skin, half hidden by a black hide hood-mask that covers the brow, cheeks and nose; a strong square jaw, a cleft chin and firm, well-shaped lips left bare; piercing green eyes in the eye slits; short black hair under the hood, a few strands at the temple",
+  "body": "bara",
+  "bodyText": "a massive sculpted build, huge pale bare arms and shoulders, a deep chest and hard abs showing under the tight hide",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a sleeveless jet-black hide top laced tight up both sides and moulded to the chest and abs, a soft black hood-mask with a low point falling backwards, a wide gilt belt over a narrow garnet-red patterned silk sash, close jet hose, black wrist wraps with small gilt bells, soft knee boots",
+  "palette": [
+   [
+    "jet",
+    "#17171b"
+   ],
+   [
+    "gilt",
+    "#cda349"
+   ],
+   [
+    "garnet red",
+    "#7d1a2a"
+   ]
+  ],
+  "kit": "a broad-bladed ceremonial headsman's axe with a gilt-banded black haft",
+  "variant": "headsman's axe",
+  "work": "Intimidation: thrall master's enforcer, silencing unruly captives by walking the cell rows",
+  "heritage": "european",
+  "skin": "pale",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Roman thunder-voiced arena trainer",
+  "archetypeFamily": "showman",
+  "twist": "A booming Roman arena trainer who frightens his novices with thunderous speeches and then applauds them.",
+  "personality": "loud, theatrical, generous, proud",
+  "expression": "a huge, commanding grin with one brow raised",
+  "face": "a Roman face with fair skin, a bold aquiline nose, a broad jaw and deep laugh lines; thick dark brown curls tumbling over the forehead, a short boxed beard; bright hazel eyes under heavy, expressive brows",
+  "body": "bara",
+  "bodyText": "a heroic, heavily muscled build, a broad fair bare chest, sculpted abs, thick arms and powerful thighs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare chest, gladiator",
+  "clothes": "a gladiator's single segmented bronze arm guard from shoulder to wrist, held by one ivory strap across an otherwise bare chest and abs, fitted crimson wool breeches, a broad bronze-studded belt with nothing hanging from it, ivory shin wraps, strapped sandals",
+  "lowerGarment": "fitted crimson wool breeches",
+  "palette": [
+   [
+    "crimson",
+    "#c0202e"
+   ],
+   [
+    "bronze",
+    "#b07a3a"
+   ],
+   [
+    "ivory",
+    "#f3e9d3"
+   ]
+  ],
+  "kit": "a short braided training whip and a blunt wooden gladiator's sword",
+  "variant": "whip and wooden sword",
+  "work": "Intimidation: Training Pit trainer, hardening novice fighters with roars and mock charges",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "European grumbling dungeon keeper",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling European dungeon keeper who curses the judges and smuggles blankets to the prisoners.",
+  "personality": "grumpy, sarcastic, stubborn, secretly kind",
+  "expression": "a sour scowl with warm, tired eyes",
+  "face": "a European face with ruddy fair skin, a broad blunt nose, full wind-red cheeks and a deep crease between the brows; short, messy auburn hair sticking up at the crown, a big bushy auburn beard; heavy-lidded green eyes under thick brows",
+  "body": "bear",
+  "bodyText": "a wide, heavy, strong build with thick arms, a solid chest and a big firm belly, ruddy fair skin on the forearms and neck",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted jumper",
+  "clothes": "a thick sheep-grey wool jumper stretched tight over the chest and round belly, knitted rust bands at the collar and cuffs, sleeves pushed up over thick forearms, a wide rust-brown leather belt, snug dark prussian-blue wool breeches, fur-topped boots",
+  "palette": [
+   [
+    "sheep grey",
+    "#a7a59f"
+   ],
+   [
+    "prussian blue",
+    "#24405e"
+   ],
+   [
+    "rust",
+    "#a6502a"
+   ]
+  ],
+  "kit": "an iron-framed candle lantern and a heavy knotted wooden cudgel",
+  "variant": "lantern and cudgel",
+  "work": "Intimidation: dungeon keeper under the thrall master, growling the night cells into order",
+  "heritage": "european",
+  "skin": "ruddy fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "European impeccable prison warden",
+  "archetypeFamily": "gentleman",
+  "twist": "A perfectly polite European warden whose quiet disappointment is feared more than any threat.",
+  "personality": "courteous, composed, exacting, dignified",
+  "expression": "a polite, faintly disappointed look with one lifted brow",
+  "face": "a distinguished European face with fair skin, a long elegant nose, sharp cheekbones and fine lines beside the eyes and mouth; silver hair in smooth, elegant waves swept back from the brow, a thin silver moustache; cool, clear blue eyes",
+  "body": "mature",
+  "bodyText": "a trim, upright older man's build with square shoulders, a firm chest and a narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's tailcoat",
+  "clothes": "an immaculate mulberry-black officer's tailcoat cut close at the waist, with champagne piping and slim epaulettes, a buttoned champagne silk waistcoat, a neatly folded sea-glass cravat, white gloves, straight mulberry-black trousers, mirror-polished black boots",
+  "palette": [
+   [
+    "mulberry black",
+    "#3a1d33"
+   ],
+   [
+    "champagne",
+    "#ead9b0"
+   ],
+   [
+    "sea glass",
+    "#8cc4b4"
+   ]
+  ],
+  "kit": "a slim black walking cane with a plain rounded silver top",
+  "variant": "silver-topped cane",
+  "work": "Intimidation: thrall master, correcting captives with calm interviews and strict inspections",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Roman iron-clad debt enforcer",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Roman debt enforcer who does exactly what he is paid for and leaves.",
+  "personality": "cold, efficient, blunt, detached",
+  "expression": "a flat, bored stare, mouth set hard",
+  "face": "a hard, handsome Roman face with pale skin, a strong high-bridged nose, hollow cheeks and a sharp jaw with dark stubble; dark brown hair buzzed short; cold grey eyes under low straight brows; one long, pale healed slash scar from the left brow down the cheek to the jaw",
+  "body": "hunk",
+  "bodyText": "a tall, hard-muscled build with wide shoulders, one thick pale arm bare from shoulder to wrist, and a tight waist",
+  "mark": "face scar: one long healed slash from brow to jaw",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "spiked half-cuirass, one-shouldered",
+  "clothes": "a rough gun-iron half-cuirass with short blunt spikes along the chest ridge, one studded iron pauldron over a bile-green quilted sleeve, the other arm bare, a dried-red hide belt with iron rings, heavy dark grey trousers tucked into iron-capped boots",
+  "palette": [
+   [
+    "gun iron",
+    "#454a4f"
+   ],
+   [
+    "bile green",
+    "#7c8a2e"
+   ],
+   [
+    "dried red",
+    "#7a2c25"
+   ]
+  ],
+  "kit": "an iron knuckle-bar and a pair of heavy chained manacles",
+  "variant": "knuckle-bar and manacles",
+  "work": "Intimidation: hired hand of the thrall master, bringing defaulters in and making them comply",
+  "heritage": "roman",
+  "skin": "pale",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "European open-handed gatekeeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, gentle European gatekeeper who stops fights by stepping between them with open hands.",
+  "personality": "gentle, steady, patient, protective",
+  "expression": "a kind, closed-lipped smile with soft eyes",
+  "face": "a broad European face with fair, rosy skin, a wide soft nose, round cheeks and a strong neck; short, wavy dark-gold hair curling out from under a felt cap, a full round dark-gold beard; warm blue eyes with gentle creases",
+  "body": "musclegut",
+  "bodyText": "a towering build with big muscles and a big round belly, huge shoulders, thick forearms and broad hands, fair rosy skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "watch cloak over long tunic",
+  "clothes": "a vast plum-rose wool watch cloak to the calves, closed at the collar with a plain round clasp and falling open at the front, a loose knee-length barley wool tunic belted under the round belly, slate-teal trousers and mittens, a low slate-teal felt cap, sturdy brown boots",
+  "palette": [
+   [
+    "plum rose",
+    "#8a4a6a"
+   ],
+   [
+    "barley",
+    "#dcc180"
+   ],
+   [
+    "slate teal",
+    "#2a5560"
+   ]
+  ],
+  "kit": "a thick oak gate bar banded with iron, chest-high in length",
+  "variant": "iron-banded gate bar",
+  "work": "Intimidation: gatekeeper of the Training Pit, parting brawling trainees by sheer size",
+  "heritage": "european",
+  "skin": "fair, rosy",
+  "dress": "western"
+ }
+]

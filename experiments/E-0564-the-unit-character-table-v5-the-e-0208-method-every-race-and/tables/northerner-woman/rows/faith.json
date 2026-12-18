@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Slavic temple handmaid",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid Slavic temple handmaid who smiles softly and repeats each blessing exactly as taught.",
+  "personality": "placid, obedient, gentle, devout",
+  "expression": "a soft, unchanging smile and a calm, empty gaze",
+  "face": "a Slavic face, grown and finely shaped, with porcelain-pale skin, high wide cheekbones, a slim straight nose and full pale-pink lips; large, calm, empty blue eyes under straight light brows; perfectly straight white-blond hair to the waist, parted in the centre",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, porcelain-pale skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple handmaid's dress",
+  "clothes": "a spotless pale-blue temple dress falling straight to the ankles, with a high round collar, long loose sleeves and a thin muted-gold cord at the waist; smooth white gloves, a narrow muted-gold hairband with a sheer white gauze train hanging behind the hair, white slippers; only the face shows",
+  "palette": [
+   [
+    "vacant blue",
+    "#cfe2f3"
+   ],
+   [
+    "spotless white",
+    "#ffffff"
+   ],
+   [
+    "muted gold",
+    "#c2aa6a"
+   ]
+  ],
+  "kit": "a small silver handbell with a white ribbon on its handle, and blessings recited by heart",
+  "variant": "handbell blessings",
+  "work": "tailoring: washes, presses and mends the company's linen in the laundry",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Nordic festival-drum chaplain",
+  "archetypeFamily": "genki",
+  "twist": "An exuberant Nordic chaplain who beats a great drum and makes every prayer feel like a festival.",
+  "personality": "exuberant, loud, generous, tireless",
+  "expression": "a wide, open-mouthed grin with bright eyes",
+  "face": "a Nordic face, grown and lively, with fair skin, freckles across the nose and cheeks, broad cheekbones, a short straight nose, a strong chin and a wide mouth; joyful bright blue eyes under thick reddish-blond brows; a big, curly strawberry-blond ponytail tied high, with loose curls at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm drummer's arms, fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided festival robe",
+  "clothes": "a sleeveless festival-orange wool robe to the knee, its hem and neckline bordered with hymn-blue knotwork, open down both sides and held by blue cord ties over a short drumhide-tan linen tunic that ends at mid-thigh; a wide woven blue belt, tan hide wrist cuffs and soft laced calf boots; bare arms, shoulders and thighs show",
+  "palette": [
+   [
+    "festival orange",
+    "#f47b20"
+   ],
+   [
+    "hymn blue",
+    "#3b7dd8"
+   ],
+   [
+    "drumhide",
+    "#e4c99a"
+   ]
+  ],
+  "kit": "a broad round skin drum with a blue-painted wooden rim, a padded drumstick, and loud shouted hymns",
+  "variant": "great skin drum",
+  "work": "artistry: drums and leads the singing on the tavern stage",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Slavic pilgrim-march leader",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A hardy Slavic leader of pilgrims who demands discipline and encourages every tired walker with prayer.",
+  "personality": "strict, hardy, commanding, devout, encouraging",
+  "expression": "a stern, level stare with firmly set lips",
+  "face": "a Slavic face, mature and handsome, with wind-touched fair skin, high broad cheekbones, a strong straight nose, a square jaw and full, firm lips; stern grey eyes under dark copper arched brows; a thick copper-blond braid looped up and pinned at the back of the head, with the forehead clear",
+  "body": "voluptuous",
+  "bodyText": "tall, a very full bust, wide hips, strong thighs and calves from long marches, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted cassock over leather breeches",
+  "clothes": "a pilgrim-white wool cassock cut close from throat to hip, with a single row of small iron buttons, a penance-purple standing collar and tight purple-cuffed sleeves, its long skirt split at the front and lined in purple; skintight brown road-leather breeches, a broad iron-plated belt, brown leather gloves and knee-high laced marching boots; fully covered, every line fitted",
+  "palette": [
+   [
+    "pilgrim white",
+    "#f5f5f7"
+   ],
+   [
+    "road leather",
+    "#5b4334"
+   ],
+   [
+    "penance purple",
+    "#5a2a6e"
+   ]
+  ],
+  "kit": "a heavy iron-bound prayer book with a plain leather cover, on a short belt chain, and a marching litany",
+  "variant": "iron-bound prayer book",
+  "work": "intimidation: trains and drills the fighters at the Training Pit",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Nordic shield chaplain",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving Nordic field chaplain who carries a blessed shield and prays for each soldier by name.",
+  "personality": "loving, gentle, steadfast, brave",
+  "expression": "a tender, close-lipped smile with warm eyes",
+  "face": "a Nordic face, grown and softly rounded, with fair, clear skin, rosy cheeks, a small high-bridged nose, a gentle chin and soft full lips; compassionate deep blue eyes with long golden lashes; soft golden hair in a low braid over one shoulder, tied with a rose ribbon, with wispy strands around the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong shoulders from carrying a shield, fair rosy skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail dress with breastplate",
+  "clothes": "a light grey mail dress to just above the knee with elbow-length mail sleeves, worn over a cream linen underdress; a small polished steel breastplate edged in blessed gold, a rose wool mantle pinned at both shoulders with round gold brooches, a slim brown leather belt, grey wool stockings and sturdy brown boots; the neck and forearms show",
+  "palette": [
+   [
+    "mantle rose",
+    "#d98fa5"
+   ],
+   [
+    "mail grey",
+    "#a5acb1"
+   ],
+   [
+    "blessed gold",
+    "#efcf74"
+   ]
+  ],
+  "kit": "a round blessed oak shield with a gold rim and a plain gold sunburst boss, and quiet prayers",
+  "variant": "blessed oak shield",
+  "work": "cooking: makes the soup and bread in the kitchen and serves them in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

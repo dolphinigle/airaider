@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Wolfkin marotte jester",
+  "archetypeFamily": "joker",
+  "twist": "A joking wolfkin jester who fights with a heavy marotte and laughs loudest at her own puns.",
+  "personality": "joking, quick-witted, bold, good-hearted",
+  "expression": "a wide, open grin with one eyebrow raised",
+  "face": "an adult heart-shaped face with fair skin, a pointed chin, a slightly upturned nose and deep laugh dimples; a lopsided bob, short on the blonde side and jaw-length on the side dyed teal; upright blonde wolf ears with cream inner fur; merry amber eyes under arched blonde brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm dancer's thighs; fair skin; a bushy blonde wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "a close-fitted long-sleeved leotard of heavy woven cloth in large red and teal diamonds, high-cut at the legs, with a cream pointed collar tipped with small brass bells; one red and one teal-and-cream striped opaque stocking, a strip of bare thigh above each, and soft red ankle boots with curled toes",
+  "palette": [
+   [
+    "jester red",
+    "#d62f3c"
+   ],
+   [
+    "teal",
+    "#159a94"
+   ],
+   [
+    "cream",
+    "#fbf0d5"
+   ]
+  ],
+  "kit": "a heavy iron-cored jester's marotte, a short club topped with a carved wooden laughing head in a red-and-teal belled hood",
+  "variant": "iron-cored marotte",
+  "work": "Artistry: performs comic songs, juggling and tricks for the company and its guests"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Wolfkin chained-tome archivist",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish wolfkin who swings a chained iron tome and knows its every page by heart.",
+  "personality": "bookish, reclusive, focused, stubborn, eager about her subject",
+  "expression": "an absorbed, serious look with slightly parted lips",
+  "face": "an adult long oval face with pale skin, a straight narrow nose, high cheekbones and faint shadows under the eyes; long unbrushed dark-brown hair falling past her shoulder blades in uneven waves, with loose strands across her brow; dark-brown wolf ears, one tilted outward; large teal eyes behind round copper-rimmed spectacles",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a modest bust and light muscle in the shoulders and forearms; pale skin; a long, ruffled dark-brown wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted archivist's doublet",
+  "clothes": "a library-green wool doublet tailored close to the waist, with a high collar, copper buttons and narrow sleeves; a dark leather belt holding a stoppered ink bottle and quill case; a pale lavender pleated wool skirt to the knee, opaque dark-green stockings and laced copper-brown leather boots",
+  "palette": [
+   [
+    "library green",
+    "#5f8255"
+   ],
+   [
+    "pale lavender",
+    "#beaad7"
+   ],
+   [
+    "copper",
+    "#af5f32"
+   ]
+  ],
+  "kit": "a thick iron-bound tome with a plain unmarked cover and copper corners, locked shut and fixed to a long iron chain with a leather grip",
+  "variant": "chained iron tome",
+  "work": "Lore: copies, sorts and catalogues the company's records as an archive scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Wolfkin oven-peel baker",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly wolfkin baker who fights with a long oven peel and sends the enemy home hungry.",
+  "personality": "motherly, warm, teasing, capable, firm",
+  "expression": "a warm, knowing smile with twinkling eyes",
+  "face": "a mature, full-cheeked face with light brown skin, a soft rounded nose, full lips and fine smile lines; thick wavy dark-honey hair to the shoulders, tied back under a pistachio kerchief with loose waves at the temples; large honey-brown wolf ears standing clear of the kerchief; twinkling brown eyes with long lashes",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips, soft strong thighs and a baker's solid forearms; light brown skin; a thick, fluffy honey-brown wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's dress",
+  "clothes": "a flour-dusted apricot cotton dress with a modest square neckline, puffed sleeves rolled above the elbow and a full calf-length skirt; a broad pistachio-cream bib apron tied in a large bow behind, a matching kerchief, a cocoa leather belt with a folded oven cloth, and sturdy cocoa ankle boots",
+  "palette": [
+   [
+    "apricot",
+    "#faaf73"
+   ],
+   [
+    "pistachio cream",
+    "#a5c882"
+   ],
+   [
+    "cocoa",
+    "#694132"
+   ]
+  ],
+  "kit": "a long-handled wooden baker's oven peel, shoulder-high, its broad flat blade edged with dark iron",
+  "variant": "iron-edged oven peel",
+  "work": "Cooking: bakes the company's bread, rolls and pies in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Wolfkin ribbon-staff star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous wolfkin who fights with a weighted ribbon staff and turns the battlefield into her stage.",
+  "personality": "glamorous, confident, charming, disciplined, proud",
+  "expression": "a dazzling, confident smile with a direct gaze",
+  "face": "an adult sculpted face with light tan skin, high cheekbones, a slim straight nose and glossy rose lips; long shining rose-pink hair in smooth waves to the waist, swept off one side with a silver comb; sleek grey wolf ears with small silver hoop earrings; starry blue-violet eyes with dark lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips, long toned legs and a smooth, supple back; light tan skin; a well-brushed silky grey wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless performance dress",
+  "clothes": "a silver brocade performance dress with a structured halter bodice, a high neckline, bare shoulders and a back open to the waist; a full knee-length skirt in silver and bright rose tiers with a night-blue lining, a wide night-blue waist sash, long rose silk gloves and silver heeled dance boots",
+  "palette": [
+   [
+    "bright silver",
+    "#cdd3dc"
+   ],
+   [
+    "vivid rose",
+    "#f0558c"
+   ],
+   [
+    "night blue",
+    "#262c5c"
+   ]
+  ],
+  "kit": "a slim, shoulder-high silver staff with weighted steel ends and long rose and night-blue silk ribbons fixed at both tips",
+  "variant": "weighted ribbon staff",
+  "work": "Artistry: sings and dances as the headline performer at the company's shows"
+ }
+]

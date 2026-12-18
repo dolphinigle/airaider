@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Wolfkin cider-orchard keeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing wolfkin who tends the cider orchard and looks after everyone who helps her pick.",
+  "personality": "warm, teasing, capable, generous",
+  "expression": "a fond, knowing smile with one brow lifted",
+  "face": "a mature, handsome adult face with light tan skin, full cheeks and a generous mouth; honey-brown hair in a thick, loose side braid with strands falling at the temples; large brown wolf ears with paler inner fur; warm amber eyes with laugh lines",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and rounded arms firm from picking; light tan skin; a bushy brown wolf tail with a cream tip",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-back halter dress",
+  "clothes": "russet linen harvest dress with a high halter collar and a bare back, a broad brown leather waist belt, the buttoned skirt open to the knee over a cream underskirt, an apple-green kerchief tied at the belt, tall laced brown boots",
+  "palette": [
+   [
+    "russet",
+    "#a4502c"
+   ],
+   [
+    "cream",
+    "#f3e6c8"
+   ],
+   [
+    "apple green",
+    "#8fae4a"
+   ]
+  ],
+  "kit": "a shoulder-high apple-picking pole with a cloth catch-bag and a wicker basket of red and green apples",
+  "variant": "apple-picking pole",
+  "work": "Nature: tends the farm's cider orchard, pruning the trees and picking the apples"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Wolfkin head hedge gardener",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern, exact wolfkin who clips the garden hedges into perfect lines and expects tidy work from everyone.",
+  "personality": "stern, exact, orderly, fair",
+  "expression": "a cool, measuring look with lips pressed straight",
+  "face": "a long, elegant adult face with fair skin, sharp cheekbones, a straight narrow nose and thin arched brows; ash-grey hair pulled into a tight low bun without a loose strand; upright slate-grey wolf ears; pale green eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle; fair skin; a neatly brushed slate-grey wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "head gardener's tailcoat",
+  "clothes": "close-cut hedge-green wool tailcoat with a short front and long tails, buttoned lilac-grey waistcoat, high white neckcloth, narrow peat-brown breeches, fitted brown leather gloves and polished knee boots",
+  "palette": [
+   [
+    "hedge green",
+    "#3f7a3a"
+   ],
+   [
+    "lilac grey",
+    "#968cb9"
+   ],
+   [
+    "peat brown",
+    "#462d23"
+   ]
+  ],
+  "kit": "long-bladed steel hedge shears with wooden handles and a knotted measuring cord on a brass reel",
+  "variant": "long hedge shears",
+  "work": "Nature: clips and shapes the garden hedges and oversees the garden's upkeep"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Wolfkin bean-maze grower",
+  "archetypeFamily": "trickster",
+  "twist": "A playful wolfkin who trains climbing beans into leafy hiding places and laughs when people get lost.",
+  "personality": "playful, quick-witted, mischievous, friendly",
+  "expression": "a sly, open grin showing one small fang",
+  "face": "a lively, heart-shaped adult face with golden skin, a short upturned nose, dimples and thick expressive brows; chestnut hair in a full, curly bob to the jaw; red-brown wolf ears, one tipped sideways; bright hazel eyes and one small fang",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and springy, toned legs; golden skin; a fluffy red-brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece hose-suit",
+  "clothes": "pea-green one-piece garden suit of fitted woven wool with bare shoulders, its neckline and hip edges cut into leaf-shaped points, plum lacing down both closed sides, plum hose-legs running into soft ankle boots, a straw-coloured twine belt and short plum work gloves",
+  "palette": [
+   [
+    "pea green",
+    "#7fb03a"
+   ],
+   [
+    "plum",
+    "#6a2f5c"
+   ],
+   [
+    "straw",
+    "#e4cf7a"
+   ]
+  ],
+  "kit": "a large coil of straw twine and a small bundle of waist-high bean poles with a curling green vine",
+  "variant": "twine and bean poles",
+  "work": "Nature: plants, ties and harvests the climbing beans in the farm garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Wolfkin black-tulip grower",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand, theatrical wolfkin who grows black tulips and calls her flower beds an empire of night.",
+  "personality": "theatrical, proud, passionate, sincere",
+  "expression": "a lofty, dramatic smile with gleaming eyes",
+  "face": "a striking oval adult face with pale skin, high cheekbones, a pointed chin and dark plum lips; perfectly straight black hair to the waist, parted in the centre and fading to violet at the ends; sleek black wolf ears; long-lashed violet eyes",
+  "body": "curvy",
+  "bodyText": "a graceful hourglass figure with a full bust, a narrow waist, round hips and long smooth legs; pale skin; a glossy black wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped puff-sleeved blouse with petal trousers",
+  "clothes": "a cropped black silk blouse with huge tulip-shaped puffed sleeves to the elbow, a deep V neckline and a stiff tulip-purple collar standing behind the neck, a bare midriff, high-waisted wide black trousers layered from hip to ankle in long overlapping petals lined in tulip purple, a lemon silk cord tied at the waist with two tassels, black heeled garden boots",
+  "palette": [
+   [
+    "black",
+    "#1c1820"
+   ],
+   [
+    "tulip purple",
+    "#5b2a6e"
+   ],
+   [
+    "lemon",
+    "#efe06a"
+   ]
+  ],
+  "kit": "an ornate long-spouted silver watering can and a black leather satchel of tulip bulbs",
+  "variant": "silver watering can",
+  "work": "Nature: plants, waters and breeds the black tulips in the flower garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Wolfkin seed and mushroom collector",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in wolfkin seed collector who raises rare mushrooms in the cellar and explains them happily.",
+  "personality": "curious, reclusive, knowledgeable, earnest",
+  "expression": "an absorbed look breaking into an eager smile",
+  "face": "a soft, narrow adult face with fair skin, freckles over the nose and cheeks, a long fine nose and faint shadows under the eyes; messy dust-blonde hair to the shoulders, tucked behind round brass spectacles; soft beige wolf ears, slightly lowered; grey-brown eyes",
+  "body": "slender",
+  "bodyText": "a slim, long-limbed grown woman's figure with a slight bust, a narrow waist, slender hands and little muscle; fair freckled skin; a fluffy, uncombed beige wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "oversized mushroom-brown wool gardening robe with a wide hood worn down, rows of deep seed pockets and turned-back sleeves, over a cream high-necked linen shirt, with a loose moss-green cloth belt, thick cream stockings and felt-lined clogs",
+  "palette": [
+   [
+    "mushroom brown",
+    "#9c8468"
+   ],
+   [
+    "cream",
+    "#efe4cf"
+   ],
+   [
+    "moss",
+    "#66703a"
+   ]
+  ],
+  "kit": "corked glass jars of colourful seeds without labels, a small wooden tray of pale mushrooms and a hand trowel",
+  "variant": "seed jars, trowel",
+  "work": "Nature: sorts and stores the farm's seed and raises mushrooms in the cellar beds"
+ }
+]

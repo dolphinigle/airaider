@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Wolfkin drum maker",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly wolfkin drum maker who tests every new drum loudly and gets the whole camp dancing.",
+  "personality": "bubbly, loud, generous, tireless",
+  "expression": "a wide open grin, bright eyes",
+  "face": "deep brown skin, a round-cheeked adult face with a broad soft nose, full lips and deep dimples; large honey-coloured eyes; springy black curls to the shoulders, tied up off the brow with a teal ribbon; upright black wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong drummer's arms, deep brown skin, a bushy black wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts, fringed",
+  "clothes": "a sunflower-yellow suede halter top with a long swinging fringe, bare midriff and shoulders, snug short trousers in teal and terracotta patchwork, a broad terracotta leather tool belt sewn with teal beads, soft ankle boots",
+  "palette": [
+   [
+    "sunflower",
+    "#f3bb2e"
+   ],
+   [
+    "teal",
+    "#1f8580"
+   ],
+   [
+    "terracotta",
+    "#c8613f"
+   ]
+  ],
+  "kit": "a round-headed wooden mallet, bentwood drum hoops and a small hide-covered hand drum",
+  "variant": "drum maker's mallet",
+  "work": "Crafting: bends the hoops and builds wooden drums in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Wolfkin veteran cane carver",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet wolfkin veteran who carves crutches and walking canes for soldiers hurt beside her long ago.",
+  "personality": "quiet, loyal, patient, sorrowful",
+  "expression": "a tired, gentle look, lips closed",
+  "face": "pale olive skin, a long, handsome adult face with hollow cheeks, a straight narrow nose and faint shadows under the eyes; tired green eyes under straight brows; dark ash hair in a low tail with one white streak running back from the temple; ash-brown wolf ears, slightly lowered",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, lean muscle in the shoulders and forearms, pale olive skin, a long ash-brown wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit tunic with tight trousers",
+  "clothes": "a close faded-rose knitted tunic to the upper thigh with a pale grey ribbed collar, laced leather forearm covers, slim pine-green wool trousers with neat pale grey patches at the knees, worn lace-up boots",
+  "palette": [
+   [
+    "faded rose",
+    "#af6e6e"
+   ],
+   [
+    "pine",
+    "#325a4b"
+   ],
+   [
+    "pale grey",
+    "#c8cdcd"
+   ]
+  ],
+  "kit": "a two-handled drawknife and a half-shaped ash-wood walking cane",
+  "variant": "drawknife and cane",
+  "work": "Crafting: shapes crutches and walking canes in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Wolfkin hammock and net maker",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A contented wolfkin who knots hammocks and fishing nets at her own pace and tests each one thoroughly.",
+  "personality": "relaxed, contented, good-natured, unhurried",
+  "expression": "a drowsy, satisfied smile",
+  "face": "sun-tanned skin, a soft heart-shaped adult face with a short rounded nose, full lips and sun-flushed cheeks; half-lidded turquoise eyes; long messy wheat-brown hair falling past the shoulder blades, loose strands over the brow; sandy wolf ears, one tipped lazily sideways",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, sun-tanned skin, a thick sandy wolf tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap top with a slit skirt",
+  "clothes": "a loose sea-green linen wrap shirt sliding off one shoulder, held by a wide knotted coral sash, a long sand-coloured cotton skirt split to mid-thigh on one side, a coral cord anklet, flat rope sandals",
+  "palette": [
+   [
+    "sea green",
+    "#6fb5a2"
+   ],
+   [
+    "sand",
+    "#e2cfa5"
+   ],
+   [
+    "coral",
+    "#ec8a70"
+   ]
+  ],
+  "kit": "a flat wooden netting needle wound with twine and a thick hank of pale rope",
+  "variant": "netting needle",
+  "work": "Crafting: knots rope hammocks and fishing nets in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Wolfkin charm carver",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic wolfkin who carves small wooden charms and never explains what they keep away.",
+  "personality": "enigmatic, calm, observant, reserved",
+  "expression": "a steady, unreadable gaze with the faintest smile",
+  "face": "tawny skin, an oval adult face with high wide cheekbones, a slim high-bridged nose and dark, finely curved lips; pale yellow wolf eyes with dark lashes; hip-length straight black hair with a heavy fringe cut level with the brows; tall black wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, slim hands, tawny skin, a sleek black wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "floor-length sheath dress",
+  "clothes": "a floor-length redwood-red wool sheath, close from the high collar to the knee, with long narrow sleeves, a row of carved resin-amber wooden clasps down one side and a thin lichen-green border at collar, cuffs and hem",
+  "palette": [
+   [
+    "redwood",
+    "#963c3c"
+   ],
+   [
+    "resin amber",
+    "#dc8c28"
+   ],
+   [
+    "lichen",
+    "#c8d7a0"
+   ]
+  ],
+  "kit": "a small curved carving knife and a cord of little wooden animal charms",
+  "variant": "curved charm knife",
+  "work": "Crafting: carves wooden charms, beads and clasps in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Wolfkin lady marquetry maker",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud wolfkin lady who inlays gaming tables with rare woods and accepts only royal orders.",
+  "personality": "proud, refined, exacting, confident",
+  "expression": "a raised chin and a cool, superior smile",
+  "face": "fair skin, a fine-boned adult face with a pointed chin, a small straight nose and arched brows; bright emerald eyes; long strawberry-blonde ringlets, half pinned up with a rosewood comb; neat pale red wolf ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, graceful long-fingered hands, fair skin, a well-brushed pale red wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight brocade coat-dress",
+  "clothes": "a fitted peacock-blue brocade jacket-dress with a stiff peplum at the waist, champagne lace at the throat and cuffs, rosewood-red buttons and piping, a narrow long skirt split behind to the knee, rosewood-red heeled ankle boots",
+  "palette": [
+   [
+    "peacock",
+    "#0f6a7c"
+   ],
+   [
+    "rosewood",
+    "#7b2f3a"
+   ],
+   [
+    "champagne",
+    "#ead9b2"
+   ]
+  ],
+  "kit": "a fine-bladed marquetry saw and a shallow tray of rare wood veneers",
+  "variant": "marquetry saw",
+  "work": "Crafting: cuts and lays wood inlay for gaming tables in the workshop"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Roman ghost-bird augur",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene Roman augur who reads the flight of ghostly birds and shares only useful omens.",
+  "personality": "serene, wise, discreet, kind",
+  "expression": "a calm, knowing half-smile",
+  "face": "a Roman face with fair, finely lined skin, a high-bridged aquiline nose, deep-set clear grey eyes, strong cheekbones and thick white brows; long straight white hair falling past the shoulders and a long, combed white beard",
+  "body": "mature",
+  "bodyText": "tall, upright older build, broad shoulders, lean firm muscle, fair skin lined at the neck and hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "long loose dawn-peach robe falling in soft folds to the ankles, a silver-green stole of embroidered overlapping leaves down the front, a hooded omen-indigo mantle with a silver leaf clasp, soft indigo shoes; only face and hands show",
+  "palette": [
+   [
+    "dawn peach",
+    "#f3c3a0"
+   ],
+   [
+    "omen indigo",
+    "#3d3f8f"
+   ],
+   [
+    "silver green",
+    "#8fae8a"
+   ]
+  ],
+  "kit": "a slender curved augur's wand of pale wood, with a flock of small glowing ghostly birds",
+  "variant": "ghostly bird flock",
+  "work": "alchemy: steeps herbs and blends soothing oils and salves in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Roman revived wine god",
+  "archetypeFamily": "divine entity",
+  "twist": "A playful revived Roman wine god whose ivy-crowned spirits dance wherever he raises his cup.",
+  "personality": "playful, generous, sensual, proud",
+  "expression": "a flushed, inviting grin with heavy-lidded eyes",
+  "face": "a Roman face with fair skin flushed warm across the cheeks and nose, a straight classical nose, full lips, a strong jaw and heavy-lidded violet-grey eyes; long oiled dark brown ringlets to the shoulders and a short, tightly curled dark brown beard",
+  "body": "bara",
+  "bodyText": "huge sculpted build, massive pecs, thick arms, carved abs and powerful thighs, fair skin with a warm flush and a light sheen of oil",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "low crown of green grape leaves and small purple grapes, bare chest with one heavy nectar-gold chain, gold upper-arm bands, low-slung wine-purple silk loincloth wrapped snug around the hips under a narrow gold belt with nothing hanging from it, bare legs, ivy-laced gold sandals",
+  "palette": [
+   [
+    "wine god purple",
+    "#7a1f6a"
+   ],
+   [
+    "ivy",
+    "#3c8a43"
+   ],
+   [
+    "nectar",
+    "#f9c866"
+   ]
+  ],
+  "kit": "a wide two-handled gold wine cup, with knee-high glowing revel spirits crowned in ivy",
+  "variant": "revel spirit cup",
+  "work": "artistry: sings and leads the dancing at evening shows in the performance hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern",
+  "lowerGarment": "low-slung wine-purple silk loincloth wrapped snug around the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "European ghost lawyer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smiling European ghost lawyer who settles dead men's wills and always profits from the terms.",
+  "personality": "charming, calculating, patient, greedy",
+  "expression": "a smooth, pleasant smile with narrowed, watchful eyes",
+  "face": "a European face with pale skin, a long straight nose, a square jaw, high arched brows and narrow green eyes with faint laugh lines; glossy auburn hair in a neat side parting and a closely trimmed auburn beard",
+  "body": "bara",
+  "bodyText": "very broad, heavily muscled build, thick chest and shoulders, trim waist, sculpted abs, pale skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted silk officer's coat",
+  "clothes": "knee-length plum silk officer's coat buttoned close over a broad chest and nipped at the waist, wide lapels patterned in spirit-aqua swirls, looped cords set with amber jewels across the chest, amber silk sash, aqua silk gloves, slim plum trousers, polished dark plum boots",
+  "palette": [
+   [
+    "medium plum",
+    "#4f2350"
+   ],
+   [
+    "spirit aqua",
+    "#87dcd2"
+   ],
+   [
+    "jewel amber",
+    "#e79a2c"
+   ]
+  ],
+  "kit": "a bundle of rolled will scrolls closed with plain amber wax seals, with small aqua ghostly witness faces drifting from them",
+  "variant": "ghost-summoning wills",
+  "work": "negotiation: brokers contracts and settles trade terms in the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "European ghost-dicing undertaker",
+  "archetypeFamily": "sly rogue",
+  "twist": "A grinning European undertaker who plays dice with ghosts and wins favours instead of coins.",
+  "personality": "sly, good-humoured, bold, unflappable",
+  "expression": "a wide, crooked grin with one brow raised",
+  "face": "a European face with pale skin, round full cheeks, a broad blunt nose, a dimpled chin and bright hazel eyes with light shadows beneath; side-swept chestnut hair and thick chestnut muttonchops, the chin and upper lip clean-shaven",
+  "body": "musclegut",
+  "bodyText": "stocky, powerful build, big muscles with a big round belly, thick forearms and heavy shoulders, pale skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "undertaker's coat",
+  "clothes": "roomy black wool undertaker's coat to the knee with deep pockets and wide cuffs, tombstone-grey waistcoat buttoned over a round belly, black shirt with a loosely tied ghost-green neckcloth, loose grey trousers, sturdy black shoes, low crooked black hat with a ghost-green band",
+  "palette": [
+   [
+    "undertaker black",
+    "#232022"
+   ],
+   [
+    "ghost green",
+    "#a6e0a0"
+   ],
+   [
+    "tombstone grey",
+    "#8a8f94"
+   ]
+  ],
+  "kit": "a handful of large carved bone dice and a black leather dice cup, with small pale-green ghosts curling out of it",
+  "variant": "ghost-summoning dice",
+  "work": "cooking: simmers big pots of stew and serves them in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

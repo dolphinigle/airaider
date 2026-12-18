@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "European outlaw archer",
+  "archetypeFamily": "sly rogue",
+  "twist": "A cheeky European outlaw who robs rich carriages with his bow and charms the passengers.",
+  "personality": "cheeky, quick-witted, charming, daring",
+  "expression": "a crooked grin with one brow raised",
+  "face": "a European face with fair skin, a narrow straight nose, sharp cheekbones and a dimple beside the mouth; short auburn waves falling over the brow, a small neat auburn goatee, bright hazel eyes",
+  "body": "hunk",
+  "bodyText": "athletic, well-cut build with broad shoulders, a firm chest, defined abs and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide with a feathered hood",
+  "clothes": "a sleeveless forest-green hide jerkin laced tight from collarbone to hip and closed with small leaf-shaped clasps, a short green shoulder hood trimmed with red feathers, close hazel-brown hose, brown leather forearm guards and soft knee-high boots",
+  "palette": [
+   [
+    "outlaw green",
+    "#2d7040"
+   ],
+   [
+    "hazel hide",
+    "#8f6a3d"
+   ],
+   [
+    "feather red",
+    "#d8452c"
+   ]
+  ],
+  "kit": "a recurved hunting bow of polished hazel-brown wood and a slim hip quiver of red-fletched arrows",
+  "variant": "recurved hunting bow",
+  "work": "survival: hunts deer and pheasant for the company and brings in the hides",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "European great-longbow giant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, quiet European who draws a bow as tall as himself and apologises to targets.",
+  "personality": "gentle, quiet, patient, apologetic",
+  "expression": "a soft, slightly worried smile",
+  "face": "a European face with fair skin and rosy cheeks, a strong broad nose, a heavy square jaw and thick straight brows; short dark gold hair brushed back, a full, well-kept dark gold beard, kind blue eyes",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build with huge shoulders and back, a deep chest, sculpted abs and thick arms, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted kaftan-jacket",
+  "clothes": "a heather-purple quilted wool kaftan-jacket, buttoned down one side and ending at the hip, fitted close over the chest and upper arms, with an oatmeal woven collar and cuffs, thick brown leather bracers, a wide plain belt, snug dark pine wool trousers and sturdy felt-topped boots",
+  "palette": [
+   [
+    "wool heather",
+    "#a77bb0"
+   ],
+   [
+    "dark pine",
+    "#2a5a45"
+   ],
+   [
+    "oatmeal",
+    "#ecdcb8"
+   ]
+  ],
+  "kit": "a plain yew longbow as tall as he is and a deep back quiver of long, oatmeal-fletched arrows",
+  "variant": "man-tall yew longbow",
+  "work": "crafting: splits and planes heavy planks and twists strong rope in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Roman cuirassed archer",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager Roman archer who idolises a legendary captain and copies his stance, cloak and speech.",
+  "personality": "eager, admiring, loyal, hardworking",
+  "expression": "a bright, determined look with shining eyes",
+  "face": "a Roman face with fair skin, a high-bridged straight nose, a smooth strong jaw and full lips; short light brown curls combed carefully forward, clean-shaven, wide-open clear green eyes under level brows",
+  "body": "hunk",
+  "bodyText": "fit soldier's build with square shoulders, a solid chest, firm abs, defined arms and strong legs, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "muscled leather cuirass",
+  "clothes": "a polished tan leather cuirass moulded to the chest and abs over a short-sleeved crimson tunic, a skirt of tan leather strips over the tunic's hem, a short sky-blue cloak fastened at one shoulder with a round bronze clasp, strapped tan bracers, bare knees and laced open-toed marching boots",
+  "palette": [
+   [
+    "sky cloak",
+    "#6fb2e4"
+   ],
+   [
+    "cuirass tan",
+    "#b87e48"
+   ],
+   [
+    "captain crimson",
+    "#ad2036"
+   ]
+  ],
+  "kit": "a composite horn bow with curved bone tips and a round leather quiver of crimson-fletched arrows",
+  "variant": "composite horn bow",
+  "work": "athletics: hauls water and stacks split logs in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "European trick-shot archer",
+  "archetypeFamily": "showman",
+  "twist": "A glamorous European trick archer who shoots roses from the air and bows for encores.",
+  "personality": "glamorous, confident, playful, generous",
+  "expression": "a dazzling smile with half-lowered eyes",
+  "face": "a European face with fair skin, a long elegant nose, a cleft chin and high arched brows; long glossy black curls falling past the shoulders, clean-shaven, vivid blue eyes with dark lashes, gold hoops in both pierced ears",
+  "body": "bara",
+  "bodyText": "big, showy muscular build with a full, heavy chest, sculpted abs, round shoulders and powerful thighs, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open silk vest over a bare chest",
+  "clothes": "a short sleeveless fuchsia silk vest with gold-embroidered edges and tiny gold bells at the hem, worn wide open over the bare chest and abs, a narrow leaf-jade sash knotted at the back of the waist with nothing hanging from it in front, tight ivory wool breeches, jade silk wristbands and soft ivory ankle boots",
+  "palette": [
+   [
+    "fuchsia",
+    "#dd2f8c"
+   ],
+   [
+    "silk ivory",
+    "#faf2dd"
+   ],
+   [
+    "leaf jade",
+    "#2f9f78"
+   ]
+  ],
+  "kit": "a gilded short bow with curled tips and a small jade quiver of fuchsia-fletched arrows",
+  "variant": "gilded short bow",
+  "work": "roguery: charms and entertains the guests as a courtier of the Salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk",
+  "lowerGarment": "tight ivory wool breeches"
+ }
+]

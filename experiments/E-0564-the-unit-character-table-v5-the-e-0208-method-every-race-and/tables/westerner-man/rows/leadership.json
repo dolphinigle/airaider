@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "European drill colonel",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly European drill colonel who knows every recruit and makes sure each one eats.",
+  "personality": "fatherly, hearty, dependable, protective",
+  "expression": "a warm, proud smile with crinkled eyes",
+  "face": "a European face, fair skin with rosy cheeks, a broad straight nose, a strong wide jaw, warm blue eyes with laugh lines, short chestnut hair greying at the sides, full chestnut-grey whiskers joined to a thick moustache",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair rosy skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry colonel's coat",
+  "clothes": "a broad brick-rose double-breasted colonel's coat with dark teal cuffs and lapels, buttoned snugly over his round belly, a wide powder-blue sash around the waist, fringed epaulettes, dark teal breeches and tall black boots",
+  "palette": [
+   [
+    "brick rose",
+    "#b5675a"
+   ],
+   [
+    "powder blue",
+    "#8fb0c4"
+   ],
+   [
+    "dark teal",
+    "#17484c"
+   ]
+  ],
+  "kit": "a polished wooden drill cane with a brass knob and a thick leather-bound roster book with a plain cover",
+  "variant": "drill cane",
+  "work": "Leadership: drill trainer, training the recruits in the drill yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Roman iron quartermaster",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Roman quartermaster who cuts every ration fairly and always gets the army there.",
+  "personality": "hard, fair, practical, unsentimental",
+  "expression": "a level, measuring stare with a firm mouth",
+  "face": "a Roman face, fair lined skin, a high-bridged hawk nose, hollow cheeks, a clean-shaven square chin, deep-set grey eyes under straight brows, grey hair in a severe short crop",
+  "body": "mature",
+  "bodyText": "a lean, firm older build with wiry forearms, hard calves and a flat stomach, fair weathered skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "long scale coat",
+  "clothes": "a knee-length coat of small polished steel scales with a stiff standing collar lined in ox blood, split at the back for riding and drawn in by a broad ox-blood leather belt with a ring of storeroom keys, long ox-blood wool sleeves under plain steel forearm guards, straight dust-grey wool trousers tucked into tall ox-blood boots",
+  "palette": [
+   [
+    "steel",
+    "#8b949c"
+   ],
+   [
+    "ox blood",
+    "#6b2420"
+   ],
+   [
+    "dust grey",
+    "#b9b2a6"
+   ]
+  ],
+  "kit": "a heavy supply ledger with a plain leather cover and a shoulder-high iron-tipped wooden staff",
+  "variant": "supply ledger",
+  "work": "Leadership: steward, running the stores and sharing out the rations",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "European weary recruiter",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired European recruiter who warns every volunteer honestly and signs them up with a sigh.",
+  "personality": "weary, honest, dry, quietly kind",
+  "expression": "a tired half-lidded look with a faint wry smile",
+  "face": "a European face, fair skin with soft shadows under the eyes, a long straight nose, sharp cheekbones, a clean-shaven jaw, heavy-lidded hazel eyes, long dark brown hair half tied up with loose strands around the face",
+  "body": "hunk",
+  "bodyText": "a tall, well-cut muscular build with a firm chest and defined abs, fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, kimono coat",
+  "clothes": "a loose lichen grey-green kimono coat with wide sleeves and a dull orange lining, hanging open over his bare chest and abs, a narrow dull orange sash low on the waist, loose dark brown trousers gathered at the ankle and straw sandals",
+  "palette": [
+   [
+    "lichen",
+    "#8fa08a"
+   ],
+   [
+    "dark brown",
+    "#3c2d28"
+   ],
+   [
+    "dull orange",
+    "#c97d45"
+   ]
+  ],
+  "kit": "a rolled blank enlistment scroll tied with orange cord and a long-handled ink brush",
+  "variant": "enlistment scroll",
+  "work": "Leadership: recruiter, meeting volunteers and signing them up",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Roman veteran centurion",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Roman centurion who trains recruits thoroughly because he remembers every empty bunk.",
+  "personality": "grave, thorough, dutiful, caring",
+  "expression": "a sombre, steady gaze with a slightly furrowed brow",
+  "face": "a Roman face, fair skin, a strong aquiline nose, a heavy square jaw with dark stubble, thick low brows, sad grey eyes, cropped black hair flecked with grey",
+  "body": "bara",
+  "bodyText": "a massive, broad-shouldered build with a huge chest, thick arms and sculpted abs, fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "officer's tunic-coat",
+  "clothes": "a knee-length faded crimson officer's tunic-coat with a standing collar, belted tight at the waist and taut over his chest and arms, tarnished metal epaulettes, a wide night-grey leather cross-belt, night-grey trousers and tarnished bronze greaves over heavy boots",
+  "palette": [
+   [
+    "faded crimson",
+    "#9a4148"
+   ],
+   [
+    "tarnish",
+    "#7d7445"
+   ],
+   [
+    "night grey",
+    "#34373f"
+   ]
+  ],
+  "kit": "a short, knotted centurion's vine staff, worn smooth at the grip",
+  "variant": "vine staff",
+  "work": "Leadership: drill trainer, teaching recruits to march, hold the line and stay alive",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "European novice steward",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A newly promoted European steward who checks his lists twice and thanks everybody for their patience.",
+  "personality": "earnest, polite, careful, eager",
+  "expression": "a bright, slightly nervous smile",
+  "face": "a European face, an adult man in his mid-twenties, fair skin with freckles over the nose and cheeks, a straight nose, a clean-shaven firm jaw, wide green eyes, short copper-auburn hair with a cowlick at the crown",
+  "body": "hunk",
+  "bodyText": "an athletic, muscular build with a firm chest, a trim waist and strong thighs, fair freckled skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede doublet and hose",
+  "clothes": "a close-cut apricot suede doublet laced up the front and fitted to his chest and waist, teal leaf-shaped clasps at the collar and shoulders, a slim teal belt, close pale primrose hose and soft teal ankle boots with leaf-cut cuffs",
+  "palette": [
+   [
+    "apricot suede",
+    "#efa873"
+   ],
+   [
+    "leaf teal",
+    "#2e7d74"
+   ],
+   [
+    "pale primrose",
+    "#f8efb0"
+   ]
+  ],
+  "kit": "a wooden duty board with blank hanging tokens and a tied bundle of goose quills",
+  "variant": "duty board",
+  "work": "Leadership: steward, sharing out the camp's daily duties",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Slavic birch-spirit healer",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Slavic healer whose white birch spirit spreads its branches over anyone in need.",
+  "personality": "serene, compassionate, patient, selfless",
+  "expression": "a soft, peaceful smile with calm, lowered lids",
+  "face": "a Slavic face with fair, clear skin, broad high cheekbones, a small straight nose and full pale-rose lips; peaceful light green eyes under soft blond brows; pale flaxen hair falling loose and straight to her ankles, crowned with a low wreath of fresh birch leaves",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, smooth skin on her bare shoulders and arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered shift under an open overdress",
+  "clothes": "a birch-white linen ritual shift with a firm laced bodice and bare shoulders, falling to the ankle with a side slit to mid-thigh; over it a sleeveless earth-brown wool overdress worn fully open at the front, its edges thickly embroidered with bright green birch leaves; a narrow woven green belt and soft brown leather shoes",
+  "palette": [
+   [
+    "birch bark white",
+    "#f0eee6"
+   ],
+   [
+    "birch leaf",
+    "#a8cf45"
+   ],
+   [
+    "earth brown",
+    "#7b5a3d"
+   ]
+  ],
+  "kit": "a sheltering birch spirit, a slender white-barked tree of soft light no taller than she is, with glowing green leaves; a small birch-bark cup of healing sap",
+  "variant": "birch tree spirit",
+  "work": "nature: tends the young orchard trees and the healing-herb beds in the garden",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Nordic adder-spirit whisperer",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken Nordic whose adder spirit hears everything in the grass and tells only her.",
+  "personality": "soft-spoken, observant, calculating, composed",
+  "expression": "a small, knowing closed-lip smile with half-lidded eyes",
+  "face": "a Nordic face with fair, cool-toned skin, high wide cheekbones, a slim straight nose and a defined chin; cool green eyes with long lashes under fine arched brows; sleek wheat-blond hair parted deep at one side and drawn forward over one shoulder to the waist",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs; fair skin across her bare back and arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open hooded robe over a low bodice and tiered skirt",
+  "clothes": "a serpent-green silk robe to mid-calf with a deep pointed hood and wide sleeves, a black zigzag band woven down both front edges, hanging open from throat to hem over a low-cut venom-black bodice laced with silver cord, a knee-length skirt of three black and green tiers, a silver birch-leaf clasp at the hood and flat black ankle shoes; cleavage and calves show",
+  "palette": [
+   [
+    "adder green",
+    "#5d8a2c"
+   ],
+   [
+    "venom black",
+    "#1c231c"
+   ],
+   [
+    "silver birch",
+    "#cfd1c8"
+   ]
+  ],
+  "kit": "a slim adder spirit of glowing green light with a black zigzag along its back, no longer than her arm; a small silver-capped venom vial",
+  "variant": "adder spirit",
+  "work": "alchemy: brews snakebite remedies and soothing salves in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Slavic beaver-spirit dam builder",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A keen, solitary Slavic dam builder who studies quiet rivers with her beaver spirit.",
+  "personality": "curious, solitary, precise, absorbed",
+  "expression": "a keen, focused look with slightly parted lips",
+  "face": "a Slavic face with pale skin, freckles over the nose and cheeks, broad cheekbones, a slightly upturned nose and a wide, thoughtful mouth; large curious hazel eyes under straight brown brows; cool brown hair in a short blunt bob that ends at the jaw, one side tucked behind her ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; pale skin with freckles on her neck and hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic with tight thigh waders",
+  "clothes": "a snug moss-green wool tunic to the upper thigh with close sleeves and a page-white linen collar, pulled in by a wide beaver-brown leather belt with tool loops; close brown wool leggings under waxed brown leather waders that fit tightly to mid-thigh and strap to the belt",
+  "palette": [
+   [
+    "moss wool",
+    "#7e8f4a"
+   ],
+   [
+    "beaver brown",
+    "#6b452c"
+   ],
+   [
+    "page white",
+    "#f6f2e3"
+   ]
+  ],
+  "kit": "a sturdy beaver spirit of soft green light with a broad flat tail; a shoulder-high wooden river sounding rod ringed with plain notches",
+  "variant": "beaver spirit",
+  "work": "crafting: saws planks and joins sluice boards and water troughs in the crafting workshop",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Nordic boar-spirit charger",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fierce Nordic who charges shoulder to shoulder with her boar spirit and fears no wall.",
+  "personality": "fierce, fearless, passionate, loyal",
+  "expression": "a fierce, wide grin with blazing eyes",
+  "face": "a Nordic face with ruddy skin, heavy freckles, strong wide cheekbones, a firm square jaw and a short straight nose; bold bright blue eyes under thick copper brows; a blazing copper mane of thick, wild hair to the middle of her back, with carved bone beads on a few loose locks",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a defined stomach and strong thighs; ruddy, freckled skin on her bare arms, midriff and legs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped hide poncho with a side-open loincloth",
+  "clothes": "a short bristle-brown boar-hide poncho ending in a ragged edge at the ribs, with a ridge of stiff bristles along the shoulders, over a blazing red cloth halter top, the waist bare, a long tusk-cream loincloth panel painted with red tusk marks, open at both sides over short dark hide shorts, a knotted red cord belt, bare thighs and tall laced brown hide boots",
+  "palette": [
+   [
+    "bristle brown",
+    "#4f3322"
+   ],
+   [
+    "tusk cream",
+    "#f4e6c4"
+   ],
+   [
+    "blazing red",
+    "#f03a1d"
+   ]
+  ],
+  "kit": "a waist-high boar spirit of blazing red light with a bristling back and great cream tusks; a small carved boar-tusk charm on a cord",
+  "variant": "boar spirit",
+  "work": "athletics: chops firewood and hauls heavy logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "wolfkin"
+ }
+]

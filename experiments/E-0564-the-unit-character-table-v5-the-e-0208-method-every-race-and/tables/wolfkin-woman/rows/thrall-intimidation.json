@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Wolfkin prison-interrogator thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A quiet, courteous wolfkin, once a prison interrogator, who enjoys fear and never raises her voice.",
+  "personality": "courteous, patient, cruel, observant",
+  "expression": "a small polite smile under a cold, steady, half-lidded stare",
+  "face": "a mature, elegant adult face with dark brown skin, high cheekbones, a straight nose and full lips; pale green eyes with slit pupils under thin arched brows; a smooth silver bob cut to the chin and parted at the side; upright silver wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a firm waist, wide hips and soft strong thighs, smooth dark brown skin, a sleek silver wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide bustier gown",
+  "clothes": "a scuffed midnight-plum hide bustier gown, boned and close-fitted, with small shoulder caps whose black spikes are worn blunt, a row of black side buckles and a narrow skirt tight to the calf, the cracked seams mended in faded rose thread; bare arms, neckline and collarbones, flat black cloth shoes",
+  "palette": [
+   [
+    "scuffed plum",
+    "#513649"
+   ],
+   [
+    "black",
+    "#2f2c31"
+   ],
+   [
+    "faded rose",
+    "#b06a74"
+   ]
+  ],
+  "kit": "a long slender wooden cane with a plain black grip",
+  "variant": "slender cane",
+  "work": "Intimidation: questions and breaks in new captives for the thrall master",
+  "disposition": "Menacing",
+  "before": "A prison interrogator who never needed to shout",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A hinged iron collar, its front smooth and plain all the way round, sits close on her bare neck, and a rough dark iron fetter on each ankle is joined to the other by a short chain below the hem.",
+  "jobPiece": "a long slender cane",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Wolfkin mountain-raider thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A savage wolfkin mountain raider whose growl alone makes new captives straighten their backs.",
+  "personality": "savage, fearless, short-tempered, proud",
+  "expression": "a low snarl with bared fangs and a burning glare",
+  "face": "a fierce, handsome adult face with weathered tan skin, a strong jaw, a broad nose and thick dark brows; burning amber wolf eyes; one broad healed sword slash running across the cheek and the bridge of the nose; a huge wild rust-brown mane of hair to the waist; dark brown wolf ears",
+  "body": "athletic",
+  "bodyText": "a tall, hard, athletic body with broad shoulders, defined arms, a toned bare midriff and powerful thighs, weathered tan skin, a bristling dark brown wolf tail",
+  "mark": "face scar: one broad healed sword slash across the cheek and nose",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn goat-grey goat-hair wrap bound firmly round the chest, a jagged dried-blood-brown hide loin kilt over short brown breeches, shins bound in bone-coloured cloth strips; shoulders, midriff and thighs bare, feet bare",
+  "palette": [
+   [
+    "goat grey",
+    "#8c857b"
+   ],
+   [
+    "dried-blood brown",
+    "#6b3b32"
+   ],
+   [
+    "bone",
+    "#cfc1a3"
+   ]
+  ],
+  "kit": "a heavy knotted wooden training club",
+  "variant": "training club",
+  "work": "Intimidation: the Training Pit's trainer, hardening new captives against fear",
+  "disposition": "Violent",
+  "before": "A mountain raider who led attacks on guarded caravans",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut over her bare shoulders, with an iron manacle on each wrist joined by a short chain and a thick weighted iron collar on her neck.",
+  "jobPiece": "a heavy training club",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Wolfkin prison-gate-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An unmoving wolfkin prison gate guard who follows each command and needs no threats.",
+  "personality": "steady, obedient, silent, watchful",
+  "expression": "a calm, level, unblinking gaze with closed lips",
+  "face": "a strong, calm adult face with brown skin, a square chin, a wide soft nose and full, firm lips; pale yellow wolf eyes under straight heavy brows; dark blue hair drawn back into one thick low braid; blue-grey wolf ears held forward",
+  "body": "curvy",
+  "bodyText": "a solid hourglass figure with a full bust, a clear waist, round hips and sturdy legs, warm brown skin, a still blue-grey wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed iron-grey quilted tabard cut down to a snug hip-length bodice and bound at the ribs with sand-coloured cord, full-length tight dull-blue sleeves patched at the elbows, dull-blue trousers wrapped to the knee in sand cloth strips, worn cloth boots; covered to the neck, the build showing through the close fit",
+  "palette": [
+   [
+    "iron grey",
+    "#676a6e"
+   ],
+   [
+    "dull blue",
+    "#5d7289"
+   ],
+   [
+    "sand",
+    "#bca983"
+   ]
+  ],
+  "kit": "a long plain wooden gate staff with an iron-capped foot, shoulder high",
+  "variant": "gate staff",
+  "work": "Intimidation: stands over the captives for the thrall master and keeps them in order",
+  "disposition": "Blind loyalty",
+  "before": "A prison guard who kept the main gate",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A rough rope belt sits round her hips with one small plain iron tag hanging at the side.",
+  "jobPiece": "a long wooden gate staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Wolfkin general's-daughter thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty wolfkin general's daughter who drills the captives as if the army were still hers.",
+  "personality": "haughty, disciplined, proud, demanding",
+  "expression": "a raised chin and a cool, disapproving look down her nose",
+  "face": "a refined adult face with fair skin, a slim high-bridged nose, sculpted cheekbones and a firm, proud mouth; royal-blue eyes under fine golden brows; golden-blond hair in thick drill curls falling to the chest, the fringe swept aside; golden wolf ears",
+  "body": "curvy",
+  "bodyText": "an upright hourglass figure with a full bust, a narrow waist, round hips and long legs, fair skin, a well-brushed golden wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry parade uniform",
+  "clothes": "a frayed wine-red parade tunic with dingy white facings and cuffs, close-fitted and buttoned to a high collar, broken tarnished-gold aiguillettes hanging from one shoulder, a slim dingy-white ankle-length riding skirt with a patched hem and a back split, scuffed wine-red riding boots; only the face and hands bare",
+  "palette": [
+   [
+    "frayed wine",
+    "#7d3b48"
+   ],
+   [
+    "dingy white",
+    "#d9d2c3"
+   ],
+   [
+    "tarnished gold",
+    "#b49349"
+   ]
+  ],
+  "kit": "a short dark wooden drill baton with worn gold caps",
+  "variant": "drill baton",
+  "work": "Intimidation: the Training Pit's trainer, drilling captives into straight, obedient ranks",
+  "disposition": "Captured noble",
+  "before": "A general's daughter who commanded parades and cavalry drills",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged dark iron collar, its front smooth and plain all the way round, is closed over the high collar of her tunic.",
+  "jobPiece": "a short drill baton",
+  "keepsake": "a tarnished gold regimental pin on the breast of her tunic"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Wolfkin false-inquisitor thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning wolfkin false inquisitor who frightens captives with bluffs and never needs to strike.",
+  "personality": "sly, playful, bold, quick-witted",
+  "expression": "a wide sly grin with one brow raised and one small fang showing",
+  "face": "a lively, sharp-featured adult face with light beige skin, a pointed chin, a narrow nose and a wide mobile mouth; bright lime eyes with slit pupils and slanted brows; short purple-black hair with the ends flicked outward; smoke-grey wolf ears, one tilted",
+  "body": "slender",
+  "bodyText": "tall-legged and willowy with a narrow waist, light muscle and a lean bare midriff, light beige skin, a playful smoke-grey wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged black floor-length inquisitor's mantle with a tall torn collar and wide tattered sleeves, split open down the front over a snug faded-scarlet cloth band across the chest, narrow tallow-coloured trousers patched in black, worn black ankle boots; collarbones and midriff bare",
+  "palette": [
+   [
+    "ragged black",
+    "#3d3a40"
+   ],
+   [
+    "faded scarlet",
+    "#a8473f"
+   ],
+   [
+    "tallow",
+    "#d0c2a0"
+   ]
+  ],
+  "kit": "a cold black iron fire poker with a hooked tip",
+  "variant": "iron poker",
+  "work": "Intimidation: frightens new captives into obedience for the thrall master with bluffs alone",
+  "disposition": "Schemer",
+  "before": "A swindler who posed as a travelling inquisitor",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a cold iron poker",
+  "keepsake": ""
+ }
+]

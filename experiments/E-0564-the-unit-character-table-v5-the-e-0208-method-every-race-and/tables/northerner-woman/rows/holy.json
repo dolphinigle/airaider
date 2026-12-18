@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Slavic sunlight paladin",
+  "archetypeFamily": "onee-san",
+  "twist": "A radiant, motherly Slavic paladin whose warm light covers the wounded while she stands guard.",
+  "personality": "warm, protective, patient, gently teasing",
+  "expression": "a tender, reassuring smile",
+  "face": "a Slavic face, a grown woman in her thirties, fair skin with a warm glow, broad high cheekbones, a softly rounded jaw, full rose lips, motherly blue eyes under straight golden brows, long honey-gold hair falling in heavy waves to her waist beneath a light gold circlet",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, firm shoulders, fair smooth skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "gold-chased cuirass over a long battle skirt",
+  "clothes": "a white steel cuirass chased with gold sun rays and shaped to the waist, fine mail sleeves to the wrist, small rounded white pauldrons, a broad gold belt, a long royal-plum wool battle skirt split to mid-thigh over white leggings, gold-edged white greaves",
+  "palette": [
+   [
+    "holy white",
+    "#fdfbf3"
+   ],
+   [
+    "sun-ray gold",
+    "#e0a830"
+   ],
+   [
+    "royal plum",
+    "#4a1444"
+   ]
+  ],
+  "kit": "a short gold-headed mace glowing like sunlight, and a soft warm healing light",
+  "variant": "sunlit mace",
+  "work": "doctor: tends the wounded in the infirmary, washing and dressing their injuries",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Nordic silver-plate paladin",
+  "archetypeFamily": "rival",
+  "twist": "A proud Nordic paladin who races one old comrade to every wounded soldier and every dragon.",
+  "personality": "proud, competitive, brave, honourable",
+  "expression": "a confident, challenging half-smile",
+  "face": "a Nordic face, a grown woman in her late twenties, fair skin with a light flush, a straight high-bridged nose, sharp cheekbones, a firm chin, competitive green eyes under level pale brows, short layered pale-blond hair swept to one side and ending at the nape",
+  "body": "athletic",
+  "bodyText": "tall and toned, sporty muscle, firm shoulders, a flat hard stomach, strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleek full plate",
+  "clothes": "sleek polished silver plate fitted close from collar to boots, a small steel wing folded flat on the left shoulder guard, a scarlet half-cape falling from the right shoulder to the hip, a midnight-green arming coat showing at the elbows and waist, slim silver gauntlets",
+  "palette": [
+   [
+    "tournament silver",
+    "#c4ccd6"
+   ],
+   [
+    "scarlet",
+    "#dd2727"
+   ],
+   [
+    "midnight green",
+    "#14382f"
+   ]
+  ],
+  "kit": "a straight knightly longsword with a blade blazing with white-gold light",
+  "variant": "blazing longsword",
+  "work": "athletics: splits and stacks logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Slavic sunlight festival singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A warm, stately Slavic festival singer whose high notes spill healing sunlight over the crowd.",
+  "personality": "warm, stately, generous, sure of her talent",
+  "expression": "a bright, gracious smile",
+  "face": "a Slavic face, a grown woman of about thirty, golden-tanned skin, wide high cheekbones, a softly rounded nose, a generous mouth with coral lips, radiant blue eyes with long lashes, amber-blond hair parted in the centre and gathered in a low smooth roll, small gold drop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, graceful arms, golden-tanned shoulders and back",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless draped column dress",
+  "clothes": "an ankle-length column dress of finely pleated opaque white linen, held by a gold clasp on each shoulder, the arms bare and the back open to the waist, a sunset-red cord wound twice around the waist, a narrow sun-gold border at the hem, flat gold sandals",
+  "palette": [
+   [
+    "sun gold",
+    "#ffcf45"
+   ],
+   [
+    "linen white",
+    "#fffaf0"
+   ],
+   [
+    "sunset red",
+    "#d9583b"
+   ]
+  ],
+  "kit": "no weapon: ribbons and motes of golden sunlight carried on her singing voice",
+  "variant": "sunlit song",
+  "work": "artistry: sings for the crowd on the stage",
+  "heritage": "slavic",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Nordic healing-light acolyte",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A flustered Nordic acolyte who drops her prayer book and still calls down perfect light.",
+  "personality": "anxious, kind, clumsy, gifted, sincere",
+  "expression": "a worried, blushing smile",
+  "face": "a Nordic face, a grown woman in her mid twenties, pale freckled skin with pink cheeks, a long oval face, a slim straight nose, defined cheekbones, anxious light-blue eyes under raised copper brows, wavy light-copper hair pinned up at the back with loose locks slipping down to her shoulders",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin with freckles over the shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted acolyte's robe",
+  "clothes": "a pale celery-green acolyte's robe cut close through the body and long narrow sleeves, buttoned in silver down the front to the waist, a belt of linked silver leaves, a short grey shoulder cape with a warm peach lining, a straight ankle-length skirt split to the knee over grey stockings, soft grey ankle boots",
+  "palette": [
+   [
+    "pale celery",
+    "#d5e8c4"
+   ],
+   [
+    "acolyte grey",
+    "#9aa0a5"
+   ],
+   [
+    "warm peach",
+    "#f7b58d"
+   ]
+  ],
+  "kit": "a bright healing orb of white-gold light and a heavy leather prayer book with a plain blank cover and silver corners",
+  "variant": "healing orb",
+  "work": "lore: copies and shelves old manuscripts as a scribe in the library",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

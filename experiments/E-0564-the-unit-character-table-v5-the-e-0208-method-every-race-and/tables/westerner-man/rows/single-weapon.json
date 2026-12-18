@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "European storybook knight-errant",
+  "archetypeFamily": "hero otaku",
+  "twist": "An enthusiastic European who read every knightly romance and now lives like one with his longsword.",
+  "personality": "enthusiastic, chivalrous, romantic, brave, talkative",
+  "expression": "bright, eager smile with shining eyes",
+  "face": "a European face, fair skin with freckles over the nose and cheeks, bouncy chestnut waves falling to the ears, wide warm hazel eyes, thick expressive brows, a straight nose, a square clean-shaven jaw with a dimpled chin",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm full chest, defined abs, strong arms, fair freckled skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "polished half-plate with tabard",
+  "clothes": "polished steel half-plate with rounded pauldrons, breastplate and gauntlets, its small old dents buffed smooth, a knee-length storybook-coral tabard belted at the waist, fitted plume-blue hose, steel greaves, and an open-faced steel helm with a short plume-blue feather",
+  "palette": [
+   [
+    "storybook coral",
+    "#ff7f5c"
+   ],
+   [
+    "polished steel",
+    "#bcc5cc"
+   ],
+   [
+    "plume blue",
+    "#2f55c0"
+   ]
+  ],
+  "kit": "a bright heirloom longsword with a plain round pommel and a blue leather grip",
+  "variant": "heirloom longsword",
+  "work": "Lore: curator who catalogues the old chronicles and tells visitors the tales behind them",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "European backsword fencer",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly European fencer who blushes at praise and claims he only saved you by accident.",
+  "personality": "prickly, proud, dutiful, easily embarrassed, secretly kind",
+  "expression": "frowning sideways glance with a hot blush",
+  "face": "a European face, fair skin flushed pink across the cheeks and ears, short copper-auburn hair with a sharp pointed fringe, narrowed bright green eyes, slim angled brows drawn together, a fine pointed nose, a lean clean-shaven adult jaw",
+  "body": "hunk",
+  "bodyText": "compact hunk build, firm chest, narrow waist, tight abs, strong fencer's thighs and calves, fair skin that flushes easily",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted fencing plastron and breeches",
+  "clothes": "close-cut mint padded fencing plastron strapped across one side with ink-brown leather buckles, tight mint sleeves, a cherry-red stand collar, skin-close ink-brown knee breeches, long cherry-red stockings drawn smooth over the calves, one brown leather fencing glove, and low buckled shoes",
+  "palette": [
+   [
+    "fencing mint",
+    "#7fd6ae"
+   ],
+   [
+    "cherry red",
+    "#c42a3c"
+   ],
+   [
+    "ink brown",
+    "#3a2420"
+   ]
+  ],
+  "kit": "a straight backsword with a steel basket hilt lined in cherry-red cloth",
+  "variant": "basket-hilted backsword",
+  "work": "Doctor: infirmary attendant who changes dressings and brings patients their medicine",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "European exiled smallsword heir",
+  "archetypeFamily": "aloof prince",
+  "twist": "A bored, exiled European heir who wins his duels with a silver sword and expects no thanks.",
+  "personality": "aloof, elegant, bored, self-assured, quietly honourable",
+  "expression": "cool, half-lidded look with a faintly raised brow",
+  "face": "a European face, porcelain-fair skin, dark auburn hair in one long loose braid with a few fine strands at the temples, heavy-lidded pale blue eyes with long lashes, high cheekbones, a long straight nose, a narrow clean-shaven adult jaw",
+  "body": "slender",
+  "bodyText": "tall slender build, long legs, narrow waist, light lean muscle, graceful hands, porcelain-fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted hunting-officer's jacket",
+  "clothes": "short waist-length court-sage hunting-officer's jacket, closely buttoned, with leaf-shaped silver braid across the chest and slim silver shoulder cords, an amethyst silk cravat, slim pale silver-grey breeches, and high amethyst leather riding boots with turned silver-grey cuffs",
+  "palette": [
+   [
+    "court sage",
+    "#b7c9ad"
+   ],
+   [
+    "leaf silver",
+    "#c8ced0"
+   ],
+   [
+    "amethyst",
+    "#8560a8"
+   ]
+  ],
+  "kit": "a slim silver smallsword with a leaf-shaped guard and an amethyst-wrapped grip",
+  "variant": "silver smallsword",
+  "work": "Artistry: violinist who plays slow court airs for the evening audience",
+  "heritage": "european",
+  "skin": "porcelain fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Roman falcata ex-champion",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired Roman ex-champion who sighs at every challenge and still wins with his falcata.",
+  "personality": "weary, dry-humoured, unhurried, experienced, dependable",
+  "expression": "tired half-smile under one lifted brow",
+  "face": "a Roman face, fair skin sunburnt over the cheeks and nose, short greying dark brown hair pushed back from the brow, heavy stubble, deep-set hazel eyes with faint laugh lines, a strong high-bridged nose, a broad heavy jaw",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick arms, broad back, fair skin sunburnt on the shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped fencing shirt",
+  "clothes": "a cropped washed-jade linen fencing shirt with short sleeves and a quilted front, laced loosely at the throat and cut off just under the chest to leave the whole round belly bare, one dark-date leather guard buckled over the sword shoulder, broad dark-date wrist guards, a plain dark-date leather belt with nothing hanging from it, fitted desert-rose cotton trousers and dark-date leather sandals",
+  "palette": [
+   [
+    "washed jade",
+    "#7fbf9f"
+   ],
+   [
+    "desert rose",
+    "#d98a7a"
+   ],
+   [
+    "dark date",
+    "#4f2d2a"
+   ]
+  ],
+  "kit": "a heavy forward-curved falcata with a hooked bronze hilt",
+  "variant": "curved falcata",
+  "work": "Cooking: mess-hall cook who simmers the big stew pots and ladles out supper",
+  "heritage": "roman",
+  "skin": "fair, sunburnt",
+  "dress": "southern",
+  "lowerGarment": "fitted desert-rose cotton trousers"
+ }
+]

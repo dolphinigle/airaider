@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Orc garlic-and-onion farmer",
+  "archetypeFamily": "foodie",
+  "twist": "A hearty orc who grows garlic and onions and cheerfully feeds everyone from his own field.",
+  "personality": "hearty, generous, cheerful, hungry",
+  "expression": "a broad, dimpled grin",
+  "face": "a round, handsome adult orc face with moss green skin, full dimpled cheeks, a wide flat nose, two short thick tusks, a clean-shaven heavy jaw, warm hazel eyes and a short crop of black curls",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick forearms and heavy shoulders, smooth moss green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "an onion-cream ribbed wool shirt stretched tight over his chest and round belly and tucked in, cuffs rolled to the elbow, fitted garlic-purple corduroy breeches, a plain earth-brown leather belt with nothing hanging from it, earth-brown knee boots",
+  "palette": [
+   [
+    "onion cream",
+    "#f0e2c0"
+   ],
+   [
+    "garlic purple",
+    "#8e5a8c"
+   ],
+   [
+    "earth brown",
+    "#5a3b24"
+   ]
+  ],
+  "kit": "a long-tined onion fork and a wicker basket full of garlic bulbs and onions",
+  "variant": "onion fork",
+  "work": "Nature: grows garlic and onions on the farm",
+  "lowerGarment": "fitted garlic-purple corduroy breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Orc millet-terrace waterkeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc who keeps the millet terraces watered and never hurries a single step.",
+  "personality": "silent, steady, patient, dependable",
+  "expression": "calm and level, lips closed",
+  "face": "a strong, angular adult orc face with dark pine green skin, high cheekbones, a straight broad nose, heavy straight brows, two long clean tusks, steady amber eyes and black hair in a high topknot with shaved sides",
+  "body": "bara",
+  "bodyText": "massive sculpted build with a broad heavy chest, carved abs, thick arms and powerful calves, dark pine green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a wrapped skirt",
+  "clothes": "bare chest and abs under woven reed-green shoulder pads tied with mud-grey cord, a knee-length millet-gold field cloth wrapped low around the hips with a broad mud-grey waistband, mud-grey wrist wraps, bare feet",
+  "palette": [
+   [
+    "millet gold",
+    "#d9a93a"
+   ],
+   [
+    "reed green",
+    "#6f8a3c"
+   ],
+   [
+    "mud grey",
+    "#4b4640"
+   ]
+  ],
+  "kit": "a long-handled sluice hoe with a wide flat iron blade",
+  "variant": "sluice hoe",
+  "work": "Nature: waters and tends the millet terraces on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Orc rose gardener in livery",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted orc who tends his lady's rose garden and brings the finest blooms every morning.",
+  "personality": "devoted, courteous, attentive, modest",
+  "expression": "a small, respectful smile",
+  "face": "a clean-cut, handsome adult orc face with light sage skin, a firm square jaw, a narrow straight nose, small neat polished tusks, soft grey eyes, tidy brows and dark brown hair in a neat side parting",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscle with square shoulders, a full chest and a trim waist, smooth light sage skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gardener's livery coat",
+  "clothes": "a long dark livery-green gardener's coat buttoned from throat to waist and falling loose to the shins, a rose-red standing collar and rose-red cuffs, pale grey gloves, straight pale grey trousers, polished dark green boots",
+  "palette": [
+   [
+    "livery green",
+    "#1f4a36"
+   ],
+   [
+    "rose red",
+    "#c9344f"
+   ],
+   [
+    "pale grey",
+    "#cfd3cf"
+   ]
+  ],
+  "kit": "slim steel rose shears and a flat flower basket of fresh red roses",
+  "variant": "rose shears",
+  "work": "Nature: grows and cuts roses in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Orc master pear grafter",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud old orc who grafts pear trees by hand and trusts only patient work.",
+  "personality": "proud, patient, exacting, gruffly kind",
+  "expression": "a narrowed, appraising look with a hint of a smile",
+  "face": "a distinguished older orc face with weathered olive green skin, lines at the eyes, a strong hooked nose, thick blunt tusks, sharp brown eyes, a full iron-grey beard and iron-grey hair in a long low tail",
+  "body": "mature",
+  "bodyText": "a solid older build, broad shoulders, firm chest, strong veined forearms and a slightly thick waist, weathered olive green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose quilted coat",
+  "clothes": "a loose quilted pear-green orchard coat to mid-thigh with deep patch pockets, a clay-pink neckcloth and shirt collar at the throat, wide orchard-plum wool trousers, a broad-brimmed plum felt hat, sturdy plum-brown ankle boots",
+  "palette": [
+   [
+    "pear green",
+    "#a9c23a"
+   ],
+   [
+    "orchard plum",
+    "#6a3550"
+   ],
+   [
+    "clay pink",
+    "#d49a84"
+   ]
+  ],
+  "kit": "a short curved grafting knife and a cloth-wrapped bundle of pear shoots",
+  "variant": "grafting knife",
+  "work": "Nature: grafts and raises pear trees in the orchard"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Orc water-lily grower",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft-hearted orc who grows water lilies and talks kindly to each one of them.",
+  "personality": "gentle, kind, trusting, easily moved",
+  "expression": "a soft, open smile with a faint blush",
+  "face": "a broad, gentle adult orc face with jade green skin, a wide soft nose, a heavy clean-shaven jaw, small rounded tusks, large clear blue eyes, thick blond brows and fluffy honey-blond waves to the chin",
+  "body": "bear",
+  "bodyText": "a big, wide, heavy build with a deep chest, thick arms and a soft solid belly, smooth jade green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest wrap shirt",
+  "clothes": "a pale lily-pink cotton wrap shirt hanging open to the belt over his bare chest and upper belly, wide elbow-length sleeves edged in white, a soft white cloth belt, wide pond-teal trousers rolled to the knee, bare calves, flat white cord sandals",
+  "palette": [
+   [
+    "lily pink",
+    "#f2b6c6"
+   ],
+   [
+    "pond teal",
+    "#2f7f7a"
+   ],
+   [
+    "white",
+    "#f7f5ee"
+   ]
+  ],
+  "kit": "a long wooden lily rake and a round floating basket of white and pink water lilies",
+  "variant": "lily rake",
+  "work": "Nature: grows water lilies in the garden ponds"
+ }
+]

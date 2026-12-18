@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Nordic jarl's-daughter thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A stately Nordic jarl's daughter who leads the work crews with her head held high.",
+  "personality": "proud, stately, composed, responsible",
+  "expression": "a cool, level look with a lifted chin",
+  "face": "a Nordic face with flawless fair skin, high wide cheekbones, a straight fine nose and a proud chin; clear blue eyes under pale arched brows; long gold-white hair falling down her back, with a thick braided coronet across the crown",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a defined waist, wide hips and soft strong thighs; smooth fair skin on her throat, arms and legs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "military",
+  "clothingSubtype": "open parade greatcoat",
+  "clothes": "a frayed dirty-ivory parade greatcoat to the calves, its gilt clasps mostly missing, worn open at the collar and belted at the waist over a torn faded royal-blue wool dress with a square neckline and a skirt ripped to mid-thigh on one side; dull gilt braid coming loose at the cuffs, scuffed tall brown boots",
+  "palette": [
+   [
+    "dirty ivory",
+    "#CFC4AC"
+   ],
+   [
+    "faded royal blue",
+    "#3F5488"
+   ],
+   [
+    "dull gilt",
+    "#A98E4E"
+   ]
+  ],
+  "kit": "a rolled work roster of plain parchment tied with blue cord",
+  "variant": "rolled work roster",
+  "work": "Leadership: steward who assigns the household's work crews",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Captured noble",
+  "before": "A jarl's daughter who ran her father's hall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short chain, and a broad flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "rolled work roster",
+  "keepsake": "her father's dull gilt cloak clasp, pinned at the greatcoat's collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Slavic fort-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A bold Slavic border-fort captain who still speaks up for every prisoner beside her.",
+  "personality": "bold, defiant, fair, protective",
+  "expression": "a fearless glare with a hard, mocking half-smile",
+  "face": "a Slavic face with wind-burned fair skin, broad high cheekbones, a strong straight nose and a firm jaw; fearless green eyes under thick copper brows; deep copper hair pulled back into one thick warrior braid reaching her hip",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined bare arms, a flat hard midriff and strong thighs; fair skin, wind-reddened at the neck and forearms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless mail-and-plate vest",
+  "clothes": "a dented dull-steel mail vest with round iron plates set across the chest and belly, sleeveless with her arms bare, frayed at the hem and belted with a torn faded forest-green sash; fitted dried-mud-brown riding trousers with patched knees, tucked into cracked brown riding boots",
+  "palette": [
+   [
+    "dull steel",
+    "#83888D"
+   ],
+   [
+    "faded forest",
+    "#4C6650"
+   ],
+   [
+    "dried-mud brown",
+    "#6D543F"
+   ]
+  ],
+  "kit": "a carved wooden crew whistle on a short cord",
+  "variant": "wooden crew whistle",
+  "work": "Leadership: drill trainer who forms new work crews and keeps them in step",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Defiant",
+  "before": "A border-fort captain who refused to surrender",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy wooden neck-and-wrist stock bound with rough iron holds her neck and both wrists in one board at collarbone height, and an iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "wooden crew whistle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Slavic granary-mistress thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild Slavic granary mistress who shares out work and bread with perfect fairness.",
+  "personality": "mild, fair, patient, obliging",
+  "expression": "a soft, kindly smile with calm eyes",
+  "face": "a Slavic face with fair skin and a light flush, a soft round adult face, broad cheekbones, a short rounded nose and full cheeks; gentle blue eyes; flaxen hair in one enormous braid down her back, a few loose strands at the temples",
+  "body": "thick",
+  "bodyText": "very tall and heavy-set, soft and strong, with broad shoulders, sturdy arms, a round belly, broad hips and thighs; fair skin, pink at the elbows and forearms",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a full barley-coloured sackcloth apron gown to the ankles, loose and wide, its broad shoulders patched in faded brick-red cloth; underneath, an undyed white shift with a round neck and long sleeves tied up above the elbows with strips of cloth, forearms bare; plain cloth shoes",
+  "palette": [
+   [
+    "barley",
+    "#BDA67A"
+   ],
+   [
+    "faded brick",
+    "#95594A"
+   ],
+   [
+    "undyed white",
+    "#DAD2C0"
+   ]
+  ],
+  "kit": "a bundle of notched wooden tally sticks tied with twine",
+  "variant": "notched tally sticks",
+  "work": "Leadership: steward who shares out the household's rations and daily chores",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Docile",
+  "before": "A granary mistress who fed a whole valley",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A broad collar of rough hide sits loosely round her neck, closed at the front with a wooden toggle, and no chain hangs from it.",
+  "jobPiece": "bundle of tally sticks",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Nordic signal-officer thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A dutiful Nordic harbour signal officer who passes on every order proudly and never questions one.",
+  "personality": "dutiful, earnest, obedient, proud",
+  "expression": "an earnest, attentive look with a small proud smile",
+  "face": "a Nordic face with clear fair skin, smooth high cheekbones, a neat narrow nose and a well-cut jaw; wide-set earnest blue eyes under straight pale brows; pale ash hair in a short, neatly combed wavy cut that ends at the nape and shows her ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and toned calves; even fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted naval jacket",
+  "clothes": "a faded navy-blue naval jacket, waist-length, double-breasted and fitted, its weathered white piping coming unstitched and one button missing, over a white shirt with a faded signal-red neckcloth; a straight navy-blue skirt to the knee with a darned hem, bare calves and scuffed black ankle boots",
+  "palette": [
+   [
+    "faded navy blue",
+    "#3E5575"
+   ],
+   [
+    "weathered white",
+    "#D8D4C8"
+   ],
+   [
+    "signal red",
+    "#A94940"
+   ]
+  ],
+  "kit": "two small signal flags on short wooden sticks, one plain red and one plain white",
+  "variant": "paired signal flags",
+  "work": "Leadership: steward's deputy who passes orders to the work crews and directs them by flag",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "A signal officer at a busy naval harbour",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain narrow band of rough hide is tied round her left wrist.",
+  "jobPiece": "two small signal flags",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Slavic coach-station-mistress thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Slavic coach-station mistress who teaches newcomers patiently and keeps every road crew moving.",
+  "personality": "seasoned, patient, practical, steady",
+  "expression": "a steady, knowing look with a slight smile",
+  "face": "a mature, handsome Slavic face with lightly lined fair skin, fine creases at the eyes, broad cheekbones, a slightly aquiline nose and a firm, warm mouth; steady grey eyes under dark ash brows; silver-streaked ash hair in a low rolled bun with a silver lock swept back from the brow",
+  "body": "curvy",
+  "bodyText": "a mature hourglass figure with a full bust, a firm waist, round hips and capable forearms; fair skin, lightly weathered at the hands and neck",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a road-brown wool riding bodice wrapped across the body and bound snugly at the waist with a wide belt cut from a dust-yellow striped blanket, its close sleeves frayed off at the elbow; a sturdy split riding skirt of faded grape wool to mid-calf, patched on one knee, over brown cloth leg wraps and old flat shoes",
+  "palette": [
+   [
+    "road brown",
+    "#75604B"
+   ],
+   [
+    "dust yellow",
+    "#C0A871"
+   ],
+   [
+    "faded grape",
+    "#67506E"
+   ]
+  ],
+  "kit": "a wooden order board with a blank face and a row of plain pegs",
+  "variant": "pegged order board",
+  "work": "Leadership: steward who trains newcomers and sets the order of the day's crews",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A coach-station mistress on a long mountain road",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "blank wooden order board",
+  "keepsake": "an old coach-driver's small brass horn, hanging from her blanket belt on a cord"
+ }
+]

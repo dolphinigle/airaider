@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Roman scroll-hall philosopher",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old Roman philosopher who tends the scroll halls and enjoys every honest question.",
+  "personality": "wise, patient, curious, kindly",
+  "expression": "a warm, knowing smile with attentive eyes",
+  "face": "a Roman face with fair, deeply lined skin, a high-bridged straight nose, a broad calm forehead, deep-set grey eyes with laugh lines, thick white brows, soft white curls and a long, full, well-combed white beard",
+  "body": "mature",
+  "bodyText": "a tall, upright older build, still firm in the shoulders and forearms, with fair, weathered skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered toga robes",
+  "clothes": "a heavy toga-white wool toga in deep layered folds over a loose, ankle-length sky-blue linen tunic with elbow sleeves, held at the shoulder by a laurel-green enamelled leaf clasp, a narrow laurel-green border along the toga's edge, plain leather sandals; only the forearms and feet show",
+  "palette": [
+   [
+    "toga white",
+    "#f4f0e6"
+   ],
+   [
+    "sky wash",
+    "#a3c4d4"
+   ],
+   [
+    "laurel",
+    "#5b7a3e"
+   ]
+  ],
+  "kit": "a round leather scroll case full of rolled scrolls, a blank wax tablet and a bronze stylus",
+  "variant": "scroll case",
+  "work": "Lore: curator of the library's scroll halls, sorting and lending the scrolls",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "European tale-keeper barkeep",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A drowsy European barkeep who knows every old legend and tells them without leaving his stool.",
+  "personality": "lazy, easy-going, good-humoured, well-read",
+  "expression": "a sleepy, half-lidded smile",
+  "face": "a European face with fair skin, warm full cheeks, a broad straight nose, heavy-lidded hazel eyes under thick straight brows, chestnut hair in a loose messy bun with strands falling at the temples, and a scruffy chestnut beard",
+  "body": "bear",
+  "bodyText": "a big, heavy bear build with thick arms, a broad soft chest and a large round belly, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, loose robe",
+  "clothes": "a rumpled indigo cotton robe printed with large pink blossoms, wide-sleeved and falling open over the bare chest and round belly, a soft pink sash tied low and loose, baggy rice-white trousers gathered at the ankle, straw sandals",
+  "palette": [
+   [
+    "dozy indigo",
+    "#4f5f9a"
+   ],
+   [
+    "blossom pink",
+    "#e78fa8"
+   ],
+   [
+    "rice",
+    "#f0e6d0"
+   ]
+  ],
+  "kit": "a round ceramic sake flask with small cups and a bundle of old story scrolls painted with ink pictures",
+  "variant": "sake flask, story scrolls",
+  "work": "Lore: barkeep of the tavern, pouring drinks and telling the old legends to its guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "European banned-book scholar",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious European scholar who reads banned books aloud and grins when the censors arrive.",
+  "personality": "rebellious, clever, bold, provocative",
+  "expression": "a crooked, daring grin",
+  "face": "a European face with pale skin, a sharp jaw, a narrow straight nose, high cheekbones, bright green eyes under slanted black brows, black hair in an undercut with a long loose top falling to one side, clean-shaven, two small silver rings in one ear",
+  "body": "hunk",
+  "bodyText": "a fit, muscular build with a firm chest, defined arms and a narrow waist, pale skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leather waistcoat and fitted breeches",
+  "clothes": "a soot-black leather waistcoat laced tightly from waist to collarbone and moulded to the chest, close-fitting ink-turquoise linen sleeves laced on at the shoulders and tight to the wrist, close clay-pink wool breeches, tall black buckled boots; the throat and a strip of shoulder show",
+  "palette": [
+   [
+    "soot",
+    "#29272b"
+   ],
+   [
+    "ink turquoise",
+    "#1fa6a0"
+   ],
+   [
+    "clay pink",
+    "#dfa58f"
+   ]
+  ],
+  "kit": "a thick forbidden book with a blank black leather cover, iron corners and a broken length of chain, with its small iron key",
+  "variant": "chained book",
+  "work": "Lore: scribe of the library, copying out rare and forbidden books by hand",
+  "heritage": "european",
+  "skin": "pale",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "European map-room curator",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise European map keeper who redraws every coastline until each line is truly correct.",
+  "personality": "precise, strict, diligent, composed",
+  "expression": "a cool, appraising look with one brow slightly raised",
+  "face": "a European face with fair skin, a long refined oval shape, a slim aquiline nose, narrow grey eyes with pale lashes, fine arched brows, thin well-shaped lips, light brown hair drawn smoothly off the forehead into one long, tight braid down the back, clean-shaven",
+  "body": "slender",
+  "bodyText": "a tall, slim build with straight shoulders, long limbs and light muscle, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "curator's coat",
+  "clothes": "a long pale-mint wool curator's coat falling straight to the calf, buttoned to a high collar with silver leaf-shaped buttons, fine silver vine embroidery at collar and cuffs, loose navy-ink trousers, spotless white cotton gloves, polished navy shoes; fully covered",
+  "palette": [
+   [
+    "pale mint",
+    "#c5e3d0"
+   ],
+   [
+    "silver",
+    "#b4bcc0"
+   ],
+   [
+    "navy ink",
+    "#1f2d50"
+   ]
+  ],
+  "kit": "a pair of long silver chart dividers and several rolled coastal charts drawn in ink lines without any writing",
+  "variant": "chart dividers",
+  "work": "Lore: curator of the library's map room, correcting and redrawing its charts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Roman bronze-tablet historian",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Roman history keeper who answers with one calm sentence and is always right.",
+  "personality": "calm, confident, laconic, dependable",
+  "expression": "a level, relaxed gaze with the hint of a smile",
+  "face": "a Roman face with fair skin, a strong square jaw, a bold high-bridged nose, steady blue eyes under low straight dark brows, dark brown hair in thick swept-back waves, light stubble along the jaw",
+  "body": "bara",
+  "bodyText": "a very broad, powerful build with a huge chest, thick arms and sculpted abs, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a fitted ink-black fine-knit wool shirt stretched over the chest and abs, sleeves pushed up over thick forearms, a short cobalt neck scarf tucked into the collar, snug stone-coloured wool trousers, a plain black leather belt with nothing hanging from it, black ankle boots",
+  "palette": [
+   [
+    "ink black",
+    "#22222a"
+   ],
+   [
+    "stone",
+    "#b7ab98"
+   ],
+   [
+    "cobalt",
+    "#2f5fc0"
+   ]
+  ],
+  "kit": "a stack of heavy bronze tablets engraved with small picture scenes of old battles and kings, without any writing, and a soft polishing cloth",
+  "variant": "bronze tablets",
+  "work": "Lore: curator of the museum's historical records, cataloguing the bronze tablets and explaining them to visitors",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "snug stone-coloured wool trousers"
+ }
+]

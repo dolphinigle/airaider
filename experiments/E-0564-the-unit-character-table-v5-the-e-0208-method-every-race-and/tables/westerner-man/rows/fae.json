@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Roman fairy-loved vine keeper",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A dreamy Roman vine keeper whom the fairies adore and follow like a glowing cloud.",
+  "personality": "dreamy, gentle, trusting, affectionate",
+  "expression": "a soft, faraway smile with half-lowered eyes",
+  "face": "a Roman face, fair rosy skin, a straight high-bridged nose, soft full lips, a smooth clean-shaven jaw, large sleepy green eyes under long lashes, long light brown curls past the shoulders with small pink blossoms caught in them",
+  "body": "hunk",
+  "bodyText": "a well-cut hunk build, round firm chest, defined abs and a trim waist, smooth-lined strong arms, fair skin with a rosy flush at the shoulders",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a petal-green silk drape pinned over one shoulder with a silver leaf, leaving half the chest and one side bare, falling in light folds to mid-thigh over short vine-purple breeches, a belt of fairy-pink flowers at the waist, thin silver vine bracelets, bare feet",
+  "palette": [
+   [
+    "petal green",
+    "#b9df9c"
+   ],
+   [
+    "fairy pink",
+    "#f4a9c9"
+   ],
+   [
+    "vine purple",
+    "#7b4a94"
+   ]
+  ],
+  "kit": "a swarm of tiny glowing pink pixies and a short curling grapevine wand",
+  "variant": "pixie swarm",
+  "work": "tailoring: weaves and hems fine silk cloth at the loom house",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "European flower-bearded woodsman",
+  "archetypeFamily": "gentle giant",
+  "twist": "A kindly European woodsman whose fairy friends live in his beard and make flowers grow.",
+  "personality": "kindly, patient, quiet, protective",
+  "expression": "a warm, crinkle-eyed smile",
+  "face": "a European face, fair rosy skin, a broad rounded nose, full ruddy cheeks, thick brows, kind hazel eyes with laugh lines, shaggy chestnut hair over the ears, an enormous chestnut beard down to the chest with small white and red flowers growing in it",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear build, massive rounded shoulders, thick arms, a broad chest over a big solid belly, fair rosy skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "hide shirt straining over arms and belly",
+  "clothes": "a snug mushroom-brown hide shirt stretched over the big arms and belly, a toadstool-red fringed yoke across the shoulders, a thick brown fur collar, a wide belt strung with acorns, thick dark brown trousers, heavy boots trimmed with bright green moss",
+  "palette": [
+   [
+    "mushroom",
+    "#a78c72"
+   ],
+   [
+    "toadstool red",
+    "#cc3d33"
+   ],
+   [
+    "glow green",
+    "#a9e66b"
+   ]
+  ],
+  "kit": "a cord of carved wooden flower charms, with tiny glow-green fairy lights around him",
+  "variant": "flower charms",
+  "work": "nature: plants and tends the fruit trees and berry beds at the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "European fairy-blade knight",
+  "archetypeFamily": "hero otaku",
+  "twist": "A bashful, burly European who collects fairy lore, honours every fae custom and wields their enchanted blade.",
+  "personality": "bashful, earnest, devoted, courteous, brave",
+  "expression": "a shy, blushing smile with bright, eager eyes",
+  "face": "a European face, fair skin with an easy blush over the cheeks and nose, a strong straight nose, a wide square jaw, bright round blue eyes under heavy dark brows, short dark brown curls, a neatly trimmed full dark brown beard",
+  "body": "bara",
+  "bodyText": "a massive bara build, huge chest and shoulders, sculpted abs, thick arms and powerful thighs, fair skin that flushes pink",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled breastplate over open sleeves",
+  "clothes": "an iridescent lilac breastplate of layered steel petals moulded to the broad chest, matching petal tassets at the hips, wide moon-white sleeves slit open from shoulder to wrist to show the thick arms, fitted stem-green breeches, polished pale steel greaves over brown boots",
+  "palette": [
+   [
+    "iridescent lilac",
+    "#b58be0"
+   ],
+   [
+    "moon white",
+    "#f3f4fb"
+   ],
+   [
+    "rose stem",
+    "#3f7d4e"
+   ]
+  ],
+  "kit": "a broad leaf-shaped fairy sword with a pale lilac glow and a rose-stem hilt",
+  "variant": "fairy blade",
+  "work": "artistry: sings old fairy ballads to a small harp on the tavern stage",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "European wisp-lantern ferryman",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A broad-shouldered European, once a ferryman, who practises his new fairy magic with patient care.",
+  "personality": "earnest, patient, modest, determined",
+  "expression": "a focused look with a small hopeful smile",
+  "face": "a European face, fair sun-flushed skin, a square stubbled jaw, a slightly crooked nose, a cleft chin, clear green eyes under straight black brows, a short black crop pushed up at the front",
+  "body": "hunk",
+  "bodyText": "a rower's hunk build, very broad shoulders and back, strong forearms, a firm chest tapering to a narrow waist, fair skin sun-flushed at the neck and arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted wrap top and close breeches",
+  "clothes": "a sky-blue high-collared wrap top of stretched wool cut close to the chest and waist, fastened down one side with acorn-cap buttons, tight sleeves ending at the elbow over bare forearms, a narrow acorn-brown belt, close dew-white breeches, soft acorn-brown knee boots",
+  "palette": [
+   [
+    "page blue",
+    "#62a8ea"
+   ],
+   [
+    "acorn",
+    "#a1682f"
+   ],
+   [
+    "dew white",
+    "#eff8f4"
+   ]
+  ],
+  "kit": "an old brass ferry lantern holding three pale blue will-o'-wisps",
+  "variant": "will-o'-wisp lantern",
+  "work": "alchemy: stirs and pours soap and lamp oil at the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

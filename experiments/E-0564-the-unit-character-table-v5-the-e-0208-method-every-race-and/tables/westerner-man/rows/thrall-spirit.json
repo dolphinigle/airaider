@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "European chapel-novice thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful European chapel novice whose small candle spirit brightens whenever he remembers his lessons.",
+  "personality": "hopeful, diligent, sincere, modest",
+  "expression": "a bright, attentive look with a small hopeful smile",
+  "face": "a European face, a handsome young adult man; fair skin with a light warmth on the cheeks; golden-brown hair in a rounded cut with short sides; straight brows, hopeful hazel eyes, a straight nose and a smooth strong chin",
+  "body": "hunk",
+  "bodyText": "tall, well-muscled build with square shoulders, a firm chest and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a simple wax-cream hooded sackcloth gown to the ankles, the hood down, long straight sleeves, a darned and frayed hem, belted at the waist with a plain brown cord so the broad shoulders and chest fill the cloth, bare feet",
+  "palette": [
+   [
+    "wax cream",
+    "#d9cba6"
+   ],
+   [
+    "cord brown",
+    "#7a5c41"
+   ],
+   [
+    "candle gold",
+    "#c79d4b"
+   ]
+  ],
+  "kit": "a chest-high iron candlestick with one thick candle, its flame a small golden candle spirit with two bright eyes",
+  "variant": "candle-flame spirit",
+  "work": "Spirit: drills with his candle spirit and fights for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A chapel novice who tended the candles",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a chest-high iron candlestick holding a flame spirit",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Roman omen-reader thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A gloomy Roman omen reader whose raven spirit foretells bad news that never surprises him.",
+  "personality": "gloomy, dry, weary, perceptive",
+  "expression": "a tired, flat stare with one brow slightly raised",
+  "face": "a Roman face, a ruggedly handsome grown man; fair skin with tired shadows under the eyes; thinning black curls, an uneven black beard shot with grey; heavy-lidded green eyes, a strong high-bridged nose and a wry mouth",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and a heavy chest, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded raven-blue draped robe top with frayed edges, slipping off one shoulder and hanging open over the bare chest and round belly, tucked into a twisted parchment-coloured cloth belt, loose dull-grey trousers with patched knees and torn hems, bare feet",
+  "palette": [
+   [
+    "raven blue",
+    "#3f4860"
+   ],
+   [
+    "dull grey",
+    "#86858a"
+   ],
+   [
+    "parchment",
+    "#c2b28d"
+   ]
+  ],
+  "kit": "a wide shallow bronze divining bowl of dark water, with a smoky blue-black raven spirit the size of a real raven",
+  "variant": "raven omen spirit",
+  "work": "Spirit: drills with his raven spirit and fights for show in the arena",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "An omen reader who advised a provincial governor",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters close round both ankles with a short chain between them, and a thin hammered iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wide shallow bronze divining bowl",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Roman hearth-temple guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A resolute Roman hearth-temple guard whose bronze serpent spirit coils protectively before his fellow fighters.",
+  "personality": "resolute, calm, protective, disciplined",
+  "expression": "a level, steady gaze with a firmly closed mouth",
+  "face": "a Roman face, a handsome grown man; fair skin; short bronze-brown curls and a closely trimmed beard; level blue eyes under straight brows, a straight classical nose and a square jaw",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, a broad deep chest, hard abs, huge shoulders and powerful thighs, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "bronze plate collar over a long robe",
+  "clothes": "a broad collar of overlapping green-tarnished bronze plates covering the shoulders and upper chest, two plates missing at the left edge, over a long-sleeved, ankle-length ivory linen robe frayed at the hem and drawn close across the huge chest, one dented dark-bronze guard on the right forearm, worn sandals",
+  "palette": [
+   [
+    "tarnished green",
+    "#5f7f6d"
+   ],
+   [
+    "ivory",
+    "#d3c8ac"
+   ],
+   [
+    "dark bronze",
+    "#7a5a36"
+   ]
+  ],
+  "kit": "a dented round bronze shield, with a gleaming bronze serpent spirit as long as a man's arm coiled round its rim",
+  "variant": "bronze serpent spirit",
+  "work": "Spirit: drills with his shield and serpent spirit and fights for show in the arena",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A guard who protected a hearth temple's fire",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is knotted round his waist over the robe, with one small blank wooden tag hanging at the hip.",
+  "jobPiece": "a dented round bronze shield",
+  "keepsake": "a small dark-bronze locket holding a pinch of temple ash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "European forest-warden thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A mild European forest warden whose mossy badger spirit does most of the fighting for him.",
+  "personality": "mild, patient, kind, obedient",
+  "expression": "a soft, shy smile with lowered, friendly eyes",
+  "face": "a European face, a warmly handsome grown man; fair skin with rosy cheeks; long nut-brown hair half tied back, an enormous soft nut-brown beard; mild grey-blue eyes, thick gentle brows and a broad rounded nose",
+  "body": "bear",
+  "bodyText": "huge and heavy-set, thick strong arms, a wide soft chest and a solid round belly, fair rosy skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "hide armour over wool",
+  "clothes": "a cracked bark-brown hide cuirass mended with thick moss-green stitching, strapped wide round the big belly, over a patched moss-green wool shirt with thick full sleeves, roomy mushroom-coloured wool trousers, scuffed and split hide boots cut low at the ankle",
+  "palette": [
+   [
+    "bark",
+    "#6a4f38"
+   ],
+   [
+    "moss green",
+    "#6d7d4a"
+   ],
+   [
+    "mushroom",
+    "#b7a68c"
+   ]
+  ],
+  "kit": "a shoulder-high gnarled oak staff, with a stout badger spirit of moss and soft green light, the size of a real badger",
+  "variant": "moss badger spirit",
+  "work": "Spirit: drills with his staff and badger spirit and fights for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A forest warden who looked after old woodland",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thick cuff of coiled rope is tied round each ankle above the boot, with no lead between them.",
+  "jobPiece": "a shoulder-high gnarled oak staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "European vigil-keeper thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A nameless masked European vigil keeper who sends out pale moth spirits when a voice commands.",
+  "personality": "silent, obedient, distant, gentle",
+  "expression": "a blank, dreamy calm with softly parted lips",
+  "face": "a European face, a beautiful grown man; very pale fair skin; soft mouse-brown hair to the nape; a plain smooth white half-mask over the upper face, misted lilac eyes clear through its openings; a slim straight nose tip, full lips and a clean, defined jaw",
+  "body": "hunk",
+  "bodyText": "well-defined muscular build with broad shoulders, a full chest and a narrow waist, very pale fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "moth-grey linen strips bound neatly round the chest, waist and upper arms, snug enough to show the muscle beneath, frayed ends tucked in, bare shoulders and forearms, a narrow dusk-violet cloth belt, narrow dull-white trousers with worn knees, bare feet",
+  "palette": [
+   [
+    "moth grey",
+    "#95908c"
+   ],
+   [
+    "dull white",
+    "#d8d3c7"
+   ],
+   [
+    "dusk violet",
+    "#68607c"
+   ]
+  ],
+  "kit": "a round white paper lantern on a short wooden handle, with a handful of pale glowing moth spirits",
+  "variant": "moth lantern spirits",
+  "work": "Spirit: drills with his moth spirits on command and fights for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Brainwashed",
+  "before": "A vigil keeper who watched over the dead",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each wrist with a short chain between them, and a flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a round white paper lantern on a short handle",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Slavic Salon countess",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant Slavic countess of the Salon whose rare smile is remembered for years.",
+  "personality": "reserved, composed, observant, quietly kind",
+  "expression": "cool, level gaze, lips closed, the faintest hint of a smile",
+  "face": "a Slavic face, porcelain-pale skin, broad high cheekbones, a slim straight nose, long pale blue eyes under fine ash brows, soft rose lips, platinum hair in a smooth crown twist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, porcelain-pale skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "moulded velvet riding jacket with tight breeches",
+  "clothes": "a winter-white velvet riding jacket moulded to every line, with a high throat, a slanting row of pearl buttons, long tight sleeves and a short flared peplum lined in amethyst-smoke satin, skintight malachite-green satin breeches, a narrow amethyst-smoke fur collar, malachite drop earrings and close white leather boots to the knee with slim heels",
+  "palette": [
+   [
+    "winter white",
+    "#f3f6f8"
+   ],
+   [
+    "malachite",
+    "#12835c"
+   ],
+   [
+    "amethyst smoke",
+    "#6e6a8e"
+   ]
+  ],
+  "kit": "a cut-crystal wine glass and a few blank cream invitation cards with a plain green wax seal",
+  "variant": "crystal glass, invitations",
+  "work": "Roguery: the Salon's courtier, receiving noble guests and choosing who is invited to her table",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Nordic rising courtesan",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven Nordic courtesan who chooses each powerful friend carefully and climbs a little higher nightly.",
+  "personality": "driven, charming, shrewd, patient",
+  "expression": "bright, keen eyes and a confident closed-lip smile",
+  "face": "a Nordic face, fair skin with a light pink flush, a heart-shaped adult face with high cheekbones, a small straight nose, keen green eyes with a fine upward line of kohl, begonia-pink lips, golden-blond hair in high looped buns held with gilt pins",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair smooth shoulders and collarbones",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "layered hanfu with bare collarbones",
+  "clothes": "layered begonia-pink silk hanfu, a straight-edged ink-teal bodice wrap under an outer robe set wide to bare the collarbones and shoulder tops, long open sleeves, a broad gilt brocade sash, a pink overskirt open at the front over an opaque ink-teal underskirt, embroidered silk slippers",
+  "palette": [
+   [
+    "begonia",
+    "#e2527f"
+   ],
+   [
+    "gilt",
+    "#d8b04a"
+   ],
+   [
+    "ink teal",
+    "#123f4a"
+   ]
+  ],
+  "kit": "a folding fan painted with pink blossoms and a slim gilt case of blank calling cards",
+  "variant": "painted fan, card case",
+  "work": "Roguery: the Salon's courtesan, winning powerful patrons with conversation and court charm",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Nordic Salon hostess",
+  "archetypeFamily": "onee-san",
+  "twist": "A gracious Nordic hostess who calms jealous nobles and makes every lonely guest feel chosen.",
+  "personality": "gracious, warm, tactful, teasing",
+  "expression": "soft, knowing smile with warm, attentive eyes",
+  "face": "a Nordic face, fair skin with a warm glow, a soft oval adult face, broad cheekbones, a gently rounded nose, full berry-dark lips, warm hazel-green eyes with long lashes, loose strawberry-blond waves swept over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, fair skin over rounded shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled silk column gown",
+  "clothes": "floor-length column gown of bronze silk woven in a glossy scale pattern, sleeveless and cut close to the ankle with a short walking slit at the back, a broad golden collar set with lagoon-mint stones, a lagoon-mint silk lining at the slit, berry-black satin gloves above the elbow, bronze heeled sandals",
+  "palette": [
+   [
+    "scale bronze",
+    "#a9713a"
+   ],
+   [
+    "lagoon mint",
+    "#8fe0d0"
+   ],
+   [
+    "berry black",
+    "#4a1838"
+   ]
+  ],
+  "kit": "a round-bellied glass wine decanter with a bronze stopper",
+  "variant": "wine decanter",
+  "work": "Roguery: the Salon's hostess, seating rivals, pouring wine and putting every guest at ease",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Slavic Salon dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated Slavic dancer who makes the whole Salon hold its breath and then applaud.",
+  "personality": "radiant, proud, passionate, generous",
+  "expression": "dazzling, self-assured smile with shining eyes",
+  "face": "a Slavic face, fair skin, wide high cheekbones, a strong elegant nose, brilliant grey eyes lined in black, dark arched brows, full magenta lips, long glossy black-brown curls falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, strong dancer's thighs, a fair, softly muscled back",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless silk dance dress",
+  "clothes": "magenta silk dance dress with a firm gold-jewelled bodice, a halter neck and a fully bare back, a swirling calf-length skirt slit to mid-thigh, two turquoise patterned sashes tied at the hips and hung with small gold bells, gold bangles, flat gold dancing sandals",
+  "palette": [
+   [
+    "magenta",
+    "#c81f7c"
+   ],
+   [
+    "turquoise",
+    "#28b5b5"
+   ],
+   [
+    "gold",
+    "#f0c75a"
+   ]
+  ],
+  "kit": "gold finger bells and a long turquoise silk dancing veil",
+  "variant": "finger bells, veil",
+  "work": "Roguery: the Salon's star courtier, enchanting noble guests with private dances and keeping their favour",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Nordic Salon escort",
+  "archetypeFamily": "tomboy",
+  "twist": "A relaxed, handsome Nordic escort who laughs easily and treats each Salon guest like a friend.",
+  "personality": "relaxed, friendly, playful, honest",
+  "expression": "easy, lopsided grin with relaxed eyes",
+  "face": "a Nordic face, fair skin, a handsome adult face with a firm jaw, a high-bridged nose, straight thick pale brows, easy blue eyes, a wide smiling mouth, short swept-back ice-blond hair, small silver hoop earrings",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a trim waist, strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "Salon footman's waistcoat and breeches",
+  "clothes": "silver-sage footman's waistcoat with silver lacing, cut snug to the waist, over a white linen shirt with an open collar and sleeves rolled to the elbow, a loosened claret silk neckcloth, fitted white knee breeches, white stockings, claret leather buckled shoes",
+  "palette": [
+   [
+    "silver sage",
+    "#a9b8a0"
+   ],
+   [
+    "claret",
+    "#7d1f3a"
+   ],
+   [
+    "white",
+    "#faf8f0"
+   ]
+  ],
+  "kit": "a deck of picture playing cards and a pair of white dancing gloves",
+  "variant": "cards, dancing gloves",
+  "work": "Roguery: the Salon's escort, partnering guests at cards and dancing and keeping them in good company",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

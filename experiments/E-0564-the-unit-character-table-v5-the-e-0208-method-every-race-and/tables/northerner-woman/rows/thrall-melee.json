@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Slavic gate-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast Slavic gate guard who fights with a broad bardiche and never yields a step.",
+  "personality": "steadfast, patient, quiet, dutiful, tough",
+  "expression": "calm, level gaze, closed mouth, quiet resolve",
+  "face": "a Slavic face, fair skin, broad and calm with high wide cheekbones, a straight strong nose and firm full lips; level blue-grey eyes under straight ash brows; ash-blond hair drawn smoothly back into one very long braid wrapped twice round her neck like a scarf",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm square shoulders, strong arms and thighs, fair skin lightly flushed at the shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine",
+  "clothes": "a battered sleeveless brigandine of faded wine-red cloth with rows of dull iron rivets, fitted at the waist, over a patched undyed wool shirt with sleeves cut at the elbow; an undyed wool skirt split at the front for striding over close wine-red leggings, one dull iron knee guard, scuffed flat boots",
+  "palette": [
+   [
+    "faded wine",
+    "#6B3B45"
+   ],
+   [
+    "dull iron",
+    "#74777B"
+   ],
+   [
+    "undyed wool",
+    "#C8BCA2"
+   ]
+  ],
+  "kit": "a bardiche with a long broad crescent blade on a thick, plain ash shaft",
+  "variant": "broad bardiche",
+  "work": "Melee: gladiator drills, polearm guard and holding the line",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "A gate guard of a walled river town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A riveted band of rough dark iron sits round her neck below the coiled braid, its front smooth and plain all the way round, and a heavy rough iron cuff is locked on each wrist.",
+  "jobPiece": "bardiche",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Nordic whale-hunter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A grim, growling Nordic whaler who fights with open savagery from the first blow to the last.",
+  "personality": "savage, grim, fearless, untamed",
+  "expression": "a low glare from under her brows, teeth bared in a growl",
+  "face": "a Nordic face, pale wind-chapped skin with raw pink cheeks, a strong angular jaw, a high-bridged nose and heavy darker brows; eerily pale blue, deep-set eyes; long, wild, unbound storm grey-blond hair, swept back on the left to show an ear whose upper half is gone, long healed",
+  "body": "curvy",
+  "bodyText": "a powerful hourglass figure, a full bust, a clear waist, round hips, strong shoulders and thighs, pale wind-chapped skin on bare arms and legs",
+  "mark": "fang or ear: upper half of her left ear gone",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged one-piece of matt sealskin grey hide, sleeveless and short-legged with torn edges, cut close and high at the neck, a whaler's raw-hide-coloured rope harness crossed over the front and knotted at the waist, dried-red cloth strips bound round her forearms and feet, arms and legs bare",
+  "palette": [
+   [
+    "sealskin grey",
+    "#62666B"
+   ],
+   [
+    "raw hide",
+    "#B59A78"
+   ],
+   [
+    "dried red",
+    "#87403A"
+   ]
+  ],
+  "kit": "a long flensing blade, a curved whaler's cutting blade on a stout wooden haft",
+  "variant": "long flensing blade",
+  "work": "Melee: gladiator drills, wild heavy cuts and charges",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Menacing",
+  "before": "A whale hunter from the far northern ice",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit, crossing at an iron ring between her shoulder blades, with a thick dark iron collar round her neck and an unfastened rawhide muzzle hanging loose below it, leaving her face bare.",
+  "jobPiece": "long flensing blade",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Slavic grain-thresher thrall",
+  "archetypeFamily": "genki",
+  "twist": "A beaming Slavic flail fighter, once a thresher, who thanks the crowd after every match.",
+  "personality": "cheerful, loud, tireless, grateful, friendly",
+  "expression": "a wide beaming smile, bright open eyes",
+  "face": "a Slavic face, fair rosy skin, a grown woman's broad cheekbones with full apple cheeks, a short rounded nose and a wide smiling mouth; joyful clear blue eyes; sunny blond hair in two thick, heavy braids to the waist with short loose wisps at the brow",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, round hips, firm working arms and calves, fair rosy skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed straw-gold sackcloth vest laced snugly up the front over a close, faded blue checked undershirt with sleeves torn off at the elbow; patched straw-gold breeches gathered below the knee, a wide earth-red cloth belt wound tight at the waist, bare calves and earth-red foot cloths",
+  "palette": [
+   [
+    "straw gold",
+    "#C6A24F"
+   ],
+   [
+    "faded blue",
+    "#66809E"
+   ],
+   [
+    "earth red",
+    "#995443"
+   ]
+  ],
+  "kit": "a two-handed threshing flail, a long wooden staff with a thick wooden striking bar on a short iron link",
+  "variant": "threshing flail",
+  "work": "Melee: gladiator drills, swinging strikes and footwork",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A thresher who worked the harvest barns",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is tied over her cloth belt, with one small blank wooden tag hanging at the side.",
+  "jobPiece": "two-handed threshing flail",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Nordic rapier-champion thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug Nordic rapier champion who teases her opponents and expects the crowd's admiration.",
+  "personality": "smug, teasing, vain, quick-witted, charming",
+  "expression": "a playful smirk, one brow raised, taunting eyes",
+  "face": "a Nordic face, peach-fair skin, an elegant adult face with high cheekbones, a slim straight nose and full smirking lips; taunting bright blue eyes with long lashes; creamy blond hair gathered into one big curled tail on the right side, a long sweeping fringe on the left",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips, soft strong thighs, smooth peach-fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a faded magenta duelling doublet with a high collar, a keyhole opening showing cleavage, and open sides laced with pewter cord over bare skin; puffed shoulders with worn seams, a torn short magenta cape hanging from one shoulder, tight pewter-grey hose darned at one knee, scuffed pewter-grey knee boots",
+  "palette": [
+   [
+    "faded magenta",
+    "#A34A74"
+   ],
+   [
+    "pewter",
+    "#8C8F94"
+   ],
+   [
+    "pale lemon",
+    "#DCD09A"
+   ]
+  ],
+  "kit": "a slender rapier with a swept pewter hilt",
+  "variant": "swept-hilt rapier",
+  "work": "Melee: gladiator drills, fencing lunges and parries",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A prize duellist who won every city tournament",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, dark iron collar closes round her neck over the doublet's high collar, its front smooth and plain all the way round.",
+  "jobPiece": "rapier",
+  "keepsake": "a single lemon-yellow duelling glove, worn on her left hand"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Nordic twin-sickle thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An unreadable Nordic sickle fighter who drifts across the sand and tells nobody her story.",
+  "personality": "silent, distant, graceful, cold, watchful",
+  "expression": "blank and cool, half-lowered eyes, lips closed",
+  "face": "a Nordic face, ghost-pale skin, a long fine oval with smooth high cheekbones, a narrow straight nose and pale lips; misty grey eyes under long silver lashes; blue-tinged silver hair, loose, very fine and thigh-length, parted in the centre and covering her ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, ghost-pale skin at the throat, shoulders and hands",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide suit",
+  "clothes": "a worn, matt moon-grey suit of soft hide strips wrapped close from collarbone to ankle, scuffed and patched, with bare shoulders; dark indigo cloth bound round the forearms, waist and shins, a frayed dull-pearl cloth half-veil lowered and gathered loosely at the throat, flat indigo foot wraps",
+  "palette": [
+   [
+    "moon grey",
+    "#9296A0"
+   ],
+   [
+    "dark indigo",
+    "#353A5A"
+   ],
+   [
+    "dull pearl",
+    "#CFCBC4"
+   ]
+  ],
+  "kit": "a pair of long sickles with slim curved blades and indigo-wrapped grips",
+  "variant": "twin long sickles",
+  "work": "Melee: gladiator drills, paired-blade forms and evasion",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A hired blade known by no true name",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff is locked on each ankle, the two joined by a long light chain, and a thin hammered iron ring collar sits round her neck above the lowered veil, its front smooth and plain all the way round.",
+  "jobPiece": "pair of long sickles",
+  "keepsake": ""
+ }
+]

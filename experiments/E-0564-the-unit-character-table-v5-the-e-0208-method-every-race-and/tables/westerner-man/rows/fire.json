@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "European bonfire knight",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle European bonfire knight whose flames shelter lost travellers and never burn the grass.",
+  "personality": "gentle, patient, protective, soft-spoken",
+  "expression": "a warm, quiet smile with kind eyes",
+  "face": "a European face with fair skin and rosy cheeks, a broad straight nose, a strong wide jaw, thick soft brows, warm hazel eyes with smile lines, short wavy auburn hair and a big soft auburn beard",
+  "body": "bara",
+  "bodyText": "huge bara build, massive rounded shoulders, heavy pecs, sculpted abs, thick arms, fair skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled plate with rounded pauldrons",
+  "clothes": "broad ember-orange enamelled breastplate shaped to his big chest, large rounded honey-gold pauldrons, smooth honey-gold arm and leg plates over an ember-orange padded tunic, a thick quilted heather-blue scarf wrapped around the neck, sturdy brown leather gloves",
+  "palette": [
+   [
+    "ember orange",
+    "#e5572e"
+   ],
+   [
+    "honey gold",
+    "#f3bd62"
+   ],
+   [
+    "heather blue",
+    "#8a93c4"
+   ]
+  ],
+  "kit": "a ring of warm golden hearth flames that circles him, and a stout wrought-iron fire poker as his focus",
+  "variant": "circling hearth flames",
+  "work": "smithing: keeps the forge fire at an even heat and hammers out stove plates and fire grates",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Roman eternal-flame keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman keeper of the eternal flame who walks through fire without changing expression.",
+  "personality": "silent, steadfast, disciplined, fearless",
+  "expression": "calm and unreadable, with a level gaze",
+  "face": "a Roman face with fair skin, a high-bridged aquiline nose, sharp cheekbones, a square clean-shaven jaw, firm full lips, heavy-lidded pale grey eyes under straight black brows, and short black hair with a blunt fringe",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest, defined abs, narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long ritual robe",
+  "clothes": "long loose pale-ash wool robe falling straight to the ankles, wide sleeves and hem edged in broad dark-bronze bands, a high stiff collar of overlapping bronze scales, a flame-vermilion sash at the waist, dark closed boots",
+  "palette": [
+   [
+    "pale ash",
+    "#cbbfb5"
+   ],
+   [
+    "dark bronze",
+    "#8c5a24"
+   ],
+   [
+    "flame vermilion",
+    "#e8562c"
+   ]
+  ],
+  "kit": "a small footed bronze brazier holding one steady white-gold flame",
+  "variant": "brazier flame",
+  "work": "mining: digs and hauls the coal that feeds the company's furnaces",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "European fireworks mage",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky European fireworks mage who lights his own sparks with a wink and no permission.",
+  "personality": "cocky, reckless, flirtatious, quick-witted",
+  "expression": "a lopsided smirk and one raised brow",
+  "face": "a handsome European face with fair skin, a slim straight nose, a sharp clean-shaven jaw, angled black brows, bright narrow green eyes, spiky black hair with red-dyed tips, and a small gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, firm square pecs, sharply cut abs, trim waist, strong thighs, smooth-toned fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped jacket",
+  "clothes": "cropped spark-magenta silk jacket with lime-green lining and turned-back cuffs, worn wide open over his bare chest and abs, small brass star charms sewn along its short hem, tight soot-navy wool trousers, a plain black belt with nothing hanging from it, black ankle boots",
+  "palette": [
+   [
+    "spark magenta",
+    "#e02fb0"
+   ],
+   [
+    "lime spark",
+    "#b6f03a"
+   ],
+   [
+    "soot navy",
+    "#1f2348"
+   ]
+  ],
+  "kit": "bursts of magenta and lime firework sparks, and a brass flint striker worn over the fingers",
+  "variant": "firework sparks",
+  "work": "roguery: a Salon courtier who charms the guests with compliments and bold flirting",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk",
+  "lowerGarment": "tight soot-navy wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Roman fire walker",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent Roman fire walker who believes the sacred flame cleanses all and welcomes every sinner.",
+  "personality": "fervent, generous, fearless, forgiving",
+  "expression": "a blazing, joyful stare with parted lips",
+  "face": "a Roman face with fair skin flushed from the heat, a strong hooked nose, deep-set burning hazel eyes, heavy dark brows, hollow cheeks above a wide jaw, dark brown hair cropped close and a short dense beard",
+  "body": "bara",
+  "bodyText": "powerful bara build, great slab pecs, deeply sculpted abs, thick arms and thighs, fair skin flushed pink across the chest and shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a ritual collar",
+  "clothes": "wide flame-copper collar of pointed flame-shaped plates resting on his bare shoulders, bare chest and abs, snug oracle-turquoise cotton loincloth with a woven scale pattern, a narrow copper belt with nothing hanging from it, smoke-brown cloth wraps on the forearms, copper anklets, bare feet",
+  "palette": [
+   [
+    "flame copper",
+    "#e8833f"
+   ],
+   [
+    "oracle turquoise",
+    "#3fb8a8"
+   ],
+   [
+    "smoke brown",
+    "#3a2a2a"
+   ]
+  ],
+  "kit": "a tall pillar of copper-gold sacred fire called from his bare palms",
+  "variant": "sacred fire pillar",
+  "work": "doctor: heats the bathhouse pools and steam rooms and tends the sick who come to soak",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "lowerGarment": "snug oracle-turquoise cotton loincloth with a woven scale pattern"
+ }
+]

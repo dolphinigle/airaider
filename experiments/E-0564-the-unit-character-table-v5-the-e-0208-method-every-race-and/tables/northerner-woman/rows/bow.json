@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Slavic court archer",
+  "archetypeFamily": "schemer",
+  "twist": "A courteous Slavic court archer who smiles at her targets long before they understand the game.",
+  "personality": "courteous, calculating, patient, confident",
+  "expression": "a polite, knowing smile with narrowed eyes",
+  "face": "a Slavic face with fair, smooth skin, high wide cheekbones, a straight slim nose and full tea-rose lips; narrow, long-lashed amber-grey eyes under fine arched brows; smooth mahogany hair in a high bun held by two bronze pins, with one loose strand at each temple",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a defined waist, wide hips and soft strong thighs; fair, smooth skin on her neck, arms and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk archer's coat",
+  "clothes": "a jade silk archer's coat cut close from its high collar to the upper thigh, fastened down one side with tea-rose knotted cords, with narrow sleeves and a small open keyhole below the collar; a slim brocade-bronze sash, tight bronze-brown trousers, a bronze-brown leather bracer and soft jade ankle boots",
+  "palette": [
+   [
+    "jade",
+    "#2f9c78"
+   ],
+   [
+    "tea rose",
+    "#d98f95"
+   ],
+   [
+    "brocade bronze",
+    "#6b4f24"
+   ]
+  ],
+  "kit": "a glossy bronze-brown lacquered recurve bow with tea-rose silk grip wrapping, and a slim brocade hip quiver of jade-fletched arrows",
+  "variant": "lacquered recurve bow",
+  "work": "negotiation: a broker at the trading house, bargaining with visiting merchants over silk and spices",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Nordic longbow admirer",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring Nordic who carries a longbow like her heroine's and practises every word she says.",
+  "personality": "admiring, eager, loyal, diligent",
+  "expression": "a bright, hopeful smile with shining eyes",
+  "face": "a Nordic face, adult and fine-boned, with fair skin, freckles across the nose and cheeks, broad high cheekbones, a slightly upturned nose and a wide, soft mouth; large starry blue eyes under straight sandy brows; sandy-blond hair in a long, neat side braid over one shoulder, with a short swept fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle in the arms and shoulders; fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "light breastplate over an archer's tunic",
+  "clothes": "a small polished steel breastplate over a fitted sunrise-orange linen tunic with short sleeves, one steel shoulder plate edged with green feathers, a heroic-green pleated archer's skirt to mid-thigh, a brown leather belt, close dark green hose, a steel-studded bracer and knee-high leather boots",
+  "palette": [
+   [
+    "heroic green",
+    "#3aa05a"
+   ],
+   [
+    "bright steel",
+    "#bcc7cf"
+   ],
+   [
+    "sunrise",
+    "#ffb45c"
+   ]
+  ],
+  "kit": "a tall, plain ash longbow with a green leather grip, and a leather hip quiver of orange-fletched arrows",
+  "variant": "tall ash longbow",
+  "work": "tailoring: sews and quilts padded arming coats at the needle bench of the tailor's workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Nordic signal archer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, exact Nordic signal archer who guards a harbour fort with her fire arrows.",
+  "personality": "cool, exact, dutiful, quietly caring",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a Nordic face with pale, clear skin, a strong straight nose, sculpted cheekbones, a firm jaw and pale rose lips; calm, deep-set grey-blue eyes under level dark brows; dark ash hair brushed back from a side parting into a smooth roll at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm archer's shoulders; pale, cool-toned skin on her neck and hands",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted naval jacket",
+  "clothes": "a short deep-navy wool naval jacket ending at the waist, fitted and double-breasted with brass buttons, its standing collar open over a signal-yellow neckcloth; signal-red cuffs and a narrow signal-red sash, close deep-navy breeches, a black leather shooting glove and tall black sea boots with turned-down tops",
+  "palette": [
+   [
+    "deep navy",
+    "#1b2c5c"
+   ],
+   [
+    "signal yellow",
+    "#ffd800"
+   ],
+   [
+    "signal red",
+    "#e0302a"
+   ]
+  ],
+  "kit": "a tall, dark wooden war bow with cord-bound tips, and a stiff leather hip quiver of fire arrows with pitch-soaked cloth heads",
+  "variant": "war bow, fire arrows",
+  "work": "survival: nets, guts and dries sea fish for the company's winter stores at the hunting lodge",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Slavic meadow archer",
+  "archetypeFamily": "airhead",
+  "twist": "A happy, absent-minded Slavic archer who hums as she aims and is delighted by every hit.",
+  "personality": "happy, absent-minded, gentle, trusting",
+  "expression": "a dreamy, delighted smile with lips slightly parted",
+  "face": "a Slavic face, soft and womanly, with fair skin, rosy high cheekbones, a rounded nose, a gentle chin and full pink lips; dreamy, heavy-lashed blue eyes under pale brows; light golden hair in one thick, loose braid to the waist, woven with white daisies, with wispy strands around the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth strong legs; fair skin with a rosy flush on the shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short dress with bare shoulders and laced sides",
+  "clothes": "a short poppy-pink linen summer sarafan with a structured square-necked bodice, narrow straps and bare shoulders, its sides laced with leaf-green cord over strips of bare waist; a flared skirt to mid-thigh with buttercup-yellow flower embroidery along the hem, buttercup-yellow linen shorts beneath, a leaf-green leather bracer and soft buttercup-yellow calf boots with pink stitching",
+  "palette": [
+   [
+    "poppy pink",
+    "#f2647f"
+   ],
+   [
+    "buttercup yellow",
+    "#ffe066"
+   ],
+   [
+    "leaf green",
+    "#3f8f45"
+   ]
+  ],
+  "kit": "a pale birch short bow painted with pink poppies and green leaves, and a small woven birch-bark quiver of yellow-fletched arrows",
+  "variant": "painted short bow",
+  "work": "nature: tends the farm's orchard, pruning the trees and picking apples and pears",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

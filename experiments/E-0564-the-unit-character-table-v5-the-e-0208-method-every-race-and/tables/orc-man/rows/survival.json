@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Orc crocodile hunter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard, practical orc who hunts crocodiles for hide and meat and wastes neither.",
+  "personality": "practical, hard, patient, unsentimental",
+  "expression": "cold, level stare, mouth set",
+  "face": "dark olive skin, lean handsome face with a hard square jaw and sharp cheekbones, long narrow white tusks, straight heavy brows, cold yellow eyes, black hair in tight cornrows close to the head, clean-shaven, long pointed ears",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled hunk build, broad shoulders, defined chest and abs, narrow waist, dark olive skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour, crocodile hide",
+  "clothes": "fitted croc-green crocodile-hide cuirass with ridged back scales running down the chest, matching ridged shoulder plates edged with tooth-white crocodile teeth, bare muscular upper arms, swamp-brown hide bracers, dark swamp-brown trousers tucked into thigh-high waxed wading boots",
+  "palette": [
+   [
+    "croc green",
+    "#4c5f2a"
+   ],
+   [
+    "swamp brown",
+    "#3f3222"
+   ],
+   [
+    "tooth white",
+    "#ece7d6"
+   ]
+  ],
+  "kit": "a long barbed iron crocodile spear and a coil of thick rope",
+  "variant": "barbed croc spear",
+  "work": "Survival: hunts crocodiles and dresses their hides and meat for the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Orc marsh frog catcher",
+  "archetypeFamily": "joker",
+  "twist": "A joking orc frog catcher who wades the marsh and makes even the rain funny.",
+  "personality": "funny, easy-going, warm, cheeky",
+  "expression": "wide laughing grin, eyes crinkled",
+  "face": "bright moss-green skin, broad friendly face with round cheeks and a wide blunt nose, short thick wide-set tusks, laughing green eyes, messy red-brown tuft of hair, wide bushy red-brown sideburns, bare chin, short broad pointed ears",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, heavy shoulders and strong broad back, bright moss-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, open-sided bib top",
+  "clothes": "frog-green waxed bib top stretched over the chest and round belly and ending at the waist, broad reed-beige shoulder straps, bare arms, bare sides and bare back, tight marsh-orange breeches rolled above the knee, plain reed-beige belt with nothing hanging from it, bare calves and feet",
+  "palette": [
+   [
+    "frog green",
+    "#5fc13a"
+   ],
+   [
+    "marsh orange",
+    "#e87722"
+   ],
+   [
+    "reed beige",
+    "#d8caa0"
+   ]
+  ],
+  "kit": "a long-handled frog net and a lidded reed basket",
+  "variant": "long frog net",
+  "work": "Survival: catches frogs and marsh fish for the hunting lodge",
+  "lowerGarment": "tight marsh-orange breeches rolled above the knee"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Orc mushroom sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A kind old orc who finds truffles and rare mushrooms and teaches which are safe.",
+  "personality": "kind, wise, patient, gentle",
+  "expression": "soft knowing smile, warm eyes",
+  "face": "light grey-green skin, dignified handsome older face with fine lines at the eyes, high cheekbones and a long straight nose, large ivory tusks, one ringed in plain silver, kind amber eyes, silver hair in two long braids, thin silver beard, long drooping pointed ears",
+  "body": "mature",
+  "bodyText": "tall, still-strong older build, broad straight shoulders, firm chest, lean waist, light grey-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long cloak over loose wool",
+  "clothes": "long patched heather-purple wool forest cloak fastened with a wooden clasp, loose lichen-green wool tunic and wide lichen-green wool trousers, wide-brimmed chanterelle-yellow felt hat with a low crown, soft brown ankle boots",
+  "palette": [
+   [
+    "heather purple",
+    "#8a5f9e"
+   ],
+   [
+    "chanterelle",
+    "#f0b23e"
+   ],
+   [
+    "lichen",
+    "#8fb09a"
+   ]
+  ],
+  "kit": "a small curved mushroom knife and a willow basket of truffles and mushrooms",
+  "variant": "mushroom knife",
+  "work": "Survival: gathers and sorts truffles, mushrooms and herbs for the herb lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Orc pine-resin tapper",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick orc who taps pine resin in lonely woods because the company needs it.",
+  "personality": "dutiful, homesick, modest, dependable",
+  "expression": "tired, wistful half-smile",
+  "face": "soft sage-green skin, rugged handsome face with a strong cleft chin and a slightly crooked nose, medium blunt tusks, thick dark-blond brows, tired brown eyes, short rough dark-blond hair, light dark-blond stubble, medium pointed ears",
+  "body": "bara",
+  "bodyText": "massive muscular build, huge chest and arms, sculpted abs, thick thighs, sage-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "tight resin-amber wool shirt with darker resin stains, buttoned to the neck and straining over the chest and upper arms, short bark-grey leather vest worn open over it, snug pine-green wool trousers, wide bark-grey belt, sturdy laced leather boots",
+  "palette": [
+   [
+    "resin amber",
+    "#d98e1f"
+   ],
+   [
+    "pine green",
+    "#2e6a4b"
+   ],
+   [
+    "bark grey",
+    "#6f665c"
+   ]
+  ],
+  "kit": "a short bark hatchet and a string of small clay resin cups",
+  "variant": "bark hatchet",
+  "work": "Survival: taps and gathers pine resin and bark for the herb lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Orc shellfish diver",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted orc, once a ship's bodyguard, who dives for shellfish to feed the whole crew.",
+  "personality": "devoted, steady, brave, generous",
+  "expression": "calm, confident smile, steady gaze",
+  "face": "deep teal-green skin, striking face with a broad strong jaw, full lips and a straight wide nose, upward-curving tusks, one capped in polished silver, deep blue eyes, wet black hair slicked back to the nape, clean-shaven, long swept-back pointed ears with small shell earrings",
+  "body": "bara",
+  "bodyText": "massive swimmer's build, very broad shoulders and back, huge bare chest, sculpted abs, powerful thighs, wet teal-green skin",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi with rope",
+  "clothes": "snug deep-blue cotton diving fundoshi with no front flap, a coil of foam-white rope slung diagonally across the bare chest, shell-pink armband of polished shells on one upper arm, foam-white cloth wraps on the wrists, bare belly, bare legs and bare feet",
+  "palette": [
+   [
+    "diving blue",
+    "#174a9c"
+   ],
+   [
+    "foam",
+    "#d6f0f0"
+   ],
+   [
+    "shell pink",
+    "#f3a9a0"
+   ]
+  ],
+  "kit": "a short broad shellfish knife and a round-mouthed diving net of oysters",
+  "variant": "shellfish knife",
+  "work": "Survival: dives for oysters, mussels and fish for the hunting lodge",
+  "lowerGarment": "snug deep-blue cotton diving fundoshi with no front flap"
+ }
+]

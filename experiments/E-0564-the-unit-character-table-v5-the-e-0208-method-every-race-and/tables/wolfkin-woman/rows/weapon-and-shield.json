@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Wolfkin lighthouse shield-bearer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A quiet, watchful wolfkin, once a lighthouse keeper, who shelters her comrades behind a great oak shield.",
+  "personality": "quiet, watchful, patient, protective",
+  "expression": "a calm, soft look with a small closed-mouth smile",
+  "face": "a grown woman's broad, gentle face with deep brown skin, full round cheeks, a wide soft nose and full lips; short, thick black curls; upright black wolf ears; large soft chocolate-brown eyes under heavy lashes",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, a round belly, broad shoulders, broad hips and strong thick thighs, deep brown skin, a huge fluffy black wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled half-plate over a quilted gambeson",
+  "clothes": "broad, smoothly rounded breastplate and big round shoulder plates in soft sea-green enamel over a thick butter-yellow quilted gambeson with a knee-length skirt, sleeves pushed up to bare brown forearms, a wide oak-brown leather belt, oak-brown trousers and sturdy boots with sea-green knee plates",
+  "palette": [
+   [
+    "soft enamel green",
+    "#5fa082"
+   ],
+   [
+    "butter yellow",
+    "#fae18c"
+   ],
+   [
+    "oak",
+    "#8c6239"
+   ]
+  ],
+  "kit": "a great round oak-plank shield with an iron rim and a blunt, round-headed iron mace",
+  "variant": "oak shield, blunt mace",
+  "work": "crafting: planes planks and fits sturdy barrels and buckets in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Wolfkin mirror-shield guard",
+  "archetypeFamily": "kuudere",
+  "twist": "An unreadable wolfkin guard who meets every attack with her mirrored shield and one clean thrust.",
+  "personality": "cool, exact, composed, quietly caring",
+  "expression": "a level, unreadable gaze with relaxed lips",
+  "face": "a grown woman's narrow oval face with smooth tan skin, high cheekbones, a straight slim nose and thin dark-grey brows; straight white hair cut in a clean line at the chin, parted at one side; white wolf ears; clear silver-blue eyes with long pale lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle, smooth tan skin, a sleek white wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide with armour pieces",
+  "clothes": "frost-white hide arming dress laced close down both sides, high collar and mid-thigh hem, the left arm bare and the right in a full steel-blue plate sleeve, a narrow dark grey sword belt, opaque dark grey hose and slim steel-blue greaves to the knee over dark grey boots",
+  "palette": [
+   [
+    "frost white",
+    "#edf2f4"
+   ],
+   [
+    "steel blue",
+    "#6c8aa6"
+   ],
+   [
+    "dark grey",
+    "#393e46"
+   ]
+  ],
+  "kit": "a heater shield with a polished mirror face and a straight, narrow-pointed short sword",
+  "variant": "mirrored heater, short sword",
+  "work": "doctor: changes dressings and measures out medicine for the patients in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Wolfkin painted-shield chieftain",
+  "archetypeFamily": "born leader",
+  "twist": "A fearless wolfkin chieftain who raises her painted shield and brings every straggler back into line.",
+  "personality": "fearless, commanding, loyal, warm-hearted",
+  "expression": "a proud, steady stare with a confident half-smile that shows one fang",
+  "face": "a grown woman's strong, handsome face with light tan skin, a firm square jaw, a proud arched nose and thick dark brows; a long wild grey-brown mane with bronze and red beads in a few thin braids; large wolf-grey ears; strong yellow wolf eyes",
+  "body": "voluptuous",
+  "bodyText": "tall, a very full bust, strong bare shoulders, a defined waist, wide hips and soft strong thighs, light tan skin, a thick wolf-grey tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with open side lacing",
+  "clothes": "war-red wool war-dress with a firm straight neckline that leaves the shoulders bare, open bronze-ringed lacing down both sides showing skin from ribs to hip, a calf-length skirt slit to mid-thigh, a shaggy wolf-grey fur mantle slung low behind the elbows on a bronze chain, a broad bronze-plated belt, bronze armbands and grey fur-topped boots",
+  "palette": [
+   [
+    "war red",
+    "#b5302a"
+   ],
+   [
+    "wolf grey",
+    "#7d7f82"
+   ],
+   [
+    "bronze",
+    "#b27d3d"
+   ]
+  ],
+  "kit": "a tall crescent-topped wooden shield painted with a red running wolf, and a broad leaf-bladed bronze-hilted sword",
+  "variant": "crescent shield, leaf-bladed broadsword",
+  "work": "leadership: drills new recruits to hold together as a shield line on the training ground"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Wolfkin spinning-buckler trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning wolfkin who distracts enemies with a spinning buckler and strikes from the other side.",
+  "personality": "playful, sly, quick-witted, bold",
+  "expression": "a wide, crooked grin with one brow raised",
+  "face": "a grown woman's heart-shaped face with golden-brown skin, a pointed chin, a short upturned nose, dimpled cheeks and a small fang in her grin; short curly copper hair falling over her forehead; copper wolf ears; playful green-gold eyes, slightly narrowed",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear bare waist, round hips and springy strong thighs, golden-brown skin, a bushy copper wolf tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped open tabard with a studded strap skirt",
+  "clothes": "a short lemon-and-black checkered tabard ending at the ribs, loose and fully open at both sides over a tight poppy-red chest band, bare arms and waist, a hip skirt of separate black leather straps set with round lemon-enamelled studs over snug black shorts, a poppy-red cloth garter on one bare thigh, black leather shin guards laced in poppy red over soft flat shoes",
+  "palette": [
+   [
+    "lemon",
+    "#f4df4e"
+   ],
+   [
+    "black",
+    "#252326"
+   ],
+   [
+    "poppy",
+    "#ea4a35"
+   ]
+  ],
+  "kit": "a small round steel buckler with a central spike and a short curved fighting knife",
+  "variant": "spiked buckler, curved knife",
+  "work": "roguery: charms guests at the Salon with flirting, card games and playful talk"
+ }
+]

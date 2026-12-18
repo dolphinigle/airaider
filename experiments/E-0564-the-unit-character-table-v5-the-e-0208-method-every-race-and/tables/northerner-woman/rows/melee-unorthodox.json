@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Slavic gravedigger spade fighter",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Slavic, once a tomb robber, who buries the fallen and fights with her spade.",
+  "personality": "remorseful, quiet, hard-working, gentle, steadfast",
+  "expression": "sombre and gentle, eyes lowered, lips softly closed",
+  "face": "a Slavic face, adult and quietly beautiful; pale skin, high wide cheekbones with slight hollows beneath, a long straight nose, a soft serious mouth; lowered grey eyes under straight fair brows; dull dark-blond hair to the shoulder blades, tied low at the nape with twine, a few limp strands loose along the jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, lean digger's muscle in the arms and shoulders; pale skin on the neck and hands",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted belted tunic with tight leggings",
+  "clothes": "a coarse grave-brown wool tunic cut close from shoulder to mid-thigh, long tight sleeves, a plain laced neckline closed to the collarbone, a thick mourning-grey rope wound twice around the waist, snug dull-blue wool leggings, grey cloth bindings from ankle to knee, sturdy brown leather shoes",
+  "palette": [
+   [
+    "grave earth",
+    "#5e4b3b"
+   ],
+   [
+    "mourning grey",
+    "#a3a39c"
+   ],
+   [
+    "dull blue",
+    "#486079"
+   ]
+  ],
+  "kit": "a long gravedigger's spade, shoulder-high, with a worn ash shaft and a broad iron blade ground sharp along the edges",
+  "variant": "gravedigger's spade",
+  "work": "nature: digs and turns the garden beds and plants out the seedlings at the farm",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Nordic ship-breaker hook fighter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Nordic ship breaker who drags enemies down with twin cargo hooks and collects her wages.",
+  "personality": "hard, practical, unsentimental, blunt, reliable",
+  "expression": "a flat, level stare, jaw set, one brow slightly raised",
+  "face": "a Nordic face, adult, striking and hard; fair skin reddened by wind across the cheeks and nose, a strong square jaw, broad high cheekbones, a straight blunt nose, firm full lips; flat blue eyes under pale level brows; platinum hair slicked straight back from the forehead and ending at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm working shoulders and strong forearms; fair, wind-ruddy skin on the arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece laced work hide with scale panels",
+  "clothes": "a close one-piece work suit of matt shark-grey sharkskin, rough small scales over the shoulders and thighs, laced up both sides with signal-red cord, sleeves ending at the elbow to leave the forearms bare, a verdigris-bronze throat guard shaped like overlapping scales, a wide bronze-buckled belt with a red sash knot at one side, heavy grey knee boots with bronze toe caps",
+  "palette": [
+   [
+    "shark grey",
+    "#66737c"
+   ],
+   [
+    "verdigris bronze",
+    "#6e8f6a"
+   ],
+   [
+    "signal red",
+    "#cc3527"
+   ]
+  ],
+  "kit": "a matched pair of heavy iron cargo hooks with wooden cross-grips bound in red cord",
+  "variant": "twin cargo hooks",
+  "work": "mining: breaks loose ore from the rock face and drags the loaded ore sledges out of the mine",
+  "heritage": "nordic",
+  "skin": "fair, wind-ruddy",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Slavic chapel-keeper candlestick fighter",
+  "archetypeFamily": "dandere",
+  "twist": "A timid Slavic chapel keeper who swings a tall iron candlestick and whispers sorry to everyone.",
+  "personality": "timid, kind, polite, dutiful, braver than she thinks",
+  "expression": "a shy, apologetic half-smile with blushing cheeks",
+  "face": "a Slavic face, adult and softly pretty; pale skin with a rosy blush over the cheeks, a gently rounded oval face with high cheekbones, a small straight nose, full soft lips; shy blue eyes with long dark lashes under fine dark brows; brown-black hair parted at the side and woven into one heavy low braid that reaches the waist",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, smooth strong arms; pale skin that flushes easily at the neck",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "housekeeper's dress",
+  "clothes": "a floor-length dove-violet-grey housekeeper's gown with a full gathered skirt and long loose sleeves buttoned at the wrist, a wide candle-cream lace collar, a dark forest-green pinafore tied behind in a large plain bow, cream cuffs, black laced ankle boots; only the face, neck and hands show",
+  "palette": [
+   [
+    "candle cream",
+    "#f6e9c8"
+   ],
+   [
+    "dove violet",
+    "#8e86a3"
+   ],
+   [
+    "dark forest",
+    "#26402f"
+   ]
+  ],
+  "kit": "a heavy wrought-iron floor candlestick, chest-high, with a three-footed base and one thick cream candle in its cup",
+  "variant": "iron floor candlestick",
+  "work": "crafting: turns and carves wooden bowls, spoons and candle boxes in the workshop",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Slavic barbed-whip temptress",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, lusty Slavic sadist whose long barbed whip earns every plea she delights in.",
+  "personality": "lustful, cruel, playful, confident, commanding",
+  "expression": "deeply flushed cheeks, heavy-lidded eyes, a hungry parted-lip smile",
+  "face": "a Slavic face, adult and sultry; fair skin with a deep flush across the cheeks and nose, sharp high cheekbones, a slim high-bridged nose, full dark-red lips; hungry violet-grey eyes, half-lidded, under arched dark brows; long glossy black-cherry hair in loose heavy waves, parted deep to one side and falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall, a very full bust, a narrow waist, wide hips, soft strong thighs; fair skin flushed pink over the bare shoulders and collarbones",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset with fitted leather breeches",
+  "clothes": "a strapless boned corset of ruby silk patterned with champagne cat's-eye motifs, tightly laced down the front and fully covering the chest, bare shoulders and upper arms, ruby silk gloves to the elbow, black-plum soft leather breeches fitted close, champagne garter straps with tiny bells buckled over the breeches at the thighs, high-heeled black-plum boots to the knee",
+  "palette": [
+   [
+    "ruby",
+    "#a50f3c"
+   ],
+   [
+    "black plum",
+    "#2a1426"
+   ],
+   [
+    "champagne",
+    "#f1d7b0"
+   ]
+  ],
+  "kit": "a long braided black-plum leather whip with small steel barbs along its last third and a ruby-wrapped handle",
+  "variant": "long barbed whip",
+  "work": "intimidation: breaks in unruly new thralls for the thrall master and teaches them to obey orders",
+  "heritage": "slavic",
+  "skin": "fair, flushed",
+  "dress": "catfolk"
+ }
+]

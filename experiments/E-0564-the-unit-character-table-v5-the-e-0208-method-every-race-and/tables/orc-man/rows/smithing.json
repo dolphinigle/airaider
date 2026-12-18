@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Orc master anvil-smith",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn old orc who forges anvils other smiths swear by and accepts no shortcuts.",
+  "personality": "stubborn, proud, exacting, honest, patient with good work",
+  "expression": "a level, appraising stare with one brow raised",
+  "face": "a handsome, weathered older orc face with dark olive skin, a broad flat-bridged nose, a heavy square jaw, deep smile lines and crow's feet; large blunt ivory tusks; short bristly iron-grey hair, a thick grey beard forked into two points, bushy grey brows, steady amber eyes, long pointed ears",
+  "body": "mature",
+  "bodyText": "a solid, seasoned build with a deep chest, thick forearms and a firm waist, dark olive skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted work jerkin",
+  "clothes": "a soot-blue quilted smith's jerkin buttoned to the throat and tight across the chest, ember-orange stitching and a narrow ember-orange neck cloth, thick tan leather sleeves strapped at the shoulders, a wide tan belt, tight dark blue wool trousers tucked into heavy tan boots",
+  "palette": [
+   [
+    "soot blue",
+    "#3f5a74"
+   ],
+   [
+    "ember orange",
+    "#f0701e"
+   ],
+   [
+    "hide tan",
+    "#b58a5a"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer with a worn square head and a pair of heavy iron tongs",
+  "variant": "sledgehammer and tongs",
+  "work": "Smithing: forges and trues heavy anvils at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Orc spike-and-ring smith",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious orc who forges rings, spikes and piercings and wears the sharpest himself.",
+  "personality": "rebellious, cocky, teasing, skilled, loyal to few",
+  "expression": "a crooked, daring smirk with half-lowered eyes",
+  "face": "a sharp, good-looking orc face with teal-green skin, high cheekbones, a straight nose with a steel ring and a lean angular jaw, clean-shaven; small sharp tusks each banded with a steel ring; glossy black hair swept over to one side with the other side shaved close, a slim spiked bar through one brow, rows of steel rings in both pointed ears, bright yellow eyes",
+  "body": "hunk",
+  "bodyText": "a trim, muscular build with a defined chest, hard abs and strong bare arms, smooth teal-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced sleeveless hide top with studded breeches",
+  "clothes": "a sleeveless high-necked violet-black hide top moulded to the torso, laced up both ribs with acid-yellow cord so strips of skin show, a short row of steel spikes on each shoulder seam, tight violet-black wool breeches with steel studs down the outer seams, a plain steel-buckled belt with nothing hanging from it, spiked steel wristbands, black ankle boots",
+  "palette": [
+   [
+    "violet black",
+    "#2b1d3a"
+   ],
+   [
+    "steel",
+    "#b3bac2"
+   ],
+   [
+    "acid yellow",
+    "#d9e021"
+   ]
+  ],
+  "kit": "a fine ball-headed hammer and a palm-sized piercing anvil set with finished steel rings",
+  "variant": "fine jeweller's hammer",
+  "work": "Smithing: forges rings, studs, spikes and armour fittings at the forge",
+  "lowerGarment": "tight violet-black wool breeches with steel studs down the outer seams"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Orc war-horse farrier",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering orc who shoes the war horses and whispers sweet words to every one.",
+  "personality": "gruff, tender, patient, shy with people, protective",
+  "expression": "a fierce, heavy-browed glower with soft eyes beneath it",
+  "face": "a rugged, imposing orc face with deep moss-green skin, a heavy jutting brow, a wide strong nose, a massive jaw and full lips; long curved tusks reaching past the upper lip; long ragged black hair falling past the shoulders with loose strands over the brow, thick black eyebrows, short black stubble, deep red eyes, broad pointed ears",
+  "body": "bara",
+  "bodyText": "a towering, massive build with a huge chest, sculpted abs, enormous shoulders and thick arms, deep moss-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder open work shirt",
+  "clothes": "a loose scorched-cream linen shirt hanging off one shoulder and open to the waist over the bare chest and abs, its singed hem tucked in at the back, a cobalt neckerchief tied loosely at the throat, low tight horse-brown wool trousers, a cobalt woven belt with nothing hanging from it, brown leather wrist guards, sturdy brown riding boots",
+  "palette": [
+   [
+    "scorched cream",
+    "#e6d2a8"
+   ],
+   [
+    "horse brown",
+    "#70452c"
+   ],
+   [
+    "cobalt",
+    "#2650a8"
+   ]
+  ],
+  "kit": "a short farrier's hammer and a set of large iron war-horse shoes on a cord",
+  "variant": "farrier's hammer and horseshoes",
+  "work": "Smithing: forges horseshoes and shoes the company's war horses at the forge",
+  "lowerGarment": "low tight horse-brown wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Orc sword-straightener",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny orc who straightens bent swords with his bare hands and grins at the result.",
+  "personality": "sunny, simple, proud of his strength, generous, easily pleased",
+  "expression": "a wide, beaming, open-mouthed grin",
+  "face": "a bright, handsome adult orc face with light jade skin, a short broad nose, a strong square chin with a cleft and dimpled cheeks, clean-shaven; small, neat white tusks; short golden-blond hair in tousled spikes held up by a flame-pink headband, thick blond brows, big clear aqua eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "a huge, sculpted build with a very broad chest, crisp abs, bulging arms and powerful bare thighs, smooth light jade skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "forge loincloth with a single sleeve",
+  "clothes": "bare chest and thighs, a short scorched-yellow hide loincloth wrapped close at the hips, a plain rope belt with nothing hanging from it, one long soot-brown padded heat-proof sleeve strapped across the bare chest, a flame-pink headband, heavy soot-brown forge boots with yellow laces",
+  "palette": [
+   [
+    "scorched yellow",
+    "#ffe03b"
+   ],
+   [
+    "soot brown",
+    "#463a34"
+   ],
+   [
+    "flame pink",
+    "#ff6f61"
+   ]
+  ],
+  "kit": "a bundle of bent steel swords and a notched hardwood bending block",
+  "variant": "bent swords, bending block",
+  "work": "Smithing: straightens and repairs bent blades at the armoury",
+  "lowerGarment": "a short scorched-yellow hide loincloth wrapped close at the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Orc blade engraver",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed orc who engraves blades with slow, perfect lines and rarely says a word.",
+  "personality": "relaxed, quiet, precise, self-assured, unhurried",
+  "expression": "a calm, half-lidded look with the faintest smile",
+  "face": "a smooth, full, good-looking orc face with grey-green skin, a rounded jaw, a wide nose, full lips and a small, neat black chin beard; medium tusks, one capped in plain silver; silver-dyed hair, short at the sides and long on top, tied back in a smooth tail, straight black brows, half-closed grey eyes, pointed ears with small mint-green stone studs",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick, steady forearms, smooth grey-green skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-V sleeveless wrap tunic",
+  "clothes": "a sleeveless charcoal wrap tunic open in a deep V over the bare chest and the top of the round belly, edged with a cool-mint band, a wide cool-mint cloth sash around the waist, loose sand-coloured linen trousers gathered at the ankles, charcoal wrist wraps, flat sand leather sandals",
+  "palette": [
+   [
+    "charcoal",
+    "#3c3f45"
+   ],
+   [
+    "sand",
+    "#d9c59b"
+   ],
+   [
+    "cool mint",
+    "#74c7a5"
+   ]
+  ],
+  "kit": "a roll of slender steel engraving chisels and a half-finished sword blade covered in flowing leaf patterns",
+  "variant": "engraving chisels",
+  "work": "Smithing: engraves finished blades and armour at the armoury"
+ }
+]

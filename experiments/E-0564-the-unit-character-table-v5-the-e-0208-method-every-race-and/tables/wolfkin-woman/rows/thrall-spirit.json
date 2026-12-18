@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Wolfkin river-shaman thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A patient wolfkin shaman whose old tortoise spirit shelters every frightened fighter behind its shell.",
+  "personality": "patient, warm, gently teasing, protective, unhurried",
+  "expression": "a calm, knowing half-smile with soft, steady eyes",
+  "face": "a mature adult face with dark olive skin, full cheeks, a broad straight nose, full lips and thick dark brows; kind moss-green eyes with slit pupils and faint laugh lines; thick dark hair parted in the middle and tied in two low looped tails; large dark brown wolf ears with paler brown inner fur",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips and soft strong thighs, rounded shoulders, dark olive skin all over, a deep, heavy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a river-clay brown cloth bodice wrapped snugly round the body and tucked flat at the side, a tortoise-green knotted cord net over the bare shoulders, a close woven skirt in clay and cream bands belted with green cloth and frayed at the knee, bare calves and simple cord sandals",
+  "palette": [
+   [
+    "river clay",
+    "#a27a5e"
+   ],
+   [
+    "tortoise green",
+    "#66754f"
+   ],
+   [
+    "cream",
+    "#d9ccb0"
+   ]
+  ],
+  "kit": "a carved wooden rattle staff, shoulder high, hung with river pebbles and seed pods; a dog-sized old tortoise spirit of soft green light with a mossy domed shell",
+  "variant": "tortoise spirit, rattle staff",
+  "work": "Spirit: gladiator, fighting for show in the arena with her tortoise spirit as a living shield",
+  "disposition": "Unruffled",
+  "before": "A river village shaman who sheltered people during floods",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough rope bracelet is tied round each wrist, the two separate and not joined to each other.",
+  "jobPiece": "a carved wooden rattle staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Wolfkin temple-singer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant wolfkin temple singer whose bright crane spirit dances to each hymn she offers.",
+  "personality": "radiant, devoted, graceful, proud of her voice",
+  "expression": "a glowing, open smile with bright, adoring eyes",
+  "face": "an elegant adult face with fair skin, high cheekbones, a slim nose, a small pointed chin and long dark lashes; vivid vermilion eyes; long black hair with clean white streaks, half pinned up in a smooth knot and falling straight down her back; tall white wolf ears with black tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, a long graceful neck, smooth fair skin, an elegant white wolf tail with a black tip",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown with feather-cut sleeves",
+  "clothes": "a faded white high-necked silk gown, seamed close from throat to knee, with faded vermilion panels down both sides, long sleeves cut into black-tipped feather shapes, and a flared train below the knee, its hem frayed, dusty and neatly mended",
+  "palette": [
+   [
+    "faded white",
+    "#dfd9cb"
+   ],
+   [
+    "faded vermilion",
+    "#bb5a45"
+   ],
+   [
+    "black",
+    "#38363b"
+   ]
+  ],
+  "kit": "a small hand-held temple chime of bronze tubes on a wooden grip; a slender white crane spirit with glowing vermilion crown and black wing tips",
+  "variant": "crane spirit, hand chime",
+  "work": "Spirit: gladiator, fighting for show in the arena with hymns that guide her crane spirit",
+  "disposition": "Devoted",
+  "before": "The leading singer of a crane spirit temple",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits over the high neck of her gown, its front smooth and plain all the way round.",
+  "jobPiece": "a hand-held temple chime",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Wolfkin candle-barge hand thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, dreamy wolfkin, once a candle-barge hand, whose glowing moth spirits follow her everywhere.",
+  "personality": "cheerful, dreamy, trusting, easily distracted, kind",
+  "expression": "a bright, slightly absent smile with lips parted in wonder",
+  "face": "a soft oval adult face with warm bronze skin, rounded cheekbones, a short straight nose, a wide smiling mouth with one small fang and light, high-arched brows; dreamy pink eyes under heavy lashes; long, straight, silky mint hair parted at one side and tucked behind one shoulder; soft mint-white wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear soft waist, round hips and firm legs, arms lightly toned from barge work, warm bronze skin, a soft mint-white wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, thickly folded strip top of faded amber cloth knotted at one side, the midriff bare, and loose ragged dusk-blue trousers tied low with a candle-wax cream cord, patched at one thigh and torn at the ankles, with bare feet",
+  "palette": [
+   [
+    "faded amber",
+    "#cc9448"
+   ],
+   [
+    "dusk blue",
+    "#66768f"
+   ],
+   [
+    "candle wax",
+    "#e3d8bd"
+   ]
+  ],
+  "kit": "a small wooden candle lantern with a warm flame; five glowing moth spirits with pale gold, hand-wide wings",
+  "variant": "moth spirits, candle lantern",
+  "work": "Spirit: gladiator, fighting for show in the arena with dazzling moth spirits drawn by her lantern",
+  "disposition": "Cheerful survivor",
+  "before": "A candle-barge hand who lit the river shrines",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small wooden candle lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Wolfkin wind-caller thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A homesick wolfkin wind caller whose swallow spirits circle her and long for the southern skies.",
+  "personality": "wistful, independent, gentle, restless",
+  "expression": "a faraway gaze with a faint, wistful smile",
+  "face": "a lean adult face with sun-browned skin, long cheekbones, a narrow, slightly arched nose, a wide, thin-lipped mouth and straight pale brows; faraway blue eyes; long windblown ash-blond hair with a thin braid at each temple; light ash-blond wolf ears with cream inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, fine collarbones, sun-browned skin, a light, feathery ash-blond wolf tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded swallow-blue sleeveless linen kaftan, unlaced low over a broad cloud-grey cloth chest band, split up both sides from hem to hip over slim cloud-grey trousers, with frayed armholes, a ragged knee-length hem and worn flat cloth shoes",
+  "palette": [
+   [
+    "swallow blue",
+    "#5d789b"
+   ],
+   [
+    "warm rust",
+    "#b1694a"
+   ],
+   [
+    "cloud",
+    "#d3d2c8"
+   ]
+  ],
+  "kit": "a carved bone whistle on a short cord; three swift swallow spirits of pale blue light with long forked tails",
+  "variant": "swallow spirits, bone whistle",
+  "work": "Spirit: gladiator, fighting for show in the arena with swallow spirits and whistled gusts of wind",
+  "disposition": "Longing",
+  "before": "A wandering wind caller who guided southern caravans",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked round one ankle with a short length of chain trailing from it, and a rough hide cuff is tied with cord round each wrist, the two not joined.",
+  "jobPiece": "a carved bone whistle",
+  "keepsake": "a warm rust travelling scarf, loose round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Wolfkin omen-reader thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken wolfkin omen reader whose magpie spirits bring her every secret in the arena.",
+  "personality": "soft-spoken, observant, calculating, patient, polite",
+  "expression": "a small closed-lip smile with cool, measuring eyes",
+  "face": "a refined adult face with pale beige skin, a sharp jaw, a long slim nose, thin curved brows and a narrow, well-shaped mouth; calm copper eyes with slit pupils, half-lidded; glossy black hair with a white underlayer, cut straight to the collarbone; pointed wolf ears, black outside and white inside",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, a narrow waist, elegant shoulders and light muscle, slender hands, smooth pale beige skin, a sleek black-and-white wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutout gown with a side slit",
+  "clothes": "a faded black silk oracle's gown with a wide neckline baring the collarbones, long sleeves slashed open from shoulder to wrist over magpie-teal lining, a narrow window at the waist edged in dull silver thread, and a long straight skirt slit to mid-thigh at one side, its teal hem scuffed and patched",
+  "palette": [
+   [
+    "faded black",
+    "#3c3e44"
+   ],
+   [
+    "magpie teal",
+    "#3f7377"
+   ],
+   [
+    "dull silver",
+    "#aeb0ae"
+   ]
+  ],
+  "kit": "a bundle of slim black-lacquered omen sticks with plain teal tips; two magpie spirits with smoky black-and-white feathers and glowing teal wings",
+  "variant": "magpie spirits, omen sticks",
+  "work": "Spirit: gladiator, fighting for show in the arena with magpie spirits that spot each opponent's weakness",
+  "disposition": "Schemer",
+  "before": "An oracle who sold noble houses each other's secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is tied round one wrist with a small blank wooden tag hanging from it.",
+  "jobPiece": "a bundle of lacquered omen sticks",
+  "keepsake": "a dull silver thimble on a fine chain round her neck"
+ }
+]

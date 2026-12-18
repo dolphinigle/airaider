@@ -1,0 +1,245 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "European fallen-knight thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter European knight who despises his old lords and shields weaker fighters with his morningstar.",
+  "personality": "bitter, proud, sharp-tongued, protective",
+  "expression": "a scornful sidelong glare, mouth set hard",
+  "face": "a European face, fair skin with a ruddy nose, greying dark red hair brushed back to the collar, a coarse dark red beard with grey at the chin, heavy brows, a broad strong nose, deep-set scornful blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, fair skin reddened at the neck and forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate, battered breastplate over a padded jacket",
+  "clothes": "a dented steel breastplate riding up over his round belly, one broken shoulder plate on the left, a short dull-crimson padded arming jacket with frayed sleeves ending at the waist, faded tan hide straps, tight grey padded breeches with worn knees, scuffed tan boots",
+  "palette": [
+   [
+    "dented steel",
+    "#8c8f91"
+   ],
+   [
+    "faded tan",
+    "#a08863"
+   ],
+   [
+    "dull crimson",
+    "#7f3b3e"
+   ]
+  ],
+  "kit": "a spiked iron morningstar on a thick tan-wrapped wooden shaft",
+  "variant": "spiked morningstar",
+  "work": "Melee: gladiator, fights armoured bouts for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A sworn knight betrayed by his own lords",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rough iron collar round his neck, its front plain all the way round.",
+  "jobPiece": "a spiked morningstar",
+  "keepsake": "",
+  "lowerGarment": "tight grey padded breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "European village-swordsman thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery European village swordsman who fights for every captive beside him and will not kneel.",
+  "personality": "fiery, brave, stubborn, loyal",
+  "expression": "an angry, burning glare with bared teeth",
+  "face": "a European face, fair skin flushed over the cheeks, bright copper-gold windswept hair standing up over an ash-grey cloth band tied round his brow, thick straight brows, a straight nose, a strong clean-shaven jaw, blazing blue eyes",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and athletic, a firm full chest and defined abs, strong swordsman's forearms, fair skin flushed at the chest and shoulders",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "ragged shirt open to the waist",
+  "clothes": "a shredded sunset-orange linen shirt hanging open to the waist over his bare chest and abs, sleeves torn off at the elbows, an ash-grey rope sash, rough brown trousers frayed at the calves, ash-grey cloth foot wraps",
+  "palette": [
+   [
+    "sunset orange",
+    "#bd6c3f"
+   ],
+   [
+    "rough brown",
+    "#604836"
+   ],
+   [
+    "ash",
+    "#a39b8c"
+   ]
+  ],
+  "kit": "a long two-handed sword with a notched blade, a plain crossguard and a cord-bound grip",
+  "variant": "notched two-handed sword",
+  "work": "Melee: gladiator, fights greatsword bouts for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A village swordsman who fought off slave raiders",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut beside his bare chest, with a heavy iron manacle on each wrist and an iron collar from which a short broken chain hangs.",
+  "jobPiece": "a notched two-handed sword",
+  "keepsake": "a red thread bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Roman standard-guard thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Roman standard guard who survived his lost legion and fights with shield and short sword.",
+  "personality": "grave, steadfast, weary, honourable",
+  "expression": "a still, heavy gaze, lips closed",
+  "face": "a Roman face, fair worn skin, cropped black hair dusted with grey, a high-bridged nose, a square stubbled jaw, faint lines beside the mouth, a steady grey left eye, the right eye clouded white under a thin healed scar",
+  "body": "bara",
+  "bodyText": "massive shoulders and a deep chest, sculpted abs, thick thighs and calves, fair weathered skin on the arms and legs",
+  "mark": "eye: right eye clouded white under a thin healed scar",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "torn one-shouldered mail shirt",
+  "clothes": "a torn mail shirt of battered iron rings, cut down to the waist and hanging off the right shoulder so that arm and half the chest are bare, its left sleeve worn over a faded-madder padded sleeve, a wide faded-madder cloth wound round the waist, long dust-brown wool breeches patched at the knees and ending above bare ankles, worn strapped sandals",
+  "palette": [
+   [
+    "battered iron",
+    "#77797b"
+   ],
+   [
+    "faded madder",
+    "#8c4a41"
+   ],
+   [
+    "dust brown",
+    "#7b6a56"
+   ]
+  ],
+  "kit": "a broad-bladed short sword and a tall curved square shield, its plain madder-red face cracked down one side",
+  "variant": "short sword, square shield",
+  "work": "Melee: gladiator, fights shield bouts for show in the arena",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A standard guard of a lost legion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff sits round each ankle, with no chain between them.",
+  "jobPiece": "a short sword and a cracked square shield",
+  "keepsake": "a blackened legion medal, plain and round, on a cord at his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "European cutlass-brawler thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A vicious European cutlass brawler who laughs in the arena and swings at his guards as readily.",
+  "personality": "vicious, reckless, mocking, fearless",
+  "expression": "a wild, sneering grin that shows one gold canine",
+  "face": "a European face, fair sea-weathered skin, messy black hair to the cheekbones with one dark red streak, slanted black brows, high cheekbones, a lean stubbled jaw, two small gold rings in one ear, wild green eyes, one gold canine in his grin",
+  "body": "hunk",
+  "bodyText": "a hard, rangy fighter's build with a broad chest, ridged abs and thick corded arms, fair skin weathered by sun and salt",
+  "mark": "fang or ear: one gold canine in his grin",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with sailor breeches",
+  "clothes": "a bare chest under a torn off-white neckerchief, a frayed black sash wound flat round the waist and tucked in with nothing hanging from it, tight wine-and-off-white striped sailor breeches torn at the knee, bare calves, cracked black buckled shoes",
+  "palette": [
+   [
+    "wine stripe",
+    "#7c3b48"
+   ],
+   [
+    "off-white",
+    "#cfc5b0"
+   ],
+   [
+    "black",
+    "#333136"
+   ]
+  ],
+  "kit": "a boarding cutlass with a wide chipped blade and a black iron bowl guard",
+  "variant": "boarding cutlass",
+  "work": "Melee: gladiator, fights wild cutlass bouts for show in the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A pirate who led every boarding fight",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy dark iron bracer covers each forearm, the two joined by a thick chain that hangs across his bare abs, with a broad flat iron collar round his neck and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a chipped boarding cutlass",
+  "keepsake": "",
+  "lowerGarment": "tight wine-and-off-white striped sailor breeches torn at the knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Roman net-fighter thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A disciplined Roman net fighter who obeys each signal and ends every bout by the shortest way.",
+  "personality": "disciplined, efficient, unsentimental, obedient",
+  "expression": "a level, attentive stare, face composed",
+  "face": "a Roman face, fair skin, dark brown hair clipped close, a clean-shaven square jaw, a strong nose set slightly crooked by an old break, low straight brows, a firm full mouth, focused hazel eyes",
+  "body": "bara",
+  "bodyText": "tall and hugely muscled, a heavy square chest, sculpted abs, powerful thighs, fair skin with one long healed slash scar running from the left shoulder to the right ribs",
+  "mark": "body scar: one long healed slash from left shoulder to right ribs",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "gladiator's loincloth with one arm wrap",
+  "clothes": "a bare chest and bare legs, a snug plain grey-blue linen loincloth with frayed edges, a flat hemp-coloured cloth belt with nothing hanging from it, one thick padded hemp-linen wrap covering the left arm from wrist to shoulder, bare feet",
+  "palette": [
+   [
+    "grey blue",
+    "#6f8092"
+   ],
+   [
+    "net hemp",
+    "#ae996f"
+   ],
+   [
+    "iron",
+    "#66686a"
+   ]
+  ],
+  "kit": "a shoulder-high iron trident and a hemp throwing net edged with small iron weights",
+  "variant": "trident and net",
+  "work": "Melee: gladiator, fights net-and-trident bouts for show in the arena",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "A net fighter raised in a gladiator school",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a trident and a weighted net",
+  "keepsake": "",
+  "lowerGarment": "a snug plain grey-blue linen loincloth with frayed edges"
+ }
+]

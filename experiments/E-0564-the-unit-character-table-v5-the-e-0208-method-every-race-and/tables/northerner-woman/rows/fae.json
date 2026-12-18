@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Nordic autumn-court champion",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand Nordic who proclaims herself champion of the autumn fairy court and fights with golden glamour.",
+  "personality": "theatrical, proud, brave, sincere",
+  "expression": "chin high, a blazing, triumphant smile",
+  "face": "a Nordic face, adult and striking, with pale cool skin, broad high cheekbones, a straight high-bridged nose and a firm chin; blazing blue eyes under strong arched brows; long chestnut-red hair falling in heavy waves to her hips, held by a thin copper circlet",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm upper arms, pale smooth skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "leaf-plate armour with a half-cape",
+  "clothes": "fitted cuirass of overlapping leaf-shaped copper plates, layered leaf pauldrons, bare upper arms above copper vambraces, a knee-length russet battle skirt under pointed copper leaf tassets, leaf-edged greaves over russet boots, and a trailing autumn-amber half-cape from one shoulder",
+  "palette": [
+   [
+    "leaf copper",
+    "#c0652f"
+   ],
+   [
+    "russet",
+    "#7c2d1a"
+   ],
+   [
+    "autumn amber",
+    "#f2b13c"
+   ]
+  ],
+  "kit": "a long glamour lance formed of glowing golden leaves around a slim copper shaft",
+  "variant": "golden leaf lance",
+  "work": "tailoring: sews and embroiders cloaks and capes at the needle bench",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Slavic fairy-mead reveller",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing Slavic who drinks fairy mead and welcomes mortals and fair folk alike.",
+  "personality": "merry, frank, flirtatious, generous",
+  "expression": "deeply flushed, laughing with parted lips and a bold, inviting look",
+  "face": "a Slavic face, adult and lush, with fair skin always flushed across the cheeks and nose, wide soft cheekbones, a short rounded nose, full lips and a dimple in one cheek; bright, tipsy green eyes with heavy lashes; tumbling red-gold curls past her shoulders with small pink blossoms caught in them",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin with a rosy flush over the shoulders and chest",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer gown over an opaque slip",
+  "clothes": "floating, sheer peony-pink gown embroidered with blossoms, worn over a short opaque peony slip with a low neckline, wide gathered sleeves slipping off both shoulders, a birch-green ribbon belt tied at the waist, mead-amber embroidered hems, bare legs showing through the gauze and soft amber ankle boots",
+  "palette": [
+   [
+    "peony",
+    "#e65c9c"
+   ],
+   [
+    "mead amber",
+    "#d99a2b"
+   ],
+   [
+    "birch green",
+    "#9ccc7a"
+   ]
+  ],
+  "kit": "a silver-rimmed drinking horn of glowing fairy mead that gives off a drowsy golden glamour mist",
+  "variant": "enchanted mead horn",
+  "work": "cooking: bakes honey cakes and pours the drinks in the mess hall",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Slavic fairy-vine binder",
+  "archetypeFamily": "yandere",
+  "twist": "A whispering Slavic who bargained with the fair folk so her beloved would never wander away.",
+  "personality": "devoted, possessive, soft-spoken, patient",
+  "expression": "a tender, fixed stare with a faint blush and a small, secret smile",
+  "face": "a Slavic face, adult and finely cut, with ghost-fair skin, high sharp cheekbones, a narrow straight nose, a slender jaw and soft pale-rose lips; unblinking spring-green eyes with long dark lashes; perfectly straight dark green-black hair to the waist, parted at one side and tucked behind one ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and slim shoulders, ghost-fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close silk wrap dress",
+  "clothes": "pale absinthe-green patterned silk wrap dress, cut close from a crossed neckline to the ankle with a slit to mid-thigh, long narrow sleeves ending in points over the hands, a lover's-violet sash wound tightly at the waist and tied with thin living vines, small silver bells on the sash ends, briar-rose piping and violet silk slippers",
+  "palette": [
+   [
+    "pale absinthe",
+    "#cfe8a9"
+   ],
+   [
+    "lover's violet",
+    "#7a1fa0"
+   ],
+   [
+    "briar rose",
+    "#f08fb0"
+   ]
+  ],
+  "kit": "living fairy vines with heart-shaped leaves and small pink flowers, growing from a silver bracelet",
+  "variant": "binding fairy vines",
+  "work": "nature: trains the climbing beans and grapevines in the garden",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Nordic troll-friend pass warden",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large, soft-hearted Nordic pass warden who guides lost travellers with her mountain troll friends.",
+  "personality": "gentle, patient, protective, steady",
+  "expression": "a warm, slightly bashful smile with soft eyes",
+  "face": "a Nordic face, adult, broad and kind, with clear fair skin, full rosy cheeks, a strong straight nose, a wide gentle mouth and a soft rounded jaw; tender brown-green eyes under thick fair brows; dark blond hair in two thick coiled side buns with a few loose strands at the temples",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, with a round belly, broad hips and thighs, strong round shoulders and big gentle hands, clear fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "warden's coat-dress",
+  "clothes": "long heath-purple wool warden's coat-dress with a deep rock-grey collar, a double row of horn buttons and roomy sleeves, a wide grey leather belt over the round waist, lantern-yellow lining showing at the cuffs and front split, a yellow knitted scarf, thick grey stockings and sturdy laced walking boots",
+  "palette": [
+   [
+    "heath purple",
+    "#7d5a83"
+   ],
+   [
+    "lantern yellow",
+    "#fbd55b"
+   ],
+   [
+    "rock grey",
+    "#72766f"
+   ]
+  ],
+  "kit": "an iron lantern with warm yellow fairy lights, and a belt pouch of mossy troll-pact stones with small carved troll faces",
+  "variant": "troll stones, lantern",
+  "work": "cooking: stirs the big stew pots and bakes rye bread in the kitchen",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

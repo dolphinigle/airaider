@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Orc ice-wall gatekeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc who keeps the northern gate behind walls of ice and asks for nothing.",
+  "personality": "silent, steadfast, dutiful, selfless",
+  "expression": "calm, level stare, mouth closed",
+  "face": "slate blue-green skin, long black braids rimed white at the ends, pale ice-blue eyes under straight heavy brows, a strong square clean-shaven jaw, a broad straight nose, two thick medium tusks, pointed ears",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge shoulders and chest, hard defined abs, slate blue-green skin",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "heavy plate with a fur mantle",
+  "clothes": "thick frosted-iron breastplate and broad plain shoulder plates, a heavy blue-black bear-fur mantle over the shoulders, big iron gauntlets rimmed with glacier-blue ice, a blue-black padded tunic to mid-thigh, iron greaves over dark fur-lined boots; only the face shows",
+  "palette": [
+   [
+    "frosted iron",
+    "#aebfcb"
+   ],
+   [
+    "blue black",
+    "#18222f"
+   ],
+   [
+    "glacier",
+    "#5fb4da"
+   ]
+  ],
+  "kit": "no weapon, only his frost magic: thick, towering walls of clear glacier-blue ice",
+  "variant": "towering ice walls",
+  "work": "mining: cuts stone blocks and hauls them out of the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Orc ice-clan blizzard wrestler",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring orc of the ice clans who bathes in blizzards and wrestles the winter wind.",
+  "personality": "wild, loud, fearless, hearty",
+  "expression": "wide, roaring grin, eyes blazing",
+  "face": "pale slate-grey skin, a wild white mane blown back from the brow, a full white beard tipped with ice, bright cyan eyes, a wide flat nose, strong cheekbones, large upcurved tusks, pointed ears",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy chest, pale slate-grey skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested barbarian in fur breeches",
+  "clothes": "bare chest and round bare belly, a broad seal-grey hide collar set with seal teeth, seal-grey hide wrist wraps tied with aurora-green cord, tight white fur breeches laced at the hips with aurora-green cord, a plain seal-grey belt with nothing hanging from it, shaggy white fur boots",
+  "palette": [
+   [
+    "snow fur",
+    "#f3f6f8"
+   ],
+   [
+    "seal grey",
+    "#6a737c"
+   ],
+   [
+    "aurora green",
+    "#45d39a"
+   ]
+  ],
+  "kit": "bare hands and his frost magic: a howling blizzard of wind and snow with a faint green shimmer",
+  "variant": "howling blizzards",
+  "work": "survival: hunts seals and brings in hides, meat and fish",
+  "lowerGarment": "tight white fur breeches laced at the hips with aurora-green cord"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Orc snow-road keeper",
+  "archetypeFamily": "nice guy",
+  "twist": "A neighbourly orc who clears snowy roads with his magic and waves travellers through.",
+  "personality": "friendly, helpful, easygoing, reliable",
+  "expression": "warm, open smile, rosy cheeks",
+  "face": "sage-green skin with a rosy flush on the cheeks and nose, short light brown hair showing under a knitted cap, a round, well-kept light brown beard, cheerful blue eyes with smile lines, a rounded nose, small blunt tusks, pointed ears",
+  "body": "bear",
+  "bodyText": "broad, burly and soft over strong muscle, a solid round middle, thick arms and legs, sage-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "thick winter wool coat",
+  "clothes": "a wide, double-breasted sunny-yellow wool coat to the knee with big wooden buttons and deep pockets, a long chunky sky-blue knitted scarf, a cranberry-red knitted cap and thick cranberry-red mittens, loose cranberry-red wool trousers tucked into sturdy felt boots; only the face shows",
+  "palette": [
+   [
+    "sunny yellow",
+    "#f2c230"
+   ],
+   [
+    "winter sky",
+    "#8cc8f0"
+   ],
+   [
+    "cranberry",
+    "#a01f3c"
+   ]
+  ],
+  "kit": "a broad wooden snow shovel and his frost magic: great rolling drifts of soft snow that sweep aside",
+  "variant": "sweeping snow drifts",
+  "work": "athletics: chops firewood, stacks logs and hauls water in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Orc winter-court envoy",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A courteous orc envoy whose warm smile never melts the ice beneath his rivals' feet.",
+  "personality": "courteous, charming, calculating, patient",
+  "expression": "warm, knowing smile, eyes slightly narrowed",
+  "face": "smooth pale jade skin, silver hair falling sleek and straight to the shoulders, smiling violet eyes with long silver lashes, fine arched brows, high cheekbones, a clean-shaven elegant jaw, small neat polished tusks, pointed ears",
+  "body": "hunk",
+  "bodyText": "tall, well-cut muscular build, broad shoulders tapering to a trim waist, smooth pale jade skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted diplomatic dress coat",
+  "clothes": "a fitted periwinkle officer's dress coat nipped at the waist, with wide smoky-white fur lapels, silver buttons and slim silver shoulder cords, a smoky-white high-collared shirt with a deep berry cravat, smoky-white gloves, close deep berry breeches, tall polished black boots",
+  "palette": [
+   [
+    "periwinkle",
+    "#7f8fe0"
+   ],
+   [
+    "smoky white",
+    "#e8e6ee"
+   ],
+   [
+    "deep berry",
+    "#9c1f52"
+   ]
+  ],
+  "kit": "a slim silver-topped envoy's cane and his frost magic: sheets of glossy black ice and fine creeping frost",
+  "variant": "hidden black ice",
+  "work": "roguery: a courtier of the Salon who charms noble guests with polished conversation"
+ }
+]

@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "European pigeon-keeper thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy European pigeon keeper who whispers to his birds and treats every animal kindly.",
+  "personality": "shy, gentle, kind, patient",
+  "expression": "a bashful little smile, cheeks blushing, eyes half lowered",
+  "face": "a European face, adult and broad, fair skin with a warm blush over full cheeks; a thick light brown mop of hair falling over the brows, a round fluffy light brown beard; soft grey eyes, a rounded nose, gentle sloping brows",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with thick arms, a broad soft chest and a solid round belly, fair skin flushed pink at the shoulders",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy cloud-grey quilted smock to the knees, patched with pigeon-blue squares, its wide sleeves flecked with small feathers and pushed up over thick forearms, the neck untied to the collarbones; loose straw-coloured linen trousers with frayed hems, plain cloth shoes",
+  "palette": [
+   [
+    "cloud grey",
+    "#a4a7ab"
+   ],
+   [
+    "pigeon blue",
+    "#67788c"
+   ],
+   [
+    "straw",
+    "#cdb880"
+   ]
+  ],
+  "kit": "a small open sack of grain",
+  "variant": "grain sack",
+  "work": "Animal Handling: feeds the pigeons and poultry and cleans their coops in the barn",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A pigeon keeper who raised messenger birds for a town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small sack of grain",
+  "keepsake": "a grey-blue pigeon feather tucked into the smock's neckline"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "European bull-handler thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming, simple European bull handler who leads the biggest beasts and does anything he is asked.",
+  "personality": "cheerful, simple, obedient, good-natured",
+  "expression": "a wide, open, gap-toothed grin, bright eager eyes",
+  "face": "a European face, adult and square, fair skin kissed by the sun across the nose and cheeks; a bright golden-brown crew cut, clean-shaven; clear blue eyes, a strong wide jaw, thick straight brows, a gap between the front teeth",
+  "body": "bara",
+  "bodyText": "huge bara build with a massive chest, sculpted abs, a thick neck and enormous shoulders and arms, fair sun-kissed skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "a bare chest and bare midriff; fitted worn-red hide breeches, scuffed pale at the knees and patched on one thigh; a broad cracked-brown belt with nothing hanging from it; one hay-coloured padded cloth guard strapped from left wrist to elbow; battered brown ankle boots",
+  "palette": [
+   [
+    "worn red",
+    "#9c4a3c"
+   ],
+   [
+    "cracked brown",
+    "#6b4a33"
+   ],
+   [
+    "hay",
+    "#cbb16f"
+   ]
+  ],
+  "kit": "a thick plaited bull's lead rope with an iron snap hook",
+  "variant": "bull lead rope",
+  "work": "Animal Handling: feeds, waters and grooms the bulls and oxen in the barn",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A bull handler at the cattle fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thick rough iron cuff sits snug on each wrist, the left one just below the arm guard, with no chain between them.",
+  "jobPiece": "a bull's lead rope",
+  "keepsake": "",
+  "lowerGarment": "fitted worn-red hide breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Roman lion-tamer thrall",
+  "archetypeFamily": "showman",
+  "twist": "A theatrical Roman lion tamer who bows to the zoo's crowd after every feeding.",
+  "personality": "theatrical, proud, bold, warm-hearted",
+  "expression": "a grand, dazzling smile with one brow raised",
+  "face": "a Roman face, adult and full, fair skin; oiled black hair swept back in glossy waves, a grand black moustache with upturned ends, a smooth chin; flashing green eyes, a high-bridged Roman nose, strong arched brows, a small gold hoop in one pierced ear",
+  "body": "musclegut",
+  "bodyText": "stocky musclegut build, big muscles with a big round belly, a deep heavy chest and powerful forearms, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short tawny-gold tamer's jacket, cropped at the waist, with black braid trim coming loose and one cuff torn, hanging wide open over a bare chest and bare round belly; fitted maroon breeches with faded side seams, a plain black belt with nothing hanging from it, scuffed tall black boots",
+  "palette": [
+   [
+    "tawny gold",
+    "#b88c47"
+   ],
+   [
+    "maroon",
+    "#6e3439"
+   ],
+   [
+    "worn black",
+    "#373234"
+   ]
+  ],
+  "kit": "a wide wooden feeding hoop with an iron hook for meat",
+  "variant": "feeding hoop",
+  "work": "Animal Handling: feeds and tends the lions and other great cats at the zoo",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A lion tamer with a famous travelling menagerie",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single rawhide cord is knotted round his right ankle, over the boot.",
+  "jobPiece": "a wooden feeding hoop",
+  "keepsake": "",
+  "lowerGarment": "fitted maroon breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "European hound-master thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "An icy European hound master who once tracked runaways for coin and feels no regret.",
+  "personality": "cold, precise, unsentimental, watchful",
+  "expression": "a flat, icy stare, lips closed and unmoved",
+  "face": "a European face, adult and lean, pale fair skin; short black hair brushed back from a sharp widow's peak, clean-shaven; icy blue eyes under low straight brows, hollow cheeks, high cheekbones, a narrow straight nose",
+  "body": "hunk",
+  "bodyText": "tall hunk build with square shoulders, a firm chest, a tight waist and long strong legs, pale fair skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit",
+  "clothes": "a close-fitted olive-black hide suit laced up the front and down the outer thighs, cut tight to the chest, waist and legs, with a high stiff collar, worn-brown patches on the elbows and ribs and tarnished pewter eyelets; scuffed worn-brown riding boots to the knee",
+  "palette": [
+   [
+    "olive black",
+    "#3f4233"
+   ],
+   [
+    "worn brown",
+    "#74583f"
+   ],
+   [
+    "pewter",
+    "#8d8f8e"
+   ]
+  ],
+  "kit": "a bundle of plaited dog leads with pewter clips",
+  "variant": "dog leads",
+  "work": "Animal Handling: feeds, grooms and trains the hounds in the kennels",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A hound master who tracked runaways for coin",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle on each wrist, joined by a short iron chain, and a hinged iron collar closed over the suit's high collar, its front smooth and plain all the way round.",
+  "jobPiece": "a bundle of dog leads",
+  "keepsake": "a slim pewter dog whistle on a cord at the chest"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "European horse-drover thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A restless European horse drover who loves the open road and dreams of riding away.",
+  "personality": "restless, wistful, easy-going, independent",
+  "expression": "a faraway look with a faint, longing smile",
+  "face": "a European face, adult and handsome, fair skin tanned lightly by the wind; long loose brown hair past the shoulders with a few thin braids strung with wooden beads, a clean-shaven chin; far-looking green eyes with fine creases at the corners, a slightly crooked nose, a wide expressive mouth",
+  "body": "hunk",
+  "bodyText": "rangy hunk build with a defined chest and abs, strong shoulders and firm rider's thighs, fair wind-tanned skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wind-faded turquoise horse-blanket poncho with a worn sunset-red stripe along each edge, its neck slit open deep down the bare chest, hanging to the hips front and back and open down both sides to show the ribs, waist and arms, dust-brown riding trousers with sunset-red patches on the inner legs, frayed at the calf, bare feet in strapped hide sandals",
+  "palette": [
+   [
+    "wind turquoise",
+    "#6f9a98"
+   ],
+   [
+    "dust brown",
+    "#87694a"
+   ],
+   [
+    "sunset red",
+    "#a9583f"
+   ]
+  ],
+  "kit": "a wooden horse brush with stiff bristles",
+  "variant": "horse brush",
+  "work": "Animal Handling: brushes, feeds and waters the horses in the stable",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Longing",
+  "before": "A drover who took horse herds between distant markets",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted iron collar with a heavy iron chain running from it down the open neck slit and over the poncho to the waist and on to a stable-post ring, and a thick iron cuff on each wrist.",
+  "jobPiece": "a horse brush",
+  "keepsake": "a braided chestnut horsehair bracelet above the left wrist cuff"
+ }
+]

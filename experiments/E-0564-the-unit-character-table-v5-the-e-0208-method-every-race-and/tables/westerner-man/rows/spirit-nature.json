@@ -1,0 +1,164 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "European willow-spirit druid",
+  "archetypeFamily": "gentle giant",
+  "twist": "A vast, soft-spoken European who walks with a willow spirit and steps around every flower.",
+  "personality": "gentle, patient, soft-spoken, protective",
+  "expression": "a soft, close-lipped smile with lowered, kind eyes",
+  "face": "a European face with fair skin, a broad straight nose, a strong square jaw and heavy, gentle brows; calm green eyes; long light brown hair past the shoulders with small green leaves woven into two side braids; a full, soft light brown beard",
+  "body": "bara",
+  "bodyText": "towering bara build, huge rounded pecs, sculpted abs, very broad shoulders and thick arms, fair skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "mesh panels, knotted net under a leaf capelet",
+  "clothes": "a short shoulder capelet of layered young-leaf-green suede leaves, closed at the throat with a water-silver leaf clasp, over a close, sleeveless top of wide-knotted water-silver cord net that shows the bare chest and abs through it, a braided vine belt with nothing hanging from it, fitted bark-brown wool trousers, soft bark-brown ankle boots with leaf-cut cuffs",
+  "palette": [
+   [
+    "young leaf",
+    "#a5cf5a"
+   ],
+   [
+    "bark",
+    "#6b4a33"
+   ],
+   [
+    "water silver",
+    "#bcd2d6"
+   ]
+  ],
+  "kit": "a willow spirit, a floating veil of trailing silver-green willow fronds with two soft glowing eyes",
+  "variant": "willow spirit",
+  "work": "Crafting: weaves willow baskets and carves wooden bowls in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven",
+  "lowerGarment": "fitted bark-brown wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "European hedgehog-spirit beast-blesser",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly European beast-blesser whose round hedgehog spirit greets every farm along the road.",
+  "personality": "friendly, helpful, easy-going, honest",
+  "expression": "a wide, open, welcoming smile",
+  "face": "a European face with fair skin, rosy round cheeks, a short rounded nose and deep smile lines; bright hazel eyes under thick straight brows; chestnut hair in short, brushed-back waves; a short, tidy chestnut beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick forearms, heavy shoulders and sturdy thighs, fair skin with a rosy warmth",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "a harvest-gold and hedge-green checked wool shirt, buttoned up and pulled tight over his chest, arms and round belly, sleeves rolled to the elbow, tucked in; a plain brown leather belt with nothing hanging from it; snug russet wool trousers; sturdy brown farm boots with hedge-green laces",
+  "palette": [
+   [
+    "harvest gold",
+    "#e0a63a"
+   ],
+   [
+    "russet",
+    "#8e4526"
+   ],
+   [
+    "hedge green",
+    "#4d7a3a"
+   ]
+  ],
+  "kit": "a round, softly glowing hedgehog spirit the size of a small dog, with spines of golden-green light, and a small bundle of blessing herbs",
+  "variant": "hedgehog spirit",
+  "work": "Animal Handling: feeds, milks and grooms the livestock in the barn",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "snug russet wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "European elk-hound druid warrior",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A howling European druid warrior who charges through the bracken beside his great elk-hound spirit.",
+  "personality": "fierce, loud, fearless, loyal",
+  "expression": "a fierce, toothy battle grin with blazing eyes",
+  "face": "a European face with ruddy fair skin, high hard cheekbones, a hawkish nose and a sharp jaw under dark stubble; piercing blue eyes beneath slanting black brows; long black hair in many wild, uneven braids tied with bone beads",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk build, hard-cut muscular arms, broad shoulders, a narrow waist and powerful legs, ruddy fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian fur and antler plate",
+  "clothes": "a sleeveless bracken-orange fur cuirass plated with overlapping pieces of flat antler, strapped tight to his chest and waist and leaving his muscular arms bare; strings of bone beads at the collar; a knee-length dusk-violet hide skirt split at one thigh over short dark breeches; bracken fur shin wraps and hide boots with spectral-green cord",
+  "palette": [
+   [
+    "bracken",
+    "#b5652a"
+   ],
+   [
+    "spectral green",
+    "#7fe0a0"
+   ],
+   [
+    "bog violet",
+    "#332a45"
+   ]
+  ],
+  "kit": "a great elk-hound spirit of spectral green light, shaggy and wolf-sized, and a short war club set with antler tines",
+  "variant": "elk-hound spirit",
+  "work": "Survival: hunts game and cures the hides at the hunting lodge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Roman laurel-grove warden",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Roman grove warden sworn to a laurel spirit whose shade he never leaves unguarded.",
+  "personality": "devoted, steady, dutiful, warm",
+  "expression": "a calm, watchful look with a trace of a smile",
+  "face": "a Roman face with fair skin, a high-bridged aquiline nose, deep-set hazel eyes and a broad, noble brow; short dark brown hair brushed forward under a green laurel wreath; a full, thick, well-combed dark brown beard",
+  "body": "bear",
+  "bodyText": "broad, heavy bear build, a thick chest and solid belly, massive shoulders, strong bare forearms and calves, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "embossed bronze cuirass with cloak",
+  "clothes": "a warm bronze cuirass embossed with laurel branches, shaped to his broad chest and belly, over a short-sleeved pale stone wool tunic; a long laurel-green cloak pinned at one shoulder with a bronze leaf brooch; a brown leather strip skirt with bronze studs to the knee; bronze greaves and leather sandals",
+  "palette": [
+   [
+    "laurel green",
+    "#2f6e3b"
+   ],
+   [
+    "warm bronze",
+    "#b98343"
+   ],
+   [
+    "pale stone",
+    "#d5d0c2"
+   ]
+  ],
+  "kit": "a shoulder-high spear with a broad leaf-shaped bronze blade, and a laurel spirit, a floating cluster of glossy green laurel leaves around a warm golden light",
+  "variant": "laurel spirit",
+  "work": "Tailoring: weaves wool cloaks and blankets on the loom",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

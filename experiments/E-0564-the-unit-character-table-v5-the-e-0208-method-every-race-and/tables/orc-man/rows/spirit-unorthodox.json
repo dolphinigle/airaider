@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Orc hero-ghost summoner",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited orc who summons the ghosts of famous heroes and asks them endless questions.",
+  "personality": "excitable, curious, friendly, talkative",
+  "expression": "wide-eyed, delighted open grin",
+  "face": "light jade skin, a broad adult face with full cheeks and a soft double chin, a wide flat nose, small blunt tusks, thick eyebrows, short brown sideburns, a round messy mop of brown hair, huge sparkling green eyes, long pointed ears",
+  "body": "chubby",
+  "bodyText": "a big soft belly, round shoulders, thick soft arms and thighs, little visible muscle, smooth light jade skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tunic straining over the belly",
+  "clothes": "a tight coral wool tunic with pale-blue piping stretched over his soft belly, short sleeves snug on thick arms, a wide pale-blue belt with stitched stars, close berry-red hose, soft brown ankle boots",
+  "palette": [
+   [
+    "storybook coral",
+    "#f0503c"
+   ],
+   [
+    "star blue",
+    "#a8d8ff"
+   ],
+   [
+    "berry hose",
+    "#8c2468"
+   ]
+  ],
+  "kit": "a long cord of palm-sized bronze medallions, each with a hero's portrait in relief, giving off small wisps of pale-blue ghost light",
+  "variant": "hero ghost medallions",
+  "work": "lore: curator who sorts and cares for old heroes' relics in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Orc soldier-ghost broker",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold orc ghost-binder who rents dead soldiers to the living and charges by battle.",
+  "personality": "cold, businesslike, patient, unsentimental",
+  "expression": "flat, appraising stare, mouth closed",
+  "face": "slate-grey skin, a long severe face with hollow cheeks, a heavy square jaw, a straight broken-bridged nose, long narrow tusks capped in dull silver, thin black brows, pale cyan eyes, long flat black hair falling past the shoulders from beneath a low peaked cap",
+  "body": "bara",
+  "bodyText": "a towering, massive build, very broad shoulders, a thick chest and sculpted abs, heavy arms, smooth slate-grey skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted funeral officer's coat",
+  "clothes": "a knee-length ash-grey officer's coat buttoned to the throat with bone buttons and fitted to his huge chest, a black band on each upper arm, a low ash-grey peaked cap, black gloves, straight black trousers, polished black boots",
+  "palette": [
+   [
+    "funeral ash",
+    "#7c7f84"
+   ],
+   [
+    "armband black",
+    "#18181a"
+   ],
+   [
+    "ghost cyan",
+    "#86e3e0"
+   ]
+  ],
+  "kit": "a thick black ledger with a plain blank cover, wrapped in a fine iron chain, small cyan soldier-ghost wisps leaking from its pages",
+  "variant": "chained ghost ledger",
+  "work": "negotiation: broker who settles hire contracts and fees in the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Orc ancestor-possessed berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A timid orc who carries an angry ancestor inside and cannot always keep him quiet.",
+  "personality": "timid, gentle, anxious, explosive when roused",
+  "expression": "uneasy, apologetic half-smile",
+  "face": "clay-brown skin, a handsome adult face with high cheekbones, a strong chin and a short broad nose, slim white tusks of medium length, soft worried brows, ragged chin-length black hair falling unevenly around the jaw, one brown eye and one glowing green eye",
+  "body": "hunk",
+  "bodyText": "a muscular, well-cut build, full pecs, defined abs, a narrow waist and strong thighs, warm clay-brown skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with bead harness",
+  "clothes": "an open net of white bone beads over his bare chest and shoulders, a snug rust-dyed wrapped loincloth under a narrow hide belt with nothing hanging in front, a fierce white ancestor mask tied to the back of the belt, green cord wraps on his forearms, bare thighs, rust-brown hide foot wraps",
+  "palette": [
+   [
+    "ancestor rust",
+    "#bb4a24"
+   ],
+   [
+    "mask white",
+    "#f4efe4"
+   ],
+   [
+    "spirit green",
+    "#49c96d"
+   ]
+  ],
+  "kit": "bare fists wreathed in the green, claw-shaped flames of his ancestor's spirit",
+  "variant": "raging ancestor possession",
+  "work": "tailoring: needleworker who sews beads and mends clothes in the tailor's workshop",
+  "lowerGarment": "a snug rust-dyed wrapped loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Orc lantern-ghost ringmaster",
+  "archetypeFamily": "showman",
+  "twist": "A grand orc ringmaster whose troupe of dancing lantern ghosts packs every tent.",
+  "personality": "grand, charming, generous, proud",
+  "expression": "broad, dazzling showman's smile",
+  "face": "bright moss-green skin, a wide, handsome face with round cheekbones and a cleft chin, a big hooked nose, thick curved tusks with gold rings, bold arched brows, glossy curled black hair swept off the forehead, a grand waxed black moustache with curled tips, glittering gold eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy pecs, massive arms and thick thighs, bright moss-green skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ringmaster's tailcoat",
+  "clothes": "a violet ringmaster's tailcoat with gold braid and rose lapels worn wide open over his bare chest and big round belly, a small rose neck bow, tight violet trousers with gold side stripes on a plain gold belt with nothing hanging from it, white gloves, tall black boots",
+  "palette": [
+   [
+    "ringmaster violet",
+    "#6f2bb0"
+   ],
+   [
+    "stripe gold",
+    "#efb52f"
+   ],
+   [
+    "lantern rose",
+    "#ff7d90"
+   ]
+  ],
+  "kit": "a short gold-capped ringmaster's baton and three small, round paper-lantern ghosts glowing rose, with simple smiling faces and wispy tails",
+  "variant": "dancing lantern ghosts",
+  "work": "artistry: ringmaster who presents song, dance and juggling shows on the stage",
+  "lowerGarment": "tight violet trousers with gold side stripes"
+ }
+]

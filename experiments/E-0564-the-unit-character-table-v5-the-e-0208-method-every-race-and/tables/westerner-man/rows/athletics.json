@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Roman cistern water master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Roman water master who fills every cistern to the line and tolerates no spill.",
+  "personality": "exacting, disciplined, proud, dependable",
+  "expression": "cool, level stare, one brow slightly raised",
+  "face": "a Roman face with fair skin, a high-bridged straight nose, a sharp square jaw, clean-shaven; cool grey eyes under straight black brows; black hair in a precise short crop with a ruler-straight hairline",
+  "body": "hunk",
+  "bodyText": "fair-skinned, athletic muscular build, square shoulders, firm chest, flat hard stomach, strong forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "close-fitting short-sleeved grey-blue wool shirt with a neat white neckband, stretched over the chest and upper arms and tucked in smoothly, wide brick-red leather belt with a plain bronze buckle and nothing hanging from it, tight white wool breeches, brick-red leather calf boots",
+  "palette": [
+   [
+    "cistern blue",
+    "#5f8094"
+   ],
+   [
+    "white",
+    "#f5f5f0"
+   ],
+   [
+    "brick",
+    "#a44a36"
+   ]
+  ],
+  "kit": "a smooth wooden shoulder yoke with two bronze-bound oak buckets",
+  "variant": "bucket yoke",
+  "work": "Athletics: hauls water and keeps the cisterns filled at the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "tight white wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "European stump puller",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome European stump puller who growls at everyone and moves each bird's nest to safety.",
+  "personality": "gruff, intimidating, tender-hearted, stubborn",
+  "expression": "heavy glowering scowl with soft eyes",
+  "face": "a European face with ruddy fair skin, a broad strong nose, heavy brows and deep-set hazel eyes; a shaggy dark brown mane falling past the jaw and a full, thick dark brown beard",
+  "body": "bear",
+  "bodyText": "ruddy fair skin, huge heavy-set build, massive shoulders, thick arms, broad chest over a solid round belly, tree-trunk thighs",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "pelt strap over a bare torso",
+  "clothes": "one broad wolf-grey pelt strap running from shoulder to hip and fastened with bone toggles, the rest of the chest, belly and arms bare, loose-cut bark-brown hide work shorts to mid-thigh with bone toggles down the side seams, wolf-grey fur cuffs on heavy bark-brown hide boots",
+  "palette": [
+   [
+    "wolf grey",
+    "#7c7a78"
+   ],
+   [
+    "bark",
+    "#5a3d28"
+   ],
+   [
+    "bone",
+    "#e6dcc3"
+   ]
+  ],
+  "kit": "a long iron stump bar and a heavy drag chain",
+  "variant": "stump bar",
+  "work": "Athletics: pulls stumps and clears ground for the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "European woodpile stacker",
+  "archetypeFamily": "nice guy",
+  "twist": "A good-natured European who stacks the winter woodpile and always offers others the easier end.",
+  "personality": "good-natured, considerate, easy-going, reliable",
+  "expression": "relaxed, friendly half-smile",
+  "face": "a European face with fair skin, a straight nose, a strong rounded jaw with a dimpled chin and short golden stubble; warm blue eyes; dark gold hair, ear-length and tousled, with a loose lock over the forehead",
+  "body": "bara",
+  "bodyText": "fair skin, big powerful build, heavy rounded chest, sculpted abs, thick shoulders and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "fjord-blue wool tunic edged in honey-coloured fur at the collar and hem, its front unlaced wide to show the whole chest and upper abs, sleeves pushed to the elbows, braided honey-brown leather belt, straight oat-coloured wool trousers tucked into fur-topped ankle boots",
+  "palette": [
+   [
+    "fjord blue",
+    "#3f6f9f"
+   ],
+   [
+    "honey fur",
+    "#c79a5b"
+   ],
+   [
+    "oat",
+    "#e2d3b3"
+   ]
+  ],
+  "kit": "a pair of long two-man iron log tongs with wooden handles",
+  "variant": "log tongs",
+  "work": "Athletics: carries and stacks firewood at the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Roman marble-block carrier",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Roman who carries marble blocks all day and happily asks for bigger ones.",
+  "personality": "sunny, simple, eager, generous",
+  "expression": "wide, open, beaming grin",
+  "face": "a Roman face with fair, sun-flushed skin, a strong straight nose, full lips, a wide square jaw, clean-shaven; big bright blue eyes; light brown hair in bouncy short curls",
+  "body": "bara",
+  "bodyText": "fair skin flushed by the sun over the shoulders, enormous sculpted muscle, very broad chest, deep-cut abs, huge arms and thighs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short breeches",
+  "clothes": "completely bare chest and arms, broad tan leather lifting belt high on the waist with nothing hanging from it, tight short sun-yellow wool breeches ending high on the thigh, marble-white cloth wraps around the wrists, tan leather sandals strapped to mid-calf",
+  "palette": [
+   [
+    "sun yellow",
+    "#f2c230"
+   ],
+   [
+    "marble",
+    "#e9e6e1"
+   ],
+   [
+    "leather tan",
+    "#a9713f"
+   ]
+  ],
+  "kit": "a thick rope sling holding a squared white marble block",
+  "variant": "block sling",
+  "work": "Athletics: hauls building stone at the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "tight short sun-yellow wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "European master pit sawyer",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned European sawyer who teaches newcomers the hard way and quietly praises them later.",
+  "personality": "seasoned, tough, dry, quietly kind",
+  "expression": "narrowed appraising eyes, a hint of a smile under the moustache",
+  "face": "a handsome mature European face with weathered fair skin, lines at the eyes, lean cheeks, a slightly hooked nose and a firm jaw; sharp blue eyes; steel-grey hair in a stiff brush cut and a thick steel-grey moustache, chin shaved",
+  "body": "mature",
+  "bodyText": "weathered fair skin, trim and hard-muscled older build, wide shoulders, firm chest, sinewy bare upper arms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbed knit top with a hide waist cincher",
+  "clothes": "a long-sleeved spruce-teal ribbed wool top with a high rolled neck, drawn skintight over the chest, shoulders and arms, under a broad sawdust-tan hide waist cincher closed by three heavy iron buckles and edged in vermilion stitching, close sawdust-tan leather breeches, iron-capped work boots with vermilion laces",
+  "palette": [
+   [
+    "spruce teal",
+    "#2c6470"
+   ],
+   [
+    "sawdust tan",
+    "#c9a36c"
+   ],
+   [
+    "vermilion",
+    "#e2492a"
+   ]
+  ],
+  "kit": "a long two-handled pit saw with a broad toothed blade",
+  "variant": "pit saw",
+  "work": "Athletics: saws logs into beams and trains new sawyers at the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ }
+]

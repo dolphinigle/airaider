@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Orc mountain-god stormcaller",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud mountain god in orc form who wears the weather and enjoys mortal praise.",
+  "personality": "proud, majestic, generous, vain, commanding",
+  "expression": "a lordly, pleased half-smile with the chin slightly raised",
+  "face": "a majestic adult orc face with radiant jade-green skin, a strong straight brow, high broad cheekbones and a square clean-shaven jaw; large smooth tusks capped in gold; molten gold eyes with a faint glow; cloud-white hair flowing loose to the waist; long pointed ears with plain gold cuffs",
+  "body": "bara",
+  "bodyText": "enormous, heavily muscled build with huge shoulders, a deep broad chest, sculpted abs and massive thighs; smooth radiant jade-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with bare torso",
+  "clothes": "a thick floating collar of white cloud around the neck and shoulders, bare chest and abs, a broad hip belt of overlapping gold scales with nothing hanging from it, a short fitted storm-blue wool breechclout, bare thighs, gold-scaled bracers and shin guards, bare feet",
+  "palette": [
+   [
+    "cloud white",
+    "#f5f8fc"
+   ],
+   [
+    "divine gold",
+    "#f5c542"
+   ],
+   [
+    "storm blue",
+    "#2b5f8f"
+   ]
+  ],
+  "kit": "a small dark thundercloud flickering with lightning, with chunks of mountain rock veined with glowing magma floating beside it",
+  "variant": "storm, stone, magma",
+  "work": "leadership: steward who hears requests and assigns the company's daily duties",
+  "lowerGarment": "a short fitted storm-blue wool breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Orc mud-and-steam troublemaker",
+  "archetypeFamily": "bad boy",
+  "twist": "A mischievous orc who throws mud, steam and sparks and laughs at ruined uniforms.",
+  "personality": "mischievous, cocky, rebellious, playful",
+  "expression": "a wide, crooked grin with one eyebrow raised",
+  "face": "a roguish young adult orc face with warm clay-brown skin, a lean angular jaw, a broad slightly crooked nose and thick dark brows; short sharp tusks, one sitting a little higher than the other; bright cyan eyes; teal-dyed hair cut jagged to the chin with dark roots showing; small iron rings in both pointed ears",
+  "body": "hunk",
+  "bodyText": "athletic muscular build with firm round shoulders, a defined chest, tight abs and a narrow waist; warm clay-brown skin with a few splashes of drying mud",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "torn cropped shirt, bare midriff",
+  "clothes": "a bright cyan linen shirt torn off raggedly at the ribs, with one long loose sleeve and the other arm bare to the shoulder, bare abs and waist, a knotted rope belt, loose mud-brown trousers with spark-red patches at the knees and thigh, scuffed brown ankle boots",
+  "palette": [
+   [
+    "torn cyan",
+    "#19b5c9"
+   ],
+   [
+    "mud",
+    "#6b5237"
+   ],
+   [
+    "spark red",
+    "#f24a3d"
+   ]
+  ],
+  "kit": "a dripping ball of wet mud wrapped in curling white steam, with a scatter of hot red sparks",
+  "variant": "mud, steam, sparks",
+  "work": "alchemy: boils and stirs the big soap vats in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Orc highborn elemental sovereign",
+  "archetypeFamily": "aloof prince",
+  "twist": "A regal orc who commands wind, frost and flame and considers conversation unnecessary.",
+  "personality": "regal, aloof, composed, proud",
+  "expression": "a cool, distant gaze with heavy eyelids and closed lips",
+  "face": "a refined, handsome adult orc face with smooth sage-green skin, a long straight nose, sharp cheekbones and a clean narrow jaw; slim, neatly polished tusks; distant turquoise eyes under fine golden brows; long gold-blond hair swept over to one side in a thick braid that falls to the waist; long pointed ears with small red gem studs",
+  "body": "hunk",
+  "bodyText": "tall, sleek muscular build with broad shoulders, a firm chest, a trim waist and long strong legs; smooth sage-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-necked silk suit with a train",
+  "clothes": "a close-fitting opaque pale gold silk suit from high neck to ankle, with long sleeves, closed diagonally across the chest by four large gem clasps in alternating deep red and deep blue, a narrow blue silk belt, a long sheer pale gold gauze train falling from the shoulders behind, soft gold leather boots",
+  "palette": [
+   [
+    "pale gold silk",
+    "#ead9a0"
+   ],
+   [
+    "gem red",
+    "#b3193f"
+   ],
+   [
+    "gem blue",
+    "#1f57b8"
+   ]
+  ],
+  "kit": "a slim floating crown of pale wind, frost crystals and small flames circling close around the brow",
+  "variant": "wind, frost, flame",
+  "work": "artistry: plays the harp for guests at evening performances"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Orc road-building earth-and-water mage",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle orc road-builder who asks earth and water to move and always thanks them.",
+  "personality": "gentle, patient, humble, grateful, steady",
+  "expression": "a soft, warm smile with calm, kind eyes",
+  "face": "a broad, kind adult orc face with dark moss-green skin, a wide flat nose, full cheeks and laugh lines at the eyes; thick, blunt ivory tusks; calm blue eyes under heavy soft brows; long brown hair tied in a loose knot with strands falling at the temples; a soft, full brown beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick forearms and large strong hands; dark moss-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work tunic over the belly",
+  "clothes": "a snug earth-brown felt tunic stretched over the chest and round belly, with grass-green stitched trim at the collar and cuffs and sleeves pushed up to the elbows, a wide river-blue woven belt, stout dark brown wool trousers fitted over thick thighs, grass-green leg wraps, heavy leather work boots",
+  "palette": [
+   [
+    "felt earth",
+    "#86603f"
+   ],
+   [
+    "river belt",
+    "#3a86b7"
+   ],
+   [
+    "grass",
+    "#8db54b"
+   ]
+  ],
+  "kit": "a floating mound of brown earth topped with green grass, with a clear ribbon of river water winding around it",
+  "variant": "earth and water",
+  "work": "athletics: hauls water and stacks heavy logs in the Work Yard"
+ }
+]

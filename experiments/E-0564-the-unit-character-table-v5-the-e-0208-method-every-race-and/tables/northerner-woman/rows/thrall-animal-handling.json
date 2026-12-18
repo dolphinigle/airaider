@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Nordic sled-dog handler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy Nordic sled-dog handler who wrestles with her huskies and laughs all day.",
+  "personality": "loud, happy, tireless, affectionate",
+  "expression": "a big open grin, eyes bright with laughter",
+  "face": "a Nordic face, a grown woman's, with wind-pinked fair skin, broad high cheekbones, a short straight nose and a wide grin; ice-blond hair in two puffy buns with loose ends sticking out; thick pale brows; bright blue eyes",
+  "body": "curvy",
+  "bodyText": "a tall, solid hourglass figure, a full bust, a clear waist and round hips, firm arms, fair skin pinked by the wind on the shoulders and midriff",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "open-front top",
+  "clothes": "a ragged sleeveless husky-grey hide parka with tufts of warm-white fur at the hood and armholes, hanging open over a wide faded-red wool band wrapped round the chest, midriff and arms bare; baggy patched grey drawstring trousers gathered into warm-white foot wraps",
+  "palette": [
+   [
+    "husky grey",
+    "#8A9098"
+   ],
+   [
+    "warm white",
+    "#DAD5C9"
+   ],
+   [
+    "faded red",
+    "#A5504A"
+   ]
+  ],
+  "kit": "a sled-dog harness of woven straps with wooden toggles",
+  "variant": "sled-dog harness",
+  "work": "Animal Handling: feeds, brushes and harnesses the working dogs at the kennels",
+  "heritage": "nordic",
+  "skin": "fair, wind-pinked",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A sled-dog handler on the northern mail route",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a sled-dog harness of woven straps",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Slavic wild-horse breaker thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A savage Slavic wild-horse breaker who tames any stallion and bites back at every handler.",
+  "personality": "savage, fearless, proud, quick to strike",
+  "expression": "a fierce glare with teeth bared in a snarl",
+  "face": "a Slavic face, a grown woman's, with sunburned fair skin, wide sharp cheekbones, a strong straight nose and a hard jaw; blood-orange hair in a thick braided mohawk crest falling to the nape, the sides shaved short; low angry brows; wild yellow-green eyes",
+  "body": "athletic",
+  "bodyText": "a tall, hard, athletic build, firm shoulders, corded arms, a flat muscled stomach and powerful rider's thighs, sunburned fair skin on the arms and throat",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight riding hides",
+  "clothes": "a close-fitted one-piece riding suit of cracked chestnut hide, laced down the front with the throat lacing hanging open, the sleeves torn off at the shoulder; dust-coloured patches inside the thighs, a narrow steppe-green cloth sash, long dust fringe down the calves and scuffed low riding boots",
+  "palette": [
+   [
+    "cracked chestnut",
+    "#6B3F2C"
+   ],
+   [
+    "dust",
+    "#B7A58A"
+   ],
+   [
+    "steppe green",
+    "#66754E"
+   ]
+  ],
+  "kit": "a long braided horsehair lead rope, coiled",
+  "variant": "braided lead rope",
+  "work": "Animal Handling: halter-trains and grooms the wildest horses in the stables",
+  "heritage": "slavic",
+  "skin": "fair, sunburned",
+  "dress": "northern",
+  "disposition": "Violent",
+  "before": "A wild-horse breaker who rode with steppe outlaws",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of rough hide straps and dark iron rings runs over both shoulders and crosses her chest, a thick dark iron cuff sits on each wrist with no chain between them, and a wooden bit gag hangs loose at the base of her neck on a rawhide cord.",
+  "jobPiece": "a coiled braided lead rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Nordic hen-keeper thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous Nordic hen keeper who frightens easily and still brings in every egg unbroken.",
+  "personality": "nervous, gentle, careful, kind",
+  "expression": "worried raised brows and a small unsure smile",
+  "face": "a Nordic face, a grown woman's, with pale skin, a long fine nose, high cheekbones and a soft wide mouth; light carrot-red hair, fluffy and chin-length, held by crooked wooden hair clips; worried slanting brows; anxious hazel-blue eyes",
+  "body": "slender",
+  "bodyText": "a tall, willowy woman's build, long legs, a narrow waist and light muscle, slim forearms, pale skin flushing pink at the throat",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "loose patch smock",
+  "clothes": "a loose knee-length smock pieced from speckled-brown and egg-white patches, with an oversized folded collar slipping toward one shoulder, wide sleeves tied at the elbow and two sagging pockets; bare knees above big worn brown boots stuffed with dull straw",
+  "palette": [
+   [
+    "speckled brown",
+    "#8B6F56"
+   ],
+   [
+    "egg white",
+    "#E0D8C6"
+   ],
+   [
+    "dull straw",
+    "#C7AE6D"
+   ]
+  ],
+  "kit": "a round willow basket of brown and white eggs bedded in straw",
+  "variant": "egg basket",
+  "work": "Animal Handling: feeds the hens, cleans the coops and gathers the eggs at the farmyard",
+  "heritage": "nordic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "disposition": "Fearful",
+  "before": "A hen keeper on a quiet hillside farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin string is tied round her left wrist with one small blank wooden tag hanging from it.",
+  "jobPiece": "a willow egg basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Slavic lynx-tamer thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Slavic lynx tamer from a travelling show who grandly presents each cat as a lost king.",
+  "personality": "theatrical, grand, imaginative, fearless",
+  "expression": "a proud, burning stare with a dramatic half-smile",
+  "face": "a Slavic face, a grown woman's, with pale skin, high wide cheekbones, a slim arched nose and full dark-tinted lips; raven-black hair in huge wild waves past the shoulders with one broad white streak from the brow; sharp arched brows; intense violet eyes lined in black",
+  "body": "voluptuous",
+  "bodyText": "a tall, voluptuous figure, a very full bust, a drawn-in waist, wide hips and soft strong thighs, smooth pale skin on the throat and upper chest",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a deep open neckline, ringmaster",
+  "clothes": "a faded deep-wine ringmaster's gown cut like a tailcoat to the waist, with a high stiff winged collar, a deep open neckline showing cleavage, tarnished old-gold braid and buttons and long tight sleeves frayed at the cuffs; the skirt parts in front to mid-thigh over smoke-black stockings and falls behind in a ragged, dusty train",
+  "palette": [
+   [
+    "faded deep wine",
+    "#5F2937"
+   ],
+   [
+    "old gold",
+    "#B08E3F"
+   ],
+   [
+    "smoke black",
+    "#39343A"
+   ]
+  ],
+  "kit": "a wooden feeding bucket of raw meat with a rope handle",
+  "variant": "feeding bucket",
+  "work": "Animal Handling: feeds and tends the lynxes and other strange beasts at the zoo",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A lynx tamer in a famous travelling show",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each wrist is joined to the other by a short chain in front of her, and a rough hide collar set with blunt iron spikes sits round her bare throat inside the open wings of the gown's collar.",
+  "jobPiece": "a wooden feeding bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Nordic cheese-dairy worker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Nordic cheese-dairy worker who milks at dawn and never leaves a stall unswept.",
+  "personality": "diligent, sincere, tidy, dependable",
+  "expression": "a sincere, attentive look with a small warm smile",
+  "face": "a Nordic face, a grown woman's, with fresh fair skin, light freckles over a straight nose, soft oval cheeks and a gentle firm chin; cornsilk hair in two neat braids tied together behind the neck, a smooth centre parting; straight golden brows; sincere blue eyes",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist and round hips, strong milker's forearms, fresh fair skin with light freckles on the arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "dairy worker's dress",
+  "clothes": "a faded mint wool dairy dress buttoned down the front with stable-brown wooden buttons, a small round collar, sleeves rolled above the elbow and a full skirt to mid-calf with a neatly mended hem; a square worn-white bib tied at the waist, thick white stockings and scuffed brown clogs",
+  "palette": [
+   [
+    "faded mint",
+    "#9DB8A3"
+   ],
+   [
+    "worn white",
+    "#DFDACD"
+   ],
+   [
+    "stable brown",
+    "#73593F"
+   ]
+  ],
+  "kit": "a wooden milk pail with iron hoops and a rope handle",
+  "variant": "milk pail",
+  "work": "Animal Handling: milks the cows and goats and cleans their stalls at the barn",
+  "heritage": "nordic",
+  "skin": "fair, lightly freckled",
+  "dress": "northern",
+  "disposition": "Earnest worker",
+  "before": "A milker at a mountain cheese dairy",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim dark iron cuff sits round each ankle over her stockings, with no chain between them.",
+  "jobPiece": "a wooden milk pail",
+  "keepsake": ""
+ }
+]

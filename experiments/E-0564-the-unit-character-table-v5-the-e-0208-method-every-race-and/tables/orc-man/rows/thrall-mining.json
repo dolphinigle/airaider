@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Orc mine-surveyor thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter orc mine surveyor who despises all owners and still warns the crew of danger.",
+  "personality": "bitter, sharp-eyed, scornful, secretly caring",
+  "expression": "a sour, hard stare with one corner of the mouth pulled down",
+  "face": "a rugged adult orc face with ash-dusted olive skin, thick stained tusks, short dark hair gone white at the front, dark stubble on a square jaw, a heavy furrowed brow, a broad straight nose, hard green eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "a huge bara build with a broad heavy chest, sculpted abs and thick arms, ash-dusted olive skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a boxy coal-smeared khaki sack tunic falling to the thighs with a torn dull-brick cloth cape over the shoulders, loose coal-black trousers, worn ankle boots; only the strong neck and thick forearms show",
+  "palette": [
+   [
+    "coal khaki",
+    "#75694c"
+   ],
+   [
+    "coal black",
+    "#2f2d2c"
+   ],
+   [
+    "dull brick",
+    "#8c5242"
+   ]
+  ],
+  "kit": "a long iron sounding rod for testing the rock",
+  "variant": "sounding rod",
+  "work": "Mining: tests the tunnel roofs and marks the safe coal seams in the mine",
+  "disposition": "Resentful",
+  "before": "A mine surveyor who reported his employers' unsafe shafts",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a broad flat iron collar with a broken chain of a few links hanging from its front.",
+  "jobPiece": "an iron sounding rod",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Orc cart-pusher thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A diligent young adult orc cart pusher who works hard every day and is eager to improve.",
+  "personality": "diligent, eager, honest, humble",
+  "expression": "a bright, determined look with a small open smile",
+  "face": "a handsome young adult orc face with spring-green skin, small clean tusks, tousled dark-blond hair pushing out from under a marigold headcloth, a strong smooth jaw, a short broad nose, thick straight brows, eager blue eyes, pointed ears",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build with firm chest muscles, defined abs, strong shoulders and powerful calves, smooth spring-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "broad dust-grey cloth bands wound close round the chest and waist, a knotted faded-marigold headcloth, tight stone-brown knee breeches with grey patches, low cloth-wrapped shoes; shoulders, arms and calves bare",
+  "palette": [
+   [
+    "stone brown",
+    "#8a745b"
+   ],
+   [
+    "dust grey",
+    "#a09c93"
+   ],
+   [
+    "faded marigold",
+    "#c4913f"
+   ]
+  ],
+  "kit": "a broad iron-bladed shovel with a worn wooden handle",
+  "variant": "broad shovel",
+  "work": "Mining: shovels broken ore into the carts and pushes them out of the mine",
+  "disposition": "Earnest worker",
+  "before": "A cart pusher at a small copper mine",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad iron shovel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Orc rebel tunnel-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A fearless orc tunnel captain who led his miners' uprising and still shields every one.",
+  "personality": "fearless, commanding, protective, unbowed",
+  "expression": "a blazing glare with the chin raised and the teeth bared",
+  "face": "a commanding adult orc face with strong emerald skin, proud iron-capped tusks, a thick black mane tied high, a short boxed black beard, one long pale healed slash from brow to jaw, a strong bridged nose, blazing amber eyes, pointed ears",
+  "body": "bara",
+  "bodyText": "a towering bara build with massive shoulders, a deep chest, sculpted abs and huge arms, strong emerald skin",
+  "mark": "face scar: one long pale slash from brow to jaw",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate, battered",
+  "clothes": "dented rusty-iron shoulder plates and a curved iron belly guard strapped over torn sleeveless charcoal padding that bares the thick arms, heavy dark-brown trousers on a wide rough-hide belt, iron-toed work boots",
+  "palette": [
+   [
+    "charcoal",
+    "#3f4145"
+   ],
+   [
+    "rusty iron",
+    "#7d5c48"
+   ],
+   [
+    "rebel red",
+    "#a0403a"
+   ]
+  ],
+  "kit": "a heavy double-pointed iron pickaxe",
+  "variant": "heavy pickaxe",
+  "work": "Mining: breaks the hardest ore faces and opens new tunnels in the mine",
+  "disposition": "Defiant",
+  "before": "A tunnel captain who led a miners' uprising",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick dark iron chain wound several times round the chest and both upper arms, pinning them against the swelling muscle, a riveted iron collar with its front smooth and plain all the way round, and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a heavy pickaxe",
+  "keepsake": "a torn red rebel ribbon tied to his belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Orc stone-lifter thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple orc stone lifter who adores hard digging and beams through the sweat.",
+  "personality": "sunny, simple, tireless, good-hearted",
+  "expression": "a wide, beaming grin on a sweaty face",
+  "face": "a cheerful, handsome adult orc face with vivid lime-green skin, big friendly white tusks, short fluffy golden hair, golden brows, a wide jaw with a dimpled chin, a broad rounded nose, bright sky-blue eyes, pointed ears",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest, enormous arms and thick thighs, vivid lime-green skin dusted with pale chalk and shining with sweat",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breechclout with a rope harness and thigh guards",
+  "clothes": "a tan-brown rope haulage harness looped over both shoulders and knotted at the middle of his bare chest, his big round belly bare, a snug faded-orange cotton breechclout wrapped close at the hips with no loose ends, separate scuffed-brown hide guards strapped round each thigh, chalk-white cloth foot wraps",
+  "palette": [
+   [
+    "faded orange",
+    "#c07b45"
+   ],
+   [
+    "scuffed brown",
+    "#69503d"
+   ],
+   [
+    "chalk",
+    "#d6cfbf"
+   ]
+  ],
+  "kit": "a long-handled iron sledgehammer with a blocky head",
+  "variant": "sledgehammer",
+  "work": "Mining: breaks and lifts out great stone blocks in the mine",
+  "disposition": "Masochistic",
+  "before": "A stone lifter at a marble quarry",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A heavy, rough dark iron cuff on each ankle, the two not joined, with no chain.",
+  "jobPiece": "a long-handled sledgehammer",
+  "keepsake": "",
+  "lowerGarment": "a snug faded-orange cotton breechclout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Orc blasting-master thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard orc blasting master who chooses the quickest seam and wastes no pity or powder.",
+  "personality": "hard, efficient, unsentimental, exact",
+  "expression": "a cold, level look with a closed, unmoved mouth",
+  "face": "a severe, handsome adult orc face with grey-slate skin, blunt filed tusks, close-cropped steel-grey hair, a clean sharp-cut jaw, high hard cheekbones, a narrow straight nose, thin dark brows, cold pale-blue eyes, pointed ears",
+  "body": "hunk",
+  "bodyText": "a hard, tightly cut hunk build with a defined chest, a narrow waist and corded forearms, cool grey-slate skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece wool undersuit with hide patches",
+  "clothes": "a worn powder-grey wool one-piece undersuit, skin-close from a low round neck to the wrists and ankles, fastened along one shoulder with three dull sulphur-yellow buttons, black-brown hide patches stitched at the elbows and knees with sulphur-yellow thread, a narrow black-brown belt, scuffed black-brown ankle boots",
+  "palette": [
+   [
+    "powder grey",
+    "#76777b"
+   ],
+   [
+    "black brown",
+    "#3a302b"
+   ],
+   [
+    "sulphur",
+    "#bfae5a"
+   ]
+  ],
+  "kit": "a long iron rock chisel, a small iron hammer and a closed hide pouch of black powder",
+  "variant": "rock chisel and powder",
+  "work": "Mining: bores the powder holes and blasts open new stone and ore seams in the mine",
+  "disposition": "Cold",
+  "before": "A blasting master hired by rich silver mines",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar round the bare neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long iron rock chisel",
+  "keepsake": ""
+ }
+]

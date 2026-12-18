@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Wolfkin rooftop-guard thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless wolfkin, once a palace rooftop guard, who throws her steel rings with cool precision.",
+  "personality": "cool, precise, silent, self-controlled",
+  "expression": "blank and level, a cool unblinking stare, lips closed",
+  "face": "an adult wolfkin woman's face with warm brown skin, a long oval shape, high smooth cheekbones, a straight nose and full unsmiling lips; a short navy crop, smooth and close to the head; upright navy-grey wolf ears; pale lavender eyes under straight dark brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with a narrow waist, light muscle in the arms and long, strongly muscled legs; warm brown skin; a smooth navy-grey wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a fog-grey cloth bodice wrapped flat and snug across the chest and tied at the side, with one long close sleeve and the other arm bare to the shoulder; a narrow birch-pale wrapped skirt slit to mid-thigh over deep navy leggings mended at the knees; soft navy cloth shoes",
+  "palette": [
+   [
+    "fog grey",
+    "#9ba1a5"
+   ],
+   [
+    "deep navy",
+    "#3e4a60"
+   ],
+   [
+    "birch",
+    "#cfc6b1"
+   ]
+  ],
+  "kit": "a set of three flat steel throwing rings, each as wide as a dinner plate, with plain sharpened outer rims",
+  "variant": "steel throwing rings",
+  "work": "Ranged: gladiator, fighting for show in the arena and drilling her ring throws",
+  "disposition": "Cold",
+  "before": "A night guard on a palace's rooftops",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered collar of dark rough iron sits close round her neck, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a steel throwing ring",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Wolfkin coast-hunter thrall",
+  "archetypeFamily": "genki",
+  "twist": "A sunny wolfkin boomerang thrower who cheers for both sides and catches every return.",
+  "personality": "sunny, tireless, friendly, sporting",
+  "expression": "a wide open grin, bright eyes, brows lifted",
+  "face": "an adult wolfkin woman's face with deep tan skin, a broad soft nose, round high cheeks and a wide laughing mouth with a small fang showing; sun-bleached brown hair in loose beachy waves past the shoulders; perky sandy wolf ears; bright turquoise eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and springy toned legs; deep tan skin; a lively, fluffy sandy wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, island hunter's",
+  "clothes": "a faded parrot-green cotton bodice, thickly woven and tied in front with a firm knot, ending under the ribs; a short green hip cloth with sunburnt-orange zigzag trim, knotted at one side over snug patched orange shorts; frayed orange bead bands round both ankles; midriff, arms and legs bare, feet bare",
+  "palette": [
+   [
+    "faded parrot green",
+    "#6f9f62"
+   ],
+   [
+    "sunburnt orange",
+    "#cb7b48"
+   ],
+   [
+    "shell white",
+    "#e1d7c0"
+   ]
+  ],
+  "kit": "a broad carved wooden boomerang, its curved arms cut with a simple zigzag pattern",
+  "variant": "carved boomerang",
+  "work": "Ranged: gladiator, fighting for show in the arena and drilling her throws and catches",
+  "disposition": "Cheerful survivor",
+  "before": "A bird hunter from a sunny coastal village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a carved wooden boomerang",
+  "keepsake": "a short necklace of shell-white beads"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Wolfkin palace-arbalester thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A dutiful wolfkin palace arbalester who lives for her master's word and never asks why.",
+  "personality": "dutiful, devoted, disciplined, unquestioning",
+  "expression": "calm and attentive, chin up, a steady trusting gaze",
+  "face": "an adult wolfkin woman's face with fair skin, a strong rounded jaw, a straight nose, soft full lips and neat level brows; a smooth caramel-blond bob cut to the jaw with a straight fringe; upright caramel wolf ears with cream inner fur; steady brown eyes",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips, soft strong thighs and firm shoulders; fair skin; a brushed caramel wolf tail held upright",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted household-guard infantry coat",
+  "clothes": "a faded violet wool household-guard coat, fitted and buttoned to a standing collar worn open at the throat, hip-length, its turned cuffs missing and the sleeve ends frayed; two scuffed white cloth belts crossed over the chest; straight pale-grey breeches with mended knees; worn black boots to the knee",
+  "palette": [
+   [
+    "faded violet",
+    "#75668f"
+   ],
+   [
+    "belt white",
+    "#d8d2c4"
+   ],
+   [
+    "pale grey",
+    "#a0a09d"
+   ]
+  ],
+  "kit": "a heavy crossbow with a thick steel bow and a plain dark wooden stock, and a small hip quiver of short bolts",
+  "variant": "steel-bowed arbalest",
+  "work": "Ranged: gladiator, fighting for show in the arena and drilling her loading and aim",
+  "disposition": "Blind loyalty",
+  "before": "An arbalester in a nobleman's household guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide is fastened round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy steel-bowed crossbow",
+  "keepsake": "her master's faded white glove, tucked into her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Wolfkin frontier-trapper thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A grim wolfkin frontier trapper who survived years alone and throws axes to stay alive.",
+  "personality": "grim, hardy, wary, stubborn",
+  "expression": "a hard, watchful look, jaw set, brows low",
+  "face": "a handsome adult wolfkin woman's face with wind-tanned skin, a square jaw, broad cheekbones, a strong nose and thick dark brows; rough dark-brown hair to the waist, tied back with cord and shedding loose strands; brindled brown-and-black wolf ears; hard green eyes",
+  "body": "athletic",
+  "bodyText": "tall and toned, with firm broad shoulders, corded forearms, a flat muscled stomach and strong thighs; wind-tanned skin; a thick, ragged brindled wolf tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale and boiled-hide patchwork",
+  "clothes": "a battered sleeveless vest of boiled bear-brown hide, patched with rows of rusted iron scales and buckled close down both sides; a worn bear-brown fur guard over one shoulder, the other shoulder and both arms bare; snow-grey wool leggings torn at the thigh and knee; scuffed hide boots bound with cord",
+  "palette": [
+   [
+    "bear brown",
+    "#6c4e3a"
+   ],
+   [
+    "rusted iron",
+    "#8a5a44"
+   ],
+   [
+    "snow grey",
+    "#b9bab5"
+   ]
+  ],
+  "kit": "a matched pair of short throwing axes with bearded iron heads and cord-wrapped wooden handles",
+  "variant": "paired throwing axes",
+  "work": "Ranged: gladiator, fighting for show in the arena and drilling her axe throws",
+  "disposition": "Enduring",
+  "before": "A fur trapper alone on the cold frontier",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted band collar of rough dark iron is joined by a long chain down her front to an iron cuff on each wrist, and iron fetters with a short chain between them close round both ankles.",
+  "jobPiece": "a throwing axe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Wolfkin mathematician thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A timid wolfkin mathematician who works out every shot first and fires her long musket perfectly.",
+  "personality": "timid, brilliant, careful, studious",
+  "expression": "a shy sideways glance, a faint blush, lips pressed together in thought",
+  "face": "an adult wolfkin woman's face with light brown skin, a slim pointed chin, a narrow nose, fine arched brows and a small beauty spot under one eye; messy seaweed-black hair pinned up in a loose knot, long wisps falling round the cheeks; black wolf ears tilted back; large silver-blue eyes",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, with a narrow waist, light muscle and slender hands; light brown skin; a soft black wolf tail, kept tucked low",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scholar's long coat of dull teal wool, loose and frayed, its buttons gone, wrapped closed and held by an ink-dark cloth belt; a chalk-grey scarf wound into a high collar; chalk smudges on the long wide sleeves; loose ink-dark trousers gathered above the ankle and flat cloth shoes",
+  "palette": [
+   [
+    "dull teal",
+    "#5b7f80"
+   ],
+   [
+    "chalk grey",
+    "#b5b2a8"
+   ],
+   [
+    "ink",
+    "#454757"
+   ]
+  ],
+  "kit": "a very long-barrelled flintlock musket with a slim walnut stock and a plain iron sight, and a small powder horn on a cord",
+  "variant": "long-barrelled musket",
+  "work": "Ranged: gladiator, fighting for show in the arena and drilling her marksmanship",
+  "disposition": "Shy",
+  "before": "A mathematician who calculated cannon ranges for a fortress",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough rope is tied round each ankle with a short length between them that allows a small stride, and a plain dark iron cuff closes round each wrist, the two cuffs unjoined.",
+  "jobPiece": "a long-barrelled flintlock musket",
+  "keepsake": ""
+ }
+]

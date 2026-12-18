@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Wolfkin spiked-club outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud wolfkin outlaw who fights with two spiked clubs and never sells out her friends.",
+  "personality": "loud, defiant, reckless, loyal",
+  "expression": "a wide, fanged, daring grin",
+  "face": "tan skin, a strong adult face with a square chin, a broad straight nose and thick dark brows; fierce yellow wolf eyes lined in black; sharp fangs; a tall crimson mohawk falling to one side over shaved black sides; upright black wolf ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and strong thighs, smooth tan skin, a rough-furred black wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap top with low breeches",
+  "clothes": "a wide dusk-purple leather chest strap with a shaggy purple fur collar, bare shoulders and midriff, low-slung hot-crimson wool breeches ripped open at the thighs, a poison-green sash knotted at one hip under a heavy iron chain belt, purple leather wrist cuffs and scuffed black boots",
+  "palette": [
+   [
+    "dusk purple",
+    "#4b2d6e"
+   ],
+   [
+    "hot crimson",
+    "#d71e41"
+   ],
+   [
+    "poison green",
+    "#78be32"
+   ]
+  ],
+  "kit": "a pair of short, thick wooden clubs studded with iron spikes, their grips wrapped in green cloth",
+  "variant": "twin spiked clubs",
+  "work": "smithing: hammers out spikes, studs and chain links at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Wolfkin twin-falchion charger",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery wolfkin who rushes in with two short falchions and gets up from every fall.",
+  "personality": "fiery, brave, stubborn, warm-hearted",
+  "expression": "a fierce, eager smile with burning eyes",
+  "face": "warm brown skin, an open adult face with high cheekbones, a short straight nose and bold arched brows; burning orange wolf eyes; wild red-brown hair in a short, bristling ponytail with loose strands at the temples; red-brown wolf ears pricked forward",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined arms, a flat hard stomach and strong thighs, warm brown skin, a bushy red-brown wolf tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front long coat",
+  "clothes": "a flame-orange sleeveless long coat with a high collar and dark teal lining, worn fully open over snug white chest bindings and a bare stomach, loose dark teal trousers gathered into white cloth shin wraps, a broad white waist wrap and flat leather boots",
+  "palette": [
+   [
+    "flame",
+    "#f26a21"
+   ],
+   [
+    "white bindings",
+    "#f6f0e4"
+   ],
+   [
+    "dark teal",
+    "#174a50"
+   ]
+  ],
+  "kit": "two matching short falchions with broad, curved single-edged blades and teal-corded grips",
+  "variant": "twin short falchions",
+  "work": "athletics: splits logs and hauls timber in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Wolfkin thorn-dagger tormentor",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel, graceful wolfkin who fights with twin thorn daggers and savours her enemies' fear.",
+  "personality": "cruel, graceful, patient, proud",
+  "expression": "a slow, cold smile under lowered lids",
+  "face": "pale cool skin, a long, elegant adult face with sharp cheekbones, a narrow nose, thin arched brows and full dark-magenta lips; cold magenta eyes with long lashes; perfectly straight magenta-black hair falling to her hips from a centre parting; sleek black wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs, smooth pale skin, a long, sleek black wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted leather gown",
+  "clothes": "a floor-length black leather gown embossed with roses, moulded close from its high collar to the knee, long tight sleeves, both sides laced with thorn-green cord over deep-magenta silk panels, one skirt split to mid-thigh showing an opaque magenta stocking, and heeled black boots",
+  "palette": [
+   [
+    "black rose",
+    "#2a151d"
+   ],
+   [
+    "deep magenta",
+    "#a01258"
+   ],
+   [
+    "thorn green",
+    "#3e5a35"
+   ]
+  ],
+  "kit": "two slender, curved steel daggers shaped like rose thorns, with green-wrapped grips and rose-shaped pommels",
+  "variant": "twin thorn daggers",
+  "work": "intimidation: breaks the will of defiant captives for the thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Wolfkin twin-sickle gleaner",
+  "archetypeFamily": "dandere",
+  "twist": "A soft-spoken wolfkin gleaner who fights with two sickles and apologises under her breath.",
+  "personality": "shy, gentle, polite, steadfast",
+  "expression": "a shy sideways glance with a faint blush",
+  "face": "light brown skin, a soft oval adult face with a small rounded nose, gentle straight brows and full lips; shy plum-coloured eyes half hidden by a long fringe; thick dark brown hair in a low side tail over one shoulder; dark brown wolf ears tilted slightly back",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips, capable farm-worked arms, light brown skin, a fluffy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knit with a fitted skirt",
+  "clothes": "a snug sky-grey ribbed wool farm jumper with a rolled neck and long sleeves pushed to the elbow, tucked into a high-waisted barley-yellow wool skirt that fits close and ends at the knee, a wide plum-brown leather belt, thick plum-brown knitted leggings and sturdy laced ankle boots",
+  "palette": [
+   [
+    "sky grey",
+    "#a7bac7"
+   ],
+   [
+    "barley",
+    "#d9bc6e"
+   ],
+   [
+    "plum brown",
+    "#5d3a3f"
+   ]
+  ],
+  "kit": "a pair of curved iron harvest sickles with worn, pale wooden handles",
+  "variant": "twin harvest sickles",
+  "work": "nature: reaps, gleans and binds the grain on the farm"
+ }
+]

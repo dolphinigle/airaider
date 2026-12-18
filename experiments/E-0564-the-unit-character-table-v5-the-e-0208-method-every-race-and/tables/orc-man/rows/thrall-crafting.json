@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Orc rocking-chair maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A bashful, enormous orc rocking-chair maker who sands every curve smooth and hides from praise.",
+  "personality": "shy, gentle, patient, careful",
+  "expression": "a small bashful smile, eyes lowered, a faint blush",
+  "face": "a broad, soft-featured adult orc face with warm fern-green skin, a wide flat nose, a heavy rounded jaw and stubby ivory tusks; thick brown hair falling over his brow, shy honey-coloured eyes, long pointed ears, clean-shaven cheeks with a faint blush",
+  "body": "musclegut",
+  "bodyText": "an enormous build with big muscles and a big round belly, thick arms, a heavy chest and wide shoulders, warm fern-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a lumpy walnut-dyed sleeveless sackcloth wrap hanging untied, his chest and round belly bare, over soft loose grey trousers with dull sage patches on both knees, bare feet",
+  "palette": [
+   [
+    "walnut dye",
+    "#6e523d"
+   ],
+   [
+    "soft grey",
+    "#98948b"
+   ],
+   [
+    "dull sage",
+    "#8a9377"
+   ]
+  ],
+  "kit": "a curved wooden chair rocker, sanded smooth",
+  "variant": "chair rocker",
+  "work": "Crafting: shapes and sands chairs and household woodenware in the workshop",
+  "disposition": "Shy",
+  "before": "A village maker of rocking chairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is tied round his waist under the round belly, with one small blank wooden tag hanging at the hip.",
+  "jobPiece": "a curved wooden chair rocker",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Orc wood turner thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud old orc wood turner who works steadily and lets nothing rough leave his bench.",
+  "personality": "proud, steady, diligent, exacting",
+  "expression": "a calm, level look with a quietly satisfied half-smile",
+  "face": "a handsome, weathered older orc face with olive-green skin, high cheekbones, a strong straight nose and fine lines round the eyes; yellowed tusks with a thin metal ring on each, silver hair in a short topknot, a neatly trimmed silver beard, calm brown eyes under thick grey brows",
+  "body": "mature",
+  "bodyText": "a fit older build with a solid chest, firm broad shoulders, strong veined forearms and a trim thick waist, weathered olive-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat and shirt",
+  "clothes": "a close faded-cedar wool waistcoat, worn thin and buttoned over a solid chest, an old ivory shirt with its sleeves rolled above the elbows and tight over the arms, snug slate trousers rubbed pale at the knees, scuffed ankle boots",
+  "palette": [
+   [
+    "faded cedar",
+    "#95604a"
+   ],
+   [
+    "ivory",
+    "#d9cfb6"
+   ],
+   [
+    "slate",
+    "#59616a"
+   ]
+  ],
+  "kit": "a long-handled wood-turning gouge with a curved steel tip",
+  "variant": "wood-turning gouge",
+  "work": "Crafting: turns bowls, table legs and tool handles on the workshop lathe",
+  "disposition": "Earnest worker",
+  "before": "A master wood turner with his own shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cuff tied with cord sits snug round each wrist, the two cuffs not joined.",
+  "jobPiece": "a wood-turning gouge",
+  "keepsake": "a small turned-wood spinning top of his own making"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Orc bow maker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-headed young adult orc bow maker who scolds his helpers and quietly fixes their work.",
+  "personality": "hot-headed, proud, sharp-tongued, secretly caring",
+  "expression": "an angry glare with bared tusks and a flush across the cheeks",
+  "face": "a sharp, good-looking young adult orc face with bright jade-green skin, angular cheekbones, a firm square chin and short sharp white tusks; messy burnt-orange hair with a long fringe between the eyes, slanted orange brows, fierce green-gold eyes, long pointed ears, clean-shaven",
+  "body": "hunk",
+  "bodyText": "a hunky build with a full firm chest, defined abs, strong archer's shoulders, a narrow waist and muscular thighs, bright jade-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "a bare chest with a single faded-teal cloth wrap round the left shoulder and upper arm, frayed dull-orange stitching along its edge, tight scraped brown-hide breeches worn low on the hips, battered soft ankle boots",
+  "palette": [
+   [
+    "faded teal",
+    "#4f7f80"
+   ],
+   [
+    "scraped brown",
+    "#6f5140"
+   ],
+   [
+    "dull orange",
+    "#b8703f"
+   ]
+  ],
+  "kit": "an unstrung wooden bow stave, half shaped",
+  "variant": "bow stave",
+  "work": "Crafting: shapes bow staves and wooden tool shafts in the workshop",
+  "disposition": "Defiant",
+  "before": "A bow maker for a hill clan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron collar is locked round his neck, and from its front ring a chain runs taut down his bare chest and splits to a heavy iron manacle on each wrist, above a plain iron belt with one ring at the side and nothing hanging from it.",
+  "jobPiece": "an unstrung bow stave",
+  "keepsake": "",
+  "lowerGarment": "tight scraped brown-hide breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Orc wagon maker thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary orc wagon maker who expects every wheel to break and repairs it anyway.",
+  "personality": "weary, dry, pessimistic, dependable",
+  "expression": "a tired, heavy-lidded stare with one corner of the mouth pulled down",
+  "face": "a long, ruggedly handsome adult orc face with drab khaki-green skin, a strong crooked nose, hollow cheeks and thick tusks worn flat at the tips; long limp black hair parted in the middle and hanging past the jaw, dark stubble, heavy-lidded grey eyes with shadows under them",
+  "body": "bara",
+  "bodyText": "a massive bara build with a thick chest, sculpted abs, huge shoulders and heavy forearms, drab khaki-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy road-dust canvas smock to the knee, wide at the neck and stretched across the huge shoulders, with two drooping dull-moss patch pockets and sleeves shoved up over thick forearms, baggy tar-brown trousers frayed above the ankles, bare feet",
+  "palette": [
+   [
+    "road dust",
+    "#a39379"
+   ],
+   [
+    "tar brown",
+    "#463a31"
+   ],
+   [
+    "dull moss",
+    "#6f7355"
+   ]
+  ],
+  "kit": "a heavy wooden mallet with a worn round head",
+  "variant": "wooden mallet",
+  "work": "Crafting: builds and repairs wagon wheels, axles and carts in the workshop",
+  "disposition": "Resigned",
+  "before": "A wagon maker on a busy trade road",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A wide rough-hide collar tied with cord sits round his neck, its front smooth and plain all the way round, and a dark iron cuff on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a wooden mallet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Orc shield builder thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful orc shield builder who served one clan lord and now serves his master truly.",
+  "personality": "loyal, steady, honest, dutiful",
+  "expression": "a steady, warm gaze with a faint respectful smile",
+  "face": "a strong, noble adult orc face with deep forest-green skin, a broad straight nose, a wide square jaw and straight strong ivory tusks; tight black warrior braids falling to the shoulders, thick level brows, steady blue eyes, clean-shaven",
+  "body": "bara",
+  "bodyText": "a powerful bara build with a deep broad chest, sculpted abs, thick neck and massive arms, deep forest-green skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over a padded tunic",
+  "clothes": "a dented dark-iron breastplate on mended hide straps, moulded to the broad chest, over a faded russet padded tunic to the hip with short sleeves tight on the arms, thick dark-brown work trousers, old scuffed boots",
+  "palette": [
+   [
+    "dark iron",
+    "#55585c"
+   ],
+   [
+    "faded russet",
+    "#93573f"
+   ],
+   [
+    "clan blue",
+    "#4d6690"
+   ]
+  ],
+  "kit": "a round unpainted wooden shield board with no metal fittings yet",
+  "variant": "round shield board",
+  "work": "Crafting: joins and planes shield boards, chests and planks in the workshop",
+  "disposition": "Devoted",
+  "before": "A clan lord's sworn shield builder",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round unpainted shield board",
+  "keepsake": "a strip of blue clan cloth tied round one upper arm"
+ }
+]

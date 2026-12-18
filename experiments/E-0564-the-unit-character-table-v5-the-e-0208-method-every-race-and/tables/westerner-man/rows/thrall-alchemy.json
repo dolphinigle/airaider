@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Roman bath-oil apprentice thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A keen Roman bath-oil apprentice who stirs carefully, asks good questions and improves every week.",
+  "personality": "keen, careful, curious, hard-working",
+  "expression": "bright, attentive, an eager half-smile",
+  "face": "a Roman face, a grown young man's, fair skin with a warm sheen of oil, dark chestnut curls pushed back by a linen band, hazel eyes, a straight high-bridged nose, strong clean-shaven jaw, open eager look",
+  "body": "bara",
+  "bodyText": "huge sculpted chest and shoulders, thick arms, hard defined abs, powerful thighs, fair skin shining with bath oil",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug oil-spotted yellow-green loincloth under a flat clay-red cloth belt with nothing hanging from it, undyed linen wraps round both wrists, a linen hair band, chest, belly and legs bare, bare feet",
+  "palette": [
+   [
+    "oil green",
+    "#8e8e4e"
+   ],
+   [
+    "linen",
+    "#cdbf9c"
+   ],
+   [
+    "clay red",
+    "#9a5a42"
+   ]
+  ],
+  "kit": "a round glass flask of golden bath oil",
+  "variant": "glass oil flask",
+  "work": "Alchemy: blends and bottles bath oils in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "An oil mixer's apprentice at a public bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round glass flask of golden bath oil",
+  "keepsake": "",
+  "lowerGarment": "a snug oil-spotted yellow-green loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "European gunpowder-maker thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim European gunpowder maker who mixes harmless soap now and still dislikes sudden bangs.",
+  "personality": "grim, watchful, steady, quiet",
+  "expression": "tired and wary, mouth set under the moustache",
+  "face": "a European face, fair skin with deep lines at the eyes, a short singed crop of greying brown hair, a thick brown-grey moustache over a shaven square chin, heavy brows, watchful blue eyes, a small nick in one ear",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, wide shoulders, thick forearms, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy powder-grey blanket smock hanging loose to the shins, its hem burnt ragged and umber-brown, a soap-white neck flap buttoned to one side, long sleeves pushed up to the elbows, burnt-umber cloth foot wraps, only forearms and neck showing",
+  "palette": [
+   [
+    "powder grey",
+    "#77777a"
+   ],
+   [
+    "burnt umber",
+    "#5a4031"
+   ],
+   [
+    "soap white",
+    "#d4cebf"
+   ]
+  ],
+  "kit": "a long wooden soap-stirring paddle with a worn flat blade",
+  "variant": "wooden stirring paddle",
+  "work": "Alchemy: stirs and thickens the soap batches in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A gunpowder maker for a besieged fortress",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "One broad flat collar of rough dark iron sits round his neck above the smock, its front smooth and plain all the way round.",
+  "jobPiece": "a long wooden soap-stirring paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "European alchemist-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A cold European alchemist prince who distils rare perfumes and speaks to his captors only when necessary.",
+  "personality": "cold, proud, precise, reserved",
+  "expression": "cool and distant, chin raised, eyes half-lowered",
+  "face": "a European face, pale fair skin, very long straight black hair parted in the centre and falling past the waist, aloof violet eyes under fine straight brows, a long narrow nose, high cheekbones, thin well-cut lips, clean-shaven",
+  "body": "lean",
+  "bodyText": "tall lean build, light firm muscle, long neck, long elegant hands, pale fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe",
+  "clothes": "a trailing faded-emerald brocade laboratory robe closed to a high stiff collar, wide sleeves falling back from the wrists, a torn hem of moth-eaten cream fur, a frayed violet sash round the waist, scuffed violet cloth slippers, only face, neck and hands showing",
+  "palette": [
+   [
+    "faded emerald",
+    "#3f7360"
+   ],
+   [
+    "moth-eaten cream",
+    "#cfc1a2"
+   ],
+   [
+    "violet",
+    "#6b5680"
+   ]
+  ],
+  "kit": "a long-necked glass retort holding a little clear perfume",
+  "variant": "glass retort",
+  "work": "Alchemy: distils perfumes and fine scented oils in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A prince who ran his own perfume laboratory",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged collar of rough dark iron closes round his neck over the robe, an iron cuff on each wrist is chained up close to it so his hands stay at chest height, and an iron shackle sits on each ankle.",
+  "jobPiece": "a long-necked glass retort",
+  "keepsake": "an empty violet crystal vial on a thin cord at his sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "European soap-vat worker thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling European soap-vat man who frightens every helper and gently salves their burnt hands.",
+  "personality": "gruff, fierce, protective, secretly tender",
+  "expression": "a hard glare, brows low, jaw clenched",
+  "face": "a European face, fair skin flushed pink by steam, a smooth bald head, a thick full black beard, heavy black brows, glaring green eyes, a broad blunt nose, one pierced ear with a small iron ring",
+  "body": "bara",
+  "bodyText": "massive sculpted chest, boulder shoulders, huge bare arms, hard carved abs, fair skin flushed pink over the chest and arms",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a lye-faded brick-red shirt with the sleeves torn off and the front ripped open to the waist, baring chest and abs, a thick brown hide work apron tied at the waist and reaching the knees, heavy murky-green trousers, worn brown hide boots",
+  "palette": [
+   [
+    "lye brick",
+    "#a06552"
+   ],
+   [
+    "murky green",
+    "#5f6a55"
+   ],
+   [
+    "hide brown",
+    "#6b503b"
+   ]
+  ],
+  "kit": "a big pale unmarked block of soap and a two-handled wire soap cutter",
+  "variant": "wire soap cutter",
+  "work": "Alchemy: boils, cuts and stacks soap and makes burn salve in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A vat boss in a city soap works",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A thick weighted collar of rough dark iron rests on his collarbones, and a broad iron manacle on each wrist is joined to the other by a chain that hangs across his bare abs.",
+  "jobPiece": "a block of soap and a wire soap cutter",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Roman perfume-blender thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring Roman perfume blender who praises his teacher's art and works hard to earn his approval.",
+  "personality": "admiring, devoted, diligent, warm",
+  "expression": "soft adoring smile, shining eyes",
+  "face": "a Roman face, fair skin with a light flush on the cheeks, short tight black curls, large adoring green eyes with dark lashes, a strong straight nose, full lips, light black stubble along a square jaw",
+  "body": "hunk",
+  "bodyText": "broad shoulders, full firm chest, trim waist, strong arms and legs, smoothly athletic muscle, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic",
+  "clothes": "a faded coral-pink hip-length smock fitted close over the chest and arms and tied down one side with warm-brown laces, a small pale-jade patch at one elbow, slim warm-brown hose tight on the legs, scuffed low brown shoes, the neck bare",
+  "palette": [
+   [
+    "faded coral",
+    "#c98476"
+   ],
+   [
+    "warm brown",
+    "#6f4f3b"
+   ],
+   [
+    "pale jade",
+    "#a3b79a"
+   ]
+  ],
+  "kit": "a small clear perfume flask and a slender glass dropper",
+  "variant": "flask and dropper",
+  "work": "Alchemy: blends scented oils and perfumes drop by drop in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A perfume blender in a famous master's shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A fine plain hemp cord is tied round his neck, close to the skin.",
+  "jobPiece": "a small perfume flask and a glass dropper",
+  "keepsake": "a pale jade perfume stopper tied to the side lace of his smock"
+ }
+]

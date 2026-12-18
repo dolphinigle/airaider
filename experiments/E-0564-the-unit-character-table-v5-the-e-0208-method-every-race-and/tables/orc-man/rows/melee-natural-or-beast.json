@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Orc black-wolf war veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim orc who becomes a black wolf beast and fears what he remembers afterwards.",
+  "personality": "grim, guarded, dutiful, gentle with the wounded",
+  "expression": "a tired, wary stare with a set jaw",
+  "face": "a rugged adult orc face with grey-green skin, shaggy black hair falling to the shoulders, dark stubble on a square jaw, sleepless yellow eyes with shadows beneath them, a strong straight nose, heavy straight brows, medium blunt tusks and long pointed ears",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep chest, sculpted abs and thick arms, grey-green skin, an old healed burn over the left chest and shoulder",
+  "mark": "body scar: old healed burn over the left chest and shoulder",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged military shirt",
+  "clothes": "a tattered charcoal army shirt hanging fully open over his bare chest and abs, frayed sleeves rolled above the elbows, moonlight-pale lining and tarnished pale buttons, tight dried-rust brown wool trousers, a plain dark belt with nothing hanging from it, worn charcoal army boots",
+  "palette": [
+   [
+    "tattered charcoal",
+    "#47484d"
+   ],
+   [
+    "moonlight",
+    "#d9dee8"
+   ],
+   [
+    "dried rust",
+    "#7b3b25"
+   ]
+  ],
+  "kit": "bare fists",
+  "variant": "black wolf beast",
+  "work": "Doctor: washes and dresses the wounds of patients in the infirmary",
+  "transform": "a towering black wolf beast-man with a powerful bara build, thick black fur silvered along the mane, long dark claws, white fangs and burning yellow eyes, the open army shirt and brown trousers stretched tight over him",
+  "lowerGarment": "tight dried-rust brown wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Orc festival tiger brawler",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing orc who becomes a striped tiger beast and treats each battle like a festival.",
+  "personality": "energetic, cheerful, fearless, friendly",
+  "expression": "a wide, beaming grin with bright eyes",
+  "face": "a handsome young adult orc face with jade green skin, a thick black-and-white streaked mane tied in a high bushy tail, loose streaked locks at the temples, big bright yellow eyes, lively arched brows, a short broad nose, a clean-shaven strong chin and small sharp white tusks",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a firm chest, defined abs, round shoulders and strong springy legs, smooth jade green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with festival cords and short breeches",
+  "clothes": "a bare chest framed by thick braided festival-orange cords looped around both shoulders with short tassels at the upper arms, short stretchy black breeches ending at mid-thigh, a narrow paper-red belt with nothing hanging from it, paper-red cloth wraps on the forearms and shins, black split-toed cloth shoes",
+  "palette": [
+   [
+    "festival orange",
+    "#ff9320"
+   ],
+   [
+    "stripe black",
+    "#19171a"
+   ],
+   [
+    "paper red",
+    "#e6394a"
+   ]
+  ],
+  "kit": "bare hands in red cloth wraps",
+  "variant": "striped tiger beast",
+  "work": "Artistry: performs lively drum dances and tumbling for the camp's guests",
+  "transform": "a sleek, muscular tiger beast-man with bright orange fur, bold black stripes, a white muzzle and chest, a streaked high-tied mane, curved claws, a long striped tail and gleaming yellow eyes, the orange cords and black breeches stretched to fit",
+  "lowerGarment": "short stretchy black breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Orc black-horned ram gentleman",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous old orc who apologises before becoming a grand, black-horned ram beast.",
+  "personality": "courteous, composed, kind, dignified",
+  "expression": "a soft, apologetic smile",
+  "face": "a distinguished older orc face with light sage green skin, silver hair combed back in smooth waves, a tidy silver moustache over a clean-shaven chin, gentle amber eyes with fine laugh lines, high cheekbones, a long noble nose and short polished tusks",
+  "body": "mature",
+  "bodyText": "well-kept mature build with broad shoulders, a solid chest, a trim waist and firm arms, light sage green skin softly lined with age",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat, shirt and tight breeches",
+  "clothes": "a fitted copper velvet waistcoat buttoned close over his chest and waist, a pistachio linen shirt with a neat folded collar and full sleeves gathered at the cuffs, dark grape breeches with stretch lacing down the outer thighs, pistachio stockings, polished dark grape buckled shoes",
+  "palette": [
+   [
+    "copper velvet",
+    "#b4642f"
+   ],
+   [
+    "pistachio",
+    "#c8dc9a"
+   ],
+   [
+    "dark grape",
+    "#44284f"
+   ]
+  ],
+  "kit": "a slim polished walking cane with a plain copper knob",
+  "variant": "black-horned ram beast",
+  "work": "Negotiation: brokers fair trade contracts between merchants at the trading house",
+  "transform": "a grand, broad-chested ram beast-man with thick silver wool over the shoulders and neck, a smooth dark grey muzzle, huge curled black horns, heavy black hooves and calm amber eyes, the velvet waistcoat straining and the laced breeches let out to fit",
+  "lowerGarment": ""
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Orc bison-hunter barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud, generous orc bison hunter who becomes a shaggy bison beast and charges with a roar.",
+  "personality": "loud, generous, bold, hearty",
+  "expression": "a huge, open-mouthed laugh",
+  "face": "a broad, handsome adult orc face with brick-brown skin, a thick black mane running down his back with sage-green feathers tied along it, fierce orange eyes, a wide flat nose, heavy cheekbones, a clean-shaven massive jaw, large upcurved tusks and a band of sunset-orange paint across the cheeks",
+  "body": "bara",
+  "bodyText": "towering bara build with an enormous chest, sculpted abs, very broad shoulders and thick thighs, brick-brown skin with broad bands of sunset-orange paint over the chest and upper arms",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested barbarian with a breechclout",
+  "clothes": "a wide dark hide strap over one shoulder set with a curved bison horn, a bare chest painted in sunset orange, a laced shaggy bison-dark hide breechclout fitted snugly at the hips with bare thighs, a braided prairie-sage cord belt with nothing hanging from it, prairie-sage woven armbands, shaggy dark hide boots laced to the knee",
+  "palette": [
+   [
+    "bison dark",
+    "#3a2418"
+   ],
+   [
+    "sunset paint",
+    "#f2704a"
+   ],
+   [
+    "prairie sage",
+    "#a8c08a"
+   ]
+  ],
+  "kit": "a broad bone-handled hunting knife",
+  "variant": "shaggy bison beast",
+  "work": "Animal Handling: feeds and brushes the cattle and oxen in the livestock barn",
+  "transform": "a gigantic bison beast-man with a huge humped back, shaggy dark brown fur over the head and shoulders, short sleek fur on a muscular belly, thick curved horns, heavy hooves and blazing orange eyes, the horned strap and hide breechclout stretched to fit",
+  "lowerGarment": "a laced shaggy bison-dark hide breechclout fitted snugly at the hips"
+ }
+]

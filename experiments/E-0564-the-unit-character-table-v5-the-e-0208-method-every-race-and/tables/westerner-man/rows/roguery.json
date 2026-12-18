@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "European bath companion",
+  "archetypeFamily": "lecher",
+  "twist": "A frankly thirsty European bath companion who praises every guest and loves long, warm evenings.",
+  "personality": "flirtatious, frank, generous, easygoing",
+  "expression": "flushed, eager grin with half-lowered eyes",
+  "face": "a European face with fair skin flushed pink over the cheeks and nose, light brown shoulder-length waves damp and pushed back from the brow, heavy-lidded green eyes, a straight nose, full lips, a broad clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, huge rounded pecs, thick arms and sculpted abs, fair skin flushed pink and gleaming with oil",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare oiled chest under a broad gold coin necklace, sea-teal cloth bands around both upper arms, a low wrapped coral cotton loincloth knotted at one hip, bare thighs, gold anklets, bare feet",
+  "palette": [
+   [
+    "coral",
+    "#f36f5b"
+   ],
+   [
+    "coin gold",
+    "#e0b040"
+   ],
+   [
+    "sea teal",
+    "#147a7e"
+   ]
+  ],
+  "kit": "a teal glass bottle of massage oil and a brass platter of grapes, figs and peaches",
+  "variant": "massage oil",
+  "work": "Roguery: the Salon's bath companion, who massages, flatters and entertains its guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern",
+  "lowerGarment": "a low wrapped coral cotton loincloth knotted at one hip"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "European duke's son and Salon dancer",
+  "archetypeFamily": "aloof prince",
+  "twist": "A reserved European duke's son who dances once each evening and leaves the Salon sighing.",
+  "personality": "reserved, proud, graceful, courteous",
+  "expression": "cool, level gaze with a closed mouth",
+  "face": "a European face with pale, clear skin, long black hair tied low with a pale blush ribbon and one loose strand by the cheek, cool grey eyes under straight black brows, a high-bridged narrow nose, sharp cheekbones, a clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad square shoulders, firm chest, narrow waist and long strong legs, pale smooth-toned skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted velvet dress uniform",
+  "clothes": "peacock velvet dress-uniform jacket buttoned to a high stiff collar and cut close to the waist, old-silver epaulettes and braid, a pale blush silk sash from shoulder to hip, slim peacock trousers with a silver side stripe, white gloves, polished black shoes",
+  "palette": [
+   [
+    "peacock velvet",
+    "#0f5a6a"
+   ],
+   [
+    "pale blush",
+    "#f2c0c4"
+   ],
+   [
+    "old silver",
+    "#9a9fb5"
+   ]
+  ],
+  "kit": "a spare pair of white dancing gloves and a single blush rose, its ribbon closed with a plain silver wax seal",
+  "variant": "dancing gloves",
+  "work": "Roguery: the Salon's dancing courtier, who gives noble guests one formal dance and polished company",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "European masquerade host",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-witted European masquerade host who trades compliments for secrets and never breaks a promise.",
+  "personality": "quick-witted, charming, curious, trustworthy",
+  "expression": "sly, knowing half-smile with one raised brow",
+  "face": "a European face with fair skin, chestnut hair in a curled low tail with short curls loose at the temples, bright hazel eyes behind a small emerald silk eye mask, a long pointed nose, a narrow clean-shaven chin, a dimple in one cheek",
+  "body": "lean",
+  "bodyText": "lean, wiry build, trim shoulders, flat stomach and long legs, fair skin with a light warmth at the throat and hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "highwayman",
+  "clothes": "highway-plum frock coat nipped at the waist with wide flared skirts and deep turned-back cuffs, emerald silk waistcoat, frothy lace-white cravat and shirt cuffs, plum tricorne edged in lace, small emerald eye mask, close off-white breeches, tall black boots",
+  "palette": [
+   [
+    "highway plum",
+    "#5b2b52"
+   ],
+   [
+    "lace",
+    "#f4efe4"
+   ],
+   [
+    "emerald",
+    "#1f8f5f"
+   ]
+  ],
+  "kit": "a fan of dance cards marked with small ink flowers and birds, and a dark walking cane with a slim rapier blade hidden inside",
+  "variant": "marked dance cards",
+  "work": "Roguery: the Salon's masquerade host, who pairs the dancers and charms court secrets out of the guests",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Roman Salon companion",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft-hearted Roman companion who listens to every sorrow and always offers a warm hug.",
+  "personality": "tender, patient, trusting, affectionate",
+  "expression": "gentle, open smile with soft eyes",
+  "face": "a Roman face with fair skin and rosy cheeks, fluffy light brown curls falling over the brow, large warm hazel eyes, a strong rounded Roman nose, a soft short beard along a broad jaw",
+  "body": "bear",
+  "bodyText": "big, broad bear build, heavy rounded chest, thick soft arms and a solid round belly, fair skin with a rosy tint at the shoulders",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "soft peach wool toga with a white-gold border, pinned at one shoulder with a round gold brooch and draped across the belly to mid-calf, the other shoulder and half the chest bare, a soft violet cord belt, flat tan leather sandals",
+  "palette": [
+   [
+    "peach",
+    "#f7bf9b"
+   ],
+   [
+    "white gold",
+    "#efe0a8"
+   ],
+   [
+    "soft violet",
+    "#8d7bb8"
+   ]
+  ],
+  "kit": "a small dish of honey cakes and a round-bellied violet-glazed wine jug",
+  "variant": "honey cakes",
+  "work": "Roguery: the Salon's comforting companion, who sits with lonely guests, pours their wine and hears their troubles",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "European Salon heartbreaker",
+  "archetypeFamily": "bad boy",
+  "twist": "A smirking European heartbreaker who cheats at kissing games and pays every loser a compliment.",
+  "personality": "cocky, teasing, shameless, playful",
+  "expression": "crooked smirk with a direct, daring look",
+  "face": "a European face with fair skin, auburn hair swept to one side over a shaved temple, narrow bright green eyes, a notched auburn brow, a slightly crooked nose, a sharp clean-shaven jaw, small rose-gold rings in both ears",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, defined pecs and abs, a trim waist and strong thighs, fair skin with a black rose vine tattoo across the bare chest",
+  "mark": "tattoo: black rose vine across the bare chest",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped jacket",
+  "clothes": "short electric-violet brocade jacket patterned with rose-gold blossoms, ending at the ribs and worn open on a bare tattooed chest, a fine rose-gold chain at the neck, tight black wool trousers with a narrow plain belt with nothing hanging from it, low black ankle boots",
+  "palette": [
+   [
+    "electric violet",
+    "#7a35c2"
+   ],
+   [
+    "black",
+    "#1b1b20"
+   ],
+   [
+    "rose gold",
+    "#d99a86"
+   ]
+  ],
+  "kit": "a pair of ivory dice and a small silver throwing cup",
+  "variant": "dice and cup",
+  "work": "Roguery: the Salon's games courtier, who leads the guests' kissing games and flirts them into staying",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk",
+  "lowerGarment": "tight black wool trousers"
+ }
+]

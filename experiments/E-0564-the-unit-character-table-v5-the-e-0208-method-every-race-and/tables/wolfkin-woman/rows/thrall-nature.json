@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Wolfkin hop-picker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless wolfkin hop picker who sings along the rows and lifts everyone's spirits.",
+  "personality": "bright, tireless, friendly, hopeful",
+  "expression": "a wide open grin, eyes shining",
+  "face": "a grown woman's lively face with warm tan skin, round cheekbones, a short straight nose and a wide mouth with one small fang; bright green eyes under thick honey brows; honey-blond hair in two thick short braids that end at the shoulders, loose wisps at the brow; upright honey-coloured wolf ears with cream tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms, warm tan skin all over; a bushy honey wolf tail with a cream tip",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a hop-green sacking halter crossed over the chest and tied behind the neck, its hem frayed above a bare midriff; short sacking-tan field breeches rolled high on the thigh and closed with a twine drawstring; bare legs and flat woven straw shoes",
+  "palette": [
+   [
+    "hop green",
+    "#8a9457"
+   ],
+   [
+    "sacking tan",
+    "#b79f74"
+   ],
+   [
+    "poppy red",
+    "#c5402f"
+   ]
+  ],
+  "kit": "a round wicker basket heaped with green hop cones",
+  "variant": "hop basket",
+  "work": "Nature: picks and dries the farm's hops",
+  "disposition": "Cheerful survivor",
+  "before": "A hop picker who led the harvest songs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin twine cord is knotted round her left wrist.",
+  "jobPiece": "wicker basket of hops",
+  "keepsake": "a poppy-red ribbon tied round the end of one braid"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Wolfkin lavender-grower thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A timid wolfkin lavender grower who flinches at loud voices and handles every stem tenderly.",
+  "personality": "timid, gentle, careful, soft-spoken",
+  "expression": "wide, worried eyes and slightly parted lips, a faint blush",
+  "face": "a grown woman's delicate oval face with very fair skin, a slim nose, soft full lips and a faint blush; large violet eyes under a long ash-brown fringe; ash-brown hair gathered in a loose low bun with strands slipping free at the neck; dove-grey wolf ears folded slightly back",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle and very fair skin; a slim dove-grey wolf tail held low",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose washed-lilac linen smock with a drawstring neck just below the collarbones, long full sleeves gathered at the wrists and a worn hem below the knee, mended with flax-coloured patches; a soft-white underskirt showing at the hem; flat cloth shoes",
+  "palette": [
+   [
+    "washed lilac",
+    "#a79bb5"
+   ],
+   [
+    "flax",
+    "#c9bb9a"
+   ],
+   [
+    "soft white",
+    "#e8e2d4"
+   ]
+  ],
+  "kit": "a thick bundle of cut lavender tied with flax string",
+  "variant": "lavender bundle",
+  "work": "Nature: grows and cuts lavender in the garden",
+  "disposition": "Fearful",
+  "before": "A lavender grower on a quiet hillside farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "She wears a thin hammered ring of rough dark iron as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "bundle of cut lavender",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Wolfkin beet-farmer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady, silent wolfkin beet farmer who digs through every season and never asks for help.",
+  "personality": "steady, silent, proud, hard-working",
+  "expression": "a level, unblinking gaze, mouth closed and firm",
+  "face": "a strong, handsome adult face with deep brown skin, high cheekbones, a broad straight nose, full lips and a square jaw; steady amber eyes under straight black brows; black hair pulled back into one tight thick braid down the spine; tall black wolf ears",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, firm round shoulders, defined arms, a flat strong stomach and powerful thighs, deep brown skin; a full black wolf tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless beet-maroon wool tunic with darker juice stains, cut to the hip and bound close to the body by two grey wool cloth belts, arms bare; narrow soil-brown trousers with grey patches at the knees, tucked into rough cloth foot wraps and heavy clogs",
+  "palette": [
+   [
+    "beet maroon",
+    "#6f3542"
+   ],
+   [
+    "soil brown",
+    "#66503c"
+   ],
+   [
+    "grey wool",
+    "#8d8a83"
+   ]
+  ],
+  "kit": "a long-handled iron digging fork with a worn ash shaft",
+  "variant": "digging fork",
+  "work": "Nature: digs and stores the farm's beets",
+  "disposition": "Enduring",
+  "before": "A beet farmer who worked her land alone",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles joined by a short chain close round both wrists, and a riveted iron band, smooth and plain at the front, sits round her neck as a collar.",
+  "jobPiece": "long-handled digging fork",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Wolfkin water-garden lady thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud wolfkin lady of a famous water garden who tends the lily ponds with quiet dignity.",
+  "personality": "proud, dignified, graceful, patient",
+  "expression": "a cool, composed look with lifted chin and half-lowered lashes",
+  "face": "an elegant adult face with porcelain skin, fine arched brows, a long refined nose and a small beauty spot under shapely lips; pale gold eyes with long white lashes; silver-white hair in a high coiled chignon with two long loose side locks; slender white wolf ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft defined waist, wide hips and soft strong thighs, smooth porcelain skin; a plush white wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "silk gown with a bare neckline and a high-pinned hem",
+  "clothes": "a once-fine garden gown of faded jade silk with a wide neckline baring the shoulders and collarbones, a fitted waist with worn old-gold embroidery and long, snagged sleeves; the torn skirt is wet and pond-grey at the hem and pinned up in front to mid-thigh, showing bare legs above worn grey silk slippers",
+  "palette": [
+   [
+    "faded jade",
+    "#7fa58d"
+   ],
+   [
+    "pond grey",
+    "#6c7c78"
+   ],
+   [
+    "old gold",
+    "#b8963f"
+   ]
+  ],
+  "kit": "a long wooden pond rake with a wide toothed head",
+  "variant": "pond rake",
+  "work": "Nature: tends the garden's lily ponds",
+  "disposition": "Captured noble",
+  "before": "The lady of a famous water garden",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rope is bound round each wrist with a short cord joining the two, and a broad flat collar of dark iron, smooth and plain all the way round, circles her neck.",
+  "jobPiece": "long pond rake",
+  "keepsake": "an old-gold hair comb shaped like a lily, set in her chignon"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Wolfkin cranberry-picker thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful wolfkin cranberry picker who works the marsh obediently and dreams of open country.",
+  "personality": "wistful, gentle, restless, dreamy",
+  "expression": "a faraway gaze with a small, longing smile",
+  "face": "a grown woman's open face with golden skin and freckles thick across the nose and cheeks, a slightly upturned nose, a soft wide mouth and a pointed chin; sea-blue eyes looking far off; windblown copper waves loose to the shoulder blades; russet wolf ears with dark tips",
+  "body": "curvy",
+  "bodyText": "a supple hourglass figure with a full bust, a trim waist, round hips and long firm calves, golden skin freckled over the shoulders and arms; a russet wolf tail with a dark tip",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a cropped top of faded cranberry cotton tied in a bow on each shoulder, its edges worn thin, the waist bare; short marsh-brown wading shorts, patched at the seat and laced up both sides; bare thighs above scuffed, water-stained hide wading boots to the knee",
+  "palette": [
+   [
+    "faded cranberry",
+    "#a04c55"
+   ],
+   [
+    "marsh brown",
+    "#74674a"
+   ],
+   [
+    "sky blue",
+    "#7fa6c4"
+   ]
+  ],
+  "kit": "a wooden berry scoop with long comb teeth, half full of cranberries",
+  "variant": "berry scoop",
+  "work": "Nature: gathers the farm's marsh cranberries",
+  "disposition": "Longing",
+  "before": "A berry picker who followed the harvests across the country",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wooden berry scoop",
+  "keepsake": "a sky-blue feather on a cord round her neck"
+ }
+]

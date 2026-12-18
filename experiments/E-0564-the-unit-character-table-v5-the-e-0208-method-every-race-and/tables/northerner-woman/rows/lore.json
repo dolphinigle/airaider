@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Nordic rune-stone guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave Nordic who guards the old rune stones and recites their histories in few words.",
+  "personality": "grave, steadfast, patient, quietly proud",
+  "expression": "calm, level gaze, lips closed",
+  "face": "a Nordic face with pale skin, broad high cheekbones, a straight strong nose and a firm jaw; clear grey eyes under straight pale brows; long white-blond hair, a tight braid at each temple and the rest loose down her back",
+  "body": "athletic",
+  "bodyText": "tall and toned, pale skin, firm shoulders, strong arms and long muscular thighs",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "short mail with shoulder plates",
+  "clothes": "a short-sleeved stone-grey mail shirt ending at the hip, dark copper shoulder plates engraved with knotwork, a wide copper-studded leather belt, a long pleated woad-blue wool skirt and dark leather boots; her forearms are bare",
+  "palette": [
+   [
+    "stone grey",
+    "#8b8f8c"
+   ],
+   [
+    "woad blue",
+    "#2a5d9e"
+   ],
+   [
+    "dark copper",
+    "#7d4527"
+   ]
+  ],
+  "kit": "a shoulder-high wooden staff carved with knotwork and a folded linen rubbing cloth with a stick of charcoal",
+  "variant": "carved rune staff",
+  "work": "Lore: curator, tends the old rune stones in the museum and takes rubbings of their carvings",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Slavic folk-tale barkeep",
+  "archetypeFamily": "genki",
+  "twist": "A chatty, joyful Slavic barkeep who tells old folk tales with her whole body.",
+  "personality": "cheerful, talkative, warm, tireless",
+  "expression": "wide open laugh, bright eyes",
+  "face": "a Slavic face with fair skin, freckles across the nose and cheeks, round high cheekbones, a short upturned nose and full smiling lips; sparkling green eyes; bright ginger hair in two thick bouncing braids with a few loose wisps at the brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with fair freckled shoulders, a full bust, a clear waist and round hips",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder dress with a low laced front",
+  "clothes": "a sunflower-yellow tavern sarafan with a low, tomato-red laced front and cornflower-blue flower embroidery, short puffed white sleeves worn below her bare shoulders, a full calf-length skirt, a narrow blue apron and red ankle boots",
+  "palette": [
+   [
+    "sunflower",
+    "#f6c12c"
+   ],
+   [
+    "cornflower",
+    "#4a6fcb"
+   ],
+   [
+    "tomato",
+    "#dc4630"
+   ]
+  ],
+  "kit": "two foaming wooden beer mugs and a small deck of painted tale cards showing only pictures of firebirds, wolves and witches",
+  "variant": "painted tale cards",
+  "work": "Lore: barkeep, serves the tavern's guests and tells them the old folk tales",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Nordic roaming mapmaker",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming Nordic mapmaker who sketches distant coasts and returns only when her ink runs out.",
+  "personality": "independent, curious, easy-going, restless",
+  "expression": "faint, relaxed smile, distant gaze",
+  "face": "a Nordic face with wind-tanned skin, a long narrow nose with a sun-pink bridge, lean high cheekbones and a wide, easy mouth; far-seeing pale blue eyes; long sun-bleached blond waves with bone and aqua beads threaded through a few strands",
+  "body": "slender",
+  "bodyText": "tall and willowy, wind-tanned skin, long legs, a narrow waist and light muscle over a flat midriff",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front vest with a bare midriff over long trousers",
+  "clothes": "a sleeveless reindeer-brown hide vest hemmed in pale fur, worn open over a wrapped aqua cloth chest band, a bare midriff, long straight hide trousers with aqua and ochre beadwork down the outer seams, a woven ochre-yellow belt and soft fur-topped boots",
+  "palette": [
+   [
+    "reindeer brown",
+    "#8c6a4c"
+   ],
+   [
+    "aqua",
+    "#59c2bd"
+   ],
+   [
+    "ochre yellow",
+    "#dba83a"
+   ]
+  ],
+  "kit": "a hide tube of rolled maps inked with plain coastlines, a stoppered ink horn and a reed pen",
+  "variant": "coast maps and ink horn",
+  "work": "Lore: scribe, draws clean maps for the archive from her travel sketches",
+  "heritage": "nordic",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Slavic antiques curator",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Slavic antiques curator who corrects every visitor and boasts about her rarest pieces.",
+  "personality": "spoiled, boastful, sharp-tongued, knowledgeable",
+  "expression": "smug half-smile, one raised eyebrow",
+  "face": "an adult Slavic face with fair skin, sharply cut high cheekbones, a slim pointed nose, arched brows and full painted mulberry lips; haughty violet eyes with heavy lashes; long platinum drill curls tied back at both sides with black bows",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure, smooth fair skin, a full bust, a narrow waist and round hips",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "lace sheath gown",
+  "clothes": "a floor-length mulberry lace sheath gown fitted from neck to knee over an opaque blush lining, long tight lace sleeves, a tall ruffled blush collar, a small flared hem and a jewelled old-gold chatelaine at the waist; only her face and hands are bare",
+  "palette": [
+   [
+    "mulberry",
+    "#8c2f62"
+   ],
+   [
+    "blush",
+    "#f0b9bd"
+   ],
+   [
+    "old gold",
+    "#b8902f"
+   ]
+  ],
+  "kit": "a small jewelled gold reliquary and a gold-handled magnifying glass",
+  "variant": "jewelled reliquary",
+  "work": "Lore: curator, appraises and displays the museum's antiques",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Slavic head archivist",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Slavic head archivist who finds any record at once and wastes no word.",
+  "personality": "cool, precise, composed, dependable",
+  "expression": "cool, unreadable look, lips closed",
+  "face": "a Slavic face with snow-fair skin, wide smooth cheekbones, a straight fine nose, a soft full mouth and a rounded chin; frosty blue eyes behind thin silver spectacles; straight ash-grey hair cut evenly at the collarbone with a side parting",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, snow-fair skin, a very full bust, a defined waist, wide hips and soft strong thighs",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "archivist's fitted dress-coat",
+  "clothes": "a close-cut charcoal-violet wool dress-coat to the knee with one row of silver buttons, a crisp chalk-white collar and cuffs, icy-blue piping along the seams, a narrow black belt, opaque dark stockings and heeled black ankle boots",
+  "palette": [
+   [
+    "charcoal violet",
+    "#3c3747"
+   ],
+   [
+    "chalk",
+    "#f4f4f1"
+   ],
+   [
+    "icy blue",
+    "#9cc6e0"
+   ]
+  ],
+  "kit": "a thick archive ledger with a plain blue cover and a small iron seal press",
+  "variant": "ledger and seal press",
+  "work": "Lore: scribe, heads the archive, where she files, seals and retrieves its records",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

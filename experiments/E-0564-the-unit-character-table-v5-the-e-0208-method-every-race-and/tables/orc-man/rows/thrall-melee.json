@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Orc arena-breaker thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A raging orc arena breaker who attacks with an iron-studded club and obeys no bell.",
+  "personality": "furious, fearless, stubborn, untamed",
+  "expression": "a wild glare with bared teeth",
+  "face": "furious deep-green skin, a rugged adult face with a heavy brow, a broad flat nose and a hard square jaw, enormous jutting ivory tusks, tangled dark-red hair falling down his back, long pointed ears, blood-orange eyes",
+  "body": "bara",
+  "bodyText": "towering bara build, massive chest and shoulders, sculpted abs, thick arms and thighs, deep-green skin, one wide jagged pale scar slanting across the bare chest",
+  "mark": "body scar: one wide jagged scar slanting across the bare chest",
+  "heightCm": 198,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "shredded ox-brown hide loincloth, snug at the hips with ragged side edges, a flat rag-grey cloth belt knotted at the side with nothing hanging from it, filthy dull-crimson and grey cloth wraps on both forearms, bare chest, bare legs and bare feet",
+  "palette": [
+   [
+    "ox brown",
+    "#5e3f31"
+   ],
+   [
+    "rag grey",
+    "#918b80"
+   ],
+   [
+    "dull crimson",
+    "#87403b"
+   ]
+  ],
+  "kit": "a huge wooden great club studded with rough iron",
+  "variant": "studded great club",
+  "work": "Melee: gladiator, trains with the great club at the practice posts and fights for show in the arena",
+  "disposition": "Violent",
+  "before": "A pit fighter no arena could hold",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut against his chest muscles, with a heavy riveted iron collar, its front smooth and plain all the way round, and an iron cuff on each wrist with a short broken chain hanging from it.",
+  "jobPiece": "iron-studded great club",
+  "keepsake": "",
+  "lowerGarment": "shredded ox-brown hide loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Orc circus-acrobat thrall",
+  "archetypeFamily": "showman",
+  "twist": "A magnificent orc, once a circus acrobat, who fights with high leaps and graceful flourishes.",
+  "personality": "theatrical, confident, graceful, charming",
+  "expression": "a dazzling smile with one brow raised",
+  "face": "polished viridian skin, a handsome adult face with high cheekbones, a straight nose and a strong clean-shaven chin, gleaming medium tusks, long wavy bright blue-black hair swept back over his shoulders, pointed ears pierced with small gilt hoops, dazzling sapphire eyes",
+  "body": "hunk",
+  "bodyText": "tall acrobat's hunk build, wide shoulders, carved back and waist, long powerful legs, smooth polished viridian skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, circus performer",
+  "clothes": "faded sapphire sleeveless tunic with a high neck, its back cut away and its sides open to show his bare back, ribs and waist, the hem tucked in under a wide worn-gilt belt with nothing hanging from it, tight dusty-white breeches patched at one knee, scuffed soft white ankle boots",
+  "palette": [
+   [
+    "faded sapphire",
+    "#43669a"
+   ],
+   [
+    "worn gilt",
+    "#b7954c"
+   ],
+   [
+    "dusty white",
+    "#d8d1c1"
+   ]
+  ],
+  "kit": "a weighted throwing net and a short three-pronged trident",
+  "variant": "net and trident",
+  "work": "Melee: gladiator, drills leaps and net throws and fights for show in the arena",
+  "disposition": "Dramatic",
+  "before": "A star acrobat in a travelling circus",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears one broad flat iron collar covered in chipped, worn gilding, its front smooth and plain all the way round.",
+  "jobPiece": "weighted net and short trident",
+  "keepsake": "",
+  "lowerGarment": "tight dusty-white breeches patched at one knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Orc tundra-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thunderous orc tundra raider who swings a double-bladed axe and bellows at the stands.",
+  "personality": "loud, fierce, proud, hard to tame",
+  "expression": "a threatening grin under a lowered brow",
+  "face": "frost-pale green skin, a broad weathered adult face with a wide nose, ruddy cheeks and thick pale brows, big tusks carved with rings, a white-blond mane in heavy braids and a long braided white-blond beard, stormy blue eyes",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round belly, thick neck and barrel chest, heavy arms, frost-pale green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail, barbarian",
+  "clothes": "rusted short-sleeved mail shirt ripped open from the breastbone down so his round belly shows, one wide dented iron plate on the left shoulder over a strip of faded ice-blue wool, thick raider-grey wool trousers with darned knees, a scuffed wide hide belt, battered hide boots bound with cord",
+  "palette": [
+   [
+    "rusted mail",
+    "#7c5a47"
+   ],
+   [
+    "raider wool grey",
+    "#7f8386"
+   ],
+   [
+    "ice blue",
+    "#93a7b3"
+   ]
+  ],
+  "kit": "a broad double-bladed battle axe with a long ash-wood haft",
+  "variant": "double-bladed axe",
+  "work": "Melee: gladiator, drills heavy axe swings and fights for show in the arena",
+  "disposition": "Menacing",
+  "before": "A tundra raider who plundered northern forts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a heavy dark iron cuff on each wrist, joined by one long chain that leaves his arms free to swing, and a thick rough-hide collar tied with cord.",
+  "jobPiece": "double-bladed axe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Orc phalanx-soldier thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted orc phalanx soldier who holds his tower shield wherever his master points.",
+  "personality": "loyal, obedient, steady, brave",
+  "expression": "a steady, trusting gaze with a closed mouth",
+  "face": "firm drab-green skin, an open, honest adult face with a strong straight nose, full lips and a smooth square jaw, straight plain tusks, short dark hair showing under a close quilt-tan cloth arming cap, obedient brown eyes",
+  "body": "bara",
+  "bodyText": "broad bara build, wall-like shoulders, deep chest, sculpted abs, powerful forearms and calves, drab-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "thick faded-olive quilted tunic to the knees with elbow-length sleeves and large quilt-tan patches, two rough rope belts crossed over the chest and tied at the waist, iron-grey cloth strips bound round the shins, plain worn sandals, a soft quilt-tan arming cap",
+  "palette": [
+   [
+    "faded olive",
+    "#7d7a50"
+   ],
+   [
+    "quilt tan",
+    "#b0976f"
+   ],
+   [
+    "iron grey",
+    "#696d70"
+   ]
+  ],
+  "kit": "a tall dented tower shield with a plain iron rim and a straight short sword",
+  "variant": "tower shield, short sword",
+  "work": "Melee: gladiator, drills shield walls and short thrusts and fights for show in the arena",
+  "disposition": "Blind loyalty",
+  "before": "A front-rank phalanx soldier captured in battle",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "tower shield and short sword",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Orc duelling-master thrall",
+  "archetypeFamily": "rival",
+  "twist": "A proud orc, once a duelling-school master, who treats every bout as a contest of skill.",
+  "personality": "proud, competitive, disciplined, defiant",
+  "expression": "a challenging glare with a mocking half-smile",
+  "face": "sharp emerald-jade skin, a keen adult face with angular cheekbones, a narrow high-bridged nose and slanted black brows, upright pointed tusks, short black hair with a yellow-dyed fringe brushed to one side, a clean-shaven jaw, fierce golden eyes",
+  "body": "hunk",
+  "bodyText": "compact, hard-trained hunk build, defined chest and abs, strong shoulders, swordsman's forearms, muscular thighs, emerald-jade skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks, sword-belt harness",
+  "clothes": "two scuffed faded-black hide sword belts with buckles of dull steel crossed over a bare chest, fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband, dull-yellow cloth wraps from ankle to knee, bare thighs, worn flat black shoes",
+  "palette": [
+   [
+    "faded black",
+    "#37363b"
+   ],
+   [
+    "dull yellow",
+    "#c7a545"
+   ],
+   [
+    "buckle steel",
+    "#8b9299"
+   ]
+  ],
+  "kit": "a two-handed longsword with a plain steel crossguard and a worn black grip",
+  "variant": "two-handed longsword",
+  "work": "Melee: gladiator, drills longsword guards and footwork and fights for show in the arena",
+  "disposition": "Defiant",
+  "before": "The master of a respected duelling school",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron cuff on each wrist, each with a short end of the same snapped chain hanging from it, and a flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "two-handed longsword",
+  "keepsake": "a small brass duelling-school badge with a plain crossed-swords picture, pinned to one sword belt",
+  "lowerGarment": "fitted faded-black wool wrestling trunks with a frayed hem and a flat waistband"
+ }
+]

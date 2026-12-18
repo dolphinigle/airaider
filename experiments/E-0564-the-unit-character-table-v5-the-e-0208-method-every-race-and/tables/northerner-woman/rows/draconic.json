@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Slavic golden-dragon priestess",
+  "archetypeFamily": "holy saint",
+  "twist": "A tranquil Slavic priestess whose ancient golden dragon speaks through her of mercy and patience.",
+  "personality": "tranquil, merciful, patient, wise",
+  "expression": "a soft, serene smile with calm, half-lowered eyes",
+  "face": "a Slavic face, a grown woman's, with fair, clear skin, high wide cheekbones, a straight nose and full, pale rose lips; tranquil golden-green eyes under long blond lashes; cream-blond hair falling straight past her hips, parted in the centre, its front locks threaded through small gold rings",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips and soft strong thighs, smooth fair skin on her shoulders, arms and sides",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ritual drape with open sides",
+  "clothes": "a floor-length ritual ivory drape hung from a broad ancient gold collar of overlapping dragon scales, its front a firm, opaque, gold-edged panel; shoulders and arms bare, the sides open from ribs to waist, a wide gold scale girdle holding the cloth closed over the hips, a sunrise pink lining showing at the mid-thigh slit, gold upper-arm bands and flat gold sandals",
+  "palette": [
+   [
+    "ritual ivory",
+    "#f8f0dc"
+   ],
+   [
+    "ancient gold",
+    "#b98a24"
+   ],
+   [
+    "sunrise pink",
+    "#f3a79a"
+   ]
+  ],
+  "kit": "a small, ancient golden dragon spirit with long whiskers and worn horns, breathing warm golden light",
+  "variant": "golden elder dragon",
+  "work": "doctor: tends the sick in the infirmary, easing fevers and pain with the dragon's warm breath",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Nordic sea-dragon warrior",
+  "archetypeFamily": "tsundere",
+  "twist": "A fiery-tempered Nordic who quarrels with her sea dragon spirit and cannot bear being without it.",
+  "personality": "hot-tempered, proud, stubborn, loyal, secretly tender",
+  "expression": "a sharp, sidelong glare with blushing cheeks",
+  "face": "a Nordic face, a grown woman's, with fair skin that blushes quickly across the cheeks, a defined jaw, a short straight nose and strongly arched red brows; stormy sea-blue eyes; thick, wavy bright red hair in two long side tails bound with storm purple cord, loose strands over her forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm thighs, fair skin with a rosy flush at the shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale hauberk over a short skirt",
+  "clothes": "a fitted, sleeveless hauberk of glossy blue-green sea scales ending at the hip, shoulder guards edged with upswept fins, a storm purple wool skirt to mid-thigh over dark fitted shorts, a braided foam yellow belt, scaled forearm guards, bare upper arms and tall purple leather boots with foam yellow lacing",
+  "palette": [
+   [
+    "sea scale",
+    "#1f8f9c"
+   ],
+   [
+    "storm purple",
+    "#5a3d8c"
+   ],
+   [
+    "foam yellow",
+    "#eff08f"
+   ]
+  ],
+  "kit": "a sleek, wolf-sized sea dragon spirit with webbed fins and a long tail, breathing a hard jet of sea water",
+  "variant": "sea dragon, water breath",
+  "work": "survival: catches fish and gathers shellfish for the camp's stores with the sea dragon's help",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Slavic ember-dragon idler",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A yawning Slavic whose warm little dragon spirit does most of the work and all the worrying.",
+  "personality": "sleepy, easy-going, good-natured, unbothered",
+  "expression": "a slow, sleepy smile with heavy eyelids",
+  "face": "a Slavic face, a grown woman's, with fair skin and warm pink cheeks, broad soft cheekbones, a slightly upturned nose and full, relaxed lips; sleepy blue eyes with heavy lids; long, loose ash-brown hair in soft, untidy waves to the waist, the ends barely held by a plum ribbon",
+  "body": "voluptuous",
+  "bodyText": "a soft, full figure with a very full bust, a gently rounded waist, wide hips and plush thighs, fair skin with a warm glow on the bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short open lounging robe over a bodice and shorts",
+  "clothes": "a very short lazy peach silk lounging robe with wide, drooping sleeves and a smoke-curl pattern in smoke green along the hem, slipping off one shoulder and loosely belted with a soft smoke green cord, half open over a low-cut plum wine silk bodice and short plum wine shorts, bare legs and flat woven slippers with peach tassels",
+  "palette": [
+   [
+    "lazy peach",
+    "#ffc9a1"
+   ],
+   [
+    "smoke green",
+    "#6c8f82"
+   ],
+   [
+    "plum wine",
+    "#7c2e4d"
+   ]
+  ],
+  "kit": "a round-bellied, cat-sized ember dragon spirit with glowing cheeks and a worried look, breathing soft puffs of fire",
+  "variant": "little ember dragon",
+  "work": "negotiation: brokers goods at the trading counter, patiently waiting until the other side lowers the price",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Nordic iron-dragon road builder",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A patient Nordic road builder who works and fights beside the iron dragon that respects her.",
+  "personality": "patient, hard-working, honest, determined",
+  "expression": "a steady, determined look with a small, honest smile",
+  "face": "a Nordic face, a grown woman's, with ruddy, wind-warmed skin and freckles over the nose and cheeks, a strong square jaw, a straight, broad-bridged nose and thick dark brows; determined grey eyes; dark brown hair in cropped, tousled waves that end above the ears and leave the neck bare",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a firm waist, round hips and strong working arms, ruddy freckled skin on the shoulders and back",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leather halter-gown",
+  "clothes": "a close-fitting, ankle-length halter-gown of hide red leather, high at the throat and laced down both sides with dark cord, shoulders and upper back bare, the skirt split at the front to mid-thigh for walking over dark leather leggings, a broad dragon iron belt with a tusk-shaped buckle, forge yellow stitching along every seam, iron-plated wrist guards and heavy dark boots",
+  "palette": [
+   [
+    "dragon iron",
+    "#3e474d"
+   ],
+   [
+    "forge yellow",
+    "#f0b429"
+   ],
+   [
+    "hide red",
+    "#a0462f"
+   ]
+  ],
+  "kit": "a stocky, mastiff-sized iron dragon spirit with riveted plates and glowing yellow eyes, breathing a blast of steel shards; a short paving mallet",
+  "variant": "iron dragon, steel breath",
+  "work": "athletics: hauls stone, saws timber and stacks logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "orcish"
+ }
+]

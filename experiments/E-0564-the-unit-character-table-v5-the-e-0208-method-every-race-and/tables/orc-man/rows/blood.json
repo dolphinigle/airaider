@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Orc court-anatomist blood mage",
+  "archetypeFamily": "genius scientist",
+  "twist": "A cold, curious orc, once a court anatomist, who studies every battle through his blood magic.",
+  "personality": "brilliant, cold, curious, exact",
+  "expression": "cool, fascinated stare with one brow slightly raised",
+  "face": "a long, narrow adult orc face with ash-green skin, high sharp cheekbones, a straight slim nose, small neat white tusks, long pointed ears, pale pink eyes under thin arched brows, clean-shaven, dark red hair combed back into a smooth low tail",
+  "body": "lean",
+  "bodyText": "tall, lean build with long limbs, tight wiry muscle, a narrow waist and smooth ash-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "court physician's tunic",
+  "clothes": "fitted bone-white court physician's tunic buttoned down one side, high crimson collar, long crimson gloves to above the elbow, narrow grey belt, slim grey trousers, polished grey ankle boots; covered to the throat, cut close along his lean waist",
+  "palette": [
+   [
+    "surgeon bone",
+    "#ebe4d6"
+   ],
+   [
+    "glove crimson",
+    "#b5122b"
+   ],
+   [
+    "instrument grey",
+    "#848b93"
+   ]
+  ],
+  "kit": "floating anatomical diagrams of a heart and veins drawn in glowing crimson light, with a slim steel pointer",
+  "variant": "blood-light diagrams",
+  "work": "Doctor: examines patients and sets broken bones in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Orc heart-warming blood mage",
+  "archetypeFamily": "lecher",
+  "twist": "A hungry-eyed, laughing orc who warms the blood of everyone he flirts with.",
+  "personality": "lustful, merry, bold, generous",
+  "expression": "flushed, open-mouthed grin with hungry, half-lidded eyes",
+  "face": "a broad, handsome adult orc face with warm olive-green skin and flushed cheeks, a wide nose, full lips, thick rounded tusks with a rose-gold ring on one, laughter lines, hungry amber eyes under heavy brows, thick wavy black hair swept back to the nape, a dense short black beard",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with a wide, thick chest, a solid round belly, burly arms and warm olive-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, halter waistcoat with a heart-shaped opening",
+  "clothes": "a midnight-teal velvet halter waistcoat fastened high round the neck with a rose-gold clasp, a large heart-shaped opening edged in rose-gold braid baring the middle of his chest, his back, shoulders and burly arms bare, the waistcoat buttoned snugly over his round belly, loose coral trousers gathered at the ankle, soft teal shoes",
+  "palette": [
+   [
+    "midnight teal",
+    "#1d4a55"
+   ],
+   [
+    "blood coral",
+    "#f0604d"
+   ],
+   [
+    "rose gold",
+    "#dba58c"
+   ]
+  ],
+  "kit": "a curling cloud of warm, glowing crimson mist",
+  "variant": "warm crimson mist",
+  "work": "Roguery: courtier at the Salon, charming guests with flattery and close company"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Orc crimson-whip blood officer",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed orc officer who bends red light into whips and never wrinkles his coat.",
+  "personality": "composed, stylish, confident, sparing with words",
+  "expression": "calm, level gaze with a faint one-sided smile",
+  "face": "a sleek, strong-jawed adult orc face with smooth grey-green skin, a straight high-bridged nose, slim upturned tusks capped in dark steel, sharp straight brows, narrow cool red eyes, clean-shaven, black hair swept back from the forehead with one bold white streak",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with broad square shoulders, a firm chest, a trim waist and smooth grey-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "officer's coat draped as a cape",
+  "clothes": "long slate-violet officer's coat draped over the shoulders with empty sleeves, red cords looped across its front, fitted black shirt with the collar open at the throat and cuffs neatly folded to show his forearms, slate-violet sash, pressed black trousers with a red side cord, tall black boots",
+  "palette": [
+   [
+    "slate violet",
+    "#4d4a70"
+   ],
+   [
+    "shirt black",
+    "#17171b"
+   ],
+   [
+    "cord red",
+    "#d4233b"
+   ]
+  ],
+  "kit": "two long whips of glowing crimson light",
+  "variant": "crimson light whips",
+  "work": "Leadership: steward who assigns the company's duties and drills its recruits"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Orc crimson-spike battle mage",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A ruthless orc battle mage who hardens red magic into spikes and ends wars sooner.",
+  "personality": "ruthless, practical, blunt, steady",
+  "expression": "hard, unblinking stare with a set jaw",
+  "face": "a rugged, square adult orc face with dark olive-green skin, a heavy brow, a broad flat-bridged nose, large blunt ivory tusks, a wide cleft chin with no beard, deep-set hard orange eyes, black hair shaved at the sides and tied in a short knot on top",
+  "body": "bara",
+  "bodyText": "massive bara build with huge shoulders and arms, a deep chest, sculpted abs, thick thighs and dark olive-green skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless riveted plate",
+  "clothes": "sleeveless breastplate of overlapping riveted maroon iron plates, squared maroon shoulder plates over fully bare muscular arms, riveted iron wrist guards, broad plain brown leather belt, sturdy mud-brown trousers, maroon iron knee plates, heavy brown boots",
+  "palette": [
+   [
+    "riveted maroon",
+    "#5a1f2a"
+   ],
+   [
+    "trench brown",
+    "#665443"
+   ],
+   [
+    "spike red",
+    "#e0283a"
+   ]
+  ],
+  "kit": "a cluster of long, floating spikes of hardened crimson light",
+  "variant": "hardened crimson spikes",
+  "work": "Survival: hunts and traps game to feed the company and cures the hides"
+ }
+]

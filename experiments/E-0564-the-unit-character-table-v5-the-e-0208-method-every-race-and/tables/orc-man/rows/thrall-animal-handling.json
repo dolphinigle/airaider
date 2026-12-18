@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Orc bear-keeper thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A growling orc bear keeper who scares the stablemen and gently hand-feeds every orphaned cub.",
+  "personality": "gruff, intimidating, protective, secretly tender",
+  "expression": "a low warning scowl, tusks bared, with soft eyes",
+  "face": "a rugged adult orc face with murky forest-green skin, heavy brutal tusks, a broad flat nose and a thick brow; black undercut with one braided strip along the top, thick black beard; soft golden eyes",
+  "body": "bara",
+  "bodyText": "towering bara build, huge shoulders, heavy pecs and sculpted abs, thick forearms, murky forest-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick moss-green sackcloth pullover smock to the hip, ripped by one great slanting claw tear that lays bare his chest and abs, one long sleeve left and the other torn away at the shoulder, big brown hide patches on the thighs and knees of his thick dusky-grey trousers, dusky-grey rags bound round his hands, bare feet",
+  "palette": [
+   [
+    "moss wool",
+    "#66704e"
+   ],
+   [
+    "hide patch",
+    "#7d5c42"
+   ],
+   [
+    "dusky grey",
+    "#625f5c"
+   ]
+  ],
+  "kit": "a wooden bucket of fish",
+  "variant": "fish bucket",
+  "work": "Animal Handling: feeds and tends the bears at the zoo",
+  "disposition": "Menacing",
+  "before": "A bear keeper who raised orphaned cubs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops over the smock round each shoulder and through each armpit to a ring between his shoulder blades, framing the great tear across his chest, with a weighted iron collar, its front smooth and plain all the way round, and an iron manacle on each wrist joined by a short chain.",
+  "jobPiece": "a wooden bucket of fish",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Orc piglet-farmer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A loud, merry orc piglet farmer who loves his herd and greets every sunrise happily.",
+  "personality": "loud, merry, tireless, affectionate",
+  "expression": "a huge open-mouthed grin with bright eyes",
+  "face": "a round, clean-shaven, handsome adult orc face with rosy-tinged green skin, short wide tusks, a blunt nose and deep laugh lines; bouncy black curls under a frayed straw hat; bright hazel eyes",
+  "body": "bear",
+  "bodyText": "big, heavy bear build, broad chest, solid round belly, thick arms and strong thighs, rosy-tinged green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with crossed braces",
+  "clothes": "a snug mud-brown hide loincloth with scuffed edges, faded-pink checked cloth braces crossed over his bare chest and fastened at the hips, a frayed straw-cream hat with a wide brim, bare belly and thighs, bare muddy feet",
+  "palette": [
+   [
+    "faded pink check",
+    "#c48d8a"
+   ],
+   [
+    "mud brown",
+    "#664b38"
+   ],
+   [
+    "straw cream",
+    "#d8c9a6"
+   ]
+  ],
+  "kit": "a wooden feed pail of grain and peelings",
+  "variant": "feed pail",
+  "work": "Animal Handling: feeds and washes the pigs in the livestock barn",
+  "disposition": "Cheerful survivor",
+  "before": "A piglet farmer with a large, happy herd",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thick cuff of wound rope sits snugly round each wrist, the two cuffs not joined.",
+  "jobPiece": "a wooden feed pail of grain and peelings",
+  "keepsake": "",
+  "lowerGarment": "a snug mud-brown hide loincloth with scuffed edges"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Orc dairyman thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kindly orc dairyman who milks his cows before dawn and likes his peaceful barn.",
+  "personality": "kind, patient, contented, dependable",
+  "expression": "a warm, easy closed-mouth smile",
+  "face": "a broad, open adult orc face with light meadow-green skin, blunt friendly tusks, a strong rounded jaw, clean-shaven, and thick straight brows; straight straw-brown hair cut to the ears; soft blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, wide sloping shoulders, powerful forearms, light meadow-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long blue-grey smock to the knees, splashed with milk, gathered at the yoke and rounded out by his chest and belly, with deep sagging pockets and sleeves pushed up to the elbows, loose barn-brown trousers, old cloth shoes stuffed with straw",
+  "palette": [
+   [
+    "blue grey",
+    "#8594a0"
+   ],
+   [
+    "straw",
+    "#c9b37c"
+   ],
+   [
+    "barn brown",
+    "#6a4c3b"
+   ]
+  ],
+  "kit": "a wooden milk pail",
+  "variant": "milk pail",
+  "work": "Animal Handling: milks and grooms the dairy cows in the livestock barn",
+  "disposition": "Content in slavery",
+  "before": "A village dairyman with a small herd",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden milk pail",
+  "keepsake": "a small brass cowbell on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Orc chariot-horse trainer thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A hollow orc chariot-horse trainer who lost everything and brushes the horses without hope.",
+  "personality": "weary, bitter, quiet, gentle with horses",
+  "expression": "a blank, tired stare with lowered eyes",
+  "face": "a lean, handsome adult orc face with pale grey-sage skin, plain medium tusks, hollow cheeks, a long straight nose and shadows under the eyes; lank dark-red hair falling over his cheeks, dark-red stubble; dull green eyes",
+  "body": "hunk",
+  "bodyText": "well-muscled hunk build, firm chest, trim waist, strong bare arms and a rider's thighs, pale grey-sage skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull-chestnut sleeveless jerkin of coarse cloth, fitted close to the chest and waist and tied shut with straw rope, bare arms, close stable-grey riding breeches worn thin at the inner thighs, grey cloth wraps round his calves and feet",
+  "palette": [
+   [
+    "dull chestnut",
+    "#75503f"
+   ],
+   [
+    "stable grey",
+    "#87847d"
+   ],
+   [
+    "faded violet",
+    "#6c617e"
+   ]
+  ],
+  "kit": "a wooden horse brush with stiff bristles",
+  "variant": "horse brush",
+  "work": "Animal Handling: brushes and feeds the horses in the stable",
+  "disposition": "Broken will",
+  "before": "A chariot-horse trainer who lost his whole stable",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are loosely tied together with rough rope, a long slack length between them, and he wears a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden horse brush with stiff bristles",
+  "keepsake": "a faded violet racing ribbon tied round his upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Orc hunt-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud orc god of the hunt who commands the zoo's beasts and expects mortal reverence.",
+  "personality": "proud, commanding, solemn, fearless",
+  "expression": "a calm, imperious look down the nose",
+  "face": "a majestic, ageless adult orc face with luminous malachite-green skin, tall tusks ringed in bronze, high sharp cheekbones, a strong arched nose and a smooth shaven jaw; floor-length moss-black hair with dark green feathers woven in; glowing white-gold eyes",
+  "body": "bara",
+  "bodyText": "immense bara build, vast shoulders, deep chest, sharply sculpted abs and powerful thighs, luminous malachite-green skin",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, feathered mantle",
+  "clothes": "a tattered deep-green feathered mantle, broad at the shoulders and ragged at the calf-length hem, open over his bare chest and abs, a low belt of tarnished bronze plates, fitted tan deerskin trousers scuffed at the knees, bare feet",
+  "palette": [
+   [
+    "deep green",
+    "#35604a"
+   ],
+   [
+    "deerskin",
+    "#a97e56"
+   ],
+   [
+    "tarnished bronze",
+    "#8a7040"
+   ]
+  ],
+  "kit": "a curved beast-call whistle carved from horn",
+  "variant": "horn beast-call",
+  "work": "Animal Handling: calls, calms and feeds the strange beasts at the zoo",
+  "disposition": "Captured noble",
+  "before": "A forest god of the hunt worshipped by orc clans",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff closes round each wrist, the two joined by a short chain, and a broad flat iron collar sits at his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a curved beast-call whistle carved from horn",
+  "keepsake": ""
+ }
+]

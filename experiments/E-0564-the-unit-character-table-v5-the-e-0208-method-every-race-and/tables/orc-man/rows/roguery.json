@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Orc velvet-robed courtier",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large, soft-spoken orc courtier who holds lonely hands and never rushes anyone.",
+  "personality": "gentle, patient, attentive, warm",
+  "expression": "soft, sleepy-eyed smile",
+  "face": "soft sage-green skin, a broad kind adult face with full cheeks and a wide flat nose, thick blunt ivory tusks, curly brown hair to the shoulders, a full, soft brown beard, warm hazel eyes under heavy relaxed brows, long pointed ears",
+  "body": "bear",
+  "bodyText": "huge, heavy bear build with a thick chest, round solid belly, wide shoulders and big soft arms, soft sage-green skin",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long velvet house robe",
+  "clothes": "loose floor-length cream velvet house robe with a wide quilted cocoa-brown collar and deep turned-back cuffs, wrapped closed with a broad dusty-blue sash, loose cocoa trousers beneath, dusty-blue satin slippers; only the throat and hands show",
+  "palette": [
+   [
+    "velvet cream",
+    "#f1e3cc"
+   ],
+   [
+    "cocoa",
+    "#5e4033"
+   ],
+   [
+    "dusty blue",
+    "#89a5c2"
+   ]
+  ],
+  "kit": "a round wooden tea tray with a stout clay teapot and two cups",
+  "variant": "tea tray",
+  "work": "Roguery: Salon courtier who keeps lonely guests company over tea"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Orc flower-arranging courtier",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined orc who arranges flowers for the Salon and speaks only of beautiful things.",
+  "personality": "refined, romantic, sensitive, particular",
+  "expression": "dreamy, admiring half-smile",
+  "face": "pale jade-green skin, a handsome adult face with high cheekbones, a straight nose and a strong clean-shaven jaw, slim polished tusks with pearl-white tips, rose-pink hair in soft waves to the collar, long-lashed lavender eyes, pointed ears with small silver drop earrings",
+  "body": "hunk",
+  "bodyText": "well-built hunk with a defined chest, flat toned stomach and strong shoulders, smooth-toned pale jade-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer silk blouse",
+  "clothes": "sheer lilac silk blouse with full gathered sleeves, open down the chest to the waist, tucked into high-waisted ivory trousers with a pressed crease, a narrow stem-green silk sash, soft ivory shoes; the bare chest shows and the arms show faintly through the silk",
+  "palette": [
+   [
+    "lilac",
+    "#c4a1e0"
+   ],
+   [
+    "ivory",
+    "#fbf4e2"
+   ],
+   [
+    "stem green",
+    "#3c6b40"
+   ]
+  ],
+  "kit": "a low vase of arranged irises and white blossom, and a lilac silk folding fan",
+  "variant": "flower arrangement",
+  "work": "Roguery: Salon courtier who dresses the rooms with flowers and charms guests with graceful talk"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Orc gold-chained Salon beauty",
+  "archetypeFamily": "narcissist",
+  "twist": "A gorgeous, lazy orc who lets guests admire his chest and never tires of compliments.",
+  "personality": "vain, lazy, confident, flirtatious",
+  "expression": "lazy, self-satisfied smirk",
+  "face": "glossy dark jade-green skin, a strikingly handsome adult face with a chiselled square jaw, full lips and sharp arched brows, strong curved tusks capped in gold, glossy black hair in a high ponytail that falls to the knees, heavy-lidded gold eyes lined in dark kohl, long pointed ears with gold hoops",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge sculpted chest, sharply cut abs, thick arms and powerful thighs, glossy dark jade-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gold body-chain harness with a loincloth",
+  "clothes": "fine gold body-chain harness draped over a bare torso, short fitted amethyst silk-wool loincloth on a jewelled gold hip belt with nothing hanging from it, wide gold upper-arm bands, midnight-blue sandals with straps wrapped up to the thighs; chest, abs, back and hips bare",
+  "palette": [
+   [
+    "amethyst",
+    "#9a3fc0"
+   ],
+   [
+    "rich gold",
+    "#e6b422"
+   ],
+   [
+    "midnight",
+    "#1b1c3b"
+   ]
+  ],
+  "kit": "a round gold-framed hand mirror",
+  "variant": "hand mirror",
+  "work": "Roguery: Salon courtier, the star beauty whom guests come to admire and flatter",
+  "lowerGarment": "short fitted amethyst silk-wool loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Orc ballroom dance partner",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly orc who dances with the guests nobody asks and makes them laugh.",
+  "personality": "friendly, considerate, cheerful, easy-going",
+  "expression": "open, dimpled grin",
+  "face": "light olive-green skin, a round friendly adult face with dimpled cheeks and a broad rounded nose, small neat tusks, neat wavy dark blond hair combed off the forehead, a short trimmed dark blond beard, bright blue eyes with laugh lines, short pointed ears",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, sturdy legs and a broad back, light olive-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "waistcoat and shirt straining over the belly",
+  "clothes": "tangerine wool waistcoat with its buttons straining over the round belly, soft powder-blue shirt tight on the arms with sleeves rolled to the elbow, powder-blue neckcloth, fitted cocoa-plum trousers, polished cocoa-plum dancing shoes; forearms bare",
+  "palette": [
+   [
+    "tangerine",
+    "#f09a4a"
+   ],
+   [
+    "powder blue",
+    "#a9cbe8"
+   ],
+   [
+    "cocoa plum",
+    "#5a3248"
+   ]
+  ],
+  "kit": "no tool, only open hands for partner dancing and a folded powder-blue handkerchief",
+  "variant": "partner dancing",
+  "work": "Roguery: Salon courtier who partners shy guests in the evening dances"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Orc board-game courtier",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet orc who plays board games with noble guests and listens without any judgement.",
+  "personality": "quiet, composed, observant, discreet",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "forest-green skin, a long, stern, handsome adult face with a strong straight nose, hollow cheeks and a clean-shaven jaw, medium straight tusks each ringed with a thin jade band, sleek black hair pulled into a high knot, calm dark green eyes under straight black brows, long pointed ears",
+  "body": "bara",
+  "bodyText": "towering bara build with a broad heavy chest, sculpted abs, a firm waist and one thick bare arm, forest-green skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-sleeved fitted silk top with close trousers",
+  "clothes": "high-necked sea-blue silk top fitted close to every muscle, one long sleeve and the other arm bare from the shoulder, jade clasps down one side, close sea-blue trousers, knotted persimmon cords at the waist and wrist, flat black cloth shoes",
+  "palette": [
+   [
+    "sea-blue silk",
+    "#1f4f78"
+   ],
+   [
+    "jade",
+    "#3fa67c"
+   ],
+   [
+    "persimmon cord",
+    "#f08a4b"
+   ]
+  ],
+  "kit": "two lidded wooden bowls of black and white game stones and a small wooden game board",
+  "variant": "game stones",
+  "work": "Roguery: Salon courtier who plays board games with noble guests and hears their troubles"
+ }
+]

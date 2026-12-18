@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Wolfkin siege crossbow hand",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumpy wolfkin siege hand who hauls the heaviest crossbow and complains that nobody else aims properly.",
+  "personality": "gruff, blunt, hard-working, dependable",
+  "expression": "a heavy scowl, one corner of the mouth pulled down",
+  "face": "a handsome, mature adult face with weathered tan skin, a broad square jaw, full cheeks, a strong straight nose and thick dark brows; short, rough-cropped dark hair grizzled with grey, pushed up by a red-brown bandana; grizzled dark grey wolf ears; scowling steel-grey eyes",
+  "body": "thick",
+  "bodyText": "heavy-set and soft over real strength, a round belly, broad shoulders, thick arms, broad hips and thighs; weathered tan skin; a bushy grizzled grey wolf tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strained work jersey with apron",
+  "clothes": "a sea-green boiled-wool jersey stretched snug over her belly and upper arms, sleeves shoved up to the elbows, a wide red-brown leather belt, a short yellow oilcloth apron tied at the waist, close red-brown wool trousers and heavy red-brown boots; only her forearms and throat show",
+  "palette": [
+   [
+    "boiled green wool",
+    "#508278"
+   ],
+   [
+    "oilcloth yellow",
+    "#cdaf37"
+   ],
+   [
+    "red brown",
+    "#6e372d"
+   ]
+  ],
+  "kit": "a massive windlass-drawn siege crossbow with a thick wooden stock and iron cranks, and a stout leather case of heavy bolts",
+  "variant": "windlass siege crossbow",
+  "work": "Smithing: forges steel crossbow limbs and bolt heads at the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Wolfkin rearguard crossbow sergeant",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered wolfkin sergeant who covers her squad's retreat and denies staying behind for them.",
+  "personality": "hot-tempered, proud, brave, secretly caring",
+  "expression": "an indignant frown with a faint blush",
+  "face": "a pretty, sharp adult face with fair skin, a pointed chin, high cheekbones flushed pink, arched dark pink brows and a small upturned nose; dark pink hair parted in the middle and worn in two low braids over the front of her shoulders; upright grey-brown wolf ears; flashing amber eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm legs and a straight soldier's back; smooth fair skin; a full grey-brown wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry sergeant's coat",
+  "clothes": "a fitted raspberry wool sergeant's coat buttoned to the throat and cut short at the hip, light grey standing collar and cuffs, a dark brown leather waist belt, a short raspberry skirt split at one side over dark brown shorts, and light grey buttoned gaiters over dark brown boots; a band of bare thigh shows",
+  "palette": [
+   [
+    "raspberry",
+    "#b32752"
+   ],
+   [
+    "light grey",
+    "#c5c8cc"
+   ],
+   [
+    "dark brown",
+    "#46322a"
+   ]
+  ],
+  "kit": "a sturdy steel-armed service crossbow with a plain dark wood stock, and a dark brown belt quiver of grey-fletched bolts",
+  "variant": "steel-armed service crossbow",
+  "work": "Tailoring: sews and mends the company's coats at the needle table"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Wolfkin border-war widow",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sorrowful wolfkin widow of the border war whose crossbow guards the bridge where it ended.",
+  "personality": "sorrowful, gentle, steadfast, quiet",
+  "expression": "a soft, sad gaze with lips gently closed",
+  "face": "a beautiful, mature adult face with olive skin, a long oval shape, a high-bridged nose, full lips, long dark lashes and a small beauty spot below one eye; long dark brown hair in loose waves down her back, half covered behind by a pale mauve lace veil; black-brown wolf ears clear of the lace; sad violet eyes",
+  "body": "voluptuous",
+  "bodyText": "a tall, very full figure with a very full bust, wide hips and soft strong thighs, rounded shoulders and a smooth back; warm olive skin; a long, silky black-brown wolf tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a deep neckline and bare back",
+  "clothes": "a floor-length dark grey wool mourning gown with a boned bodice, a deep square neckline edged in pale mauve lace, long close sleeves, an open back crossed with pale mauve laces down to the waist, a full plain skirt and a tarnished silver chain belt; her collarbones, cleavage and back show",
+  "palette": [
+   [
+    "mourning grey",
+    "#4d4f57"
+   ],
+   [
+    "pale mauve",
+    "#c2aebf"
+   ],
+   [
+    "tarnished silver",
+    "#8f9290"
+   ]
+  ],
+  "kit": "an old, slender latch crossbow of dark wood with worn silver vine inlay, and a narrow grey leather bolt case",
+  "variant": "silver-inlaid latch crossbow",
+  "work": "Nature: grows white flowers and winter vegetables in the garden beds"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Wolfkin repeating-crossbow quickshot",
+  "archetypeFamily": "genki",
+  "twist": "A spirited wolfkin who fires her pump-fast repeating crossbow and counts each hit out loud.",
+  "personality": "spirited, loud, tireless, friendly",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a lively adult face with light tan skin, defined cheekbones, a slim jaw, a wide mouth and a light dusting of freckles over a straight nose; short, feathery mint-green hair with one springy cowlick at the crown; tall white wolf ears; wide, bright orange eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a modest bust and light muscle in the arms and thighs; light tan skin; a fluffy white wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted side-laced jump-dress",
+  "clothes": "a close-fitted sleeveless white quilted jump-dress with a high collar and built-in short legs under a brief flared hem, lime piping along every seam, orange laces up both sides, a slim orange leather belt, lime-and-white striped stockings to above the knee and soft white ankle boots; her arms and a band of thigh show",
+  "palette": [
+   [
+    "white quilt",
+    "#f8faf5"
+   ],
+   [
+    "lime",
+    "#8ed13f"
+   ],
+   [
+    "orange",
+    "#f5923b"
+   ]
+  ],
+  "kit": "a light lever-action repeating crossbow with a wooden box magazine on top, and an orange belt pouch of short bolts",
+  "variant": "lever-action repeating crossbow",
+  "work": "Alchemy: stirs and bottles lamp oils and soaps at the alchemy bench"
+ }
+]

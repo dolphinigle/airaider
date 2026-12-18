@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Nordic tundra dart hunter",
+  "archetypeFamily": "dandere",
+  "twist": "A hushed Nordic tundra hunter who flings long darts with a carved thrower and seldom speaks.",
+  "personality": "quiet, shy, patient, observant, gentle",
+  "expression": "a timid sideways glance with a small closed-mouth smile",
+  "face": "a Nordic face, adult and fine-boned, with pale skin, a pink-tipped straight nose and pink cheeks, high wide cheekbones, a soft narrow mouth, timid pale blue eyes under light lashes, fine silvery-blond hair parted in the middle into two small thin braids with loose wisps at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders, pale cool-toned skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter furs",
+  "clothes": "an oversized tundra-white fur parka to mid-thigh with a deep hood worn down and wide sleeves, cloudberry-orange woven trim at hem and cuffs, loose padded seal-grey trousers tucked into soft white fur boots, seal-grey mittens hanging on a cord; only her face and neck show",
+  "palette": [
+   [
+    "tundra white",
+    "#eceae2"
+   ],
+   [
+    "seal grey",
+    "#596068"
+   ],
+   [
+    "cloudberry",
+    "#f0a04b"
+   ]
+  ],
+  "kit": "a carved bone dart-thrower with a hooked end, and a seal-hide quiver of long feathered darts",
+  "variant": "dart-thrower",
+  "work": "animal handling: feeds and grooms the sled dogs in the kennels",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Slavic chain-hammer thrower",
+  "archetypeFamily": "genki",
+  "twist": "A roaring, happy Slavic who spins an iron hammer on its chain and lets it fly.",
+  "personality": "loud, cheerful, tireless, generous, fearless",
+  "expression": "a huge open-mouthed grin, eyes bright",
+  "face": "a Slavic face, adult and broad, with fair ruddy skin, flushed round cheekbones, a firm square jaw, a short upturned nose, a slight gap between her front teeth, thick straight brows, lively bright blue eyes, thick brown-blond hair pulled up into a big bouncing topknot with loose strands at the neck",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, powerful round shoulders and strong forearms, a firm stomach, strong thighs, fair skin reddened by wind",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "sideless tabard over shorts",
+  "clothes": "a thigh-length hide-tan tabard painted with festival-red running-wolf bands, fully open down both sides over a snug glacier-green chest band, held by a broad red throwing belt, close hide shorts, grey fur wraps on the shins over flat leather boots, a bone-bead necklace; bare arms, sides and thighs",
+  "palette": [
+   [
+    "hide tan",
+    "#c99f6b"
+   ],
+   [
+    "festival red",
+    "#e5382e"
+   ],
+   [
+    "glacier green",
+    "#5ec4a8"
+   ]
+  ],
+  "kit": "a heavy iron ball-hammer on a long throwing chain with a leather-wrapped grip ring",
+  "variant": "chain throwing hammer",
+  "work": "mining: breaks loose stone and hauls the full ore carts out of the mine",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Slavic silver-horn envoy",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Slavic imperial envoy who carries a silver horn that fires crystal darts at her enemies.",
+  "personality": "proud, refined, demanding, brave, honourable",
+  "expression": "chin high, a cool disdainful look with a faint superior smile",
+  "face": "a Slavic face, adult and aristocratic, with porcelain-fair skin, high sculpted cheekbones, a slim high-bridged aquiline nose, full rose lips, thin arched brows, heavy-lidded disdainful blue eyes, dark brown hair smoothed back and gathered low in a pearl-studded net, crystal drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips, soft strong thighs, a smooth porcelain-fair back and shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cropped keyhole court jacket with wide trousers",
+  "clothes": "a cropped midnight-blue velvet court jacket ending just below the bust, with a high silver-embroidered collar, a keyhole opening over the cleavage and long sleeves belled at the wrist, a bare waist crossed by one fine string of crystal beads, very wide high-waisted midnight velvet trousers with silver braid down the outer seams, and silver heeled shoes",
+  "palette": [
+   [
+    "velvet midnight",
+    "#1c2460"
+   ],
+   [
+    "crystal",
+    "#d6eef5"
+   ],
+   [
+    "silver",
+    "#b3b3b8"
+   ]
+  ],
+  "kit": "a curved silver hunting horn, enchanted to fire crystal darts from its bell, with a slim velvet case of spare darts",
+  "variant": "dart-firing horn",
+  "work": "artistry: plays horn solos and court airs for the evening audience",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Nordic chain-shot siege-breaker",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky Nordic siege-breaker who hurls whirling chain-shot and whoops when walls crumble.",
+  "personality": "cocky, rowdy, daring, stubborn, loyal to her crew",
+  "expression": "a brash lopsided smirk with one eyebrow raised",
+  "face": "a Nordic face, adult and bold, with fair skin thickly freckled across the cheeks and nose, a strong straight nose, broad cheekbones, a wide mouth, a pointed chin, brash green eyes with sharp dark-copper brows, wavy blood-orange hair to the shoulders pushed back under a bronze-scaled headband, small bronze hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm upper arms, fair skin with freckled shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale half-armour",
+  "clothes": "a hot-bronze scaled breastplate and large overlapping scaled shoulder plates over a sleeveless black-pine quilted vest, a broad bronze-buckled belt, wide sulphur-yellow hide trousers gathered into heavy black-pine boots, thick fingerless hide gloves; bare arms",
+  "palette": [
+   [
+    "hot bronze",
+    "#cc7a2e"
+   ],
+   [
+    "black pine",
+    "#17302a"
+   ],
+   [
+    "sulphur yellow",
+    "#e8e04a"
+   ]
+  ],
+  "kit": "hand-thrown chain-shot, pairs of fist-sized iron balls joined by a short heavy chain, with spare pairs hooked on her belt",
+  "variant": "hand-thrown chain-shot",
+  "work": "smithing: casts iron shot and forges heavy chain links at the forge",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "European rearguard musketeer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sardonic European musketeer who mocks king and cardinal and always takes the rearguard.",
+  "personality": "sardonic, brave, worldly, stubborn, secretly loyal",
+  "expression": "a crooked, knowing half-smile under one raised brow",
+  "face": "a handsome European face with fair skin, a long straight nose, strong cheekbones and faint laugh lines, heavy-lidded hazel eyes, thick dark brown curls to the shoulders, a neat moustache and a short pointed beard",
+  "body": "bara",
+  "bodyText": "very broad shoulders, a massive chest, thick arms and sculpted abs, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "musketeer tabard coat, infantry",
+  "clothes": "a musketeer-blue tabard-cut coat with split hanging sleeves and silver braid edging, fitted across the huge chest and belted at the waist, a wide lace-white collar and deep lace cuffs, dark blue breeches, brown bucket-top boots, and a wide blue felt hat with a maroon plume sweeping low to the back",
+  "palette": [
+   [
+    "musketeer blue",
+    "#3157b0"
+   ],
+   [
+    "lace white",
+    "#f6f3ea"
+   ],
+   [
+    "plume maroon",
+    "#6f1d32"
+   ]
+  ],
+  "kit": "a long matchlock musket with a dark walnut stock, and a leather bandolier of small wooden powder flasks",
+  "variant": "long matchlock musket",
+  "work": "alchemy: boils soap and mixes healing salves in the alchemist's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Roman siege gunner",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical Roman siege gunner who spends powder carefully and lives without any regret.",
+  "personality": "practical, decisive, unsentimental, disciplined",
+  "expression": "a level, measuring stare with a firm, closed mouth",
+  "face": "a strong Roman face with fair skin, a high-bridged aquiline nose, a square clean-shaven jaw and a cleft chin, deep-set cool grey eyes under straight black brows, black hair in a short, severe crop",
+  "body": "hunk",
+  "bodyText": "a firm, muscular build with a full chest, a trim waist and strong corded forearms, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "blackened half-cuirass over a buff coat",
+  "clothes": "a plain blackened steel half-cuirass strapped tight over a dull red thick leather buff coat, the coat knee-length and split for walking, its sleeves turned back to the elbow over bare forearms, one small black shoulder plate, a wide powder-buff belt, powder-buff breeches and plain black greaves over sturdy boots",
+  "palette": [
+   [
+    "dull red",
+    "#9a3b32"
+   ],
+   [
+    "black cuirass",
+    "#2b2e33"
+   ],
+   [
+    "powder buff",
+    "#d7bd8b"
+   ]
+  ],
+  "kit": "a short, thick-barrelled bronze hand cannon on a plain wooden stock, with a capped powder horn and a pouch of iron shot",
+  "variant": "bronze hand cannon",
+  "work": "leadership: drills new recruits as the company's drill trainer",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "European twin-pistol duelling star",
+  "archetypeFamily": "showman",
+  "twist": "A swaggering European duelling celebrity who fights with twin pistols and proudly announces every shot.",
+  "personality": "flamboyant, confident, charming, competitive",
+  "expression": "a dazzling, cocky grin with one brow lifted",
+  "face": "a striking European face with fair skin, high cheekbones, a slim straight nose and a sharp jaw, bright hazel eyes with dark lashes, glossy black hair in a long tail tied with a ruby-pink ribbon, a thin black moustache waxed to points",
+  "body": "hunk",
+  "bodyText": "a lean-waisted muscular build with a full, firm chest, defined abs and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, duellist's frock jacket",
+  "clothes": "a fitted emerald velvet frock jacket worn wide open over a bare chest and abs, cut away to the waist in front with short tails only at the back, ruby-pink silk lining, big white ruffled cuffs, a loose white lace cravat at the bare throat, tight white wool breeches, a slim black belt with nothing hanging from it, and polished black knee boots",
+  "palette": [
+   [
+    "pistol emerald",
+    "#0f8f5c"
+   ],
+   [
+    "ruffle white",
+    "#fcfaf3"
+   ],
+   [
+    "ruby pink",
+    "#d63a6a"
+   ]
+  ],
+  "kit": "a matched pair of long silver-mounted flintlock pistols with engraved barrels and curved ebony grips",
+  "variant": "twin flintlock pistols",
+  "work": "roguery: charms and entertains noble guests as a courtier of the Salon",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "tight white wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "European blunderbuss artilleryman",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A sleepy European artilleryman who yawns through drills and fires his blunderbuss with lazy perfection.",
+  "personality": "sleepy, easy-going, unbothered, quietly skilled",
+  "expression": "half-lidded eyes and a slow, drowsy smile",
+  "face": "a broad, friendly European face with fair skin and rosy cheeks, a wide blunt nose, full lips and a heavy rounded jaw under scruffy chestnut stubble, sleepy green eyes, bed-tousled chestnut hair sticking up on one side",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick arms and thighs, fair rosy skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "rumpled artillery jacket with a silk sash",
+  "clothes": "a rumpled drowsy-lavender artillery jacket buttoned crookedly over the big round belly, its gun-brown collar hanging unbuttoned at the throat and its sleeves pushed up the thick forearms, a loose orange silk sash with a woven paw-and-diamond pattern and two small brass bells, roomy gun-brown trousers tucked into slouched soft boots",
+  "palette": [
+   [
+    "drowsy lavender",
+    "#a99ad2"
+   ],
+   [
+    "sash orange",
+    "#eb9346"
+   ],
+   [
+    "gun brown",
+    "#543d31"
+   ]
+  ],
+  "kit": "a squat, wide-mouthed brass blunderbuss with a worn brown stock, and a fat leather shot pouch",
+  "variant": "wide-mouthed blunderbuss",
+  "work": "cooking: tends the slow stew pots and serves supper in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

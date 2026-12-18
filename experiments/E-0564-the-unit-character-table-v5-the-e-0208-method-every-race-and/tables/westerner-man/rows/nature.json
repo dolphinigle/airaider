@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "European tulip botanist",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant European botanist who breeds new tulips in his hothouse and explains every seedling eagerly.",
+  "personality": "brilliant, curious, eager, talkative",
+  "expression": "bright-eyed, eager half-smile",
+  "face": "a European face with pale skin, a long straight nose, high cheekbones and a narrow clean-shaven jaw; messy chin-length black waves tucked behind one ear; vivid green eyes under straight dark brows",
+  "body": "lean",
+  "bodyText": "tall lean build, pale skin, light wiry muscle, long arms and fine-fingered hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "garden scholar's coat",
+  "clothes": "long fern-green garden scholar's coat, belted at the waist and loose to the shins, with deep tool pockets and turned-back parchment linen cuffs, a soft tulip-pink cravat, parchment linen shirt, straight fern-green trousers and laced ankle boots; only his face and hands show",
+  "palette": [
+   [
+    "fern green",
+    "#4f7f45"
+   ],
+   [
+    "tulip pink",
+    "#e58fa8"
+   ],
+   [
+    "parchment",
+    "#efe3c4"
+   ]
+  ],
+  "kit": "a small folding grafting knife and a shallow wooden tray of sprouting tulip bulbs",
+  "variant": "grafting knife",
+  "work": "Nature: breeds and raises flower bulbs for the garden",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Roman olive grove keeper",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick Roman who longs for his own olive grove and tends the company's trees kindly.",
+  "personality": "kind, homesick, modest, dependable",
+  "expression": "soft, wistful smile",
+  "face": "a Roman face with fair, sun-flushed skin, a strong high-bridged nose, a broad jaw and warm creased eyes; short dark brown curls and a short dark beard; hazel eyes under heavy brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, fair skin sun-flushed over the shoulders, thick bare arms, heavy chest and sturdy thighs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, open chest",
+  "clothes": "sleeveless chalk-white linen shirt open to the waist over his bare chest and round belly, its ends tucked into snug olive wool breeches, a plain terracotta leather belt with nothing hanging from it, terracotta calf wraps and sturdy sandals",
+  "palette": [
+   [
+    "olive",
+    "#7d7a35"
+   ],
+   [
+    "chalk white",
+    "#f1ede0"
+   ],
+   [
+    "terracotta",
+    "#b9603f"
+   ]
+  ],
+  "kit": "a long-handled wooden olive rake and a round woven harvest basket of olives",
+  "variant": "olive rake",
+  "work": "Nature: prunes and harvests the orchard trees on the farm",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "snug olive wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "European kitchen gardener",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly European who keeps the walled kitchen garden and shares his peas with every neighbour.",
+  "personality": "friendly, generous, cheerful, easy-going",
+  "expression": "open, easy smile",
+  "face": "a European face with fair skin, freckles over a straight, slightly upturned nose, a square clean-shaven jaw and dimpled cheeks; a honey-brown side-parted crop; clear blue eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms, fair skin freckled over the forearms and shoulders",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted shirt straining over the arms",
+  "clothes": "tight sage wool shirt with silver leaf stitching along the collar and shoulders, its sleeves pushed up over thick forearms, tucked into fitted cream wool trousers, a slim sage belt with a silver leaf clasp and nothing hanging from it, soft sage ankle boots",
+  "palette": [
+   [
+    "sage",
+    "#9db38a"
+   ],
+   [
+    "cream",
+    "#f4ead0"
+   ],
+   [
+    "silver leaf",
+    "#b8c2bd"
+   ]
+  ],
+  "kit": "a garden spade with a smooth ash handle and a willow basket full of pea pods",
+  "variant": "garden spade",
+  "work": "Nature: digs, plants and picks the vegetable beds in the garden",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven",
+  "lowerGarment": "fitted cream wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "European hop grower",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued European hop grower who scoffs at lords and pays his pickers more than fairly.",
+  "personality": "sharp-tongued, cynical, fair-minded, stubborn",
+  "expression": "dry smirk, one brow raised",
+  "face": "a handsome mature European face with fair, lined skin, a hawkish nose, lean cheeks and a firm chin; iron-grey hair swept back, a trimmed iron-grey moustache; cool grey eyes with deep crow's feet",
+  "body": "mature",
+  "bodyText": "fit mature build, broad shoulders, firm chest and trim waist, fair weathered skin, strong corded forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long field coat",
+  "clothes": "long bottle-brown waxed field coat to the calves with a short shoulder cape, a loose hop-yellow waistcoat over a dull blue linen shirt buttoned to the collar, roomy dull blue trousers, scuffed brown boots and a battered wide-brimmed, low-crowned brown hat",
+  "palette": [
+   [
+    "bottle brown",
+    "#4b3b2a"
+   ],
+   [
+    "hop yellow",
+    "#c9c34a"
+   ],
+   [
+    "dull blue",
+    "#58718a"
+   ]
+  ],
+  "kit": "a curved iron hop-picking hook on a shoulder-high pole and a tall sackcloth sack of green hops",
+  "variant": "hop-picking hook",
+  "work": "Nature: grows and harvests the hop vines on the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Roman pomegranate grower",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Roman pomegranate grower who turns every harvest fair into his own cheerful performance.",
+  "personality": "charming, confident, cheerful, theatrical",
+  "expression": "dazzling, confident grin",
+  "face": "a Roman face with fair, glowing skin, a straight classical nose, full lips, a clean-shaven chiselled jaw and high cheekbones; glossy black curls to the nape; sparkling green eyes with thick dark lashes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, defined chest and abs, round shoulders, strong legs, fair skin with a warm glow",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short sarong",
+  "clothes": "bare chest, a short garnet silk sarong wrapped low on the hips and knotted at one side, ending mid-thigh with a warm ivory border, broad gold armlets on both upper arms, a thin gold anklet and strapped ivory leather sandals; chest, belly and legs bare",
+  "palette": [
+   [
+    "garnet",
+    "#8e1f3a"
+   ],
+   [
+    "gold",
+    "#d9a832"
+   ],
+   [
+    "warm ivory",
+    "#f3e2c0"
+   ]
+  ],
+  "kit": "a small curved pruning sickle and a slatted wooden crate of ripe pomegranates",
+  "variant": "pruning sickle",
+  "work": "Nature: grows and picks the pomegranate trees on the farm",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

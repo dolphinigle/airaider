@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Nordic celebrity gown maker",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated Nordic gown maker who models her own work and makes every client feel famous.",
+  "personality": "glamorous, confident, generous, charming",
+  "expression": "a dazzling, confident smile",
+  "face": "a Nordic face with fair, luminous skin, broad high cheekbones, a straight fine nose and full ruby-painted lips; sparkling blue eyes under arched brows; champagne-blond hair in sculpted waves to the shoulder",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a clear waist, wide hips and soft strong thighs; fair, smooth skin on her shoulders and neck",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corseted trumpet gown",
+  "clothes": "a floor-length trumpet gown of silver-lilac brocade, corseted and moulded close to the knee, then flaring into a hem lined with ruby silk; a sweetheart neckline edged with pearls, long fitted sleeves, ruby lacing down the back, bare collarbones",
+  "palette": [
+   [
+    "silver lilac",
+    "#b9aed6"
+   ],
+   [
+    "ruby",
+    "#b01238"
+   ],
+   [
+    "pearl",
+    "#f2eee9"
+   ]
+  ],
+  "kit": "long silver dressmaking shears and a ruby velvet pincushion full of pearl-headed gown pins",
+  "variant": "shears and gown pins",
+  "work": "Tailoring: cuts, pins and fits fine gowns at the tailor's",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Slavic fur-hat maker",
+  "archetypeFamily": "tsundere",
+  "twist": "A snappish Slavic fur-hat maker who calls every customer hopeless and fits each hat perfectly.",
+  "personality": "snappish, proud, exacting, secretly caring",
+  "expression": "a cross little frown with a blush on her cheeks",
+  "face": "a Slavic face with pale skin quick to blush, high wide cheekbones, a small straight nose and a pointed adult jaw; narrow icy blue eyes; silver-blond hair in a sleek chin-length bob with a blunt fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; pale, cool-toned skin on her neck and hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "hatter's fitted frogged jacket",
+  "clothes": "a hatter's fitted teal wool jacket closed to a stand collar with apricot cord frogging, deep sable fur cuffs and a short flared hem; a slim teal calf-length skirt with a back slit, dark brown stockings and heeled lace-up boots",
+  "palette": [
+   [
+    "teal",
+    "#14606b"
+   ],
+   [
+    "sable",
+    "#4a352b"
+   ],
+   [
+    "apricot",
+    "#f3b184"
+   ]
+  ],
+  "kit": "a carved wooden hat block wearing a half-finished sable hat, and a stout three-sided furrier's needle with waxed thread",
+  "variant": "hat block, furrier's needle",
+  "work": "Tailoring: shapes, lines and stitches fur hats at the tailor's",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Nordic sailcloth weaver",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A steady, hard-working Nordic who weaves sailcloth from dawn and never leaves a thread loose.",
+  "personality": "diligent, honest, steady, modest",
+  "expression": "a focused look with a small, honest smile",
+  "face": "a Nordic face with fair skin, freckles thick over a softly rounded nose, broad cheekbones and a firm square chin; clear hazel-grey eyes under straight sandy brows; sandy-blond hair in a thick braid under a rust-red kerchief",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm weaver's forearms; fair, freckled skin on her arms and throat",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "weaver's work dress and bib apron",
+  "clothes": "a loose ankle-length work dress in harbour-blue and undyed wool checks, its full sleeves tied back above the elbow with rust-red cords; a broad undyed wool bib apron with deep pockets, a rust-red kerchief, thick stockings and plain leather clogs",
+  "palette": [
+   [
+    "undyed wool",
+    "#d9cfb8"
+   ],
+   [
+    "harbour blue",
+    "#35608a"
+   ],
+   [
+    "rust red",
+    "#b4482c"
+   ]
+  ],
+  "kit": "a large boat-shaped wooden loom shuttle wound with heavy undyed yarn, and a folded length of sailcloth",
+  "variant": "broad loom shuttle",
+  "work": "Tailoring: weaves heavy sailcloth on the broad loom",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Slavic trick-costume maker",
+  "archetypeFamily": "trickster",
+  "twist": "A mischievous Slavic costume maker who sews secret pockets and laughs when people find them.",
+  "personality": "mischievous, quick-witted, playful, inventive",
+  "expression": "a sly, lopsided grin with one raised brow",
+  "face": "a Slavic face with lightly tanned skin, high wide cheekbones, a slightly upturned nose and a wide, laughing mouth; bright green, upturned eyes; a wavy copper bob with a few thin braids tied in hot pink thread, and gold hoop earrings",
+  "body": "slender",
+  "bodyText": "lithe and long-legged, with a narrow waist and light muscle; smooth, lightly tanned back, shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter waistcoat with slit scarf skirt",
+  "clothes": "a fitted saffron halter waistcoat buttoned down the front with many small hidden pockets, its back bare to the waist; a long skirt of layered peacock and hot pink scarves slit to mid-thigh on one side, a saffron sash and flat laced sandals",
+  "palette": [
+   [
+    "saffron",
+    "#f0a81c"
+   ],
+   [
+    "peacock",
+    "#136f78"
+   ],
+   [
+    "hot pink",
+    "#e0468a"
+   ]
+  ],
+  "kit": "a large curved brass needle and a cord strung with colourful thread reels",
+  "variant": "curved needle, thread reels",
+  "work": "Tailoring: sews stage costumes and hidden pockets at the tailor's",
+  "heritage": "slavic",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Nordic war-banner weaver",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, dignified Nordic who weaves the company's war banners and honours each one carefully.",
+  "personality": "silent, dignified, patient, loyal",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a Nordic face with pale, clear skin, a long straight nose, strong high cheekbones and a defined jaw; calm, deep-set grey eyes under pale brows; long platinum hair in three thick war braids bound with bronze rings",
+  "body": "curvy",
+  "bodyText": "tall and stately, with a full bust, a clear waist, round hips and strong shoulders; pale skin on her bare arms and upper back",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided strap overdress",
+  "clothes": "a long madder-red wool overdress hung from two shoulder straps with large bronze oval brooches, open down both sides over a fitted sleeveless slate linen underdress cut low behind to bare her upper back; patterned woven hems, a narrow bronze-studded belt and slate leather ankle boots",
+  "palette": [
+   [
+    "madder red",
+    "#a5372b"
+   ],
+   [
+    "slate",
+    "#4c5966"
+   ],
+   [
+    "bronze",
+    "#a97a3a"
+   ]
+  ],
+  "kit": "a small wooden tablet loom with square weaving tablets, and a rolled madder-red banner cloth with a woven wolf picture",
+  "variant": "tablet loom, banner cloth",
+  "work": "Tailoring: weaves and mends the company's war banners at the loom",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

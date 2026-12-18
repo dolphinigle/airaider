@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Orc fire-dragon god",
+  "archetypeFamily": "divine entity",
+  "twist": "A lordly fire-dragon god who chose an orc's body and finds it wonderfully strong.",
+  "personality": "lordly, proud, generous, pleased with himself",
+  "expression": "a slow, regal smile with half-lowered eyes",
+  "face": "an orc face with dark green skin flecked with ember-red scales along the cheekbones, a strong square jaw, a broad straight nose, large polished tusks capped in gold, slitted gold eyes under heavy crimson brows, long pointed ears, clean-shaven, a floor-sweeping crimson mane and a low crown of short black horns",
+  "body": "bara",
+  "bodyText": "towering and massively muscled, huge pecs, sculpted abs, thick arms, dark green skin flecked with small ember-red scales over the shoulders and ribs",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, dragon-scale mantle",
+  "clothes": "a heavy crimson dragon-scale mantle with a raised collar and gold edging, worn wide open over a bare chest and abs, broad gold cuffs at the wrists, tight black wool breeches under a wide gold belt set with black dragon claws and with nothing hanging from it, black knee boots with gold toe caps",
+  "lowerGarment": "tight black wool breeches",
+  "palette": [
+   [
+    "dragon crimson",
+    "#c4161c"
+   ],
+   [
+    "hoard gold",
+    "#ffc94a"
+   ],
+   [
+    "claw black",
+    "#1a1010"
+   ]
+  ],
+  "kit": "no weapon: a great breath of crimson and gold dragonfire",
+  "variant": "dragonfire breath",
+  "work": "smithing: heats the great forge with his own fire and hammers out heavy plate for the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Orc storm-dragon vanguard",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery orc, once a mountain rescuer, who charges first beside his young storm dragon spirit.",
+  "personality": "brave, loud, warm-hearted, impatient",
+  "expression": "a wide, fired-up grin with bright eyes",
+  "face": "a broad orc face with teal-green skin, full cheeks, a wide flat nose, thick tilted brows, short blunt tusks, bright orange eyes, a short blue-black beard and blue-black hair pulled into one long thick braid",
+  "body": "musclegut",
+  "bodyText": "big heavy muscles with a big round belly, thick shoulders and forearms, strong sturdy legs, smooth teal-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with laced breeches",
+  "clothes": "a wide collar of blue dragon claws over a bare chest and bare round belly, blue-scaled bracers with red lining, white hide breeches laced with red cord down the outer thighs, a broad red cloth belt, sturdy white fur-topped climbing boots",
+  "palette": [
+   [
+    "dragon azure",
+    "#2f9be8"
+   ],
+   [
+    "hide white",
+    "#f0eadc"
+   ],
+   [
+    "courage red",
+    "#e03636"
+   ]
+  ],
+  "kit": "a young azure storm dragon spirit the size of a large hound, with small wings and sparks along its spine; storm-charged bare fists",
+  "variant": "young storm dragon",
+  "work": "athletics: hauls heavy logs, splits them and stacks the firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Orc dragon-pact mercenary",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calculating orc who sold years of his life to a dragon for strength he needed.",
+  "personality": "calculating, controlled, unsentimental, determined",
+  "expression": "a cool, measuring look with a faint one-sided smile",
+  "face": "a lean, handsome orc face with grey-green skin, sharp cheekbones, a narrow straight nose, a clean-shaven chiselled jaw, small neat tusks, thin arched brows, orange eyes with slitted dragon pupils, and short slicked-back black hair with one white lock at the front",
+  "body": "hunk",
+  "bodyText": "athletic and well-defined, broad shoulders, a firm chest, a trim waist, grey-green skin turning to bronze-green scales over the right shoulder and upper arm",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "asymmetrical half-plate, dragon scale",
+  "clothes": "a fitted bronze-green dragon-scale half-plate over the chest and right shoulder that seems to grow from his own scales, its seams glowing ember orange, a matching clawed gauntlet to the right elbow, a dark grey high-collared shirt with a plain left sleeve, straight dark grey trousers, a narrow buckled belt, black ankle boots",
+  "palette": [
+   [
+    "dragon bronze green",
+    "#5e7a4a"
+   ],
+   [
+    "dark pact grey",
+    "#37393d"
+   ],
+   [
+    "ember orange",
+    "#f2742b"
+   ]
+  ],
+  "kit": "a clawed dragon-scale gauntlet that casts a large ember-orange claw of dragon force",
+  "variant": "pact claw",
+  "work": "negotiation: bargains over supply contracts and company fees at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Orc black-dragon oathkeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave orc oathkeeper whose ancient black dragon speaks through him only in war.",
+  "personality": "grave, honourable, silent, steadfast",
+  "expression": "a still, solemn stare with a closed mouth",
+  "face": "a long, stern orc face with dark pine-green skin, a heavy brow, a high-bridged nose, hollow cheeks, long upswept tusks, deep-set indigo eyes, a short black chin beard, and long black hair parted in the middle and bound in horn rings down both sides of his chest",
+  "body": "bara",
+  "bodyText": "very broad and powerfully muscled, a thick neck, massive shoulders and chest, sculpted abs, heavy arms, matt dark pine-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full scale plate, horn-ridged",
+  "clothes": "heavy matt black scale plate with rows of short horn ridges along the chest and both wide shoulders, a carved bone throat guard, black vambraces edged in bone, a knee-length split skirt of black scales over black padded trousers, armoured boots, a tattered indigo cape falling behind to the calves",
+  "palette": [
+   [
+    "ridge black",
+    "#222129"
+   ],
+   [
+    "horn bone",
+    "#d9ccb0"
+   ],
+   [
+    "tattered indigo",
+    "#40458f"
+   ]
+  ],
+  "kit": "an ancient black dragon spirit in the form of a smoky horned head and neck, no larger than a tiger, with indigo eyes and a shattering roar",
+  "variant": "black dragon's roar",
+  "work": "mining: cuts and hauls heavy stone blocks from the deep quarry face"
+ }
+]

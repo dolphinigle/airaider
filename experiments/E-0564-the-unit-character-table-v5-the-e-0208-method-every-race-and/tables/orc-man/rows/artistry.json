@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Orc clan throat singer",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A booming orc who sings deep throat songs of his clan until the rafters answer.",
+  "personality": "loud, proud, warm-hearted, untamed",
+  "expression": "a wide, open-mouthed grin with fierce, happy eyes",
+  "face": "deep moss green skin, a broad square face with a heavy brow and a wide flat nose, two large upright tusks, red-brown eyes, a huge black mane of hair past the shoulders strung with bone beads, a thick black beard",
+  "body": "bear",
+  "bodyText": "massive bear build with a thick chest, heavy arms and a big solid belly, deep moss green skin, white tribal lines tattooed over chest and belly",
+  "mark": "tattoo: white tribal lines over chest and belly",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, tribal",
+  "clothes": "a broad collar of salmon-pink beads over a bare tattooed chest and belly, carved horn bracers on ox-hide brown wraps, low laced deep-indigo hide breeches fitted over the thighs, a plain ox-hide brown belt with nothing hanging from it, soft hide boots",
+  "palette": [
+   [
+    "deep indigo",
+    "#2e2f6e"
+   ],
+   [
+    "salmon bead",
+    "#f08a8a"
+   ],
+   [
+    "ox-hide brown",
+    "#6b4a1e"
+   ]
+  ],
+  "kit": "a wide hide-skinned hand drum with a salmon-pink painted rim, and his own deep throat song",
+  "variant": "throat song, hand drum",
+  "work": "artistry: sings clan throat songs to the drum for the tavern's guests",
+  "lowerGarment": "low laced deep-indigo hide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Orc novice juggler",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful orc juggler who drops a few clubs, blushes and tries again at once.",
+  "personality": "hopeful, hardworking, bashful, stubborn",
+  "expression": "a bashful, hopeful smile with blushing cheeks",
+  "face": "a young adult man's face with pale sage green skin, a strong clean-shaven jaw, a straight rounded nose, two short neat tusks, bright green eyes under thick straight brows, a floppy sandy-brown bowl cut",
+  "body": "hunk",
+  "bodyText": "fit, broad-shouldered hunk build with a firm chest, strong forearms and a trim waist, pale sage green skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic and tight hose",
+  "clothes": "a snug hip-length tunic in sunny-yellow and violet checks that shows the line of his chest and arms, a short cream collar, cream cuffs, a narrow violet belt, close violet hose, soft yellow ankle shoes",
+  "palette": [
+   [
+    "sunny yellow",
+    "#ffd23a"
+   ],
+   [
+    "violet",
+    "#7247b5"
+   ],
+   [
+    "cream",
+    "#fff2d8"
+   ]
+  ],
+  "kit": "five wooden juggling clubs painted in yellow, violet and cream bands",
+  "variant": "five juggling clubs",
+  "work": "artistry: juggles clubs for the tavern's guests between the songs"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Orc belly dancer",
+  "archetypeFamily": "lecher",
+  "twist": "A shameless, smiling orc belly dancer who picks his favourites in the crowd every night.",
+  "personality": "shameless, flirtatious, confident, playful",
+  "expression": "a slow, hungry smile with heavy-lidded eyes and a warm flush",
+  "face": "warm olive green skin, a handsome long face with high cheekbones, full lips and a clean-shaven jaw, two medium tusks capped in gold, heavy-lidded amber eyes lined in dark kohl, long oiled black waves falling down his back",
+  "body": "bara",
+  "bodyText": "big bara build with a huge chest, sculpted abs, thick arms and powerful hips, smooth oiled warm olive green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer panels, closed gauze dancer's top",
+  "clothes": "a closed sheer wine-red gauze top with a high neck and long full sleeves caught in gold cuffs, his chest and abs showing clearly through it, a dusky-rose embroidered band at the throat, its hem tucked into tight low satin-gold trousers gathered at the ankle, a slim gold chain belt with nothing hanging from it, bare feet with gold anklets",
+  "palette": [
+   [
+    "wine",
+    "#8a1538"
+   ],
+   [
+    "satin gold",
+    "#e2b04a"
+   ],
+   [
+    "dusky rose",
+    "#d88b94"
+   ]
+  ],
+  "kit": "two pairs of small brass finger cymbals",
+  "variant": "finger cymbals",
+  "work": "artistry: performs belly dances with finger cymbals for the tavern's evening crowd",
+  "lowerGarment": "tight low satin-gold trousers gathered at the ankle"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Orc love-song lutenist",
+  "archetypeFamily": "scary softie",
+  "twist": "A terrifying-looking orc who plays the lute softly and tears up at love songs.",
+  "personality": "gruff, tender, sentimental, shy",
+  "expression": "a fearsome scowl with wet, shining eyes",
+  "face": "slate green skin, a blunt, heavy-jawed face with a low brow, sunken cheeks and a hooked nose, two long curved tusks with iron rings, yellow eyes, a tall-spiked black mohawk with bare sides, a short black beard",
+  "body": "musclegut",
+  "bodyText": "towering musclegut build with big muscles, a thick neck, massive shoulders and a big round belly, slate green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide doublet and hose",
+  "clothes": "a matt black hide doublet laced tight over the chest and round belly, with pale-lilac lacing and long close sleeves, a black collar with short iron spikes, tight cherry-red hose, heavy black knee boots",
+  "palette": [
+   [
+    "black",
+    "#1a1719"
+   ],
+   [
+    "cherry red",
+    "#c2182b"
+   ],
+   [
+    "pale lilac",
+    "#cdb9e6"
+   ]
+  ],
+  "kit": "a small round-backed lute of dark wood with a pale-lilac ribbon on its neck",
+  "variant": "small lute",
+  "work": "artistry: plays quiet love songs on the lute for the tavern's late guests"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Orc panpipe player",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly orc who plays the panpipes and gladly learns every guest's favourite tune.",
+  "personality": "friendly, attentive, easygoing, generous",
+  "expression": "an easy, warm smile with kind, interested eyes",
+  "face": "light jade green skin, an open oval face with a dimpled chin, a slightly broad nose and soft laugh lines, two small even tusks, warm hazel eyes, short wavy chestnut hair brushed off the forehead, short chestnut sideburns",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a well-shaped chest, flat firm stomach and strong rounded shoulders, light jade green skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, minstrel's doublet with open shoulders",
+  "clothes": "a short mint linen minstrel's doublet closed up the front with small brick-red buttons to a soft folded collar, its long sleeves slashed wide open at the shoulders to bare them, the lower back cut out and laced with brick-red cord over bare skin, a brick-red woven belt, straight tan wool trousers, worn brick-red leather shoes",
+  "palette": [
+   [
+    "mint",
+    "#9fdcc0"
+   ],
+   [
+    "tan",
+    "#b9895a"
+   ],
+   [
+    "brick",
+    "#9c4632"
+   ]
+  ],
+  "kit": "a set of tan reed panpipes bound with brick-red cord",
+  "variant": "reed panpipes",
+  "work": "artistry: plays the guests' requested tunes on the panpipes in the tavern"
+ }
+]

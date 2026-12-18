@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Orc castle-door shepherd",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A trusting orc shepherd who fights with a broken castle door and protects whole villages.",
+  "personality": "trusting, kind, brave, protective",
+  "expression": "a wide, open, friendly smile",
+  "face": "light moss-green skin with a warm flush on full cheeks, a broad soft nose, round green eyes under thick gentle brows, small blunt tusks, long pointed ears, fluffy brown hair to the ears and a soft full brown beard",
+  "body": "bear",
+  "bodyText": "a big, broad bear build with heavy shoulders, thick arms and a solid round belly, light moss-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "wooden slat armour with fleece",
+  "clothes": "a thick chest guard of oak-brown wooden slats bound with leather straps, deep cream fleece over both shoulders, a padded meadow-green tunic to mid-thigh with sleeves ending at the elbow, bare forearms, oak-brown wool trousers and fleece-topped boots",
+  "palette": [
+   [
+    "door oak",
+    "#9a6a3a"
+   ],
+   [
+    "fleece",
+    "#f4eddc"
+   ],
+   [
+    "meadow green",
+    "#68a84d"
+   ]
+  ],
+  "kit": "a broken oak castle door with black iron hinges and an iron ring handle, used as both shield and club",
+  "variant": "castle door",
+  "work": "Animal Handling: shears and feeds the sheep in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Orc tavern-bench brawler",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A drowsy orc who fights with a heavy tavern bench and sits down on it between rounds.",
+  "personality": "lazy, easy-going, good-humoured, hard to anger",
+  "expression": "a sleepy, lopsided smile with half-shut eyes",
+  "face": "khaki-green skin, a wide square face with a strong jaw, half-shut gold eyes under heavy lids, a blunt flat nose, one thick tusk showing over a full lower lip, bed-tangled black hair sticking up on one side and a patchy black beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest and thick forearms, khaki-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a rumpled teal linen shirt with its buttons in the wrong holes, gaping open over the bare round belly and slipping off one collarbone, sleeves shoved up unevenly, sagging sleepy-lilac trousers held by a loose wood-brown leather belt, unlaced brown boots",
+  "palette": [
+   [
+    "rumpled teal",
+    "#3c8c88"
+   ],
+   [
+    "tavern wood",
+    "#a5743f"
+   ],
+   [
+    "sleepy lilac",
+    "#b9a8c9"
+   ]
+  ],
+  "kit": "a long, heavy oak tavern bench with thick legs and worn, dented edges",
+  "variant": "tavern bench",
+  "work": "Lore: keeps the bar in the tavern, pouring ale and passing on travellers' news"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Orc hook-and-chain butcher",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold orc, once a whaling-ship butcher, who swings his hook and chain without ever boasting.",
+  "personality": "cold, efficient, unsentimental, quiet",
+  "expression": "a flat, unblinking stare with a closed mouth",
+  "face": "brick-brown skin, a long hard face with hollow cheeks, high cheekbones and a clean-shaven chiselled jaw, pale white-grey eyes under straight sandy brows, a narrow broken-bridged nose, short sharp tusks, close-cropped sandy hair",
+  "body": "hunk",
+  "bodyText": "a tall, hard hunk build with wide shoulders, a defined chest and a narrow waist, brick-brown skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide coat",
+  "clothes": "a long grey-green hide coat cut close to the chest, waist and arms, laced from throat to hip with pale tallow cord, a tight high collar, narrow skirts to the knee, close grey-green hide breeches, orange-red leather gloves to the elbow and tall dark boots",
+  "palette": [
+   [
+    "cold hide green",
+    "#5f7a70"
+   ],
+   [
+    "glove red",
+    "#d94a26"
+   ],
+   [
+    "tallow",
+    "#f0e3a8"
+   ]
+  ],
+  "kit": "a large iron meat hook on a long, heavy chain with a wooden grip",
+  "variant": "hook and chain",
+  "work": "Cooking: butchers, bones and salts the meat in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Orc stone-roller mason",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise orc mason who fights with a long stone roller and lines up every swing.",
+  "personality": "precise, strict, proud, dependable",
+  "expression": "a critical, narrowed look with one brow raised",
+  "face": "olive-green skin, a square symmetrical face with a heavy jaw, level dark brows over clear grey eyes, a straight broad nose, two even polished tusks, razor-cut short dark brown hair with a hard straight hairline and a short beard trimmed to sharp edges",
+  "body": "bara",
+  "bodyText": "a massive bara build with a huge chest, sculpted abs, thick arms and thighs, olive-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work tunic",
+  "clothes": "a brick-dust work tunic with two straight rows of buttons, pulled tight over the chest, abs and upper arms, a squared lime-green collar and matching cuffs, a wide plain leather belt, plum-slate trousers pressed to a sharp crease and fitted at the thigh, polished square-toed boots",
+  "palette": [
+   [
+    "brick dust",
+    "#bf7a5e"
+   ],
+   [
+    "plum slate",
+    "#4c3f5e"
+   ],
+   [
+    "lime green",
+    "#b5cf5a"
+   ]
+  ],
+  "kit": "a heavy stone roller on a long iron-bound wooden handle, with a small brass plumb line at the belt",
+  "variant": "stone roller",
+  "work": "Crafting: saws and planes planks dead straight in the workshop"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Nordic shipping-agent thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Nordic shipping agent who knows the price of every cargo and never softens it.",
+  "personality": "cold, exact, unsentimental, self-possessed",
+  "expression": "a level, frosty stare, lips closed and unmoved",
+  "face": "a Nordic face with cool fair skin, high flat cheekbones, a long straight nose, thin straight brows and a narrow, firm mouth; dark ash hair in a sleek asymmetrical cut, chin-length on one side and shorter on the other; frosty grey eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, cool fair skin on the neck and hands",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted coat-tunic with tight trousers",
+  "clothes": "a faded oxblood wool coat-tunic, cut close and buttoned tight from hip to high collar, the elbows worn thin and patched in sea grey, a parchment linen shirt edge at neck and wrists, slim sea-grey trousers and scuffed flat ankle boots",
+  "palette": [
+   [
+    "faded oxblood",
+    "#6E3533"
+   ],
+   [
+    "sea grey",
+    "#8C979C"
+   ],
+   [
+    "parchment",
+    "#D2C5A5"
+   ]
+  ],
+  "kit": "a thick cargo ledger with a plain blank cover",
+  "variant": "cargo ledger",
+  "work": "Negotiation: broker who sets the prices for the household's goods and bulk cargo",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cold",
+  "before": "A shipping agent who priced cargo for a northern port",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a chain, and a thin hammered iron collar with a short chain hanging loose from its front.",
+  "jobPiece": "cargo ledger with a blank cover",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Slavic grain-broker thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven Slavic grain broker's assistant who makes herself useful to everyone important.",
+  "personality": "driven, clever, obliging, calculating",
+  "expression": "a small, clever smile with watchful eyes",
+  "face": "a Slavic face with fair skin, broad high cheekbones, a small straight nose, neatly arched brows and a pointed chin; light brown-ash hair combed smooth into a neat coiled bun at one side; alert green-grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair skin on the neck and upper arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless bodice of carefully pressed wheat-coloured sacking, shaped close with neat umber-stitched darts and a square neck, a snug panelled skirt of wheat and dull green cloth to mid-calf, separate turned-back umber cloth cuffs at the forearms and plain cloth shoes",
+  "palette": [
+   [
+    "wheat",
+    "#C5A970"
+   ],
+   [
+    "umber",
+    "#6A5140"
+   ],
+   [
+    "dull green",
+    "#66745B"
+   ]
+  ],
+  "kit": "a small pair of hand-held brass grain scales with two shallow pans",
+  "variant": "grain scales",
+  "work": "Negotiation: trader who weighs, buys and sells the household's grain",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Schemer",
+  "before": "An assistant to a wealthy grain broker",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron, its front smooth and plain all the way round.",
+  "jobPiece": "small grain scales",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Nordic butter-seller thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Nordic butter seller who greets every customer loudly and sends them away smiling.",
+  "personality": "bubbly, loud, friendly, tireless",
+  "expression": "a wide, open laugh with bright eyes",
+  "face": "a Nordic face with rosy fair skin, round cheeks, a short upturned nose, a wide generous mouth and light brows; yellow-blond hair in plump braids pinned up in loops below a blue checked headscarf; merry blue eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and sturdy arms, rosy fair skin on the chest, shoulders and knees",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose butter-pale blouse, its collar torn open to a low neckline with cleavage and its short sleeves pushed up, a faded blue checked cloth laced over it as a rough bodice, and a double skirt, the clay-brown top layer hitched up at one side over a butter-pale underskirt that ends at the knee, with wooden clogs",
+  "palette": [
+   [
+    "butter",
+    "#DCC88C"
+   ],
+   [
+    "faded blue check",
+    "#7388A2"
+   ],
+   [
+    "clay",
+    "#9B6B52"
+   ]
+  ],
+  "kit": "a round wooden butter tub with a plain lid",
+  "variant": "butter tub",
+  "work": "Negotiation: trader who sells the household's butter and dairy goods to customers",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Cheerful survivor",
+  "before": "A butter seller with a busy market stall",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt tied round her waist with one small blank wooden tag hanging from it.",
+  "jobPiece": "wooden butter tub",
+  "keepsake": "a blue checked headscarf from her market days"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Slavic amber-merchant thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug Slavic amber merchant's daughter who pouts sweetly until each buyer offers more.",
+  "personality": "smug, spoiled, charming, sharp-tongued",
+  "expression": "a sweet, knowing pout with one brow raised",
+  "face": "a grown woman's Slavic face with milky skin, wide cheekbones, a slim nose, full lips and one sly dimple; pale lilac-silver hair in long, heavy curled twin tails with a soft side-swept fringe; teasing violet-blue eyes under long lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft narrow waist, wide hips, soft strong thighs, milky skin on the shoulders, sides and legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a faded peacock-green satin tea-gown with a fitted, boned bodice, a frilled apricot off-the-shoulder collar, a cutout at each side of the waist edged in dulled gold braid, and a skirt cut to mid-thigh in front and falling long and frayed behind, with worn apricot satin slippers",
+  "palette": [
+   [
+    "faded peacock",
+    "#2F7672"
+   ],
+   [
+    "apricot",
+    "#D3A078"
+   ],
+   [
+    "dulled gold",
+    "#B2934F"
+   ]
+  ],
+  "kit": "a shallow wooden tray of polished amber beads",
+  "variant": "amber tray",
+  "work": "Negotiation: trader who sells the household's jewellery and amber to rich buyers",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "An amber merchant's daughter who ran his showroom",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "tray of amber beads",
+  "keepsake": "a chipped amber bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Slavic coin-dealer thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish Slavic rare-coin dealer who avoids every gaze and always names an honest price.",
+  "personality": "shy, bookish, honest, careful",
+  "expression": "a faint blush, eyes turned aside, lips slightly parted",
+  "face": "a grown woman's Slavic face with pale indoor skin, faint freckles over the nose, soft wide cheekbones, a slightly rounded nose and a small full mouth; mousy ash hair, long and untidy, with a heavy fringe down to the brows; large grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips under loose cloth, pale skin at the throat and fingers",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a baggy dun knitted cardigan-robe to the knee, closed with knotted copper-brown cords, its sleeves hanging over the knuckles and its elbows darned in dusty violet, over a long, plain dusty-violet shift to the ankle and thick wool socks in flat cloth shoes",
+  "palette": [
+   [
+    "dun",
+    "#94836B"
+   ],
+   [
+    "dusty violet",
+    "#77698A"
+   ],
+   [
+    "copper",
+    "#A06A48"
+   ]
+  ],
+  "kit": "a round brass-rimmed magnifying lens and a small flat wooden box of old coins",
+  "variant": "lens and coin box",
+  "work": "Negotiation: broker who values and trades the household's old coins and curios",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Shy",
+  "before": "A rare-coin dealer with a small back-street shop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A pair of soft rawhide cuffs tied with cord, one on each wrist over the sleeves, with no chain between them.",
+  "jobPiece": "magnifying lens and small coin box",
+  "keepsake": ""
+ }
+]

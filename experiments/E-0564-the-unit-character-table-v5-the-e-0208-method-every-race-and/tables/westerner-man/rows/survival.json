@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "European trail finder",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree European trail finder who sleeps under hedges and follows whichever road looks newest.",
+  "personality": "carefree, curious, friendly, restless",
+  "expression": "an easy, open grin with bright eyes",
+  "face": "a handsome European face with fair, sun-flushed skin, a straight nose with a light dusting of freckles, a wide smiling mouth and a clean-shaven square jaw; lively green eyes; light brown hair in long windblown locks past the shoulders, a few strung with wooden and green beads",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk build, broad fair sun-flushed chest and shoulders, defined abs, long strong legs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short hide wrap",
+  "clothes": "a sand-coloured fur stole edged with lagoon-green feathers around the shoulders, bare chest and abs, a short dusk-violet hide wrap belted low on the hips and ending at mid-thigh, bare thighs, soft sand-brown hide boots laced to the knee with green cord",
+  "palette": [
+   [
+    "dusk violet",
+    "#8a5fa8"
+   ],
+   [
+    "sand fur",
+    "#dcb98a"
+   ],
+   [
+    "lagoon green",
+    "#2f9c86"
+   ]
+  ],
+  "kit": "a shoulder-high carved walking staff and a hide foraging pouch full of herbs and berries",
+  "variant": "walking staff",
+  "work": "Survival: finds new trails and gathers wild herbs, roots and berries for the camp",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "European repentant poacher",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful European who once poached the king's forest bare and now restocks it patiently.",
+  "personality": "remorseful, patient, humble, gentle",
+  "expression": "a quiet, sorrowful look with soft eyes",
+  "face": "a rugged European face with fair skin, a broad strong nose, heavy straight brows and deep-set, sorrowful grey eyes; dark brown hair hanging ragged to the shoulders, a full dark brown beard",
+  "body": "bear",
+  "bodyText": "big heavy bear build, thick fair arms, wide chest, solid round belly, large strong hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded pilgrim's cloak",
+  "clothes": "a wide, coarse, undyed sackcloth-brown pilgrim's cloak with a frayed hem, over a loose forest-black hooded tunic to the knee, a faded-blue cloth belt, loose faded-blue trousers tucked into muddy dark boots",
+  "palette": [
+   [
+    "sackcloth",
+    "#a89777"
+   ],
+   [
+    "forest black",
+    "#2a332b"
+   ],
+   [
+    "faded blue",
+    "#7591a8"
+   ]
+  ],
+  "kit": "a lidded wicker live-catch basket with a young hare inside and a pair of iron snare cutters",
+  "variant": "live-catch basket",
+  "work": "Survival: live-catches hares and game birds to restock the hunting woods and clears out old snares",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Roman border scout",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman border scout who hunts alone in the snow and always leaves meat behind.",
+  "personality": "silent, steady, self-reliant, generous",
+  "expression": "a level, watchful stare with a closed mouth",
+  "face": "a stern Roman face with fair, wind-reddened skin, a high-bridged aquiline nose, a strong brow and a heavy jaw; steady grey eyes; short-cropped black hair and a heavy black beard",
+  "body": "bara",
+  "bodyText": "massive bara build, huge fair wind-reddened arms and shoulders, thick chest, sculpted abs, powerful thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless mail with fur shoulders",
+  "clothes": "a scuffed sleeveless steel mail vest to the hip over a pine-black padded tunic, thick pale snow-grey wolf-fur shoulders, bare upper arms, pine-black leather bracers, thick red-brown leather leggings laced up the sides, fur-topped boots",
+  "palette": [
+   [
+    "snow grey",
+    "#cdd3d8"
+   ],
+   [
+    "pine black",
+    "#22382f"
+   ],
+   [
+    "leather red",
+    "#8d3f2e"
+   ]
+  ],
+  "kit": "a shoulder-high boar spear with a crossbar below its broad blade and a short skinning knife in a belt sheath",
+  "variant": "boar spear",
+  "work": "Survival: hunts boar and deer through the winter and brings meat and hides to the camp",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "European rat catcher",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A dry European rat catcher who expects the worst from every cellar and usually finds it.",
+  "personality": "dry, pessimistic, observant, dependable",
+  "expression": "a flat, unimpressed look with one brow raised",
+  "face": "a lean, sharply handsome European face with pale skin, high cheekbones, a long narrow nose and a thin wry mouth; heavy-lidded hazel eyes with faint shadows beneath; lank black hair to the chin, dark stubble along a narrow jaw",
+  "body": "lean",
+  "bodyText": "lean wiry build, pale skin, narrow waist, tight flat stomach, long sinewy arms and legs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight oiled coat",
+  "clothes": "a tight knee-length oiled cellar-brown leather coat buttoned from chin to hip and fitted close to the narrow waist, a short matching hood lined in candle yellow, long rat-grey leather gloves to the elbow, close rat-grey leg wraps, slim dark ankle boots",
+  "palette": [
+   [
+    "cellar brown",
+    "#4e3a30"
+   ],
+   [
+    "rat grey",
+    "#8c8782"
+   ],
+   [
+    "candle yellow",
+    "#f0d27a"
+   ]
+  ],
+  "kit": "a chest-high wooden trap pole with a wire noose at the tip and two small wire cages on a strap",
+  "variant": "trap pole",
+  "work": "Survival: traps rats and other vermin in the cellars and food stores and cures the pelts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "European venison huntsman",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly European huntsman who smokes venison for winter and teaches everyone to carve it.",
+  "personality": "fatherly, warm, patient, hearty",
+  "expression": "a broad, warm smile with crinkled eyes",
+  "face": "a mature, handsome European face with fair, rosy skin, full cheeks, a broad nose and smile lines at the eyes; kind blue eyes under thick brows; short auburn hair greying at the temples, a thick auburn beard streaked with grey",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, fair rosy skin, heavy chest, thick forearms, sturdy thighs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining shirt and fitted breeches",
+  "clothes": "a violet-and-heather-pink tartan wool shirt straining at the buttons over the chest and round belly, sleeves rolled above thick forearms and the hem tucked in, dark brown leather braces, snug bracken-brown wool breeches, a plain leather belt with nothing hanging from it, sturdy brown knee boots",
+  "palette": [
+   [
+    "tartan violet",
+    "#5a4a9c"
+   ],
+   [
+    "heather pink",
+    "#c77fa0"
+   ],
+   [
+    "bracken brown",
+    "#7a4f2a"
+   ]
+  ],
+  "kit": "a curved brass-rimmed hunting horn on a shoulder strap and a long carving knife",
+  "variant": "horn and carving knife",
+  "work": "Survival: hunts deer, smokes the venison for winter and teaches others to carve it",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "snug bracken-brown wool breeches"
+ }
+]

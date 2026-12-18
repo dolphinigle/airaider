@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Orc brass-gear inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "An arrogant orc inventor who commands flying brass gears and gladly explains his own genius.",
+  "personality": "arrogant, brilliant, talkative, energetic",
+  "expression": "smug, bright-eyed grin with one brow raised",
+  "face": "handsome angular orc face with smooth teal-green skin, copper hair brushed up in a messy sweep, round brass goggles pushed up into it, bright teal eyes, sharp arched copper brows, a straight nose, a clean-shaven pointed chin, small neat tusks with brass caps, long pointed ears",
+  "body": "hunk",
+  "bodyText": "athletic, well-cut build with firm pecs, round bare shoulders, a trim waist and smooth teal-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, inventor's work tunic",
+  "clothes": "fitted sleeveless dark brown hide work tunic with copper buttons down one side and a large round window baring the middle of his chest, bare shoulders, long brown hide gauntlets to the upper arm with brass buckles, a wide belt set with small brass cogwheels, straight oil-teal trousers tucked into brown ankle boots",
+  "palette": [
+   [
+    "gear brass",
+    "#d0a03f"
+   ],
+   [
+    "work hide",
+    "#5f3b26"
+   ],
+   [
+    "oil teal",
+    "#1e6f73"
+   ]
+  ],
+  "kit": "a set of enchanted brass cogwheels, from palm-sized to shield-sized, that float around him with a warm golden glow",
+  "variant": "flying brass gears",
+  "work": "smithing: makes locks, hinges and fine metal fittings at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Orc tea-leaf doomsayer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A cranky orc who reads doom from tea leaves and drowns liars in enchanted tea.",
+  "personality": "cranky, blunt, suspicious, perceptive, secretly caring",
+  "expression": "deep glare under lowered brows, mouth pulled down at one corner",
+  "face": "broad, rugged orc face with grey-green skin, bushy dark grey hair standing out at the sides, a thick bushy dark grey beard, heavy tangled brows, glaring hazel eyes, a wide strong nose, large blunt ivory tusks rising out of the beard, short pointed ears",
+  "body": "bear",
+  "bodyText": "big, heavy, broad-chested build with thick arms, a solid round belly and grey-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose patched robe with a shawl",
+  "clothes": "roomy ankle-length smoky-rose wool robe with square patches in darker rose, wide sleeves and a wrapped front closed by a porcelain-blue cord, a heavy tea-amber knitted shawl around his shoulders, thick quilted porcelain-blue slippers, only his face and big hands showing",
+  "palette": [
+   [
+    "smoky rose",
+    "#a8697a"
+   ],
+   [
+    "tea amber",
+    "#c98424"
+   ],
+   [
+    "porcelain blue",
+    "#2f4fa8"
+   ]
+  ],
+  "kit": "a large round enchanted teapot of blue-and-white porcelain that pours glowing amber waves of tea, and a small cup with dark tea leaves at the bottom",
+  "variant": "enchanted teapot",
+  "work": "cooking: brews the tea and cooks the morning porridge in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Orc clock mage",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary orc clock mage who slows battles to a crawl and still feels late.",
+  "personality": "weary, dry, precise, dependable",
+  "expression": "tired, half-lidded stare with a faint wry smile",
+  "face": "ruggedly handsome orc face with slate-green skin, long black hair tied loosely at the nape with strands falling beside his cheeks, dark stubble along a square jaw, tired silver eyes with soft shadows beneath them, a long straight nose, medium slim tusks, long pointed ears",
+  "body": "bara",
+  "bodyText": "very big, powerfully muscled build with a huge chest, thick forearms, sculpted abs, a tight waist and slate-green skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight waistcoat and shirt straining over the arms",
+  "clothes": "muted-wine wool waistcoat buttoned tight over his chest and waist, a pale sage linen shirt straining over his upper arms with the sleeves rolled above the elbow and the collar loosened, a thin silver watch chain across the waistcoat, close-fitting worn slate trousers, scuffed black lace-up shoes",
+  "palette": [
+   [
+    "muted wine",
+    "#7c3a4c"
+   ],
+   [
+    "pale sage",
+    "#b9c3a0"
+   ],
+   [
+    "worn slate",
+    "#3e4f5c"
+   ]
+  ],
+  "kit": "a large silver pocket clock on a long chain, its dial plain with simple tick marks, giving off slow rings of pale silver light",
+  "variant": "time-slowing pocket clock",
+  "work": "lore: keeps the company's chronicle and copies old records as a scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Orc bubble mage",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle orc whose enchanted bubbles carry friends to safety and make them smile.",
+  "personality": "gentle, patient, protective, playful",
+  "expression": "soft, warm smile with kind eyes",
+  "face": "broad, friendly adult orc face with clear jade-green skin, short soft black curls, soft blue eyes, thick relaxed brows, a wide rounded nose, a strong clean-shaven jaw with a dimpled chin, short rounded tusks, small pointed ears",
+  "body": "bara",
+  "bodyText": "towering, massive build with huge round pecs, heavy shoulders, sculpted abs, mighty thighs and smooth jade-green skin",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks with braces",
+  "clothes": "high-waisted bubblegum-pink wrestling trunks of fitted cotton with a soap-aqua waistband, wide pearl-white braces over his bare chest and shoulders, bare arms and thighs, plain pearl-white wristbands, soft white calf-high boots with soap-aqua laces",
+  "palette": [
+   [
+    "bubble pink",
+    "#ff9ccf"
+   ],
+   [
+    "pearl",
+    "#eef3fa"
+   ],
+   [
+    "soap aqua",
+    "#8be0e6"
+   ]
+  ],
+  "kit": "a large wooden bubble ring with a short handle, and giant enchanted bubbles with a pink and aqua shimmer floating around him",
+  "variant": "giant enchanted bubbles",
+  "work": "doctor: bathes and tends recovering patients in the bathhouse",
+  "lowerGarment": "high-waisted bubblegum-pink wrestling trunks"
+ }
+]

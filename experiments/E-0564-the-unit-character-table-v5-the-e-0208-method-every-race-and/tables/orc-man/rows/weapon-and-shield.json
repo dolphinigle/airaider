@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Orc tower-shield guardsman",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting orc guardsman who holds his tower shield to the inch and expects the same.",
+  "personality": "exacting, disciplined, proud, dependable",
+  "expression": "stern, level stare, lips pressed firmly together",
+  "face": "grey-green orc skin, black hair in an exact flat-top crop with short clean sides, stern blue eyes under straight black brows, a straight nose, high cheekbones, a square clean-shaven jaw, two small even white tusks, pointed ears",
+  "body": "hunk",
+  "bodyText": "tall, trim hunk build with square shoulders, a firm full chest, flat hard abs and long strong legs, smooth grey-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate with surcoat",
+  "clothes": "polished blue-steel full plate fitted close to his broad chest and narrow waist, a closed high steel collar, a spotless straight-cut white surcoat falling to the knee, a plain ink-black sword belt, black leather gloves and blue-steel greaves; only his head shows",
+  "palette": [
+   [
+    "blue steel",
+    "#5f7fa0"
+   ],
+   [
+    "surcoat white",
+    "#f7f7f7"
+   ],
+   [
+    "ink black",
+    "#20222a"
+   ]
+  ],
+  "kit": "a tall rectangular blue-steel tower shield with a plain white centre band, and a straight short sword with a black grip",
+  "variant": "tower shield, short sword",
+  "work": "Tailoring: cuts and sews the company's uniforms to exact measure at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Orc penitent shield-bearer",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful orc who once raided villages and now shields them with a plain wooden board.",
+  "personality": "remorseful, humble, protective, patient",
+  "expression": "sad, gentle eyes and a quiet, closed mouth",
+  "face": "olive-green orc skin, black hair cropped rough and uneven, sad brown eyes under heavy sloping brows, a broad flat-bridged nose, a strong unshaven jaw with dark stubble, two thick blunt tusks of middling size, pointed ears",
+  "body": "bara",
+  "bodyText": "massive bara build with huge shoulders, a heavy bare chest, deeply sculpted abs, thick arms and powerful calves, warm olive-green skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "bare chest crossed by one coarse brown rope binding, more rope wound around both forearms over ash-blue wool wraps, plain undyed flax knee breeches fitted close at the hips and thighs, a knotted rope belt with nothing hanging from it, bare calves and bare feet",
+  "palette": [
+   [
+    "undyed flax",
+    "#d4c5a1"
+   ],
+   [
+    "rope brown",
+    "#8f6b43"
+   ],
+   [
+    "ash blue",
+    "#66798a"
+   ]
+  ],
+  "kit": "a broad shield of plain unpainted wooden planks with a rope grip, and a thick knotted oak club",
+  "variant": "plank shield, oak club",
+  "work": "Crafting: saws planks and makes buckets and stools for village homes at the carpentry workshop",
+  "lowerGarment": "plain undyed flax knee breeches fitted close at the hips and thighs"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Orc one-eyed shield veteran",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady orc veteran behind a round iron shield who has never once stepped back.",
+  "personality": "steady, quiet, stubborn, loyal",
+  "expression": "calm, unmoved, one eye fixed straight ahead",
+  "face": "dark olive orc skin, a bald crown with grey-black hair at the sides, a long thick grey-black beard bound with one bronze ring, one steady amber right eye, the left eye scarred shut by a healed vertical scar, a wide strong nose, weathered cheeks, two large curved tusks",
+  "body": "musclegut",
+  "bodyText": "wide musclegut build with big muscles and a big round belly, thick neck, heavy shoulders and tree-trunk legs, dark olive skin",
+  "mark": "eye: left eye scarred shut",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail",
+  "clothes": "a heavy short-sleeved shirt of bronze-ringed mail stretched over his big round belly, a thick collar of bristle-brown boar bristle, a wide brown leather belt, a knee-length faded-red leather strip skirt, brown leather bracers and heavy laced boots; his thick forearms are bare above the bracers",
+  "palette": [
+   [
+    "bronze ring",
+    "#b07b3c"
+   ],
+   [
+    "bristle brown",
+    "#4a3527"
+   ],
+   [
+    "faded red",
+    "#9e3b36"
+   ]
+  ],
+  "kit": "a heavy round iron shield with a bronze rim, and a short flanged iron mace",
+  "variant": "round shield, flanged mace",
+  "work": "Smithing: rivets mail and hammers out dented shields at the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Orc spiked-shield bruiser",
+  "archetypeFamily": "bad boy",
+  "twist": "A brash, charming orc, once a smuggler's bodyguard, who taunts his enemies onto his spiked shield.",
+  "personality": "brash, charming, fearless, teasing",
+  "expression": "a smug, lopsided grin with one brow raised",
+  "face": "teal-green orc skin, short black hair in messy spikes with a stripe shaved along one side, smug bright green eyes, thick angled brows, a strong slightly crooked nose, a sharp smooth jaw, two long pointed tusks, small steel hoops in his pointed ears",
+  "body": "bara",
+  "bodyText": "powerful bara build with a thick chest, bulging arms, sharply sculpted abs, a tight waist and heavy thighs, smooth teal-green skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a close-fitting purple shirt with one long sleeve and one arm bare to the shoulder, a wide window cut across the middle showing his sculpted abs, bright green lacing at the collar, a bright green wrap on the bare forearm, tight matte grey hide trousers, a plain grey belt with nothing hanging from it and scuffed grey boots",
+  "palette": [
+   [
+    "brawler purple",
+    "#7a2f9c"
+   ],
+   [
+    "hide grey",
+    "#716e70"
+   ],
+   [
+    "bright green",
+    "#57d06b"
+   ]
+  ],
+  "kit": "a grey iron-faced shield studded with short spikes around one long centre spike, and a broad heavy fighting cleaver with a purple-wrapped grip",
+  "variant": "spiked shield, cleaver",
+  "work": "Roguery: charms and entertains guests as a bold courtier at the Salon",
+  "lowerGarment": "tight matte grey hide trousers"
+ }
+]

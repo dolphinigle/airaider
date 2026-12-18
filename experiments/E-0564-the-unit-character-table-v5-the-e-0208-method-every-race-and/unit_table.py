@@ -237,7 +237,7 @@ def finish(lanes=3):
     outfits()
     for _ in range(3):
         if tooNear(rows('merc')): recolour()
-    check(); open(D + '/finish.done', 'w').write('')
+    tidy(); check(); open(D + '/finish.done', 'w').write('')
 def drafts(kind): return parse(open(f'{D}/draft-{kind}.txt').read(), kind, {i for g in groups(kind) for i in ids(g)})
 def write(only, lanes):
     DR = {k: drafts(k) for k in ('merc', 'thrall') if os.path.exists(f'{D}/draft-{k}.txt')}
@@ -265,6 +265,16 @@ def write(only, lanes):
     print(len(todo), 'groups to write', flush=True); t = time.time()
     with cf.ThreadPoolExecutor(lanes) as ex: list(ex.map(one, todo))
     print('done', round(time.time() - t), 's;', len(glob.glob(D + '/rows/*.json')), 'of', len(groups()), 'written')
+def tidy():
+    """one spelling for the labels of a finished table"""
+    R = rows(); n = 0
+    for x in R:
+        o = json.dumps(x); m = x.get('mark') or ''
+        if m.split(':')[0] in ('fang', 'ear'): x['mark'] = 'fang or ear:' + m.split(':', 1)[1]
+        if x.get('heritage'): x['heritage'] = x['heritage'].split(': ')[-1].lower()
+        if x.get('dress'): x['dress'] = x['dress'].lower().replace('catkin', 'catfolk')
+        n += o != json.dumps(x)
+    save(R); print(n, 'labels tidied')
 def rows(kind=None): return [x for g in groups(kind) if os.path.exists(f'{D}/rows/{g[1]}.json') for x in json.load(open(f'{D}/rows/{g[1]}.json'))]
 def save(R):
     by = defaultdict(list); [by[x['group']].append(x) for x in R]
@@ -523,4 +533,4 @@ if __name__ == '__main__':
     elif c == 'redo': redo(a)
     elif c == 'lean': lean(a[0], a[1:])
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
-    else: {'draft': draft, 'review': review, 'outfits': outfits, 'finish': finish, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()
+    else: {'draft': draft, 'review': review, 'outfits': outfits, 'finish': finish, 'tidy': tidy, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()

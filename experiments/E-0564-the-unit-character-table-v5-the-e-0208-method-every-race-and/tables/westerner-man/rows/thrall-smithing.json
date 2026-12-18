@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "European locksmith thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly European locksmith who snaps at every kindness and then does the work twice over.",
+  "personality": "prickly, proud, resentful, hard-working, secretly caring",
+  "expression": "an angry sideways glare with flushed cheeks",
+  "face": "a European face, fair skin quick to blush, choppy light auburn hair falling over one eye, narrow blue-green eyes, sharp straight brows, a slim straight nose, a clean-shaven angular jaw, a small steel ring in one pierced ear",
+  "body": "hunk",
+  "bodyText": "a fit, broad-shouldered build with a narrow waist, fair skin flushed pink at the neck and shoulders, defined bare arms",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped wool top with fitted breeches",
+  "clothes": "a close dull-raspberry top of wool bands wound slantwise round the torso, following every line of the chest and waist, with a high snug neck and long tight sleeves scorched brown at the cuffs, one small worn steel buckle fastening the last band at the hip, close-fitting patched grey-brown breeches, scuffed grey-brown ankle boots",
+  "palette": [
+   [
+    "dull raspberry",
+    "#8e4458"
+   ],
+   [
+    "grey brown",
+    "#6b6058"
+   ],
+   [
+    "steel",
+    "#8b9096"
+   ]
+  ],
+  "kit": "a large iron padlock with a heavy curved shackle",
+  "variant": "iron padlock",
+  "work": "Smithing: makes and repairs locks, hinges and keys at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A town locksmith with his own small shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden neck-and-wrist stock banded with rough dark iron holds his neck and both wrists in one board at shoulder height, his arms flexed on either side, and a plain iron cuff sits on each ankle with no chain between them.",
+  "jobPiece": "a large iron padlock",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Roman coin-die smith thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A disciplined Roman coin-die smith who strikes each piece perfectly and waits for the next sign.",
+  "personality": "disciplined, exact, obedient, attentive",
+  "expression": "composed and alert, waiting for a sign",
+  "face": "a Roman face, fair clear skin, black hair combed forward in short even locks over the brow, attentive hazel eyes, level dark brows, a high-bridged straight nose, a smooth square jaw",
+  "body": "hunk",
+  "bodyText": "a trim, evenly muscled build with square shoulders and a flat stomach, fair clear skin on his strong bare upper arms",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless copper-brown linen tunic, faded and neatly darned, belted flat and snug at the waist with a soot-dark cloth belt, ending at the hips, silver-grey rough hide forearm guards tied with cord, straight close-fitting soot-dark trousers, plain strapped sandals",
+  "palette": [
+   [
+    "copper brown",
+    "#8f5d41"
+   ],
+   [
+    "soot",
+    "#423d3b"
+   ],
+   [
+    "silver grey",
+    "#a5a4a0"
+   ]
+  ],
+  "kit": "a small die hammer with a polished square steel head",
+  "variant": "small die hammer",
+  "work": "Smithing: cuts dies and strikes stamped metal fittings at the forge",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Perfectly trained",
+  "before": "A coin-die cutter at a city mint",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small die hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "European spring-maker thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "An inventive European spring maker who tests every coil himself and delights in better steel.",
+  "personality": "inventive, curious, diligent, enthusiastic",
+  "expression": "a bright, excited grin with wide eyes",
+  "face": "a European face, fair skin smudged with soot on the cheeks, wiry dark brown hair standing up from the brow, a short dark brown beard singed at the edges, bright excited blue eyes, thick lively brows, a broad rounded nose",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and a heavy chest, fair skin smudged with soot on the forearms",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-buckled hide work coat",
+  "clothes": "a close singed-ochre hide work coat with short sleeves and a low round neck, wrapped tight over the chest and round belly and buckled down the left side with five blue-steel buckles, ending at the hip with a scorched, uneven edge, thick forearms bare, snug blue-steel wool trousers patched at the knees, worn scorched-brown boots",
+  "palette": [
+   [
+    "singed ochre",
+    "#b18a43"
+   ],
+   [
+    "blue steel",
+    "#566577"
+   ],
+   [
+    "scorched brown",
+    "#553f32"
+   ]
+  ],
+  "kit": "a thick coiled steel spring",
+  "variant": "coiled steel spring",
+  "work": "Smithing: forges and tempers springs for locks, traps and crossbows at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A spring maker for clock and carriage workshops",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin ring of rough dark iron sits round his left ankle, with no chain.",
+  "jobPiece": "a coiled steel spring",
+  "keepsake": "a pair of old brass magnifying goggles"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Roman gate-smith thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A quiet Roman gate smith with enormous arms who treats hot iron and people gently.",
+  "personality": "quiet, gentle, patient, obedient",
+  "expression": "a soft, shy smile with lowered brows",
+  "face": "a Roman face, fair skin flushed by the heat, soft black waves reaching his ears, a thick short black beard, mild brown-hazel eyes, heavy gentle brows, a strong high-bridged nose, a wide jaw",
+  "body": "bara",
+  "bodyText": "a towering, massive build with enormous arms, a huge chest and sculpted abs, fair heat-flushed skin with a light sheen of sweat",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "bare chest and arms, fitted scorched-tan hide breeches torn open at one thigh and ending at the knee, a pale rope belt with nothing hanging from it, faded ember-red cloth wraps round both shins, bare feet",
+  "palette": [
+   [
+    "scorched tan",
+    "#8f6b48"
+   ],
+   [
+    "rope",
+    "#b39c70"
+   ],
+   [
+    "ember red",
+    "#8f4534"
+   ]
+  ],
+  "kit": "a long-handled forge hammer with a heavy blunt iron head",
+  "variant": "long-handled forge hammer",
+  "work": "Smithing: hammers out gate bars, hinges and heavy ironwork at the forge",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A smith who made gates for country villas",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A thick, broad band of rough dark iron is closed round his neck as a collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "a long-handled forge hammer",
+  "keepsake": "",
+  "lowerGarment": "fitted scorched-tan hide breeches torn open at one thigh and ending at the knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "European mercenary-farrier thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "An unfeeling European mercenary farrier who shoes horses for his keep and calls it another contract.",
+  "personality": "cold, practical, resigned, tough",
+  "expression": "a flat, tired stare with a closed mouth",
+  "face": "a European face, fair skin, dark blond hair undercut at the sides and tied back on top, a square stubbled jaw, flat grey eyes under a low brow, high hard cheekbones, a blunt straight nose",
+  "body": "bara",
+  "bodyText": "a hard, heavy-muscled build with wide shoulders, a deep chest and sculpted abs, fair skin on thick forearms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "plate shoulders over a gambeson",
+  "clothes": "dull steel shoulder plates, split at the edges and dented, strapped over a faded-violet quilted gambeson, its sleeves cut off at the elbows and its collar open at the throat, sturdy hide-brown work trousers with scuffed knees, heavy worn brown boots",
+  "palette": [
+   [
+    "faded violet",
+    "#67607d"
+   ],
+   [
+    "dull steel",
+    "#8b8f93"
+   ],
+   [
+    "hide brown",
+    "#6d4e37"
+   ]
+  ],
+  "kit": "long iron farrier's tongs gripping a horseshoe",
+  "variant": "farrier's tongs",
+  "work": "Smithing: forges horseshoes and shoes the horses at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A farrier and fighter in a mercenary company",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle is locked round each wrist, the two joined by a chain long enough to work with, and a plain iron cuff sits on each ankle over his boots.",
+  "jobPiece": "farrier's tongs with a horseshoe",
+  "keepsake": ""
+ }
+]

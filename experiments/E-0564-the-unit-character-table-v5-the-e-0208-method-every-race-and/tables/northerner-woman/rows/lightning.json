@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Nordic storm mage",
+  "archetypeFamily": "onee-san",
+  "twist": "A serene Nordic storm mage who calls lightning softly and praises her friends as it falls.",
+  "personality": "serene, warm, encouraging, gently teasing",
+  "expression": "a soft, knowing smile with relaxed eyes",
+  "face": "a Nordic face, a grown woman's, with fair, clear skin, broad high cheekbones, a straight fine nose and full soft lips; kind violet eyes under gently arched pale brows; long loose lilac-blond hair falling in smooth waves past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a defined waist, wide hips and soft strong thighs; fair, smooth skin on her shoulders and arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset-coat with split tails over embroidered hose",
+  "clothes": "a storm-violet silk corset-coat boned close to the body, with a low curved neckline beneath a tall soft-gold collar of overlapping leaves, long tight sleeves, hip-length in front and falling behind in two long pointed tails lined in lightning silver, close storm-violet hose veined with branching silver embroidery from hip to ankle, and silver heeled ankle boots",
+  "palette": [
+   [
+    "storm violet",
+    "#5b4aa8"
+   ],
+   [
+    "lightning silver",
+    "#d5daf0"
+   ],
+   [
+    "soft gold",
+    "#e7cf87"
+   ]
+  ],
+  "kit": "a slim silver wand with a leaf-shaped tip, pale branching lightning flowing from it",
+  "variant": "silver wand lightning",
+  "work": "doctor: tends the sick in the infirmary, easing stiff and aching muscles with a faint warm current",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Slavic spark clerk",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous but gifted Slavic clerk whose sparks jump from her fingers whenever she is startled.",
+  "personality": "nervous, gifted, conscientious, kind",
+  "expression": "wide-eyed and blushing, with an apologetic half-smile",
+  "face": "a Slavic face, a grown woman's, with fair skin and a blush across wide cheekbones, a softly rounded nose, a defined jaw and a full lower lip; large startled blue eyes under worried light-brown brows; light-brown curls pinned in two low buns, loose strands lifting with static",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair skin that flushes pink at the neck and hands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted clerk's jacket and narrow skirt",
+  "clothes": "a spark-yellow hanbok jacket lengthened to the hip and tailored close, with a crossed white-edged collar and a long persimmon-brown ribbon tie, narrow sleeves with grey cuffs, a slim clerk-grey wrapped skirt to mid-calf and brown ankle boots",
+  "palette": [
+   [
+    "spark yellow",
+    "#ffe23d"
+   ],
+   [
+    "clerk grey",
+    "#8b8da0"
+   ],
+   [
+    "persimmon brown",
+    "#9b4f2b"
+   ]
+  ],
+  "kit": "a round copper charm on a brown cord, small yellow sparks jumping between it and her fingertips",
+  "variant": "fingertip sparks",
+  "work": "lore: copies and files records as a scribe in the archive",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Slavic steppe storm rider",
+  "archetypeFamily": "free spirit",
+  "twist": "A wild Slavic rider of the open steppe who follows thunderstorms and belongs to no banner.",
+  "personality": "wild, independent, fearless, frank",
+  "expression": "a bold, easy half-grin with a level gaze",
+  "face": "a Slavic face, a grown woman's, with sun-bronzed skin, very high wide cheekbones, a strong straight nose and a wide mouth; untamed grey eyes, slightly narrowed, under thick dark-blond brows; long windblown dark-blond hair with several thin braids tied with brown feathers",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist, round hips and strong rider's thighs; sun-bronzed skin on her bare midriff and legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness top under an open coat",
+  "clothes": "a long steppe-gold sheepskin riding coat with a shaggy cream lining, worn wide open over a raw-hide band top held by crossed leather straps with bone rings, a bare midriff, short thunder-blue hide breeches, fringed raw-hide leg guards that leave the upper thighs bare, and soft riding boots",
+  "palette": [
+   [
+    "steppe gold",
+    "#d7b04c"
+   ],
+   [
+    "thunder blue",
+    "#34457a"
+   ],
+   [
+    "raw hide",
+    "#a5734c"
+   ]
+  ],
+  "kit": "a braided hide lasso whose loop is a crackling ring of blue-white lightning",
+  "variant": "lightning lasso",
+  "work": "animal handling: feeds and grooms the horses and brings in the grazing herds",
+  "heritage": "slavic",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Nordic thunder-hammer gate captain",
+  "archetypeFamily": "scary softie",
+  "twist": "A thunder-voiced Nordic gate captain who frightens strangers and gently looks after her homesick recruits.",
+  "personality": "gruff, imposing, protective, tender-hearted",
+  "expression": "a hard, glaring frown with a hint of warmth in the eyes",
+  "face": "a Nordic face, a handsome grown woman's, with ruddy skin, a strong square jaw, broad cheekbones, a high-bridged nose and firm lips; glaring bright blue eyes under heavy straight blond brows; golden-blond hair bound in a thick warrior tail from the crown, the sides shaved short",
+  "body": "athletic",
+  "bodyText": "tall and powerfully toned, with broad firm shoulders, muscular arms, a hard flat waist and strong thighs; ruddy skin on her bare upper arms",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "armored",
+  "clothingSubtype": "studded cuirass with fur pauldrons",
+  "clothes": "a thunder-iron grey leather cuirass set with rows of iron studs and shaped to her torso, heavy fox-orange fur pauldrons, bare upper arms above iron bracers, a wide belt of round iron knotwork plates on a bright blue sash, fitted dark hide trousers and iron-toed, fur-topped boots",
+  "palette": [
+   [
+    "thunder iron",
+    "#54585f"
+   ],
+   [
+    "charge blue",
+    "#2fa4ff"
+   ],
+   [
+    "fox fur",
+    "#c96f34"
+   ]
+  ],
+  "kit": "a heavy square-headed iron hammer with a leather-wrapped haft, blue lightning crackling around its head",
+  "variant": "thunder-charged hammer",
+  "work": "crafting: saws and joins heavy planks for gates, doors and shutters in the workshop",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern"
+ }
+]

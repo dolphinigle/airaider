@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Roman lighthouse-keeper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast Roman lighthouse keeper whose beams of light guide every fighter safely through the bout.",
+  "personality": "steadfast, quiet, watchful, protective",
+  "expression": "calm and level, eyes fixed on the distance",
+  "face": "a Roman face with fair, wind-weathered skin, a high-bridged straight nose, a broad brow and strong cheekbones; wavy dark brown hair to the ears, streaked lighter by salt and sun; a full black beard; far-set grey eyes with fine lines at the corners",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep chest, heavy shoulders, sculpted abs and thick arms; fair skin, weathered at the neck and hands",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wind-worn white-grey wool mantle pinned at one shoulder and draped over a long sea-slate linen shift to the shins, the sleeves bound close to the forearms with faded lamp-yellow cloth strips, frayed hems, the strong neck and collarbones showing",
+  "palette": [
+   [
+    "wind grey",
+    "#a9adac"
+   ],
+   [
+    "sea slate",
+    "#566572"
+   ],
+   [
+    "lamp yellow",
+    "#ccab55"
+   ]
+  ],
+  "kit": "a glowing glass lantern in a plain iron frame, throwing clear beams of golden light",
+  "variant": "beacon lantern light",
+  "work": "Magic: gladiator drills, practising guiding and blinding light beams for the arena",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A lighthouse keeper on a dangerous stretch of coast",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thick, rough dark iron cuff sits on each wrist over the bound sleeves, with no chain between them.",
+  "jobPiece": "a glowing glass lantern",
+  "keepsake": "a small brass lamp wick-holder on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "European blood-mage thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning European blood mage who shapes crimson light into whips and never obeys quietly.",
+  "personality": "rebellious, cocky, reckless, sharp-tongued",
+  "expression": "a sharp, mocking grin under an angry glare",
+  "face": "a European face with fair, pale skin, a narrow straight nose, high sharp cheekbones and a lean jaw; jagged black hair to the nape with crimson tips, falling between the eyes; slanted black brows; wine-red eyes; small iron rings in both ears",
+  "body": "hunk",
+  "bodyText": "muscular hunk build with a full chest, cut abs, a narrow waist and defined arms; fair, pale skin over the chest and shoulders",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, fallen shirt",
+  "clothes": "a ripped dark-cherry silk shirt fallen off the shoulders to the elbows, its torn bone-white lining showing, the whole chest and stomach bare, tight charcoal wool trousers scuffed at the knees, a plain belt with nothing hanging from it, worn black boots",
+  "palette": [
+   [
+    "dark cherry",
+    "#742f3d"
+   ],
+   [
+    "charcoal",
+    "#414046"
+   ],
+   [
+    "bone",
+    "#cdc1a8"
+   ]
+  ],
+  "kit": "a whip-like ribbon of glowing crimson light above an open palm",
+  "variant": "crimson light whip",
+  "work": "Magic: gladiator drills, practising crimson whip strikes for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "An outlawed blood mage who duelled for money",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rope is wrapped in tight coils round his bare chest, the muscle swelling between them, each wrist is bound in rope with a short length joining the two, and a broad rawhide collar sits on his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a ribbon of crimson light",
+  "keepsake": "",
+  "lowerGarment": "tight charcoal wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "European ink-mage thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A peaceful European ink mage whose painted cranes rise from the page and calm the arena.",
+  "personality": "peaceful, wise, gentle, patient",
+  "expression": "a soft, serene smile with half-lowered eyes",
+  "face": "a handsome older European face with fair, finely lined skin, a long elegant nose, high cheekbones and silver brows; long silver-white hair tied low at the nape with a few loose strands; a long, thin silver beard; kind blue eyes",
+  "body": "mature",
+  "bodyText": "tall, trim mature build with square shoulders, a firm chest and lean, strong forearms; fair skin with a few fine lines",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "scholar's robe",
+  "clothes": "a loose slate scholar's robe with soft darker ink washes, wide frayed sleeves with ink-black stained cuffs, a patched hem to the ankles, a long paper-pale linen scarf wound once round the neck, soft worn shoes",
+  "palette": [
+   [
+    "slate wash",
+    "#6d7784"
+   ],
+   [
+    "paper",
+    "#dcd3ba"
+   ],
+   [
+    "ink black",
+    "#35343a"
+   ]
+  ],
+  "kit": "a broad ink brush and a paper scroll painted only with black ink cranes, one small ink crane lifting off the paper",
+  "variant": "brush and scroll",
+  "work": "Magic: gladiator drills, practising painted crane spells for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "A travelling painter who taught ink magic",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a broad ink brush and scroll",
+  "keepsake": "a worn-down black ink stick on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "European carnival-conjurer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic European carnival conjurer who mocks the arena's nobles to their faces and still performs superbly.",
+  "personality": "sarcastic, world-weary, proud, skilled",
+  "expression": "a dry, unimpressed look with one brow raised",
+  "face": "a European face with fair skin, full cheeks, a strong broad nose and a heavy chin; receding wavy brown hair brushed back to the collar; a long waxed moustache with drooping tips; heavy-lidded dry grey eyes with smudged black eyeliner",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and a heavy chest; fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage magician",
+  "clothes": "a faded violet carnival conjurer's coat with stale-yellow panels, buttoned snugly over the round belly, torn yellow star trim along the hem and cuffs, a drooping yellowed ruff lying low on the shoulders with the neck bare above it, loose dusty-black breeches, darned stockings and scuffed buckled shoes",
+  "palette": [
+   [
+    "faded violet",
+    "#73628c"
+   ],
+   [
+    "stale yellow",
+    "#c2a453"
+   ],
+   [
+    "dusty black",
+    "#403d42"
+   ]
+  ],
+  "kit": "an iron ring of small enchanted brass handbells, violet sparks around them",
+  "variant": "enchanted handbells",
+  "work": "Magic: gladiator drills, practising bell spells and stage tricks for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A conjurer who led a travelling carnival show",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes on each wrist, the two joined by a short chain, and a hinged iron collar sits on his bare neck above the ruff, its front smooth and plain all the way round.",
+  "jobPiece": "a ring of enchanted handbells",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "European bonfire-clansman thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring European hill clansman who hurls bonfire flames and scares even the arena's gatekeepers.",
+  "personality": "wild, loud, fearless, threatening",
+  "expression": "a fierce scowl with bared teeth",
+  "face": "a European face with fair, fire-flushed skin, a broad blunt nose, a heavy brow and wide cheekbones; an enormous flame-red mane swept back past the shoulders; thick red brows; a bushy red beard; fierce amber-green eyes",
+  "body": "bara",
+  "bodyText": "towering bara build with a huge chest, sculpted abs, massive shoulders and thick thighs; fair skin flushed pink over the chest, pale grey ash rubbed along the arms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug singed red-brown hide loincloth with charred black edges, a plaited ash-grey cord belt with nothing hanging from it, charred-black cloth wraps round the shins, the chest, stomach and thighs bare, barefoot",
+  "palette": [
+   [
+    "singed red brown",
+    "#7c4030"
+   ],
+   [
+    "ash",
+    "#9c968c"
+   ],
+   [
+    "charred black",
+    "#38332f"
+   ]
+  ],
+  "kit": "a thick burning branch as long as his arm, wrapped in roaring orange flame",
+  "variant": "burning branch",
+  "work": "Magic: gladiator drills, practising thrown flames for the arena",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A hill clansman who lit the war bonfires",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy iron chain runs over his left shoulder and under his right arm, taut across the bare chest, a broad riveted iron collar sits on his neck, its front smooth and plain all the way round, and a thick iron manacle closes on each wrist, the two joined by a chain.",
+  "jobPiece": "a burning branch",
+  "keepsake": "",
+  "lowerGarment": "a snug singed red-brown hide loincloth"
+ }
+]

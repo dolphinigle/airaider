@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "European lens-grinder crossbowman",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant European lens grinder who built a sighted crossbow and corrects it after every shot.",
+  "personality": "brilliant, curious, exact, absent-minded, kind",
+  "expression": "keen, narrowed eyes and a small pleased smile",
+  "face": "a handsome mature European face with pale skin, a long straight nose, high cheekbones and fine lines at the eyes; unruly grey-streaked brown hair swept up off the brow, a short well-kept beard with grey at the chin, bright grey eyes under expressive brows",
+  "body": "mature",
+  "bodyText": "trim, firm mature build, square shoulders, flat waist, pale sinewy forearms and long deft hands",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat over a close striped shirt",
+  "clothes": "a fitted tobacco-brown wool waistcoat buttoned close to the chest and waist, over a snug cream shirt with thin lens-blue stripes, its sleeves rolled above the elbows and its collar open at the throat; a lens-blue neckerchief, narrow tobacco-brown trousers, a slim belt with a small leather lens case, polished brown ankle boots",
+  "palette": [
+   [
+    "tobacco",
+    "#7d5733"
+   ],
+   [
+    "lens blue",
+    "#79b7d4"
+   ],
+   [
+    "stripe cream",
+    "#f2ead3"
+   ]
+  ],
+  "kit": "a slender walnut crossbow with a row of round glass lenses in brass rings along the stock, and a small leather quiver of bolts",
+  "variant": "lens-sighted crossbow",
+  "work": "crafting: turns wooden bowls, handles and tool stocks on the workshop lathe",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "European contract-killer crossbowman",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold European contract killer who shoots a folding crossbow and forgets the face at once.",
+  "personality": "cold, quiet, efficient, detached",
+  "expression": "a flat, half-lidded stare with no smile",
+  "face": "a strikingly handsome adult European face with pale skin, a sharp jaw, a narrow high-bridged nose and thin lips; short black hair with a long side fringe falling over one eye, straight dark brows, cold grey eyes, clean-shaven",
+  "body": "hunk",
+  "bodyText": "athletic muscular build, broad shoulders, defined chest and abs, narrow waist, pale neck and fingers",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped-cloth crossover suit",
+  "clothes": "a close-fitting black-green cloth suit in an Eastern assassin's cut, the top crossing over the chest to a high collar and laced down both sides with bright cyan cord, every line of the torso showing through the matt cloth; a fog-violet sash wound flat at the waist, close black-green trousers bound with cyan cord at the calves, fingerless black-green gloves, soft split-toed boots",
+  "palette": [
+   [
+    "storm black-green",
+    "#1f332e"
+   ],
+   [
+    "cord cyan",
+    "#4fc3cf"
+   ],
+   [
+    "fog violet",
+    "#9b93ad"
+   ]
+  ],
+  "kit": "a compact black wooden repeating crossbow with hinged folding bow arms and a bolt box on top, and a flat case of short bolts",
+  "variant": "folding repeating crossbow",
+  "work": "mining: cuts coal at the deep face and fills the carts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "European siege-crossbow sergeant",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A complaining European siege sergeant who insults his officers and shields his crew from stray arrows.",
+  "personality": "sarcastic, grumpy, brave, protective, blunt",
+  "expression": "a sour sideways smirk with one brow raised",
+  "face": "a rugged, handsome European face with ruddy fair skin, a broad strong nose, a heavy square jaw and wind-red cheeks; a short chestnut crop balding high at the temples, a big thick chestnut moustache, bushy brows, sharp hazel eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick neck, heavy shoulders and arms, ruddy fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted siege infantry coat",
+  "clothes": "a faded-teal siege coat, hip-length, with mismatched teal patches at the elbows and shoulder, buttoned tight so the brass buttons strain over his big belly and chest; a bright yellow neckcloth knotted at the collar, turned-back yellow cuffs, a wide brown belt, sturdy faded-teal breeches, tall brown buttoned gaiters over heavy shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#4f8580"
+   ],
+   [
+    "neckcloth yellow",
+    "#f0c530"
+   ],
+   [
+    "gaiter brown",
+    "#6e4a38"
+   ]
+  ],
+  "kit": "a huge, heavy oak siege crossbow with a steel bow and a two-handled windlass crank, and a broad belt quiver of thick bolts",
+  "variant": "windlass siege crossbow",
+  "work": "cooking: boils the big stew cauldrons and ladles out supper in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Roman convoy-marine crossbowman",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet Roman, once a convoy marine, who guards the company's rear with his old crossbow.",
+  "personality": "quiet, watchful, loyal, weary, gentle",
+  "expression": "a calm, distant gaze with a tired softness",
+  "face": "a noble Roman face with weathered fair skin, a strong aquiline nose, a broad jaw and deep-set eyes with faint shadows beneath; short dark brown waves brushed forward, a full close-trimmed beard turned salt-grey, soft green eyes",
+  "body": "bara",
+  "bodyText": "massive muscular build, huge chest and shoulders, sculpted abs, thick arms, weathered fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "short mail shirt with a sea cloak",
+  "clothes": "a plain short-sleeved shirt of dull dark steel mail, close over his huge chest and belted at the waist, with bare muscular forearms; a long faded-violet wool sea cloak fastened at one shoulder with a round amber clasp, an amber-edged short violet tunic showing below the mail, dark fitted breeches, plain brown leather greaves over laced marching boots",
+  "palette": [
+   [
+    "scorched steel",
+    "#5c5a5e"
+   ],
+   [
+    "faded violet",
+    "#8c7a9e"
+   ],
+   [
+    "ember amber",
+    "#d88a34"
+   ]
+  ],
+  "kit": "an old Roman belly-bow, a large early crossbow with a curved wooden stomach rest, a long slider and worn bronze fittings, and a leather tube of long bolts",
+  "variant": "bronze-fitted belly-bow",
+  "work": "doctor: changes dressings and lifts the weakest patients in the infirmary",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

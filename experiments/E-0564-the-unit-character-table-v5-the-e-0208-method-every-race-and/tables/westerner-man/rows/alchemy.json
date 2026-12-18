@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Roman spring-keeper sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "A brisk, dry-humoured Roman spring keeper who makes mineral salves and answers every question plainly.",
+  "personality": "wise, brisk, dry-humoured, frank",
+  "expression": "one brow raised, a faint dry smile",
+  "face": "a Roman face, handsome and mature, fair lined skin, a long high-bridged nose, lean cheeks with deep smile lines, sharp blue eyes under straight grey brows, a bald crown with short iron-grey hair at the sides, a long drooping iron-grey moustache, a clean-shaven chin",
+  "body": "mature",
+  "bodyText": "tall, lean older build, fair skin, a firm flat chest, wiry arms, a trim waist",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, bath coat",
+  "clothes": "a loose knee-length sulphur-yellow linen bath coat with wide sleeves and spring-aqua edging, hanging open over his bare chest, a volcanic-grey cloth belt through the trouser loops, loose volcanic-grey linen trousers rolled to the calf, plain leather sandals",
+  "palette": [
+   [
+    "sulphur",
+    "#e3d04c"
+   ],
+   [
+    "volcanic grey",
+    "#56545a"
+   ],
+   [
+    "spring aqua",
+    "#8fd0cb"
+   ]
+  ],
+  "kit": "a long-handled bronze spring dipper and two squat stone jars of pale mineral salve",
+  "variant": "spring dipper",
+  "work": "Alchemy: draws mineral water and makes it into healing salves in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "European court cosmetics maker",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming European cosmetics maker who flatters the whole court and keeps note of its secrets.",
+  "personality": "charming, observant, vain, calculating",
+  "expression": "a silky closed-lip smile, knowing half-lidded eyes",
+  "face": "a European face, strikingly handsome, fair even skin, high cheekbones, a straight slim nose, full lips with a touch of rose tint, narrow green eyes with dark lashes, glossy black waves swept over one ear, clean-shaven",
+  "body": "hunk",
+  "bodyText": "well-cut athletic muscle, fair skin, broad shoulders, a firm chest, a narrow waist, long strong legs",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced satin doublet with close hose",
+  "clothes": "a rose satin doublet laced tight down the front from its low collar to the waist, slim sleeves with champagne silk cuffs, a champagne sash patterned with small aubergine flowers wound close at the waist and knotted at the side with a tiny gold bell, close aubergine hose, soft aubergine ankle boots",
+  "palette": [
+   [
+    "rose satin",
+    "#e27a98"
+   ],
+   [
+    "aubergine",
+    "#40213f"
+   ],
+   [
+    "champagne",
+    "#efdcb4"
+   ]
+  ],
+  "kit": "a slim silver mixing spatula, with small enamelled powder jars in a fitted hand case",
+  "variant": "silver spatula",
+  "work": "Alchemy: blends face powders, lip tints and skin creams in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "European bubble-bath brewer",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing European bubble-bath brewer who sings over his vats and splashes everyone in reach.",
+  "personality": "cheerful, loud, playful, tireless",
+  "expression": "a huge open-mouthed grin, bright wide eyes",
+  "face": "a European face, fair pink-cheeked skin, a broad square jaw, a short straight nose, deep dimples, round bright blue eyes, thick dark-gold brows, wet dark-gold hair standing up in spikes, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive heavy muscle, fair skin with a pink flush, a huge chest, sculpted abs, thick arms and thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short breeches",
+  "clothes": "bare chest with a short string of sand-coloured shell beads at the neck, long bubble-pink waxed-cloth gloves to above the elbow, short fitted aqua cotton swim breeches with a plain sand drawstring waistband and nothing hanging from it, bare legs, sand-coloured rope sandals",
+  "palette": [
+   [
+    "aqua",
+    "#35c4d6"
+   ],
+   [
+    "bubble pink",
+    "#f7a6cf"
+   ],
+   [
+    "sand",
+    "#e9d2a0"
+   ]
+  ],
+  "kit": "a big wooden bath-salt scoop and a small wooden vat brimming with pink foam",
+  "variant": "bath-salt scoop",
+  "work": "Alchemy: brews bubble bath and scented bath salts in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern",
+  "lowerGarment": "short fitted aqua cotton swim breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Roman lamp-oil master",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn Roman lamp-oil master who presses slowly, filters twice and trusts his grandfather's method.",
+  "personality": "stubborn, patient, proud, thorough",
+  "expression": "a firm, satisfied look, chin slightly raised",
+  "face": "a Roman face, ruggedly handsome, fair skin, a broad jaw with full cheeks, a strong hooked nose, heavy black brows, steady hazel eyes, greying black hair cropped close under a headcloth, a short thick greying black moustache, a clean-shaven chin",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, fair skin, heavy shoulders, thick forearms, large strong hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "oil-presser's work coat",
+  "clothes": "a roomy clay-coloured oil-presser's coat to the knee, buttoned at the side with wide sleeves turned back to the forearm, a lamp blue-black leather bib over the chest and belly, an oil-yellow headcloth knotted at the back, loose blue-black trousers, sturdy clay-brown boots",
+  "palette": [
+   [
+    "amphora clay",
+    "#c46f4a"
+   ],
+   [
+    "oil yellow",
+    "#d9d05a"
+   ],
+   [
+    "lamp blue-black",
+    "#25354a"
+   ]
+  ],
+  "kit": "a small iron-and-oak hand screw press and a pair of plain clay amphorae of golden oil",
+  "variant": "hand screw press",
+  "work": "Alchemy: presses and filters clear lamp oil in the alchemy workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "European house apothecary",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful European apothecary who prepares his old master's remedies and will serve no other house.",
+  "personality": "loyal, composed, attentive, modest",
+  "expression": "a calm, attentive gaze, a small warm smile",
+  "face": "a European face, fair skin, a strong oval jaw with a cleft chin, a long straight nose, deep-set grey eyes, soft level brows, chestnut hair combed back into a neat short tail at the nape, clean-shaven",
+  "body": "bara",
+  "bodyText": "broad powerful muscle, fair skin, a deep full chest, sculpted abs, thick arms, a firm waist",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted waistcoat over a straining shirt",
+  "clothes": "a fitted willow-green waistcoat with small pewter leaf buttons, closed snugly over a broad chest, a pale willow linen shirt tight at the arms with cuffs cut like overlapping leaves, a deep wine silk neckcloth tucked in at the collar, slim pewter-grey trousers, polished deep wine shoes",
+  "palette": [
+   [
+    "willow",
+    "#a8bf6a"
+   ],
+   [
+    "pewter",
+    "#83898c"
+   ],
+   [
+    "deep wine",
+    "#64203a"
+   ]
+  ],
+  "kit": "a small silver tea-still with a curved spout and a narrow rack of stoppered glass vials",
+  "variant": "silver tea-still",
+  "work": "Alchemy: distils herbal remedies and restorative teas in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

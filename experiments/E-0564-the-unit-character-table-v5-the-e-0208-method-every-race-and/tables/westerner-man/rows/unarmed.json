@@ -1,0 +1,165 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "European fairground wrestler",
+  "archetypeFamily": "showman",
+  "twist": "A roaring European fairground wrestler who plays to the gallery and lifts every challenger overhead.",
+  "personality": "loud, generous, proud, playful",
+  "expression": "a huge, beaming grin with one brow raised",
+  "face": "a European face with fair, rosy skin, a broad square jaw, full ruddy cheeks and a strong straight nose; black hair slicked flat with a centre parting, thick black brows, a grand waxed handlebar moustache curling up at the tips, bright blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, massive shoulders and arms, a heavy chest, thick thighs, fair rosy skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "snug circus-red wool wrestling trunks with white side panels and stitched white stars, a wide champion's belt with a plain gold plate worn high on the waist with nothing hanging from it, tall white lace-up boots with red cuffs, bare chest, belly and thighs",
+  "palette": [
+   [
+    "circus red",
+    "#e0303a"
+   ],
+   [
+    "star white",
+    "#fdfbf4"
+   ],
+   [
+    "champion gold",
+    "#d6a52c"
+   ]
+  ],
+  "kit": "no weapon, only his bare hands for overhead throws and slams",
+  "variant": "showman's slam wrestling",
+  "work": "artistry: performs strongman feats and comic juggling for the evening crowd on the tavern stage",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "snug circus-red wool wrestling trunks with white side panels and stitched white stars"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Roman wrestling teacher",
+  "archetypeFamily": "daddy",
+  "twist": "A patient Roman wrestling teacher who pins anyone gently and then explains how to escape.",
+  "personality": "patient, warm, steady, protective",
+  "expression": "a calm, fond half-smile",
+  "face": "a mature Roman face with fair, sun-flushed skin, a high-bridged aquiline nose, deep-set hazel eyes with laugh lines and a strong brow; short black curls greying at the temples, a full, neatly kept black beard streaked with grey",
+  "body": "bara",
+  "bodyText": "a huge, sculpted build with a deep chest, clear hard abs, thick forearms and heavy shoulders, fair sun-flushed skin, a long healed pale slash running across the chest",
+  "mark": "body scar: long healed slash across the bare chest",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a loose soft-white linen wrap shirt with wide elbow-length sleeves, open from collar to waist over the bare chest and abs, a broad sea-mist green sash knotted at one hip, light grape-purple cotton trousers rolled to mid-calf, flat tan leather sandals",
+  "palette": [
+   [
+    "soft linen",
+    "#f1e9d8"
+   ],
+   [
+    "grape",
+    "#a03a7a"
+   ],
+   [
+    "sea-mist green",
+    "#6fb59a"
+   ]
+  ],
+  "kit": "no weapon, only his open hands for holds, locks and pins",
+  "variant": "grappling and pins",
+  "work": "doctor: works stiff backs and sore joints loose in the bathhouse",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "European back-alley boxer",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky European back-alley boxer who taunts bigger men and shares his winnings with friends.",
+  "personality": "cocky, quick-tempered, streetwise, generous",
+  "expression": "a lopsided, daring smirk that shows the gold tooth",
+  "face": "a European face with fair skin, a lean angular jaw, a slightly crooked nose, sharp cheekbones and narrow green eyes under straight dark brows; a messy dark brown crop sticking out from under a flat cap, clean-shaven, one gold tooth in his grin",
+  "body": "hunk",
+  "bodyText": "a trim, hard boxer's build with round shoulders, defined arms, a firm chest and a narrow waist, fair skin",
+  "mark": "fang or ear: one gold tooth in his grin",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight sleeveless shirt",
+  "clothes": "a tight alley-grey sleeveless ribbed wool shirt tucked in and stretched over the chest and abs, snug maroon plaid wool trousers with thin mustard lines, a narrow brown belt with nothing hanging from it, a maroon plaid flat cap, mustard-yellow cloth knuckle wraps, scuffed brown ankle boots, bare arms",
+  "palette": [
+   [
+    "alley grey",
+    "#80848c"
+   ],
+   [
+    "plaid maroon",
+    "#7b2b36"
+   ],
+   [
+    "mustard yellow",
+    "#dcae34"
+   ]
+  ],
+  "kit": "no weapon, only his fists in mustard-yellow cloth wraps",
+  "variant": "bare-knuckle boxing",
+  "work": "negotiation: haggles with market traders over the company's bulk goods at the trading post",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "snug maroon plaid wool trousers with thin mustard lines"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Roman novice pankratiast",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A diligent Roman novice pankratiast who loses gracefully, learns quickly and returns the next day.",
+  "personality": "diligent, humble, hopeful, good-humoured",
+  "expression": "an open, determined smile with flushed cheeks",
+  "face": "a young adult Roman face with fair, flushed skin, a straight classical nose, a firm wide jaw, a cleft chin and full lips; short light brown curls pushed up by a pale lemon headband, clean-shaven, large clear blue eyes under soft brows",
+  "body": "bara",
+  "bodyText": "a very big, sculpted athlete's build with a broad chest, sharply cut abs, powerful thighs and calves, fair flushed skin with an oiled sheen",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a plain short aqua linen loincloth wrapped close around the hips, a thin tan leather belt with nothing hanging from it, a pale lemon cloth headband, tan leather straps wound around the hands and forearms, matching leather ankle straps over bare feet, bare oiled chest, abs and legs",
+  "palette": [
+   [
+    "novice aqua",
+    "#8fd8e0"
+   ],
+   [
+    "strap leather",
+    "#a46a3c"
+   ],
+   [
+    "pale lemon",
+    "#f4ec9a"
+   ]
+  ],
+  "kit": "no weapon, only tan leather straps bound around his fists for punches and kicks",
+  "variant": "pankration kicks and punches",
+  "work": "mining: breaks and hauls building stone at the quarry",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "lowerGarment": "a plain short aqua linen loincloth wrapped close around the hips"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Wolfkin greatsword vanguard",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful wolfkin who fights with a greatsword as big as herself and a fearless smile.",
+  "personality": "cheerful, tireless, brave, friendly",
+  "expression": "a wide, fearless smile with bright eyes",
+  "face": "golden tan skin, an adult heart-shaped face with full cheeks and a short straight nose, shining gold eyes under thick lively brows, a small fang in her smile, fluffy orange-brown hair in a short high tail with loose bangs, upright orange-brown wolf ears with pale inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong thighs, smooth golden tan skin, a bushy orange-brown wolf tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped chest guard with a short skirt over shorts",
+  "clothes": "a cropped spring-green padded leather chest guard edged with fox-orange fur, bare shoulders and midriff, a short deep-blue pleated skirt over fitted deep-blue shorts, a fox-orange cloth sash knotted at one hip, spring-green leather bracers, sturdy deep-blue knee boots with orange fur cuffs, bare thighs",
+  "palette": [
+   [
+    "spring green",
+    "#5fc85a"
+   ],
+   [
+    "fox orange",
+    "#f08737"
+   ],
+   [
+    "deep blue",
+    "#2d4196"
+   ]
+  ],
+  "kit": "a huge slab greatsword as tall as she is, with a broad plain steel blade and a long grip wrapped in orange cord",
+  "variant": "slab greatsword",
+  "work": "animal handling: feeds and grooms the company's pack mules"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Wolfkin great-axe duchess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud wolfkin duchess who swings a gilded great axe and expects the enemy to make room.",
+  "personality": "proud, commanding, refined, fearless",
+  "expression": "a haughty, satisfied smile with her chin raised",
+  "face": "flawless porcelain skin, an elegant adult oval face with high cheekbones and a slim straight nose, imperious crimson eyes with long lashes, fine arched brows, full rose lips, long blonde drill curls falling past her chest, tall golden wolf ears with small gold earrings",
+  "body": "voluptuous",
+  "bodyText": "a statuesque figure with a very full bust, a defined waist, wide hips and soft strong thighs, smooth porcelain shoulders, a long, well-brushed golden wolf tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored",
+  "clothingSubtype": "ornate sculpted plate with bare shoulders",
+  "clothes": "a sculpted plum-enamelled breastplate with engraved gold edging and a high gold collar, bare shoulders and upper arms, plum plate gauntlets to the elbow, gold-edged hip plates over a short plum armoured skirt, plum plate leg armour to mid-thigh, a long turquoise silk train flowing from the back of her waist",
+  "palette": [
+   [
+    "enamel plum",
+    "#732d5f"
+   ],
+   [
+    "gold",
+    "#e1b446"
+   ],
+   [
+    "turquoise",
+    "#3cbebe"
+   ]
+  ],
+  "kit": "a gilded double-bitted great axe with engraved crescent blades and a long plum-lacquered haft",
+  "variant": "double-bitted great axe",
+  "work": "negotiation: brokers the company's contracts with noble houses"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Wolfkin siege-hammer sapper",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim wolfkin sapper whose long warhammer once broke city walls she still sees in dreams.",
+  "personality": "grim, quiet, dependable, weary",
+  "expression": "a tired, distant gaze with her lips closed",
+  "face": "tawny skin, a lean adult face with hollow cheeks, a strong narrow nose and a firm jaw, haunted pale-green eyes with faint shadows beneath them, straight dark brows, ragged dark-brown hair cut to the jaw and falling across her brow, dusty brown wolf ears held slightly low",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light, wiry muscle in the arms and shoulders, tawny skin, a shaggy dusty brown wolf tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "long sapper's coat with a torn hem",
+  "clothes": "a worn dusty blue wool sapper's coat to the knee, with a torn hem, old-brass buttons and its collar open at the throat, a wide earth-grey leather belly belt cinching the waist, slim earth-grey breeches, tall dusty blue canvas gaiters with brass buckles over heavy boots, earth-grey work gloves",
+  "palette": [
+   [
+    "dusty blue",
+    "#6e91b4"
+   ],
+   [
+    "earth grey",
+    "#5f554b"
+   ],
+   [
+    "old brass",
+    "#d7af4b"
+   ]
+  ],
+  "kit": "a long-hafted siege warhammer with a square dark steel head, a short back spike and brass bands on the worn ash haft",
+  "variant": "siege warhammer",
+  "work": "mining: cuts building stone at the quarry face"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Wolfkin timber-maul wrestler",
+  "archetypeFamily": "tomboy",
+  "twist": "A good-humoured wolfkin who swings a timber-headed maul and treats every battle like a friendly match.",
+  "personality": "good-humoured, easy-going, sporty, fair",
+  "expression": "a relaxed, lopsided grin",
+  "face": "dark tan skin, a handsome adult face with a square jaw, a broad straight nose and a wide mouth, easy brown eyes under strong black brows, short wavy black hair pushed up by a brick-red cloth headband, thick-furred black wolf ears",
+  "body": "athletic",
+  "bodyText": "a tall, toned, sporty build with firm shoulders, defined arms, a flat muscled stomach and powerful thighs, dark tan skin, a thick black wolf tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "cross-laced hide jerkin with arming breeches",
+  "clothes": "a sleeveless pine-green hide jerkin ending at the waist, moulded close and cross-laced up the front with thick buff cord over a buff lining, bare arms, separate skin-tight buff hide arming breeches running full-length to the ankle with pine-green padded panels on the thighs, a broad brick-red wrestler's belt, one brick-red leather elbow guard, flat pine-green wrestling boots",
+  "palette": [
+   [
+    "pine green",
+    "#27613f"
+   ],
+   [
+    "buff",
+    "#dcc08d"
+   ],
+   [
+    "brick red",
+    "#b2452f"
+   ]
+  ],
+  "kit": "a heavy two-handed maul with a barrel-sized timber head bound in iron rings, on a thick pale ash haft",
+  "variant": "timber-headed maul",
+  "work": "athletics: splits and stacks logs in the Work Yard"
+ }
+]

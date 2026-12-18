@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Orc boar-spirit shaman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc shaman who walks with a great boar spirit and guards the old forest.",
+  "personality": "silent, steadfast, watchful, protective",
+  "expression": "calm, level stare, mouth closed",
+  "face": "dark pine-green skin with bold white spiral tattoos over the brow and cheeks, a broad handsome face, heavy brow, wide flat nose, thick upturned tusks, pale teal eyes, long black matted braids with thin roots woven in, a full black beard",
+  "body": "bear",
+  "bodyText": "huge bear build, heavy round belly, broad soft chest, thick arms and thighs, dark pine-green skin, white spiral tattoos over both shoulders, one wide band of teal paint across the belly",
+  "mark": "tattoo: white spiral markings over face and shoulders",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a lichen-grey shoulder wrap of thick knotted root cords, bare chest and bare painted belly, a long red-bark hide loincloth to the shins on a wide braided root belt, lichen-grey hide wraps around the forearms and calves, bare feet",
+  "palette": [
+   [
+    "red bark",
+    "#9c3f22"
+   ],
+   [
+    "spirit teal",
+    "#4fd0bd"
+   ],
+   [
+    "lichen grey",
+    "#a8ad9a"
+   ]
+  ],
+  "kit": "a great boar spirit of glowing teal light with long curved tusks and a bristling mane, a small carved boar-tusk charm on a cord",
+  "variant": "great boar spirit",
+  "work": "survival: gathers wild herbs and roots and cures hides for the company's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Orc badger-spirit druid novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager orc druid whose small badger spirit is braver than he is, so far.",
+  "personality": "eager, honest, nervous, kind, hard-working",
+  "expression": "hopeful, slightly nervous smile",
+  "face": "jade-green skin, a clean-shaven young adult face with a strong square jaw, straight thick brows, a rounded nose, short neat tusks, wide green eyes, short tousled dark brown hair with two white streaks swept back from the forehead",
+  "body": "bara",
+  "bodyText": "big bara build, heavy square pecs, sculpted abs, wide back, thick arms, smooth-cut muscle along bare flanks, jade-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-open poncho",
+  "clothes": "a thick fern-green wool poncho to the hips, open down both sides to show bare flanks and the edges of chest and abs, tied at the waist with a foxglove-pink cord, straight badger-black wool trousers, black fingerless mittens, soft black ankle boots with pink laces",
+  "palette": [
+   [
+    "fern",
+    "#58a155"
+   ],
+   [
+    "badger black",
+    "#2a2b2d"
+   ],
+   [
+    "foxglove pink",
+    "#e88ac0"
+   ]
+  ],
+  "kit": "a small, bold badger spirit with a glowing white-striped face and a soft green glow, a short hazel-wood druid's wand",
+  "variant": "small badger spirit",
+  "work": "nature: sows, weeds and waters the vegetable beds on the company farm"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Orc crane-spirit marsh guide",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet orc, once a ferry soldier, whose crane spirit guides lost troops home over the marshes.",
+  "personality": "quiet, sorrowful, dependable, gentle",
+  "expression": "tired, distant gaze, faint gentle frown",
+  "face": "grey-green skin, a long handsome face with high cheekbones, hollow cheeks and a straight narrow nose, light stubble, slim downturned brows, small close-set tusks, sorrowful grey eyes with tired shadows beneath, black hair threaded with grey, tied smoothly at the nape",
+  "body": "hunk",
+  "bodyText": "tall, well-trained hunk build, broad shoulders, firm chest, flat hard stomach, long strong legs, grey-green skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted buttoned tunic",
+  "clothes": "an ash-green wool field tunic buttoned from throat to hip, cut close over the chest and narrow waist, one long crane-white feather pinned at the standing collar, a slim reed-brown belt, close reed-brown trousers, tall reed-brown waxed boots, crane-white linen cuffs",
+  "palette": [
+   [
+    "ash green",
+    "#8a9c80"
+   ],
+   [
+    "crane white",
+    "#f1f5f4"
+   ],
+   [
+    "reed brown",
+    "#593a2c"
+   ]
+  ],
+  "kit": "a tall pale crane spirit with softly glowing white wings, a small brass ferry bell",
+  "variant": "pale crane spirit",
+  "work": "nature: tends the farm's wet rice and watercress beds and clears their water channels"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Orc snake-spirit outlaw",
+  "archetypeFamily": "bad boy",
+  "twist": "A wild orc who runs with a snake spirit and laughs when the king's foresters chase him.",
+  "personality": "wild, cocky, fearless, teasing, loyal to beasts",
+  "expression": "wide, daring grin, one brow raised",
+  "face": "bright olive-green skin, a lean-cheeked wicked face with a sharp jaw, a hooked nose and angled brows, long slim tusks, slitted lime-green eyes, long narrow black dreadlocks falling over one side, the other side shaved close, small bronze hoops in the pointed ears",
+  "body": "bara",
+  "bodyText": "powerful bara build, huge shoulders and arms, deep chest, sculpted abs, tapered waist, thick thighs, bright olive-green skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide leathers",
+  "clothes": "a sleeveless snake-olive hide vest with a diamond snakeskin pattern, laced tight up the front with venom-lime cord so every line of chest and abs shows, bare arms with coiled-bronze armlets winding from wrist to elbow, skintight dark olive hide trousers laced down the outer thighs in venom lime, a flat coiled-bronze belt clasp, soft split-toe hide boots",
+  "palette": [
+   [
+    "snake olive",
+    "#8a8b2a"
+   ],
+   [
+    "venom lime",
+    "#c6f03c"
+   ],
+   [
+    "coiled bronze",
+    "#94602d"
+   ]
+  ],
+  "kit": "a long, thick snake spirit of glowing lime light with a patterned back and bright fangs, a bronze snake-head rattle",
+  "variant": "coiling snake spirit",
+  "work": "animal handling: feeds and cleans the snakes, lizards and other strange beasts of the company zoo"
+ }
+]

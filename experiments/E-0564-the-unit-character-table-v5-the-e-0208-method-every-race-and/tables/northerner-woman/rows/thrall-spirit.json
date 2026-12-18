@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Nordic lake-ferry priestess thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A plain-spoken, peaceful Nordic lake-ferry priestess whose white swan spirit shelters friend and opponent alike.",
+  "personality": "peaceful, plain-spoken, kind, steady",
+  "expression": "a calm, open look with a small restful smile",
+  "face": "a Nordic face, adult and sturdy, with clear fair skin, broad high cheekbones, a straight short nose and a firm rounded chin; silver-blond hair in short soft curls around the ears; tranquil blue eyes under pale level brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm rower's shoulders, clear fair skin on the arms and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a worn swan-grey hooded cape to the knees, its edges mended with reed-green stitching and its hood down, over a long straight undyed grey shift to the ankles with a faded lake-blue cloth belt; only her face, hands and bare feet show",
+  "palette": [
+   [
+    "swan grey",
+    "#CCCBC6"
+   ],
+   [
+    "reed green",
+    "#87906C"
+   ],
+   [
+    "lake blue",
+    "#6C8BA0"
+   ]
+  ],
+  "kit": "a shoulder-high staff of bound reeds, with a small glowing white swan spirit at her side",
+  "variant": "reed staff, swan spirit",
+  "work": "Spirit: gladiator, drilling and fighting for show in the arena with her sheltering swan spirit",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Serene",
+  "before": "A priestess who ran a lake ferry",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a shoulder-high reed staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Slavic forest-warden thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A tireless Slavic forest warden whose wolverine spirit holds its ground beside her.",
+  "personality": "tireless, stoic, watchful, loyal",
+  "expression": "a steady, level gaze with a firm closed mouth",
+  "face": "a Slavic face, adult and strong, with wind-tanned fair skin, wide cheekbones, a straight strong nose and a firm mouth; deep ash hair in two short sturdy braids behind the ears; steady green eyes under thick straight brows",
+  "body": "athletic",
+  "bodyText": "toned, hard-worked muscle, firm shoulders, a flat strong stomach and strong thighs, wind-tanned fair skin on the arms and knees",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "light plate armour of birch bark and hide, ranger style",
+  "clothes": "a battered sleeveless cuirass of overlapping birch-tan bark and rough hide plates, patched with cord, a thick dark wolverine-brown fur collar over the shoulders, a faded pine-green wool war-skirt to the knee over short breeches, and scuffed hide boots; her muscled arms and knees are bare",
+  "palette": [
+   [
+    "birch tan",
+    "#B69C78"
+   ],
+   [
+    "wolverine brown",
+    "#4D3B31"
+   ],
+   [
+    "faded pine",
+    "#4F6A55"
+   ]
+  ],
+  "kit": "a short heavy wooden club carved with knotwork, with a stocky glowing wolverine spirit at her side",
+  "variant": "carved club, wolverine spirit",
+  "work": "Spirit: gladiator, drilling and fighting for show in the arena beside her wolverine spirit",
+  "heritage": "slavic",
+  "skin": "fair, wind-tanned",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "A warden who guarded an old forest",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a plain rawhide cord collar close around her neck.",
+  "jobPiece": "a carved wooden club",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Slavic firebird-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant Slavic firebird dancer who dedicates every glowing step to her spirit and household.",
+  "personality": "radiant, devoted, proud, warm",
+  "expression": "a vivid, glowing smile with bright, adoring eyes",
+  "face": "a Slavic face, adult and striking, with glowing fair skin, high wide cheekbones, a small straight nose and full smiling lips; long flowing layered hair, fire orange fading to gold at the ends; golden-green eyes with long lashes under arched brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft defined waist, wide hips and strong dancer's thighs, glowing fair skin across the bare back and midriff",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dance gown with bare waist and open back",
+  "clothes": "a faded flame-red dance gown in two joined parts: a structured feather-edged bodice with worn old-gold trim and an open back, and a low-waisted ember-purple-lined skirt, knee length in front with a ragged feathered tail behind; her waist, back and arms are bare",
+  "palette": [
+   [
+    "faded flame red",
+    "#C0503A"
+   ],
+   [
+    "old gold",
+    "#C69A45"
+   ],
+   [
+    "ember purple",
+    "#6B3C5C"
+   ]
+  ],
+  "kit": "a red and gold feather fan, with a small glowing firebird spirit hovering close by",
+  "variant": "feather fan, firebird spirit",
+  "work": "Spirit: gladiator, drilling and fighting for show in the arena with fire-bright spirit dances",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Devoted",
+  "before": "A celebrated dancer at the great winter festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim dark iron cuff on each ankle, with no chain between them.",
+  "jobPiece": "a feather fan",
+  "keepsake": "one golden firebird feather tucked behind her ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Nordic marsh-singer thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A bewitching Nordic marsh singer whose fairy lights lead every opponent gently astray.",
+  "personality": "bewitching, sly, patient, self-assured",
+  "expression": "a slow, sultry smile with half-lowered eyes",
+  "face": "a Nordic face, adult and alluring, with pearly pale skin, sculpted high cheekbones, a slim straight nose and full soft lips; long green-tinted ash-blond hair in wet-look waves falling over one eye; luminous yellow-green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, long legs, pearly pale skin on the hands and shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wound silk body wrap over leggings",
+  "clothes": "a long band of faded marsh-green silk wound tightly round the body from chest to upper thigh in overlapping diagonal folds, its loose frayed end trailing from one hip like water weed, over close opaque mist-violet sleeves and a matching low scooped yoke, tight mist-violet leggings with pale-yellow darning at the knees, and soft marsh-green cloth shoes",
+  "palette": [
+   [
+    "faded marsh green",
+    "#55714F"
+   ],
+   [
+    "pale glow yellow",
+    "#D5D28E"
+   ],
+   [
+    "mist violet",
+    "#857C9C"
+   ]
+  ],
+  "kit": "a small old brass hand lantern filled with pale yellow fairy lights, a few of them drifting around it",
+  "variant": "fairy-light lantern",
+  "work": "Spirit: gladiator, drilling and fighting for show in the arena with song and misleading fairy lights",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A singer who lured travellers into the marsh",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin dark iron cuff on each wrist, the two joined by a long, loose light chain, and a hinged iron collar round her bare neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small lantern of fairy lights",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Nordic seal-shaman thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A patient, teasing Nordic coast shaman whose old seal spirit comforts every nervous young fighter.",
+  "personality": "patient, teasing, warm, unshakeable",
+  "expression": "a knowing, easy smile with relaxed eyes",
+  "face": "a Nordic face, adult and handsome, with fair skin lightly flushed by sea wind, broad smooth cheekbones, a softly curved nose and a wide warm mouth; smoky silver-blond hair in wide loose waves past the shoulders, with one thin braid strung with shells; mellow deep blue eyes",
+  "body": "voluptuous",
+  "bodyText": "a tall, generous figure with a very full bust, wide hips and soft strong thighs, fair skin on the bare forearms and calves",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched blue-black wool wrap dress, snug through the body and crossed high at the front, its seams sewn with small shell-coloured discs, belted with kelp-brown sea cord, with frayed elbow-length sleeves and a ragged mid-calf hem; her forearms, calves and feet are bare",
+  "palette": [
+   [
+    "blue black",
+    "#394552"
+   ],
+   [
+    "shell",
+    "#D4C6B2"
+   ],
+   [
+    "kelp",
+    "#75734A"
+   ]
+  ],
+  "kit": "a round hide hand drum with a small wooden beater, with a sleek, softly glowing old grey seal spirit beside her",
+  "variant": "hand drum, seal spirit",
+  "work": "Spirit: gladiator, drilling and fighting for show in the arena with drum calls and her seal spirit",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "disposition": "Unruffled",
+  "before": "A shaman who blessed boats in a fishing village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin sea-cord bracelet tied around one wrist, with a small blank wooden tag hanging from it.",
+  "jobPiece": "a round hide hand drum",
+  "keepsake": "a string of small white shells worn around her neck"
+ }
+]

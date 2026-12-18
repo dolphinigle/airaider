@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Wolfkin glitter-powder enchantress",
+  "archetypeFamily": "gyaru",
+  "twist": "A stylish wolfkin who throws enchanted make-up powders and leaves her enemies dazzled, blinded and sneezing.",
+  "personality": "stylish, chatty, confident, generous",
+  "expression": "a bright, knowing smile with one brow raised",
+  "face": "a glamorous adult face with deep tan skin, high round cheekbones, full glossy coral lips and a soft straight nose; long-lashed violet eyes with gold-dusted lids; long, full pale-blonde curls with coral streaks, swept to one side; tall blonde wolf ears lined with many small gold earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth deep tan skin, a big fluffy blonde wolf tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "party dress with side cutouts",
+  "clothes": "a bright coral satin party dress with a gathered sweetheart bodice, bare shoulders and a rounded cutout at each side of the waist, its full swinging skirt ending at the knee with glitter-gold edging, a violet silk sash tied in a bow behind, layered gold and violet bangles on both wrists, coral heeled ankle-strap shoes",
+  "palette": [
+   [
+    "party coral",
+    "#ff7a66"
+   ],
+   [
+    "glitter gold",
+    "#f3ca55"
+   ],
+   [
+    "violet",
+    "#8a5bd0"
+   ]
+  ],
+  "kit": "a round gold compact mirror, a large soft powder puff and a belt case of small glass jars filled with glowing enchanted glitter powders",
+  "variant": "enchanted glitter powders",
+  "work": "negotiation: sells cosmetics, combs and jewellery at the market stall and bargains with the traders"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Wolfkin living-ink library clerk",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "An anxious wolfkin librarian's clerk whose enchanted letters fly off the page and always land well.",
+  "personality": "anxious, careful, clever, kind",
+  "expression": "flustered, brows lifted, a small hopeful smile and a light blush",
+  "face": "a soft heart-shaped adult face with fair skin, blushing cheeks, a small upturned nose and a gentle full lower lip; large flustered green eyes behind gold half-moon spectacles sitting low on her nose; a fluffy dark-brown bob with a side-swept fringe and a few flyaway locks; dark brown wolf ears tilted outward",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair skin, a bushy dark brown wolf tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "clerk's fitted waistcoat and narrow skirt",
+  "clothes": "a trim tawny wool clerk's waistcoat buttoned close to the waist over a blush blouse with a frilled front and full sleeves caught in tight cuffs, a narrow ink-violet skirt to mid-calf with a short slit behind, a thin violet ribbon at the collar, dark stockings and buttoned tawny leather ankle boots",
+  "palette": [
+   [
+    "tawny",
+    "#c37d32"
+   ],
+   [
+    "blush",
+    "#f5cdc8"
+   ],
+   [
+    "ink violet",
+    "#4b2d69"
+   ]
+  ],
+  "kit": "an open leather-bound folio with blank cream pages, dark violet ink strokes and swirls streaming up from it, and a feather quill",
+  "variant": "flying ink folio",
+  "work": "lore: copies records and keeps the shelves in order as the library's scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Wolfkin memory-perfume enchantress",
+  "archetypeFamily": "schemer",
+  "twist": "A sweet-voiced wolfkin weaver of perfumed spells who decides what every guest will remember tomorrow.",
+  "personality": "patient, sweet-voiced, calculating, elegant",
+  "expression": "a small closed-lip smile, eyes half narrowed and knowing",
+  "face": "a long, refined adult face with light olive skin, a slim high-bridged nose, a pointed chin and dark raspberry lips; narrow, upswept hazel eyes under fine arched brows; auburn-black hair smoothed back into a sleek coiled bun at the nape; slender dark brown wolf ears held upright",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and a graceful long neck, smooth light olive skin, a sleek dark brown wolf tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade hobble gown",
+  "clothes": "a moss-gold brocade hobble gown fitted closely from shoulder to ankle, with long tight sleeves ending in points over the hands, a narrow open keyhole below a vanilla-enamelled collar set with raspberry jewels, dark raspberry satin panels down both sides and a short vanilla silk flare at the hem, raspberry satin slippers",
+  "palette": [
+   [
+    "moss gold",
+    "#8c8a38"
+   ],
+   [
+    "dark raspberry",
+    "#7d1d46"
+   ],
+   [
+    "vanilla",
+    "#f8ecc8"
+   ]
+  ],
+  "kit": "a cut-crystal perfume bottle with a silk-tasselled squeeze bulb, pale raspberry enchanted mist curling from it, and three slim scent vials on a fine gold chain",
+  "variant": "enchanted memory perfumes",
+  "work": "alchemy: blends scented oils, soaps and bath perfumes in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Wolfkin tile-step dance mage",
+  "archetypeFamily": "genki",
+  "twist": "A lively wolfkin whose enchanted skipping steps draw glowing tiles that bounce her friends across the battlefield.",
+  "personality": "lively, bold, friendly, tireless",
+  "expression": "a wide, open grin with shining eyes",
+  "face": "a lively adult face with warm brown skin, broad cheekbones, a soft wide nose, deep dimples and a generous smile showing one small fang; bright sky-blue eyes under strong dark brows; tightly curled black hair in two big bouncy puffs tied with sherbet-orange cord; perky black wolf ears in front of the puffs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear bare waist, round hips and springy dancer's legs, smooth warm brown skin, a fluffy black wolf tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau with open-sided dance trousers",
+  "clothes": "a snug white bandeau wrapped with a wide band of rainbow braid, shoulders and midriff bare, wide dance-blue trousers on a low sherbet-orange sash, open along the outer thighs and gathered at the ankle with white cuffs, braided rainbow armbands, soft orange dance shoes with white ribbon ties",
+  "palette": [
+   [
+    "dance blue",
+    "#3c8dee"
+   ],
+   [
+    "sherbet orange",
+    "#ffa64d"
+   ],
+   [
+    "white",
+    "#fdfdfb"
+   ]
+  ],
+  "kit": "enchanted soft-soled dance shoes that leave plain square tiles of glowing blue and orange light, and a small pouch of sparkling chalk dust on her sash",
+  "variant": "glowing dance-step tiles",
+  "work": "athletics: hauls water and stacks split logs in the Work Yard"
+ }
+]

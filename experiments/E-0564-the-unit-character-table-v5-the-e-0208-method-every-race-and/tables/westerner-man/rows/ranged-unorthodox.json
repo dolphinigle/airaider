@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "European volatile-glass scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A soft-spoken European glass scholar who hurls his own volatile flasks and calmly studies each result.",
+  "personality": "brilliant, soft-spoken, curious, unflappable",
+  "expression": "a calm, interested look with a faint smile",
+  "face": "a European face with fair, clear skin, a long straight nose, high cheekbones and a clean-shaven, firm jaw; attentive green eyes under straight dark brows; sleek black hair drawn back into a short nape tail",
+  "body": "hunk",
+  "bodyText": "a tall hunk's build with a full chest, firm arms and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted side-buttoned tunic",
+  "clothes": "a fitted plum glassworker's tunic buttoned along one shoulder, close over the chest and arms, with a low stand collar and pale aqua glass buttons; a wide plum belt with a big copper buckle; slim dark plum trousers tucked into plain ankle boots with copper toe caps",
+  "palette": [
+   [
+    "kettle copper",
+    "#c8743c"
+   ],
+   [
+    "engineer plum",
+    "#6d3f78"
+   ],
+   [
+    "glass aqua",
+    "#a9e0dc"
+   ]
+  ],
+  "kit": "a copper-bound wooden hand catapult and a padded belt case of round aqua glass flasks filled with swirling liquid",
+  "variant": "flask hand catapult",
+  "work": "alchemy: blends lamp oils and potions in the alchemy workshop and seals them in his own glass",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "European falcon-tower guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dutiful European falcon-tower guard who throws weighted banner lines to defend his lord.",
+  "personality": "dutiful, steady, watchful, modest",
+  "expression": "a level, attentive gaze with a closed, confident mouth",
+  "face": "a European face with fair skin, a broad brow, a strong hooked nose and a square jaw; steady grey eyes under thick brows; chestnut hair braided back from the forehead into one short plait, and a short, neat chestnut beard",
+  "body": "bara",
+  "bodyText": "a towering bara build with massive shoulders, a thick chest, sculpted abs and heavy arms, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar vest",
+  "clothes": "a sleeveless vest of bone-coloured lamellar plates laced with blue cord over a thick tower-blue wool tunic with long sleeves; a broad black fur collar; a blue cloth armband with a plain bone-white falcon badge; black leather bracers, dark wool trousers and fur-topped black boots",
+  "palette": [
+   [
+    "tower blue",
+    "#2f5688"
+   ],
+   [
+    "lamellar bone",
+    "#d9cba8"
+   ],
+   [
+    "fur black",
+    "#2a2727"
+   ]
+  ],
+  "kit": "a pair of weighted iron rope-darts on long coiled lines, each with a narrow tower-blue pennant tied behind the point",
+  "variant": "pennant rope-darts",
+  "work": "animal handling: feeds, bathes and grooms the hunting falcons and keeps their mews clean",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Roman cymbal-throwing plate spinner",
+  "archetypeFamily": "showman",
+  "twist": "A jaunty Roman plate spinner who flings sharpened cymbals and catches them behind his back.",
+  "personality": "jaunty, confident, playful, generous",
+  "expression": "a broad, dazzling grin with one brow raised",
+  "face": "a Roman face with fair skin, a proud high-bridged nose, full lips and a dimpled chin; lively hazel eyes; short, springy dark brown curls and a dark moustache waxed into upturned points",
+  "body": "bara",
+  "bodyText": "a bara build with a huge bare chest, round shoulders, sculpted abs and powerful bare thighs, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "performer's trunks with a bell collar",
+  "clothes": "a wide violet collar hung with small gold bells above a fully bare chest and abs; fitted violet cotton trunks with mint stripes, cut high on the thighs, under a plain gold belt with nothing hanging from it; mint and violet ribbons tied at both wrists; soft violet ankle boots with gold trim",
+  "palette": [
+   [
+    "spinner violet",
+    "#8a4fc9"
+   ],
+   [
+    "cymbal gold",
+    "#ecc24c"
+   ],
+   [
+    "mint stripe",
+    "#a6e3c4"
+   ]
+  ],
+  "kit": "four sharp-edged brass cymbals with leather grip loops, two large and two small",
+  "variant": "sharpened throwing cymbals",
+  "work": "artistry: spins plates, juggles and plays the cymbals for the evening crowd on the stage",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "catfolk",
+  "lowerGarment": "fitted violet cotton trunks with mint stripes"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "European grappling-hook smuggler",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary European smuggler who fights with a grappling-hook thrower and expects the rope to snap.",
+  "personality": "weary, dry, wary, dependable",
+  "expression": "a heavy-lidded, sceptical look with one corner of the mouth lifted",
+  "face": "a ruggedly handsome European face with weathered fair skin, a broad, slightly crooked nose and deep smile lines; one hazel eye and a black patch over the right eye; greying black hair in thick, wet-looking waves to the jaw, and a full black beard streaked with grey",
+  "body": "bear",
+  "bodyText": "a wide, heavy bear build with a solid round belly, a barrel chest and thick forearms, weathered fair skin",
+  "mark": "eye: black patch over the right eye",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long sea cloak",
+  "clothes": "a long, heavy tar-black waxed sea cloak with a wide turned-down collar over a loose kelp-green wool shirt; a thick faded-salmon knitted scarf wound around the neck; loose dark brown trousers stuffed into tall, scuffed, folded sea boots",
+  "palette": [
+   [
+    "tar black",
+    "#2b2a2e"
+   ],
+   [
+    "kelp green",
+    "#4f8030"
+   ],
+   [
+    "faded salmon",
+    "#e0917a"
+   ]
+  ],
+  "kit": "a spring-loaded wooden grappling-hook thrower with an iron crank, a three-pronged iron hook and a thick coil of tarred rope",
+  "variant": "grappling-hook thrower",
+  "work": "survival: sets nets and crab pots, then guts and smokes the catch for the company's stores",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

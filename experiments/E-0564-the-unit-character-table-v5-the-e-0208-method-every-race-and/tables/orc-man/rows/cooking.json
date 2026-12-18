@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Orc sausage-smoking clansman",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring orc who smokes giant sausages over open pits and shares them with every clan.",
+  "personality": "loud, wild, generous, proud",
+  "expression": "a wide, roaring grin",
+  "face": "broad olive-green orc face with a heavy jaw, a wide flat nose and thick black brows; large upward tusks with brass caps; bright orange eyes; a wild black mane of hair down past the shoulders and a full black beard in three thick braids",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, massive shoulders and thick forearms, olive-green skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, barbarian",
+  "clothes": "bare chest and bare round belly, a shoulder belt strung with fat paprika-red sausages, wide smoke-brown hide cuffs with mustard-yellow brass studs, tight matte smoke-brown hide breeches under a plain mustard belt with nothing hanging from it, heavy brown hide boots",
+  "palette": [
+   [
+    "smoke brown",
+    "#4a2f22"
+   ],
+   [
+    "paprika",
+    "#c8401e"
+   ],
+   [
+    "mustard",
+    "#d6a419"
+   ]
+  ],
+  "kit": "a long two-pronged iron smoking fork and a broad meat cleaver",
+  "variant": "smoking fork",
+  "work": "Cooking: smokes sausages and meat for the mess hall",
+  "lowerGarment": "tight matte smoke-brown hide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Orc captain's steward-cook",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful orc who cooks his captain's every meal and tastes each dish for safety.",
+  "personality": "faithful, careful, discreet, steady",
+  "expression": "a composed, attentive half-smile",
+  "face": "handsome sage-green orc face with high cheekbones, a straight nose and a clean-shaven square chin; small, neat polished tusks; calm dark brown eyes under straight brows; smooth black hair combed straight back",
+  "body": "hunk",
+  "bodyText": "tall, well-built body with a firm chest, broad shoulders and a trim waist, smooth sage-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's coat",
+  "clothes": "a fitted burgundy steward-cook's jacket with a short stand collar and two rows of silver buttons, cut close over the chest and arms, a neat charcoal-grey waist apron to the knee, slim charcoal trousers, polished black shoes",
+  "palette": [
+   [
+    "burgundy",
+    "#6e1f34"
+   ],
+   [
+    "silver",
+    "#bfc5cc"
+   ],
+   [
+    "charcoal",
+    "#33363b"
+   ]
+  ],
+  "kit": "a domed silver serving dish and a slender carving knife",
+  "variant": "covered silver dish",
+  "work": "Cooking: cooks, tastes and serves the officers' meals"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Orc pancake cook",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly orc who flips tall stacks of pancakes and sings the whole camp awake.",
+  "personality": "bubbly, warm, tireless, friendly",
+  "expression": "a beaming, open-mouthed smile",
+  "face": "round light jade-green adult orc face with full cheeks, a broad button nose and a soft double chin; short, blunt tusks; big bright green eyes with laugh lines; spiky short orange hair and short orange sideburns",
+  "body": "chubby",
+  "bodyText": "a big soft belly, a soft chest and thick round arms with little visible muscle, light jade-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back and sides, scooped bib top",
+  "clothes": "a sky-blue cotton bib top cut in a low round scoop over his soft chest and held by two wide straps crossed behind, his back, sides and arms bare, loose butter-yellow trousers gathered at the ankle with a wide berry-red cloth waistband over the bib's lower edge, a rolled berry-red headband, soft brown shoes",
+  "palette": [
+   [
+    "sky blue",
+    "#6ec0ee"
+   ],
+   [
+    "butter yellow",
+    "#f8dc6a"
+   ],
+   [
+    "berry",
+    "#b02a5b"
+   ]
+  ],
+  "kit": "a wide, long-handled iron pancake pan and a flat wooden turner",
+  "variant": "pancake pan",
+  "work": "Cooking: makes the camp's breakfast in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Orc pickle master",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old orc who keeps a hundred pickle jars and patiently teaches slow cooking.",
+  "personality": "wise, patient, kind, unhurried",
+  "expression": "a small, knowing smile",
+  "face": "distinguished grey-green older orc face, long and lean, with deep smile lines, a hooked nose and bushy white brows; long, slim ivory tusks with worn tips; pale gold eyes; a long thin white braid and a long drooping white moustache over a bare chin",
+  "body": "mature",
+  "bodyText": "an older man's fit, upright body with firm shoulders, lean strong arms and veined hands, grey-green skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's coat, robe cut",
+  "clothes": "a roomy brine-green cook's robe coat crossed at the chest and falling to the shins, wide sleeves tied back with white cords, a broad ink-blue cloth sash, loose ink-blue trousers, a plain white headcloth, straw sandals",
+  "palette": [
+   [
+    "brine green",
+    "#8fa05a"
+   ],
+   [
+    "white",
+    "#f4f3ea"
+   ],
+   [
+    "ink blue",
+    "#28324f"
+   ]
+  ],
+  "kit": "a lidded stoneware pickle crock and long wooden tongs",
+  "variant": "pickle crock",
+  "work": "Cooking: pickles and preserves food for the kitchen stores"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Orc street fry-cook",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky orc who fries spicy fritters in the street and dares everyone to try them.",
+  "personality": "cocky, bold, teasing, hot-tempered",
+  "expression": "a crooked, daring smirk",
+  "face": "sharp, handsome moss-green orc face with a strong angular jaw, a slightly crooked nose and slanted black brows; medium, sharp tusks with a steel ring on the right one; vivid red eyes; a black undercut with a longer bleached blond top pushed to one side; small steel hoops in both ears",
+  "body": "bara",
+  "bodyText": "hugely muscular with a massive chest, sculpted abs and thick arms, moss-green skin, black flame tattoos in bands from shoulder to wrist on both arms",
+  "mark": "tattoo: black flame bands down both bare arms",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight sleeveless shirt",
+  "clothes": "a tight black high-necked sleeveless linen shirt stretched over the chest and abs, arms bare, a chilli-red waist apron to mid-thigh, ash-grey trousers rolled to the calf, black ankle boots",
+  "palette": [
+   [
+    "black",
+    "#17161a"
+   ],
+   [
+    "chilli red",
+    "#e02a1f"
+   ],
+   [
+    "ash grey",
+    "#9a9c9e"
+   ]
+  ],
+  "kit": "a deep iron frying pan and a long-handled wire ladle",
+  "variant": "deep frying pan",
+  "work": "Cooking: fries hot food for the mess hall"
+ }
+]
