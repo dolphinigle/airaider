@@ -78,7 +78,7 @@ export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './b
 export { RELIQUARY, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, terrorOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179
 export { MARKET, STALL_FAMILIES, STALL_BASICS, stallNews, stallUnlock, stallReady, tierOpen, buyGoods, buyTopUp, stallTopUp, topUpGoodsText, type StallTopUp, type TopUpGood, buyWhy, familyGoods, familyOpen, goodFamily, onStall, stallCost, stallFamilies, stallGoods, stallSelling, stallUnit, type StallFamilyView } from './base'; // D-1138
 export type { Rung, RungView } from './base';
-export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, manpowerFits, manpowerOver, manpowerWarn, overWarning, syncIdle, workBlock, workFits, workingIds, workingManpower, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
+export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, manpowerFits, manpowerOver, manpowerWarn, overWarning, workBlock, workFits, workingIds, workingManpower, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './base'; // D-0813, D-0815, D-0812 point 3
 export type { ControlView, ManKind, ManpowerView } from './base';
 export type { JobWho, AccessView } from './base';
 export { OPEN_SLOT, canOpen, cellKey, firstSlotFor, floorName, frontier, holdOrder, moveWhy, openPrice, parseCell, placeWhy, slotOf, span, stairClamp, walkSpan, type Cell } from './base'; // D-1200: the hold
@@ -219,7 +219,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
   syncWorn(s); // D-1022, D-1179: a held relic's effect on its unit follows Relic.holder and the week (given, taken off, sold, its unit gone)
-  settle(s, ev); // D-1103 point 1121: no unseating after a step (was syncIdle): End week waits while over the limit instead
+  settle(s, ev); // D-1103 point 1121: no unseating after a step: End week waits while over the limit instead
   syncWorn(s);
   latchSquad(s); // D-1103 point 925: the easy squad's switch to 2 stays on once the manpower in use has reached its line
   relationsStep(input, s, ev); // D-1123: newcomers roll kin and take their first standings; a unit gone gives its leaving moodlets

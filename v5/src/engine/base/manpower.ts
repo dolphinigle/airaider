@@ -3,8 +3,8 @@
 // against P.prestige.manpower.base + the manpower of the Prestige ladder's rungs paid (D-0815, ladder's manpowerAt; rungs are paid once, so it never falls).
 // Captives in the pens count for none. Rooms and cells block a join; the overall limit blocks none (D-0839), it caps the work
 // (D-1103 point 1031, amends D-0840): the units at work (a worker seat, the quest squad, a loan) take at most the limit, the rest idle.
-// A Patient bed, a trainee place and a lesson are not work. Over the limit, a seat, a squad place or a loan past it is refused
-// (workBlock), and syncIdle unseats the newest joiners if the limit falls under the work.
+// A Patient bed, a trainee place and a lesson are not work. Over the limit nothing is refused and nobody is ever taken off a Job:
+// End week waits (overWork) until the player idles enough (D-1103 point 1121).
 // D-1063: Control (the Torture Chamber's Thrall masters' work x P.captives.controlPerWp) against the thralls' summed Defiance (by earned
 // level); short, every thrall's Terror x Control / Defiance.
 
@@ -66,19 +66,6 @@ export function workBlock(s: GameState, m: Merc): string {
   const r = manpowerRung(s, undefined, workingManpower(s) + takeOf(m));
   return `Manpower full: ${mpText(workingManpower(s))} of ${mpText(manpowerLimit(s))} at work, so ${m.name} idles. Take someone off work first, or reach ◆${r.at} (limit → ${mpText(r.limit)}).`;
 }
-/** Point 1031: keep the work within the limit after every step: if it is over (the limit fell, a captive at work became a thrall), the
- *  newest joiners leave their seats first. The squad and the loans are left alone (their commands check the limit). */
-export function syncIdle(s: GameState): void {
-  const limit = manpowerLimit(s) + EPS;
-  if (workingManpower(s) <= limit) return;
-  const units = [...s.roster.mercs, ...s.roster.thralls].reverse(), away = new Set(awayIds(s));
-  for (const m of units) {
-    if (workingManpower(s) <= limit) return;
-    if (away.has(m.id)) continue;
-    for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { if (jobsOf(b.name)[k]?.kind === 'worker' && !(b.name === 'Training Pit' && m.thrall)) j.workers = j.workers.filter(w => w !== m.id); }); // point 1398: a Pit thrall keeps its seat
-  }
-}
-
 /** The first rung not yet paid whose payment brings `need` manpower within the limit (no need: the next rung): its Prestige level,
  *  the limit after it, and how many rungs away it is. `kind`: one more merc (thrall) on top of what is used now. */
 export function manpowerRung(s: GameState, kind?: ManKind, need = kind ? manpowerUsed(s) + manpowerTake(kind) : -Infinity): { at: number; limit: number; rungs: number } {

@@ -1394,6 +1394,15 @@ const jobKey = (s: GameState, unit: string): string | null => { const j = jobOf(
 
 /** The next assign or unassign that moves the base toward desiredJobs. */
 function jobsAct(s: GameState): Act | null {
+  // over the manpower limit (a rung lost at the week's turn) End week waits: the newest joiner leaves its seat first
+  if (workingManpower(s) > manpowerLimit(s) + 1e-9) {
+    const working = workingIds(s), away = new Set(awayIds(s));
+    for (const m of [...s.roster.mercs, ...s.roster.thralls].reverse()) {
+      const at = working.has(m.id) && !away.has(m.id) ? jobOf(s, m.id) : null;
+      const a = at ? listed(s, { screen: 'building', id: at.building }, { t: 'unassign', unit: m.id }) : null;
+      if (a) return a;
+    }
+  }
   const want = desiredJobs(s).want;
   for (const [unit, key] of want) {
     if (jobKey(s, unit) === key) continue;

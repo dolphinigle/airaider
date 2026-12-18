@@ -21,7 +21,7 @@ import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleL
 import { unlockedGoods } from './tiles';
 import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
 import { uniqueBonus } from './bonus';
-import { TORTURE, mpText, syncIdle, weekControlShare } from './manpower';
+import { TORTURE, mpText, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
 import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, startItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems, startItems };
@@ -678,7 +678,6 @@ export const traitMoraleOf = (m: { traits: { name: string }[]; level: number }):
 /** An unmet basic need's Morale (D-0546: P.morale.unmetPenalty); `level` unused (one fixed size, D-1045). */
 export const unmetPenaltyOf = (need: string, _level?: number): number => P.morale.unmetPenalty[need] ?? 0;
 export function setMorale(s: GameState, ev: GameEvent[]): void {
-  syncIdle(s); // D-1103 point 1031: the week's rungs lost keep the work within the manpower limit
   const held = weekControlShare(s); // D-1063: the thralls' Terror at Control / their summed Defiance (at most 1)
   const pr = prestigeShare(s); // D-1103 point 1291: Morale and Terror at the Prestige held / in use while short
   for (const m of allUnits(s)) {

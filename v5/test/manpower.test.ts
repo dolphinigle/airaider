@@ -8,7 +8,7 @@ import { choices, estimateQuest, newGame, P, step, moraleSources, weekPlan } fro
 import { JOBS } from '../src/engine/data';
 import {
   applyBaseCommand, canWork, workerWp, claimRungs, consumeNeeds, houseUnit, joinBlock, limitLines, makeBuilding, manpowerFits, manpowerLimit, manpowerUsed,
-  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overWarning, rungAt, rungManpower, runHomeWork, syncIdle, treeOf, workBlock, workFits, overWork, workingIds, workingManpower,
+  manpowerView, manpowerWarn, nextRung, nodeCost, nodeState, overWarning, rungAt, rungManpower, runHomeWork, treeOf, workBlock, workFits, overWork, workingIds, workingManpower,
 } from '../src/engine/base';
 import { PIT, YARD, effLevel, newMerc, skillXpNeed, supportLevel, trainedLevel, workingLevel, xpBar } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
@@ -16,6 +16,7 @@ import { applyQuestCommand } from '../src/engine/quest';
 import { header, renderScreen } from '../src/cli/screen';
 import { pensLines } from '../src/engine/roster';
 import { metLines } from '../src/cli/screens/roster';
+import { autoPick } from '../src/cli/policy';
 import { idNum } from '../src/engine/util';
 import type { Choice, GameEvent, GameState, Merc } from '../src/engine/types';
 
@@ -147,7 +148,6 @@ describe('D-0839: the overall limit blocks nothing; rooms and cells still do', (
     s = step(s, has(s, seat)!.cmd).state;
     const ev: GameEvent[] = [];
     resolveWeek(s, [], ev);
-    syncIdle(s);
     expect(s.roster.thralls).toHaveLength(1);
     expect(manpowerUsed(s)).toBe(used + 0.5);
   });
@@ -174,7 +174,6 @@ describe('D-1103 point 1031: over the limit, only the limit\'s worth works; the 
   }
   it('Morale supports its own level over the limit: no level is lost', () => {
     const s = overGame(3), m = strong(s.roster.mercs[0]!);
-    syncIdle(s);
     expect(supportLevel(m)).toBe(12);
     expect(workingLevel(m)).toBe(12);
     expect(xpBar(m).frozen).toBe(false);
@@ -212,7 +211,7 @@ describe('D-1103 point 1031: over the limit, only the limit\'s worth works; the 
       expect(workingIds(t).has(idle.id)).toBe(false);
     }
   });
-  it('D-1103 point 1398: a thrall in a Training Pit seat is not work: past the limit End week goes, and the sync keeps it seated', () => {
+  it('D-1103 point 1398: a thrall in a Training Pit seat is not work: past the limit End week goes', () => {
     const s = overGame(2);
     fillWork(s);
     const limit = manpowerLimit(s), th = s.roster.thralls[0] ?? (() => { const m = mercs(s, 1)[0]!; s.roster.mercs = s.roster.mercs.filter(x => x.id !== m.id); m.thrall = true; s.roster.thralls.push(m); return m; })();
@@ -224,21 +223,36 @@ describe('D-1103 point 1031: over the limit, only the limit\'s worth works; the 
     expect(workingIds(s).has(th.id)).toBe(false);
     expect(workingManpower(s)).toBeLessThanOrEqual(limit);
     expect(overWork(s)).toBe('');
-    syncIdle(s);
-    expect(pit.jobs[k]!.workers).toContain(th.id);
   });
-  it('the limit falling under the work: the newest joiners leave their seats first', () => {
+  /** Two more at work than the limit, as when a rung is lost at the week's turn. */
+  function overWorked(): { s: GameState; extra: Merc[] } {
     const s = overGame(0);
     fillWork(s);
-    const limit = manpowerLimit(s);
-    expect(workingManpower(s)).toBe(limit);
-    // one more at work than the limit (as if a rung was lost)
-    const extra = mercs(s, 1)[0]!;
-    workers(s).workers.push(extra.id);
-    expect(workingManpower(s)).toBeGreaterThan(limit);
-    syncIdle(s);
-    expect(workingManpower(s)).toBeLessThanOrEqual(limit);
-    expect(workingIds(s).has(extra.id)).toBe(false);
+    const extra = mercs(s, 2);
+    workers(s).workers.push(...extra.map(m => m.id));
+    expect(overWork(s)).not.toBe('');
+    return { s, extra };
+  }
+  it('the limit falling under the work takes nobody off a Job, the week\'s turn included; only End week waits', () => {
+    const { s } = overWorked();
+    const seats = () => Object.fromEntries(Object.entries(s.base.buildings).map(([n, b]) => [n, b.jobs.map(j => [...j.workers])]));
+    const before = seats();
+    resolveWeek(s, [], []);
+    expect(seats()).toEqual(before);
+    s.phase = 'plan'; s.screen = { name: 'base' };
+    expect(choices(s).find(c => c.id === 'end')!.label).toMatch(/^End week waits: Manpower/);
+  });
+  it('the auto-player over the limit idles the newest joiners itself, so its End week goes', () => {
+    let { s, extra } = overWorked();
+    s.phase = 'plan'; s.screen = { name: 'base' };
+    const off: string[] = [];
+    for (let i = 0; i < 60 && overWork(s); i++) {
+      const c = autoPick(s, choices(s))!;
+      if (c.cmd.t === 'unassign') off.push(c.cmd.unit);
+      s = step(s, c.cmd).state;
+    }
+    expect(overWork(s)).toBe('');
+    expect(off).toEqual(extra.map(m => m.id).reverse());
   });
   it('shown: the top bar (both UIs), End week\'s warning, the hire warning', () => {
     const s = on(overGame(1), 'weekplan'), used = manpowerUsed(s), limit = manpowerLimit(s);
