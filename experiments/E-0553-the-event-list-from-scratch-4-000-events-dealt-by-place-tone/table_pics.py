@@ -33,12 +33,38 @@ CARDS.update({
     'tq-6': ('mercthrall-3', 4, {'A': 'Rhea', 'B': 'Okoro'}, 'a stone quarry', [('Rhea', 'northerner', 'woman', 'muscular', 'a mercenary hauling a big stone'), ('Okoro', 'southerner', 'man', 'beefy', 'a thrall in ' + THRALL + ', hauling a stone beside her'),
              ('an onlooker', 'elf', 'man', 'lean', 'a guard watching')], 'tense, stubborn', 'dusk, red light', 'from the side, the two of them straining'),
 })
+# The light ones (the designer, 2026-12-18: "some very light ones, e.g., the old one is 'northern green watch'"; then "can you generate the images too"): the twelve cards on the page.
+# A people string stands for the whole people line (no people, an animal alone).
+CARDS.update({
+    'tr-1': ('none-85', 2, {}, "a fort's wall above a muddy road", [('a cheering merc', 'catfolk', 'woman', 'curvy', 'on the wall'), ('a cheering merc', 'orc', 'woman', 'muscular', 'on the wall'), ('a cheering merc', 'northerner', 'woman', 'chubby', 'on the wall'),
+             ('a farmhand', 'southerner', 'woman', 'athletic', 'on the road below, diving after a runaway pig'), ('a farmhand', 'westerner', 'woman', 'plump', 'on the road below, chasing the pig')], 'funny, cheerful', 'late afternoon, sunny', 'from behind the women on the wall, the chase on the road below'),
+    'tr-2': ('none-85', 4, {}, "a fort's wall above a long road through the plains", [('a merc', 'elf', 'woman', 'slender', 'saluting from the wall'), ('a merc', 'wolfkin', 'man', 'burly', 'saluting from the wall'), ('a merc', 'easterner', 'man', 'lean', 'saluting from the wall'),
+             ('a merc', 'dragonkin', 'woman', 'athletic', 'saluting from the wall'), ('the marching soldiers far below', 'westerner', 'man', 'muscular', 'hundreds of them in long ranks under banners, small in the distance')], 'proud, stirring', 'sunset, golden light', 'from the wall, the army on the road below'),
+    'tr-3': ('quest-174', 1, {}, 'a spring meadow at night', [('a squadmate', 'wolfkin', 'man', 'hunk', 'lying on a bedroll'), ('a squadmate', 'southerner', 'man', 'burly', 'lying on a bedroll'), ('a squadmate', 'elf', 'man', 'lean', 'lying on a bedroll'),
+             ('a squadmate', 'northerner', 'man', 'chubby', 'lying on a bedroll')], 'peaceful', 'night, warm, a clear starry sky', 'wide, the men lying in the grass under the sky'),
+    'tr-4': ('quest-174', 4, {}, 'a grassy roadside bank in a spring wood', [('a squadmate', 'catfolk', 'woman', 'slender', 'eating wild strawberries'), ('a squadmate', 'orc', 'man', 'burly', 'eating wild strawberries'), ('a squadmate', 'easterner', 'woman', 'curvy', 'eating wild strawberries'),
+             ('a squadmate', 'dragonkin', 'man', 'athletic', 'eating wild strawberries')], 'happy', 'morning, fresh sunlight', 'close on the group sitting in the grass'),
+    'tr-5': ('none-32', 1, {}, "a fort's dormitory", 'No people in the picture: only a stray cat lying with her newborn kittens in the middle of a bed. ', 'cosy', 'afternoon, soft light through a window', 'close on the bed'),
+    'tr-6': ('none-32', 4, {}, "a fort's courtyard with doors all round", 'No people in the picture: only an old grey donkey waiting at a door. ', 'gentle', 'early morning', 'the donkey at a door, the courtyard around it'),
+    'tr-7': ('none-5', 2, {}, "a fort's kitchen, at the wash tubs", [('a worker', 'westerner', 'woman', 'thick', 'humming as she washes a pot'), ('a merc', 'catfolk', 'woman', 'curvy', 'singing'), ('a merc', 'orc', 'woman', 'muscular', 'singing'),
+             ('a merc', 'easterner', 'woman', 'athletic', 'singing')], 'warm', 'evening, lamplight', 'the group at the tubs, singing'),
+    'tr-8': ('none-5', 4, {}, "a fort's yard", [('the teacher', 'dragonkin', 'woman', 'curvy', 'showing a country dance step'), ('a learner', 'northerner', 'man', 'beefy', 'stumbling over his feet'), ('a learner', 'southerner', 'woman', 'athletic', 'dancing'),
+             ('a learner', 'elf', 'man', 'lean', 'dancing')], 'merry', 'dusk, torches lit', 'wide, the dancers in the yard'),
+    'tr-9': ('quest-41', 1, {}, 'a slow clear river in green riverlands', [('a squadmate', 'orc', 'man', 'hunk', 'swimming, shirtless'), ('a squadmate', 'westerner', 'man', 'burly', 'jumping in, shirtless'), ('a squadmate', 'catfolk', 'man', 'lean', 'swimming'),
+             ('a squadmate', 'northerner', 'man', 'muscular', 'wading in, his armour piled on the bank')], 'joyful', 'afternoon, hot and sunny', 'from the bank'),
+    'tr-10': ('quest-41', 2, {}, 'a grain barge on a wide river', [('a squadmate', 'easterner', 'woman', 'slender', 'lying on the grain sacks'), ('a squadmate', 'dragonkin', 'woman', 'thick', 'lying on the grain sacks'), ('a squadmate', 'southerner', 'woman', 'curvy', 'lying on the grain sacks'),
+             ('the barge woman', 'westerner', 'woman', 'athletic', 'poling the barge')], 'lazy, content', 'midday, sun on the water', 'wide, along the barge'),
+    'tr-11': ('none-372', 2, {}, "a fort's hall", [('a merc', 'orc', 'woman', 'chubby', 'sewing'), ('a merc', 'elf', 'woman', 'curvy', 'sewing'), ('a merc', 'northerner', 'woman', 'athletic', 'sewing'), ('a merc', 'catfolk', 'woman', 'slender', 'sewing')],
+              'warm, proud', 'evening, firelight', 'over the long table and the great banner spread across it'),
+    'tr-12': ('none-372', 3, {}, "a fort's yard", [('a merc', 'wolfkin', 'man', 'burly', 'carrying a log bench'), ('a merc', 'easterner', 'woman', 'athletic', 'hammering a bench'), ('a merc', 'southerner', 'man', 'lean', 'sitting on a finished bench'),
+              ('a merc', 'dragonkin', 'woman', 'curvy', 'laughing')], 'cheerful', 'evening, the fire lit', 'wide, the ring of benches round the fire'),
+})
 def card(k):
-    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'full' if k.startswith('tq') else 'pilot2'
+    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'full' if k.startswith(('tq', 'tr')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]
     return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=e)
 if __name__ == '__main__':
     for k in [k for k in CARDS if k.startswith(ARGS[0] if ARGS else 'tp')]:
         c = card(k)
-        open(f'{here}/prompts/{k}.txt', 'w').write('\n\n'.join([AP.FRAME, AP.text(c), f"The place: {c['place']}.", AP.people(c) + (NEVER if any('thrall' in (p[4] if len(p) > 4 else '') for p in c['people']) else '') + AP.look(c), AP.STYLE]) + '\n')
+        open(f'{here}/prompts/{k}.txt', 'w').write('\n\n'.join([AP.FRAME, AP.text(c), f"The place: {c['place']}.", (c['people'] if isinstance(c['people'], str) else AP.people(c) + (NEVER if any('thrall' in (p[4] if len(p) > 4 else '') for p in c['people']) else '')) + AP.look(c), AP.STYLE]) + '\n')
     print(open(f'{here}/prompts/{k}.txt').read())
