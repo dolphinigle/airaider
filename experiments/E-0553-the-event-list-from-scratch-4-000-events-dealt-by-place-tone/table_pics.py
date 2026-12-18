@@ -59,8 +59,23 @@ CARDS.update({
     'tr-12': ('none-372', 3, {}, "a fort's yard", [('a merc', 'wolfkin', 'man', 'burly', 'carrying a log bench'), ('a merc', 'easterner', 'woman', 'athletic', 'hammering a bench'), ('a merc', 'southerner', 'man', 'lean', 'sitting on a finished bench'),
               ('a merc', 'dragonkin', 'woman', 'curvy', 'laughing')], 'cheerful', 'evening, the fire lit', 'wide, the ring of benches round the fire'),
 })
+# Two-person slices of life (the designer, 2026-12-18: "sample a few slice of life with only 2 mercs?"; "sample in the artifact too with image. like 6 images").
+CARDS.update({
+    'ts-1': ('pair-7', 1, {'A': 'Grosh', 'B': 'Aerin'}, "a fort's barracks room", [('Grosh', 'orc', 'man', 'burly', 'sitting by the bed with a bowl of soup'), ('Aerin', 'elf', 'man', 'lean', 'feverish in bed under a blanket')],
+             'tender, quiet', 'night, one candle', 'beside the bed'),
+    'ts-2': ('trait-23', 3, {'A': 'Halvard', 'B': 'Mira'}, "a fort's mess hall", [('Halvard', 'northerner', 'man', 'beefy', 'calmly setting the story straight'), ('Mira', 'catfolk', 'woman', 'curvy', 'caught mid-boast, arms raised, embarrassed'),
+             ('a laughing merc', 'southerner', 'man', 'chubby', ''), ('a laughing merc', 'easterner', 'woman', 'slender', '')], 'funny', 'evening, lamplight', 'across the table'),
+    'ts-3': ('none-370', 4, {'A': 'Brenna', 'B': 'Tarvos'}, "a fort's dormitory", [('Brenna', 'westerner', 'woman', 'thick', 'reading a book aloud on her bunk'), ('Tarvos', 'dragonkin', 'man', 'burly', 'listening rapt on the next bunk')],
+             'cosy', 'evening, lamplight', 'the two of them on their bunks'),
+    'ts-4': ('none-190', 1, {'A': 'Fenn', 'B': 'Jun'}, "a fort's dormitory", [('Fenn', 'wolfkin', 'man', 'hunk', 'just woken, propped on an elbow in his bunk'), ('Jun', 'easterner', 'man', 'lean', 'sitting by a small lamp, sewing a torn shirt')],
+             'quiet, touching', 'night, one small lamp', 'from the side, both of them'),
+    'ts-5': ('need-12', 3, {'A': 'Kofi', 'B': 'Sylwen'}, "a fort's tavern", [('Kofi', 'southerner', 'man', 'muscular', 'listening, pushing a beer across to her'), ('Sylwen', 'elf', 'woman', 'athletic', 'tired, talking, her head on her hand')],
+             'warm', 'late evening, firelight', 'at their table'),
+    'ts-6': ('none-130', 1, {'A': 'Draxos', 'B': 'Olaf'}, 'a country crossroads among hills', [('Draxos', 'dragonkin', 'man', 'athletic', 'pointing one way, laughing'), ('Olaf', 'northerner', 'man', 'chubby', 'pointing the other way, laughing')],
+             'funny', 'dusk', 'full figures at the crossroads'),
+})
 def card(k):
-    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'full' if k.startswith(('tq', 'tr')) else 'pilot2'
+    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]
     return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=e)
 if __name__ == '__main__':
