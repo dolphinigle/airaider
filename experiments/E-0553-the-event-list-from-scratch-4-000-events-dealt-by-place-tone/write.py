@@ -10,10 +10,11 @@ from reader import read as reader_read
 here = os.path.dirname(os.path.abspath(__file__)); W = here + '/written'; os.makedirs(W, exist_ok=True); os.makedirs(here + '/raw', exist_ok=True)
 read = lambda f: open(f'{here}/{f}').read()
 DRAWN = {os.path.basename(f)[:-4] for f in glob.glob(here + '/raw/pics/*.png')}; KEEP = {}
+FRESH = os.environ.get('FRESH') == '1'  # point 1739: the full rewrite keeps no pilot telling (they were written under the old rules)
 for f in glob.glob(here + '/out/*.jsonl') + glob.glob(here + '/out-thralls/t*.jsonl'):  # the pilot's drawn tellings stand as they are (point 1675)
     for x in map(json.loads, open(f)):
         for k, t in enumerate(x['tellings'], 1):
-            if t and f'{x["id"]}-{k}' in DRAWN: KEEP.setdefault(x['id'], {})[(D[x['id']].get('slot', 0) + 1) if x['id'][0] == 'T' else k] = (t, x)
+            if t and not FRESH and f'{x["id"]}-{k}' in DRAWN: KEEP.setdefault(x['id'], {})[(D[x['id']].get('slot', 0) + 1) if x['id'][0] == 'T' else k] = (t, x)
 def system():
     b = read('BRIEF.md'); b = re.sub(r'\nRead first, under .*?\n', '\n', b); b = b[:b.index('## Output')].replace('look the id up in `places.jsonl`, and use the things that belong there', 'use the things that belong there').replace('; their scenes are in `out-thralls/`', '')
     goods = 'The goods of the game: ' + ', '.join(json.load(open(here + '/names.json'))['goods']) + '.'
