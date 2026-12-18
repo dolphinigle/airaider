@@ -129,6 +129,18 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | The vision read (sheet height, effect anchors, egregious mistakes) | Haiku when Claude runs it, Luna when the designer runs Codex; never Opus, Sonnet or the session itself (pts 807, 1691) |
 | Re-rolls on the final set | Claude proposes, the designer picks |
 
+### One table, start to finish (the runbook; pts 1749, 1757, 1769, 1771, 1774)
+
+Every command is E-0564 `unit_table.py COMMAND TABLE` (`TABLE` = `elf-woman`). Men and women use the same steps; the women's rules are in section 3, "Women: the rules of their tables".
+
+1. **Read what the writer will get:** `prompts TABLE` writes the full merc and thrall draft prompts and one write-out prompt to a file. Read them in full for a new kind of table: wrong pronouns, examples of the other gender, words that do not fit the race.
+2. **`draft`:** the whole table as one line a look, mercs then thralls, with one fix on the code's report. Read it: people, not labels.
+3. **`write` two or three groups** (a fighting style, a work skill, a thrall skill) and read them (pt 1742); then `write TABLE all`.
+4. **`check`**, then `recolour` for schemes under 35.
+5. **Read the whole table side by side** (section 9, "Who checks"): by job, by archetype, by garment. Repeats go to `redo` (another person) or `mend` (another outfit); `check` again.
+6. **About five samples with pictures** (`lean`, then draw), shown to the designer with the table on the one artifact page.
+7. Record, commit, push. After the ninth table of a gender: the repeat read over that gender (pt 1769).
+
 ### Later stages (after the character table)
 
 - **Poses:** the splash pose, the sheet's 14 frames and the four face lines, written for each finished look with the E-0213 pose survey (`experiments/E-0213-*/research/pose-chart.md`: 57 splash ideas, tagged by build and weapon) and E-0206 `pose-writer-rules.md` in full (pts 1720, 1741).
@@ -171,6 +183,37 @@ Race leans, never rules (the designer: "RACES should mainly affect leanings only
 - **Northern body hair** (`bodyHair`, men only): standard (thick chest and body hair; bara, musclegut, bear, mature or hunk men), light (a dusting or a trail) or none, a quarter, a quarter, half. `bodyText` names it when standard or light ("pale freckled chest under red-gold hair"); none names no body hair. Beards are separate and fine on every race.
 - **Keep the Northern and Western palettes apart:** in the first samples the Slavic and the Western woman differed only by hair colour, and a critic caught Northern hair drifting warm and Western men with brown eyes (E-0354).
 - **Dress cultures** (`dress`), one per race: northern, western, eastern, southern (above); elven (elegant, leaf and silver, flowing), orcish (heavy war-gear, iron, trophies), catfolk (silks, sashes, bells, patterned), wolfkin (furs, bone, beads, war paint), dragonkin (old-empire bronze, scale motifs, ritual gold). `dress` names the one culture the outfit comes from (the nearest, for a plain outfit). A human race wears its own dress on about half its looks (the designer: "maybe 50-60%") and the others spread over the other eight. Cross-dress is a character choice (a traveller, an exile, a fashion), not a costume swap; the person under it keeps their heritage looks. Within a borrowed culture vary the garment: four looks in Eastern dress are not four kimonos (qipao, hanbok, hakama, samurai armour).
+
+### Women: the rules of their tables (pt 1774)
+
+Everything else on this page holds for the women as for the men. These lines say what differs (*Claude's* unless a source stands beside them).
+
+- **Grown women, every one** (pts 1700, 1731). The archetype names come from anime, the people do not: each is a working adult of a medieval-to-musket world, with an adult face, figure and life behind her. The names that could read young, written as grown women:
+
+| Archetype | Who she is here |
+|---|---|
+| genki | a bright, loud, tireless woman: a courier, a drummer, a drill partner who never stops |
+| brat | the smug tease: a grown woman who is spoiled, sharp-tongued and sure she will win (E-0208) |
+| dojikko / anxious klutz | a capable grown woman, good at her trade, who trips, drops things and worries |
+| otaku / NEET | a shut-in expert: a scholar, collector or tinkerer who would rather stay in her workshop |
+| idol / diva | a famous tavern singer, dancer or stage star (E-0208) |
+| chuunibyou | a theatrical mercenary who announces her grand dark destiny and means it |
+| delinquent | a tough street boss, a gang captain, an ex-convict with a code |
+| tomboy | an easy-going, sporty woman, one of the lads |
+| gyaru | a fashionable, chatty beauty who loves jewels and gossip |
+| dandere | a quiet, shy woman who warms up slowly |
+| onee-san | the warm, teasing, capable woman everyone leans on |
+| yamato nadeshiko, sweetheart | a gentle, devoted woman with a steel core |
+
+- **Never school, never family roles of the young:** no student, class, school uniform or junior, no doll-like or tiny look.
+- **The same moral range as the men** (section 3, Appeal): villains, cynics, sellswords and monsters of war are women too. At least half of the fighters look dangerous first.
+- **Bodies in words, all of them adult:** slender "tall and willowy, long legs, a narrow waist, light muscle"; curvy "an hourglass figure, a full bust, a clear waist, round hips"; voluptuous "a very full bust, wide hips, soft strong thighs"; athletic "toned, sporty muscle, firm shoulders, strong thighs"; thick "heavy-set and soft, a round belly, broad hips and thighs". A body with no share still comes once or twice a table (pt 1342), so one or two thick women.
+- **Hair is the first thing that tells two women apart,** since most have human skin: spread length, cut, texture and colour over the table (a blunt bob, a crop, long waves, curls, twin braids, a crown braid, a high tail, a side shave, a loose bun, straight to the waist), and the eye colour and one or two face features with it. Within a job no two share hair colour or cut.
+- **Elf women:** long pointed ears always in `face`; tall, fine-boned, ageless adult faces with high cheekbones. Skin mostly fair, about a quarter golden, freckled or sun-bronzed, about one in ten dusky: ash-grey, violet-grey or deep brown. Hair in natural and fantasy colours alike. Elegant is the lean (leaf, silver, flowing cloth), never the rule: an elf miner, butcher or pit fighter dresses for that life.
+- **Lusty women** by the mix, always flushed (E-0208; section 2, "Hot, not varied"): bold flirts, frank and merry, and about one in six a lusty sadist. It shows in the face, the words and the cut of the clothes, safe for work.
+- **Clothes:** section 4's women's subtypes. Bust and crotch are covered by structured garments; slits to mid-thigh; bodysuits and leggings few. `clothes` names cut and cloth, never her bust or hips.
+- **Scars and tattoos: one of each kind in a whole table** (pt 1774: "for weomen, be much lighter with the scars/tattoos, just 1 each is fine"): one damaged eye, one big face scar, one big body scar, one tattooed woman, one broken or gold fang or half ear. Nobody else has a scar, a nick or a tattoo. Earrings are fine.
+- **No man's twin:** the writer sees the finished men's tables, job by job. A woman may share an archetype with a man of her job, never his idea, weapon or tool variant, outfit and manner together.
 
 ### Hair on furry men (E-0213 `research/furry-hair.md`; the designer: "consider giving some furry men hair like in live a hero")
 

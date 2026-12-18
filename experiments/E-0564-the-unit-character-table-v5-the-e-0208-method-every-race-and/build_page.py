@@ -37,25 +37,28 @@ if os.path.exists(p4 + '/stage.json'):
             if key == 'h':
                 for n in range(1, 5): Image.open(f'{HERE}/raw/cuts/{i}-{n}.png').resize((256, 256), Image.LANCZOS).save(f'{out}/pilot/cut-{i}-{n}.jpg', quality=90); shots[-1]['cuts'].append(f'pilot/cut-{i}-{n}.jpg')
         dyn = json.load(open(p4 + '/dynamic-poses.json')).get(i); pics.append(by[i] | {'dyn': dyn or '', 'shots': shots, 'pic': pic, 'job': by[i]['job'].split(' (')[0]} | {k: S4[i][k] for k in ('pose',)})
-new = set(''.join(open(f).read() for f in glob.glob(TB.D + '/redo-*.txt')).replace('\n', ' | ').split(' | ')); R = [x | ({'isNew': 1} if x['id'] in new else {}) for x in R]
-def samples(folder):  # a drawn set: its lean.json, prompts and pictures
-    ps = f'{TB.D}/{folder}'; res = []
-    for x in json.load(open(ps + '/lean.json')) if os.path.exists(ps + '/lean.json') else []:
-        i = x['id']; u = next(r for r in R if r['id'] == i); f = f'{HERE}/raw/wolfkin-man-{folder}/{i}.png'; src = ''; pr = open(f'{ps}/prompts/{i}.txt').read()
-        if os.path.exists(f): src = f'pilot/{folder}-{i}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{src}', quality=90)
-        res.append(u | {'job': u['job'].split(' (')[0], 'shot': {'title': 'Splash and faces', 'place': x['pose'] + ' ' + x['place'], 'src': src, 'prompt': pr, 'words': len(pr.split()), 'faces': '', 'cuts': []}})
-    return res
-def against(R, f, want, rest=True):
-    c = Counter(f(x) for x in R); return [[k, c.get(k, 0), want.get(k, 0)] for k in dict.fromkeys(list(want) + (list(c) if rest else []))]
-M, TH = [x for x in R if x['kind'] == 'merc'], [x for x in R if x['kind'] == 'thrall']; q = TB.Q[TB.T]; cw = {k: v for k, v in q['clothing'].items() if v}; fam = TB.MIX['archetypes'][TB.GEN]['families']; worn = [x for x in TH if x['clothesKind'] == 'worn-out']
-MK = {'eye': 'damaged eye', 'face scar': 'big face scar', 'body scar': 'big body scar', 'tattoo': 'tattoos', 'fang or ear': 'gold fang or half ear'}; mk = lambda x: MK.get((x.get('mark') or '').split(':')[0], '')
-counts4 = [['Scars and marks (305)', against([x for x in R if mk(x)], mk, {MK[k]: v[1] for k, v in TB.MARK.items()})], [f'Mercs: archetypes ({len(M)})', against(M, lambda x: x['archetypeFamily'], {x['family']: round(x['proposed'] * len(M) / 100) for x in sorted(fam, key=lambda x: -x['proposed'])})],
+def table(folders):  # one finished table (TB): its rows, drawn samples and counts
+    redone = set(''.join(open(f).read() for f in glob.glob(TB.D + '/redo-*.txt')).replace('\n', ' | ').split(' | ')) if TB.T == 'wolfkin-man' else set(); R = [x | ({'isNew': 1} if x['id'] in redone else {}) for x in TB.rows()]
+    def samples(folder):  # a drawn set: its lean.json, prompts and pictures
+        ps = f'{TB.D}/{folder}'; res = []; pre = '' if TB.T == 'wolfkin-man' else TB.T + '-'
+        for x in json.load(open(ps + '/lean.json')) if os.path.exists(ps + '/lean.json') else []:
+            i = x['id']; u = next(r for r in R if r['id'] == i); f = f'{HERE}/raw/{TB.T}-{folder}/{i}.png'; src = ''; pr = open(f'{ps}/prompts/{i}.txt').read()
+            if os.path.exists(f): src = f'pilot/{pre}{folder}-{i}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{src}', quality=90)
+            res.append(u | {'job': u['job'].split(' (')[0], 'shot': {'title': 'Splash and faces', 'place': x['pose'] + ' ' + x['place'], 'src': src, 'prompt': pr, 'words': len(pr.split()), 'faces': '', 'cuts': []}})
+        return res
+    def against(R, f, want, rest=True):
+        c = Counter(f(x) for x in R); return [[k, c.get(k, 0), want.get(k, 0)] for k in dict.fromkeys(list(want) + (list(c) if rest else []))]
+    man = TB.GEN == 'man'; M, TH = [x for x in R if x['kind'] == 'merc'], [x for x in R if x['kind'] == 'thrall']; q = TB.Q[TB.T]; cw = {k: v for k, v in q['clothing'].items() if v}; fam = TB.MIX['archetypes'][TB.GEN]['families']
+    MK = {'eye': 'damaged eye', 'face scar': 'big face scar', 'body scar': 'big body scar', 'tattoo': 'tattoos', 'fang or ear': 'gold fang or half ear'}; mk = lambda x: MK.get((x.get('mark') or '').split(':')[0], '')
+    cnt = [['Scars and marks (305)', against([x for x in R if mk(x)], mk, {MK[k]: v[1] if man else 1 for k, v in TB.MARK.items()})], [f'Mercs: archetypes ({len(M)})', against(M, lambda x: x['archetypeFamily'], {x['family']: round(x['proposed'] * len(M) / 100) for x in sorted(fam, key=lambda x: -x['proposed'])})],
            ['Mercs: bodies', against(M, lambda x: x['body'], P.counts(q['body'], len(M)))], ['Mercs: clothing', against(M, lambda x: x['clothingFamily'], P.counts(cw, len(M)))],
            [f'Thralls: dispositions ({len(TH)})', against(TH, lambda x: x['disposition'], {x['name']: round(x['share'] * len(TH) / 100) for x in TB.MIX['thralls'][TB.GEN]['dispositions']})],
-           ['Thralls: restraint weight', against(TH, lambda x: x['restraintWeight'], P.counts({'none': 20, 'very light': 18, 'light': 22, 'middle': 24, 'heavy': 20}, len(TH)))],
+           ['Thralls: restraint weight', against(TH, lambda x: x['restraintWeight'], P.counts({'none': 20, 'very light': 18, 'light': 22, 'middle': 24, 'heavy': 20 if man else 12}, len(TH)))],
            ['Thralls: clothes', against(TH, lambda x: x['clothesKind'], P.counts({'rags': 50, 'worn-out': 50}, len(TH)))], ['Thralls: bodies', against(TH, lambda x: x['body'], P.counts(q['body'], len(TH)))]]
-T4 = {'rows': R, 'pics': pics, 'samples': samples('sample5'), 'marked': samples('sample-marks'), 'counts': counts4, 'groups': [[g[1], ('Thrall: ' if g[0] == 'thrall' else '') + g[2].split(' (')[0] + (f' ({g[2].split("(")[1].split()[0]})' if g[4] == 'style' and 'Unorthodox' in g[2] else '')] for g in TB.groups()]}
+    return {'rows': R, 'counts': cnt, 'groups': [[g[1], ('Thrall: ' if g[0] == 'thrall' else '') + g[2].split(' (')[0] + (f' ({g[2].split("(")[1].split()[0]})' if g[4] == 'style' and 'Unorthodox' in g[2] else '')] for g in TB.groups()]} | {k: samples(f) for k, f in folders.items()}
+T4 = table({'samples': 'sample5', 'marked': 'sample-marks'}) | {'pics': pics}
+import importlib; sys.argv = ['unit_table.py', '', 'elf-woman']; importlib.reload(TB); T5 = table({'samples': 'sample5'}) | {'pics': [], 'marked': []}
 js = lambda d: json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
 h = open(HERE + '/page-template.html').read()
-open(out + '/index.html', 'w').write(h.replace('__CHANGED__', str(sum('isNew' in x for x in R))).replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)))
+open(out + '/index.html', 'w').write(h.replace('__CHANGED__', str(sum('isNew' in x for x in T4['rows']))).replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)).replace('__ELF__', js(T5)))
 print(len(rows), 'units', sum(bool(r['pic']) for r in rows), 'pictures')
