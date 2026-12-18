@@ -1,6 +1,6 @@
 # E-0559 round 2 and E-0560: unit-format splash prompts (E-0557 format), written whole.
 import sys
-G="Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; crisp dark lineart with soft shading, the light and colours fitting this scene's mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere."
+G="Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; bright Japanese mobile RPG anime art. Smooth clean digital colouring, crisp controlled linework, hard-edged cel shadows, glossy highlights and a clear rim of light. Richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows. The light and colours fit this scene's mood, weather and hour. No text, letters or numbers anywhere."
 ADULT='They are a grown adult in their mid-twenties or older, with a mature adult face and adult proportions.'
 LAYOUT='Layout: one square 1024 × 1024 pixel canvas (1:1). A thin vertical cyan (#00FFFF) separator runs from top to bottom at 75% of the width. The painted left panel is 768 × 1024 pixels (3:4). The four faces occupy the right 256-pixel strip.'
 def faces(view,f):

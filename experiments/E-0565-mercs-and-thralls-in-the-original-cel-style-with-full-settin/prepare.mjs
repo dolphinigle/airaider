@@ -1,8 +1,8 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import {EVENT_STYLE} from '../../v6/tools/merc-looks/event-finish.mjs';
 const read = f => fs.readFileSync(f,'utf8').trim();
 const live = read('blidger.txt');
+const EVENT_STYLE = live.split('\n').at(-1); // Keep the original A control after C ships.
 const event = 'Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow; a clear composition that reads at a glance, the figures and their one action standing out from a simple background; crisp dark lineart with soft shading, the light and colours fitting this scene\'s mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere.';
 const styles = {
  A:'crisp dark lineart with soft shading, the light and colours fitting this scene\'s mood, weather and hour, like the key art of a fantasy anime game.',

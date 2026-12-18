@@ -5,7 +5,7 @@ date: 2026-12-19
 status: done
 type: lab
 question: Which rendering brings back the early merc faces and still works in full scenes?
-verdict: All four treatments compared on seven units and five events. C restores the early hand-inked look. Designer choice open.
+verdict: All four treatments compared on seven units and five events. The designer chose C, hand-inked cel with full scenes (pt 1785).
 decisions: [D-1103]
 commit: 4133c8a9a
 ---
@@ -49,4 +49,4 @@ All 28 unit sheets have a detectable splash divider and three horizontal portrai
 
 ## Verdict
 
-C is the closest match to the approved hand-inked prompt. In Blidger's quarry scene, the ink describes the fur and arm shadows while the ledges, crane and dust still give the place depth. D is the useful comparison for the face, with broad, clean shapes around his eyes and muzzle. Judge the same choice against the lute, pillory, mandrake, whip and watchtower. The designer picks one illustration treatment. No production prompt or art changed.
+C is the closest match to the approved hand-inked prompt. In Blidger's quarry scene, the ink describes the fur and arm shadows while the ledges, crane and dust still give the place depth. D is the useful comparison for the face, with broad, clean shapes around his eyes and muzzle. Judge the same choice against the lute, pillory, mandrake, whip and watchtower. The designer chose C (pt 1785). E-0566 tests portrait transparency separately.

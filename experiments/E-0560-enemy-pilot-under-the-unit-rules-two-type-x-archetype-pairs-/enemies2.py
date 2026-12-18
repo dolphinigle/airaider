@@ -5,7 +5,7 @@ spec=importlib.util.spec_from_file_location('e1',os.path.join(here,'enemies.py')
 src=open(os.path.join(here,'enemies.py')).read().split("CREATURE=")[0]   # the concepts, without round 1's writing loop
 ns={'__file__':os.path.join(here,'enemies.py')}; exec(src.replace("import sys,os,glob; sys.path.insert(0,glob.glob(os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','E-0559-*'))[0]); from write2 import prompt","import os"),ns)
 U=ns['U']
-G="Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; crisp dark lineart with soft shading, the light and colours fitting this scene's mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere."
+G="Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; bright Japanese mobile RPG anime art. Smooth clean digital colouring, crisp controlled linework, hard-edged cel shadows, glossy highlights and a clear rim of light. Richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows. The light and colours fit this scene's mood, weather and hour. No text, letters or numbers anywhere."
 DARK='Staged as dark fantasy: a bold, dynamic pose, deep shadows, one hard light cutting the figure out of the dark, real danger in the air.'
 # scarier: the hour, the light and the menace, per concept (Claude's).
 SCARE={

@@ -3,12 +3,7 @@ import json,hashlib,shutil
 here=Path(__file__).resolve().parent
 queue=next(here.parent.glob('E-0548-*/raw/recovery-v2'))
 initial=queue/'thrall-splashes-v4.json'
-events=next(here.parent.glob('E-0553-*/prompts'))
-# The actual prompts on the art machine may be uncommitted in the event author's clone.
-if not (events/'N1606-4.txt').is_file():
-    events=next((here.parents[2]/'1/experiments').glob('E-0553-*/prompts'))
-style=next(line for line in (events/'N1606-4.txt').read_text().splitlines() if line.startswith('Style:'))
-assert style in (here.parents[1]/'docs/design/art.md').read_text()
+style=next(line[2:] for line in (here.parents[1]/'docs/design/art.md').read_text().splitlines() if line.startswith('> Style:'))
 scenes={
  'smith':('orc-woman/thrall-smithing-4', 'Forge light bounces from hammered copper onto her face and linen. Cool daylight through a high vent catches flecks of verdigris and the wet brick floor.'),
  'knife':('orc-woman/thrall-ranged-3', 'Dark fantasy. One shaft of cold light slices through the lamp smoke. The red flame warms her knuckles and the worn ivory. A small streak of dried blood marks the knife and two old drops stain the stone beneath it.'),

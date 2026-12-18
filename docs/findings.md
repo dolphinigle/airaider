@@ -299,6 +299,7 @@ Rules:
 - **A unit group of five or six looks stays varied when code deals each look's inputs and one Opus call writes the whole group with a plan line and a pose-shape tag: written freely, six of sixteen looks swung overhead (the doc named an overhead leap as the model); with the shape tag and a cap, none of twenty did, and no shape or weapon variant repeated in a group (designer: "ok looks good now")** (E-0562)
 - **A zero-context prompt reader still catches most unit prompts before drawing (15 of 16, then 16 of 20): sounds and purposes, a third hand, two instants, a weapon with no wielder, face lines outside the chest-up crop, words that may draw as writing; all 36 drew on the first Codex call with no refusal, the bulge phrase, gags and roped wrists included** (E-0562)
 - **Interesting AI stories come from who the people are, not from odd places, props or twists.** Pushed for different, an Opus writer reached for oddities and the stories stopped making sense; the designer: interesting means related to who they are and makes sense (D-1103 point 1735) (E-0553)
+- **Hand-inked cel C restores the early merc rendering with full settings.** The designer chose it across units and events after comparing seven units and five events, including Blidger’s actual redraw. (E-0565)
 
 ## Doesn't work
 
@@ -425,6 +426,7 @@ Rules:
 - **A rough event list written star by star leaves each family stuck at one or two stars (pairs only at 1★, quests stop at 3★); plan the list by family across the stars, and size it by eligibility, since a company sees only 57-87% of it** (E-0515)
 - **An obvious-defects sprite review can miss an opaque retained magenta pocket.** The E-0530 pilot had one strict hit across 112 exported sprites, from a native component that exceeded the keyer cap. Keep a strict retained-key gate before the first combined review and preserve prior receipts. (E-0530)
 - **A new unit table built from the rules in mind instead of the original table's method (E-0208 brief, quotas, pairwise audit) drifts: archetypes were dealt flat against E-0048's popularity mix, and places dealt before the character made forced backgrounds; mimic how the original was made, character first** (E-0563)
+- **Native transparency in the combined C sheet reduced internal portrait detail in six of seven pairs.** The median fine-detail score was 38% lower, even though all 28 portrait backgrounds had clear pixels. The dragonkin was roughly tied. (E-0566)
 
 ## Open
 
@@ -487,4 +489,3 @@ Rules:
 - **Unit-event sprites standing in a people-free GPT backdrop of the place were rejected by the designer ("the mercless one isnt very good"); a full painted picture of the moment, with the cast's sprites in a small corner stage, is the look** (E-0514)
 - **How well does the selected MusMus, YouFulca and Nakarada music extend the PeriTune palette?** Fifty recordings are installed with exact commercial-game grants, private game-only handling and working credits; all technical playback checks pass. The designer approved smaller seasonal pools for fit; subjective sound fit awaits playtest listening. (E-0531, E-0535)
 - **Event style on unit splashes needs a separate framing check.** The light integrated the ferryman into the scene, but his background faded. The other two panels exceeded the 5% card crop limit. (E-0556)
-- **Which single illustration treatment keeps the early merc faces and works in full scenes? Compare the early hand-inked cel treatment C against clean cel B, selective ink D and current A on seven units and five events.** The Page keeps Blidger’s actual redraw as its control. (E-0565)

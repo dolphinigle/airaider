@@ -517,7 +517,8 @@ def lean(folder, want):
         for x in r: assert len(x['faces']) == 4 and (by(x).get('bulge') != 'large' or x['out'].count(x['lower']) == 1 and x['lower']), x['id']
         return r
     by = lambda x: R[x['id']]; L = tries(go, 'lean'); json.dump(L, open(O + '/lean.json', 'w'), indent=1, ensure_ascii=False)
-    style = next(l for l in open(HERE + '/tables/wolfkin-man/pics/prompts-lean/cooking-2.txt') if l.startswith('Style:')).strip(); dot = lambda s: s.strip().rstrip('.') + '.'
+    from write2 import G as style  # shared with pilot.py (pt 1785)
+    dot = lambda s: s.strip().rstrip('.') + '.'
     for x in L:
         r = by(x); out = x['out'].strip().rstrip('.')
         if r.get('bulge') == 'large': out = out.replace(x['lower'], x['lower'] + P.BULGE); out = re.sub(re.escape(P.BULGE) + r'(?= )', lambda m: m.group(0) + ',', out)

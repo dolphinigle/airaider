@@ -2,7 +2,7 @@
 
 Event pictures, quest (battle location) rooms, the fort's building rooms and any other scene drawn later. The finish, the rules for every picture and the general variety rules are in [art.md](art.md) (D-1103 point 1689); this page keeps what is particular to scenes. Merc and thrall splashes: [unit-art.md](unit-art.md). Event writing and its picture concepts: [events.md](events.md), [event-sop.md](event-sop.md).
 
-**The finish:** the illustration line, word for word, in [art.md section 2](art.md#2-the-finishes) (D-1103 points 1654, 1667: E-0551's version G, settled for event pictures). For a room with nobody in it, "depth behind the figures" becomes "depth". Nothing existing is redrawn yet: the rooms wait for their own redo (FT-108).
+**The finish:** the illustration line, word for word, in [art.md section 2](art.md#2-the-finishes) (D-1103 points 1654, 1667, 1785, E-0565 C with the event composition from pt 1734). For a room with nobody in it, "depth behind the figures" becomes "depth". Nothing existing is redrawn yet: the rooms wait for their own redo (FT-108).
 
 ## The rules for scenes
 

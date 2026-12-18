@@ -26,21 +26,21 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Keep the flat cel shapes readable in motion.
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size.
 
-For illustrations, return to the early mercs’ bright anime cel shading, crisp contours and expressive faces, including furry and scaled faces (D-0311, E-0041 run 11C). Keep the full backgrounds, material detail and light of the newer prompts. The place, hour and weather still set the palette. Compare the same treatment on faces and events before choosing the exact rendering words (E-0565). The comparison variants are alternatives for this single style.
+**Illustrations use hand-inked cel shading** ([C in the seven-unit comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pt 1785, E-0565). The early mercs’ crisp contours, hatched shadows and expressive faces carry across humans, furry and scaled characters (D-0311, E-0041 run 11C). Keep full painted backgrounds, material detail and the light of the place, hour and weather.
 
 ### Prompt lines
 
-**Illustration** (pts 1654, 1667, 1676, 1687). The current line is the control for the comparison. Keep it until the designer chooses the replacement:
+**Illustration** (pts 1654, 1667, 1676, 1687, 1785). Use this line for all new illustrations, with the scene adjustments below.
 
-> Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; crisp dark lineart with soft shading, the light and colours fitting this scene's mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere.
+> Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; bright Japanese mobile RPG anime art. Smooth clean digital colouring, crisp controlled linework, hard-edged cel shadows, glossy highlights and a clear rim of light. Richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows. The light and colours fit this scene's mood, weather and hour. No text, letters or numbers anywhere.
 
 - For a picture with nobody in it, "depth behind the figures" becomes "depth".
 - **Event pictures read at a glance** (pt 1734; the designer on the E-0553 samples: some are "hard to parse", "probably overspeccing the prompt"): an event card's picture takes "a clear composition that reads at a glance, the figures and their one action standing out from a simple background" in place of "depth behind the figures and small props that tell whose place this is", and its scene is one action of 40-80 words, the place in one clause with one material (not two or three props).
-- In code: `EVENT_STYLE` (`v6/tools/merc-looks/event-finish.mjs`) and `LIVE_SPLASH_STYLE` (`v5/src/unitart/prompts.ts`) hold this exact line.
+- In code: `EVENT_STYLE` (`v6/tools/merc-looks/event-finish.mjs`) and `LIVE_SPLASH_STYLE` (`v5/src/unitart/prompts.ts`) hold this exact line. E-0553 `prompts.py` uses the event composition above.
 - Light and colour follow the picture's own place, hour and weather, never a house mood (pt 1645).
 - "High quality" means crisp, no blur from the style; never more pixels (pt 1600).
 
-**Sprite** (every sprite sheet: mercs, thralls, enemies, bosses; pts 924, 1057, 1077, 1146, 1692: "sprite shoul keep their flat cel"). Flat cel: the `MINI` style line and the ink line in `v5/src/unitart/prompts.ts`: compact mini anime figures about 3.5 heads tall, a bold even near-black outline, flat colours with one hard shadow and one highlight, shapes that read small. The ink line is for sheets only, never a splash (pt 1146).
+**Sprite** (every sprite sheet: mercs, thralls, enemies, bosses; pts 924, 1057, 1077, 1146, 1692: "sprite shoul keep their flat cel"). Flat cel: the `MINI` style line and the ink line in `v5/src/unitart/prompts.ts`: compact mini anime figures about 3.5 heads tall, a bold even near-black outline, flat colours with one hard shadow and one highlight, shapes that read small. The sprite-specific “Ink and paint” instruction stays on sheets only (pt 1146).
 
 **Icon** (icons and chibis, D-0550, D-0551, pt 1783): one bold object filling about 70% of its square, a thick dark outline, chunky shapes, at most three objects, no small details, no text; drawn on a transparent background, the UI adds any backing colour.
 

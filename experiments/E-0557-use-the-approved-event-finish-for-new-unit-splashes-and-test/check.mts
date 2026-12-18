@@ -18,7 +18,7 @@ const check=(id:string,old:any,current:any)=>{
   assert.equal(current.splash,eventFinish(old.splash,'opaque'),id);
   assert.equal(current.splash.split('\n').at(-1),KEYED_PORTRAITS);
   assert.ok(current.splash.includes(EVENT_STYLE));
-  assert.doesNotMatch(current.splash,/Flat color blocks|dense ink hatching|Background: fully transparent|Ink and paint:|transparent space surrounds|fading at the sides/i);
+  assert.doesNotMatch(current.splash,/Flat color blocks|Rendering:|Background: fully transparent|Ink and paint:|transparent space surrounds|fading at the sides/i);
   assert.match(current.splash,/square 1024 × 1024 pixel canvas.*768 × 1024 pixels/);
   return {id,before:words(old.splash),after:words(current.splash),splash:current.splash,sheet:current.sheet};
 };
