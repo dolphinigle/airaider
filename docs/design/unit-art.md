@@ -121,7 +121,7 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | The audit reader and the cross-table reader | Opus at low (pt 1707) |
 | The distributions, the pilot of about ten units with pictures (pt 1748) | the designer reads |
 | The archetype and disposition mapping (code filters by gender and temperament first) | Opus at low (pt 1720) |
-| Later: the sheet poses and splash (14 frames, four faces), one call per group, E-0213's writer brief and the pose rules | Opus at medium (pt 1720) |
+| Later: the sheet poses and splash (14 frames, four faces), one call per group, E-0213's writer brief and the pose rules | Opus at low (pt 1760; was medium, pt 1720) |
 | Later: the zero-context read of every rendered prompt | Opus at low (pt 1720) |
 | Drawing: splash, then the sheet with the splash as reference | the Codex subscription, `codex exec -m gpt-6.2-sol` driving its image tool (the image model behind it is not ours to pick; pt 1689) |
 | Picture checks (size, separator, crop, magenta) | code |

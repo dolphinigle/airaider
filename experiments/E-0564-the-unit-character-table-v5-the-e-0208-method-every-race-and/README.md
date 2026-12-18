@@ -101,7 +101,7 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 - **Counts:** no archetype family twice in any group. Bodies within 3 of the guide, clothing within 2, merc families within 1, dispositions within 2.
 - **Kept:** the pilot's pit brawler (Natural weapons 1) and the fallen tollmaster (thrall Mining 1, pt 1718).
 - **Pictures:** five rows, picked by the session for spread (two from one group, a worker, a slender mage, a heavy thrall); pose, place and faces by one **Opus low** call (51 s), to test the designer's "for poses / sprites can just use opus low correct?" against pt 1720's medium.
-- Page tab 4: claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo#wolfkin-men. Waiting on the designer's read.
+- Page tab 4: claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo#wolfkin-men. **The designer's read (pt 1760): "looks good."**
 
 ## Verdict
 
@@ -109,8 +109,12 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**The first full table (wolfkin men) is made and waits for the designer's read** (Result above).
+**The first full table (wolfkin men) and its five pictures are liked (pt 1760). The designer will say when to draft more.**
 
-1. When the designer likes it: the other 17 tables with `table.py draft | write | audit | recolour | check TABLE`, one or two at a time. The later tables of a gender also need the cross-table checks (one job's family in at most 3 of 9 races, twists unique, the cross-table reader; unit-art section 9), not built yet. Human races need heritage, skin and dress shares added to `table.py shares()`.
-2. Poses on Opus low or medium: the designer's call after the five pictures.
-3. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
+1. **Before the next draft, build variety ACROSS tables** (the designer: "the variety rule works ACROSS table right?"). `table.py` now sees one table only. Unit-art section 9 asks, per gender: one job's archetype family in at most 3 of the 9 races; no same person or outfit again; twists unique; merc schemes at least 30 apart. Plan (Claude's):
+   - **Draft:** the writer also gets the finished tables of the same gender (by job: who, family, clothing, colours), and the same jobs of the other gender so there are no man-and-woman twins. `report()` counts the family cap and the colour distance across them. So one gender's tables are drafted one after another; men and women can run side by side.
+   - **Audit:** after each table, the reader compares it with the finished tables of its gender, family by family and job by job; then once more over the whole gender at the end. Fix the new table, never a liked one.
+   - The 49 repeats found in wolfkin men were fixed but not read a second time.
+2. Then the other 17: `table.py draft | write | audit | recolour | check TABLE`. Human races need heritage, skin and dress shares added to `shares()`; dragonkin men the 3 + 1 mature ones; women lusty and lusty sadist shares. Read two or three groups of each new kind of table before its bulk write (pt 1742).
+3. Poses, places and faces: Opus low (pt 1760), after the tables.
+4. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
