@@ -145,7 +145,8 @@ export function weekTopics(s: GameState, r: WeekReport, away: string[], evs: Gam
 
   // The company: who joined, who left, who was out on loan, a request finished, a find at the Inn or the Market, the relationship notices
   for (const m of s.roster.mercs) if (m.joined === s.week) add('company', { icon: '👋', unit: m.id, tone: 'good', text: `${name(m)} joined the company (${unitStar(m)}★).`, kind: 'joined', short: 'joined', parts: [{ text: `${unitStar(m)}★` }] });
-  for (const f of s.roster.fallen.filter(x => x.week === s.week)) add('company', { icon: '🚪', tone: 'bad', text: `${f.name} left the company: ${LEFT[f.cause] ?? f.cause}.`, kind: 'left', short: `${f.name} left`, parts: [{ text: LEFT[f.cause] ?? f.cause, tone: 'bad' }] });
+  // (a captive was never in the company: let go, sold or escaped, it is no "left the company")
+  for (const f of s.roster.fallen.filter(x => x.week === s.week && x.was !== 'captive')) add('company', { icon: '🚪', tone: 'bad', text: `${f.name} left the company: ${LEFT[f.cause] ?? f.cause}.`, kind: 'left', short: `${f.name} left`, parts: [{ text: LEFT[f.cause] ?? f.cause, tone: 'bad' }] });
   for (const m of units) if (r.xp?.[m.id]?.did === 'loan') add('company', { icon: '🤝', unit: m.id, text: `${name(m)} was out on loan.`, kind: 'loan', short: 'on loan' });
   for (const o of (s.contracts?.offers ?? []).filter(o => o.status === 'done' && o.result)) add('company', { icon: '📜', tone: 'good', text: `Request done for ${o.client}: ${o.result}`, kind: 'request', short: o.client, parts: [{ icon: '✓', text: o.result!, tone: 'good' }] });
   for (const t of s.roster.tickets.filter(t => t.week === r.week && t.from === 'market')) add('company', { icon: RUNG_GLYPH[t.kind] ?? '❔', tone: 'good', text: `Bought at the Market: ${ticketShown(t)}`, kind: 'bought', short: 'Bought', parts: [{ icon: RUNG_GLYPH[t.kind] ?? '❔', text: ticketHead(t) }], more: ticketShown(t) });

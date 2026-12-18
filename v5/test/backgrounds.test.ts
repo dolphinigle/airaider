@@ -4,7 +4,7 @@ import { expect, it } from 'vitest';
 import { P, newGame } from '../src/engine/index';
 import { newMerc, storySkills } from '../src/engine/roster';
 import { BACKGROUNDS, ALL_SKILLS } from '../src/engine/data';
-import { mendBackgrounds } from '../src/engine/text/ai';
+import { mendSave } from '../src/engine/text/ai';
 import { dealtQuirks, dealtTheme, dealtTrades } from '../src/engine/text/story';
 import type { Merc } from '../src/engine/types';
 
@@ -46,7 +46,7 @@ it('an old save keeps working: the renamed backgrounds, and a waiting recruit ca
   m.traits.find(t => t.kind === 'background')!.name = 'Physician';
   delete m.offer;
   s.ai.requests = [{ id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: 1, fallback: {}, known: [], work: { deal: [], n: 0 } } as never];
-  mendBackgrounds(s);
+  mendSave(s);
   expect(bg(m)).toBe('Healer');
   const r = s.ai.requests.find(x => x.kind === 'recruit' && x.ref === m.id)!;
   expect(r.kind === 'recruit' && r.offer.map(b => b.name)).toEqual(['Healer']);

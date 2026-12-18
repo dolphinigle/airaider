@@ -227,9 +227,11 @@ export function recruitRequest(s: GameState, m: Merc): void {
 
 /** D-1103 point 1628 (the designer: "make sure it doesnt break saves (the renames)"): a save from before the background rework, mended once
  *  as it loads: the two renamed backgrounds, and a recruit call still waiting asked again in its new shape. */
-export function mendBackgrounds(s: GameState): GameState {
+export function mendSave(s: GameState): GameState {
   const hidden = [...Object.values(s.roster.hidden ?? {}), ...Object.values(s.prep?.hidden ?? {})], all = [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? []), ...s.roster.met, ...hidden];
   for (const m of all) for (const t of m.traits) if (t.kind === 'background') t.name = BACKGROUND_RENAMED[t.name] ?? t.name;
+  // FT-109: Obedience was a skill ({ star, level, xp }) before it was the Hall's work in WP; adding to that made NaN. Such a captive starts at 0
+  for (const m of all) if (m.captive && !Number.isFinite(m.obedience)) m.obedience = 0;
   for (const r of s.ai.requests.filter(x => x.kind === 'recruit' && !x.offer)) {
     const m = all.find(x => x.id === r.ref);
     s.ai.requests = s.ai.requests.filter(x => x !== r);

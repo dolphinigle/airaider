@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { mendBackgrounds } from '../engine/text/ai';
+import { mendSave } from '../engine/text/ai';
 import { DIFFICULTIES, companyName, P, choices, goodInfo, goodInfoText, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
 import { BUILDING_NAMES, GOODS } from '../engine/data';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState } from '../engine/types';
@@ -76,7 +76,7 @@ function parseArgs(argv: string[]): { cmd: string; rest: string[]; flags: Record
 let loaded: { seed: number; week: number } | null = null; // the game this command loaded (D-1103 point 1288: a week's start autosaves)
 const load = (path: string): GameState => {
   if (!existsSync(path)) throw new Error(`No save at ${path}. Run: npm run -s cli -- new --seed 7`);
-  const g = mendBackgrounds(JSON.parse(readFileSync(path, 'utf8')) as GameState);
+  const g = mendSave(JSON.parse(readFileSync(path, 'utf8')) as GameState);
   loaded = { seed: g.seed, week: g.week };
   return g;
 };
