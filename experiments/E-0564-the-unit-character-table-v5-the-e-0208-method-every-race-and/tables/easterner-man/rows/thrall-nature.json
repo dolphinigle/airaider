@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Japanese iris-gardener thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A shy Japanese iris gardener who tends the water beds with light, careful hands.",
+  "personality": "shy, gentle, careful, kind",
+  "expression": "a small bashful smile, eyes lowered, a light blush",
+  "face": "a Japanese face, a grown young man's, with fair skin, a slim straight nose, a fine defined jaw and soft lips; soft black chin-length bob with a side parting; dark violet, gently downturned eyes under straight brows",
+  "body": "slender",
+  "bodyText": "slender adult build, long lines and light muscle, narrow waist, fair skin on the neck, forearms and knees",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "washed-violet hemp jacket wrapped close and tied flat at the side, frayed sleeves ending at the elbow, a narrow flax cloth belt, close flax knee trousers with one violet patch, flax cloth wraps round the calves, bare feet",
+  "palette": [
+   [
+    "washed violet",
+    "#8d7fa0"
+   ],
+   [
+    "flax",
+    "#b9a882"
+   ],
+   [
+    "iris blue",
+    "#5a63a8"
+   ]
+  ],
+  "kit": "a shallow wooden tray of green iris seedlings",
+  "variant": "seedling tray",
+  "work": "Nature: raises and plants out irises in the garden's water beds",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "An iris gardener at a quiet temple",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of pale rough hide sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a shallow wooden tray of iris seedlings",
+  "keepsake": "a small wooden comb with a painted iris-blue flower, tucked in his hair above one ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Chinese lotus-farmer thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly Chinese lotus farmer who digs the deepest mud himself and shields the newer workers.",
+  "personality": "fatherly, enduring, protective, warm",
+  "expression": "a steady, warm half-smile with tired, kind eyes",
+  "face": "a Chinese face with light tan skin, a broad straight nose, strong cheekbones and faint smile lines; dark brown hair in a rough topknot with loose strands at the temples, a short full beard; warm brown eyes under thick brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick forearms, light tan skin on the bare chest, belly and arms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn mud-grey cotton shirt with long split sleeves, its front tails knotted tight under his heavy chest, the neck ripped into a deep V and the whole round belly bare below the knot, clay-coloured patches at the elbows, snug pond-green cotton trousers rolled to the knee on a plain drawstring waist with nothing hanging from it, bare muddy feet",
+  "lowerGarment": "snug pond-green cotton trousers rolled to the knee",
+  "palette": [
+   [
+    "mud grey",
+    "#7c756a"
+   ],
+   [
+    "pond green",
+    "#5f6f56"
+   ],
+   [
+    "clay",
+    "#a07a5c"
+   ]
+  ],
+  "kit": "a bundle of fresh lotus roots tied with straw",
+  "variant": "lotus root bundle",
+  "work": "Nature: digs, washes and replants lotus roots in the farm ponds",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A lotus farmer with three family ponds",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat collar of rough dark iron sits round his thick neck, its front smooth and plain all the way round, and his wrists are tied with hemp rope, a slack length between them.",
+  "jobPiece": "a straw-tied bundle of lotus roots",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Korean highway-robber thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A bitter Korean highway robber who hoes the pepper rows and never hides his contempt.",
+  "personality": "bitter, proud, scornful, fearless",
+  "expression": "a cold sidelong glare with one corner of the mouth curled",
+  "face": "a Korean face with light tan skin, high sharp cheekbones, a straight nose and a hard, clean-shaven jaw; jagged wine-red hair falling over the headcloth, the sides undercut; narrow, single-lidded amber eyes under slanted dark brows",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled hunk build, defined chest and abs, broad back, light tan skin bare from neck to waist",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "torn faded-red headcloth knotted at the back of the head, bare chest and arms, tight scuffed-brown hide breeches worn pale at the knees, a cracked wide hide belt with a dull buckle, dust-coloured cloth wraps round the shins, split low boots",
+  "palette": [
+   [
+    "faded red",
+    "#a04a3e"
+   ],
+   [
+    "scuffed brown",
+    "#6b4f3c"
+   ],
+   [
+    "dust",
+    "#b8a68c"
+   ]
+  ],
+  "kit": "a short field hoe with a worn wooden handle and an iron blade",
+  "variant": "short hoe",
+  "work": "Nature: hoes and weeds the pepper rows on the farm",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Resentful",
+  "before": "A highway robber who stopped rich merchants' wagons",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, framing his bare chest and crossing at an iron ring between his shoulder blades, and a heavy iron cuff sits on each wrist, the two cuffs unjoined.",
+  "jobPiece": "a short field hoe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Japanese radish-grower thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively Japanese radish grower who calls greetings across the field and keeps everyone smiling.",
+  "personality": "lively, friendly, loud, hopeful",
+  "expression": "a wide open grin with bright eyes",
+  "face": "a Japanese face with sun-warmed light skin, a short straight nose, a firm square chin and a broad smile; spiky honey-blond hair with darker roots; bright hazel eyes under thick lively brows",
+  "body": "hunk",
+  "bodyText": "fit, compact hunk build, firm chest, round shoulders and strong calves, sun-warmed light skin on the bare shoulder, chest and legs",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "short faded carp-blue festival coat with a worn white scale pattern, slipped off one shoulder and open over the bare chest, a worn-white cotton belly band wound round the waist, short worn-white work trousers ending above the knee with carrot-coloured patches, straw sandals",
+  "palette": [
+   [
+    "faded carp blue",
+    "#5f86a3"
+   ],
+   [
+    "worn white",
+    "#d8d2c2"
+   ],
+   [
+    "carrot",
+    "#c97f45"
+   ]
+  ],
+  "kit": "one enormous white radish with its leafy green top",
+  "variant": "giant radish",
+  "work": "Nature: sows, pulls and washes radishes on the farm",
+  "heritage": "japanese",
+  "skin": "light, sun-warmed",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A radish grower who led his village festival",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron ring sits round each ankle, the two unjoined, with no chain.",
+  "jobPiece": "an enormous white radish",
+  "keepsake": "a twisted orange festival cord tied round one wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Chinese loquat-hermit thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene old Chinese hermit who grows loquats and finds quiet joy in every season.",
+  "personality": "serene, wise, patient, quietly joyful",
+  "expression": "a calm, faint smile with soft, half-lowered eyes",
+  "face": "a Chinese face, handsome and mature, with fair lined skin, high cheekbones, a long straight nose and fine creases at the eyes; long white hair, half tied up and loose down the back, a thin white beard; calm grey eyes under long white brows",
+  "body": "mature",
+  "bodyText": "mature, upright build, still lean and firm, square shoulders, fair lined skin on the neck, hands and forearms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ankle-length tea-brown hemp gown with a crossed collar, covered in neat patches of lighter brown, wide sleeves knotted up at the elbow, a plaited straw belt, a frayed hem over straw sandals",
+  "palette": [
+   [
+    "tea brown",
+    "#86705a"
+   ],
+   [
+    "straw",
+    "#c2ab78"
+   ],
+   [
+    "jade",
+    "#6f9c83"
+   ]
+  ],
+  "kit": "a small iron pruning hook with a smooth wooden handle",
+  "variant": "pruning hook",
+  "work": "Nature: prunes and picks the loquat trees in the orchard",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Serene",
+  "before": "A mountain hermit who grew loquats",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small pruning hook",
+  "keepsake": "a round jade bead on a thin cord round his neck"
+ }
+]

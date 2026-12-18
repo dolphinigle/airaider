@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Korean ginseng-dealer thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant Korean ginseng dealer who agrees with everybody and always leaves the table richer.",
+  "personality": "pleasant, patient, calculating, smooth-spoken",
+  "expression": "a soft closed-lip smile, eyes narrowed and watchful",
+  "face": "a Korean face, adult and fine-boned, fair clear skin, single-lidded narrow amber eyes that curve when he smiles, a slim straight nose, high smooth cheekbones and a pointed chin; sleek caramel hair to the ears with a parted curtain fringe; small plain rings in both pierced ears",
+  "body": "lean",
+  "bodyText": "lean, trim build, fair skin, narrow waist, light firm muscle in the chest and arms, long legs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk tunic",
+  "clothes": "a hip-length faded cinnabar silk tunic with a crossed collar, laced tight down both flanks with root-tan cords so it follows his chest and waist, the silk snagged and rubbed pale at the elbows; close dark umber trousers with darned knees; soft scuffed root-tan cloth boots",
+  "palette": [
+   [
+    "faded cinnabar",
+    "#a9543f"
+   ],
+   [
+    "dark umber",
+    "#4a3c36"
+   ],
+   [
+    "root tan",
+    "#c8a676"
+   ]
+  ],
+  "kit": "a small pair of brass hand scales with two round pans",
+  "variant": "brass hand scales",
+  "work": "Negotiation: trader, weighing goods and settling prices at the market stall",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "A ginseng dealer who supplied rich city households",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rope cord is knotted round his left wrist.",
+  "jobPiece": "small brass scales",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Japanese provincial-lord thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Japanese lord who bargains for his captors without ever forgetting his manners.",
+  "personality": "courteous, dignified, composed, perceptive",
+  "expression": "a calm, level gaze with a faint polite smile",
+  "face": "a Japanese face, mature and handsome, fair skin with fine lines at the eyes and brow, composed grey single-lidded eyes, a high-bridged nose, long cheeks and a firm jaw; black hair streaked with silver, combed back and tied low at the nape; a neatly trimmed dark moustache",
+  "body": "mature",
+  "bodyText": "tall mature build, fair skin, broad straight shoulders, a solid chest and a firm waist, long elegant hands",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat over kimono",
+  "clothes": "a long loose faded-ink haori coat to the shins, its hem worn thin, tied at the chest with frayed white cords; under it two layered pale grey kimono with a worn white inner collar closed high at the throat, a narrow ink sash, white split-toed socks and old straw sandals",
+  "palette": [
+   [
+    "faded ink",
+    "#474b5a"
+   ],
+   [
+    "pale grey",
+    "#b3b1ab"
+   ],
+   [
+    "worn white",
+    "#dedacf"
+   ]
+  ],
+  "kit": "a closed flat writing box of plain dark lacquered wood",
+  "variant": "lacquered writing box",
+  "work": "Negotiation: broker, agreeing terms with visiting buyers for the house",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Captured noble",
+  "before": "A provincial lord who settled disputes between rival houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "closed writing box",
+  "keepsake": "a small silver cord-end on one sleeve cord of his old coat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Chinese caravan tea-trader thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A gloomy Chinese caravan tea trader who expects bad roads, bad buyers and worse weather.",
+  "personality": "gloomy, dry, shrewd, dependable",
+  "expression": "a tired, unimpressed look, one corner of the mouth turned down",
+  "face": "a Chinese face, ruggedly handsome, tanned wind-dried skin, weary brown eyes with heavy lids and faint shadows under them, straight thick brows, a broad straight nose, strong flat cheekbones and a square jaw under rough black stubble; dusty black hair pulled back into one long braid down the back, loose strands at the temples",
+  "body": "hunk",
+  "bodyText": "strong hunk build, tanned skin, broad shoulders, a full firm chest, thick forearms and sturdy legs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick trail-ochre felt tunic to mid-thigh, buttoned up the side to a high neck, dusty and patched with tea-green cloth at the shoulders, long sleeves pushed up to the forearms; a wide dust-brown cloth belt with a flat hanging pouch; loose dust-brown trousers gathered into tea-green ankle wraps, worn felt shoes",
+  "palette": [
+   [
+    "trail ochre",
+    "#a98a52"
+   ],
+   [
+    "dust brown",
+    "#857057"
+   ],
+   [
+    "tea green",
+    "#66735a"
+   ]
+  ],
+  "kit": "a thick round brick of pressed dark tea, half wrapped in plain cloth",
+  "variant": "pressed tea brick",
+  "work": "Negotiation: trader, buying and selling the house's tea and dry goods",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A tea trader who led caravans over mountain roads",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A hinged collar of rough dark iron is closed round the high felt neck of his tunic, its front smooth and plain all the way round.",
+  "jobPiece": "pressed brick of tea",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Korean paper-seller thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest Korean paper seller who practises his greetings and never tells a customer a lie.",
+  "personality": "earnest, honest, polite, hard-working",
+  "expression": "an open, hopeful smile with attentive eyes",
+  "face": "a Korean face, a fresh, handsome young adult man, fair skin, round honest brown eyes with soft double lids, straight dark brows, a neat rounded nose, full cheekbones and a clean firm jaw; tidy short dark blue hair with a straight fringe just above the brows",
+  "body": "hunk",
+  "bodyText": "compact hunk build, fair skin, rounded shoulders, a firm full chest, a flat muscled stomach, strong calves",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a neat oatmeal hemp jacket cut short at the ribs, crossed and tied snugly with a washed-blue cloth ribbon, darned in washed blue at the elbows and fitted close over his chest, a strip of bare stomach showing below it; bark-brown trousers wrapped high at the waist with a cloth band and tied tight below the knees, bare calves, straw shoes",
+  "palette": [
+   [
+    "oatmeal",
+    "#cbbd9d"
+   ],
+   [
+    "washed blue",
+    "#71869b"
+   ],
+   [
+    "bark",
+    "#78624d"
+   ]
+  ],
+  "kit": "an armful of rolled blank mulberry paper tied with string",
+  "variant": "mulberry paper rolls",
+  "work": "Negotiation: trader, serving customers and selling paper goods at a fair price",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A paper seller who ran his family's small shop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are tied with rough rope, a slack length between them that lets his hands work, and his ankles are tied with a second rope with slack enough to walk.",
+  "jobPiece": "rolls of mulberry paper",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Japanese fish-auctioneer thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling Japanese fish auctioneer who frightens every bidder and slips extra fish to poor families.",
+  "personality": "gruff, intimidating, generous, stubborn",
+  "expression": "a hard glare under lowered brows, jaw set",
+  "face": "a Japanese face, fierce and ruggedly handsome, tanned skin, glaring dark eyes under heavy black brows, a broad strong nose, wide cheekbones and a heavy jaw; bristly short black hair, thick sideburns running into a full black beard; one long healed slash scar from brow to jaw down the left side, passing beside the eye and parting the beard",
+  "body": "bear",
+  "bodyText": "huge bear build, tanned skin, massive shoulders, a heavy broad chest over a thick solid belly, powerful arms and thighs",
+  "mark": "face scar: one long healed slash from brow to jaw",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged pullover made from old tar-dark knotted fishing net, its wide mesh broken into large holes that show his chest and belly, with loose elbow-length sleeves, a rolled brine-grey cloth neckline and an uneven hem ending at the waist, tight dull-indigo cotton trousers patched at the knees with brine-grey cloth, a plain flat waistband with nothing hanging from it, straw sandals",
+  "palette": [
+   [
+    "tar",
+    "#3f3b38"
+   ],
+   [
+    "dull indigo",
+    "#46536f"
+   ],
+   [
+    "brine grey",
+    "#9aa19e"
+   ]
+  ],
+  "kit": "a small open wooden crate of fresh silver fish",
+  "variant": "fish crate",
+  "work": "Negotiation: trader, auctioning the day's catch to market buyers",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A harbour fish auctioneer feared by every buyer",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted band collar of rough dark iron sits round his thick neck, and a heavy iron cuff on each wrist is chained up close to it, the two short chains running taut over the netting on his chest and keeping his hands at chest height.",
+  "jobPiece": "crate of fresh fish",
+  "keepsake": "",
+  "lowerGarment": "tight dull-indigo cotton trousers"
+ }
+]

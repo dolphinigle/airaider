@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Korean mugwort-salve boiler",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large, gentle Korean who boils mugwort salve and tests every batch on his own hands.",
+  "personality": "gentle, patient, careful, modest",
+  "expression": "a small, mild smile with soft eyes",
+  "face": "a Korean face with light tan skin, a broad flat-bridged nose, full cheeks and single-lidded mild brown eyes under thick straight brows; short black hair pushed back from the forehead and a big, soft, rounded black beard",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear build, thick round shoulders, big soft-edged arms and a broad solid belly, light tan skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knit shirt straining over the arms and belly",
+  "clothes": "a tight mugwort-green knitted undershirt stretched over his chest, upper arms and belly, sleeves pushed up to bare thick forearms, a broad wax-yellow waxed-cloth apron tied at the back with umber cords, umber wool trousers rolled to the calf, plain straw shoes",
+  "palette": [
+   [
+    "mugwort",
+    "#6c8a5e"
+   ],
+   [
+    "wax yellow",
+    "#ebd68a"
+   ],
+   [
+    "umber",
+    "#5b3b2b"
+   ]
+  ],
+  "kit": "a round copper salve kettle and a long wooden stirring paddle, a bundle of dried mugwort tied at his belt",
+  "variant": "kettle and paddle",
+  "work": "Alchemy: boils mugwort salve for sore hands and aching joints in the alchemy workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Chinese poison seller",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Chinese poison seller who asks for payment first and never asks who it is for.",
+  "personality": "cold, businesslike, exact, unfeeling",
+  "expression": "a flat, level stare, lips closed",
+  "face": "a Chinese face with fair, cool-toned skin, a long narrow shape, high sharp cheekbones, a straight slim nose, thin lips and flat yellow-green eyes, narrow and upswept; very straight long black hair, parted in the centre and falling past his shoulders",
+  "body": "lean",
+  "bodyText": "a tall, lean build with tight, wiry muscle, a narrow waist and long limbs, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-buttoned fitted silk tunic",
+  "clothes": "a skin-close venom black-green silk tunic with a high collar, buttoned down one side with small pewter knots and edged in thin acid-lime piping, long pewter-grey kid gloves to above the elbow, narrow black-green trousers fitted to the leg, soft black-green ankle boots",
+  "palette": [
+   [
+    "venom black-green",
+    "#16302a"
+   ],
+   [
+    "acid lime",
+    "#b6d531"
+   ],
+   [
+    "pewter",
+    "#8d9196"
+   ]
+  ],
+  "kit": "a slim pewter case of wax-sealed glass vials filled with lime-green poison, and a pair of long silver tongs",
+  "variant": "sealed vials, tongs",
+  "work": "Alchemy: brews and seals poisons and strong potions to order in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Japanese bubble-soap maker",
+  "archetypeFamily": "joker",
+  "twist": "A round, laughing Japanese soap maker who blows bubbles at customers and jokes through every sale.",
+  "personality": "funny, cheerful, generous, talkative",
+  "expression": "an open, hearty laugh with crinkled eyes",
+  "face": "a Japanese man's adult face with fair, rosy skin, full round cheeks, a short rounded nose, a wide laughing mouth, faint laugh lines and bright brown eyes under thick dark brows; short tufty hair dyed orange, dark at the roots, and a small tuft of dark beard on his chin",
+  "body": "chubby",
+  "bodyText": "a chubby grown man's build with a big soft belly, a soft chest, round shoulders and thick arms, little visible muscle, fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short baggy breeches",
+  "clothes": "a large pool-blue neck bow patterned with citrus dots and hung with one small brass bell, bare chest and soft bare belly, bright bubble-pink baggy breeches gathered above the knee under a wide citrus-yellow sash, bare calves, pool-blue cloth slippers",
+  "palette": [
+   [
+    "bubble pink",
+    "#f59fc0"
+   ],
+   [
+    "citrus",
+    "#f7cf3d"
+   ],
+   [
+    "pool blue",
+    "#49a8de"
+   ]
+  ],
+  "kit": "a wooden soap frame filled with pink and yellow soap bars, and a long-handled brass bubble ring",
+  "variant": "soap frame, bubble ring",
+  "work": "Alchemy: boils, colours and cuts scented soap in the alchemy workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Korean medicine distiller",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict Korean distiller who measures every drop twice and throws out anything cloudy.",
+  "personality": "strict, precise, disciplined, honest",
+  "expression": "a stern, critical look, brows slightly drawn",
+  "face": "a Korean face with fair, clear skin, a firm squared jaw, a high straight nose, neat straight brows and stern black single-lidded eyes behind round copper-rimmed spectacles; short navy-black hair combed flat with an exact side part, clean-shaven",
+  "body": "hunk",
+  "bodyText": "a well-built hunk with broad, square shoulders, a firm chest and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "distiller's coat",
+  "clothes": "a long, straight, loose-cut distiller's coat of pale mint linen, crossed at the front and tied at the side with a copper-red cord, a crisp glass-blue standing collar, wide sleeves bound flat to the forearms with glass-blue bands, loose mint trousers tied at the ankle, plain copper-red leather shoes",
+  "palette": [
+   [
+    "distiller's mint",
+    "#bfe8d2"
+   ],
+   [
+    "glass blue",
+    "#2a62d0"
+   ],
+   [
+    "copper red",
+    "#a8452c"
+   ]
+  ],
+  "kit": "a small glass still with a copper-red spout and a nested set of measuring cups",
+  "variant": "glass still, measuring cups",
+  "work": "Alchemy: distils clear medicines and flower waters in the alchemy workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Chinese sauce-and-tonic brewer",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly Chinese sauce and tonic brewer who tastes every jar and calls it research.",
+  "personality": "jolly, curious, hearty, sociable",
+  "expression": "a broad, satisfied grin",
+  "face": "a Chinese face with light tan skin, a strong wide jaw, a broad straight nose, a generous mouth, heavy arched brows and happy brown eyes; black hair gathered in a loose knot on top with thick strands falling free, and a short, full chin beard without a moustache",
+  "body": "bara",
+  "bodyText": "a massive bara build with a deep heavy chest, sculpted abs, boulder shoulders and thick bare arms, light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, high-collared shirt",
+  "clothes": "a thick soy-brown brewer's shirt with a tall buttoned collar and long full sleeves gathered into bean-cream cuffs, a wide oval window edged in bean cream cut out over his bare abs, a narrow chilli-red cord tied below the window, roomy bean-cream trousers tucked into soy-brown cloth boots",
+  "palette": [
+   [
+    "soy brown",
+    "#4f2a1c"
+   ],
+   [
+    "chilli red",
+    "#d63a24"
+   ],
+   [
+    "bean cream",
+    "#ead9b2"
+   ]
+  ],
+  "kit": "a round-bellied glazed fermenting jar with a red cloth cover, two small tonic jars on a cord and a long wooden tasting spoon",
+  "variant": "fermenting jars, spoon",
+  "work": "Alchemy: ferments strengthening tonics and medicinal sauces in the alchemy workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

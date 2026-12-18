@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Japanese rooftop star-thrower thief",
+  "archetypeFamily": "sly rogue",
+  "twist": "A grinning Japanese rooftop thief who throws iron stars and leaves a polite bow behind.",
+  "personality": "sly, playful, nimble, polite, confident",
+  "expression": "a wide, impish grin with one brow raised",
+  "face": "a Japanese face, fair skin, a narrow jaw and pointed chin, a slim straight nose, angled single-lidded brown eyes full of mischief, thin arched brows, messy dark brown hair with loose strands over the forehead and a small tail at the nape",
+  "body": "lean",
+  "bodyText": "lean and wiry, fair skin, a flat defined stomach, sharp collarbones, sinewy bare arms",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, mesh panels",
+  "clothes": "a sleeveless dark persimmon wrap jacket open low to the waist over a night-grey knotted-cord mesh undershirt that shows his chest and stomach, a roof-tile blue cloth sash, loose night-grey trousers bound tight from knee to ankle with blue cloth strips, night-grey fingerless hand wraps, soft split-toed boots",
+  "palette": [
+   [
+    "dark persimmon",
+    "#b5501e"
+   ],
+   [
+    "roof-tile blue",
+    "#34506b"
+   ],
+   [
+    "night grey",
+    "#2c2e35"
+   ]
+  ],
+  "kit": "a set of flat six-pointed iron throwing stars, with more in a flat hide pouch on the sash",
+  "variant": "iron throwing stars",
+  "work": "Roguery: entertains guests at the Salon as a witty, flattering courtier",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Korean seal-hunter spear thrower",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A wordless Korean hunter whose throwing spears land exactly where he was looking.",
+  "personality": "silent, focused, patient, steady",
+  "expression": "a level, unblinking stare with a closed, calm mouth",
+  "face": "a Korean face, fair skin with a little wind-flush, high wide cheekbones, a strong square jaw, a straight broad-bridged nose, narrow single-lidded black eyes, heavy straight brows, very short black hair with one thin braid falling behind the left ear, tied with an ice-teal bead",
+  "body": "hunk",
+  "bodyText": "tall and athletic, fair skin, broad bare shoulders, a deep chest, a narrow waist, powerful throwing arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide suit",
+  "clothes": "a close-fitting one-piece suit of matt sealskin brown hide, sleeveless with both shoulders bare, laced up the front with pale amber cord and closed at the collar with carved bone toggles, ice-teal stitched bands along the ribs and thighs, long laced hide forearm guards, a narrow bone-buckled belt, snug knee-high sealskin boots with pale amber fur tops",
+  "palette": [
+   [
+    "sealskin brown",
+    "#7a5a4a"
+   ],
+   [
+    "ice teal",
+    "#5fb8c0"
+   ],
+   [
+    "pale amber",
+    "#f0d0a0"
+   ]
+  ],
+  "kit": "a bundle of slim bone-tipped throwing spears in an open hide quiver, with a short wooden spear-thrower",
+  "variant": "slim throwing spears",
+  "work": "Survival: spears fish and cures hides for the camp's stores",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Chinese flying-dagger soldier",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A starry-eyed Chinese soldier who copies a famous general's armour, stride and flying daggers.",
+  "personality": "admiring, eager, loyal, proud, brave",
+  "expression": "shining eyes and a proud, excited smile",
+  "face": "a Chinese face, fair skin, a handsome oval face with a firm chin, a high straight nose, large bright brown eyes with double lids, bold upswept brows, black hair pulled into a high, long tail through a polished silver cuff, two loose strands at the temples",
+  "body": "hunk",
+  "bodyText": "fit and well-trained, fair skin, a broad chest, square shoulders, firm arms, a trim waist",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over a military robe",
+  "clothes": "a bright silver breastplate shaped to his chest with an embossed cloud pattern, small layered silver shoulder plates, a short hero-white cape to the waist, full sapphire sleeves gathered into silver forearm guards, a split sapphire robe skirt to the knee over fitted white trousers, a wide white belt with a round silver buckle, tall black boots",
+  "palette": [
+   [
+    "silver plate",
+    "#c4cbd3"
+   ],
+   [
+    "hero white",
+    "#fbfaf6"
+   ],
+   [
+    "sapphire",
+    "#1b4fb0"
+   ]
+  ],
+  "kit": "a row of slim flying daggers with sapphire silk tassels, sheathed along a white chest strap",
+  "variant": "tasselled flying daggers",
+  "work": "Leadership: drills new recruits in marching and formation as a drill trainer",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Japanese silk-ball juggler",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft-hearted Japanese juggler who throws weighted silk balls and hopes nobody is badly hurt.",
+  "personality": "gentle, kind, sincere, easily worried",
+  "expression": "a warm, slightly worried smile with a faint blush",
+  "face": "a Japanese face, light tan skin, a broad, mature face with a strong jaw and full cheeks, a rounded nose, gentle round brown eyes, thick soft brows tilted up in the middle, light brown fluffy hair, short at the neck and full on top",
+  "body": "bara",
+  "bodyText": "very big and muscular, light tan skin, a huge chest, thick arms and shoulders, sculpted abs, heavy thighs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and chest",
+  "clothes": "a snug long-sleeved chick-yellow cotton jacket patterned with small turquoise flowers, buttoned to the collar and stretched tight over his chest and arms, a wide grape silk sash wound round the waist with small brass bells along its edge, fitted grape trousers, soft turquoise cuffs and ankle bands, flat yellow cloth shoes",
+  "palette": [
+   [
+    "chick yellow",
+    "#fbe07a"
+   ],
+   [
+    "grape",
+    "#7143a0"
+   ],
+   [
+    "soft turquoise",
+    "#86d4cc"
+   ]
+  ],
+  "kit": "five fist-sized weighted silk balls in yellow, grape and turquoise, with a drawstring bag to hold them",
+  "variant": "weighted silk balls",
+  "work": "Tailoring: sews and embroiders clothes for the company at the needle bench",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "catfolk"
+ }
+]

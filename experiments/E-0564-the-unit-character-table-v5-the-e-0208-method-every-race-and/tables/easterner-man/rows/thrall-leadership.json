@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Chinese salt-boat captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A bold Chinese salt-boat captain who speaks for every thrall and refuses to bow.",
+  "personality": "bold, proud, protective, outspoken",
+  "expression": "a hard, angry glare with the chin up",
+  "face": "a Chinese face with sun-tanned skin, high cheekbones, a strong straight nose and a broad jaw; thick black hair in a high loose tail with strands falling at the temples, a short black beard, heavy straight brows, blazing brown eyes; a small iron ring in one pierced ear",
+  "body": "bara",
+  "bodyText": "huge rower's shoulders and arms, a massive tanned chest, sculpted abs, a thick neck, sun-tanned skin all over",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn flag-red cotton shirt knotted over one shoulder and hanging in a ragged strip down his side, the chest, abs and other shoulder bare; boat-brown rough trousers rolled to mid-calf, held by a salt-white rope belt; bare feet",
+  "palette": [
+   [
+    "flag red",
+    "#a5443a"
+   ],
+   [
+    "boat brown",
+    "#6f5441"
+   ],
+   [
+    "salt",
+    "#cfc8b8"
+   ]
+  ],
+  "kit": "a notched wooden crew tally stick as long as a forearm, cut with plain strokes",
+  "variant": "crew tally stick",
+  "work": "Leadership: crew foreman who calls the muster and shares out the day's labour",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A river captain who ran salt boats",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut against his bare chest muscles, with a broad flat iron collar, its front smooth and plain all the way round, and a thick iron cuff on each wrist.",
+  "jobPiece": "a notched wooden crew tally stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Korean palace-captain thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Korean palace captain who leads the work crews and honours his master's every word.",
+  "personality": "devoted, dutiful, earnest, dependable",
+  "expression": "a warm, attentive look with a small sincere smile",
+  "face": "a Korean face with light skin, single-lidded earnest black eyes, straight soft brows, a smooth oval jaw and a neat straight nose; dark brown hair drawn up in a neat topknot above a plain faded-grey cloth headband, clean-shaven",
+  "body": "hunk",
+  "bodyText": "a guardsman's broad shoulders, firm full chest, flat hard stomach and strong legs, light even skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale vest",
+  "clothes": "a scuffed sleeveless vest of green-lacquered scales with whole rows missing and dull brass edging, belted at the waist over a faded-grey cotton under-robe with a crossed collar and sleeves tied back at the elbows; loose grey trousers bound tight from knee to ankle, worn cloth shoes",
+  "palette": [
+   [
+    "lacquer green",
+    "#4f6e57"
+   ],
+   [
+    "faded grey",
+    "#9a9a96"
+   ],
+   [
+    "dull brass",
+    "#a88c50"
+   ]
+  ],
+  "kit": "a small wooden signal whistle tied to a coil of work rope",
+  "variant": "whistle and rope",
+  "work": "Leadership: work-crew captain who signals the shifts and leads the hauling teams",
+  "heritage": "korean",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A captain of the palace guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a wide rawhide cuff tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "a wooden signal whistle tied to a coil of rope",
+  "keepsake": "a small carved guard's token of dull brass with a plain tiger on it, hung from his belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Japanese shipyard-overseer thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Japanese shipyard overseer who divides the work coldly and wastes nobody's time.",
+  "personality": "cold, efficient, blunt, exacting",
+  "expression": "a cool, measuring stare with a closed, level mouth",
+  "face": "a Japanese face with fair skin, narrow cold pale-green eyes, thin angled brows, sharp cheekbones, a high-bridged nose and a hard clean-shaven jaw; short gunpowder-grey hair brushed back from a sharp widow's peak",
+  "body": "hunk",
+  "bodyText": "wide square shoulders, a thick hard chest, a trim waist and corded forearms, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work coat",
+  "clothes": "a hip-length slate-blue wool work coat buttoned close over the chest and arms, worn shiny at the elbows and patched at one shoulder, a frayed rope-tan woven belt pulled tight at the waist; tight black trousers and scuffed black hide boots split at the toes",
+  "palette": [
+   [
+    "slate blue",
+    "#56677a"
+   ],
+   [
+    "black",
+    "#36363a"
+   ],
+   [
+    "rope",
+    "#a89268"
+   ]
+  ],
+  "kit": "a straight wooden measuring rod as long as an arm, marked with plain notches",
+  "variant": "measuring rod",
+  "work": "Leadership: labour steward who assigns the crews and checks the finished work",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "An overseer who ran a busy shipyard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears an iron cuff on each wrist joined by a short rough iron chain, and a thin hammered iron collar over the coat's neckline, its front smooth and plain all the way round.",
+  "jobPiece": "a notched wooden measuring rod",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Chinese parade-marshal thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A composed Chinese parade marshal who sets every crew in order with one raised hand.",
+  "personality": "composed, disciplined, obedient, steady",
+  "expression": "a calm, level gaze with a still, composed face",
+  "face": "a Chinese face with light tan skin, level dark eyes, long straight brows, a broad smooth forehead, wide cheekbones and a firm square chin; black hair shaved clean at the front and worn in one long braid down the back, clean-shaven",
+  "body": "hunk",
+  "bodyText": "a tall soldier's build, broad straight shoulders, a deep firm chest and long powerful legs, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "banner officer's long coat",
+  "clothes": "a faded yellow-brown banner officer's coat to the knee, fitted at the chest and split at the sides for riding, with a round worn collar, frayed dark-red edging and several cloth buttons missing so the top corner folds open at the collarbone; straight grey trousers, darned at the knees, and flat worn cloth boots",
+  "palette": [
+   [
+    "banner yellow-brown",
+    "#b3924f"
+   ],
+   [
+    "grey",
+    "#7f8082"
+   ],
+   [
+    "dark red",
+    "#7c3d3a"
+   ]
+  ],
+  "kit": "a short-handled signal flag of plain dark-red cloth, rolled tight",
+  "variant": "rolled signal flag",
+  "work": "Leadership: drill trainer who forms up the household's crews and guards",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Perfectly trained",
+  "before": "A marshal who led the imperial parades",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron ring on each ankle joined by a walking-length iron chain, and a broad rough-hide collar tied at the back with cord, its front smooth and plain.",
+  "jobPiece": "a rolled dark-red signal flag on a short handle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Korean tax-office foreman thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious Korean tax-office foreman who flatters his master and plans each step upward.",
+  "personality": "ambitious, clever, charming, calculating",
+  "expression": "a polite, knowing half-smile with sharp eyes",
+  "face": "a Korean face with fair skin, keen teal eyes with single lids, slim arched brows, a fine straight nose, a narrow adult jaw and a clever mouth; smooth mahogany hair swept to one side over the brow, clean-shaven",
+  "body": "lean",
+  "bodyText": "a slim, upright build with neat shoulders, a flat toned stomach and long legs, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tea-brown dyed linen tunic pinned close at the chest and waist with small wooden pins to look like a court jacket, with a stiff folded collar, carefully turned cuffs and a frayed hem at the hip; a dark-grey cloth belt, slim patched dark-grey trousers and straw shoes",
+  "palette": [
+   [
+    "tea dye",
+    "#a3835c"
+   ],
+   [
+    "dark grey",
+    "#55545a"
+   ],
+   [
+    "faded teal",
+    "#4f7c7e"
+   ]
+  ],
+  "kit": "a thick ledger with a blank cover and a slim writing brush",
+  "variant": "ledger and brush",
+  "work": "Leadership: house steward who plans the work rota and manages the stores",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "A foreman of clerks in a tax office",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a blank-covered ledger and a writing brush",
+  "keepsake": "a faded teal silk hat cord from his old office, tied round his collar"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Chinese salt-well driller thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Chinese salt-well driller who works the deepest shaft and keeps his calm.",
+  "personality": "silent, steady, patient, tough",
+  "expression": "calm, level gaze, closed mouth",
+  "face": "a Chinese face with light tan skin, a shaved head under a coiled headcloth, a neat thick black moustache, deep-set black eyes, straight heavy brows, high cheekbones and a strong square jaw",
+  "body": "bara",
+  "bodyText": "massive bara build, light tan skin, a broad heavy chest, sculpted abs, thick shoulders and forearms, powerful bare calves",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "short trousers, bare-chested",
+  "clothes": "salt-stained pale canvas short trousers ending above the knee with a frayed hem and a dull-brown cloth waistband, dull-brown cloth knee pads, a faded-blue headcloth coiled round the head, chest, arms and calves bare",
+  "palette": [
+   [
+    "salt canvas",
+    "#bdb49f"
+   ],
+   [
+    "dull brown",
+    "#775f49"
+   ],
+   [
+    "faded blue",
+    "#64798c"
+   ]
+  ],
+  "kit": "a long iron drill rod with a chisel-shaped tip",
+  "variant": "iron drill rod",
+  "work": "Mining: drills the deep shafts of the mine",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A driller at a deep salt well",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A riveted band of rough dark iron round his neck, its front smooth and plain all the way round, and a rough iron cuff on each wrist, the two cuffs joined by a long slack chain.",
+  "jobPiece": "iron drill rod",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Korean granite cutter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle, towering Korean granite cutter who splits stone softly and helps every tired workmate.",
+  "personality": "gentle, helpful, obedient, soft-spoken",
+  "expression": "mild, soft eyes with a small shy smile",
+  "face": "a Korean face with light skin, ash-brown bowl-cut hair with a soft fringe over the brows, mild dark single-lidded eyes, a broad straight nose, full lips and a wide, clean-shaven jaw",
+  "body": "bara",
+  "bodyText": "towering bara build, light skin, huge rounded shoulders and arms, a deep chest, firm sculpted abs, big strong hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "moulded hooded hide jerkin",
+  "clothes": "a worn granite-grey hide jerkin moulded to his chest and abs, with thick padded shoulders, a short hood lying down on the back and a scuffed hem at the hips, close full-length lichen-green wool sleeves thinning at the elbows, snug faded-black trousers with hide-patched knees, dusty black cloth boots",
+  "palette": [
+   [
+    "granite grey",
+    "#8b8c8e"
+   ],
+   [
+    "black",
+    "#3a3a3c"
+   ],
+   [
+    "lichen",
+    "#8f9a6a"
+   ]
+  ],
+  "kit": "an iron stone wedge and a heavy wooden mallet",
+  "variant": "wedge and mallet",
+  "work": "Mining: splits granite blocks in the quarry",
+  "heritage": "korean",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "A granite cutter in a mountain quarry",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt tied round his waist with one small blank wooden tag hanging at the side of his hip.",
+  "jobPiece": "stone wedge and mallet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Japanese silver-miner thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A wild-tempered Japanese silver miner who strikes rock and overseers with equal fury.",
+  "personality": "furious, fearless, violent, proud",
+  "expression": "burning glare, teeth bared in a snarl",
+  "face": "a Japanese face with tanned skin, spiked white hair with dark roots, burning red-brown eyes, sharp slanting dark brows, a straight narrow nose, lean cheeks and a hard, pointed jaw",
+  "body": "hunk",
+  "bodyText": "hard, athletic hunk build, tanned skin, a defined bare chest and cut abs, corded arms, a strong back, muscular thighs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "a ripped black cloth belly band wound low round the waist, tight ragged red-brown breeches torn open at one thigh, scuffed rock-dust-grey padded shin guards tied over the calves, straw sandals, chest, back and arms bare",
+  "palette": [
+   [
+    "ripped black",
+    "#3b383a"
+   ],
+   [
+    "red-brown",
+    "#7b4436"
+   ],
+   [
+    "rock dust",
+    "#a8a197"
+   ]
+  ],
+  "kit": "a heavy two-pointed iron pickaxe with a worn wooden handle",
+  "variant": "heavy pickaxe",
+  "work": "Mining: breaks silver ore out of the rock face",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Violent",
+  "before": "A silver miner who attacked his overseers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to an iron ring between his shoulder blades, with a hinged iron collar round his neck, its front smooth and plain all the way round, an iron fetter on each ankle joined by a short chain, and red welts across his back.",
+  "jobPiece": "heavy pickaxe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Chinese grave-robber thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Chinese grave robber who welcomes the heaviest ore carts as atonement for his old greed.",
+  "personality": "remorseful, hardy toiler, humble, willing",
+  "expression": "sorrowful eyes with a faint, relieved smile",
+  "face": "a Chinese face with tanned skin, short earth-brown hair cut rough and uneven, sorrowful green eyes, hollow cheeks under high cheekbones, a slim straight nose and a clean-shaven, narrow chin",
+  "body": "hunk",
+  "bodyText": "strong, hard-worked hunk build, tanned skin, wide shoulders, a firm chest, thick forearms, solid thighs",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "hooded robe",
+  "clothes": "a coarse charcoal sackcloth robe with long frayed sleeves, its hem knotted up above the knees, a torn charcoal cowl folded down round the shoulders, a sack-brown cloth belt, sack-brown cloth wrapped round the legs from knee to ankle",
+  "palette": [
+   [
+    "charcoal",
+    "#504e50"
+   ],
+   [
+    "sack brown",
+    "#8d7860"
+   ],
+   [
+    "old bronze green",
+    "#5d7a6f"
+   ]
+  ],
+  "kit": "the thick pull rope of an ore cart",
+  "variant": "cart pull rope",
+  "work": "Mining: hauls the loaded ore carts out of the tunnels",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Masochistic",
+  "before": "A grave robber who plundered old burial mounds",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A single riveted collar of rough dark iron round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "pull rope of an ore cart",
+  "keepsake": "a small blank burial coin of green old bronze on a string round the neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Korean amethyst-digger thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Korean amethyst digger who works at an even pace and smiles at every threat.",
+  "personality": "relaxed, confident, unhurried, easygoing",
+  "expression": "lazy half-smile, half-lidded eyes",
+  "face": "a Korean face with light skin, dark purple wolf-cut hair with long strands at the nape, lazy violet single-lidded eyes, a slim high-bridged nose, a smooth narrow jaw and two pierced ears with small plain studs",
+  "body": "lean",
+  "bodyText": "lean, wiry build, light skin, a smoothly defined chest, a flat toned stomach, long slim arms and a narrow waist",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "a faded violet-grey sleeveless wrap top hanging loose and open from a stone-grey cloth belt, showing the chest and stomach, slim stone-grey trousers with frayed ankles, worn straw sandals",
+  "palette": [
+   [
+    "violet grey",
+    "#857c94"
+   ],
+   [
+    "stone",
+    "#a19a90"
+   ],
+   [
+    "amethyst",
+    "#7c5aa0"
+   ]
+  ],
+  "kit": "a small iron gem chisel with a wooden handle",
+  "variant": "small gem chisel",
+  "work": "Mining: cuts amethysts from the gem seams",
+  "heritage": "korean",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "An amethyst digger who worked his own claim",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "small chisel",
+  "keepsake": "a rough amethyst chip on a cord round the neck"
+ }
+]

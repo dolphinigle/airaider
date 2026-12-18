@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Korean bridge-porter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, mild Korean bridge porter who carries the heaviest beams and never raises his voice.",
+  "personality": "mild, patient, obedient, kind",
+  "expression": "a soft, calm look with a small closed-mouth smile",
+  "face": "a Korean face with light tan skin, a broad strong jaw, a straight low-bridged nose, full lips, soft straight brows, gentle single-lidded dark brown eyes, short fluffy black hair falling lightly over his forehead",
+  "body": "bara",
+  "bodyText": "a towering, very broad build with light tan skin, a huge heavy chest, thick round shoulders and arms, sculpted abs, thick thighs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a faded plum long-sleeved wool undershirt stretched tight over his chest and arms, its shoulder seams split to show a little skin, tucked into tight worn canvas-tan trousers with slate-grey knee patches, scuffed slate cloth work shoes",
+  "palette": [
+   [
+    "faded plum",
+    "#7a5a6c"
+   ],
+   [
+    "canvas",
+    "#b09c7a"
+   ],
+   [
+    "slate",
+    "#5e6468"
+   ]
+  ],
+  "kit": "a thick squared timber beam",
+  "variant": "squared timber beam",
+  "work": "Athletics: carries and stacks heavy timber in the Work Yard",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "A porter who carried beams for bridge builders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron sits round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a squared timber beam held under one arm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Japanese stone-hauler thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, hardy Japanese stone hauler who loves aching muscles and always asks for more.",
+  "personality": "sunny, hardy, simple, eager",
+  "expression": "a wide, proud grin with bright eyes",
+  "face": "a Japanese face with light tan skin, an open square face, a short straight nose, thick cheerful brows, wide golden-brown eyes, strong white teeth, tousled copper-orange hair cut short at the nape",
+  "body": "hunk",
+  "bodyText": "a tall, defined build with light tan skin, a full firm chest, hard abs, strong shoulders and back, powerful bare thighs",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "one-legged torn trousers",
+  "clothes": "fitted greyed-cotton canvas hauling trousers with one leg ripped off high on the thigh and the other worn to the ankle with a dull-blue knee patch, a plain flat waistband with nothing hanging from it, a tan rope wound round the bare thigh, his chest, abs and arms bare, tan rope sandals",
+  "palette": [
+   [
+    "greyed cotton",
+    "#b7b2a6"
+   ],
+   [
+    "rope tan",
+    "#a88d62"
+   ],
+   [
+    "dull blue",
+    "#61758a"
+   ]
+  ],
+  "kit": "a rough stone block in a rope sling",
+  "variant": "slung stone block",
+  "work": "Athletics: hauls and stacks building stone in the Work Yard",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Masochistic",
+  "before": "A labourer who hauled stone for castle walls",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff bites into each flexed wrist, the two joined by a slack dark chain, and a thin hammered iron collar rings his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stone block in a rope sling",
+  "keepsake": "",
+  "lowerGarment": "fitted greyed-cotton canvas hauling trousers with one leg ripped off at the thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Chinese signal-tower guard thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow Chinese signal-tower guard who hauls water all day and no longer looks up.",
+  "personality": "silent, hollow, weary, gentle",
+  "expression": "a lowered, empty gaze with slightly parted lips",
+  "face": "a Chinese face with pale skin, a long fine-boned handsome face, high cheekbones over faintly hollow cheeks, a slim straight nose, dull grey-brown eyes with tired shadows under them, long loose ash-black hair falling over his cheeks",
+  "body": "lean",
+  "bodyText": "a lean, wiry build with pale skin, sharp collarbones, a flat defined chest and belly, long sinewy arms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered blanket coat",
+  "clothes": "a loose smoke-grey blanket coat wrapped across the chest and falling to the shins, its long frayed sleeves hanging past the wrists, faded-rust patches at the shoulder and hem, a plain ash cloth belt, loose ash trousers, feet wrapped in ash cloth strips, his collarbones showing at the neck",
+  "palette": [
+   [
+    "smoke grey",
+    "#77777a"
+   ],
+   [
+    "ash",
+    "#a6a39b"
+   ],
+   [
+    "faded rust",
+    "#8e5f4b"
+   ]
+  ],
+  "kit": "a wooden water bucket with a rope handle",
+  "variant": "wooden water bucket",
+  "work": "Athletics: hauls water from the well for the Work Yard",
+  "heritage": "chinese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Broken will",
+  "before": "A signal-tower guard whose border post fell",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single rough cord is knotted round his left wrist.",
+  "jobPiece": "a full wooden water bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Korean tug-of-war champion thrall",
+  "archetypeFamily": "rival",
+  "twist": "A fierce Korean tug-of-war champion who saws timber faster than anyone and bows to nobody.",
+  "personality": "fierce, proud, competitive, stubborn",
+  "expression": "a hard glare with a mocking, challenging sneer",
+  "face": "a Korean face with light tan skin, a wide hard jaw, high flat cheekbones, a strong straight nose, sharp slanted black brows, fierce single-lidded green eyes, a flame-orange mohawk crest between black shaved sides",
+  "body": "bara",
+  "bodyText": "a massive, hard build with light tan skin, a thick wide chest, deeply sculpted abs, a huge back, swollen forearms, heavy thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "a wide cracked-tan hide rope-puller's belt buckled high on the waist with nothing hanging from it, tight faded-blue half trousers worn pale at the thighs and frayed below the knee, bone-white cloth wraps round both palms, bare feet, his chest and abs bare",
+  "palette": [
+   [
+    "faded blue",
+    "#54708f"
+   ],
+   [
+    "cracked tan",
+    "#9a7750"
+   ],
+   [
+    "bone",
+    "#d3c8b2"
+   ]
+  ],
+  "kit": "a two-man timber saw with a wooden grip at each end",
+  "variant": "two-man timber saw",
+  "work": "Athletics: saws logs into timber in the Work Yard",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A tug-of-war champion undefeated across his province",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted band of dark iron circles his neck, a chain runs from it down across his bare chest to an iron cuff on each wrist, and iron fetters joined by a short chain hold his ankles.",
+  "jobPiece": "a two-man timber saw",
+  "keepsake": "a champion's yellow ribbon tied round one upper arm",
+  "lowerGarment": "tight faded-blue half trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Japanese mountain-porter thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Japanese mountain porter who chose this service and gladly shares every load.",
+  "personality": "friendly, generous, steady, willing",
+  "expression": "a warm, easy smile with relaxed eyes",
+  "face": "a Japanese face with light skin, a clean oval face, a neat straight nose, a smooth narrow chin, level dark brows, friendly almond-shaped brown eyes, neat dark brown hair with a swept fringe",
+  "body": "hunk",
+  "bodyText": "a fit, well-balanced build with light skin, a firm chest, strong bare shoulders and arms, a trim waist, muscular calves",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted bound tunic",
+  "clothes": "a sleeveless straw-coloured hemp tunic to the hips, crossed at the chest and bound snug from ribs to waist with a wide faded-indigo cloth, close earth-brown leggings with straw patches at the knees, faded-indigo cloth wraps round the shins, straw sandals, his arms bare to the shoulder",
+  "palette": [
+   [
+    "straw",
+    "#bfa873"
+   ],
+   [
+    "faded indigo",
+    "#4f5d7a"
+   ],
+   [
+    "earth",
+    "#7b6248"
+   ]
+  ],
+  "kit": "a tied stack of split firewood",
+  "variant": "split firewood stack",
+  "work": "Athletics: chops and stacks firewood in the Work Yard",
+  "heritage": "japanese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Willing",
+  "before": "A porter who carried goods over mountain passes",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tied stack of split firewood held in one arm",
+  "keepsake": ""
+ }
+]

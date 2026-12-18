@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Chinese tomb general",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn Chinese tomb general who shapes glowing blood into halberds and keeps an ancient vow.",
+  "personality": "solemn, steadfast, honourable, patient",
+  "expression": "grave and steady, lips closed, a level stare",
+  "face": "a Chinese face with fair skin, a long straight nose, high flat cheekbones and a strong square jaw; straight heavy black brows over narrow single-lidded dark red eyes; black hair bound in a tight topknot with a plain bronze cuff; a long, narrow, well-combed black beard and a thin moustache",
+  "body": "bara",
+  "bodyText": "huge sculpted build, very broad shoulders, thick chest and hard defined abs, heavy arms, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "jade-plaque burial armour",
+  "clothes": "fitted cuirass of small square tomb-jade plaques laced together with vow-red cords, broad burial-bronze beast-faced shoulder guards, bronze-edged jade forearm plates, a wide bronze belt with knotted red cords, a split jade-plated thigh guard over dark trousers, and bronze-capped black boots; the armour follows his big chest and narrow waist, with throat and hands bare",
+  "palette": [
+   [
+    "tomb jade",
+    "#4a7a66"
+   ],
+   [
+    "vow red",
+    "#c21f30"
+   ],
+   [
+    "burial bronze",
+    "#8a6b3a"
+   ]
+  ],
+  "kit": "a long halberd of glowing crimson light with a crescent side blade",
+  "variant": "crimson light halberd",
+  "work": "Leadership: drill trainer, teaching recruits to hold formation at the training ground",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Korean avalanche rescuer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A steady, silent Korean avalanche rescuer whose great hands of ruby light carry wounded men from battle.",
+  "personality": "steady, quiet, kind, protective",
+  "expression": "calm and reassuring, the faintest smile",
+  "face": "a Korean face with light tan skin and wind-reddened cheeks, a broad straight nose, wide cheekbones and a full lower lip; thick soft brows over steady, single-lidded brown eyes; long dark brown hair, the top half tied back and the rest loose to the shoulders; a short, thick dark brown beard",
+  "body": "bara",
+  "bodyText": "massive sculpted build, deep chest, defined abs, thick arms and a powerful back, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced hide gilet over tight wool",
+  "clothes": "fern-green hide gilet laced tight down the front and straining over his chest, a narrow trim of pale fur at the collar, close lavender wool sleeves stretched over big arms, a broad brown hide carrying harness with bone toggles across the shoulders and waist, thick fern-brown trousers snug on the thighs, and fur-topped snow boots",
+  "palette": [
+   [
+    "fern",
+    "#6f8f3e"
+   ],
+   [
+    "ruby glow",
+    "#e0354f"
+   ],
+   [
+    "lavender wool",
+    "#c9bfe0"
+   ]
+  ],
+  "kit": "a pair of great open hands made of ruby light, and a coiled rescue rope at his belt",
+  "variant": "ruby lifting hands",
+  "work": "Doctor: infirmary orderly, lifting the wounded into bed and setting their broken bones",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Japanese blood-shield captain",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet Japanese captain who learned blood magic after his company fell and protects the next one.",
+  "personality": "quiet, watchful, dutiful, weary, protective",
+  "expression": "tired and alert, a softened frown",
+  "face": "a Japanese face with fair skin, a slim high-bridged nose, lean cheeks and a sharp clean-shaven jaw; faint shadows beneath deep-set eyes, the right one sleepless brown, the left one clouded white; straight dark brows; black hair swept back loosely to the collar, with a bold white streak at the left temple",
+  "body": "hunk",
+  "bodyText": "tall athletic muscle, firm chest, flat defined stomach, strong shoulders and long legs, fair skin",
+  "mark": "eye: left eye clouded white",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "worn infantry captain's tailcoat",
+  "clothes": "worn mourning-plum double-breasted captain's tailcoat, fitted at the chest and waist, with torn cuffs, two rows of tarnished buttons, one frayed tarnish-coloured epaulette and crimson lining showing at the turned-back lapels and tails; a loosened black neckcloth, a tarnished buckle on a black belt, close black breeches and scuffed knee boots",
+  "palette": [
+   [
+    "mourning plum",
+    "#4a2a45"
+   ],
+   [
+    "lining crimson",
+    "#c5283a"
+   ],
+   [
+    "tarnish",
+    "#8f8b6d"
+   ]
+  ],
+  "kit": "three small hovering round shields of clear crimson light, and a sheathed officer's sabre at his belt",
+  "variant": "hovering crimson shields",
+  "work": "Leadership: recruiter, interviewing volunteers and placing each one in a squad that suits him",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Korean red-thread attendant",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid Korean attendant, trained long ago to serve, who smiles while red threads obey him.",
+  "personality": "placid, obedient, polite, attentive",
+  "expression": "a serene, unchanging smile with a faraway gaze",
+  "face": "a Korean face, clearly a grown man's, with fair, flawless skin, a smooth oval shape, a slim straight nose, a defined jaw and soft full lips; fine pale brows over long, half-lidded, calm pink-brown eyes; pale blond hair, perfectly straight, centre parted and cut to one even length at the collarbones",
+  "body": "slender",
+  "bodyText": "tall slender adult build, long limbs, graceful shoulders, light lean muscle and a narrow waist, fair smooth skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "palace attendant's robe",
+  "clothes": "spotless white ankle-length attendant's robe with a crossed collar and wide loose sleeves, quiet-grey edging at the collar and cuffs, one long thread-red cord tied high across the chest in a neat flat knot, loose white trousers beneath, and soft grey cloth shoes; fully covered, with only his throat and slim hands showing",
+  "palette": [
+   [
+    "spotless white",
+    "#fdfaf7"
+   ],
+   [
+    "thread red",
+    "#e01f3d"
+   ],
+   [
+    "quiet grey",
+    "#a7a9b2"
+   ]
+  ],
+  "kit": "many fine glowing red threads floating from his open fingers, and a smooth wooden thread spool",
+  "variant": "obedient red threads",
+  "work": "Doctor: bathhouse attendant, preparing medicinal baths and washing and tending the patients",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

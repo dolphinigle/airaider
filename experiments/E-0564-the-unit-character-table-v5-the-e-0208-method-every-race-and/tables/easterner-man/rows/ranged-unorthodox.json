@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Korean rocket-arrow stargazer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A dreamy Korean stargazer who studies comets and builds rocket arrows to imitate them.",
+  "personality": "dreamy, brilliant, curious, gentle, absent-minded",
+  "expression": "a faraway, wondering half-smile",
+  "face": "a Korean face with fair skin, a long refined oval shape, single-lidded dreamy brown eyes, a slim straight nose and soft full lips; black hair singed into short wild tufts, a light smudge of soot on one cheekbone",
+  "body": "slender",
+  "bodyText": "tall and slender with long limbs, a narrow waist and light lean muscle, fair skin on the neck, chest and slim hands",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "scholar's robe with a loose vest",
+  "clothes": "a long loose comet-blue astronomer's robe embroidered with small silver-white stars, its hem scorched and edged in ember red, under an open knee-length powder-blue vest; wide sleeves gathered into soot-dark cuffs, an ember-red cord at the waist, soft dark cloth boots; only the face, neck and hands show",
+  "palette": [
+   [
+    "comet blue",
+    "#1f3a78"
+   ],
+   [
+    "powder blue",
+    "#8db0d6"
+   ],
+   [
+    "ember red",
+    "#d8482f"
+   ]
+  ],
+  "kit": "a light wooden rack of rocket arrows on a shoulder strap, each shaft fitted with a red paper powder tube, and a slow-burning match cord",
+  "variant": "rocket arrows",
+  "work": "Alchemy: distils lamp oil and mixes salves in the alchemy workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Japanese war-net fisherman",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, burly Japanese who throws great fishing nets over enemies and scolds them like sons.",
+  "personality": "warm, fatherly, gruff, dependable, protective",
+  "expression": "a stern brow over a fond, crinkled smile",
+  "face": "a Japanese face with light tan, weathered skin, a broad square shape, a wide strong nose, heavy straight brows and fatherly brown eyes with laugh lines; short greying black hair and a full, neatly kept black beard streaked with grey",
+  "body": "bear",
+  "bodyText": "a big, burly bear build with a thick chest, heavy rounded shoulders, a solid round belly and powerful forearms, light tan skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "belted patchwork work coat",
+  "clothes": "a thick hip-length indigo work coat of stitched patchwork in many blues, crossed high and belted tight with a hemp rope so it strains over his chest and belly, salmon cloth lining at the collar and turned-back cuffs; snug dark indigo leggings, hemp shin wraps and straw sandals; the forearms show",
+  "palette": [
+   [
+    "patch indigo",
+    "#3c5687"
+   ],
+   [
+    "net hemp",
+    "#cbb88d"
+   ],
+   [
+    "salmon",
+    "#ee8f74"
+   ]
+  ],
+  "kit": "a great round hemp casting net with iron weights along its edge and a coiled hauling rope",
+  "variant": "weighted casting net",
+  "work": "Cooking: simmers big pots of fish stew for the mess hall",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Chinese bladed-plate acrobat",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Chinese acrobat who flings bladed plates and catches them on one finger.",
+  "personality": "dazzling, playful, confident, flirtatious, daring",
+  "expression": "a bright showman's grin with one brow raised",
+  "face": "a Chinese face with light tan skin, high cheekbones, a clean sharp jaw, a straight nose and playful upturned brown eyes lined in purple; glossy black hair with purple ends, swept off the brow into twin short tails at the nape; small silver hoop earrings",
+  "body": "hunk",
+  "bodyText": "a compact acrobat's hunk build with a defined chest, cut abs, round firm shoulders and strong springy thighs, smooth-toned light tan skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "acrobat trunks with a silk collar",
+  "clothes": "a wide acrobat-purple silk collar edged in lime with silver tassels and small round bells over the shoulders, chest and belly bare; short fitted lime cotton acrobat trunks with purple cloud patterns down the sides, a flat silver-sequinned waistband with nothing hanging from it; purple wrist wraps, belled anklets and soft purple slippers, thighs bare",
+  "palette": [
+   [
+    "acrobat purple",
+    "#9a2fc4"
+   ],
+   [
+    "lime silk",
+    "#c3e04a"
+   ],
+   [
+    "sequin silver",
+    "#d3d7de"
+   ]
+  ],
+  "kit": "a set of polished steel spinning plates with sharpened rims and a slim bamboo spinning rod",
+  "variant": "bladed spinning plates",
+  "work": "Artistry: performs plate spinning, juggling and tumbling for the tavern crowd",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "catfolk",
+  "lowerGarment": "short fitted lime cotton acrobat trunks with purple cloud patterns down the sides"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Korean avalanche-country war slinger",
+  "archetypeFamily": "berserker",
+  "twist": "A grim, restless Korean slinger from avalanche country who longs for battle and frightens his own side.",
+  "personality": "grim, restless, fierce, blunt, fearless",
+  "expression": "a hard, hungry stare with clenched teeth just showing",
+  "face": "a Korean face with light tan, wind-roughened skin, broad high cheekbones, a heavy square jaw, a strong low-bridged nose, thick slanted brows and narrow single-lidded storm-grey eyes; wild loose ash-brown hair falling past the jaw, clean-shaven",
+  "body": "bara",
+  "bodyText": "a huge bara build with a massive chest, sculpted abs, very broad shoulders and thick corded arms, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "iron splints over a wool gambeson",
+  "clothes": "a knee-length quilted raw-wool gambeson with riveted black iron splints down the chest and over one shoulder, sleeves torn off at the elbow to show thick forearms in black hide bracers; a ragged deep-red wool hood that leaves the face and front hair clear, a wide black iron-studded belt, dark wool trousers, iron shin guards and fur-topped boots",
+  "palette": [
+   [
+    "raw wool",
+    "#c9bda6"
+   ],
+   [
+    "raging red",
+    "#a3121f"
+   ],
+   [
+    "black iron",
+    "#32343a"
+   ]
+  ],
+  "kit": "a great war sling of braided hide with two stone cradles, and a heavy hide bag of fist-sized river stones",
+  "variant": "two-stone war sling",
+  "work": "Animal Handling: feeds, grooms and shears the company's goats and shaggy oxen",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "northern"
+ }
+]

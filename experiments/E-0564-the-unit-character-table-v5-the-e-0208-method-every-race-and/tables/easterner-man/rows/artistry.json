@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Japanese masked fox dancer",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked Japanese dancer who performs old fox tales and leaves before the lamps are lit.",
+  "personality": "secretive, graceful, quiet, playful",
+  "expression": "a faint, knowing smile below the mask",
+  "face": "a Japanese face with fair skin, the upper half hidden by a painted orange fox mask with upright ears and plum brow strokes; narrow pale gold eyes behind the eye slits, a slim straight nose tip, a fine pointed chin and well-shaped lips left bare; long straight white-blond stage hair falling past the waist",
+  "body": "slender",
+  "bodyText": "tall, slender dancer's build with long limbs, light lean muscle, fair neck and slim fair hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "fox dancer",
+  "clothes": "a fox dancer's layered stage robe, a fox-orange outer robe with wide sleeves and a flame-patterned hem over a plum-night under-robe, crossed high at the neck and bound at the waist with knotted moon-blue cords, a painted orange fox half-mask, white split-toed socks and flat straw sandals",
+  "palette": [
+   [
+    "fox orange",
+    "#f08030"
+   ],
+   [
+    "plum night",
+    "#3d1f5c"
+   ],
+   [
+    "moon blue",
+    "#bcd3f2"
+   ]
+  ],
+  "kit": "a pair of moon-blue folding fans and a small cluster of brass hand bells on a cord",
+  "variant": "fan dance",
+  "work": "Artistry: dances old fox tales with fans and bells for the tavern crowd",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Chinese zither virtuoso",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Chinese zither player who believes every evening deserves one perfect song.",
+  "personality": "refined, unhurried, romantic, particular",
+  "expression": "a dreamy half-smile, eyes half lowered",
+  "face": "a Chinese face with fair, clear skin, a long elegant oval shape, a high-bridged narrow nose, fine arched brows and soft grey almond eyes with long lashes; waist-length glossy black hair, the top half pinned up with a carved jade hairpin, the rest loose over the back",
+  "body": "slender",
+  "bodyText": "slim, graceful build with a long neck, clear collarbones, a fair lightly muscled chest and long musician's fingers",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer layered robe",
+  "clothes": "a flowing translucent water-green outer robe with trailing sleeves over an opaque pearl silk inner robe crossed low and open to the breastbone, showing the bare fair chest, a wide peony-pink sash under a belt of linked jade plaques, pearl silk trousers and soft cloth shoes",
+  "palette": [
+   [
+    "water green",
+    "#a5d2c4"
+   ],
+   [
+    "pearl",
+    "#efeae2"
+   ],
+   [
+    "peony",
+    "#d66a8f"
+   ]
+  ],
+  "kit": "a long seven-stringed zither of dark lacquered wood with a peony silk tassel",
+  "variant": "seven-stringed zither",
+  "work": "Artistry: plays the evening zither music in the tavern",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Japanese great-drum player",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Japanese drummer whose great drum can be felt across the whole camp.",
+  "personality": "silent, disciplined, steady, intense",
+  "expression": "stern and focused, lips closed",
+  "face": "a Japanese face with light tan skin, a broad square jaw, high flat cheekbones, a strong straight nose, heavy straight brows and steady black single-lidded eyes; black hair shaved at the sides and tied in a short topknot above a twisted turmeric-yellow headband",
+  "body": "bara",
+  "bodyText": "huge sculpted build, light tan skin, massive rounded shoulders and forearms, a deep broad chest, carved abs and thick powerful thighs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi",
+  "clothes": "a fitted dark red cotton festival loincloth, a snug peacock-blue belly wrap wound flat around the waist with nothing hanging from it, a twisted turmeric-yellow headband, peacock-blue cloth wristbands and black split-toed boots, the chest, back and thighs bare",
+  "palette": [
+   [
+    "drum lacquer",
+    "#8f1f1f"
+   ],
+   [
+    "turmeric",
+    "#e9b02f"
+   ],
+   [
+    "peacock",
+    "#12708f"
+   ]
+  ],
+  "kit": "a great barrel drum of dark red lacquered wood with brass studs, and two thick wooden drumsticks",
+  "variant": "great barrel drum",
+  "work": "Artistry: drums for the company's feasts and festival nights",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "a fitted dark red cotton festival loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Korean bamboo-flute player",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Korean flute player who blushes at applause and plays for anyone feeling lonely.",
+  "personality": "gentle, shy, kind, sincere",
+  "expression": "a bashful smile with blushing cheeks",
+  "face": "a handsome adult Korean face with fair skin and a warm blush over the cheeks, a firm clean jaw, a straight soft-tipped nose, full lips, soft straight brows and clear light brown eyes; soft chestnut hair, ear-length, with a loose fringe brushing the brows",
+  "body": "hunk",
+  "bodyText": "tall, well-muscled build with broad shoulders, a full firm chest, a trim waist and fair skin flushed pink at the collarbones",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, loosely tied short jacket",
+  "clothes": "a short pale-apricot silk hanbok jacket tied loosely with one long jade-green ribbon, hanging open over the bare collar and chest, full sky-blue silk trousers gathered at the ankles, a jade-green cloth waistband and white padded socks in low cloth shoes",
+  "palette": [
+   [
+    "pale apricot",
+    "#f6cfa4"
+   ],
+   [
+    "sky",
+    "#9fcbe6"
+   ],
+   [
+    "jade",
+    "#4c9a78"
+   ]
+  ],
+  "kit": "a long bamboo flute with a jade-green knotted tassel",
+  "variant": "long bamboo flute",
+  "work": "Artistry: plays soft flute songs for tavern guests",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Chinese lion dancer",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming Chinese lion dancer who lifts his partner with ease and waves to every child.",
+  "personality": "sunny, simple, generous, energetic",
+  "expression": "a wide, beaming grin",
+  "face": "a Chinese face with light tan skin, a wide strong jaw, rounded cheekbones, a broad straight nose, thick dark brows, dimples and bright brown eyes crinkled with laughter; short spiky hair bleached gold with dark roots",
+  "body": "bara",
+  "bodyText": "big sculpted acrobat's build, light tan skin, a wide heavy chest, thick arms, hard abs and powerful jumping thighs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight scaled dancer's shirt",
+  "clothes": "a tight festival-gold dancer's shirt stitched all over with overlapping cloth scales, stretched over the chest and arms, with a short scarlet collar and scarlet cuffs, a broad scarlet belt with gold tassels at the hips, fitted azure trousers with rows of gold fringe down the outer legs and soft scarlet boots with bronze toe caps",
+  "palette": [
+   [
+    "festival gold",
+    "#f1b92c"
+   ],
+   [
+    "scarlet",
+    "#d92f27"
+   ],
+   [
+    "azure",
+    "#2c7fc4"
+   ]
+  ],
+  "kit": "a painted wood-and-cloth lion-dance head in scarlet and gold with a fringed mane, and a pair of small brass cymbals",
+  "variant": "lion dance",
+  "work": "Artistry: performs the lion dance and acrobatic lifts at festivals",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "dragonkin"
+ }
+]

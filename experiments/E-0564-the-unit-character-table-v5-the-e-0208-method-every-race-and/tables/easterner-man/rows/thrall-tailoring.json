@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Korean standard-bearer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A steady Korean army standard-bearer who stitched his regiment's torn flags and now mends blankets in silence.",
+  "personality": "steady, quiet, weary, dutiful",
+  "expression": "tired, level gaze, mouth closed and calm",
+  "face": "a Korean face, light tan skin, high flat cheekbones, a straight nose, a strong clean-shaven jaw, single-lidded tired dark eyes with faint shadows beneath, straight dark brows, long black hair tied at one side and falling over the shoulder",
+  "body": "bara",
+  "bodyText": "very broad light tan shoulders, huge chest, thick arms, sculpted abs, strong thighs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry guard jacket, cropped",
+  "clothes": "a cropped faded-navy guard jacket with frayed washed-red piping and one missing button, fitted tight across the chest and shoulders, over a grey crossover wrap shirt, with straight patched grey trousers and worn black cloth boots",
+  "palette": [
+   [
+    "faded navy",
+    "#3f4d66"
+   ],
+   [
+    "washed red",
+    "#95504a"
+   ],
+   [
+    "grey",
+    "#85857f"
+   ]
+  ],
+  "kit": "a folded grey wool blanket with a threaded steel sewing needle",
+  "variant": "blanket and needle",
+  "work": "Tailoring: mends blankets and heavy bedding for the tailor's workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "An army standard-bearer who stitched his regiment's flags",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two cuffs joined by a long slack chain, and a rope tied round each ankle with a short slack length between them.",
+  "jobPiece": "a folded blanket with a threaded needle",
+  "keepsake": "a brass coat button on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Japanese sash-designer thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Japanese sash designer who sighs over plain cloth and makes it lovely anyway.",
+  "personality": "refined, theatrical, sensitive, proud of his taste",
+  "expression": "a wistful, dramatic sigh, brows lifted, lips parted",
+  "face": "a Japanese face, porcelain-fair skin, a slim oval adult face with a fine narrow nose, defined cheekbones and a slender jaw, long-lashed rose-pink eyes, thin arched brows, waist-long straight lavender hair loosely tied low with loose strands at the cheeks",
+  "body": "slender",
+  "bodyText": "tall willowy build, porcelain-fair skin, a long bare back with light muscle, elegant shoulders, narrow waist",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed silk kimono",
+  "clothes": "a threadbare wisteria silk kimono with faded old-gold thread patterns, closed at the front and open down the whole back to the waist, long sleeves, a torn trailing hem, tied with a narrow old-gold sash over straight pale-silk under-trousers",
+  "palette": [
+   [
+    "wisteria",
+    "#9c8ab8"
+   ],
+   [
+    "pale silk",
+    "#ddd6c8"
+   ],
+   [
+    "old gold",
+    "#b5964f"
+   ]
+  ],
+  "kit": "a thick roll of old-gold and wisteria brocade",
+  "variant": "brocade roll",
+  "work": "Tailoring: designs and sews sashes and fine trim at the tailor's workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "A sash designer who dressed noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a roll of brocade",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Chinese silkworm-keeper thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A timid Chinese silkworm keeper who reels soft thread and jumps at every loud step.",
+  "personality": "timid, gentle, honest, careful",
+  "expression": "wide-eyed and uneasy, a small nervous smile",
+  "face": "a Chinese face, fair skin with light freckles over a soft straight nose, a handsome adult face with a firm jaw and full lips, large green eyes under worried brows, fluffy milk-tea-brown curls over the forehead and ears",
+  "body": "hunk",
+  "bodyText": "broad-shouldered, muscular build under the loose cloth, fair skin, strong forearms, solid chest",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose cocoon-cream linen smock to the knees with a high neck tied by a leaf-grey cord, wide drooping sleeves, leaf-grey patches at the elbows and a frayed hem, over loose dull-brown trousers and straw sandals",
+  "palette": [
+   [
+    "cocoon cream",
+    "#d9cfb3"
+   ],
+   [
+    "leaf grey",
+    "#8a957a"
+   ],
+   [
+    "dull brown",
+    "#7e6a55"
+   ]
+  ],
+  "kit": "a wooden reel wound with glossy pale silk thread",
+  "variant": "silk thread reel",
+  "work": "Tailoring: reels and winds silk thread for the looms",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Fearful",
+  "before": "A silkworm keeper in a quiet mulberry village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain rawhide cuff tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "a wooden reel of silk thread",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Korean mountain-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A glaring Korean mountain raider who beats the laundry clean and growls at passing overseers.",
+  "personality": "fierce, proud, short-tempered, stubborn",
+  "expression": "a hard glare under lowered brows, teeth slightly bared",
+  "face": "a Korean face, tanned skin, wide high cheekbones, a broad straight nose, a heavy square jaw, single-lidded yellow-brown eyes under thick heavy brows, a wild black mane of hair to the shoulders with a few small braids",
+  "body": "bara",
+  "bodyText": "massive tanned build, huge bare chest, bulging arms, sculpted abs, thick bare thighs, red rope burns on the wrists",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug wolf-grey hide breechclout wrapped close round the hips, held by a thick cord-tan rope belt with nothing hanging from it, dark bark-brown rags bound round both fists, bare chest, bare legs and bare feet",
+  "palette": [
+   [
+    "wolf grey",
+    "#77736d"
+   ],
+   [
+    "cord tan",
+    "#a3865a"
+   ],
+   [
+    "dark bark",
+    "#4e3e33"
+   ]
+  ],
+  "kit": "a heavy flat wooden laundry bat",
+  "variant": "wooden laundry bat",
+  "work": "Tailoring: beats and wrings the heavy washing at the laundry",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A mountain raider who sewed his clan's hides",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough rope wound in several tight coils round his bare chest, the muscle swelling between the coils, and a rope binding on each wrist joined by a short length of rope, with red rope burns at the wrists.",
+  "jobPiece": "a wooden laundry bat",
+  "keepsake": "",
+  "lowerGarment": "a snug wolf-grey hide breechclout wrapped close round the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Japanese court robe-keeper thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exact Japanese court robe keeper who folds, presses and stitches without a single mistake.",
+  "personality": "exact, composed, obedient, demanding of himself",
+  "expression": "cool and attentive, chin level, lips pressed neatly together",
+  "face": "a Japanese face, fair skin, a narrow adult face with sharp cheekbones, a high slim nose and a pointed clean-shaven chin, narrow slate eyes, thin straight brows, short blue-black hair combed flat with an exact side parting",
+  "body": "lean",
+  "bodyText": "lean, upright build, fair skin, trim waist, wiry arms, flat firm stomach",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court wardrobe attendant's jacket",
+  "clothes": "a slim faded-grey-green wardrobe attendant's jacket crossed over at the front and fitted close to the chest and waist, thin at the elbows with tiny neat darns, a clean white neckband, narrow pressed ink-dark trousers and white split-toed socks in straw sandals",
+  "palette": [
+   [
+    "grey-green",
+    "#7d8c7e"
+   ],
+   [
+    "white",
+    "#e0dccf"
+   ],
+   [
+    "ink",
+    "#3c4148"
+   ]
+  ],
+  "kit": "a flat iron pressing iron with a plain wooden handle",
+  "variant": "flat pressing iron",
+  "work": "Tailoring: presses, folds and repairs fine garments at the laundry",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Perfectly trained",
+  "before": "A keeper of ceremonial robes at court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain hide collar close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a flat pressing iron",
+  "keepsake": ""
+ }
+]

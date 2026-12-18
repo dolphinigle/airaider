@@ -149,11 +149,11 @@ The first women's table: 304 looks (199 mercs, 105 thralls), `tables/elf-woman/`
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**RUNNING again since 2026-12-18 23:40 (the designer: "nono this one continue").** It had stopped at 23:28 by accident, with the events pilot (a kill by the pattern `table.py`; the chain now calls `units.py`, a link to `unit_table.py`).
+**PAUSED 2026-12-19, the designer: "we're at 98% token usage. can you find a good place to stop". Nothing is running.** 15 of 18 finished; Eastern men written in full (66 jobs, mends in), only `recolour`, `tidy` and `check` left; Southern men have the merc draft, Southern women must be drafted again.
 
+- **Also done, read and committed, NOT yet on the artifact (2026-12-19):** dragonkin men, dragonkin women, Western women.
 - **Done, read and on the artifact (tab 6), 10 of 16:** Northern, cat, elf, orc and Western men; Eastern, cat, orc, Northern and wolfkin women. With the wolfkin men and elf women: 12 of 18.
-- **Drafted, reviewed and partly written:** dragonkin men, Western women. **Not started:** Eastern and Southern men, dragonkin and Southern women.
-- **Started with** (the same lines again if it stops; every step skips what is done): `nohup ./chain.sh man dragonkin easterner southerner > tables/chain-man.log 2>&1 &` and `nohup ./chain.sh woman westerner dragonkin southerner > tables/chain-woman.log 2>&1 &`.
+- **Start again with** (every step skips what is done; `export LANES=5` first): `nohup ./chain.sh man easterner southerner > tables/chain-man.log 2>&1 &` and `nohup ./chain.sh woman southerner > tables/chain-woman.log 2>&1 &`.
 - **Then:** read and fix each table, build the page, commit; `gender_read.py man` and `woman` (about 20 Opus low reads each), fixes by `redo` and `mend`.
 
 1. The session reads every table's notes, lines and `check`, and fixes what is left (`redo`, `mend`, or by hand). The first human drafts (Northern men, Eastern women) were read and are good.

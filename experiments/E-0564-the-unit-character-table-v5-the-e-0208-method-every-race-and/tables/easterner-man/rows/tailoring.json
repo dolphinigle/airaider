@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Japanese noble silk weaver",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant Japanese weaver of noble blood whose silks are treasured and whose words are few.",
+  "personality": "distant, refined, quiet, exacting",
+  "expression": "cool, level gaze, lips closed",
+  "face": "a Japanese face with fair, porcelain-pale skin, a long oval shape, a straight narrow nose, fine high brows and single-lidded cool violet eyes; very long straight pale lilac hair, centre-parted and falling past the waist",
+  "body": "slender",
+  "bodyText": "tall slender build, long neck, narrow waist, fair skin, light muscle on long arms, elegant long-fingered hands",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe with mantle",
+  "clothes": "a long loose moon-silver silk robe with a bright silver-embroidered hem, a high collar closed by a silver leaf clasp, wide sleeves lined in deep night blue, a trailing wisteria mantle over both shoulders, a narrow night-blue sash and soft silver slippers; only the face, throat and hands show",
+  "palette": [
+   [
+    "moon silver",
+    "#cfd5de"
+   ],
+   [
+    "wisteria",
+    "#9a86c9"
+   ],
+   [
+    "deep night",
+    "#232847"
+   ]
+  ],
+  "kit": "a polished dark-wood weaving shuttle wound with wisteria silk thread, and a small silk loom with a half-woven leaf pattern",
+  "variant": "silk loom shuttle",
+  "work": "Tailoring: weaves fine silk cloth at the loom",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Chinese silk dressmaker",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A softly smiling Chinese dressmaker who flatters every client and remembers what each one lets slip.",
+  "personality": "charming, observant, patient, calculating",
+  "expression": "soft closed-lip smile, knowing eyes",
+  "face": "a Chinese face with fair skin, high cheekbones, a tapered chin, a slim nose and upturned smiling green eyes under thin arched brows; glossy black chin-length bob with one long side lock bound in pale gold cord",
+  "body": "lean",
+  "bodyText": "lean, supple build, trim waist, neat shoulders, defined slim arms, fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk tunic",
+  "clothes": "a skin-close magenta silk tunic with a pale gold cloud pattern, high collar and slanting knotted buttons, tight sleeves to the wrist, a narrow pale gold sash hung with small round bells at one hip, slim black trousers fitted to the leg and flat black silk shoes",
+  "palette": [
+   [
+    "magenta",
+    "#c22a7d"
+   ],
+   [
+    "black",
+    "#201c25"
+   ],
+   [
+    "pale gold",
+    "#ecd590"
+   ]
+  ],
+  "kit": "a long knotted silk measuring cord and a round black pin cushion strapped to the wrist, full of gold-headed pins",
+  "variant": "measuring cord",
+  "work": "Tailoring: measures, cuts and fits gowns and court clothes",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Korean river-cloth dyer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Korean dyer who treads cloth in the cold river and never complains.",
+  "personality": "silent, steady, hardy, dependable",
+  "expression": "calm, unreadable, steady eyes",
+  "face": "a Korean face with light tan skin, a strong square jaw, broad flat cheekbones, a straight sturdy nose, heavy straight brows and single-lidded dark brown eyes; black hair pulled up into a short tight topknot with a few damp strands loose at the temples",
+  "body": "bara",
+  "bodyText": "massive bara build, huge pecs, sculpted abs, thick shoulders and forearms, powerful calves, light tan skin, fingertips stained madder red",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, jacket dropped to the waist",
+  "clothes": "a short undyed hemp jacket dropped off both arms and hanging at the waist, its sleeves knotted in front, leaving the chest, back and arms bare; loose madder-red trousers with uneven dye tones, rolled above the knee, a river-grey cloth belt, bare calves and feet",
+  "palette": [
+   [
+    "madder red",
+    "#b23a3a"
+   ],
+   [
+    "river grey",
+    "#9aa9ae"
+   ],
+   [
+    "hemp",
+    "#dfd0ab"
+   ]
+  ],
+  "kit": "a long flat wooden dye paddle stained red at the blade, and a heavy twist of wet madder-red cloth",
+  "variant": "dye paddle",
+  "work": "Tailoring: dyes cloth in the vats and treads it clean in running water",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Japanese saddle stitcher",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering Japanese saddle stitcher who looks like a bandit and lines every strap with felt.",
+  "personality": "gruff, careful, kind, shy of thanks",
+  "expression": "deep scowl, lowered brows",
+  "face": "a Japanese face with light tan skin, a wide heavy jaw, a broad blunt nose, thick angled black brows and narrow scowling dark red-brown eyes; a short burgundy mohawk with closely cropped black sides",
+  "body": "bara",
+  "bodyText": "broad bara build, barrel chest, thick neck, sculpted abs, very heavy forearms, strong thighs, light tan skin, callused hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "moulded hide jerkin",
+  "clothes": "a heavy saddle-brown hide jerkin moulded close over the chest and stomach, with thick mustard saddle stitching along every seam and three black iron buckles down one side, a tight black undershirt stretched over the upper arms, forearms bound in brown leather straps, thick close-fitting black trousers and iron-toed boots",
+  "palette": [
+   [
+    "saddle brown",
+    "#8b5a32"
+   ],
+   [
+    "iron black",
+    "#2c2b2e"
+   ],
+   [
+    "mustard",
+    "#d2a52c"
+   ]
+  ],
+  "kit": "a stout wooden-handled awl, a spool of mustard waxed thread and a half-stitched leather saddle strap lined with felt",
+  "variant": "saddler's awl",
+  "work": "Tailoring: stitches saddles, harness straps and leather padding",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Korean laundry man",
+  "archetypeFamily": "nice guy",
+  "twist": "A good-natured Korean laundry man who mends torn sleeves without being asked and chats with everyone.",
+  "personality": "friendly, helpful, talkative, easy-going",
+  "expression": "open, cheerful smile",
+  "face": "a Korean face with fair skin, a soft square jaw, a rounded nose, a dimple in one cheek, straight gentle brows and cheerful brown eyes that crease when he smiles; light brown soft curls falling over the forehead",
+  "body": "hunk",
+  "bodyText": "well-built hunk, broad shoulders, firm chest, flat stomach, strong wrists and hands, fair skin with warm pink knuckles",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "laundry worker's uniform",
+  "clothes": "a roomy laundry-yellow crossover work jacket tied at the chest with a tomato-pink ribbon, periwinkle cloth sleeve covers from wrist to elbow, a folded tomato-pink neckcloth, loose periwinkle trousers gathered at the ankle, white socks and straw shoes",
+  "palette": [
+   [
+    "laundry yellow",
+    "#f8e27a"
+   ],
+   [
+    "periwinkle",
+    "#7486dc"
+   ],
+   [
+    "tomato pink",
+    "#f06a78"
+   ]
+  ],
+  "kit": "a pair of round wooden fulling clubs and a flat fulling stone with folded white linen on it",
+  "variant": "paired fulling clubs",
+  "work": "Tailoring: washes, beats smooth and mends the company's clothes",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

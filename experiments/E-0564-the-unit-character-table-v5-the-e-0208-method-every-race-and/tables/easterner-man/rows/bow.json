@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Korean noble dawn archer",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant Korean noble archer who shoots one arrow at dawn and never misses it.",
+  "personality": "distant, proud, disciplined, quietly courteous",
+  "expression": "cool, remote gaze with closed lips",
+  "face": "a Korean face with fair, clear skin, a long refined oval shape, high smooth cheekbones, a straight slim nose, single-lidded remote dark grey eyes and fine straight brows; clean-shaven; glossy black hair drawn up into a neat topknot held by a pale jade ring",
+  "body": "lean",
+  "bodyText": "a tall, lean build with a long neck, straight shoulders, a narrow waist and an archer's firm, defined arms and back; fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "courtly tunic and overgown",
+  "clothes": "a knee-length sage-green brocade tunic with a broad round collar and straight sleeves, a black belt with small jade plates, an open sleeveless quilted overgown in pale coral, loose white trousers gathered at the ankle and black felt boots; only the face, neck and hands show",
+  "palette": [
+   [
+    "sage brocade",
+    "#a3b79a"
+   ],
+   [
+    "belt black",
+    "#2a2a2c"
+   ],
+   [
+    "pale coral",
+    "#efa995"
+   ]
+  ],
+  "kit": "a short, deeply curved horn recurve bow with a black-wrapped grip, a jade thumb ring and a slim black quiver of white-feathered arrows",
+  "variant": "horn recurve bow",
+  "work": "Artistry: plays the two-stringed fiddle for the company's evening performances",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Japanese fire-watch longbowman",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A cheerful Japanese fire-watchman, newly hired, who volunteers for every patrol with his tall longbow.",
+  "personality": "cheerful, eager, dutiful, brave",
+  "expression": "bright, focused eyes and a ready smile",
+  "face": "a Japanese face with fair skin and a little warmth in the cheeks, a firm, neat jaw, a short straight nose, focused brown almond eyes and thick straight brows; a clean-shaven young adult man; dark brown short hair with a neat fringe above the brows",
+  "body": "hunk",
+  "bodyText": "a fit, muscular build with a firm broad chest, clear abs, round shoulders and strong legs; fair skin across the bare chest and shoulder",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-shouldered work coat",
+  "clothes": "a thick indigo quilted fire-watch coat, hip-length with maple-orange edging, worn off one shoulder so that the arm and most of the chest are bare, a maple-orange cloth belt, fitted smoke-grey work trousers, indigo shin wraps and split-toed boots",
+  "palette": [
+   [
+    "watch indigo",
+    "#2f4276"
+   ],
+   [
+    "smoke grey",
+    "#5b6270"
+   ],
+   [
+    "maple",
+    "#d9562b"
+   ]
+  ],
+  "kit": "a tall asymmetrical bamboo longbow bound with maple-orange cord, a three-fingered leather shooting glove and a hip quiver of grey-feathered arrows",
+  "variant": "tall asymmetrical longbow",
+  "work": "Athletics: chops firewood and hauls water at the Work Yard",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Chinese island greatbow hunter",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Chinese island hunter who draws the heaviest bow and cheers every hit.",
+  "personality": "sunny, simple, generous, fearless",
+  "expression": "a wide, open grin",
+  "face": "a Chinese face with light tan, sun-warmed skin, a broad square jaw, wide cheekbones, a strong rounded nose, joyful brown eyes that crease when he smiles and full lips; clean-shaven; thick wavy bronze-brown hair tied up high with loose strands at the temples",
+  "body": "bara",
+  "bodyText": "a massive, sculpted build with a huge chest, hard-cut abs, very broad shoulders and back, heavy arms and thick thighs; light tan skin all over",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, island wrap",
+  "clothes": "a cord of mango-orange flowers round the neck, a fully bare chest and back, polished shell rings on both upper arms, a short snug island-wrap loincloth in green cotton with a shell-white leaf pattern, a narrow mango-orange cord belt with nothing hanging from it, bare legs and plaited sandals",
+  "palette": [
+   [
+    "island green",
+    "#1f9d6a"
+   ],
+   [
+    "mango",
+    "#f9a632"
+   ],
+   [
+    "shell",
+    "#f4e1d2"
+   ]
+  ],
+  "kit": "a very thick bamboo greatbow with green cord bindings and a woven palm quiver of long, heavy arrows",
+  "variant": "bamboo greatbow",
+  "work": "Survival: hunts wild boar and catches reef fish for the camp's stores",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern",
+  "lowerGarment": "a short snug island-wrap loincloth in green cotton with a shell-white leaf pattern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Korean fortress wall archer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim Korean wall archer who held a lost fortress and still watches every northern road.",
+  "personality": "grim, watchful, steadfast, protective",
+  "expression": "a hard, far-off stare",
+  "face": "a Korean face with light tan, weathered skin, a strong angular jaw under dark stubble, sharp high cheekbones, a high-bridged nose, deep-set haunted black eyes with tired shadows beneath them and heavy brows; long black hair streaked with grey, worn loose past the shoulders",
+  "body": "hunk",
+  "bodyText": "a hard, battle-worn muscular build with broad shoulders, a deep chest, a flat stomach and powerful drawing arms; light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale, fur-lined vest over a long coat",
+  "clothes": "a fitted sleeveless vest of dull grey iron scales edged with thick grey-brown fur, worn over a long dark pine-green wool coat split at the front and back for riding, battered iron arm guards on dark red lining, a wide old-blood red waist sash under a leather belt, dark grey wool trousers and fur-topped boots; the neck and upper collarbones show",
+  "palette": [
+   [
+    "fortress grey",
+    "#6a6763"
+   ],
+   [
+    "dried pine",
+    "#42553f"
+   ],
+   [
+    "old blood",
+    "#7f2a2a"
+   ]
+  ],
+  "kit": "a heavy dark-wood war bow with sinew-wrapped limbs and a worn leather quiver of bone-tipped arrows",
+  "variant": "sinew-wrapped war bow",
+  "work": "Intimidation: trains fighters at the Training Pit and keeps them in strict order",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "northern"
+ }
+]

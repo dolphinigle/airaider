@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Japanese two-blade swordsman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Japanese swordsman who draws long and short blades together and never speaks first.",
+  "personality": "calm, silent, disciplined, observant",
+  "expression": "level, quiet gaze with a closed, unsmiling mouth",
+  "face": "a Japanese face with light tan skin, a long straight nose, high flat cheekbones and a firm clean-shaven jaw; narrow single-lidded black eyes under straight dark brows; black hair in a loose high tail with a few strands falling at the temples",
+  "body": "hunk",
+  "bodyText": "broad-shouldered, well-cut muscle with a full chest, defined abs and strong forearms; light tan skin; one long healed sword scar running diagonally across the chest",
+  "mark": "body scar: a long diagonal sword slash across the bare chest, healed pale",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, kimono lowered to the belt",
+  "clothes": "a deep teal kimono slipped off both shoulders and hanging in folds from the waist, its dusty pink lining showing, over a fully bare chest and arms; a wide ochre sash, loose pleated deep teal hakama, straw sandals",
+  "palette": [
+   [
+    "deep teal",
+    "#245a64"
+   ],
+   [
+    "ochre",
+    "#bf8a2e"
+   ],
+   [
+    "dusty pink",
+    "#dba4a8"
+   ]
+  ],
+  "kit": "a katana and a matching short wakizashi, both with ochre-wrapped grips and dark lacquered scabbards",
+  "variant": "katana and wakizashi",
+  "work": "Smithing: forges and tempers blades for the company at the forge",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Korean night watchman",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Korean night watchman whose twin short swords are out before anyone hears him.",
+  "personality": "relaxed, confident, alert, quietly kind",
+  "expression": "half-lidded, unhurried look with a faint one-sided smile",
+  "face": "a Korean face with fair, clear skin, a slim straight nose, a tapered jaw and full, softly curved lips; relaxed dark brown eyes with smooth single lids; blue-grey hair in long soft layers, the fringe falling over one eye",
+  "body": "lean",
+  "bodyText": "lean and long-limbed with tight, light muscle, a narrow waist and neat square shoulders; fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth coat-suit",
+  "clothes": "a close-fitted night navy coat-suit of wrapped matt cloth, crossed over the chest and edged in electric blue, with a short split hem, tight sleeves bound at the wrists and slim matching trousers; a moonlit grey cloth belt and soft navy ankle boots; only the throat and hands show",
+  "palette": [
+   [
+    "night navy",
+    "#151f3d"
+   ],
+   [
+    "moonlit grey",
+    "#b9c0cb"
+   ],
+   [
+    "electric blue",
+    "#2f8fe0"
+   ]
+  ],
+  "kit": "a matched pair of slim, single-edged short swords with electric blue grip cords and plain navy scabbards",
+  "variant": "matched short swords",
+  "work": "Roguery: a courtier of the Salon who charms its late guests with easy talk",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Chinese hook-sword rival",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive Chinese who trains with twin hooked blades to beat his old school brother.",
+  "personality": "competitive, proud, hard-working, hot-tempered, fair",
+  "expression": "a challenging stare with a raised chin and a confident half-grin",
+  "face": "a Chinese face with light tan skin, a strong, slightly broad nose, sharp cheekbones and a square clean-shaven chin; bright amber upswept eyes under thick angled brows; short black hair brushed up off the forehead, with one long thin braid hanging behind",
+  "body": "hunk",
+  "bodyText": "compact, polished muscle with a hard square chest, carved abs, round shoulders and powerful thighs; light tan skin over the bare torso and arms",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fitted trousers",
+  "clothes": "a fully bare chest and arms, jade green cord bound thickly round both wrists, a broad vermilion cloth belt wrapped flat with nothing hanging from it, tight deep blue wool trousers, black cloth shoes",
+  "palette": [
+   [
+    "vermilion",
+    "#e8451f"
+   ],
+   [
+    "deep blue",
+    "#1e3c8c"
+   ],
+   [
+    "jade",
+    "#58c08a"
+   ]
+  ],
+  "kit": "a pair of steel tiger-hook swords with hooked tips, crescent hand guards and vermilion-wrapped grips",
+  "variant": "twin tiger-hook swords",
+  "work": "Athletics: chops and splits logs at the Work Yard",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "tight deep blue wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Japanese boarding-axe sea raider",
+  "archetypeFamily": "bad boy",
+  "twist": "A rowdy Japanese sea raider who fights with two boarding axes and steals the captain's chair.",
+  "personality": "rowdy, daring, cheeky, loyal to his crew",
+  "expression": "a wide, daring grin with one brow raised",
+  "face": "a Japanese face with sun-warmed light tan skin, a broad, strong-bridged nose, wide cheekbones and a heavy jaw; daring brown single-lidded eyes; sea-green dyed hair in an undercut, the long top tossed to one side over black shaved sides, with a short black beard",
+  "body": "bara",
+  "bodyText": "massive and heavily muscled with a huge chest, sculpted abs, thick neck and great rounded arms; light tan skin at the neck, forearms and hands",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms, Viking sea-raider",
+  "clothes": "a tight wool tunic in broad sea grey and white stripes, stretched over the chest and upper arms with the sleeves pushed to the elbow; a strip of shaggy grey fur across the shoulders, a thick rust red leather belt with an iron buckle, fitted sea grey wool breeches and rust red wrapped boots",
+  "palette": [
+   [
+    "sea grey",
+    "#5d7f86"
+   ],
+   [
+    "stripe white",
+    "#ebe6da"
+   ],
+   [
+    "rust red",
+    "#a63e22"
+   ]
+  ],
+  "kit": "two short-hafted boarding axes with back spikes and rust red leather grips",
+  "variant": "two boarding axes",
+  "work": "Survival: catches, guts and smokes fish for the company's stores",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "northern"
+ }
+]

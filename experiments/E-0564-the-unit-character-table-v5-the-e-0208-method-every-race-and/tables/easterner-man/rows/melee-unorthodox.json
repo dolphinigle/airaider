@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Chinese opera rope-dart fighter",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Chinese opera fighter who whirls a flaming rope dart and holds every eye.",
+  "personality": "confident, theatrical, generous, daring",
+  "expression": "a brilliant, inviting stage smile",
+  "face": "a handsome Chinese face with fair skin, high cheekbones, a straight nose and a strong smooth jaw; opera make-up of rose-red shading around long upswept bright brown eyes, sharply winged black brows and red-tinted lips; glossy black stage hair gathered in a low knot with a gold and teal jewelled clasp",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a full firm chest, defined abs and a trim waist, strong dancer's legs, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "opera warrior",
+  "clothes": "an opera warrior's teal silk robe embroidered with gold-thread clouds, fitted at the chest and flaring into split panels below the waist, broad magenta shoulder pieces with gold fringe, a wide gold-stitched magenta belt, four short stiff teal panels on the back no higher than his shoulders, bound cuffs, magenta silk trousers and thick white-soled black stage boots",
+  "palette": [
+   [
+    "opera teal",
+    "#0fa3a0"
+   ],
+   [
+    "hot magenta",
+    "#d91f72"
+   ],
+   [
+    "gold thread",
+    "#f0cf5e"
+   ]
+  ],
+  "kit": "a long red rope dart with a steel dart head wrapped in bright flame and a magenta silk tassel behind it",
+  "variant": "flaming rope dart",
+  "work": "Artistry: sings and dances warrior roles in the evening opera shows",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Japanese iron-brush inspector",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Japanese school inspector who fights with an iron writing brush and corrects every stance.",
+  "personality": "exacting, disciplined, observant, fair, proud",
+  "expression": "a cool, critical look with one brow slightly raised",
+  "face": "a refined adult Japanese face with fair skin, a narrow jaw, a slim high-bridged nose and thin straight brows; critical single-lidded hazel eyes behind small round wire spectacles; a firm, well-shaped mouth; dark brown hair combed back without a loose strand and tied tightly in a short tail",
+  "body": "lean",
+  "bodyText": "lean and upright, square shoulders, a flat toned stomach, wiry forearms and long hands, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted inspector's uniform",
+  "clothes": "a narrow inspector-grey kimono-jacket cut close to the chest and waist, with a crisp white under-collar and stiff white turned-back cuffs, a flat ink-violet sash, sharply pressed ink-violet hakama-trousers tapered to the ankle, white split-toed socks and black sandals",
+  "palette": [
+   [
+    "inspector grey",
+    "#7b8088"
+   ],
+   [
+    "crisp white",
+    "#f6f6f3"
+   ],
+   [
+    "ink violet",
+    "#3c2a66"
+   ]
+  ],
+  "kit": "a heavy arm-long iron writing brush with a solid ribbed shaft and a thick pointed tip of ink-black bristle",
+  "variant": "iron writing brush",
+  "work": "Lore: copies and corrects the company's records as a scribe",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Korean rice-pestle miller",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick Korean miller who fights with a giant rice pestle because his village needed someone.",
+  "personality": "humble, dependable, homesick, brave, kind",
+  "expression": "an uneasy, gentle half-smile with worried brows",
+  "face": "a broad, good-looking Korean face with light tan skin, a square jaw under short black stubble, full cheekbones, a straight wide nose and thick worried brows; uneasy, warm brown eyes; short black hair showing at the front and sides of a plain pale-sky cloth tied around his head",
+  "body": "bara",
+  "bodyText": "massive shoulders and arms, a huge heavy chest, thick sculpted abs, powerful thighs and broad work-worn hands, light tan skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "undershirt straining over the chest and arms",
+  "clothes": "a tight pale-sky cotton undershirt straining over his chest, abs and upper arms with the sleeves pushed up, a plain brick-red sleeveless vest ending at the waist and left unfastened, fitted husk-green cotton trousers, a narrow cloth belt with nothing hanging from it, pale wrapped shins and straw shoes",
+  "palette": [
+   [
+    "husk green",
+    "#8aa83c"
+   ],
+   [
+    "brick",
+    "#b04a34"
+   ],
+   [
+    "pale sky",
+    "#b8dcf0"
+   ]
+  ],
+  "kit": "a giant wooden rice pestle as long as he is tall, narrow at the grip and thick and rounded at both ends, its pale wood worn smooth",
+  "variant": "giant rice pestle",
+  "work": "Cooking: hulls and pounds rice and steams rice cakes for the mess hall",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "fitted husk-green cotton trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Japanese sickle-and-chain duellist",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Japanese duelling substitute who fights other men's quarrels for a fixed fee, bored and exact.",
+  "personality": "cold, precise, detached, patient, unsentimental",
+  "expression": "a blank, bored stare with heavy eyelids",
+  "face": "a strikingly handsome Japanese face with fair skin, sharp cheekbones, a hard clean jaw, a straight narrow nose and flat dark grey brows; empty pale brown eyes under heavy single lids; a still, unsmiling mouth; short silver-grey hair in rough swept-up spikes",
+  "body": "hunk",
+  "bodyText": "wide shoulders, a firm full chest, hard abs, a tight waist and strong fast legs, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "back-laced hide doublet",
+  "clothes": "a sleeveless indigo hide doublet stamped with a dragon-scale pattern, moulded to his chest and waist and laced up the back with toxic-green cord, a ridged bronze throat guard, long tight indigo arm guards that leave his upper arms bare, a slim bronze-buckled belt, tight dark indigo leggings and knee-high soft hide boots with toxic-green lacing",
+  "palette": [
+   [
+    "scale indigo",
+    "#232a6a"
+   ],
+   [
+    "bronze collar",
+    "#b07a34"
+   ],
+   [
+    "toxic green",
+    "#86d04a"
+   ]
+  ],
+  "kit": "a short war sickle with a curved steel blade and a green-corded grip, joined by a long thin chain to a bronze weight",
+  "variant": "sickle and chain",
+  "work": "Survival: snares game and prepares the hides for the company",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Japanese river-pirate thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A sneering Japanese river pirate who fires his matchlock pistols and hates the cheering crowd.",
+  "personality": "bitter, proud, rebellious, sharp-tongued",
+  "expression": "a curled-lip sneer under a hateful stare",
+  "face": "a Japanese face with tanned skin, high flat cheekbones, a strong straight nose and a heavy jaw; dirty-blond dreadlocks tied back behind the head, a rough dark-blond beard, thick slanted brows; narrow, hateful dark blue eyes; small iron rings in both pierced ears",
+  "body": "bara",
+  "bodyText": "a massive, broad-shouldered build with a huge tanned chest, sculpted abs and thick tanned arms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slashed cutouts, high-necked sleeveless tunic",
+  "clothes": "a faded navy sleeveless tunic with a high neck and a worn cream wave pattern along the hem, closed all the way up but cut by long slanting slashes across the chest and ribs that show the skin beneath, a rust hide pistol belt with two empty holsters at the hips, loose, stained cream trousers with ragged ends at mid-calf, bare shins and straw sandals",
+  "palette": [
+   [
+    "faded navy",
+    "#42526c"
+   ],
+   [
+    "cream",
+    "#d7cbab"
+   ],
+   [
+    "rust",
+    "#96583f"
+   ]
+  ],
+  "kit": "a pair of short matchlock pistols with dark wooden grips and dull brass barrels",
+  "variant": "paired matchlock pistols",
+  "work": "Ranged: fights arena bouts with two pistols and drills quick fire and reloading",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Resentful",
+  "before": "A river pirate who robbed rich cargo boats",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged iron collar of rough dark iron sits round his neck over the tunic's high neckband, an iron cuff on each wrist is chained up close to it by a short chain, and one plain iron ring is locked round his left ankle.",
+  "jobPiece": "a pair of matchlock pistols",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Chinese kite-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy Chinese kite maker who throws spinning bladed rings and waves at the whole arena.",
+  "personality": "cheerful, energetic, friendly, fearless",
+  "expression": "a huge open grin with bright, wide eyes",
+  "face": "a Chinese face with light tan skin, an adult square chin, a short straight nose and round high cheekbones; thick spiky hair in two tones, bright pink at the tips and deep red at the roots; lively arched brows; big cheerful brown eyes; a wide, white smile",
+  "body": "hunk",
+  "bodyText": "an athletic, muscular build with a firm light tan chest, clear abs, springy thighs and strong light tan shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "short ragged trunks sewn from faded yellow, green and dull pink cloth patches, frayed at the thighs, held up by a knotted faded-green cloth belt; strips of dull pink cloth wound round the ankles and insteps; chest, belly and legs bare",
+  "palette": [
+   [
+    "patchwork yellow",
+    "#c4a24a"
+   ],
+   [
+    "faded green",
+    "#7a8c62"
+   ],
+   [
+    "dull pink",
+    "#b98a86"
+   ]
+  ],
+  "kit": "a pair of large steel wind-and-fire rings with flame-shaped blades on the outer edge and cloth-wrapped grips",
+  "variant": "wind-and-fire rings",
+  "work": "Ranged: fights arena bouts with throwing rings and drills throws and catches",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A kite maker who sold at spring fairs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron ring is locked round each ankle over the cloth windings, with no chain between them.",
+  "jobPiece": "a pair of steel wind-and-fire rings",
+  "keepsake": "a strip of painted red-and-yellow kite tail tied round one upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Korean bowman's-helper thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful Korean archer's helper who practises his horn bow to make his master proud.",
+  "personality": "earnest, loyal, hopeful, hard-working",
+  "expression": "a hopeful small smile with attentive eyes",
+  "face": "a Korean face, young adult, with fair skin, light freckles over the nose and cheeks, a slim straight nose, a defined jaw and single-lidded eyes; ginger-brown hair in a short tail at the nape with loose strands at the temples; soft straight brows; hopeful hazel eyes",
+  "body": "lean",
+  "bodyText": "a lean, wiry adult build with fair skin, a flat toned stomach, firm shoulders and a strong, fair bow arm",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick acorn-brown padded tunic to mid-thigh with oat-coloured patches and stuffing showing at the seams, its hood down on the back, the left sleeve rolled and tied back above the elbow with a pine-green cord to bare the forearm; a pine-green cloth belt; loose oat-coloured trousers tied at the shins; worn cloth shoes",
+  "palette": [
+   [
+    "acorn brown",
+    "#8e6b48"
+   ],
+   [
+    "oat",
+    "#c9b78f"
+   ],
+   [
+    "pine",
+    "#55695a"
+   ]
+  ],
+  "kit": "a short curved horn bow with a cloth-wrapped grip, and a plain hip quiver of arrows",
+  "variant": "short horn bow",
+  "work": "Ranged: fights arena bouts with a horn bow and drills at the archery targets",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A helper who carried arrows for army archers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is tied round his right wrist.",
+  "jobPiece": "a short horn bow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Japanese naval-gunner thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary Japanese naval gunner who outlived his sunken warship and aims his long musket with quiet patience.",
+  "personality": "patient, quiet, weary, steadfast",
+  "expression": "a tired, steady gaze with a closed mouth",
+  "face": "a Japanese face with light tan skin, a broad square jaw, a high-bridged nose and deep-set eyes with tired lines beneath; black hair streaked with grey, tied back in a short rough tail; a short black beard greying at the chin; the right eye dark brown, the left eye clouded white",
+  "body": "bara",
+  "bodyText": "a big, heavily muscled build with a deep light tan chest, sculpted abs, a thick neck and powerful light tan forearms",
+  "mark": "eye: the left eye clouded white",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour, broken lamellar",
+  "clothes": "a cracked black-lacquered lamellar chest armour laced with faded navy cord, its plates dulled by salt and some laces hanging loose; one square lamellar shoulder guard on the right, the left one missing; a scorched grey cloth shirt with sleeves burnt short at the forearms; straight dark grey trousers bound below the knee with navy cloth; straw sandals",
+  "palette": [
+   [
+    "lacquer black",
+    "#3b3a3f"
+   ],
+   [
+    "lacing navy",
+    "#47567a"
+   ],
+   [
+    "scorched grey",
+    "#97938b"
+   ]
+  ],
+  "kit": "a long matchlock musket with a worn dark wooden stock and a plain iron barrel, and a small powder flask at the belt",
+  "variant": "long matchlock musket",
+  "work": "Ranged: fights arena bouts with a long musket and drills slow, exact shooting",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A gunner on a warship that sank",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron cuff on each wrist is joined to the other by a medium-length dark iron chain, and a broad iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long matchlock musket",
+  "keepsake": "a small scrap of cream sailcloth tied to the chest lacing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Chinese gambling-den dealer thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A relaxed Chinese gambling-den dealer who cheated half a province and flicks steel needles with amused ease.",
+  "personality": "relaxed, cunning, amused, unshakable",
+  "expression": "a lazy half-smile with sleepy, knowing eyes",
+  "face": "a Chinese face with light skin, a smooth long jaw, a slim nose and fine high cheekbones; smoky brown hair with a long fringe sweeping past one cheek and a thin braid hanging from the nape; thin, relaxed brows; heavy-lidded, sleepy copper eyes; a small copper ring in one pierced ear; clean-shaven",
+  "body": "hunk",
+  "bodyText": "a trim, muscular build with light skin, a firm chest, a narrow waist, defined arms and nimble, long-fingered hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide waistcoat over a fitted shirt",
+  "clothes": "a scuffed dark-olive hide waistcoat laced tight down both sides, with a short standing collar and cracked edges; a close dusk-grey long-sleeved shirt that follows the chest and arms, worn thin at the elbows; dull copper bands round both upper sleeves; narrow dusk-grey trousers fitted to the leg; scuffed low cloth boots",
+  "palette": [
+   [
+    "dark olive",
+    "#565a3c"
+   ],
+   [
+    "dusk",
+    "#4b4a58"
+   ],
+   [
+    "copper",
+    "#a8703f"
+   ]
+  ],
+  "kit": "a fan of long steel throwing needles, with more in a narrow cloth roll at the belt",
+  "variant": "steel throwing needles",
+  "work": "Ranged: fights arena bouts with throwing needles and drills at small targets",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A gambling-den dealer who cheated rich players",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a fan of steel throwing needles",
+  "keepsake": ""
+ }
+]

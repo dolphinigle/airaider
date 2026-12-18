@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Japanese castle-questioner thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel Japanese castle questioner who speaks sweetly and enjoys every captive's nervous silence.",
+  "personality": "cruel, soft-spoken, patient, elegant, menacing",
+  "expression": "a sweet, thin smile under cold, half-lowered eyes",
+  "face": "a Japanese face with pale skin, a long high-bridged nose, sharp cheekbones and a narrow chin; long straight black hair with one white streak beside the face; thin violet-red eyes; small dark rings in both pierced ears",
+  "body": "hunk",
+  "bodyText": "tall hunk build, firm pale chest, defined abs, strong pale forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, worn kimono",
+  "clothes": "a faded blood-plum kimono open to the belt over his bare chest and abs, its black lining showing at the frayed collar and scuffed sleeve edges, a worn bone-coloured cloth sash, close-fitting dark trousers patched at one knee, old straw sandals",
+  "palette": [
+   [
+    "blood plum",
+    "#6f3346"
+   ],
+   [
+    "black",
+    "#302d33"
+   ],
+   [
+    "bone",
+    "#cfc3ac"
+   ]
+  ],
+  "kit": "a large iron ring of old cell keys",
+  "variant": "cell-key ring",
+  "work": "Intimidation: questions new captives for the thrall master",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A castle questioner who served a feared warlord",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a thick, weighted collar of rough dark iron, its front smooth and plain all the way round, and a rough iron cuff on each wrist, the two cuffs joined by a short dark chain.",
+  "jobPiece": "a ring of cell keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Chinese marsh-clan war-chief thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage Chinese marsh-clan war chief who roars at newcomers and strains against every chain on him.",
+  "personality": "savage, proud, loud, fearless, violent",
+  "expression": "a furious roar with bared teeth and blazing eyes",
+  "face": "a Chinese face with tanned skin, high wide cheekbones, a broad strong nose and a heavy jaw; cropped black hair and a full short black beard; thick angled brows over fierce hazel eyes",
+  "body": "bara",
+  "bodyText": "massive bara build, huge tanned chest with one broad healed spear scar across it, sculpted abs, thick tanned arms and thighs",
+  "mark": "body scar: one broad healed spear scar across the chest",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "torn calf-length hose",
+  "clothes": "close reed-green wool hose to the calf, stained dark with mud from the knees down and ripped wide open along the outside of both thighs, the rips loosely laced with rush-tan cord, a narrow plaited rush waistband with nothing hanging from it, his scarred chest, abs and arms bare, bare feet",
+  "palette": [
+   [
+    "reed green",
+    "#6c7a4a"
+   ],
+   [
+    "dark mud",
+    "#43362e"
+   ],
+   [
+    "rush tan",
+    "#b49f6e"
+   ]
+  ],
+  "kit": "a thick, waist-high wooden training post, its top wound with rope",
+  "variant": "wooden training post",
+  "work": "Intimidation: hardens new fighters as a trainer in the Training Pit",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Violent",
+  "before": "A war chief who led the marsh clans",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy wooden stock locks round his neck and both wrists, holding his flexed arms up beside his bare chest, and a rough iron fetter sits on each ankle, the two joined by a short dark chain.",
+  "jobPiece": "a thick wooden training post",
+  "keepsake": "",
+  "lowerGarment": "close mud-stained reed-green wool hose to the calf"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Korean gate-guard thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted Korean gate guard who keeps captives in line because his master asked him to.",
+  "personality": "loyal, obedient, steady, serious",
+  "expression": "a firm, closed mouth and a steady, trusting gaze",
+  "face": "a Korean face with light skin, a broad square jaw, a straight nose and flat strong cheekbones; blunt-cut dark brown hair ending in a straight line above the brows; single-lidded, unwavering brown eyes; a thick neck",
+  "body": "bara",
+  "bodyText": "broad bara build, very wide shoulders, thick light-skinned neck and hands, heavy muscle under the robe",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "covered, knee-length guard robe",
+  "clothes": "a straight hemp-black guard robe to the knee, closed across the chest and patched in ash grey at the elbows, long plain sleeves, a wide dull-red cloth belt wound flat at the waist, ash-grey trousers bound close below the knee, worn cloth shoes",
+  "palette": [
+   [
+    "hemp black",
+    "#3d3c40"
+   ],
+   [
+    "ash",
+    "#918e87"
+   ],
+   [
+    "dull red",
+    "#8a4a42"
+   ]
+  ],
+  "kit": "a heavy, plain wooden staff, shoulder-high, with worn grips",
+  "variant": "heavy wooden staff",
+  "work": "Intimidation: keeps new captives in order for the thrall master",
+  "heritage": "korean",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Blind loyalty",
+  "before": "A gate guard at a lord's walled estate",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "He wears a thin, plain collar of rough hide close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy wooden staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Japanese cell-warden thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless Japanese cell warden whose flat stare ends quarrels before they start.",
+  "personality": "cold, quiet, composed, observant",
+  "expression": "a blank, level stare with a still mouth",
+  "face": "a Japanese face with very fair skin, a slim straight nose, a smooth oval jaw and pale lips; straight pale-blue hair cut level with the jaw, with an even fringe; long single-lidded eyes of blank silver",
+  "body": "lean",
+  "bodyText": "lean, wiry build, narrow waist, very fair neck and forearms with light, firm muscle",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted, cord-tied tunic",
+  "clothes": "a smoke-white tunic folded sharply across the chest and tied snug to his waist and upper arms with black cords, its short hem frayed, narrow black trousers with a frost-blue patch on one thigh, frost-blue cloth wraps round both hands, plain cloth shoes",
+  "palette": [
+   [
+    "smoke white",
+    "#cbc8c2"
+   ],
+   [
+    "black",
+    "#39393d"
+   ],
+   [
+    "frost blue",
+    "#8399a8"
+   ]
+  ],
+  "kit": "a small iron lantern with sliding shutters and a low flame",
+  "variant": "shuttered lantern",
+  "work": "Intimidation: watches the captives' cells for the thrall master",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A night warden in a mountain prison",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a shuttered lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Chinese dock-gang boss thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Chinese dock-gang boss who grins at his guards and teaches captives to fight.",
+  "personality": "cocky, defiant, tough, quick-tempered, streetwise",
+  "expression": "a mocking, lopsided grin under an angry glare",
+  "face": "a Chinese face with light tan skin, a strong straight nose, a sharp jaw and one raised thick brow; slicked-back bleached blond hair over a black undercut; taunting dark eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, light tan chest and arms covered by a coiling black carp and waves tattoo, hard abs, strong shoulders",
+  "mark": "tattoo: coiling black carp and waves over chest and arms",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "a torn strip of old-gold brocade worn loose round his neck, his tattooed chest and abs bare, tight faded-green trousers scuffed at the knees, a flat black cloth belt with nothing hanging from it, black cloth bands on both forearms, battered black ankle boots",
+  "palette": [
+   [
+    "faded green",
+    "#5b7a55"
+   ],
+   [
+    "brocade gold",
+    "#a98a45"
+   ],
+   [
+    "black",
+    "#37353a"
+   ]
+  ],
+  "kit": "one thick padded training mitt of patched canvas",
+  "variant": "padded training mitt",
+  "work": "Intimidation: teaches captives to fight as a trainer in the Training Pit",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A gang boss who ran the river docks",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a rough dark iron cuff on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a padded training mitt",
+  "keepsake": "",
+  "lowerGarment": "tight faded-green trousers scuffed at the knees"
+ }
+]

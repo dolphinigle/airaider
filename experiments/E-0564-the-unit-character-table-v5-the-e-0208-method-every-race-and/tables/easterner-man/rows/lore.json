@@ -1,0 +1,202 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Chinese ancient-script scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant, sleepless Chinese scholar who reads dead languages and talks faster than anyone can write.",
+  "personality": "brilliant, restless, talkative, curious, absent-minded",
+  "expression": "wide-eyed and excited, lips parted mid-sentence",
+  "face": "a Chinese face, a handsome grown man in his late twenties with fair skin, a long oval jaw, a slim straight nose and high cheekbones; wide brown single-lidded eyes behind thin round brass eyeglasses, faint tired shadows under them; black hair in a collapsing bun with long stray locks around the face",
+  "body": "slender",
+  "bodyText": "tall, slender build with long limbs, fair skin, a smooth-lined narrow chest, clear collarbones and light lean muscle",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, scholar's robe off one shoulder",
+  "clothes": "a wide-sleeved ink-blue scholar's robe slipping off one shoulder and open to the waist, baring the collarbones and half the chest, paper-cream lining and turned-back cuffs, a narrow cinnabar-red sash, loose paper-cream inner trousers and black cloth shoes",
+  "palette": [
+   [
+    "ink blue",
+    "#24365e"
+   ],
+   [
+    "paper",
+    "#f1e8d2"
+   ],
+   [
+    "cinnabar",
+    "#d04a2c"
+   ]
+  ],
+  "kit": "a bundle of bamboo-handled writing brushes and a stack of rolled scrolls tied with red cord",
+  "variant": "brushes and scrolls",
+  "work": "Lore: scribe, translating old texts and copying them out for the library",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Korean chronicle archivist",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A caustic Korean archivist who calls every chronicle a lie and saves them all from fire.",
+  "personality": "caustic, sceptical, stubborn, dutiful",
+  "expression": "one brow raised, a scornful half-smile",
+  "face": "a Korean face, a rugged grown man in his mid-thirties with fair skin, a broad square jaw, strong flat cheekbones and a straight blunt nose; narrow green-brown single-lidded eyes under heavy straight brows; dark copper hair to the shoulders, tied half back, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, muscular build with wide shoulders, a firm full chest, defined abs and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long winter coat with a fur collar",
+  "clothes": "a heavy ankle-length dark moss wool coat with a deep brown fur collar and fur cuffs, worn over a loose pale blue knee-length wool tunic with a wide brown hide belt, dark moss trousers and tall brown fur-topped boots",
+  "palette": [
+   [
+    "dark moss",
+    "#4a5134"
+   ],
+   [
+    "fur brown",
+    "#8d6a4a"
+   ],
+   [
+    "pale blue",
+    "#b9cfde"
+   ]
+  ],
+  "kit": "a small iron-bound book chest with a carrying strap and a short wooden shelf ladder",
+  "variant": "iron book chest",
+  "work": "Lore: curator, sorting and storing the old chronicles in the archive",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Chinese house genealogist",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant Chinese genealogist who drafts family trees for ambitious houses and gently steers which heirs rise.",
+  "personality": "pleasant, patient, calculating, discreet",
+  "expression": "a smooth closed-lip smile, eyes curved to crescents",
+  "face": "a Chinese face, an elegant grown man in his early thirties with fair skin, a narrow pointed chin, fine high cheekbones and a slender high-bridged nose; dark, upturned eyes curved into smiling crescents under thin arched brows; black hair tucked neatly under a soft black cap, sleek at the temples",
+  "body": "lean",
+  "bodyText": "trim, lean build with neat shoulders, a flat toned stomach and a narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "house clerk's gown",
+  "clothes": "a floor-length dove-grey house clerk's gown in narrow pressed pleats with a high closed collar and long straight sleeves, a long plain orchid-purple stole hanging down both sides of the front, a thin black cord belt, a soft low black cap and black cloth shoes",
+  "palette": [
+   [
+    "dove grey",
+    "#a9adb5"
+   ],
+   [
+    "orchid",
+    "#b862b0"
+   ],
+   [
+    "black",
+    "#26232a"
+   ]
+  ],
+  "kit": "a long lineage scroll painted with a branching tree and tiny portraits, without writing, and a slim case of fine brushes",
+  "variant": "painted lineage scroll",
+  "work": "Lore: scribe, drafting and recording family trees for noble houses",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Japanese story reader",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Japanese story reader who lends books to everyone and cries at happy endings.",
+  "personality": "gentle, generous, sentimental, trusting",
+  "expression": "a soft, open smile with slightly misty eyes",
+  "face": "a Japanese face, a handsome grown man in his late twenties with fair skin, a firm rounded jaw, a soft straight nose and full lips; gentle hazel eyes with slightly drooping outer corners and soft thick brows; fluffy rose-brown hair falling over the forehead and ears, a light flush across the cheeks",
+  "body": "hunk",
+  "bodyText": "well-built, muscular frame with broad shoulders, a full firm chest, thick arms and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted short kimono with slim hakama-trousers",
+  "clothes": "a soft cherry-pink hip-length kimono cut close over the chest and upper arms, a snug fresh-mint knitted high collar beneath it, a flat cocoa-brown sash, slim cocoa-brown hakama-trousers tapered at the ankle, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "cherry pink",
+    "#f2b1bd"
+   ],
+   [
+    "cocoa",
+    "#6b4638"
+   ],
+   [
+    "fresh mint",
+    "#bfe3cf"
+   ]
+  ],
+  "kit": "a brown cloth-and-hide book satchel filled with bound books and a few picture scrolls painted with cranes and flowers",
+  "variant": "picture scrolls, satchel",
+  "work": "Lore: library keeper, lending out books and reading stories aloud to the company",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Korean legend-telling tavern keeper",
+  "archetypeFamily": "daddy",
+  "twist": "A jovial Korean tavern keeper who pours generously and tells old legends to homesick recruits.",
+  "personality": "jovial, generous, fatherly, talkative",
+  "expression": "a broad, warm grin with crinkled eyes",
+  "face": "a Korean face, a handsome man in his mid-forties with light tan skin, a wide face, full cheeks, a broad soft nose and laugh lines; twinkling brown single-lidded eyes under thick brows; greying black hair in a small topknot, a full round beard streaked with grey",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly: heavy shoulders, a thick chest and strong forearms, light tan skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, work jacket over a bare belly",
+  "clothes": "a short tavern-green cotton work jacket hanging open over the bare chest and round belly, sleeves rolled above the elbows with honey-yellow lining showing, a honey-yellow towel knotted round the waist as a belt, roomy plum-wine trousers tied at the ankles and straw shoes",
+  "palette": [
+   [
+    "tavern green",
+    "#3f7a3a"
+   ],
+   [
+    "plum wine",
+    "#7c2f5e"
+   ],
+   [
+    "honey",
+    "#f0bd5c"
+   ]
+  ],
+  "kit": "two round-bellied brown rice wine jars on a carrying cord and a stack of small pottery cups",
+  "variant": "rice wine jars",
+  "work": "Lore: barkeep, pouring drinks and telling the old legends in the tavern",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

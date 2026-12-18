@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Korean fox-shifter nobleman",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant Korean nobleman who becomes a white nine-tailed fox and never stops smiling.",
+  "personality": "charming, patient, cunning, polite, secretive",
+  "expression": "a soft closed-lip smile, eyes narrowed and knowing",
+  "face": "a Korean face, fair clear skin, long narrow single-lidded golden eyes, a slim straight nose, high smooth cheekbones, a pointed chin, thin curved lips; cream-white hair falling straight to the waist, parted in the centre, clean-shaven",
+  "body": "lean",
+  "bodyText": "lean and long-limbed, fair smooth-toned chest with light, clear muscle, a narrow waist, elegant collarbones and long hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a fox-white silk robe with wide sleeves and dusk-gold edging, crossed loosely and fallen open to the waist over a bare chest, held by a broad lacquer-red inner sash, with soft full dusk-gold silk trousers gathered at the ankles and white cloth shoes",
+  "palette": [
+   [
+    "fox silk white",
+    "#f8f3ee"
+   ],
+   [
+    "lacquer red",
+    "#b3172b"
+   ],
+   [
+    "dusk gold",
+    "#d39b54"
+   ]
+  ],
+  "kit": "bare hands in his own form; as the white fox beast, long claws of pale fire",
+  "variant": "white fox beast",
+  "work": "Roguery: a courtier of the Salon who entertains noble guests with court charm and conversation",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "transform": "a tall, slender, upright white fox beast with sleek snowy fur, a fine narrow muzzle, golden eyes, claws of pale fire and nine full tails kept below shoulder height, the white robe and red sash stretched over his longer frame"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Chinese tiger-shifter outlaw",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling Chinese outlaw who turns into a great white tiger and carries lost lambs home.",
+  "personality": "gruff, tender-hearted, protective, stubborn",
+  "expression": "a heavy scowl with gentle eyes",
+  "face": "a Chinese face, light tan skin, a broad square jaw, a strong wide nose, thick straight black brows drawn low, pale amber single-lidded eyes, a full lower lip; short wild black hair shot through with bold white streaks, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive and sculpted, light tan skin over a huge broad chest, deep-cut abs, boulder shoulders, thick arms and heavy thighs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a torn blue-black scarf wound close round the neck, a fully bare chest, heavy dark iron forearm cuffs, a fitted amber hide loincloth striped in blue-black, held on a thick twisted dusty-rose rope belt with nothing hanging from it, bare thighs, blue-black hide shin wraps and flat hide boots",
+  "palette": [
+   [
+    "stripe blue-black",
+    "#1f2f4a"
+   ],
+   [
+    "tiger amber",
+    "#f0b020"
+   ],
+   [
+    "dusty rose",
+    "#b86a78"
+   ]
+  ],
+  "kit": "bare fists and heavy iron forearm cuffs in his own form; as the white tiger beast, heavy hooked claws",
+  "variant": "white tiger beast",
+  "work": "Animal Handling: a shepherd who feeds, grooms and shears the flock and hand-rears the lambs",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "orcish",
+  "transform": "a huge, broad, upright white tiger beast with thick white fur, bold blue-black stripes, full cheek ruffs, pale amber eyes and heavy hooked claws, the scarf, iron cuffs and striped loincloth stretched tight on his bigger body",
+  "lowerGarment": "a fitted amber hide loincloth striped in blue-black"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Japanese raven-shifter pass watcher",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A blunt Japanese mountain-pass watcher who trusts no traveller's tale and guards the road as a raven.",
+  "personality": "blunt, suspicious, sharp-eyed, dutiful, dry",
+  "expression": "one brow raised, mouth set in open disbelief",
+  "face": "a Japanese face, fair skin, a prominent high-bridged nose, deep-set red-brown eyes with a scornful look, sharp angled brows, hollow cheeks and a firm narrow chin; glossy black hair in feathery, layered medium-length locks swept back from the forehead, clean-shaven",
+  "body": "hunk",
+  "bodyText": "fit and solid, fair skin over a firm full chest, flat hard abs, wide shoulders and strong climber's legs",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded cloak over a kimono",
+  "clothes": "a broad ash-grey felt rain mantle with a deep hood worn down, spreading wide over the shoulders to the knees, fastened with thick knotted pumpkin-orange cords, over a raven-black padded kimono cut to mid-thigh with a black cloth belt, ash-grey felt leggings and black split-toed boots; only face, neck and hands show",
+  "palette": [
+   [
+    "raven",
+    "#21222e"
+   ],
+   [
+    "mountain ash",
+    "#a39e98"
+   ],
+   [
+    "pumpkin cord",
+    "#e07a2c"
+   ]
+  ],
+  "kit": "bare fists in his own form; as the winged raven beast, hooked black talons",
+  "variant": "winged raven beast",
+  "work": "Lore: a scribe who records travellers' reports and checks them against the old road chronicles",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "transform": "a powerful, upright raven beast with glossy blue-black feathers, a strong dark beak, red-brown eyes, hooked talons and broad black wings folded close behind him, the ash mantle and orange cords stretched over his feathered chest"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Korean panther-shifter tracker",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Korean tracker who slips into a black panther's shape without hurrying a single step.",
+  "personality": "relaxed, confident, observant, quiet",
+  "expression": "half-lidded, calm, the corner of the mouth slightly lifted",
+  "face": "a Korean face, light tan skin, a long oval shape with a clean strong jawline, cool green eyes under heavy relaxed lids, straight dark brows, a smooth straight nose and full lips; short slick black hair combed back with one loose forelock over the brow, clean-shaven",
+  "body": "hunk",
+  "bodyText": "sleek and athletic, light tan skin over a full firm chest, defined abs, rounded shoulders, a trim waist and powerful thighs",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "a plum-black silk wrap top woven with a small emerald leaf pattern, bound close over chest and arms with a narrow open V at the collar, a dusty-gold silk sash knotted at the hip, close plum-black trousers fitted down the whole leg, and soft black hide ankle boots with emerald lacing",
+  "palette": [
+   [
+    "panther plum-black",
+    "#2a2130"
+   ],
+   [
+    "emerald glint",
+    "#1fae7c"
+   ],
+   [
+    "dusty gold",
+    "#b99a58"
+   ]
+  ],
+  "kit": "bare hands in his own form; as the black panther beast, short silent claws",
+  "variant": "black panther beast",
+  "work": "Survival: a hunter who tracks game for the camp and brings in meat and hides",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "catfolk",
+  "transform": "a sleek, muscular, upright black panther beast with short glossy fur, faint plum rosettes, cool green eyes, rounded ears, a long smooth tail and silent curved claws, the patterned wrap top and gold sash stretched close over his body"
+ }
+]

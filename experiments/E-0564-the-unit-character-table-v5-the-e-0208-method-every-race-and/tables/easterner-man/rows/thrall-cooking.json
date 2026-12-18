@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Chinese duck-roaster thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A contented Chinese duck roaster who loves his warm kitchen and gladly feeds everyone twice.",
+  "personality": "contented, generous, warm, hearty",
+  "expression": "a broad, satisfied smile with merry crinkled eyes",
+  "face": "a Chinese face with fair rosy skin, full round cheeks, a short soft nose, a small cleft in the chin, thick arched brows, merry dark eyes, black hair pulled up into a small round bun",
+  "body": "chubby",
+  "bodyText": "a big soft belly, thick soft arms and rounded shoulders, little visible muscle, fair rosy skin",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "a worn plum-sauce-red crossover shirt with a cream collar band, faded and patched at the elbows, stretched tight round his belly, its sleeves pushed up his forearms, over snug roast-brown trousers with darned knees and flat cloth shoes",
+  "palette": [
+   [
+    "sauce red",
+    "#8f473f"
+   ],
+   [
+    "roast brown",
+    "#7d5637"
+   ],
+   [
+    "cream",
+    "#dccfae"
+   ]
+  ],
+  "kit": "a whole glossy roast duck hanging from an iron hook",
+  "variant": "hooked roast duck",
+  "work": "Cooking: roasts ducks and meats in the kitchen for the mess hall",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Content in slavery",
+  "before": "A duck roaster with a busy market shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt tied round his waist with one small blank wooden tag hanging at the side.",
+  "jobPiece": "a roast duck on an iron hook",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Korean ship-soldier thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A detached Korean former marine who fought for whichever captain paid and now boils rice without complaint.",
+  "personality": "detached, practical, unsentimental, quiet",
+  "expression": "a flat, indifferent stare with a closed mouth",
+  "face": "a Korean face with sun-browned skin, high flat cheekbones, a straight nose, a hard angular jaw, single-lidded flat black eyes, short rough black hair with an uneven fringe",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm muscular chest, strong veined forearms, sun-browned skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "shoulder armour over a padded jacket",
+  "clothes": "dented iron shoulder guards with rough rivets over a soot-grey padded jacket, salt-stained and split at the seams, its sleeves rolled above the elbows to bare his forearms, with a frayed cloth belt, loose patched brown trousers and worn straw sandals",
+  "palette": [
+   [
+    "soot grey",
+    "#5b5a5a"
+   ],
+   [
+    "dull iron",
+    "#8a8d90"
+   ],
+   [
+    "brown",
+    "#6a503b"
+   ]
+  ],
+  "kit": "a long wooden rice paddle",
+  "variant": "long rice paddle",
+  "work": "Cooking: boils the rice in the kitchen for the mess hall",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A hired ship soldier who served any paying captain",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and a broad rough hide collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long wooden rice paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Japanese eel-griller thrall",
+  "archetypeFamily": "showman",
+  "twist": "A flamboyant Japanese eel griller who turns every order into a grand performance.",
+  "personality": "flamboyant, confident, charming, proud",
+  "expression": "a dazzling grin with one brow raised",
+  "face": "a Japanese face with light tan skin, a slim high-bridged nose, a sharp handsome jaw, long upswept sparkling crimson-brown eyes, sleek brows, a high glossy black ponytail with red streaks, one pierced ear with a small plain ring",
+  "body": "hunk",
+  "bodyText": "a sculpted bare chest and clear abs, rounded shoulders, strong bare arms, light tan skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a sleeveless hip-length faded-orange coat with a worn river-blue wave pattern, its hem frayed, open to the waist over his bare chest and abs, belted with a twisted blue cloth, with cropped cream trousers scorched at the cuffs and wooden sandals",
+  "palette": [
+   [
+    "faded orange",
+    "#c57c48"
+   ],
+   [
+    "cream",
+    "#ddd0b0"
+   ],
+   [
+    "river blue",
+    "#4d6f86"
+   ]
+  ],
+  "kit": "a fan of glossy grilled eel skewers",
+  "variant": "grilled eel skewers",
+  "work": "Cooking: grills eel and river fish in the kitchen and serves it in the mess hall",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "An eel griller with a famous riverside stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron cuff on each wrist, the two separate, with no chain between them.",
+  "jobPiece": "a handful of grilled eel skewers",
+  "keepsake": "a small folding paper fan painted with river-blue waves"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Chinese army-cook thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Chinese army cook who stirs the great iron pans and never shows fatigue.",
+  "personality": "silent, tireless, disciplined, steady",
+  "expression": "a calm, unreadable face with a steady gaze",
+  "face": "a Chinese face with light tan skin, a broad strong nose, a heavy square jaw dark with stubble, straight thick brows, deep-set steady dark eyes, a black crew cut",
+  "body": "bara",
+  "bodyText": "massive shoulders, a thick heavy chest, sculpted abs, huge forearms, light tan skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long soot-brown sackcloth kitchen smock to the shins, tied at the side of the neck and straining across the shoulders, under a heavy dish-grey apron with dull-ochre patches, its sleeves bound close to the forearms with grey cloth strips, and wrapped cloth shoes",
+  "palette": [
+   [
+    "soot brown",
+    "#5d4c40"
+   ],
+   [
+    "dish grey",
+    "#94908a"
+   ],
+   [
+    "dull ochre",
+    "#a88849"
+   ]
+  ],
+  "kit": "a huge round-bottomed iron pan",
+  "variant": "great iron pan",
+  "work": "Cooking: fries and stews in the great pans of the kitchen for the mess hall",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "An army cook who fed a frontier garrison",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar round his neck, a thick rough iron cuff on each wrist with no chain between them, and an iron ring on one ankle with a heavy chain running from it to the iron ring of the stove.",
+  "jobPiece": "a huge iron pan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Korean kimchi-maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A bashful, giant Korean kimchi maker who packs the heavy jars and thanks everybody for helping.",
+  "personality": "bashful, gentle, grateful, obliging",
+  "expression": "a small shy smile with a faint blush",
+  "face": "a Korean face with fair skin, full round cheeks with a faint blush, a broad soft nose, a strong wide adult jaw, soft straight brows, shy brown eyes, a curly chestnut mop of hair over his forehead",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest, thick arms and a wide back, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a salt-bleached off-white hemp shirt with its sleeves torn off, the neck slashed to the navel and showing his heavy chest and the top of his belly, a wide grey cloth wrap round the waist, soft grey trousers patched at the knees and gathered at the ankles, and bare feet",
+  "palette": [
+   [
+    "salt white",
+    "#cfc9ba"
+   ],
+   [
+    "soft grey",
+    "#878783"
+   ],
+   [
+    "pepper red",
+    "#a6493a"
+   ]
+  ],
+  "kit": "a big brown-glazed clay jar with a cloth-tied lid",
+  "variant": "big kimchi jar",
+  "work": "Cooking: salts cabbage and packs the kimchi jars in the kitchen",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "A village kimchi maker who supplied every household",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a big clay kimchi jar",
+  "keepsake": "a small red pepper charm of knotted cloth"
+ }
+]

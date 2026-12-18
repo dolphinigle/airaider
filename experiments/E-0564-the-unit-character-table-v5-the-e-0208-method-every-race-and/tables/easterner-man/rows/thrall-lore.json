@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Korean adventure-novelist thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excitable Korean adventure-novel writer who fills every scrap of paper with his heroes.",
+  "personality": "excitable, imaginative, single-minded, friendly",
+  "expression": "a wide, eager grin with a bright, fixated stare",
+  "face": "a Korean face, a young adult man with fair skin, a slim jaw, high flat cheekbones and a straight narrow nose; messy mint-green hair tied in a short stub at the back, loose strands round the ears; shining brown single-lidded eyes; a smudge of black ink on one cheek",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a narrow waist, light clear muscle and fair skin on the neck and hands, ink-stained fingertips",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced story hero's tunic with fitted hose",
+  "clothes": "a faded sky-blue and white story hero's tunic, patched at the elbows and laced close down the front and both sides, long tight sleeves, a short worn white shoulder cape with a frayed edge, ink-dark fitted hose with a darned knee, narrow scuffed hide boots to the calf",
+  "palette": [
+   [
+    "faded sky",
+    "#7f9fc0"
+   ],
+   [
+    "worn white",
+    "#dcd9ce"
+   ],
+   [
+    "ink",
+    "#35394a"
+   ]
+  ],
+  "kit": "a thick, dog-eared paper manuscript tied with string, small ink drawings of sword heroes on its cover",
+  "variant": "thick manuscript",
+  "work": "Lore: scribe, copying books and tales for the library",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Obsessive",
+  "before": "A writer of adventure novels sold at market stalls",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round his left wrist.",
+  "jobPiece": "a thick paper manuscript tied with string",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Japanese map-copyist thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise Japanese map copyist who redraws every crooked line until it is right.",
+  "personality": "precise, diligent, serious, patient",
+  "expression": "a focused, level look with lips pressed together",
+  "face": "a Japanese face, a grown man with light skin, a broad clean-shaven square jaw, a straight high-bridged nose and low, even brows; short black hair with an exact side parting; focused dark blue eyes",
+  "body": "bara",
+  "bodyText": "massive, broad-shouldered build with a thick chest, sculpted abs and heavy forearms, light skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a clean grey-brown hemp tunic worn thin and snug over the chest and shoulders, its sleeves bound flat to the forearms with off-white cloth tapes, a faded map-blue cloth belt tied in a flat square knot, straight close grey-brown trousers with one neat patch, plain straw sandals",
+  "palette": [
+   [
+    "grey-brown",
+    "#8d8072"
+   ],
+   [
+    "tape white",
+    "#d4cfc2"
+   ],
+   [
+    "map blue",
+    "#56718a"
+   ]
+  ],
+  "kit": "a large unrolled sheet of blank map paper with curled corners, and a small brass drawing compass",
+  "variant": "blank map sheet",
+  "work": "Lore: scribe, copying worn maps for the archive",
+  "heritage": "japanese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A map copyist in a harbour survey office",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "He wears a thin hammered iron collar, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "an unrolled sheet of blank map paper",
+  "keepsake": "a small brass drawing compass hanging from his belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Chinese history-teacher thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise old Chinese history teacher who answers every question with patience and a smile.",
+  "personality": "wise, patient, kind, serene",
+  "expression": "a soft, knowing smile with warm eyes",
+  "face": "a Chinese face, a handsome older man with fair, finely lined skin, high cheekbones, a long straight nose and laugh lines at the eyes; grey hair in a soft bun wrapped in plum cloth, a long neat grey beard and slim moustache; twinkling brown eyes under silver brows",
+  "body": "mature",
+  "bodyText": "upright, well-kept older build with square shoulders, a firm chest and strong, fine hands, fair lined skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered scholar's gown",
+  "clothes": "a floor-length faded lake-blue scholar's gown crossed over two mist-grey under-robes, wide sleeves mended with small careful stitches, a long plum sash with frayed ends, worn flat cloth shoes",
+  "palette": [
+   [
+    "lake blue",
+    "#6f8ea0"
+   ],
+   [
+    "mist",
+    "#c4c8c4"
+   ],
+   [
+    "plum",
+    "#77566c"
+   ]
+  ],
+  "kit": "a half-rolled scroll of plain bamboo slips bound with cord",
+  "variant": "bamboo-slip scroll",
+  "work": "Lore: curator, caring for the old scrolls and explaining them to visitors",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Serene",
+  "before": "A history teacher at a provincial academy",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a half-rolled scroll of plain bamboo slips",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Korean wine-house keeper thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A smooth Korean wine-house keeper who pours slowly, listens well and charms every customer.",
+  "personality": "smooth, relaxed, attentive, confident",
+  "expression": "a slow half-smile with a warm, steady gaze",
+  "face": "a Korean face, a grown man with light tan skin, a defined jaw, a straight nose and full lips; wavy burgundy hair falling over one eye and brushing the collar; smoky dark single-lidded eyes; one ear pierced with a small dark ring",
+  "body": "hunk",
+  "bodyText": "athletic, muscular build with a full chest, a trim waist and veined forearms, light tan skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted shirt and slim trousers",
+  "clothes": "a faded forest-black crossover shirt pulled tight over the chest and upper arms, a worn rice-white inner collar at the neck, sleeves rolled above the elbows, a narrow black cloth belt, slim wine-red trousers faded at the knees, scuffed black ankle boots",
+  "palette": [
+   [
+    "forest black",
+    "#353f3b"
+   ],
+   [
+    "wine",
+    "#74404a"
+   ],
+   [
+    "rice white",
+    "#d9d3c3"
+   ]
+  ],
+  "kit": "a slender white porcelain wine bottle with no label",
+  "variant": "porcelain wine bottle",
+  "work": "Lore: barkeep, pouring wine and trading news and stories with the guests",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "The keeper of a popular riverside wine house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff sits on each bare wrist, the two joined by a slack chain, and a flat rough-hide collar tied at the back with cord circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a slender white porcelain wine bottle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Japanese village-scribe thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A nervous Japanese village scribe who reads old letters aloud and flinches when called.",
+  "personality": "nervous, gentle, careful, dutiful",
+  "expression": "wide, worried eyes with a small uncertain mouth",
+  "face": "a Japanese face, a grown man with fair skin, a strong jaw, a soft straight nose and thick brows drawn up with worry; flat mousy-brown hair falling into his eyes; anxious grey-brown eyes",
+  "body": "hunk",
+  "bodyText": "strong, well-muscled build with broad shoulders and a solid chest, fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized pale-brown sackcloth robe to the shins, its patched hood lying down on the shoulders, loose sleeves with dull ink-stained cuffs, a faded moss-green cloth belt, a frayed hem, bare feet",
+  "palette": [
+   [
+    "pale brown",
+    "#b39c7d"
+   ],
+   [
+    "dull ink",
+    "#565663"
+   ],
+   [
+    "faded moss",
+    "#7c8060"
+   ]
+  ],
+  "kit": "a bundle of old folded letters tied with string, their outsides blank, and a worn writing brush",
+  "variant": "bundled old letters",
+  "work": "Lore: scribe, sorting old letters and reading them aloud for the household",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Fearful",
+  "before": "A village scribe who wrote letters for his neighbours",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough hemp rope binds each wrist with a slack length between them, and a second rope ties his ankles together with room for short steps.",
+  "jobPiece": "a bundle of old folded letters tied with string",
+  "keepsake": "a worn bamboo writing brush tucked in his belt"
+ }
+]

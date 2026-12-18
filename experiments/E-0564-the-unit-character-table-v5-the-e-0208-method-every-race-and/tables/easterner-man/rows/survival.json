@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Japanese boar-hide trapper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Japanese trapper who takes the surest shot and leaves nothing of the animal behind.",
+  "personality": "hard, practical, patient, unsentimental",
+  "expression": "cold, measuring stare, mouth set flat",
+  "face": "a Japanese face with light tan skin, a long straight nose, sharp high cheekbones and a lean hard jaw; narrow single-lidded cold brown eyes under straight black brows; black shoulder-length hair tied back roughly, a few strands loose at the temples",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular build with a firm chest, defined abs and strong corded forearms, light tan skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered hide armour",
+  "clothes": "a fitted ochre boar-hide chest guard laced at the sides over a sleeveless pale sage undershirt, one dark iron shoulder cap on the left, the right arm bare to a hide bracer, a wide gore-red belt with a boar-tusk buckle, close ochre hide trousers, shins bound in pale sage cloth over sturdy boots",
+  "palette": [
+   [
+    "ochre hide",
+    "#a9782e"
+   ],
+   [
+    "gore red",
+    "#8c1d24"
+   ],
+   [
+    "pale sage",
+    "#b9cbaa"
+   ]
+  ],
+  "kit": "coiled snare wires on an iron ring and a broad skinning knife in a red-corded sheath",
+  "variant": "wire snares",
+  "work": "Survival: traps game and dresses the hides and meat for the hunting lodge",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Korean bear hunter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thundering Korean bear hunter who sleeps in the snow and cooks for anybody who visits.",
+  "personality": "loud, fearless, generous, hot-tempered",
+  "expression": "wide, fierce grin with bared teeth",
+  "face": "a Korean face with light tan skin, broad high cheekbones, a strong wide nose and a heavy jaw; fierce amber single-lidded eyes under thick black brows; long wild black hair past the shoulders and a bushy black beard; three healed bear claw marks cut across the right cheek",
+  "body": "bara",
+  "bodyText": "massive sculpted build with huge pecs, carved abs, thick arms and a wide back, light tan skin",
+  "mark": "face scar: three bear claw marks across the cheek",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a shoulder pelt and breeches",
+  "clothes": "a thick bear-brown fur pelt over both shoulders fastened with a berry-red cord, chest and abs bare, glacier-aqua wool wraps from wrist to elbow, a carved bone belt with nothing hanging from it, tight bear-brown hide breeches, fur-topped boots cross-laced in berry red",
+  "lowerGarment": "tight bear-brown hide breeches",
+  "palette": [
+   [
+    "bear brown",
+    "#6b4226"
+   ],
+   [
+    "glacier aqua",
+    "#7fd4e0"
+   ],
+   [
+    "berry",
+    "#c22463"
+   ]
+  ],
+  "kit": "a heavy boar spear with a broad crossbarred iron head, and a pair of iron-jawed fur traps on a short chain",
+  "variant": "heavy boar spear",
+  "work": "Survival: hunts bear and big game for the company's meat and winter furs",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Chinese cliff herb picker",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender Chinese herb picker who climbs the high cliffs and thanks every plant he takes.",
+  "personality": "tender, grateful, patient, brave",
+  "expression": "soft, open smile with a faint blush",
+  "face": "a Chinese face with light tan skin, full cheeks over a square adult jaw, a soft rounded nose and full lips; gentle round brown eyes under thick soft brows; dark brown short thick hair pushing out from under a mist-grey headcloth, clean-shaven",
+  "body": "bara",
+  "bodyText": "big climber's build with heavy round shoulders, a deep chest, sculpted abs and powerful thighs, light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug jacket straining over the chest and arms",
+  "clothes": "a snug mountain-green crossover climbing jacket with mist-grey patches, stretched over the chest and upper arms, a woven straw pad on one shoulder, a wildflower-purple cloth belt, close mist-grey trousers under fitted green leg wraps, soft rope-soled climbing shoes",
+  "palette": [
+   [
+    "mountain green",
+    "#4f8a5a"
+   ],
+   [
+    "mist",
+    "#cfd9d6"
+   ],
+   [
+    "wildflower",
+    "#a46fd0"
+   ]
+  ],
+  "kit": "a small curved herb sickle and a tall woven back basket full of fresh roots, leaves and purple flowers",
+  "variant": "herb sickle",
+  "work": "Survival: gathers wild medicinal herbs for the infirmary and the alchemist",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Japanese snow-country hunter",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A lone old Japanese hunter who left the wars behind and still sleeps lightly.",
+  "personality": "solitary, watchful, quiet, gentle underneath",
+  "expression": "tired, far-off gaze, lips closed",
+  "face": "a Japanese face with weathered light tan skin, a high-bridged nose, hollow cheeks and handsome lines at the eyes and mouth; deep-set far-off grey eyes under heavy dark grey brows; long grey hair tied low at the nape, short grey stubble along a firm jaw",
+  "body": "mature",
+  "bodyText": "tall, seasoned older man's build, still broad in the shoulder and firm in the chest, with sinewy archer's arms, weathered light tan skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "straw cape over layered kimono",
+  "clothes": "a long shaggy straw snow cape falling to the knees, over a layered winter-navy kimono with an ash-rose under-collar, a plain ash-rose sash, loose navy trousers gathered at the calf, straw-bound fur boots, fingerless navy hand covers",
+  "palette": [
+   [
+    "straw",
+    "#cdb277"
+   ],
+   [
+    "winter navy",
+    "#2b3650"
+   ],
+   [
+    "ash rose",
+    "#a9817c"
+   ]
+  ],
+  "kit": "a plain dark wooden hunting bow, a small hide quiver of grey-feathered arrows and a bundle of cord snares for snow hares",
+  "variant": "hunting bow",
+  "work": "Survival: hunts snow hare and winter game for the camp's stores",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Korean pearl diver",
+  "archetypeFamily": "genki",
+  "twist": "A bright Korean pearl diver who shouts from the waves and always surfaces with a grin.",
+  "personality": "bright, loud, tireless, friendly",
+  "expression": "huge, open-mouthed grin, eyes sparkling",
+  "face": "a Korean face with sun-warmed light tan skin, smooth high cheekbones, a straight nose with a rounded tip and a clean-cut jaw; sparkling dark brown monolid eyes under lively brows; teal-black short hair, wet-looking and pushed up off the forehead in loose spikes, clean-shaven",
+  "body": "hunk",
+  "bodyText": "swimmer's muscular build with wide shoulders, a smoothly cut chest and abs, a trim waist and strong calves, light tan skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a thin surf-white diving shirt hanging fully open over the bare chest and abs, sleeves rolled above the elbow, a starfish-orange netted belt, short deep-aqua wrapped trousers ending above the knee, bare shins, a cord necklace with a single pearl, light rope sandals",
+  "palette": [
+   [
+    "surf white",
+    "#f2f7f5"
+   ],
+   [
+    "deep aqua",
+    "#087f93"
+   ],
+   [
+    "starfish orange",
+    "#f58a4b"
+   ]
+  ],
+  "kit": "a round net bag of oysters with a gourd float, and a short flat iron prying hook",
+  "variant": "prying hook",
+  "work": "Survival: dives for pearls, oysters and other shellfish for the kitchen and the trader",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "southern"
+ }
+]

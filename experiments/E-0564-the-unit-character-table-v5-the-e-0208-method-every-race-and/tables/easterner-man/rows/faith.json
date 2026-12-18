@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Chinese wandering beggar-priest",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Chinese wandering priest who drinks, mocks rich temples and blesses beggars for free.",
+  "personality": "scornful, blunt, irreverent, generous to the poor",
+  "expression": "a crooked, mocking half-grin with one brow raised",
+  "face": "a Chinese face with light tan skin, high wide cheekbones, a slightly crooked strong nose, single-lidded mocking brown eyes under slanted thick brows, dark stubble on a lean jaw, unkempt black hair half knotted on top with loose strands falling to the neck",
+  "body": "hunk",
+  "bodyText": "tall, rangy hunk build with broad shoulders, a firm chest and hard forearms, light tan skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wide-sleeved patched robe",
+  "clothes": "a loose, calf-length patched moss-green temple robe with very wide sleeves and big faded-rose cloth patches, crossed carelessly at the collar over a night-blue under-robe, a knotted night-blue cloth sash, baggy night-blue trousers and worn straw sandals; only his neck, collarbones and forearms show",
+  "palette": [
+   [
+    "patched moss",
+    "#7b8a3a"
+   ],
+   [
+    "faded rose",
+    "#d48a9a"
+   ],
+   [
+    "night blue",
+    "#26305e"
+   ]
+  ],
+  "kit": "a large wine gourd on a faded-rose cord and a chipped wooden blessing bowl that glows with soft warm light",
+  "variant": "wine-gourd blessings",
+  "work": "Roguery: entertains the Salon's guests as a sharp-tongued courtier, pouring wine and charming them with frank talk",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Japanese candle-bearing pilgrim",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre Japanese, once a soldier, who lights a candle for each comrade and walks on.",
+  "personality": "sombre, faithful, quiet, kind",
+  "expression": "a grave, distant look with softly lowered eyes",
+  "face": "a Japanese face with light tan skin, a long oval shape, a straight narrow nose, deep-set grieving dark brown eyes with faint shadows beneath, straight low brows, a clean-shaven firm jaw, short black hair growing out unevenly over the ears and brow",
+  "body": "hunk",
+  "bodyText": "a trim soldier's hunk build with square shoulders, a solid chest and strong hands, light tan skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered pilgrim's robe",
+  "clothes": "a straight, ankle-length sea-grey pilgrim's robe neatly crossed at the chest, a long dark violet stole with candle-gold edging hanging from both shoulders, a flat dark violet sash, sea-grey cloth wraps on the forearms and shins, and simple split-toed boots; covered from collar to ankle",
+  "palette": [
+   [
+    "pilgrim sea-grey",
+    "#5e9a94"
+   ],
+   [
+    "candle gold",
+    "#f7c65a"
+   ],
+   [
+    "mourning violet",
+    "#473463"
+   ]
+  ],
+  "kit": "a plain shoulder-high wooden staff with a small candle lantern at its top, and a cloth satchel of beeswax candles whose flames burn bright gold",
+  "variant": "candle-flame prayers",
+  "work": "Doctor: tends the wounded in the infirmary, changing dressings and sitting with the gravely ill",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Korean golden shrine guardian",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Korean temple guardian who swore his shield to one small shrine and never left.",
+  "personality": "devoted, steadfast, humble, protective",
+  "expression": "a firm, calm gaze with a faint reassuring smile",
+  "face": "a Korean face with light tan skin, a broad square shape, a wide jaw, a straight broad-bridged nose, firm brown single-lidded eyes under heavy level brows, a strong, neatly shaped black beard, black hair bound in a tight braided knot at the back of the crown",
+  "body": "bara",
+  "bodyText": "a massive bara build with huge shoulders, a heavy chest, sculpted abs and thick arms, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale cuirass",
+  "clothes": "a sleeveless bright sun-gold cuirass of large overlapping dragon-like scales moulded to his chest, a thick bronze neck ring, a sleeveless jade-green under-tunic falling to mid-thigh in pleats, a wide bright lotus-pink waist cord, gold-scaled forearm guards, jade trousers and bronze-capped boots; his big upper arms are bare",
+  "palette": [
+   [
+    "bright sun gold",
+    "#f2c230"
+   ],
+   [
+    "vow jade",
+    "#1f8f5f"
+   ],
+   [
+    "bright lotus pink",
+    "#f08fb5"
+   ]
+  ],
+  "kit": "a great round bronze-rimmed shield with a raised lotus boss, tied with a bright lotus-pink oath cord and ringed by a pale golden ward of prayer",
+  "variant": "oath-bound shield",
+  "work": "Crafting: planes planks and joins sturdy wooden doors, benches and chests in the workshop",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Chinese veiled night oracle",
+  "archetypeFamily": "masked mystery",
+  "twist": "A veiled Chinese oracle who answers one prayer each night and never shows his face.",
+  "personality": "mysterious, serene, soft-spoken, perceptive",
+  "expression": "a faint, unreadable smile beneath the veil",
+  "face": "a Chinese face with fair, smooth skin, the eyes and brows wholly hidden behind an embroidered magenta silk veil, below it the tip of a fine straight nose, shapely lips and a slender, clean-shaven pointed jaw, very long straight black hair falling past the hips and loosely tied near the end with a gold cord",
+  "body": "slender",
+  "bodyText": "a tall-looking slender build with a long neck, narrow waist, light lean muscle and elegant hands, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk coat-dress",
+  "clothes": "a long pale aqua silk coat-dress cut close from its high collar to the hips, closed by a single row of small incense-gold knotted buttons, with tight sleeves to the knuckles and side slits to mid-thigh over close pale aqua trousers, a narrow incense-gold waist cord, soft gold-trimmed slippers, and an embroidered magenta silk veil tied across the eyes; the cloth follows his slim chest and waist",
+  "palette": [
+   [
+    "oracle aqua",
+    "#b6e6ea"
+   ],
+   [
+    "veil magenta",
+    "#a8307e"
+   ],
+   [
+    "incense gold",
+    "#d8b05a"
+   ]
+  ],
+  "kit": "a small gold hand bell with a magenta tassel, its chime spreading in faint rings of aqua light",
+  "variant": "whispered bell prayers",
+  "work": "Lore: works as a curator, sorting and preserving old relics and scrolls in the archive",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

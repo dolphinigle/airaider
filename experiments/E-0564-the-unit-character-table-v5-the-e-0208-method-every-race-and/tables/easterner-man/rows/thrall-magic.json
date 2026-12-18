@@ -1,0 +1,244 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Korean quarry-clan wrestler thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage Korean quarry-clan wrestler who tears stones from the arena floor with earth magic.",
+  "personality": "savage, proud, fearless, quick to anger",
+  "expression": "a wide, snarling grin with a gold fang and burning eyes",
+  "face": "a Korean face with tanned skin, high wide cheekbones, a strong flat-bridged nose and single-lidded savage yellow eyes; shaved head, thick red brows, a heavy red beard, one gold upper fang",
+  "body": "bara",
+  "bodyText": "towering bara build, tanned skin dusted with pale stone powder, massive chest, sculpted abs, huge shoulders and wrestler's thighs",
+  "mark": "fang: one gold upper fang",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "tight torn canvas-tan wrestling trunks frayed at the thighs, a thick dark-earth rope belt with nothing hanging from it, dusty cliff-grey cloth strips bound round both hands, chest, legs and feet bare",
+  "palette": [
+   [
+    "canvas tan",
+    "#ad8a58"
+   ],
+   [
+    "dark earth",
+    "#4c3a2e"
+   ],
+   [
+    "cliff grey",
+    "#8d8a84"
+   ]
+  ],
+  "kit": "earth magic: one jagged grey rock floating near his hand, small stone chips circling it",
+  "variant": "earth, floating rock",
+  "work": "Magic: gladiator, earth magic bouts and drills for the arena",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Violent",
+  "before": "A quarry-clan wrestler who raided the lowland forts",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden wrist stock holds both wrists in front of his bare chest, a broad rough iron collar sits round his neck, its front smooth and plain all the way round, and an iron ring on one ankle is chained to a heavy iron ball.",
+  "jobPiece": "floating jagged rock",
+  "keepsake": "",
+  "lowerGarment": "tight torn canvas-tan wrestling trunks frayed at the thighs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Japanese paper-mage thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A quiet, masked Japanese paper mage, trained to obey, whose white birds fly on command.",
+  "personality": "quiet, obedient, distant, graceful",
+  "expression": "calm and blank above the mask, with a faraway stare",
+  "face": "a Japanese adult man's face with very pale skin, a fine straight nose bridge, long-lashed vacant pale-red eyes and slim white brows; straight white hair to the shoulders; a blank pale cloth half-mask over the nose and mouth",
+  "body": "slender",
+  "bodyText": "tall-looking slender build, very pale skin, long neck, narrow waist, light lean muscle and long elegant hands",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a clean, thin-worn paper-white sleeveless tunic wrapped close from ribs to hips with flat grey cloth bands, matching bands wound up both forearms, narrow grey patched trousers, a faint-red stitched hem, a blank paper-white cloth half-mask, pale shoulders showing",
+  "palette": [
+   [
+    "paper white",
+    "#dedad0"
+   ],
+   [
+    "band grey",
+    "#8f9094"
+   ],
+   [
+    "faint red",
+    "#a7625c"
+   ]
+  ],
+  "kit": "paper magic: a stack of blank folded paper birds, a few small ones hovering close by",
+  "variant": "paper, folded birds",
+  "work": "Magic: gladiator, paper magic bouts and drills for the arena",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Brainwashed",
+  "before": "A shrine paper folder whose past was taken away",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar tied with cord sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "stack of blank folded paper birds",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Chinese smoke-mage thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A hollow Chinese smoke mage who fights slowly and expects nothing from winning.",
+  "personality": "weary, bitter, silent, numb",
+  "expression": "a drained, empty stare with slack brows and a closed mouth",
+  "face": "a Chinese face with sallow light skin, a long straight nose, strong cheekbones over slightly hollow cheeks and empty brown eyes with tired shadows beneath; long uncombed black-grey hair falling past the shoulders, patchy dark stubble on a handsome jaw",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular hunk build gone a little lean, sallow light skin, strong collarbones and large tired hands",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a burnt-grey layered sackcloth gown to the ankles, crossed at the chest, with a smoke-grey under-layer showing at the ragged hem, long scorched trailing sleeves, a frayed dead-leaf-brown rope belt, bare feet",
+  "palette": [
+   [
+    "burnt grey",
+    "#6b6766"
+   ],
+   [
+    "smoke",
+    "#a5a2a0"
+   ],
+   [
+    "dead leaf",
+    "#8a6a4c"
+   ]
+  ],
+  "kit": "smoke magic: a small round bronze censer on a short cord, thick grey smoke curling from it",
+  "variant": "smoke, bronze censer",
+  "work": "Magic: gladiator, smoke magic bouts and drills for the arena",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Broken will",
+  "before": "A temple incense mage whose mountain hall burned down",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A hinged rough iron collar with one short length of chain hanging from its front sits round his neck, and both wrists are tied together with rope, a little slack between them.",
+  "jobPiece": "smoking bronze censer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Korean star-mage thrall",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Korean star mage who showers the arena with coloured sparks and bows deeply.",
+  "personality": "dazzling, vain, warm, theatrical",
+  "expression": "a brilliant stage smile with one raised brow",
+  "face": "a Korean face with fair clear skin, a slim high nose, a sharp jaw, full lips and glittering blue-violet eyes with a soft double lid; glossy two-tone hair swept off the brow, black on top over electric blue; pierced ears with small silver rings",
+  "body": "hunk",
+  "bodyText": "polished hunk build, fair skin, full firm chest, a bare defined stomach, a narrow waist and strong dancer's legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped stage jacket",
+  "clothes": "a faded star-indigo stage jacket cropped at the ribs, its embroidered spark-yellow stars half unpicked, collar worn and one cuff torn, open at the throat, bare middle, tight dull-silver wool trousers patched at one knee, a narrow indigo cloth belt with nothing hanging from it, scuffed soft boots",
+  "palette": [
+   [
+    "star indigo",
+    "#454a80"
+   ],
+   [
+    "dull silver",
+    "#a9abb2"
+   ],
+   [
+    "spark yellow",
+    "#d0b04f"
+   ]
+  ],
+  "kit": "star magic: a short crystal-tipped wand trailing coloured sparks",
+  "variant": "starlight, crystal wand",
+  "work": "Magic: gladiator, star magic bouts and drills for the arena",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A star mage who performed at royal festivals",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "short crystal-tipped wand",
+  "keepsake": "a small silver star brooch on the jacket collar",
+  "lowerGarment": "tight dull-silver wool trousers patched at one knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Japanese court-sorcerer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A caustic Japanese court sorcerer who ridicules the nobles and shields weaker fighters with water.",
+  "personality": "caustic, clever, weary, secretly kind",
+  "expression": "a dry half-smile under heavy, mocking eyes",
+  "face": "a Japanese face with fair, finely lined skin, a high narrow nose, sharp cheekbones and mocking dark single-lidded eyes; iron-grey hair pinned up under a soft black cap, a few strands loose at the temples, a thin neat grey beard",
+  "body": "mature",
+  "bodyText": "trim, upright mature build, fair skin, straight shoulders, firm chest and lean, veined forearms",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "court robe",
+  "clothes": "a loose faded grey-lilac court robe with a round collar, its wide sleeves torn and tied back with water-blue cords, a pale patched under-robe at the neck, wide faded grey-lilac trousers with a muddied hem, a low soft black cloth cap, worn straw sandals",
+  "palette": [
+   [
+    "grey-lilac",
+    "#9a92a6"
+   ],
+   [
+    "cap black",
+    "#39383f"
+   ],
+   [
+    "water blue",
+    "#6c98ac"
+   ]
+  ],
+  "kit": "water magic: an open bottle gourd with a ribbon of clear water swirling from its mouth",
+  "variant": "water, bottle gourd",
+  "work": "Magic: gladiator, water magic bouts and drills for the arena",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A court sorcerer who mocked the wrong minister",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff sits on each wrist, the two joined by a short chain, and both ankles are tied with rope, a little slack between them.",
+  "jobPiece": "gourd of swirling water",
+  "keepsake": ""
+ }
+]

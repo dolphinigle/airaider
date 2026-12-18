@@ -1,0 +1,203 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Korean siege-tunnel veteran miner",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Korean who survived a siege tunnel and now checks every beam before his crew enters.",
+  "personality": "grave, watchful, responsible, quiet",
+  "expression": "sombre, steady gaze with a slightly furrowed brow",
+  "face": "a Korean face with fair skin, a long strong jaw, high flat cheekbones and a straight nose; single-lidded, shadowed brown eyes under heavy straight brows; black hair streaked with grey, tied low at the nape with a few loose strands at the temples; clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall muscular build with broad square shoulders, a firm full chest and a trim waist, fair skin on his neck, chest and strong forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail with riveted shoulder plates",
+  "clothes": "old blackened mail shirt to the hips with riveted dark iron shoulder plates and a thick grey fur collar, frost-blue quilted sleeves pushed up to bare the forearms, a burnt-orange wool sash under a plain belt, straight charcoal wool trousers and heavy hide boots",
+  "palette": [
+   [
+    "blackened mail",
+    "#3a3f48"
+   ],
+   [
+    "frost blue",
+    "#a9cbe6"
+   ],
+   [
+    "burnt orange",
+    "#c25a1e"
+   ]
+  ],
+  "kit": "a short iron pick and a square-headed wooden prop hammer",
+  "variant": "short pick, prop hammer",
+  "work": "Mining: digs coal and sets the timber props that hold the tunnels",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Chinese opal gambler",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering Chinese opal gambler who stakes his wages on uncut stones and digs the riskiest ledges.",
+  "personality": "cocky, daring, charming, reckless",
+  "expression": "a lopsided, daring smirk with one brow raised",
+  "face": "a Chinese face with light tan skin, a sharp jaw, a high-bridged nose and full lips; narrow, upturned amber eyes under angled dark brows; sun-bleached brown hair, messy and swept up on top over a short dark undercut; a small opal stud in one ear; clean-shaven",
+  "body": "hunk",
+  "bodyText": "athletic muscular build with a defined bare chest, clear abs and strong rounded shoulders, warm light tan skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with cropped trousers",
+  "clothes": "bare chest crossed by one slanting hot-pink cloth belt lined with small gem pouches, wide opal-teal armbands on both upper arms, fitted cropped sand cotton trousers with a plain flat waistband, bare calves and flat rope-soled sandals",
+  "palette": [
+   [
+    "sand",
+    "#dcb578"
+   ],
+   [
+    "opal teal",
+    "#3fb6a8"
+   ],
+   [
+    "hot pink",
+    "#e0457b"
+   ]
+  ],
+  "kit": "a short-handled steel hand pick and a round wooden gem sieve with a few raw opals",
+  "variant": "hand pick, gem sieve",
+  "work": "Mining: digs out raw opals and sieves them from the broken rock",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern",
+  "lowerGarment": "fitted cropped sand cotton trousers with a plain flat waistband"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Japanese coal hauler",
+  "archetypeFamily": "nice guy",
+  "twist": "A warm-hearted Japanese coal hauler who shares his lunch and takes the heaviest cart himself.",
+  "personality": "warm, generous, dependable, good-humoured",
+  "expression": "a broad, kind smile with crinkled eyes",
+  "face": "a Japanese face with light tan skin, a broad friendly shape, full cheeks and a wide soft nose; kind brown eyes under thick rounded brows; short fluffy black hair and a full, neatly kept black beard; a faint smudge of coal dust on one cheek",
+  "body": "bear",
+  "bodyText": "big, heavy-set strong build with a thick chest, a solid round belly and massive arms, light tan skin lightly dusted with coal",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bib-front work trousers over a bare torso",
+  "clothes": "heavy coal-black canvas work trousers cut high over his round belly with a square bib front, held up by broad warm-orange shoulder straps with iron buckles, his arms, sides, shoulders and upper chest bare, big warm-orange knee patches, a white cotton towel round the neck, trouser legs rolled over split-toed work boots",
+  "palette": [
+   [
+    "coal",
+    "#2f2e33"
+   ],
+   [
+    "warm orange",
+    "#e8893a"
+   ],
+   [
+    "towel white",
+    "#f2efe6"
+   ]
+  ],
+  "kit": "a broad iron coal shovel and a small, sturdy wooden coal cart",
+  "variant": "coal shovel, cart",
+  "work": "Mining: shovels coal and hauls the loaded carts up from the seam",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Korean novice stone cutter",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager Korean novice stone cutter who asks good questions and swings harder every day.",
+  "personality": "eager, curious, hard-working, honest",
+  "expression": "bright, attentive eyes and a determined smile",
+  "face": "a Korean face with fair skin, a smooth square jaw, a straight, softly rounded nose and a light flush over the cheeks; round dark brown eyes under straight, thick brows; black hair in a short neat crop; clean-shaven, a handsome young adult man",
+  "body": "hunk",
+  "bodyText": "solid muscular build with a full chest, thick arms and powerful thighs, fair skin with a light flush at the neck and forearms",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-fitting knit pullover and tight breeches",
+  "clothes": "close ribbed wool-grey pullover stretched over the chest and arms, sleeves pushed to the elbow, a broad brown hide lifting belt, a coil of clay-pink rope slung crosswise over the torso, tight moss-teal canvas breeches with padded clay-pink knees, laced ankle boots",
+  "palette": [
+   [
+    "wool grey",
+    "#a3a1a6"
+   ],
+   [
+    "moss teal",
+    "#2f7468"
+   ],
+   [
+    "clay pink",
+    "#e29a8c"
+   ]
+  ],
+  "kit": "a new pickaxe with a pale ash-wood handle and a set of iron splitting wedges",
+  "variant": "pickaxe, splitting wedges",
+  "work": "Mining: splits and cuts building stone into blocks",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Chinese vein prospector",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-fingered Chinese prospector who always knows a hidden vein and a better buyer.",
+  "personality": "sly, clever, quick, persuasive",
+  "expression": "a thin, knowing smile with narrowed eyes",
+  "face": "a Chinese face with fair skin, a slim pointed chin, a fine narrow nose and high, sharp cheekbones; long, foxlike yellow-brown eyes under thin arched brows; dark green-black hair in a high tail that falls past the shoulders, with two thin strands framing the face; clean-shaven",
+  "body": "lean",
+  "bodyText": "lean, wiry build with tight defined muscle, a narrow waist and long agile arms, fair skin on the bare arms and collarbones",
+  "mark": "",
+  "heightCm": 171,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced scaled hide vest with close trousers",
+  "clothes": "sleeveless skintight hide vest covered in small bright-copper scales, laced down both sides with jade-mint cord, a low collar that shows the collarbones, bare arms with short bronze wrist guards, close night-blue trousers with small flat pouches strapped to one thigh, soft dark knee boots",
+  "palette": [
+   [
+    "bright copper",
+    "#d9793a"
+   ],
+   [
+    "night blue",
+    "#1c2a5e"
+   ],
+   [
+    "jade mint",
+    "#8fd8b4"
+   ]
+  ],
+  "kit": "a slim steel prospecting pick with a hinged folding handle and a small brass gem loupe",
+  "variant": "folding pick, loupe",
+  "work": "Mining: finds ore and gem veins and takes the first samples",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-1",
+  "name": "Chinese repeating-crossbow engineer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A clever Chinese engineer who built a repeating crossbow and takes notes after every shot.",
+  "personality": "clever, curious, precise, enthusiastic",
+  "expression": "bright, absorbed half-smile",
+  "face": "a handsome Chinese face with fair skin, a straight slim nose, high smooth cheekbones and a clean-shaven, well-cut jaw; quick brown single-lidded eyes behind round brass-rimmed lenses, straight black brows; black hair in a loose bun pinned with a wooden pencil, a few strands free at the temples",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled build with square shoulders, firm chest and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "engineer's workshop robe",
+  "clothes": "a roomy workshop-blue crossover robe to the knee with a chalk-yellow collar band, sleeves rolled above the elbow to show his forearms, a wide walnut leather belt with stitched tool pockets, loose walnut-brown trousers tied at the ankle and plain cloth boots",
+  "palette": [
+   [
+    "workshop blue",
+    "#4b7db8"
+   ],
+   [
+    "walnut",
+    "#6d462b"
+   ],
+   [
+    "chalk yellow",
+    "#f3e7a0"
+   ]
+  ],
+  "kit": "a lever-action repeating crossbow of polished walnut with a tall wooden bolt box on top, and a small blank-covered notebook on his belt",
+  "variant": "lever-action repeating crossbow",
+  "work": "Crafting: shapes planks, pulleys and wooden fittings in the workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-2",
+  "name": "Japanese crank-crossbow sergeant",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A world-weary Japanese sergeant who reloads without looking and never expects reinforcements.",
+  "personality": "weary, dry, steady, dependable",
+  "expression": "heavy-lidded, unimpressed stare",
+  "face": "a rugged Japanese face with light tan skin, a broad square jaw shadowed with black stubble, a strong straight nose and flat cheekbones; weary brown eyes with heavy lids under thick low brows; short rough black hair pushed up off the forehead",
+  "body": "bara",
+  "bodyText": "massive, powerful build with a thick neck, heavy chest, sculpted abs and huge arms, light tan skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "open infantry field coat",
+  "clothes": "a worn field-olive infantry coat hanging unbuttoned with its collar turned up, over a rusty-plum waistcoat stretched across his chest and an open-necked off-white shirt, two slack belt-white cross-belts sagging at the hip, worn olive-brown breeches and scuffed black knee boots",
+  "palette": [
+   [
+    "field olive",
+    "#6a6b3c"
+   ],
+   [
+    "belt white",
+    "#ded9c8"
+   ],
+   [
+    "rusty plum",
+    "#7e3d4d"
+   ]
+  ],
+  "kit": "a heavy crank crossbow with a thick steel bow and an iron winding handle, and a battered leather bolt case",
+  "variant": "heavy crank crossbow",
+  "work": "Mining: breaks and hauls stone with the quarry crew",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-3",
+  "name": "Korean carriage-guard crossbowman",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A warm, talkative Korean veteran groom who defends his noble house's horses and carriages with a crossbow.",
+  "personality": "warm, talkative, loyal, watchful",
+  "expression": "open, friendly smile with alert eyes",
+  "face": "a warm, manly Korean face with light tan skin, broad high cheekbones, a rounded strong chin and a straight full nose; alert brown eyes with smile lines at the corners, thick arched brows; a neat black moustache, and black hair drawn up smoothly into a warrior's knot tied with an apricot cord",
+  "body": "bara",
+  "bodyText": "broad, towering muscle with rounded shoulders, a deep chest, sculpted abs and thick thighs, light tan skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lacquered scale coat",
+  "clothes": "a glossy lacquer-plum scale coat belted at the waist and split for riding, with short scaled shoulder guards, warm-apricot padded sleeves under plum-lacquered forearm plates, a broad willow-green sash knotted behind, dark plum trousers and tall black riding boots",
+  "palette": [
+   [
+    "lacquer plum",
+    "#6b1f4e"
+   ],
+   [
+    "willow",
+    "#9cc46a"
+   ],
+   [
+    "warm apricot",
+    "#f4b070"
+   ]
+  ],
+  "kit": "a long stirrup crossbow with a dark lacquered stock and an iron foot loop, and a round-topped quiver of green-feathered bolts",
+  "variant": "carriage guard's stirrup crossbow",
+  "work": "Animal Handling: feeds, brushes and beds down the horses in the stable",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crossbow",
+  "job": "Crossbow (Ranged fighting style)",
+  "id": "crossbow-4",
+  "name": "Chinese caravan-guard crossbowman",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling Chinese caravan guard who insults his employers and takes the most dangerous watch.",
+  "personality": "grumpy, blunt, brave, secretly caring",
+  "expression": "sour scowl with one brow raised",
+  "face": "a rough, attractive Chinese face with light tan skin, full weathered cheeks, a broad blunt nose and a wide stubborn mouth; narrow dark brown eyes under bushy slanted brows; a rough short black beard, and coarse black hair pulled into a stubby tail at the back of the head",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick arms, light tan skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced hide vest over a tight shirt",
+  "clothes": "a thick buffalo-hide vest laced tight down the front over his round belly, with rows of iron studs and copper-capped shoulder seams, over a close-fitting desert-violet long-sleeved shirt strained at the arms, wide hide wrist guards, a heavy belt with a copper buckle, snug dark brown trousers and iron-toed boots",
+  "palette": [
+   [
+    "buffalo hide",
+    "#7a4b2e"
+   ],
+   [
+    "desert violet",
+    "#8c6f9e"
+   ],
+   [
+    "copper stud",
+    "#cf7f45"
+   ]
+  ],
+  "kit": "a short, stout double-string crossbow with a copper-bound stock, and a hide hip quiver of thick bolts",
+  "variant": "short double-string crossbow",
+  "work": "Negotiation: haggles over freight prices and supplies at the trading post",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "orcish"
+ }
+]

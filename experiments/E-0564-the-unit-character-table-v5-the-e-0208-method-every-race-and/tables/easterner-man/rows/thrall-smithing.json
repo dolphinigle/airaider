@@ -1,0 +1,243 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Chinese wok-smith thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud Chinese wok smith who hammers each pan by hand and loves honest work.",
+  "personality": "proud, hardworking, honest, good-humoured",
+  "expression": "a satisfied, closed-mouth smile",
+  "face": "a Chinese face with heat-tanned skin, a broad straight nose, full cheeks and a strong wide jaw; short dark hair under a knotted soot-grey headcloth; a short, square-cut black beard; satisfied brown eyes under thick straight brows",
+  "body": "bara",
+  "bodyText": "huge heat-tanned arms and shoulders, a deep chest, sculpted abs and a thick, firm waist",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a spark-burnt brick-brown sleeveless jerkin crossed over the chest and pulled snug by a wide tan hide belly wrap, close soot-grey trousers patched at the knees, a knotted soot-grey headcloth and worn straw sandals; his big arms are bare",
+  "palette": [
+   [
+    "brick brown",
+    "#8c5a48"
+   ],
+   [
+    "soot grey",
+    "#5f5f61"
+   ],
+   [
+    "hide tan",
+    "#a98860"
+   ]
+  ],
+  "kit": "an unfinished round iron pan, its surface still dimpled with hammer marks",
+  "variant": "unfinished iron pan",
+  "work": "Smithing: hammers iron pans and pots at the forge",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A wok smith with his own market-street workshop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "One broad, rough dark iron cuff on his left wrist and one plain iron ring on his right ankle, with no chain on either.",
+  "jobPiece": "an unfinished iron pan",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Korean anvil-striker thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast Korean anvil striker who keeps perfect rhythm through every long, hot shift.",
+  "personality": "steadfast, quiet, patient, dependable",
+  "expression": "calm and level, mouth set under his moustache",
+  "face": "a Korean face with light tan skin, high wide cheekbones, a broad flat-bridged nose and a heavy rounded jaw; black hair pulled into a small tight topknot; a thick black moustache over a clean-shaven chin; calm, single-lidded black eyes",
+  "body": "musclegut",
+  "bodyText": "massive light tan forearms and shoulders, a thick chest, and big muscles with a big round belly",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick grey-brown hemp smock to the knees, blotched with soot, its sleeves hacked off raggedly at the elbow, under a heavy dark brown hide apron that rounds over his belly, with loose ash-grey trousers and rough cloth-wrapped feet; his forearms are bare",
+  "palette": [
+   [
+    "soot hemp",
+    "#6d665d"
+   ],
+   [
+    "apron brown",
+    "#5b4232"
+   ],
+   [
+    "ash",
+    "#a4a098"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer with a heavy, worn iron head",
+  "variant": "long sledgehammer",
+  "work": "Smithing: strikes hot iron for the master smith at the forge",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "An anvil striker at a royal weapons foundry",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat collar of rough dark iron, its front smooth and plain all the way round, and an iron ring on each ankle joined by a short iron chain.",
+  "jobPiece": "a long sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Japanese sledge-smith thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A brooding Japanese sledge smith whose temper burns hotter than the furnace beside him.",
+  "personality": "brooding, hot-tempered, intense, stubborn",
+  "expression": "a low, smouldering glare with a clenched jaw",
+  "face": "a Japanese face with tanned skin, sharp cheekbones, a straight strong nose and a hard, clean-shaven jaw; thick dark red hair tied in a rough topknot with loose strands at the temples; smouldering orange eyes under heavy, slanted dark red brows",
+  "body": "bara",
+  "bodyText": "a towering tanned build with a broad bare chest, sculpted abs, thick corded arms and powerful thighs, streaked with soot and sweat",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "scorched rust-brown hide trunks cut short and fitted on the thighs, with a flat folded grey cloth waistband with nothing hanging from it, one burnt black cloth wrap on the right forearm and grey cloth foot wraps; his chest, belly and legs are bare",
+  "palette": [
+   [
+    "rust brown",
+    "#804e37"
+   ],
+   [
+    "scorch black",
+    "#37312f"
+   ],
+   [
+    "cloth grey",
+    "#98948c"
+   ]
+  ],
+  "kit": "long iron tongs gripping a bar of glowing orange iron",
+  "variant": "tongs and glowing iron",
+  "work": "Smithing: draws out heavy iron bars at the forge",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Menacing",
+  "before": "A sledge smith who wrecked his cruel employer's forge",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain looped round each shoulder and through each armpit, pulled tight against the muscle and crossing at an iron ring between his shoulder blades, with a hinged iron collar, plain at the front, and a thick iron cuff on each wrist, the cuffs not joined.",
+  "jobPiece": "glowing iron held in tongs",
+  "keepsake": "",
+  "lowerGarment": "scorched rust-brown hide trunks cut short and fitted on the thighs"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Chinese armour-smith thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring Chinese armour smith who copies his old forge master in every stroke.",
+  "personality": "admiring, loyal, eager, warm",
+  "expression": "a bright, open smile with shining eyes",
+  "face": "a handsome adult Chinese face with light skin, a slim high-bridged nose, a firm clean-shaven jaw and a dimple in one cheek; thick black hair swept up and back over a white cloth headband; adoring, bright brown eyes under lively arched brows",
+  "body": "hunk",
+  "bodyText": "a well-built, light-skinned body with broad shoulders, a firm chest, strong forearms and a trim waist",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate, home-made shoulder armour over a tunic",
+  "clothes": "two dented, self-made iron shoulder plates of slightly different shapes, tied on with crossed rope straps over a scorched, faded teal tunic with a side-fastened collar and sleeves rolled to the elbow, with thick dark teal trousers tucked into scuffed cloth boots and a white cloth headband",
+  "palette": [
+   [
+    "scorched teal",
+    "#4b7272"
+   ],
+   [
+    "dull iron",
+    "#888b8e"
+   ],
+   [
+    "rope",
+    "#ab9264"
+   ]
+  ],
+  "kit": "a half-riveted iron gauntlet with two finger plates still missing",
+  "variant": "half-riveted gauntlet",
+  "work": "Smithing: rivets and repairs armour in the armoury",
+  "heritage": "chinese",
+  "skin": "light",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "An armour smith's right hand in a garrison town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A flat collar of rough brown hide, its front smooth and plain all the way round.",
+  "jobPiece": "a half-riveted iron gauntlet",
+  "keepsake": "his old master's dull iron thumb ring on a thin cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Korean key-maker thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly Korean key maker who jokes with the guards and remembers every lock.",
+  "personality": "sly, charming, observant, patient",
+  "expression": "a crooked, knowing grin with narrowed eyes",
+  "face": "a Korean face with light tan skin, a narrow chin, high cheekbones and a slim straight nose; tousled black hair with one green streak falling across the forehead; foxy, upturned green eyes; three small iron rings in his left ear",
+  "body": "lean",
+  "bodyText": "a lithe light tan body with a bare, lightly muscled chest, flat defined abs, a narrow waist and quick, long-fingered hands",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "narrow bib apron over a bare torso",
+  "clothes": "a narrow, worn faded-mustard hide bib apron over his bare torso, hung from a neck strap and tied at the small of the back, scorched at the edges and ending at mid-thigh, his back, shoulders and flanks bare, a row of small stitched file pockets in dull green across the waist, slim patch-brown trousers mended with dull green squares and low scuffed cloth shoes",
+  "palette": [
+   [
+    "faded mustard",
+    "#b4933f"
+   ],
+   [
+    "patch brown",
+    "#735b48"
+   ],
+   [
+    "dull green",
+    "#5d7260"
+   ]
+  ],
+  "kit": "a slim iron hand file and a blank iron key",
+  "variant": "file and blank key",
+  "work": "Smithing: files keys and fits locks at the forge",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A key maker who sold copies to burglars",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a hand file and a blank key",
+  "keepsake": ""
+ }
+]

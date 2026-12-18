@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Japanese open-hand master",
+  "archetypeFamily": "ancient sage",
+  "twist": "A small-voiced old Japanese master who turns away any blow with two open hands.",
+  "personality": "wise, quiet, patient, modest, kind",
+  "expression": "a small, knowing smile",
+  "face": "a Japanese face, handsome and weathered, with light tan skin, a bare smooth crown, silver hair combed back at the sides, long silver brows, single-lidded bright dark brown eyes, high cheekbones, fine laugh lines and a clean-shaven firm jaw",
+  "body": "mature",
+  "bodyText": "a compact, straight-backed older build with firm chest and shoulders, corded forearms and strong hands, light tan skin",
+  "mark": "",
+  "heightCm": 169,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted training jacket",
+  "clothes": "close-fitting faded grey-white crossover training jacket, snug over the chest and upper arms with sleeves ending at mid-forearm, a worn black cloth belt knotted at the waist, trim moss-green trousers tied in below the knee, grey-white shin wraps and black split-toed shoes",
+  "palette": [
+   [
+    "faded grey-white",
+    "#d8d6cf"
+   ],
+   [
+    "belt black",
+    "#262424"
+   ],
+   [
+    "moss",
+    "#71804a"
+   ]
+  ],
+  "kit": "bare open hands, no weapon",
+  "variant": "open-hand throws",
+  "work": "Lore: copies and mends old scrolls as a scribe in the library",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Chinese drunken-fist brawler",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy Chinese brawler who sways like a drunk and is never where the punch lands.",
+  "personality": "lazy, easy-going, unbothered, sly, good-humoured",
+  "expression": "a sleepy, lopsided smile",
+  "face": "a Chinese face with light tan skin, messy black hair falling in loose strands from a half-undone knot, heavy-lidded sleepy brown eyes, straight thick brows, a high-bridged nose, a wide lazy mouth and dark stubble along a strong jaw",
+  "body": "hunk",
+  "bodyText": "a loose-limbed, muscular build with a broad chest, defined abs and rounded shoulders, warm light tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, off one shoulder",
+  "clothes": "rumpled yellow-green knot-buttoned jacket hanging open and slipped off one shoulder, baring the chest, abs and one arm, loose dusk-violet trousers sitting low on the hips and gathered at the ankles, a thick gourd-orange cord tied round the waist, flat black cloth shoes",
+  "palette": [
+   [
+    "rumpled lime",
+    "#a6b53a"
+   ],
+   [
+    "gourd orange",
+    "#d97a30"
+   ],
+   [
+    "dusk violet",
+    "#5a4a88"
+   ]
+  ],
+  "kit": "bare fists, a round orange wine gourd on a cord",
+  "variant": "drunken-fist boxing",
+  "work": "Cooking: minds the slow stew pots and dumpling steamers in the mess hall",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Korean dancing kick-fighter",
+  "archetypeFamily": "genki",
+  "twist": "A springy, laughing Korean kick-fighter who hops, spins and helps his opponents back up.",
+  "personality": "cheerful, energetic, friendly, fair, confident",
+  "expression": "a wide, open laugh",
+  "face": "a Korean adult face with fair skin, short fluffy light auburn hair lifted by a cherry-red headband, lively brown eyes with soft single lids, straight brows, a slim straight nose, a bright broad smile and a clean, defined jaw",
+  "body": "lean",
+  "bodyText": "a light, wiry grown man's build with long strong legs, a narrow waist, a flat toned stomach and lean shoulders, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "folk fighting suit",
+  "clothes": "loose clear-white crossover jacket with wide sleeves and broad cobalt-blue edging, tied at the chest with a cobalt ribbon, roomy white trousers bound at the ankles with cobalt ties, a cobalt cloth sash, a long cherry-red headband with trailing ends, soft white shoes",
+  "palette": [
+   [
+    "clear white",
+    "#f9f8f3"
+   ],
+   [
+    "bright cobalt",
+    "#1f58c8"
+   ],
+   [
+    "cherry red",
+    "#e23b48"
+   ]
+  ],
+  "kit": "bare hands and feet, no weapon",
+  "variant": "dancing high kicks",
+  "work": "Artistry: performs folk dances and tumbling tricks for the camp's evening shows",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Japanese sumo wrestler",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, gentle Japanese wrestler who bows low and sets his opponents down with care.",
+  "personality": "gentle, calm, respectful, steady, warm",
+  "expression": "a peaceful, soft smile",
+  "face": "a Japanese face with light tan skin, glossy oiled black hair drawn up into a neat folded topknot, calm brown eyes under thick level brows, a broad straight nose, full lips, a wide square jaw and a clean-shaven chin",
+  "body": "bara",
+  "bodyText": "a massive, towering build with a huge chest, sculpted abs, thick arms and powerful thighs, smooth-lit light tan skin over broad bare shoulders",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling loincloth",
+  "clothes": "bare chest, bare arms and bare thighs, a thick violet wrestling loincloth wound in broad flat folds round the waist and snug between the legs with nothing hanging from it, clay-brown cloth wraps on the wrists, salt-white wraps round the ankles, bare feet",
+  "palette": [
+   [
+    "wrestler's violet",
+    "#5b3b94"
+   ],
+   [
+    "clay ring",
+    "#c98f62"
+   ],
+   [
+    "salt white",
+    "#f3f1ec"
+   ]
+  ],
+  "kit": "bare open palms, no weapon",
+  "variant": "open-palm sumo throws",
+  "work": "Cooking: cooks great hotpots of meat and vegetables in the kitchen for the whole company",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "a thick violet wrestling loincloth wound in broad flat folds round the waist and snug between the legs with nothing hanging from it"
+ }
+]

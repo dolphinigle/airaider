@@ -1,0 +1,204 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Japanese cedar-log hauler",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Japanese who hauls great cedar logs and never sets one down before the yard.",
+  "personality": "silent, steady, tireless, dependable",
+  "expression": "calm, level stare, mouth closed",
+  "face": "a Japanese face with light tan skin, a heavy square jaw, a straight broad nose, single-lidded black eyes under thick straight brows, black hair cropped close all over",
+  "body": "bara",
+  "bodyText": "massive bara build, very broad shoulders, huge chest, sculpted abs, thick thighs, light tan skin all over",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "thick shoulder pads of coiled brass-yellow rope joined by a cord across the upper back, bare chest and arms, a snug deep plum cotton loincloth wound high on the hips, bare thighs, river-teal cloth wraps from knee to ankle, straw sandals",
+  "palette": [
+   [
+    "deep plum",
+    "#6b2148"
+   ],
+   [
+    "brass rope",
+    "#cda23c"
+   ],
+   [
+    "river teal",
+    "#2e8a86"
+   ]
+  ],
+  "kit": "a long-handled iron log hook and a coil of heavy hauling rope",
+  "variant": "log hook",
+  "work": "Athletics: hauls cedar logs to the Work Yard for sawing",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "a snug deep plum cotton loincloth wound high on the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Korean river-water runner",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Korean who runs water up from the river and races anyone willing to join.",
+  "personality": "cheerful, energetic, friendly, competitive",
+  "expression": "wide open grin, bright eyes",
+  "face": "a Korean face with light tan skin, high smooth cheekbones, a straight nose, a clean strong chin, bright amber eyes with a slight upward tilt, short windswept orange-brown hair blown off the forehead",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, firm chest, defined abs, strong runner's legs, light tan arms and chest",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "a light sleeveless lemon-yellow cotton tunic hanging open over a bare chest and abs, a wide coral-pink sash knotted at one hip, loose cobalt-blue trousers rolled to the knee, bare calves, flat rope sandals",
+  "palette": [
+   [
+    "lemon",
+    "#f5e04a"
+   ],
+   [
+    "cobalt",
+    "#2a55c8"
+   ],
+   [
+    "coral pink",
+    "#f58a86"
+   ]
+  ],
+  "kit": "a curved wooden shoulder yoke with two wooden water pails on ropes",
+  "variant": "water yoke",
+  "work": "Athletics: carries river water up to fill the Work Yard's barrels",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Chinese mountain-clan boulder lifter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A boisterous Chinese mountain clansman who lifts boulders for the wall and laughs at their weight.",
+  "personality": "boisterous, fearless, hearty, proud",
+  "expression": "a huge toothy laugh, fierce eyes",
+  "face": "a Chinese face with light tan skin, wide cheekbones, a broad strong nose, slanting thick brows, dark gold eyes, a wild black mane of hair past the shoulders, thick black sideburns down to the jaw, a bare chin",
+  "body": "bara",
+  "bodyText": "towering bara build, enormous shoulders and arms, deep chest, hard sculpted abs, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short breeches, war-gear strap",
+  "clothes": "a broad hide shoulder strap with riveted iron plates and grey boar-fur edging crossing a bare chest, turquoise cloth wraps on both forearms, a wide belt with a boar-tusk buckle and nothing hanging from it, short fitted oxblood hide breeches ending at mid-thigh, bare legs, grey boar-fur boots",
+  "palette": [
+   [
+    "oxblood",
+    "#6a1a24"
+   ],
+   [
+    "turquoise",
+    "#3fb8b0"
+   ],
+   [
+    "boar grey",
+    "#8b8580"
+   ]
+  ],
+  "kit": "a broad rope stone-lifting sling and a low wooden sledge for dragging boulders",
+  "variant": "stone sling",
+  "work": "Athletics: lifts and drags boulders for the camp wall",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "orcish",
+  "lowerGarment": "short fitted oxblood hide breeches ending at mid-thigh"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Korean firewood stacker",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind Korean who stacks the winter firewood and leaves an extra bundle at every door.",
+  "personality": "kind, modest, thoughtful, hardworking",
+  "expression": "a soft, slightly shy smile",
+  "face": "a Korean face with fair skin, a soft but manly jaw, a straight rounded nose, full lips, large warm brown eyes under gentle straight brows, a faint blush over the cheeks, short wavy honey-brown hair falling over the forehead",
+  "body": "hunk",
+  "bodyText": "solid hunk build, broad back, full chest, strong arms, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket straining over the chest and arms",
+  "clothes": "a snug robin-blue quilted cotton jacket crossed and tied at the side, pulled tight over the chest and upper arms, thick padded butter-yellow cuffs and collar band, fitted rosewood-red trousers tied below the knee, butter-yellow padded socks, plain straw shoes",
+  "palette": [
+   [
+    "robin blue",
+    "#7cc4e0"
+   ],
+   [
+    "rosewood",
+    "#8c2f45"
+   ],
+   [
+    "butter",
+    "#f6e08c"
+   ]
+  ],
+  "kit": "a wooden A-shaped back-frame stacked with split logs",
+  "variant": "firewood back-frame",
+  "work": "Athletics: stacks and delivers the camp's winter firewood from the Work Yard",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Chinese twin-hatchet timber splitter",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Chinese who splits timber one-handed and grins whenever the foreman loses count.",
+  "personality": "cocky, rebellious, quick, charming",
+  "expression": "a lopsided smirk, one brow raised",
+  "face": "a Chinese face with fair skin, a lean sharp jaw, a high-bridged nose, sharp angled brows, narrow dark brown eyes, black hair slicked back with one bold red streak and a single loose strand at the temple",
+  "body": "hunk",
+  "bodyText": "taut hunk build, cut shoulders and arms, narrow waist, defined abs, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide vest with fitted trousers",
+  "clothes": "a skintight sleeveless black hide vest with a high collar, laced up the front, bare muscular arms, black hide wrist guards, a saffron silk sash with a small black paw-like flower pattern tied at the side with two tiny bells, close-fitting wine-red trousers, soft black ankle boots",
+  "palette": [
+   [
+    "black",
+    "#1f1d22"
+   ],
+   [
+    "wine",
+    "#7a1f36"
+   ],
+   [
+    "saffron",
+    "#f0a42a"
+   ]
+  ],
+  "kit": "a matched pair of short broad-bladed splitting hatchets",
+  "variant": "paired hatchets",
+  "work": "Athletics: splits timber into firewood and kindling at the Work Yard",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

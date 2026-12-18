@@ -1,0 +1,163 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Japanese storm-blade samurai",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Japanese storm warrior who raises his blade once and lets the sky answer.",
+  "personality": "silent, steady, disciplined, fearless",
+  "expression": "calm, level stare, mouth firmly closed",
+  "face": "a Japanese face with light tan skin, a broad square jaw, heavy straight black brows, single-lidded steady blue-grey eyes, a strong straight nose and high flat cheekbones, clean-shaven; long black hair pulled back into a thick high tail with a few loose strands at the temples",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, sculpted abs, thick neck and very heavy arms, light tan skin on the bare shoulders and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless samurai armour",
+  "clothes": "storm-black lacquered samurai cuirass moulded to his broad chest, laced with bright yellow cords, no sleeves or shoulder guards so both arms are fully bare, a short plated skirt guard over rain-grey hakama tucked into black lacquered shin guards, a thick yellow cord knotted at the waist",
+  "palette": [
+   [
+    "storm black",
+    "#23252e"
+   ],
+   [
+    "lightning cord",
+    "#ffe04a"
+   ],
+   [
+    "rain grey",
+    "#7d8a99"
+   ]
+  ],
+  "kit": "a long curved tachi with a dark steel blade and a yellow-corded grip, white-gold lightning running down its edge, with a black lacquered scabbard",
+  "variant": "sword-called lightning",
+  "work": "Smithing: forges and tempers sword blades for the company armoury",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Chinese thunder-hero mage",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited Chinese who loves thunder-hero tales and poses proudly before each bolt.",
+  "personality": "excitable, proud, good-hearted, brave",
+  "expression": "wide thrilled grin, shining eyes",
+  "face": "a handsome adult Chinese face with fair skin, a clean angular jaw, lively upturned brown eyes, a high-bridged nose, quick arched brows and a dimple in one cheek, clean-shaven; short black hair in upswept spikes with one bright yellow streak at the front",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a full firm chest, narrow waist and strong thighs, fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced doublet and close hose",
+  "clothes": "homemade electric-violet cloth doublet laced skin-close down the front over his chest and waist, a stiff lime collar cut in jagged lightning points, close violet sleeves with lime lacing at the forearms, tight hot-pink wool hose, short violet cuffed boots, slightly uneven hand stitching along the seams",
+  "palette": [
+   [
+    "electric violet",
+    "#6a2fd6"
+   ],
+   [
+    "bolt lime",
+    "#c8f03c"
+   ],
+   [
+    "hot pink",
+    "#ff5fa2"
+   ]
+  ],
+  "kit": "bright lime-white thunderbolts shaped like throwing javelins, crackling between violet-gloved fingers, and a small illustrated hero storybook in a belt pouch, its cover a plain painted lightning bolt",
+  "variant": "javelin-shaped thunderbolts",
+  "work": "Tailoring: sews and mends the company's clothing at the needle bench",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Korean storm-kite champion",
+  "archetypeFamily": "showman",
+  "twist": "A proud Korean kite-fighting champion who draws lightning down silk war kites and salutes the crowd.",
+  "personality": "proud, warm, theatrical, confident",
+  "expression": "broad confident smile, chin lifted",
+  "face": "a Korean face with light tan skin, a wide strong jaw, full cheeks, high broad cheekbones, bright single-lidded brown eyes, a broad straight nose and thick expressive brows, clean-shaven; long glossy black hair swept back from the forehead and tied low behind the neck with a red silk cord",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick shoulders and powerful forearms, light tan skin bare from the collar to the waist",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short cape and breeches",
+  "clothes": "short oiled thunder-purple rain cape fastened at the collar and falling behind the shoulders to the mid-back, bare chest and bare round belly, kite-red cloth wraps from wrist to mid-forearm, fitted sky-blue wool breeches, a plain flat red belt with nothing hanging from it, soft purple knee boots",
+  "palette": [
+   [
+    "thunder purple",
+    "#4b3fa0"
+   ],
+   [
+    "sky blue",
+    "#8fd3f5"
+   ],
+   [
+    "kite red",
+    "#c7372f"
+   ]
+  ],
+  "kit": "a large wooden kite reel wound with copper-threaded line and two small red-and-blue silk war kites with lightning crackling along their ribs",
+  "variant": "lightning war kites",
+  "work": "Artistry: performs kite tricks and juggling shows for the company and its guests",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "lowerGarment": "fitted sky-blue wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Chinese storm-charm forecaster",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sardonic Chinese storm forecaster whom nobody heeds until the sky breaks at his call.",
+  "personality": "sardonic, observant, blunt, secretly dutiful",
+  "expression": "one brow raised, a dry half-smile",
+  "face": "a Chinese face with fair skin, a long elegant jaw, sharp cheekbones, narrow scornful violet-grey eyes under slanting brows, a slim high-bridged nose and a thin wry mouth, clean-shaven; dark blue hair, loose to the collar and wet-looking, with heavy strands falling beside the eyes",
+  "body": "hunk",
+  "bodyText": "tall hunk build with broad shoulders, a defined chest, a tight waist and firm muscled flanks, fair skin on the bare arms and sides",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "sleeveless rain-teal wrap coat to the knee, crossed high over the chest and open down both sides from armpit to hip so the bare flanks show, held by a wide wet-slate sash with charm-yellow edging, bare arms, a slate wrist guard on each forearm, close slate trousers tucked into dark teal boots",
+  "palette": [
+   [
+    "rain teal",
+    "#1f5b6b"
+   ],
+   [
+    "charm yellow",
+    "#ecc94f"
+   ],
+   [
+    "wet slate",
+    "#59606b"
+   ]
+  ],
+  "kit": "a fan of yellow paper charms painted with simple ink pictures of clouds and lightning bolts, thin blue-white lightning leaping between them, and a flat slate-coloured charm case on the sash",
+  "variant": "paper-charm lightning",
+  "work": "Nature: reads the weather for the farm and tends its fields and crops",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

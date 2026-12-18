@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Korean ox-keeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A mild, massive Korean ox keeper who speaks softly and never needs a stick.",
+  "personality": "mild, patient, obedient, soft-spoken",
+  "expression": "a soft, lowered gaze and a small, calm smile",
+  "face": "a Korean face with light tan skin, a broad smooth brow, wide flat cheekbones, a strong square jaw, full lips and single-lidded soft black eyes; long dark brown hair in one thick loose braid, a few strands free at the temples",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge shoulders and chest, hard defined abs, thick arms, light tan skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless hay-coloured felt jerkin fitted close over the chest and waist and fastened with wooden toggles down one side, frayed at the armholes with the big arms bare, close barn-brown trousers with patched knees, wool-white cloth wraps wound from ankle to knee, plain straw shoes",
+  "palette": [
+   [
+    "hay",
+    "#c0a565"
+   ],
+   [
+    "barn brown",
+    "#715540"
+   ],
+   [
+    "wool white",
+    "#cfc8b6"
+   ]
+  ],
+  "kit": "a large brass ox bell on a broad woven strap",
+  "variant": "brass ox bell",
+  "work": "Animal Handling: feeds, waters and leads the oxen at the barn",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "An ox keeper for a hill village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A wide rough hide cuff tied with cord on each thick wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "brass ox bell on a woven strap",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Japanese insect-scholar thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant Japanese insect scholar who feeds the zoo's strangest creatures and sketches them all.",
+  "personality": "brilliant, obsessive, curious, restless",
+  "expression": "a wide, fascinated stare with a faint, eager smile",
+  "face": "a Japanese face with pale skin, a slim adult jaw, a narrow straight nose, sharp cheekbones and faint shadows under sleepless emerald eyes; uncombed pale green hair falling in uneven tufts to the cheekbones, round wire spectacles",
+  "body": "slender",
+  "bodyText": "tall-looking slender build, narrow waist, light lean muscle, long fine hands, pale skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long moss-stained canvas coat hanging loose to the shins, covered in mismatched hand-sewn pockets with frayed flaps, closed to the collar with a knotted brown neckcloth, over loose brown trousers with ragged hems and worn cloth shoes",
+  "palette": [
+   [
+    "moss canvas",
+    "#87895f"
+   ],
+   [
+    "brown",
+    "#6e5d48"
+   ],
+   [
+    "beetle green",
+    "#3f7a62"
+   ]
+  ],
+  "kit": "a small domed bamboo insect cage with a carrying loop",
+  "variant": "bamboo insect cage",
+  "work": "Animal Handling: feeds and tends the strange insects and beasts at the zoo",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Obsessive",
+  "before": "A scholar who catalogued insects for a lord",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "small bamboo insect cage",
+  "keepsake": "a small green lacquered beetle box tied at the belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Chinese cavalry-mercenary thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Chinese cavalry mercenary who grooms another man's horses and asks nothing of anyone.",
+  "personality": "cold, detached, disciplined, unsentimental",
+  "expression": "a flat, empty stare and a closed, unsmiling mouth",
+  "face": "a Chinese face with wind-tanned skin, hard high cheekbones, a high-bridged nose, a lean clean-shaven jaw, straight black brows and narrow empty grey eyes; straight black hair pulled back in a low tail",
+  "body": "hunk",
+  "bodyText": "tall, well-cut rider's build, broad shoulders, firm chest, narrow waist, strong thighs, wind-tanned skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted",
+  "clothes": "a faded iron-red cavalry jacket fitted to the chest and waist with a standing collar worn open at the throat, torn dark-steel cross-straps over the front, elbow-length sleeves with ripped ends, dust-coloured riding skirts split front and back over close dark-steel trousers, scuffed dusty knee boots",
+  "palette": [
+   [
+    "iron red",
+    "#834640"
+   ],
+   [
+    "dust",
+    "#a3927a"
+   ],
+   [
+    "dark steel",
+    "#54585e"
+   ]
+  ],
+  "kit": "a stiff-bristled wooden horse brush with a hand strap",
+  "variant": "horse brush",
+  "work": "Animal Handling: brushes, feeds and waters the horses at the stable",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Resigned",
+  "before": "A cavalry mercenary who rode for any paymaster",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick, rough dark iron bracer locked round each bare forearm, the two joined by a heavy chain, and a broad flat iron collar round the neck, its front smooth and plain all the way round.",
+  "jobPiece": "stiff-bristled horse brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Korean pig-farmer thrall",
+  "archetypeFamily": "joker",
+  "twist": "A merry Korean pig farmer who tells jokes all morning and keeps the stablehands laughing.",
+  "personality": "merry, talkative, hearty, resilient",
+  "expression": "a broad, open laugh with crinkled eyes",
+  "face": "a Korean face with light tan skin, ruddy round cheeks, a broad soft nose, thick lively brows and laughing single-lidded brown eyes; bushy rust-brown hair sticking out round the ears and a short, full beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and chest, thick forearms, light tan skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged barley-brown blanket poncho with a slit neck and fully open sides, its fringed hem ending above his bare round belly, mended with washed piglet-pink patches, arms and flanks bare, sturdy mud-brown trousers rolled above the calves, bare feet in wooden clogs",
+  "palette": [
+   [
+    "barley brown",
+    "#a3845a"
+   ],
+   [
+    "mud",
+    "#6e5b4b"
+   ],
+   [
+    "piglet pink",
+    "#c99a8e"
+   ]
+  ],
+  "kit": "a wooden pail full of pig feed",
+  "variant": "feed pail",
+  "work": "Animal Handling: feeds the pigs and cleans their pens at the farm",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A pig farmer who sold at village markets",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt tied below the belly with one small blank wooden tag hanging at the hip.",
+  "jobPiece": "wooden pail of pig feed",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Japanese deer-park-keeper thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Japanese deer-park keeper who hand-feeds his herd and feels settled at last.",
+  "personality": "warm, steady, fatherly, contented",
+  "expression": "a kind, easy smile with relaxed eyes",
+  "face": "a Japanese face with light tan skin, a strong straight nose, broad cheekbones, light smile lines and gentle hazel eyes under thick brows; short wavy brown hair greying at the front and a full, soft brown beard",
+  "body": "bara",
+  "bodyText": "powerful sculpted build, very broad shoulders, deep chest, firm defined abs, thick arms, light tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a faded bark-red knitted shirt stretched snug over the chest and upper arms, darned at the elbows with the sleeves pushed up, under a short quilted tan vest with flattened padding and worn seams, close forest-green trousers faded at the knees, scuffed ankle boots",
+  "palette": [
+   [
+    "bark red",
+    "#8a5447"
+   ],
+   [
+    "quilt tan",
+    "#b89c73"
+   ],
+   [
+    "forest",
+    "#56684f"
+   ]
+  ],
+  "kit": "a small woven basket of round rice crackers for the deer",
+  "variant": "feed basket",
+  "work": "Animal Handling: hand-feeds and tends the deer at the zoo",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Content in slavery",
+  "before": "A keeper of a shrine town's deer park",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a long slack chain, and a rope tied round one ankle over the boot.",
+  "jobPiece": "small basket of rice crackers",
+  "keepsake": "a polished antler toggle on the quilted vest"
+ }
+]

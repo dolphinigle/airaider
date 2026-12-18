@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Korean longsword wanderer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Korean wanderer whose long twin-handed sword has never been drawn in anger.",
+  "personality": "quiet, patient, steady, self-controlled",
+  "expression": "calm and still, lips closed, a level gaze",
+  "face": "a Korean face, fair skin, a strong straight nose, high flat cheekbones, a firm square jaw, single-lidded still dark brown eyes under straight black brows, long black hair loosely tied low with a few strands loose at the temples, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered muscular build, fair skin, a deep firm chest, strong forearms and large hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded travelling cloak",
+  "clothes": "a heavy slate wool travelling cloak with a deep hood, falling to the calves, over a loose pale wheat wrap tunic tied at the side with a cloth cord, wide black-cherry trousers gathered at the ankles, dark cloth boots; only the face, throat and hands show",
+  "palette": [
+   [
+    "slate",
+    "#56616e"
+   ],
+   [
+    "pale wheat",
+    "#efe0a8"
+   ],
+   [
+    "black cherry",
+    "#3f1420"
+   ]
+  ],
+  "kit": "a long straight two-handed sword with a plain round guard and a long cord-wrapped grip, in a black-cherry wooden scabbard",
+  "variant": "long straight two-hander",
+  "work": "Survival: gathers wild herbs and roots and brings in fish for the camp stores",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Japanese rose-haired nodachi beauty",
+  "archetypeFamily": "narcissist",
+  "twist": "A gorgeous, lazy Japanese swordsman who fights beautifully and pauses so that everyone can look.",
+  "personality": "vain, languid, charming, graceful, self-assured",
+  "expression": "a lazy, self-satisfied half-smile with lowered lashes",
+  "face": "a Japanese face, fair porcelain skin, a slim oval face with a fine narrow nose and a delicate chin, long-lashed languid lilac eyes with upturned corners, full soft lips, silky waist-length rose-blond hair parted to one side, clean-shaven",
+  "body": "slender",
+  "bodyText": "tall, willowy build, smooth lines of light muscle, fair skin, a slim bare chest and flat stomach, long elegant arms and a narrow waist",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer robe",
+  "clothes": "a sheer pearl-pink elven robe embroidered with leaf-silver vines, open to the navel over a bare chest, with long flowing sleeves, a thin pearl chain lying across the chest, a narrow amethyst silk sash, opaque slim white silk trousers and soft silver slippers",
+  "palette": [
+   [
+    "pearl pink",
+    "#f3d3da"
+   ],
+   [
+    "leaf silver",
+    "#b5c4b1"
+   ],
+   [
+    "amethyst",
+    "#8a4fb5"
+   ]
+  ],
+  "kit": "a slender nodachi with flowers engraved along the blade, a leaf-silver guard and an amethyst silk-wrapped grip",
+  "variant": "flower-engraved nodachi",
+  "work": "Roguery: a courtier of the Salon who entertains guests with conversation and court charm",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Chinese willow-sabre blade master",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A mocking Chinese blade master who sneers at heroes and always arrives in time to save them.",
+  "personality": "sardonic, sharp-tongued, proud, secretly caring",
+  "expression": "a crooked sneer with one brow raised",
+  "face": "a Chinese face, fair skin, a long angular face with sharp cheekbones, a high-bridged nose and a pointed chin, narrow sardonic brown eyes under thin slanted brows, thin lips, loose shoulder-length black hair half tied at the back with long strands framing the jaw, clean-shaven",
+  "body": "lean",
+  "bodyText": "lean, wiry build with tight defined muscle, fair skin, sinewy arms, a trim waist and long legs",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted wrapped-cloth fighting suit",
+  "clothes": "a close smoke-plum crossover fighting jacket with a high collar and tight sleeves, matching close-fitting trousers, the waist bound in many turns of steel-aqua cloth, burnt-umber hide bracers laced to the elbow and burnt-umber soft boots to the knee; the cloth follows every line of the body",
+  "palette": [
+   [
+    "smoke plum",
+    "#6a4a72"
+   ],
+   [
+    "steel aqua",
+    "#8fc4c8"
+   ],
+   [
+    "burnt umber",
+    "#4a2c1a"
+   ]
+  ],
+  "kit": "a willow-leaf sabre with a broad curved blade, a small disc guard and a very long two-handed grip wrapped in steel-aqua cord",
+  "variant": "long-handled willow sabre",
+  "work": "Lore: a curator who sorts, checks and repairs the old sword manuals in the library",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Japanese field-nodachi novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hopeful Japanese sword student who practises each long cut a thousand times without complaint.",
+  "personality": "hopeful, hard-working, honest, humble",
+  "expression": "bright and determined, a small eager smile",
+  "face": "a young adult Japanese man's face, light tan skin, a broad open face with a straight blunt nose, a strong rounded jaw and thick straight brows, wide-set determined brown eyes, black hair in a short tail with a thick fringe over the forehead, clean-shaven",
+  "body": "hunk",
+  "bodyText": "sturdy, athletic muscular build, light tan skin, square shoulders, a solid chest, thick forearms and strong legs",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "light samurai armour",
+  "clothes": "a simple dark iron chest armour laced with fresh-green cords, with two small green-laced shoulder plates, over a training-white crossover jacket with sleeves tied back to the elbow, dark blue pleated hakama, white split-toed socks and straw sandals; the forearms and throat are bare",
+  "palette": [
+   [
+    "fresh green",
+    "#58a35a"
+   ],
+   [
+    "training white",
+    "#f2f0e8"
+   ],
+   [
+    "dark hakama blue",
+    "#27304a"
+   ]
+  ],
+  "kit": "a plain field nodachi with a thick unadorned blade, an iron guard and a worn white cloth-wrapped grip",
+  "variant": "plain field nodachi",
+  "work": "Athletics: chops firewood and stacks logs in the Work Yard",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]
