@@ -2,6 +2,7 @@
 #   A: the art director row (moment, place, people, mood, hour and weather, view)
 #   B: the card text alone
 #   C: the card text with the row's people, mood, hour and weather, view (no moment, no place)
+#   D: C plus a generic place ("a big castle kitchen"), never the place list's specific look
 # The framing line and the style line are the same in all three. python3 art_pilot.py -> prompts/ap-*.txt
 import json, os
 from prompts import STYLE, PEOPLE, BEASTS, BEAST
@@ -73,12 +74,15 @@ def text(c):
     return f"The event: \"{c['title']}\". {t}"
 def look(c):
     return f"The view: {c['view']}. The mood of the place and the light is {c['mood']}. The hour and weather: {c['hour']}."
+# D (the designer, 2026-12-18: "C vs C given the place. ... the place desc should be generic, not specific"): C plus a generic place line
+GENERIC = {'11': 'a big castle kitchen', '33': "a charcoal burners' clearing in the woods", '04': "a fort's laundry", '05': 'a smoky town tavern', '06': 'a birch forest in autumn', '07': 'hot springs in the hills outside a fort', '08': 'a narrow red-rock canyon in the desert', '09': "a farm field outside a fort's walls", '10': "the dry ditch below a fort's wall", '12': "a fort's main gate"}
 import sys
 for k, c in CARDS.items():
     if len(sys.argv) > 1 and k not in sys.argv[1:]: continue
     pl = P[c['place']]
     v = {'A': [FRAME, c['moment'], f"The place: {pl['name'][4:]}: {pl['look']}", people(c) + look(c), STYLE],
          'B': [FRAME, text(c), STYLE],
-         'C': [FRAME, text(c), people(c, c['roles']) + look(c), STYLE]}
+         'C': [FRAME, text(c), people(c, c['roles']) + look(c), STYLE],
+         'D': [FRAME, text(c), f"The place: {GENERIC[k]}.", people(c, c['roles']) + look(c), STYLE]}
     for x, parts in v.items():
         open(f'{here}/prompts/ap-{k}{x}.txt', 'w').write('\n\n'.join(parts) + '\n')

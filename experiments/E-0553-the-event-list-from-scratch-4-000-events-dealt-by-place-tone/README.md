@@ -54,7 +54,12 @@ The designer: "just draft the list of alle vents from scratch again, and make th
        - **A's place descriptions pulled in things the story doesn't have:** the springs' snow monkeys made a winter night, and the canyon got a falling boulder.
        - **C drew a thrall in a revealing tunic.** The people line needs a "thralls are never sexual" clause.
        - **The Haiku reads must run outside the repo:** the project's stop hook ate the answer.
-     - Waiting on the designer's pick.
+     - **The designer picked C** ("yup C is excellent"; D-1103 point 1759). Place descriptions are generic, not specific.
+     - **Round 2: C against D, where D is C plus one generic place line** ("a big castle kitchen", `GENERIC` in `art_pilot.py`).
+       - **Haiku's average:** C 7.0, D 7.4.
+       - **The place fixed C's feast miss** (Skipping Meals: 4 to 6) and put each scene where its story is.
+       - **The art director's place choice keeps the variety;** with C, the model picks the obvious place every time.
+       - Waiting on the designer.
    - **Main run:** `nohup python3 write.py run 7 > raw/write.log 2>&1 &` (340 batches of `raw/plan.json`, about 12 events each, -> `written/b*.jsonl`; about 5 hours, a little more with the reader). Safe to stop and start: a finished batch is skipped, the brief is read afresh for every batch, the pilot's drawn tellings are kept. A usage limit: it retries for about 2 hours, then skips the batch; run it again for what is missing. After a subscription switch: kill it by PID and start it again (its waits grow to 32 minutes).
    - **Then:** `python3 write_more.py 3` -> `written/more-*.jsonl`: the factions' 225 firsts, the Prestige tiers' 342, the openings and winter (24). The 25 raids stay as they are (approved, point 1601), unless the designer says otherwise.
    - **Then mend:** events missing or with a non-empty `bad` field, titles used twice; read a sample from many batches (b001, b002 were read: strong).
