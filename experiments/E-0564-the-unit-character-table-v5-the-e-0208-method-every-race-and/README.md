@@ -141,6 +141,7 @@ The first women's table: 304 looks (199 mercs, 105 thralls), `tables/elf-woman/`
 - **Write-out:** 66 groups in 6 minutes (6 lanes). The read of the written outfits gave 18 more `mend`s, then `recolour` twice (6 pairs, then 2).
 - **Final `check`:** no family twice in a job, no thrall of a merc's family in his skill, no scheme under 35, bodies and clothing within 2 of the guide, families and dispositions within about 1; marks one of each (eye, body scar, tattoo on mercs; face scar, half ear on thralls); lusty 4 mercs (one a sadist) and 2 thralls. Skin: fair 160, golden or tanned 100, brown or dusky 44.
 - **Samples:** `sample5/` (one-eyed greatblade veteran, tattooed street boss, baker, fire dancer, anvil-striker thrall).
+  Five of five at the first draw, three cyan lines each, faces 99% wide and 96% high. Haiku's read: all match their rows, nothing clearly broken, no nudity, no text; the eyepatch is in all five views (which eye: unsure), the tattoo shows peonies but no waves on the skin, and it was unsure whether the baker's face reads old enough (the others read as adults). On the artifact, tab 5, version 1797602246-85b3.
 
 ## Next
 
