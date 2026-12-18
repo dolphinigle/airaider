@@ -413,7 +413,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 
 | Part | Target | Group | Race-gender table | Gender / all |
 |---|---|---|---|---|
-| **Archetype family** (mercs) | the weighted mix above | **every look a different family** (pt 1758) | no family over 13% (6 of 45, E-0208 rule 7) | one job's family in at most 3 of the 9 races (E-0208 rule 7, E-0354); the gender's mix near its shares |
+| **Archetype family** (mercs) | the weighted mix above | **every look a different family** (pt 1758); **a thrall's family also differs from every merc look of the same skill** (pt 1769: "its part of variety"), so a work skill's 5 mercs and 5 thralls are ten different families, and a combat thrall differs from the thralls of its class | no family over 13% (6 of 45, E-0208 rule 7) | one job's family in at most 3 of the 9 races (E-0208 rule 7, E-0354); the gender's mix near its shares |
 | **Disposition** (thralls) | the mix above; every disposition leads some looks (E-0359) | no disposition twice (*Claude's*), no family twice (pt 1758) | no family over 13% | all 30 mapped in every group (D-1253) |
 | **Body** | the race and gender mix of `quotas-v4.json` (E-0354; popular builds weighted, every body at least rarely, pt 1342) | at most 2 alike, 3 where the race's share needs it (*Claude's*) | each body within ±2% of its share; mature kin men as above | |
 | **Clothing family** | the quotas-v4 mix, weighted to revealing, skimpy, skintight; military about 5% (E-0208) | at most 2 alike, in different subtypes (*Claude's*) | each within ±2%; subtypes spread inside each family (section 4) | |
@@ -434,6 +434,8 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 
 ### Who checks
 
+**When (pt 1769):** code counts every table as it is drafted. The AI repeat reads below run once for men and once for women, after all nine tables of that gender are written ("once for men, once for women? instead of per race?"). Until then each new table's writer sees the gender's finished tables, so it avoids who already exists.
+
 - **Code** (`check-table` in the builder): every target above that is a count, at every level, and the rules of sections 3 to 5 that words can show (fields, child words and petite, modern words, heritage words, "hide" near restraints, bulge garments and bulge words in `clothes`, shoulder carries, no mature catkin or wolfkin men, heights, the deal kept).
 - **The audit reader** (Opus at low, pt 1707; the E-0208 `audit-brief.md`), one gender at a time, in chunks by family and by job:
   - **Persona:** every pair inside each archetype family across the nine races: would a player who met both say "that's the same guy again"? That covers the same hook, motive, quirk or joke in other words. Every member of a family is a clearly different take: another motive, flaw, way of showing the trait or tie to the company. In the first table it changed 254 looks the code check had passed (five apologisers, five nappers, six pit-fighters, four debt collectors).
@@ -441,7 +443,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
   - It fixes the lesser look of a pair in place (a new twist, a new outfit, or both), keeping its dealt fields, and logs what changed and why.
 - **The cross-table reader** (Opus at low): the same job across the race and gender tables and men against women: one idea per job in every race, man and woman twins (E-0208 critics, E-0354), the same signature kit or companion.
 - **Faces** (picture stage): reused facial identities across looks are told apart, keeping complexion, fur and scale colours (E-0487).
-- Thralls never repeat the mercs (D-0862).
+- Thralls never repeat the mercs (D-0862; the family rule of pt 1769 prevents most of it in the draft).
 
 ## 10. Making the set
 

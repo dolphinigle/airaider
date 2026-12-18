@@ -130,14 +130,20 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **Descriptions done (pt 1761; the designer: "yes the plain desc is good").** All 305 are plain now; no look changed, no two sentences alike.
 
-**Open: thralls copy the mercs of their trade.** The second repeat read (`audit.json`, stopped before its fixes) found 43 repeats, 36 of them a thrall against a merc, 29 in the same trade. Cause: both drafts use the same archetype mix, so 50 of 85 working thralls have an archetype that the merc options of that skill also have, 25 with the same body too. Fix (Claude's, not yet approved): a thrall's archetype differs from every merc option of the same skill; redraft the thralls that clash, and put the rule in the draft's check for every table. The ten picture samples are picked (`sample10.txt`) but not drawn.
+**Do this first: fix the wolfkin men table (go given, pt 1769; "fix the wolfkin men table first with the above").**
 
-**The first full table (wolfkin men) and its five pictures are liked (pt 1760). The designer will say when to draft more.**
+Why: the second repeat read (`audit.json`, 43 repeats, its fixes never ran) found 36 where a thrall copies a merc, 29 in the same trade. 50 of 85 working thralls share an archetype with a merc option of their skill, 25 with the same body too.
 
-1. **Before the next draft, build variety ACROSS tables** (the designer: "the variety rule works ACROSS table right?"). `unit_table.py` (was `table.py`; renamed because E-0553 has its own `table.py`) now sees one table only. Unit-art section 9 asks, per gender: one job's archetype family in at most 3 of the 9 races; no same person or outfit again; twists unique; merc schemes at least 30 apart. Plan (Claude's):
-   - **Draft:** the writer also gets the finished tables of the same gender (by job: who, family, clothing, colours), and the same jobs of the other gender so there are no man-and-woman twins. `report()` counts the family cap and the colour distance across them. So one gender's tables are drafted one after another; men and women can run side by side.
-   - **Audit:** after each table, the reader compares it with the finished tables of its gender, family by family and job by job; then once more over the whole gender at the end. Fix the new table, never a liked one.
-   - The 49 repeats found in wolfkin men were fixed but not read a second time.
-2. Then the other 17: `unit_table.py draft | write | audit | recolour | check TABLE`. Human races need heritage, skin and dress shares added to `shares()`; dragonkin men the 3 + 1 mature ones; women lusty and lusty sadist shares. Read two or three groups of each new kind of table before its bulk write (pt 1742).
-3. Poses, places and faces: Opus low (pt 1760), after the tables.
-4. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
+1. **The rule in `unit_table.py`:** in `report()`, for the thrall draft, flag every thrall of a work skill whose family is among the merc rows of the same skill (`thrall-cooking` against `cooking`). Add one sentence to the thrall draft prompt: each thrall's archetype differs from all five mercs of the same skill, and he is another kind of person in another kind of outfit.
+2. **Redraft only the thralls that clash** (about 50), one Opus medium call that sees the merc rows by skill and the thralls that stay; keep the counts near the guide (dispositions, restraints, rags and worn-out halves, bodies). Keep unchanged: every merc; the tollmaster (`thrall-mining-1`); `thrall-mining-3`, already drawn and liked. If one of these two clashes, report it, do not change it. Then write out the new ones (plain sentences, pt 1761) and recount with `check`.
+3. **The other repeats in `audit.json`** (6 thrall against thrall, 1 merc against merc, and thrall outfits that copy a merc's outfit): fix the ones still there after step 2, on the new thrall row where possible. Do not run the AI repeat read again for this table: it runs once per gender at the end (pt 1769).
+4. Rebuild the page (`build_page.py OUTDIR`, artifact tab 4; its text still says 300 descriptions wait, they are done) and show the designer.
+5. **Ten sample pictures:** picked at random in `sample10.txt`, not drawn. The designer has not said whether to draw them; ask. Three of the ten are thralls and may change in step 2. `unit_table.py lean TABLE FOLDER IDS` writes the lean prompts (never run yet), `pilot-draw.sh` draws.
+
+**Then the other 17 tables, when the designer says so:**
+
+1. `draft` also gets the gender's finished tables (by job: who, family, clothing, colours) and the same jobs of the other gender (no man and woman twins); `report()` counts one job's family in at most 3 of 9 races and merc schemes 30 apart across the gender. So a gender's tables are drafted one after another; men and women can run side by side.
+2. `write`, `recolour`, `check` per table. Read two or three groups of each new kind of table before its bulk write (pt 1742). Human races need heritage, skin and dress shares in `shares()`; dragonkin men the 3 + 1 mature ones; women lusty and lusty sadist shares.
+3. After the ninth table of a gender: the repeat read once over the gender, by job and by archetype in chunks, then its fixes.
+4. Pictures come after the tables: the splash notes in unit-art.md section 6 (Opus low writes them, pt 1761).
+5. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
