@@ -1,0 +1,1211 @@
+{
+ "archetypes": {
+  "man": {
+   "families": [
+    {
+     "family": "stoic warrior",
+     "ideal": 8.9,
+     "proposed": 8.0,
+     "original": 6.9,
+     "twists": "stoic captain \u00b7 stoic samurai \u00b7 scary-looking stoic \u00b7 stoic warrior (battle-hardened) \u00b7 stoic justice-seeker \u00b7 stoic shaman \u00b7 brooding king (stoic warrior) \u00b7 stoic soldier (duty-bound) \u00b7 stoic protector \u00b7 stoic veteran \u00b7 calm deep-sea pro \u00b7 silent professional \u00b7 stoic hitman",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 184
+    },
+    {
+     "family": "gentle giant",
+     "ideal": 7.6,
+     "proposed": 6.8,
+     "original": 6.2,
+     "twists": "stoic artisan gentle giant \u00b7 shy bookish gentle giant \u00b7 bulldozer gentle giant \u00b7 gentle giant (scary-looking softie) \u00b7 gentle giant \u00b7 gentle self-doubting tank \u00b7 shy gentle giant \u00b7 gentle giant (idol fan) \u00b7 gruff shy big guy \u00b7 protective papa / gentle giant \u00b7 gruff gentle giant",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 156
+    },
+    {
+     "family": "bishop cynic",
+     "ideal": 6.2,
+     "proposed": 5.5,
+     "original": 3.5,
+     "twists": "selfish ranger who sneers at every cause \u00b7 bitter survivor of a hard childhood who trusts no one \u00b7 cruel tease whose care comes out as cruelty \u00b7 loner who sells out the party, then comes back",
+     "note": "added (designer: \"noticably missing the bishop archetype\"); like Bishop in NWN2",
+     "kind": "ideal",
+     "mercs": 126
+    },
+    {
+     "family": "genius scientist",
+     "ideal": 4.8,
+     "proposed": 4.3,
+     "original": 1.5,
+     "twists": "deadpan genius \u00b7 reckless genius doctor \u00b7 cocky genius inventor \u00b7 lazy shut-in genius \u00b7 elite prodigy (aloof genius) \u00b7 gruff researcher \u00b7 mad scientist",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 99
+    },
+    {
+     "family": "showman",
+     "ideal": 4.1,
+     "proposed": 3.7,
+     "original": 4.0,
+     "twists": "showman masked wrestler \u00b7 cocky child star \u00b7 genki showman \u00b7 jaded charming showman \u00b7 heel showman \u00b7 showoff daredevil",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 85
+    },
+    {
+     "family": "innocent sweetheart",
+     "ideal": 4.1,
+     "proposed": 3.7,
+     "original": 2.5,
+     "twists": "gentle clumsy caretaker \u00b7 innocent adventure-lover \u00b7 carefree innocent dancer \u00b7 wary naive hunter \u00b7 gentle kind boy \u00b7 lost childhood friend",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 85
+    },
+    {
+     "family": "earnest rookie",
+     "ideal": 4.1,
+     "proposed": 3.7,
+     "original": 2.0,
+     "twists": "dutiful stoic apprentice \u00b7 diligent cheerful prodigy \u00b7 earnest underdog knight \u00b7 eager hero rookie \u00b7 eager rookie \u00b7 earnest local hero",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 85
+    },
+    {
+     "family": "bad boy",
+     "ideal": 4.1,
+     "proposed": 3.7,
+     "original": 4.9,
+     "twists": "cocky rookie (laid-back) \u00b7 cocky delinquent \u00b7 gangster thug \u00b7 rowdy biker \u00b7 gruff scrapper",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 85
+    },
+    {
+     "family": "daddy",
+     "ideal": 3.4,
+     "proposed": 3.1,
+     "original": 4.9,
+     "twists": "laid-back boss daddy \u00b7 rugged silver daddy adventurer \u00b7 jovial veteran mentor \u00b7 worrywart oji-san (caring older guardian) \u00b7 playful tycoon / boyish older gentleman",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 71
+    },
+    {
+     "family": "strict perfectionist",
+     "ideal": 3.4,
+     "proposed": 3.1,
+     "original": 1.5,
+     "twists": "elite strict politician \u00b7 by-the-book stickler \u00b7 bookish writer (serious) \u00b7 efficient workaholic \u00b7 abrasive perfectionist",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 71
+    },
+    {
+     "family": "wild barbarian",
+     "ideal": 3.4,
+     "proposed": 3.1,
+     "original": 3.0,
+     "twists": "proud tribal warrior \u00b7 fearless frontier leader \u00b7 boisterous warlord with romantic heart \u00b7 battle junkie \u00b7 barbarian raider",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 71
+    },
+    {
+     "family": "loyal retainer",
+     "ideal": 3.4,
+     "proposed": 3.1,
+     "original": 3.0,
+     "twists": "haughty butler \u00b7 gruff loyal soldier \u00b7 silent loyal muscle \u00b7 loyal knight \u00b7 devoted servant / cold pragmatist",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 71
+    },
+    {
+     "family": "heartless sellsword",
+     "ideal": 3.1,
+     "proposed": 2.8,
+     "original": 2.2,
+     "twists": "coin-first killer who shrugs at every cause \u00b7 cold veteran who never learns names \u00b7 smirking blade for hire",
+     "note": "added earlier (designer: one per race)",
+     "kind": "ideal",
+     "mercs": 64
+    },
+    {
+     "family": "nice guy",
+     "ideal": 2.7,
+     "proposed": 2.5,
+     "original": 3.2,
+     "twists": "everyman protagonist \u00b7 friendly cowboy cop \u00b7 sporty nice-guy teacher \u00b7 cheerful handy friend",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 57
+    },
+    {
+     "family": "genki",
+     "ideal": 2.7,
+     "proposed": 2.5,
+     "original": 5.4,
+     "twists": "genki hero otaku \u00b7 cheerful hometown booster \u00b7 cheerful amnesiac \u00b7 festive party guy (genki drinker)",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 57
+    },
+    {
+     "family": "jaded cynic",
+     "ideal": 2.7,
+     "proposed": 2.5,
+     "original": 3.5,
+     "twists": "tired cynic cop \u00b7 somber gothic mourner \u00b7 deadpan burnout (kuudere) \u00b7 world-weary jack-of-all-trades",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 57
+    },
+    {
+     "family": "smiling schemer",
+     "ideal": 2.7,
+     "proposed": 2.5,
+     "original": 2.7,
+     "twists": "smiling salaryman (masked feelings) \u00b7 serene smiling cult leader \u00b7 gentle smiling mastermind \u00b7 smug manipulator",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 57
+    },
+    {
+     "family": "cool guy",
+     "ideal": 2.1,
+     "proposed": 1.8,
+     "original": 3.0,
+     "twists": "cool commander \u00b7 cool pro gamer \u00b7 cool ninja DJ",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 41
+    },
+    {
+     "family": "craftsman",
+     "ideal": 2.1,
+     "proposed": 1.8,
+     "original": 1.2,
+     "twists": "stubborn old craftsman \u00b7 proud master craftsman \u00b7 rugged craftsman",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 41
+    },
+    {
+     "family": "sly rogue",
+     "ideal": 2.1,
+     "proposed": 1.8,
+     "original": 2.5,
+     "twists": "sly gambler \u00b7 boisterous pirate rogue \u00b7 shrewd young merchant",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 41
+    },
+    {
+     "family": "ancient sage",
+     "ideal": 2.1,
+     "proposed": 1.8,
+     "original": 1.2,
+     "twists": "scholarly wise elder \u00b7 playful lonely archmage \u00b7 eccentric ancient recluse",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 41
+    },
+    {
+     "family": "aloof prince",
+     "ideal": 2.1,
+     "proposed": 1.8,
+     "original": 2.5,
+     "twists": "mysterious aloof actor \u00b7 aloof maestro / reclusive diva \u00b7 undying pharaoh king",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 41
+    },
+    {
+     "family": "masked mystery",
+     "ideal": 2.1,
+     "proposed": 1.8,
+     "original": 0.0,
+     "twists": "masked professional \u00b7 masked ninja \u00b7 mystery figure",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 41
+    },
+    {
+     "family": "golden himbo",
+     "ideal": 2.1,
+     "proposed": 1.8,
+     "original": 3.5,
+     "twists": "sunny confident bodybuilder \u00b7 cheerful innocent big guy \u00b7 boisterous hero senpai (Ryekie)",
+     "note": "himbo outside, really good inside; was himbo (2), Ryekie moved in from hot-blooded hero (designer)",
+     "kind": "ideal",
+     "mercs": 41
+    },
+    {
+     "family": "hot-blooded hero",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 2.7,
+     "twists": "hot-blooded tsundere \u00b7 boisterous hero senpai \u00b7 hotheaded brawler",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "lazy slacker",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 1.0,
+     "twists": "laid-back sleazy drunk \u00b7 laid-back slacker oji-san",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "lecher",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 3.0,
+     "twists": "laid-back lech captain \u00b7 lecherous deadpan detective",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "gentleman",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 2.7,
+     "twists": "calm gentleman, scary when angry \u00b7 gentleman phantom thief",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "foodie",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 1.2,
+     "twists": "happy-go-lucky foodie \u00b7 jolly gourmand",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "hero otaku",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 0.2,
+     "twists": "hero otaku (earnest fanboy) \u00b7 genki otaku",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "zealot",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 1.0,
+     "twists": "humble zealot \u00b7 zealot cultist",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "divine entity",
+     "ideal": 1.4,
+     "proposed": 1.2,
+     "original": 0.5,
+     "twists": "wild nature god \u00b7 ancient revived nature god",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 28
+    },
+    {
+     "family": "tsundere",
+     "ideal": 0.7,
+     "proposed": 0.6,
+     "original": 1.5,
+     "twists": "shy gap-moe hothead",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 14
+    },
+    {
+     "family": "narcissist",
+     "ideal": 0.7,
+     "proposed": 0.6,
+     "original": 2.0,
+     "twists": "lazy pretty-boy narcissist",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 14
+    },
+    {
+     "family": "kuudere",
+     "ideal": 0.7,
+     "proposed": 0.6,
+     "original": 2.2,
+     "twists": "kuudere \u00b7 ice king (approved earlier)",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 14
+    },
+    {
+     "family": "sadistic villain",
+     "ideal": 0.7,
+     "proposed": 0.6,
+     "original": 2.2,
+     "twists": "sadistic jester \u00b7 sadistic prince, affection through cruelty (approved earlier)",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 14
+    },
+    {
+     "family": "berserker",
+     "ideal": 0,
+     "proposed": 1.5,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows wild barbarian's looks. clear look (red frenzy, scars, big weapon); hot on heavy men",
+     "kind": "new",
+     "mercs": 34
+    },
+    {
+     "family": "scary softie",
+     "ideal": 0,
+     "proposed": 1.5,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows gentle giant twist's looks. gap moe: glare and scars, melts over small things; very popular",
+     "kind": "new",
+     "mercs": 34
+    },
+    {
+     "family": "born leader",
+     "ideal": 0,
+     "proposed": 1.0,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows proud warrior's looks. commanding captain look",
+     "kind": "new",
+     "mercs": 23
+    },
+    {
+     "family": "haunted veteran",
+     "ideal": 0,
+     "proposed": 1.0,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows tough survivor's looks. grim, scarred, old kit; close to stoic warrior",
+     "kind": "new",
+     "mercs": 23
+    },
+    {
+     "family": "rival",
+     "ideal": 0,
+     "proposed": 0.8,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows hot-blooded's looks. the anime rival girl is a staple",
+     "kind": "new",
+     "mercs": 18
+    },
+    {
+     "family": "joker",
+     "ideal": 0,
+     "proposed": 0.7,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows genki's looks. grin and clowning; near genki",
+     "kind": "new",
+     "mercs": 16
+    },
+    {
+     "family": "old hand",
+     "ideal": 0,
+     "proposed": 0.7,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows consummate professional's looks. seasoned teacher; mature men are liked",
+     "kind": "new",
+     "mercs": 16
+    },
+    {
+     "family": "free spirit",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows thrill-seeker's looks. wind-blown traveller; fits women well",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "ruthless pragmatist",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows mercenary professional's looks. cold and plain; near heartless sellsword",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "reluctant hero",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows jaded's looks. tired, unwilling look",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "ambitious",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows schemer's looks. sharp, climbing; near schemer",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "hero worshipper",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows earnest rookie's looks. copies an idol; near earnest rookie",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "aesthete",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows snob's looks. fine, beautiful things",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "blind loyalist",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows loyal retainer's looks. solemn, obedient",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "penitent",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows silent protector's looks. quiet amends; a hard look to read",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "brainwashed",
+     "ideal": 0,
+     "proposed": 0.2,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows stepford smiler's looks. fixed bright smile; mostly a thrall disposition",
+     "kind": "new",
+     "mercs": 5
+    }
+   ],
+   "original_only": {
+    "boisterous bruiser": 1.2,
+    "casanova": 0.5,
+    "holy saint": 0.2,
+    "laid-back": 1.5,
+    "proud warrior": 1.2,
+    "strict disciplinarian": 0.2,
+    "tough survivor": 0.2
+   },
+   "new_share": 10.6,
+   "sum": 99.8
+  },
+  "woman": {
+   "families": [
+    {
+     "family": "genki",
+     "ideal": 14.4,
+     "proposed": 12.5,
+     "original": 7.7,
+     "twists": "genki / clingy childish \u00b7 genki / playful \u00b7 snarky genki / gyaru-lite \u00b7 snarky genki \u00b7 genki / holiday magical girl \u00b7 shy-then-fired-up cheer captain \u00b7 genki animal lover \u00b7 genki \u00b7 genki cheerleader \u00b7 genki onee-san \u00b7 genki mechanic \u00b7 genki free spirit \u00b7 boozy genki pirate \u00b7 boozy genki \u00b7 genki fitness coach",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 287
+    },
+    {
+     "family": "kuudere",
+     "ideal": 9.9,
+     "proposed": 8.6,
+     "original": 5.2,
+     "twists": "deadpan maid-assassin / kuudere \u00b7 deadpan secret agent / kuudere \u00b7 robotic kuudere / devoted guardian \u00b7 calm perfectionist / kuudere \u00b7 kuudere \u00b7 eerie calm kuudere \u00b7 cool delinquent kuudere \u00b7 cool kuudere \u00b7 sharp-tongued kuudere \u00b7 kuudere / stoic soldier \u00b7 kuudere / innocent blank-slate \u00b7 honor student / kuudere \u00b7 ice queen (approved earlier)",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 198
+    },
+    {
+     "family": "onee-san",
+     "ideal": 6.4,
+     "proposed": 5.6,
+     "original": 6.4,
+     "twists": "onee-san / ara-ara \u00b7 motherly baker / onee-san \u00b7 onee-san \u00b7 onee-san/ara-ara \u00b7 grim mother figure \u00b7 laid-back onee-san \u00b7 tired workaholic onee-san \u00b7 gentle nun onee-san with pervy streak",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 129
+    },
+    {
+     "family": "stoic warrior",
+     "ideal": 5.0,
+     "proposed": 4.3,
+     "original": 4.0,
+     "twists": "kuudere / stoic warrior \u00b7 cynic / lone-wolf stoic warrior \u00b7 earnest tokusatsu hero / stoic \u00b7 stoic warrior \u00b7 merciful enforcer \u00b7 stoic avenging swordswoman",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 99
+    },
+    {
+     "family": "idol / diva",
+     "ideal": 4.5,
+     "proposed": 3.9,
+     "original": 1.2,
+     "twists": "idol / warm star \u00b7 gentle diva / ojou-sama \u00b7 generic idol \u00b7 pure idol \u00b7 genki idol \u00b7 hardworking idol \u00b7 diva rocker",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 90
+    },
+    {
+     "family": "ojou-sama",
+     "ideal": 4.0,
+     "proposed": 3.4,
+     "original": 4.2,
+     "twists": "ojou-sama \u00b7 queenly ojou-sama \u00b7 regal queen \u00b7 haughty queen / sadist \u00b7 haughty queen",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 78
+    },
+    {
+     "family": "sweetheart",
+     "ideal": 4.0,
+     "proposed": 3.4,
+     "original": 4.2,
+     "twists": "kind innocent heroine \u00b7 gentle devoted girlfriend \u00b7 devoted gentle girl \u00b7 sweet nurse \u00b7 devoted deredere maid \u00b7 romantic daydreamer \u00b7 sweet softie \u00b7 yamato nadeshiko",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 78
+    },
+    {
+     "family": "airhead",
+     "ideal": 4.0,
+     "proposed": 3.4,
+     "original": 3.7,
+     "twists": "bimbo/airhead \u00b7 airhead nurse \u00b7 innocent airhead \u00b7 laid-back airhead \u00b7 airhead/bimbo \u00b7 serene airhead \u00b7 \"no thoughts\" bimbo (approved earlier)",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 78
+    },
+    {
+     "family": "delinquent",
+     "ideal": 3.5,
+     "proposed": 3.0,
+     "original": 2.7,
+     "twists": "cocky delinquent \u00b7 wild bad girl \u00b7 cocky delinquent boss \u00b7 yakuza boss \u00b7 sukeban delinquent",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 69
+    },
+    {
+     "family": "chuunibyou",
+     "ideal": 3.5,
+     "proposed": 3.0,
+     "original": 2.0,
+     "twists": "wannabe villainess \u00b7 chuunibyou \u00b7 chuunibyou detective",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 69
+    },
+    {
+     "family": "dandere",
+     "ideal": 3.0,
+     "proposed": 2.6,
+     "original": 3.0,
+     "twists": "dandere (aloof, taciturn, secretly gentle cat lover) \u00b7 dandere / shy \u00b7 dandere / shy maid \u00b7 dandere",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 60
+    },
+    {
+     "family": "trickster",
+     "ideal": 3.0,
+     "proposed": 2.6,
+     "original": 3.0,
+     "twists": "mischievous prankster / gremlin \u00b7 mischievous prankster / genki \u00b7 teasing trickster \u00b7 cheerful trickster / sly smuggler \u00b7 phantom thief / mischievous trickster \u00b7 cheerful trickster",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 60
+    },
+    {
+     "family": "otaku / NEET",
+     "ideal": 3.0,
+     "proposed": 2.6,
+     "original": 0.0,
+     "twists": "lazy NEET \u00b7 smug hacker \u00b7 gun-otaku airhead \u00b7 hikikomori otaku",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 60
+    },
+    {
+     "family": "brat",
+     "ideal": 3.0,
+     "proposed": 2.6,
+     "original": 0.0,
+     "twists": "gremlin brat \u00b7 spoiled princess \u00b7 cool bratty bunny \u00b7 bratty liar \u00b7 bratty kid-type \u00b7 spoiled brat CEO",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 60
+    },
+    {
+     "family": "tsundere",
+     "ideal": 2.5,
+     "proposed": 2.2,
+     "original": 3.5,
+     "twists": "tsundere \u00b7 cold veteran tsundere",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 51
+    },
+    {
+     "family": "earnest hard worker",
+     "ideal": 2.5,
+     "proposed": 2.2,
+     "original": 3.5,
+     "twists": "diligent cook \u00b7 cheerful earnest medic \u00b7 earnest cheerful operator \u00b7 earnest kouhai",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 51
+    },
+    {
+     "family": "schemer",
+     "ideal": 2.5,
+     "proposed": 2.2,
+     "original": 2.0,
+     "twists": "two-faced princess \u00b7 manipulative onee-san \u00b7 manipulative mastermind",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 51
+    },
+    {
+     "family": "femme fatale",
+     "ideal": 2.0,
+     "proposed": 1.7,
+     "original": 3.5,
+     "twists": "femme fatale spy / onee-san \u00b7 cold rival / femme fatale \u00b7 femme fatale",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 39
+    },
+    {
+     "family": "mysterious",
+     "ideal": 2.0,
+     "proposed": 1.7,
+     "original": 3.7,
+     "twists": "mysterious fortune-teller / onee-san \u00b7 mysterious transfer student, playful-awkward \u00b7 creepy-cute \u00b7 mysterious phantom",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 39
+    },
+    {
+     "family": "strict disciplinarian",
+     "ideal": 2.0,
+     "proposed": 1.7,
+     "original": 2.7,
+     "twists": "calm meticulous inspector / superfan \u00b7 strict teacher \u00b7 strict class president / stoic fighter",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 39
+    },
+    {
+     "family": "tough survivor",
+     "ideal": 2.0,
+     "proposed": 1.7,
+     "original": 3.0,
+     "twists": "tough survivor heroine \u00b7 atoning ex-terrorist \u00b7 competent soldier \u00b7 paranoid survivalist",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 39
+    },
+    {
+     "family": "lazy / laid-back",
+     "ideal": 2.0,
+     "proposed": 1.7,
+     "original": 2.5,
+     "twists": "sleepy airhead \u00b7 lazy queen \u00b7 lazy sleepyhead \u00b7 carefree ronin swordswoman",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 39
+    },
+    {
+     "family": "dojikko / anxious klutz",
+     "ideal": 2.0,
+     "proposed": 1.7,
+     "original": 0.0,
+     "twists": "clumsy wannabe \u00b7 clumsy airhead cop \u00b7 anxious superstitious worrier",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 39
+    },
+    {
+     "family": "tomboy",
+     "ideal": 2.0,
+     "proposed": 1.7,
+     "original": 3.0,
+     "twists": "flustered tough girl \u00b7 aloof tomboy \u00b7 shy tomboy (gap moe) \u00b7 cool tomboy",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 39
+    },
+    {
+     "family": "holy saint",
+     "ideal": 1.5,
+     "proposed": 1.3,
+     "original": 2.0,
+     "twists": "serene ascetic sage \u00b7 serene saint \u00b7 divine saint",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 30
+    },
+    {
+     "family": "hot-blooded",
+     "ideal": 1.5,
+     "proposed": 1.3,
+     "original": 3.5,
+     "twists": "hot-blooded cocky fighter \u00b7 cocky hot-blooded tomboy \u00b7 feral berserker",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 30
+    },
+    {
+     "family": "gentle giant",
+     "ideal": 1.0,
+     "proposed": 0.9,
+     "original": 1.5,
+     "twists": "gentle giant",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 21
+    },
+    {
+     "family": "gruff grump",
+     "ideal": 1.0,
+     "proposed": 0.9,
+     "original": 2.7,
+     "twists": "gruff engineer \u00b7 grumpy old-timer foreman",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 21
+    },
+    {
+     "family": "yandere",
+     "ideal": 1.0,
+     "proposed": 0.9,
+     "original": 1.5,
+     "twists": "masochist yandere",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 21
+    },
+    {
+     "family": "sadist",
+     "ideal": 1.0,
+     "proposed": 0.9,
+     "original": 2.7,
+     "twists": "sadist \u00b7 sadistic princess, affection through cruelty (approved earlier)",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 21
+    },
+    {
+     "family": "gyaru",
+     "ideal": 1.0,
+     "proposed": 0.9,
+     "original": 2.0,
+     "twists": "gyaru / shopaholic",
+     "note": "",
+     "kind": "ideal",
+     "mercs": 21
+    },
+    {
+     "family": "lusty",
+     "ideal": 0,
+     "proposed": 2.2,
+     "original": 2.0,
+     "twists": "",
+     "note": "E-0208 lusty pass: one lusty woman per race in each 45",
+     "kind": "rule",
+     "mercs": 51
+    },
+    {
+     "family": "berserker",
+     "ideal": 0,
+     "proposed": 1.0,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows wild barbarian's looks. clear look (red frenzy, scars, big weapon); hot on heavy men",
+     "kind": "new",
+     "mercs": 23
+    },
+    {
+     "family": "scary softie",
+     "ideal": 0,
+     "proposed": 1.0,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows gentle giant twist's looks. gap moe: glare and scars, melts over small things; very popular",
+     "kind": "new",
+     "mercs": 23
+    },
+    {
+     "family": "born leader",
+     "ideal": 0,
+     "proposed": 0.8,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows proud warrior's looks. commanding captain look",
+     "kind": "new",
+     "mercs": 18
+    },
+    {
+     "family": "haunted veteran",
+     "ideal": 0,
+     "proposed": 0.6,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows tough survivor's looks. grim, scarred, old kit; close to stoic warrior",
+     "kind": "new",
+     "mercs": 14
+    },
+    {
+     "family": "rival",
+     "ideal": 0,
+     "proposed": 1.2,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows hot-blooded's looks. the anime rival girl is a staple",
+     "kind": "new",
+     "mercs": 28
+    },
+    {
+     "family": "joker",
+     "ideal": 0,
+     "proposed": 0.7,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows genki's looks. grin and clowning; near genki",
+     "kind": "new",
+     "mercs": 16
+    },
+    {
+     "family": "old hand",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows consummate professional's looks. seasoned teacher; mature men are liked",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "free spirit",
+     "ideal": 0,
+     "proposed": 1.0,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows thrill-seeker's looks. wind-blown traveller; fits women well",
+     "kind": "new",
+     "mercs": 23
+    },
+    {
+     "family": "ruthless pragmatist",
+     "ideal": 0,
+     "proposed": 0.6,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows mercenary professional's looks. cold and plain; near heartless sellsword",
+     "kind": "new",
+     "mercs": 14
+    },
+    {
+     "family": "reluctant hero",
+     "ideal": 0,
+     "proposed": 0.5,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows jaded's looks. tired, unwilling look",
+     "kind": "new",
+     "mercs": 11
+    },
+    {
+     "family": "ambitious",
+     "ideal": 0,
+     "proposed": 0.6,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows schemer's looks. sharp, climbing; near schemer",
+     "kind": "new",
+     "mercs": 14
+    },
+    {
+     "family": "hero worshipper",
+     "ideal": 0,
+     "proposed": 0.6,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows earnest rookie's looks. copies an idol; near earnest rookie",
+     "kind": "new",
+     "mercs": 14
+    },
+    {
+     "family": "aesthete",
+     "ideal": 0,
+     "proposed": 0.6,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows snob's looks. fine, beautiful things",
+     "kind": "new",
+     "mercs": 14
+    },
+    {
+     "family": "blind loyalist",
+     "ideal": 0,
+     "proposed": 0.5,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows loyal retainer's looks. solemn, obedient",
+     "kind": "new",
+     "mercs": 11
+    },
+    {
+     "family": "penitent",
+     "ideal": 0,
+     "proposed": 0.4,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows silent protector's looks. quiet amends; a hard look to read",
+     "kind": "new",
+     "mercs": 9
+    },
+    {
+     "family": "brainwashed",
+     "ideal": 0,
+     "proposed": 0.3,
+     "original": 0,
+     "twists": "",
+     "note": "new since the table; today borrows stepford smiler's looks. fixed bright smile; mostly a thrall disposition",
+     "kind": "new",
+     "mercs": 7
+    }
+   ],
+   "original_only": {
+    "klutz": 2.0,
+    "narcissist": 0.2,
+    "obsessive": 1.0,
+    "recluse": 0.7,
+    "smug tease": 4.0
+   },
+   "new_share": 13.0,
+   "sum": 100.1
+  }
+ },
+ "bodies": {
+  "man": [
+   {
+    "label": "hunk",
+    "proposed": 35.3,
+    "ideal": 33.0
+   },
+   {
+    "label": "bara",
+    "proposed": 31.1,
+    "ideal": 31.9
+   },
+   {
+    "label": "musclegut",
+    "proposed": 13.3,
+    "ideal": 14.8
+   },
+   {
+    "label": "bear",
+    "proposed": 7.9,
+    "ideal": 9.3
+   },
+   {
+    "label": "lean",
+    "proposed": 4.7,
+    "ideal": 3.9
+   },
+   {
+    "label": "mature",
+    "proposed": 4.2,
+    "ideal": 3.9
+   },
+   {
+    "label": "slender",
+    "proposed": 3.5,
+    "ideal": 3.3
+   }
+  ],
+  "woman": [
+   {
+    "label": "curvy",
+    "proposed": 37.3,
+    "ideal": 38.0
+   },
+   {
+    "label": "slender",
+    "proposed": 27.4,
+    "ideal": 29.0
+   },
+   {
+    "label": "voluptuous",
+    "proposed": 23.2,
+    "ideal": 23.5
+   },
+   {
+    "label": "athletic",
+    "proposed": 9.9,
+    "ideal": 8.4
+   },
+   {
+    "label": "thick",
+    "proposed": 2.2,
+    "ideal": 1.1
+   }
+  ]
+ },
+ "clothing": {
+  "man": [
+   {
+    "label": "revealing",
+    "proposed": 22.2,
+    "ideal": 22.7
+   },
+   {
+    "label": "skimpy",
+    "proposed": 17.3,
+    "ideal": 17.8
+   },
+   {
+    "label": "non-revealing, body-hugging",
+    "proposed": 14.8,
+    "ideal": 13.8
+   },
+   {
+    "label": "armored",
+    "proposed": 12.8,
+    "ideal": 13.8
+   },
+   {
+    "label": "non-revealing, plain",
+    "proposed": 11.4,
+    "ideal": 10.9
+   },
+   {
+    "label": "skintight",
+    "proposed": 9.9,
+    "ideal": 12.8
+   },
+   {
+    "label": "military",
+    "proposed": 5.4,
+    "ideal": 0
+   },
+   {
+    "label": "uniform, plain",
+    "proposed": 3.0,
+    "ideal": 4.0
+   },
+   {
+    "label": "uniform, body-hugging",
+    "proposed": 2.2,
+    "ideal": 3.0
+   },
+   {
+    "label": "costume",
+    "proposed": 1.0,
+    "ideal": 1.2
+   }
+  ],
+  "woman": [
+   {
+    "label": "revealing",
+    "proposed": 25.2,
+    "ideal": 26.2
+   },
+   {
+    "label": "skintight",
+    "proposed": 21.2,
+    "ideal": 22.7
+   },
+   {
+    "label": "skimpy",
+    "proposed": 15.6,
+    "ideal": 16.6
+   },
+   {
+    "label": "uniform, plain",
+    "proposed": 9.1,
+    "ideal": 11.1
+   },
+   {
+    "label": "non-revealing, body-hugging",
+    "proposed": 7.2,
+    "ideal": 6.0
+   },
+   {
+    "label": "armored",
+    "proposed": 7.2,
+    "ideal": 4.5
+   },
+   {
+    "label": "uniform, body-hugging",
+    "proposed": 6.7,
+    "ideal": 8.1
+   },
+   {
+    "label": "military",
+    "proposed": 5.7,
+    "ideal": 0
+   },
+   {
+    "label": "non-revealing, plain",
+    "proposed": 2.0,
+    "ideal": 3.5
+   },
+   {
+    "label": "costume",
+    "proposed": 0.2,
+    "ideal": 1.3
+   }
+  ]
+ },
+ "dragonkin_mature": {
+  "mercs": 3,
+  "thralls": 1,
+  "of_mercs": 255,
+  "of_thralls": 105,
+  "note": "D-1103 pt 1743: the ban lifted, very very few; catkin and wolfkin men keep the ban"
+ }
+}

@@ -67,6 +67,15 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 `audit-original-rules.md`: the fresh agent's audit (2026-12-18) of every rule of E-0048, E-0208, E-0213, E-0354 and E-0206 against `unit-art.md` and E-0563 `build.py`: what was carried, partial, missing or contradicted. E-0563's 723 groups stay in its `rows/` (git) as history; nothing is reused.
 
+**Stage 1 proposal (2026-12-18, D-1103 point 1743).** The designer: "remove the ban on mature dragonkin men, just make them very vewry fwe. also there are some new archetypes, do put them into the distribution. first propose the distribution table via an artifact." `distribution.py` writes `distribution-proposal.json`:
+- **Archetypes:** E-0048 ideal family shares, scaled to make room for the others, with each family capped at 13% of a table.
+  - The 16 game archetypes made after the table (points 1145, 1203, 1290, 1386; today they borrow `LOOK_AS` looks) get Claude's weights: 10.6% of men and 10.8% of women.
+  - Lusty women get 2.2% (the E-0208 lusty pass, one in 45).
+  - Against the original writers' mix, the ideal is sharper at the top. Genki women are 12.5% against 7.7%, kuudere women 8.6% against 5.2%, and bishop cynic men 5.5% against 3.5%.
+- **Mature dragonkin men:** 3 of about 255 merc looks and 1 of 105 thralls. Catkin and wolfkin men keep the ban.
+- **Bodies and clothing:** the quotas v4 shares. Revealing is 22.2% of men and 25.2% of women, against the ideal's 22.7% and 26.2%.
+- **Page:** claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo (tab 1; samples go on tab 2 later). Waiting on the designer.
+
 ## Result
 
 ## Verdict
