@@ -26,13 +26,15 @@ if os.path.exists(p4 + '/stage.json'):
         f = f'{HERE}/raw/wolfkin-man/{i}.png'; pic = ''
         if os.path.exists(f): pic = f'pilot/wolfkin-man-{i}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{pic}', quality=88)
         shots = []; plain = json.load(open(p4 + '/plain-places.json'))[i]
-        for key, d, raw, title, note in (('e', 'prompts-lean2', 'wolfkin-man-lean2', '5. Lean, smaller faces', plain), ('f', 'prompts-lean2lines', 'wolfkin-man-lean2lines', '6. As 5, with cyan lines', plain), ('a', 'prompts', 'wolfkin-man', '1. Detailed location', S4[i]['setting']), ('b', 'prompts-plain', 'wolfkin-man-plain', '2. Plain location', plain),
+        for key, d, raw, title, note in (('h', 'prompts-filllines', 'wolfkin-man-filllines', '8. Your wording, with cyan lines', plain), ('g', 'prompts-fill', 'wolfkin-man-fill', '7. Your wording, no lines', plain), ('e', 'prompts-lean2', 'wolfkin-man-lean2', '5. Lean, smaller faces', plain), ('f', 'prompts-lean2lines', 'wolfkin-man-lean2lines', '6. As 5, with cyan lines', plain), ('a', 'prompts', 'wolfkin-man', '1. Detailed location', S4[i]['setting']), ('b', 'prompts-plain', 'wolfkin-man-plain', '2. Plain location', plain),
                                          ('c', 'prompts-lean', 'wolfkin-man-lean', '3. Lean prompt, plain location', plain), ('d', 'prompts-lines', 'wolfkin-man-lines', '4. As 2, with cyan lines between the faces', plain)):
             f2 = f'{HERE}/raw/{raw}/{i}.png'; src = ''
             if os.path.exists(f2):
                 src = f'pilot/{raw}-{i}.jpg'; Image.open(f2).convert('RGB').save(f'{out}/{src}', quality=86); import faces_check as FC; r = FC.look(f2)
                 face = f'{sum(x == "clean" for x in r[3])} of 4 faces clean' if r[1] == 4 else f'{r[1]} faces found'
-            pr = open(f'{p4}/{d}/{i}.txt').read(); shots.append({'title': title, 'place': note, 'src': src, 'prompt': pr, 'words': len(pr.split()), 'faces': face if src else ''})
+            pr = open(f'{p4}/{d}/{i}.txt').read(); shots.append({'title': title, 'place': note, 'src': src, 'prompt': pr, 'words': len(pr.split()), 'faces': '' if key in 'gh' else face if src else '', 'cuts': []})
+            if key == 'h':
+                for n in range(1, 5): Image.open(f'{HERE}/raw/cuts/{i}-{n}.png').resize((256, 256), Image.LANCZOS).save(f'{out}/pilot/cut-{i}-{n}.jpg', quality=90); shots[-1]['cuts'].append(f'pilot/cut-{i}-{n}.jpg')
         pics.append(by[i] | {'shots': shots, 'pic': pic, 'job': by[i]['job'].split(' (')[0]} | {k: S4[i][k] for k in ('pose',)})
 def against(R, f, want, rest=True):
     c = Counter(f(x) for x in R); return [[k, c.get(k, 0), want.get(k, 0)] for k in dict.fromkeys(list(want) + (list(c) if rest else []))]
