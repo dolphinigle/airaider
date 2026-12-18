@@ -100,8 +100,14 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**Pilot of about ten units with pictures (pt 1748), before any bulk writing.** The designer: "after this i want u to pilot around 10 units with images to see the direciton".
-1. Pick about ten looks across races, genders, jobs and styles, mercs and a few thralls (both rags and worn-out clothes). The AI writer makes their table to the approved mix (`distribution-proposal.json`; pt 1749: code rolls nothing).
-2. Write each character with one Opus medium call on the rewritten `unit-art.md`: character first (archetype, body, outfit, colours). Then its pose, then a place that fits the character (pt 1741, D-1254).
-3. Draw on the Codex subscription (E-0563 `draw.sh`), check with `check_pics.py`. No vision read by Opus or Sonnet; hold any refusal.
-4. Put them on tab 3 of claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo and wait for the designer.
+**The pilot is done and liked (pt 1754). Go given for the first full race and gender table (pt 1757), text only; the designer reads it before the other 17.**
+
+1. **The table:** wolfkin men (Claude's pick), all its groups: 17 work skills x 5 looks (Intimidation 2 or 3 more), 28 fighting styles x 6, 21 thrall skills x 5, about 360 looks. The slots come from E-0563 `build.py` `jobs(race, gender)` (a list, no dealing).
+2. **The method is `pilot.py table`'s** (the AI chooses everything, the person first, the batch planned side by side), at table size:
+   - **Draft:** one Opus medium call writes one short line per look for the whole table (who, archetype, disposition for thralls, body, clothing family, colours, weapon or tool variant), reads them against each other and fixes. It gets the slots, the shares as counts for this race (bodies and clothing from `quotas-v4.json` for the race, archetypes from `distribution-proposal.json`) and the pool. **The distribution is a guide: close, not exact** (pt 1757).
+   - **Write out:** one Opus medium call a group, from its draft lines, seeing the whole draft and the group's neighbours; the pilot's fields (`pilot/table.json`). No pose, no place.
+   - **Keep** the pilot's wolfkin pit brawler in his slot (Natural weapons).
+   - Then code compares the counts, the colour check (schemes under 35 apart) and a recolour pass, and the audit reader for "the same guy again" (unit-art section 9).
+3. Read one or two groups at random myself before the rest of the write-out (pt 1742).
+4. Put it on the artifact page as tab 4: the counts against the guide, and a searchable table. Then wait for the designer.
+5. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
