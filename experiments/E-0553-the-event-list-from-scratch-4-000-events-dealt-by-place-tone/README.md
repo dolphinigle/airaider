@@ -39,6 +39,16 @@ The designer: "just draft the list of alle vents from scratch again, and make th
    - **THE FULL REWRITE (started 2026-12-18 14:35, point 1739):** `FRESH=1 nohup python3 write.py run 7 >> raw/write.log 2>&1 &` (373 batches) and `nohup python3 write_more.py 3 >> raw/more.log 2>&1 &` (19 sets); both skip what is written, so the same lines resume them. The old output: `raw/before-rewrite/`. `mend.py` and `reslice.py` are retired. Then a final pass, a sample page, the pictures (one telling an event first).
    - **Point 1742, places (2026-12-18 16:00):** stopped at 116 of 373 batches: dealt places and kinds of story bent the stories (artifact "Event rewrite check: places"). The writer now picks the place after the story from the full place list (`write.py` system(), `write_more.py` BASE); only "a slice of life" is dealt as a kind; hour and view are the picture's only; `check.py` fails a telling with no place id. Old output moved to `raw/before-places/`. A pilot first (b003, b005, more-tier-west, more-fe-kingdom), then the same two commands again.
    - **Points 1750-1755 (2026-12-18 evening): stopped; the list is written again from scratch as an EVENT TABLE first** (events.md Part 2, "The pipeline from point 1750 on"). The places pilot's output (b003, b005, more-tier-west, more-fe-kingdom, 8 pictures `p-*`) is superseded; the code edits for mood (prompts.py, check.py MOODS) were never run in bulk. Next: the event table's writer and checks, a ~100-row pilot.
+   - **Picture prompt pilot (2026-12-18), three ways on two hand-written samples (`art_pilot.py`, pictures `raw/pics/ap-*`; artifact "Event pictures: three ways to prompt").**
+     - **The ways:**
+       - A: the art director row (moment, place, people, mood, hour, view).
+       - B: the card text alone.
+       - C: the card text plus the row's people, mood, hour and view.
+     - **Haiku's story scores:** A 7 and 6; B 8 and 7; C 7 and 3.
+     - **B ignores the version.** It picks its own crowd: 5 men and 2 women where all men were wanted, and nearly all plain humans.
+     - **C's words pull in props.** "Meals" drew a feast.
+     - **A alone controls the people and the place.** Its misses are in the moment's wording: the pot was drawn beside him, and the onlookers were given food.
+     - Waiting on the designer's pick.
    - **Main run:** `nohup python3 write.py run 7 > raw/write.log 2>&1 &` (340 batches of `raw/plan.json`, about 12 events each, -> `written/b*.jsonl`; about 5 hours, a little more with the reader). Safe to stop and start: a finished batch is skipped, the brief is read afresh for every batch, the pilot's drawn tellings are kept. A usage limit: it retries for about 2 hours, then skips the batch; run it again for what is missing. After a subscription switch: kill it by PID and start it again (its waits grow to 32 minutes).
    - **Then:** `python3 write_more.py 3` -> `written/more-*.jsonl`: the factions' 225 firsts, the Prestige tiers' 342, the openings and winter (24). The 25 raids stay as they are (approved, point 1601), unless the designer says otherwise.
    - **Then mend:** events missing or with a non-empty `bad` field, titles used twice; read a sample from many batches (b001, b002 were read: strong).
