@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Dragonkin vulture scout",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, efficient dragonkin scout who works with a trained vulture and takes no useless risks.",
+  "personality": "cold, efficient, observant, unsentimental",
+  "expression": "level, measuring stare, mouth closed and firm",
+  "face": "a handsome adult dragon head with matt drab-green scales, a lighter tan jaw and throat, a straight medium-length snout, a hard square jaw, low flat brow ridges, short practical horns angled back, narrow grey eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "athletic, muscular scaled build with broad shoulders, a firm chest and a trim waist, matt drab-green scales, smooth tan belly scales, a long lean tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry scout officer",
+  "clothes": "plain drab-green scout officer's jacket buttoned to a short stand collar and cut close over the chest and waist, two burnt-orange leather belts crossing at the hips, one thick burnt-orange leather falconer's gauntlet, fitted fog-blue breeches, high dark drab-green boots; only his head, one hand and tail show",
+  "palette": [
+   [
+    "scout drab",
+    "#68704a"
+   ],
+   [
+    "belt burnt-orange",
+    "#d46a2a"
+   ],
+   [
+    "fog blue",
+    "#9fc0cf"
+   ]
+  ],
+  "kit": "a trained black vulture with a pale feather ruff and a plain leather leg strap, a small pouch of meat scraps",
+  "variant": "black vulture",
+  "work": "Survival: hunts game and brings in meat and hides for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Dragonkin tortoise shepherd",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft-hearted dragonkin who fights beside a giant tortoise he has loved for many years.",
+  "personality": "tender, trusting, patient, loyal",
+  "expression": "soft, loving smile with warm eyes",
+  "face": "a friendly adult dragon head with matt tea-rose scales, a cream muzzle underside and throat, a broad rounded snout, full cheeks, a strong wide jaw, small smooth cream horns curving back, large loving brown eyes; tousled light brown hair growing out of his crown and falling between the horns",
+  "body": "bear",
+  "bodyText": "big, heavy, strong scaled build with thick arms, a broad soft chest and a solid round belly, matt tea-rose scales, smooth cream belly scales, a thick rounded tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, open-sided shepherd's poncho",
+  "clothes": "rose-brown woven shepherd's poncho with a milk-white striped hem, fully open down both sides and held by one thin cord at the waist, bare arms, bare flanks and the sides of his scaled chest showing, soft loose tortoise-green trousers, simple milk-white cloth foot wraps",
+  "palette": [
+   [
+    "poncho rose-brown",
+    "#b97a72"
+   ],
+   [
+    "tortoise green",
+    "#7fa05c"
+   ],
+   [
+    "milk",
+    "#fbf3e2"
+   ]
+  ],
+  "kit": "a dog-sized giant tortoise with a high domed green-brown shell fitted with rounded leather-and-bronze armour plates, a small bag of fresh greens",
+  "variant": "armoured tortoise",
+  "work": "Animal Handling: feeds, milks and grooms the goats in the barn"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Dragonkin hyena bounty hunter",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A merciless dragonkin bounty hunter whose grey hyena has never lost a trail or a fee.",
+  "personality": "merciless, greedy, patient, blunt",
+  "expression": "flat, pitiless stare with a faint cold sneer",
+  "face": "a ruggedly handsome adult dragon head with matt desert-grey scales, a pale grey throat, a long gaunt snout, sharp high cheek ridges, a row of short spines along the jaw, long straight horns pointing back with worn, scored surfaces, deep-set pale gold eyes with slit pupils; no head hair: rough flat scales over his crown",
+  "body": "bara",
+  "bodyText": "towering, massively muscled scaled build with huge shoulders, a heavy chest and sculpted abs, matt desert-grey scales, pale belly scales, a long tail ridged with blunt spines",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour with bone plates",
+  "clothes": "sleeveless cuirass of bleached leather with rib-like rows of pale bone plates laced over the chest and belly, dark red cloth wraps around the neck and bare upper arms, spiked iron bracers, a short split skirt of bleached leather strips over dark red trousers, iron-toed boots; the thick scaled shoulders and arms show",
+  "palette": [
+   [
+    "bleached leather",
+    "#cbbb9d"
+   ],
+   [
+    "wrap red",
+    "#74202a"
+   ],
+   [
+    "spike iron",
+    "#4b4f55"
+   ]
+  ],
+  "kit": "a spotted grey hyena in a spiked iron collar, a coil of capture rope and iron shackles on his belt",
+  "variant": "spotted hyena",
+  "work": "Negotiation: drives hard bargains as the company's broker at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Dragonkin ram-companion adventurer",
+  "archetypeFamily": "hero otaku",
+  "twist": "An enthusiastic dragonkin who read every beast-rider legend and now adventures with his great ram.",
+  "personality": "enthusiastic, brave, talkative, warm-hearted",
+  "expression": "wide, thrilled grin with shining eyes",
+  "face": "a bright, handsome adult dragon head with glossy cornflower-blue scales, a cream lower jaw and throat, a short strong snout, a broad chin, small swept-back ear frills, thick ram-like horns curling beside his cheeks, big lively gold eyes; no head hair: smooth glossy scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "compact, powerfully muscled scaled build with a huge chest, thick arms and sculpted abs, glossy cornflower-blue scales, smooth cream belly scales, a short thick tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight hero's tunic straining over the chest and arms",
+  "clothes": "tight legend-rose wool tunic with long sleeves and a gold-trimmed collar, stretched over the chest, arms and abs and ending at the hips, a wide saddle-teal leather belt with a large gold ram's-head buckle, fitted saddle-teal riding trousers with padded inner thighs, gold-buckled teal boots; covered, with every muscle showing through the cloth",
+  "palette": [
+   [
+    "legend rose",
+    "#d8345f"
+   ],
+   [
+    "emblem gold",
+    "#f0c552"
+   ],
+   [
+    "saddle teal",
+    "#2f6f7a"
+   ]
+  ],
+  "kit": "a sturdy cream-fleeced mountain ram, waist-high, with great curled horns, a gold-edged steel brow plate and a teal padded chest guard",
+  "variant": "armoured mountain ram",
+  "work": "Smithing: forges horseshoes, bits and animal armour at the forge"
+ }
+]

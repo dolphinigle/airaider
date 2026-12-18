@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Roman lion hermit",
+  "archetypeFamily": "holy saint",
+  "twist": "A tranquil Roman hermit whose old lion follows her without a leash and guards the weak.",
+  "personality": "tranquil, kind, patient, fearless",
+  "expression": "a serene, faint smile with calm, level eyes",
+  "face": "a Roman face with luminous fair skin, a straight high-bridged nose, a long oval jaw and full, quiet lips; calm brown almond-shaped eyes under soft straight brows; chestnut hair parted in the middle and gathered into one heavy side plait that reaches her waist",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; luminous fair skin on her bare midriff and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front cloak over a wrapped top, bare midriff",
+  "clothes": "a sun-bleached russet wool travelling cloak with a deep hood worn down, open all the way in front over a firmly wrapped sand linen bust band, the midriff bare; a long, loose sand linen skirt on a wide russet cloth belt with a lion-gold clasp, and flat strapped leather sandals",
+  "palette": [
+   [
+    "bleached russet",
+    "#b9714a"
+   ],
+   [
+    "lion gold",
+    "#d9a94e"
+   ],
+   [
+    "hermit sand",
+    "#e9d7b4"
+   ]
+  ],
+  "kit": "an old tame lion with a greying muzzle and a thick faded gold mane, no collar or leash; a small leather water flask on her belt",
+  "variant": "old lion",
+  "work": "Animal Handling: feeds and grooms the strange beasts at the zoo and calms the newly arrived ones",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "European wolfhound partner",
+  "archetypeFamily": "genki",
+  "twist": "A noisy, loving European who charges into battle beside her enormous wolfhound and praises her constantly.",
+  "personality": "loud, affectionate, tireless, brave",
+  "expression": "a huge open-mouthed grin with bright, excited eyes",
+  "face": "a European face with fair skin flushed pink by cold on the cheeks and nose, a short upturned nose, a broad smiling mouth and a firm, rounded adult jaw; joyful green eyes under thick, lively brows; light brown hair in a wind-tossed bob that flicks out at the jaw",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and strong thighs; cold-flushed fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knitted jumper and tight breeches",
+  "clothes": "a snug jumper-blue wool jumper with a band of white and lingonberry-red star patterns across the yoke, sleeves pushed to the elbow; close-fitting wolfhound-grey wool breeches trimmed with shaggy grey fur at the knee, a broad brown leather dog-harness belt with iron rings, lingonberry knitted stockings and stout laced ankle boots",
+  "palette": [
+   [
+    "jumper blue",
+    "#2c7fd0"
+   ],
+   [
+    "wolfhound grey",
+    "#8a8d8e"
+   ],
+   [
+    "lingonberry",
+    "#e03a55"
+   ]
+  ],
+  "kit": "an enormous shaggy grey female wolfhound in a wide lingonberry-red leather battle collar; a coiled lead and a pouch of dried meat on her belt",
+  "variant": "giant wolfhound",
+  "work": "Athletics: hauls water and drags cut logs to the stacks in the Work Yard with the wolfhound in harness",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "European lynx berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A mild European weaver of baskets who becomes as savage as her lynx when battle begins.",
+  "personality": "mild, quiet, savage in battle, loyal",
+  "expression": "a soft, closed smile under wide, wild, staring eyes",
+  "face": "a European face with fair skin, wide cheekbones, a narrow straight nose, a pointed chin and a small, soft mouth; wide pale green eyes with dark lashes and strong black brows; loose, tangled black hair down to her waist, with a few thin braids tied in dark berry cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist, round hips and toned arms; fair skin on her bare midriff and thighs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian hide-and-bone armour, bare midriff",
+  "clothes": "a short, rigid breastplate of dark brown hide faced with rows of pale bone plates, ending above a bare midriff; thick tawny spotted lynx-fur shoulder pieces, war-green cloth wraps from wrist to elbow, a knee-length dark berry hide kilt over short fitted hide breeches, a braided war-green belt and fur-topped hide boots",
+  "palette": [
+   [
+    "lynx tawny",
+    "#c4915a"
+   ],
+   [
+    "war green",
+    "#6fae3f"
+   ],
+   [
+    "dark berry",
+    "#5c1f3d"
+   ]
+  ],
+  "kit": "a fierce spotted lynx with long black ear tufts and a braided war-green collar; a small woven willow pouch on her belt",
+  "variant": "spotted lynx",
+  "work": "Crafting: weaves willow baskets and twists rope in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "European white-tiger circus star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous European circus rider whose white tiger leaps through hoops and enemy lines alike.",
+  "personality": "glamorous, daring, warm, proud",
+  "expression": "a dazzling stage smile with one brow raised",
+  "face": "a European face with smooth ivory skin, high rounded cheekbones, a slim, slightly tilted nose and full lips painted deep rose; large dazzling blue eyes with long lashes and a touch of violet on the lids; honey-blonde hair in long, bouncing curls swept back from her forehead",
+  "body": "voluptuous",
+  "bodyText": "tall and statuesque with a very full bust, a drawn-in waist, wide hips and soft, strong thighs; smooth ivory skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tailcoat-leotard with stockings",
+  "clothes": "a high-cut turquoise satin leotard sewn all over with glittering sequins, with a boned and laced front, a stiff white collar, long tight sleeves and short violet-lined coat-tails behind; opaque white stockings, tall violet leather riding boots to just below the knee, white wrist gloves and a turquoise headband with one short white feather",
+  "palette": [
+   [
+    "sequin turquoise",
+    "#16b8c4"
+   ],
+   [
+    "tiger white",
+    "#f7f5f0"
+   ],
+   [
+    "marquee violet",
+    "#6b2fa0"
+   ]
+  ],
+  "kit": "a trained white tiger with dark stripes and blue eyes, in a broad violet collar set with turquoise glass; a plain brass hoop",
+  "variant": "white tiger",
+  "work": "Artistry: performs riding tricks and hoop leaps with the tiger for the company's stage shows",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Dragonkin khopesh arena queen",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling dragonkin arena queen whose golden sickle-sword draws cheers before it draws an opponent.",
+  "personality": "radiant, proud, generous, fearless",
+  "expression": "a brilliant, confident smile with lifted chin",
+  "face": "an adult face with dark golden-brown skin, high round cheekbones, a broad elegant nose and full lips; green slit-pupilled eyes lined in black kohl; blunt-cut black hair to the collarbones with a straight fringe and gold beads at the ends; wide, gleaming gold horns sweeping out to the sides; a few gold scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, wide hips, soft strong thighs, dark golden-brown skin, gold scales scattered over the shoulders, a thick gold-scaled tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "two-part gown with a bare waist",
+  "clothes": "a white pleated arena gown in two parts: a structured, gold-edged pleated bodice and a high-belted pleated skirt, split to mid-thigh over white shorts, the waist bare between them; a broad turquoise bead collar over the shoulders, gold upper-arm bands, a gold plate belt and flat gold sandals laced to the knee",
+  "palette": [
+   [
+    "sun gold",
+    "#f2b632"
+   ],
+   [
+    "turquoise",
+    "#1fa9a5"
+   ],
+   [
+    "pleated white",
+    "#faf5e8"
+   ]
+  ],
+  "kit": "a golden khopesh, a one-handed sword with a sickle-curved blade and a turquoise-wrapped grip",
+  "variant": "golden khopesh",
+  "work": "Artistry: performs sword dances and songs for the company's evening shows"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Dragonkin war-hammer guard",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working dragonkin guard who trains daily with her war hammer and volunteers for every patrol.",
+  "personality": "diligent, sincere, dependable, eager",
+  "expression": "a bright, determined look with a small honest smile",
+  "face": "an open adult face with peach skin, warm cheeks, a straight nose, a firm rounded jaw and thick tidy brows; sincere hazel eyes; orange-brown hair in one practical braid down the back, with short loose strands at the forehead; tidy medium-length tawny horns curving back; a few tawny scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working shoulders, peach skin, tawny scales along the forearms, a thick tawny tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "plain half-plate",
+  "clothes": "plain polished steel half-plate: a rounded breastplate, simple shoulder plates, forearm guards and short hip plates over a hickory-brown quilted jacket; a wide dandelion-yellow sash knotted at the side, padded hickory-brown breeches, steel knee plates and sturdy brown leather boots",
+  "palette": [
+   [
+    "plain steel",
+    "#a3abb3"
+   ],
+   [
+    "dandelion",
+    "#f3cb32"
+   ],
+   [
+    "hickory",
+    "#6b4a2f"
+   ]
+  ],
+  "kit": "a one-handed steel war hammer with a square face, a short back spike and a leather-wrapped hickory handle",
+  "variant": "one-handed war hammer",
+  "work": "Crafting: turns and fits wooden tool handles, buckets and stools in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Dragonkin white-sword wanderer",
+  "archetypeFamily": "mysterious",
+  "twist": "A hushed dragonkin wanderer whose white straight sword is seen once and spoken about for years.",
+  "personality": "quiet, secretive, graceful, watchful",
+  "expression": "a calm, unreadable gaze with the faintest smile",
+  "face": "a fine-boned adult face with pale skin, a long narrow nose, a slender jaw and pale lips; long, half-lidded jade eyes with slit pupils under thin white brows; straight white hair falling to the ankles, loosely bound low with a jade cord; fine branching white horns rising through openings in the hat's brim; tiny pearl-white scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin, pearl-white scales on the forearms, a long pale grey tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered travelling robes",
+  "clothes": "loose, layered mist-grey travelling robes with long wide sleeves and a high crossed collar, a faint-jade inner robe showing at the neck and hem, a narrow ink-black sash, ink-black trousers and soft black boots; a wide, low-crowned grey travelling hat edged with a short sheer jade veil, open in front of the face",
+  "palette": [
+   [
+    "mist grey",
+    "#bfc3c4"
+   ],
+   [
+    "ink",
+    "#252731"
+   ],
+   [
+    "faint jade",
+    "#a5cbb7"
+   ]
+  ],
+  "kit": "a slender double-edged straight sword with a white blade and a small jade guard, and its plain ink-black scabbard",
+  "variant": "white straight sword",
+  "work": "Nature: tends the garden's white pear trees and prunes the old orchard"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Dragonkin machete trail guard",
+  "archetypeFamily": "gruff grump",
+  "twist": "A cranky dragonkin trail guard who hacks a path with her heavy machete and complains about every mile.",
+  "personality": "cranky, blunt, capable, loyal",
+  "expression": "an irritated scowl with one raised brow",
+  "face": "a strong adult face with dark olive skin, a wide nose, a square chin, full downturned lips and heavy dark brows; yellow slit-pupilled eyes; short, thick brown hair pushed up and back by a tan cloth headband; rough, knobbly dark brown horns, short and thick; a few green scales at the temples",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a clear waist, round hips and strong thighs, solid bare arms, dark olive skin, rough green scales over the shoulders and forearms, a thick green tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece laced hide suit",
+  "clothes": "a sleeveless one-piece jungle-green hide jerkin-suit, close from its short stand collar to the ankles, laced up the front and stitched with clay-brown leather panels at the sides and knees; bare arms, a tan neckcloth, a wide clay-brown tool belt, buckled clay-brown leather shin guards and heavy trail boots",
+  "palette": [
+   [
+    "jungle green",
+    "#335c2e"
+   ],
+   [
+    "dry clay",
+    "#b9764c"
+   ],
+   [
+    "sweatcloth tan",
+    "#dfcc9f"
+   ]
+  ],
+  "kit": "a heavy, broad-bladed trail machete with a wooden grip, and its clay-brown leather sheath",
+  "variant": "heavy trail machete",
+  "work": "Survival: hunts game and gathers wild roots and herbs for the camp's stores"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Dragonkin sleeve-pistol gambler",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning dragonkin gambler who keeps four little pistols up her sleeves and one behind her smile.",
+  "personality": "sly, playful, quick-witted, bold",
+  "expression": "a sly, lopsided grin with one raised brow",
+  "face": "light tan skin, an adult heart-shaped face with a pointed chin, a slim straight nose and arched brows; teasing amber eyes with slit pupils; curly auburn hair to the collarbones under a small tilted violet hat; corkscrewed dark violet horns rising either side of the hat; a few violet scales at the temples and one small fang showing",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; light tan skin, a scatter of violet scales on the forearms, a thick violet scaled tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade tailcoat-dress with stockings",
+  "clothes": "a close-fitted card-violet brocade tailcoat-dress buttoned from collar to mid-thigh with short split tails behind, wide pistachio ruffled cuffs and a pistachio neck ruffle, opaque walnut-brown stockings, heeled walnut leather ankle boots and a small violet hat with a pistachio band",
+  "palette": [
+   [
+    "card violet",
+    "#8a3fa0"
+   ],
+   [
+    "pistachio",
+    "#c8e08a"
+   ],
+   [
+    "dark walnut",
+    "#4a2c1a"
+   ]
+  ],
+  "kit": "four tiny brass-trimmed flintlock pistols in slim leather holsters strapped inside her ruffled cuffs",
+  "variant": "hidden sleeve pistols",
+  "work": "Negotiation: a broker at the trading post who haggles over goods and closes the company's sales"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Dragonkin marsh warden",
+  "archetypeFamily": "dandere",
+  "twist": "A soft-voiced dragonkin marsh warden who carries a long fowling gun and blushes when she hits.",
+  "personality": "shy, gentle, patient, observant",
+  "expression": "a small shy smile with a faint blush, eyes turned slightly aside",
+  "face": "fair skin with a soft blush, a long oval adult face with high cheekbones, a narrow nose and a small soft mouth; shy teal eyes with slit pupils half under a long fringe; straight ash-brown hair down to the waist; short, smooth reed-coloured horns curving back close to the head; a few pale brown scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; fair skin, small pale brown scales across the shoulders, a long brown scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "warden's coat-dress",
+  "clothes": "a loose reed-brown wool warden's coat-dress to mid-calf with horn buttons, a short shoulder cape and marsh-teal collar and cuffs, a thick pale cream wool scarf, a plain leather belt with a powder flask, marsh-teal buttoned gaiters over sturdy brown boots",
+  "palette": [
+   [
+    "reed brown",
+    "#8d7448"
+   ],
+   [
+    "marsh teal",
+    "#4f7d78"
+   ],
+   [
+    "pale scarf",
+    "#f0dcc0"
+   ]
+  ],
+  "kit": "a very long, slender flintlock fowling gun with a plain walnut stock, and a small leather shot bag",
+  "variant": "long fowling gun",
+  "work": "Animal Handling: feeds and tends the geese and ducks in the livestock pens"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Dragonkin dragon-pistol enigma",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic dragonkin who carries a dragon-mouthed pistol and answers every question with gunsmoke and silence.",
+  "personality": "enigmatic, composed, watchful, dangerous",
+  "expression": "a cool, heavy-lidded stare with the barest hint of a smile",
+  "face": "dusky violet-brown skin, a striking adult face with sculpted cheekbones, a high-bridged nose and full dark plum lips; veiled lilac eyes with slit pupils under long lashes; long smoky silver hair in smooth, side-parted waves; large smooth shadow-grey horns sweeping back and up at the tips; a fine line of dark violet scales along each temple",
+  "body": "voluptuous",
+  "bodyText": "a tall, very full figure with a very full bust, wide hips and soft strong thighs; dusky violet-brown skin, dark violet scales over the tops of the shoulders, a heavy deep violet scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked gown under an open cloak",
+  "clothes": "a floor-length gunsmoke-grey velvet cloak with a high collar and an old-brass chain clasp, worn open over a deep-violet velvet gown with a low neckline, a boned waist and a long skirt slit to mid-thigh, long smoke-grey gloves past the elbow, a narrow brass belt and dark heeled boots",
+  "palette": [
+   [
+    "gunsmoke",
+    "#77757f"
+   ],
+   [
+    "deep violet",
+    "#42245f"
+   ],
+   [
+    "old brass",
+    "#b08b45"
+   ]
+  ],
+  "kit": "a large flintlock pistol with an old-brass muzzle cast as an open dragon's mouth, a thin curl of grey smoke at its jaws",
+  "variant": "dragon-mouthed pistol",
+  "work": "Alchemy: distils potions and scented oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Dragonkin dragoon charge-leader",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A roaring dragonkin dragoon who gallops into the smoke with her carbine and leads every charge.",
+  "personality": "fiery, fearless, loud, loyal",
+  "expression": "a fierce open-mouthed grin with fangs showing and blazing eyes",
+  "face": "tanned skin, a strong-jawed adult face with a broad, straight nose, thick fiery brows and a wide mouth with two small fangs; blazing green eyes with slit pupils; wild golden-orange hair in a loose, wind-tossed tail with strands falling free; thick crimson horns thrusting forward above the brow; a few crimson scales over the cheekbones",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a firm waist, round hips and strong rider's thighs; tanned skin, crimson scales on the shoulders and forearms, a thick crimson scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted dragoon jacket",
+  "clothes": "a waist-length dragoon-crimson cavalry jacket with sulphur-yellow facings, cuffs and shoulder straps, its top buttons undone over a white neckcloth, a broad boot-brown crossbelt, close-fitting white riding breeches, brown leather gauntlets and tall boot-brown riding boots over the knee",
+  "palette": [
+   [
+    "dragoon crimson",
+    "#be1e2d"
+   ],
+   [
+    "sulphur yellow",
+    "#f0d63c"
+   ],
+   [
+    "boot brown",
+    "#513222"
+   ]
+  ],
+  "kit": "a short, heavy flintlock dragoon carbine with a brass butt plate, and a leather cartridge box on her crossbelt",
+  "variant": "short dragoon carbine",
+  "work": "Animal Handling: feeds, brushes and tends the company's horses in the stables"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Dragonkin ghost-kitchen cook",
+  "archetypeFamily": "onee-san",
+  "twist": "A motherly dragonkin cook whose kitchen is kept by kindly ghosts who follow her ladle into battle.",
+  "personality": "motherly, warm, capable, teasing, unflappable",
+  "expression": "a warm, knowing smile with soft eyes",
+  "face": "a mature adult face with warm brown skin, full cheeks, a broad soft nose and full lips; motherly hazel eyes with slit pupils under thick, gentle brows; long dark brown hair wound into a big bun wrapped in a cream cloth, a few loose waves at the temples; rounded warm-brown horns curving back close to the head; a few squash-yellow scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "warm brown skin, a very full bust, wide hips, soft strong thighs and sturdy cook's forearms dusted with small yellow scales; a thick squash-yellow scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's gown with apron and shawl",
+  "clothes": "a roomy squash-yellow wool kitchen gown to the ankle with a modest square neckline and sleeves rolled to the elbow, a wide ghost-blue linen apron tied in a large bow at the back, a dark oxblood shawl embroidered with small yellow flowers and pinned at the chest, and sturdy brown leather shoes; only the forearms and collarbones show",
+  "palette": [
+   [
+    "squash yellow",
+    "#efbe4a"
+   ],
+   [
+    "ghost blue",
+    "#b9dcea"
+   ],
+   [
+    "dark oxblood",
+    "#6b1f22"
+   ]
+  ],
+  "kit": "a long-handled iron spirit-calling ladle with a pale blue glow in its bowl, and three small round wisp-like kitchen ghosts carrying a spoon, a pot lid and a pepper mill",
+  "variant": "spirit-calling ladle",
+  "work": "Cooking: cooks the stews and serves supper in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Dragonkin grave-coin spirit buyer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A pitiless dragonkin who buys restless spirits with grave coins and spends them in battle.",
+  "personality": "pitiless, exact, composed, shrewd",
+  "expression": "a cool, weighing stare, lips closed and level",
+  "face": "a lean adult face with ashen brown skin, sharp high cheekbones, a narrow straight nose and thin dark-painted lips; cold pale-green eyes with slit pupils under fine, straight brows; short sleek black hair, parted at the side and combed flat behind the ears; straight dark horns angled back, each ringed with plain gold coins; a thin line of dark blue scales along each temple",
+  "body": "slender",
+  "bodyText": "ashen brown skin, tall and willowy with long legs, a narrow waist, light muscle and elegant bare arms, dark blue scales over the shoulder points; a long, slim dark blue scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "back-laced bodice with hobble skirt",
+  "clothes": "a sleeveless bruised-blue satin bodice boned close to the body and laced up the spine with gold cord, a stiff, high grave-moss collar closed at the throat, a matching narrow blue satin hobble skirt to the ankle, a slim moss leather belt with coin pouches, and pointed black heeled boots; bare arms and a thin line of back between the lacing show",
+  "palette": [
+   [
+    "grave moss",
+    "#5f6b3a"
+   ],
+   [
+    "coin gold",
+    "#c4a04a"
+   ],
+   [
+    "bruised blue",
+    "#2a3366"
+   ]
+  ],
+  "kit": "a handful of large, smooth, blank gold grave coins, each leaking a thin curl of pale-green ghost smoke, with more in the belt pouches",
+  "variant": "ghost-filled grave coins",
+  "work": "Negotiation: buys and sells goods for the company at the trading post and beats down every price"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Dragonkin paper-boat spirit guide",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender dragonkin who folds paper boats for lost souls and lets their grateful light defend her.",
+  "personality": "tender, patient, devoted, quietly brave",
+  "expression": "a soft, loving smile with a faint blush",
+  "face": "a gentle, oval adult face with light ivory skin, a small straight nose, soft pink lips and a light blush; loving deep-blue eyes with slit pupils and long pale lashes; long, soft grey-pink hair falling in loose waves past the waist, one side tucked behind the ear; small, smooth, watery-blue horns curving up like little waves; a scatter of pale lilac scales at the temples",
+  "body": "curvy",
+  "bodyText": "light ivory skin, an hourglass figure with a full bust, a clear waist and round hips, smooth bare shoulders with a few pale lilac scales; a thick, soft-lilac scaled tail with a paler underside",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap gown with a cleavage window",
+  "clothes": "a river-lilac wrap gown worn off both shoulders with a low crossed neckline over a fitted deep water-green underbodice, separate wide floating lilac sleeves tied at the upper arm, a broad lantern-apricot sash knotted at the side, a long, light skirt with a side slit to mid-thigh and a green hem, and flat, soft green slippers; bare shoulders, cleavage and one leg show",
+  "palette": [
+   [
+    "river lilac",
+    "#cdbdf0"
+   ],
+   [
+    "lantern apricot",
+    "#ffb27a"
+   ],
+   [
+    "deep water green",
+    "#1f5b57"
+   ]
+  ],
+  "kit": "a small fleet of folded white paper boats, each carrying a warm apricot spirit light, and a flat pouch of blank folding paper",
+  "variant": "paper spirit boats",
+  "work": "Crafting: carves wooden bowls, spoons and boxes in the crafting workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Dragonkin bone-flute stage star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A spellbinding dragonkin flautist whose bone flute summons old musicians' spirits to play her into battle.",
+  "personality": "spellbinding, confident, passionate, proud, generous to her audience",
+  "expression": "a slow, dazzling smile with a direct, entrancing gaze",
+  "face": "a striking adult face with deep bronze skin, high rounded cheekbones, an arched nose and full rose-painted lips; entrancing cyan eyes with slit pupils, lined in black; very long black hair, thick and glossy, swept to one side with bright cyan ribbons woven through it; tall ivory horns rising in a smooth outward curve, each pierced with a neat row of round holes like a flute; small burnt-rose scales at the outer corners of the eyes",
+  "body": "voluptuous",
+  "bodyText": "deep bronze skin, a very full bust, a defined waist, wide hips and soft strong thighs, burnt-rose scales at the collarbones; a long, heavy burnt-rose scaled tail with a glossy sheen",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sequinned stage gown with flared hem",
+  "clothes": "a burnt-rose stage gown covered in small stitched sequins, close-fitted from shoulder to knee, with long tight sleeves and a wide scooped neckline edged in stage black, flaring at the calf into black pleats lined with spirit cyan, worn with a black satin waist band and black heeled shoes; collarbones, upper chest and ankles show",
+  "palette": [
+   [
+    "burnt rose",
+    "#b5495b"
+   ],
+   [
+    "spirit cyan",
+    "#8ff0ea"
+   ],
+   [
+    "stage black",
+    "#1c1720"
+   ]
+  ],
+  "kit": "a long carved ivory-white bone flute with black cord bindings, and a drifting trail of small cyan spirit lights shaped like music-borne flames",
+  "variant": "spirit-summoning bone flute",
+  "work": "Artistry: plays the flute in the evening shows on the tavern stage"
+ }
+]

@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Dragonkin court-executioner thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel dragonkin court executioner who speaks softly, smiles at fear and waits for others to break.",
+  "personality": "cruel, patient, soft-spoken, controlled",
+  "expression": "a thin, pleased smile under cold, half-lowered eyes",
+  "face": "a handsome adult dragon face with a long, narrow snout, venom-green scales, a black lower jaw and throat, high sharp cheek ridges, thin scythe-like horns curving back, pale yellow slit eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, trim, hard-muscled build, broad shoulders and a narrow waist, sleek venom-green scales with a smooth black scaled chest and belly, a long slim tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide coat",
+  "clothes": "a cracked ink-green hide coat laced tight from the collarbones to the hips, moulded to his chest and waist, with tarnished silver eyelets and scuffed elbows, torn black fingerless gloves, narrow faded-black trousers and worn black boots",
+  "palette": [
+   [
+    "ink green",
+    "#2f453f"
+   ],
+   [
+    "black",
+    "#2c2a2a"
+   ],
+   [
+    "tarnished silver",
+    "#8f9190"
+   ]
+  ],
+  "kit": "a long coiled whip of braided black hide with a plain wooden grip",
+  "variant": "coiled whip",
+  "work": "Intimidation: breaks the will of stubborn new captives for the thrall master",
+  "disposition": "Menacing",
+  "before": "The feared executioner of a royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound several times round his chest and upper arms, pinning the upper arms to his sides and leaving his forearms free, and he wears a broad iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a coiled whip",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Dragonkin gate-crusher thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A savage dragonkin gate crusher who rages at the training posts and frightens every new captive.",
+  "personality": "savage, furious, fearless, restless",
+  "expression": "a wild glare and a snarl with bared fangs",
+  "face": "a fierce, handsome adult dragon face with a short, heavy snout, volcanic dark-red scales cracked with glowing orange lines, an ember-orange jaw and throat, a deep brow, big fangs, massive bull-like horns, burning red-gold eyes; a bristling black mane growing from his crown between the horns down the back of his neck",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled build with a massive scaled chest, sculpted abs and thick thighs, dark-red scales cracked with orange over the shoulders and arms, an ember-orange chest and belly, a thick heavy tail",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn iron-grey cloth trunks, snug on the hips and ragged at the thighs, held by a twisted brown rag waistband with nothing hanging from it, shins wrapped in blood-rust rope, bare scaled chest, bare arms and bare clawed feet",
+  "palette": [
+   [
+    "iron grey",
+    "#66625f"
+   ],
+   [
+    "rag brown",
+    "#7b5c45"
+   ],
+   [
+    "blood rust",
+    "#84402f"
+   ]
+  ],
+  "kit": "a thick, waist-high wooden training post studded with blunt iron spikes",
+  "variant": "spiked training post",
+  "work": "Intimidation: trains new fighters as the opponent they fear in the Training Pit",
+  "disposition": "Violent",
+  "before": "A siege fighter who broke down castle gates",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, framing his bare chest, with a thick weighted iron collar on his neck and iron fetters joined by a short chain on his ankles.",
+  "jobPiece": "a spiked training post",
+  "keepsake": "",
+  "lowerGarment": "torn iron-grey cloth trunks"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Dragonkin stone-carrier thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A giant, bashful dragonkin stone carrier whose shadow frightens captives while he blushes at every greeting.",
+  "personality": "bashful, gentle, patient, kind",
+  "expression": "a small, shy smile with lowered eyes and a blush",
+  "face": "a broad, kind adult dragon face with a wide blunt snout, rough granite-grey scales, a dusty-rose jaw and throat, a rosy blush over the cheeks, a heavy square chin, boulder-thick horns curving out and down, shy dark-blue eyes; no head hair: pebbled scales over his crown",
+  "body": "musclegut",
+  "bodyText": "gigantic build, big muscles with a big round belly, very wide shoulders and tree-thick arms, rough granite-grey scales, a smooth dusty-rose scaled chest and belly, a short, very thick tail",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shapeless dusk-brown sackcloth poncho hanging loose to the knees, its wide hood lying down on his back, frayed hem and dull-rose patches, over wide stone-coloured trousers with patched knees, bare clawed feet",
+  "palette": [
+   [
+    "dusk brown",
+    "#6b584d"
+   ],
+   [
+    "stone",
+    "#a59d8e"
+   ],
+   [
+    "dull rose",
+    "#a87a74"
+   ]
+  ],
+  "kit": "a big, rough iron door bar as long as his arm",
+  "variant": "iron door bar",
+  "work": "Intimidation: keeps new captives quiet at the cells for the thrall master by his size alone",
+  "disposition": "Shy",
+  "before": "A stone carrier for a cathedral builder",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears one wide, rough iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "an iron door bar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Dragonkin harbour-racketeer thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A mocking dragonkin harbour racketeer who stares new captives down and laughs at every order.",
+  "personality": "mocking, defiant, streetwise, confident",
+  "expression": "a crooked, scornful sneer and a hard stare",
+  "face": "a rakish adult dragon face with a short, strong snout and a heavy underbite, two lower fangs showing, glossy turquoise scales, a black jaw and throat, backswept horns fitted with plain iron rings, narrow lime eyes; a short black crest of hair growing from his crown between the horns",
+  "body": "hunk",
+  "bodyText": "hard, athletic muscle with a broad scaled chest, cut abs and a tight waist, glossy turquoise scales over the arms and back, a sleek black chest and belly, a strong whip-like tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless tar-black shirt split down to the waist and hanging open at the sides over his black scaled chest, a small faded-turquoise neckcloth knotted at the throat, low-slung tight sailcloth trousers with a plain drawstring waist and nothing hanging from it, frayed at the ankles, bare clawed feet",
+  "palette": [
+   [
+    "tar black",
+    "#3a3533"
+   ],
+   [
+    "sailcloth",
+    "#b4a98e"
+   ],
+   [
+    "faded turquoise",
+    "#5c8f8f"
+   ]
+  ],
+  "kit": "a short, knotty wooden cudgel with a cord-wrapped grip",
+  "variant": "wooden cudgel",
+  "work": "Intimidation: stares down and toughens new fighters as a Training Pit trainer",
+  "disposition": "Defiant",
+  "before": "A racketeer who ran the harbour docks",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron manacle on each wrist, the chain between them broken so that a short length hangs from each, and a riveted iron collar just above his neckcloth.",
+  "jobPiece": "a wooden cudgel",
+  "keepsake": "",
+  "lowerGarment": "low-slung tight sailcloth trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Dragonkin bridge-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An immovable dragonkin bridge guard who stands at the cell doors and outlasts every threat.",
+  "personality": "steadfast, calm, silent, dutiful",
+  "expression": "a level, unreadable look with a firm, closed mouth",
+  "face": "a strong, noble adult dragon face with a square, straight snout, dark basalt-grey scales in blocky plates, a mustard-yellow jaw and throat, a flat heavy brow, short upright horns like squared pillars, calm copper eyes; no head hair: smooth flat plates over his crown",
+  "body": "bara",
+  "bodyText": "massive, upright muscular build with a deep scaled chest, sculpted abs and thick, solid legs, dark basalt scales over the back and arms, a mustard-yellow chest and belly, a heavy blunt-tipped tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate",
+  "clothes": "pitted grey half-plate with a dented breastplate and one remaining shoulder plate, the other shoulder showing the quilted brown arming coat underneath, its stuffing loose at the seams, sturdy brown trousers with dull-yellow patches, scuffed iron-capped boots",
+  "palette": [
+   [
+    "pitted grey",
+    "#777a7b"
+   ],
+   [
+    "quilted brown",
+    "#6f5440"
+   ],
+   [
+    "dull yellow",
+    "#b39a58"
+   ]
+  ],
+  "kit": "a heavy iron ring lantern with thick, cloudy panes",
+  "variant": "ring lantern",
+  "work": "Intimidation: guards the cell doors and holds the captives in line for the thrall master",
+  "disposition": "Enduring",
+  "before": "A guard who held a mountain bridge",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears only a rough rope belt knotted round his waist over the armour, with one small, plain, blank wooden tag at the hip.",
+  "jobPiece": "a heavy ring lantern",
+  "keepsake": ""
+ }
+]

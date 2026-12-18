@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Dragonkin burn-salve maker thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "An inventive dragonkin burn-salve maker who tests every jar himself and glows over good results.",
+  "personality": "inventive, curious, hard-working, cheerful",
+  "expression": "bright-eyed, eager grin",
+  "face": "an adult dragon's face with lemon-yellow scales speckled in soft grey, a pale yellow lower jaw and throat, a short broad snout, full cheeks, raised brow ridges and short knobbly grey horns; no head hair: smooth speckled scales over his crown between the horns; wide, excited teal eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders in lemon-and-grey speckled scales, smooth pale yellow scaled chest and belly, a thick speckled tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "open work shirt with half-apron",
+  "clothes": "a smeared-grey rough linen work shirt missing every button, hanging open over his scaled chest and round bare belly, sleeves pushed above the elbows and streaked with salve green, a short brown hide half-apron tied low under the belly, loose grey trousers rolled to mid-calf, bare clawed feet",
+  "palette": [
+   [
+    "smeared grey",
+    "#94948a"
+   ],
+   [
+    "salve green",
+    "#7f9a6c"
+   ],
+   [
+    "hide brown",
+    "#6e503a"
+   ]
+  ],
+  "kit": "an open clay jar of green salve and a flat wooden spatula",
+  "variant": "salve jar and spatula",
+  "work": "Alchemy: mixes burn salves and healing ointments in the alchemy workshop",
+  "disposition": "Earnest worker",
+  "before": "A village salve maker who invented his own recipes",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron cuff sits on his left wrist, with a single short iron ring hanging from it.",
+  "jobPiece": "an open clay jar of green salve and a wooden spatula",
+  "keepsake": "a small cracked magnifying lens in a brass rim on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Dragonkin ferry-chain puller thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A placid, slow-spoken dragonkin ferry-chain puller who steadies the heaviest cauldron to keep others safe.",
+  "personality": "placid, patient, obedient, protective",
+  "expression": "mild, sleepy half-smile",
+  "face": "an adult dragon's face with glossy translucent amber scales that deepen to brown along the brow, a honey-coloured muzzle and throat, a long heavy snout, a wide square jaw and heavy dark horns curving down beside his cheeks; no head hair: smooth amber scales over his crown between the horns; mild, heavy-lidded brown eyes",
+  "body": "bara",
+  "bodyText": "a towering, massive build with huge shoulders and back, thick arms and sculpted abs, translucent amber scales like polished resin, smooth honey-coloured scaled chest and stomach, a long heavy amber tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short work kilt",
+  "clothes": "a short amber hide kilt ending at mid-thigh, scuffed and stained with dark resin, held by a wide frayed brown belt with a worn plain buckle, pale cloth wraps from wrist to elbow on both forearms, scaled chest, stomach and legs bare, bare clawed feet",
+  "palette": [
+   [
+    "resin amber",
+    "#a8712f"
+   ],
+   [
+    "frayed brown",
+    "#66492f"
+   ],
+   [
+    "pale cloth",
+    "#cbbd9b"
+   ]
+  ],
+  "kit": "a long wooden cauldron paddle with a broad, resin-dark blade",
+  "variant": "long stirring paddle",
+  "work": "Alchemy: stirs and steadies the great soap and oil cauldrons in the alchemy workshop",
+  "disposition": "Docile",
+  "before": "A ferryman who pulled the river chain by hand",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar sits loosely round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long wooden stirring paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Dragonkin village medicine-mixer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A nervous dragonkin village medicine mixer who fears every bang but never spoils a batch.",
+  "personality": "nervous, careful, kind, dependable",
+  "expression": "worried, wide-eyed, lips pressed tight",
+  "face": "a handsome adult dragon's face with pale pistachio scales, a cream muzzle and throat, a slim tapered snout, a firm jaw, a low soft frill behind each cheek and small horns pointing backward; no head hair: smooth pistachio scales over his crown between the horns; anxious lavender eyes under drawn brows",
+  "body": "hunk",
+  "bodyText": "a fit, well-muscled build with a firm chest, flat hard stomach and strong forearms, pale pistachio scales, smooth cream scaled chest and belly, a slim pistachio tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "oversized blanket tunic",
+  "clothes": "an oversized moss-grey tunic sewn from an old wool blanket, falling loose to the knees with a high folded neck and black soot spots down the front, wide sleeves bunched at the elbows with chalk-white string, loose soot-dark trousers frayed at the ankles, bare clawed feet",
+  "palette": [
+   [
+    "moss grey",
+    "#7d806b"
+   ],
+   [
+    "soot",
+    "#47423f"
+   ],
+   [
+    "chalk",
+    "#cfc9b8"
+   ]
+  ],
+  "kit": "a round glass medicine flask with a cork stopper, half full of pale liquid, no label",
+  "variant": "stoppered flask",
+  "work": "Alchemy: measures and mixes medicines and potions in the alchemy workshop",
+  "disposition": "Fearful",
+  "before": "A medicine mixer for a small hill village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds each wrist, the two joined by a short slack length of rope, and a rough hide collar tied with cord sits over the high neck of his tunic.",
+  "jobPiece": "a round stoppered glass flask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Dragonkin essence-distiller thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked dragonkin essence distiller, taught long ago to obey, who works in gentle silence.",
+  "personality": "silent, gentle, obedient, distant",
+  "expression": "calm, faraway gaze, faint empty smile",
+  "face": "an elegant adult dragon's face with opal-white scales that shine faintly pink, a pale rose throat, a long refined snout, high cheekbones and smooth rounded horns sweeping back; a smooth pale birch-wood half-mask covers his brow and the top of his snout, leaving his eyes, mouth and jaw clear; no head hair: smooth opal scales over his crown between the horns; distant rose-coloured eyes",
+  "body": "hunk",
+  "bodyText": "a tall, trim, muscular build with square shoulders, a firm chest and a narrow waist, opal-white scales with a pink sheen, smooth pale rose scaled chest and belly, a long smooth white tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted tape-tied tunic",
+  "clothes": "a plain dove-grey linen tunic to the hip, wrapped snug to his chest and waist and tied down one side with a row of white cloth tapes, long close sleeves with mended cuffs, narrow dove-grey trousers patched at one knee, flat cloth shoes, a smooth birch-wood half-mask tied on with white tape",
+  "palette": [
+   [
+    "dove",
+    "#b5aea4"
+   ],
+   [
+    "white tape",
+    "#dedacd"
+   ],
+   [
+    "birch",
+    "#cbb48d"
+   ]
+  ],
+  "kit": "a small coiled copper distilling pipe",
+  "variant": "copper distilling coil",
+  "work": "Alchemy: distils flower essences and scented waters in the alchemy workshop",
+  "disposition": "Brainwashed",
+  "before": "An essence distiller raised to serve a secretive perfume house",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small coiled copper distilling pipe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Dragonkin bath-oil mixer thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple dragonkin bath-oil mixer who loves the warm workshop and everybody in it.",
+  "personality": "cheerful, simple, affectionate, easy-going",
+  "expression": "big, open, sunny smile",
+  "face": "a handsome adult dragon's face with bright orange scales, a sunny yellow muzzle and throat, a strong blunt snout, a broad jaw, small soft fins behind the cheeks and cream horns curled in round loops; no head hair: smooth orange scales over his crown between the horns; clear, friendly green eyes",
+  "body": "bara",
+  "bodyText": "a very broad, heavily muscled build with a huge chest, thick arms and thighs and sculpted abs, bright orange scales gleaming with oil, smooth yellow scaled chest and stomach, a thick orange tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slung bath cloth, bare abs",
+  "clothes": "a long, narrow faded lemon bath cloth slung over the right shoulder and tied at the left ribs in one big soft knot, its short ends fringed in warm sand, most of his oiled chest and all his abs bare, a warm-sand towelling band round each upper arm, tight faded seafoam cotton trousers worn thin at the knees, a plain sand cloth belt with nothing hanging from it, worn straw sandals",
+  "lowerGarment": "tight faded seafoam cotton trousers",
+  "palette": [
+   [
+    "faded lemon",
+    "#d6c26a"
+   ],
+   [
+    "seafoam",
+    "#8cb5a2"
+   ],
+   [
+    "warm sand",
+    "#c9a981"
+   ]
+  ],
+  "kit": "a big round-bellied clay jug of golden bath oil",
+  "variant": "big oil jug",
+  "work": "Alchemy: blends bath oils and soaps in the alchemy workshop",
+  "disposition": "Content in slavery",
+  "before": "A bathhouse attendant who mixed the guests' oils",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a big clay jug of bath oil",
+  "keepsake": ""
+ }
+]

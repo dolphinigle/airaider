@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Dragonkin jewel-bracelet elemental mage",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled dragonkin who orders four elements about from her jewelled bracelets and complains when they hurry.",
+  "personality": "spoiled, sharp-tongued, vain, confident, playful",
+  "expression": "smug half-smile, chin up, one brow raised",
+  "face": "a grown woman's heart-shaped face with golden fair skin, high cheekbones and full glossy lips; haughty green eyes with slit pupils under thin arched brows; long aqua hair in loose waves, a braid laid across the crown like a tiara; curled sapphire-blue horns studded with small pink and yellow gems; a few sapphire scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, golden fair skin, a sprinkle of sapphire scales on the shoulders, a thick glossy sapphire-scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "jewelled bandeau under an open robe",
+  "clothes": "a structured lemon satin bandeau sewn with pink jewels, under a sleeveless floor-length sapphire silk robe worn wide open, its tall pointed shoulders and edges trimmed in jewel pink; bare midriff with a thin gold waist chain, low-slung full lemon silk trousers gathered at the ankle on a broad jewel-pink hip band, and pointed sapphire slippers",
+  "palette": [
+   [
+    "lemon satin",
+    "#fff27a"
+   ],
+   [
+    "sapphire",
+    "#2a5fd0"
+   ],
+   [
+    "jewel pink",
+    "#ef4a9a"
+   ]
+  ],
+  "kit": "four broad gold bracelets, two on each wrist, each set with one large jewel that holds a small flame, a water drop, a curl of wind or a floating pebble",
+  "variant": "four elemental bracelets",
+  "work": "Mining: digs and sorts gemstones in the gem mine, using water and wind to wash the stones clean"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Dragonkin steam mage",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly dragonkin whose fire and water always meet as steam whenever somebody thanks her.",
+  "personality": "prickly, proud, easily flustered, secretly caring",
+  "expression": "cross frown with a deep blush, eyes glancing aside",
+  "face": "a grown woman's face with fair, blushing skin, a firm pointed chin and a short straight nose; flashing violet eyes under drawn-down brows; hair parted into a bright orange half and a clear blue half, gathered together in one long side tail with a choppy fringe; two upright, slightly curved horns, one red and one blue; small orange scales along the cheekbones; a small fang showing at the lip",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a trim waist, round hips and firm thighs, fair skin that flushes pink at the shoulders, orange scales on the forearms, a thick orange-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "asymmetric sheath dress",
+  "clothes": "a close-fitting seamless sheath dress of matt jersey, steam blue on one half and kettle orange on the other, the two colours twisting together at the waist, a high neck, one long blue sleeve and one bare arm, a slanted hem at the knee, opaque fog-white stockings and low orange leather shoes",
+  "palette": [
+   [
+    "steam blue",
+    "#4e9fcb"
+   ],
+   [
+    "kettle orange",
+    "#e9793a"
+   ],
+   [
+    "fog white",
+    "#eef0ee"
+   ]
+  ],
+  "kit": "no weapon; a ball of flame and a ball of water that burst into scalding white steam when they meet",
+  "variant": "scalding steam bursts",
+  "work": "Doctor: runs the steam baths in the bathhouse, easing sore muscles and clearing bad chests"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Dragonkin court weather mage",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An earnest dragonkin court weather mage, long in service, who models her craft on a legendary magister.",
+  "personality": "earnest, loyal, diligent, admiring, warm",
+  "expression": "bright, admiring eyes and a composed, hopeful smile",
+  "face": "a mature, elegant woman's long oval face with light brown skin, a slim high-bridged nose and faint smile lines; wide golden eyes with slit pupils, full of admiration, under straight dark brows; rich brown hair combed back from the forehead into one formal braid down the back, tied with gold cord; long dark brown horns swept smoothly back, their tips teal; a few teal scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, light brown skin, a fine line of teal scales along the collarbones, a long teal-scaled tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted magister's jacket with a long skirt",
+  "clothes": "a tailored teal wool magister's jacket cut close at the waist, a stand collar, two rows of gold buttons, gold braid at the cuffs and shoulders, a narrow warm-brown ankle-length skirt with a short back vent, a brown leather belt with a plain gold clasp, polished brown ankle boots",
+  "palette": [
+   [
+    "magister teal",
+    "#1b7f79"
+   ],
+   [
+    "trim gold",
+    "#e8bb45"
+   ],
+   [
+    "warm brown",
+    "#704a33"
+   ]
+  ],
+  "kit": "a shoulder-high brown wood staff topped with four interlocked gold rings, one each for fire, water, wind and earth",
+  "variant": "four-ringed elemental staff",
+  "work": "Lore: scribe and curator who keeps the weather records and copies the old magisters' treatises"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Dragonkin elemental ribbon mage",
+  "archetypeFamily": "yandere",
+  "twist": "A sweetly smiling dragonkin who ties four elements around her beloved and lets nobody else come near.",
+  "personality": "devoted, possessive, sweet-voiced, jealous, patient",
+  "expression": "a tender, sweet smile under a fixed, unblinking stare",
+  "face": "a grown woman's soft oval face with ivory skin, rounded cheeks, a full lower lip and a small mole under one eye; large, steady pink eyes with long dark lashes; long rose-brown hair, loose and silky to the lower back with a centre parting, tied near the ends with four thin ribbons in white, orange, blue and brown; dusky rose horns that each curl into half a heart; tiny rose scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, ivory skin, a scatter of rose scales on the shoulders, a thick smooth rose-scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a keyhole neckline and side cutouts",
+  "clothes": "a fitted rose wool-silk dress with long sleeves, a keyhole neckline that shows some cleavage, side cutouts at the waist laced across with dark-brown ribbon, the skirt parting at the front over a full sea-green underskirt to the ankle, a dark-brown sash belt and soft dark-brown heeled shoes",
+  "palette": [
+   [
+    "obsessive rose",
+    "#d63a68"
+   ],
+   [
+    "sea glass",
+    "#9ed8cf"
+   ],
+   [
+    "dark earth",
+    "#4a3227"
+   ]
+  ],
+  "kit": "four long floating ribbons of magic, one each of pale wind, orange flame, clear water and brown dust",
+  "variant": "four elemental ribbons",
+  "work": "Tailoring: weaves ribbons and sews fine clothes at the loom and needle bench"
+ }
+]

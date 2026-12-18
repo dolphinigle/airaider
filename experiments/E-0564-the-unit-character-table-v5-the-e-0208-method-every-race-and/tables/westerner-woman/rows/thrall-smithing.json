@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "European hinge-smith thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling European hinge smith who curses her captors and still makes every door swing perfectly.",
+  "personality": "grumpy, blunt, stubborn, skilled, proud of good work",
+  "expression": "a deep frown, jaw set, a resentful sideways glare",
+  "face": "a European face, adult and handsome, ruddy fair skin flushed by the heat, heavy straight brows in a permanent frown, a strong rounded nose, full downturned lips, glaring blue eyes, rust-brown hair in a rough knotted bun with loose strands at the neck",
+  "body": "voluptuous",
+  "bodyText": "ruddy fair skin, a very full bust, wide hips, soft strong thighs, solid smith's forearms and round shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed coal-brown sackcloth work gown to the ankles, round neck, long sleeves turned back in thick cuffs below the elbow, under a full ash-grey blanket apron with scorched-orange burn stains and a frayed hem, tied firmly at the waist",
+  "palette": [
+   [
+    "coal brown",
+    "#514840"
+   ],
+   [
+    "ash",
+    "#a49d91"
+   ],
+   [
+    "scorched orange",
+    "#a7643d"
+   ]
+  ],
+  "kit": "a cross-peen forge hammer with a worn ash-wood handle",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: forges hinges, latches and door fittings at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A town hinge smith with her own forge",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron manacle on each wrist, joined by a short chain, and a riveted iron collar with a heavy chain hanging loose from its front.",
+  "jobPiece": "forge hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Roman lamp-maker thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Roman bronze-lamp maker who calms the busy forge and teases the nervous helpers.",
+  "personality": "warm, calm, teasing, capable, patient",
+  "expression": "a relaxed, amused half-smile with one brow slightly raised",
+  "face": "a Roman face, adult and elegant, smooth ivory skin with a golden warmth, a high-bridged straight nose, softly arched dark brows, full smiling lips, amused hazel eyes, black wavy hair in a loose side braid over one shoulder",
+  "body": "curvy",
+  "bodyText": "warm ivory skin, an hourglass figure, a full bust, a clear waist, round hips, smooth bare arms with light working muscle",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped dress with open sides",
+  "clothes": "a faded marigold draped work dress pinned at both shoulders with dull bronze pins, arms bare, sides open from underarm to waist over a warm-white wrapped underlayer, held by a broad scorched hide girdle, the mended skirt falling in folds to mid-calf",
+  "palette": [
+   [
+    "faded marigold",
+    "#c99546"
+   ],
+   [
+    "bronze",
+    "#87623a"
+   ],
+   [
+    "warm white",
+    "#e2d6bd"
+   ]
+  ],
+  "kit": "a small round-bellied bronze oil lamp gripped in slim iron tongs",
+  "variant": "lamp and tongs",
+  "work": "Smithing: casts and finishes bronze lamps and fittings at the forge",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A bronze-lamp maker who ran a busy workshop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "bronze lamp held in tongs",
+  "keepsake": "a little bronze lamp charm on a cord at her girdle"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "European thimble-maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful European thimble maker who works in silence and hides her finest pieces from praise.",
+  "personality": "shy, quiet, careful, gentle, modest",
+  "expression": "eyes lowered, lips softly closed, a faint blush",
+  "face": "a European face, adult and fine-featured, delicate fair skin with a blush across the nose, a long oval face with high cheekbones, a slim straight nose, downcast soft blue eyes under long lashes, pale chestnut hair in a long loose fishtail braid with wisps at the temples",
+  "body": "slender",
+  "bodyText": "delicate fair skin, tall and willowy, long legs, a narrow waist, light muscle, slim deft hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dove-grey linen apron bodice wrapped snug to the waist, its straps crossed over the back, over a close soft-blue undershirt with narrow long sleeves, and a straight dove-grey skirt to the shins with singe-brown patches",
+  "palette": [
+   [
+    "dove grey",
+    "#a2a09b"
+   ],
+   [
+    "soft blue",
+    "#8095a6"
+   ],
+   [
+    "singe brown",
+    "#725a47"
+   ]
+  ],
+  "kit": "a tiny round-faced chasing hammer and a half-finished dimpled thimble",
+  "variant": "chasing hammer",
+  "work": "Smithing: shapes thimbles, buckles and small metal fittings at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A thimble maker in a quiet market town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "She wears only a thin rawhide cord collar, its front smooth and plain all the way round.",
+  "jobPiece": "tiny chasing hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "European scissors-smith thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly European scissors smith who scolds everyone and sharpens their tools better than they deserve.",
+  "personality": "prickly, proud, quick-tempered, secretly kind, exacting",
+  "expression": "an angry glare with gritted teeth, cheeks flushed",
+  "face": "a European face, adult and striking, fair skin that flushes quickly, sharp angled brows, a neat pointed nose, a firm chin, flashing green eyes, bright orange-gold hair in two high sharp tails with choppy strands framing the cheeks",
+  "body": "curvy",
+  "bodyText": "fair skin, an hourglass figure, a full bust, a clear waist, round hips, firm shoulders and toned forearms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knit tunic and narrow trousers",
+  "clothes": "a tight faded-scarlet knit tunic to the hip, high round neck, long sleeves with pale cream mended elbows, over narrow iron-grey wool trousers fronted with scuffed hide at the thighs, and worn low ankle boots",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b2534a"
+   ],
+   [
+    "iron grey",
+    "#5b5f64"
+   ],
+   [
+    "pale cream",
+    "#dfd1b1"
+   ]
+  ],
+  "kit": "a large pair of finished steel cloth shears with looped iron handles",
+  "variant": "steel shears",
+  "work": "Smithing: forges and sharpens shears, scissors and knives at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A scissors smith who supplied the city tailors",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "She wears a riveted iron collar with a long heavy chain fixing it to the forge, a rough iron manacle on each wrist joined by a short chain, and a thick rope belt knotted tight at the waist.",
+  "jobPiece": "finished steel shears",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Roman spearhead-smith thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy Roman spearhead smith who enjoys the fiercest heat and always takes the hardest shift.",
+  "personality": "hardy, tireless, determined, cheerful under strain, plain-spoken",
+  "expression": "a tight, satisfied grin, eyes steady and eager for more work",
+  "face": "a Roman face, adult and strong, fair skin bright with sweat, a bold high-bridged nose, a strong square chin, thick level brows, determined grey eyes, blunt-cut black hair tied in a stubby tail with short damp strands over the forehead",
+  "body": "athletic",
+  "bodyText": "fair skin with a sheen of sweat, toned hard muscle, broad firm shoulders, strong arms, a defined bare midriff, powerful thighs",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with work breeches",
+  "clothes": "a cracked dark-teal hide halter guard tied at the neck and back, midriff and shoulders bare, low-slung soot-dark work breeches to the knee with a wide ember-brown buckled belt, one long scorched ember-brown hide glove on the left arm, heavy worn boots",
+  "palette": [
+   [
+    "dark teal",
+    "#37595c"
+   ],
+   [
+    "ember brown",
+    "#9a5d3a"
+   ],
+   [
+    "soot",
+    "#403d3b"
+   ]
+  ],
+  "kit": "a heavy long-handled sledgehammer with a square iron head",
+  "variant": "sledgehammer",
+  "work": "Smithing: hammers out spearheads and heavy bar iron at the forge and armoury",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Masochistic",
+  "before": "A spearhead smith for a border garrison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a broad, rough dark iron cuff on each wrist, the left one closed over her glove, with no chain between them.",
+  "jobPiece": "sledgehammer",
+  "keepsake": ""
+ }
+]

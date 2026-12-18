@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Dragonkin snake-catcher thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A toughened dragonkin snake catcher who has outlived deserts, hunger and every bite.",
+  "personality": "hardy, wary, patient, dry-humoured",
+  "expression": "a narrow, steady look with a faint dry smile",
+  "face": "a lean adult face with sun-dark brown skin, high sharp cheekbones, a straight nose and a firm wide mouth; narrow green eyes with slit pupils; sun-bleached brown hair in a tight braided tail; low swept sand-brown horns like a desert viper's, a few tan scales at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle under sun-dark brown skin, firm shoulders, defined bare arms, a hard flat stomach and strong thighs; small tan scales on the shoulders; a thick tan scaled tail with a darker brown diamond pattern",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodysuit",
+  "clothes": "a worn one-piece suit of sand-coloured reptile hide, laced close down the front, the sleeves cut off at the shoulder and the arms bare, a brown buckled neckband, thick faded cactus-green cloth wraps round both thighs, scuffed brown hide ankle boots",
+  "palette": [
+   [
+    "scoured sand",
+    "#b3966a"
+   ],
+   [
+    "reptile brown",
+    "#6d5a45"
+   ],
+   [
+    "faded cactus",
+    "#7d8a67"
+   ]
+  ],
+  "kit": "a shoulder-high forked wooden snake stick, its grip bound in cord",
+  "variant": "forked snake stick",
+  "work": "Survival: catches snakes for their meat and skins and cures the hides",
+  "disposition": "Enduring",
+  "before": "A desert snake catcher who supplied healers with venom",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff sits on each bare wrist, and a short iron chain joins the two iron rings locked round her ankles.",
+  "jobPiece": "a forked snake stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Dragonkin seaweed-gatherer thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent dragonkin seaweed gatherer who wades out before sunrise and fills every last basket.",
+  "personality": "diligent, honest, cheerful, dependable",
+  "expression": "a bright, determined look with a small proud smile",
+  "face": "an open adult face with olive tan skin, rounded cheekbones, a short straight nose and full brows; clear sea-blue eyes; dark green hair with a wet shine in a low thick tail, damp strands at the cheeks; branching pink-tan horns shaped like coral, a few small green scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with olive tan skin, a full bust, a clear waist, round hips and firm working arms; a scatter of green scales on the forearms; a thick kelp-green scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug kelp-brown sackcloth jacket tied shut at the waist with cord, short frayed sleeves, a straight knee-length wading skirt in washed sea green with a salt-white tide line at the hem, close patched brown leggings, bare feet",
+  "palette": [
+   [
+    "kelp brown",
+    "#6d6544"
+   ],
+   [
+    "sea-washed green",
+    "#7f9a8b"
+   ],
+   [
+    "salt white",
+    "#d5d0c2"
+   ]
+  ],
+  "kit": "a round woven basket heaped with wet green and brown seaweed",
+  "variant": "seaweed basket",
+  "work": "Survival: gathers seaweed and shore herbs for the kitchen and the healers",
+  "disposition": "Earnest worker",
+  "before": "A shore gatherer who fed a whole fishing village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of seaweed",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Dragonkin harpoon-fisher thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin harpoon fisher who takes captivity like bad weather and simply keeps fishing.",
+  "personality": "silent, calm, resigned, skilled",
+  "expression": "a still, distant look with lowered lids and closed lips",
+  "face": "a long, fine-boned adult face with cool light skin, a narrow high-bridged nose, straight brows and pale lips; quiet dark blue eyes; long straight steel-grey hair parted in the middle and tied only at the very ends; smooth slate horns streaming straight back, a few blue-grey scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with cool light skin, long legs, a narrow waist and light, wiry muscle in the arms; fine blue-grey scales on the shoulders; a long grey-blue scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long straight rain-grey oilcloth coat, patched in oiled ochre, its frayed hood down on the back, closed over the chest with wooden toggles, long loose sleeves, the ragged hem below the knee, dark slate cloth wraps round the shins, worn flat hide shoes",
+  "palette": [
+   [
+    "rain grey",
+    "#7a8389"
+   ],
+   [
+    "oiled ochre",
+    "#a48c58"
+   ],
+   [
+    "deep slate",
+    "#47525c"
+   ]
+  ],
+  "kit": "a shoulder-high fishing harpoon with a barbed iron head and a small coil of line tied to the shaft",
+  "variant": "barbed fishing harpoon",
+  "work": "Survival: spears large fish and brings in the catch for the household",
+  "disposition": "Resigned",
+  "before": "A harpoon fisher from a cold northern harbour",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thick rope collar circles her neck, knotted at the side, with no lead or chain.",
+  "jobPiece": "a fishing harpoon",
+  "keepsake": "a small carved whalebone hook on a cord, in its old ivory white"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Dragonkin grape-forager thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing dragonkin wild-grape forager who chose this life and praises every pleasure in it.",
+  "personality": "merry, bold, flirtatious, warm, frank",
+  "expression": "deeply flushed cheeks, half-lidded eyes and a laughing open smile",
+  "face": "a soft, full adult face with sun-warmed olive skin, a warm flush across the cheeks and nose, full lips and a rounded chin; shining pink eyes under heavy lashes; long deep-purple hair in loose waves tied here and there with green vine; thick curled horns as dark as grapes, a few purple scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, sun-warmed olive skin with a flush over the shoulders; a few glossy purple scales on the upper arms; a thick purple scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a cleavage window and side slits",
+  "clothes": "a faded lilac harvest gown blotched with dark grape stains, a deep neckline laced with vine-green cord over a sturdy boned bodice, bare arms and shoulders, the full skirt gathered up at both sides to mid-thigh, its hem frayed and patched, flat worn sandals",
+  "palette": [
+   [
+    "grape stain",
+    "#74506f"
+   ],
+   [
+    "faded lilac",
+    "#b09bb5"
+   ],
+   [
+    "vine green",
+    "#78845a"
+   ]
+  ],
+  "kit": "a wide wicker basket piled with dark wild grapes and their leaves",
+  "variant": "wild-grape basket",
+  "work": "Survival: forages wild grapes, berries and herbs for the kitchen",
+  "disposition": "Willing",
+  "before": "A vineyard picker who loved every harvest feast",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plaited rawhide cord is tied round one ankle.",
+  "jobPiece": "a basket of wild grapes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Dragonkin quail-trapper thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A cheerful, crafty dragonkin quail trapper who jokes with the cook and never returns without dinner.",
+  "personality": "cheerful, crafty, quick, sociable",
+  "expression": "a crooked grin with one raised eyebrow",
+  "face": "a lively heart-shaped adult face with cinnamon skin, a slightly upturned nose, arched brows and a small fang showing in her grin; playful amber eyes; teal hair in a jagged pixie cut with one long lock falling beside the cheek; short tan horns split at the tips, a few speckled tan scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with cinnamon skin, a full bust, a trim bare waist, round hips and quick, toned legs; speckled tan scales on the forearms; a thick tan scaled tail with dark brown spots",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a scuffed speckled-tan hide halter vest, high at the neck and cut short above a bare midriff, a short faded-teal trapper's skirt with two worn side buckles over close berry-brown shorts, one tall teal gaiter and one short brown one over scuffed ankle boots",
+  "palette": [
+   [
+    "speckled tan",
+    "#b0926c"
+   ],
+   [
+    "faded teal",
+    "#5f8583"
+   ],
+   [
+    "berry brown",
+    "#764b47"
+   ]
+  ],
+  "kit": "a small domed wicker bird trap with a drop door and a looped cord handle",
+  "variant": "wicker bird trap",
+  "work": "Survival: sets traps for quail and small game for the kitchen",
+  "disposition": "Cheerful survivor",
+  "before": "A quail trapper who supplied roadside inns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wicker bird trap",
+  "keepsake": "a single speckled quail-feather earring, in its old brown and cream"
+ }
+]

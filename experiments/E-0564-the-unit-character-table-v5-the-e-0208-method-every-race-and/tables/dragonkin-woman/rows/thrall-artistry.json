@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Dragonkin ribbon-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated dragonkin ribbon dancer who treats the thrall yard as her grandest stage.",
+  "personality": "dramatic, proud, radiant, generous with her audience",
+  "expression": "a dazzling stage smile, chin high, eyes shining",
+  "face": "a glamorous adult face with glowing golden skin, high round cheekbones, full lips and bright emerald eyes with slit pupils; long rose-gold hair in rich waves past the waist; sweeping lyre-shaped gold horns; a few small coral scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, a clear waist, wide hips and soft strong dancer's thighs; glowing golden skin, a scatter of coral scales on the shoulders, a thick coral scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a waist cutout",
+  "clothes": "a faded coral stage gown with a structured antique-cream bodice, bare shoulders and a diamond-shaped opening at the waist, separate floating coral armlets, dulled gold edging with threads pulled loose, and a full skirt of cream and coral ruffles, knee-high in front and falling to an uneven, frayed train behind",
+  "palette": [
+   [
+    "faded coral",
+    "#cf8674"
+   ],
+   [
+    "antique cream",
+    "#e2d5b9"
+   ],
+   [
+    "dulled gold",
+    "#ab8f55"
+   ]
+  ],
+  "kit": "a long coral dance ribbon on a slim wooden stick",
+  "variant": "dance ribbon",
+  "work": "Artistry: dances ribbon pieces for the company's evening shows",
+  "disposition": "Dramatic",
+  "before": "A ribbon dancer who filled the great city theatres",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long dance ribbon on a stick",
+  "keepsake": "a gilded hair comb, worn in her waves above one ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Dragonkin zither-princess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud dragonkin princess trained on the court zither who plays beautifully and never bows her head.",
+  "personality": "proud, refined, composed, stubborn",
+  "expression": "a cool, haughty look down her nose, lips closed",
+  "face": "a regal adult face with smooth ivory skin, a fine straight nose, arched black brows, a small firm mouth and haughty gold eyes; glossy black hair in an elaborate updo of looped coils; branching antler-like jade-green horns; a fine line of jade scales along each temple",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a narrow waist and round hips, upright and graceful; ivory skin, small jade scales on the backs of the forearms, a long sleek green scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade court dance bodice with fitted trousers",
+  "clothes": "a faded imperial-jade brocade dance bodice, boned and moulded from the collarbones to a pointed hip, sleeveless under a wide four-lobed cloud collar edged in dulled gilt with several tassels missing; tight plum-black silk dance trousers to the ankle, a split jade half-train falling behind from the waist with its gilt pattern rubbed thin, scuffed plum-black slippers; arms bare",
+  "palette": [
+   [
+    "faded jade",
+    "#6f9580"
+   ],
+   [
+    "dulled gilt",
+    "#a98e52"
+   ],
+   [
+    "plum black",
+    "#49404a"
+   ]
+  ],
+  "kit": "a small lacquered lap zither with silk strings",
+  "variant": "lap zither",
+  "work": "Artistry: plays court zither music at the household's formal dinners",
+  "disposition": "Captured noble",
+  "before": "A princess who played zither at her father's court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each bare wrist, the two joined by a slender iron chain with enough slack to play, and a thin iron collar sits round her bare throat above the cloud collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small lap zither",
+  "keepsake": "a carved jade ring on a plum-black cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Dragonkin tumbling-clown thrall",
+  "archetypeFamily": "joker",
+  "twist": "A funny dragonkin tumbling clown who makes the weariest captives laugh before every supper.",
+  "personality": "funny, warm, lively, resilient",
+  "expression": "a wide, crooked grin, one brow raised",
+  "face": "a lively adult face with freckled beige skin, a strong jaw, a wide expressive mouth, laugh lines and bright brown eyes; hair parted down the middle, one half green and the other orange, in two short flipped tails at the nape; corkscrew horns striped cream and green; a few lime scales on the cheekbones",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure, a full bust, a firm waist, round hips and springy, strong thighs; freckled beige skin, lime scales over the shoulders, a thick lime-green scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug one-piece clown suit sewn from mismatched rags, one side washed-red and mustard checks, the other faded-blue stripes, bound close with cloth ties at the elbows, waist and knees, the legs ending in frayed edges below the knee, with a limp ruff of undyed sacking round the neck and flat patched cloth shoes",
+  "palette": [
+   [
+    "washed red",
+    "#b0645a"
+   ],
+   [
+    "dull mustard",
+    "#bb9a50"
+   ],
+   [
+    "faded blue",
+    "#6f87a0"
+   ]
+  ],
+  "kit": "three patched cloth juggling balls",
+  "variant": "juggling balls",
+  "work": "Artistry: juggles, tumbles and plays the clown for the household and its captives",
+  "disposition": "Cheerful survivor",
+  "before": "A tumbling clown in a travelling circus",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "three cloth juggling balls",
+  "keepsake": "a round red cloth clown nose, hung on a string round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Dragonkin pan-piper thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A dreamy dragonkin pan-pipe player whose soft tunes always sound like faraway mountains.",
+  "personality": "dreamy, gentle, wistful, independent",
+  "expression": "a soft, faraway gaze with a faint, wistful smile",
+  "face": "a fine-boned adult face with reddish tan skin, long cheeks, a high-bridged nose, a soft wide mouth and distant sky-blue eyes; windblown silver-blue hair to the shoulder blades, loose strands across the brow; slim, ridged, gazelle-like grey horns curving up and back; small slate-blue scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle from mountain paths; reddish tan skin on bare shoulders, midriff and legs, slate-blue scales along the forearms, a long slim slate-blue scaled tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a feather-grey cloth wrap crossed at the front and tied behind the neck, firmly layered over the chest with the shoulders, back and midriff bare, and a low-slung skirt of mountain-blue and dry-grass kerchiefs knotted together, its uneven points ending above the knee over short grey shorts, all edges frayed, feet bare",
+  "palette": [
+   [
+    "feather grey",
+    "#9b9c98"
+   ],
+   [
+    "mountain blue",
+    "#6e8296"
+   ],
+   [
+    "dry grass",
+    "#b6a673"
+   ]
+  ],
+  "kit": "a set of reed pan pipes bound with grey cord",
+  "variant": "reed pan pipes",
+  "work": "Artistry: plays quiet pipe music for the household's evening rest",
+  "disposition": "Longing",
+  "before": "A wandering piper from the high mountain villages",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A single woven cord is knotted round her left wrist.",
+  "jobPiece": "reed pan pipes",
+  "keepsake": "a hair tie with one small blue feather, holding back a lock behind her ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Dragonkin candle-dancer thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A bewitching dragonkin candle dancer who wins favours with a low voice and a steady gaze.",
+  "personality": "alluring, patient, confident, observant",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a striking adult face with deep bronze skin, sharp cheekbones, a strong elegant nose, full dark lips and smoky violet eyes with slit pupils; raven hair in glossy waves swept over one shoulder; tall black horns curving inward at the tips; a small cluster of garnet scales beside each eye",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a supple waist, wide hips and soft strong thighs; deep bronze skin on bare arms, shoulders and midriff, garnet scales tracing the outer shoulders, a heavy, glossy garnet scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short corset top with a low hip skirt",
+  "clothes": "a short, structured faded-garnet corset fastened by crossed straps and worn brass buckles, ending above a bare midriff, shoulders and arms bare, and an opaque smoke-black skirt wrapped low and smooth round the hips to the ankle, a side split to mid-thigh, its garnet border faded and the hem singed and frayed",
+  "palette": [
+   [
+    "faded garnet",
+    "#8d4250"
+   ],
+   [
+    "smoke black",
+    "#453d41"
+   ],
+   [
+    "old brass",
+    "#a4834a"
+   ]
+  ],
+  "kit": "a shallow brass candle dish with one lit candle",
+  "variant": "candle dish",
+  "work": "Artistry: performs slow candle dances for the household's guests",
+  "disposition": "Charmer",
+  "before": "A candle dancer in a rich harbour city's night houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rope tie circles each wrist, the two joined by a long slack length of rope, and a flat collar of rough hide sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a brass candle dish",
+  "keepsake": ""
+ }
+]

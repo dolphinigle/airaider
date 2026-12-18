@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Dragonkin ice-knuckle street fighter",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud dragonkin street fighter who hardens ice around her fists and laughs at fair warnings.",
+  "personality": "loud, fearless, rowdy, loyal to her own",
+  "expression": "a wide, daring grin with one brow raised",
+  "face": "an adult face with fair skin, a strong jaw, a short straight nose and full lips; thick, slanted dark blue brows over daring violet eyes with slit pupils; wild electric-blue hair to the shoulders, swept back from the brow in rough layers; clear pale-blue horns like crooked icicles; a few frost-mint scales at the temples; one small fang showing",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and shoulders; fair skin, frost-mint scales over the forearms and knuckles, a thick frost-mint scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped fur vest over a banded chest",
+  "clothes": "a cropped, sleeveless frost-mint fur vest worn open over a chest tightly banded in steel-blue cloth, bare midriff, low-slung bruise-plum wool breeches ripped at the thighs and knees, a wide steel-blue hide belt, scuffed plum ankle boots",
+  "palette": [
+   [
+    "frost mint",
+    "#6fe0c0"
+   ],
+   [
+    "bruise plum",
+    "#6a2350"
+   ],
+   [
+    "steel blue",
+    "#6d86a8"
+   ]
+  ],
+  "kit": "jagged knuckles of clear blue ice hardened around both fists",
+  "variant": "ice knuckles",
+  "work": "Intimidation: trains new fighters in the Training Pit and stares down the unruly ones"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Dragonkin snowflake scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive dragonkin who draws every snowflake she meets and fights with the finest designs.",
+  "personality": "reclusive, curious, exacting, quietly passionate",
+  "expression": "wide-eyed, absorbed interest with slightly parted lips",
+  "face": "a long, fine-boned adult face with dark brown skin, high cheekbones, a broad soft nose and full lips; keen pale-grey eyes under thin arched brows; white-green hair in a loose, heavy knot at the nape with long strands slipping free; slim white horns that branch like the arms of a snowflake; tiny pale-mint scales along the cheekbones",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; dark brown skin, small pale-mint scales over the shoulders, a long mint scaled tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded winter robe",
+  "clothes": "a vast, floor-length pale-mint wool robe with a deep hood worn down and wide sleeves, a very long winter-berry knitted scarf wound twice around the neck, thick graphite wool mittens hanging from a cord, graphite felt boots; only her face and hands show",
+  "palette": [
+   [
+    "pale mint",
+    "#cfe9df"
+   ],
+   [
+    "winter berry",
+    "#9d2c45"
+   ],
+   [
+    "graphite",
+    "#4a4d55"
+   ]
+  ],
+  "kit": "enlarged, razor-edged snowflakes of clear ice, each a different design, and a small sketchbook of snowflake drawings",
+  "variant": "razor snowflakes",
+  "work": "Lore: draws and catalogues the museum's specimens as its curator"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Dragonkin thin-ice enchantress",
+  "archetypeFamily": "schemer",
+  "twist": "A courteous dragonkin who invites her enemies onto thin ice and has already measured their weight.",
+  "personality": "courteous, calculating, patient, confident",
+  "expression": "a small, gracious smile with knowing, narrowed eyes",
+  "face": "a smooth oval adult face with cool ivory skin, a slim high-bridged nose, a pointed chin and deep rose lips; clever pale-blue eyes with long dark lashes and heavy lids; dark navy hair in an elegant roll at the back of the head, one smooth wave across the brow; slender crescent horns frosted white at the tips; a few glacier-blue scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs; cool ivory skin, a scatter of glacier-blue scales across the shoulders, a smooth, thick glacier-blue scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut skating coat with stockings",
+  "clothes": "a glacier-blue satin skating coat cut as one boned, high-legged piece, its straight neckline banded in thick champagne fur below bare shoulders, two rows of royal-navy buttons down the front and short flared tails behind only; separate tight royal-navy sleeves from upper arm to wrist, thick opaque navy stockings and tall laced glacier-blue boots with champagne fur cuffs",
+  "palette": [
+   [
+    "glacier",
+    "#9fd3dc"
+   ],
+   [
+    "royal navy",
+    "#172554"
+   ],
+   [
+    "champagne",
+    "#efdcb4"
+   ]
+  ],
+  "kit": "nearly invisible sheets of thin, clear ice, with fine white cracks at their edges",
+  "variant": "thin-ice traps",
+  "work": "Negotiation: brokers supply contracts for the company at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Dragonkin ice-spear hurler",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A passionate dragonkin who hurls great ice spears and steams with heat through the coldest storm.",
+  "personality": "passionate, brave, tireless, warm-hearted",
+  "expression": "a fierce, eager grin with blazing eyes",
+  "face": "a square-jawed, handsome adult face with ruddy tan skin, flushed cheeks, a strong straight nose and a wide mouth; fierce orange eyes under bold white brows; short, spiky white hair pushed up from the brow; broad, upswept dark horns crusted with pale ice; small white scales along the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with broad firm shoulders, strong arms, a defined stomach and powerful thighs; ruddy tan skin with a light sheen of steam, white scales over the shoulders, a heavy white scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open fur-lined coat",
+  "clothes": "a knee-length burnt-orange hide coat lined with pale glacier-ice fur, worn wide open over a chest wrapped in pale ice-blue linen, bare toned stomach, snug dark-moss wool trousers, a broad moss hide belt and tall fur-topped boots",
+  "palette": [
+   [
+    "burnt orange",
+    "#e0702a"
+   ],
+   [
+    "glacier ice",
+    "#bfeaf5"
+   ],
+   [
+    "dark moss",
+    "#3d4a22"
+   ]
+  ],
+  "kit": "heavy, long-bladed throwing spears of solid pale-blue ice",
+  "variant": "great ice spears",
+  "work": "Athletics: hauls water and stacks heavy logs in the Work Yard"
+ }
+]

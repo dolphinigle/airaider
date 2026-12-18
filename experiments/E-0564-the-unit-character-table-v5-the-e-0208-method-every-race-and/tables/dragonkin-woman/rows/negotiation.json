@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Dragonkin crimson-dye broker",
+  "archetypeFamily": "schemer",
+  "twist": "A silky dragonkin dye broker who praises every rival and quietly owns the whole season's crimson.",
+  "personality": "smooth, patient, calculating, gracious",
+  "expression": "a slow closed-lip smile, narrowed knowing eyes",
+  "face": "a mature, elegant adult face with warm ivory skin, a long straight nose, high cheekbones and full carmine lips; narrow gold eyes with slit pupils under thin arched brows; sleek burgundy hair swept up and pinned with saffron-gold combs; smooth carmine horns that curve up and inward like the two halves of a heart; a few small carmine scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, a defined waist, wide hips and soft strong thighs; warm ivory skin with a scatter of carmine scales over the shoulders; a long, thick, glossy carmine tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "brocade mermaid gown",
+  "clothes": "a carmine brocade mermaid gown woven with indigo-black scrollwork, close from shoulder to knee and flaring to the floor, with long tight sleeves and a squared neckline showing the collarbones and some cleavage; a thin saffron silk cord belt and saffron-lined cuffs",
+  "palette": [
+   [
+    "carmine",
+    "#960f33"
+   ],
+   [
+    "indigo black",
+    "#1a1b38"
+   ],
+   [
+    "saffron",
+    "#eeb02f"
+   ]
+  ],
+  "kit": "a fan of dyed silk swatches, small stoppered dye vials and a brass coin scale",
+  "variant": "dye samples, coin scale",
+  "work": "Negotiation: broker, buying and selling dyes and cloth for the company at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Dragonkin blanket seller",
+  "archetypeFamily": "sweetheart",
+  "twist": "A soft-hearted dragonkin blanket seller who always finds a fair price for someone who is cold.",
+  "personality": "kind, generous, honest, quietly firm",
+  "expression": "a warm, gentle smile with soft attentive eyes",
+  "face": "a soft oval adult face with light brown skin, rounded cheeks, a broad gentle nose and a wide kind mouth; large kind brown eyes with slit pupils and thick natural brows; soft brown hair in a loose low braid over one shoulder, a few strands free at the cheeks; short cream-brown ram horns with fuzzy ringed ridges, curled close beside the ears; tiny heather-coloured scales at the temples",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist and round hips; light brown skin with small heather scales along the forearms; a thick heather-purple tail with a paler underside",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shopkeeper's wool dress",
+  "clothes": "a shopkeeper's heather wool dress with a round neck, buttoned front, sleeves pushed to the elbow and a full calf-length skirt; a wool-white woven shawl with a hearth-orange border knotted over the shoulders, a wool-white apron with deep pockets, and brown ankle boots",
+  "palette": [
+   [
+    "heather",
+    "#a77fa0"
+   ],
+   [
+    "wool white",
+    "#efe9dc"
+   ],
+   [
+    "hearth orange",
+    "#d87a3a"
+   ]
+  ],
+  "kit": "a stack of folded wool blankets and a plain wooden measuring stick",
+  "variant": "blankets, measuring stick",
+  "work": "Negotiation: trader, selling blankets and woollens at the market stall and buying the company's winter stock"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Dragonkin coral-and-shell trader",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering dragonkin who trades coral and shells from port to port and never rents a stall.",
+  "personality": "carefree, curious, frank, independent",
+  "expression": "an easy, lopsided grin with bright relaxed eyes",
+  "face": "a lively adult face with deep tan skin, a strong jaw, a broad straight nose and sun-flushed cheeks; sea-green eyes with slit pupils and pale, sun-faded brows; long sandy-blonde locks, bleached almost white at the ends and threaded with shell beads, loose down her back; rough driftwood-brown branching horns; a sprinkle of sea-blue scales at the temples; small shell earrings",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat defined stomach and strong thighs; deep tan skin with sea-blue scales over the shoulders; a long, strong sea-blue tail with a shell-pale belly",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau with low trousers",
+  "clothes": "a thick shell-coloured cloth bandeau strung with rows of coral beads, bare shoulders and a bare midriff; loose sea-blue sailcloth trousers worn low and rolled to mid-calf, a knotted rope belt with a small coral-red pouch, a coral anklet and flat rope sandals",
+  "palette": [
+   [
+    "coral",
+    "#f4705c"
+   ],
+   [
+    "sea blue",
+    "#2a83a8"
+   ],
+   [
+    "shell",
+    "#f7e3cf"
+   ]
+  ],
+  "kit": "a long string of raw red coral and a folding wooden tray of polished shells",
+  "variant": "coral string, folding tray",
+  "work": "Negotiation: travelling trader, bartering coral, shells and port goods for the company's trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Dragonkin ransom envoy",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave dragonkin officer who bargains for captured soldiers and has sworn to bring each one home.",
+  "personality": "grave, steadfast, courteous, weary",
+  "expression": "a steady, tired gaze with a firm, closed mouth",
+  "face": "a lean, handsome adult face with pale olive skin, hollow cheeks, a narrow high-bridged nose and faint shadows under the eyes; tired grey eyes with slit pupils under straight dark brows; dark brown hair drawn into a short neat tail at the nape; thin, dull charcoal horns swept straight back, their surface scuffed and worn; a few grey-green scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and spare, long legs, a narrow waist, light wiry muscle and straight shoulders; pale olive skin with matt grey-green scales along the forearms; a slim grey-green tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry envoy's long coat",
+  "clothes": "a faded teal double-breasted envoy's coat, knee length and cut close at the waist, with a standing collar, mourning-grey cuffs and dull pewter buttons; a plain white armband on the left sleeve, a white neckcloth, mourning-grey riding breeches, grey gloves and tall worn black boots",
+  "palette": [
+   [
+    "faded teal",
+    "#4c7a7c"
+   ],
+   [
+    "mourning grey",
+    "#4a4a52"
+   ],
+   [
+    "white",
+    "#f0efe9"
+   ]
+  ],
+  "kit": "a small iron-bound ransom chest and a rolled white truce flag on a short staff, tied and sealed with plain wax",
+  "variant": "ransom chest, truce flag",
+  "work": "Negotiation: broker, settling ransoms, prisoner exchanges and contracts for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Dragonkin mirror seller",
+  "archetypeFamily": "brat",
+  "twist": "A smug dragonkin mirror seller who admires herself in every piece before naming an outrageous price.",
+  "personality": "smug, vain, sharp-tongued, confident",
+  "expression": "a self-satisfied smirk with one raised brow",
+  "face": "a striking heart-shaped adult face with golden tan skin, defined cheekbones, a small upturned nose and glossy peach lips; bright violet eyes with slit pupils, long lashes and fine winged liner; glossy black hair in a short curled bob tucked behind one ear; plain, highly polished black horns in a short backward sweep; a neat line of peach scales at each temple; silver drop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a trim waist, round hips and shapely legs; smooth golden tan skin with a dusting of glossy peach scales on the shoulders; a sleek, polished peach tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sweetheart gown with short front",
+  "clothes": "a peach satin gown with a boned bodice and a sweetheart neckline showing cleavage, bare shoulders and small round mirrors stitched along every edge; a ruffled skirt, mid-thigh in front and falling to the calves behind, with a violet underlayer; a violet waist ribbon, opaque violet stockings and silver heeled shoes",
+  "palette": [
+   [
+    "peach",
+    "#fbb48f"
+   ],
+   [
+    "mirror silver",
+    "#cfd6de"
+   ],
+   [
+    "violet",
+    "#7b45b5"
+   ]
+  ],
+  "kit": "a pair of ornate silver hand mirrors and a velvet-lined case of smaller ones",
+  "variant": "ornate hand mirrors",
+  "work": "Negotiation: trader, selling mirrors and luxury wares to wealthy buyers at the trading house"
+ }
+]

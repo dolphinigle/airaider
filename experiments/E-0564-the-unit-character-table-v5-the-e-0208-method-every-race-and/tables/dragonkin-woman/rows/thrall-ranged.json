@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Dragonkin slingshot-champion thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug dragonkin slingshot champion who blows kisses to the stands and collects the applause.",
+  "personality": "smug, spoiled, charming, competitive",
+  "expression": "a smug, sidelong smile with one brow raised",
+  "face": "a grown woman's heart-shaped face with fair pink skin, high cheekbones and full glossy lips; cherry-red hair in two high, thick curled tails with a side-swept fringe; small glossy white horns, each tied with a cherry satin bow; a few pearly cherry scales at the temples; smug blue-green eyes with slit pupils and long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair pink skin, small cherry-red scales on the shoulders, a thick glossy cherry-red scaled tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped show tailcoat with bloomers",
+  "clothes": "a faded cherry-and-white striped satin tailcoat cropped at the ribs in front with two short limp tails behind, hooked by one dull-gold clasp over a boned worn-white bandeau, its short sleeves puffed and frayed; bare midriff, full faded-cherry satin bloomers gathered at the knee with worn-white bows, bare calves and scuffed white ankle boots with dull-gold buckles",
+  "palette": [
+   [
+    "faded cherry",
+    "#bb5660"
+   ],
+   [
+    "worn white",
+    "#ddd6ca"
+   ],
+   [
+    "dull gold",
+    "#b09453"
+   ]
+  ],
+  "kit": "a gilded slingshot set with red glass jewels, and a small satin pouch of polished round stones",
+  "variant": "jewelled slingshot",
+  "work": "Ranged: gladiator, drilling slingshot shots at moving targets for the arena shows",
+  "disposition": "Charmer",
+  "before": "A slingshot champion spoiled by a rich city",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "her jewelled slingshot",
+  "keepsake": "a dull gold hair clip set with a red jewel, worn at one hair tail"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Dragonkin fortress-marksman thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow dragonkin fortress marksman who loads her old musket on command and expects no morning.",
+  "personality": "hollow, quiet, obedient, weary",
+  "expression": "a blank, far-off stare with slightly parted lips",
+  "face": "a beautiful, tired adult face with sallow skin, hollow cheeks, a straight narrow nose and faint shadows under the eyes; dull blonde hair cut unevenly at the shoulders, loose strands across the brow; long backswept pale horns run through with fine cracks; a few faded blue scales along the cheekbones; empty blue-grey eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle; sallow skin, faded blue scales on the forearms, a long faded blue scaled tail hanging low",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "army blanket coat",
+  "clothes": "a powder-grey wool army blanket wrapped and stitched into a long loose coat to mid-calf, one faded cobalt stripe along its frayed hem, its high folded collar open at the throat, a burnt-brown rope-stitched cloth belt at the waist; threadbare faded cobalt leggings, burnt-brown cloth foot wraps",
+  "palette": [
+   [
+    "powder grey",
+    "#85847f"
+   ],
+   [
+    "faded cobalt",
+    "#556584"
+   ],
+   [
+    "burnt brown",
+    "#5f4b3e"
+   ]
+  ],
+  "kit": "a worn flintlock musket with a dark wooden stock and a dull steel barrel",
+  "variant": "flintlock musket",
+  "work": "Ranged: gladiator, drilling musket loading and volley fire for the arena shows",
+  "disposition": "Broken will",
+  "before": "A marksman from a fortress that fell",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A rough wooden bar holds her two wrists apart in iron cuffs between bouts, a riveted iron collar sits at her throat, its front smooth and plain all the way round, and iron fetters on a short chain join her ankles.",
+  "jobPiece": "her worn flintlock musket",
+  "keepsake": "a small dented tin cartridge box on her belt, its lid plain"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Dragonkin lumber-camp axe-thrower thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going dragonkin lumber-camp axe thrower who grins at guards and ignores most of their orders.",
+  "personality": "easy-going, stubborn, friendly, fearless",
+  "expression": "a broad, mocking grin with a hard, level glare",
+  "face": "a handsome, open adult face with freckled light brown skin, a strong jaw, a broad nose and thick brows; short, fluffy auburn hair pushed back off the forehead; chunky upright wood-brown horns with ringed bases; a patch of auburn scales at each temple; friendly green eyes and one small fang showing in the grin",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm broad shoulders, strong arms, a flat hard stomach and powerful thighs; freckled light brown skin, auburn scales over the shoulders, a thick auburn scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "open-sided blanket tunic",
+  "clothes": "a sleeveless tunic made from a faded blue-checked wool blanket with a hole cut for the head, torn into a deep open neck, its sides open over a wide oat-cloth chest band, held by a broad pine-brown hide belt and ending in a ragged fringe at mid-thigh over short pine-brown breeches; bare arms and legs, thick oat-cloth socks rolled over heavy scuffed lumber boots",
+  "palette": [
+   [
+    "faded check blue",
+    "#6a82a0"
+   ],
+   [
+    "oat cloth",
+    "#c9b992"
+   ],
+   [
+    "pine brown",
+    "#6e523b"
+   ]
+  ],
+  "kit": "a matched pair of short throwing hatchets with plain steel heads and ash-wood handles",
+  "variant": "throwing hatchets",
+  "work": "Ranged: gladiator, drilling hatchet throws at wooden targets for the arena shows",
+  "disposition": "Defiant",
+  "before": "A lumber-camp feller who won every axe-throwing contest",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs on both wrists are joined by one long chain that leaves her arms free to swing, and a broad flat iron collar sits at her neck, its front smooth and plain all the way round.",
+  "jobPiece": "her pair of throwing hatchets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Dragonkin crossbow-mistress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern dragonkin crossbow mistress who drills longest of all and expects the same from everyone.",
+  "personality": "stern, hard-working, exacting, fair",
+  "expression": "a severe, measuring look with firmly closed lips",
+  "face": "a striking, mature adult face with cool brown skin, sharp cheekbones, a high-bridged nose and full dark lips; deep violet hair braided and pinned into a tight bun, not a strand loose; tall, straight parallel grey horns; a neat row of aubergine scales above each brow; severe pale gold eyes with slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a tall, statuesque figure with a very full bust, a firm waist, wide hips and soft strong thighs; cool brown skin, aubergine scales on the shoulders, a heavy aubergine scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight hide coat-dress",
+  "clothes": "a faded aubergine hide shooting habit fitted close from its high open collar to the knee, with squared padded shoulders, long tight sleeves scuffed pale at the elbows, three sand-coloured straps buckled in worn steel round the waist and a narrow skirt split to mid-thigh; pale sand hose with a mended seam, tall aubergine hide boots worn at the toes",
+  "palette": [
+   [
+    "faded aubergine",
+    "#5c4460"
+   ],
+   [
+    "worn steel",
+    "#8d9196"
+   ],
+   [
+    "pale sand",
+    "#cbb993"
+   ]
+  ],
+  "kit": "a repeating crossbow with a wooden top magazine, a steel lever and a worn walnut stock",
+  "variant": "repeating crossbow",
+  "work": "Ranged: gladiator, drilling rapid crossbow fire and leading the line for the arena shows",
+  "disposition": "Earnest worker",
+  "before": "A crossbow mistress who trained a duke's guards",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "her repeating crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Dragonkin bow-maker thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bashful dragonkin bow maker who built her own strange bow and apologises after every hit.",
+  "personality": "bashful, clever, polite, absorbed in her craft",
+  "expression": "a shy, blushing half-smile with lowered eyes",
+  "face": "a soft, pretty adult face with pale beige skin, a long slim nose, a gently pointed chin and a light blush; caramel hair in a messy side braid with a loose fringe falling over the brows; slim curved tan horns with notched edges; a sprinkle of pine-green scales at the temples; large, warm brown eyes",
+  "body": "slender",
+  "bodyText": "a tall, slim adult figure with long legs, a narrow waist, gentle curves and light archer's muscle in the arms and back; pale beige skin, pine-green scales on the forearms, a slim pine-green scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "belted work shift and tool vest",
+  "clothes": "a snug sleeveless quiet-grey linen shift to mid-thigh over fitted grey shorts; a close sawdust-tan sackcloth vest with small tool loops, held to the body by two pine-green cloth straps crossed over the front and tied at the waist; bare arms, calves bound in pine-green cloth strips, flat worn hide shoes",
+  "palette": [
+   [
+    "sawdust tan",
+    "#bda077"
+   ],
+   [
+    "quiet grey",
+    "#8e8d89"
+   ],
+   [
+    "pine green",
+    "#5d7261"
+   ]
+  ],
+  "kit": "a tall handmade bow of pale carved wood, its hemp string running over many small wooden pulley wheels, with a hip quiver of green-fletched arrows",
+  "variant": "wooden pulley bow",
+  "work": "Ranged: gladiator, drilling archery with her own bow for the arena shows",
+  "disposition": "Shy",
+  "before": "A bow maker who rarely left her workshop",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar tied with cord sits loosely round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "her many-pulleyed wooden bow",
+  "keepsake": "a small folding wooden ruler, plain and worn smooth, tucked in a vest loop"
+ }
+]

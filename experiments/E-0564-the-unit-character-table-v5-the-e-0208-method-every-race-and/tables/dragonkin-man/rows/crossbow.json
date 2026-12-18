@@ -17,22 +17,22 @@
   "bulge": "none",
   "clothingFamily": "military",
   "clothingSubtype": "fitted infantry officer coat",
-  "clothes": "a fitted ivory officer's coat buttoned to the throat, its vermilion lapels, cuffs and standing collar edged in fine cord, a narrow vermilion waist sash, close plumb-blue breeches, polished black knee boots and white gloves, only his head and tail bare",
+  "clothes": "a fitted ivory officer's coat buttoned to the throat, its raspberry lapels, cuffs and standing collar edged in fine cord, a narrow raspberry waist sash, close powder-blue breeches, polished black knee boots and white gloves, only his head and tail bare",
   "palette": [
    [
     "officer ivory",
     "#efe8d6"
    ],
    [
-    "plumb blue",
-    "#3d6aa8"
+    "facing raspberry",
+    "#b8285a"
    ],
    [
-    "facing vermilion",
-    "#d9482b"
+    "powder blue",
+    "#8fb4dc"
    ]
   ],
-  "kit": "a long military windlass crossbow with a polished dark stock and steel cranks, a flat blue case of evenly matched bolts",
+  "kit": "a long military windlass crossbow with a polished dark stock and steel cranks, a flat powder-blue case of evenly matched bolts",
   "variant": "windlass crossbow",
   "work": "tailoring: cuts and fits the company's uniforms at the tailor's shop"
  },
@@ -129,22 +129,22 @@
   "bulge": "none",
   "clothingFamily": "armored",
   "clothingSubtype": "sleeveless scale coat",
-  "clothes": "a heavy sleeveless knee-length coat of slate-blue steel scales split at the sides for movement, a wide plain iron collar guarding the throat, a broad dawn-gold cloth sash round the waist, iron forearm guards, dark slate trousers and iron-capped boots, his huge upper arms bare",
+  "clothes": "a heavy sleeveless knee-length coat of deep-blue steel scales split at the sides for movement, a wide plain pale-iron collar guarding the throat, a broad dawn-orange cloth sash round the waist, pale-iron forearm guards, dark blue trousers and iron-capped boots, his huge upper arms bare",
   "palette": [
    [
-    "scale slate",
-    "#465b74"
+    "scale deep blue",
+    "#123a5c"
    ],
    [
-    "collar iron",
-    "#7d8489"
+    "collar pale iron",
+    "#a3abb0"
    ],
    [
-    "dawn gold",
-    "#f2c879"
+    "dawn orange",
+    "#f0925a"
    ]
   ],
-  "kit": "an oversized rampart crossbow with a thick steel bow and a plain iron-bound stock, spanned by hand without a crank, a deep quiver of long bolts with gold feathers",
+  "kit": "an oversized rampart crossbow with a thick steel bow and a plain iron-bound stock, spanned by hand without a crank, a deep quiver of long bolts with dawn-orange feathers",
   "variant": "hand-spanned rampart crossbow",
   "work": "crafting: twists heavy rope and planes planks at the workshop"
  }

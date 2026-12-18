@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Dragonkin prison-ship mistress thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel dragonkin prison-ship mistress who savours frightened silence and smiles at her own chains.",
+  "personality": "cruel, patient, self-assured, mocking",
+  "expression": "a slow, pleased smile under cold, half-lowered eyes",
+  "face": "a striking adult face with cold pale skin, high sharp cheekbones, a long straight nose and full dark-red lips; gleaming crimson eyes with slit pupils; long straight midnight-green hair parted in the centre; towering curved black horns; a few black-green scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a tall voluptuous build with a very full bust, wide hips and soft strong thighs; cold pale skin, black-green scales along the shoulders, a thick black-green scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide greatcoat-dress with thigh boots",
+  "clothes": "a cracked sea-black hide greatcoat-dress cut close from shoulder to knee, closed down the front with tarnished brass hooks, a wide flared collar lined in dried-wine cloth, long tight sleeves, a short back vent for the tail, and scuffed, salt-stained black hide thigh boots",
+  "palette": [
+   [
+    "cracked sea black",
+    "#363c42"
+   ],
+   [
+    "tarnished brass",
+    "#9b7f48"
+   ],
+   [
+    "dried wine",
+    "#713b45"
+   ]
+  ],
+  "kit": "a coiled rope whip with a worn wooden grip",
+  "variant": "rope whip",
+  "work": "Intimidation: breaks in unruly new captives for the thrall master",
+  "disposition": "Menacing",
+  "before": "The mistress of a feared prison ship",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists, joined by a short chain, and an iron collar round her neck with short spikes worn blunt.",
+  "jobPiece": "a coiled rope whip",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Dragonkin city-gate guard thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening dragonkin city-gate guard who growls at newcomers and gives them her own blanket.",
+  "personality": "gruff, enduring, protective, secretly kind",
+  "expression": "a heavy scowl with a hint of worry in the eyes",
+  "face": "a strong, handsome adult face with tan skin, a square jaw, a broad nose and thick dark brows; glaring amber eyes; a bold scar of three claw marks running from brow to cheek; a rough-cropped dark grey shag falling to the neck; thick chipped ram horns curling beside the ears; a small fang showing at the lip",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and firm arms; tan skin, ash-grey scales on the forearms, a heavy ash-grey scaled tail",
+  "mark": "face scar: three claw marks from brow to cheek",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless bark-brown sackcloth tunic with rough hide patches, its neck torn wide to show cleavage above dirty-sand cloth chest bindings, a broad studded hide belt, a faded forest-green trouser-skirt split to mid-thigh on both sides, and worn flat ankle boots",
+  "palette": [
+   [
+    "bark brown",
+    "#6e5643"
+   ],
+   [
+    "faded forest",
+    "#65735c"
+   ],
+   [
+    "dirty sand",
+    "#b8a583"
+   ]
+  ],
+  "kit": "a heavy knotted wooden cudgel with a cord-wrapped grip",
+  "variant": "wooden cudgel",
+  "work": "Intimidation: trains new captives in the Training Pit and keeps fights from starting",
+  "disposition": "Enduring",
+  "before": "A night guard at a city gate",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A heavy dark iron cuff on each wrist, joined by a short chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy wooden cudgel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Dragonkin throne-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An immovable dragonkin throne guard who trains captives exactly as her master commands.",
+  "personality": "loyal, disciplined, silent, unshakeable",
+  "expression": "a level, unblinking stare and a closed, calm mouth",
+  "face": "a noble adult face with golden-brown skin, broad high cheekbones, a straight low-bridged nose and a firm full mouth; unmoving black eyes under straight brows; jet-black hair drawn up into a high warrior's topknot; tall straight horns glossy as red lacquer; a line of vermilion scales at each temple",
+  "body": "athletic",
+  "bodyText": "a tall athletic build with toned muscle, firm square shoulders, a flat stomach and strong thighs; golden-brown skin, vermilion scales over the shoulders, a long powerful vermilion scaled tail",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lacquered lamellar half-armour",
+  "clothes": "scuffed, faded vermilion lacquered half-armour with a laced lamellar cuirass and square shoulder plates, a horned beast-face belt plate in old gold, a faded black knee-length under-robe with tight wrapped forearms, split at the sides over close black trousers, and chipped vermilion shin guards",
+  "palette": [
+   [
+    "faded vermilion",
+    "#a64d3d"
+   ],
+   [
+    "worn black",
+    "#3f3d3e"
+   ],
+   [
+    "old gold",
+    "#a38a50"
+   ]
+  ],
+  "kit": "a long plain hardwood training staff, shoulder-high, with dull metal-capped ends",
+  "variant": "training staff",
+  "work": "Intimidation: drills captives in obedience as the Training Pit's trainer",
+  "disposition": "Blind loyalty",
+  "before": "A guard who stood beside an emperor's throne",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long training staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Dragonkin prison-confessor thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An unreadable dragonkin who once heard prisoners' confessions and lets her patient silence do the work.",
+  "personality": "patient, unreadable, calm, observant",
+  "expression": "a still, quiet gaze with the faintest closed-lip smile",
+  "face": "a fine-boned, ageless adult face with smooth ash-grey skin, a long narrow nose, hollow cheeks and pale mauve lips; faintly luminous white-blue eyes with long pale lashes; very pale lilac hair, loose and floor-length; narrow crescent-moon horns in smoky silver; tiny grey scales along the cheekbones",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light muscle; smooth ash-grey skin, smoke-grey scales on the collarbones and the backs of the hands, a slim smoky grey scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose dusk-violet sackcloth gown with a deep fog-grey cowl, its hood resting back on the shoulders, wide sleeves falling to the fingertips, dull silver-grey mending stitches down the front, and a frayed hem trailing behind bare feet",
+  "palette": [
+   [
+    "dusk violet",
+    "#625870"
+   ],
+   [
+    "fog grey",
+    "#a19ea2"
+   ],
+   [
+    "dull silver",
+    "#8a8c90"
+   ]
+  ],
+  "kit": "a shuttered iron lantern with a thin line of pale light",
+  "variant": "shuttered lantern",
+  "work": "Intimidation: questions stubborn captives for the thrall master",
+  "disposition": "Unruffled",
+  "before": "A listener who heard condemned prisoners' confessions",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a shuttered iron lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Dragonkin mercenary-provost thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold dragonkin, once a mercenary provost, who states the rules and enforces them without temper.",
+  "personality": "cold, exact, practical, controlled",
+  "expression": "a flat, measuring look with one brow slightly raised",
+  "face": "a sharp, attractive adult face with beige skin, a pointed chin, a slightly hooked nose and thin, firm lips; flat green eyes under low sand-coloured brows; sand-blonde hair slicked back into a hard low knot; short, blunt, downswept bone-coloured horns; a small patch of oxblood scales at each temple",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a trim waist, round hips and firm legs; beige skin, oxblood scales along the forearms, a thick oxblood scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doublet with tight hose",
+  "clothes": "a faded oxblood wool provost's doublet buttoned to a short standing collar, its waist moulded close and its elbows patched, narrow full-length sleeves, a plain worn-tan hide belt, tight gunflint-grey hose darned at the knees, and scuffed tan ankle boots",
+  "palette": [
+   [
+    "faded oxblood",
+    "#74403d"
+   ],
+   [
+    "gunflint grey",
+    "#74757a"
+   ],
+   [
+    "worn tan",
+    "#a98e69"
+   ]
+  ],
+  "kit": "a bundle of spare dark iron shackles strung on a large iron ring",
+  "variant": "bundled shackles",
+  "work": "Intimidation: enforces the rules among captives for the thrall master",
+  "disposition": "Cold",
+  "before": "A provost who kept discipline in a mercenary army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single rough cord tied round her left wrist.",
+  "jobPiece": "a bundle of iron shackles",
+  "keepsake": ""
+ }
+]

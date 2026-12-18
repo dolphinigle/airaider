@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Dragonkin swan-spirit noblewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A stately dragonkin who walks beside her swan spirit and expects even rivers to make way.",
+  "personality": "proud, gracious, commanding, loyal to her own",
+  "expression": "chin raised, a small assured smile",
+  "face": "fair skin with a soft glow, a mature oval face with high cheekbones, a straight fine nose and full rose lips; noble blue eyes with slit pupils under pale arched brows; long white-gold hair in one thick braid that curves over her shoulder like a swan's neck; smooth white horns arching up and back; a few pearly teal scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "tall, full adult figure, a very full bust, a defined waist, wide hips and soft strong thighs; fair skin, small teal scales over the shoulders, a thick teal-scaled tail with a pale underside",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-necked feather-collared tailcoat over a long skirt",
+  "clothes": "a fitted swan-white tailcoat with a broad white feather collar, deep open neckline and lake-teal lining, closed at the waist with beak-orange enamel clasps, long tails behind; a high-waisted ivory riding skirt to the ankle, teal silk gloves and white heeled boots",
+  "palette": [
+   [
+    "swan white",
+    "#fafafa"
+   ],
+   [
+    "lake teal",
+    "#2a7f8e"
+   ],
+   [
+    "beak orange",
+    "#ef8a3c"
+   ]
+  ],
+  "kit": "a great white swan spirit with softly glowing teal-edged wings",
+  "variant": "swan spirit",
+  "work": "Artistry: performs slow, stately court dances with her swan spirit for the company's evening shows"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Dragonkin kingfisher river shaman",
+  "archetypeFamily": "kuudere",
+  "twist": "A still, wordless dragonkin river shaman whose kingfisher spirit strikes before anyone notices her.",
+  "personality": "silent, patient, watchful, precise",
+  "expression": "calm and unreadable, lips closed, a level stare",
+  "face": "bronze skin, a long angular adult face with a strong narrow nose, sharp cheekbones and a firm mouth; motionless bright orange eyes with slit pupils; straight dark blue hair falling to the hips, parted in the centre and tucked behind one ear; slim, pointed dark blue horns sweeping straight back; a line of bright-blue scales along each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle in the arms and back; smooth bronze skin, bright-blue scales along the forearms and spine, a long slim bright-blue tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bib top with a low sarong",
+  "clothes": "a short kingfisher-blue feathered capelet over a high-necked rust-orange bib top tied behind, leaving her back and midriff bare; a low reed-coloured sarong to the ankle, knotted at one side and open to mid-thigh, with a blue feather-patterned border; flat reed sandals",
+  "palette": [
+   [
+    "kingfisher blue",
+    "#0f84c6"
+   ],
+   [
+    "rust breast",
+    "#d5692f"
+   ],
+   [
+    "reed",
+    "#c9c48b"
+   ]
+  ],
+  "kit": "a glowing blue-and-rust kingfisher spirit trailing bright drops of river water",
+  "variant": "kingfisher spirit",
+  "work": "Survival: catches river fish for the camp with line, trap and her spirit's sharp eye"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Dragonkin hedgehog-spirit caller",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A fretful dragonkin whose hedgehog spirit curls up when she does and rolls bravely forward anyway.",
+  "personality": "anxious, kind, clumsy, braver than she thinks",
+  "expression": "worried brows, a nervous, hopeful smile",
+  "face": "peach skin with a light blush, a soft heart-shaped adult face with a rounded nose, defined jaw and full lower lip; nervous hazel eyes with slit pupils and thick brown brows; short fluffy brown hair sticking out in every direction; a cluster of small, prickly cream-tipped brown horns on each side of the head; tiny chestnut scales at the temples",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure, a full bust, a clear waist, round hips and soft thighs; warm peach skin, chestnut scales dusting the shoulders, a thick chestnut tail with short blunt spines along the top",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit dress with stockings",
+  "clothes": "a snug chestnut ribbed-wool knit dress to the knee with a high rolled collar and long close sleeves, autumn-leaf orange cuffs, a wide hide belt stitched with orange leaves, thick soft-moss wool stockings and sturdy laced brown ankle boots",
+  "palette": [
+   [
+    "chestnut",
+    "#8a5130"
+   ],
+   [
+    "autumn leaf",
+    "#e09a3b"
+   ],
+   [
+    "soft moss",
+    "#93a06a"
+   ]
+  ],
+  "kit": "a bristling hound-sized hedgehog spirit with glowing amber-tipped quills",
+  "variant": "hedgehog spirit",
+  "work": "Crafting: turns and carves wooden bowls, cups and spoons for the camp"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Dragonkin ivy-spirit enchantress",
+  "archetypeFamily": "yandere",
+  "twist": "A devoted dragonkin whose ivy spirit wraps tenderly round her beloved and tightly round everybody else.",
+  "personality": "devoted, possessive, sweet-spoken, jealous, dangerous",
+  "expression": "a tender smile, flushed cheeks, an unblinking adoring gaze",
+  "face": "pale skin with a rosy flush, an elegant adult face with a tapered chin, a slim nose and dark berry lips; adoring red eyes with slit pupils and long heavy lashes; long dark green hair in loose waves, strands of living ivy woven through it, one lock falling between the eyes; dark curled horns wrapped in thin leafy vines; a few deep green scales below the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a narrow waist and round hips, graceful arms; pale skin, deep green scales along the collarbones and forearms, a long ivy-green tail with a leaf-shaped tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced velvet sheath dress",
+  "clothes": "an ivy-green velvet sheath dress fitted close from shoulder to calf, laced down the front with dried-berry red cord over a pale-bloom pink silk panel, a square neckline, long tight sleeves embroidered with pale climbing vines, a small back slit at the hem and berry-red heeled ankle boots",
+  "palette": [
+   [
+    "ivy",
+    "#1f5c34"
+   ],
+   [
+    "pale bloom",
+    "#f6dfe6"
+   ],
+   [
+    "dried berry",
+    "#7a1f3a"
+   ]
+  ],
+  "kit": "a creeping ivy spirit of glowing green vines with small pale flowers",
+  "variant": "ivy spirit",
+  "work": "Nature: trains and prunes the garden's climbing beans, grapes and roses"
+ }
+]

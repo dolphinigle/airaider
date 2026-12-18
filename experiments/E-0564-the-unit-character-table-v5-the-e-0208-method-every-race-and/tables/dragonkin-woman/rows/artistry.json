@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Dragonkin bronze-chime virtuoso",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant dragonkin who plays the great bronze chimes flawlessly and bows without a smile.",
+  "personality": "cool, exact, reserved, dignified",
+  "expression": "calm and unsmiling, level gaze",
+  "face": "a long, fine-boned adult face with pale gold skin, high cheekbones, a straight nose and a small closed mouth; narrow jade-green eyes with slit pupils; a few verdigris scales at the temples; slim bronze-brown horns rising in a lyre shape, a hand high; straight black hair parted in the centre and cut sharply at the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth pale gold skin, small verdigris scales along the shoulders, a long thick verdigris-scaled tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk column gown",
+  "clothes": "a floor-length verdigris silk column gown cut close from shoulder to ankle, with tight wrist-length sleeves, a tall engraved bronze collar, a narrow night-blue sash and night-blue silk slippers; only the hands and face are bare",
+  "palette": [
+   [
+    "verdigris",
+    "#4f9c8d"
+   ],
+   [
+    "bronze",
+    "#9c6b34"
+   ],
+   [
+    "night",
+    "#1b2433"
+   ]
+  ],
+  "kit": "a chest-high rack of graded bronze bell-chimes and two long wooden mallets",
+  "variant": "bronze bell-chimes",
+  "work": "Artistry: plays the bronze chimes at formal concerts and company feasts"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Dragonkin hoop dancer",
+  "archetypeFamily": "genki",
+  "twist": "A laughing dragonkin hoop dancer who keeps ten hoops spinning and waves to everyone at once.",
+  "personality": "cheerful, tireless, friendly, loud",
+  "expression": "a wide open laugh, bright eyes",
+  "face": "a lively adult face with sunny tan skin, a broad smile with one small fang, full cheekbones and a strong chin; bright pink slit-pupilled eyes under thick aqua brows; a scatter of aqua scales across the temples; small twisted cream horns; thick curly aqua hair in two high tails that fall past the shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm dancer's legs; sunny tan skin, a few aqua scales on the shoulders and forearms, a springy aqua-scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "striped two-piece",
+  "clothes": "a lemon-and-white striped two-piece of a firm, wide-strapped halter top and snug high-waisted dance shorts, a cherry-red hip belt with swinging aqua tassels, cherry ribbons laced up bare calves and flat aqua dancing shoes; bare arms, midriff and thighs",
+  "palette": [
+   [
+    "lemon",
+    "#fbe04a"
+   ],
+   [
+    "aqua",
+    "#2fc0c4"
+   ],
+   [
+    "cherry",
+    "#df2f55"
+   ]
+  ],
+  "kit": "a set of light wooden dancing hoops painted in cherry, aqua and lemon bands",
+  "variant": "dancing hoops",
+  "work": "Artistry: dances with spinning hoops at fairs and in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Dragonkin stage trumpeter",
+  "archetypeFamily": "tsundere",
+  "twist": "A proud, easily flustered dragonkin trumpeter who glares at every compliment and plays better for it.",
+  "personality": "proud, prickly, easily flustered, hard-working",
+  "expression": "a sharp sideways glare over a deep blush",
+  "face": "a crisp heart-shaped adult face with fair skin flushed across the cheeks and nose, a pointed chin, arched red-gold brows and firm full lips; bright blue slit-pupilled eyes; small scarlet scales at the temples; sharp dark red horns sweeping straight up and back; glossy red-gold hair in one long side tail with loose strands at the jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and an upright, proud back; fair skin that reddens easily, scarlet scales scattered down the spine, a slim scarlet-scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-back coat-dress",
+  "clothes": "a scarlet stage coat-dress with a high ivory collar, double row of brass buttons and long cuffed sleeves, the back cut open to the waist, the ivory-pleated skirt short at the front over ivory shorts and long behind, with tall scarlet boots to just above the knee; bare back and a band of bare thigh",
+  "palette": [
+   [
+    "scarlet",
+    "#d1232a"
+   ],
+   [
+    "brass",
+    "#cfa13f"
+   ],
+   [
+    "ivory",
+    "#f4ecd9"
+   ]
+  ],
+  "kit": "a polished long-belled brass trumpet with an ivory cord",
+  "variant": "brass trumpet",
+  "work": "Artistry: plays trumpet solos and fanfares on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Dragonkin long-necked lute player",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy dragonkin who plucks her long-necked lute from a cushion and makes the whole evening slow down.",
+  "personality": "relaxed, sleepy, good-natured, unhurried",
+  "expression": "half-closed eyes and a slow, lazy smile",
+  "face": "a soft oval adult face with deep bronze skin, a broad smooth nose, full lips and heavy eyelids; sleepy golden slit-pupilled eyes with long dark lashes; a few indigo scales beside the eyes; thick brown horns curling loosely behind the ears, hung with tiny rose-gold bells; heavy dark brown waves tumbling down her back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; warm deep bronze skin, indigo scales over the outer shoulders, a long heavy indigo-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped midriff top over full-length trousers",
+  "clothes": "soft indigo silk draped over one shoulder and pinned across a firm wrapped pistachio bodice, the other shoulder and the waist bare, with loose full-length indigo silk trousers gathered at the ankle, a wide pistachio sash knotted low, rose-gold armlets and bare feet",
+  "palette": [
+   [
+    "soft indigo",
+    "#5a5fae"
+   ],
+   [
+    "rose gold",
+    "#d99a86"
+   ],
+   [
+    "pistachio",
+    "#bcd39a"
+   ]
+  ],
+  "kit": "a long-necked lute with a round walnut body and rose-gold tuning pegs",
+  "variant": "long-necked lute",
+  "work": "Artistry: plays slow evening music in the tavern and bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Dragonkin shadow-play storyteller",
+  "archetypeFamily": "mysterious",
+  "twist": "A veiled-voiced dragonkin who performs old shadow plays by lantern and never names the author.",
+  "personality": "secretive, soft-spoken, patient, watchful",
+  "expression": "a faint knowing smile, steady glowing eyes",
+  "face": "a handsome square-jawed adult face with dusky brown skin, a high-bridged nose, deep-set eyes and dark, full lips; glowing orange slit-pupilled eyes; a line of fine indigo scales along each cheekbone; smooth dark horns curving down around the face to the jaw; long smoke-grey hair, centre parted, falling straight over the chest",
+  "body": "voluptuous",
+  "bodyText": "tall with a very full bust, wide hips and soft strong thighs; dusky brown skin, indigo scales on the forearms and the backs of the hands, a thick indigo-scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "cloak over layered robes",
+  "clothes": "a wide floor-length deep indigo wool cloak with a broad folded collar and lantern-yellow lining, over a loose layered brick-rose robe crossed high at the throat, with long hanging sleeves, a plain yellow cord belt and soft indigo boots; only the face and hands show",
+  "palette": [
+   [
+    "deep indigo",
+    "#2b2470"
+   ],
+   [
+    "lantern yellow",
+    "#f5cf52"
+   ],
+   [
+    "brick rose",
+    "#b4565a"
+   ]
+  ],
+  "kit": "a small folding lantern screen of pale cloth, a brass oil lantern and a set of palm-sized cut-leather animal and knight figures on thin rods",
+  "variant": "shadow-play figures",
+  "work": "Artistry: performs lantern shadow plays for the company in the mess hall"
+ }
+]

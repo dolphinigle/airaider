@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Dragonkin black-candle healer",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful dragonkin who carries a black candle and gives the frightened a kind, quiet darkness.",
+  "personality": "peaceful, compassionate, patient, quietly brave",
+  "expression": "a serene, gentle smile with softly lowered eyes",
+  "face": "a fine-boned adult face with deep brown skin, high cheekbones, full lips and a long elegant nose; serene silver eyes with slit pupils; long straight black hair, centre parted and falling past her waist; smooth ivory horns that curve up and inward like an open halo; a few small dark teal scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; deep brown skin, a scatter of dark teal scales over the bare shoulders, a long thick dark teal tail with a paler underside",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown with bare shoulders and open back",
+  "clothes": "a floor-length midnight-teal vestment draped in soft folds over a fitted pale-rose underlayer, gathered at the neck by a candle-gold collar, shoulders and back bare, a narrow gold cord at the waist, one side slit to mid-thigh, flat gold sandals",
+  "palette": [
+   [
+    "midnight teal",
+    "#0f3a42"
+   ],
+   [
+    "pale rose",
+    "#f1cfd2"
+   ],
+   [
+    "candle gold",
+    "#d9a83f"
+   ]
+  ],
+  "kit": "a thick black candle in a small gold holder, its dark flame ringed by a soft halo of shadow",
+  "variant": "dark-flame candle",
+  "work": "Doctor: sits with feverish and frightened patients in the infirmary, dimming the light and easing their pain"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Dragonkin shadow-fist brawler",
+  "archetypeFamily": "delinquent",
+  "twist": "A brawling dragonkin, once a dock loader, who protects her old crew with heavy fists of shadow.",
+  "personality": "rowdy, loyal, fearless, blunt",
+  "expression": "a cocky, toothy grin with one brow raised",
+  "face": "a bold, strong-jawed adult face with light brown skin, a broad nose, thick dark brows and a wide mouth with a small sharp fang; grinning green eyes with slit pupils; long black hair streaked sour green, tied in a rough high tail with loose strands at the jaw; short, thick, blunt blackened horns; small iron hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a big, powerful full figure with a very full bust, wide hips, soft strong thighs and a loader's firm shoulders and arms; light brown skin, glossy black scales along the outer forearms, a heavy black tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with low trousers",
+  "clothes": "a sleeveless alley-black leather crop jerkin laced firmly shut with bruised-violet cord, bare midriff, low-slung loose black canvas trousers with a sour-green side stripe and a looped iron chain belt, black fingerless gloves, scuffed heavy ankle boots",
+  "palette": [
+   [
+    "alley black",
+    "#1a181e"
+   ],
+   [
+    "bruised violet",
+    "#8444b8"
+   ],
+   [
+    "sour green",
+    "#a9c23f"
+   ]
+  ],
+  "kit": "a pair of huge, heavy fists of violet-edged shadow formed around her own gloved hands",
+  "variant": "shadow fists",
+  "work": "Athletics: hauls water barrels and stacks heavy logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Dragonkin shadow-chain night sentry",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, watchful dragonkin night sentry who binds intruders with heavy chains of shadow.",
+  "personality": "silent, watchful, steadfast, disciplined",
+  "expression": "a calm, level stare with closed lips",
+  "face": "a handsome, stern adult face with tan skin, a straight strong nose, a square chin and heavy straight brows; calm orange eyes with slit pupils, bright as lamplight; dark blue hair drawn back from the forehead into one heavy low braid; thick matt-black horns sweeping straight back; a row of small blue-black scales along each cheekbone",
+  "body": "voluptuous",
+  "bodyText": "a tall, statuesque full figure with a very full bust, a firm waist, wide hips and strong thighs; tan skin, blue-black scales across the tops of the shoulders, a long, thick blue-black tail",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "military",
+  "clothingSubtype": "long night watch coat",
+  "clothes": "a long charcoal-blue wool watch coat, double-breasted with two rows of pewter buttons, closed to a high stiff collar and belted snugly at the waist, lantern-orange cuffs and lining, the skirts split at the front over close charcoal breeches, pewter shoulder plates, black leather gloves and knee-high black boots",
+  "palette": [
+   [
+    "watch blue",
+    "#2f3d57"
+   ],
+   [
+    "pewter",
+    "#8f949a"
+   ],
+   [
+    "lantern orange",
+    "#e79036"
+   ]
+  ],
+  "kit": "heavy, thick-linked chains of solid blue-black shadow that rise from her gloved hands",
+  "variant": "shadow chains",
+  "work": "Smithing: forges door bolts, locks and lantern frames at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Dragonkin shadow-bubble performer",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, scatterbrained dragonkin who blows bubbles of soft shadow and waves at whoever falls asleep.",
+  "personality": "cheerful, scatterbrained, friendly, trusting",
+  "expression": "a bright, open-mouthed smile with a dreamy gaze",
+  "face": "a pretty, soft-featured adult face with fair skin, rosy cheeks, a small upturned nose and glossy full lips; large, long-lashed yellow eyes with star-like glints; long, loose, bouncy midnight-blue curls with a side-swept fringe; smooth pale-cream horns curved like two crescent moons; a few dusky pink scales at the temples; dangling star earrings",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure with a full bust, a clear waist, round hips and shapely legs; fair skin, a light dusting of dusky pink scales on the shoulders, a smooth, thick dusky pink tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "leotard with stockings",
+  "clothes": "a close-fitting dusky pink satin leotard with a boned bodice, sweetheart neckline and off-shoulder straps, fully opaque, a sheer twilight-teal half-skirt open at the front, teal stockings spotted with star-yellow stars, a wide yellow satin ribbon at the waist, soft pink heeled dance shoes",
+  "palette": [
+   [
+    "dusky pink",
+    "#d98fb5"
+   ],
+   [
+    "twilight teal",
+    "#1f5a66"
+   ],
+   [
+    "star yellow",
+    "#fbe98a"
+   ]
+  ],
+  "kit": "a small brass bubble ring on a short handle, with a drift of round, soft bubbles of teal-black shadow",
+  "variant": "shadow bubbles",
+  "work": "Artistry: performs bubble tricks and light dances for the company's evening shows"
+ }
+]

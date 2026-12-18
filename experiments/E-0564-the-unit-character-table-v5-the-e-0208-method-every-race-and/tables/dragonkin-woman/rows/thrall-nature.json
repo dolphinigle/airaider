@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Dragonkin chilli-grower thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless dragonkin chilli grower who sings down the rows and cheers up the whole crew.",
+  "personality": "bright, tireless, friendly, hopeful",
+  "expression": "a wide, open grin with sparkling eyes",
+  "face": "an adult dragonkin woman's face with warm tan skin, rounded high cheekbones, a wide smiling mouth and a short straight nose; bright gold eyes with slit pupils; orange-red curls gathered in two loose bunches behind the ears, stray curls over the brow; short upright amber horns; a few small orange scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms; warm tan skin, small orange scales over the shoulders, a thick orange scaled tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "sleeveless wrap shirt and knotted field skirt",
+  "clothes": "a faded rust sacking wrap shirt crossed low at the neck with its sleeves torn off, tucked into an oat linen field skirt knotted up at one hip to show one leg from mid-thigh, a dried-chilli red cloth sash, flat rope sandals",
+  "palette": [
+   [
+    "faded rust",
+    "#a5583c"
+   ],
+   [
+    "oat linen",
+    "#cbb994"
+   ],
+   [
+    "dried chilli",
+    "#8e3b2e"
+   ]
+  ],
+  "kit": "a round wicker basket heaped with red chillies",
+  "variant": "chilli basket",
+  "work": "Nature: grows and picks chillies on the farm",
+  "disposition": "Cheerful survivor",
+  "before": "A hillside chilli grower who sang at harvest fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied round her left wrist.",
+  "jobPiece": "a basket of red chillies",
+  "keepsake": "a short string of painted clay beads round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Dragonkin pear-grower thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, silent dragonkin pear grower who trains every branch straight and keeps her opinions private.",
+  "personality": "cool, silent, exact, private",
+  "expression": "a level, unreadable gaze with closed lips",
+  "face": "an adult dragonkin woman's long oval face with pale cool skin, high fine cheekbones, a slender straight nose and thin pale lips; narrow clear grey eyes with slit pupils under straight brows; silver-green hair in a chin-length blunt bob with a sharp, even edge; slim ivory horns swept straight back; a few sage scales along the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle in the arms; pale cool skin, fine sage scales on the forearms, a long sage-green scaled tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbed knee-length one-piece",
+  "clothes": "a faded pear-green ribbed wool one-piece, sleeveless with a square neck and broad shoulder straps, snug down to the knee, buttoned along one hip, with a darned dull-ivory band across the ribs and worn bark-brown hide knee patches; a narrow hide pruning belt, bark-brown cloth shin wraps and flat scuffed hide shoes; arms bare",
+  "palette": [
+   [
+    "faded pear green",
+    "#8f9a62"
+   ],
+   [
+    "worn bark",
+    "#6a5642"
+   ],
+   [
+    "dull ivory",
+    "#d3cab2"
+   ]
+  ],
+  "kit": "a curved pruning saw with a worn wooden grip",
+  "variant": "pruning saw",
+  "work": "Nature: prunes and trains the pear trees in the orchard",
+  "disposition": "Cold",
+  "before": "A pear grower who kept a walled abbey orchard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered ring of dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a pruning saw",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Dragonkin banana-grower thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy, contented dragonkin banana grower who works slowly and lets nothing spoil her afternoon.",
+  "personality": "easy-going, sleepy, contented, kind",
+  "expression": "a drowsy, half-lidded smile",
+  "face": "an adult dragonkin woman's soft, full face with deep brown skin, a broad gentle nose, full lips and heavy eyelids; drowsy green eyes with slit pupils; very long black waves falling loose past the shoulders to the hips; thick cream horns curled close beside the head; a scatter of dark green scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; smooth deep brown skin, dark green scales across the shoulders, a heavy dark green scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "wide sacking caftan",
+  "clothes": "a wide dusty leaf-green sacking caftan with dropped shoulders and loose elbow-length sleeves, gathered under the bust with banana-husk twine and falling to the ankles, earth-brown patches along the hem, bare feet",
+  "palette": [
+   [
+    "dusty leaf",
+    "#7d8560"
+   ],
+   [
+    "banana husk",
+    "#b79d62"
+   ],
+   [
+    "earth brown",
+    "#6b5240"
+   ]
+  ],
+  "kit": "a large bunch of green bananas on its cut stem",
+  "variant": "banana bunch",
+  "work": "Nature: tends and cuts the banana plants in the farm's warm garden",
+  "disposition": "Unruffled",
+  "before": "A banana grower on a quiet river plantation",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bunch of green bananas",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Dragonkin orchid-heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled dragonkin orchid heiress who flatters the guards until they carry her watering cans.",
+  "personality": "spoiled, charming, sharp-tongued, confident",
+  "expression": "a smug, sweet smile with one brow raised",
+  "face": "an adult dragonkin woman's elegant heart-shaped face with warm brown skin, defined cheekbones, a small pointed chin and a curved, knowing mouth; bright green eyes with slit pupils and long lashes; sleek plum hair pinned up smoothly, one polished lock curving past the cheek; small spiralled pearl-white horns; a few glossy plum scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a neat waist, round hips and smooth shoulders; warm brown skin, glossy plum scales on the outer forearms, a sleek plum scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered party dress",
+  "clothes": "a faded orchid satin garden-party dress with a structured bodice, bare shoulders and drooping petal-shaped sleeves, its skirt torn short above the knees in front and long behind, a frayed tired-cream underskirt, moss stains along the hem, scuffed cream slippers",
+  "palette": [
+   [
+    "faded orchid",
+    "#b07fa6"
+   ],
+   [
+    "tired cream",
+    "#dccfba"
+   ],
+   [
+    "moss stain",
+    "#7a7d58"
+   ]
+  ],
+  "kit": "a small brass plant mister with a hand plunger",
+  "variant": "brass plant mister",
+  "work": "Nature: waters and tends the orchids in the garden",
+  "disposition": "Charmer",
+  "before": "The heiress of a wealthy orchid-growing house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough hide cuffs tied with cord sits round her wrists, one on each, with nothing joining them.",
+  "jobPiece": "a brass plant mister",
+  "keepsake": "a pearl hairpin in her pinned-up hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Dragonkin onion-farmer thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A quiet, remorseful dragonkin onion farmer who accepts the hardest rows as fair payment for old wrongs.",
+  "personality": "quiet, remorseful, humble, hard-working",
+  "expression": "a calm, sad look with lowered eyes",
+  "face": "an adult dragonkin woman's lean, handsome face with olive skin, hollowed cheeks, a long straight nose and a soft, serious mouth; deep-set hazel eyes with slit pupils under thick brows; ash-brown hair drawn back into one thin waist-long plait; grey horns curving down behind the ears; dull bronze scales at the temples",
+  "body": "slender",
+  "bodyText": "lean and long-limbed, with a narrow waist, light wiry muscle in the arms and strong calves; olive skin, dull bronze scales on the shoulders and forearms, a slim dull bronze scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "rope-wound sleeveless shift",
+  "clothes": "an onion-brown sackcloth sleeveless shift with a plain round neck, wound snugly with ash-linen rope from ribs to hips, its narrow calf-length skirt split up one side to mid-thigh, dark soil stains on the hem, dark brown foot wraps",
+  "palette": [
+   [
+    "onion skin",
+    "#a07a54"
+   ],
+   [
+    "ash linen",
+    "#a8a196"
+   ],
+   [
+    "dark soil",
+    "#54443a"
+   ]
+  ],
+  "kit": "a short-handled iron hand hoe",
+  "variant": "hand hoe",
+  "work": "Nature: hoes and weeds the onion rows on the farm",
+  "disposition": "Resigned",
+  "before": "An onion farmer who informed on her neighbours",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each ankle and joined by a short rope hobble, and a broad flat rough-hide collar tied with cord sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a hand hoe",
+  "keepsake": ""
+ }
+]

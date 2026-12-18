@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Roman oracle-keeper thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A secretive Roman oracle keeper who guards old prophecies and answers questions with a peaceful smile.",
+  "personality": "secretive, peaceful, patient, wise",
+  "expression": "a faint, peaceful closed-lip smile, calm half-lowered eyes",
+  "face": "a Roman face, an adult woman with moon-pale skin, a high-bridged straight nose, a long smooth oval face and softly arched black brows; waist-long black hair, loose, straight and parted in the centre; misty grey-violet eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, moon-pale arms and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a worn smoke-blue cloth column wrapped snug to the body, the bodice wound in a spiral of overlapping folds and edged in pale ash, one long dull-violet strip trailing from the left shoulder down the back, bare arms, a narrow ankle-length skirt with a frayed hem, flat pale-ash cloth sandals",
+  "palette": [
+   [
+    "smoke blue",
+    "#65788a"
+   ],
+   [
+    "pale ash",
+    "#c4c0b4"
+   ],
+   [
+    "dull violet",
+    "#706180"
+   ]
+  ],
+  "kit": "a rolled parchment scroll closed with a plain violet wax seal",
+  "variant": "sealed scroll",
+  "work": "Lore: curator who keeps and sorts the old scrolls in the archive",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "The keeper of an oracle's sealed prophecies",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits round her neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "a sealed parchment scroll",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "European heraldry-scholar thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose European heraldry scholar who claims descent from every dragon slayer in her books.",
+  "personality": "theatrical, proud, passionate, learned",
+  "expression": "a grand, confident smile, one brow raised, eyes blazing",
+  "face": "a European face, an adult woman with fair skin, dramatic dark brows, high cheekbones, a strong straight nose and a wide expressive mouth; waist-long mahogany hair swept back in heavy waves, one front lock braided with gold thread; intense blue eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced heraldic gown",
+  "clothes": "a faded heraldic houppelande cut close to the body, the bodice halved in crimson and blue with scuffed old-gold lion embroidery, a square neckline, tight sleeves laced from wrist to elbow, a narrow skirt quartered in crimson and blue that flares at the torn hem, patched at one knee, worn brown ankle boots",
+  "palette": [
+   [
+    "faded crimson",
+    "#9d4850"
+   ],
+   [
+    "heraldic blue",
+    "#465e8a"
+   ],
+   [
+    "old gold",
+    "#b89850"
+   ]
+  ],
+  "kit": "a thick, battered heraldry book filled with painted shields, lions and dragons, pictures only",
+  "variant": "heraldry picture book",
+  "work": "Lore: curator who identifies old shields, banners and crests for the museum",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A heraldry scholar who painted crests for noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a short chain, and a broad rough hide collar with a short length of iron chain hanging from its front.",
+  "jobPiece": "a heraldry book of painted shields",
+  "keepsake": "a chipped enamel lion badge in old gold and blue, pinned at the shoulder"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "European almanac-copier thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent European almanac copier who fills every page neatly and always asks for another.",
+  "personality": "diligent, honest, tidy, eager",
+  "expression": "a bright, attentive look with a small, willing smile",
+  "face": "a European face, a grown woman with fair, freckled skin, a softly squared jaw, a straight short nose, full natural brows and a smudge of ink on one cheek; warm brown hair in two neat braids resting over her shoulders, a few loose strands at the temples; earnest green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair freckled forearms",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose dull-olive work shift to mid-calf with a square neckline and a plain sewn-on pinafore front, parchment-coloured patches at the pockets, long full sleeves pushed up above the elbows, ink-blue stains down the front and cuffs, a frayed hem, simple cloth shoes",
+  "palette": [
+   [
+    "dull olive",
+    "#77785a"
+   ],
+   [
+    "ink blue",
+    "#46566d"
+   ],
+   [
+    "parchment",
+    "#ddceaa"
+   ]
+  ],
+  "kit": "a flat wooden copying board holding a page of small ink drawings of moons and suns, with a grey goose quill",
+  "variant": "copying board, quill",
+  "work": "Lore: scribe who copies almanacs and records page by page",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "An almanac copier in a busy printer's shop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is tied round her left wrist.",
+  "jobPiece": "a wooden copying board and a goose quill",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Roman bathhouse-reader thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid Roman bathhouse reader who tells old love stories slowly and never worries about time.",
+  "personality": "languid, easy-going, warm, romantic",
+  "expression": "a lazy, contented smile under drowsy eyelids",
+  "face": "a Roman face, a mature-featured adult woman with creamy fair skin, a proud curved nose, heavy eyelids, full soft lips and a rounded chin; abundant dark bronze waves slipping from a plain bone clip, falling over one shoulder; drowsy hazel eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, creamy fair shoulders and chest",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a steam-faded peach robe, soft and loose, its neckline falling in a deep open fold with cleavage above a soft-grey wrapped cloth band, wide frayed elbow-length sleeves, a muted-teal cloth sash tied loosely at the waist, a long draped skirt with a worn hem parting at the knee, bare feet",
+  "palette": [
+   [
+    "faded peach",
+    "#d0a282"
+   ],
+   [
+    "soft grey",
+    "#a7a39c"
+   ],
+   [
+    "muted teal",
+    "#698988"
+   ]
+  ],
+  "kit": "a long poetry scroll on two wooden rollers, painted with small pictures of lovers and doves",
+  "variant": "poetry scroll",
+  "work": "Lore: barkeep who pours the wine and tells old tales in the tavern",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A reader of love poems at a grand bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a poetry scroll on wooden rollers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "European notary's-clerk thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious European notary's clerk who learns every law and makes herself useful to important people.",
+  "personality": "ambitious, clever, polite, calculating",
+  "expression": "a polite, knowing half-smile, eyes measuring",
+  "face": "a European face, an adult woman with light fair skin, a narrow pointed chin, sharp cheekbones, a slim straight nose and thin, precise brows; a sleek chestnut lob to the collarbone, parted deep at one side and tucked behind one ear; calculating grey-blue eyes",
+  "body": "slender",
+  "bodyText": "slim and upright, long legs, a narrow waist, light muscle, light fair skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "notary's tailcoat",
+  "clothes": "a faded bottle-green notary's tailcoat cut close at the waist, its elbows patched and its cuffs rubbed shiny, over a buttoned tan-and-black striped waistcoat and a limp tan neckcloth, a long fitted ink-black skirt to the ankle with a mended side seam, scuffed black buttoned boots",
+  "palette": [
+   [
+    "bottle green",
+    "#3f5e50"
+   ],
+   [
+    "faded stripe tan",
+    "#b69a72"
+   ],
+   [
+    "ink black",
+    "#34353a"
+   ]
+  ],
+  "kit": "a thick bundle of folded blank-faced contracts tied with green ribbon and closed with plain wax seals",
+  "variant": "bundled contracts",
+  "work": "Lore: scribe who drafts and files the household's contracts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A notary's clerk who drafted contracts for rich merchants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, rough dark iron cuff on each wrist, the two cuffs separate, with no chain between them.",
+  "jobPiece": "a ribbon-tied bundle of contracts",
+  "keepsake": "a small brass seal stamp with a plain wooden handle, hung on a cord at the waist"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Dragonkin white-flame prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud dragonkin prince whose white flames obey a glance and who rarely explains himself.",
+  "personality": "proud, reserved, exacting, self-assured",
+  "expression": "cool, disdainful look down his snout, lips closed",
+  "face": "a handsome adult dragon face with glossy white scales, a long refined snout and an ember-orange throat; long regal horns swept back in a smooth ivory curve; long pale orange hair growing from his crown between the horns and falling straight down his back; narrow gold eyes under sharp brow ridges",
+  "body": "hunk",
+  "bodyText": "tall hunk build with broad shoulders, firm chest and a trim waist, glossy white scales all over, a smooth ember-orange scaled chest and belly, a long slim white tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced brocade tunic with fitted trousers",
+  "clothes": "flame-white brocade tunic with ember-orange flame patterns, laced tight down both sides from armpit to hip, a tall stiff collar, long close sleeves ending in points over the hands, close royal-ash trousers and slim white knee boots",
+  "palette": [
+   [
+    "flame white",
+    "#fdf6ea"
+   ],
+   [
+    "ember brocade",
+    "#e2622c"
+   ],
+   [
+    "royal ash",
+    "#5c5560"
+   ]
+  ],
+  "kit": "small, pure white flames burning from his fingertips, no staff or weapon",
+  "variant": "white fingertip flame",
+  "work": "lore: curator of the old royal scrolls and crowns in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Dragonkin temple-furnace keeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin who keeps the furnace of an old temple burning inside his own chest.",
+  "personality": "silent, steadfast, dutiful, patient",
+  "expression": "still and solemn, mouth closed, steady gaze",
+  "face": "a strong, square-jawed adult dragon face with matt charcoal scales and thin glowing orange seams along the cheeks and jaw; a broad blunt snout; heavy dark horns curving back close to the skull; no head hair: smooth scales over his crown; steady ember-orange eyes",
+  "body": "bara",
+  "bodyText": "massive bara build with a huge chest, thick arms and sculpted abs, matt charcoal scales with a darker scaled chest and belly, orange light glowing through the seams between the chest scales, a thick heavy tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare chest with a long temple skirt",
+  "clothes": "wide hammered-bronze collar resting on the shoulders over a fully bare scaled chest, plain bronze upper-arm rings, a long dark plum-brown wool temple skirt pleated to the ankles with a coal-orange woven hem, held by a broad bronze-buckled waistband, bare clawed feet",
+  "palette": [
+   [
+    "temple wool",
+    "#3a2230"
+   ],
+   [
+    "collar bronze",
+    "#ad7c3c"
+   ],
+   [
+    "coal glow",
+    "#e8461b"
+   ]
+  ],
+  "kit": "deep orange furnace fire pouring from the glowing scales of his chest, no weapon",
+  "variant": "chest furnace fire",
+  "work": "smithing: keeps the forge fire at an even heat and smelts the iron"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Dragonkin lava-fire giant",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce, smoking dragonkin who looks like a burning mountain and toasts bread for the sentries.",
+  "personality": "fierce-looking, kind, gruff, generous",
+  "expression": "a fearsome scowl with bared fangs and soft, caring brows",
+  "face": "a rugged, imposing adult dragon face with craggy black-red scales like cooled lava; a heavy jaw, large fangs and wisps of smoke at the nostrils; thick rough horns of black volcanic rock rising outward with faint orange cracks at the roots; no head hair: ridged rocky scales over his crown; white-hot eyes under a heavy brow",
+  "body": "bara",
+  "bodyText": "towering bara build with enormous shoulders, a deep chest, sculpted abs and powerful thighs, craggy black-red scales, a smoother bright orange scaled chest and belly, a thick tail ridged with rocky plates",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with tight breeches",
+  "clothes": "fully bare scaled chest and arms, a broad belt of cracked dark lava-stone plates with nothing hanging from it, tight dark crimson wool breeches ending at the knee, toast-brown leather wrist wraps, bare clawed feet",
+  "lowerGarment": "tight dark crimson wool breeches",
+  "palette": [
+   [
+    "lava stone",
+    "#3b3231"
+   ],
+   [
+    "breech crimson",
+    "#7f1420"
+   ],
+   [
+    "warm toast",
+    "#d99b5b"
+   ]
+  ],
+  "kit": "thick, slow-rolling lava fire dripping from his open claws, no weapon",
+  "variant": "rolling lava fire",
+  "work": "cooking: bakes and toasts the bread for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Dragonkin signal-flame commander",
+  "archetypeFamily": "born leader",
+  "twist": "A bold dragonkin commander whose signal flames gather scattered soldiers and lead them home.",
+  "personality": "bold, confident, dependable, encouraging",
+  "expression": "a bright, confident smile with a hint of fang",
+  "face": "a noble, open adult dragon face with glossy sunrise-orange scales and a pale gold muzzle and throat; a straight, strong snout and short cheek spines; tall horns rising upright like two torches, dark at the base and bright yellow at the tips; no head hair: a low row of small gold spines over his crown; clear, confident blue eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with square shoulders, a full chest, a narrow waist and strong legs, glossy sunrise-orange scales, a pale gold scaled chest and belly, a strong tail with small gold spines",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lacquered breastplate with plate arms",
+  "clothes": "sunrise-orange lacquered breastplate shaped to the chest with a raised flame crest, full blue-steel plate arms and gauntlets, a short plum cape with an orange flame-cut hem fastened at both shoulders, fitted blue-grey padded trousers, blue-steel greaves over plum boots",
+  "palette": [
+   [
+    "sunrise",
+    "#f7893b"
+   ],
+   [
+    "blue steel",
+    "#4d6478"
+   ],
+   [
+    "cape plum",
+    "#5a2145"
+   ]
+  ],
+  "kit": "tall, bright orange signal flames rising from his steel gauntlet, no staff or banner",
+  "variant": "tall signal flames",
+  "work": "leadership: drill trainer who teaches recruits to form up and follow signals"
+ }
+]

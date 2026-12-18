@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Dragonkin shadow-hand attendant",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm, obedient dragonkin, conditioned long ago, whose shadows wait politely for the next order.",
+  "personality": "calm, obedient, polite, detached",
+  "expression": "serene and blank, lips closed, a faint empty smile",
+  "face": "a handsome adult dragon face with a smooth, medium-long snout, matt white scales, a soft grey jaw and throat, two smooth identical ivory horns sweeping back, a short neat black crop of hair growing from his crown between the horns, and empty violet eyes under level brows",
+  "body": "hunk",
+  "bodyText": "hunky scaled build, broad shoulders, firm chest and trim waist, matt white scales with a smooth grey chest and belly, a long tapering white tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted buttoned tunic",
+  "clothes": "a close ash-rose hip-length tunic buttoned from high collar to hem and drawn smooth over his chest and waist, violet-black elbow gloves, a thin violet-black belt, narrow deep-teal trousers and plain ash-rose ankle boots",
+  "palette": [
+   [
+    "ash rose",
+    "#b98a8f"
+   ],
+   [
+    "violet black",
+    "#2a1a3a"
+   ],
+   [
+    "deep teal",
+    "#1f8f8a"
+   ]
+  ],
+  "kit": "orderly rows of small black shadow hands rising from his own shadow",
+  "variant": "shadow hands",
+  "work": "Tailoring: presses, folds and mends the company's linen in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Dragonkin black-fire night sentinel",
+  "archetypeFamily": "scary softie",
+  "twist": "A dreaded dragonkin night sentinel who wields cold black fire and speaks kindly to frightened recruits.",
+  "personality": "protective, gentle, patient, soft-spoken",
+  "expression": "a grim, looming stare softened by a small kind smile",
+  "face": "a fearsome, handsome adult dragon face with a heavy square snout, matt midnight-blue scales, a black lower jaw, a pale ridge of bone across the brow, a towering crown of spiked dark horns, no head hair, smooth scales over his crown, and hollow, softly glowing green eyes",
+  "body": "bara",
+  "bodyText": "massive bara scaled build, huge shoulders, thick pecs and sculpted abs, matt midnight-blue scales with a black chest and belly, a heavy tail with a row of short spikes",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered open-sided robe",
+  "clothes": "a heavy midnight-blue half-robe with one long wide sleeve, cut away to bare the other shoulder, half his scaled chest and one flank, held by a broad spike-grey belt with blunt iron spikes, over gloom-green trousers tucked into dark iron-toed boots",
+  "palette": [
+   [
+    "sentinel midnight",
+    "#1c2140"
+   ],
+   [
+    "spike grey",
+    "#7a7d88"
+   ],
+   [
+    "gloom green",
+    "#234a3e"
+   ]
+  ],
+  "kit": "cold black fire with pale green edges, burning over his bare claws",
+  "variant": "cold black fire",
+  "work": "Doctor: keeps the night watch over the infirmary's patients, changing dressings and bringing water"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Dragonkin eclipse preacher",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent dragonkin who preaches that night is merciful and walks first into every darkness.",
+  "personality": "fervent, fearless, generous, commanding",
+  "expression": "a rapt, burning gaze and a wide, certain smile",
+  "face": "a striking adult dragon face with a long, strong snout, glossy black scales, an ochre chin and throat, high sharp cheek ridges, two great black horns curving up until their tips almost meet in an eclipse ring, no head hair, smooth scales over his crown, and burning pale eyes",
+  "body": "bara",
+  "bodyText": "powerful bara scaled build, wide shoulders, big scaled chest, sculpted abs and thick thighs, glossy black scales with a warm ochre chest and belly, a long muscular tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness with breeches",
+  "clothes": "broad black hide straps crossing his bare scaled chest to a plain moon-pale eclipse disc at the breastbone, moon-pale cloth bands around his upper arms, tight black wool breeches laced in ochre down the outer thighs, a plain ochre belt with nothing hanging from it, bare clawed feet",
+  "lowerGarment": "tight black wool breeches laced in ochre down the outer thighs",
+  "palette": [
+   [
+    "eclipse black",
+    "#1a1512"
+   ],
+   [
+    "night ochre",
+    "#bf7f24"
+   ],
+   [
+    "moon pale",
+    "#e8ecd9"
+   ]
+  ],
+  "kit": "a broad floating ring of solid shadow with a thin pale rim of light",
+  "variant": "eclipse ring",
+  "work": "Lore: copies star charts and old night hymns as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Dragonkin shadow-orb novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A diligent dragonkin novice who is a little afraid of the dark he studies so hard.",
+  "personality": "diligent, nervous, sincere, determined",
+  "expression": "wide-eyed and uneasy, with a brave, crooked smile",
+  "face": "a good-looking young adult dragon face with a short, blunt snout, matt indigo scales, a lilac muzzle underside and throat, soft fin-like ear frills, short uneven horns with one a little longer than the other, no head hair, smooth scales over his crown, and nervous yellow eyes",
+  "body": "hunk",
+  "bodyText": "sturdy hunky scaled build, square shoulders, firm chest and strong forearms, matt indigo scales with a smooth lilac chest and belly, a thick, blunt-tipped tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose hooded robe",
+  "clothes": "an oversized dusty-indigo wool novice robe falling in loose folds to his shins, wide sleeves turned back twice at the wrists, a soft apricot shoulder hood worn down around his neck, a thick pale-sage rope belt knotted at one hip, pale-sage cloth leg wraps and simple sandals",
+  "palette": [
+   [
+    "novice indigo",
+    "#5a5fa8"
+   ],
+   [
+    "hood apricot",
+    "#f2b28a"
+   ],
+   [
+    "rope pale sage",
+    "#a9d0b4"
+   ]
+  ],
+  "kit": "one small, wavering orb of violet-black shadow",
+  "variant": "shadow orb",
+  "work": "Alchemy: stirs, strains and bottles salves in the alchemy workshop"
+ }
+]

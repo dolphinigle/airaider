@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Dragonkin bronze-caster thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud dragonkin bronze caster who pours every mould himself and enjoys an honest day's heat.",
+  "personality": "proud, skilled, hard-working, honest",
+  "expression": "a focused, satisfied half-smile",
+  "face": "a handsome adult dragon face with glossy molten-bronze scales, a lighter yellow throat and lower jaw, a broad blunt snout, a strong square chin, short blackened horns angled back, heavy brow ridges and fiery orange eyes; no head hair: smooth bronze scales over his crown",
+  "body": "bara",
+  "bodyText": "massive bara build with sculpted abs, a deep yellow-scaled chest and belly, thick bronze-scaled shoulders and forearms, a heavy bronze tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a burn-specked ochre sackcloth smock with the sleeves torn off, split down the front to show his scaled chest and abs, a scorched brown hide apron tied at the waist with bronze-brown cord, thick patched scorched-brown trousers",
+  "palette": [
+   [
+    "ochre",
+    "#b68a4c"
+   ],
+   [
+    "scorched hide",
+    "#5d4232"
+   ],
+   [
+    "bronze",
+    "#94703d"
+   ]
+  ],
+  "kit": "a long-handled iron casting ladle",
+  "variant": "casting ladle",
+  "work": "Smithing: melts bronze and pours it into moulds for fittings and tools at the forge",
+  "disposition": "Earnest worker",
+  "before": "A bronze caster with his own small foundry",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long-handled iron casting ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Dragonkin volcano-clansman thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A wild dragonkin volcano clansman who hammers with tribal fury and snarls at the forge master.",
+  "personality": "wild, fierce, proud, intimidating",
+  "expression": "a low snarl with bared fangs and a hard stare",
+  "face": "a fierce, rugged adult dragon face with matt charcoal scales, a red-orange throat and lower jaw, a wide heavy snout, large lower fangs, huge rough horns curving out and up, a spiny jawline and lava-orange eyes; no head hair: rough charcoal scales over his crown",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round red-orange belly, a broad scaled chest, thick charcoal arms and thighs, white tribal flame bands tattooed over the chest and belly, a thick spiked tail",
+  "mark": "tattoo: white tribal flame bands over the chest and belly",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, barbarian",
+  "clothes": "a snug cracked lizard-brown hide breechclout, a close belt of black obsidian beads with nothing hanging from it, a singed cream fur band round one upper arm, chest, round belly and legs bare",
+  "palette": [
+   [
+    "lizard brown",
+    "#6f5638"
+   ],
+   [
+    "obsidian",
+    "#302d31"
+   ],
+   [
+    "singed cream",
+    "#bfae8b"
+   ]
+  ],
+  "kit": "a heavy square-headed forge hammer",
+  "variant": "forge hammer",
+  "work": "Smithing: beats hot iron billets into bars and heavy blades at the forge",
+  "disposition": "Menacing",
+  "before": "A weapon maker of a volcano clan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted iron collar sits round his thick neck with a long rough iron chain running from its side to the forge ring, and a wide dark iron cuff is clamped on each wrist.",
+  "jobPiece": "a heavy square-headed forge hammer",
+  "keepsake": "",
+  "lowerGarment": "a snug cracked lizard-brown hide breechclout"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Dragonkin razor-smith thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed dragonkin razor smith who works without hurry and never raises his voice.",
+  "personality": "relaxed, composed, confident, quiet",
+  "expression": "a cool, half-lidded look with a faint smile",
+  "face": "a sleek, handsome adult dragon face with brushed-steel scales, a blue-grey throat and lower jaw, a long narrow snout, sharp cheekbones, slim smooth horns lying flat along the skull and cool aqua eyes with slit pupils; no head hair: smooth steel scales over his crown",
+  "body": "hunk",
+  "bodyText": "tall, defined hunk build with a trim waist, firm chest and abs under blue-grey belly scales, bare muscular steel-scaled arms, a long smooth tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide vest with tight trousers",
+  "clothes": "a sleeveless soot-dulled midnight-blue hide vest, scuffed at the seams and fitted to every line of his torso, fastened down one side with small worn steel buckles, arms bare, close charcoal trousers patched at one knee",
+  "palette": [
+   [
+    "midnight",
+    "#343c52"
+   ],
+   [
+    "charcoal",
+    "#4a4747"
+   ],
+   [
+    "steel",
+    "#929a9f"
+   ]
+  ],
+  "kit": "a flat grey whetstone and an unfinished razor blade",
+  "variant": "whetstone and razor",
+  "work": "Smithing: forges, grinds and hones razors, shears and kitchen knives at the forge",
+  "disposition": "Unruffled",
+  "before": "A razor smith who supplied the city barbers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain band of rough hide is tied round his left wrist.",
+  "jobPiece": "a flat grey whetstone and an unfinished razor blade",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Dragonkin forge-hand thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A tireless dragonkin forge hand who loves the hardest shifts and takes pride in aching arms.",
+  "personality": "eager, tireless, cheerful, hardy",
+  "expression": "a bright, determined grin, a little out of breath",
+  "face": "a fresh, good-looking young adult dragon face with bright sky-blue scales, a cream muzzle underside and throat, a short strong snout, small cheek spines, short sturdy upright horns and lively brown eyes; no head hair: smooth blue scales over his crown",
+  "body": "hunk",
+  "bodyText": "compact, hard-working hunk build with broad shoulders, pumped sky-blue arms, a firm cream-scaled chest and belly, strong calves, a sturdy blue tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sweat-darkened tan linen tunic cut sleeveless and tied close at the back so it hugs his chest and waist, a short singed-brown hide apron over it, snug singed-brown knee breeches with a faded blue patch on one thigh, calves bare",
+  "palette": [
+   [
+    "tan",
+    "#b39469"
+   ],
+   [
+    "singed brown",
+    "#5b4130"
+   ],
+   [
+    "faded blue",
+    "#65798d"
+   ]
+  ],
+  "kit": "a long detachable wooden bellows handle",
+  "variant": "bellows handle",
+  "work": "Smithing: pumps the great bellows, feeds the coals and strikes for the smiths at the forge",
+  "disposition": "Masochistic",
+  "before": "A furnace hand at a village ironworks",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A heavy dark iron cuff is locked on each wrist, with no chain between them.",
+  "jobPiece": "a long detachable wooden bellows handle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Dragonkin guild-leader thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A bold dragonkin smiths' guild leader who speaks for every forge thrall and refuses to kneel.",
+  "personality": "bold, commanding, stubborn, protective",
+  "expression": "an angry, unbowed glare with a raised chin",
+  "face": "a noble, strong-jawed adult dragon face with rich ruby scales, a gold throat and lower jaw, a straight powerful snout, a ring of upright horns like a crown, golden eyes under stern brows, and a thick dark auburn mane growing from between his horns, tied back in a low tail",
+  "body": "bara",
+  "bodyText": "towering bara build with a huge gold-scaled chest, sculpted gold abs, ruby-scaled shoulders and powerful arms, thick thighs, a heavy ruby tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scorched brown hide work kilt ending above the knee with a ragged hem, a thick ash-grey cloth band wound low round his waist with a faded guild-red edge, one burnt ash-grey cloth wrap on the right forearm, chest, abs and legs bare",
+  "palette": [
+   [
+    "scorched hide",
+    "#6a4733"
+   ],
+   [
+    "ash cloth",
+    "#a19a8d"
+   ],
+   [
+    "guild red",
+    "#93453a"
+   ]
+  ],
+  "kit": "a pair of long iron forge tongs",
+  "variant": "forge tongs",
+  "work": "Smithing: heats and shapes tools and armour plates and directs the other smiths at the forge",
+  "disposition": "Defiant",
+  "before": "The elected leader of a city smiths' guild",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, taut across his straining chest, with a broad flat iron collar, its front smooth and plain all the way round, and an iron ball chained to a cuff on his left ankle.",
+  "jobPiece": "a pair of long iron forge tongs",
+  "keepsake": "a small round brass guild token stamped with a plain anvil, tied to his waist cloth with a faded red cord"
+ }
+]

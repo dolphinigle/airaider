@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Dragonkin tiger guardian",
+  "archetypeFamily": "onee-san",
+  "twist": "A protective, purring-voiced dragonkin who fights beside a great striped tiger and mothers them both.",
+  "personality": "protective, warm, teasing, confident",
+  "expression": "a warm, knowing half-smile",
+  "face": "a mature, beautiful adult face with warm tan skin, a few gold scales at the temples, full lips and soft arched brows; long golden-brown hair in loose waves, parted to one side; tender green eyes with slit pupils; thick horns curving back from the brow, striped gold and black",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs; warm tan skin with small gold scales over the shoulders; a thick gold-scaled tail with black stripes",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front coat-dress",
+  "clothes": "a sleeveless tiger-gold coat-dress, calf length, worn open down the front over a low-cut stripe-black laced bodice, closed at the waist by a wide black leather belt with a soft jade sash; fitted stripe-black trousers, black leather boots and jade-trimmed bracers; bare arms and shoulders and a deep neckline show",
+  "palette": [
+   [
+    "tiger gold",
+    "#e39a2d"
+   ],
+   [
+    "stripe black",
+    "#1d1714"
+   ],
+   [
+    "soft jade",
+    "#8fc3a5"
+   ]
+  ],
+  "kit": "a great striped tiger in a broad jade-green leather collar; no weapon in hand",
+  "variant": "great tiger",
+  "work": "Animal Handling: feeds, brushes and tends the big cats at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Dragonkin salamander scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A studious dragonkin who raised a giant salamander from an egg and writes down everything it does.",
+  "personality": "studious, curious, shy with strangers, devoted",
+  "expression": "wide-eyed, eager fascination",
+  "face": "a fine-boned adult face with pale skin, a straight narrow nose, a few blue scales high on the cheekbones and faint shadows under the eyes; dark teal hair in a loose stubby tail with strands falling at the cheeks; large, excited brown eyes; smooth, rounded blue horns swept back, with a moist sheen",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; pale skin with a scatter of blue scales on the forearms; a long smooth blue tail with orange speckles",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit tunic",
+  "clothes": "a close newt-blue knit tunic speckled with spot orange, high-necked, long-sleeved and ending at mid-thigh, over snug dark blue leggings; a brown leather belt holding small plain notebooks and a pencil case; tall, loose-topped pond-green wading boots to above the knee; covered throughout, with her slim figure showing in the fit",
+  "palette": [
+   [
+    "newt blue",
+    "#4a7fb0"
+   ],
+   [
+    "spot orange",
+    "#f58a35"
+   ],
+   [
+    "pond green",
+    "#5a7a4a"
+   ]
+  ],
+  "kit": "a dog-sized giant salamander, glossy black with orange spots; small plain-covered notebooks and a charcoal pencil",
+  "variant": "giant spotted salamander",
+  "work": "Alchemy: mixes skin salves and healing ointments in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Dragonkin wolverine berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A polite dragonkin beekeeper who fights beside her wolverine and turns as wild as it does.",
+  "personality": "polite, gentle, hardworking, savage in battle",
+  "expression": "a mild, courteous smile with small fangs showing",
+  "face": "a broad, handsome adult face with ruddy fair skin, strong cheekbones, a short nose, thick brows and small sharp fangs; tangled dark honey hair falling to the waist; soft amber eyes with slit pupils; thick, rough-ridged dark brown horns curving out and up",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a clear waist, round hips, firm arms and thighs; ruddy fair skin with dark brown scales along the outer forearms; a heavy dark brown scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short laced bodice with fur mantle and low trousers",
+  "clothes": "a shaggy wolverine-brown fur mantle over the shoulders, fastened with an amber-honey clasp; a short heather wool bodice, laced firmly up the front and ending at the ribs; low-slung wolverine-brown hide trousers with an amber-honey cord belt; fur-topped hide boots and wrapped wrists; bare midriff and upper arms show",
+  "palette": [
+   [
+    "wolverine brown",
+    "#4a3128"
+   ],
+   [
+    "heather",
+    "#b58fc0"
+   ],
+   [
+    "amber honey",
+    "#e8a92f"
+   ]
+  ],
+  "kit": "a stocky, snarling wolverine with a pale honey stripe along each flank; no weapon in hand, only her own claws",
+  "variant": "snarling wolverine",
+  "work": "Nature: keeps the beehives and tends the flowering beds and orchard on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Dragonkin wyvern courier",
+  "archetypeFamily": "genki",
+  "twist": "A speedy, laughing dragonkin courier whose little wyvern carries the letters while she clears the road.",
+  "personality": "energetic, cheerful, brave, loud",
+  "expression": "a wide, open-mouthed laughing grin",
+  "face": "a lively adult face with tan skin, a pointed chin, a slightly upturned nose, sky-blue scales along the temples and one small fang; windblown red-brown hair in a short tail with a loose swept fringe; bright, excited green eyes; slim, streamlined pale blue horns lying close along the head",
+  "body": "curvy",
+  "bodyText": "a toned hourglass figure, a full bust, a clear waist, round hips and strong runner's legs; tan skin with sky-blue scales at the shoulders; a sleek sky-blue tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted courier's coat",
+  "clothes": "a short, fitted courier-sky coat with white lapels, cuffs and turned-back tails, brass-buttoned to the collarbone over a white shirt; a long scarf-red wool scarf; close white riding breeches, tall brown leather riding boots and a narrow belt with a plain letter pouch; one heavy brown leather handling glove to the elbow; covered, with a trim waist and fitted legs",
+  "palette": [
+   [
+    "courier sky",
+    "#62b3ee"
+   ],
+   [
+    "white",
+    "#fafaf7"
+   ],
+   [
+    "scarf red",
+    "#e23b3b"
+   ]
+  ],
+  "kit": "a hawk-sized sky-blue wyvern with a tiny letter satchel, a thick leather handling glove and a short riding baton",
+  "variant": "small courier wyvern",
+  "work": "Survival: hunts small game and gathers wild herbs for the camp"
+ }
+]

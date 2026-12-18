@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Dragonkin dictionary-writer thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish dragonkin dictionary writer who collects rare words and loses all of them before strangers.",
+  "personality": "shy, studious, gentle, easily flustered",
+  "expression": "a shy, blushing half-smile, eyes glancing aside",
+  "face": "an adult dragonkin woman's soft oval face, light tan skin with a few small green scales at the temples, untidy moss-green hair in two low braids with loose strands over the brow, small curled brown horns, big grey eyes with slit pupils behind round horn-rimmed spectacles, a straight narrow nose, a light blush",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light tan skin, a few green scales on the forearms, a thick moss-green scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scholar's gown with a long pinafore",
+  "clothes": "a worn-out scholar's uniform: a faded ink-green long-sleeved wool gown to the ankles, a long pencil-grey pinafore over it with sagging, mended pockets, a yellowed white round collar and frayed cuffs, flat scuffed shoes; loose and fully covered",
+  "palette": [
+   [
+    "faded ink green",
+    "#5d7466"
+   ],
+   [
+    "yellowed white",
+    "#dcd2b4"
+   ],
+   [
+    "pencil grey",
+    "#78787a"
+   ]
+  ],
+  "kit": "a thick old dictionary volume with a plain, worn cloth cover",
+  "variant": "dictionary volume",
+  "work": "Lore: scribe, copying and sorting word lists for the library",
+  "disposition": "Shy",
+  "before": "A dictionary writer who collected rare old words",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin strap of rough hide is tied with cord round her left wrist.",
+  "jobPiece": "a thick dictionary volume",
+  "keepsake": "her old horn-rimmed spectacles"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Dragonkin prophecy-translator thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand dragonkin prophecy translator who reads every dusty scroll as if the world depends on it.",
+  "personality": "theatrical, proud, passionate, fearless",
+  "expression": "a wide, knowing grin under blazing eyes",
+  "face": "an adult dragonkin woman's striking face, bronze skin with indigo scales along the temples, wild wine-red hair tumbling to the waist, mismatched indigo horns, one a spiral and one straight, two bright gold eyes with slit pupils, strong arched brows, high cheekbones, a small fang showing in her grin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm bronze skin, indigo scales over the shoulders, a thick indigo scaled tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged dull midnight-blue half-robe open in a deep plunge over a tightly wrapped bone-coloured cloth band, a faded magenta cape scrap hanging from one shoulder, the other shoulder bare, a bone rope belt, a tattered ankle-length midnight skirt torn open to mid-thigh on one side, bare feet",
+  "palette": [
+   [
+    "dull midnight",
+    "#414b68"
+   ],
+   [
+    "faded magenta",
+    "#95587a"
+   ],
+   [
+    "bone",
+    "#cfc4aa"
+   ]
+  ],
+  "kit": "a long unrolled prophecy scroll covered in faded ink pictures of stars and beasts",
+  "variant": "prophecy scroll",
+  "work": "Lore: scribe, translating old scrolls for the archive",
+  "disposition": "Dramatic",
+  "before": "A prophecy translator at a mountain oracle",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle is locked round each wrist, a short broken chain hanging from the left one, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "an unrolled prophecy scroll",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Dragonkin library-duchess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A gracious dragonkin duchess who once owned a great library and now catalogues another's with dignity.",
+  "personality": "gracious, dignified, cultured, proud",
+  "expression": "a composed, faintly proud smile, chin level",
+  "face": "an adult dragonkin woman's elegant heart-shaped face, creamy olive skin with a few tiny rose-gold scales at the temples, rich auburn hair in a swept-up roll with loose curls at the nape, graceful ribbed rose-gold horns curving back, dignified violet eyes with slit pupils, long lashes, a fine high-bridged nose, full lips",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure, a very full bust, wide hips, soft strong thighs; creamy olive skin, a few rose-gold scales on the shoulders, a thick burgundy scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "rags: a gown remade from old grey-rose curtain cloth, a square neckline, a close bodice boned with reeds and laced with faded burgundy cord, elbow sleeves edged in frayed dull-pearl lining, a long gored skirt pieced with burgundy panels, its hem worn thin at the ankles",
+  "palette": [
+   [
+    "grey rose",
+    "#b08c88"
+   ],
+   [
+    "faded burgundy",
+    "#7a4650"
+   ],
+   [
+    "dull pearl",
+    "#d3cbbf"
+   ]
+  ],
+  "kit": "a neat stack of catalogue cards with small ink drawings, tied with ribbon",
+  "variant": "catalogue cards",
+  "work": "Lore: curator, cataloguing the library's collection",
+  "disposition": "Captured noble",
+  "before": "A duchess who owned a great library",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Each wrist wears a separate rough iron cuff lined with soft hide, and each ankle an iron cuff, the two ankle cuffs joined by a short chain.",
+  "jobPiece": "a stack of catalogue cards",
+  "keepsake": "a dull-pearl cameo brooch at her neckline"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Dragonkin barkeep thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid dragonkin barkeep who pours slowly and remembers every old tale told across her counter.",
+  "personality": "easy-going, unhurried, warm, observant",
+  "expression": "a slow, sleepy smile, eyes half closed",
+  "face": "an adult dragonkin woman's full, soft-cheeked face, sun-kissed tan skin with a few amber scales at the temples, tousled butterscotch hair in a bun that is falling down, heavy drooping curled amber-brown horns, half-closed teal eyes with slit pupils, a broad soft nose, a wide, relaxed mouth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded arms; sun-kissed tan skin, a few amber scales across the bare shoulders, a thick amber scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a pinned-up skirt",
+  "clothes": "a worn-out taproom dress in faded amber wool, sagging off both shoulders with a low gathered linen neckline, full sleeves pushed to the elbows, a loosely laced ale-brown cloth corselet, a full patched skirt pinned up over one bare knee, old brown ankle boots",
+  "palette": [
+   [
+    "faded amber",
+    "#bd8c4c"
+   ],
+   [
+    "ale brown",
+    "#6f4c36"
+   ],
+   [
+    "linen",
+    "#d9cbac"
+   ]
+  ],
+  "kit": "a big dented pewter ale jug",
+  "variant": "pewter ale jug",
+  "work": "Lore: barkeep, pouring ale and telling old tales in the tavern",
+  "disposition": "Unruffled",
+  "before": "A barkeep at an old crossroads tavern",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pewter ale jug",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Dragonkin tomb-reader thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant dragonkin who deciphers tomb inscriptions and reports their warnings without any expression.",
+  "personality": "cold, exact, quiet, unshakeable",
+  "expression": "a cool, level stare, lips closed",
+  "face": "an adult dragonkin woman's sculpted, angular face, dark brown skin with fine sandstone-coloured scales at the temples, sleek black hair in a sharp jaw-length cut, its tips bound in gold thread, flat backswept sandstone horns, pale turquoise eyes with slit pupils, straight brows, high wide cheekbones, full unsmiling lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth dark brown skin, dusk-blue scales on the forearms, a thick dusk-blue scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "rags: a pale stone-grey linen wrap robe crossed closed to the base of the neck, long sleeves bound from elbow to wrist with desert-rose cloth strips, a wide, frayed dusk-blue sash at the waist, a straight, dusty ankle-length hem, plain rope sandals",
+  "palette": [
+   [
+    "stone grey",
+    "#a29d93"
+   ],
+   [
+    "desert rose",
+    "#b58873"
+   ],
+   [
+    "dusk blue",
+    "#66748a"
+   ]
+  ],
+  "kit": "a large charcoal rubbing sheet showing carved beasts and figures from a tomb wall",
+  "variant": "charcoal rubbing",
+  "work": "Lore: curator, deciphering carvings and relics for the museum",
+  "disposition": "Cold",
+  "before": "A tomb scholar who deciphered burial carvings",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A single rough, dark iron cuff is locked round her right ankle, with no chain.",
+  "jobPiece": "a charcoal rubbing sheet",
+  "keepsake": "a small blue scarab charm on a cord at her sash"
+ }
+]

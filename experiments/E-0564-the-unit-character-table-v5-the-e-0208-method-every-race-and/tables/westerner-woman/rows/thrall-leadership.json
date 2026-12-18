@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "European rebel-captain thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave European rebel captain who still stands in front whenever her people are threatened.",
+  "personality": "brave, commanding, stubborn, protective",
+  "expression": "a hard, angry glare with her chin up",
+  "face": "a European face, fair skin with wind-warmed cheeks, strong straight auburn brows, commanding blue eyes, a firm jaw and a full, set mouth; bold auburn hair, long, thick and windswept back from her forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders, fair skin on her throat and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry militia jacket, torn",
+  "clothes": "a torn, faded poppy-red militia jacket cut close to the waist, its stand collar unfastened to show her throat, one sleeve ripped open to the elbow, two frayed iron-brown sashes crossed over the front, a battered dirty-white riding skirt split over iron-brown breeches, scuffed tall brown boots",
+  "palette": [
+   [
+    "faded poppy",
+    "#ad4c43"
+   ],
+   [
+    "dirty white",
+    "#d9d1bd"
+   ],
+   [
+    "iron brown",
+    "#514a43"
+   ]
+  ],
+  "kit": "a curved brass signal horn for calling the work crews",
+  "variant": "signal horn",
+  "work": "Leadership: work-crew leader under the steward, calling the crews together and sharing out the day's tasks",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A militia captain who led a town's revolt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut over the jacket, and a heavy iron cuff on each wrist is joined to the other by a short chain.",
+  "jobPiece": "a curved brass signal horn",
+  "keepsake": "a faded poppy-red ribbon from her old banner, tied round her upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Roman barracks-matron thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exacting Roman barracks matron who keeps every bed straight and follows her own rules first.",
+  "personality": "exacting, orderly, hardworking, fair",
+  "expression": "a stern, level look with one brow slightly raised",
+  "face": "a Roman face, fair skin, a straight high-bridged nose, a stern well-shaped mouth, neat dark brows and cool green eyes; very dark brown hair wrapped round her head in a smooth braided coronet",
+  "body": "curvy",
+  "bodyText": "an hourglass figure held very upright, a full bust, a clear waist and round hips, fair skin on her neck and hands",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull russet sackcloth tunic-jacket folded flat across the front and belted snug by a broad dark-olive cloth girdle, sleeves bound close at the cuffs with linen-grey strips, a straight linen-grey skirt in pressed pleats to mid-calf with a neatly patched hem, plain cloth shoes",
+  "palette": [
+   [
+    "russet",
+    "#8e5a42"
+   ],
+   [
+    "linen grey",
+    "#b9b1a0"
+   ],
+   [
+    "dark olive",
+    "#585b42"
+   ]
+  ],
+  "kit": "a small wooden duty board marked only with rows of chalk tally strokes",
+  "variant": "tally duty board",
+  "work": "Leadership: quarters steward, assigning beds and chores and inspecting the sleeping halls",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "A matron who ran a legion's barracks",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "She wears one thin rough-hide collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden duty board with tally strokes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "European margravine thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic European margravine who once held a castle and now commands the storehouses as calmly.",
+  "personality": "majestic, composed, proud, gracious",
+  "expression": "a calm, lofty gaze with a faint, knowing smile",
+  "face": "a European face, cream-fair skin, a long regal neck, high smooth cheekbones, arched brows, full rose lips and deep blue eyes; dark honey hair in a high braided crown with long curls trailing behind her ears",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, wide hips and soft strong thighs, cream-fair skin on her shoulders and hands",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown",
+  "clothes": "a faded garnet velvet castle gown fitted close from shoulder to knee, long tight sleeves worn thin at the elbows, a waist panel of small tarnished antique-gold scales, a tall soot-black lace collar standing open behind her neck, a flared mermaid hem torn and dusty at the edge over black slippers",
+  "palette": [
+   [
+    "faded garnet",
+    "#873f4b"
+   ],
+   [
+    "antique gold",
+    "#b59658"
+   ],
+   [
+    "soot black",
+    "#3b3435"
+   ]
+  ],
+  "kit": "a large iron ring of storehouse keys",
+  "variant": "storehouse keys",
+  "work": "Leadership: storehouse steward, directing the porters and deciding what is stored and handed out",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A margravine who governed a border castle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff sits on each wrist, the two joined by a chain, and she wears a broad riveted iron collar round her neck inside the lace.",
+  "jobPiece": "a large ring of storehouse keys",
+  "keepsake": "a tarnished gold signet ring engraved with a swan"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "European palace-secretary thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant European palace secretary who plans each hour exactly and answers in very few words.",
+  "personality": "distant, precise, efficient, quiet",
+  "expression": "cool and unreadable, her lips closed and her gaze steady",
+  "face": "a European face, pale fair skin, a composed oval face with a slim straight nose, fine level brows, a small still mouth and pale grey eyes; ash-brown hair drawn into a smooth high ponytail that falls straight to her shoulder blades",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, pale fair skin on her face and slim hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "secretary's cutaway jacket",
+  "clothes": "a faded ice-blue secretary's jacket tailored tight to the waist and cut away in front to short tails behind, its cuffs frayed and one button missing, a yellowed white pleated cravat and shirt, slim charcoal trousers mended at the knee, worn low black shoes",
+  "palette": [
+   [
+    "ice blue",
+    "#9bb1bf"
+   ],
+   [
+    "charcoal",
+    "#45484f"
+   ],
+   [
+    "worn white",
+    "#deddd5"
+   ]
+  ],
+  "kit": "a slim charcoal ledger with a blank cover and a white quill",
+  "variant": "ledger and quill",
+  "work": "Leadership: the steward's secretary, planning the household's hours and passing on the day's orders",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A private secretary who ran a palace's daily affairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears one hinged iron collar, dark and rough, closed round her neck just above the cravat.",
+  "jobPiece": "a ledger and quill",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Roman camp-leader thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A warm Roman camp leader who joined the household gladly and looks after every new arrival.",
+  "personality": "warm, welcoming, patient, dependable",
+  "expression": "a soft, open smile with kind eyes",
+  "face": "a Roman face, warm ivory skin, round gentle cheeks, a softly arched nose, full smiling lips and large kind hazel eyes; long wavy chestnut hair flowing loose from under a tied linen headscarf",
+  "body": "voluptuous",
+  "bodyText": "a soft, generous figure with a very full bust, wide hips and soft strong thighs, warm ivory skin on her neck, collarbones and forearms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft dusty shell-pink wrap gown of old washed cloth with a loose scooped neckline showing cleavage, wide sleeves pushed to the elbow, a warm-brown cloth sash tied at the waist, a full gathered skirt with linen patches flowing to the ankle, an undyed linen headscarf, simple rope sandals",
+  "palette": [
+   [
+    "dusty shell",
+    "#c9a290"
+   ],
+   [
+    "undyed linen",
+    "#d9ccb1"
+   ],
+   [
+    "warm brown",
+    "#84664d"
+   ]
+  ],
+  "kit": "a wide wicker basket of folded linen and brown wool blankets",
+  "variant": "blanket basket",
+  "work": "Leadership: the steward's helper for new arrivals, settling them in and finding each one a bed and a task",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Willing",
+  "before": "A leader who kept a refugee camp together",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of blankets",
+  "keepsake": ""
+ }
+]

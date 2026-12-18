@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Dragonkin hoop-dancer thrall",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling dragonkin hoop dancer who plays to every corner of the yard and lives for applause.",
+  "personality": "dazzling, confident, warm, theatrical",
+  "expression": "a wide, brilliant stage smile with bright eyes",
+  "face": "a handsome adult dragon face with glossy magenta scales, a pale pink muzzle underside and throat, a long tapered snout, high cheek ridges, polished silver-white crescent horns, sleek silver hair slicked back between the horns, and sparkling gold eyes under strong brows",
+  "body": "hunk",
+  "bodyText": "muscular hunk scaled build, broad shoulders, a trim waist and powerful dancer's thighs, magenta scales with a smooth pale pink scaled chest and belly, a thick magenta tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with dance trunks",
+  "clothes": "fitted faded-violet cotton dance trunks with patches of missing silver spangles, a flat tarnished-silver waistband with nothing hanging from it, torn washed-pink gauze ribbons tied round both upper arms, chest, belly and legs bare, bare feet",
+  "palette": [
+   [
+    "faded violet",
+    "#7c5f96"
+   ],
+   [
+    "tarnished silver",
+    "#a3a4a3"
+   ],
+   [
+    "washed pink",
+    "#cf9aa0"
+   ]
+  ],
+  "kit": "two large painted wooden hoops in worn violet and silver",
+  "variant": "dance hoops",
+  "work": "Artistry: dances with hoops in the evening shows",
+  "disposition": "Dramatic",
+  "before": "The star hoop dancer of a travelling theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim dark iron cuff sits snug round each ankle, with no chain between them.",
+  "jobPiece": "two painted wooden hoops",
+  "keepsake": "",
+  "lowerGarment": "fitted faded-violet cotton dance trunks with patches of missing silver spangles"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Dragonkin gong-player thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A vast, soft-voiced dragonkin gong player who keeps the evening rhythm and gladly pleases everyone.",
+  "personality": "gentle, obliging, patient, soft-spoken",
+  "expression": "a soft, close-mouthed smile with lowered eyes",
+  "face": "a broad, kind adult dragon face with matt cloud-grey scales, a powder-blue muzzle underside and throat, a wide blunt snout, a heavy rounded jaw, wide flat slate-grey horns reaching out to the sides, no head hair: smooth scales over his crown between the horns, and gentle dark eyes",
+  "body": "musclegut",
+  "bodyText": "huge musclegut scaled build, big muscles with a big round belly, massive shoulders and thick forearms, cloud-grey scales with a powder-blue scaled chest and belly, a heavy grey tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide smoke-blue tunic falling to the shins, pieced from old blankets with big blanket-brown patches and coarse stitching, a round neckline, short bell sleeves that show his thick forearms, a dull bronze-coloured cloth belt resting over the belly, bare feet",
+  "palette": [
+   [
+    "smoke blue",
+    "#7a8794"
+   ],
+   [
+    "blanket brown",
+    "#78604c"
+   ],
+   [
+    "dull bronze",
+    "#93794a"
+   ]
+  ],
+  "kit": "a large gong mallet with a padded cloth head and a wooden handle",
+  "variant": "padded gong mallet",
+  "work": "Artistry: plays the gong for the evening music",
+  "disposition": "Docile",
+  "before": "A gong player in a quiet mountain monastery",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is tied loosely round his left ankle.",
+  "jobPiece": "a padded gong mallet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Dragonkin storm-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud dragonkin storm god who sings the hymns once sung to him and bows to nobody.",
+  "personality": "proud, majestic, stern, unbending",
+  "expression": "a lofty, level stare with a raised chin",
+  "face": "a noble adult dragon face with deep storm-blue scales edged in gold, a white muzzle underside and throat, a long strong snout with trailing whiskers, a sharp golden brow ridge, branching lightning-shaped gold horns, a flowing white mane growing from his crown and between the horns down past his shoulders, and electric yellow eyes",
+  "body": "bara",
+  "bodyText": "towering bara scaled build, huge pecs, sculpted abs and massive arms, storm-blue scales edged in gold with a white scaled chest and belly, a long blue tail with a white mane tuft",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ceremonial robe fallen off both shoulders",
+  "clothes": "a torn thunder-blue ceremonial robe fallen off both shoulders and held at the waist by a broad tarnished-gold belt, its wide sleeves hanging at the hips, frayed gold cloud embroidery, long layered dirty-white skirts to the ankles, shoulders, chest and abs bare",
+  "palette": [
+   [
+    "thunder blue",
+    "#43587c"
+   ],
+   [
+    "tarnished gold",
+    "#ab8c45"
+   ],
+   [
+    "dirty white",
+    "#cfc8b6"
+   ]
+  ],
+  "kit": "a small bronze temple bell with a short handle",
+  "variant": "bronze temple bell",
+  "work": "Artistry: sings old temple hymns to the sound of a hand bell",
+  "disposition": "Captured noble",
+  "before": "A storm god worshipped in a mountain temple",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick wooden stock locks round his neck and holds both wrists level beside it above his bare chest, and rough dark iron fetters joined by a short chain close round both ankles.",
+  "jobPiece": "a small bronze temple bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Dragonkin court-dancer thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A flawless dragonkin court dancer who repeats every step perfectly and waits for the next signal.",
+  "personality": "precise, disciplined, composed, attentive",
+  "expression": "a calm, perfectly composed face with an attentive gaze",
+  "face": "a fine-boned, elegant adult dragon face with matt ivory scales, a pale grey muzzle underside and throat, a slim straight snout, narrow cheeks, fine needle-straight grey horns pointing back, no head hair: smooth scales over his crown between the horns, and cool jade eyes with dark-edged lids",
+  "body": "lean",
+  "bodyText": "tall, lean scaled build, long toned limbs, a narrow waist and tight, defined muscle, matt ivory scales with a pale grey scaled chest and belly, a slender ivory tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a plain bone-white linen tunic wrapped high across the throat and bound snug to the chest and waist, long close sleeves with frayed cuffs, an exact squared hem at the hip, close-fitting ash-grey trousers neatly darned at the knees, bare feet",
+  "palette": [
+   [
+    "bone",
+    "#d2c8ae"
+   ],
+   [
+    "ash",
+    "#8c8882"
+   ],
+   [
+    "faded vermilion",
+    "#b1593f"
+   ]
+  ],
+  "kit": "a pair of folding fans in plain faded-vermilion paper with dark wooden ribs",
+  "variant": "paired folding fans",
+  "work": "Artistry: performs formal fan dances for guests",
+  "disposition": "Perfectly trained",
+  "before": "The first dancer of an imperial court",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of faded-vermilion folding fans",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Dragonkin palace-acrobat thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A cold, silent dragonkin palace acrobat who hides his face and never misses a landing.",
+  "personality": "cold, silent, controlled, fearless",
+  "expression": "a cool, unreadable stare above the veil",
+  "face": "a sharp adult dragon face with smooth dove-grey scales, the snout and jaw hidden under an old-ivory cloth veil-mask that leaves the eyes clear, a plum throat, angular brow ridges, dark forked horns, no head hair: smooth scales over his crown between the horns, and narrow pale lilac eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk scaled build, strong round shoulders, defined arms, a tight waist and powerful legs, dove-grey scales with a plum scaled chest and belly, a long flexible grey tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless leotard with laced hide leggings",
+  "clothes": "a frayed black-cherry sleeveless leotard fitted close to the chest and waist with a low scooped neck, scuffed lacquer-black hide leggings laced down the outer thighs, a full old-ivory cloth veil-mask over the snout and jaw, soft worn black footwraps, arms and shoulders bare",
+  "palette": [
+   [
+    "black cherry",
+    "#4b2530"
+   ],
+   [
+    "lacquer black",
+    "#2e2a2b"
+   ],
+   [
+    "old ivory",
+    "#c9bd9f"
+   ]
+  ],
+  "kit": "a set of three slim wooden juggling clubs with worn ivory paint",
+  "variant": "wooden juggling clubs",
+  "work": "Artistry: performs tumbling and club juggling",
+  "disposition": "Cold",
+  "before": "A masked acrobat in a sultan's palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round each wrist with a chain running between them, and a thin iron collar sits at the base of his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a set of three wooden juggling clubs",
+  "keepsake": ""
+ }
+]

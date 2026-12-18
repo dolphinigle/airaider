@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "European thorn-duchess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty European duchess whose enchanted thorns encircle the arena and never touch the undeserving.",
+  "personality": "haughty, dignified, enduring, fair-minded",
+  "expression": "chin high, a cool and level stare",
+  "face": "a European face with fair porcelain skin, a proud chin, a slim straight nose, high cheekbones and finely arched dark brows; cold emerald-green eyes; long black-cherry hair in formal ringlets falling past her shoulders",
+  "body": "slender",
+  "bodyText": "tall and willowy, a long neck, a narrow waist, long legs with light muscle, fair porcelain skin on her back and arms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a chest cutout and bare back",
+  "clothes": "a torn, faded rose-red hunting gown with a high collar, a cutout over the chest edged in thorn-green embroidery, a bare back, long close sleeves with frayed champagne cuffs, and a narrow ankle-length skirt slit to mid-thigh at one side, over scuffed thorn-green riding boots",
+  "palette": [
+   [
+    "faded rose red",
+    "#a9495b"
+   ],
+   [
+    "thorn green",
+    "#4c5d42"
+   ],
+   [
+    "champagne",
+    "#dac7a0"
+   ]
+  ],
+  "kit": "a slim polished rosewood wand carved with briars",
+  "variant": "rosewood wand",
+  "work": "Magic: gladiator, fights arena bouts with enchanted thorn vines",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A duchess who defended her lands with thorn magic",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A narrow, rough wooden stock closes round her neck and holds each wrist level with her shoulders, and a plain dark iron cuff sits on each ankle, the two not joined.",
+  "jobPiece": "rosewood wand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "European eclipse mage thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A solemn European eclipse mage who proclaims the end of daylight before every small shadow she casts.",
+  "personality": "theatrical, solemn, proud, sincere",
+  "expression": "a grave, burning stare with a faint knowing smile",
+  "face": "a European face with pale fair skin, a pointed chin, a small straight nose, strong dark brows and bold black kohl drawn to sharp points round her eyes; one green eye and one gold-hazel eye; black hair with an orange-gold underlayer, cut in jagged layers to the waist",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, pale fair skin on her shoulders and one bare arm",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a black-dyed sackcloth corselet laced snug from bust to hip, one long draped sleeve of faded orange cloth on the left arm with the right arm bare, a skirt of pointed black and ash-grey strips over short black breeches, and ash-grey cloth wraps wound from ankle to knee",
+  "palette": [
+   [
+    "eclipse black",
+    "#36343d"
+   ],
+   [
+    "corona orange",
+    "#bf7541"
+   ],
+   [
+    "ash",
+    "#a09a92"
+   ]
+  ],
+  "kit": "a round dark mirror of polished black stone in a plain bronze rim, the size of a plate",
+  "variant": "round dark mirror",
+  "work": "Magic: gladiator, fights arena bouts with eclipse shadows",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "A travelling stargazer who foretold eclipses at village fairs",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron collar with a row of short blunt spikes sits round her neck, with no chain.",
+  "jobPiece": "round dark mirror",
+  "keepsake": "a small dark glass sun disc on a cord at her hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Roman mirage mage thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling Roman mirage mage who shows opponents false exits and quietly searches for real ones.",
+  "personality": "clever, patient, charming, secretive",
+  "expression": "a smooth, knowing smile under half-closed eyes",
+  "face": "a Roman face with smooth fair ivory skin, a high-bridged nose, full lips, a softly rounded jaw and slim slanting brows; half-closed hazel eyes; glossy dark brown hair in a twisted updo with two long sidelocks to her collarbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, smooth ivory skin on her arms and shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "mermaid gown",
+  "clothes": "a faded sand silk gown fitted closely from its high side-fastened neck to the knees, sleeveless, wound at the waist with dark copper bands, with turquoise panels down both sides and a torn turquoise hem flaring at the ankles, the silk snagged and patched at the hip, and flat sandals",
+  "palette": [
+   [
+    "sand silk",
+    "#d4b98c"
+   ],
+   [
+    "faded turquoise",
+    "#5fa09d"
+   ],
+   [
+    "dark copper",
+    "#875539"
+   ]
+  ],
+  "kit": "a palm-sized clear crystal prism with a worn copper cap",
+  "variant": "crystal prism",
+  "work": "Magic: gladiator, fights arena bouts with mirages and bent light",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Schemer",
+  "before": "A villa illusionist who sold her hosts' secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a short length between them, and a hinged dark iron collar closes round her neck over the gown, its front smooth and plain all the way round.",
+  "jobPiece": "crystal prism",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "European ash mage thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow European ash mage who burned out in the war and casts only when commanded.",
+  "personality": "silent, weary, obedient, distant",
+  "expression": "an empty, faraway gaze, lips slightly parted",
+  "face": "a European face with ashen fair skin, hollow cheeks, a long fine nose, soft pale lips and faint shadows under heavy-lidded eyes; dull blue eyes; thin light-brown hair, long and uneven, fading to grey at the ends",
+  "body": "slender",
+  "bodyText": "tall and thin, sloping shoulders, a narrow waist, long slim limbs with light muscle, ashen fair skin on her neck and hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, loose cinder-grey shroud-dress falling to the ankles, with a broad collar folded low round the neck, wide sleeves scorched ember-brown at the edges, pale ash patches down the skirt, a loose rope belt and bare feet",
+  "palette": [
+   [
+    "cinder",
+    "#66635f"
+   ],
+   [
+    "pale ash",
+    "#bdb8ad"
+   ],
+   [
+    "ember",
+    "#a55b3f"
+   ]
+  ],
+  "kit": "a small black iron bowl of glowing embers with fine ash drifting from it",
+  "variant": "bowl of embers",
+  "work": "Magic: gladiator, fights arena bouts with ash clouds and embers",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Broken will",
+  "before": "A war mage who burned enemy forts",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin, rough cord is knotted round her left wrist.",
+  "jobPiece": "bowl of embers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Roman blossom mage thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing Roman blossom mage whose warm spring wind calms both fighters before anyone is hurt.",
+  "personality": "warm, calm, teasing, protective",
+  "expression": "a soft, unhurried smile with gentle eyes",
+  "face": "a Roman face with radiant fair ivory skin, a straight elegant nose, full cheeks, a soft wide mouth and gently curved brows; tender green eyes; very long wavy brown hair to her hips, loosely tied near the end with a green cloth strip",
+  "body": "voluptuous",
+  "bodyText": "tall, a very full bust, a soft waist, wide hips and soft strong thighs, radiant ivory skin on her shoulders and chest",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a pale blossom-pink wrap robe with petal stains, its frayed neckline open low and slipping off both shoulders over a soft brown cloth band, wide loose sleeves, a broad woven spring-green sash at the waist, a long skirt split to mid-thigh at the front, and simple cord sandals",
+  "palette": [
+   [
+    "pale blossom",
+    "#d8b6ad"
+   ],
+   [
+    "spring green",
+    "#92a371"
+   ],
+   [
+    "soft brown",
+    "#8f7256"
+   ]
+  ],
+  "kit": "a forearm-long flowering branch with pale pink blossoms and a few loose petals drifting round it",
+  "variant": "flowering branch",
+  "work": "Magic: gladiator, fights arena bouts with warm wind and blossoms",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "An orchard mage who brought early spring to hill farms",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "flowering branch",
+  "keepsake": "a small round locket with a pressed pink blossom under glass"
+ }
+]

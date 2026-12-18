@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Dragonkin drill trainer",
+  "archetypeFamily": "genki",
+  "twist": "A loud, cheerful dragonkin drill trainer who runs every lap beside her recruits and still has breath to sing.",
+  "personality": "loud, cheerful, tireless, encouraging",
+  "expression": "a wide, bright grin, eyes shining",
+  "face": "an adult woman's face with warm brown skin, a strong jaw, a broad soft nose and full lips; bright amber eyes with slit pupils under thick brows; springy black curls gathered in a high round puff; short thick dark-brown horns curving up from the hairline; a few small orange scales at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat strong stomach and powerful runner's thighs; warm brown skin with a scatter of orange scales on the shoulders; a thick orange-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry drill jacket",
+  "clothes": "a short, fitted drill-orange wool jacket ending at the waist, with dark green cuffs, a low standing collar and two rows of brass buttons, white leather crossbelts over it, close white knee breeches, dark green wool stockings and sturdy brown ankle boots",
+  "palette": [
+   [
+    "drill orange",
+    "#ea7a24"
+   ],
+   [
+    "white",
+    "#f6f4ec"
+   ],
+   [
+    "dark green",
+    "#27503b"
+   ]
+  ],
+  "kit": "a stout wooden training baton with a green leather grip, and a brass whistle on a neck cord",
+  "variant": "baton and whistle",
+  "work": "Leadership: drill trainer, teaching recruits to march, run and hold a line"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Dragonkin house steward",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern dragonkin house steward who inspects every bed, bill and boot before breakfast.",
+  "personality": "stern, exact, orderly, fair",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "a mature adult face with fair, cool-toned skin, high sharp cheekbones, a straight narrow nose and thin, dark-rose lips; narrow crimson eyes with slit pupils and fine arched brows; black hair scraped back into a severe tight bun; slim charcoal horns sweeping back in perfect symmetry; a neat line of violet-grey scales at each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and straight, upright shoulders; fair, cool skin with fine violet-grey scales along the forearms; a long, slim violet-grey tail",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's tailcoat with ankle skirt",
+  "clothes": "a sharply tailored smoky-violet steward's tailcoat buttoned close from waist to throat, a high primrose collar and matching cuffs, black-cherry piping along the seams, a narrow smoky-violet ankle skirt with a short back vent, primrose gloves and polished black heeled boots",
+  "palette": [
+   [
+    "smoky violet",
+    "#6b5590"
+   ],
+   [
+    "primrose",
+    "#f4eeb0"
+   ],
+   [
+    "black cherry",
+    "#4a0f22"
+   ]
+  ],
+  "kit": "a black-cherry leather duty ledger with a plain cover, and a slim dark wooden pointer",
+  "variant": "ledger and pointer",
+  "work": "Leadership: house steward, inspecting quarters, checking bills and setting the daily duties"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Dragonkin stage-star recruiter",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated dragonkin stage actress whose ringing speeches bring new recruits to the company in every town.",
+  "personality": "radiant, proud, dramatic, generous",
+  "expression": "a dazzling, confident smile, chin lifted",
+  "face": "a glamorous adult face with golden-brown skin, rounded cheekbones, a softly arched nose and full, red-painted lips; large sparkling sapphire eyes with slit pupils and long dark lashes; a flowing platinum mane swept back in thick waves past the shoulders; magnificent wide ivory horns spreading outward, their tips capped in gold; small turquoise scales glinting at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft, strong thighs; smooth golden-brown skin with turquoise scales over the tops of the shoulders; a long, glossy turquoise tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front theatre coat over a low bodice",
+  "clothes": "a sweeping knee-length champion-red velvet theatre coat with broad lapels and bright turquoise silk lining, worn fully open over a boned pale-gold brocade bodice with a low, wide neckline, high-waisted red full-length trousers with a gold side stripe, a turquoise silk waist sash and gold-heeled boots",
+  "palette": [
+   [
+    "champion red",
+    "#d62f3c"
+   ],
+   [
+    "pale gold",
+    "#f5d987"
+   ],
+   [
+    "turquoise",
+    "#1ea7b0"
+   ]
+  ],
+  "kit": "a polished brass recruiting horn on a turquoise cord, and a rolled parchment speech tied with red ribbon",
+  "variant": "recruiting horn",
+  "work": "Leadership: recruiter, winning new soldiers to the company with public speeches"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Dragonkin barracks keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-spoken dragonkin barracks keeper who makes sure every newcomer has a bed and a friend.",
+  "personality": "gentle, patient, welcoming, protective",
+  "expression": "a soft, reassuring smile with warm, crinkled eyes",
+  "face": "a broad, kind adult face with pinkish tan skin, full cheeks, a rounded nose and a generous mouth; large, soft brown eyes under straight auburn brows; thick auburn hair in a loose braid over one shoulder, a few wavy strands around the face; huge, smooth ox-like horns in dark cream, curving out and up; a few hazel scales at the temples",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, with a round belly, broad shoulders, strong heavy arms and wide hips and thighs; pinkish tan skin with hazel scales along the forearms; a heavy, thick hazel tail",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "barracks keeper's dress with apron",
+  "clothes": "a roomy hazel wool barracks dress to mid-calf with sleeves rolled to the elbow, a dusty-rose quilted vest buttoned over it, a wide night-blue apron with deep pockets and a row of key hooks at the belt, thick cream stockings and soft brown leather boots",
+  "palette": [
+   [
+    "hazel",
+    "#9a7b4f"
+   ],
+   [
+    "dusty rose",
+    "#d29a9a"
+   ],
+   [
+    "night blue",
+    "#2c3a5c"
+   ]
+  ],
+  "kit": "a wooden bunk board marked with plain tally strokes, and several big iron rings of barracks keys",
+  "variant": "bunk board and keys",
+  "work": "Leadership: barracks steward, assigning bunks and settling in new recruits"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Dragonkin dice-game recruiter",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning dragonkin recruiter who wins new soldiers at dice and lets them think they chose it.",
+  "personality": "sly, playful, charming, quick-witted",
+  "expression": "a crooked grin and a knowing wink",
+  "face": "a lively adult face with light tan skin, a pointed chin, a slim upturned nose and a wide, mischievous mouth showing one small fang; bright yellow eyes with slit pupils and dark, angled brows; short, tousled mint-green hair falling across the forehead; slender dark-green horns twisted like corkscrews; a sprinkle of dark green scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and shapely legs; light tan skin with dark green scales at the shoulders; a supple dark green tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "waistcoat-leotard with stockings and tailcoat",
+  "clothes": "a high-cut gaming-green waistcoat-leotard in checked brocade, boned and buttoned down the front, over a card-cream collared shirtfront with a scarlet cravat, opaque dark green stockings, a short fitted green tailcoat with scarlet lining and turned-back cream cuffs, and black heeled ankle boots",
+  "palette": [
+   [
+    "gaming green",
+    "#1f7a4a"
+   ],
+   [
+    "card cream",
+    "#f5edd2"
+   ],
+   [
+    "scarlet",
+    "#cf2e33"
+   ]
+  ],
+  "kit": "a scarlet leather dice cup with a pair of bone dice, and a blank parchment enlistment roll with a red wax seal",
+  "variant": "dice cup and roll",
+  "work": "Leadership: recruiter, signing up new soldiers over friendly dice games"
+ }
+]

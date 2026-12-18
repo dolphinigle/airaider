@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Dragonkin siege-gunner thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour dragonkin siege gunner who mocks the arena lords and shields the fighters beside him.",
+  "personality": "sour, sarcastic, weary, protective",
+  "expression": "a tired scowl with one corner of the mouth curled",
+  "face": "a broad adult dragon face with matt burnt-umber scales, a soot-black throat and lower jaw, a short blunt snout, a heavy ridged brow, blunt scorched horns blackened at the tips, scowling pale-orange eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "massive scaled build, big muscles with a big round belly, thick arms and a wide back, matt burnt-umber scales with a soot-black chest and belly, a heavy blunt tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "quilted jerkin straining over the belly",
+  "clothes": "a powder-stained brown quilted jerkin straining at its burnt-orange buckled straps over his chest and round belly, scuffed grey shirt sleeves rolled above thick forearms, heavy patched brown trousers, battered ankle boots",
+  "palette": [
+   [
+    "powder brown",
+    "#6a5444"
+   ],
+   [
+    "grey",
+    "#8d8a84"
+   ],
+   [
+    "burnt orange",
+    "#b06a38"
+   ]
+  ],
+  "kit": "a short, wide-mouthed iron hand mortar with a worn wooden stock",
+  "variant": "hand mortar",
+  "work": "Ranged: gladiator drills, firing the hand mortar at straw targets for the arena shows",
+  "disposition": "Resigned",
+  "before": "A siege gunner who served a mercenary army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted iron collar sits tight on his thick neck, its front smooth and plain, and a rough dark chain runs from each side of it to a heavy iron cuff on each wrist, pulling taut across his broad chest.",
+  "jobPiece": "hand mortar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Dragonkin river-fisherman thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A determined dragonkin river fisherman who volunteers for every bout and practises his throwing spear daily.",
+  "personality": "determined, hard-working, honest, hopeful",
+  "expression": "a bright, focused look with a small eager smile",
+  "face": "a handsome young adult dragon face with glossy river-green scales speckled dark like a trout, a soft pink throat and lower jaw, a straight medium snout, small fin-like horns, thin webbed fins at the cheeks, earnest brown-gold eyes; no head hair: smooth speckled scales over his crown",
+  "body": "hunk",
+  "bodyText": "tall, muscular scaled build with broad swimmer's shoulders and strong throwing arms, glossy speckled green scales with a soft pink chest and belly, a long tail with a low fin along the top",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose, frayed river-blue hemp tunic falling to the knee, its shoulders mended with patches of knotted hemp net, wide elbow-length sleeves, a plain hemp cord at the waist, wide mud-brown trousers rolled to mid-calf, bare clawed feet",
+  "palette": [
+   [
+    "river blue",
+    "#6a8799"
+   ],
+   [
+    "hemp",
+    "#bfae86"
+   ],
+   [
+    "mud",
+    "#6a5443"
+   ]
+  ],
+  "kit": "a light ash-wood throwing spear with a barbed iron fishing head",
+  "variant": "throwing spear",
+  "work": "Ranged: gladiator drills, throwing the spear at swinging targets for the arena shows",
+  "disposition": "Earnest worker",
+  "before": "A river fisherman who speared trout for his village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "throwing spear",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Dragonkin pistol-duellist thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A smooth dragonkin pistol duellist who winks at the stands and never hurries a shot.",
+  "personality": "smooth, relaxed, confident, flirtatious",
+  "expression": "a lazy half-smile under a lowered eyelid",
+  "face": "a sleek, handsome adult dragon face with satiny smoky-lavender scales, a pale grey throat and lower jaw, a long refined snout, sleek horns swept back, lazy teal eyes; a tousled head of ash-blond hair growing out of his crown between the horns, the bangs falling over one eye",
+  "body": "hunk",
+  "bodyText": "tall, muscular scaled build with a defined chest, a trim waist and long legs, satiny smoky-lavender scales with a pale grey scaled chest and belly, a long slim tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long duelling coat",
+  "clothes": "a faded charcoal-violet duelling coat to the knee, worn open on his bare scaled chest and abs, with frayed cuffs and a worn collar, a loose washed-teal silk scarf at the neck, slim patched sand trousers, scuffed low boots",
+  "palette": [
+   [
+    "charcoal violet",
+    "#4f4759"
+   ],
+   [
+    "sand",
+    "#c6b083"
+   ],
+   [
+    "washed teal",
+    "#6f9a9a"
+   ]
+  ],
+  "kit": "a long-barrelled flintlock duelling pistol with a worn walnut grip",
+  "variant": "flintlock duelling pistol",
+  "work": "Ranged: gladiator drills, practising slow aimed pistol shots for the arena duels",
+  "disposition": "Charmer",
+  "before": "A pistol duellist who fought for paying nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim, dark iron cuff closes round each wrist over the scales, with no chain between them.",
+  "jobPiece": "flintlock duelling pistol",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Dragonkin royal-bodyguard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal dragonkin royal bodyguard who throws steel chakrams only at his master's word.",
+  "personality": "loyal, attentive, disciplined, calm",
+  "expression": "a composed, devoted gaze with a faint warm smile",
+  "face": "a noble adult dragon face with metallic antique-gold scales, a jade-green throat and lower jaw, a strong square snout, small neat brow ridges, tall curved horns wound with brass wire, devoted deep-green eyes; no head hair: smooth gold scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "huge, powerful scaled build with a massive chest, sculpted abs and thick arms, metallic antique-gold scales with a jade-green chest and belly, a heavy ridged tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale vest",
+  "clothes": "a sleeveless vest of dulled brass scales fitted over his huge chest, with missing scales at the ribs showing the jade belly, bare arms, a faded blue-green sash knotted at the back with its ends hanging behind, padded cream trousers with darned knees, worn flat boots",
+  "palette": [
+   [
+    "dulled brass",
+    "#a4864a"
+   ],
+   [
+    "blue green",
+    "#4b7a78"
+   ],
+   [
+    "padded cream",
+    "#cfc3a2"
+   ]
+  ],
+  "kit": "a pair of broad steel chakrams, sharp throwing rings with cloth-wrapped grips",
+  "variant": "paired steel chakrams",
+  "work": "Ranged: gladiator drills, throwing chakrams at wooden posts for the arena shows",
+  "disposition": "Devoted",
+  "before": "A royal bodyguard who guarded a palace throne room",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar lies close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "pair of steel chakrams",
+  "keepsake": "a small round brass palace badge with a plain, smooth face, pinned to the vest"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Dragonkin quarryman thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, meek dragonkin quarryman who hurls boulders in the arena and hopes nobody is hurt.",
+  "personality": "meek, gentle, obedient, kind",
+  "expression": "a worried, soft look with raised brows",
+  "face": "a wide, gentle adult dragon face with rough limestone-white scales edged in brown, a cream throat and lower jaw, a broad blunt snout, full cheeks, thick square horns like cut stone blocks, worried soft-blue eyes; no head hair: rough pale scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "gigantic scaled build with enormous shoulders, a deep chest, sculpted abs and huge forearms, rough limestone-white scales edged in brown with a smoother cream chest and belly, a thick, heavy tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a limestone-dusted lavender-brown sackcloth singlet stitched tight at the shoulders and stretched over his chest and abs, huge arms bare, close canvas trousers with frayed hems and patched thighs, pale limestone-coloured cloth wraps round both hands, bare clawed feet",
+  "palette": [
+   [
+    "lavender brown",
+    "#86737a"
+   ],
+   [
+    "limestone",
+    "#c8c0ad"
+   ],
+   [
+    "canvas",
+    "#a08b68"
+   ]
+  ],
+  "kit": "a round, rough-cut stone throwing boulder the size of a large pumpkin",
+  "variant": "throwing boulder",
+  "work": "Ranged: gladiator drills, hurling boulders at timber walls for the arena shows",
+  "disposition": "Docile",
+  "before": "A quarryman who hauled limestone for a cathedral",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A heavy, dark iron fetter is locked round each ankle over the trouser hems, the two joined by a short, rough iron chain.",
+  "jobPiece": "round throwing boulder",
+  "keepsake": ""
+ }
+]

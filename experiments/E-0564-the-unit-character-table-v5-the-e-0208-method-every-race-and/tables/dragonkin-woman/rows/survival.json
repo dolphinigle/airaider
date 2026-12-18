@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Dragonkin pearl diver",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal dragonkin pearl diver who brings up only flawless pearls and returns the rest with disdain.",
+  "personality": "proud, exacting, poised, fearless",
+  "expression": "chin high, a cool, superior half-smile",
+  "face": "bronze skin, an adult oval face with high cheekbones, a straight fine nose and full lips; proud turquoise eyes with slit pupils under arched brows; long navy hair, wet-sleek and combed straight back; nacreous horns branching like coral; a few pearly teal scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "bronze skin, a very full bust, a clear waist, wide hips and soft strong thighs; small pearly teal scales on the shoulders; a thick, smooth deep-lagoon tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut diving leotard with a short cape",
+  "clothes": "an opaque pearl-white high-cut diving leotard of thick close-woven silk with a high neck and deep-lagoon side panels, a broad coral-gold girdle of linked shell plates, a short sheer lagoon-blue sea cape clasped at both shoulders, coral-gold anklets; arms, legs and feet bare",
+  "palette": [
+   [
+    "pearl white",
+    "#f3f0ea"
+   ],
+   [
+    "deep lagoon",
+    "#0f5f78"
+   ],
+   [
+    "coral gold",
+    "#e3a15f"
+   ]
+  ],
+  "kit": "a slim gold-hilted diving knife and a fine-meshed net bag of pearl oysters",
+  "variant": "pearl-diving knife",
+  "work": "Survival: dives for pearls, oysters and shellfish"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Dragonkin ice fisher",
+  "archetypeFamily": "kuudere",
+  "twist": "A quiet dragonkin ice fisher who sits through blizzards and always comes home with supper.",
+  "personality": "quiet, patient, level-headed, dependable",
+  "expression": "calm and unreadable, a level gaze",
+  "face": "fair skin reddened by wind across the cheeks and nose, a strong adult face with a square jaw, a short straight nose and pale level brows; light blue eyes with slit pupils; ash-blonde hair in one tight braid; frost-white horns swept back close to the head; a few pale grey scales at the temples",
+  "body": "athletic",
+  "bodyText": "fair skin, toned, sporty muscle, firm shoulders, a trim waist and strong thighs; pale grey scales along the forearms; a thick pale grey tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted sealskin coat with tight leggings",
+  "clothes": "a snow-white sealskin coat cut close to the body, hip length, with a seal-grey fur collar and cuffs, toggled down the front and cinched by a wide signal-red woven belt, thick seal-grey wool leggings fitted to the leg, laced white fur boots, red knitted mittens hung on a cord",
+  "palette": [
+   [
+    "snow white",
+    "#eef2f4"
+   ],
+   [
+    "seal grey",
+    "#6a747d"
+   ],
+   [
+    "signal red",
+    "#c93a3a"
+   ]
+  ],
+  "kit": "a wooden-handled iron ice auger and a hand reel of fishing line with bone hooks",
+  "variant": "ice auger",
+  "work": "Survival: fishes through the ice for the winter stores"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Dragonkin fern herbalist",
+  "archetypeFamily": "dandere",
+  "twist": "A shy dragonkin herbalist who gathers ferns and lichens at dawn and whispers thanks to the forest.",
+  "personality": "shy, gentle, observant, grateful",
+  "expression": "a small, timid smile with a faint blush",
+  "face": "light tan skin, a slim adult face with soft high cheekbones, a narrow nose and a small full mouth; timid brown eyes with long lashes, one half hidden by a long fringe; long, straight mossy green hair; branching stag-like horns with soft moss along the tines; a few leaf-green scales at the temples",
+  "body": "slender",
+  "bodyText": "light tan skin, tall and willowy, long legs, a narrow waist and light muscle; a scatter of leaf-green scales on the shoulders; a long, slim green tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "herb gatherer's tunic dress with a hooded capelet",
+  "clothes": "a loose lichen-mint linen tunic dress to mid-calf with long gathered sleeves and deep hip pockets, a forest-blue wool hooded capelet with the hood down, fastened by a bracken-gold fern-shaped clasp, a bracken-gold cloth satchel on a cross strap, forest-blue stockings and soft brown ankle boots",
+  "palette": [
+   [
+    "bracken gold",
+    "#c79a35"
+   ],
+   [
+    "lichen mint",
+    "#bfe0b0"
+   ],
+   [
+    "forest blue",
+    "#2c4a6e"
+   ]
+  ],
+  "kit": "a small curved gathering knife and a woven basket of ferns and lichens",
+  "variant": "curved gathering knife",
+  "work": "Survival: gathers ferns, lichens and wild herbs for medicine"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Dragonkin river-fish smoker",
+  "archetypeFamily": "onee-san",
+  "twist": "A comfortable, capable dragonkin who smokes river fish over alder wood and feeds the whole patrol.",
+  "personality": "warm, capable, teasing, unhurried",
+  "expression": "a relaxed, welcoming smile, eyes half narrowed",
+  "face": "warm brown skin, a soft-cheeked adult face with a broad gentle nose, full lips and a dimple on one side; welcoming green eyes with slit pupils; dark brown hair in a thick loose braid with strands falling free at the cheeks; smooth river-grey horns curving back and up; a few plum scales at the temples",
+  "body": "curvy",
+  "bodyText": "warm brown skin, an hourglass figure, a full bust, a clear waist and round hips; a light scatter of plum scales over the bare shoulders; a thick smoked-plum tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with a hitched skirt",
+  "clothes": "a loose river-mint linen blouse worn off both shoulders with the sleeves pushed to the elbow, a wide brown leather waist cincher laced at the front, a full smoked-plum wool skirt hitched up on one side to the knee over an alder-orange underskirt, sturdy brown leather boots; neck, shoulders and forearms bare",
+  "palette": [
+   [
+    "smoked plum",
+    "#6b4a5e"
+   ],
+   [
+    "alder orange",
+    "#e08b4a"
+   ],
+   [
+    "river mint",
+    "#9ccfbf"
+   ]
+  ],
+  "kit": "a long thin filleting knife and a small wooden smoking rack hung with split river fish",
+  "variant": "fish-smoking rack",
+  "work": "Survival: catches, fillets and smokes river fish for the patrol's rations"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Dragonkin desert water-finder",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sober dragonkin, last scout of a desert patrol, who finds water where everyone else finds sand.",
+  "personality": "sober, watchful, resilient, loyal",
+  "expression": "a steady, faraway look, mouth closed and serious",
+  "face": "deep tan skin, a lean-cheeked adult face with a strong high-bridged nose, a firm mouth and tired shadows under the eyes; distant green eyes with slit pupils; sun-faded brown hair, shoulder length and wind-dried, loose under a faded blue headcloth; dusty sand-brown horns with fine dry cracks, swept back through the cloth; a few sand-coloured scales at the temples",
+  "body": "curvy",
+  "bodyText": "deep tan skin, an hourglass figure, a full bust, a clear waist, round hips and firm walker's legs; sand-coloured scales on the backs of the hands; a thick, matt sand tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "desert scout body wraps",
+  "clothes": "opaque salt-cream cotton wraps wound close from the neck to the wrists and calves, a laced dark olive hide waist guard and matching hide bracers, a faded blue headcloth tied at the nape with short loose ends, a narrow faded blue hip cord holding a waterskin, worn olive hide sandals; only the face, hands and lower calves bare",
+  "palette": [
+   [
+    "salt cream",
+    "#f0e4cc"
+   ],
+   [
+    "faded blue",
+    "#6f8fb0"
+   ],
+   [
+    "dark olive hide",
+    "#5d5a24"
+   ]
+  ],
+  "kit": "a forked wooden dowsing rod and a braided leather hunting sling with a pouch of stones",
+  "variant": "forked dowsing rod",
+  "work": "Survival: finds water and hunts small desert game"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "European dungeon-baroness thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A wicked European dungeon baroness who smiles at frightened captives and enjoys each nervous answer.",
+  "personality": "cruel, elegant, patient, amused",
+  "expression": "a slow, wicked smile under cold half-lidded eyes",
+  "face": "a European face with smooth porcelain skin, high cheekbones, a slim straight nose and thin arched brows; full lips painted dark wine; cold hazel eyes with long lashes; blood-red hair in glossy straight lengths to the waist, parted at the side",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, wide hips, soft strong thighs, smooth porcelain shoulders and arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "house-coat dress with a low neckline and one long side slit",
+  "clothes": "a torn, faded crimson brocade house-coat worn as a fitted floor-length dress, with a low square neckline, a stiff bone-coloured frill set with small blunt spikes standing behind the neck, sleeves slashed open to the elbow over faded black lining, one side slit to mid-thigh, faded black stockings and scuffed heeled ankle boots",
+  "palette": [
+   [
+    "crimson",
+    "#8a2f3d"
+   ],
+   [
+    "faded black",
+    "#35323a"
+   ],
+   [
+    "bone",
+    "#d3c4ac"
+   ]
+  ],
+  "kit": "a slim dark wooden training cane with a worn bone knob",
+  "variant": "training cane",
+  "work": "Intimidation: questions and breaks in new captives for the thrall master",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A baroness who ran her own castle dungeon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A body harness of rough hide straps and dark iron rings is buckled over her coat, crossing between her breasts and framing her shoulders and waist, with an iron manacle on each wrist joined by a short chain and a plain iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a slim wooden training cane",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "European gallows-guard thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling European gallows guard who frightens newcomers and quietly saves them the warmest blankets.",
+  "personality": "gruff, resentful, watchful, secretly kind",
+  "expression": "a heavy, sullen scowl with a glare from under her brows",
+  "face": "a European face with fair skin, a strong square jaw, a broad straight nose and heavy black brows drawn into a scowl; fierce grey eyes; unruly thick black hair to the middle of her back, with rough strands falling beside her cheeks",
+  "body": "curvy",
+  "bodyText": "tall, sturdy hourglass figure, a full bust, a clear waist, round hips, firm shoulders, fair skin on her neck and hands",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy mud-grey sackcloth surcoat to the knee with its frayed hood lying back on her shoulders, a faded brick-red cloth belt knotted at the waist, long rough sleeves patched with sack tan, thick sack-tan trousers and worn cloth-wrapped boots",
+  "palette": [
+   [
+    "mud grey",
+    "#6b655c"
+   ],
+   [
+    "faded brick",
+    "#8b5447"
+   ],
+   [
+    "sack tan",
+    "#ad9470"
+   ]
+  ],
+  "kit": "a big iron ring of old cell keys",
+  "variant": "ring of cell keys",
+  "work": "Intimidation: keeps new captives in order for the thrall master",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Resentful",
+  "before": "A guard who kept watch at the town gallows",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron fetters on both ankles are joined by a short chain, a separate rawhide cuff sits on each wrist, and a hinged iron collar closes round her neck.",
+  "jobPiece": "an iron ring of cell keys",
+  "keepsake": "a small knitted lamb in faded cream wool, tucked into her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Roman arena-gatekeeper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An unmoving Roman arena gatekeeper who obeys her master's word and silences captives with one look.",
+  "personality": "silent, loyal, disciplined, unshakeable",
+  "expression": "a still, level stare with a closed, calm mouth",
+  "face": "a Roman face with light skin, sculpted cheekbones, a high-bridged straight nose and a firm, full mouth; unblinking clear blue eyes under straight dark brows; dark brown hair braided close along the scalp and gathered into a thick high tail",
+  "body": "curvy",
+  "bodyText": "a statuesque hourglass figure, a full bust, a firm waist, round hips, strong light-skinned arms and thighs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored",
+  "clothingSubtype": "disc breastplate over a pleated war skirt",
+  "clothes": "a scratched, tarnished bronze breastplate of three joined discs over a faded purple sleeveless tunic, one ridged bronze guard covering the whole right arm, a wide hide-brown belt, a faded purple pleated war skirt to mid-thigh with a frayed hem, and worn hide sandals laced to the knee",
+  "palette": [
+   [
+    "tarnished bronze",
+    "#907044"
+   ],
+   [
+    "faded purple",
+    "#66516f"
+   ],
+   [
+    "hide brown",
+    "#65503d"
+   ]
+  ],
+  "kit": "a plain shoulder-high wooden training staff with dented bronze caps",
+  "variant": "training staff",
+  "work": "Intimidation: trains captives in the Training Pit and keeps them obedient",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "A gatekeeper at a great arena",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin ring of rough dark iron sits round her bare left wrist, with no chain.",
+  "jobPiece": "a bronze-capped wooden training staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "European debt-collector thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug European debt collector who teases captives sweetly until they admit everything they owe.",
+  "personality": "smug, teasing, sharp-tongued, charming",
+  "expression": "a sweet, knowing smirk with one brow raised",
+  "face": "a grown European woman's face with creamy fair skin, defined cheekbones, a pert nose and a smirking mouth; bright green eyes with a sly upward tilt; light copper hair in two sleek high twin tails falling past her shoulders, with a side-swept fringe",
+  "body": "slender",
+  "bodyText": "slim and long-legged, a narrow waist, light muscle, a modest adult bust, creamy fair neck and collarbones",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged lilac-grey ruffled shirt with a deep plunging neck over a washed-black cloth band, loose torn cuffs, a faded rose sash wound high round the waist, slim washed-black breeches torn at one knee, and scuffed flat ankle boots",
+  "palette": [
+   [
+    "lilac grey",
+    "#9b8e9f"
+   ],
+   [
+    "washed black",
+    "#49464c"
+   ],
+   [
+    "faded rose",
+    "#b87882"
+   ]
+  ],
+  "kit": "a bundle of notched wooden tally sticks tied with cord",
+  "variant": "tally sticks",
+  "work": "Intimidation: coaxes and pressures captives into talking for the thrall master",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A debt collector for a city moneylender",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bundle of notched tally sticks",
+  "keepsake": "a worn silver coin hanging as an earring from one ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Roman wrestling-trainer thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Roman wrestling trainer who teaches captives to stand firm and mocks her guards.",
+  "personality": "easy-going, bold, mocking, stubborn",
+  "expression": "a broad, mocking grin with a hard challenge in her eyes",
+  "face": "a Roman face with fair skin, a strong jaw, a slightly crooked high-bridged nose and a broad grin; lively hazel eyes under thick dark brows; short wavy black hair falling over her brow",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined fair-skinned arms, a flat strong stomach, powerful thighs and calves",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug dust-brown sleeveless wrestling vest with a frayed high neck, a faded blue belly cloth wound tight round the waist, close-fitting dust-brown knee breeches patched with faded blue, bone-coloured cloth wraps round both fists and bare feet",
+  "palette": [
+   [
+    "dust brown",
+    "#947a5e"
+   ],
+   [
+    "faded blue",
+    "#62798b"
+   ],
+   [
+    "bone",
+    "#d1c3a6"
+   ]
+  ],
+  "kit": "a round wooden training shield padded with stitched sackcloth",
+  "variant": "padded training shield",
+  "work": "Intimidation: trainer in the Training Pit, toughening captives with holds and shoves",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "A trainer at a busy wrestling school",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron, riveted shut at the side, sits round her neck with no chain.",
+  "jobPiece": "a padded wooden training shield",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,254 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Dragonkin arm-wrestling pit trainer",
+  "archetypeFamily": "tomboy",
+  "twist": "A friendly, hard-muscled dragonkin pit trainer who arm-wrestles every new fighter and never holds a grudge.",
+  "personality": "friendly, sporty, fair, easy-going",
+  "expression": "an easy, lopsided grin",
+  "face": "an adult, strong-jawed face with tanned skin, a straight nose and a wide mouth; short sandy hair pushed back from the brow; easy blue slit-pupilled eyes under thick sandy brows; two swept-back sand-brown horns, one long and one clearly shorter; a few sand-coloured scales at the temples",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle, broad firm shoulders, strong arms, a flat defined stomach and strong thighs; tanned skin with sand-coloured scales on the forearms; a thick sand-coloured scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness over a crop top with breeches",
+  "clothes": "a saddle-brown leather wrestling harness with broad straps and iron rings over a short sleeveless training-grey undershirt, bare arms and midriff, close flag-blue wool breeches laced at the knee, a wide brown belt, grey wrist wraps and flat brown ankle boots",
+  "palette": [
+   [
+    "saddle brown",
+    "#8a5a33"
+   ],
+   [
+    "training grey",
+    "#a9adb0"
+   ],
+   [
+    "flag blue",
+    "#2f5fa8"
+   ]
+  ],
+  "kit": "a stout wooden training club with a thick leather-padded head",
+  "variant": "padded training club",
+  "work": "Intimidation: trains new fighters in the Training Pit, testing their strength and nerve"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Dragonkin strongwoman grappling trainer",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy dragonkin, once a circus strongwoman, who teaches falls and grapples in the Training Pit.",
+  "personality": "loud, happy, tireless, encouraging",
+  "expression": "a huge open-mouthed laugh, eyes bright",
+  "face": "an adult, round-cheeked face with ruddy skin, a short broad nose and full lips; a huge cloud of curly red hair past the shoulders; blazing orange slit-pupilled eyes; blunt, thick yellow-brown horns rising through the curls; small yellow scales along the cheekbones",
+  "body": "curvy",
+  "bodyText": "a powerful hourglass figure with a full bust, a clear waist, round hips, strong rounded arms and solid thighs; ruddy skin with yellow scales on the shoulders; a heavy yellow scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with a short armoured kilt",
+  "clothes": "a thick turquoise-and-yellow striped canvas halter tied behind the neck, bare shoulders and midriff, a short maroon leather kilt set with small overlapping plates over snug maroon shorts, a broad yellow strongwoman's belt, turquoise wrist cuffs and laced maroon boots to mid-calf",
+  "palette": [
+   [
+    "pit turquoise",
+    "#18b5b0"
+   ],
+   [
+    "yellow",
+    "#f7cf3d"
+   ],
+   [
+    "maroon",
+    "#7a1f2e"
+   ]
+  ],
+  "kit": "a waist-high padded grappling post wrapped in canvas and rope",
+  "variant": "padded grappling post",
+  "work": "Intimidation: teaches falls, holds and grapples to fighters in the Training Pit"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Dragonkin soft-smiling thrall overseer",
+  "archetypeFamily": "schemer",
+  "twist": "A softly smiling dragonkin overseer who learns what each captive wants and trades it for obedience.",
+  "personality": "patient, observant, persuasive, calculating",
+  "expression": "a soft closed-lip smile, watchful eyes",
+  "face": "an adult, smooth oval face with light olive skin, high cheekbones, a slim nose and plum-tinted lips; long, sleek dark green hair falling over and half covering one eye; pale yellow slit-pupilled eyes under fine arched brows; smooth dark olive horns curling down beside the ears; a few glossy olive scales at the visible temple",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a narrow waist, wide hips and soft strong thighs; light olive skin with glossy olive scales on the shoulders; a long smooth olive tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned waistcoat with tight breeches",
+  "clothes": "a sleeveless dark olive satin waistcoat, boned close to the body, with a deep notched collar framing a black plum neckcloth and three large pale gold clasps down to a pointed front; glove-tight, high-waisted black plum breeches, long black plum gloves to the upper arm and polished dark olive boots to mid-thigh with pale gold heels; shoulders bare",
+  "palette": [
+   [
+    "dark olive",
+    "#4b5026"
+   ],
+   [
+    "pale gold",
+    "#e3cd8d"
+   ],
+   [
+    "black plum",
+    "#2d1728"
+   ]
+  ],
+  "kit": "a pale gold ring of cell keys and a small plum leather notebook with a plain cover",
+  "variant": "keys and notebook",
+  "work": "Intimidation: oversees captives for the thrall master, winning obedience through small favours"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Dragonkin spoiled thrall mistress",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled dragonkin thrall mistress who demands foot-perfect bows and pouts when the applause comes late.",
+  "personality": "spoiled, smug, demanding, vain",
+  "expression": "a smug pout, one brow raised",
+  "face": "an adult, heart-shaped face with fair skin, sharp cheekbones, a small upturned nose and glossy magenta lips; long silver-pink hair in high twin tails with loose strands at the jaw; bright red slit-pupilled eyes with long lashes; neatly curled magenta horns with polished gold caps; tiny magenta scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a small clear waist, round hips and shapely legs; fair skin with small magenta scales on the forearms; a sleek magenta tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short coat-dress with a cleavage window",
+  "clothes": "a hot coral wool coat-dress with a thick lavender fur collar, a heart-shaped cutout below the collarbones, a nipped waist with deep magenta buttons and a flared mid-thigh hem, opaque lavender stockings, deep magenta gloves and heeled magenta ankle boots",
+  "palette": [
+   [
+    "hot coral",
+    "#ff7d5c"
+   ],
+   [
+    "lavender",
+    "#c5b3f2"
+   ],
+   [
+    "deep magenta",
+    "#8a1460"
+   ]
+  ],
+  "kit": "a slim deep magenta riding crop with a jewelled gold handle",
+  "variant": "jewelled riding crop",
+  "work": "Intimidation: drills thralls in bows, posture and manners for the thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Dragonkin nervous jailer",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous dragonkin jailer who drops her keys constantly yet has never lost a single prisoner.",
+  "personality": "nervous, conscientious, kind, stubborn",
+  "expression": "a worried half-smile, brows lifted",
+  "face": "an adult, soft oval face with pale, heavily freckled skin, a long gentle nose and a full lower lip; wavy brown hair slipping out of its pins around the neck and cheeks; wide, worried teal slit-pupilled eyes; large, imposing plum-brown horns sweeping up and back; a few plum-brown scales at the hairline",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft waist, round hips and sturdy legs; pale freckled shoulders and arms with plum-brown scales at the elbows; a thick plum-brown tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "jailer's coat-dress",
+  "clothes": "a loose moss-green wool jailer's coat-dress to the ankle with a double row of plum-brown buttons, a wide rounded powder-pink collar and turned-back pink cuffs, an oversized plum-brown leather belt with a big iron buckle and sturdy plum-brown boots; fully covered",
+  "palette": [
+   [
+    "jailer's moss",
+    "#8c8f45"
+   ],
+   [
+    "powder pink",
+    "#f0c6c8"
+   ],
+   [
+    "plum brown",
+    "#55303a"
+   ]
+  ],
+  "kit": "a heavy iron ring of large cell keys and a square iron lantern",
+  "variant": "key ring and lantern",
+  "work": "Intimidation: guards the thrall master's cells, checking every lock and prisoner"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Dragonkin thunder-voiced arena herald",
+  "archetypeFamily": "idol / diva",
+  "twist": "A magnetic dragonkin arena herald whose thunderous voice silences captives and champions with one word.",
+  "personality": "magnetic, proud, commanding, theatrical",
+  "expression": "a proud, commanding stare with a faint smile",
+  "face": "an adult, striking face with dark brown skin, high wide cheekbones, a broad nose and full bronze-painted lips; long black braids threaded with gold; fierce golden slit-pupilled eyes lined in black; sweeping bronze horns curving out and back; small bronze scales fanned over the temples",
+  "body": "voluptuous",
+  "bodyText": "a tall, commanding figure with a very full bust, a firm waist, wide hips and strong thighs; dark brown skin with bronze scales over the shoulders; a long glossy black scaled tail",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided tabard over a low bodice",
+  "clothes": "a short tiger-orange herald's tabard ending at the hip, open down both sides and cut low at the neck, over a structured jet-black bodice with bronze clasps, bare arms and shoulders, a broad bronze collar, high-waisted wide jet-black trousers with an orange side stripe and black sandals with bronze buckles",
+  "palette": [
+   [
+    "tiger orange",
+    "#e8731a"
+   ],
+   [
+    "bronze",
+    "#8a5f2d"
+   ],
+   [
+    "jet",
+    "#141316"
+   ]
+  ],
+  "kit": "a flared bronze speaking horn with a black leather grip",
+  "variant": "bronze speaking horn",
+  "work": "Intimidation: commands fighters and captives in the Training Pit and teaches them to face a crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Dragonkin war-weary cell guard",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow-eyed dragonkin, once a prisoner of war, who guards the cells firmly and without cruelty.",
+  "personality": "quiet, firm, fair, guarded",
+  "expression": "a tired, level gaze, mouth set",
+  "face": "an adult, lean face with sallow fair skin, hollow cheeks, a narrow high-bridged nose and pale lips; dull blonde hair cropped to the jaw and tucked behind one ear; shadowed blue slit-pupilled eyes with dark circles beneath; dark pine-grey horns swept back, one pointed and one filed blunt; a few matt grey-green scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and spare, with long legs, a narrow waist, a modest bust and light wiry muscle; sallow fair skin with matt grey-green scales on the forearms; a slim grey-green tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic with tight hose",
+  "clothes": "a dull-mauve wool guard's tunic fitted closely from its plain round neck to the upper thigh, long snug sleeves with lichen-green cuffs, a wide dark pine leather belt, tight dark pine wool hose, a short lichen-green neck scarf and worn flat knee boots",
+  "palette": [
+   [
+    "dull mauve",
+    "#8e6f86"
+   ],
+   [
+    "lichen",
+    "#b5bd8a"
+   ],
+   [
+    "dark pine",
+    "#25423a"
+   ]
+  ],
+  "kit": "a plain shoulder-high wooden staff shod with iron at both ends",
+  "variant": "iron-shod staff",
+  "work": "Intimidation: guards the thrall master's captives, keeping order without cruelty"
+ }
+]

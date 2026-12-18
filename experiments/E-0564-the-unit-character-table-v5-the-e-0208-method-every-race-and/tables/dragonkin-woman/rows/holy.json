@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Dragonkin sun priestess",
+  "archetypeFamily": "lusty",
+  "twist": "A merry, flushed dragonkin sun priestess who blesses wine, warm beds and tired soldiers with equal zeal.",
+  "personality": "merry, bold, generous, flirtatious, warm-hearted",
+  "expression": "flushed cheeks, parted smile, inviting half-lidded eyes",
+  "face": "golden-tan skin with a deep flush over the cheeks and nose, a ripe adult face with full wine-tinted lips, a soft rounded jaw and a small beauty spot under one eye; heavy-lidded amber eyes with slit pupils; long wavy honey-red hair falling loose past the shoulders; smooth golden horns curving out and back, small gold sun discs hanging from them; a few gold scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; warm golden-tan skin with a light flush, a scatter of gold scales on the shoulders, a thick gold-scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped priestess wrap with cleavage window and bare waist",
+  "clothes": "sun-yellow priestess wrap with a deep neckline over a structured white linen bodice, bare waist, broad gold sun-plated belt, long sun-yellow wrap skirt lined in wine red with a slit to mid-thigh, wine-red sash, gold armlets and flat gold sandals",
+  "palette": [
+   [
+    "sun yellow",
+    "#ffd24a"
+   ],
+   [
+    "wine",
+    "#85213f"
+   ],
+   [
+    "white linen",
+    "#fbf6ea"
+   ]
+  ],
+  "kit": "a wide golden chalice brimming with warm sunlight",
+  "variant": "sunlight chalice",
+  "work": "Cooking: mulls spiced wine and bakes honey cakes for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Dragonkin light-disc thrower",
+  "archetypeFamily": "genki",
+  "twist": "A shouting, smiling dragonkin who throws discs of holy light and celebrates every healed bruise.",
+  "personality": "loud, tireless, encouraging, honest, cheerful",
+  "expression": "huge open smile, bright wide-awake eyes",
+  "face": "dark brown skin, a lively adult face with high round cheekbones, a broad soft nose, a strong chin and a wide smile showing one small fang; beaming gold eyes with slit pupils under thick white brows; short springy white curls; bright yellow horns sweeping straight up from the brow; a few yellow scales along the cheekbones",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat defined stomach and strong thighs; dark brown skin with yellow scales on the forearms, a thick springy yellow-scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short split trunks",
+  "clothes": "cropped sleeveless training top of thick woven cotton in morning yellow with sky-blue side panels and high neck, bare midriff, wide sunrise-red sash knotted at the side, short sky-blue split trunks with yellow edging, red cloth wrist wraps, sky-blue shin wraps and light hide sandals",
+  "palette": [
+   [
+    "morning yellow",
+    "#ffe866"
+   ],
+   [
+    "bright sky",
+    "#5fb0f0"
+   ],
+   [
+    "sunrise red",
+    "#f0523c"
+   ]
+  ],
+  "kit": "a pair of plate-sized flying discs of golden holy light",
+  "variant": "flying light discs",
+  "work": "Athletics: hauls water and splits firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Dragonkin herald of the seventh dawn",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A magnificent, loud dragonkin who declares herself the seventh dawn and swings a sword of light.",
+  "personality": "grandiose, fearless, theatrical, sincere, loyal",
+  "expression": "proud blazing grin, chin high, utterly certain",
+  "face": "fair skin with a rosy warmth, a striking adult face with a straight proud nose, sharp cheekbones and a bold full mouth; star-bright blue eyes with pale starlike glints under arched pink-gold brows; long thick pink-gold hair swept back from the forehead in loose waves; seven pale gold horn points rising around the head like a low crown; a few rose scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm legs; fair skin with rose scales over the shoulders, a long thick rose-scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "ornate breastplate and tassets with cape",
+  "clothes": "polished pale-gold breastplate embossed with spread wings, small wing-shaped pauldrons, bare upper arms above pale-gold gauntlets, dawn-rose enamelled tassets over a short pleated violet battle skirt, fitted white hose, pale-gold greaves, a trailing prophecy-violet cape embroidered with gold stars",
+  "palette": [
+   [
+    "dawn rose",
+    "#f2789f"
+   ],
+   [
+    "pale gold",
+    "#f7e39a"
+   ],
+   [
+    "prophecy violet",
+    "#5a2fa8"
+   ]
+  ],
+  "kit": "a huge greatsword with a winged gold hilt and a blade of pure rose-gold light",
+  "variant": "greatsword of light",
+  "work": "Lore: copies old prophecies and battle chronicles as a library scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Dragonkin halo prelate",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken dragonkin prelate whose halo is genuine and whose forgiveness always comes with conditions.",
+  "personality": "soft-spoken, patient, calculating, gracious, ambitious",
+  "expression": "small knowing smile, calm measuring gaze",
+  "face": "light olive skin, a refined mature-looking adult face with a long narrow nose, hollowed cheeks, a pointed chin and thin, finely curved lips; patient topaz eyes with slit pupils and long dark lashes; near-black brown hair coiled smoothly at the back of the head under gold pins; slender gilded horns sweeping close along the skull; a fine line of purple scales at each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, a long graceful neck; light olive skin with small purple scales on the forearms, a slim, smooth purple-scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "vestment leotard under an open cope",
+  "clothes": "an open, floor-length sleeveless cope of heavy cardinal-purple silk with broad altar-gold borders, held across the collarbones by a gold sun clasp, over a high-necked, long-sleeved ivory silk leotard, boned at the waist and fully opaque, with a slim gold girdle; opaque ivory stockings edged in gold at mid-thigh and pointed purple heeled shoes",
+  "palette": [
+   [
+    "cardinal purple",
+    "#6c1b72"
+   ],
+   [
+    "altar gold",
+    "#ddb65a"
+   ],
+   [
+    "ivory",
+    "#f7f0e0"
+   ]
+  ],
+  "kit": "a thin golden halo and several binding rings of holy light",
+  "variant": "binding halo rings",
+  "work": "Leadership: runs the company's household as steward, assigning duties and settling disputes"
+ }
+]

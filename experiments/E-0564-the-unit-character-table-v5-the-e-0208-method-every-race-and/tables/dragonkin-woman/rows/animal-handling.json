@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Dragonkin crane-show star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling dragonkin who leads the zoo's bird show and bows as the cranes bow with her.",
+  "personality": "radiant, graceful, proud, generous",
+  "expression": "a brilliant, welcoming stage smile",
+  "face": "tanned skin with a few pearly pink scales at the temples; a heart-shaped adult face with high cheekbones, full glossy lips and a small beauty spot under one eye; large aqua eyes with slit pupils and long lashes; sweeping coral-pink hair brushed over to one side, falling in a long glossy wave; slim ivory horns rising a hand above her head, ringed at the base with short white and pink plumes",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, a clear waist, wide hips and soft strong thighs; smooth tanned skin, pearly pink scales over the shoulders; a thick scaled tail fading from white to pink",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with a high front hem",
+  "clothes": "a flamingo-pink satin gown with a boned bodice and bare shoulders, the skirt cut to mid-thigh in front and sweeping to the calves behind, hemmed in crane-white feathers; a lake-blue sash at the waist, white stockings and lake-blue heeled ankle boots",
+  "palette": [
+   [
+    "flamingo",
+    "#f78d96"
+   ],
+   [
+    "crane white",
+    "#faf7f2"
+   ],
+   [
+    "lake blue",
+    "#3476a3"
+   ]
+  ],
+  "kit": "a slender silver bird-calling flute and an embroidered lake-blue feed pouch",
+  "variant": "bird-calling flute",
+  "work": "Animal Handling: feeds and trains the cranes and show birds at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Dragonkin crocodile keeper",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, unhurried dragonkin who feeds the zoo's crocodiles by hand and has never stepped back.",
+  "personality": "cool, fearless, patient, quietly caring",
+  "expression": "a level, unblinking gaze, lips closed",
+  "face": "deep brown skin with small dark green scales along the temples; a long oval adult face with a straight broad nose, sculpted cheekbones and full, unsmiling lips; still yellow eyes with narrow slit pupils; black hair in slick narrow braids drawn straight back from the forehead to the shoulder blades; flat, dark green-black horns swept close along the skull",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle in the arms; deep brown skin with a sheen, dark green scales down the outer forearms; a long, heavy green tail ridged like a crocodile's",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced wading hide one-piece",
+  "clothes": "a sleeveless swamp-green wading one-piece of supple matt hide, high-necked and laced up the side, arms bare; mud-brown hide waders to the thigh, strapped to a broad mud-brown belt, with pale reed cord lacing and a pale reed cloth tucked at the back of the belt",
+  "palette": [
+   [
+    "swamp green",
+    "#4f6339"
+   ],
+   [
+    "mud",
+    "#7b6248"
+   ],
+   [
+    "pale reed",
+    "#d8d6a1"
+   ]
+  ],
+  "kit": "a long wooden feeding hook with a blunt iron tip and a wooden pail of fish",
+  "variant": "long feeding hook",
+  "work": "Animal Handling: feeds the crocodiles and cleans their pools at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Dragonkin poultry keeper",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle dragonkin who keeps the hens and ducks and warms newly hatched chicks in her hands.",
+  "personality": "gentle, patient, cheerful, devoted",
+  "expression": "a soft, warm smile with rosy cheeks",
+  "face": "fair rosy skin with a dusting of pale yellow scales at the temples; a round-cheeked adult face with a softly upturned nose, a wide kind mouth and gently arched brows; soft blue eyes; light brown hair in two short thick braids with loose wisps at the forehead; small smooth cream horns curving up on either side of her kerchief",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and capable working arms; rosy fair skin, a few pale yellow scales on the forearms; a plump, smooth butter-yellow scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "poultry keeper's dress and apron",
+  "clothes": "a buttercup-yellow cotton work dress with a round neck, elbow sleeves and a full calf-length skirt; a gingham-blue checked bib apron with deep pockets, a matching blue kerchief tied at the nape, and straw-brown leather clogs over cream stockings",
+  "palette": [
+   [
+    "buttercup",
+    "#f8dc7c"
+   ],
+   [
+    "gingham blue",
+    "#6d9ad0"
+   ],
+   [
+    "straw brown",
+    "#b48a55"
+   ]
+  ],
+  "kit": "a woven basket of eggs and a wooden grain scoop, with a small fluffy chick in her apron pocket",
+  "variant": "egg basket, grain scoop",
+  "work": "Animal Handling: feeds the hens and ducks, gathers eggs and raises the chicks on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Dragonkin desert camel drover",
+  "archetypeFamily": "tough survivor",
+  "twist": "A weathered dragonkin camel drover who has crossed the worst deserts without losing one animal.",
+  "personality": "hardy, watchful, dry-humoured, dependable",
+  "expression": "a steady, narrowed look with a faint half-smile",
+  "face": "dark sun-baked brown skin with matt ochre scales across the temples; a lean, angular adult face with a strong hooked nose, a firm square jaw and fine sun lines at the eyes; pale gold eyes with slit pupils; black hair in shoulder-length dusty twists under a loosely wound sage headscarf; thick sandy spiral horns, worn smooth, coming through the cloth",
+  "body": "athletic",
+  "bodyText": "toned and sinewy, firm shoulders, a hard flat stomach and strong thighs; dark sun-baked brown skin, matt ochre scales on the shoulders; a thick, rough-scaled ochre tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrapped bust band with low slit trousers",
+  "clothes": "a broad desert-indigo cotton band wrapped firmly around the chest and knotted at the back, midriff and shoulders bare; low loose indigo trousers slit from knee to ankle, a sun-rose scarf tied around the hips, a pale sage headscarf, indigo wrist wraps and flat rose-brown sandals",
+  "palette": [
+   [
+    "desert indigo",
+    "#2f3f94"
+   ],
+   [
+    "sun rose",
+    "#c4606a"
+   ],
+   [
+    "pale sage",
+    "#c9d6b4"
+   ]
+  ],
+  "kit": "a short hooked wooden camel goad and a full goatskin waterskin on a cord",
+  "variant": "hooked camel goad",
+  "work": "Animal Handling: feeds, waters and grooms the company's camels and pack animals"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Dragonkin racing-hound breeder",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive dragonkin who breeds racing hounds and cannot bear to finish second.",
+  "personality": "competitive, bold, disciplined, hot-tempered, fair",
+  "expression": "a challenging smirk with one brow raised",
+  "face": "light tan skin with glossy purple scales at the temples; a sharp, fox-like adult face with a pointed chin, a narrow straight nose and strong slanted brows; burning amber eyes with slit pupils and a small fang showing in her smirk; short sleek black hair combed back to the nape with one bright yellow streak; slim, glossy dark purple horns swept straight back",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, a full bust, a tight waist, round hips and springy, strong legs; light tan skin, glossy purple scales on the forearms; a sleek tapering purple tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "quartered racing jacket and breeches",
+  "clothes": "a close-cut silk racing jacket quartered in racing yellow and turf purple, with a short stand collar, purple buttons and a nipped waist; tight pale-sky wool breeches, a narrow purple belt, yellow gloves and knee-high turf-purple leather boots",
+  "palette": [
+   [
+    "racing yellow",
+    "#fff04d"
+   ],
+   [
+    "turf purple",
+    "#6a1f8c"
+   ],
+   [
+    "pale sky",
+    "#cfe4f5"
+   ]
+  ],
+  "kit": "a pair of braided racing leashes and a brass stopping whistle on a cord, with one lean grey racing hound",
+  "variant": "racing leashes, whistle",
+  "work": "Animal Handling: breeds, feeds and grooms the hounds in the kennels"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "European river-forager thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree European river forager who is at ease anywhere with water, sky and bare feet.",
+  "personality": "carefree, calm, friendly, independent",
+  "expression": "an easy, unhurried smile with relaxed eyes",
+  "face": "a European face, fair skin with sun freckles across the nose and cheeks, a softly rounded jaw, a short straight nose and a wide relaxed mouth; long sandy-brown hair, loose and damp, with a few small wooden beads strung into it; clear turquoise-green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair sun-freckled shoulders and arms, strong swimmer's legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "wound body cloth",
+  "clothes": "one long river-stained cloth in reed and faded river blue, wound firmly over the chest, crossed at the bare waist and knotted at the hips into short loose trousers with a frayed clay-brown edge; bare shoulders, midriff, legs and feet",
+  "palette": [
+   [
+    "reed",
+    "#9b9562"
+   ],
+   [
+    "river blue",
+    "#64828a"
+   ],
+   [
+    "clay",
+    "#ab8665"
+   ]
+  ],
+  "kit": "a shallow willow basket of fresh green watercress",
+  "variant": "cress basket",
+  "work": "Survival: gathers watercress and wild river herbs for the household",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A wandering forager who lived along the rivers",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A single rough dark iron cuff sits on her left ankle and another on her right ankle, with no chain between them.",
+  "jobPiece": "a basket of watercress",
+  "keepsake": "a smooth blue-grey river stone on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "European alpine-trapper thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened European alpine trapper who survived alone for years and trusts only careful preparation.",
+  "personality": "tough, careful, self-reliant, guarded",
+  "expression": "a steady, guarded look with a firmly set mouth",
+  "face": "a European face, fair skin chapped pink by the wind on the cheekbones, a firm square jaw, a straight nose and strong level brows; dark brown hair in one thick rope braid; hard blue-grey eyes",
+  "body": "athletic",
+  "bodyText": "toned climber's muscle, firm shoulders, a tight waist and strong thighs, fair skin with wind-chapped hands",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a weather-cracked grey-brown mountain-hide jerkin laced close down the front, with full-length sleeves laced along the forearms and a worn grey fur throat, over skintight patched hide breeches with pine-dyed straps round the thighs and scuffed climbing boots",
+  "palette": [
+   [
+    "mountain brown",
+    "#6b5b4d"
+   ],
+   [
+    "fur grey",
+    "#a6a098"
+   ],
+   [
+    "pine",
+    "#405746"
+   ]
+  ],
+  "kit": "a neat coil of cord snares with small wooden pegs",
+  "variant": "cord snares",
+  "work": "Survival: sets snares and brings in small game and hides",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A trapper who lived alone in the high mountains",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle on each wrist is joined by a short chain, and a broad flat collar of rough hide sits below her jaw, its front plain.",
+  "jobPiece": "a coil of snares",
+  "keepsake": "a carved marmot-bone toggle tied to the end of her braid"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Roman chestnut-gatherer thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind Roman chestnut gatherer who always brings her household extra and asks nothing for herself.",
+  "personality": "kind, devoted, generous, modest",
+  "expression": "a warm, tender smile with soft eyes",
+  "face": "a Roman face, warm fair skin with a light rosy glow, a high-bridged nose, full lips and gently curved dark brows; thick black hair in two low looped braids; large gentle hazel eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, warm fair skin on the arms and throat",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "laced kirtle",
+  "clothes": "a patched chestnut-brown wool kirtle drawn snug through the body by warm cream cloth laces down both sides, with a modest scooped neck, short frayed sleeves and an autumn-gold mended hem, the long skirt tucked up at one side to show a bare calf, with plain cloth shoes",
+  "palette": [
+   [
+    "chestnut",
+    "#7c4d36"
+   ],
+   [
+    "warm cream",
+    "#ddcdae"
+   ],
+   [
+    "autumn gold",
+    "#b98a43"
+   ]
+  ],
+  "kit": "a small sackcloth sack full of glossy chestnuts",
+  "variant": "chestnut sack",
+  "work": "Survival: gathers chestnuts, wild nuts and woodland fruit for the stores",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A hill villager who gathered chestnuts for her neighbours",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a sack of chestnuts",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "European oyster-raker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent European oyster raker who follows the tide before dawn and never leaves empty-handed.",
+  "personality": "diligent, honest, dependable, modest",
+  "expression": "a focused, earnest look with a small proud smile",
+  "face": "a European face, fair skin pink from the wind on the cheeks and nose, a broad open brow, a slightly upturned nose and a strong rounded chin; golden-brown hair in a practical high bun with short wisps at the temples; honest blue eyes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and round hips, firm working arms, fair skin pinked by the wind on the shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "unlaced shirt",
+  "clothes": "a salt-stiff grey sleeveless linen shirt, unlaced to the ribs over a faded coral chest band, tucked into wide kelp-green trousers closed with a thin drawcord and rolled above the knees; bare arms, calves and feet",
+  "palette": [
+   [
+    "salt grey",
+    "#a8aaa2"
+   ],
+   [
+    "kelp",
+    "#5d654b"
+   ],
+   [
+    "faded coral",
+    "#bd7b68"
+   ]
+  ],
+  "kit": "a shoulder-high wooden oyster rake with short iron teeth",
+  "variant": "oyster rake",
+  "work": "Survival: rakes oysters and gathers shellfish for the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "An oyster raker from a small fishing village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is knotted round her waist with one small blank wooden tag hanging at the side.",
+  "jobPiece": "an oyster rake",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "European marsh-hunter thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A sneering European marsh hunter who knows every hidden path and bows to nobody.",
+  "personality": "defiant, sharp-tongued, proud, fearless",
+  "expression": "an angry glare with a mocking sneer",
+  "face": "a European face, pale skin, a sharp chin, high narrow cheekbones and thin slanted brows; black hair streaked wine-red, worn long over one side with the other side shaved close; narrowed green eyes",
+  "body": "slender",
+  "bodyText": "tall and lean with long legs, a narrow waist and light wiry muscle, pale skin across the bare midriff",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open long coat with a bare midriff",
+  "clothes": "a ragged black-green marsh coat to the knee, torn at the hem and hanging open over a short faded-violet cloth bodice laced firmly up the front, with a bare midriff, close mud-brown breeches and tall scuffed marsh boots",
+  "palette": [
+   [
+    "marsh black-green",
+    "#35443a"
+   ],
+   [
+    "mud",
+    "#6f5b45"
+   ],
+   [
+    "faded violet",
+    "#77647f"
+   ]
+  ],
+  "kit": "a brace of wild ducks tied together by the feet with cord",
+  "variant": "wildfowl brace",
+  "work": "Survival: hunts ducks and other marsh birds for the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Defiant",
+  "before": "An outlaw who hunted ducks in forbidden marshes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar is joined by a chain to an iron cuff on each wrist, the links lying taut down her front, and an iron fetter on each ankle is linked by a short chain over her boots.",
+  "jobPiece": "a brace of ducks",
+  "keepsake": ""
+ }
+]

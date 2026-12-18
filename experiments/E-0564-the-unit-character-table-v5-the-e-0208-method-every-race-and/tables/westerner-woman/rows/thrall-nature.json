@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "European orchard-forewoman thrall",
+  "archetypeFamily": "genki",
+  "twist": "A sunny European orchard forewoman who climbs the tallest trees first and cheers her whole crew along.",
+  "personality": "sunny, tireless, brave, encouraging",
+  "expression": "a broad, open grin with bright eyes",
+  "face": "a European face, grown and strong, with rosy fair skin, a firm jaw, laugh lines at the eyes and a wide mouth; strawberry-chestnut curls pinned up under a knotted cream scarf, a few springing loose at the temples; bright green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; rosy fair skin, firm climbing arms and strong thighs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts",
+  "clothes": "a plain faded cherry-red halter bodice, laced firmly up the front and ending above the waist, over short cream orchard breeches patched in leaf brown and cut at mid-thigh, a rope belt, scuffed brown ankle boots and a knotted cream headscarf; arms, midriff and legs bare",
+  "palette": [
+   [
+    "faded cherry",
+    "#b5504f"
+   ],
+   [
+    "cream",
+    "#e6d9bd"
+   ],
+   [
+    "leaf brown",
+    "#6f5a3c"
+   ]
+  ],
+  "kit": "a round wicker basket heaped with ripe red cherries",
+  "variant": "cherry basket",
+  "work": "Nature: picks and prunes the fruit trees of the garden",
+  "heritage": "european",
+  "skin": "rosy fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "The forewoman of a large cherry orchard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is tied round her left wrist.",
+  "jobPiece": "a basket of cherries",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Roman saffron-grower thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Roman saffron grower who picks each thread perfectly and keeps her thoughts to herself.",
+  "personality": "cool, precise, reserved, patient",
+  "expression": "a level, unreadable look with closed lips",
+  "face": "a Roman face, a long adult oval with smooth ivory skin, a straight high-bridged nose, fine dark brows and a small still mouth; blue-black hair parted in the centre and drawn into a smooth low coil; pale grey eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth ivory skin on her neck, arms and slim hands",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless ash-linen shift stained dull saffron down the front, bound flat under the ribs with crossed plum-grey cloth strips and close through the waist, its long narrow skirt knotted at one side and frayed at the ankle, with flat cord sandals; arms and one calf bare",
+  "palette": [
+   [
+    "dull saffron",
+    "#b8924a"
+   ],
+   [
+    "ash linen",
+    "#b9b2a2"
+   ],
+   [
+    "plum grey",
+    "#6d5f6b"
+   ]
+  ],
+  "kit": "a shallow wooden tray of purple saffron crocuses with a small heap of red threads",
+  "variant": "saffron flower tray",
+  "work": "Nature: grows and picks saffron and other fine flowers in the garden",
+  "heritage": "roman",
+  "skin": "fair ivory",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A saffron grower on a hillside estate",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope binds her wrists together in front with a short length between them, and a thin hammered ring of dark iron sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a shallow tray of saffron flowers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Roman wheat-reaper thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Roman wheat reaper who accepts the long rows and works them until dusk.",
+  "personality": "silent, steady, hardy, accepting",
+  "expression": "a calm, tired gaze with a set mouth",
+  "face": "a Roman face, broad and handsome, with fair skin warmed by the sun across the cheeks, a strong straight nose, full unsmiling lips and thick level brows; dark brown hair in one heavy braid over her shoulder; hazel eyes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a firm waist and round hips; fair skin, sun-warmed on the shoulders, and strong reaping forearms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless wheat-coloured tunic dusted with chaff, its neck torn low over a bone linen chest band, gathered by a wide dirt-brown cloth belt, the frayed knee-length skirt split at one side to mid-thigh, with bone linen wraps round the forearms and flat sandals; shoulders and cleavage show",
+  "palette": [
+   [
+    "wheat",
+    "#c2a76c"
+   ],
+   [
+    "dirt brown",
+    "#6e5640"
+   ],
+   [
+    "bone",
+    "#d8ccb2"
+   ]
+  ],
+  "kit": "a curved iron reaping sickle with a worn wooden grip",
+  "variant": "reaping sickle",
+  "work": "Nature: reaps and binds the grain on the farm",
+  "heritage": "roman",
+  "skin": "fair, sun-warmed",
+  "dress": "western",
+  "disposition": "Resigned",
+  "before": "A hired reaper who followed the wheat harvest",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters close round both ankles with a short chain between them, and a flat rawhide collar sits round her neck.",
+  "jobPiece": "a reaping sickle",
+  "keepsake": "a small plaited straw ring on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "European canal-boatwoman thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A quiet, practical European canal-boat wife who tends the hedges and speaks kindly of the water she misses.",
+  "personality": "quiet, practical, kind, wistful",
+  "expression": "a soft, faraway look with a faint smile",
+  "face": "a European face, lean and mature in its thirties, with light skin, wind-touched pink cheeks, a long straight nose, a thin gentle mouth and fine lines by the eyes; dark brown hair in a short plain knot at the nape, loose strands by the ears; calm grey eyes",
+  "body": "slender",
+  "bodyText": "lean and long-limbed with a narrow waist, light muscle and capable hands; light skin, pinked by wind at the throat and wrists",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-long wrap coat sewn from a faded moss-green boat blanket, crossed high at the neck and tied at one hip with a dull-blue cloth cord, patched with sackcloth squares at the elbows and hem, its wide sleeves turned back at the wrist, over sackcloth trousers and worn flat shoes; only face and hands show",
+  "palette": [
+   [
+    "faded moss",
+    "#7d8560"
+   ],
+   [
+    "sackcloth",
+    "#a8936f"
+   ],
+   [
+    "dull blue",
+    "#5f7486"
+   ]
+  ],
+  "kit": "a pair of long iron hedge shears with wooden handles",
+  "variant": "hedge shears",
+  "work": "Nature: trims the hedges and keeps the garden borders neat",
+  "heritage": "european",
+  "skin": "light, wind-touched",
+  "dress": "western",
+  "disposition": "Longing",
+  "before": "A boatwoman who carried goods along the canals",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A separate cuff of rough rawhide is laced with cord round each wrist, with nothing joining them.",
+  "jobPiece": "a pair of hedge shears",
+  "keepsake": "a small painted wooden boat in dull blue, tied to the cord at her hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "European moonflower-gardener thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical European moonflower gardener who declares every night bloom her sworn and fearsome servant.",
+  "personality": "theatrical, proud, imaginative, warm-hearted",
+  "expression": "a grand, knowing smile with one brow raised",
+  "face": "a European face, grown and striking, with porcelain-pale skin, high cheekbones, a pointed chin, full lips and long dark lashes; glossy black hair, long and straight to the waist with a heavy fringe; violet-grey eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs; porcelain-pale skin on her bare shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with an open neckline and bare shoulders",
+  "clothes": "a faded midnight-blue conservatory gown with a firm boned bodice, its open neckline cut like unfolding petals and edged in moon white, the shoulders bare above short dusty-violet gloves, over a straight ankle skirt with a torn violet overskirt trailing behind, the hem scuffed and stained with soil; shoulders and cleavage show",
+  "palette": [
+   [
+    "faded midnight",
+    "#3f4566"
+   ],
+   [
+    "moon white",
+    "#d9d8cf"
+   ],
+   [
+    "dusty violet",
+    "#81709a"
+   ]
+  ],
+  "kit": "a dented tin watering can with a long curved spout",
+  "variant": "long-spouted watering can",
+  "work": "Nature: waters and tends the night-blooming flowers of the garden",
+  "heritage": "european",
+  "skin": "porcelain pale",
+  "dress": "western",
+  "disposition": "Dramatic",
+  "before": "Keeper of a noble family's moonflower conservatory",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a watering can",
+  "keepsake": "a silver moonflower brooch pinned at the centre of her bodice"
+ }
+]

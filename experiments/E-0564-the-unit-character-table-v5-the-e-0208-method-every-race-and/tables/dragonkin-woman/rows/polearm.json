@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Dragonkin boat-hook river fighter",
+  "archetypeFamily": "tomboy",
+  "twist": "A breezy dragonkin river fighter who spars with her boat-hook spear and laughs off every bruise.",
+  "personality": "easy-going, sporty, frank, good-humoured",
+  "expression": "a wide, open grin",
+  "face": "tanned adult face with a strong jaw, a straight nose and full brows; short wind-blown teal hair swept off the forehead; frank brown eyes with slit pupils; stout horns curled close behind the ears; a few small green scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm rower's arms; tanned skin, small green scales over the shoulders, a thick green scaled tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau top with rolled breeches",
+  "clothes": "a thick river-green bandeau with canvas-pale stripes, laced firmly at the front with tar-brown cord; loose canvas breeches rolled above the knee and held by a knotted rope belt; a tar-brown leather wrap on each forearm and flat rope-soled sandals; bare shoulders, midriff and calves",
+  "palette": [
+   [
+    "river green",
+    "#3e9a78"
+   ],
+   [
+    "canvas",
+    "#d9c9a3"
+   ],
+   [
+    "tar brown",
+    "#4b352a"
+   ]
+  ],
+  "kit": "a long ash boat-hook spear with an iron point, one curved side hook and a tarred cord grip",
+  "variant": "boat-hook spear",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Dragonkin sickle-spear trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A wily dragonkin whose hooked sickle-spear catches ankles first and tempers second.",
+  "personality": "wily, playful, quick-witted, shameless",
+  "expression": "a sly, lopsided smirk with one raised brow",
+  "face": "light olive adult face, narrow and foxy, with a pointed chin, high cheekbones and thin arched brows; short asymmetrical purple hair, cropped at one side and falling to the jaw on the other; sly golden eyes with slit pupils; crooked zigzag horns; a small fang showing in her smirk",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; light olive skin, a few violet scales along the forearms, a long violet scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "split-colour doublet and hose",
+  "clothes": "a close-cut wool doublet laced to matching tight hose, one half trick violet and the other bright gold with the colours swapped at the legs; a short dagged midnight collar with pointed edges, midnight lacing down the front, a narrow midnight belt and soft midnight ankle boots; covered from neck to toe, every line fitted",
+  "palette": [
+   [
+    "trick violet",
+    "#7037b0"
+   ],
+   [
+    "bright gold",
+    "#f1bd30"
+   ],
+   [
+    "midnight",
+    "#191a33"
+   ]
+  ],
+  "kit": "a slim sickle-spear with a narrow point and one long inward-curving hook blade on a dark lacquered shaft",
+  "variant": "hooked sickle-spear",
+  "work": "Tailoring: cuts and sews two-coloured hose and doublets at the Tailor's bench"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Dragonkin war-lance gatekeeper",
+  "archetypeFamily": "kuudere",
+  "twist": "An icy dragonkin lancer who holds the gate in perfect silence and never repeats a warning.",
+  "personality": "icy, composed, silent, unyielding",
+  "expression": "a cool, level stare with closed lips",
+  "face": "fair adult face, a smooth oval with a long straight nose, sculpted cheekbones and pale full lips; long silver-blue hair, straight and loose past the shoulder blades with a centre parting; frozen blue eyes with slit pupils under straight brows; smooth blade-like horns swept back; a fine line of violet-grey scales at each temple",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, a defined waist, wide hips and soft strong thighs; fair skin, violet-grey scales over the shoulders, a heavy violet-grey scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate with a split surcoat",
+  "clothes": "polished violet-sheened steel full plate with a smooth closed breastplate, fitted waist, layered pauldrons and slim gauntlets, edged in pale ice enamel; a sleeveless dark burgundy surcoat belted over it, split at the front and sides and falling to the ankle over plated legs; only her head is bare",
+  "palette": [
+   [
+    "violet steel",
+    "#8583b8"
+   ],
+   [
+    "pale ice",
+    "#dcecf5"
+   ],
+   [
+    "dark burgundy",
+    "#4a1528"
+   ]
+  ],
+  "kit": "a long tapered steel-tipped war lance with a round hand guard and a burgundy grip",
+  "variant": "tapered war lance",
+  "work": "Lore: curates the museum's arms and armour and keeps its catalogue"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Dragonkin crow-beak poleaxe raider-breaker",
+  "archetypeFamily": "scary softie",
+  "twist": "A menacing dragonkin who scatters raiders with her poleaxe and is gentle with every stray animal in camp.",
+  "personality": "gruff, intimidating, protective, secretly tender",
+  "expression": "a heavy scowl with a faint blush",
+  "face": "ruddy tan adult face, broad and handsome, with a square jaw, a strong nose, heavy dark brows and full lips; thick unruly maroon hair tumbling past the shoulders; scowling orange eyes with slit pupils; massive dark horns with short spikes along their outer edge; rough dark brown scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "big and powerful, with a very full bust, a soft waist, wide hips, thick strong thighs and solid arms; ruddy tan skin, rough dark brown scales on the shoulders and forearms, a massive dark brown scaled tail",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shaggy coat over a laced bodice",
+  "clothes": "a knee-length shaggy bear-brown fur coat worn fully open with its sleeves pushed to the elbow; a sturdy juniper-blue hide bodice with a low square neckline, laced at the front with flame-orange cord; sturdy bear-brown wool trousers, a wide juniper-blue belt and fur-cuffed boots; a soft flame-orange neckerchief; bare collarbones and cleavage",
+  "palette": [
+   [
+    "bear brown",
+    "#4a3429"
+   ],
+   [
+    "juniper blue",
+    "#3f6f8a"
+   ],
+   [
+    "flame orange",
+    "#f08a3a"
+   ]
+  ],
+  "kit": "a heavy poleaxe with a broad axe blade, a crow-beaked back spike and a hide-wrapped shaft",
+  "variant": "crow-beaked poleaxe",
+  "work": "Animal Handling: feeds, grooms and beds down the livestock in the stables"
+ }
+]

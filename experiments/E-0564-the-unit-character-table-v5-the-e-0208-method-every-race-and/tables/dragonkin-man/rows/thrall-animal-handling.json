@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Dragonkin yak-herder thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly dragonkin yak herder who milks his herd patiently and looks after every new stablehand.",
+  "personality": "fatherly, patient, steady, protective",
+  "expression": "a warm, tired half-smile under heavy brows",
+  "face": "a broad dragon head with matt umber-brown scales and a lighter oat muzzle and throat, a blunt wide snout, shaggy-looking brow ridges of long overlapping scales, wide yak-like horns curving out and up, no head hair: smooth scales over his crown between the horns, warm grey eyes with soft creases at the corners",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with thick arms, a broad scaled chest and a solid round belly, umber scales with an oat-coloured chest and belly, a thick heavy tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and belly",
+  "clothes": "a shrunken yak-brown wool pullover stretched tight over his chest, arms and round belly, its hem ending at the waist, darned with snow-grey yarn at the elbows, snug hay-dusted wool trousers, worn snow-grey felt boots",
+  "palette": [
+   [
+    "yak brown",
+    "#6b503d"
+   ],
+   [
+    "hay",
+    "#c3a963"
+   ],
+   [
+    "snow grey",
+    "#b5b2aa"
+   ]
+  ],
+  "kit": "a wooden milk pail with a rope handle",
+  "variant": "wooden milk pail",
+  "work": "Animal Handling: milks the yaks and cows in the barn and teaches the new stablehands",
+  "disposition": "Enduring",
+  "before": "A mountain yak herder with his own herd",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron collar sits round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden milk pail",
+  "keepsake": "a braided bracelet of dark yak hair",
+  "lowerGarment": "snug hay-dusted wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Dragonkin goose-keeper thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle dragonkin goose keeper who loves his noisy flock and is happy in his place.",
+  "personality": "gentle, sincere, trusting, contented",
+  "expression": "a soft, open smile with bright eyes",
+  "face": "a handsome adult dragon face with smooth white scales, soft grey over the brow and cheeks, a buff throat, a strong square jaw and a short rounded snout, tiny upright horns, no head hair: sleek grey scales over his crown, round cornflower-blue eyes",
+  "body": "bara",
+  "bodyText": "big bara build with a deep scaled chest, sculpted abs and thick arms, glossy white scales with grey over the shoulders and back, a buff chest and belly, a smooth white tail with a grey tip",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a reed-green linen pullover taken in at the sides with big feather-white stitches so it sits close on his chest and waist, short frayed sleeves tight round his upper arms, close dun trousers patched at the knees, bare clawed feet",
+  "palette": [
+   [
+    "reed green",
+    "#8a9768"
+   ],
+   [
+    "dun",
+    "#a68f70"
+   ],
+   [
+    "feather white",
+    "#ddd7c7"
+   ]
+  ],
+  "kit": "a small open sack of grain",
+  "variant": "grain sack",
+  "work": "Animal Handling: feeds the geese and hens, gathers the eggs and cleans the coops",
+  "disposition": "Content in slavery",
+  "before": "A goose keeper on a poor river farm",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small sack of grain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Dragonkin war-camel driver thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold dragonkin war-camel driver who breaks beasts for whoever owns him and asks no questions.",
+  "personality": "cold, detached, practical, hard",
+  "expression": "a flat, level one-eyed stare, mouth set",
+  "face": "a lean, hard dragon face with matt desert-ochre scales and a pale sand jaw and throat, a long narrow snout, high sharp cheek ridges, horns filed short to flat stubs, no head hair: smooth scales over his crown, one cold pale-blue eye, the right eye scarred shut under a straight healed scar",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with wide shoulders, hard defined arms and a narrow waist, desert-ochre scales with a pale sand chest and belly, a long whip-lean tail",
+  "mark": "eye: right eye scarred shut",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless hide lamellar",
+  "clothes": "a sleeveless lamellar vest of sun-cracked tan hide plates with broken lacing and a few plates gone at the ribs, fitted to the waist over bare scaled arms, a dusty red split underskirt to the knee, sand boots wrapped in tan cloth strips with dented iron toe caps",
+  "palette": [
+   [
+    "sun-cracked tan",
+    "#a5835b"
+   ],
+   [
+    "dusty red",
+    "#8e4c3e"
+   ],
+   [
+    "iron",
+    "#5b5a59"
+   ]
+  ],
+  "kit": "a rope camel halter with an iron nose ring",
+  "variant": "camel halter",
+  "work": "Animal Handling: breaks in, feeds and waters the camels and pack beasts",
+  "disposition": "Resigned",
+  "before": "A war-camel driver hired by desert armies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick, rough iron collar sits round his neck, and from it one dark chain runs down over the front of his chest to the iron cuff on his left wrist and a second chain to the iron cuff on his right wrist.",
+  "jobPiece": "a rope camel halter",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Dragonkin horse-master thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A hushed dragonkin horse master who lost his homeland and brushes the mares without a word.",
+  "personality": "silent, gentle-handed, grieving, obedient",
+  "expression": "a blank, distant look with lowered eyes",
+  "face": "a long, noble dragon face with glossy dark bay-brown scales, near black along the straight snout, a dun throat, strong cheekbones and a heavy jaw, long horns sweeping low behind his head and worn smooth, no head hair: smooth dark scales over his crown, empty dark-brown eyes under heavy lids",
+  "body": "bara",
+  "bodyText": "towering bara build with massive shoulders, a powerful scaled chest and sculpted abs, dark bay-brown scales with a dun chest and belly, a long thick tail darkening to black",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long coat cut from a dull-blue horse blanket, flecked with hay, wrapped across his broad chest to the knee and tied shut with a tan rope at the waist, long frayed sleeves over his wrists, loose dark bay trousers with ragged hems, bare clawed feet",
+  "palette": [
+   [
+    "dull blue",
+    "#5f6e7e"
+   ],
+   [
+    "rope tan",
+    "#b09a74"
+   ],
+   [
+    "dark bay",
+    "#54392c"
+   ]
+  ],
+  "kit": "a wooden grooming brush with stiff bristles",
+  "variant": "grooming brush",
+  "work": "Animal Handling: grooms, feeds and beds down the horses in the stable",
+  "disposition": "Broken will",
+  "before": "The horse master of a conquered steppe kingdom",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single frayed cord is knotted round his left ankle.",
+  "jobPiece": "a grooming brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Dragonkin menagerie-hand thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excitable dragonkin zoo hand who knows every monster legend and tells them while he feeds.",
+  "personality": "excitable, dramatic, talkative, warm-hearted",
+  "expression": "wide, shining eyes and an eager, toothy grin",
+  "face": "a lively adult dragon face with bright parrot-green scales, a red-orange throat and lower jaw, a short hooked snout, a feathery red-orange crest behind short backswept horns, a swept-up blond tuft of hair growing from his crown between the horns, eager gold eyes with slit pupils",
+  "body": "hunk",
+  "bodyText": "fit hunk build with a firm scaled chest, defined abs and strong forearms, glossy parrot-green scales with a red-orange chest and belly, a lively tail with a feathery tip",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short sacking-green poncho ending in ragged points at the waist, patched with cream cloth and stuck all over the shoulders with loose moulted feathers, fully open down both sides so his arms, ribs and flanks are bare, rough clay-and-cream striped trousers rolled to the shin, bare clawed feet",
+  "palette": [
+   [
+    "sacking green",
+    "#6f7f58"
+   ],
+   [
+    "striped clay",
+    "#a8714f"
+   ],
+   [
+    "cream",
+    "#d0c39f"
+   ]
+  ],
+  "kit": "an iron-banded wooden bucket of raw meat",
+  "variant": "meat bucket",
+  "work": "Animal Handling: feeds the strange beasts of the zoo and cleans their pens",
+  "disposition": "Dramatic",
+  "before": "A beast feeder in a travelling monster show",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles close round both wrists, joined by a long dark chain that hangs in a loop before his thighs, and a thick rope is knotted as a belt round his waist.",
+  "jobPiece": "a wooden bucket of meat",
+  "keepsake": "a small painted wooden griffin charm on a cord round his neck"
+ }
+]

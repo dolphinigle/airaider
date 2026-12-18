@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Dragonkin romance storyteller",
+  "archetypeFamily": "onee-san",
+  "twist": "A velvet-voiced dragonkin storyteller who reads old romances aloud until the whole barracks falls quiet.",
+  "personality": "warm, teasing, patient, worldly",
+  "expression": "a soft knowing smile, eyes half lowered",
+  "face": "a mature, beautiful adult face with warm fair skin, full lips and a soft jaw; dark plum hair in loose waves past her shoulders, swept to one side; warm garnet eyes with slit pupils under long lashes; graceful polished crescent horns in dark wine; a few small wine-red scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "warm fair skin, a very full bust, wide hips, soft strong thighs, a few wine-red scales on the shoulders, a long thick wine-red scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder velvet gown with a wide open neckline",
+  "clothes": "a floor-length wine velvet reading gown with a wide open neckline that leaves the collarbones and shoulders bare, long close sleeves, a gathered waist with an antique-rose satin ribbon, and a candle-cream fringed shawl draped around the elbows",
+  "palette": [
+   [
+    "wine",
+    "#6d1f3d"
+   ],
+   [
+    "candle cream",
+    "#f6e7c1"
+   ],
+   [
+    "antique rose",
+    "#c98088"
+   ]
+  ],
+  "kit": "a thick old romance chronicle bound in wine leather with a plain brass clasp and a rose silk page ribbon",
+  "variant": "romance chronicle",
+  "work": "Lore: the library's storyteller, who keeps the old chronicles and reads them aloud to the company"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Dragonkin ruin relic-keeper",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hard-bitten dragonkin who brings relics out of fallen ruins and keeps the museum's most dangerous room.",
+  "personality": "tough, wary, blunt, resourceful",
+  "expression": "a level, guarded look with a faint crooked smirk",
+  "face": "a strong, handsome adult face with sunburnt tan skin, a straight nose, firm cheekbones and a square chin; dusty blonde hair in a rough tail with loose strands at the brow; keen hazel eyes with slit pupils; short thick sandy horns swept back, chipped along the edges; sand-brown scales along the temples",
+  "body": "curvy",
+  "bodyText": "sunburnt tan skin, an hourglass figure, a full bust, a clear waist, round hips, firm working arms with sand-brown scales on the forearms, a thick sand-brown scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced one-piece explorer's hides",
+  "clothes": "a close-fitted one-piece explorer's suit of soft dust-brown hide, laced from the open collar to the waist, sleeves rolled above the elbows, ruin-green hide panels down the sides and over the knees, a thick rope belt with two small pouches, a torch-orange neck cloth, and scuffed knee-high boots",
+  "palette": [
+   [
+    "dust brown",
+    "#a17d55"
+   ],
+   [
+    "ruin green",
+    "#5f7f6a"
+   ],
+   [
+    "torch orange",
+    "#e58a2e"
+   ]
+  ],
+  "kit": "a long-handled iron relic hook and a battered hide-bound catalogue with ink pictures of relics",
+  "variant": "iron relic hook",
+  "work": "Lore: the museum's curator of dangerous relics, who sorts, records and safely stores each find"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Dragonkin epic reciter",
+  "archetypeFamily": "idol / diva",
+  "twist": "A spellbinding dragonkin reciter who knows a hundred epics and makes every hero sound alive.",
+  "personality": "radiant, passionate, confident, expressive",
+  "expression": "a bright, commanding smile with shining eyes",
+  "face": "a striking, fine-boned adult face with olive skin, a high-bridged nose, high cheekbones and a wide expressive mouth; sky-blue hair in long spiralling curls down her back, held off the brow by a thin laurel-green band; luminous hazel eyes with slit pupils; slim ivory horns sweeping upward; tiny azure scales at the temples",
+  "body": "slender",
+  "bodyText": "smooth olive skin, tall and willowy, long legs, a narrow waist, light muscle, graceful bare arms and back with azure scales along the shoulder blades, a long slim azure scaled tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed pleated gown",
+  "clothes": "a sleeveless ankle-length azure gown in fine narrow pleats, fastened at both shoulders with marble-white clasps, the back open to the waist, a belt of green laurel leaves at the natural waist, a marble-white border along the hem, and flat laced sandals",
+  "palette": [
+   [
+    "azure",
+    "#3b8fd0"
+   ],
+   [
+    "marble",
+    "#f2efe9"
+   ],
+   [
+    "laurel",
+    "#6f8f3a"
+   ]
+  ],
+  "kit": "a long epic scroll painted with ink pictures of heroes, wound on a gilded rod",
+  "variant": "gilded epic scroll",
+  "work": "Lore: the library's keeper of epics, who learns, records and recites the old heroic histories"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Dragonkin colour-shelf librarian",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, absent-minded dragonkin librarian who shelves books by colour and finds them by luck.",
+  "personality": "sweet, dreamy, forgetful, cheerful",
+  "expression": "a soft, faraway smile with lips slightly parted",
+  "face": "a soft, pretty adult face with creamy skin, rounded cheekbones, a small straight nose and full pink lips; long fluffy blonde hair to the waist, tied loosely at the back with a sage ribbon; dreamy lavender eyes with slit pupils and pale lashes; smooth small pink horns curving back; a few pale pink scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "creamy skin, a very full bust, wide hips, soft strong thighs, soft arms with a few pale pink scales at the shoulders, a plump dusty-pink scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "librarian's full-skirted long dress",
+  "clothes": "a long dusty-pink wool librarian's dress with a full skirt to the ankle, a high white lace collar, buttoned front and loose cuffed sleeves, a soft sage knitted cardigan-shawl knotted at the front, and chestnut leather ankle boots",
+  "palette": [
+   [
+    "dusty pink",
+    "#e3a3ac"
+   ],
+   [
+    "sage",
+    "#a7b88f"
+   ],
+   [
+    "chestnut",
+    "#7c4b31"
+   ]
+  ],
+  "kit": "a tall stack of cloth-bound books with plain spines in different colours",
+  "variant": "coloured book stack",
+  "work": "Lore: the library's shelving librarian, who sorts, lends and looks after the books"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Dragonkin census scribe",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dutiful dragonkin census scribe who records every soldier correctly and stays late to finish the page.",
+  "personality": "diligent, honest, careful, modest",
+  "expression": "an attentive look with a small polite smile",
+  "face": "a neat, attractive adult face with light brown skin, an oval jaw, level dark brows and a soft broad nose; black hair in a tidy half-up knot, the rest falling straight to the shoulder blades; attentive brown eyes with slit pupils; short neat navy horns, one tied with an ink-violet ribbon; a small row of navy scales at each temple",
+  "body": "curvy",
+  "bodyText": "light brown skin, an hourglass figure, a full bust, a clear waist, round hips, navy scales on the forearms, a smooth navy scaled tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted registrar's jacket and straight skirt",
+  "clothes": "a close-cut navy wool registrar's jacket buttoned from the waist to a short standing collar, crisp white turned-back cuffs, ink-violet piping along the seams, a fitted straight tan wool skirt to mid-calf with a short back pleat, a narrow navy belt, and low buttoned tan shoes",
+  "palette": [
+   [
+    "navy",
+    "#1f3360"
+   ],
+   [
+    "tan",
+    "#c8a577"
+   ],
+   [
+    "ink violet",
+    "#51407c"
+   ]
+  ],
+  "kit": "a broad roll book marked with rows of tally strokes, a grey goose quill and a small brass inkhorn",
+  "variant": "census roll book",
+  "work": "Lore: the archive's scribe, who keeps the company's rolls and copies its records"
+ }
+]

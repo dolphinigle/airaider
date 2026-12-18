@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Dragonkin hot-stone healer",
+  "archetypeFamily": "genki",
+  "twist": "An upbeat dragonkin who treats stiff backs with hot stones and cheers when the joints finally loosen.",
+  "personality": "upbeat, tireless, encouraging, warm-hearted",
+  "expression": "a wide, bright grin with lively eyes",
+  "face": "warm tan skin, an adult heart-shaped face with round cheekbones, a short straight nose and a wide smiling mouth with one small fang; cheerful orange eyes with slit pupils; lime-green hair tied up in a full top knot with loose strands at the neck; short ribbed dark green horns; a few small green scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, warm tan skin, firm arms, small green scales over the shoulders, a thick green scaled tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrap-leotard with stockings",
+  "clothes": "a sleeveless spring-green wrap-leotard of thick woven cotton, crossed over the front and tied at the side, a soft peach half-skirt open at the front, deep violet knitted stockings to mid-thigh and flat peach cloth shoes; arms and upper thighs bare",
+  "palette": [
+   [
+    "spring green",
+    "#7fd07a"
+   ],
+   [
+    "soft peach",
+    "#ffc4a0"
+   ],
+   [
+    "deep violet",
+    "#4f2f86"
+   ]
+  ],
+  "kit": "a lidded wicker basket of smooth heated stones with a folded linen cloth",
+  "variant": "heated stones",
+  "work": "Doctor: loosens stiff backs and sore joints with hot stones in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Dragonkin bathhouse beauty doctor",
+  "archetypeFamily": "brat",
+  "twist": "A vain dragonkin bathhouse beauty doctor who cures bad skin and takes all the credit for pretty faces.",
+  "personality": "vain, smug, sharp-tongued, skilled",
+  "expression": "a smug half-smile with one raised eyebrow",
+  "face": "flawless fair skin, an adult oval face with high cheekbones, a slim upturned nose, full deep-rose lips and long lashes; pink eyes with slit pupils; glossy lavender hair in a high tail that falls in thick curls; smooth polished pearl-white horns curving back; a neat line of tiny lilac scales at each temple",
+  "body": "curvy",
+  "bodyText": "a sleek hourglass figure with a full bust, a narrow waist and round hips, smooth fair skin, shapely legs, a scatter of pearly lilac scales on the shoulders, a glossy lilac scaled tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered short dress",
+  "clothes": "a lilac bath-silk dress over an opaque cream lining, one shoulder bare, the other held by a cream pearl clasp, a wide deep-rose sash at the waist, a short gathered hem above the knee and heeled cream slippers; one shoulder, both arms and the legs bare",
+  "palette": [
+   [
+    "lilac",
+    "#c7a8e8"
+   ],
+   [
+    "cream pearl",
+    "#f8f1e6"
+   ],
+   [
+    "deep rose",
+    "#c2325f"
+   ]
+  ],
+  "kit": "small porcelain jars of skin cream and a silver-backed hand mirror",
+  "variant": "skin creams",
+  "work": "Doctor: treats rashes, burns and bad skin with creams and masks in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Dragonkin sleep healer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy dragonkin sleep healer whose slow voice sends restless patients off before she finishes yawning.",
+  "personality": "drowsy, gentle, unhurried, soothing",
+  "expression": "a sleepy, soft smile under heavy eyelids",
+  "face": "soft brown skin, a mature adult face with full cheeks, a broad soft nose and full lips; half-closed silver eyes with slit pupils; very long dark blue hair, half pinned up and half fallen loose in heavy waves; thick slate-blue horns that droop and curl beside the ears; pale blue scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft figure with a very full bust, wide hips and soft strong thighs, soft brown skin, pale blue scales along the forearms, a long heavy moon-blue scaled tail",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose robe",
+  "clothes": "a billowing moon-blue night robe of heavy brushed cotton, ankle length, with very wide sleeves and a loose sleepy-plum cord at the waist, a thick quilted cloud-white shoulder wrap and sleepy-plum felt slippers; only the face, throat and hands show",
+  "palette": [
+   [
+    "moon blue",
+    "#93a8d8"
+   ],
+   [
+    "cloud",
+    "#eeeef3"
+   ],
+   [
+    "sleepy plum",
+    "#594068"
+   ]
+  ],
+  "kit": "a round clay pot of poppy tea and a small soft-toned silver bell",
+  "variant": "poppy tea",
+  "work": "Doctor: settles sleepless and hurting patients for the night in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Dragonkin ward sister",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A tireless dragonkin ward sister who boils every bandage and checks each bed twice a night.",
+  "personality": "diligent, careful, kind, tireless",
+  "expression": "an attentive look with a small, reassuring smile",
+  "face": "fair skin with freckles across the nose and cheeks, a slim adult face with a pointed chin, a narrow straight nose and fine ginger eyebrows; clear green eyes with slit pupils; ginger hair pinned in a tidy roll at the nape; slim tan horns rising through slots in a folded white cap; a few pale grey scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair freckled shoulders and arms, small grey scales on the forearms, a slim grey scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "healer's dress",
+  "clothes": "a long ward dress in grey and white stripes with a small white collar and sleeves buttoned back to the elbow, a starched white bib apron with deep pockets, a folded white cap, an iodine-amber belt and amber-brown laced boots; forearms bare",
+  "palette": [
+   [
+    "ward grey",
+    "#a6adb5"
+   ],
+   [
+    "starch white",
+    "#fafaf6"
+   ],
+   [
+    "iodine amber",
+    "#b9702c"
+   ]
+  ],
+  "kit": "a wooden tray of rolled clean bandages, linen pads and a small amber bottle of iodine",
+  "variant": "bandage tray",
+  "work": "Doctor: boils the linen, changes dressings and keeps the night rounds in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Dragonkin plague physician",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard dragonkin plague physician who closes whole districts if that is what saves the city.",
+  "personality": "hard, decisive, clear-headed, unsentimental",
+  "expression": "a cold, level stare with a closed mouth",
+  "face": "olive skin, a lean adult face with a strong jaw, sharp cheekbones, a high-bridged nose and straight dark brows; cold hazel eyes with slit pupils; black hair slicked back into a short tail; hard straight black horns angled back from the brow; dark plum scales at the temples and along the edge of the jaw",
+  "body": "athletic",
+  "bodyText": "a toned, sporty build with firm shoulders, a flat hard stomach and strong thighs, olive skin, dark plum scales over the shoulders and forearms, a muscular dark plum scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted physician's coat",
+  "clothes": "a waxed dark-plum physician's coat cut close and moulded at the waist, with a high collar, a slanted row of pewter buttons and acid-green piping, split at the front below the belt over tight pewter-blue trousers, with long dark-plum hide gloves and tall black boots; only the face shows",
+  "palette": [
+   [
+    "waxed plum",
+    "#3f2140"
+   ],
+   [
+    "acid green",
+    "#b6cc45"
+   ],
+   [
+    "pewter blue",
+    "#7f93a8"
+   ]
+  ],
+  "kit": "a pierced pewter fumigating censer on a short chain, giving off pale green herb smoke, and long steel forceps",
+  "variant": "fumigating censer",
+  "work": "Doctor: runs the infirmary's fever ward, smokes out sickness and decides who is kept apart"
+ }
+]

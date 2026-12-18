@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Dragonkin siege-trooper thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome dragonkin siege trooper who knits soft mittens and growls at anyone who admires them.",
+  "personality": "gruff, intimidating, proud, secretly tender",
+  "expression": "a low-browed, threatening glower with one fang showing",
+  "face": "matt midnight-blue scales, a paler grey jaw and throat, a long heavy snout, a crested brow, huge swept-back horns set with short spikes, narrow burning red eyes, no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "towering bara scaled build, massive shoulders and arms, a broad grey scaled chest and sculpted abs, midnight-blue scales over the back and limbs, a thick spined tail",
+  "mark": "",
+  "heightCm": 198,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an unhemmed brick-red wool wrap round the shoulders, ragged at the edges and ending above the ribs, the chest and abs bare, tight soot-grey wool trousers with oatmeal yarn darns at the knees, a flat cloth waistband with nothing hanging from it, bare clawed feet",
+  "palette": [
+   [
+    "brick",
+    "#8f4f3e"
+   ],
+   [
+    "soot grey",
+    "#4f4b49"
+   ],
+   [
+    "oatmeal",
+    "#c3b391"
+   ]
+  ],
+  "kit": "a pair of thick wooden knitting needles with a half-finished oatmeal wool mitten on them",
+  "variant": "knitting needles",
+  "work": "Tailoring: knits mittens, socks and warm caps for the weaving house",
+  "disposition": "Menacing",
+  "before": "A siege trooper who knitted for his whole company",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted collar of rough dark iron, its front smooth and plain all the way round, with a short chain from each side holding his two iron wrist cuffs up close to it, the chains taut across his bare chest.",
+  "jobPiece": "wooden knitting needles with a half-finished mitten",
+  "keepsake": "",
+  "lowerGarment": "tight soot-grey wool trousers with oatmeal yarn darns at the knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Dragonkin tapestry-designer thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A delicate dragonkin tapestry designer who lives for colour and suffers nobly over coarse grey wool.",
+  "personality": "refined, theatrical, sensitive, devoted to beauty",
+  "expression": "a wounded, elegant look with half-lowered eyes and parted lips",
+  "face": "glossy rose-gold scales, an ivory muzzle underside and throat, a slim tapered snout, fine high cheek ridges, thin spiralling horns, long-lashed lilac eyes, long wavy wine-red hair growing out of his crown between the horns and falling over one shoulder",
+  "body": "slender",
+  "bodyText": "tall, slender scaled build, long neck, narrow waist, light graceful muscle, rose-gold scales with a smooth ivory belly, a long thin tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless wrap gown with side slits",
+  "clothes": "a faded apricot silk wrap gown with a high crossed front and a fully bare back, side slits to mid-thigh over slim dusty-teal hose, wide cuffs with torn old-gold embroidery, the hem snagged and thin, flat worn silk shoes",
+  "palette": [
+   [
+    "faded apricot",
+    "#d39c74"
+   ],
+   [
+    "dusty teal",
+    "#5f8582"
+   ],
+   [
+    "old gold",
+    "#b0924f"
+   ]
+  ],
+  "kit": "a round wooden embroidery frame holding a flower picture half stitched on coarse grey wool",
+  "variant": "embroidery frame",
+  "work": "Tailoring: designs patterns and embroiders cloth for the weaving house",
+  "disposition": "Dramatic",
+  "before": "A tapestry designer for a great silk house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Slim dark iron manacles, one on each wrist over the torn cuffs, joined by a light chain that hangs in a loose curve.",
+  "jobPiece": "a round wooden embroidery frame",
+  "keepsake": "a small spool of peacock-blue silk thread tucked into the wrap of his gown"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Dragonkin felt-maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid dragonkin felt maker who flinches at shouting but always finishes his share of the work.",
+  "personality": "timid, dutiful, kind, braver than he thinks",
+  "expression": "a worried, wide-eyed look with a small uncertain smile",
+  "face": "soft matt sage-green scales, an oat-coloured muzzle and throat, a short blunt snout, full cheeks, a broad adult jaw, small blunt horns, low-drooping ear frills, wide amber eyes under raised brows, no head hair: smooth scales over his crown",
+  "body": "bear",
+  "bodyText": "big, broad bear scaled build, thick arms, heavy chest, a soft round oat-coloured belly, sage-green scales over the back, a short stout tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a lumpy grey-green felt tunic to mid-thigh with drooping shoulders and long uneven sleeves, felt-cream patches at the elbows and hem, thick loose peat-brown trousers, round-toed cream felt slippers worn thin at the toes",
+  "palette": [
+   [
+    "grey-green",
+    "#7b8471"
+   ],
+   [
+    "felt cream",
+    "#cbc0a5"
+   ],
+   [
+    "peat",
+    "#564639"
+   ]
+  ],
+  "kit": "a thick roll of cream wool felt under one arm",
+  "variant": "roll of felt",
+  "work": "Tailoring: presses and cuts felt for boots, hats and blankets",
+  "disposition": "Fearful",
+  "before": "A village felt maker who made winter boots",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide collar of rough brown hide, tied closed at the side of his neck with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a thick roll of cream felt",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Dragonkin linen-keeper thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "An obedient dragonkin linen servant, trained long ago, who folds and mends with the same soft smile.",
+  "personality": "obedient, placid, precise, gentle",
+  "expression": "a soft, unchanging smile with a distant, empty gaze",
+  "face": "smooth porcelain-white scales, a pearl-grey throat, a straight, finely cut snout, a strong even jaw, polished symmetrical horns curving back, pale blank blue eyes, no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned hunk scaled build, broad shoulders, firm chest, trim waist, porcelain-white scales with a pearl-grey belly, a long smooth tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted linen keeper's jacket",
+  "clothes": "a faded pale-grey linen keeper's jacket buttoned to the throat and close over the chest and waist, a straight row of cloth-covered buttons, darned elbows and thin faded-cornflower piping, slim washed-white trousers, flat grey cloth shoes",
+  "palette": [
+   [
+    "pale grey",
+    "#b9bab6"
+   ],
+   [
+    "washed white",
+    "#dcd7c8"
+   ],
+   [
+    "faded cornflower",
+    "#7f93b0"
+   ]
+  ],
+  "kit": "a neatly folded stack of washed-white linen sheets on one arm",
+  "variant": "folded sheets",
+  "work": "Tailoring: washes, mends and folds the linen in the laundry",
+  "disposition": "Brainwashed",
+  "before": "A linen keeper in a strict noble house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a folded stack of linen sheets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Dragonkin hammock-weaver thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming dragonkin hammock weaver who hums old travelling songs and longs for the open coast.",
+  "personality": "easygoing, wistful, warm, restless",
+  "expression": "a faraway, wistful half-smile",
+  "face": "bright lagoon-teal scales, a sand-coloured muzzle underside and throat, a broad friendly snout, rough pale horns curved and grained like driftwood, sea-green eyes, a loose shaggy mop of sun-streaked brown hair growing out of his crown and falling round the horns",
+  "body": "bara",
+  "bodyText": "big bara scaled build, wide shoulders, powerful arms, a full sand-coloured scaled chest and sculpted abs, lagoon-teal scales over the back and limbs, strong bare calves, a thick finned tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with rolled breeches",
+  "clothes": "a frayed faded-coral neck scarf with a short fringe, the chest, abs and arms bare, fitted sea-bleached turquoise cotton breeches rolled above the knee, salt-stained and patched at one thigh, a flat rope-tan cord belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "bleached turquoise",
+    "#74a7a3"
+   ],
+   [
+    "rope tan",
+    "#bda57a"
+   ],
+   [
+    "faded coral",
+    "#c27a66"
+   ]
+  ],
+  "kit": "a long wooden weaving shuttle wound with tan cord",
+  "variant": "weaving shuttle",
+  "work": "Tailoring: weaves hammocks, nets and heavy cloth at the loom",
+  "disposition": "Longing",
+  "before": "A wandering hammock weaver who sold along the coast",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope tied round each wrist with a long slack length between them, and a rawhide collar sitting above his scarf, its front smooth and plain all the way round.",
+  "jobPiece": "a long wooden weaving shuttle",
+  "keepsake": "a small pierced seashell on a string round his neck",
+  "lowerGarment": "fitted sea-bleached turquoise cotton breeches rolled above the knee"
+ }
+]

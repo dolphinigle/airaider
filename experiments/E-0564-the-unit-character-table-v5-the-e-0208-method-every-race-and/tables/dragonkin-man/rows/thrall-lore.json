@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Dragonkin fossil-digger thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A hearty dragonkin fossil digger who talks of nothing but old bones and shows them to everyone.",
+  "personality": "hearty, brilliant, single-minded, generous, talkative",
+  "expression": "wide eager grin, eyes bright and fixed",
+  "face": "a broad, rugged adult dragon face with matt fossil-beige scales, a paler ochre jaw and throat, a heavy brow ridge, a blunt strong snout, thick ridged horns curled in spirals beside the head, warm brown eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered muscular scaled build, strong digger's forearms, fossil-beige scales with an ochre chest and belly, a thick beige tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose work-brown sackcloth gown to the shins, dusted with pale plaster, two big stuffed pockets patched in faded ink blue, wide sleeves tied up at the elbows with string so the thick forearms show, bare clawed feet",
+  "palette": [
+   [
+    "plaster",
+    "#c9c1ae"
+   ],
+   [
+    "work brown",
+    "#75604b"
+   ],
+   [
+    "ink blue",
+    "#46536d"
+   ]
+  ],
+  "kit": "a shallow wooden tray of fossil bones",
+  "variant": "fossil tray",
+  "work": "Lore: curator, sorting and mounting old bones for the museum",
+  "disposition": "Obsessive",
+  "before": "A fossil digger who supplied scholars with ancient bones",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A single rough dark iron cuff sits round his left ankle, with no chain.",
+  "jobPiece": "a shallow wooden tray of fossil bones",
+  "keepsake": "a small grey stone ammonite on a thong round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Dragonkin family-archivist thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful dragonkin family archivist who guards his master's papers and obeys without one question.",
+  "personality": "faithful, discreet, orderly, unquestioning",
+  "expression": "steady, attentive look with a small proud smile",
+  "face": "a handsome, square-jawed adult dragon face with satin olive-gold scales, a cream muzzle underside and throat, a straight snout, a row of small neat spines along the jaw, modest smooth dark horns swept back, loyal dark-amber eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive sculpted scaled build, huge shoulders and chest, hard defined abs, olive-gold scales with a cream chest and belly, a heavy olive tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's coat",
+  "clothes": "a long faded-olive livery coat to the knee, straight cut and buttoned to the chest with polished brass buttons, neatly darned cuffs and worn elbows, a yellowed white neckcloth folded at the throat, straight faded-olive trousers, scuffed flat shoes",
+  "palette": [
+   [
+    "faded olive",
+    "#74754f"
+   ],
+   [
+    "yellowed white",
+    "#d1c6a3"
+   ],
+   [
+    "button brass",
+    "#a98c4b"
+   ]
+  ],
+  "kit": "a locked wooden document box with plain brass corners",
+  "variant": "document box",
+  "work": "Lore: archive keeper, filing and guarding the household's papers",
+  "disposition": "Blind loyalty",
+  "before": "An archivist who kept one noble family's papers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a locked wooden document box with plain brass corners",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Dragonkin treasure-map seller thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A crafty dragonkin treasure-map seller who reads every old book for a way out.",
+  "personality": "crafty, quick-witted, charming, restless",
+  "expression": "sly half-smile, one brow raised",
+  "face": "a sharp, foxy adult dragon face with glossy autumn-orange scales crossed by dark brown bands, a cream chin and throat, a long narrow snout, one fang showing, crooked mismatched horns with one curving up and one bent sideways, clever yellow eyes with slit pupils; no head hair: banded scales over his crown between the horns",
+  "body": "lean",
+  "bodyText": "lean, wiry scaled build, narrow waist, tight light muscle, autumn-orange scales with dark bands over the shoulders and arms, a cream chest and belly, a long slim banded tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a crooked rust-red linen shirt hanging unlaced to the waist, slipping off one shoulder to show his scaled chest, frayed hem and torn sleeves, slim dusk-blue trousers with parchment-coloured patches at knee and thigh, bare clawed feet",
+  "palette": [
+   [
+    "rust red",
+    "#9a553f"
+   ],
+   [
+    "parchment",
+    "#cfbe94"
+   ],
+   [
+    "dusk blue",
+    "#56637b"
+   ]
+  ],
+  "kit": "an old rolled map, its blank side out",
+  "variant": "rolled map",
+  "work": "Lore: scribe, copying old maps and route drawings for the library",
+  "disposition": "Schemer",
+  "before": "A treasure-map seller who drew many himself",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy wooden stock locks both wrists side by side in front of him, and a thin hammered dark iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "an old rolled map, its blank side out",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Dragonkin court-poet thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain dragonkin court poet who copies books beautifully and considers his own verses the finest.",
+  "personality": "vain, eloquent, elegant, proud, sensitive",
+  "expression": "lifted chin, smug and heavy-lidded smile",
+  "face": "a beautiful, fine-cut adult dragon face with iridescent sapphire scales that shift to violet, a pearl-white throat, a slender elegant snout, high cheek ridges, gracefully coiled dark-blue horns, long-lashed pink eyes; long glossy black hair growing from his crown between the horns, tied in a half-tail, the rest falling down his back",
+  "body": "hunk",
+  "bodyText": "tall, well-proportioned muscular scaled build, broad smooth chest and trim waist, iridescent sapphire scales with a pearl-white chest and belly, a long sleek sapphire tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a long faded peacock-blue silk dressing robe, its wide collar open over his bare scaled chest down to a knotted champagne sash, threadbare hem, loose cuffs spotted with dark ink, close-fitting champagne hose, worn silk slippers",
+  "palette": [
+   [
+    "faded peacock",
+    "#3f7a86"
+   ],
+   [
+    "champagne",
+    "#d8c499"
+   ],
+   [
+    "ink",
+    "#373a48"
+   ]
+  ],
+  "kit": "a long white quill and a blank sheet of vellum",
+  "variant": "quill and vellum",
+  "work": "Lore: scribe, copying and decorating fine books for the library",
+  "disposition": "Captured noble",
+  "before": "A nobleman and celebrated poet at a royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Slim dark iron manacles joined by a light chain hold his wrists, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long white quill and a blank sheet of vellum",
+  "keepsake": "a single pearl ear drop"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Dragonkin tavern-keeper thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned dragonkin tavern keeper who poured ale through three wars and patiently teaches new servers.",
+  "personality": "patient, seasoned, dependable, dry-humoured",
+  "expression": "calm, knowing half-smile",
+  "face": "a ruggedly handsome mature dragon face with weathered bronze scales silvering along the edges, a grey chin and throat, a broad blunt snout, laugh lines at the eyes, a short silver fringe of spines along the jaw, long ridged horns worn smooth at the tips, wise honey eyes; no head hair: silvered scales over his crown between the horns",
+  "body": "mature",
+  "bodyText": "solid, well-kept older muscular scaled build, thick chest and strong forearms, sturdy waist, bronze scales with silvered edges and a grey chest and belly, a heavy bronze tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a faded forest-brown barkeep's waistcoat buttoned tight over a broad chest, a washed-linen shirt with sleeves rolled above the elbow and straining over thick arms, a short ale-gold waist apron with old stains, worn close-cut forest-brown trousers, scuffed boots",
+  "palette": [
+   [
+    "forest brown",
+    "#5f4c38"
+   ],
+   [
+    "ale gold",
+    "#b98e43"
+   ],
+   [
+    "washed linen",
+    "#d0c5a8"
+   ]
+  ],
+  "kit": "three pewter tankards held by their handles",
+  "variant": "pewter tankards",
+  "work": "Lore: barkeep, pouring ale and teaching new servers at the tavern",
+  "disposition": "Enduring",
+  "before": "A tavern keeper who stayed open through three wars",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough cord is knotted round his right wrist.",
+  "jobPiece": "three pewter tankards held by their handles",
+  "keepsake": "an old pewter corkscrew on a thong round his neck"
+ }
+]

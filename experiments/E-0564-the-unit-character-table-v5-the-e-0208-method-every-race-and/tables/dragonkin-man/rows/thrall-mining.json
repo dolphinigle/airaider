@@ -1,0 +1,230 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Dragonkin lead-miner thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, watchful dragonkin lead miner who always goes first into each new tunnel.",
+  "personality": "silent, watchful, brave, steady",
+  "expression": "a calm, level gaze with a firmly closed mouth",
+  "face": "a handsome adult dragon face with burnished copper scales, a soft gold throat, a heavy square jaw, a row of short spines along each brow, thick horns curving forward, no head hair: smooth copper scales over his crown, deep-set dark green eyes",
+  "body": "hunk",
+  "bodyText": "a tall, muscular scaled build with broad shoulders, defined arms and a trim waist, burnished copper scales all over, a soft gold scaled chest and belly, a strong copper tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "fitted rag tunic",
+  "clothes": "a sleeveless verdigris-grey linen tunic stained with copper dust, laced down the back so it sits snug over his chest and waist, close earth-brown trousers with frayed knees, copper-brown cloth wraps round the shins, bare arms and bare clawed feet",
+  "palette": [
+   [
+    "verdigris grey",
+    "#74887b"
+   ],
+   [
+    "earth brown",
+    "#5f4938"
+   ],
+   [
+    "copper dust",
+    "#a36a48"
+   ]
+  ],
+  "kit": "a long-handled iron miner's pick with a worn ash-wood haft",
+  "variant": "miner's pick",
+  "work": "Mining: opens new tunnels and cuts ore in the mine",
+  "disposition": "Enduring",
+  "before": "A lead miner who opened new tunnels for his village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat band of rough dark iron sits round his neck, its front smooth and plain all the way round, and an iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a miner's pick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Dragonkin mine-engineer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter dragonkin mine engineer who insults every overseer and props the roof for his weakest workmates.",
+  "personality": "bitter, sharp-tongued, clever, secretly caring",
+  "expression": "a sour half-sneer under lowered brows",
+  "face": "a rugged adult dragon face with gunpowder-grey scales, a rust-coloured chin and throat, a short blunt snout, heavy brow ridges, short thick horns, no head hair: smooth grey scales over his crown, narrow sour yellow-green eyes",
+  "body": "musclegut",
+  "bodyText": "a massive scaled build with big muscles and a big round belly, thick arms and a wide back, gunpowder-grey scales all over, a rust-coloured scaled chest and belly, a thick grey tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strained work undershirt with braces",
+  "clothes": "a faded-mustard wool undershirt stretched tight over his chest and round belly, darned at the seams, its sleeves pushed above the elbows, sagging rust-brown cloth braces, tight coal-black wool trousers with patched knees, scuffed rust-brown hide work boots",
+  "lowerGarment": "tight coal-black wool trousers with patched knees",
+  "palette": [
+   [
+    "faded mustard",
+    "#b0903f"
+   ],
+   [
+    "coal",
+    "#3f3c3b"
+   ],
+   [
+    "rust",
+    "#8a5238"
+   ]
+  ],
+  "kit": "a short, stout timber pit prop with rough-sawn ends",
+  "variant": "timber prop",
+  "work": "Mining: sets the roof props and keeps the coal tunnels safe to dig",
+  "disposition": "Resigned",
+  "before": "An engineer who kept a silver mine standing",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain collar of rough dark iron sits snug round his thick neck, with one small iron ring at the front.",
+  "jobPiece": "a timber pit prop",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Dragonkin claim-robber thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful dragonkin claim robber who welcomes the hardest seams and feels lighter after every shift.",
+  "personality": "remorseful, humble, hardy, hard-working",
+  "expression": "sorrowful eyes with a small, relieved smile",
+  "face": "a handsome, solemn adult dragon face with dusky violet scales, an ash-grey chin and throat, a long narrow snout, high smooth cheekbones, long horns bent low along the neck, no head hair: smooth violet scales over his crown, sorrowful silver eyes",
+  "body": "bara",
+  "bodyText": "a huge, heavily muscled scaled build with a deep chest, sculpted abs and powerful forearms, dusky violet scales all over, an ash-grey scaled chest and belly, a long violet tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "long cowled sack shirt",
+  "clothes": "a coarse chalk-grey sackcloth shirt hanging to the knees, with a deep cowl folded down over the shoulders, loose sleeves frayed at the elbows, a knotted dull-violet cord round the waist, loose dirt-brown trousers and bare clawed feet",
+  "palette": [
+   [
+    "chalk grey",
+    "#a7a296"
+   ],
+   [
+    "dirt brown",
+    "#65503f"
+   ],
+   [
+    "dull violet",
+    "#655a6c"
+   ]
+  ],
+  "kit": "a heavy iron sledgehammer with a long worn wooden haft",
+  "variant": "sledgehammer",
+  "work": "Mining: breaks the hardest stone seams in the quarry",
+  "disposition": "Masochistic",
+  "before": "A claim robber who stole other miners' ore",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist is joined to the other by a chain, old welts showing beside the cuffs, and a thin hammered iron collar above the cowl has a short chain hanging loose from its front.",
+  "jobPiece": "a sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Dragonkin cave-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage dragonkin cave raider who tears down rock like an enemy wall and attacks his overseers.",
+  "personality": "savage, fearless, proud, hot-tempered",
+  "expression": "a fierce glare and a bare-fanged snarl",
+  "face": "a fierce, striking adult dragon face with slate-black scales crossed by pale cave stripes, a white chin and throat, a broad snout with long fangs, a crown of many spiked horns, a wild white mane growing from his crown between the horns and down his neck, milky gold eyes",
+  "body": "bara",
+  "bodyText": "a towering, hugely muscled scaled build with a massive chest, sculpted abs and thick thighs, slate-black scales with pale stripes on the arms and back, a white scaled chest and belly, a wide ragged healed scar from the left shoulder to the right ribs, a spined black tail",
+  "mark": "body scar: a wide ragged scar from the left shoulder to the right ribs",
+  "heightCm": 198,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "hide breechclout",
+  "clothes": "a snug bat-grey hide breechclout tied at both hips with pale gut cord, dusty mud-brown fur anklets, his chest, belly and thighs bare, bare clawed feet",
+  "lowerGarment": "a snug bat-grey hide breechclout tied at both hips with pale gut cord",
+  "palette": [
+   [
+    "bat grey",
+    "#6a6460"
+   ],
+   [
+    "gut cord",
+    "#b59d78"
+   ],
+   [
+    "dried mud",
+    "#6b4c36"
+   ]
+  ],
+  "kit": "a short-handled iron rock hammer and a thick iron splitting wedge",
+  "variant": "rock hammer and wedge",
+  "work": "Mining: splits great blocks of stone off the rock face",
+  "disposition": "Violent",
+  "before": "A cave raider who plundered mountain mines",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rope is wound in spaced coils round his bare chest, the muscle swelling and the scar showing between them, more rope binds his wrists a forearm apart, and a rough hide muzzle hangs unfastened at his neck, leaving his face clear.",
+  "jobPiece": "a rock hammer and iron wedge",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Dragonkin jade-miner thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A sleepy, easygoing dragonkin jade miner who digs at his own pace and enjoys the cool dark.",
+  "personality": "sleepy, easygoing, good-natured, unhurried",
+  "expression": "half-shut eyes and a slow, drowsy smile",
+  "face": "a friendly adult dragon face with glossy jade-green scales, a milky chin and throat, a broad rounded snout, full cheeks, small soft frills behind the jaw, horns curling lazily downward, no head hair: smooth jade scales over his crown, half-shut honey-coloured eyes",
+  "body": "bear",
+  "bodyText": "a broad, heavy scaled build with strong round shoulders, thick arms and a solid soft belly, glossy jade-green scales all over, a milky scaled chest and belly, a fat green tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-strapped singlet, half the chest bare",
+  "clothes": "a stretched-out faded-jade canvas singlet with its right strap gone, held by one wide strap on the left shoulder and slanting down under the right arm so that half his chest is bare, a large clay-brown patch over the belly, the hem tucked in at the waist, snug stone-grey wool trousers worn pale at the knees, flat clay-brown hide shoes",
+  "lowerGarment": "snug stone-grey wool trousers worn pale at the knees",
+  "palette": [
+   [
+    "faded jade",
+    "#7c9c83"
+   ],
+   [
+    "stone grey",
+    "#88857d"
+   ],
+   [
+    "clay",
+    "#a07a5b"
+   ]
+  ],
+  "kit": "a short iron shovel with a rounded blade and a plain wooden grip",
+  "variant": "short shovel",
+  "work": "Mining: digs raw jade and gems out of the soft clay seams",
+  "disposition": "Unruffled",
+  "before": "A jade miner in a quiet hill town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short shovel",
+  "keepsake": ""
+ }
+]

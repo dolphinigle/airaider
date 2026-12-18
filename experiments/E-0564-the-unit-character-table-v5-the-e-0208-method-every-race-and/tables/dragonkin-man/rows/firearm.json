@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Dragonkin lost-regiment musketeer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet dragonkin musketeer who lost his regiment at a river crossing and still counts each shot.",
+  "personality": "quiet, careful, loyal, melancholy, kind",
+  "expression": "a faraway, gentle look, mouth closed",
+  "face": "a handsome adult dragon face with matt lead-grey scales, a paler grey jaw and throat, a long straight snout, strong brow ridges, distant green eyes with slit pupils; slim swept-back dark horns wrapped in faded green ribbon; short dark cropped hair growing out of his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered muscular build with a trim waist, matt lead-grey scales all over, smooth pale grey scaled chest and belly, long heavy grey tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long greatcoat",
+  "clothes": "a long loose rain-grey wool greatcoat with a short shoulder cape and deep turned-back cuffs, buttoned to the waist and falling to the calves, a faded green wool scarf wound twice round the neck, plain grey trousers, worn tan leather boots and a worn tan cartridge pouch on a shoulder strap; only his head, hands and tail show",
+  "palette": [
+   [
+    "greatcoat grey",
+    "#6b7177"
+   ],
+   [
+    "scarf green",
+    "#6d9b7b"
+   ],
+   [
+    "worn tan",
+    "#a67f5b"
+   ]
+  ],
+  "kit": "an old long flintlock musket with a worn walnut stock and a faded green ribbon tied below the muzzle, a tan leather cartridge pouch",
+  "variant": "old long musket",
+  "work": "doctor: changes dressings and sets splints in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Dragonkin wall-gun artilleryman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin gunner who steadies his wall gun and never flinches at the roar.",
+  "personality": "silent, steady, disciplined, dependable",
+  "expression": "level and unshaken, jaw set",
+  "face": "a rugged, square adult dragon face with matt sienna scales, a cream lower jaw and throat, a short blunt snout, a heavy chin, thick flat brow plates, steady grey eyes; short thick dark-brown horns; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders, thick arms, heavy pecs and sculpted abs, matt sienna scales all over, broad cream scaled chest and belly, thick blunt tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted artillery coat",
+  "clothes": "a burnt-sienna wool artillery coat with a high stiff collar, buttoned straight up the front with two rows of steel buttons and tight across his huge chest and arms, short square coat-tails, a dark leather bandolier of powder flasks across the chest, fitted cream-white breeches, tall black boots and thick black gunner's gauntlets",
+  "palette": [
+   [
+    "burnt sienna",
+    "#a3491f"
+   ],
+   [
+    "button steel",
+    "#a6afb5"
+   ],
+   [
+    "breech cream",
+    "#f3ecda"
+   ]
+  ],
+  "kit": "a heavy flintlock wall gun with a thick steel barrel, a shoulder-high forked iron rest, a dark bandolier of powder flasks",
+  "variant": "heavy wall gun",
+  "work": "leadership: trains new gun crews as their drill instructor"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Dragonkin volley-pistol gunsmith",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant dragonkin gunsmith who builds seven-barrelled pistols and cheerfully explains the last explosion.",
+  "personality": "brilliant, cheerful, curious, talkative, fearless",
+  "expression": "a wide, excited grin, eyes bright",
+  "face": "a lively, broad adult dragon face with glossy olive-gold scales, a cream muzzle and chin smudged with soot, full cheeks, a short rounded snout, small fin-like ears, bright curious orange eyes; short upright horns singed black at the tips; no head hair: smooth glossy scales over his crown; round brass-rimmed goggles pushed up on his forehead",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick strong forearms, glossy olive-gold scales all over, cream scaled chest and belly smudged with soot, short stout tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "strained vest and shirt",
+  "clothes": "a tight oil-teal leather work vest buttoned over his big round belly, an apple-green linen shirt with the sleeves rolled above thick scaled forearms, a wide orange leather powder belt hung at the hips with small flasks and gun tools, snug dark teal trousers and scuffed brown ankle boots",
+  "palette": [
+   [
+    "oil teal",
+    "#146a7a"
+   ],
+   [
+    "shirt apple-green",
+    "#a6d66a"
+   ],
+   [
+    "spark orange",
+    "#f58220"
+   ]
+  ],
+  "kit": "a stout flintlock pistol with a cluster of seven short brass barrels, a small powder flask, a brass-handled turnscrew",
+  "variant": "seven-barrelled pistol",
+  "work": "alchemy: boils lamp oil and soap in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Dragonkin blunderbuss highwayman",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering dragonkin highwayman who fights with a sawn-off blunderbuss and robs only the rich.",
+  "personality": "cocky, charming, daring, generous, flirtatious",
+  "expression": "a lazy, teasing smirk that shows one gold fang",
+  "face": "a sleek, roguish adult dragon face with glossy dark crimson scales, a buff chin and throat, a lean pointed snout, sharp cheek ridges, teasing half-lidded amber eyes, one gold upper fang; sharp black horns swept back; long bright red hair growing from his crown between the horns, tied back in a low tail with a few loose strands over his brow",
+  "body": "hunk",
+  "bodyText": "athletic, muscular build with a broad chest, defined abs and a narrow waist, glossy dark crimson scales all over, smooth buff scaled chest and belly, long whip-like tail",
+  "mark": "fang or ear: one gold upper fang",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, highwayman's coat",
+  "clothes": "a long highway-green riding coat with wide lapels and turned-back cuffs, worn wide open over his bare scaled chest and abs, a tangerine silk sash knotted at the back and trailing behind him, tight dove-lilac wool breeches, a plain black belt with nothing hanging from it, black gloves and tall black riding boots with folded tops",
+  "palette": [
+   [
+    "highway green",
+    "#1f5a3a"
+   ],
+   [
+    "sash tangerine",
+    "#f08a3c"
+   ],
+   [
+    "dove lilac",
+    "#b9a9cc"
+   ]
+  ],
+  "kit": "a short sawn-off flintlock blunderbuss with a flared brass muzzle and a carved dark grip",
+  "variant": "sawn-off blunderbuss",
+  "work": "roguery: charms noble guests as a courtier in the Salon",
+  "lowerGarment": "tight dove-lilac wool breeches"
+ }
+]

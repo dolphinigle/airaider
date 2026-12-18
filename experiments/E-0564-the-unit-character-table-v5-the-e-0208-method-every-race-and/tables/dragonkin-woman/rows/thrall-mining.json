@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Dragonkin sulphur-digger thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, composed dragonkin sulphur digger who jokes the new miners through their first dark shift.",
+  "personality": "warm, composed, teasing, dependable",
+  "expression": "an easy, knowing smile with relaxed eyes",
+  "face": "a mature adult woman's face with rich brown skin, a soft oval jaw, full lips and high rounded cheeks; smiling copper eyes with slit pupils under gently arched brows; auburn hair in a thick loose side braid with strands slipping free at the temples; heavy ridged golden horns curving back from the brow; a few small golden scales at the temples",
+  "body": "voluptuous",
+  "bodyText": "rich brown skin, a very full bust, a soft waist, wide hips and soft strong thighs, a smooth strong back, a scatter of golden scales over the shoulders, a thick mustard-yellow scaled tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-back gown with a side-opening skirt",
+  "clothes": "a faded sulphur-yellow linen work gown, worn soft and patched at the waist, with a low scooped front, wide shoulder straps and a fully bare back, its long skirt buttoned aside at one hip over close pit-grey leggings, with scuffed dull-brown hide ankle boots",
+  "palette": [
+   [
+    "faded sulphur",
+    "#c6ad5c"
+   ],
+   [
+    "pit grey",
+    "#6d6a66"
+   ],
+   [
+    "dull brown",
+    "#7d5e48"
+   ]
+  ],
+  "kit": "a sturdy woven ore-carrying basket with rope handles, half full of yellow sulphur lumps",
+  "variant": "ore-carrying basket",
+  "work": "Mining: digs sulphur and carries the ore out of the mine",
+  "disposition": "Unruffled",
+  "before": "A sulphur digger who trained new miners",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is tied round one ankle, just above the boot.",
+  "jobPiece": "a woven ore-carrying basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Dragonkin basalt-cutter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient, powerful dragonkin basalt cutter who bears every long shift in dignified silence.",
+  "personality": "patient, dignified, quiet, steadfast",
+  "expression": "a calm, closed mouth and a level, steady gaze",
+  "face": "a strong adult woman's face with dark umber skin, a broad straight nose, sculpted cheekbones, a firm square jaw and full, still lips; deep gold eyes with slit pupils under straight heavy brows; black hair braided in tight rows close to the head, ending in a short tail at the nape; blunt, thick black horns pointing forward from above the temples; matt charcoal scales along the cheekbones",
+  "body": "athletic",
+  "bodyText": "dark umber skin, broad firm shoulders, defined arms, a toned flat stomach and powerful thighs, charcoal scales along the outer forearms, a heavy grey-black scaled tail",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a basalt-grey coarse-cloth sleeveless singlet with a high round neck, shaped close to the body by thick dust-white stitched side seams, a wide dust-white cloth girdle wound flat round the waist, and heavy worn-umber trousers ending at the knee, with bare shins and simple rag-wrapped feet",
+  "palette": [
+   [
+    "basalt grey",
+    "#5f6266"
+   ],
+   [
+    "dust white",
+    "#c9c4b8"
+   ],
+   [
+    "worn umber",
+    "#73583f"
+   ]
+  ],
+  "kit": "an iron stone-splitting wedge and a short, heavy wooden mallet",
+  "variant": "wedge and mallet",
+  "work": "Mining: splits basalt into building blocks at the quarry",
+  "disposition": "Enduring",
+  "before": "A basalt cutter who shaped blocks for harbour walls",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough iron fetter on each ankle, the two joined by a short iron chain, and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a stone-splitting wedge and mallet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Dragonkin iron-mine convict thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A savage dragonkin iron-mine convict who bares her teeth at overseers and swings twice as hard.",
+  "personality": "savage, reckless, proud, hot-tempered",
+  "expression": "a furious glare over a bared-teeth snarl",
+  "face": "a fierce adult woman's face with sun-browned skin, a sharp chin, a short strong nose and a wide mouth with small pointed fangs; furious yellow eyes with thin slit pupils under thick slanted brows; ragged scarlet hair hacked off unevenly at the jaw, rough strands falling across the forehead; thick dark horns swept out sideways like a bull's, with upturned tips; dark red scales at the temples",
+  "body": "curvy",
+  "bodyText": "sun-browned skin, an hourglass figure with a full bust, a clear waist and round hips, hard wiry arms and a tight midriff, dark red scales over the shoulders, a thick dark red scaled tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a shredded ore-red canvas jerkin with the sleeves torn off and its front hooks undone, hanging open over tightly wound dirty-linen chest bindings and a bare midriff, with soot-black trousers belted low with a strip of cloth, one leg ripped away above the knee and the other frayed at the ankle, and battered soot-black work boots",
+  "palette": [
+   [
+    "ore red",
+    "#8a4a3a"
+   ],
+   [
+    "soot black",
+    "#3e3a38"
+   ],
+   [
+    "dirty linen",
+    "#b7aa92"
+   ]
+  ],
+  "kit": "a heavy iron pickaxe with a rough, worn wooden haft",
+  "variant": "iron pickaxe",
+  "work": "Mining: breaks iron ore from the rock face",
+  "disposition": "Violent",
+  "before": "A street brawler sentenced to the iron mines",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "She wears a thick, rough iron collar with one chain running down to an iron cuff on her left wrist and another to an iron cuff on her right wrist, both drawn taut over her bare arms, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a heavy iron pickaxe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Dragonkin amethyst-digger thrall",
+  "archetypeFamily": "genki",
+  "twist": "A beaming dragonkin amethyst digger who races to the rock face and congratulates everyone's finds.",
+  "personality": "cheerful, energetic, generous, loud",
+  "expression": "a huge, open-mouthed grin with bright eyes",
+  "face": "a lively adult woman's face with peachy fair skin, a heart-shaped outline, defined cheekbones, flushed cheeks and a wide smile showing one small fang; big magenta eyes with slit pupils and long lashes; lavender hair in two long, thick tails reaching the waist, with a light side-swept fringe; translucent purple horns faceted like crystals, rising up and back; tiny glossy violet scales beside the eyes",
+  "body": "voluptuous",
+  "bodyText": "peachy fair skin, a very full bust, a soft midriff, wide hips and plush strong thighs, firm digger's arms, glossy violet scales on the forearms, a thick violet scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau and hauling harness with a digging skirt",
+  "clothes": "a sturdy faded-violet canvas bandeau laced at the back, under a hauling harness of worn tan hide straps and dust-cream rope running over both shoulders to a wide hide belt, the midriff bare; a straight dust-cream canvas digging skirt to the knee, split at one side and patched with tan hide, violet-and-cream striped stockings, one slipping lower, and worn tan hide work shoes",
+  "palette": [
+   [
+    "faded violet",
+    "#8b739f"
+   ],
+   [
+    "hide tan",
+    "#a07e58"
+   ],
+   [
+    "dust cream",
+    "#d5c9b0"
+   ]
+  ],
+  "kit": "a small iron rock hammer with a pointed back end and a short wooden handle",
+  "variant": "small rock hammer",
+  "work": "Mining: chips amethyst and other gems free of the rock",
+  "disposition": "Cheerful survivor",
+  "before": "An amethyst digger in a hillside gem mine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a broad rough-hide cuff tied with cord on each ankle over the stockings, with no chain between them.",
+  "jobPiece": "a small rock hammer",
+  "keepsake": "a rough purple amethyst on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Dragonkin tunnel-prop checker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A frightened dragonkin tunnel-prop checker who starts at every creak and never misses a weak beam.",
+  "personality": "nervous, careful, observant, kind",
+  "expression": "wide, worried eyes and a bitten lower lip",
+  "face": "a delicate adult woman's face with pale beige skin, a long slim nose, fine cheekbones, a narrow chin and anxious raised brows; wide teal eyes with slit pupils and faint shadows beneath them; frizzy hazel hair in a lopsided bun, with loose wisps round the ears and neck; short, smooth olive-green horns of uneven length; a few muted green scales at the temples",
+  "body": "slender",
+  "bodyText": "pale beige skin, a willowy adult figure with long legs, a narrow waist and light muscle, muted green scales on the shoulders, a slim mottled green scaled tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized canvas-brown tunic-coat falling to mid-calf, buttoned one hole askew so the collar sits crooked, its frayed cuffs hanging past the wrists, large lamp-yellow patches at the elbows and hem, a rope belt gathering the loose cloth at the waist, dull green-grey leggings and soft, worn cloth shoes",
+  "palette": [
+   [
+    "canvas brown",
+    "#8c7355"
+   ],
+   [
+    "lamp yellow",
+    "#c2a45e"
+   ],
+   [
+    "dull green-grey",
+    "#727a6c"
+   ]
+  ],
+  "kit": "a slim wooden tapping stick, waist-high, with a blunt iron tip for sounding timber beams",
+  "variant": "timber tapping stick",
+  "work": "Mining: checks the tunnel props and finds weak beams in the coal mine",
+  "disposition": "Fearful",
+  "before": "A prop checker in an old silver mine",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "She wears a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden tapping stick",
+  "keepsake": ""
+ }
+]

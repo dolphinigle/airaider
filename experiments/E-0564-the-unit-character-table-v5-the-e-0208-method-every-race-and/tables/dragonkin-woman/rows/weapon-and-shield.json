@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Dragonkin bronze-shield arena fighter",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, trusting dragonkin who bashes enemies with her bronze shield and asks whether they are all right.",
+  "personality": "sunny, trusting, kind, absent-minded, fearless",
+  "expression": "a wide, open smile with raised brows",
+  "face": "an adult heart-shaped face with golden tan skin, a soft straight nose, full smiling lips and one small fang; wide sky-blue eyes with slit pupils; long sunny-blonde curls falling loose past her shoulders, parted around smooth bronze horns that loop once beside her head; a few bronze scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and strong thighs; golden tan skin, small bronze scales on the shoulders, a thick smooth bronze-scaled tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "gladiator strap harness with a loincloth",
+  "clothes": "a gladiator's harness of broad white leather straps crossing at a bright bronze disc, over a thick sky-blue cloth chest band, the midriff bare; one full sleeve of overlapping bronze bands from shoulder to wrist on the club arm, the other arm bare; a wide bronze-studded belt, a long white loincloth with a sky-blue border falling to the shin over short fitted white breeches, and flat sandals laced to the knee",
+  "palette": [
+   [
+    "bright bronze",
+    "#c88c3f"
+   ],
+   [
+    "white",
+    "#fdf9ef"
+   ],
+   [
+    "sky",
+    "#6cbdf0"
+   ]
+  ],
+  "kit": "a polished round bronze shield with a smooth domed centre and a short rounded wooden club banded in bronze",
+  "variant": "round shield, club",
+  "work": "Animal Handling: feeds, brushes and beds down the calves and goats in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Dragonkin tower-shield guardian",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful dragonkin who hides behind a tower shield and becomes immovable when friends stand behind her.",
+  "personality": "shy, loyal, gentle, steadfast",
+  "expression": "a small, blushing smile with a sideways glance",
+  "face": "an adult oval face with light brown skin, a faint blush, rounded cheekbones, a small broad nose and soft full lips; shy green eyes with long lashes, one hidden behind a sweep of long, straight dark violet hair that reaches her waist; heavy lavender-grey ram horns curving down beside her pointed ears; a few lavender scales along the hairline",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft and powerful figure with a very full bust, wide hips and strong thighs, broad shoulders; light brown skin, lavender scales on the forearms, a heavy lavender-scaled tail",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate over a quilted skirt",
+  "clothes": "smooth, rounded lavender-steel plate with a deep standing collar, large domed shoulder plates, a closed breastplate and full plated arms, a long quilted cream skirt split at the front over plated boots, a forest-green sash and forest-green lining",
+  "palette": [
+   [
+    "lavender steel",
+    "#9a98bf"
+   ],
+   [
+    "quilt cream",
+    "#f2e8d2"
+   ],
+   [
+    "forest shadow",
+    "#2e4a3c"
+   ]
+  ],
+  "kit": "a broad lavender-steel tower shield with a plain cream rim and a short, wide-bladed sword with a green-wrapped grip",
+  "variant": "tower shield, short sword",
+  "work": "Tailoring: weaves thick wool blankets and cloak cloth at the big loom"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Dragonkin spiked-targe killer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A merciless dragonkin who uses her spiked targe as the better weapon and never gives second chances.",
+  "personality": "merciless, practical, focused, blunt",
+  "expression": "a flat, level stare with closed lips",
+  "face": "an adult, narrow face with dusky brown skin, sharp high cheekbones, a long straight nose, thin arched brows and a firm, dark-lipped mouth; flat amber eyes with slit pupils; black hair pulled into a tight knot at the back of her head; lean dark horns that sweep back and hook sharply at the tips; a line of dark crimson scales at each temple",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle; dusky brown skin, dark crimson scales over the shoulders, a long, lean dark crimson tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide with one armoured arm",
+  "clothes": "dried-crimson hide strips wound tightly from neck to upper thigh over a fitted khaki hide bodice, dull khaki hide leggings laced down the outer sides, one arm bare to a short crimson wrist wrap, the shield arm covered in lead-blue plates from shoulder to knuckles, a narrow dirk belt, flat lead-blue boots",
+  "palette": [
+   [
+    "dull khaki",
+    "#9a8f5a"
+   ],
+   [
+    "dried crimson",
+    "#7d1f2b"
+   ],
+   [
+    "lead blue",
+    "#3f4f63"
+   ]
+  ],
+  "kit": "a small round hide-covered targe with a long steel centre spike and rings of iron studs, and a long, narrow dirk with a dark horn grip",
+  "variant": "spiked targe, dirk",
+  "work": "Negotiation: bargains with grain and iron merchants for the company's supplies at the trading office"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Dragonkin white-shield pilgrim guard",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene dragonkin pilgrim guard who raises her white shield over friend and enemy alike.",
+  "personality": "serene, merciful, patient, brave",
+  "expression": "a calm, gentle smile with softened eyes",
+  "face": "an adult, softly squared face with deep brown skin, a broad smooth brow, a wide rounded nose and full lips; peaceful golden eyes under straight dark brows; long cream-white locks, half gathered at the back and falling to the waist; smooth pale horns that curve back and round behind her head like an open ring; a few pale blue scales on the cheekbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, rounded strong shoulders; deep brown skin, pale blue scales on one shoulder and the forearms, a long pale blue tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered drape with a bare side",
+  "clothes": "a dove-blue one-shouldered robe of heavy draped wool over a fitted soft-rose bodice, one shoulder, both arms and one side of the waist bare, a broad warm-bronze waist guard, a long skirt slit to mid-thigh on one side with a soft-rose lining, a bronze upper-arm band, laced bronze-trimmed sandals",
+  "palette": [
+   [
+    "dove blue",
+    "#a9bfdc"
+   ],
+   [
+    "soft rose",
+    "#e9b9b4"
+   ],
+   [
+    "warm bronze",
+    "#a67c48"
+   ]
+  ],
+  "kit": "a tall white oval shield with a plain bronze rim and a blunt, smooth-headed bronze mace",
+  "variant": "oval shield, blunt mace",
+  "work": "Doctor: washes and binds the patients' wounds and changes their dressings in the infirmary"
+ }
+]

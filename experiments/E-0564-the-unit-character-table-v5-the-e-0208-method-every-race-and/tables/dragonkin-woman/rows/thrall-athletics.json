@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Dragonkin bell-tower hauler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A tireless dragonkin bell-tower hauler who loves heavy work and laughs through every aching muscle.",
+  "personality": "tireless, cheerful, loud, hardy toiler",
+  "expression": "a wide, breathless grin with bright eyes",
+  "face": "an adult woman's face with sun-bronzed skin, a strong jaw, a straight nose and a wide mouth with one small fang; sky-blue hair in a spiky high tail with loose spikes at the brow; forward-curving white horns; bright aqua eyes with slit pupils; a few small blue scales at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, defined arms, a flat muscled stomach and strong thighs; sun-bronzed skin, a scatter of blue scales on the shoulders, a thick blue scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a flat, wide chest wrap of bleached sailcloth, frayed at the edges, and short dull-blue breeches tied at both sides with rope-tan cord; strips of bleached cloth bound round the palms; midriff, arms and legs bare, feet bare",
+  "palette": [
+   [
+    "bleached sailcloth",
+    "#cfc4aa"
+   ],
+   [
+    "dull blue",
+    "#64798a"
+   ],
+   [
+    "rope tan",
+    "#a48a62"
+   ]
+  ],
+  "kit": "a thick coil of tan hauling rope",
+  "variant": "hauling rope",
+  "work": "Athletics: hauls logs and timber across the Work Yard by rope",
+  "disposition": "Masochistic",
+  "before": "A bell-tower hauler who raised great bronze bells",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a long iron chain, and a plain iron cuff on each ankle with no chain between them.",
+  "jobPiece": "a thick coil of hauling rope",
+  "keepsake": "a tiny brass handbell tied to the side cord of her breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Dragonkin catapult winder thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered dragonkin catapult winder who snaps at everyone and quietly takes the heavier end.",
+  "personality": "hot-tempered, proud, stubborn, secretly caring",
+  "expression": "an angry sidelong glare with a faint flush on her cheeks",
+  "face": "an adult woman's face with light peach skin, high cheekbones, a sharp chin, a short straight nose and fierce slanted brows; crimson hair in twin braids with a choppy parted fringe; sharp backswept black horns; blazing orange eyes with slit pupils; small red scales along the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms; light peach skin, red scales on the backs of the forearms, a thick red scaled tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms, tight trousers",
+  "clothes": "a close-fitting faded brick engineer's jersey with a high round neck, tight sleeves rolled above the elbows and brown hide patches at the shoulders, tucked into close canvas-grey trousers with mended knees; a plain hide-brown belt and scuffed brown ankle boots; covered from neck to ankle, forearms bare",
+  "palette": [
+   [
+    "faded brick",
+    "#9c5647"
+   ],
+   [
+    "canvas grey",
+    "#8b8779"
+   ],
+   [
+    "hide brown",
+    "#5d4636"
+   ]
+  ],
+  "kit": "a long two-handed timber saw with a wooden grip at each end",
+  "variant": "two-handed timber saw",
+  "work": "Athletics: saws beams and planks to length in the Work Yard",
+  "disposition": "Defiant",
+  "before": "A siege engineer who wound the army's catapults",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to an iron ring between her shoulder blades, with a riveted iron collar, its front smooth and plain all the way round, and a separate iron cuff on each wrist.",
+  "jobPiece": "a two-handed timber saw",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Dragonkin furniture-mover thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, forgetful dragonkin furniture mover who lifts anything cheerfully and leaves it in the wrong room.",
+  "personality": "sunny, forgetful, friendly, willing",
+  "expression": "a bright, open smile with slightly puzzled brows",
+  "face": "an adult woman's face with golden tan skin, soft full cheeks, a rounded nose and full lips; fluffy honey-blonde waves to the shoulders, parted loosely in the middle; stubby rounded peach horns; wide blue eyes under long lashes; a few pale golden scales high on the cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and sturdy rounded arms; golden tan skin, small golden scales on the shoulders, a thick golden scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-strap tube top with draped breeches",
+  "clothes": "a thick faded-peach cloth tube top with worn-cream banding, held by one broad quilted carrying strap over the left shoulder, the other shoulder, arms and midriff bare; a long dusty-teal cloth wound low round the hips and tucked between the legs into loose draped breeches that end at the knee, bare calves and scuffed flat cream shoes",
+  "palette": [
+   [
+    "faded peach",
+    "#d7a183"
+   ],
+   [
+    "dusty teal",
+    "#6f9090"
+   ],
+   [
+    "worn cream",
+    "#ddd0b4"
+   ]
+  ],
+  "kit": "a sturdy wooden chair, carried upturned by its legs",
+  "variant": "wooden chair",
+  "work": "Athletics: carries furniture, crates and planks for the Work Yard",
+  "disposition": "Cheerful survivor",
+  "before": "A furniture mover for wealthy town houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt sits loosely round her waist with one small blank wooden tag hanging at the hip.",
+  "jobPiece": "an upturned wooden chair",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Dragonkin trench-digger thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A broken dragonkin army trench digger who carries water all day and hardly raises her eyes.",
+  "personality": "silent, weary, obedient, gentle",
+  "expression": "lowered eyes and a tired, distant look",
+  "face": "a beautiful, weary adult woman's face with pallid skin, hollow cheeks, a long fine nose and faint shadows under the eyes; lank charcoal hair to the collarbone, streaked with white and falling past one cheek; one full swept-back slate horn and one horn broken to a short stub; pale grey eyes with slit pupils; dull slate scales at the temples",
+  "body": "slender",
+  "bodyText": "tall-looking and willowy with long legs, a narrow waist and lean, wiry arms; pallid skin, slate scales over the collarbones and shoulders, a long slate scaled tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, loose coat-dress cut from a mud-grey army blanket, closed down the front with trench-brown ties, with a sagging wide collar, overlong sleeves falling to the knuckles and a ragged hem at mid-calf; a washed-olive cloth strip tied at the waist; loose trench-brown foot cloths; covered from neck to calf",
+  "palette": [
+   [
+    "mud grey",
+    "#77716a"
+   ],
+   [
+    "trench brown",
+    "#5c4d40"
+   ],
+   [
+    "washed olive",
+    "#85856a"
+   ]
+  ],
+  "kit": "a wooden water bucket with iron hoops and a rope handle",
+  "variant": "wooden water bucket",
+  "work": "Athletics: hauls water from the well for the Work Yard",
+  "disposition": "Broken will",
+  "before": "An army trench digger who outlived her company",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff sits on each ankle over the foot cloths, with no chain between them.",
+  "jobPiece": "a wooden water bucket",
+  "keepsake": "a tarnished regimental button on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Dragonkin canal-lock keeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle dragonkin canal-lock keeper who does as she is asked and helps everyone beside her.",
+  "personality": "gentle, obliging, patient, helpful",
+  "expression": "a small, mild smile with soft eyes",
+  "face": "a round, handsome adult woman's face with freckled fair skin, full cheeks, a broad soft nose and a gentle mouth; chestnut hair in a thick crown braid with a few loose strands at the nape; broad blunt brown horns; soft brown eyes with rounded slit pupils; a few small teal scales beside the eyes",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a round belly, broad hips and thighs, wide shoulders and big strong arms; freckled fair skin, teal scales on the forearms, a heavy teal scaled tail",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "lock keeper's work dress",
+  "clothes": "a faded canal-blue lock keeper's dress with a broad flat collar, a front closed by wood-brown toggles, sleeves pushed to the elbows with brown elbow patches, and a full skirt to mid-calf; a stained oat-coloured apron tied over it; sturdy worn brown boots; only the forearms and throat show",
+  "palette": [
+   [
+    "faded canal blue",
+    "#6d8a9c"
+   ],
+   [
+    "oat apron",
+    "#cbbd9c"
+   ],
+   [
+    "wood brown",
+    "#7a5c42"
+   ]
+  ],
+  "kit": "a big armful of split logs",
+  "variant": "split logs",
+  "work": "Athletics: chops firewood and stacks the logs in the Work Yard",
+  "disposition": "Docile",
+  "before": "A canal-lock keeper who cranked heavy gates for barges",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an armful of split logs",
+  "keepsake": ""
+ }
+]

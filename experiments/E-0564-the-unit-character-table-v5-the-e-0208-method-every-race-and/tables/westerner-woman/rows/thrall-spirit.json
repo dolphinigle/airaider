@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Roman dove-spirit healer thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Roman healer whose white dove spirit forgives every opponent before the fighting begins.",
+  "personality": "serene, forgiving, gentle, steadfast",
+  "expression": "a calm, faint smile with soft, level eyes",
+  "face": "a Roman face with clear pale ivory skin, a straight high-bridged nose, a long graceful oval shape and fine arched brows; tranquil blue eyes; smooth chestnut hair falling straight to the waist under a thin undyed cloth band",
+  "body": "slender",
+  "bodyText": "tall and willowy with a long neck, a narrow waist, long legs and light muscle, pale ivory skin on her arms and shoulders",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed ivory sacking mantle draped broadly over both shoulders, over a straight ankle-long dove-grey shift with wide loose sleeves, tied at the waist with a plain faint-gold cord girdle, patched at the hem, only her hands, neck and sandalled feet bare",
+  "palette": [
+   [
+    "ivory sack",
+    "#d9cfb6"
+   ],
+   [
+    "dove grey",
+    "#a7a8a6"
+   ],
+   [
+    "faint gold",
+    "#c7ae72"
+   ]
+  ],
+  "kit": "a plain shoulder-high olive-wood staff, with a small glowing white dove spirit",
+  "variant": "olive-wood staff",
+  "work": "Spirit: gladiator drills, practising shielding and calming spirit calls for arena bouts",
+  "heritage": "roman",
+  "skin": "fair, pale ivory",
+  "dress": "western",
+  "disposition": "Serene",
+  "before": "A healer who tended pilgrims at a hillside spring",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Two rough dark iron manacles, one on each wrist, are joined by a short iron chain, and a plain flat rawhide collar sits round her neck.",
+  "jobPiece": "a plain olive-wood staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "European choir-star thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant European choir star who smiles steadily and sings praises of light whenever she is told.",
+  "personality": "radiant, obedient, placid, graceful",
+  "expression": "a fixed gentle smile under bright, empty eyes",
+  "face": "a European face with glowing fair skin, high smooth cheekbones, a small straight nose and full rose lips; bright blue eyes with a distant, empty shine; long golden-blonde hair in perfect soft waves over her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, glowing fair skin on her bare arms and shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "pleated gown with a cleavage window and a side slit",
+  "clothes": "a faded white-gold choir gown with a firm structured bodice, its open neckline framed by amber pleats spreading like sun rays, sleeveless with bare arms, a wide soft-lavender waist sash, and a long pleated skirt parted to mid-thigh at one side, the gilt thread worn thin and the hem frayed",
+  "palette": [
+   [
+    "faded white gold",
+    "#e4d6ad"
+   ],
+   [
+    "sunlit amber",
+    "#cf9f4c"
+   ],
+   [
+    "soft lavender",
+    "#a99bb8"
+   ]
+  ],
+  "kit": "a gold handbell with a plain wooden grip that gives off rings of warm holy light",
+  "variant": "gold handbell",
+  "work": "Spirit: gladiator drills, rehearsing hymns of holy light for arena bouts",
+  "heritage": "european",
+  "skin": "fair, glowing",
+  "dress": "western",
+  "disposition": "Brainwashed",
+  "before": "The lead singer of a famous cathedral choir",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin dark iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a gold handbell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "European fairy-scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shy European fairy scholar who studies her own small companions and forgets the roaring crowd.",
+  "personality": "shy, curious, absorbed, kind",
+  "expression": "a bashful glance over her spectacles with a small, fascinated smile",
+  "face": "a European woman's adult face with pale freckled skin, defined cheekbones, a slim nose and a slightly pointed chin; green eyes behind round wire spectacles; frizzy red-brown hair in one huge loose braid, with stray curls at her temples",
+  "body": "slender",
+  "bodyText": "lean and long-limbed with a narrow waist, slim shoulders and long legs, pale skin freckled across the shoulders and forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug mushroom-brown vest pieced from cloth scraps and closed with mismatched buttons, over a close fairy-green linen shift ending above the knee, its sleeves pushed to the elbow, a big notebook pouch tied at one hip with cord, and darned dull-plum stockings",
+  "palette": [
+   [
+    "mushroom",
+    "#9b8571"
+   ],
+   [
+    "fairy green",
+    "#7fa07c"
+   ],
+   [
+    "dull plum",
+    "#6b5064"
+   ]
+  ],
+  "kit": "a thick sketchbook filled with ink pictures of fairies, with three tiny glowing winged fairies",
+  "variant": "fairy sketchbook",
+  "work": "Spirit: gladiator drills, practising fairy pacts and glamour tricks for arena bouts",
+  "heritage": "european",
+  "skin": "fair, pale and freckled",
+  "dress": "western",
+  "disposition": "Shy",
+  "before": "A scholar who catalogued woodland fairies for a college",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a sketchbook of fairy pictures",
+  "keepsake": "a pressed green four-leaf clover in a small glass locket"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "European graveyard-keeper thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A quiet European graveyard keeper whose ghost hound guards her and whose past stays untold.",
+  "personality": "quiet, cold, secretive, watchful",
+  "expression": "a cool, unreadable stare with closed lips",
+  "face": "a European face with moon-white skin, sharp high cheekbones, a narrow straight nose and pale lips; a pale grey-green eye, shadowed dark all round, the other hidden by hair; blunt-cut black hair hanging straight to the hips",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist, round hips and long legs, moon-white skin on her hands and throat",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "crossed waistcoat with narrow trousers",
+  "clothes": "a snug hip-length sexton's waistcoat in faded ink blue, crossed over the front and closed on the slant with four bone toggles, patched in lichen green at one side, over a tight bone-coloured shirt with narrow sleeves frayed at the wrists, a fringed lichen-green mourning shawl knotted round the hips, narrow worn ink-blue trousers ending above the ankles and scuffed low black shoes",
+  "palette": [
+   [
+    "faded ink blue",
+    "#3b465f"
+   ],
+   [
+    "bone",
+    "#d2c8b1"
+   ],
+   [
+    "lichen",
+    "#85907a"
+   ]
+  ],
+  "kit": "a heavy iron grave lantern burning with pale green ghost light, with a lean translucent ghost hound",
+  "variant": "iron grave lantern",
+  "work": "Spirit: gladiator drills, training her ghost hound's attacks for arena bouts",
+  "heritage": "european",
+  "skin": "fair, moon-white",
+  "dress": "western",
+  "disposition": "Cold",
+  "before": "A sexton who kept an old hilltop graveyard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters round both ankles are joined by a short chain, and a flat iron collar round her neck has a short length of chain hanging from its front.",
+  "jobPiece": "an iron grave lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "European hospice-sister thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving European hospice sister whose hare spirit comforts the wounded and whose prayers shield her household.",
+  "personality": "loving, devoted, tender, brave",
+  "expression": "a warm, tender smile with shining eyes",
+  "face": "a European face with rosy fair skin, a tender round shape, full cheeks, a soft rounded nose and faint smile lines; loving blue eyes under straight soft brows; light honey-brown hair in a low bun tied with a green ribbon, loose wisps round her ears",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist, round hips and gentle strong arms, rosy fair skin",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "healer's dress",
+  "clothes": "a faded clover-pink hospice dress with a broad soft-white collar covering the shoulders, buttoned to the neck, loose sleeves gathered at the elbow, a full gathered skirt to mid-calf with two big pockets mended in meadow-green thread, and worn brown ankle boots",
+  "palette": [
+   [
+    "clover pink",
+    "#bf8592"
+   ],
+   [
+    "soft white",
+    "#e6dfd0"
+   ],
+   [
+    "meadow green",
+    "#7c9670"
+   ]
+  ],
+  "kit": "a small brass candle lantern with a warm steady flame, with a glowing pale-gold hare spirit",
+  "variant": "candle lantern",
+  "work": "Spirit: gladiator drills, practising shielding prayers for arena bouts",
+  "heritage": "european",
+  "skin": "fair, rosy",
+  "dress": "western",
+  "disposition": "Devoted",
+  "before": "A sister who nursed the dying at a hospice",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A soft rough-hide cuff tied with cord sits round each wrist, the two cuffs not joined.",
+  "jobPiece": "a small candle lantern",
+  "keepsake": ""
+ }
+]

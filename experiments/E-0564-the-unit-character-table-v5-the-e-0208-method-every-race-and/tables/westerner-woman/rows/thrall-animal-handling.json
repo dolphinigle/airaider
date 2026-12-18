@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "European cow-herder thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy European cow herder who loves her slow animals and wants no other life.",
+  "personality": "easy-going, contented, gentle, slow to hurry",
+  "expression": "a drowsy, contented half-smile",
+  "face": "a European face, an adult woman with soft peach-fair skin, sleepy blue eyes under heavy lids, a short rounded nose, full relaxed lips and a soft jaw; tousled toffee-brown hair to the middle of her back, fading to hay-blonde ends",
+  "body": "voluptuous",
+  "bodyText": "soft peach-fair skin, a very full bust, wide hips, soft strong thighs and rounded arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized pasture-cream linen shirt with a frayed neckline sagging low to show cleavage and one bare shoulder, sleeves rolled above the elbows, half tucked into loose cow-brown trousers with dull clover-green patches on the knees, the hems rolled to the calf, bare feet",
+  "palette": [
+   [
+    "pasture cream",
+    "#ddd0aa"
+   ],
+   [
+    "cow brown",
+    "#835f46"
+   ],
+   [
+    "dull clover",
+    "#748663"
+   ]
+  ],
+  "kit": "a wooden milk pail with a rope handle",
+  "variant": "milk pail",
+  "work": "Animal Handling: milks and grooms the cows in the barn",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Content in slavery",
+  "before": "A cow herder on a quiet hill farm",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden milk pail",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "European deer-keeper thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A frightened European deer keeper who hardly speaks and moves gently among her nervous herd.",
+  "personality": "timid, quiet, gentle, watchful",
+  "expression": "wide-eyed and wary, lips slightly parted",
+  "face": "a European face, an adult woman with pale skin freckled like a fawn across the nose and cheeks, large startled hazel eyes, fine straight brows, a slim nose and high delicate cheekbones; short feathery light-brown hair, left long at the nape",
+  "body": "slender",
+  "bodyText": "pale, lightly freckled skin, tall and willowy, long legs, a narrow waist and light muscle",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long fawn-brown sackcloth wrap smock flecked with cream, its high neck tied closed with a leaf-brown cloth strip, long drooping sleeves, wrapped across the front and tied at the waist, falling to a fringed hem at the shins, over leaf-brown cloth foot wraps",
+  "palette": [
+   [
+    "fawn",
+    "#a78564"
+   ],
+   [
+    "leaf mould",
+    "#65533f"
+   ],
+   [
+    "cream fleck",
+    "#ded0b4"
+   ]
+  ],
+  "kit": "a drawstring cloth feed pouch full of grain",
+  "variant": "feed pouch",
+  "work": "Animal Handling: feeds and tends the deer at the zoo",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Fearful",
+  "before": "A deer keeper in a nobleman's park",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A soft rope cuff is tied round each wrist, the two cuffs not joined.",
+  "jobPiece": "a cloth feed pouch",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Roman mule-driver thrall",
+  "archetypeFamily": "genki",
+  "twist": "A hearty Roman mule driver who greets every stubborn animal loudly and gets them all moving.",
+  "personality": "hearty, loud, cheerful, tireless",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a Roman face, an adult woman with sunny fair skin, merry green eyes, a strong high-bridged nose, thick dark brows and a wide smiling mouth; dark brown curls gathered in a high frizzy tail, with loose curls at the temples",
+  "body": "curvy",
+  "bodyText": "sunny fair skin, an hourglass figure, a full bust, a clear waist, round hips and firm walker's legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic with tight trousers",
+  "clothes": "a snug faded-orange wool driver's tunic to the top of the thighs, with a round neck, long close sleeves and darned elbows, a wide scuffed road-brown hide waist band, close dusty-blue trousers worn pale at the knees, and battered brown hide ankle boots",
+  "palette": [
+   [
+    "faded orange",
+    "#c67f4c"
+   ],
+   [
+    "road brown",
+    "#715841"
+   ],
+   [
+    "dusty blue",
+    "#7590a0"
+   ]
+  ],
+  "kit": "a braided rope mule halter with a short lead",
+  "variant": "mule halter",
+  "work": "Animal Handling: grooms, feeds and halters the mules in the barn",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Cheerful survivor",
+  "before": "A mule driver on the mountain trade roads",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord is tied round her left wrist.",
+  "jobPiece": "a braided rope mule halter",
+  "keepsake": "a small brass mule bell hanging from her waist band"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "European swan-keeper thrall",
+  "archetypeFamily": "brat",
+  "twist": "A pampered European swan keeper who charms the stable hands into carrying all her heavy buckets.",
+  "personality": "spoiled, charming, confident, teasing",
+  "expression": "a smug, coaxing smile with one raised brow",
+  "face": "a European face, a grown woman with porcelain skin, bright blue eyes with long lashes, round rosy cheeks, a neat upturned nose and full pouting lips; vanilla-gold hair in long glossy drill curls falling past her shoulders",
+  "body": "curvy",
+  "bodyText": "smooth porcelain skin, an hourglass figure, a full bust, a clear waist, round hips and soft arms",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted satin bodice with a narrow skirt",
+  "clothes": "a skintight faded swan-white satin bodice with a sweetheart neckline, faded-pink front lacing and short shoulder caps of ruffled white feathers, scuffed at the seams, with a tight pale-blue satin skirt to the calf, split up to the knee and frayed at the hem, and worn white hide slippers",
+  "palette": [
+   [
+    "swan white",
+    "#e4e0d4"
+   ],
+   [
+    "pale blue",
+    "#9bb5c3"
+   ],
+   [
+    "faded pink",
+    "#cf9ea0"
+   ]
+  ],
+  "kit": "a wide glazed clay bowl of grain",
+  "variant": "grain bowl",
+  "work": "Animal Handling: feeds and tends the swans at the zoo",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Charmer",
+  "before": "A swan keeper at a rich lakeside palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a glazed clay grain bowl",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Roman bull-keeper thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Roman bull keeper who teaches every newcomer patience and is proud when they learn.",
+  "personality": "patient, steady, experienced, quietly proud",
+  "expression": "a calm, knowing look with a faint smile",
+  "face": "a Roman face, a handsome mature woman with fair, weathered skin, wise grey eyes with fine smile lines, a straight strong nose, defined cheekbones and a firm chin; black hair streaked with grey in one thick braid down her back",
+  "body": "voluptuous",
+  "bodyText": "fair, weathered skin, a very full bust, wide hips, soft strong thighs, broad shoulders and firm working arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless ox-brown blanket-cloth vest laced snugly up the front with cord, bare upper arms, forearms bound in sand-coloured cloth strips, a heavy faded-madder wool skirt split at the front to the knee and belted close with cloth, over rough sand-coloured trousers and worn hide shoes",
+  "palette": [
+   [
+    "ox brown",
+    "#74503c"
+   ],
+   [
+    "sand",
+    "#c4aa7c"
+   ],
+   [
+    "faded madder",
+    "#975148"
+   ]
+  ],
+  "kit": "a shoulder-high wooden stable fork",
+  "variant": "stable fork",
+  "work": "Animal Handling: feeds the bulls and mucks out their stalls in the barn",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Enduring",
+  "before": "A keeper of prize bulls for thirty years",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron fetter is locked round each ankle, the two joined by a short chain, and a broad flat rawhide collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden stable fork",
+  "keepsake": ""
+ }
+]

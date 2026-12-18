@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Dragonkin spinning-top mage",
+  "archetypeFamily": "genki",
+  "twist": "A bright, bubbling dragonkin who spins colour from a giant top and cheers as it hums.",
+  "personality": "cheerful, energetic, friendly, open-hearted",
+  "expression": "wide delighted grin, bright eyes",
+  "face": "an adult anthro dragon's head with shimmering pink scales shading to cyan along the cheeks and jaw, a white muzzle underside and throat, a short blunt snout, small pink ear frills, two slim back-curving horns striped pink and white like candy, large cyan eyes with slit pupils; no head hair: smooth shimmering scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "hunk scaled build, broad shoulders, firm round pecs, defined abs and a trim waist, shimmering pink-and-cyan scales all over, smooth white scaled chest and belly, a thick pink tail banded with cyan",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "striped tunic with diamond cutouts",
+  "clothes": "a close cotton tunic in broad slanting cyan and yellow stripes, closed at a round pink collar and ending at the waist, with one large diamond cutout over the chest, a second over the abs and one on the point of each shoulder, all edged in pink, long close sleeves, a narrow yellow belt with nothing hanging from it, tight pink trousers, soft cyan ankle boots",
+  "palette": [
+   [
+    "top pink",
+    "#ff6fa5"
+   ],
+   [
+    "stripe cyan",
+    "#35c9e8"
+   ],
+   [
+    "stripe yellow",
+    "#ffe14d"
+   ]
+  ],
+  "kit": "a hip-high enchanted wooden spinning top painted in pink, cyan and yellow rings with a brass tip, trailing ribbons of coloured light, and its long braided pull cord",
+  "variant": "giant spinning top",
+  "work": "artistry: performs top-spinning, juggling and ribbon tricks for the tavern crowd",
+  "lowerGarment": "tight pink trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Dragonkin lantern keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, slow dragonkin whose enchanted lanterns float beside tired travellers and lead them to shelter.",
+  "personality": "gentle, patient, protective, quiet",
+  "expression": "soft, sleepy smile, warm steady gaze",
+  "face": "an adult anthro dragon's head with matt persimmon-orange scales, a cream muzzle underside and throat, a broad heavy snout, a strong square jaw, thick soft brow ridges, two broad dark brown horns spreading sideways with a tiny round paper lantern hung from each, gentle glowing amber-gold eyes; no head hair: smooth matt scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "towering bara scaled build, massive shoulders, huge pecs, sculpted abs, thick arms and thighs, matt persimmon scales all over, cream scaled chest and belly, a long heavy persimmon tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered wide-sleeved robe",
+  "clothes": "a wide ankle-length persimmon lantern-keeper's robe with deep hanging sleeves and cream hems, crossed over a high-necked charcoal under-robe that shows at the collar, cuffs and hem, a broad soft cream sash tied at the waist, plain charcoal cloth shoes",
+  "palette": [
+   [
+    "lantern persimmon",
+    "#ec7430"
+   ],
+   [
+    "robe charcoal",
+    "#383a44"
+   ],
+   [
+    "paper cream",
+    "#fbeccb"
+   ]
+  ],
+  "kit": "four enchanted round lanterns of blank cream paper with charcoal wooden caps, floating close around him with a warm orange glow",
+  "variant": "floating paper lanterns",
+  "work": "cooking: keeps the late soup pots warm in the mess hall and serves everyone who comes in tired"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Dragonkin compass geometer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe dragonkin geometer whose glowing lines trap enemies in perfect cages of light.",
+  "personality": "strict, precise, proud, disciplined",
+  "expression": "cool critical stare, lips pressed thin",
+  "face": "an adult anthro dragon's head with glossy dark petrol-green scales, a white muzzle underside and throat, a long narrow snout with clean sharp lines, high angular cheek ridges, two straight-edged angular steel-grey horns swept back at the same exact angle, narrow silver eyes; short teal hair a shade lighter than his scales, growing out of his crown and combed neatly to one side between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk scaled build, square shoulders, firm chest, flat hard abs and long strong legs, glossy petrol-green scales all over, white scaled chest and belly, a sleek petrol tail with a neat ridge of spines",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted long officer's coat, buttoned",
+  "clothes": "a sharply cut knee-length petrol-green military officer's coat buttoned to the throat, close at the chest and waist, with crisp white piping, squared shoulders and a stiff brass collar, a narrow white belt with a brass buckle, fitted white breeches, tall polished petrol-green boots, white gloves",
+  "palette": [
+   [
+    "petrol green",
+    "#0e5c63"
+   ],
+   [
+    "piping white",
+    "#f3f7f6"
+   ],
+   [
+    "compass brass",
+    "#c7a24c"
+   ]
+  ],
+  "kit": "a forearm-long brass drawing compass with a glowing point that draws straight golden lines of light in the air",
+  "variant": "brass drawing compass",
+  "work": "tailoring: drafts the patterns and cuts the cloth for the company's uniforms"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Dragonkin dice enchanter",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly, round-bellied dragonkin whose enchanted dice change the odds of any fight he joins.",
+  "personality": "sly, charming, confident, easy-going",
+  "expression": "lazy smirk, one gold eye winking",
+  "face": "an adult anthro dragon's head with glossy emerald scales, an ivory muzzle underside and throat, a short wide snout with full cheeks, two long thin whiskers, arched brow ridges, tightly curled black horns strung with round jade beads, sly half-lidded gold eyes; no head hair: smooth glossy scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "musclegut scaled build, big muscles with a big round belly, thick round shoulders, heavy pecs and strong arms, glossy emerald scales all over, smooth ivory scaled chest and belly, a thick emerald tail ringed with jade beads near the tip",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder toga drape",
+  "clothes": "an emerald silk drape with a thin ivory border pinned at the left shoulder by a round ivory brooch, falling across the body to the hip and leaving the right shoulder, right pec and half his round belly bare, a wide black leather belt set with ivory dice, loose ivory silk trousers gathered at the ankle, black slippers",
+  "palette": [
+   [
+    "gambler emerald",
+    "#1c9a5b"
+   ],
+   [
+    "belt black",
+    "#1f1a22"
+   ],
+   [
+    "dice ivory",
+    "#f6eeda"
+   ]
+  ],
+  "kit": "five enchanted fist-sized ivory dice with plain black pips, glowing green at the edges, and a black leather dice cup",
+  "variant": "enchanted glowing dice",
+  "work": "roguery: a Salon courtier who hosts the gaming table and charms the guests at it"
+ }
+]

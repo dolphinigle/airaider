@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Roman aqueduct-hauler thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm Roman aqueduct hauler who steadies the rope crew and teases them through hard days.",
+  "personality": "calm, warm, teasing, dependable",
+  "expression": "a relaxed, knowing half-smile",
+  "face": "a Roman face, an adult woman with warm fair skin, a high-bridged straight nose, full lips and a soft rounded jaw; soft hazel eyes under level dark brows; wavy chestnut hair in a loose bun at the nape, a few waves falling by her cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm rope-hauler's arms, warm fair skin on her shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a water-stained draped linen tunic in pale linen and water grey, sleeveless and pinned at both shoulders, its loose front falling low to show cleavage, a thick rope girdle at the waist, the skirt tucked up above the knees on a faded teal cloth strip, flat rope sandals",
+  "palette": [
+   [
+    "water grey",
+    "#8b979a"
+   ],
+   [
+    "linen",
+    "#cfc3a8"
+   ],
+   [
+    "faded teal",
+    "#5d8583"
+   ]
+  ],
+  "kit": "a thick coil of hemp hauling rope",
+  "variant": "hauling rope",
+  "work": "Athletics: hauls water and heavy loads by rope in the Work Yard",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Unruffled",
+  "before": "A rope-crew leader who hauled stone for aqueducts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a coil of hauling rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "European mast-raiser thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery European mast raiser who fights every guard and lifts as much as any two.",
+  "personality": "fiery, violent, proud, fearless",
+  "expression": "a furious glare with bared teeth",
+  "face": "a European face, an adult woman with fair, wind-reddened skin, a strong square jaw, a short straight nose and thick angled brows; blazing green eyes; a fiery auburn mohawk, long and swept back on top into a short tail, the sides shaved close",
+  "body": "athletic",
+  "bodyText": "toned, powerful muscle, broad firm shoulders, defined arms, a hard flat midriff and strong thighs, fair skin reddened by wind on the shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide torn canvas chest band knotted firmly behind her back, her midriff and shoulders bare, fitted tar-brown sailcloth breeches cut off and frayed at the knee, a washed-red cloth strip tied as a belt, bare calves and rough canvas foot wraps",
+  "palette": [
+   [
+    "canvas",
+    "#b7a684"
+   ],
+   [
+    "tar brown",
+    "#4a3d33"
+   ],
+   [
+    "washed red",
+    "#96504a"
+   ]
+  ],
+  "kit": "a short, heavy squared timber beam",
+  "variant": "timber beam",
+  "work": "Athletics: lifts, carries and saws heavy timber in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Violent",
+  "before": "A shipyard hand who raised masts on warships",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, pulling taut over her muscled shoulders, with a thick iron manacle on each wrist joined by a short chain and a broad riveted iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy timber beam",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "European grain-carrier thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle European grain carrier who does as she is told and helps slower workers.",
+  "personality": "gentle, obedient, patient, kind",
+  "expression": "a mild, shy smile",
+  "face": "a European face, a grown woman with creamy pink skin, round full cheeks, a soft chin, a small rounded nose and a wide gentle mouth; mild blue eyes under pale gold brows; dark gold hair in one thick braid wound round her head like a crown",
+  "body": "thick",
+  "bodyText": "a tall, heavy-set and soft build with a full bust, a round belly, broad hips and thighs, and big strong arms, creamy pink skin on her neck, forearms and calves",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose miller's overdress",
+  "clothes": "a wide, calf-length miller's overdress in faded cornflower blue, its skirt worn thin and dusted flour white, two deep pockets patched in oat-coloured cloth, over a loose greyish-white shirt with full sleeves pushed up to the elbow, scuffed wooden clogs",
+  "palette": [
+   [
+    "faded cornflower",
+    "#7188a5"
+   ],
+   [
+    "flour white",
+    "#e1dccd"
+   ],
+   [
+    "oat",
+    "#b89f75"
+   ]
+  ],
+  "kit": "a big, full sack of grain tied with cord",
+  "variant": "grain sack",
+  "work": "Athletics: carries and stacks sacks and logs in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Docile",
+  "before": "A miller's helper who carried grain to market barges",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, flat collar of rough hide sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a sack of grain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "European scene-shifter thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A beaming European scene shifter who loves heavy work and forgets which way to carry it.",
+  "personality": "cheerful, scatterbrained, hardy, eager",
+  "expression": "a wide, beaming grin with bright, wondering eyes",
+  "face": "a European face, an adult woman with peachy fair skin, high apple cheeks, a slightly upturned nose and a wide full-lipped mouth; wide blue eyes with light lashes; fluffy butterscotch hair in a high, bouncing ponytail with loose wisps over her forehead",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong soft thighs, sturdy working arms, peachy fair skin on her arms, sides and legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "work dress with laced side cutouts",
+  "clothes": "a sleeveless playhouse work dress in faded coral with a sturdy buttoned bodice and a square neckline, open down both sides from ribs to hip under dusty ivory lacing that shows bare skin, the worn skirt knotted up at mid-thigh over short ivory drawers, stage-blue paint smudges and patches, scuffed ankle boots",
+  "palette": [
+   [
+    "faded coral",
+    "#cf8270"
+   ],
+   [
+    "dusty ivory",
+    "#ddd0b5"
+   ],
+   [
+    "stage blue",
+    "#55708d"
+   ]
+  ],
+  "kit": "a small stack of rough pine planks",
+  "variant": "pine planks",
+  "work": "Athletics: carries and stacks planks in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Masochistic",
+  "before": "A playhouse stagehand who moved the painted scenery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain hemp cord is tied round her left ankle.",
+  "jobPiece": "a stack of planks",
+  "keepsake": "a small wooden star painted stage blue, worn on a string round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "European marquise thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud European marquise who stacks firewood with a straight back and accepts no pity.",
+  "personality": "proud, dignified, stubborn, composed",
+  "expression": "a cool, level stare with a raised chin",
+  "face": "a European face, an adult woman with porcelain skin, high sharp cheekbones, a narrow straight nose and thin arched brows; cool grey eyes; ash-brown hair in long ringlets, half of it pinned up at the back of her head",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a modest bust and light muscle, porcelain skin on her hands, throat and one bare knee",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted riding coat-dress",
+  "clothes": "a scuffed sage-green hunting habit cut close to every line, a high-buttoned bodice with a row of tarnished gold buttons and long narrow sleeves, the slim ankle-length skirt torn open at one side up to the knee, mud-brown stains along the hem, worn mud-brown riding boots",
+  "palette": [
+   [
+    "faded sage",
+    "#8b9b7c"
+   ],
+   [
+    "tarnished gold",
+    "#a48a4e"
+   ],
+   [
+    "mud brown",
+    "#63513f"
+   ]
+  ],
+  "kit": "an armful of split firewood logs",
+  "variant": "firewood logs",
+  "work": "Athletics: splits and stacks firewood in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Captured noble",
+  "before": "A marquise who hunted on her own forest estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle closes round each wrist, the two joined by a short chain, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "an armful of split firewood logs",
+  "keepsake": "a tarnished gold cameo ring with a carved ivory profile"
+ }
+]

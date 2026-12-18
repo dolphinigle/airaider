@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Dragonkin ram-hammer pile driver",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable dragonkin, once a pile driver, who swings an iron ram-hammer and never skips practice.",
+  "personality": "dependable, diligent, modest, good-natured",
+  "expression": "a steady, open look with a small willing smile",
+  "face": "an adult dragonkin woman's face with warm tan skin, a soft square jaw, full cheeks and a straight, slightly broad nose; honest brown eyes with slit pupils under thick straight brows; light brown hair in a high bun with a few loose strands at the neck; sturdy, square-edged slate-grey horns rising from above the temples; a few small blue scales at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working arms and strong thighs; tan skin with small blue scales over the shoulders; a thick blue-scaled tail with a paler underside",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket with tight trousers",
+  "clothes": "a close-cut workman-blue quilted jacket with a short stand collar, wheat stitching and horn toggles closed to the neck, its sleeves snug to the wrist; a broad riveted iron belt; thick wheat-coloured wool trousers fitted along the leg; iron-capped dark grey work boots and heavy hide gloves",
+  "palette": [
+   [
+    "workman blue",
+    "#41679c"
+   ],
+   [
+    "iron",
+    "#74777b"
+   ],
+   [
+    "wheat",
+    "#e4cd92"
+   ]
+  ],
+  "kit": "a two-handed ram-hammer with a thick oak cylinder for a head, banded and capped in iron, on a long ash haft",
+  "variant": "iron-banded ram-hammer",
+  "work": "Crafting: hews and shapes planks and heavy posts in the carpentry workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Dragonkin velvet-gowned executioner",
+  "archetypeFamily": "femme fatale",
+  "twist": "A captivating dragonkin whose headsman's greatsword looks almost gentle until her smile disappears.",
+  "personality": "alluring, composed, patient, ruthless",
+  "expression": "a slow, knowing half-smile under lowered lids",
+  "face": "a mature adult dragonkin woman's face with smooth ivory skin, high cheekbones, a slim nose and full rose-tinted lips; half-lidded crimson eyes with slit pupils and long lashes; long, straight black hair with a centre parting, its ends coloured bruised rose; sleek black horns curving upward like two crescents; a fine line of midnight-blue scales at each temple",
+  "body": "voluptuous",
+  "bodyText": "a tall figure with a very full bust, a narrow waist, wide hips and soft strong thighs; ivory skin with a scatter of midnight-blue scales on the shoulders; a long, glossy midnight-blue tail",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "velvet sheath gown with a split skirt",
+  "clothes": "a midnight-blue velvet sheath gown with a boned bodice, a square neckline and long tight sleeves, fitted close down to mid-thigh, where the ankle-length skirt splits at the front to show its bruised-rose silk lining; one antique-brass plated glove to the elbow, a slim brass chain belt and black heeled boots to the knee",
+  "palette": [
+   [
+    "midnight velvet",
+    "#1c1f4a"
+   ],
+   [
+    "bruised rose",
+    "#b3476f"
+   ],
+   [
+    "antique brass",
+    "#a98a4a"
+   ]
+  ],
+  "kit": "a broad, straight executioner's greatsword with a flat square tip, a plain polished blade, a brass crossguard and a long rose-leather grip",
+  "variant": "square-tipped executioner's greatsword",
+  "work": "Roguery: a courtier of the Salon who charms noble guests with conversation and quiet flattery"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Dragonkin dragon-tooth club charger",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A blazing-hearted dragonkin who charges with a dragon-toothed great club and never counts the enemy.",
+  "personality": "fiery, fearless, loyal, impatient",
+  "expression": "a fierce, wide grin with one small fang showing",
+  "face": "an adult dragonkin woman's face with bronze skin, a strong jaw, a short bold nose and a wide mouth with one small fang; fiery gold eyes with slit pupils under sharp, slanted red brows; spiky flame-red hair swept back from the forehead and falling in rough points down her neck; thick up-curved dark umber horns with bone-pale tips; a band of small red scales across each temple",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a defined stomach and strong thighs; bronze skin with red scales along the outer forearms; a thick, muscular red tail with a row of short spines",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped fur vest with low breeches",
+  "clothes": "a cropped, sleeveless vest of hot-crimson fur laced tightly shut down the front with umber cord, leaving the arms and midriff bare; a wide belt of carved bone plates; low-slung burnt-umber hide breeches cut close and ending below the knee; hide-wrapped forearms and crimson fur-topped ankle boots",
+  "palette": [
+   [
+    "hot crimson",
+    "#d8242c"
+   ],
+   [
+    "bone",
+    "#ecdfc1"
+   ],
+   [
+    "burnt umber",
+    "#6a3b22"
+   ]
+  ],
+  "kit": "a great two-handed club of dark hardwood, its broad flat head edged on both sides with large pale dragon teeth, the grip bound in crimson cord",
+  "variant": "dragon-toothed great club",
+  "work": "Athletics: hauls water barrels and chops firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Dragonkin anvil-hammer idler",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A slim, sleepy dragonkin who drags an anvil-headed hammer about and ends battles so she can rest.",
+  "personality": "drowsy, unhurried, easy-going, blunt",
+  "expression": "a heavy-lidded, sleepy gaze with lips slightly parted",
+  "face": "an adult dragonkin woman's face with pale cool skin, a long oval shape, a fine straight nose and a soft, slightly pouting lower lip; drowsy purple eyes with slit pupils and faint shadows beneath; tousled long grey-blue hair with an uneven fringe falling between the eyes; large, heavy warm-grey horns curled in full rams' spirals beside her head, their weight tilting it a little; a few sage-green scales at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a modest bust and light, wiry muscle in the arms; pale skin with sage-green scales over the bare shoulder; a long, heavy sage-green tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front robe slipping off one shoulder",
+  "clothes": "an oversized faded-sage linen robe with wide sleeves, open at the front and slipping off one shoulder, over a chest firmly wrapped in warm-grey cloth bands with the stomach bare; a loosely knotted dusk-blue cord at the waist; loose dusk-blue trousers gathered at the ankle and flat grey cloth shoes",
+  "palette": [
+   [
+    "faded sage",
+    "#a3b18a"
+   ],
+   [
+    "dusk blue",
+    "#4d5d84"
+   ],
+   [
+    "warm grey",
+    "#8e857c"
+   ]
+  ],
+  "kit": "a great hammer whose head is a whole horned blacksmith's anvil of dark worn iron, fixed to a long, thick haft wrapped in dusk-blue cloth",
+  "variant": "anvil-headed great hammer",
+  "work": "Smithing: hammers out heavy iron bars and plough blades at the forge"
+ }
+]

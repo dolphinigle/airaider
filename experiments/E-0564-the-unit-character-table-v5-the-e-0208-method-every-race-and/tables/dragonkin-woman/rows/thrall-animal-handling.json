@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Dragonkin ostrich-keeper thrall",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy dragonkin ostrich keeper who runs beside her birds and knows each one's temper.",
+  "personality": "loud, cheerful, tireless, friendly, quick to laugh",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "an adult heart-shaped face with freckled tan skin, a short straight nose, full cheeks and a wide mouth with one small fang; a few glossy orange scales at the temples; sunny yellow eyes with slit pupils; tangerine hair in a windswept high tail with loose strands at the brow; small straight sand-coloured horns swept up and back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong runner's thighs; freckled tan skin, a few orange scales on the forearms, a thick orange scaled tail with a paler underside",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight jersey and riding trousers",
+  "clothes": "a faded tangerine knitted racing jersey with a dusty cream chest stripe, long-sleeved and close-fitting, its sides darned in plume-grey wool, tucked into tight dusty cream riding trousers with worn grey knee patches, and scuffed grey ankle boots; covered from neck to ankle, the fit showing her build",
+  "palette": [
+   [
+    "faded tangerine",
+    "#cb8450"
+   ],
+   [
+    "dusty cream",
+    "#dacdb0"
+   ],
+   [
+    "plume grey",
+    "#807c7a"
+   ]
+  ],
+  "kit": "a wooden bucket full of grain",
+  "variant": "grain bucket",
+  "work": "Animal Handling: feeds and waters the big birds and livestock and cleans their pens",
+  "disposition": "Cheerful survivor",
+  "before": "An ostrich racer who raised her own birds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden bucket of grain",
+  "keepsake": "a small soft grey-and-white ostrich plume tucked into her hair tie"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Dragonkin marsh-pony-catcher thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wild dragonkin marsh-pony catcher who loves open water meadows and fights every fence around her.",
+  "personality": "wild, stubborn, proud, restless, fearless",
+  "expression": "an angry glare from under her curls, jaw set, teeth just showing",
+  "face": "an adult angular face with olive skin, high cheekbones, a narrow nose, thick straight brows and a sharp chin; small fawn scales along the temples; keen green eyes with slit pupils; short windblown copper curls falling over the brow; slim ridged reed-brown horns curving up",
+  "body": "slender",
+  "bodyText": "tall and lithe with long legs, a narrow waist and light wiry muscle in the arms and stomach; olive skin, fawn scales scattered over the shoulders, a long slim fawn scaled tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug halter top woven from dry-reed cloth strips and tied at the neck and back, a fawn reed-cloth wrap skirt knotted at one side and ending ragged at mid-thigh, over short dark-earth breeches; shoulders, midriff and legs bare, barefoot",
+  "palette": [
+   [
+    "fawn",
+    "#b49468"
+   ],
+   [
+    "dry reed",
+    "#c3ad78"
+   ],
+   [
+    "dark earth",
+    "#5e4837"
+   ]
+  ],
+  "kit": "a long wooden catching pole, no taller than her shoulder, with a rope loop at its end",
+  "variant": "catching pole",
+  "work": "Animal Handling: catches, halters and calms the half-wild ponies for grooming and feeding",
+  "disposition": "Defiant",
+  "before": "A pony catcher who roamed the marshes freely",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron collar sits round her neck, a short iron chain from it holds the iron cuff on each wrist up close below her collarbones, and a single heavy iron fetter is locked round her left ankle.",
+  "jobPiece": "a wooden catching pole with a rope loop",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Dragonkin war-elephant-driver thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weathered dragonkin war-elephant driver who lost her company and now tends quieter beasts faithfully.",
+  "personality": "steady, quiet, loyal, weary, gentle with animals",
+  "expression": "a tired, level gaze, lips closed and calm",
+  "face": "a handsome mature adult face with deep brown skin, a strong high-bridged nose, broad cheekbones, full lips and faint lines beside the eyes; dark madder scales at the temples; tired dark brown eyes under heavy lids; black hair threaded with grey in a thick low braid to the waist; long smooth ivory horns sweeping down beside the jaw and turning up at the tips",
+  "body": "curvy",
+  "bodyText": "a tall, strong hourglass figure with a full bust, a firm waist, round hips and solid shoulders; deep brown skin, madder scales along the forearms, a heavy madder scaled tail",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted jacket",
+  "clothes": "a faded madder regimental jacket with a standing collar left unhooked, fitted to the waist, rows of empty braid loops down the front and elbows patched in elephant grey, a wide elephant-grey cloth sash wound round the waist, loose dusty-sand trousers gathered at the ankle and flat worn hide sandals; only her throat, hands and feet show",
+  "palette": [
+   [
+    "faded madder",
+    "#9b5347"
+   ],
+   [
+    "dusty sand",
+    "#c4ad82"
+   ],
+   [
+    "elephant grey",
+    "#7c7a79"
+   ]
+  ],
+  "kit": "a long-handled brush of stiff bristle for scrubbing thick hides",
+  "variant": "long hide brush",
+  "work": "Animal Handling: scrubs, brushes and waters the draught oxen and horses",
+  "disposition": "Enduring",
+  "before": "A war-elephant driver in a destroyed army company",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single riveted collar of rough dark iron sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled hide brush",
+  "keepsake": "a small tarnished brass elephant bell tied to her sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Dragonkin buffalo-milker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working dragonkin buffalo milker who rises first and leaves every stall shining.",
+  "personality": "diligent, honest, reliable, modest, determined",
+  "expression": "a focused, determined look with a small proud smile",
+  "face": "an adult oval face with light brown skin, a soft rounded nose, straight dark brows, warm flushed cheeks and a firm chin; small blue-grey scales at the temples; determined brown eyes; navy hair in a full bun under a milk-cream kerchief, a short fringe escaping in front; sturdy dark horns, thick at the base, curving out and up like a buffalo's",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with a worker's firm arms; light brown skin, blue-grey scales on the outer forearms, a thick blue-grey scaled tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-blue apron bodice of pieced sackcloth with a high square front and broad shoulder straps, belted snug to the body with a straw-coloured cloth band, over a milk-cream undershirt with short sleeves, and a sturdy washed-blue skirt tucked up at one side to the knee, with bare calves and straw-coloured wooden clogs; patched and frayed at the hems, forearms bare",
+  "palette": [
+   [
+    "washed blue",
+    "#8297a8"
+   ],
+   [
+    "milk cream",
+    "#ddd3bc"
+   ],
+   [
+    "straw",
+    "#bfa566"
+   ]
+  ],
+  "kit": "a pair of wooden milk pails with rope handles",
+  "variant": "milk pails",
+  "work": "Animal Handling: milks the cows and buffalo at dawn and cleans out their stalls",
+  "disposition": "Earnest worker",
+  "before": "A buffalo milker on a busy river farm",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough cord is knotted round her right ankle.",
+  "jobPiece": "a pair of wooden milk pails",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Dragonkin alpaca-keeper thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A cosy, simple-hearted dragonkin alpaca keeper who loves her woolly herd and wants nothing else.",
+  "personality": "sweet, dreamy, affectionate, easily pleased, trusting",
+  "expression": "a soft, dreamy smile with relaxed eyes",
+  "face": "an adult round-cheeked face with warm ochre skin, a small broad nose, soft full lips and thin arched brows; a few cream scales at the temples; gentle pink-brown eyes with long lashes; fluffy cream-white hair standing out like a cloud to the shoulders; round curled cocoa-brown horns resting beside the ears",
+  "body": "voluptuous",
+  "bodyText": "a soft, generous grown woman's figure with a very full bust, wide hips and plump strong thighs; warm ochre skin, cream scales over the shoulders, a thick cream scaled tail with a ridge of fuzzy hair along the top",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless wrap-vest of chunky knitted woolly-cream yarn, crossed loosely into a low neckline with cleavage and held by a wide woven belt in washed raspberry and cocoa, over a soft flared cocoa wool skirt to mid-calf with a frayed, patched hem, and cream felt slippers; arms, shoulders and collarbones bare",
+  "palette": [
+   [
+    "woolly cream",
+    "#ddd0b8"
+   ],
+   [
+    "cocoa",
+    "#8b674f"
+   ],
+   [
+    "washed raspberry",
+    "#b16c7c"
+   ]
+  ],
+  "kit": "a big soft bundle of shorn cream wool tied with twine",
+  "variant": "shorn wool bundle",
+  "work": "Animal Handling: shears, combs and feeds the woolly livestock and gathers the fleece",
+  "disposition": "Content in slavery",
+  "before": "An alpaca keeper in a quiet mountain village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bundle of shorn wool",
+  "keepsake": "a small woven alpaca-wool tassel in bright raspberry hanging from her belt"
+ }
+]

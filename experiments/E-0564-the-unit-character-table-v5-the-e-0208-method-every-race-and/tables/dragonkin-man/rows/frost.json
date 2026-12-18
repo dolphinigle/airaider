@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Dragonkin river-freezing frost officer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard, calculating dragonkin who freezes rivers for the army and never counts the cost aloud.",
+  "personality": "calculating, hard, efficient, unsentimental",
+  "expression": "a cool, level stare with a closed mouth",
+  "face": "matt pewter-grey scales with a paler ice-blue jaw and throat, a long narrow snout, high sharp cheek ridges, straight heavy brows, swept-back dark grey horns rimmed in white frost, pale ice-grey eyes with slit pupils; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall, athletic build with broad shoulders, firm chest and a trim waist, matt pewter scales all over, a smooth ice-blue scaled chest and belly, a long straight tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry greatcoat, buttoned and belted",
+  "clothes": "a plain pewter-grey wool greatcoat to the calf, double-breasted and closely buttoned, with wide ice-blue lapels, a thick black fur collar and a black waist belt, over straight pewter trousers, black leather gloves and tall black boots; only his head and tail show",
+  "palette": [
+   [
+    "pewter",
+    "#7f8790"
+   ],
+   [
+    "ice lapel",
+    "#bfe3f2"
+   ],
+   [
+    "fur black",
+    "#16181c"
+   ]
+  ],
+  "kit": "a short black iron frost rod, with long ice spikes and flat slabs of bridge ice formed by his magic",
+  "variant": "ice spikes and bridges",
+  "work": "negotiation: bargains for the company's grain, salt and transport contracts at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Dragonkin blizzard-breath berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken dragonkin whose breath turns to a roaring blizzard once battle takes hold of him.",
+  "personality": "soft-spoken, polite, intense, fierce in battle",
+  "expression": "a small, quiet smile with a wild edge in the eyes",
+  "face": "glossy deep-blue scales with a white lower jaw and throat, a strong broad snout with large white fangs, a pale frost-burn covering the left half of the snout, jagged icicle-like horns of uneven length, small ice-white spines along the jaw, near-white eyes that turn blank white in fury; no head hair: smooth scales over his crown",
+  "body": "bara",
+  "bodyText": "massive muscular build with a huge scaled chest, sculpted abs, thick arms and powerful thighs, glossy deep-blue scales, a white scaled chest and belly, a heavy tail with icy spines",
+  "mark": "face scar: pale frost-burn over the left half of the snout",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a fur shoulder pelt",
+  "clothes": "a thick white bear pelt over both shoulders and down the back, tied with a teal cord at the collarbone, a fully bare scaled chest and abs, a short snug frost-violet hide loincloth under a wide glacier-teal leather belt with nothing hanging from it, white fur cuffs at the wrists, bare thighs and bare clawed feet",
+  "palette": [
+   [
+    "pelt white",
+    "#f4f6f7"
+   ],
+   [
+    "frost violet",
+    "#6b4fd0"
+   ],
+   [
+    "glacier teal",
+    "#5fc9c0"
+   ]
+  ],
+  "kit": "his own blizzard breath, a roaring stream of snow and ice shards from his jaws",
+  "variant": "blizzard breath",
+  "work": "athletics: splits and stacks the winter firewood at the Work Yard",
+  "lowerGarment": "a short snug frost-violet hide loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Dragonkin soft-snow knitter mage",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet, round dragonkin who breathes soft snow and knits warm hats for his friends.",
+  "personality": "sweet, generous, trusting, cheerful",
+  "expression": "a warm, open smile with lightly blushing cheeks",
+  "face": "matt powder-blue scales with a white muzzle and throat, a grown man's broad face with a short rounded snout, full cheeks and a solid jaw, small blunt horns capped with snow, thick fluffy white hair swept up from his crown and falling between the horns, gentle violet eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, wide shoulders and thick arms, matt powder-blue scales, a soft white scaled chest and belly, a thick rounded tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized quilted winter coat",
+  "clothes": "an oversized lavender coat quilted in big diamonds, hanging loose to the knee over his round belly and closed with large candy-red buttons, a long chunky white knitted scarf with pompom ends, candy-red knitted mittens, loose white wool trousers and lavender felt boots",
+  "palette": [
+   [
+    "quilt lavender",
+    "#b7a3dc"
+   ],
+   [
+    "pompom white",
+    "#fcfbfb"
+   ],
+   [
+    "candy red",
+    "#e5484d"
+   ]
+  ],
+  "kit": "gentle snow clouds breathed from his snout, and a pair of long wooden knitting needles with a ball of red wool",
+  "variant": "soft snow clouds",
+  "work": "tailoring: knits hats, scarves and mittens for the company at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Dragonkin glacier-cave ice warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin from the glacier caves who raises walls of blue ice and stands behind none.",
+  "personality": "silent, brave, steadfast, self-controlled",
+  "expression": "a calm, steady gaze with a firm jaw",
+  "face": "glossy glacier-blue scales with a silver jaw and throat, a heavy square snout, a strong wide jaw, a low ridged brow, short silver fins behind the cheeks, thick translucent blue horns curving up and back like clear ice, deep blue eyes; no head hair: a low ridge of smooth scales over his crown",
+  "body": "bara",
+  "bodyText": "towering, heavily muscled build with a deep chest, sculpted abs and enormous shoulders and arms, glossy glacier-blue scales, a silver scaled chest and belly, a thick powerful tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless layered plate with a plated skirt",
+  "clothes": "a sleeveless cuirass of broad overlapping deep-sea blue plates with frosted silver edges, moulded to his chest, bare scaled upper arms, large blue forearm plates, a very wide grey-brown fur belt, a knee-length skirt of matching blue plates over dark blue padded trousers, and silver-edged greaves",
+  "palette": [
+   [
+    "glacier blue",
+    "#15557d"
+   ],
+   [
+    "frosted silver",
+    "#c9d7df"
+   ],
+   [
+    "fur belt",
+    "#8d7b68"
+   ]
+  ],
+  "kit": "thick walls of clear blue ice raised by his magic, and heavy silver-clawed gauntlets",
+  "variant": "blue ice walls",
+  "work": "mining: cuts and hauls building stone at the quarry"
+ }
+]

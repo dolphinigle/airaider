@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Dragonkin dye-broker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A courteous dragonkin dye broker who agrees with every buyer and always wins the better price.",
+  "personality": "courteous, patient, calculating, smooth",
+  "expression": "a pleasant closed-lip smile, narrow eyes quietly measuring",
+  "face": "a handsome adult dragon face with a long, slim muzzle, glossy peacock-green scales shading to blue-green along the brow, a gold-cream jaw and throat, narrow topaz eyes with slit pupils, high sharp cheek ridges, elegantly curved dark-gold horns sweeping back; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunky scaled build, broad shoulders, firm defined chest and trim waist, peacock-green scales with a gold-cream chest and belly, a long sleek tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long undyed linen gown to the ankles, blotched with faded madder red, with deep folded sleeves and a frayed hem, closed to the collarbones and tied at the waist with a broad dull-indigo cloth sash; only his hands, neck and tail show",
+  "palette": [
+   [
+    "linen",
+    "#c8ba98"
+   ],
+   [
+    "faded madder",
+    "#a35b4d"
+   ],
+   [
+    "dull indigo",
+    "#4d5a77"
+   ]
+  ],
+  "kit": "a thick swatch book of dyed cloth squares, its cover plain",
+  "variant": "cloth swatch book",
+  "work": "Negotiation: broker, selling the settlement's dyed cloth to visiting merchants",
+  "disposition": "Schemer",
+  "before": "A dye broker who supplied three rival weaving towns",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough-hide band sits round his left wrist with one small blank wooden tag tied to it.",
+  "jobPiece": "a swatch book of dyed cloth",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Dragonkin ambassador thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "A gracious dragonkin ambassador who bargains for his captors with the same perfect courtesy as before.",
+  "personality": "gracious, dignified, composed, proud",
+  "expression": "a calm, polite half-smile, chin held level",
+  "face": "a noble adult dragon face with a strong, straight muzzle, deep royal-purple scales, a pale lavender jaw and throat, calm warm-brown eyes under a smooth heavy brow, a low row of small spines along each cheek, tall stately ivory horns rising back with worn gold caps on the tips; no head hair: smooth scales over his crown",
+  "body": "bara",
+  "bodyText": "massive bara scaled build, very broad shoulders, huge chest, sculpted abs and thick arms, royal-purple scales with a lavender chest and belly, a heavy tapering tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long ambassador's coat with a fur collar",
+  "clothes": "a long faded-wine wool ambassador's coat to the calves, buttoned over the chest, with dull-gold piping worn thin, a bald-patched brown fur collar and mended elbows, over loose worn-cream trousers and scuffed low boots, with limp cream cloth gloves",
+  "palette": [
+   [
+    "faded wine",
+    "#77404b"
+   ],
+   [
+    "worn cream",
+    "#d0c4a5"
+   ],
+   [
+    "dull gold",
+    "#a48b4d"
+   ]
+  ],
+  "kit": "a rolled parchment contract tied with a plain cord, only its blank outer side showing",
+  "variant": "rolled contract",
+  "work": "Negotiation: trade envoy, settling terms with visiting houses for his master",
+  "disposition": "Captured noble",
+  "before": "An ambassador who settled treaties between dragonkin courts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A dark hinged iron collar closes round his neck just above the fur, its front smooth and plain all the way round.",
+  "jobPiece": "a rolled contract, blank side out",
+  "keepsake": "a small dull-gold signet ring with plain wine-red enamel, worn over the glove"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Dragonkin fruit-hawker thrall",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful dragonkin fruit hawker who greets every customer like an old friend and loves haggling.",
+  "personality": "cheerful, talkative, friendly, tireless",
+  "expression": "a wide open grin, eyes bright and crinkled",
+  "face": "a jolly, grown man's dragon face with a short, broad, blunt muzzle and a solid jaw, bright apple-green scales, rosy-pink full cheeks and throat, sparkling hazel eyes under thick brow ridges, tiny bumpy tan horns, a tousled mop of orange hair growing out of his crown between the horns, falling behind his ear frills",
+  "body": "chubby",
+  "bodyText": "chubby scaled build, a big soft rosy belly, full cheeks, round shoulders and thick soft arms, little visible muscle, apple-green scales on the back and limbs, a short fat tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless flax shirt blotched with peach juice stains, without buttons and hanging wide open over his bare scaled chest and soft belly, with loose calf-length trousers in faded dusty-green and flax stripes tied with a short cord, bare feet",
+  "palette": [
+   [
+    "peach stain",
+    "#d29b76"
+   ],
+   [
+    "dusty green",
+    "#7b8d62"
+   ],
+   [
+    "flax",
+    "#c7b587"
+   ]
+  ],
+  "kit": "a round wicker basket heaped with ripe oranges",
+  "variant": "fruit basket",
+  "work": "Negotiation: market trader, selling the farm's fruit and haggling with every customer",
+  "disposition": "Cheerful survivor",
+  "before": "A fruit hawker with the busiest harbour market stall",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of oranges",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Dragonkin customs-agent thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sarcastic dragonkin customs agent who trusts no merchant and quietly lowers the tolls of the poor.",
+  "personality": "sarcastic, sharp-eyed, weary, secretly kind",
+  "expression": "a flat, unimpressed stare, one corner of the mouth pulled down",
+  "face": "a rugged, mature-jawed dragon face with a heavy square muzzle, matt brick-red scales, a dusty-pink jaw and throat, hard grey eyes under a low ridged brow, short blunt chin spines, thick dark-brown horns with notched edges curving out and back; no head hair: rough scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "blocky bara scaled build, thick neck, huge pecs, sculpted abs and heavy forearms, brick-red scales with a dusty-pink chest and belly, a thick ridged tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight waistcoat over a straining shirt",
+  "clothes": "a faded ink-grey wool waistcoat with every button strained shut across his chest, over a frayed cream shirt tight on the upper arms with the sleeves rolled to the elbow, snug rust-coloured trousers patched at the knee, and scuffed dark boots",
+  "palette": [
+   [
+    "ink grey",
+    "#555a62"
+   ],
+   [
+    "frayed cream",
+    "#cabf9f"
+   ],
+   [
+    "rust",
+    "#94553a"
+   ]
+  ],
+  "kit": "a small brass hand balance with two hanging pans",
+  "variant": "hand balance",
+  "work": "Negotiation: goods broker, weighing traders' wares and arguing down their prices",
+  "disposition": "Resigned",
+  "before": "A customs agent at a crowded river toll gate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both bare forearms at the wrist, joined by a long slack chain, and a riveted iron band collar sits round his thick neck, its front plain.",
+  "jobPiece": "a brass hand balance with two pans",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Dragonkin trader's-clerk thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious dragonkin trader's clerk who took the collar willingly and means to work his way upward.",
+  "personality": "ambitious, diligent, confident, quick-minded",
+  "expression": "a keen, confident look with a slight eager smile",
+  "face": "a sharp, good-looking adult dragon face with a lean angular muzzle, glossy cobalt-blue scales, a bright silver jaw and throat, keen orange eyes with slit pupils, a clean-cut jawline, slim silver-grey horns swept straight back to sharp points; no head hair: sleek scales over his crown with one low silver ridge down the middle",
+  "body": "hunk",
+  "bodyText": "athletic hunky scaled build, square shoulders, firm chest, narrow waist and strong legs, cobalt scales with a silver chest and belly, a lean pointed tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dark-blue sackcloth tunic folded and pinned into a neat hip-length doublet, snug over the chest and waist, with a folded warm-grey cloth neckband, a narrow faded-gold cloth belt, straight warm-grey trousers with one tidy patch, and clean cloth shoes",
+  "palette": [
+   [
+    "dark blue",
+    "#3f4d68"
+   ],
+   [
+    "warm grey",
+    "#8e877a"
+   ],
+   [
+    "faded gold",
+    "#b89a55"
+   ]
+  ],
+  "kit": "a thick account ledger with a plain blank cover, and a grey goose quill",
+  "variant": "ledger and quill",
+  "work": "Negotiation: trade clerk, keeping the accounts of each sale and closing the smaller deals",
+  "disposition": "Willing",
+  "before": "A junior trader's clerk who handled small sales alone",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "One thin hammered iron collar, rubbed smooth and dark, sits just above the cloth neckband, its front smooth and plain all the way round.",
+  "jobPiece": "a ledger and quill",
+  "keepsake": ""
+ }
+]
