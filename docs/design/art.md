@@ -23,6 +23,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 > Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; crisp dark lineart with soft shading, the light and colours fitting this scene's mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere.
 
 - For a picture with nobody in it, "depth behind the figures" becomes "depth".
+- **Event pictures read at a glance** (pt 1734; the designer on the E-0553 samples: some are "hard to parse", "probably overspeccing the prompt"): an event card's picture takes "a clear composition that reads at a glance, the figures and their one action standing out from a simple background" in place of "depth behind the figures and small props that tell whose place this is", and its scene is one action of 40-80 words, the place in one clause with one material (not two or three props).
 - In code: `EVENT_STYLE` (`v6/tools/merc-looks/event-finish.mjs`) and `LIVE_SPLASH_STYLE` (`v5/src/unitart/prompts.ts`) hold this exact line.
 - Light and colour follow the picture's own place, hour and weather, never a house mood (pt 1645).
 - "High quality" means crisp, no blur from the style; never more pixels (pt 1600).

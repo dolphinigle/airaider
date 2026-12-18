@@ -8,7 +8,7 @@ from reader import read as reader_read
 V5 = here + '/../../v5/src/engine/data'; F = open(V5 + '/factions.ts').read(); ns = {}; R = random.Random(1611)
 src = open(here + '/deal.py').read(); ns = {'__file__': here + '/deal.py'}; exec(src[:src.index("JOBS = [")], ns); bag = lambda xs, n: (lambda o: (R.shuffle(o), o)[1])([x for _ in range(n // len(xs) + 1) for x in xs])[:n]
 BASE = SYS[:SYS.index('# How this batch works')] + BUILD
-OUT = '\n\nOutput: only JSON lines, in the order given, nothing before or after:\n{"id":"...","t":"title, 2-5 words, none twice","l":"%s","scene":"60-110 words","faces":["..."],"changed":""}'
+OUT = '\n\nOutput: only JSON lines, in the order given, nothing before or after:\n{"id":"...","t":"title, 2-5 words, none twice","l":"%s","scene":"40-80 words: one moment that reads at a glance, one action everyone in it is part of, the place in one short clause","faces":["..."],"changed":""}'
 def show(t): p = P[t['place']] if t.get('place') else None; return f'{t["tone"]} | {t["kind"]} | {t["light"]} | {t["frame"]} | ' + '; '.join(f'{x["gender"]}, {x["race"]}, {x["build"]}' for x in t['people']) + (f'\n  place {p["name"]} ({"inside" if p["inside"] else "outside"}): {p["look"]}' if p else '')
 def faction(f):
     row = F[F.index(f"id: '{f}'"):]; row = row[:row.index('\n  { id:')] if '\n  { id:' in row else row[:2500]
@@ -50,7 +50,7 @@ def job(name):
     FD = {x['id']: x for x in map(json.loads, open(here + '/deals-factions.jsonl'))}; TI = {x['id']: x for x in T}
     trig = lambda i: (f'our fame grew: {FAME[TI[i]["tier"]]}' if i in TI else f'the faction\'s first: {FD[i]["happens"]}' if i in FD else 'one of the events every game has (an opening, or winter)')
     gift = lambda i: GIFT[TI[i]['tier']].split(';')[0] if i in TI else ''
-    def faulty(i): return i not in out or not 12 <= len(out[i].get('l', '').split()) <= 52 or not 40 <= len(out[i].get('scene', '').split()) <= 150 or re.search(r'\{[AB]\}|\d', out[i]['l'])
+    def faulty(i): return i not in out or not 12 <= len(out[i].get('l', '').split()) <= 52 or not 30 <= len(out[i].get('scene', '').split()) <= 95 or re.search(r'\{[AB]\}|\d', out[i]['l'])
     why = {i: 'a fault: missing, or the text or scene the wrong length, or a name slot or a figure in the text' for i in ids if faulty(i)}
     try:
         r, k2 = reader_read([{'id': i, 'tellings': [{'title': out[i].get('t', ''), 'text': out[i].get('l', '')}]} for i in ids if i in out], {i: {'trigger': trig(i), 'effects': [{'text': gift(i)}] if gift(i) else []} for i in ids}); k += k2

@@ -22,7 +22,7 @@ def faults(e, d):  # one event's rule breaks, each as a line its writer can act 
         if any(not isinstance(t.get(x), str) for x in ('title', 'text', 'scene')): bad.append(f'telling {k}: title, text or scene missing'); continue
         w = len(t['text'].split()); s = len(t['scene'].split()); both = t['title'] + ' ' + t['text']
         if not 10 <= w <= 48: bad.append(f'telling {k}: the text has {w} words, 15-40 wanted')
-        if not 45 <= s <= 150: bad.append(f'telling {k}: the scene has {s} words, 60-130 wanted')
+        if not 30 <= s <= 95: bad.append(f'telling {k}: the scene has {s} words, 40-80 wanted')
         if not 1 <= len(t['title'].split()) <= 7: bad.append(f'telling {k}: the title has {len(t["title"].split())} words')
         if 'gives' not in d and not re.search(r"[Cc]aptive|Prison|Broker's Hall|Training Pit", json.dumps(d.get('effects', '')) + str(d.get('trigger'))) and re.search(r'\bcaptives?\b', both + t['scene'], re.I): bad.append(f'telling {k}: a captive, and the trigger names none')
         if t.get('place') and not allowed(t['place'], d.get('trigger')): bad.append(f'telling {k}: the place {t["place"]} is a building the trigger does not name')
