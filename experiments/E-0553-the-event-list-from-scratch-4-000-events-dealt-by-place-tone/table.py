@@ -2,6 +2,7 @@
 #   python3 table.py write [cat ...]   Opus medium writes each category's slots -> table/pilot/<cat>.jsonl
 #   python3 table.py check             code checks + statistics -> table/pilot/stats.json
 #   python3 table.py read              a zero-context Opus (low) reads every card -> table/pilot/reads.json
+#   python3 table.py mend              once: events with faults, failed cards or one incident told four ways go back to the writer with the reasons
 #   python3 table.py brief CAT         prints the rendered prompt
 import json, re, sys, os, collections, concurrent.futures as cf
 here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(here + '/../..'); OUT = here + '/table/' + os.environ.get('TABLE_RUN', 'pilot')
@@ -43,18 +44,30 @@ def brief():
           '\n- **Factions:** the Northern Jarldom, the Western Kingdom, the Eastern Empire, the Southern Isles, the Wolfkin Tribes, the Catfolk Bazaar, the Elven Woods, the Dragon Throne, the Orc Horde. '
           'A faction trigger names which one by a slot, {faction} (and {other} for the second of two); the text may use the slots.')
     return open(here + '/BRIEF-TABLE.md').read().replace('{EVENTS}', E).replace('{RULES}', R)
+# The ~100-event pilot (pilot3): eight slots a category, 104 in all, the good side ~62% of the value. Written four slots a call, in order, each call seeing the category's events so far.
+PLAN8 = {'none': '1g 1b 1g 1b 2g 2b 2g 3g', 'job': '1g 1b 2g 2b 2g 3g 3b 3g', 'quest': '1g 2g 2b 2g 3b 3g 3g 1b', 'trait': '1g 1b 1g 2g 2b 2g 3g 1g', 'people': '1g 1g 1b 2g 2b 2g 1g 3g',
+         'need': '1g 1g 1b 1g 1b 2g 1g 2b', 'pair': '1g 1b 2g 2b 2g 1g 3g 3b', 'mercthrall': '1b 2g 2b 1g 2g 3g 1b 3b', 'thrall': '1b 1g 2b 1g 2g 1b 2g 3g', 'company': '2g 3b 4g 2b 3g 4b 3g 2g',
+         'captives': '1g 2b 3g 1b 2g 3g 1g 2b', 'factions': '2g 3b 4g 3g 4b 2b 3g 4g', 'rare': '4b 5g 5b 5g 4g 5g 4b 5b'}
+PLAN = PLAN8 if os.environ.get('TABLE_PLAN') == '8' else {c: v[1] for c, v in CATS.items()}
+BATCH = int(os.environ.get('TABLE_BATCH', '4'))
 def slots(cat):
-    return [{'slot': n, 'star': int(s[0]), 'side': {'g': 'good', 'b': 'bad'}[s[1]]} for n, s in enumerate(CATS[cat][1].split(), 1)]
-def user(cat):
+    return [{'slot': n, 'star': int(s[0]), 'side': {'g': 'good', 'b': 'bad'}[s[1]]} for n, s in enumerate(PLAN[cat].split(), 1)]
+def done_list(E, skip=None):  # the events written so far, one line each, so the next call writes other incidents
+    return '\n'.join(f'- {e["id"]}: ' + '; '.join(f'{t.get("kind")} {t.get("value")}' for t in e.get('triggers') or []) + f' | {e.get("general")}' for e in E if e.get('id') != skip)
+def user(cat, part=None, prior=()):
     extra = ''
     if cat == 'need': extra = '\n\nThe need items and toggles (a trigger is one of them: kind "need item" or "toggle", value as written here):\n' + '\n'.join(json.loads(l)['trigger'] for l in open(here + '/deals-upkeep.jsonl'))
-    return f'Category: {CATS[cat][0]}.{extra}\n\nSlots:\n' + '\n'.join(f'{s["slot"]}. {s["star"]}★ {s["side"]}' for s in slots(cat)) + '\n\nWrite one JSON line for each slot, in order, and nothing else.'
+    if prior: extra += ('\n\nAlready written in this category (triggers | general line). Write other incidents with other people and, where you can, other triggers: '
+                        'nothing below may be retold with new props.\n' + done_list(prior))
+    return f'Category: {CATS[cat][0]}.{extra}\n\nSlots:\n' + '\n'.join(f'{s["slot"]}. {s["star"]}★ {s["side"]}' for s in (part or slots(cat))) + '\n\nWrite one JSON line for each slot, in order, and nothing else.'
 def write(cat):
     from llm import ask, lines
-    text, k = ask(brief(), user(cat), effort='medium'); ev = lines(text)
-    for e in ev: e['id'] = f'{cat}-{e.get("slot")}'; e['cat'] = cat
-    os.makedirs(OUT, exist_ok=True); open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in ev))
-    return cat, len(ev), k
+    S = slots(cat); E = []; ks = 0
+    for i in range(0, len(S), BATCH):
+        text, k = ask(brief(), user(cat, S[i:i + BATCH], E), effort='medium'); ks += k
+        for e in lines(text): e['id'] = f'{cat}-{e.get("slot")}'; e['cat'] = cat; E.append(e)
+    os.makedirs(OUT, exist_ok=True); open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
+    return cat, len(E), ks
 # ---- checks
 def known():
     ev = open(ROOT + '/docs/design/events.md').read()
@@ -164,6 +177,31 @@ def read_cat(cat):
         if 'card' in x: out['cards'][x['card']] = x
         elif 'event' in x: out['events'][x['event']] = x
     return cat, out, k
+# ---- the fix-once pass: an event with code faults, failed cards or four tellings of one incident goes back to the writer once, with the reasons (text only)
+def problems(cat):
+    st = json.load(open(f'{OUT}/stats.json'))['faults']; R = json.load(open(f'{OUT}/reads.json')).get(cat, {'cards': {}, 'events': {}}); P = {}
+    for l in open(f'{OUT}/{cat}.jsonl'):
+        e = json.loads(l); why = list(st.get(e['id'], []))
+        why += [f'variation {k.split()[-1]}: a player reading only this card found: {x.get("why")}' for k, x in R['cards'].items() if k.split()[0] == e['id'] and not x.get('ok')]
+        ev = R['events'].get(e['id'])
+        if ev and not ev.get('distinct'): why.append(f'the four variations are not four incidents: {ev.get("why")}')
+        if why: P[e['id']] = why
+    return P
+def mend(cat):
+    from llm import ask, lines
+    E = [json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()]; P = problems(cat); log = []
+    for i, e in enumerate(E):
+        if e['id'] not in P: continue
+        clean = {k: v for k, v in e.items() if not k.startswith('_') and k not in ('id', 'cat')}
+        q = (f'Category: {CATS[cat][0]}.\n\nThis event from the table came back with these faults:\n' + '\n'.join('- ' + w for w in P[e['id']]) +
+             '\n\nThe event:\n' + json.dumps(clean, ensure_ascii=False) + '\n\nThe other events in this category (triggers | general line), which it must not retell:\n' + done_list(E, e['id']) +
+             '\n\nWrite the event again as one JSON line, nothing else: the same slot, star and side; fix every fault, by rewriting a card or by changing the event where the fault is in the event itself; keep what was fine.')
+        text, k = ask(brief(), q, effort='medium'); new = lines(text)
+        if not new: log.append({'id': e['id'], 'why': P[e['id']], 'error': text[-300:]}); continue
+        n = new[0]; n['id'] = e['id']; n['cat'] = cat; n['slot'] = e.get('slot'); n['_mended'] = True; E[i] = n
+        log.append({'id': e['id'], 'why': P[e['id']], 'before': clean, 'after': {k: v for k, v in n.items() if not k.startswith('_')}})
+    open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
+    return cat, log
 if __name__ == '__main__':
     cmd, args = sys.argv[1], sys.argv[2:]
     if cmd == 'brief': print(brief()); print('\n---- user\n' + user(args[0] if args else 'none')); print(len(brief().split()), 'words')
@@ -171,6 +209,13 @@ if __name__ == '__main__':
         with cf.ThreadPoolExecutor(4) as ex:
             for r in ex.map(write, args or list(CATS)): print(*r, flush=True)
     elif cmd == 'check': check()
+    elif cmd == 'mend':  # once: keeps the first texts in first/ and the reasons in mends.json
+        import shutil; os.makedirs(f'{OUT}/first', exist_ok=True); M = {}
+        for f in os.listdir(OUT):
+            if f.endswith(('.jsonl', '.json')): shutil.copy(f'{OUT}/{f}', f'{OUT}/first/{f}')
+        with cf.ThreadPoolExecutor(4) as ex:
+            for cat, log in ex.map(mend, args or [c for c in CATS if os.path.exists(f'{OUT}/{c}.jsonl')]): M[cat] = log; print(cat, len(log), 'mended', flush=True)
+        json.dump(M, open(f'{OUT}/mends.json', 'w'), indent=1, ensure_ascii=False)
     elif cmd == 'read':
         R = json.load(open(f'{OUT}/reads.json')) if os.path.exists(f'{OUT}/reads.json') else {}
         with cf.ThreadPoolExecutor(4) as ex:
