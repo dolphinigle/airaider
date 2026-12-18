@@ -91,7 +91,7 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 | # | Line | What it says | Source |
 |---|---|---|---|
 | 1 | Frame | the picture's kind and use, the exact pixel size and aspect ratio, one clear moment read at a glance, the main action in the middle third | E-0547, E-0559 |
-| 2 | Scene | 60 to 130 words: the hour and the place (its `words` from [places.md](places.md), as they are, pt 1713); each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
+| 2 | Scene | 60 to 130 words: the hour and a plain place ("a big castle kitchen": what it is in a few common words, never its specific look; [places.md](places.md), pt 1762); each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
 | 3 | People | only the people described; striking attractive adults; dressed for the weather and the work; every face shows what that person feels now | scene-art rule 1 |
 | 4 | Mood | the mood of the place and light; a dark story adds the dark-fantasy staging (bold dynamic pose, deep shadows, one hard light, real danger) | E-0559, E-0560 |
 | 5 | Style | section 2's line, word for word | pts 1654, 1667 |

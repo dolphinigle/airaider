@@ -1,5 +1,7 @@
 # Places: the one place list for every picture
 
+**The rule for drawing a place: a plain place in the prompt** ("a big castle kitchen"), never the specific look written on this page (pt 1762, the designer: "C with location is best. i think in general the plain location should be the rule for drawing locations, even when we draw buildings / rooms laster"). See "How a picture uses a place", step 2.
+
 Every picture with a place in it deals its place from this list: unit splashes (mercs, thralls, enemies) and event pictures alike (D-1103 points 1693, 1703). The designer: "the places for events and splashes i think should use the same pool, and its not limited to that pool? we want VARIETY" and "first create list of places... starting point: each of the combat locations, plus each building, plus some like 'outside fort', etc. base them on the text concepts."
 
 **960 places**: the fort 323, around the fort and the wild near it 164, town and road 58, the world 9, battle locations 360, battle land, by location type 46. The machine list is [places.json](places.json); this page is built from it. Samples drawn at these places: the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page, "Places" (E-0561).
@@ -10,11 +12,16 @@ Every picture with a place in it deals its place from this list: unit splashes (
    - Each place's `family` is its key for the variety checker ([art.md section 4](art.md#4-variety-rules-for-every-art-set)); a set caps repeats.
    - An event uses a fort building only when its trigger names that building (pt 1688). A splash may use any place.
    - The list is inspiration, never a limit (pt 1693): a writer may set a picture somewhere new when the story needs it, and a good new place is added here.
-2. **Put its `words` in the prompt, as they are** (pt 1713: "in general the raw concept is better"); a splash takes only a few of them (step 3, pt 1736).
-   - `words` is the place's own text concept ("line; signs") where it has one, else its written look.
-   - The look lines on this page are for reading and the variety reader. Their extra description drew about the same as the raw concept (E-0561 round 2).
-   - "As they are" still drops what a picture cannot show (step 8): a sound ("singing in a chapel with no one in it" becomes "an empty chapel"), an event already over ("livestock killed"), a phrase said twice (E-0562).
-3. **Where the words go:** at the start of the scene, after the hour and the weather: "At {hour}, {weather}, in {name}: {words}." For an event this opens the Scene line. **For a splash the whole Setting line is at most 30 words** (pt 1736: "it LOWERS the quality"): the hour, the weather, the place's name and three to six of its words, then at most the one or two props the moment needs; no story and no clause on the light (the prompt's fixed light line does that; [unit-art.md section 2 rule 8](unit-art.md#how-the-table-is-written-pts-1717-1719-ruled-after-the-e-0562-pilot)). The style line and the background line come after (art.md section 5).
+2. **Put a plain place in the prompt, never its specific look** (pt 1762; the designer, 2026-12-18: "C with location is best. i think in general the plain location should be the rule for drawing locations, even when we draw buildings / rooms laster"; E-0553 picture pilot).
+   - **This is the rule for every picture that draws a place:** event pictures, unit splashes, and the building and room pictures to come.
+   - **Plain** means what the place is, in a few common words: "a big castle kitchen", "hot springs in the hills outside a fort", "a birch forest in autumn", "a fort's main gate".
+   - **Why:** the E-0553 pilot (ten events, D-1103 points 1759 and 1762).
+     - Given a plain place, the picture lands where the story is (Haiku 7.4, against 7.0 with no place).
+     - Given the list's specific look, the invented details drew things the story did not have: the hot springs' "snow monkeys" made a spring night wintry, and the canyon gained a falling boulder.
+   - **The look, `words` and signs on this page are for choosing a place and for the variety reader.** They do not go into the prompt.
+   - **This replaces** "put its `words` in the prompt, as they are" (pt 1713) and the splash's "three to six of its words" (pt 1736).
+   - **A place's own materials** may still be named in a word or two ("a stone laundry") when the picture would otherwise come out plain wood (pt 1647).
+3. **Where the plain place goes:** an event picture gets its own line, "The place: {plain place}." (pt 1762). **For a splash the whole Setting line is at most 30 words** (pt 1736: "it LOWERS the quality"): the hour, the weather and the plain place, then at most the one or two props the moment needs; no story and no clause on the light (the prompt's fixed light line does that; [unit-art.md section 2 rule 8](unit-art.md#how-the-table-is-written-pts-1717-1719-ruled-after-the-e-0562-pilot)). The style line and the background line come after (art.md section 5).
 4. **Pick an hour and a weather that leave the place visible.**
    - A battle location takes its weather from its `weather` list.
    - Thin mist, rain or dusk are fine. Avoid a thick fog or a black night that hides the place's own objects; in a splash the place is half the picture.
