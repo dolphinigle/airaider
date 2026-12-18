@@ -132,11 +132,12 @@ print(s.mode, s.size[0], s.size[1], f.size[0], f.getpixel((2, 2))[3], f.getpixel
     expect(Number(look[1])).toBeGreaterThan(1140); expect(Number(look[1])).toBeLessThan(1152); expect(look[2]).toBe('1532');
     expect(look.slice(3)).toEqual(['256', '0', '255']);
   }, 60_000);
-  it('point 1781: faces filling their squares are cut at the cyan lines between them, a light blue face kept whole', () => {
+  it.each([false, true])('points 1781, 1787: cyan dividers preserve light blue faces (native alpha %s)', (native) => {
     const d = mkdtempSync(join(tmpdir(), 'linedfaces-')); tmp.push(d);
     const make = `
 from PIL import Image, ImageDraw
-im = Image.new('RGB', (1024, 1024), (255, 0, 255)); g = ImageDraw.Draw(im); g.rectangle((0, 0, 765, 1023), fill=(90, 110, 60))
+im = Image.new('RGBA', (1024, 1024), ${native ? '(0, 0, 0, 0)' : '(255, 0, 255, 255)'}); g = ImageDraw.Draw(im)
+g.rectangle((0, 0, 765, 1023), fill=(90, 110, 60, ${native ? 248 : 255}))
 for k in range(4): g.rectangle((790, 256 * k + 20, 1000, 256 * k + 255), fill=(130, 200, 240)); g.rectangle((770, 256 * k + 180, 1023, 256 * k + 255), fill=(120 + 30 * k, 60, 40))
 g.rectangle((766, 0, 769, 1023), fill=(0, 255, 255))
 for k in (1, 2, 3): g.rectangle((766, 256 * k - 2, 1023, 256 * k + 1), fill=(0, 255, 255))
@@ -145,6 +146,8 @@ im.save(r'${join(d, 'splash.png')}')`;
     expect(spawnSync('python3', [resolve(__dirname, '../server/unitart/cut.py'), d, '180', '--no-ai', '--no-fx', '--part', 'splash']).status).toBe(0);
     const ch = JSON.parse(readFileSync(join(d, 'report.json'), 'utf8')).checks;
     expect(ch.flags).toEqual([]);
+    expect('key' in ch.splash).toBe(!native);
+    expect(ch.splash.splash.full).toBe(true);
     expect(ch.splash).toMatchObject({ face_lines_found: 3, faces_split: { how: 'drawn lines' } });
     const px = spawnSync('python3', ['-c', `
 from PIL import Image
@@ -208,7 +211,7 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(steps.map(s => s[2])).toEqual(STEP_LABELS.look);
     expect(steps.map(s => s[0])).toEqual(STEP_LABELS.look.map((_, i) => i + 1));
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']); // no sheet call
-    expect(JSON.parse(asked[1]!.body as string)).toMatchObject({ background: 'opaque', size: '1024x1024' }); // D-1103 point 1599: a full illustration
+    expect(JSON.parse(asked[1]!.body as string)).toMatchObject({ background: 'transparent', size: '1024x1024' }); // point 1787: native portrait alpha
     const chat = JSON.parse(asked[0]!.body as string);
     expect(chat).toMatchObject({ model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } });
     expect(logged.map(x => x.kind)).toEqual(['art-look', 'art-splash']);

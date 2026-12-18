@@ -22,7 +22,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
-1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. A portrait cut out on magenta still uses the splash style.
+1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
 2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Keep the flat cel shapes readable in motion.
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size.
 
@@ -72,8 +72,9 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 - **Never the word "slave"** in an image prompt (pt 245: refused); stacked sultry cues get refused (pt 314).
 
 ### Backgrounds, layout and size
-- **Opaque for painted pictures** (splashes, scenes); edges that must blend are faded by the UI in CSS, never in the drawing (pt 1599: transparent requests draw softer).
-- **Every sprite sheet opaque on flat magenta #FF00FF** with a bold near-black outline round every figure, no magenta on the character, keyed by `v5/server/unitart/magenta_key.py` (D-1245, pts 1057, 1077). Unit faces are drawn the same way, on a magenta column (pt 1599).
+- **Painted scenes** fill the panel to every edge. Request opaque output for event cards, enemy splashes and standalone scenes. The UI fades any edges that need to blend (pts 1599, 1787).
+- **Merc and thrall splash with four portraits** (pt 1787, [E-0566 comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47)). Request one transparent PNG. Paint the left scene completely and export it opaque. Leave only the space around the faces on the right transparent. Preserve their native alpha. See [unit art §7](unit-art.md#7-the-faces).
+- **Every sprite sheet opaque on flat magenta #FF00FF** with a bold near-black outline round every figure, no magenta on the character, keyed by `v5/server/unitart/magenta_key.py` (D-1245, pts 1057, 1077).
 - **True cut-outs** (icons, decorations) ask the API for a transparent background (pt 282).
 - **No painted effects** on anything the game animates: sprites show the act by pose and weapon; the game adds every effect as particles, read once per image (pts 192, 229, 1057).
 - **Layout lines separate, never surround**; they run edge to edge; a template is copied literally (D-1210, pts 850, 851).

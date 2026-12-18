@@ -6,11 +6,7 @@ import type { ArtSpec } from './build';
 import { aiSkill } from '../ai/prompts/common';
 import { colourText as colorText, DEFAULT_FACES, DEFAULT_VIGNETTE } from './edits';
 
-/** Call 1: images/generations, no template. */
-/** D-1103 point 1599 (the designer: "i think just make splash arts into full arts now, no longer transparency stuffs", "we want it to be high
- *  quality"): an opaque 1024 square, the splash a finished 768x1024 (3:4) illustration at left, four 256 px faces on flat magenta at right.
- *  Was transparent, the splash's setting fading out: the transparent output draws softer (E-0462 measured it on the sheets). Point 1600: the size
- *  stays 1024x1024 ("high quality means no blurs from art style", not resolution). */
+/** Points 1599, 1600, 1787: one transparent PNG, full painted left panel and four native-alpha portraits. */
 export const SPLASH_SIZE = '1024x1024';
 /** Call 2: images/edits on the template (separators and stand-ins, one file for every unit), with call 1's image as the look reference. */
 export const SHEET_SIZE = '1280x1008';
@@ -106,7 +102,7 @@ const KIND: Record<string, [string, string]> = { wolfkin: ['a furry anthro wolf'
 const an = (w: string) => (/^[aeiou]/i.test(w) ? 'an ' : 'a ') + w;
 const bare = (s: string | undefined) => (s ?? '').trim().replace(/[.;\s]+$/, ''), end = (s: string | undefined) => bare(s) + '.';
 
-/** Call 1 of the game's redraw (D-1103 point 1599): a full illustration, edge to edge, left of one cyan line; the four faces on magenta right of it.
+/** Call 1 of the game's redraw (D-1103 point 1599): a full illustration, edge to edge, left of one cyan line; the four faces on transparency right of it (pt 1787).
  *  D-1103 point 1781 (a hotfix until the look rules are rewritten from the finished unit table): E-0564's lean prompt (unit_table.py lean), short
  *  labelled lines from the stored look (labels: a line the player typed, or an older look's, reads right whatever its form), the faces filling
  *  squares split by cyan lines (unit-art.md section 7). */
@@ -122,7 +118,7 @@ function fullSplashPrompt(sp: ArtSpec): string {
       `Outfit: ${end(sp.clothes)} Colours${sp.thrall ? ' of the rags' : ''}: ${end(colorText(sp.colors))} Carries: ${end(sp.gear)}`,
       `Character: ${end(sp.personality)}`,
       /^dynamic action shot\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`, `Expression: ${end(sp.expression)}`, `Place: ${end(place)}`].join(' '),
-    `In the right column: four portraits of the same ${sp.gender}, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. The background behind them is flat magenta (#FF00FF). A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
+    `In the right column: four portraits of the same ${sp.gender}, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
     LIVE_SPLASH_STYLE,
   ].join('\n');
 }

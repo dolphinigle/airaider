@@ -525,7 +525,7 @@ def lean(folder, want):
         p = (f'A square 1024 × 1024 anime game splash{", kemono" if anthro else ""}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.\n'
              f'Left: a full painted scene to every edge, with his whole figure from head to feet. An attractive {r["name"]}, {"an" if RACE[0] in "aeiou" else "a"} {RACE} man, {kind}{":" if anthro else ";"} {x["look"].strip().rstrip(".")}; {BODY[r["body"]]}. He is a grown adult with a mature adult face and adult proportions. He wears {out}.'
              + (f' Restraints: {dot(x["res"])}' if x['res'] else '') + f' He has {dot(x["kit"])} {dot(x["pose"])} {dot(x["place"])}\n'
-             'In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. The background behind them is flat magenta (#FF00FF). A thin horizontal cyan line separates each square from the next. Top to bottom: '
+             'In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: '
              + '; '.join(f.strip().rstrip('.') for f in x['faces']) + '.\n'); p = fem(p) + style + '\n'
         open(f'{O}/prompts/{x["id"]}.txt', 'w').write(p); bad = re.findall(r'\b(petite|child\w*|teen\w*|slave|latex|denim)\b', p, re.I); print(x['id'], len(p.split()), 'words', bad or '', '\n  ', x['pose'], '\n  ', x['place'], '|', x['faces'])
 if __name__ == '__main__':

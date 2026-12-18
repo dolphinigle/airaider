@@ -5,7 +5,7 @@ date: 2026-12-19
 status: done
 type: lab
 question: Does native transparency preserve C's portraits and a fully opaque scene in the combined request?
-verdict: Native alpha cleared all 28 backgrounds but reduced the median portrait detail score by 38%. Keep keyed faces for now.
+verdict: Native alpha cleared all 28 backgrounds but reduced the median portrait detail score by 38%. The designer chose native transparency (pt 1787).
 decisions: [D-1103]
 commit: 5f44c21df
 ---
@@ -40,6 +40,6 @@ At native size, use E-0462's variance of the four-neighbour luminance Laplacian 
 
 ## Verdict
 
-Keep the opaque request and remove the magenta for the live game. The portrait score fell on six of seven pairs. It measures high-frequency contrast, including the amount of hatching, and independent drawings vary. A score 38% lower does not mean 38% more perceptual blur. Native delivery is still an experiment.
+The designer chose native transparency after comparing the faces (pt 1787). The portrait score fell on six of seven pairs. It measures high-frequency contrast, including the amount of hatching, and independent drawings vary. A score 38% lower does not mean 38% more perceptual blur. E-0567 verifies delivery.
 
 Point 1785 adopts the exact E-0565 C style in the core document and new illustration prompts. All twelve E-0565 controls remain reproducible. Typecheck and the two affected v5 files passed (33 tests), and the offline E-0557 check covered 1,513 thralls and 3,790 mercs with unchanged sprite prompts. The unit and event writers match their C samples. No paid API calls or changes to the live save.

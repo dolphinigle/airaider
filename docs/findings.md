@@ -300,6 +300,7 @@ Rules:
 - **A zero-context prompt reader still catches most unit prompts before drawing (15 of 16, then 16 of 20): sounds and purposes, a third hand, two instants, a weapon with no wielder, face lines outside the chest-up crop, words that may draw as writing; all 36 drew on the first Codex call with no refusal, the bulge phrase, gags and roped wrists included** (E-0562)
 - **Interesting AI stories come from who the people are, not from odd places, props or twists.** Pushed for different, an Opus writer reached for oddities and the stories stopped making sense; the designer: interesting means related to who they are and makes sense (D-1103 point 1735) (E-0553)
 - **Hand-inked cel C restores the early merc rendering with full settings.** The designer chose it across units and events after comparing seven units and five events, including Blidger’s actual redraw. (E-0565)
+- **Use the painted panel to choose the full-scene crop and preserve the portrait column’s own alpha.** All seven E-0566 drawings exported opaque scenes and 28 transparent portraits, while checking alpha across the entire PNG routed them to the old vignette cutter. (E-0567)
 
 ## Doesn't work
 

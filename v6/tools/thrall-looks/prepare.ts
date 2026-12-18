@@ -1,4 +1,3 @@
-import { KEYED_PORTRAITS } from '../merc-looks/event-finish.mjs';
 import { directSplash as retainedSplash } from '../merc-looks/splash-direction.mjs';
 import { directSplash } from '../merc-looks/splash-composition.mjs';
 import { createHash } from 'node:crypto';
@@ -188,7 +187,7 @@ export function render(look: Look, profile: Profile = false, fullSplash = look.o
   }
   const prompts = { splash, sheet: lines.join('\n') };
   const background = splash.split('\n').at(-1);
-  const expectedBackground = fullSplash ? background === (finish === 'event' ? KEYED_PORTRAITS : FULL_SPLASH_BACKGROUND)
+  const expectedBackground = fullSplash ? background === FULL_SPLASH_BACKGROUND
     : background?.startsWith('Background: fully transparent');
   if (prompts.splash.includes('Ink and paint:') || !expectedBackground ||
       !lines.at(-3)?.startsWith('Ink and paint:') || !lines.at(-2)?.startsWith('Effects:') ||

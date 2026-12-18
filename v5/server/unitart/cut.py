@@ -4,7 +4,7 @@ figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands
 
   python3 cut.py <rundir> <heightCm> [--no-ai] [--no-fx] [--hint <text>] [--part all|splash|sheet]
 
-Reads <rundir>/splash.png (the splash and four faces; 1024x1024, opaque since D-1103 point 1599, transparent before) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
+Reads <rundir>/splash.png (the splash and four faces; 1024x1024, native portrait alpha since point 1787) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
 Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
 2.2773 px a cm, the lowest figure row on y 501; a part with nothing drawn gets a blank file and a flag), idle-ruler.jpg, u.fx.json
 and u-overlay.jpg (tools/fx-read.py's checks and writer), report.json.
@@ -160,8 +160,7 @@ def splash_gaps(im, rundir, mode=None):
 
 
 def splash_full(im, rundir):
-    """D-1103 point 1599: an opaque splash.png: the full illustration left of the one separator (nearest three quarters across; none drawn:
-    a split there), saved whole, 2 px of the line's soft edge and of the image's own rim off; the faces keyed off their magenta column."""
+    """Points 1599, 1787: save the complete painted panel as RGB. Preserve native-alpha portraits, key older opaque strips."""
     H, W = im.shape[:2]; cy = masks(im)[0]; want = 0.75 * W
     # a thin band: a blue sky is cyan too, over many columns; nor does a sky at the image's rim mean a drawn border, so none is looked for
     vb = [b for b in bands(np.where(cy.mean(0) > 0.8)[0]) if 0.6 * W < b[0] < 0.9 * W and b[1] - b[0] < 0.015 * W]
@@ -172,11 +171,13 @@ def splash_full(im, rundir):
     art = im[2:H - 2, 2:max(3, v0 - 2), :3]
     res['splash'] = {'full': True, 'pass': True, 'box_w_h': [int(art.shape[1]), int(art.shape[0])]}
     Image.fromarray(art, 'RGB').save(os.path.join(rundir, 'u-splash.webp'), 'WEBP', quality=95, method=6)
-    sys.path.insert(0, HERE); from magenta_key import key_sheet
-    col, res['key'] = key_sheet(im[:, min(W - 1, v1 + 3):, :3])
+    col = im[:, min(W - 1, v1 + 3):]
+    if col[..., 3].min() == 255:
+        sys.path.insert(0, HERE); from magenta_key import key_sheet
+        col, res['key'] = key_sheet(col[..., :3])
     # D-1103 points 1767, 1781: the faces fill their squares, a thin cyan line between one and the next: cut at those lines (a picture drawn before has none: gaps).
     # Only the lines go, never a face's own light blue (eyes, hair); a line the model left out is the thinnest row near its quarter
-    cyan = masks(im[:, min(W - 1, v1 + 3):])[0]; a = col[..., 3] > 40; h = H / 4
+    cyan = cy[:, min(W - 1, v1 + 3):]; a = col[..., 3] > 40; h = H / 4
     hb = [b for b in bands(np.where(cyan.mean(1) > 0.8)[0]) if b[1] - b[0] < 0.015 * H]
     lines = [min((b for b in hb if abs(sum(b) / 2 - k * h) < 0.08 * H), key=lambda b: abs(sum(b) / 2 - k * h), default=None) for k in (1, 2, 3)]
     res['face_lines_found'] = sum(b is not None for b in lines)
@@ -189,8 +190,10 @@ def splash_full(im, rundir):
 
 
 def splash_cut(im, rundir):
-    """A splash.png by its kind: opaque (point 1599), else the transparent layout drawn before it and by the bulk tools."""
-    return splash_full(im, rundir) if int(im[..., 3].min()) == 255 else splash_gaps(im, rundir)
+    """Only the painted panel distinguishes a full scene from an older transparent vignette.
+    The portrait column has its own alpha. Native full scenes can fall slightly below 255 (E-0566)."""
+    left = im[:, :im.shape[1] // 2, 3]
+    return splash_full(im, rundir) if (left >= 240).mean() >= .95 else splash_gaps(im, rundir)
 
 
 def faces_of(src, R, res, rundir, known=None, lined=False):

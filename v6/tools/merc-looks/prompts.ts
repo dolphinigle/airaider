@@ -138,7 +138,7 @@ export function offlinePrompts(spec: OfflinePromptSpec, equipment?: { splash: st
   const base = splashPrompt(spec, inset, equipment?.splash).replace('; carrying empty hands', '; hands empty');
   const staged = spec._offlineSplashPlan ? directSplash({ splashScene: { plan: spec._offlineSplashPlan } }, base) : base;
   const splash = finish === 'event' && spec._offlineSplashDelivery === 'opaque-panel-v1'
-    ? eventFinish(staged, 'opaque') : staged;
+    ? eventFinish(staged, 'alpha') : staged;
   return {
     splash: motion === 'worn' ? splash.replace(`; carrying ${spec.gear}`, `; wearing ${spec.gear}`) : splash,
     sheet: sheetPrompt({ ...spec, gear }, inset, equipment?.sheet)

@@ -6,7 +6,7 @@
 - **Part 2, [How events are made](#part-2-how-events-are-made):** the pipeline, the writers' rules, the new list (E-0553), adding an event or a family later.
 - **Part 3, [The first weekly events](#part-3-the-first-weekly-events-d-0406-history):** the D-0406 system as built in 2026-11; history, superseded where Parts 1 and 2 differ.
 
-The pictures' look is the shared scene style ([scene-art.md](scene-art.md)), which the core art document (D-1103 point 1689) holds for all art; the event-only picture rules (places, people, variety) stay here. The writers' full brief for the new list: E-0553 `BRIEF.md` and `BRIEF-WRITE.md`.
+Event cards use [the shared hand-inked cel style](art.md#2-the-finishes) with a full opaque scene and one readable action ([scene art](scene-art.md), pts 1734, 1785, 1787). The rules for places, people and variety stay here. The writers' full brief for the new list: E-0553 `BRIEF.md` and `BRIEF-WRITE.md`.
 
 **The story rules the new list settled** (points 1658-1690): a story fits any company that meets its trigger, and a building is shown only when the trigger names it (point 1688); every story makes sense to a player who sees only the card, and a reader with no other context checks each one (point 1690); a job's or a building's event stays at or near its building (point 1690); dark is the look, not the story (point 1663); thralls live in a hard world, never sexual (points 1666, 1679, 1683).
 

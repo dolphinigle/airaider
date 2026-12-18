@@ -18,14 +18,14 @@ One look = one concept row, drawn as two images and cut into game files:
 
 | Image | Size and layout | Finish |
 |---|---|---|
-| **Splash and faces** | 1024 x 1024 square. Left 768 x 1024 (3:4): the splash, an opaque painted scene to every edge and corner. One thin cyan (#00FFFF) line top to bottom at three quarters. Right 256 px: four square close-up faces filling their squares, thin cyan lines between them, on flat magenta | illustration ([art.md](art.md#2-the-finishes)) |
+| **Splash and faces** | 1024 x 1024 square. Left 768 x 1024 (3:4): the splash, an opaque painted scene to every edge and corner. One thin cyan (#00FFFF) line top to bottom at three quarters. Right 256 px: four square close-up faces filling their squares, thin cyan lines between them, on native transparency (pt 1787) | illustration ([art.md](art.md#2-the-finishes)) |
 | **Sprite sheet** | 1280 x 1008, opaque, drawn on the template with the splash image as reference (the character only, none of its scenery). Three equal rows: 5 narrow cells, 5 narrow, 3 narrow + 1 double-width attack cell. Separators only, edge to edge | sprite: flat cel with the ink line |
 
 (D-0565, D-1210, D-1213, D-1214, D-1245, D-1273, pts 857, 862, 1599, 1600, 1692; E-0547.)
 
 - The geometry is written into every Codex prompt; the returned size, the separator's real position and the panel after cutting are checked in code before anything else (E-0547).
 - The splash is drawn first, the sheet from it (pt 244). Splash first for a recruit, the sheet when hired applies in the live game only (pt 793).
-- **Cut:** the sheet is keyed (`magenta_key.py`), cells cut by the lines as drawn, faces by the gaps, the splash by the panel edge; faces fill their square to the chest (pt 940); a frame is never clipped: the largest common scale that fits wins (pt 1377).
+- **Cut:** the sheet is keyed (`magenta_key.py`), cells cut by the lines as drawn, faces by their cyan dividers with the native alpha preserved, the opaque splash by the panel edge; faces fill their square to the chest (pt 940); a frame is never clipped: the largest common scale that fits wins (pt 1377).
 - **Height:** never asked in words (figures fill their box regardless, E-0041, E-0211). A cheap vision read finds the idle frame's head top (hair counted, horns and ears not) and feet; one scale per sheet to the row's `heightCm` (pts 856, 866, D-1214).
 
 ## 2. The table
@@ -125,7 +125,7 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | Later: the sheet poses and splash (14 frames, four faces), one call per group, E-0213's writer brief and the pose rules | Opus at low (pt 1760; was medium, pt 1720) |
 | Later: the zero-context read of every rendered prompt | Opus at low (pt 1720) |
 | Drawing: splash, then the sheet with the splash as reference | the Codex subscription, `codex exec -m gpt-6.2-sol` driving its image tool (the image model behind it is not ours to pick; pt 1689) |
-| Picture checks (size, separator, crop, magenta) | code |
+| Picture checks (size, separator, crop, face alpha, sprite key) | code |
 | The vision read (sheet height, effect anchors, egregious mistakes) | Haiku when Claude runs it, Luna when the designer runs Codex; never Opus, Sonnet or the session itself (pts 807, 1691) |
 | Re-rolls on the final set | Claude proposes, the designer picks |
 
@@ -387,7 +387,7 @@ Each thrall look gets a weight, pieces, a collar or none and, when heavy, a sign
 > 3. **Body type in full, never trimmed,** so a bara does not read as a hunk.
 > 4. **Plain place:** hour, weather, place in common words.
 > 5. **Faces:** head and shoulders, filling their squares, thin cyan lines between.
-> 6. **Who writes it:** Opus low, from the finished row (E-0564 `unit_table.py lean`, written but not run yet). About 280 words in all. A whole prompt to copy: E-0564 `tables/wolfkin-man/pics/prompts-bara/two-handed-heavy-3.txt`.
+> 6. **Who writes it:** Opus low, from the finished row (E-0564 `unit_table.py lean`, written but not run yet). About 280 words in all. Use E-0566 `prompts/01C.txt` for the current illustration and portrait wording (pts 1785, 1787).
 
 - **Finish:** the illustration line word for word ([art.md](art.md#2-the-finishes)); the light comes from the place and reflects from its materials onto the figure (pt 1676). Keep the sprite-specific “Ink and paint” instruction off illustrations (pt 1146). Use the hand-inked cel illustration line (pt 1785).
 - **The prompt is lean** (pt 1764: "the lean prompt one has the best splash art quality"; about 280 words now, from 740): the outfit in about 20 words, the kit in under 10, the subject (fur or skin, eyes, hair, build) in about 30, the pose in one plain sentence ("He swings the greatsword sideways with both hands, smiling brightly at the viewer."), a plain place, each face in two to five words. **The body type is never trimmed** (pt 1767: "right now it looks the same as the hunk one"): it is named with its own musculature: bara "a towering bara build: massive pecs, sculpted abs, very broad shoulders, thick arms and thighs"; musclegut "big muscles with a big round belly, heavy shoulders"; hunk, slender and the others likewise (section 3). The table keeps the full description; the prompt takes only what makes the person recognisable. No feet, grip or brow by brow directions: the model composes. The fixed layout, style and background lines stay (E-0564 `tables/wolfkin-man/pics/prompts-lean`).
@@ -417,8 +417,8 @@ The four face lines are written with the poses, after the character table, from 
 
 - Four, in order: **neutral**; **happy**, a confident grin; **serious**, angry; **shocked**, flustered, comic allowed (D-0565, pt 646). Each in this character's own way (a small smirk for a stoic's happy face); a lusty woman's flush stays in all four. The shocked faces vary across the set: about a third cartoonish (white-circle eyes, a squiggle mouth, a sweat drop), the rest flustered, indignant or frozen stiff (E-0206, E-0213).
 - Head and shoulders, close (pt 1766: "chest up is also to zoomed out"), three-quarter view, head turned about 30 degrees right, eyes to the viewer; head and shoulders move with each expression (D-0565, D-0573). No tail, feet or hands below the chest, no eyes closed or looking aside.
-- **Each portrait is a close-up of the head and shoulders FILLING its whole square, with a thin cyan line between one square and the next** (pts 1766, 1767: "cyan one better"; replaces D-1213's gaps); the wording: "In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. The background behind them is flat magenta (#FF00FF). A thin horizontal cyan line separates each square from the next." Filled squares without lines run together (1 of 5 split; with lines 5 of 5, E-0564). The face cutter has to cut at these lines (the game's own redraw does, `cut.py`, point 1781; the offline set's cutter not yet).
-- Drawn on flat magenta, each portrait outlined, keyed to transparent; delivered faces have transparent surroundings (pt 1599, D-1273; E-0557 `KEYED_PORTRAITS`).
+- **Each portrait is a close-up of the head and shoulders FILLING its whole square, with a thin cyan line between one square and the next** (pts 1766, 1767: "cyan one better"; replaces D-1213's gaps); the wording: "In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next." Filled squares without lines run together (1 of 5 split; with lines 5 of 5, E-0564). The face cutter has to cut at these lines (the game's own redraw does, `cut.py`, point 1781; the offline set's cutter not yet).
+- **Native transparency** (pt 1787, E-0566). Request transparent output for the combined PNG. Keep the painted scene solid and retain real alpha around each portrait. The earlier keyed portraits remain usable. The bulk pipeline also accepts its original inset layout with clear gaps between faces.
 - Thralls: the disposition's face quartet (dispositions.mjs); Defiant faces angry (D-0865).
 
 ## 8. The sprite sheet

@@ -78,10 +78,10 @@ it('D-1103 points 1599, 1781: the splash is E-0564\'s lean prompt: a full painte
   expect(left).toContain(`Place: ${posed.vignette}.`);
   expect(left).toContain(`Build: ${posed.body.replace(/\.$/, '')}.`);
   expect(left).toContain('is a grown adult with a mature adult face and adult proportions.');
-  expect(right).toMatch(/each FILLING the entire square it occupies.*flat magenta \(#FF00FF\).*thin horizontal cyan line separates each square from the next/);
+  expect(right).toMatch(/each FILLING the entire square it occupies.*transparent .*painted scene on the left stays fully opaque.*thin horizontal cyan line separates each square from the next/);
   expect(style).toMatch(/hard-edged cel shadows.*hand-inked: bold dark outlines, dense ink hatching.*No text, letters or numbers anywhere\.$/);
   expect(readFileSync(resolve('../docs/design/art.md'), 'utf8')).toContain('> ' + style);
-  expect(splash).not.toMatch(/transparent|fading|chest-up|no lines between|clear plain magenta|\.\.|undefined/i);
+  expect(splash).not.toMatch(/magenta|#FF00FF|fading|chest-up|no lines between|\.\.|undefined/i);
   expect(splashPrompt({ ...posed, poses: { ...posed.poses, splash: 'dynamic action shot: he leaps, his coat flying' } })).toContain(' Dynamic action shot: he leaps, his coat flying.');
   expect(splashPrompt(original)).toContain('Place: a plain place that fits who they are and what they are doing');
   expect(sheet).toBe(sheetPrompt(original));
