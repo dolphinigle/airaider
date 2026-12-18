@@ -83,6 +83,12 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 
 **When it goes into the game (after step 5's OK):** `events-list.json` takes the new `ai`, `texts` (title and text), `takes` in the one order (men, women, mixed man first, mixed woman first) and `free`; the shown text is the shown take's own (fire.ts newsLine reads event-news.json by its own hash today: drop that pool); the new events' `effects` (row, what, sign) become engine rows sized by the star; factions -> `faction-events.json`; tiers, openings -> their files. Old pictures will not match the new stories until redrawn: choose then whether a story goes in with its picture.
 
+## Resume here (2026-12-18, tokens ran out)
+
+1. **The 1★ pilot** (`run_slice.sh`, 52 1★ events, `table/slice`): read its numbers (`TABLE_RUN=slice python3 table.py check`; `reads.json`, `fixes.json`), read ~10 cards myself, draw about six (`table_pics.py`, a new prefix, run `slice`; way D, no Haiku) and show them on top of the pictures page (claude.ai/artifact/Cy1XtnQxunktAVwFRFFpA3; my page builders are gone with the job's tmp: rebuild from `read_artifact` + the round pattern). Wait for the designer's OK.
+2. **Then the full run:** in `table/full`, drop every 1★ event from the `*.jsonl` (keep 2-5★), and drop the same ids from `reads.json`, `dupes.json` and `fixes.json` "best kept" (ids are `cat-slot`, so a rewritten slot keeps its id; a stale read would make `read` skip it). Then `./run_full.sh` resumes: it writes every missing slot (the 1★ ones and the unwritten rest, 4,000 in all), then `dupes`, `check`, `read` (unread only), `fix` (three passes, best kept). One call at a time per category; 4 categories at once (`write` maps over 4).
+3. **After it:** statistics and a sample page for the designer; then phase 2, the art director table; then the pictures on Codex with no Haiku.
+
 ## Setup
 
 1. `places.jsonl`: 260 places with their own look, from the 50 buildings' stages and the 360 quest locations (an Opus writer).
