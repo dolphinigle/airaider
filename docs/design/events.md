@@ -311,6 +311,45 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 3. **The pictures:** code makes each prompt from the card's title and text plus the art row's plain place, people, mood, hour and view (the picture pilot's way C with a place, points 1759 and 1762: the designer "C with location is best"; no written moment); a pilot of about ten checked by Haiku; the bulk on Codex with no Haiku (the designer: "just dont haiku when we generate the thousands of images later").
 4. **Into the game:** events-list data, the new triggers, the pictures.
 
+#### Phase 1 in detail: the event table (points 1750-1770)
+
+`table.py` in the work folder runs it, and `BRIEF-TABLE.md` is the writer's brief. The brief is built from this page and [prompts.md](prompts.md): it takes "Good and bad sides", "Many small 1★ events", "Growing and flat effects", the "How many events" notes, "Every reward and penalty" and "Every trigger" from this page, and "The core tenet", "What good writing is" and "Writing events" from prompts.md. When a rule here changes, change the brief with it.
+
+**One row of the table:** slot, star, side (good or bad), triggers, needs (the triggers in plain words, as the card says why it came), cast, roles, effects, the general line, and four variations. Each variation has its incident (five to ten words, for the writer's planning), title and text. Nothing about the picture: no place, mood or view (those are phase 2).
+
+**The rules the writer follows:**
+- **One event is one cause and one effect.** Its four variations are four different incidents with that cause and effect. Another prop is not another incident: a taken bread, a taken blanket and taken boots are one incident. The writer names each variation's incident first.
+- **The effect's size follows from the story.** What happened must plainly bring or cost that much, that week: a week of lost sleep halves a week's work; one roll in the snow does not.
+- **Triggers:** zero to three, each a row of "Every trigger", with the game's own names (backgrounds, personalities, races, mood traits, buildings, biomes, factions as `{faction}` and `{other}`). Each category keeps to its own kind of trigger.
+- **Effects:** one or two rows of the reward list, together worth the star as a share of the company's week: 1★ up to 4.5% (aim 3%), 2★ 4-8.5% (6%), 3★ 8.5-17% (12%), 4★ 17-35% (25%), 5★ 35-70% (50%). The rows are sized by "The row values used throughout". Row 34 is 1-2★ only, and row 40 is 2-3★ only.
+- **Cast:** `A`, `A+B`, `nobody named` or `nobody in the picture`. The four variations follow the four versions table above, in its order, and {A} and {B} take the he or she of their version. Everyone else is named by what they are (the guards, the cook, two buyers), never by gender. Everyone is an adult: no children in any text. `roles` says who {A} and {B} can be: merc or thrall, merc, thrall, or free merc.
+- **The general line:** one plain line of 6-18 words, true of all four variations. The in-game AI is given it to retell.
+- **Card text:** titles two to five words, unique in the whole table; text 15-40 words; no numbers in figures; no game terms (Morale, Terror, XP and the like).
+- **Tone is the writer's own,** varied across the batch. Only the slots are dealt: never a place, plot kind or tone (point 1742).
+
+**The run:**
+1. **Slots:** each category gets a list of slots, each a star and a side. The 13 categories are: no trigger, a job, the quest, a unit's own trait, a people, a need item or toggle, a pair, a merc and a thrall, the thralls, the company, the captives, factions, and the rare big ones. The plan puts the good side near 60% of the value.
+2. **Write:** Opus at medium effort, four slots a call. Each call sees the events already written in its category (triggers and general line) and must write other incidents.
+3. **Check (code):** every rule above that a script can see. Examples: trigger kinds and values, the effect rows and their worth against the star, word counts, {A} and {B} against the cast, the genders of variations 1 and 2, children, game terms, repeated titles.
+4. **Read:** a zero-context reader (Opus at low effort) plays someone who sees only one card. It fails a card when it is not plain from the card:
+   - what happened;
+   - why the "needs" brought it;
+   - why the effect follows, and why it is that big.
+
+   It also fails a card that brings in a thing from nowhere, has a step with no cause, is absurd rather than funny, gets its interest from a prop rather than the people, or has a sentence that must be read twice. For each event it also says whether the four variations are four different incidents.
+5. **Fix:** an event with a code fault, a failed card or four tellings of one incident goes back to the writer with the reasons, text only. At most three passes. After the third, the best of the event's versions (the fewest problems) stays (point 1770; the designer: "for the 7% just do 2nd pass, 3 passes at most. if after 3 pass no go just take the best among the three").
+6. **Statistics:** stars, good share of value, triggers per event and their kinds, casts, effect rows, Morale-only events, text lengths, repeated title words, story words and openings.
+
+No picture is looked at in this phase. The bulk's pictures (phase 3) are never checked one by one.
+
+**The pilots:**
+- **Pilot 1:** 39 events.
+- **Pilot 2:** 39 events, with the brief fixed after pilot 1.
+- **Pictures:** five cards drawn, which the designer called "all excellent!" (point 1765).
+- **Pilot 3:** 104 events, written in batches with the earlier events shown. One fix pass took the failed cards from 12.5% to 7%. The designer: "ok i think its fine". Then the bulk.
+
+
+#### The one-pass way (points 1651-1737; replaced by the pipeline above from point 1750, kept as history)
 
 The second list, written from scratch (the designer, D-1103 point 1651: "just draft the list of alle vents from scratch again, and make them vary by tone, location, everything that was already varied"). It replaces the first list's concepts and takes (E-0516, the sections after "The writing rules", kept as history). The work folder is `experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/`; its README has the commands and the state. The writers' own text is its `BRIEF.md` and `BRIEF-WRITE.md`; this page holds the rules, and the briefs say them to the writer.
 
