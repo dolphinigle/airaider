@@ -47,8 +47,6 @@ def faults(e, d):  # one event's rule breaks, each as a line its writer can act 
         for p in f['people']:  # D-1103 point 1696: beast men said to be furry or scaled, in words
             if p['gender'] == 'man' and p['race'] in ('wolfkin', 'catfolk', 'dragonkin') and not t.get('changed') and not re.search(r'scal' if p['race'] == 'dragonkin' else r'fur', t['scene'], re.I): bad.append(f'telling {k}: say the {p["race"]} man is ' + ('scaled all over' if p['race'] == 'dragonkin' else 'furry, fur all over')); break
         if f['people'] and len(t.get('faces') or []) < min(2, len(f['people'])): bad.append(f'telling {k}: faces missing')
-        g = t.get('tags') if isinstance(t.get('tags'), dict) else {}  # the designer: "TAG each event too eg restraints, etc and later you can check variety with the tags"
-        if 'tags' in t and not (isinstance(g.get('restraint'), list) and g['restraint'] and set(g['restraint']) <= TAGS['restraint'] and g.get('marks') in TAGS['marks'] and g.get('doing') in TAGS['doing']): bad.append(f'telling {k}: `tags` not from the lists (BRIEF Output)')  # missing tags: an untagged older telling, filled by a tag pass later
     return bad
 if __name__ == '__main__':
     E, bad, titles = {}, [], C()

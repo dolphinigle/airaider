@@ -7,7 +7,7 @@ from write import ask, lines, P, SYS, BUILD, W, here, read
 V5 = here + '/../../v5/src/engine/data'; F = open(V5 + '/factions.ts').read(); ns = {}; R = random.Random(1611)
 src = open(here + '/deal.py').read(); ns = {'__file__': here + '/deal.py'}; exec(src[:src.index("JOBS = [")], ns); bag = lambda xs, n: (lambda o: (R.shuffle(o), o)[1])([x for _ in range(n // len(xs) + 1) for x in xs])[:n]
 BASE = SYS[:SYS.index('# How this batch works')] + BUILD
-OUT = '\n\nOutput: only JSON lines, in the order given, nothing before or after:\n{"id":"...","t":"title, 2-5 words, none twice","l":"%s","scene":"60-110 words","faces":["..."],"tags":{"restraint":["none"],"marks":"none","doing":"work"},"changed":""}\n`tags`: what the picture shows, for counting variety. `restraint`: every one that shows, from "none", "collar", "cuffs or chains", "rope", "cage", "stocks or yoke", "gag, hood or muzzle". `marks`: one of "none", "scars or lash marks", "bandages", "blood", "dirt, soot or sweat". `doing`: one of "work", "fight", "play", "eat or drink", "rest or sleep", "talk", "travel", "hunt", "care for someone", "celebrate", "sneak", "punish", "search".'
+OUT = '\n\nOutput: only JSON lines, in the order given, nothing before or after:\n{"id":"...","t":"title, 2-5 words, none twice","l":"%s","scene":"60-110 words","faces":["..."],"changed":""}'
 def show(t): p = P[t['place']] if t.get('place') else None; return f'{t["tone"]} | {t["kind"]} | {t["light"]} | {t["frame"]} | ' + '; '.join(f'{x["gender"]}, {x["race"]}, {x["build"]}' for x in t['people']) + (f'\n  place {p["name"]} ({"inside" if p["inside"] else "outside"}): {p["look"]}' if p else '')
 def faction(f):
     row = F[F.index(f"id: '{f}'"):]; row = row[:row.index('\n  { id:')] if '\n  { id:' in row else row[:2500]
