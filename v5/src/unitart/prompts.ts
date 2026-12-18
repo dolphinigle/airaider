@@ -112,16 +112,17 @@ const bare = (s: string | undefined) => (s ?? '').trim().replace(/[.;\s]+$/, '')
  *  squares split by cyan lines (unit-art.md section 7). */
 function fullSplashPrompt(sp: ArtSpec): string {
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) }, [he, his] = sp.gender === 'woman' ? ['She', 'her'] : ['He', 'his'];
-  const kind = KIND[sp.race]?.[sp.furry ? 0 : 1], pose = end(sp.poses.splash);
+  const kind = KIND[sp.race]?.[sp.furry ? 0 : 1], pose = end(sp.poses.splash), set = fullSplashSetting(sp.vignette);
+  const place = set === DEFAULT_VIGNETTE ? 'a plain place that fits who they are and what they are doing, at an hour and in weather that suit it' : set;
   const race = HUMAN_RACES.includes(sp.race) ? people(sp).replace(/^, |,$/g, '') || `a ${sp.gender}` : `${an(sp.race)} ${sp.gender}`;
   return [
     `A square 1024 × 1024 anime game splash${sp.furry ? ', kemono' : ''}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.`,
-    [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet. An attractive ${sp.name.toLowerCase()}, ${race}${kind ? `, ${kind}` : ''}.`,
+    [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet. ${sp.gender === 'woman' ? 'A beautiful, womanly' : 'An attractive'} ${sp.name.toLowerCase()}, ${race}${kind ? `, ${kind}` : ''}.`,
       `Build: ${end(sp.body)} Face: ${end(sp.face)}${sp.details ? ` Marks: ${end(sp.details)}` : ''} ${he} is a grown adult with a mature adult face and adult proportions.`,
       `Outfit: ${end(sp.clothes)} Colours${sp.thrall ? ' of the rags' : ''}: ${end(colorText(sp.colors))} Carries: ${end(sp.gear)}`,
       `Character: ${end(sp.personality)}`,
-      /^dynamic action shot\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`, `Expression: ${end(sp.expression)}`, `Place: ${end(fullSplashSetting(sp.vignette))}`].join(' '),
-    `In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. The background behind them is flat magenta (#FF00FF). A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
+      /^dynamic action shot\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`, `Expression: ${end(sp.expression)}`, `Place: ${end(place)}`].join(' '),
+    `In the right column: four portraits of the same ${sp.gender}, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. The background behind them is flat magenta (#FF00FF). A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
     LIVE_SPLASH_STYLE,
   ].join('\n');
 }

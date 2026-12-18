@@ -82,7 +82,7 @@ it('D-1103 points 1599, 1781: the splash is E-0564\'s lean prompt: a full painte
   expect(style).toMatch(/crisp dark lineart with soft shading.*No text, letters or numbers anywhere\.$/);
   expect(splash).not.toMatch(/transparent|fading|chest-up|no lines between|clear plain magenta|\.\.|undefined/i);
   expect(splashPrompt({ ...posed, poses: { ...posed.poses, splash: 'dynamic action shot: he leaps, his coat flying' } })).toContain(' Dynamic action shot: he leaps, his coat flying.');
-  expect(splashPrompt(original)).toContain('the place the pose names, else a place that fits them');
+  expect(splashPrompt(original)).toContain('Place: a plain place that fits who they are and what they are doing');
   expect(sheet).toBe(sheetPrompt(original));
   expect(sheet).toContain('take only the character from it, none of its scenery');
   expect(sheet.split('\n').at(-1)).toContain('#FF00FF');

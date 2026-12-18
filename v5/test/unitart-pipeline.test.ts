@@ -454,7 +454,7 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(two.asked.map(a => a.url.split('/').pop())).toEqual(['generations']);
     const sent = JSON.parse(String(two.asked[0]!.body)) as { prompt: string };
     for (const k of ['body', 'face', 'expression', 'details', 'clothes', 'gear', 'colours', 'pose', 'neutral', 'happy', 'serious', 'shocked'] as const) expect(sent.prompt, k).toContain(edits[k]);
-    expect(sent.prompt).toContain(`An attractive ${edits.name!.toLowerCase()}`);
+    expect(sent.prompt).toContain(`A beautiful, womanly ${edits.name!.toLowerCase()}`);
     expect(lookText(r.look.spec)).toMatchObject({ clothes: edits.clothes, colours: edits.colours, pose: edits.pose });
     expect(r.art!.drawnCm).toBe(setSprites(SET)!.cm); // the set's sprites stay
   }, 180_000);
