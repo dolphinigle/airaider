@@ -58,7 +58,13 @@ def table(folders):  # one finished table (TB): its rows, drawn samples and coun
     return {'rows': R, 'counts': cnt, 'groups': [[g[1], ('Thrall: ' if g[0] == 'thrall' else '') + g[2].split(' (')[0] + (f' ({g[2].split("(")[1].split()[0]})' if g[4] == 'style' and 'Unorthodox' in g[2] else '')] for g in TB.groups()]} | {k: samples(f) for k, f in folders.items()}
 T4 = table({'samples': 'sample5', 'marked': 'sample-marks'}) | {'pics': pics}
 import importlib; sys.argv = ['unit_table.py', '', 'elf-woman']; importlib.reload(TB); T5 = table({'samples': 'sample5'}) | {'pics': [], 'marked': []}
+LIST = []; os.makedirs(out + '/data', exist_ok=True)
+for g in ('man', 'woman'):  # tab 6: every other finished table, one data file each
+    for rc in TB.B.RACES:
+        t = f'{rc}-{g}'
+        if t in ('wolfkin-man', 'elf-woman') or not os.path.exists(f'{HERE}/tables/{t}/finish.done'): continue
+        sys.argv = ['unit_table.py', '', t]; importlib.reload(TB); d = table({}); json.dump(d, open(f'{out}/data/{t}.json', 'w'), ensure_ascii=False, separators=(',', ':')); LIST.append([t, f'{TB.RW.capitalize() if t[0].islower() and rc in TB.B.KIN + ["elf", "orc"] else TB.RW} {"men" if g == "man" else "women"}', len(d['rows'])])
 js = lambda d: json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
 h = open(HERE + '/page-template.html').read()
-open(out + '/index.html', 'w').write(h.replace('__CHANGED__', str(sum('isNew' in x for x in T4['rows']))).replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)).replace('__ELF__', js(T5)))
+open(out + '/index.html', 'w').write(h.replace('__CHANGED__', str(sum('isNew' in x for x in T4['rows']))).replace('__DATA__', js(json.load(open(HERE + '/distribution-proposal.json')))).replace('__PILOT__', js({'rows': rows, 'counts': cnt})).replace('__TABLE__', js(T4)).replace('__ELF__', js(T5)).replace('__LIST__', js(LIST)))
 print(len(rows), 'units', sum(bool(r['pic']) for r in rows), 'pictures')
