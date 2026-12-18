@@ -94,10 +94,10 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The pilot's table (2026-12-18): the AI-made table beats the code-dealt one** (pt 1751; the designer: "see its much better right?"). One call, 129 s, ten units (`pilot/table.json`, plan in `pilot/plan.txt`). Bodies on count for both genders; clothing on count for women, one body-hugging short for men (the dragonkin took rags); ten different families; nearest colour schemes 42 apart (floor 35). The code-dealt ten (`superseded-code-dealt/`) had five of ten outfits led by teal or turquoise. Poses and places (`pilot/stage.json`) were chosen after, by one call for the ten. Pictures: ten of ten drawn at the first try on the Codex subscription (89 to 195 s each), no refusals, no re-rolls, `raw/pilot/`; size, separator and magenta pass in code; no vision read. Page tab 3 (`build_page.py`): claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo#pilot. **The designer's read (pt 1756): "much, MUCH better. actually theyre good."** Waiting on the go for the first full race-and-gender table.
 
-**The first full table, wolfkin men (2026-12-18, pt 1758): 305 looks, 66 groups, made by `table.py`** (`tables/wolfkin-man/`). Steps as run:
+**The first full table, wolfkin men (2026-12-18, pt 1758): 305 looks, 66 groups, made by `unit_table.py`** (`tables/wolfkin-man/`). Steps as run:
 - **Draft:** one Opus medium call for the 200 mercs (375 s) and one for the 105 thralls (285 s, seeing the merc draft so nobody repeats). Code reported 70 points on the mercs (64 near colour schemes, 6 crowded groups) and 1 on the thralls; one fix call each left 4 and 0.
 - **Write-out:** 66 calls, one a group, 30 to 50 s each, in under 10 minutes on 5 + 4 lanes. Three groups were read by the session before the rest ran (pt 1742).
-- **Audit** (`table.py audit`): Opus low found 49 repeats (14 personas, 35 outfits; `audit.json`); Opus medium rewrote 47 looks. Then four near schemes recoloured; none under 35 left.
+- **Audit** (`unit_table.py audit`): Opus low found 49 repeats (14 personas, 35 outfits; `audit.json`); Opus medium rewrote 47 looks. Then four near schemes recoloured; none under 35 left.
 - **Counts:** no archetype family twice in any group. Bodies within 3 of the guide, clothing within 2, merc families within 1, dispositions within 2.
 - **Kept:** the pilot's pit brawler (Natural weapons 1) and the fallen tollmaster (thrall Mining 1, pt 1718).
 - **Pictures:** five rows, picked by the session for spread (two from one group, a worker, a slender mage, a heavy thrall); pose, place and faces by one **Opus low** call (51 s), to test the designer's "for poses / sprites can just use opus low correct?" against pt 1720's medium.
@@ -115,7 +115,10 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 - The commonest fault in every set is broad shoulders running into the cyan divider, which lines between faces do not touch.
 - The lean set lost the gaps because its face-layout paragraph was shortened too, so that paragraph stays; whether the rest should be lean is the designer's read of the pictures.
 - Earlier, on another model setup, lines gave 0 of 8 clean and gaps 8 of 8 (pt 862).
-- The stage prompt now asks for a plain place (pt 1762). Waiting on the designer: which set looks best.
+- The stage prompt now asks for a plain place (pt 1762).
+- **The designer (pt 1764): "the lean prompt one has the best splash art quality."**
+- **Round 2, the lean prompt with a better face paragraph** (each portrait about three quarters of its quarter's width and height, empty magenta on all four sides, the sides named): **20 of 20 faces clean** (gaps 20 to 56 px, about 400 words, `prompts-lean2`). The same with cyan lines: 13 of 20 (`prompts-lean2lines`). So gaps stay, no lines; it agrees with pt 862.
+- The lean lines of these five were written by hand by the session. Before the next drawing run, the stage call (`pilot.py stage` and `render`) has to write them itself: a short outfit, kit, subject, pose and faces, from the full row.
 
 ## Verdict
 
@@ -123,14 +126,14 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**First: the descriptions (pt 1761).** The designer found the twists cheesy and wants one plain, warm sentence each. Only the five drawn rows are rewritten ("instead of doing 305, just try with the five drawn", "until i ok u"); **wait for the ok**, then the other 300 with `table.py plain TABLE [IDS]` (looks untouched). The draft and write prompts already ask for the plain sentence.
+**First: the descriptions (pt 1761).** The designer found the twists cheesy and wants one plain, warm sentence each. Only the five drawn rows are rewritten ("instead of doing 305, just try with the five drawn", "until i ok u"); **wait for the ok**, then the other 300 with `unit_table.py plain TABLE [IDS]` (looks untouched). The draft and write prompts already ask for the plain sentence.
 
 **The first full table (wolfkin men) and its five pictures are liked (pt 1760). The designer will say when to draft more.**
 
-1. **Before the next draft, build variety ACROSS tables** (the designer: "the variety rule works ACROSS table right?"). `table.py` now sees one table only. Unit-art section 9 asks, per gender: one job's archetype family in at most 3 of the 9 races; no same person or outfit again; twists unique; merc schemes at least 30 apart. Plan (Claude's):
+1. **Before the next draft, build variety ACROSS tables** (the designer: "the variety rule works ACROSS table right?"). `unit_table.py` (was `table.py`; renamed because E-0553 has its own `table.py`) now sees one table only. Unit-art section 9 asks, per gender: one job's archetype family in at most 3 of the 9 races; no same person or outfit again; twists unique; merc schemes at least 30 apart. Plan (Claude's):
    - **Draft:** the writer also gets the finished tables of the same gender (by job: who, family, clothing, colours), and the same jobs of the other gender so there are no man-and-woman twins. `report()` counts the family cap and the colour distance across them. So one gender's tables are drafted one after another; men and women can run side by side.
    - **Audit:** after each table, the reader compares it with the finished tables of its gender, family by family and job by job; then once more over the whole gender at the end. Fix the new table, never a liked one.
    - The 49 repeats found in wolfkin men were fixed but not read a second time.
-2. Then the other 17: `table.py draft | write | audit | recolour | check TABLE`. Human races need heritage, skin and dress shares added to `shares()`; dragonkin men the 3 + 1 mature ones; women lusty and lusty sadist shares. Read two or three groups of each new kind of table before its bulk write (pt 1742).
+2. Then the other 17: `unit_table.py draft | write | audit | recolour | check TABLE`. Human races need heritage, skin and dress shares added to `shares()`; dragonkin men the 3 + 1 mature ones; women lusty and lusty sadist shares. Read two or three groups of each new kind of table before its bulk write (pt 1742).
 3. Poses, places and faces: Opus low (pt 1760), after the tables.
 4. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).

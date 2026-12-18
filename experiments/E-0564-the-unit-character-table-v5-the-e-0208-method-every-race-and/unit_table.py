@@ -1,10 +1,10 @@
 """E-0564 Stage 3: one full race and gender table, text only (D-1103 pts 1749, 1757, 1758). The AI makes it; code only counts. TABLE = e.g. wolfkin-man.
-  python3 table.py draft TABLE        -> tables/TABLE/draft-merc.txt, draft-thrall.txt  (one Opus medium call each: a line a look, the whole table planned side by side; then one fix call on the code's report)
-  python3 table.py write TABLE [KEY.. | all] [LANES] -> tables/TABLE/rows/<group>.json  (one Opus medium call a group, from its draft lines, seeing the whole draft; skips what is written)
-  python3 table.py audit TABLE        -> audit.json: the same guy or outfit again (Opus low reads, Opus medium rewrites the lesser one)
-  python3 table.py recolour TABLE     -> fixes schemes under 35 apart (one Opus medium call)
-  python3 table.py pics TABLE ID..    -> tables/TABLE/pics/  (pose, place, faces and the prompts for a few chosen rows)
-  python3 table.py check TABLE        -> counts against the guide
+  python3 unit_table.py draft TABLE        -> tables/TABLE/draft-merc.txt, draft-thrall.txt  (one Opus medium call each: a line a look, the whole table planned side by side; then one fix call on the code's report)
+  python3 unit_table.py write TABLE [KEY.. | all] [LANES] -> tables/TABLE/rows/<group>.json  (one Opus medium call a group, from its draft lines, seeing the whole draft; skips what is written)
+  python3 unit_table.py audit TABLE        -> audit.json: the same guy or outfit again (Opus low reads, Opus medium rewrites the lesser one)
+  python3 unit_table.py recolour TABLE     -> fixes schemes under 35 apart (one Opus medium call)
+  python3 unit_table.py pics TABLE ID..    -> tables/TABLE/pics/  (pose, place, faces and the prompts for a few chosen rows)
+  python3 unit_table.py check TABLE        -> counts against the guide
 The slots are E-0563 build.py jobs() (a plain list, no dealing), a fighting style at 4 looks (pt 1758)."""
 import csv, glob, importlib.util, json, os, re, sys, time, concurrent.futures as cf
 from collections import Counter, defaultdict

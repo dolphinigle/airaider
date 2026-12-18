@@ -17,8 +17,8 @@ for g in ('man', 'woman'):
         cnt[f'{g}|{f}'] = [[k, got.get(k, 0), want.get(k, 0)] for k in dict.fromkeys(list(want) + list(got))]
     share = {x['family']: x['proposed'] for x in P.MIX['archetypes'][g]['families']}
     cnt[f'{g}|archetype'] = sorted([[r['archetypeFamily'], share[r['archetypeFamily']]] for r in us], key=lambda x: -x[1])
-# tab 4: the wolfkin men table (table.py) and its few drawn rows
-sys.argv = ['table.py', '', 'wolfkin-man']; import table as TB; from collections import Counter
+# tab 4: the wolfkin men table (unit_table.py) and its few drawn rows
+sys.argv = ['unit_table.py', '', 'wolfkin-man']; import unit_table as TB; from collections import Counter
 R = TB.rows(); p4 = TB.D + '/pics'; pics = []
 if os.path.exists(p4 + '/stage.json'):
     S4 = {x['id']: x for x in json.load(open(p4 + '/stage.json'))}; by = {x['id']: x for x in R}
@@ -26,7 +26,7 @@ if os.path.exists(p4 + '/stage.json'):
         f = f'{HERE}/raw/wolfkin-man/{i}.png'; pic = ''
         if os.path.exists(f): pic = f'pilot/wolfkin-man-{i}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{pic}', quality=88)
         shots = []; plain = json.load(open(p4 + '/plain-places.json'))[i]
-        for key, d, raw, title, note in (('a', 'prompts', 'wolfkin-man', '1. Detailed location', S4[i]['setting']), ('b', 'prompts-plain', 'wolfkin-man-plain', '2. Plain location', plain),
+        for key, d, raw, title, note in (('e', 'prompts-lean2', 'wolfkin-man-lean2', '5. Lean, smaller faces', plain), ('f', 'prompts-lean2lines', 'wolfkin-man-lean2lines', '6. As 5, with cyan lines', plain), ('a', 'prompts', 'wolfkin-man', '1. Detailed location', S4[i]['setting']), ('b', 'prompts-plain', 'wolfkin-man-plain', '2. Plain location', plain),
                                          ('c', 'prompts-lean', 'wolfkin-man-lean', '3. Lean prompt, plain location', plain), ('d', 'prompts-lines', 'wolfkin-man-lines', '4. As 2, with cyan lines between the faces', plain)):
             f2 = f'{HERE}/raw/{raw}/{i}.png'; src = ''
             if os.path.exists(f2):
