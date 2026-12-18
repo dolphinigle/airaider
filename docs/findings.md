@@ -298,6 +298,7 @@ Rules:
 - **A place's writing style barely changes the picture: the written 30-word look line and its 10-word raw concept drew about the same in an event and a splash A/B (designer's read); what matters is that the words can be shown, and that the figure does not share the place's colours and light (a red fighter in a burning forest sank into it)** (E-0561)
 - **A unit group of five or six looks stays varied when code deals each look's inputs and one Opus call writes the whole group with a plan line and a pose-shape tag: written freely, six of sixteen looks swung overhead (the doc named an overhead leap as the model); with the shape tag and a cap, none of twenty did, and no shape or weapon variant repeated in a group (designer: "ok looks good now")** (E-0562)
 - **A zero-context prompt reader still catches most unit prompts before drawing (15 of 16, then 16 of 20): sounds and purposes, a third hand, two instants, a weapon with no wielder, face lines outside the chest-up crop, words that may draw as writing; all 36 drew on the first Codex call with no refusal, the bulge phrase, gags and roped wrists included** (E-0562)
+- **Interesting AI stories come from who the people are, not from odd places, props or twists.** Pushed for different, an Opus writer reached for oddities and the stories stopped making sense; the designer: interesting means related to who they are and makes sense (D-1103 point 1735) (E-0553)
 
 ## Doesn't work
 
