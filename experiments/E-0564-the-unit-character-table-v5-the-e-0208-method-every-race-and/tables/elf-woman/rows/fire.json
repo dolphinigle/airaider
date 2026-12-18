@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Elf fire dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A spectacular elf fire dancer who draws the crowd close and burns brightest when they cheer.",
+  "personality": "radiant, confident, passionate, generous",
+  "expression": "a dazzling, inviting smile with lifted chin",
+  "face": "an ageless adult elf face with golden-brown skin, long pointed ears with small gold hoops, high cheekbones, full lips painted ruby red, arched dark brows, glowing orange eyes lined in gold, and red hair flowing in long loose waves that turn bright gold toward the ends",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, smooth golden-brown skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with side cutouts and slits",
+  "clothes": "a ruby red silk dress with a firm boned strapless bodice edged in sun gold, both sides open from rib to hip and held by gold cords, a long skirt cut into flame-shaped blaze orange and ruby panels with slits to mid-thigh over fitted ruby shorts, bare shoulders, wide gold armlets and flat gold laced sandals",
+  "palette": [
+   [
+    "blaze orange",
+    "#ff7a1a"
+   ],
+   [
+    "ruby red",
+    "#b80d2a"
+   ],
+   [
+    "sun gold",
+    "#ffd23f"
+   ]
+  ],
+  "kit": "long ribbons of living orange and gold flame",
+  "variant": "flame ribbons",
+  "work": "Artistry: performs fire dances for the guests in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Elf firebolt mage",
+  "archetypeFamily": "tsundere",
+  "twist": "A short-tempered elf mage whose flames flare whenever somebody pays her a compliment.",
+  "personality": "hot-tempered, proud, easily flustered, secretly caring",
+  "expression": "an annoyed glare with a faint blush",
+  "face": "a sharp, pretty adult elf face with fair skin and a faint blush across the cheeks, long pointed ears flushed pink at the tips, a narrow chin, a small straight nose, slanted scarlet brows, glaring gold eyes, and scarlet hair in two short flared tails with choppy bangs",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "a fitted hot crimson riding jacket cut short at the waist in front with two narrow tails behind, flame yellow piping and brass buttons, worn over a high-necked smoke blue leotard of thick quilted cloth with a high-cut leg, opaque black thigh-high stockings with a band of bare thigh above, a narrow black belt, short black gloves with bare fingertips and crimson ankle boots",
+  "palette": [
+   [
+    "hot crimson",
+    "#dc143c"
+   ],
+   [
+    "smoke blue",
+    "#5f7d99"
+   ],
+   [
+    "flame yellow",
+    "#ffb84a"
+   ]
+  ],
+  "kit": "small, fast bolts of yellow-white fire from her fingertips",
+  "variant": "fingertip firebolts",
+  "work": "Cooking: roasts meat and tends the ovens in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Elf fireworks mage",
+  "archetypeFamily": "genki",
+  "twist": "An excitable elf who makes fireworks from magic and turns every battle into a celebration.",
+  "personality": "excitable, cheerful, loud, tireless, friendly",
+  "expression": "a huge open grin with shining eyes",
+  "face": "a lively adult elf face with light tan skin, long pointed ears with round yellow earrings, soft full cheeks, a wide mouth, a short upturned nose, thick expressive brows, bright yellow eyes with starry highlights, and magenta hair in a bouncy chin-length curly bob",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth light tan skin and a bare midriff",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau and shorts under an open cropped jacket",
+  "clothes": "a firework magenta cropped jacket with short puffed sleeves and spark yellow starburst embroidery, worn open over a thick night indigo bandeau laced at the front, a bare midriff, short puffed breeches in indigo and magenta stripes gathered at the upper thigh with yellow ribbon, a wide yellow sash tied at the hip, bare legs and indigo ankle boots with curled toes",
+  "palette": [
+   [
+    "firework magenta",
+    "#f0239b"
+   ],
+   [
+    "spark yellow",
+    "#fff04d"
+   ],
+   [
+    "night indigo",
+    "#2a2370"
+   ]
+  ],
+  "kit": "glowing magic spheres that burst into magenta and yellow fireworks",
+  "variant": "firework spheres",
+  "work": "Alchemy: mixes lamp oils and bright potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Elf pyromancy teacher",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exacting elf teacher of pyromancy who demands clean casting and spotless robes.",
+  "personality": "exacting, composed, stern, dedicated, fair",
+  "expression": "a cool, appraising look with one raised brow",
+  "face": "a refined, mature adult elf face with fair skin, long slim pointed ears with plain bronze studs, high sculpted cheekbones, a long straight nose, firm lips in muted brick red, stern amber eyes under thin arched brows, and copper-brown hair in a polished French twist with no strand loose",
+  "body": "slender",
+  "bodyText": "very tall and willowy, long legs, a narrow waist, straight shoulders and light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted robe-coat",
+  "clothes": "a long brick ember wool robe-coat tailored close from shoulder to hip and falling straight to the ankle, a high stiff parchment collar, a single row of dark bronze buttons from throat to hem, tight sleeves with parchment cuffs stitched in small ember patterns, a slim dark bronze leather belt, fitted parchment gloves and polished dark brown heeled boots",
+  "palette": [
+   [
+    "brick ember",
+    "#a8371f"
+   ],
+   [
+    "parchment",
+    "#f2e4c4"
+   ],
+   [
+    "dark bronze",
+    "#5c4423"
+   ]
+  ],
+  "kit": "a slim black iron wand with a small, steady flame at its tip",
+  "variant": "iron flame wand",
+  "work": "Lore: copies and corrects old spell manuscripts as a scribe in the library"
+ }
+]

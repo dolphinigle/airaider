@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Elf kennel-keeper thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling elf kennel keeper who frightens everyone except the puppies that she raises.",
+  "personality": "gruff, intimidating, protective, secretly tender",
+  "expression": "a hard glare under lowered brows, lips pressed in a scowl",
+  "face": "a striking adult elf face with bronzed skin, long pointed ears, high sharp cheekbones, a strong jaw and full lips; thick straight black brows over glaring red-brown eyes; shaggy black hair to the shoulder blades with one broad white streak falling from the brow",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips, soft strong thighs and firm arms, smooth bronzed skin all over",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched dark-brown rough hide vest laced tight down the front over a sleeveless kennel-grey shift with a frayed low neckline, bare arms, fitted dull-maroon wool trousers muddy to the knee with one torn knee, bare feet in grey cloth wraps",
+  "palette": [
+   [
+    "dark hide",
+    "#57432f"
+   ],
+   [
+    "kennel grey",
+    "#86827a"
+   ],
+   [
+    "dull maroon",
+    "#6f3d3e"
+   ]
+  ],
+  "kit": "a big dented tin bowl heaped with dog food",
+  "variant": "dog-food bowl",
+  "work": "Animal Handling: feeds and raises the dogs in the kennels",
+  "disposition": "Menacing",
+  "before": "A breeder of guard hounds for a border fort",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to an iron ring between her shoulder blades, with a broad flat iron collar, its front smooth and plain all the way round, and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a dented tin bowl of dog food",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Elf silk-moth scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive elf insect scholar who cares for rare silk moths and thinks of nothing else.",
+  "personality": "reclusive, single-minded, curious, gentle, awkward",
+  "expression": "wide, fixed eyes and a small enraptured smile",
+  "face": "a delicate adult elf face with pale skin, long pointed ears, high cheekbones, a narrow straight nose and faint shadows under the eyes; big bright orange eyes with long lashes; frizzy dark-green hair piled in a loose knot at the back, with stray curls round her cheeks and neck",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and slim arms, pale smooth skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "keeper's coat-dress",
+  "clothes": "a loose faded-olive wool keeper's coat-dress to just below the knee, buttoned down the front with a wide pale-moth cream collar, huge sagging patch pockets and small moth holes along the hem and cuffs, thick cream knitted stockings darned in rust orange, scuffed brown ankle boots",
+  "palette": [
+   [
+    "faded olive",
+    "#7c7f52"
+   ],
+   [
+    "pale moth",
+    "#e2d8bd"
+   ],
+   [
+    "rust orange",
+    "#b46b3f"
+   ]
+  ],
+  "kit": "a small domed wicker moth cage holding mulberry leaves and pale silk cocoons",
+  "variant": "wicker moth cage",
+  "work": "Animal Handling: feeds and breeds the rare silk moths at the zoo",
+  "disposition": "Obsessive",
+  "before": "An insect scholar who kept a private moth house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small domed wicker moth cage",
+  "keepsake": "a rust-orange enamel brooch shaped like a moth, pinned to her collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Elf horse-drover thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree elf horse drover who rides bareback and is cheerful wherever the herd goes.",
+  "personality": "carefree, cheerful, adventurous, easy-going",
+  "expression": "a broad, open grin with bright eyes",
+  "face": "a lively adult elf face with sun-bronzed skin, long pointed ears, high cheekbones, a slim upturned nose and a wide smiling mouth; clear sky-blue eyes under arched brown brows; long windblown chestnut hair to the waist, loose, with a few small grey feathers tied into the strands",
+  "body": "slender",
+  "bodyText": "tall and long-legged, a narrow waist, light rider's muscle in the arms and thighs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose sleeveless prairie-tan shirt with ragged fringe along the shoulders and hem, its neck split open to the breastbone over a sky-grey cloth chest band, a faded-brick knee-length riding skirt divided for the saddle and frayed at the edges, bare calves, flat sky-grey cloth shoes tied at the ankle",
+  "palette": [
+   [
+    "prairie tan",
+    "#b89b6b"
+   ],
+   [
+    "faded brick",
+    "#a3604a"
+   ],
+   [
+    "sky grey",
+    "#94a3aa"
+   ]
+  ],
+  "kit": "a knotted rope horse halter with a short lead",
+  "variant": "rope halter",
+  "work": "Animal Handling: leads, waters and feeds the horse herd",
+  "disposition": "Cheerful survivor",
+  "before": "A drover who brought wild horses to market",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is knotted round her waist with one small blank wooden tag at the side.",
+  "jobPiece": "a knotted rope horse halter",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Elf goose-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A caring elf goose keeper who looks after her flock and her master's household equally.",
+  "personality": "caring, warm, dependable, gently teasing",
+  "expression": "a soft, fond smile with warm half-lowered eyes",
+  "face": "a lovely adult elf face with fair rosy skin, long pointed ears, smooth high cheekbones, a softly rounded chin and full pink lips; large cornflower-blue eyes under fine golden brows; pale-gold hair in a loose crown of plaits, with soft wisps at her temples and nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and soft arms, fair rosy skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked dress with a hiked skirt",
+  "clothes": "a worn-white linen peasant dress with a wide scooped neckline low across bare shoulders, bare arms, a faded cornflower-blue laced bodice mended with hay-yellow thread, the full skirt hitched up at one side to mid-thigh over a patched white underskirt, bare calves, worn wooden clogs",
+  "palette": [
+   [
+    "worn white",
+    "#e9e2d2"
+   ],
+   [
+    "cornflower",
+    "#7690b5"
+   ],
+   [
+    "hay",
+    "#cbb06b"
+   ]
+  ],
+  "kit": "a wooden bucket of golden grain with a small scoop",
+  "variant": "grain bucket",
+  "work": "Animal Handling: feeds the geese and gathers their eggs and down",
+  "disposition": "Devoted",
+  "before": "A goose farmer who raised her orphaned cousins",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden bucket of grain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Elf cavalry-rider thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary elf cavalry rider who grooms the old warhorses and sleeps best near the stables.",
+  "personality": "weary, steady, patient, quiet",
+  "expression": "a calm, tired gaze with a closed, level mouth",
+  "face": "a handsome adult elf face with fair skin, long pointed ears, high cheekbones, slightly hollow cheeks and a long straight nose; tired dark-blue eyes with heavy lids; thick steel-grey hair cut blunt and straight at the shoulder, parted in the middle",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, a straight back and a rider's firm thighs, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy blanket-brown wool tunic to mid-thigh with long sleeves turned back at the wrist, a plain round neck, straw-coloured patches at the elbows and coarse straw stitching, belted with a strip of faded-blue cloth, loose straw-coloured stable trousers frayed above the ankle, worn brown cloth shoes",
+  "palette": [
+   [
+    "blanket brown",
+    "#715b48"
+   ],
+   [
+    "straw",
+    "#c9b27a"
+   ],
+   [
+    "faded blue",
+    "#566b88"
+   ]
+  ],
+  "kit": "a round wooden grooming brush and a folded polishing cloth",
+  "variant": "brush and cloth",
+  "work": "Animal Handling: grooms, feeds and beds down the old warhorses",
+  "disposition": "Enduring",
+  "before": "A lancer whose cavalry troop was lost in war",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff sits round each ankle, with no chain between them.",
+  "jobPiece": "a round wooden grooming brush and a cloth",
+  "keepsake": "a faded-blue cavalry ribbon tied round her left upper arm"
+ }
+]

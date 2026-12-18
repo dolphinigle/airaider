@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Elf iron-parasol lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An elegant elf lady who fights with an iron parasol and never lets her composure slip.",
+  "personality": "poised, proud, courteous, unflappable",
+  "expression": "a cool, composed half-smile with the chin slightly raised",
+  "face": "a refined, ageless adult elf face with fair porcelain skin, long pointed ears with small pearl drops, high cheekbones, a slim straight nose and fine arched brows; silvery lavender hair in a smooth braided chignon with one loose curl at the temple; cool amber eyes under long lashes; soft rose lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms and shoulders, smooth fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted riding habit",
+  "clothes": "a tightly tailored powder-violet riding jacket with a nipped waist, short flared peplum and two rows of black-cherry buttons, a full cream lace cravat at the throat, cream lace cuffs, a close-cut black-cherry riding skirt to the ankle with a side slit to the knee, fitted cream kid gloves and polished black-cherry heeled riding boots; only her face shows",
+  "palette": [
+   [
+    "powder violet",
+    "#b7a6dd"
+   ],
+   [
+    "cream lace",
+    "#fbf3e0"
+   ],
+   [
+    "black cherry",
+    "#4b1226"
+   ]
+  ],
+  "kit": "a long parasol with iron ribs, a steel-tipped point and a black-cherry canopy edged in cream lace",
+  "variant": "iron-ribbed parasol",
+  "work": "Negotiation: broker who settles contracts and prices with noble clients at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Elf washing-paddle laundress",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A sturdy elf laundress who fights with her washing paddle and finishes every job properly.",
+  "personality": "diligent, honest, sturdy, good-natured",
+  "expression": "a frank, determined smile with warm, flushed cheeks",
+  "face": "a pretty, round-cheeked adult elf face with fair rosy skin, long pointed ears, a soft straight nose, full lips and strong, level brows; light brown hair in a thick rolled updo with a few damp strands loose at the neck; big, honest blue eyes",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong round arms and shoulders, fair rosy skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "laundry maid's dress",
+  "clothes": "a roomy soap-blue cotton laundry dress with a buttoned front, small round linen collar and sleeves rolled above the elbow, its full calf-length skirt tucked up at one side over a linen petticoat, a broad linen apron tied in a big bow at the back, a tomato-red headscarf knotted over the front of her hair, thick linen stockings and tomato-red wooden-soled clogs; her forearms show",
+  "palette": [
+   [
+    "soap blue",
+    "#9fcbe0"
+   ],
+   [
+    "linen",
+    "#f7f1e4"
+   ],
+   [
+    "tomato",
+    "#d9503f"
+   ]
+  ],
+  "kit": "a giant flat oak washing paddle with a ridged face and a long, worn handle bound in tomato-red cloth",
+  "variant": "oak washing paddle",
+  "work": "Tailoring: laundress who washes, wrings and presses the company's linen in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Elf war-fan courtier",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling elf courtier who fights with steel fans and plans three moves ahead.",
+  "personality": "clever, charming, patient, calculating",
+  "expression": "a small, knowing smile with narrowed eyes",
+  "face": "a sharp, beautiful adult elf face with golden skin, long pointed ears with slim gold cuffs, a narrow chin, high cheekbones and a fine, slightly curved nose; dark peacock-blue hair in tall looped coils held by low gold pins; sly, long-lashed green eyes with emerald shadow on the lids; deep rose lips",
+  "body": "slender",
+  "bodyText": "slim and supple, a long neck, a narrow waist, long toned legs, smooth golden skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk bodice and narrow skirt",
+  "clothes": "a close-fitted peacock-blue silk bodice with a high standing collar and a row of old-gold clasps down one side, long tight emerald-sheen sleeves ending in points over the backs of the hands, a wide old-gold brocade waistband, a narrow ankle-length peacock silk skirt embroidered with emerald feather eyes and slit to mid-thigh on one side, dark peacock stockings and gold-heeled slippers",
+  "palette": [
+   [
+    "peacock",
+    "#0b6e8c"
+   ],
+   [
+    "emerald sheen",
+    "#3fbf8f"
+   ],
+   [
+    "old gold",
+    "#c79b3b"
+   ]
+  ],
+  "kit": "a matched pair of folding steel war fans with sharpened edges, peacock-enamelled ribs and short gold tassels",
+  "variant": "paired war fans",
+  "work": "Roguery: courtier who charms noble guests and wins their favour at the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Elf temple-bell ringer",
+  "archetypeFamily": "genki",
+  "twist": "A booming, joyful elf who swings a temple bell on its chain and shouts with every swing.",
+  "personality": "joyful, loud, tireless, friendly",
+  "expression": "a huge, open-mouthed grin with bright eyes",
+  "face": "a lively, attractive adult elf face with sun-bronzed skin, long pointed ears with small bronze hoops, a strong jaw, a broad smile, a short straight nose and thick, expressive brows; pink-blonde hair in twin braided loops pinned below the ears, with a wispy fringe; merry hazel eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm arms and strong thighs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped tabard with trunks",
+  "clothes": "a sleeveless spring-pink bell-ringer's tabard cropped at the ribs, open at the sides and laced with leaf-green cords over a snug leaf-green chest wrap, tiny fitted spring-pink trunks with bell-bronze trim, a wide bronze-studded leather belt, leaf-green cloth wraps around the forearms and shins, and flat bronze-buckled sandals; her shoulders, midriff and thighs are bare",
+  "palette": [
+   [
+    "bell bronze",
+    "#a8752f"
+   ],
+   [
+    "spring pink",
+    "#ff8fae"
+   ],
+   [
+    "leaf",
+    "#58a64b"
+   ]
+  ],
+  "kit": "a heavy bronze temple bell, as big as a bucket and cast with a plain leaf pattern, on a long iron chain with a pink cloth-wrapped grip",
+  "variant": "chained temple bell",
+  "work": "Crafting: rope maker who twists and splices heavy ropes and bell pulls in the workshop"
+ }
+]

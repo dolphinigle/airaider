@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Elf poison expert",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A secretive elf expert who collects rare poisons and talks happily about nothing else.",
+  "personality": "secretive, obsessive, clever, awkward, eager",
+  "expression": "wide-eyed, eager half-smile",
+  "face": "an adult elf face with sallow fair skin, long pointed ears tilting slightly down, high cheekbones and a narrow chin; bright green hair to the collarbones, messy, with a crooked fringe; large eager yellow eyes with faint shadows beneath, thin straight brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft arms, sallow fair skin all over",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "bodysuit under an open poncho",
+  "clothes": "a murky-purple bodysuit of waxed cloth, fitted from high collar to ankle, with toxic-green lacing down both sides, small buttoned pockets along the thighs and ribs and faded green stains on the sleeves; a loose bone-coloured poncho, open at the sides and ending at the waist; a wide dark purple belt, fingerless bone gloves and flat ankle boots",
+  "palette": [
+   [
+    "toxic green",
+    "#8fd12f"
+   ],
+   [
+    "murky purple",
+    "#4d2f5c"
+   ],
+   [
+    "bone",
+    "#e5dcc6"
+   ]
+  ],
+  "kit": "a small wooden rack of corked glass vials in green and purple, and a long glass dropper",
+  "variant": "vial rack",
+  "work": "Alchemy: distils rare poisons and brews their antidotes in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Elf potion witch",
+  "archetypeFamily": "onee-san",
+  "twist": "A teasing elf potion maker who offers a cure for everything and a wink besides.",
+  "personality": "teasing, warm, confident, worldly",
+  "expression": "a slow, knowing smile with one brow raised",
+  "face": "a mature, ageless elf face with smooth fair skin, long elegant pointed ears with rose-gold drop earrings, high cheekbones, full lips and arched brows; long purple hair in heavy waves falling past her shoulders; playful, long-lashed magenta eyes",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips and soft strong thighs, smooth fair shoulders and arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with a cleavage window and slit",
+  "clothes": "a floor-length witch-violet velvet gown worn off both shoulders, its boned bodice cut with a keyhole window edged in rose-gold braid; long flared sleeves lined in deep green, a deep-green corset belt laced in rose gold, one slit to mid-thigh showing a bare leg, and heeled deep-green shoes",
+  "palette": [
+   [
+    "witch violet",
+    "#7a44b8"
+   ],
+   [
+    "rose gold",
+    "#e4ab98"
+   ],
+   [
+    "deep green",
+    "#1f4232"
+   ]
+  ],
+  "kit": "a round-bellied glass alembic with a curved spout, half full of glowing rose-coloured potion",
+  "variant": "glass alembic",
+  "work": "Alchemy: brews healing draughts and tonics in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Elf lamp-oil presser",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable elf who presses lamp oil for the whole camp and never skips a batch.",
+  "personality": "dependable, diligent, modest, steady",
+  "expression": "a focused look with a small, honest smile",
+  "face": "a fresh adult elf face with light tan skin, long pointed ears, a straight nose, a firm jaw and a light flush of work on her cheeks; light brown hair in a practical short braid at the nape, a few strands loose at the temples; determined grey eyes under straight, full brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs and a narrow waist, lean working muscle in her forearms and shoulders, light tan skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "oil presser's work dress and apron",
+  "clothes": "a loose sky-grey linen work dress to mid-calf with an open round neckline and sleeves rolled above the elbow; a long olive-gold waxed bib apron tied at the waist with a broad earthen-red sash; an earthen-red kerchief knotted at the throat, grey wool stockings and sturdy brown leather shoes",
+  "palette": [
+   [
+    "olive oil",
+    "#b3a53a"
+   ],
+   [
+    "sky grey",
+    "#b7c6cf"
+   ],
+   [
+    "earthen red",
+    "#9d4c35"
+   ]
+  ],
+  "kit": "a small wooden screw press with an iron handle, and two stoppered clay jars of golden oil",
+  "variant": "hand oil press",
+  "work": "Alchemy: presses and filters lamp oil in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Elf love-potion apothecary",
+  "archetypeFamily": "yandere",
+  "twist": "An obsessive elf apothecary who brews love potions and thinks only of one person.",
+  "personality": "obsessive, devoted, jealous, sweet-voiced, meticulous",
+  "expression": "a tender smile with a fixed, feverish stare and a light blush",
+  "face": "a beautiful adult elf face with fair skin and a light blush, long slim pointed ears, high cheekbones, a delicate nose and softly painted crimson-pink lips; glossy jet-black hair falling straight to the waist, with cheek-length sidelocks and a level fringe; feverish pink eyes that hardly blink",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips, smooth fair skin, slim careful hands",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted apothecary's dress",
+  "clothes": "a crimson-pink apothecary's dress cut close from shoulder to knee, with long narrow sleeves and a row of small old-bronze buttons; a high powder-lavender lace collar closed by an old-bronze heart clasp, matching lace cuffs, a short fitted lavender waist apron, sheer black stockings and buttoned bronze-brown ankle boots",
+  "palette": [
+   [
+    "crimson pink",
+    "#d81e5b"
+   ],
+   [
+    "powder lavender",
+    "#c9b8ea"
+   ],
+   [
+    "old bronze",
+    "#8a6a2f"
+   ]
+  ],
+  "kit": "a heart-shaped glass flask of shimmering pink potion with a bronze stopper",
+  "variant": "heart-shaped flask",
+  "work": "Alchemy: blends love potions and scented elixirs in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Elf salve trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A cheeky elf salve maker who swaps the labels on jars and grins when she is caught.",
+  "personality": "cheeky, quick-witted, playful, unrepentant",
+  "expression": "a sly, lopsided grin",
+  "face": "a sharp-featured adult elf face with golden skin and freckles over the nose and cheeks, long pointed ears with small copper hoops, angled cheekbones and a pointed chin; teal hair in a choppy short cut, longer at one temple; sly, narrow orange eyes and one raised brow",
+  "body": "slender",
+  "bodyText": "slim and long-legged with a narrow waist and light muscle across a bare midriff, golden skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau and short breeches under an open half-vest",
+  "clothes": "a snug tangerine cloth bandeau under an open teal-blue leather half-vest that ends at the ribs, its rows of pockets holding small jars; tiny fitted teal-blue breeches cut high on the thigh, with a pale-lilac sash knotted at one hip; bare midriff and legs, pale-lilac wrist wraps and slouched tangerine ankle boots",
+  "palette": [
+   [
+    "tangerine",
+    "#ff9d3c"
+   ],
+   [
+    "teal blue",
+    "#1d7f9a"
+   ],
+   [
+    "pale lilac",
+    "#e2d4f2"
+   ]
+  ],
+  "kit": "a short flat wooden salve paddle and several squat salve jars with small ink-drawn leaves and flowers for labels",
+  "variant": "salve jars",
+  "work": "Alchemy: mixes and jars healing salves in the alchemy workshop"
+ }
+]

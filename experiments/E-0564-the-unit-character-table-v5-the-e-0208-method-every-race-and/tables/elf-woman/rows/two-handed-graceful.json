@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Elf nodachi duellist",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool elf swordswoman who ends each duel with a single stroke of her long nodachi.",
+  "personality": "calm, exact, reserved, quietly loyal",
+  "expression": "cool and unreadable, lips closed, a level gaze",
+  "face": "a fine-boned, ageless adult elf face with pale fair skin, long pointed ears, high cheekbones, a straight narrow nose and thin straight brows; expressionless deep blue eyes with pale lashes; long straight ice-blue hair parted in the centre, tied low at the nape and falling to her hips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle in the shoulders and arms, smooth pale fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth top and fitted leggings",
+  "clothes": "a winter-blue top of wrapped cloth bound close around her torso and arms, with a high crossed collar closed at the throat, skin-close ink-plum leggings, one long silver-sage sash knotted at the side of her waist with its ends falling to the knee, ink-plum fingerless gloves and soft flat ankle boots; only her face and fingers show, the fit following every line of her figure",
+  "palette": [
+   [
+    "winter blue",
+    "#8fb6d9"
+   ],
+   [
+    "ink plum",
+    "#4a2a55"
+   ],
+   [
+    "silver sage",
+    "#b9c4a8"
+   ]
+  ],
+  "kit": "a very long slim nodachi with a plain silver guard and a pale blue cord-wrapped grip, with its ink-plum lacquered scabbard",
+  "variant": "slim nodachi",
+  "work": "Crafting: carves and lacquers wooden bowls, trays and boxes in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Elf glaive dancer",
+  "archetypeFamily": "onee-san",
+  "twist": "A graceful elder-sisterly elf who dances with her glaive and gently teases her opponents.",
+  "personality": "warm, teasing, poised, protective",
+  "expression": "a soft, knowing smile with half-lowered eyes",
+  "face": "a mature, lovely elf face with fair skin, long pointed ears with small jade drop earrings, a soft oval jaw, full persimmon-tinted lips and gently arched brows; smiling violet eyes with long dark lashes; glossy black hair pinned high in a full loose knot with two jade hairpins, long wavy locks trailing past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs and smooth rounded shoulders, fair skin with a warm tint",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe with a cleavage window and slit",
+  "clothes": "a flowing wisteria silk court robe worn open off both shoulders, held by a fitted dark-jade bodice beneath and a high, wide persimmon sash tied in a large flat bow at the back, broad sleeves lined in persimmon, a long skirt with one slit to mid-thigh and dark-jade heeled slippers; her shoulders, collarbones, cleavage and one leg show",
+  "palette": [
+   [
+    "wisteria",
+    "#a68fdb"
+   ],
+   [
+    "persimmon",
+    "#e0703a"
+   ],
+   [
+    "dark jade",
+    "#1c5c50"
+   ]
+  ],
+  "kit": "a long glaive with a broad crescent blade engraved with leaves, a dark-jade lacquered shaft and a short persimmon silk tassel below the blade",
+  "variant": "crescent-bladed glaive",
+  "work": "Artistry: performs slow court dances for the company's evening audience"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Elf zweihander fencer",
+  "archetypeFamily": "tsundere",
+  "twist": "A proud elf fencer who masters the zweihander and hates admitting that she needs help.",
+  "personality": "proud, prickly, hard-working, secretly caring",
+  "expression": "a defiant pout with a faint blush, chin raised",
+  "face": "a striking adult elf face with fair skin, freckles across the nose and cheeks, long pointed ears that flush pink at the tips, a small upturned nose, a firm pointed chin and strong angled brows; defiant bright green eyes; thick orange-red hair in two long wavy tails tied high with charcoal ribbons, choppy bangs over her forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, toned thighs and firm forearms, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted regimental jacket with slashed sleeves",
+  "clothes": "a short, fitted cardinal-red regimental jacket buttoned to a charcoal-blue standing collar and cut off at the waist, its puffed upper sleeves slashed to show straw-yellow lining, a straw-yellow waist sash knotted at one hip, tight charcoal-blue breeches, charcoal leather gauntlets and tall polished boots to just above the knee with cardinal turned-down cuffs; fully covered, with a neat waist and close-fitting legs",
+  "palette": [
+   [
+    "cardinal",
+    "#b7202e"
+   ],
+   [
+    "straw yellow",
+    "#f0d675"
+   ],
+   [
+    "charcoal blue",
+    "#2f3a4a"
+   ]
+  ],
+  "kit": "a tall zweihander with a waved-edge steel blade, two small parrying lugs, a wide ring-ended crossguard and a long grip wrapped in straw-yellow leather",
+  "variant": "waved-edge zweihander",
+  "work": "Tailoring: sews and embroiders the company's coats at the needle table"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Elf one-eyed greatblade veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A one-eyed elf veteran who wields a curved greatblade beautifully and sleeps very little.",
+  "personality": "weary, watchful, gentle, steadfast",
+  "expression": "a tired, distant gaze with a faint sad softness at the mouth",
+  "face": "a gaunt, beautiful adult elf face with ash-grey skin, long pointed ears, hollowed high cheekbones, a long straight nose and faint shadows beneath the eyes; a plain black leather patch over her left eye, her right eye a pale gold; white hair in a loose low braid drawn over one shoulder, long stray strands framing her face",
+  "body": "slender",
+  "bodyText": "tall and lean, long limbs, a narrow waist, fine wiry muscle along bare arms and shoulders, smooth ash-grey skin",
+  "mark": "eye: black patch over her left eye",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale cuirass over a gown",
+  "clothes": "a close-fitting cuirass of overlapping leaf-shaped scales in tarnished green with worn-silver edges, over a long sleeveless black-plum gown with a high neck and side slits to mid-thigh, one leaf-layered pauldron on her left shoulder, a narrow worn-silver belt, slim tarnished-green vambraces and black-plum leather boots to the knee; her upper arms, right shoulder and glimpses of thigh show",
+  "palette": [
+   [
+    "tarnished green",
+    "#52685a"
+   ],
+   [
+    "black plum",
+    "#2a1c2c"
+   ],
+   [
+    "worn silver",
+    "#a8adb0"
+   ]
+  ],
+  "kit": "a long elven greatblade with a slender, sweeping single-edged curve, worn leaf engraving along the steel and a long two-handed grip bound in black-plum leather",
+  "variant": "curved elven greatblade",
+  "work": "Lore: curates old arms and relics in the museum"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Elf pear-orchard keeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm elf who tends the pear orchard and teases everyone who comes to help her.",
+  "personality": "warm, teasing, capable, patient",
+  "expression": "a slow, knowing smile with one eyebrow raised",
+  "face": "an ageless adult elf face with golden skin, high cheekbones, a soft full mouth and a small beauty spot under the left eye, long pointed ears with small wooden drop earrings, honey-blonde hair in a loose side braid with soft strands falling free at the temples, half-lidded moss-green eyes",
+  "body": "voluptuous",
+  "bodyText": "a tall voluptuous build with a very full bust, wide hips and soft strong thighs, smooth golden skin on bare shoulders and arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a thigh slit",
+  "clothes": "an off-shoulder cream linen dress with short gathered sleeves, a bark-brown bodice laced snugly up the front, a pear-green sash knotted at the side of the waist, an ankle-length skirt with one slit to mid-thigh showing a bare leg, flat bark-brown leather sandals laced around the ankles",
+  "palette": [
+   [
+    "pear green",
+    "#a9bf4f"
+   ],
+   [
+    "cream linen",
+    "#f1e6cc"
+   ],
+   [
+    "bark brown",
+    "#6b4a30"
+   ]
+  ],
+  "kit": "a long-handled wooden fruit picker with a small wicker catching basket at its tip",
+  "variant": "fruit picker",
+  "work": "Nature: tends the pear orchard and picks the fruit"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Elf vegetable-bed planter",
+  "archetypeFamily": "genki",
+  "twist": "A lively elf who plants the vegetable beds at a run and cheers on every sprout.",
+  "personality": "lively, loud, tireless, encouraging",
+  "expression": "a wide open grin with bright eyes",
+  "face": "a lively adult elf face with sun-bronzed skin, dense freckles over the nose and cheeks, a strong jaw and a wide mouth, long pointed ears angled outward, copper-red hair in two short bushy tails at the nape with a choppy fringe, bright blue eyes under thick copper brows",
+  "body": "athletic",
+  "bodyText": "a toned athletic build with firm shoulders, a flat muscled stomach and strong thighs, freckled sun-bronzed skin on the shoulders, arms and bare midriff",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a sleeveless carrot-orange cotton crop top knotted at the front, bare midriff, short sky-blue canvas shorts with rolled hems and a soil-brown leather belt, bare thighs, tall soil-brown leather boots splashed with mud, a sky-blue kerchief tied loosely around the neck",
+  "palette": [
+   [
+    "carrot orange",
+    "#ee7a2b"
+   ],
+   [
+    "sky blue",
+    "#8ec9ea"
+   ],
+   [
+    "soil brown",
+    "#553a28"
+   ]
+  ],
+  "kit": "a short-handled iron planting fork and a bulging leather seed pouch on the belt",
+  "variant": "planting fork",
+  "work": "Nature: digs, sows and plants the vegetable beds"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Elf night-flower gardener",
+  "archetypeFamily": "dandere",
+  "twist": "A shy elf who grows night flowers in the greenhouse and speaks softly to visitors.",
+  "personality": "shy, gentle, attentive, soft-spoken",
+  "expression": "a small shy smile with a faint blush and lowered eyes",
+  "face": "a fine-boned adult elf face with smooth ash-grey skin, high cheekbones, a narrow straight nose and a faint violet blush, long slender pointed ears, white hair in a sleek chin-length bob with long bangs brushing the lashes, large pale violet eyes with white lashes",
+  "body": "slender",
+  "bodyText": "a tall and willowy build with long legs, a narrow waist and light muscle, smooth ash-grey skin at the neck and face",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gardener's dress with a bib apron",
+  "clothes": "a dusk-lavender wool gardener's dress with a small round collar, long sleeves and a loose ankle-length skirt, a moon-white bib apron with two deep pockets tied in a wide bow at the back, leaf-dark soft leather gloves to the wrist, leaf-dark ankle boots",
+  "palette": [
+   [
+    "dusk lavender",
+    "#9a8cc2"
+   ],
+   [
+    "moon white",
+    "#eef0f7"
+   ],
+   [
+    "leaf dark",
+    "#2f4a3a"
+   ]
+  ],
+  "kit": "a copper watering can with a long thin spout",
+  "variant": "watering can",
+  "work": "Nature: grows and waters the night flowers in the greenhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Elf pumpkin farmer",
+  "archetypeFamily": "gruff grump",
+  "twist": "A gruff elf who grows huge pumpkins and grumbles about weather, crows and careless helpers.",
+  "personality": "gruff, blunt, stubborn, hard-working, secretly caring",
+  "expression": "a heavy-browed scowl with one corner of the mouth pulled down",
+  "face": "a handsome mature adult elf face with fair, wind-ruddy skin, a square chin, a strong straight nose and dark, heavy, frowning brows, long pointed ears flushed red at the tips, iron-grey hair in a thick low bun with a few wisps loose at the neck, sharp amber eyes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and firm working forearms, fair ruddy skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work shirt with tight breeches",
+  "clothes": "a snug pumpkin-orange ribbed wool shirt with a buttoned high neck and sleeves pushed to the elbows, wide oat-coloured cloth braces, tight high-waisted slate-blue field breeches with reinforced knees, thick oat wool socks folded over sturdy dark slate leather boots",
+  "palette": [
+   [
+    "pumpkin",
+    "#c9621d"
+   ],
+   [
+    "slate blue",
+    "#4c5f78"
+   ],
+   [
+    "oat",
+    "#d8c7a0"
+   ]
+  ],
+  "kit": "a long-bladed iron hoe with a worn ash-wood handle",
+  "variant": "long-bladed hoe",
+  "work": "Nature: hoes, weeds and harvests the pumpkin field"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Elf rose-garden lady",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud elf lady who raises prize roses and expects everyone to admire them properly.",
+  "personality": "proud, refined, demanding, dedicated",
+  "expression": "a haughty half-smile with the chin lifted",
+  "face": "an elegant adult elf face with fair porcelain skin, sharp high cheekbones, finely arched brows and rose-tinted lips, long pointed ears with small gold rose studs, pale rose-blonde hair in glossy ringlets falling to the waist and swept back from the brow by a deep-wine ribbon, cool emerald eyes",
+  "body": "slender",
+  "bodyText": "a slim, long-legged build with a narrow waist, a long neck and light muscle, fair skin on bare shoulders and upper arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset with fitted breeches",
+  "clothes": "a strapless rose-pink brocade corset with a woven deep-wine rose pattern, laced tight at the back, bare shoulders, long deep-wine thorn-proof leather gloves to above the elbow, close-fitted ivory riding breeches with a row of small covered buttons down each side, polished knee-high deep-wine riding boots",
+  "palette": [
+   [
+    "rose pink",
+    "#e58ba5"
+   ],
+   [
+    "deep wine",
+    "#5e1730"
+   ],
+   [
+    "ivory",
+    "#f7f0e3"
+   ]
+  ],
+  "kit": "a pair of silver pruning shears with engraved rose-stem handles",
+  "variant": "pruning shears",
+  "work": "Nature: prunes and breeds the prize roses in the garden"
+ }
+]

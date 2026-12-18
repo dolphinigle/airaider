@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Elf forbidden-book cataloguer",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A brilliant elf shut-in who catalogues forbidden books and forgets that daylight exists.",
+  "personality": "brilliant, reclusive, absent-minded, curious",
+  "expression": "sleepy eyes, a small absorbed smile",
+  "face": "an adult elf face with very pale skin, long pointed ears, high cheekbones and a narrow straight nose; dull violet hair, long and tangled, with loose strands over her forehead; tired brown eyes with faint shadows under them behind large round brass-rimmed glasses; soft pale lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, very pale smooth skin, slim arms and long fingers",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized scholar's robe",
+  "clothes": "an oversized moss-green wool scholar's robe hanging open down the front, its wide sleeves covering half her hands, over a loose candle-cream linen shirt-dress buttoned to the throat and falling to the knee, a faded burgundy knitted shawl slipping around her elbows, thick candle-cream wool stockings and flat burgundy felt slippers; only her face, throat and fingers show",
+  "palette": [
+   [
+    "moss",
+    "#7b8a4b"
+   ],
+   [
+    "faded burgundy",
+    "#8b4650"
+   ],
+   [
+    "candle cream",
+    "#f5e7c2"
+   ]
+  ],
+  "kit": "a stack of old leather-bound books with plain covers, bristling with cloth page markers and tied with a burgundy strap",
+  "variant": "annotated book stack",
+  "work": "Lore: scribe who sorts, repairs and catalogues the rare books in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Elf tavern-tale barkeep",
+  "archetypeFamily": "onee-san",
+  "twist": "A laid-back elf barkeep who knows every old story and pours while others confess.",
+  "personality": "relaxed, warm, teasing, worldly",
+  "expression": "a lazy, knowing half-smile",
+  "face": "a mature adult elf face with fair skin freckled across the nose and cheeks, long pointed ears with small gold hoops, full lips and softly arched brows; copper hair in a loose messy bun with curling strands at the neck; knowing green eyes with heavy lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips, soft strong thighs, fair skin with freckles over the shoulders and chest",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-laced blouse with a slit skirt",
+  "clothes": "a foam-white linen tavern blouse with a low laced neckline and short gathered sleeves, a whisky-amber leather waist cincher laced up the front, a long evening-blue wool skirt with one slit to mid-thigh, a small foam-white bar cloth tucked in the belt and amber leather ankle boots; her collarbones, cleavage, forearms and one leg show",
+  "palette": [
+   [
+    "whisky amber",
+    "#c67a22"
+   ],
+   [
+    "evening blue",
+    "#3f5f9a"
+   ],
+   [
+    "foam",
+    "#f5efd8"
+   ]
+  ],
+  "kit": "a polished pewter drinks shaker and a squat, unlabelled glass bottle of amber spirits",
+  "variant": "shaker and bottle",
+  "work": "Lore: barkeep who mixes drinks and trades old tales and news in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Elf poetry scribe",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet elf scribe who copies old poems beautifully and blushes when anyone reads over them.",
+  "personality": "quiet, shy, careful, romantic",
+  "expression": "a shy sideways look with a faint blush",
+  "face": "an adult elf face with fair skin and a faint blush, long slender pointed ears, a smooth oval jaw, high cheekbones and a small closed mouth; dark navy hair cut straight at the collarbone, its long fringe covering one eye and brushing the other; shy blue eyes under long lashes",
+  "body": "slender",
+  "bodyText": "tall and slim, a narrow waist, long legs, graceful neck and wrists, light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scribe's tunic dress",
+  "clothes": "a cloud-grey wool scribe's tunic dress, straight-cut and falling to mid-calf, with a flat white-grey collar tied with a long cornflower-blue ribbon, faded-apricot cloth sleeve guards from wrist to elbow, a thin cornflower belt, opaque grey stockings and soft apricot leather shoes; only her face, neck and hands show",
+  "palette": [
+   [
+    "cloud grey",
+    "#cfd4da"
+   ],
+   [
+    "cornflower",
+    "#6c8ee0"
+   ],
+   [
+    "faded apricot",
+    "#f0b98a"
+   ]
+  ],
+  "kit": "a white goose-feather quill and a slim wooden copying board holding a blank sheet of parchment, with a small corked inkwell at her belt",
+  "variant": "quill and copying board",
+  "work": "Lore: scribe who copies old poems and letters in a fine hand at the scriptorium"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Elf cursed-relic curator",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic elf curator who guards cursed relics and answers questions with a small smile.",
+  "personality": "enigmatic, composed, watchful, quietly amused",
+  "expression": "a small closed-lipped smile, steady eyes",
+  "face": "an ageless adult elf face with dusky violet-grey skin, long swept-back pointed ears, sharp high cheekbones, a slim aquiline nose and dark plum lips; white hair in a long braid coiled low at the nape, with one smooth lock beside her cheek; glowing green almond-shaped eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, long legs, smooth dusky violet-grey skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "bodysuit under an open coat",
+  "clothes": "a plain obsidian-black bodysuit of fine matte woven cloth, high at the neck and close from throat to ankle, under a long verdigris wool curator's coat worn fully open with a tall collar and old-ivory embroidered edges, a narrow black leather belt with an ivory buckle, elbow-length old-ivory kid gloves and flat black knee boots; only her face shows bare, her figure clear between the open coat fronts",
+  "palette": [
+   [
+    "obsidian",
+    "#18191c"
+   ],
+   [
+    "verdigris",
+    "#54a08d"
+   ],
+   [
+    "old ivory",
+    "#e9dcb9"
+   ]
+  ],
+  "kit": "a small iron-banded ivory relic casket with a heavy clasp, faint green light seeping from under its lid",
+  "variant": "sealed relic casket",
+  "work": "Lore: curator who handles, studies and seals dangerous relics in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Elf memorial archivist",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave elf veteran who records the names of the fallen and remembers each of them.",
+  "personality": "grave, dignified, faithful, gentle",
+  "expression": "a distant, solemn look, lips closed",
+  "face": "a mature adult elf face with golden skin, long pointed ears, a strong straight nose, defined cheekbones and level brows; light brown hair, shoulder-length and tied low at the nape, with a few strands loose at the temples; distant grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a soldier's firm shoulders, a full bust, a clear waist, round hips, strong legs, smooth golden skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "archivist's fitted jacket",
+  "clothes": "a mourning-black wool archivist's jacket cut close to the body and buttoned to a high standing collar, with dust-blue piping and cuffs, a poppy-red ribbon pinned at the breast, a slim dust-blue wool skirt to just below the knee with a short back pleat, opaque black stockings and polished black laced boots; only her face and hands show",
+  "palette": [
+   [
+    "mourning black",
+    "#24242b"
+   ],
+   [
+    "poppy",
+    "#c8322f"
+   ],
+   [
+    "dust blue",
+    "#8da2b5"
+   ]
+  ],
+  "kit": "a thick black memorial ledger with a plain cover, closed with poppy-red ribbons and round wax seals",
+  "variant": "memorial ledger",
+  "work": "Lore: scribe who keeps the company's roll of the fallen in the archive"
+ }
+]

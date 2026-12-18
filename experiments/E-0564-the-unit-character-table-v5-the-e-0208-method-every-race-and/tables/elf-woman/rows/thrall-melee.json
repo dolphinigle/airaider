@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Elf arena-champion thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel elf arena champion who smiles at her opponents and takes her time with each.",
+  "personality": "cruel, patient, confident, elegant",
+  "expression": "a slow, cold smile under half-lowered eyes",
+  "face": "an ageless adult elf face with pale, cool skin, long pointed ears, high sharp cheekbones, a narrow straight nose and full dark-red lips; long straight black hair to the waist with sharp, even bangs; narrow scarlet eyes with long black lashes",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, wide hips and soft strong thighs, smooth pale skin on the shoulders and arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight buckled hide arena dress",
+  "clothes": "a scuffed oxblood hide arena dress moulded tight from a wide straight neckline to mid-thigh, closed down the front by a column of broad dull silver buckles, two of them missing and tied with cord; narrow rubbed shoulder straps, a torn worn-black cloth half-train hanging only behind from the hips to the calves, close worn-black hose with one ripped knee, and cracked flat worn-black hide ankle boots; her shoulders and upper arms bare",
+  "palette": [
+   [
+    "oxblood",
+    "#6d2b30"
+   ],
+   [
+    "worn black",
+    "#302d2e"
+   ],
+   [
+    "dull silver",
+    "#a09f9f"
+   ]
+  ],
+  "kit": "a one-handed spiked morningstar with a dull silver head and a worn black grip",
+  "variant": "spiked morningstar",
+  "work": "Melee: gladiator drills, sparring with the morningstar for the arena shows",
+  "disposition": "Menacing",
+  "before": "The unbeaten champion of a nobleman's private arena",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy rough iron bracer locked on each forearm, the two bracers joined by a thick dark iron chain, and a broad iron collar set with short blunt spikes around her neck.",
+  "jobPiece": "a spiked morningstar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Elf legion-swordswoman thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A disciplined elf legion swordswoman who holds her ground and salutes every honest opponent.",
+  "personality": "disciplined, steady, honourable, quiet",
+  "expression": "a level, composed gaze with a firm closed mouth",
+  "face": "a strong adult elf face with warm bronzed skin, long pointed ears, a straight high-bridged nose, a square jaw and thick level brows; dark-brown hair in a short wavy crop swept off the forehead; steady grey eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong legs, warm bronzed skin on the arms and thighs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "armored",
+  "clothingSubtype": "banded legion cuirass over a short tunic",
+  "clothes": "a battered cuirass of overlapping bronze bands, dented and dulled, fastened with mended dark hide straps over a short faded-red sleeveless tunic; one layered bronze shoulder guard on the right shoulder, the left arm bare; a skirt of scuffed dark hide strips to mid-thigh over the faded-red tunic hem, with thighs bare; worn dark hide sandals strapped to the knee",
+  "palette": [
+   [
+    "battered bronze",
+    "#9a7544"
+   ],
+   [
+    "faded red",
+    "#994740"
+   ],
+   [
+    "dark hide",
+    "#50392c"
+   ]
+  ],
+  "kit": "a broad, straight legion short sword with a plain wooden grip and a worn bronze pommel",
+  "variant": "broad short sword",
+  "work": "Melee: gladiator drills, practising sword cuts and guards for the arena shows",
+  "disposition": "Enduring",
+  "before": "A front-rank swordswoman in an elven legion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin dark iron collar around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a broad short sword",
+  "keepsake": "a small faded red tassel from her legion helmet plume, tied to her shoulder strap"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Elf stick-fighter thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A friendly elf stick fighter who shakes hands before each match and laughs when she loses.",
+  "personality": "friendly, sporty, fair, easy-going",
+  "expression": "a broad, open grin with bright eyes",
+  "face": "a lively adult elf face with golden skin, freckles across the nose and cheeks, long pointed ears, a strong chin, a slightly upturned nose and a wide mouth; short fluffy sky-blue hair, tousled over the brow; warm brown eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a flat defined stomach and strong thighs, golden skin with freckles on the shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cropped raw-linen sackcloth halter, double-layered and tied at the nape, leaving the shoulders, back and midriff bare; a frayed dull-blue loincloth hanging long at both sides and held by a clay-brown cloth belt, over snug clay-brown breeches cut off at the upper thigh; legs bare, with raw-linen strips wrapped round the hands and feet",
+  "palette": [
+   [
+    "raw linen",
+    "#cbb994"
+   ],
+   [
+    "dull blue",
+    "#61788e"
+   ],
+   [
+    "clay brown",
+    "#8a6248"
+   ]
+  ],
+  "kit": "a plain wooden quarterstaff as tall as her shoulder, capped with dark iron at both ends",
+  "variant": "iron-shod quarterstaff",
+  "work": "Melee: gladiator drills, staff bouts with sparring partners for the arena shows",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling prize stick fighter at country fairs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord knotted round her left ankle.",
+  "jobPiece": "an iron-shod quarterstaff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Elf sword-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant elf sword dancer who plays to the highest seats and makes every fight a show.",
+  "personality": "radiant, proud, theatrical, hard-working",
+  "expression": "a dazzling stage smile with the chin held high",
+  "face": "a glamorous adult elf face with fair, luminous skin, long slender pointed ears, high cheekbones, a fine straight nose and rosy lips; rose-gold hair in an enormous, sweeping high tail that falls to the hips, with two long loose locks framing the face; large peacock-blue eyes under elegant arched brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and a dancer's light muscle, fair skin on the bare midriff, arms and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a cut-out midriff and slits",
+  "clothes": "a frayed soft-white arena gown with a fitted, boned bodice edged in faded gold embroidery, the midriff cut open in a wide diamond; a flowing soft-white skirt split to mid-thigh on both sides over short white under-breeches, its gold hem worn and trailing threads; a faded peacock-blue sash tied at one hip; bare arms and scuffed faded-gold dancing sandals",
+  "palette": [
+   [
+    "faded gold",
+    "#cfac55"
+   ],
+   [
+    "soft white",
+    "#ece5d6"
+   ],
+   [
+    "peacock blue",
+    "#35768a"
+   ]
+  ],
+  "kit": "a matched pair of slim curved sabres with worn gilded hilts",
+  "variant": "twin gilded sabres",
+  "work": "Melee: gladiator drills, rehearsing twin-sabre routines for the arena shows",
+  "disposition": "Dramatic",
+  "before": "The star sword dancer of a grand theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A thin rough iron cuff on each wrist, the two cuffs joined by one long dark chain, and a plain iron collar around her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a pair of gilded sabres",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Elf war-axe veteran thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A haunted elf axe fighter who hears the old war again whenever the arena gate opens.",
+  "personality": "haunted, violent, wary, solitary",
+  "expression": "a wide, burning stare with clenched teeth",
+  "face": "a gaunt, striking adult elf face with deep ash-violet skin, long pointed ears, hollow cheeks, a sharp jaw and heavy shadows under the eyes; ragged white hair to the collarbone, falling unevenly across the brow; burning orange eyes under low white brows",
+  "body": "slender",
+  "bodyText": "very tall and slender with long limbs, a narrow waist and lean, wiry muscle, deep ash-violet skin on the chest, shoulders and upper arms",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "the remains of a long old-khaki sackcloth coat, sleeves and collar gone, hanging wide open to the calves in shredded tails; beneath it a dull-charcoal cloth chest wrap wound thick and tight, a bare lean midriff and close dull-charcoal breeches torn off raggedly at the knee; a frayed rusted-red sash knotted flat round the waist and a strip of the same red tied round one upper arm; bare shins and bare feet",
+  "palette": [
+   [
+    "dull charcoal",
+    "#514f50"
+   ],
+   [
+    "old khaki",
+    "#8c8058"
+   ],
+   [
+    "rusted red",
+    "#8d4a38"
+   ]
+  ],
+  "kit": "a long-hafted single-bladed war axe with a notched dark steel edge and a worn ash-wood haft",
+  "variant": "notched war axe",
+  "work": "Melee: gladiator drills, axe swings against heavy wooden posts for the arena shows",
+  "disposition": "Violent",
+  "before": "An axe fighter from a long, lost border war",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad rough iron collar with an iron cuff on each wrist chained up close to it by short dark chains, and iron fetters on both ankles joined by a short heavy chain.",
+  "jobPiece": "a notched war axe",
+  "keepsake": ""
+ }
+]

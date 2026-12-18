@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Elf pearl-diver thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively elf pearl diver who brings up shellfish by the basket and loves cold water.",
+  "personality": "lively, tireless, friendly, fearless",
+  "expression": "a wide, bright grin with sparkling eyes",
+  "face": "an adult elf face with long pointed ears, sun-bronzed skin, high cheekbones, a straight slim nose and a wide smiling mouth; wet-look aquamarine hair cut to the jaw and pushed back off the brow; large turquoise eyes under thin teal brows; a shell pink pearl earring in her left ear",
+  "body": "slender",
+  "bodyText": "tall and willowy with a swimmer's light muscle, long legs, a narrow waist, a lightly toned stomach, sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless top of coarse net-grey netting knotted at the front over an opaque driftwood-brown cloth band, and a short frayed driftwood-brown wrap skirt tied at one hip, its ragged hem dark with water; midriff, arms and legs bare, barefoot",
+  "palette": [
+   [
+    "net grey",
+    "#8f9488"
+   ],
+   [
+    "driftwood",
+    "#a78d6d"
+   ],
+   [
+    "shell pink",
+    "#d3a198"
+   ]
+  ],
+  "kit": "a round wicker basket full of wet oysters and scallops",
+  "variant": "shellfish basket",
+  "work": "Survival: dives for shellfish and pearls for the kitchen and the stores",
+  "disposition": "Cheerful survivor",
+  "before": "A pearl diver from a small elf fishing village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "She wears a pair of thick rope cuffs, one wound snugly round each wrist, not joined to each other.",
+  "jobPiece": "a wicker basket of shellfish",
+  "keepsake": "a shell pink pearl earring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Elf wild-honey beekeeper thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent elf beekeeper who gathers wild honey from dawn and never leaves a job unfinished.",
+  "personality": "diligent, honest, careful, steady",
+  "expression": "a focused, earnest look with a small, satisfied smile",
+  "face": "an adult elf face with long pointed ears, warm golden skin, a firm jaw, a short straight nose and full, level brows; amber-blonde hair in one thick practical braid down her back, a few loose strands at the temples; clear, attentive brown eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong forearms and thighs, a trim waist, warm golden skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a honey-brown hip-length linen tunic with a plain round neck, its long sleeves bound tight at the wrists with wax-yellow cloth strips and its waist wrapped in a wide wax-yellow cloth sash, over close bark-brown cloth leggings patched at one thigh, with bark-brown cloth foot wraps; covered from neck to ankle, the toned build showing through the snug fit",
+  "palette": [
+   [
+    "honey brown",
+    "#a97c42"
+   ],
+   [
+    "wax",
+    "#d8bd7f"
+   ],
+   [
+    "bark",
+    "#594636"
+   ]
+  ],
+  "kit": "a wooden frame of golden honeycomb dripping with honey",
+  "variant": "honeycomb frame",
+  "work": "Survival: gathers wild honey and beeswax for the kitchen and the stores",
+  "disposition": "Earnest worker",
+  "before": "A beekeeper who supplied honey to three villages",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "She wears a single thin cord tied round her left wrist, over the cloth binding.",
+  "jobPiece": "a dripping honeycomb frame",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Elf mushroom-picker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid elf mushroom picker who strolls through the woods and is always back by supper.",
+  "personality": "easy-going, unhurried, good-humoured, calm",
+  "expression": "a drowsy, contented half-smile",
+  "face": "an adult elf face with long, slightly drooping pointed ears, fair skin, soft high cheekbones, a small rounded nose and full lips; heavy dark-red hair gathered in a drooping loose tail over one shoulder, long strands slipping free round her face; half-closed green eyes with long lashes",
+  "body": "voluptuous",
+  "bodyText": "tall and soft, a very full bust, a defined waist, wide hips, soft strong thighs, smooth fair skin across her shoulders and back",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter dress with a bare back",
+  "clothes": "a faded moss-green linen halter dress tied behind the neck, with a lined, structured bodice, an open back down to the waist and a long loose skirt knotted up at one side to mid-thigh, mended with toadstool-red patches and edged with a worn cream hem, with a twisted cream cloth belt and scuffed flat cloth shoes; shoulders, arms, back and one leg bare",
+  "palette": [
+   [
+    "faded moss",
+    "#7a8a5b"
+   ],
+   [
+    "toadstool red",
+    "#a85145"
+   ],
+   [
+    "cream",
+    "#e4d8bc"
+   ]
+  ],
+  "kit": "a shallow willow basket of brown and red-capped mushrooms",
+  "variant": "mushroom basket",
+  "work": "Survival: gathers edible mushrooms in the woods for the kitchen",
+  "disposition": "Unruffled",
+  "before": "A mushroom seller at a quiet forest market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a willow basket of mushrooms",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Elf berry-gatherer thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A trusting elf berry gatherer who volunteers for every trip and waves to all the animals.",
+  "personality": "trusting, sunny, eager, kind",
+  "expression": "a sweet, open smile with a slightly dreamy gaze",
+  "face": "an adult elf face with long pointed ears, fair skin with freckles over the nose and cheeks, a softly tapered chin, a slightly upturned nose and rosy lips; fluffy shoulder-length lilac hair, half of it tied up at the back with a dull leaf-green cloth bow; wide-set blue eyes under soft, high-arched brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair skin with freckles over the shoulders and upper chest",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose berry-stained grey blouse with a wide low neckline gathered on a drawstring and short frayed puffed sleeves, splashed with purple juice down the front, tucked into a full gathered linen skirt to mid-calf with a torn hem and dull leaf-green patches, with a dull leaf-green cloth sash and simple rope sandals; collarbones, cleavage and forearms showing",
+  "palette": [
+   [
+    "berry-stained grey",
+    "#a08a92"
+   ],
+   [
+    "linen",
+    "#d6cab2"
+   ],
+   [
+    "dull leaf",
+    "#75855a"
+   ]
+  ],
+  "kit": "a wooden bowl heaped with blackberries and red wild berries",
+  "variant": "berry bowl",
+  "work": "Survival: gathers wild berries and fruit for the kitchen and the stores",
+  "disposition": "Willing",
+  "before": "A berry gatherer who sold jam by the roadside",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin rawhide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden bowl of wild berries",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Elf mountain-guide thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant elf mountain guide who wanted a quiet life and still leads everyone home.",
+  "personality": "weary, dependable, modest, quietly brave",
+  "expression": "a tired, level look with a faint, resigned smile",
+  "face": "a mature adult elf face with long pointed ears, fair skin a little wind-reddened on the cheeks, sharp high cheekbones, a long narrow nose and thin straight brows; smoke-black hair in a short low tail, with uneven strands loose over the forehead; tired brown eyes with faint shadows beneath them",
+  "body": "slender",
+  "bodyText": "very tall and willowy, long legs, a narrow waist, a climber's light, wiry muscle in the arms and shoulders, fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced climbing hides",
+  "clothes": "a weathered blue-grey hide climbing jerkin laced close up the front to the base of the neck, with tight long sleeves scuffed pale at the elbows, over matching skin-close hide breeches with worn snow-grey knee patches, snow-grey cloth wraps round the shins and battered soft climbing boots, with a short faded tangerine scarf tied loosely over one shoulder; covered from neck to toe, every line of her long build showing",
+  "palette": [
+   [
+    "weathered blue grey",
+    "#64748a"
+   ],
+   [
+    "snow grey",
+    "#d0d0ca"
+   ],
+   [
+    "faded tangerine",
+    "#c2764a"
+   ]
+  ],
+  "kit": "a thick coil of hemp climbing rope",
+  "variant": "climbing rope",
+  "work": "Survival: leads gathering and hunting parties over the mountain paths and finds herbs on the high ground",
+  "disposition": "Resigned",
+  "before": "A mountain guide who led travellers over the passes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron cuff on each wrist, the two joined by a short chain, and a riveted flat iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a coil of climbing rope",
+  "keepsake": "a faded tangerine climbing scarf"
+ }
+]

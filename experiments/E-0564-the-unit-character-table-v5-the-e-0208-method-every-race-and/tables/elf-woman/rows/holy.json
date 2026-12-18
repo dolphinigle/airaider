@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Elf longsword paladin",
+  "archetypeFamily": "holy saint",
+  "twist": "A luminous elf paladin who shields the weak and speaks gently even to her enemies.",
+  "personality": "gentle, brave, merciful, steady",
+  "expression": "a soft, calm smile with warm, steady eyes",
+  "face": "an ageless adult elf face with fair, clear skin, long pointed ears, high cheekbones, a straight fine nose and full pale-rose lips; shining gold eyes under soft golden brows; golden-white hair parted in the middle and woven into one long thick braid that falls to her waist",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips, firm sword-trained shoulders, fair smooth skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "white-and-gold paladin plate with a split skirt",
+  "clothes": "a fluted sacred-white breastplate with engraved gold edges and a small gold sunburst at the collar, close at the waist, layered white pauldrons shaped like folded petals, white gauntlets to the elbow over bare fair upper arms, a long heaven-blue battle skirt hemmed in gold and split at both sides to mid-thigh over opaque white leggings, gold-edged white greaves and pointed plate boots",
+  "palette": [
+   [
+    "sacred white",
+    "#fbfaf3"
+   ],
+   [
+    "halo gold",
+    "#f4c542"
+   ],
+   [
+    "heaven blue",
+    "#5f9be0"
+   ]
+  ],
+  "kit": "a straight longsword with a gold winged crossguard, its blade shining with soft white-gold light",
+  "variant": "radiant longsword",
+  "work": "Leadership: drill trainer who teaches recruits to hold a line and guard each other"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Elf sunlight priestess",
+  "archetypeFamily": "airhead",
+  "twist": "A beaming elf priestess who prays happily and never quite knows how the miracles happen.",
+  "personality": "cheerful, trusting, dreamy, kind",
+  "expression": "a bright open smile with a slightly puzzled, faraway look",
+  "face": "a soft oval adult elf face with light tan skin, long pointed ears with small gold hoops, rounded cheekbones, a short straight nose and full peach lips; vague, wide-set green eyes with long lashes; honey-blonde hair in long fluffy waves to the small of her back, with a thin gold band across the crown",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded arms, light tan skin with a warm glow",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "temple dress with a keyhole neckline and a slit",
+  "clothes": "an airy cloud-white temple dress with a fitted, lined bodice and a rounded keyhole neckline under a gold neck clasp, bare shoulders, loose floating sleeves tied on at the upper arm, a wide olive-leaf green sash knotted at the waist, a long opaque white skirt over a sunlit-peach underlayer, slit on one side to mid-thigh, and flat gold-laced sandals",
+  "palette": [
+   [
+    "cloud white",
+    "#f7f9fc"
+   ],
+   [
+    "sunlit peach",
+    "#ffcfa1"
+   ],
+   [
+    "olive leaf",
+    "#8fa65a"
+   ]
+  ],
+  "kit": "no weapon, only bursts of warm golden light that bloom from her open palms",
+  "variant": "golden light bursts",
+  "work": "Doctor: infirmary healer who washes, bandages and comforts the wounded"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Elf censer lay sister",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent elf lay sister who cleans the chapel and fights with a shining censer.",
+  "personality": "diligent, sincere, modest, determined",
+  "expression": "an earnest, attentive look with a small hopeful smile",
+  "face": "a narrow, fine-boned adult elf face with fair skin and freckles over the nose and cheeks, long pointed ears, high cheekbones, a slim slightly upturned nose and straight brown brows; sincere hazel eyes; brown hair in a short practical bob tucked behind one ear, with a side parting",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light working muscle in the forearms, fair freckled skin on arms and shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "chapel sister's working habit",
+  "clothes": "a plain chapel-blue wool habit, straight and ankle-length, with a broad candle-white collar and a row of small brass buttons to the waist, loose sleeves rolled above the elbow to show freckled forearms, a short candle-white work apron, a brown leather belt with a brass ring for the censer chain, dark wool stockings and sturdy laced ankle boots, her head uncovered",
+  "palette": [
+   [
+    "chapel blue",
+    "#5f7c9c"
+   ],
+   [
+    "candle white",
+    "#fff9e8"
+   ],
+   [
+    "brass",
+    "#c9a24b"
+   ]
+  ],
+  "kit": "a heavy pierced brass censer on a long chain, filled with bright white light in place of coals",
+  "variant": "swinging light censer",
+  "work": "Crafting: woodworker who turns bowls, mends benches and planes planks in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Elf light-fist brawler",
+  "archetypeFamily": "delinquent",
+  "twist": "A tough elf ex-convict who found the light and punches evil with glowing fists.",
+  "personality": "tough, blunt, loyal, daring",
+  "expression": "a crooked, daring grin with one brow raised",
+  "face": "a strong-jawed adult elf face with bronzed skin, long pointed ears with two plain gold rings in the left one, sharp cheekbones, a bold straight nose and a wide mouth; daring light-brown eyes under dark, angled brows; silver hair shaved close at the sides and swept back long on top",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm round shoulders, strong defined arms, a hard flat stomach and strong thighs, bronzed skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide top with fitted trousers",
+  "clothes": "a sleeveless chalk-white hide top laced tightly up the front with gold cord, high at the neck and cut away at the shoulders to leave her arms bare, skin-close flint-grey wool trousers with laced side seams, a broad gold-buckled leather belt, chalk-white cloth wraps from knuckles to mid-forearm, and scuffed dark leather boots to the calf",
+  "palette": [
+   [
+    "fist gold",
+    "#f7b718"
+   ],
+   [
+    "flint grey",
+    "#59626f"
+   ],
+   [
+    "chalk",
+    "#f0eee7"
+   ]
+  ],
+  "kit": "bare fists in cloth wraps, the knuckles wrapped in bands of blazing golden light",
+  "variant": "glowing fists",
+  "work": "Athletics: Work Yard labourer who splits logs and hauls timber"
+ }
+]

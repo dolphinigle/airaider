@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Elf noble warhammer knight",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A noble elf lady who swings a great warhammer with perfect posture and complete confidence.",
+  "personality": "proud, poised, confident, gracious, competitive",
+  "expression": "chin high, a small superior smile",
+  "face": "fair porcelain skin, long pointed ears with small gold drop earrings, golden-blonde hair in thick drill curls falling past her shoulders with a neat swept fringe, proud rose-pink eyes under fine arched brows, high cheekbones, a straight slim nose, full rose-tinted lips, an elegant adult face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and strong thighs, smooth fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "polished half-plate over a battle skirt",
+  "clothes": "a polished pearl-white breastplate with engraved gold rose vines and a narrow fitted waist, rounded white pauldrons edged in gold, a high rose-red velvet collar, slim white gauntlets over rose-red sleeves, a knife-pleated rose-red battle skirt to mid-thigh under short white hip plates, white stockings and gold-trimmed white plate boots to the knee",
+  "palette": [
+   [
+    "pearl white",
+    "#f2f0f5"
+   ],
+   [
+    "rose red",
+    "#d32a56"
+   ],
+   [
+    "gold",
+    "#dcae45"
+   ]
+  ],
+  "kit": "an ornate long-hafted warhammer with a white steel head, gold rose reliefs on both faces and a rose-red leather grip",
+  "variant": "ornate long warhammer",
+  "work": "Artistry: plays the violin and sings at the company's evening performances"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Elf runaway great-axe brawler",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy elf runaway from the levy who drinks hard and swings a great axe laughing.",
+  "personality": "rowdy, fearless, rebellious, loyal to friends",
+  "expression": "a wide, open-mouthed, daring grin",
+  "face": "bronzed skin, long pointed ears with two plain steel rings in the left one, white hair in a short spiky crop pushed up off her forehead, wild gold eyes, thick dark-grey brows, a strong jaw, a short straight nose, a broad mouth, a bold adult face",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined abs and strong thighs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped tunic with a short kilt",
+  "clothes": "a dirty-white canvas levy tunic with a broad wasp-yellow stripe, its sleeves and lower half hacked off and the raw ends knotted tight at the ribs over a pitch-grey chest wrap, bare midriff, a short pitch-grey hide kilt with a ragged hem over fitted dark shorts, a wide studded belt, pitch-grey leather wraps on both forearms, one dented steel greave on the right shin, scuffed ankle boots with yellow laces",
+  "palette": [
+   [
+    "pitch grey",
+    "#38363b"
+   ],
+   [
+    "wasp yellow",
+    "#f1c40f"
+   ],
+   [
+    "dirty white",
+    "#e2ddd2"
+   ]
+  ],
+  "kit": "a broad single-bladed great axe with a chipped steel edge and an ash haft bound in yellow cord, a leather ale flask at the belt",
+  "variant": "broad great axe",
+  "work": "Intimidation: trains new fighters in the Training Pit and barks the slackers into line"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Elf greatsword berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken elf who carries an enormous greatsword and loses herself in battle fury.",
+  "personality": "quiet, gentle, brooding, ferocious in battle",
+  "expression": "a still, distant look with lowered lashes",
+  "face": "pale fair skin, very long pointed ears half lost in her hair, long wild blood-red hair in uneven layers to the waist with loose strands across her brow, quiet dark-red eyes with faint shadows beneath them, a narrow adult face, sharp high cheekbones, a slim nose, pale lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle in the arms and back, pale fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodysuit under a cloak",
+  "clothes": "a close smoke-grey hide bodysuit laced up the front from waist to collarbone and down the outside of both legs, with narrow strips of pale skin showing between the side lacings, a ragged dried-rose wool greatcloak with a deep collar and a torn trailing hem, pale-bone linen wraps from wrist to elbow, a thin bone-buckled belt, tall soft smoke-grey boots",
+  "palette": [
+   [
+    "dried rose",
+    "#8e2f3f"
+   ],
+   [
+    "smoke",
+    "#5a5560"
+   ],
+   [
+    "pale bone",
+    "#e8e0d0"
+   ]
+  ],
+  "kit": "an enormous slab-bladed greatsword of dark iron, notched along both edges, with a long grip wrapped in pale linen",
+  "variant": "notched slab greatsword",
+  "work": "Nature: digs the garden beds and tends the bean rows on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Elf gentle maul fighter",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large-hearted elf who fights with a heavy maul and apologises to those she knocks down.",
+  "personality": "kind, patient, protective, modest",
+  "expression": "a soft, slightly apologetic smile",
+  "face": "warm golden skin, long pointed ears that tilt slightly downward, milk-chocolate brown hair in two heavy braids over her shoulders with a soft centre parting, gentle amber eyes, full cheeks on a broad adult face, a rounded nose, a wide warm mouth",
+  "body": "voluptuous",
+  "bodyText": "very tall and broad-shouldered with a very full bust, wide hips, big strong arms and soft, powerful thighs, golden skin",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted tunic and tight leggings",
+  "clothes": "a snug meadow-green quilted tunic with diamond stitching, long sleeves pulled tight over strong upper arms and a hem at the top of the thigh, a soft-yellow linen collar and cuffs, a thick warm-brown leather belt with a round brass buckle, tight warm-brown wool leggings, padded knee guards stitched in soft yellow, sturdy brown boots with folded tops",
+  "palette": [
+   [
+    "meadow green",
+    "#86b36a"
+   ],
+   [
+    "warm brown",
+    "#80583a"
+   ],
+   [
+    "soft yellow",
+    "#f7e3a1"
+   ]
+  ],
+  "kit": "a heavy maul with a smooth round river-stone head held by iron bands on a thick oak haft",
+  "variant": "round-headed stone maul",
+  "work": "Cooking: stirs the big stew cauldrons in the kitchen and serves the mess hall"
+ }
+]

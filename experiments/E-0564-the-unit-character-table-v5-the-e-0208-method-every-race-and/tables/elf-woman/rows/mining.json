@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Elf tunnel-crew survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened elf miner who has outlived bad tunnels and always brings her crew back up.",
+  "personality": "hardy, watchful, dependable, blunt",
+  "expression": "a steady, level look with a faint tired half-smile",
+  "face": "a lean adult elf face with sun-bronzed skin, long pointed ears, high cheekbones, a straight nose and a firm jaw; dark ash-brown hair in a rough crop, short at the sides with a choppy fringe pushed off her brow; steady grey eyes under straight dark brows",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, firm shoulders, defined arms and a flat strong stomach, strong thighs, sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide overalls",
+  "clothes": "tight coal-black hide overalls laced down both sides and patched in dust grey at the knees and thighs, one shoulder strap undone and hanging, a snug dust-grey cloth chest wrap beneath, bare arms and shoulders, a lamp-amber neckerchief, worn black hide fingerless gloves and heavy coal-black ankle boots",
+  "palette": [
+   [
+    "coal",
+    "#2a2a2c"
+   ],
+   [
+    "lamp amber",
+    "#f0a83a"
+   ],
+   [
+    "dust grey",
+    "#a9a298"
+   ]
+  ],
+  "kit": "a short-handled iron pick with a cloth-wrapped grip and a small brass oil lamp with an amber flame",
+  "variant": "short-handled pick",
+  "work": "Mining: leads the crew at the ore face, digging iron ore and setting the tunnel props"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Elf gem digger",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful elf gem digger who laughs aloud each time she finds something that sparkles.",
+  "personality": "cheerful, tireless, curious, generous",
+  "expression": "a wide, open laugh with bright eyes",
+  "face": "a lively adult elf face with light tan skin, long pointed ears tilted outward, full cheekbones, a short upturned nose and a wide smiling mouth; grass-green hair in two round buns with loose strands at the temples; sparkling purple eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm digger's arms, light tan skin with a warm glow",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a short amethyst-purple canvas vest cropped at the ribs and buttoned closed, bare arms and midriff, sandstone-coloured short shorts held by a wide lime-green belt with small gem pouches at each side, a sandstone leather headband with a round glowing lime glowstone at the brow, purple knee pads and sturdy sandstone leather boots with rolled lime socks",
+  "palette": [
+   [
+    "amethyst",
+    "#8a4fd0"
+   ],
+   [
+    "lime",
+    "#b7e04a"
+   ],
+   [
+    "sandstone",
+    "#d6b184"
+   ]
+  ],
+  "kit": "a slim steel gem chisel and a small round-headed hammer",
+  "variant": "gem chisel and hammer",
+  "work": "Mining: digs gemstones out of the rock and sorts the rough stones"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Elf deep-coal dark queen",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic elf who mines deep coal and proclaims herself queen of the world below.",
+  "personality": "theatrical, proud, passionate, loyal",
+  "expression": "a grand, knowing smirk with her chin raised",
+  "face": "a striking adult elf face with pale fair skin, very long pointed ears, sharp high cheekbones, a narrow nose and dark-painted lips; straight raven hair to the thighs with jagged bangs; mismatched eyes, one gold and one violet, under thin arched brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light wiry muscle in the arms, smooth pale fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with side cutouts and a slit",
+  "clothes": "a close void-black sleeveless gown with a high neck, open cutouts at both sides of the waist and one slit to mid-thigh, a tattered black shoulder cape with a ragged hem and ember-orange lining, a tarnished-silver chain belt, long black fingerless gloves, a thin silver circlet low on the brow and tall black laced boots with silver toe caps",
+  "palette": [
+   [
+    "void black",
+    "#121018"
+   ],
+   [
+    "ember",
+    "#ff5a1f"
+   ],
+   [
+    "tarnished silver",
+    "#9ea3ad"
+   ]
+  ],
+  "kit": "an ornate long-handled coal pick with a curved tarnished-silver head and a black shaft",
+  "variant": "ornate coal pick",
+  "work": "Mining: cuts coal from the deepest seams and fills the coal carts"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Elf deep-gallery stonecutter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf who cuts stone in the deepest galleries and stands between her crew and danger.",
+  "personality": "silent, steadfast, protective, patient",
+  "expression": "calm and unreadable, lips closed, gaze direct",
+  "face": "a noble adult elf face with deep brown skin, long pointed ears, broad high cheekbones, a strong straight nose and full lips; white hair in tight braided rows drawn back into a thick tied tail; pale gold eyes under heavy white brows",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist, round strong hips and powerful shoulders and arms, smooth deep brown skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate with a mail skirt",
+  "clothes": "a fitted iron-blue breastplate with rows of ochre-brass rivets and broad rounded shoulder plates, upper arms bare above black leather bracers, a short iron-blue mail skirt to mid-thigh over black leather shorts, a wide black leather belt with an ochre cloth waistband, and black leather knee boots with riveted iron-blue shin plates",
+  "palette": [
+   [
+    "iron blue",
+    "#4f6272"
+   ],
+   [
+    "ochre",
+    "#c48a2c"
+   ],
+   [
+    "black leather",
+    "#2b2420"
+   ]
+  ],
+  "kit": "a long-handled square-headed sledge and a heavy iron stone-splitting wedge",
+  "variant": "sledge and wedge",
+  "work": "Mining: splits and squares building stone with wedge and sledge"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Elf rich-vein prospector",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled elf prospector who finds the richest ore and never lets anyone forget it.",
+  "personality": "smug, spoiled, sharp-tongued, clever",
+  "expression": "a smug, teasing smile with one brow raised",
+  "face": "a pretty, sharp-featured adult elf face with fair skin, slim pointed ears with small gold earrings, a fine pointed chin, defined cheekbones and glossy red lips; golden-blonde hair in two long curled side tails with a swept side fringe; smug cherry-red eyes with long lashes",
+  "body": "slender",
+  "bodyText": "slim and graceful, long legs, a narrow waist and light muscle, fair unblemished skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jacket with tight breeches",
+  "clothes": "a waist-length ruby velvet jacket cut close to the body with a double row of gold buttons and narrow sleeves, a lemon-cream silk neckcloth and turned-back cuffs, tight lemon-cream breeches smooth along the legs, a slim taupe leather belt, thin taupe gloves and polished taupe knee boots with low heels",
+  "palette": [
+   [
+    "ruby",
+    "#b3123f"
+   ],
+   [
+    "lemon cream",
+    "#fff1b8"
+   ],
+   [
+    "taupe",
+    "#8d7868"
+   ]
+  ],
+  "kit": "a slim ore hammer with a polished handle and a small taupe leather sampling case holding ore pieces",
+  "variant": "ore hammer and case",
+  "work": "Mining: finds the ore veins, chips samples and grades the ore"
+ }
+]

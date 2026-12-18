@@ -134,7 +134,7 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 Every command is E-0564 `unit_table.py COMMAND TABLE` (`TABLE` = `elf-woman`). Men and women use the same steps; the women's rules are in section 3, "Women: the rules of their tables".
 
 1. **Read what the writer will get:** `prompts TABLE` writes the full merc and thrall draft prompts and one write-out prompt to a file. Read them in full for a new kind of table: wrong pronouns, examples of the other gender, words that do not fit the race.
-2. **`draft`:** the whole table as one line a look, mercs then thralls, with one fix on the code's report. Read it: people, not labels.
+2. **`draft`:** the whole table as one line a look, mercs then thralls, with one fix on the code's report. **Read all of it side by side now,** by archetype, by job and by garment: a repeat costs one line here and a whole row later. Notes go in `tune.json` ({id: what to change}), then `tune` (elf women: 39 lines, pt 1775).
 3. **`write` two or three groups** (a fighting style, a work skill, a thrall skill) and read them (pt 1742); then `write TABLE all`.
 4. **`check`**, then `recolour` for schemes under 35.
 5. **Read the whole table side by side** (section 9, "Who checks"): by job, by archetype, by garment. Repeats go to `redo` (another person) or `mend` (another outfit); `check` again.
@@ -198,7 +198,7 @@ Everything else on this page holds for the women as for the men. These lines say
 | otaku / NEET | a shut-in expert: a scholar, collector or tinkerer who would rather stay in her workshop |
 | idol / diva | a famous tavern singer, dancer or stage star (E-0208) |
 | chuunibyou | a theatrical mercenary who announces her grand dark destiny and means it |
-| delinquent | a tough street boss, a gang captain, an ex-convict with a code |
+| delinquent | a tough, rowdy woman with her own code: a street boss, a convict at hard labour, a runaway from the levy, an outlaw (not every one a gang boss) |
 | tomboy | an easy-going, sporty woman, one of the lads |
 | gyaru | a fashionable, chatty beauty who loves jewels and gossip |
 | dandere | a quiet, shy woman who warms up slowly |
@@ -209,9 +209,9 @@ Everything else on this page holds for the women as for the men. These lines say
 - **The same moral range as the men** (section 3, Appeal): villains, cynics, sellswords and monsters of war are women too. At least half of the fighters look dangerous first.
 - **Bodies in words, all of them adult:** slender "tall and willowy, long legs, a narrow waist, light muscle"; curvy "an hourglass figure, a full bust, a clear waist, round hips"; voluptuous "a very full bust, wide hips, soft strong thighs"; athletic "toned, sporty muscle, firm shoulders, strong thighs"; thick "heavy-set and soft, a round belly, broad hips and thighs". A body with no share still comes once or twice a table (pt 1342), so one or two thick women.
 - **Hair is the first thing that tells two women apart,** since most have human skin: spread length, cut, texture and colour over the table (a blunt bob, a crop, long waves, curls, twin braids, a crown braid, a high tail, a side shave, a loose bun, straight to the waist), and the eye colour and one or two face features with it. Within a job no two share hair colour or cut.
-- **Elf women:** long pointed ears always in `face`; tall, fine-boned, ageless adult faces with high cheekbones. Skin mostly fair, about a quarter golden, freckled or sun-bronzed, about one in ten dusky: ash-grey, violet-grey or deep brown. Hair in natural and fantasy colours alike. Elegant is the lean (leaf, silver, flowing cloth), never the rule: an elf miner, butcher or pit fighter dresses for that life.
+- **Elf women:** long pointed ears always in `face`; tall, fine-boned, ageless adult faces with high cheekbones. Skin fair on about half, golden, tanned or sun-bronzed on about a third, brown or dusky (deep brown, ash-grey, violet-grey) on about one in seven. Hair in natural and fantasy colours alike. Elegant is the lean (leaf, silver, flowing cloth), never the rule: an elf miner, butcher or pit fighter dresses for that life.
 - **Lusty women** by the mix, always flushed (E-0208; section 2, "Hot, not varied"): bold flirts, frank and merry, and about one in six a lusty sadist. It shows in the face, the words and the cut of the clothes, safe for work.
-- **Clothes:** section 4's women's subtypes. Bust and crotch are covered by structured garments; slits to mid-thigh; bodysuits and leggings few. `clothes` names cut and cloth, never her bust or hips.
+- **Clothes:** section 4's women's subtypes. **Spread the main garment, not the colour:** a laced bodice with leggings, or a chest band with shorts, is one outfit however it is coloured. Skintight is also a sheath dress, a mermaid gown, a leotard with stockings, a tight coat-dress or cassock, one-piece work hides, body wraps; skimpy a halter, a cropped tabard, a bib top, a two-piece; at most four or five looks of a table share one idea. Maid's dresses: at most three a table. Bust and crotch are covered by structured garments; slits to mid-thigh; bodysuits and leggings few. `clothes` names cut and cloth, never her bust or hips.
 - **Scars and tattoos: one of each kind in a whole table** (pt 1774: "for weomen, be much lighter with the scars/tattoos, just 1 each is fine"): one damaged eye, one big face scar, one big body scar, one tattooed woman, one broken or gold fang or half ear. Nobody else has a scar, a nick or a tattoo. Earrings are fine.
 - **No man's twin:** the writer sees the finished men's tables, job by job. A woman may share an archetype with a man of her job, never his idea, weapon or tool variant, outfit and manner together.
 

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Elf bounty-shooter thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A detached elf bounty shooter who treats every arena bout as a task to finish quickly.",
+  "personality": "detached, practical, unsentimental, efficient",
+  "expression": "a cool, level stare, lips closed, one brow slightly raised",
+  "face": "an adult elf face with fair skin, high sharp cheekbones, a straight narrow nose and full unsmiling lips; long pointed ears; heavy-lidded pale grey eyes under straight dark brows; blue-black hair pulled back in a tight short braid",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders, smooth fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dark umber sackcloth jerkin patched with rough hide, tied snug down both sides with cord, a short frayed flint-grey skirt over matching shorts, pale clay cloth strips bound round both knees, worn flat hide shoes, arms and thighs bare",
+  "palette": [
+   [
+    "dark umber",
+    "#50402f"
+   ],
+   [
+    "flint",
+    "#7a7c7d"
+   ],
+   [
+    "pale clay",
+    "#bfa88a"
+   ]
+  ],
+  "kit": "a heavy wooden crossbow with a thick steel bow and a plain worn stock",
+  "variant": "heavy crossbow",
+  "work": "Ranged: gladiator drills, shooting at targets to train for arena bouts",
+  "disposition": "Cold",
+  "before": "A bounty shooter who hunted deserters for pay",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat iron collar, its front smooth and plain all the way round, and a rough dark iron cuff on each ankle, the two joined by a short chain.",
+  "jobPiece": "a heavy wooden crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Elf dart-thrower thrall",
+  "archetypeFamily": "brat",
+  "twist": "A cheeky elf dart thrower who brags to the crowd and pouts charmingly after a miss.",
+  "personality": "smug, playful, flirtatious, competitive",
+  "expression": "a smug, teasing smirk with one eyebrow raised",
+  "face": "an adult elf face with fair skin, a slim jaw, high cheekbones, a slightly upturned nose and a wide smirking mouth; long pointed ears; bright almond-shaped pink eyes with long lashes; golden-orange hair in a short bob, its ends flipped outward",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the arms, smooth fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded pink one-shouldered tunic with a low slanting neckline and a ragged hip-length hem, belted high with a dull cream cloth sash, short frayed dark moss breeches, dull cream cloth foot wraps, one shoulder, both arms and long legs bare",
+  "palette": [
+   [
+    "faded pink",
+    "#c18a94"
+   ],
+   [
+    "dull cream",
+    "#dacdad"
+   ],
+   [
+    "dark moss",
+    "#5d6446"
+   ]
+  ],
+  "kit": "a set of five slim steel throwing darts with dull cream feather flights",
+  "variant": "throwing darts",
+  "work": "Ranged: gladiator drills, throwing at marks to train for arena bouts",
+  "disposition": "Charmer",
+  "before": "A tavern dart champion who played for high stakes",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered ring of dark iron round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a set of five throwing darts",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Elf stage-beauty thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous elf stage beauty who became an arena archer and still longs for her theatre.",
+  "personality": "graceful, proud, wistful, romantic",
+  "expression": "a soft, wistful smile with faraway eyes",
+  "face": "an adult elf face with porcelain skin, elegant high cheekbones, a fine straight nose, full rosy lips and a small beauty spot under one eye; long pointed ears; large pink-violet eyes with long dark lashes; azure hair in long glossy curls past the shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, graceful arms, smooth porcelain skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-breastplate over stage silks",
+  "clothes": "a tarnished gilt half-breastplate with scuffed scrollwork, fitted over a faded azure silk stage dress with a mended, uneven knee-length skirt slit to mid-thigh, a frayed pale pink silk sash, ornate dented gilt arm guards, worn azure lace-up sandals, shoulders and one thigh showing",
+  "palette": [
+   [
+    "tarnished gilt",
+    "#b79549"
+   ],
+   [
+    "faded azure",
+    "#5e8fb5"
+   ],
+   [
+    "pale pink",
+    "#e2bdb7"
+   ]
+  ],
+  "kit": "a short recurve bow with worn gilding along its limbs and a slim quiver of arrows at the hip",
+  "variant": "short recurve bow",
+  "work": "Ranged: gladiator drills, archery practice to train for arena bouts",
+  "disposition": "Longing",
+  "before": "The leading lady of a grand elven theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar painted in flaking gilt, its front smooth and plain all the way round.",
+  "jobPiece": "a gilded short recurve bow",
+  "keepsake": "a pale pink paper-silk rose tucked into her curls"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Elf border-soldier thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A scarred-eared elf border soldier who has survived every battle and plans to survive this one.",
+  "personality": "tough, watchful, stubborn, dry-humoured",
+  "expression": "a steady, wary look with a set jaw",
+  "face": "an adult elf face with bronzed skin, a strong jaw, broad high cheekbones, a straight nose and a firm mouth; a long pointed right ear, the upper half of the left ear gone, long healed; narrow green eyes under thick brows; rust-brown hair hacked short and uneven",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a flat hard stomach and strong thighs, bronzed skin",
+  "mark": "fang or ear: the upper half of her left ear gone, long healed",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry",
+  "clothes": "a patched faded field green infantry coat cut to the hip, half its pale brass buttons missing, open at the collar over a mud brown undershirt, sleeves rolled to the elbow, short mud brown trousers frayed above the knee, faded green cloth puttees and cracked brown boots, forearms and knees bare",
+  "palette": [
+   [
+    "faded field green",
+    "#66755d"
+   ],
+   [
+    "mud brown",
+    "#6b543e"
+   ],
+   [
+    "pale brass",
+    "#bfa561"
+   ]
+  ],
+  "kit": "an old long-barrelled flintlock musket with a scratched wooden stock and dull brass fittings",
+  "variant": "flintlock musket",
+  "work": "Ranged: gladiator drills, loading and firing to train for arena bouts",
+  "disposition": "Enduring",
+  "before": "A border infantry soldier captured when her fort fell",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy dark iron chain runs over her right shoulder, across her chest and under her left arm, pulled taut over the coat, with a rough iron cuff on each wrist and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "an old flintlock musket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Elf weapons-teacher thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A demanding elf weapons teacher who practises longer than anyone and expects equal effort.",
+  "personality": "strict, hard-working, exacting, fair",
+  "expression": "a stern, focused look with her chin raised",
+  "face": "an adult elf face with golden skin, a long oval shape, sculpted cheekbones, a high-bridged nose and thin, firm lips; long pointed ears; piercing dark blue eyes under fine arched brows; pale-silver hair drawn smoothly off the forehead into one long perfect plait",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and lean muscle in the forearms, smooth golden skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a straight grey-blue sackcloth tunic to the knee with a high closed neck, long sleeves and neat stone-coloured patches, tied with a plain dark brown cloth belt, straight stone-coloured linen trousers with a carefully mended hem, dark brown cloth shoes",
+  "palette": [
+   [
+    "grey blue",
+    "#78879a"
+   ],
+   [
+    "stone",
+    "#b1a999"
+   ],
+   [
+    "dark brown",
+    "#54443a"
+   ]
+  ],
+  "kit": "a pair of flat steel throwing rings with sharp outer edges and cloth-wrapped grips",
+  "variant": "steel throwing rings",
+  "work": "Ranged: gladiator drills, practising ring throws to train for arena bouts",
+  "disposition": "Earnest worker",
+  "before": "A weapons teacher at an elven fighting hall",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a pair of steel throwing rings",
+  "keepsake": "a dark brown wooden whistle on a cord round her neck"
+ }
+]

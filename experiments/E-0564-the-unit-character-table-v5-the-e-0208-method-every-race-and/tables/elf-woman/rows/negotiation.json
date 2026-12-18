@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Elf silk-dressed contract broker",
+  "archetypeFamily": "schemer",
+  "twist": "A silken elf broker who lets others talk and always leaves with the better share.",
+  "personality": "patient, observant, smooth, calculating",
+  "expression": "a small knowing smile, eyes half narrowed",
+  "face": "fair-skinned adult elf face with long pointed ears, high cheekbones and a slim pointed chin; narrow golden eyes with long dark lashes, thin arched brows, deep rose lips; dark green hair in a smooth looped updo with two fine strands loose at the temples; small jade drop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth fair skin, long neck, soft arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-collared dress with a cleavage window and side slit",
+  "clothes": "a close-fitted ankle-length jade green silk dress with a high black collar, a teardrop keyhole neckline edged in pale gold, short capped sleeves and one side slit to mid-thigh, pale gold willow-leaf embroidery climbing from the hem, a narrow black silk waist sash, black silk elbow gloves and black heeled slippers; her upper arms, the keyhole and one leg show",
+  "palette": [
+   [
+    "jade",
+    "#1f9b74"
+   ],
+   [
+    "black silk",
+    "#1b1b1f"
+   ],
+   [
+    "pale gold",
+    "#ead28d"
+   ]
+  ],
+  "kit": "two rolled contract scrolls tied with black ribbon and a carved jade seal stamp on a gold cord",
+  "variant": "scrolls and seal",
+  "work": "Negotiation: broker who settles the company's contracts at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Elf gold-scales trader",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry elf trader who treats each bargain as one more step to the top.",
+  "personality": "driven, bold, quick-witted, proud",
+  "expression": "a confident grin with a keen, bright stare",
+  "face": "golden-skinned adult elf face with long pointed ears, a straight narrow nose and a firm jaw; keen blue eyes under sharp straight brows; caramel hair in a sharp angled bob, longer at the front and tucked behind one ear; gold cuffs on both ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle on a flat stomach; warm golden skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt under an open jacket",
+  "clothes": "a cropped royal blue silk bodice laced up the front with gold cord, a short white pleated skirt over fitted white shorts, a wide coin gold belt, an open hip-length royal blue merchant jacket with broad gold-embroidered cuffs and white lining, white over-knee stockings and blue heeled ankle boots; her midriff and upper thighs show",
+  "palette": [
+   [
+    "royal blue",
+    "#2449c4"
+   ],
+   [
+    "coin gold",
+    "#f2bd2c"
+   ],
+   [
+    "white",
+    "#f5f5f5"
+   ]
+  ],
+  "kit": "a pair of gold balance scales and a fat blue leather coin purse",
+  "variant": "balance scales",
+  "work": "Negotiation: trader who buys and sells the company's goods at the market"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Elf velvet-gowned harvest heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A grand elf heiress who buys whole harvests with a wave and expects the finest manners.",
+  "personality": "haughty, generous, refined, self-assured",
+  "expression": "chin high with a proud, pleased smile",
+  "face": "fair-skinned adult elf face with long pointed ears, full cheeks, a small high-bridged nose and full mulberry-painted lips; proud magenta eyes with heavy lashes and a beauty spot under the left eye; lavender hair in large drill curls falling past her shoulders, swept off the forehead by a gold comb; peridot earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with rounded shoulders; smooth fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "full gown with a fur-trimmed mantle",
+  "clothes": "a full floor-length bright mulberry velvet gown with a square lace-filled neckline, long sleeves widening at the wrist and a heavy bell skirt banded in bright peridot brocade, a shoulder mantle of harvest-gold velvet thickly trimmed in white ermine, held by a gold clasp set with a peridot, and ivory kid gloves; only her face and throat show",
+  "palette": [
+   [
+    "bright mulberry",
+    "#9b2a78"
+   ],
+   [
+    "harvest gold",
+    "#e3a02f"
+   ],
+   [
+    "bright peridot",
+    "#c6e04a"
+   ]
+  ],
+  "kit": "a carved ivory folding fan and a beaded bright peridot green purse",
+  "variant": "ivory fan",
+  "work": "Negotiation: grain buyer who bargains for whole harvests at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Elf bespectacled banker",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool elf banker who reads every clause in silence and has never miscounted a coin.",
+  "personality": "cool, precise, reserved, honest",
+  "expression": "calm and unreadable, lips closed, a level look",
+  "face": "pale fair-skinned adult elf face with long pointed ears, a long oval shape, hollow cheeks and a thin straight nose; cold blue eyes behind small round silver-rimmed spectacles; silver hair in a short neat bob with a side parting, cut level with the jaw; pale unpainted lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, slim shoulders and light muscle; cool pale fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted bank clerk's jacket and trousers",
+  "clothes": "a storm grey wool bank clerk's jacket cut close to the waist with two rows of small silver buttons and pale mint piping, a pale mint shirt with a stiff standing collar, a sealing maroon cravat held by a plain silver pin, slim high-waisted storm grey trousers, maroon leather gloves and polished black low-heeled shoes; only her face shows",
+  "palette": [
+   [
+    "storm grey",
+    "#5b6472"
+   ],
+   [
+    "pale mint",
+    "#c4e6dc"
+   ],
+   [
+    "sealing maroon",
+    "#5a1626"
+   ]
+  ],
+  "kit": "a dark wood abacus with mint glass beads and a closed maroon leather account book with a plain cover",
+  "variant": "abacus and account book",
+  "work": "Negotiation: banker who checks loans and payments at the counting house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Elf tea trader",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle elf tea trader who pours for every guest and always offers an honest price.",
+  "personality": "gentle, honest, welcoming, steady",
+  "expression": "a soft, warm smile with kind eyes",
+  "face": "golden-skinned adult elf face with long pointed ears, a soft heart shape, a rounded nose and a dimple in each cheek; kind brown eyes with gently sloping brows; chestnut hair in a low, wavy side ponytail over one shoulder, tied with an apricot pink ribbon, with a light sweeping fringe",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips; warm golden skin, smooth bare shoulders",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder wrap blouse with a layered skirt",
+  "clothes": "a soft tea green linen wrap blouse worn off both shoulders with loose elbow-length sleeves, a wide cinnamon cloth sash tied in a flat knot at the side, a calf-length layered skirt of apricot pink over tea green with small leaf stitching along each tier, and flat cinnamon leather sandals; her shoulders, collarbones and calves show",
+  "palette": [
+   [
+    "tea green",
+    "#b9cf9a"
+   ],
+   [
+    "apricot pink",
+    "#f6c1ae"
+   ],
+   [
+    "cinnamon",
+    "#9b5a33"
+   ]
+  ],
+  "kit": "a round cinnamon-lacquered tea caddy and a small brass hand scale with a wooden tea scoop",
+  "variant": "tea caddy",
+  "work": "Negotiation: tea trader who sells by weight and agrees prices with visiting merchants"
+ }
+]

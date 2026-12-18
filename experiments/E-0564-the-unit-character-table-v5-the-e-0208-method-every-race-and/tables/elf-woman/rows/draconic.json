@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Elf frost-dragon knight",
+  "archetypeFamily": "kuudere",
+  "twist": "An imperturbable elf knight who speaks for a frost dragon and shares its long patience.",
+  "personality": "calm, patient, reserved, honourable",
+  "expression": "cool, level gaze, lips closed, no hurry at all",
+  "face": "an ageless adult elf face with fair, cool-toned skin, high cheekbones, a straight fine nose and a full, still mouth; long pointed ears swept back; pale blonde hair drawn off the forehead into a long sleek braid; silver eyes with slit dragon pupils under straight pale brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm shoulders, smooth fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale cuirass with slim plate",
+  "clothes": "a fitted cuirass of overlapping pale ice-blue dragon scales, closed to a low white-gold collar, small layered scale pauldrons, a short skirt of ice-blue scale tassets over fitted steel-grey wool leggings, slim steel-grey plate greaves and vambraces edged in white gold, steel-grey leather gloves",
+  "palette": [
+   [
+    "dragon ice",
+    "#8ed1e6"
+   ],
+   [
+    "scale steel",
+    "#56697d"
+   ],
+   [
+    "white gold",
+    "#e9dfb8"
+   ]
+  ],
+  "kit": "a small pale-blue frost dragon spirit the size of a cat, with feathery ice-crystal wings and a trail of cold mist",
+  "variant": "frost dragon spirit",
+  "work": "Lore: curator who keeps and explains the company's collection of dragon relics"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Elf fire-dragon brawler",
+  "archetypeFamily": "genki",
+  "twist": "An exuberant elf who shares a young fire dragon's spirit and its endless appetite.",
+  "personality": "exuberant, hungry, brave, friendly",
+  "expression": "wide open grin, bright eager eyes",
+  "face": "a lively adult elf face with golden skin and a thick band of freckles over the nose and cheeks, a pointed chin, a wide mouth and strong arched brows; long pointed ears with small jade studs; bright orange hair in a short wild cut that flicks out in spikes; gold eyes with slit dragon pupils",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle on a bare midriff, golden freckled skin on the shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "a sleeveless dragon-red crop top in stitched scale-patterned leather with a high neck and jade-green edging, bare midriff and arms, a short jade-green pleated skirt with a jagged hem over snug red shorts, a wide egg-yellow cloth belt, red leather gloves to the elbow with blunt yellow horn claws, bare thighs, red ankle boots with jade-green cuffs",
+  "palette": [
+   [
+    "dragon red",
+    "#e8371c"
+   ],
+   [
+    "jade green",
+    "#17a673"
+   ],
+   [
+    "egg yellow",
+    "#ffdd66"
+   ]
+  ],
+  "kit": "a playful red fire dragon spirit the size of a small dog, round-bellied and stubby-winged, with little flames at its jaws",
+  "variant": "young fire dragon",
+  "work": "Cooking: kitchen cook who grills the meat and skewers for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Elf dragon-court envoy",
+  "archetypeFamily": "schemer",
+  "twist": "A poised elf envoy who bargains with dragons and keeps the best terms for herself.",
+  "personality": "poised, calculating, charming, greedy",
+  "expression": "small closed smile, knowing sidelong eyes",
+  "face": "an elegant adult elf face with dusky deep brown skin, high sculpted cheekbones, a long narrow nose and full lips painted dark gold; long pointed ears with fine gold cuffs; long straight black hair in a high tail bound with gold rings and emeralds; glinting green almond-shaped eyes under thin arched brows",
+  "body": "slender",
+  "bodyText": "very tall and willowy with long legs, a narrow waist and a long graceful neck, smooth dusky deep brown skin on bare shoulders and arms",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled one-piece under an open overskirt",
+  "clothes": "a strapless, firmly lined one-piece of fine overlapping emerald silk scales, close as a second skin from chest to ankle, its narrow legs ending in points over the feet; a floor-length black-jade silk overskirt open across the whole front, hung from a broad hoard-gold belt; a wide gold collar shaped like folded dragon wings resting on bare shoulders, gold bracelets on both wrists and black-jade heeled slippers",
+  "palette": [
+   [
+    "wyrm emerald",
+    "#0c7a4b"
+   ],
+   [
+    "hoard gold",
+    "#d8a521"
+   ],
+   [
+    "black jade",
+    "#14231d"
+   ]
+  ],
+  "kit": "a palm-sized green jade seal carved as a coiled serpent-dragon, with a thin ribbon of green dragon light winding out of it",
+  "variant": "serpent-dragon seal",
+  "work": "Negotiation: broker who settles the company's contracts and prices with rich buyers"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Elf bereaved dragon rider",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A solemn elf dragon rider who lost her mount and still fights beside its spirit.",
+  "personality": "solemn, loyal, steady, weary",
+  "expression": "tired, steady eyes and a faint sad set to the mouth",
+  "face": "a strong adult elf face with sun-bronzed skin, a square jaw, a slightly aquiline nose and faint shadows under the eyes; long pointed ears; dark red-brown hair in a loose short braid with windblown strands around the face; weary sky-blue eyes under thick straight brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders and strong rider's thighs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry jacket",
+  "clothes": "a fitted, waist-length scorched-brown wool rider's jacket with copper buttons and shoulder cords, its cuffs and hem singed black, a thick dark brown fur collar open at the throat over a sky-blue neck scarf, copper-buckled leather saddle harness straps across the chest and around the thighs, close sky-blue riding breeches with brown leather inner legs, tall scorched-brown boots",
+  "palette": [
+   [
+    "scorched brown",
+    "#4b3a35"
+   ],
+   [
+    "dragon copper",
+    "#b8622d"
+   ],
+   [
+    "sky blue",
+    "#86b4d6"
+   ]
+  ],
+  "kit": "an old copper-bound dragon whistle of horn on a cord, and a stream of ghostly copper dragon's breath that answers it",
+  "variant": "ghostly dragon breath",
+  "work": "Smithing: armoury smith who mends buckles, rivets and armour plates"
+ }
+]

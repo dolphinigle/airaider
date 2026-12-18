@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Elf flock shepherd",
+  "archetypeFamily": "genki",
+  "twist": "A merry elf shepherd who shears faster than anyone and laughs with her flock.",
+  "personality": "merry, energetic, friendly, hard-working",
+  "expression": "a wide, laughing smile with bright eyes",
+  "face": "an adult elf face with freckled golden skin, long pointed ears, high round cheekbones, a short straight nose and a wide mouth; fluffy blonde curls cut short around the ears; cheerful green eyes under light brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; freckled golden skin on the shoulders, midriff and thighs, lightly toned arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short breeches under an open bolero",
+  "clothes": "a cropped, short-sleeved bolero of shaggy wool-white fleece worn open over a berry-red linen top knotted at the front, midriff bare, snug grass-green short breeches ending high on the thigh with a berry-red cord belt, wool-white knitted socks folded over brown ankle boots",
+  "palette": [
+   [
+    "wool white",
+    "#f3eee0"
+   ],
+   [
+    "grass",
+    "#6fb444"
+   ],
+   [
+    "berry",
+    "#c03a6b"
+   ]
+  ],
+  "kit": "a pair of iron spring hand shears and a shoulder-high wooden shepherd's crook",
+  "variant": "shears and crook",
+  "work": "Animal Handling: shears the sheep and tends the flock at the pasture"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Elf horse breaker",
+  "archetypeFamily": "tomboy",
+  "twist": "A relaxed elf stable hand who breaks in wild horses and jokes with all the grooms.",
+  "personality": "relaxed, sporty, good-humoured, fearless",
+  "expression": "an easy, lopsided grin",
+  "face": "an adult elf face with sun-bronzed skin, long pointed ears, a lean jaw, a long straight nose and thick straight brows; dark brown hair in a short windblown cut swept off the forehead; easy blue eyes",
+  "body": "slender",
+  "bodyText": "tall and lean with long legs, a narrow waist and light, wiry muscle; sun-bronzed skin on the forearms, throat and collarbones",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight riding leathers",
+  "clothes": "a sleeveless saddle-brown leather riding jerkin laced close down the front, over a fitted melon-orange linen shirt with sleeves rolled above the elbows and an open collar, skin-close dark-indigo riding breeches with saddle-brown leather inner legs, a plain leather belt, tall saddle-brown riding boots to the knee",
+  "palette": [
+   [
+    "saddle brown",
+    "#8a5230"
+   ],
+   [
+    "dark indigo",
+    "#2f4672"
+   ],
+   [
+    "melon",
+    "#f2a56b"
+   ]
+  ],
+  "kit": "a plaited leather bridle with an iron bit and a stiff-bristled wooden grooming brush",
+  "variant": "bridle and brush",
+  "work": "Animal Handling: breaks in, grooms and feeds the horses at the stable"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Elf dairymaid",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender elf dairymaid who knows every cow's temper and speaks gently to each one.",
+  "personality": "tender, patient, devoted, quietly firm",
+  "expression": "a soft, warm smile with rosy cheeks",
+  "face": "an adult elf face with fair rosy skin, long pointed ears, a soft oval jaw, full lips and gently arched brows; strawberry-blonde hair in two thick low braids resting over her shoulders, with a loose parted fringe; soft brown eyes with long lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft, strong thighs; fair rosy skin, with firm forearms from daily milking",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "dairymaid's dress with apron",
+  "clothes": "a calf-length dairy dress in rose-and-milk-white checked cotton with a square neckline, short puffed sleeves and a full gathered skirt, a clover-green laced bodice over the waist, a broad milk-white apron tied in a large bow at the back, milk-white stockings, plain wooden clogs",
+  "palette": [
+   [
+    "gingham rose",
+    "#e2788f"
+   ],
+   [
+    "milk",
+    "#fffaf0"
+   ],
+   [
+    "clover",
+    "#7fae5a"
+   ]
+  ],
+  "kit": "a wooden milking pail with iron hoops and a small three-legged milking stool",
+  "variant": "pail and stool",
+  "work": "Animal Handling: milks, feeds and calms the dairy cows in the barn"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Elf beast-empress zookeeper",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical elf zookeeper who commands strange beasts and calls herself their dark empress.",
+  "personality": "theatrical, proud, fearless, devoted to her beasts",
+  "expression": "a grand, knowing smirk with one brow raised",
+  "face": "an adult elf face with pale fair skin, very long pointed ears, sharp high cheekbones, a narrow chin and dark painted lips; black hair with crimson under-layers, long and cut in sharp layers with a pointed fringe; intense crimson eyes lined in black",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth pale fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "costume",
+  "clothingSubtype": "ringmaster",
+  "clothes": "a fitted carnival-crimson ringmaster's tailcoat with gold braid across the chest, wide pointed lapels and long midnight-violet-lined tails, over a midnight-violet satin waistcoat and a high gold-pinned cravat, tight midnight-violet breeches, black thigh-high boots with rows of gold buckles, violet gloves, a low gold circlet with two short curved horns",
+  "palette": [
+   [
+    "carnival crimson",
+    "#b80f2e"
+   ],
+   [
+    "midnight violet",
+    "#2f1b4f"
+   ],
+   [
+    "gold",
+    "#e7b83c"
+   ]
+  ],
+  "kit": "an iron feeding hook with a short wooden handle and a gold-capped ringmaster's baton",
+  "variant": "hook and baton",
+  "work": "Animal Handling: feeds, handles and keeps the strange beasts at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Elf hill goatherd",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An unhurried elf goatherd who dozes in the sun while her well-fed goats graze nearby.",
+  "personality": "unhurried, easy-going, gentle, content",
+  "expression": "a drowsy half-smile with lowered eyelids",
+  "face": "an adult elf face with warm brown skin, long pointed ears that tilt slightly down, a broad soft nose, full lips and a rounded jaw; long, loose silver-brown hair falling over one half of her face; half-closed amber eyes, one of them behind the hair",
+  "body": "curvy",
+  "bodyText": "a full bust, a soft clear waist and round hips; smooth brown skin on the bare arms, sides and legs, relaxed soft muscle",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided robe with side cutouts",
+  "clothes": "a loose, sleeveless hay-yellow linen robe with a deep crossed neckline and sides open from the arm to the hip, belted low with a wide olive woven sash, over a dusty-rose wrapped chest band and a short dusty-rose skirt to mid-thigh, bare legs, flat olive leather sandals laced around the ankles",
+  "palette": [
+   [
+    "hay",
+    "#dcc77f"
+   ],
+   [
+    "dusty rose",
+    "#cf8d86"
+   ],
+   [
+    "olive",
+    "#6e7442"
+   ]
+  ],
+  "kit": "a brass goat bell on an olive cord and a thin, peeled willow herding switch",
+  "variant": "bell and switch",
+  "work": "Animal Handling: herds, feeds and milks the goats at the pasture"
+ }
+]

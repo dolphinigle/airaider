@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Elf ice queen",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic elf ice queen who freezes the field with a gesture and forgives no insult.",
+  "personality": "proud, majestic, exacting, unforgiving",
+  "expression": "cool, lofty gaze with a faint disdainful smile",
+  "face": "an ageless adult elf face with very fair, cool-toned skin, long slim pointed ears with small ice-drop earrings, high sharp cheekbones, a straight narrow nose, thin arched white brows and pale rose lips; pale ice-blue eyes with long white lashes; white hair in long sculpted waves swept back from her brow beneath a small low crown of clear ice",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a long neck, very fair smooth skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "gown with a fur cloak",
+  "clothes": "a sweeping floor-length glacier-white gown of heavy silk with a tall stiff standing collar lined in deep ice blue, long sleeves ending in points over the hands, a fitted waist with a narrow silver-and-amethyst girdle, deep ice-blue frost-fern embroidery climbing from the hem, a full white fur cloak lined in frost amethyst and held by a silver clasp, white heeled boots",
+  "palette": [
+   [
+    "glacier white",
+    "#f0f8ff"
+   ],
+   [
+    "deep ice blue",
+    "#2f7fd0"
+   ],
+   [
+    "frost amethyst",
+    "#a58fd8"
+   ]
+  ],
+  "kit": "a slender sceptre of clear blue ice, as long as her forearm, with a faceted amethyst crystal at its head and cold mist curling off it",
+  "variant": "ice sceptre",
+  "work": "Leadership: steward who runs the great hall, assigns the household's duties and settles its disputes"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Elf frost healer",
+  "archetypeFamily": "onee-san",
+  "twist": "A tender elf frost mage who cools fevers by day and calls blizzards when needed.",
+  "personality": "tender, patient, teasing, dependable",
+  "expression": "soft, knowing smile with warm eyes",
+  "face": "a gentle oval adult elf face with pale fair skin and a soft rosy tint on the cheeks, long pointed ears tipped with pink, high rounded cheekbones, a soft straight nose and full lips; kind navy eyes with slightly drooping outer corners; soft blue hair in a thick, long side-swept braid over one shoulder, with loose strands framing her face",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, round smooth shoulders, pale fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe with a slit",
+  "clothes": "a misty-blue wool robe worn off both shoulders, its wide neckline edged in thick cream fur over a structured deep-lake-blue laced bodice, loose bell sleeves with cream fur cuffs, a broad deep-lake-blue sash knotted at the waist, a long skirt with one side slit to mid-thigh over deep-lake-blue stockings, soft cream fur-topped ankle boots",
+  "palette": [
+   [
+    "misty blue",
+    "#bcd3ea"
+   ],
+   [
+    "deep lake",
+    "#23557f"
+   ],
+   [
+    "fur cream",
+    "#f5eddf"
+   ]
+  ],
+  "kit": "a long sheer veil of swirling snow conjured by her magic, drifting around her like a floating shawl",
+  "variant": "swirling snow veil",
+  "work": "Doctor: infirmary healer who cools fevers, makes cold compresses and watches over the sick"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Elf ice skater",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy elf who skates over her own ice and forgets there is a battle on.",
+  "personality": "dreamy, cheerful, carefree, forgetful",
+  "expression": "absent, happy smile with parted lips and a far-away look",
+  "face": "a heart-shaped young adult elf face with warm golden skin, long pointed ears angled out to the sides, high soft cheekbones, a small upturned nose and glossy pink lips; large absent lilac eyes under pale mint brows; mint-white hair in a bouncy short wave that flips out at the jaw, with a lilac ribbon tied at one side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, toned skater's thighs, golden skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with stockings",
+  "clothes": "a snow-mint high-cut leotard of fitted velvet with an opaque structured bodice stitched with white snowflakes and laced up the front in candy-lilac ribbon, long tight mint sleeves with lilac cuffs, a short bright-azure half-cape tied at the neck, opaque white thigh-high stockings with azure garter ribbons, bare skin between stocking and leotard, white laced ankle boots",
+  "palette": [
+   [
+    "snow mint",
+    "#d6f5ee"
+   ],
+   [
+    "candy lilac",
+    "#d9a8ef"
+   ],
+   [
+    "bright azure",
+    "#2fa4f0"
+   ]
+  ],
+  "kit": "a pair of skate blades of bright azure ice fixed under her boots, with flurries of large glittering snowflakes trailing from her fingertips",
+  "variant": "ice skates",
+  "work": "Artistry: dancer who performs skating shows on her own ice for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Elf frost penitent",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful elf who once froze a village and now spends her magic protecting others.",
+  "personality": "remorseful, selfless, quiet, steadfast",
+  "expression": "sorrowful, steady gaze with a closed mouth",
+  "face": "a grave, beautiful adult elf face with ash-grey skin, long pointed ears held a little low, strong high cheekbones, a long straight nose, a firm jaw and full muted-plum lips; deep-set sorrowful blue eyes under straight dark brows; dark grey hair cut short and uneven, with a ragged fringe falling to her brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm shoulders, smooth ash-grey skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "plate over a penitent's robe",
+  "clothes": "a shaped cold-iron breastplate with a dull, frost-clouded surface, matching plain round pauldrons, heavy gauntlets and knee-high greaves, worn over a coarse ash-white-grey wool robe with a split skirt to the shin, a loose ash-white hood folded back at the neck, a thick faded-maroon cord knotted twice around the waist, dark grey wool leggings",
+  "palette": [
+   [
+    "cold iron",
+    "#6c7b8b"
+   ],
+   [
+    "ash white",
+    "#dfe3e6"
+   ],
+   [
+    "faded maroon",
+    "#704049"
+   ]
+  ],
+  "kit": "thick curved shield walls of cloudy blue-white ice raised by her magic, with frost gathering on her iron gauntlets and no weapon",
+  "variant": "ice shield walls",
+  "work": "Mining: stone cutter who splits rock with frost and shores up weak tunnels with ice"
+ }
+]

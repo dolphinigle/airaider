@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Elf singing forge smith",
+  "archetypeFamily": "genki",
+  "twist": "A tireless elf smith who sings over the anvil and greets every order with delight.",
+  "personality": "cheerful, tireless, loud, generous",
+  "expression": "a wide, beaming grin with bright eyes",
+  "face": "an adult elf face with long pointed ears, sun-bronzed skin, high cheekbones, a straight nose and a broad smiling mouth; lemon-blonde hair in a bouncy high tail with short loose strands at the temples; bright amber eyes under thick blonde brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, strong smith's arms, a flat muscled stomach and strong thighs; sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short breeches",
+  "clothes": "a thick soot-black leather chest band laced up the front with molten-yellow cord, bare shoulders and midriff, a heavy brick-red leather half-apron tied at the waist and ending at mid-thigh, short fitted soot-black breeches beneath it, molten-yellow cloth wraps on both wrists, sturdy brick-red ankle boots",
+  "palette": [
+   [
+    "molten yellow",
+    "#ffb320"
+   ],
+   [
+    "soot",
+    "#2d2b2e"
+   ],
+   [
+    "brick",
+    "#b8452f"
+   ]
+  ],
+  "kit": "a cross-peen forging hammer and a pair of long iron tongs",
+  "variant": "hammer and tongs",
+  "work": "Smithing: forges tools and fittings to order at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Elf rival swordsmith",
+  "archetypeFamily": "rival",
+  "twist": "A competitive elf swordsmith who wants every blade to be better than her old master's.",
+  "personality": "competitive, proud, driven, honest",
+  "expression": "a confident smirk and a challenging stare",
+  "face": "an adult elf face with long pointed ears, fair skin, a sharp jaw, a narrow high-bridged nose and slanted brows; dark blue hair in a ragged shoulder-length cut with uneven bangs swept to one side; blazing blue eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, over firm, hard-working arms; smooth fair skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide one-piece",
+  "clothes": "a sleeveless one-piece of matte hot-steel-red hide, fitted close from throat to ankle with stitched side seams, its collar unlaced to show the throat and collarbones, a blue-steel cloth knotted at one hip, one long ash-white leather forge glove, bare upper arms, blue-steel knee boots",
+  "palette": [
+   [
+    "hot steel red",
+    "#e0432a"
+   ],
+   [
+    "blue steel",
+    "#3c5a7d"
+   ],
+   [
+    "ash white",
+    "#e9e8e4"
+   ]
+  ],
+  "kit": "a square-faced swordsmith's hammer and a long unfinished blade blank without a hilt",
+  "variant": "swordsmith's hammer",
+  "work": "Smithing: forges and tempers sword blades at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Elf grumbling master armourer",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumpy elf armourer who scolds her apprentices loudly and still checks all their work.",
+  "personality": "gruff, blunt, exacting, secretly caring",
+  "expression": "a heavy scowl with one brow raised",
+  "face": "a mature adult elf face with long pointed ears, ruddy fair skin, strong cheekbones, a firm square chin and full lips set in a frown; rust-brown hair in a thick frayed braid with wisps around the forehead; scowling dark brown eyes under heavy brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with solid shoulders and thick forearms; ruddy fair skin, pinker over the shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top over a laced bodice",
+  "clothes": "a sleeveless iron-grey linen work shirt unlaced halfway down over a firm mustard laced bodice, leaving the neckline and arms bare, a scorched brown leather apron with its bib folded down at the waist, a calf-length iron-grey wool skirt slit to mid-thigh on one side, a wide brown tool belt, heavy brown boots",
+  "palette": [
+   [
+    "leather brown",
+    "#7b4a2a"
+   ],
+   [
+    "iron grey",
+    "#6e7478"
+   ],
+   [
+    "mustard",
+    "#cda136"
+   ]
+  ],
+  "kit": "a ball-headed riveting hammer and a small iron anvil stake for shaping plates",
+  "variant": "riveting hammer",
+  "work": "Smithing: rivets, fits and repairs the company's armour in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Elf silver engraver",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed elf engraver who cuts silver patterns into armour without one wasted stroke.",
+  "personality": "composed, precise, quiet, patient",
+  "expression": "calm and unreadable, with a level gaze",
+  "face": "an adult elf face with very long, slim pointed ears, pale fair skin, a long oval shape, high fine cheekbones and thin straight brows; white-lilac hair in a smooth long side tail falling over one shoulder, with a neat side parting; calm lilac eyes with pale lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, light muscle and long, steady hands; pale fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic and tight trousers",
+  "clothes": "a close-fitting silver-grey wool tunic with a high collar and a slanted row of small buttons, hip-length and cut to the waist, frost-lilac quilted sleeve guards from wrist to elbow, narrow dark-slate trousers, a thin slate belt with a flat tool pouch, slim dark-slate knee boots",
+  "palette": [
+   [
+    "silver",
+    "#c8ced6"
+   ],
+   [
+    "frost lilac",
+    "#c7bfe6"
+   ],
+   [
+    "dark slate",
+    "#353c48"
+   ]
+  ],
+  "kit": "a fine steel engraving burin with a round wooden grip and a small brass magnifying lens on a neck cord",
+  "variant": "engraving burin",
+  "work": "Smithing: engraves and inlays finished armour with silver leaf patterns in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Elf hard-working farrier",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working elf farrier who makes nails and horseshoes from morning until the last light.",
+  "personality": "diligent, sincere, modest, dependable",
+  "expression": "an earnest, open look with a small smile",
+  "face": "an adult elf face with long pointed ears, warm brown skin with darker freckles over the nose and cheeks, a broad soft nose, round cheekbones and full lips; thick black curls tied up in a warm-yellow kerchief, a few falling over the brow; earnest copper eyes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips and strong forearms; warm brown skin with freckled shoulders and arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "smith's work dress",
+  "clothes": "a loose work-indigo cotton dress with a buttoned front and a small collar, sleeves rolled above the elbows, the full skirt ending below the knee, a horseshoe-grey split leather farrier's apron strapped over each thigh, a warm-yellow kerchief over the hair, grey wool stockings, sturdy indigo-dyed leather boots",
+  "palette": [
+   [
+    "work indigo",
+    "#46618f"
+   ],
+   [
+    "horseshoe grey",
+    "#90969a"
+   ],
+   [
+    "warm yellow",
+    "#f5cf73"
+   ]
+  ],
+  "kit": "a light claw-backed farrier's hammer, a few new iron horseshoes and a pouch of nails",
+  "variant": "farrier's hammer",
+  "work": "Smithing: makes horseshoes and nails at the forge and shoes the company's horses"
+ }
+]

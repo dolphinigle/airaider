@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Elf Salon courtesan",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive elf courtesan who hears every secret in the Salon and forgets none.",
+  "personality": "seductive, observant, patient, discreet, self-assured",
+  "expression": "a slow, knowing half-smile under lowered lids",
+  "face": "an ageless adult elf face with fair, cool-toned skin, high cheekbones, a straight fine nose and full dark-rose lips; long pointed ears with sapphire drop earrings; smoky grey eyes with long lashes and mauve shadow; dark wine hair in glossy waves swept over one shoulder to the ribs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, long legs, smooth fair skin over a bare back and shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "evening gown with a bare back and a slit",
+  "clothes": "a floor-length sapphire silk evening gown with a softly draped neckline on thin straps, the back open to the waist, close-fitted to the knee with one slit to mid-thigh, a smoky mauve gauze stole looped through both elbows, a fine champagne-pearl chain hanging down the bare back, champagne satin heeled shoes",
+  "palette": [
+   [
+    "sapphire",
+    "#123a9c"
+   ],
+   [
+    "smoky mauve",
+    "#8d6f86"
+   ],
+   [
+    "champagne pearl",
+    "#f0d9c0"
+   ]
+  ],
+  "kit": "a perfumed folding fan of champagne lace on pearl-inlaid sticks",
+  "variant": "perfumed lace fan",
+  "work": "Roguery: the Salon's courtesan, who entertains its most important guests with charm and conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Elf Salon beauty",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, empty-headed elf beauty who adores company and makes every guest feel special.",
+  "personality": "sweet, affectionate, carefree, trusting, forgetful",
+  "expression": "a dreamy, open-lipped smile",
+  "face": "a soft, rounded adult elf face with warm golden skin, high cheekbones, a small upturned nose and glossy pink lips; long pointed ears with pearl studs; big dreamy blue eyes under pale curled lashes; white-blonde hair in huge bouncy curls past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, glowing golden skin over bare shoulders, belly and legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece under an open jacket",
+  "clothes": "a candy pink satin two-piece: a boned, bow-fronted bodice top cropped above a bare midriff and high-waisted satin shorts with cream ruffled hems; over it a short satin-cream dressing jacket worn wide open, its cuffs and collar edged with fluffy sky-blue feathers; cream heeled slippers with pink satin bows",
+  "palette": [
+   [
+    "candy pink",
+    "#ffb3d1"
+   ],
+   [
+    "satin cream",
+    "#fff0dc"
+   ],
+   [
+    "sky",
+    "#9fd4f5"
+   ]
+  ],
+  "kit": "a long sky-blue feather boa and a small round wine tray with two crystal glasses",
+  "variant": "feather boa, wine tray",
+  "work": "Roguery: the Salon's companion, who welcomes guests, pours their wine and keeps them happy company"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Elf Salon favourite",
+  "archetypeFamily": "brat",
+  "twist": "A smug elf favourite who teases her rich admirers and always gets the gift she wants.",
+  "personality": "smug, spoiled, sharp-tongued, playful, confident",
+  "expression": "a taunting, one-sided smirk with a raised brow",
+  "face": "a sharp, heart-shaped adult elf face with fair skin, high cheekbones, a pointed chin, thin arched brows and orchid-tinted lips; long pointed ears with small gold hoops; narrow, taunting pink eyes with black winged liner; lilac-pink hair in a short fluffy cut, feathered around the ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, smooth fair skin over bare shoulders and upper thighs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset with stockings",
+  "clothes": "a strapless orchid-violet satin corset laced tight up the front with pale gold cord, fitted high-cut black velvet shorts with gold side buttons, sheer black stockings patterned with pale gold diamonds and held by orchid garters, black elbow-length fingerless gloves, a broad black choker set with pale gold jewels, black heeled ankle boots",
+  "palette": [
+   [
+    "orchid",
+    "#b95ad6"
+   ],
+   [
+    "black",
+    "#1d1820"
+   ],
+   [
+    "pale gold",
+    "#f1d98f"
+   ]
+  ],
+  "kit": "a deck of gilt-edged playing cards with painted flower pictures",
+  "variant": "gilt playing cards",
+  "work": "Roguery: the Salon's card hostess, who plays and flirts with its wealthy patrons"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Elf Salon diva",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated elf diva of the Salon who sings for nobles and forgives no empty seat.",
+  "personality": "glamorous, proud, passionate, demanding, generous to admirers",
+  "expression": "a grand, commanding smile with her chin high",
+  "face": "a striking, long adult elf face with light tan skin, high sculpted cheekbones, a proud aquiline nose and deep plum lips; long pointed ears with long silver earrings; dramatic gold eyes under strong dark-green brows and plum shadow; emerald-green hair set in one glossy sculpted wave across the brow and rolled at the nape",
+  "body": "slender",
+  "bodyText": "tall, statuesque and willowy, with a long neck, a narrow waist and elegant shoulders, smooth light tan skin over a bare back",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "mermaid gown with a bare back",
+  "clothes": "a glittering emerald mermaid gown sewn all over with small silver sequins, a high halter neck clasped in silver, the back bare to the waist, close-fitted to the knees and flaring into a wide, plum-lined ruffled hem, deep plum satin gloves to above the elbow, a broad silver bracelet over one glove, silver heeled shoes",
+  "palette": [
+   [
+    "emerald",
+    "#0f8a5f"
+   ],
+   [
+    "sequin silver",
+    "#d4dbe0"
+   ],
+   [
+    "deep plum",
+    "#4a1a45"
+   ]
+  ],
+  "kit": "a slim gilded singing cone with a flower-shaped mouth, to carry her voice",
+  "variant": "gilded singing cone",
+  "work": "Roguery: the Salon's star courtier, who wins over noble guests with song, flattery and grand manners"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Elf Salon wine hostess",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful elf hostess who serves the Salon's wine and charms guests with quiet kindness.",
+  "personality": "bashful, kind, attentive, soft-spoken, sincere",
+  "expression": "a small, shy smile with a faint blush",
+  "face": "a gentle oval adult elf face with fair skin, a faint blush over high cheekbones, a slim soft-tipped nose and a small natural-pink mouth; long pointed ears that dip slightly at the tips; lowered, long-lashed soft blue eyes; mouse-blonde hair in a low braided bun with a few loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist and round hips, smooth fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's dress",
+  "clothes": "an ink-black Salon maid's dress with a modest white collar, long gently puffed sleeves and white cuffs, a full skirt to mid-calf, a crisp white frilled apron tied in a large bow at the back, a small white frilled cap, a forget-me-not blue ribbon tied at the collar, black stockings and plain black buckled shoes",
+  "palette": [
+   [
+    "ink black",
+    "#25242a"
+   ],
+   [
+    "white",
+    "#fdfcf8"
+   ],
+   [
+    "forget-me-not",
+    "#7f9fe0"
+   ]
+  ],
+  "kit": "a polished silver serving tray with a slender wine decanter and one glass",
+  "variant": "silver serving tray",
+  "work": "Roguery: the Salon's wine hostess, who serves the guests and puts them at ease with gentle courtesy"
+ }
+]

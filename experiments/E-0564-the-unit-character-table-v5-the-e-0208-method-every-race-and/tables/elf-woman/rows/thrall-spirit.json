@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Elf ghost-scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A timid elf ghost scholar who studies her own spirits and talks more easily to them.",
+  "personality": "timid, bookish, curious, gentle",
+  "expression": "shy sidelong glance, lips slightly parted, a faint blush",
+  "face": "a fine-boned adult elf face with long pointed ears, very pale cool skin, high cheekbones, a slim straight nose and faint shadows under large pale green eyes; unbrushed dark-indigo hair falling in heavy tangled lengths to her knees, with a loose uneven fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, very pale smooth skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an enormous faded-indigo sackcloth robe that covers her from collarbone to ankle, its sleeves hanging past her hands, its hem frayed and patched in dust grey, gathered at the narrow waist with several turns of dust-grey string; worn dust-grey cloth slippers",
+  "palette": [
+   [
+    "faded indigo",
+    "#56608a"
+   ],
+   [
+    "dust grey",
+    "#a29d94"
+   ],
+   [
+    "pale spirit green",
+    "#a3c4a8"
+   ]
+  ],
+  "kit": "a round glass spirit jar with a cloth-tied lid, a pale green ghost light glowing inside it",
+  "variant": "spirit jar",
+  "work": "Spirit: gladiator drills, calling her ghosts out of the jar and back",
+  "disposition": "Shy",
+  "before": "A scholar who catalogued ghosts in an old manor",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin collar of rough dark iron sits close round her neck above the robe, its front smooth and plain all the way round.",
+  "jobPiece": "glowing spirit jar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Elf chapel-keeper thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A frightened elf chapel keeper who prays for her opponents and shields herself with warm light.",
+  "personality": "fearful, kind, devout, forgiving",
+  "expression": "wide worried eyes, brows drawn up, a small brave smile",
+  "face": "a soft oval adult elf face with long pointed ears, fair warm skin, rounded cheekbones, a gently upturned nose and full lips; large honey-coloured eyes under fine arched brows; light auburn hair in a short soft bob that curls in under the jaw, parted at the side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair warm skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "chapel keeper's dress",
+  "clothes": "a mended chapel-brown wool dress with a cream buttoned front panel, a fitted waist and a full calf-length skirt with darned patches at the hem, a short cream shoulder cape edged in worn candle-gold braid, plain cream cuffs, and scuffed brown laced boots",
+  "palette": [
+   [
+    "chapel brown",
+    "#7a5a44"
+   ],
+   [
+    "cream",
+    "#ece0c6"
+   ],
+   [
+    "candle gold",
+    "#d0aa58"
+   ]
+  ],
+  "kit": "a shoulder-high dark wooden candle staff with one thick cream candle in a plain brass cup, its flame giving a warm golden shield of light",
+  "variant": "candle staff",
+  "work": "Spirit: gladiator drills, raising and holding her shield of candlelight",
+  "disposition": "Fearful",
+  "before": "The keeper of a small roadside chapel",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rope cord is knotted round her left wrist, over the cuff.",
+  "jobPiece": "tall candle staff",
+  "keepsake": "a small candle-gold sun charm on a thread round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Elf wind-shaman thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A subdued elf wind shaman who once roamed everywhere and now barely answers her spirit's call.",
+  "personality": "subdued, distant, gentle, weary",
+  "expression": "a distant, unfocused gaze, lips softly closed, quiet sadness",
+  "face": "a long, striking adult elf face with long pointed ears, sun-bronzed skin, sharp high cheekbones, a narrow high-bridged nose and a wide, quiet mouth; heavy-lidded blue-grey eyes; long dull-gold hair to the waist, half of it still in thin braids and the rest fallen loose in windblown strands",
+  "body": "slender",
+  "bodyText": "tall and willowy with very long legs, a narrow waist and lean traveller's muscle, sun-bronzed shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long narrow weather-grey shawl crossed in two snug layers over the chest and tied behind the back, its ends fringed with worn pale-brown feathers, leaving the shoulders and a strip of midriff bare; a close pale-brown wrapped skirt to the ankle, patched at one hip in faded sea blue and belted with a twist of grey cloth; bare feet",
+  "palette": [
+   [
+    "weather grey",
+    "#9b9a90"
+   ],
+   [
+    "pale brown",
+    "#a68a6a"
+   ],
+   [
+    "faded sea blue",
+    "#648b95"
+   ]
+  ],
+  "kit": "a hand-held wind chime of hollow bone tubes and faded sea-blue feathers on a wooden hoop, a thin pale swirl of wind spirit curling round it",
+  "variant": "feathered wind chime",
+  "work": "Spirit: gladiator drills, calling wind gusts with the chime",
+  "disposition": "Broken will",
+  "before": "A shaman who wandered with the mountain winds",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope is wound several times round each wrist and joins the two with a short slack length, and a broad rough-hide collar tied with cord circles her neck.",
+  "jobPiece": "feathered wind chime",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Elf fairy-jester thrall",
+  "archetypeFamily": "joker",
+  "twist": "A jolly elf fairy jester who jokes through every fight while her small spirits play along.",
+  "personality": "jolly, playful, quick-witted, good-hearted",
+  "expression": "a broad open grin, one eyebrow raised, bright eyes",
+  "face": "a lively heart-shaped adult elf face with long pointed ears, golden skin freckled across the nose and cheeks, dimples, a wide expressive mouth and bright green almond eyes; cherry-red hair parted in the middle and pinned up in two thick looped braids below the ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong dancer's legs, freckled golden skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "costume",
+  "clothingSubtype": "jester",
+  "clothes": "a patched jester's tunic in faded-red and custard quarters, close at the waist and flaring to a zigzag mid-thigh hem hung with small dull brass bells, its sleeves puffed and darned at the elbows, under a limp custard ruffled collar; opaque tights striped in leaf green and custard with one mended knee; scuffed red soft shoes with pointed toes",
+  "palette": [
+   [
+    "faded red",
+    "#b64b46"
+   ],
+   [
+    "custard",
+    "#ead9a6"
+   ],
+   [
+    "leaf green",
+    "#5f8f5c"
+   ]
+  ],
+  "kit": "a forearm-long jester's stick topped with a cluster of brass bells and green ribbons, with three small leaf-green fairy lights circling it",
+  "variant": "jester's bell stick",
+  "work": "Spirit: gladiator drills, directing her fairy lights with the bells",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling jester with a fairy pact",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A separate plain cuff of rough brown hide tied with cord sits snug round each wrist, with no chain between them.",
+  "jobPiece": "jester's bell stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Elf dragon-temple thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm elf dragon temple servant who smiles at every command and calls fire without question.",
+  "personality": "calm, obedient, pleasant, unquestioning",
+  "expression": "a serene, empty smile, glassy half-lidded eyes",
+  "face": "a smooth, statuesque adult elf face with long pointed ears, fair skin with a warm glow, broad high cheekbones, a straight nose and full lips; glassy orange eyes with a steady, faraway look; smooth pale-mint hair combed straight back and tied in one long looped tail to the hips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, fair glowing skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare shoulders and side cutouts",
+  "clothes": "a faded-saffron draped temple gown held by a band across the top of the chest, shoulders and arms bare, its sides open from underarm to hip over a close, opaque smoke-white shift, belted with a worn dragon-teal sash embroidered with a faded scale pattern; the skirt falls to the floor, thin and frayed at the hem, with a slit to mid-thigh; flat worn sandals",
+  "palette": [
+   [
+    "faded saffron",
+    "#d49a45"
+   ],
+   [
+    "smoke white",
+    "#e2dcd0"
+   ],
+   [
+    "dragon teal",
+    "#3f7f7b"
+   ]
+  ],
+  "kit": "an arm-long bronze rod with a horned dragon's head, a small clear orange dragon flame burning in its open jaws",
+  "variant": "dragon-headed rod",
+  "work": "Spirit: gladiator drills, calling dragon fire on command",
+  "disposition": "Brainwashed",
+  "before": "A servant who tended a dragon temple's sacred fire",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "dragon-headed bronze rod",
+  "keepsake": ""
+ }
+]

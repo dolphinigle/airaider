@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Elf crimson-whip blood temptress",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed elf sadist who bends enemies with blood magic and relishes every shiver.",
+  "personality": "bold, sensual, cruel, merry, confident",
+  "expression": "deeply flushed, half-lidded eyes, a slow hungry smile",
+  "face": "a ripe, ageless adult elf face with long pointed ears, fair skin and deeply flushed cheeks, high cheekbones, full dark-red lips, a softly rounded chin, half-lidded ruby eyes under long lashes, long cherry-black hair in loose waves parted deep to one side",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin with a pink flush over the shoulders and collarbones",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight high-collared gown with a slanted hem",
+  "clothes": "a sleeveless arterial-red velvet gown drawn skin-tight from a tall, flaring petal-shaped collar to the hips, the shoulders cut away bare and a narrow teardrop opening below the throat edged in flushed pink; its tight skirt is cut on a steep slant from one mid-thigh to the opposite ankle over opaque dusk-violet stockings; a single dusk-violet silk glove to the upper arm, the other arm bare, and deep red heeled shoes",
+  "palette": [
+   [
+    "arterial red",
+    "#b1001e"
+   ],
+   [
+    "dusk violet",
+    "#5a3a86"
+   ],
+   [
+    "flushed pink",
+    "#f0b8a8"
+   ]
+  ],
+  "kit": "two long supple whips of glowing crimson light, conjured by blood magic",
+  "variant": "crimson light whips",
+  "work": "Intimidation: thrall master, teaches new captives obedience in the thrall quarters"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Elf crimson-needle duel judge",
+  "archetypeFamily": "kuudere",
+  "twist": "An emotionless elf duel judge who uses quiet, exact blood magic to keep every fight fair.",
+  "personality": "calm, exact, impartial, reserved",
+  "expression": "blank and composed, level gaze, closed lips",
+  "face": "a long, fine-boned adult elf face with long pointed ears set close to the head, pale fair skin, high sharp cheekbones, a straight narrow nose, thin pale lips, straight pale brows, passive dark-red eyes, pale grey hair combed smoothly back from a high forehead into a neat low tail",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, straight shoulders and light muscle, pale fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "duel judge's fitted tailcoat",
+  "clothes": "a close-cut cold-aqua wool tailcoat buttoned in a single row to a stiff standing collar, carmine piping on collar, cuffs and front edge, a carmine judge's cord looped at one shoulder, two narrow knee-length tails behind, fitted slate-violet breeches, aqua gloves and tall slate-violet riding boots; only her face and throat show",
+  "palette": [
+   [
+    "cold aqua",
+    "#a8dcd8"
+   ],
+   [
+    "carmine",
+    "#c0182f"
+   ],
+   [
+    "slate violet",
+    "#5e5a8a"
+   ]
+  ],
+  "kit": "a straight, even row of long crimson needles of light, hovering upright",
+  "variant": "crimson light needles",
+  "work": "Leadership: drill trainer, runs the company's sparring bouts and corrects each fighter's form"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Elf blood-shield farm heir",
+  "archetypeFamily": "reluctant hero",
+  "twist": "An unwilling elf heir to blood magic who would rather farm but never abandons anyone.",
+  "personality": "modest, loyal, worried, stubborn, kind",
+  "expression": "a troubled frown over a soft, determined mouth",
+  "face": "a warm, open adult elf face with long pointed ears tipped slightly outward, golden skin thick with freckles over the nose and cheeks, broad high cheekbones, a short straight nose, full natural lips, thick brown brows drawn together, troubled green eyes, light brown hair in a simple ponytail with loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms, freckled golden skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted country tunic with leggings",
+  "clothes": "a close-fitting barn-red wool tunic to the upper thigh with a small open notch at the neck and sleeves pushed up to the elbows, a snug moss-grey vest laced up the front with wheat-coloured cord, a plain band of wheat-ear embroidery at the tunic hem, fitted moss-grey leggings, wheat-coloured knitted leg warmers and sturdy barn-red ankle boots",
+  "palette": [
+   [
+    "barn red",
+    "#94382c"
+   ],
+   [
+    "wheat",
+    "#e7cb84"
+   ],
+   [
+    "moss grey",
+    "#7f8873"
+   ]
+  ],
+  "kit": "a broad round shield of glowing red light, conjured by blood magic",
+  "variant": "red light shield",
+  "work": "Nature: farmhand, sows and reaps the company's wheat and barley"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Elf blood-tracker bounty hunter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A merciless elf bounty hunter who tracks people by heartbeat and always closes the contract.",
+  "personality": "cold, patient, relentless, practical",
+  "expression": "a cold, unblinking stare, mouth set flat",
+  "face": "a lean, angular adult elf face with long swept-back pointed ears, dusky violet-grey skin, hollow cheeks under high cheekbones, a slightly hooked nose, dark plum lips, sharply angled brows, narrow cold orange eyes, dark maroon hair scraped back into a tight short tail",
+  "body": "slender",
+  "bodyText": "tall and wiry, long legs, a narrow waist and lean, clearly drawn muscle, dusky violet-grey skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wound-cloth bodysuit under a short hooded cape",
+  "clothes": "a one-piece hunter's bodysuit of dark-rust cloth strips wound in a close herringbone pattern from throat to ankle, its long sleeves hooked over the thumbs; a short cold-teal hooded cape lined in ash lilac, cut to a sharp point at the front and back and ending at the ribs; a cold-teal strap slung low across the hips with iron manacles at one side, and soft split-toed cold-teal boots to the ankle",
+  "palette": [
+   [
+    "dark rust",
+    "#7a2e1e"
+   ],
+   [
+    "cold teal",
+    "#2f6f70"
+   ],
+   [
+    "ash lilac",
+    "#b9aecb"
+   ]
+  ],
+  "kit": "a small dark iron spindle wound with fine glowing crimson threads of light that stretch toward her quarry",
+  "variant": "crimson thread spindle",
+  "work": "Survival: hunter, tracks game and brings back meat and hides for the camp"
+ }
+]

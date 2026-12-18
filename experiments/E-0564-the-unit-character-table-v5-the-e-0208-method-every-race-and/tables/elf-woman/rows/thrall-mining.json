@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Elf tunnel-digger thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery elf tunnel digger who swings her pick hard and shouts down every unfair order.",
+  "personality": "fiery, brave, stubborn, outspoken",
+  "expression": "a hot, angry glare with bared teeth",
+  "face": "a bold adult elf face with bronzed skin, long pointed ears, high cheekbones, a strong jaw, thick angled brows and a straight nose; bright orange eyes; flame-red hair in a wild short mane swept back from her forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, defined arms, a flat muscled stomach and strong thighs; bronzed skin with a light sheen of sweat",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scorched-canvas chest wrap wound tight and knotted at the back, its edges singed coal black; torn coal-black canvas work trousers, one leg ripped off into shorts at the upper thigh and the other full length and tied at the ankle; a faded ember-orange cloth strip as a belt; bare midriff, arms and one bare leg; worn ankle boots",
+  "palette": [
+   [
+    "scorched canvas",
+    "#8d7455"
+   ],
+   [
+    "coal",
+    "#393638"
+   ],
+   [
+    "faded ember",
+    "#b55d35"
+   ]
+  ],
+  "kit": "a heavy iron pick with a thick wooden handle",
+  "variant": "heavy pick",
+  "work": "Mining: digs new tunnels and breaks rock in the mine",
+  "disposition": "Defiant",
+  "before": "A tunnel digger who led her crew's strike",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between her shoulder blades, and she wears a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "heavy pick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Elf duke's-daughter thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud elf duke's daughter who sorts gemstones perfectly and calls the mine beneath her.",
+  "personality": "proud, exacting, elegant, sharp-tongued",
+  "expression": "a cool, haughty look with her chin raised",
+  "face": "a refined adult elf face with pale porcelain skin, long slender pointed ears, high cheekbones, a narrow straight nose, fine arched brows and full rose lips; clear sapphire-blue eyes with long lashes; golden-blonde hair in a braided high bun, a few strands loose at her temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear narrow waist and round hips; smooth pale porcelain skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset and fitted breeches",
+  "clothes": "a faded sapphire velvet riding bodice laced tight down the front, rubbed bare at the seams and grey with dust, with a square neckline and tight sleeves ending in frayed dust-white lace cuffs; close-fitting dust-white riding breeches split along one outer thigh and roughly laced together again; tarnished silver buttons; scuffed knee-high riding boots",
+  "palette": [
+   [
+    "faded sapphire",
+    "#3f5a8a"
+   ],
+   [
+    "dust white",
+    "#d9d3c6"
+   ],
+   [
+    "tarnished silver",
+    "#9b9ca0"
+   ]
+  ],
+  "kit": "a round wooden sieve of rough uncut gems",
+  "variant": "gem sieve",
+  "work": "Mining: sorts and grades the rough gems from the mine",
+  "disposition": "Captured noble",
+  "before": "A duke's daughter who judged the family jewels",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Dark iron manacles on both wrists are joined by a short chain, and she wears a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "sieve of rough gems",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Elf cart-pusher thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large, soft-spoken elf cart pusher who does as she is told and helps tired miners.",
+  "personality": "gentle, obedient, patient, helpful",
+  "expression": "a soft, shy smile with lowered eyes",
+  "face": "a broad, kind adult elf face with freckled golden skin, long pointed ears, full cheeks, wide cheekbones, a soft rounded nose and a generous mouth; gentle brown eyes under straight brows; thick brown hair in one heavy braid over her shoulder",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, with a round belly, broad hips and thighs, a full bust and big strong arms; freckled golden skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose flour-sack tunic with a wide round neck and broad elbow-length sleeves, tied at the waist with thick rope; a full earth-brown ankle-length skirt with large dull-green patches and a frayed hem; a dull-green kerchief knotted loosely at the neck; flat cloth-wrapped shoes",
+  "palette": [
+   [
+    "flour sack",
+    "#bfae8c"
+   ],
+   [
+    "earth brown",
+    "#6d553f"
+   ],
+   [
+    "dull green",
+    "#687558"
+   ]
+  ],
+  "kit": "a large woven basket full of coal",
+  "variant": "coal basket",
+  "work": "Mining: hauls coal out of the mine by basket and cart",
+  "disposition": "Docile",
+  "before": "A cart pusher at a hill village quarry",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "basket of coal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Elf mine-surveyor thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An emotionless elf surveyor who measures the dark tunnels and answers only when it matters.",
+  "personality": "cold, precise, quiet, observant",
+  "expression": "a blank, level stare with closed lips",
+  "face": "a fine-boned adult elf face with violet-grey skin, very long pointed ears, sharp high cheekbones, a slim straight nose and thin dark-violet lips; pale cyan eyes, narrow and steady; short white hair cut level with her jaw, with a straight fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle; smooth violet-grey skin on her bare arms and shoulders",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "patched slate-black one-piece miner's overalls with the sleeves and collar cut away, bound tight round the waist and ankles with strips of chalk-white cloth; a chalk-white patch on one thigh and dull-cyan mending stitches along the seams; bare arms and shoulders; thin flat shoes",
+  "palette": [
+   [
+    "slate black",
+    "#40434a"
+   ],
+   [
+    "chalk",
+    "#cfcbc0"
+   ],
+   [
+    "dull cyan",
+    "#6b949b"
+   ]
+  ],
+  "kit": "a knotted measuring cord with a pointed brass plumb weight",
+  "variant": "plumb line",
+  "work": "Mining: measures the tunnels and marks where to cut stone and ore",
+  "disposition": "Cold",
+  "before": "A surveyor who mapped deep silver mines",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are bound together in front with several turns of rough rope, and a length of rope runs from them up to a plain rough hide collar tied with cord.",
+  "jobPiece": "measuring cord and plumb weight",
+  "keepsake": "a dull cyan crystal on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Elf ore-clerk thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy elf ore clerk who drops her samples, says sorry and cheerfully gathers them again.",
+  "personality": "cheerful, clumsy, careful, apologetic",
+  "expression": "a bright, flustered smile with a faint blush",
+  "face": "a lively adult elf face with fair skin, long pointed ears that tilt slightly down, defined cheekbones, a slightly upturned nose and a wide, easy smile; round amber eyes under thin expressive brows; turquoise hair in two messy low buns with loose strands round her face",
+  "body": "slender",
+  "bodyText": "a slim, long-legged grown woman's figure with a narrow waist, a modest bust and light muscle; smooth fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "clerk's work dress",
+  "clothes": "a dusty cocoa-brown clerk's pinafore dress, calf-length and belted at the waist, with two sagging front pockets and a mended hem; a dusty-cream blouse with a round collar and sleeves rolled to the elbow; a faded turquoise neck ribbon; darned cream stockings and worn brown lace-up boots",
+  "palette": [
+   [
+    "cocoa",
+    "#7c5b46"
+   ],
+   [
+    "dusty cream",
+    "#e2d6bd"
+   ],
+   [
+    "faded turquoise",
+    "#64998f"
+   ]
+  ],
+  "kit": "a shallow wooden tray of small ore samples in different colours",
+  "variant": "ore sample tray",
+  "work": "Mining: collects, checks and sorts ore samples from the mine",
+  "disposition": "Cheerful survivor",
+  "before": "A clerk who tested ore at a smelting house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears one plain rough hide cuff on each wrist, tied with cord and not joined together.",
+  "jobPiece": "tray of ore samples",
+  "keepsake": ""
+ }
+]

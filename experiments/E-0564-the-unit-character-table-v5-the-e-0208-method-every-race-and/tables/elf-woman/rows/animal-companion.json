@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Elf hound courier",
+  "archetypeFamily": "genki",
+  "twist": "A speedy elf courier who races her young hound everywhere and praises her constantly.",
+  "personality": "bright, tireless, friendly, encouraging",
+  "expression": "a wide open grin, eyes shining",
+  "face": "a lively adult elf face with light tan skin, long pointed ears, high cheekbones and a strong straight nose; light auburn hair in a high bobbing tail with short wisps loose at the temples; eager brown eyes under quick arched brows, a wide smiling mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm runner's thighs and calves, smooth light tan skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "cropped cavalry courier's jacket with shorts",
+  "clothes": "a fitted courier-yellow wool jacket cropped at the ribs, with two rows of brass buttons, a short standing collar and post-green cuffs, over a hound-cream linen shirt tied above the bare midriff; snug high-waisted post-green wool shorts with a brass-buckled belt, bare thighs, and knee-high cream leather boots with turned-down green tops",
+  "palette": [
+   [
+    "courier yellow",
+    "#f5c518"
+   ],
+   [
+    "post green",
+    "#1f7a5c"
+   ],
+   [
+    "hound cream",
+    "#efe0c5"
+   ]
+  ],
+  "kit": "a long-legged young cream hound in a green leather collar, and a flat brown leather dispatch satchel on a cross strap",
+  "variant": "cream running hound",
+  "work": "Athletics: hauls water and stacks split logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Elf wolf hunter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard elf hunter who works with a grey wolf and asks nothing she would not do.",
+  "personality": "hard, practical, fair, self-controlled",
+  "expression": "a cool level stare, lips closed",
+  "face": "a sharp, ageless adult elf face with pale fair skin, long pointed ears, hollow cheeks under high cheekbones and a narrow high-bridged nose; black hair in a short blunt cut that ends at the cheekbones, with a straight heavy fringe; pale wolf-yellow eyes, straight black brows, thin pale lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a small firm bust and light wiry muscle, smooth pale fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hunting coat with tight breeches",
+  "clothes": "a close-cut wolf-grey wool hunting coat buttoned from waist to high collar, ending at mid-thigh and split at the sides for riding, with narrow sleeves and a frost-blue lining at the collar and splits; two crossed pine-black leather belts drawn tight at the waist, tight pine-black breeches, fitted black gloves and plain black knee boots; only the face is bare",
+  "palette": [
+   [
+    "wolf grey",
+    "#7d8087"
+   ],
+   [
+    "pine black",
+    "#1f2b26"
+   ],
+   [
+    "frost blue",
+    "#bdd4e2"
+   ]
+  ],
+  "kit": "a lean grey wolf with pale eyes and a plain black leather collar, and a small bone hunting whistle on a cord",
+  "variant": "lean grey wolf",
+  "work": "Animal Handling: feeds and grooms the livestock and checks every animal for sickness"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Elf panther pit fighter",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-looking elf pit veteran who fights beside her black panther and dotes on her tenderly.",
+  "personality": "fierce, blunt, tender, loyal",
+  "expression": "a hard glare with a faint soft curl at one corner of the mouth",
+  "face": "a strong adult elf face with dusky ash-grey skin, long pointed ears with small gold rings, a square jaw, a broad straight nose and full dark lips; white hair in a short jagged mohawk, the sides cropped close; hard amber eyes under heavy white brows",
+  "body": "athletic",
+  "bodyText": "toned, hard-trained muscle with firm broad shoulders, defined arms, a flat stomach and strong thighs, smooth dusky ash-grey skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodice and leggings",
+  "clothes": "a sleeveless panther-black hide bodice moulded to the body, laced up the front with amber cord and set with rows of small round studs, with a square neckline and wide straps that leave the shoulders and arms bare; tight black hide leggings laced with amber cord down the outside of each leg, showing narrow strips of skin; thick plum fur cuffs at the wrists and plum fur tops on flat black ankle boots",
+  "palette": [
+   [
+    "panther black",
+    "#1a1a1d"
+   ],
+   [
+    "plum fur",
+    "#6e3d62"
+   ],
+   [
+    "amber eye",
+    "#f0a500"
+   ]
+  ],
+  "kit": "a sleek black panther with amber eyes and a wide plum leather collar",
+  "variant": "black panther",
+  "work": "Tailoring: sews and mends the company's heavy hide and fur clothing"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Elf peacock songstress",
+  "archetypeFamily": "idol / diva",
+  "twist": "An adored elf singer who performs with a white peacock and shares every bow with her.",
+  "personality": "charming, graceful, generous, proud",
+  "expression": "a radiant smile, chin a little raised",
+  "face": "a glamorous adult elf face with fair skin, long pointed ears with white feather earrings, high smooth cheekbones, a slim nose and full rose lips; blonde hair shading to teal at the ends, in a side-swept cascade of large curls over one shoulder; bright violet eyes with long lashes and a soft violet shimmer on the lids",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, long shapely legs and a smooth bare back, soft fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless gown with a short front and long train",
+  "clothes": "a peacock-teal silk gown with a structured halter bodice edged in iridescent violet, the back bare to the waist; the skirt is cut to mid-thigh in front over a plume-white underskirt and falls behind to the floor in a train of layered white feathers with violet eye-spots; a narrow violet sash, bare arms with one teal silk band above each elbow, white stockings and teal heeled slippers",
+  "palette": [
+   [
+    "peacock teal",
+    "#0f8f97"
+   ],
+   [
+    "plume white",
+    "#f8faf7"
+   ],
+   [
+    "iridescent violet",
+    "#7b5bd6"
+   ]
+  ],
+  "kit": "a white peacock with its long tail folded low, wearing a thin violet ribbon at the neck",
+  "variant": "white peacock",
+  "work": "Artistry: sings for the company and its guests with her trained peacock"
+ }
+]

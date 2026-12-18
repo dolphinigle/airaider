@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Elf elemental ribbon mage",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined elf mage who weaves fire, water and wind only in beautiful patterns.",
+  "personality": "refined, exacting, graceful, artistic",
+  "expression": "a small, discerning smile under half-lowered lashes",
+  "face": "an ageless adult elf face with fair, porcelain-smooth skin, long slender pointed ears, high fine cheekbones, a straight narrow nose and softly tinted rose lips; opal-green eyes with long lashes; rose-gold hair in an intricate updo of interlaced braids, a few fine strands loose at the nape",
+  "body": "slender",
+  "bodyText": "tall and willowy, fair smooth skin, a long neck, a narrow waist, long legs and a finely muscled bare back",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer layered gown over an opaque layer, bare back",
+  "clothes": "a floor-length gown of many thin silk layers shading from petal pink to celadon green, worn over a fitted opaque pink silk bodice and underskirt; the back bare to the waist, long celadon sleeves split open from shoulder to wrist, a slit to mid-thigh on one side, a narrow sunrise-gold sash and flat gold silk slippers",
+  "palette": [
+   [
+    "petal pink",
+    "#f7c3dc"
+   ],
+   [
+    "celadon",
+    "#a9d6c0"
+   ],
+   [
+    "sunrise gold",
+    "#f9cf7c"
+   ]
+  ],
+  "kit": "a slim silver casting brush that trails three painted ribbons of fire, water and pale wind",
+  "variant": "three-element ribbons",
+  "work": "Artistry: performs ribbon dances for the evening audience at the theatre"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Elf stone-and-storm warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm elf warden who raises stone, wind and rain to hold back any enemy.",
+  "personality": "calm, steadfast, protective, quiet",
+  "expression": "a level, solemn gaze with closed lips",
+  "face": "a strong adult elf face with warm brown skin, long pointed ears, broad high cheekbones, a firm jaw, straight dark brows and full lips; solemn blue-grey eyes; dark brown hair drawn back from the brow into one long, thick braid",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with warm brown skin, firm climber's shoulders, a full bust, a clear waist, round hips and strong thighs",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide, one arm and one leg bare",
+  "clothes": "broad bands of matte river-grey hide wound closely from collarbone to ankle over a fitted red clay leather bodice and short breeches, leaving the right arm bare from the shoulder and the left leg bare from mid-thigh; a wide red clay belt studded with smooth river stones, a rain-blue cord laced down the covered arm, and soft grey climbing boots",
+  "palette": [
+   [
+    "river stone",
+    "#7f8a86"
+   ],
+   [
+    "red clay",
+    "#a4502f"
+   ],
+   [
+    "rain blue",
+    "#4b8fb8"
+   ]
+  ],
+  "kit": "three orbiting rings, one of rough stones, one of pale wind and one of rainwater, called from a carved stone bracer",
+  "variant": "orbiting element rings",
+  "work": "Mining: cuts and hauls building stone at the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Elf elemental bubble mage",
+  "archetypeFamily": "airhead",
+  "twist": "A blissful elf who lets the elements float around her and is surprised when they help.",
+  "personality": "blissful, trusting, dreamy, affectionate",
+  "expression": "a dreamy open smile, her eyes a little unfocused",
+  "face": "a soft oval adult elf face with glowing golden skin, long pointed ears that tilt slightly downward, rounded high cheekbones, a soft nose and full coral lips; unfocused sky-blue eyes under light, arched brows; strawberry-pink hair, very long and wavy, parted in the middle and falling past her hips",
+  "body": "voluptuous",
+  "bodyText": "golden skin, a very full bust, a soft waist, wide hips and soft strong thighs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short wrap skirt over shorts",
+  "clothes": "a lined halter top of large overlapping sunny coral silk petals, tied at the neck and back, with a bare midriff; a short pale sky-blue wrap skirt with a narrow rainbow-striped hem, knotted at one side over fitted petal-yellow shorts; a thin yellow cord around one thigh and flat coral sandals laced at the ankle",
+  "palette": [
+   [
+    "sunny coral",
+    "#ff8e72"
+   ],
+   [
+    "pale sky",
+    "#b9e4ff"
+   ],
+   [
+    "petal yellow",
+    "#ffe27a"
+   ]
+  ],
+  "kit": "a loose cluster of fist-sized floating bubbles, each holding a small flame, a splash of water, a puff of wind or a pebble",
+  "variant": "floating elemental bubbles",
+  "work": "Nature: waters and tends the flower beds in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Elf weather-staff mage",
+  "archetypeFamily": "genki",
+  "twist": "A chattering elf weather mage who changes the sky with her mood and loves the rain.",
+  "personality": "talkative, cheerful, restless, warm-hearted",
+  "expression": "a wide, bright grin with raised brows",
+  "face": "a lively adult elf face with fair skin freckled across the nose and cheeks, long pointed ears that stick out through her hair, sharp high cheekbones, a slightly upturned nose and a wide mouth; bright brown eyes; light green hair in a short cut with the ends flicked outward and a swept side fringe",
+  "body": "slender",
+  "bodyText": "slim and long-legged, with fair freckled shoulders and arms, a narrow waist and light runner's muscle",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knitted tunic with tight leggings",
+  "clothes": "a snug long-sleeved knitted tunic in cobalt and cloud-white horizontal stripes, ending at the top of the thigh; a short waxed-cloth cobalt cape with a bright green lining, clasped at the collar with a silver raindrop; tight bright green leggings, a slim white belt and cuffed cobalt rain boots",
+  "palette": [
+   [
+    "rainy cobalt",
+    "#3168d8"
+   ],
+   [
+    "rainbow green",
+    "#4fcf7a"
+   ],
+   [
+    "cloud",
+    "#e9eef5"
+   ]
+  ],
+  "kit": "a shoulder-high pale ash staff with a spiral head that holds a small swirl of cloud, rain, sparks and sunlight",
+  "variant": "swirling weather staff",
+  "work": "Animal Handling: feeds and washes the sheep at the pasture"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Elf perfumer thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic elf perfumer who blends strange scents and meets every question with calm silence.",
+  "personality": "enigmatic, calm, observant, quietly confident",
+  "expression": "a faint closed-lip smile, one steady unreadable eye",
+  "face": "an ageless adult elf face with smooth ash-grey skin, long pointed ears, high cheekbones and a narrow straight nose; long black-violet hair falling in a sleek sweep over one eye; a half-lidded pale gold eye, thin arched brows and full dusky-rose lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth ash-grey skin on her shoulders and long arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset bodice with a narrow skirt",
+  "clothes": "a faded aubergine cloth bodice laced tight up the front with worn old-gold cord, its straight neckline and shoulder straps rubbed pale at the edges; a long narrow aubergine skirt fitted to the knee and falling to the ankle, with a patched seam and a scuffed smoky-rose hem band; elbow-length fingerless smoky-rose silk gloves with pulled threads; flat worn cloth slippers",
+  "palette": [
+   [
+    "faded aubergine",
+    "#54395a"
+   ],
+   [
+    "smoky rose",
+    "#a77b80"
+   ],
+   [
+    "old gold",
+    "#ad9150"
+   ]
+  ],
+  "kit": "a round stoppered scent bottle of smoky glass with a tarnished gold neck",
+  "variant": "scent bottle",
+  "work": "Alchemy: blends perfumes and scented oils in the alchemy workshop",
+  "disposition": "Unruffled",
+  "before": "A perfumer who supplied noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin dark hide collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stoppered scent bottle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Elf potion-brewer thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming elf potion brewer who declares each kettle of soap a forbidden elixir of doom.",
+  "personality": "theatrical, loud, proud, imaginative, good-hearted",
+  "expression": "a wide triumphant grin, blazing eyes, one brow raised high",
+  "face": "a striking adult elf face with fair skin, long pointed ears, strong cheekbones and a bold arched nose; huge wavy teal hair tumbling past her shoulders in a thick untamed cloud; bright yellow-green eyes, heavy dramatic brows and a wide expressive mouth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, fair skin bare at the throat and forearms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose murky-green linen shirt with a deep plunging neckline that shows her cleavage, held closed below by a wide smoke-brown cloth waistband, the sleeves torn off at the elbow; a ragged smoke-brown cloak collar standing up round her shoulders, its torn edge reaching the upper arms; a long full smoke-brown skirt with a frayed hem and splashed acid-yellow stains; rough cloth foot wraps",
+  "palette": [
+   [
+    "murky green",
+    "#50604a"
+   ],
+   [
+    "smoke brown",
+    "#675b50"
+   ],
+   [
+    "acid yellow",
+    "#b9ad4e"
+   ]
+  ],
+  "kit": "a big round-bellied glass flask of acid-yellow liquid soap, foaming over at the neck",
+  "variant": "soap flask",
+  "work": "Alchemy: boils soap and bath oils in the alchemy workshop",
+  "disposition": "Dramatic",
+  "before": "A travelling brewer who sold potions at fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles on both wrists are joined by a short chain, and a hinged iron collar round her neck has a short broken chain hanging from its front.",
+  "jobPiece": "a bubbling soap flask",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Elf poison-maker thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calculating elf poison maker who brews whatever is ordered and saves her pity for herself.",
+  "personality": "calculating, cold, precise, self-interested",
+  "expression": "a flat, appraising stare, lips pressed thin",
+  "face": "a sharp adult elf face with pale skin, long pointed ears, hollow cheeks, a narrow pointed chin and a long thin nose; ash-blonde hair cropped close at the sides and combed back on top; cool grey-green eyes under straight pale brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale skin on her neck and hands",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jerkin with tight trousers",
+  "clothes": "a pewter-grey wool jerkin buttoned high to the throat with bleached-bone buttons, cut close through the body and spotted with pale acid marks; long close dark-olive sleeves, darned at the elbows; snug dark-olive trousers patched at one thigh; scuffed low dark-olive hide shoes",
+  "palette": [
+   [
+    "pewter grey",
+    "#777b7d"
+   ],
+   [
+    "dark olive",
+    "#4d4f37"
+   ],
+   [
+    "bleached bone",
+    "#d6ccb4"
+   ]
+  ],
+  "kit": "a small wooden hand rack of slim corked poison vials in dull greens and ambers, with no labels",
+  "variant": "vial rack",
+  "work": "Alchemy: brews poisons and antidotes in the alchemy workshop",
+  "disposition": "Cold",
+  "before": "A poison maker who served any paying lord",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs on both ankles are joined by a short dark chain, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a rack of poison vials",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Elf candle-maker thrall",
+  "archetypeFamily": "genki",
+  "twist": "An excitable elf candle maker who adds bright colours and grins through every small explosion.",
+  "personality": "excitable, cheerful, tireless, bold, friendly",
+  "expression": "a broad toothy grin, wide sparkling eyes",
+  "face": "a lively adult elf face with freckled golden skin, long pointed ears, high round cheekbones, a defined jaw and a slightly upturned nose; scarlet hair in two short springy tails at the nape with a loose, choppy fringe; bright sky-blue eyes and strong scarlet brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm bare midriff and round hips, freckled golden skin over her shoulders, arms and thighs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a snug faded-yellow cloth bandeau with singed brown edges, leaving her shoulders and midriff bare; high-waisted tomato-red linen shorts with yellow patches, held up by two worn cloth suspenders; one pale-blue and one tomato-red knitted sock, both pulled above the knee and darned; scuffed brown ankle boots",
+  "palette": [
+   [
+    "faded yellow",
+    "#dcbd55"
+   ],
+   [
+    "tomato",
+    "#bd5944"
+   ],
+   [
+    "pale blue",
+    "#93b3bf"
+   ]
+  ],
+  "kit": "a bundle of freshly dipped candles in bright mixed colours, hanging in pairs by their joined wicks",
+  "variant": "dipped candles",
+  "work": "Alchemy: mixes coloured wax and dips candles in the alchemy workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A candle maker who also sold festival fireworks",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bundle of dipped candles",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Elf salve-mixer thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet elf salve mixer who hides behind her shelves and makes the softest creams.",
+  "personality": "quiet, shy, gentle, careful",
+  "expression": "a small shy smile, lowered eyes, a faint blush",
+  "face": "a delicate-featured adult elf face with fair skin, long pointed ears, high soft cheekbones and a slim straight nose; long pale-pink hair worn loose and parted in the middle, tucked behind one ear; shy grey-violet eyes with long lashes, and soft pale lips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin on her collarbones and forearms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dusty-lilac linen tunic crossed over at the front and tied snug round the waist with a pale-flax cloth strip, its sleeves ending in frayed edges at the elbow; a straight pale-flax ankle-length skirt with two lilac patches and a worn hem; simple woven straw sandals",
+  "palette": [
+   [
+    "dusty lilac",
+    "#968aa3"
+   ],
+   [
+    "pale flax",
+    "#d7c9a3"
+   ],
+   [
+    "dull jade",
+    "#73917c"
+   ]
+  ],
+  "kit": "a small pale stone mortar of white cream with its pestle",
+  "variant": "mortar and pestle",
+  "work": "Alchemy: grinds herbs and mixes salves and creams in the alchemy workshop",
+  "disposition": "Shy",
+  "before": "A salve mixer in a quiet village apothecary",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rough hide cuff tied with cord is fastened round each wrist, with no chain between them.",
+  "jobPiece": "a small mortar and pestle",
+  "keepsake": "a dull jade bead on a thin thread round her neck"
+ }
+]

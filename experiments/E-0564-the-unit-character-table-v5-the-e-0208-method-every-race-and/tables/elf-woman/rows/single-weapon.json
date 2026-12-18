@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Elf estoc duellist",
+  "archetypeFamily": "rival",
+  "twist": "A fierce elf duellist who trains day and night to beat one particular swordswoman.",
+  "personality": "competitive, proud, driven, honest, quick-tempered",
+  "expression": "a burning, challenging stare with a tight, confident smile",
+  "face": "a sharp, striking adult elf face with fair skin, high cheekbones, a narrow straight nose and a pointed chin; long pointed ears swept back; slim, steeply angled dark brows over burning orange eyes; dark violet hair pulled into a sharp high tail that falls to her shoulder blades, two thin straight locks framing her face",
+  "body": "slender",
+  "bodyText": "tall and whip-lean, long legs, a narrow waist, light firm muscle in her shoulders and thighs, smooth fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced fencing bodice with fitted hose",
+  "clothes": "a sleeveless fencing-white quilted bodice laced tightly down the front with scarlet cord, with a short stand collar open at the throat and bare shoulders, one long scarlet leather glove reaching the upper arm of her sword arm and the other arm bare, high-waisted fencing-white hose fitted close to the leg with a steel-blue stripe down each side, a narrow steel-blue sword belt, and knee-high steel-blue leather boots with low heels",
+  "palette": [
+   [
+    "fencing white",
+    "#f3f3ee"
+   ],
+   [
+    "scarlet",
+    "#e12a1e"
+   ],
+   [
+    "steel blue",
+    "#5a7fa6"
+   ]
+  ],
+  "kit": "a stiff, narrow estoc with a long needle-pointed blade, a swept steel guard and a scarlet-wrapped grip",
+  "variant": "narrow estoc",
+  "work": "Athletics: chops and splits firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Elf ballroom spy",
+  "archetypeFamily": "femme fatale",
+  "twist": "A charming elf spy who hides one stiletto dagger and leaves before anyone notices.",
+  "personality": "charming, observant, composed, seductive, secretive",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a glamorous adult elf face with fair, creamy skin, a soft oval jaw, full ruby-painted lips and a small beauty spot beneath one eye; long, slender pointed ears with ruby drop earrings; arched brows over long-lashed jade eyes; chestnut-red hair in rolling long waves, parted deep to one side and falling past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs, smooth fair shoulders and back",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered ballgown with a thigh slit",
+  "clothes": "a dark absinthe-green velvet ballroom gown with a structured, boned bodice and a straight off-the-shoulder neckline that leaves her shoulders and collarbones bare, black lace edging along the top, a full sweeping skirt with one slit to mid-thigh showing a black stocking and a slim black thigh sheath, black silk gloves above the elbow, a black velvet choker with a single ruby, and black heeled shoes",
+  "palette": [
+   [
+    "absinthe",
+    "#3f7d3a"
+   ],
+   [
+    "black",
+    "#19191a"
+   ],
+   [
+    "ruby",
+    "#ad1437"
+   ]
+  ],
+  "kit": "one slim stiletto dagger with a needle-thin steel blade, a black grip and a ruby set in the pommel",
+  "variant": "stiletto dagger",
+  "work": "Roguery: entertains noble guests as a courtier in the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Elf curved-sword wanderer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An easy-going elf wanderer who draws her curved sword only when a nap is interrupted.",
+  "personality": "relaxed, good-natured, unhurried, quietly confident",
+  "expression": "a drowsy, half-lidded look with a lazy, crooked smile",
+  "face": "a soft, pretty adult elf face with warm golden skin, rounded cheekbones, a broad, gentle nose and a wide, easy mouth; long pointed ears that tilt slightly downward; straight, relaxed brows over drowsy brown eyes with heavy lids; dark brown hair in a loose high tail, half undone, with long messy strands slipping over her cheeks and neck",
+  "body": "curvy",
+  "bodyText": "a relaxed hourglass figure, a full bust, a clear waist, round hips and firm walker's legs, warm golden skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close-wrapped travelling jacket with tapered trousers",
+  "clothes": "a hip-length dusty plum wool travelling jacket wrapped snugly across the body, with a pale blue grey collar band and close sleeves pushed up to the forearm, a wide straw-yellow cloth sash wound twice around her waist and knotted at the side, tapered pale blue grey trousers fitted through the thigh, straw-coloured cloth wraps from ankle to calf, and soft plum leather walking shoes",
+  "palette": [
+   [
+    "dusty plum",
+    "#7d4a68"
+   ],
+   [
+    "straw",
+    "#d8bf6a"
+   ],
+   [
+    "pale blue grey",
+    "#a9bccb"
+   ]
+  ],
+  "kit": "a single-edged curved sword with a small round guard and a straw-corded grip, in a plain plum lacquered scabbard",
+  "variant": "curved single-edged sword",
+  "work": "Survival: catches river fish for the camp with lines and basket traps"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Elf backsword protector",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn elf swordswoman who protects travellers with a plain backsword and asks for nothing.",
+  "personality": "solemn, selfless, steady, protective, modest",
+  "expression": "a grave, level gaze with her lips calmly closed",
+  "face": "a noble, handsome adult elf face with light tan skin, a strong square jaw, a long straight nose and firm, unpainted lips; long pointed ears standing clear of her hair; thick, level blonde brows over sombre blue eyes; blonde hair cut short and even at the jaw, parted in the middle and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a firm waist, round hips and strong swordswoman's shoulders, light tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "armored",
+  "clothingSubtype": "blackened breastplate over surcoat and mail",
+  "clothes": "a smooth blackened steel breastplate shaped to the body, worn over a knee-length lake-blue wool surcoat split at the front and sides for riding, dark mail sleeves to the wrist, one plain blackened shoulder plate on the sword side, a broad russet-tan leather belt and a short russet-tan neck scarf, fitted dark grey breeches, black leather gloves, and tall black boots with blackened knee plates",
+  "palette": [
+   [
+    "blackened steel",
+    "#2e3138"
+   ],
+   [
+    "lake blue",
+    "#3f86a0"
+   ],
+   [
+    "russet tan",
+    "#c47a4a"
+   ]
+  ],
+  "kit": "a plain broad backsword with a straight single-edged blade, a simple blackened basket guard and a worn leather grip",
+  "variant": "broad backsword",
+  "work": "Doctor: washes and dresses patients' wounds in the infirmary"
+ }
+]

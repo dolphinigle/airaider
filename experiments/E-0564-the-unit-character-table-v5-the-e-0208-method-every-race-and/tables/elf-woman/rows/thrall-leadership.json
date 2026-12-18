@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Elf dethroned-queen thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic elf queen without a throne who directs the household as if she still reigned.",
+  "personality": "regal, proud, commanding, gracious to those who obey",
+  "expression": "chin high, cool half-lidded gaze, a faint imperious smile",
+  "face": "an ageless adult elf face with fair skin, long pointed ears, high cheekbones, a straight noble nose and full lips; heavy-lidded violet eyes under fine arched brows; golden hair drawn back from a centre parting into one thick braid that sweeps the floor",
+  "body": "voluptuous",
+  "bodyText": "tall and stately, a very full bust, a defined waist, wide hips and soft strong thighs, smooth fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with bare shoulders, cleavage and a long slit",
+  "clothes": "a once-splendid floor-length gown of faded royal purple velvet, off both shoulders with a deep neckline edged in ivory silk, fitted to the waist by a boned bodice with dull gold embroidery coming loose, the heavy skirt ripped along the hem and slit to mid-thigh over a frayed ivory underskirt, flat worn purple slippers",
+  "palette": [
+   [
+    "faded royal purple",
+    "#65487c"
+   ],
+   [
+    "dull gold",
+    "#b5964f"
+   ],
+   [
+    "ivory",
+    "#e5dac4"
+   ]
+  ],
+  "kit": "a heavy brass household seal with a turned wooden handle and a plain leaf emblem",
+  "variant": "household seal",
+  "work": "Leadership: steward who directs the household staff and seals its orders",
+  "disposition": "Captured noble",
+  "before": "A queen who lost her forest throne",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat iron collar sits round her neck, one rough dark chain running from its front down to the iron manacles on both wrists, and iron fetters joined by a short chain close round her ankles.",
+  "jobPiece": "brass household seal",
+  "keepsake": "a small dull gold crown brooch pinned at the centre of her neckline"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Elf under-clerk thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven elf under-clerk who takes on every duty and means to run the house someday.",
+  "personality": "driven, clever, organised, patient, self-assured",
+  "expression": "a small knowing smile, one brow raised, sharp attentive eyes",
+  "face": "a keen adult elf face with warm golden skin, long pointed ears, high cheekbones, a slim pointed nose and a neat firm chin; bright amber eyes with dark lashes; jet-black hair in a sleek, straight shoulder-length cut, parted at the side and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth golden skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted rags: mended vest over a shift",
+  "clothes": "a sleeveless tan homespun vest, buttoned snugly to the waist with mismatched wooden buttons and patched in tidy squares of dull navy, over a close off-white linen shift with frayed elbow-length sleeves, a straight dull navy sackcloth skirt to the calf with a carefully darned hem, simple rope-soled shoes",
+  "palette": [
+   [
+    "tan",
+    "#b09468"
+   ],
+   [
+    "dull navy",
+    "#46526a"
+   ],
+   [
+    "off-white",
+    "#d9d0bf"
+   ]
+  ],
+  "kit": "a flat wooden duty roster board set with rows of coloured pegs",
+  "variant": "pegged duty board",
+  "work": "Leadership: under-steward who shares out the daily duties among the workers",
+  "disposition": "Schemer",
+  "before": "An under-clerk in a great merchant house",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "wooden duty roster board with coloured pegs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Elf palace-lieutenant thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning elf palace lieutenant who passes on every order exactly and lives to obey.",
+  "personality": "loyal, obedient, exact, earnest, unshakeable",
+  "expression": "wide steady gaze, lips closed, a look of proud devotion",
+  "face": "a clean-cut adult elf face with fair skin, long pointed ears, high cheekbones, straight brows and a slender jaw; clear, bright cobalt-blue eyes; light-brown hair braided tightly and wound in a flat coil at the back of her head, not a strand loose",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light soldier's muscle, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted palace guard jacket",
+  "clothes": "a waist-length palace guard jacket of aged white wool, cut close and buttoned to a stiff faded cobalt collar, with cobalt cuffs, frayed tarnished-brass braid across the front and one epaulette missing its fringe, straight faded cobalt trousers with a worn white side stripe, scuffed knee-high black hide boots",
+  "palette": [
+   [
+    "aged white",
+    "#ddd7c8"
+   ],
+   [
+    "faded cobalt",
+    "#3f5f97"
+   ],
+   [
+    "tarnished brass",
+    "#a3874b"
+   ]
+  ],
+  "kit": "a slim brass officer's signal whistle on a short cobalt cord",
+  "variant": "signal whistle",
+  "work": "Leadership: drill trainer who passes on orders and keeps the ranks in time",
+  "disposition": "Blind loyalty",
+  "before": "A lieutenant of an elven palace guard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "brass signal whistle",
+  "keepsake": "a tarnished brass regiment button with a plain leaf design, sewn over her heart"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Elf head-housekeeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold, efficient elf housekeeper who plans each day to the minute and never repeats herself.",
+  "personality": "cold, efficient, precise, composed, strict",
+  "expression": "flat, level stare, lips in a straight line",
+  "face": "a cool, elegant adult elf face with pale skin, long pointed ears, sharp high cheekbones, thin straight brows and a narrow chin; long-lashed dark green eyes; smooth pearl-white hair in a severe jaw-length bob with a deep side parting",
+  "body": "slender",
+  "bodyText": "tall and willowy, a long neck, a narrow waist and slim long limbs, smooth pale skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "housekeeper's dress",
+  "clothes": "a long-sleeved housekeeper's dress of faded bottle-green wool, buttoned straight down the front to an ankle-length skirt with thinning pleats and one neat patch, a small flat chalk-white collar and starched white cuffs worn at the edges, a narrow belt with an iron chatelaine holding small scissors and a thimble case, plain black laced shoes",
+  "palette": [
+   [
+    "bottle green",
+    "#3f5f52"
+   ],
+   [
+    "chalk white",
+    "#e2ded2"
+   ],
+   [
+    "iron",
+    "#6b6c70"
+   ]
+  ],
+  "kit": "a large iron ring of many house keys",
+  "variant": "house key ring",
+  "work": "Leadership: housekeeper who plans the day's work and inspects every room",
+  "disposition": "Cold",
+  "before": "The head housekeeper of a lakeside manor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar closes round her neck just above the dress collar, its front smooth and plain all the way round.",
+  "jobPiece": "iron house key ring",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Elf caravan-leader thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A weathered elf caravan leader who shares out the rations fairly and keeps her people alive.",
+  "personality": "tough, fair, protective, practical, steady",
+  "expression": "a calm, tired look with a slight reassuring smile",
+  "face": "a strong, handsome adult elf face with sun-bronzed skin, long pointed ears, broad high cheekbones, a slightly hooked nose and faint smile lines; warm hazel eyes, a little narrowed as if against the sun; sandy hair in many thin braids tied together behind her head",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a firm waist, round hips and strong calves, sun-bronzed skin from brow to feet",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "open rags: unlaced shirt and travel skirt",
+  "clothes": "a loose sun-faded khaki linen shirt, unlaced to a deep open neck, its sleeves torn off at the elbow, gathered at the waist by a wide dusty-red scarf belt, over a frayed dark-tan travel skirt to mid-calf with a ragged split at one side and patches of red cloth, worn rope sandals",
+  "palette": [
+   [
+    "sun-faded khaki",
+    "#a7946a"
+   ],
+   [
+    "dusty red",
+    "#98584a"
+   ],
+   [
+    "dark tan",
+    "#6f5640"
+   ]
+  ],
+  "kit": "a bulging canvas ration sack tied with cord, a wooden measuring cup hanging from it",
+  "variant": "ration sack",
+  "work": "Leadership: crew steward who shares out rations and settles newcomers into their work",
+  "disposition": "Enduring",
+  "before": "A caravan leader on the long desert roads",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A hinged iron collar closes round her neck, its front smooth and plain all the way round, and two rough iron ankle cuffs are joined by a short dark chain.",
+  "jobPiece": "canvas ration sack",
+  "keepsake": ""
+ }
+]

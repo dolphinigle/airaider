@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Elf timber sawyer",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going elf who saws timber all day and treats the whole work crew like brothers.",
+  "personality": "easy-going, sporty, frank, loyal",
+  "expression": "a relaxed, lopsided grin",
+  "face": "long pointed ears, sun-bronzed skin, sandy blonde hair in a messy short crop with tufts falling over the brow, hazel eyes, straight thick brows, a strong jaw and high cheekbones",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, defined arms, a flat muscled stomach and strong thighs; sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chest wrap with low work trousers",
+  "clothes": "a sawdust-yellow linen chest wrap wound firmly and knotted at the side, shoulders and midriff bare, loose work-blue canvas trousers sitting low on a rust leather belt and cut off raw at the knee, rust leather work gloves, sturdy rust ankle boots",
+  "palette": [
+   [
+    "sawdust yellow",
+    "#ecc96a"
+   ],
+   [
+    "work blue",
+    "#4d7fa8"
+   ],
+   [
+    "rust",
+    "#a5482a"
+   ]
+  ],
+  "kit": "a long wooden-framed bow saw with a coarse steel blade",
+  "variant": "bow saw",
+  "work": "Athletics: saws timber into beams and firewood at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Elf water hauler",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent elf who hauls the camp's water from dawn and never leaves a barrel empty.",
+  "personality": "diligent, dependable, modest, determined",
+  "expression": "a focused look with a small, honest smile",
+  "face": "long pointed ears, fair skin with freckles over the nose and cheeks, chestnut hair in a high ponytail with a few strands loose at the temples, warm brown eyes, soft arched brows, high rounded cheekbones and a full lower lip",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm working arms; fair skin with freckles on the shoulders and upper back",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed wrap dress hitched over shorts",
+  "clothes": "a sleeveless river-blue cotton wrap dress crossed at the front and tied behind the neck, the back bare to the waist, its skirt hitched up on one side over fitted butter-yellow shorts, a wide rope-tan woven belt, flat rope-tan leather sandals laced to mid-calf",
+  "palette": [
+   [
+    "river blue",
+    "#3f86b5"
+   ],
+   [
+    "butter yellow",
+    "#f3da83"
+   ],
+   [
+    "rope tan",
+    "#b58f5d"
+   ]
+  ],
+  "kit": "a small oak water barrel with iron hoops on a broad woven shoulder strap, a tin dipper hooked to its side",
+  "variant": "strapped water barrel",
+  "work": "Athletics: hauls water from the well and fills the camp's barrels at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Elf log-splitting brawler",
+  "archetypeFamily": "delinquent",
+  "twist": "A defiant elf brawler serving her sentence in the timber yard, splitting logs with a crooked grin.",
+  "personality": "defiant, tough, sardonic, proud",
+  "expression": "a crooked, daring grin under half-lowered lids",
+  "face": "long pointed ears with small brass rings along one edge, fair skin, black hair shaved close on one side and swept long over the other, sharp red-brown eyes, thin angled brows, hollow cheeks and a narrow pointed chin",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light wiry muscle in the arms and shoulders; smooth fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced one-piece hide leathers",
+  "clothes": "one-piece black hide work leathers fitted close from collar to ankle, laced down the front with crimson cord and open at the throat, the sleeves torn off at ragged shoulder seams so the arms are bare, a heavy black belt with rows of brass studs, crimson cloth wound around both hands, black boots with brass toe caps",
+  "palette": [
+   [
+    "black hide",
+    "#1f1d22"
+   ],
+   [
+    "crimson",
+    "#c3203a"
+   ],
+   [
+    "brass",
+    "#c69a3c"
+   ]
+  ],
+  "kit": "a long-handled splitting axe with a thick wedge-shaped head",
+  "variant": "splitting axe",
+  "work": "Athletics: splits logs into firewood at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Elf stone carrier",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle elf who carries the heaviest stones so that nobody else has to strain.",
+  "personality": "gentle, patient, protective, humble",
+  "expression": "a soft, reassuring smile",
+  "face": "long pointed ears, fair rosy skin, light brown hair in one long thick braid with a centre parting, soft grey eyes, full round cheeks, a broad gentle nose and a wide kind mouth",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft with a round belly, broad hips and thighs, and big strong arms and shoulders; fair skin, rosy at the elbows and knees",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knitted tunic and leggings",
+  "clothes": "a long-sleeved heather-mauve knitted tunic stretched snugly over the arms and round belly, ending at the upper thigh, with a warm-cream rolled collar and cuffs, a broad stone-grey leather lifting belt, thick stone-grey wool leggings, warm-cream knitted socks folded over solid grey work boots",
+  "palette": [
+   [
+    "heather mauve",
+    "#a27a9c"
+   ],
+   [
+    "stone grey",
+    "#8c8f8d"
+   ],
+   [
+    "warm cream",
+    "#f2e3c4"
+   ]
+  ],
+  "kit": "a wooden stone-carrying cradle with wide leather shoulder straps, loaded with rough-cut building stones",
+  "variant": "stone-carrying cradle",
+  "work": "Athletics: carries and stacks building stone at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Elf log stacker",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, simple elf who stacks logs happily and smiles at everyone who passes the yard.",
+  "personality": "sunny, simple, friendly, carefree",
+  "expression": "a bright, open smile with a slightly dreamy gaze",
+  "face": "long pointed ears, golden skin, platinum hair in big loose waves past the shoulders, wide turquoise eyes with long pale lashes, elegant high cheekbones, a short straight nose and full smiling lips",
+  "body": "voluptuous",
+  "bodyText": "a grown woman's lush figure with a very full bust, wide hips, soft strong thighs and lightly toned arms; warm golden skin all over",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-strap crop top with shorts and work chaps",
+  "clothes": "a thick peach cotton crop top with a single broad strap, a quilted log-brown leather carrying pad buckled over that shoulder, the other shoulder and the midriff bare; tiny fitted peach shorts under open-fronted log-brown leather work chaps that hang from a wide belt and leave the tops of the thighs bare; a mint kerchief knotted at the throat, mint cloth palm wraps and stout brown ankle boots with mint socks",
+  "palette": [
+   [
+    "peach",
+    "#f7b48d"
+   ],
+   [
+    "mint",
+    "#a6dfc3"
+   ],
+   [
+    "log brown",
+    "#7a5434"
+   ]
+  ],
+  "kit": "a canvas log sling filled with cut logs and a short iron stacking hook with a wooden grip",
+  "variant": "log sling and hook",
+  "work": "Athletics: carries and stacks cut logs at the Work Yard"
+ }
+]

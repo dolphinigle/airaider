@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Elf tavern singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant elf singer who fills every tavern and gives each listener her warmest smile.",
+  "personality": "radiant, warm, confident, generous",
+  "expression": "a bright, open smile with shining eyes",
+  "face": "an adult elf face with fair skin, high cheekbones and a softly pointed chin; long pointed ears with small gold star earrings; bright pink hair in two long curled twin tails with a light side-swept fringe; large sky-blue eyes, long lashes, full rosy lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, long legs, smooth fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short dress with bare shoulders and back",
+  "clothes": "a strapless bubblegum-pink stage dress with a boned, gold-laced bodice and an open back, its layered skirt of pink and aqua ruffles ending at mid-thigh over short white bloomers, detached aqua ribbon sleeves tied at the upper arms, sheer white stockings with gold garter ribbons, pink heeled ankle boots with gold laces",
+  "palette": [
+   [
+    "bubblegum",
+    "#ff9ccc"
+   ],
+   [
+    "star gold",
+    "#ffd75a"
+   ],
+   [
+    "aqua",
+    "#7fe0e0"
+   ]
+  ],
+  "kit": "a small silver hand harp with a star-shaped finial and an aqua ribbon",
+  "variant": "silver hand harp",
+  "work": "Artistry: sings and plays the hand harp for the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Elf scarf dancer",
+  "archetypeFamily": "femme fatale",
+  "twist": "A smouldering elf dancer who holds the whole room still with one slow turn.",
+  "personality": "sultry, self-assured, patient, proud",
+  "expression": "a slow half-smile under lowered lids",
+  "face": "a mature elf face with golden-brown skin, a high-bridged nose and strong arched brows; long pointed ears hung with gold drop earrings; glossy black hair in deep waves to the waist, parted in the middle; dark amber eyes lined with kohl, full garnet-red lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, a supple dancer's waist, warm golden-brown skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "jewelled two-piece",
+  "clothes": "a structured garnet silk bra top edged with antique-gold coins and turquoise stones, a bare midriff crossed by a fine gold waist chain, matching opaque garnet dance briefs under a broad gold hip belt, sheer turquoise hip scarves falling open at both sides, gold upper-arm bands, gold anklets, bare feet",
+  "palette": [
+   [
+    "garnet",
+    "#8e1537"
+   ],
+   [
+    "turquoise",
+    "#2fc0b0"
+   ],
+   [
+    "antique gold",
+    "#c99a2e"
+   ]
+  ],
+  "kit": "brass finger cymbals on both hands and a long turquoise silk scarf",
+  "variant": "finger cymbals, scarf",
+  "work": "Artistry: performs slow scarf dances for the evening audience"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Elf stage magician",
+  "archetypeFamily": "trickster",
+  "twist": "A playful elf stage magician who makes coins vanish and loves a gasping crowd.",
+  "personality": "playful, quick-witted, bold, charming",
+  "expression": "a sly, lopsided grin with one brow raised",
+  "face": "a sharp-featured adult elf face with fair skin, freckles over the nose and cheeks, a narrow chin and a wide mouth; long pointed ears, a small violet gem in one; an uneven chin-length bob, orange on one side and cream on the other; mischievous bright green eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage magician",
+  "clothes": "a violet velvet tailcoat cut short in front with two pointed tails behind and acid-yellow lining, a fitted violet-and-white striped waistcoat over a white high-collared shirt, an acid-yellow silk bow at the throat, puffed violet shorts ending at mid-thigh, opaque white stockings, violet buckled heeled shoes, a small violet top hat tilted to one side",
+  "palette": [
+   [
+    "violet",
+    "#6a2fb5"
+   ],
+   [
+    "acid yellow",
+    "#e9ee3b"
+   ],
+   [
+    "white",
+    "#f8f8fb"
+   ]
+  ],
+  "kit": "three polished juggling rings and a string of knotted yellow and white trick handkerchiefs",
+  "variant": "rings and handkerchiefs",
+  "work": "Artistry: performs juggling and sleight-of-hand tricks for the crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Elf black-harp player",
+  "archetypeFamily": "mysterious",
+  "twist": "A mysterious elf harpist who plays strange old songs and never says where she learned them.",
+  "personality": "enigmatic, quiet, composed, gentle",
+  "expression": "a distant gaze with the faintest smile",
+  "face": "a long, fine-boned, ageless adult elf face with violet-grey skin, hollow cheeks and a straight narrow nose; very long pointed ears with slim green-copper cuffs; straight indigo hair that falls almost to the floor, gathered low in a loose tie, with no fringe; pale silver eyes, dark plum lips",
+  "body": "slender",
+  "bodyText": "very tall and willowy, long limbs, a narrow waist and slim hips, smooth violet-grey skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-fitting laced gown",
+  "clothes": "a floor-length deep-indigo gown of matte wool crepe, cut close from throat to knee and flaring slightly at the hem, a high standing collar, long narrow sleeves ending in points over the hands, small mist-silver stars embroidered from one shoulder down to the hem, oxidised-green cord lacing down both sides, a slim green-copper chain belt, soft indigo slippers",
+  "palette": [
+   [
+    "deep indigo",
+    "#2b2a66"
+   ],
+   [
+    "mist",
+    "#c9d1dc"
+   ],
+   [
+    "oxidised green",
+    "#4c8f7c"
+   ]
+  ],
+  "kit": "a shoulder-high harp of black wood with silver strings and green-copper fittings",
+  "variant": "tall black harp",
+  "work": "Artistry: plays old harp music for quiet evening audiences"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Elf camp jester",
+  "archetypeFamily": "joker",
+  "twist": "A clowning elf who tells terrible jokes and keeps the camp laughing on bad nights.",
+  "personality": "funny, cheerful, kind, shameless",
+  "expression": "a broad, toothy laugh with crinkled eyes",
+  "face": "a round-cheeked adult elf face with rosy fair skin, a slightly upturned nose, thick lively brows and laugh lines; long pointed ears that stick out to the sides, with small tangerine bead earrings; curly brown hair cropped to the ears; warm laughing hazel eyes",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a clear waist, round hips and sturdy calves, rosy fair skin",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doublet and tight hose",
+  "clothes": "a snug hip-length wool doublet in a teal and tangerine diamond pattern, buttoned to the neck with plum-black buttons, a small plum-black pleated ruff, long fitted teal sleeves with tangerine cuffs, tight mismatched hose with one plain plum-black leg and one teal-and-tangerine striped leg, a plum-black belt, soft tangerine ankle boots with turned-down tops",
+  "palette": [
+   [
+    "bright teal",
+    "#12a5a0"
+   ],
+   [
+    "tangerine",
+    "#ff8a2a"
+   ],
+   [
+    "plum black",
+    "#33203a"
+   ]
+  ],
+  "kit": "four stitched leather juggling balls in teal and tangerine, and a tambourine with brass jingles",
+  "variant": "juggling balls, tambourine",
+  "work": "Artistry: juggles and performs comic songs to entertain the company"
+ }
+]

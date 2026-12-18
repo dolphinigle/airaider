@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Elf knife-throwing maid",
+  "archetypeFamily": "kuudere",
+  "twist": "A deadpan elf maid who throws knives with total accuracy and keeps the silver spotless.",
+  "personality": "deadpan, precise, composed, dutiful",
+  "expression": "level, unimpressed stare, lips closed",
+  "face": "an elegant adult elf face with long pointed ears, cool fair skin, high cheekbones and a narrow straight nose; silver-blue hair in a short sleek bob with a thin braid at each side; flat blue eyes under straight brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth cool fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted maid's dress",
+  "clothes": "a slim maid-black wool maid's dress buttoned to a cool-white stand collar, long tight sleeves with white cuffs, a narrow knee-length skirt slit to mid-thigh on both sides, a short crisp white apron tied in a flat bow, a steel-teal ribbon at the throat, a small white frilled headband, opaque black stockings with steel-teal leather knife garters showing through the slits, low-heeled black buttoned boots",
+  "palette": [
+   [
+    "maid black",
+    "#1e1f26"
+   ],
+   [
+    "cool white",
+    "#f1f5fa"
+   ],
+   [
+    "steel teal",
+    "#4a8793"
+   ]
+  ],
+  "kit": "a matched set of balanced, polished silver table knives, with spares sheathed in her garters",
+  "variant": "silver table knives",
+  "work": "Tailoring: washes, presses and mends the company's linen in the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Elf hatchet thrower",
+  "archetypeFamily": "genki",
+  "twist": "A high-spirited elf who hurls hatchets at targets and cheers louder for others than herself.",
+  "personality": "high-spirited, generous, energetic, friendly",
+  "expression": "wide open grin, bright eyes",
+  "face": "a lively adult elf face with long pointed ears, golden skin freckled across the nose and cheeks, a soft rounded jaw and a slightly upturned nose; red-brown hair in two short thick braids with a loose parted fringe; joyful green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm throwing arms, golden skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight bibbed dungarees over a striped jersey",
+  "clothes": "bright apple-green canvas dungarees cut skin-tight from the waist to the ankles, with a broad square bib held by two wide cherry straps and big wooden buttons, over a snug short-sleeved jersey in cherry and pale pine stripes; two hatchet loops sewn at the hip, a cherry patch on one knee, short pine-coloured wrist wraps and sturdy tan ankle boots with cherry laces",
+  "palette": [
+   [
+    "apple green",
+    "#7ccb3b"
+   ],
+   [
+    "cherry",
+    "#d92b3f"
+   ],
+   [
+    "pine board",
+    "#d9b77c"
+   ]
+  ],
+  "kit": "light throwing hatchets with small steel heads and cherry-painted ash handles, two more at her belt",
+  "variant": "light throwing hatchets",
+  "work": "Athletics: chops and stacks firewood at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Elf phantom thief",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning elf phantom thief who throws steel stars and always leaves by the window.",
+  "personality": "playful, daring, quick-witted, vain",
+  "expression": "sly one-sided grin, one brow raised",
+  "face": "a foxlike adult elf face with long pointed ears, fair skin, sharp cheekbones, a pointed chin and arched brows; platinum hair in a short tousled cut swept across the forehead; teasing purple eyes with long lashes; a small silver hoop in one ear",
+  "body": "slender",
+  "bodyText": "lithe and long-legged, a narrow waist, a supple bare back, light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed bodice with a phantom thief's cape",
+  "clothes": "a moonlit-white satin bodice with a high halter collar and firm boned front, fully open down the back to the waist, a short night-blue cape with a rose-violet silk lining fastened at one shoulder and falling to the ribs, slim high-waisted night-blue trousers, a rose-violet silk sash knotted at one side, white wrist-length gloves, a narrow rose-violet eye mask with both eyes clearly showing, soft night-blue knee boots",
+  "palette": [
+   [
+    "moonlit white",
+    "#eef0fa"
+   ],
+   [
+    "rose violet",
+    "#b0479a"
+   ],
+   [
+    "night",
+    "#20203a"
+   ]
+  ],
+  "kit": "a fan of slim, four-pointed steel throwing stars, with more in a flat pouch on her sash",
+  "variant": "steel throwing stars",
+  "work": "Roguery: charms noble guests as a courtier in the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Elf javelin charger",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A roaring elf javelin thrower who leads the charge and puts her whole heart into it.",
+  "personality": "passionate, brave, loud, loyal",
+  "expression": "fierce, exhilarated smile, teeth showing",
+  "face": "a strong, striking adult elf face with long pointed ears, sun-bronzed skin, a high-bridged nose, a firm jaw and thick dark brows; curly black hair bound high in a wide tyrian-red band, with loose curls at the temples; fiery amber eyes",
+  "body": "athletic",
+  "bodyText": "tall and toned, sporty muscle, broad firm shoulders, defined arms, strong thighs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bronze half-cuirass with a strap skirt",
+  "clothes": "a gilded sun-bronze half-cuirass embossed with sun rays and ending at the ribs over a fitted white linen tunic, arms fully bare below small bronze shoulder caps, a tyrian-red leather pteruges skirt with bronze studs to mid-thigh over fitted white shorts, a broad red belt with a round bronze buckle, a bronze guard on one forearm, bronze greaves over laced red leather sandals",
+  "palette": [
+   [
+    "sun bronze",
+    "#cf8e3c"
+   ],
+   [
+    "tyrian red",
+    "#8f1d3f"
+   ],
+   [
+    "white",
+    "#f5efe2"
+   ]
+  ],
+  "kit": "a bundle of slim ash war javelins with leaf-shaped bronze heads and red throwing cords, held in a leather strap",
+  "variant": "bronze war javelins",
+  "work": "Smithing: forges spearheads and armour plates at the forge"
+ }
+]

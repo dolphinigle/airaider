@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Elf courier thrall",
+  "archetypeFamily": "genki",
+  "twist": "A tireless elf courier who hauls firewood at a run and cheers the whole crew along.",
+  "personality": "energetic, cheerful, loud, encouraging",
+  "expression": "a wide, bright open-mouthed grin, eyes shining",
+  "face": "an adult elf face with long pointed ears, sun-bronzed skin, high cheekbones, a straight short nose and a wide smiling mouth; short tousled tangerine hair sticking out in all directions; large bright blue eyes under lively tangerine brows",
+  "body": "athletic",
+  "bodyText": "a toned runner's build with sun-bronzed skin, firm shoulders, a flat muscled midriff, strong thighs and defined calves",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a faded orange sleeveless runner's vest of thick linen, cropped above the midriff, laced up the front and edged in worn sky-blue braid, short sky-blue wool shorts split at the sides and patched on one leg, sand-coloured cloth wraps from ankle to knee and scuffed flat hide shoes; arms, midriff and thighs bare",
+  "palette": [
+   [
+    "faded orange",
+    "#cf8148"
+   ],
+   [
+    "sky blue",
+    "#86a9bd"
+   ],
+   [
+    "sand",
+    "#d8c39a"
+   ]
+  ],
+  "kit": "a bundle of split firewood tied with twine",
+  "variant": "firewood bundle",
+  "work": "Athletics: carries chopped firewood from the Work Yard to every hearth",
+  "disposition": "Cheerful survivor",
+  "before": "A long-distance courier who ran between forest towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is knotted round her waist, with one small blank wooden tag hanging at her hip.",
+  "jobPiece": "bundle of firewood",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Elf bridge-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet elf bridge guard who lifts roof beams all day and never asks for rest.",
+  "personality": "quiet, steady, dutiful, proud",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "an adult elf face with long pointed ears, fair skin, a long oval shape, high cheekbones, a fine straight nose and a firm mouth; straight black hair parted in the middle and tied in a long low tail; narrow steel-grey eyes under straight black brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with fair skin, long legs, a narrow waist, square shoulders and lean muscle along her arms",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless stone-grey rough wool tunic to the upper thigh with a high frayed neckline, belted tight at the waist with a wide faded indigo cloth, long faded indigo trousers patched at the knees and bound close at the calves with bone-coloured linen strips, matching strips round her feet; arms bare to the shoulder",
+  "palette": [
+   [
+    "stone grey",
+    "#85837d"
+   ],
+   [
+    "faded indigo",
+    "#4d5878"
+   ],
+   [
+    "bone",
+    "#d3c8b0"
+   ]
+  ],
+  "kit": "a squared wooden roof beam, chest-high in length",
+  "variant": "roof beam",
+  "work": "Athletics: lifts and stacks building timber in the Work Yard",
+  "disposition": "Enduring",
+  "before": "A guard who kept a river bridge for years",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle closes round each wrist, the two joined by a short chain, and a broad flat iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "wooden roof beam",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Elf village-watch thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful elf who once betrayed her village and now welcomes the hardest work in the yard.",
+  "personality": "remorseful, humble, hardy, gentle",
+  "expression": "a small, tired, grateful smile with lowered brows",
+  "face": "an adult elf face with long pointed ears, pale skin, a soft heart-shaped face with high cheekbones, a slightly rounded nose and full lips; thick ash-brown hair cropped unevenly at the jaw, with a few loose strands across her brow; large soft brown eyes with heavy lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with pale skin, a full bust, a clear waist, round hips and sturdy working arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long coarse sackcloth shift falling loose to the shins, with a wide flat neckline that shows her collarbones, wide sleeves pushed up to the elbows, ash-grey patches at the hem and side, and a knotted rope sash dyed washed red that gathers it at the waist; forearms and feet bare",
+  "palette": [
+   [
+    "sackcloth",
+    "#a58d66"
+   ],
+   [
+    "ash",
+    "#77736b"
+   ],
+   [
+    "washed red",
+    "#8f4f48"
+   ]
+  ],
+  "kit": "a heavy, full sack of sand tied at the neck",
+  "variant": "sand sack",
+  "work": "Athletics: hauls sand and gravel for the Work Yard",
+  "disposition": "Masochistic",
+  "before": "A village watchwoman who betrayed her own people",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff closes round each ankle, the two joined by a chain long enough for a short step, and a rough hide collar tied with cord sits round her neck.",
+  "jobPiece": "sack of sand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Elf wine-heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled elf wine heiress who charms the other workers into carrying her barrels for her.",
+  "personality": "spoiled, charming, smug, persuasive",
+  "expression": "a smug, sweet smile with one raised brow",
+  "face": "an adult elf face with long pointed ears, fair skin with a light flush, high cheekbones, a slim upturned nose and full rosy lips; glossy honey-gold ringlets to the shoulder, swept off one side of her face; long-lashed magenta eyes under finely arched brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with smooth fair skin, a full bust, a narrow waist, round hips and soft thighs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset with fitted breeches",
+  "clothes": "a faded burgundy velvet corset with the nap rubbed bare at the seams, laced tight up the front over a clinging champagne linen chemise with a low neckline and long close sleeves frayed at the cuffs, skintight dusty-rose breeches split along the outer thighs and loosely laced back together, and scuffed burgundy ankle boots; shoulders and strips of thigh bare",
+  "palette": [
+   [
+    "faded burgundy",
+    "#7e3648"
+   ],
+   [
+    "champagne",
+    "#e3cf9f"
+   ],
+   [
+    "dusty rose",
+    "#c08a8c"
+   ]
+  ],
+  "kit": "a small oak wine barrel with iron hoops",
+  "variant": "small wine barrel",
+  "work": "Athletics: moves barrels and casks from the Work Yard to the cellar",
+  "disposition": "Charmer",
+  "before": "The heiress of a rich wine estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A wide cuff of rough hide tied with cord sits round each wrist, with no chain between them.",
+  "jobPiece": "small wine barrel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Elf racing-champion thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive elf racing champion who saws logs fiercely and refuses to lose to anyone.",
+  "personality": "competitive, fierce, proud, stubborn",
+  "expression": "a hard glare with a daring, crooked smirk",
+  "face": "an adult elf face with long pointed ears, golden skin, sharp high cheekbones, a straight narrow nose and a pointed chin; white hair shaved close at one side and swept long over the other to the collarbone; slanted bright red eyes under sharp white brows",
+  "body": "athletic",
+  "bodyText": "a tall sprinter's build with golden skin, strong shoulders, firm abs, long powerful thighs and lean calves",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn dull-white sleeveless linen shirt, open in a deep ragged neckline over a tightly wound dirt-brown cloth chest band and knotted at the ribs, short rough dirt-brown trousers frayed at the upper thigh and held by a twisted cloth belt; arms, midriff, legs and feet bare",
+  "palette": [
+   [
+    "dirt brown",
+    "#6e563c"
+   ],
+   [
+    "dull white",
+    "#cfc8b8"
+   ],
+   [
+    "faded scarlet",
+    "#b04a3f"
+   ]
+  ],
+  "kit": "a long-toothed timber saw with an upright wooden grip at each end",
+  "variant": "two-handed saw",
+  "work": "Athletics: saws logs into boards and firewood in the Work Yard",
+  "disposition": "Defiant",
+  "before": "A champion foot racer at the great fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit, the loops crossing at an iron ring between her shoulder blades, and a heavy dark iron cuff closes round each wrist.",
+  "jobPiece": "two-handed timber saw",
+  "keepsake": "a faded scarlet cloth racing armband round one upper arm"
+ }
+]

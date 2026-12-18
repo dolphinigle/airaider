@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Elf wilderness trapper",
+  "archetypeFamily": "tough survivor",
+  "twist": "A wary elf trapper who trusts few people and can live anywhere with a knife.",
+  "personality": "wary, self-reliant, tough, blunt, loyal once won over",
+  "expression": "guarded, level stare with firmly closed lips",
+  "face": "an adult elf face with sun-bronzed skin, long pointed ears, high cheekbones, a straight strong nose and a firm jaw; dull blonde hair in a rough braid over one shoulder with loose strands around her face; watchful brown eyes under straight, thick brows",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, lean strong arms, a flat muscled stomach and strong thighs; sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight leathers, patched buckskin",
+  "clothes": "a skintight buckskin-tan top with a short stand collar and long sleeves, patched at the elbows and ribs with lichen-green hide and laced down the front with dark cord, matching skintight buckskin leggings with lichen-green knee patches, a dark earth-brown belt with two flat pouches, dark earth-brown fingerless gloves and soft dark ankle boots; only her throat and fingers show",
+  "palette": [
+   [
+    "buckskin",
+    "#b98a55"
+   ],
+   [
+    "lichen",
+    "#8f9e78"
+   ],
+   [
+    "dark earth",
+    "#3a2c21"
+   ]
+  ],
+  "kit": "a wooden-handled skinning knife in a belt sheath and a coil of cord snares with whittled wooden pegs",
+  "variant": "cord snares",
+  "work": "Survival: sets snares and brings in small game and pelts for the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Elf river fisher",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree elf who fishes wild rivers and sleeps under a different tree every night.",
+  "personality": "carefree, easy-going, curious, independent",
+  "expression": "open, relaxed smile with bright eyes",
+  "face": "an adult elf face with glowing golden skin, long pointed ears, a slim oval shape, high cheekbones and full lips; long sea-green hair, loose and damp, clinging in strands to her neck and shoulders; bright aqua eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a smooth flat stomach and light swimmer's muscle in the shoulders; golden skin all over",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wound swimming cloth under an open reed vest",
+  "clothes": "one long river-teal swimming cloth, thick and opaque, crossed firmly over the chest, twisted once down the bare stomach and wound snugly round the hips as short trunks; over it an open, stiff little vest of plaited reeds ending at the ribs, with a loose reed fringe along the shoulders; a coral-shell cord round one thigh and another round the ankle, bare arms, sides, legs and feet",
+  "palette": [
+   [
+    "river teal",
+    "#3aa6a0"
+   ],
+   [
+    "reed",
+    "#c9bd72"
+   ],
+   [
+    "coral shell",
+    "#f39a84"
+   ]
+  ],
+  "kit": "a slim two-pronged wooden fish spear and a small knotted throwing net with stone weights",
+  "variant": "two-pronged fish spear",
+  "work": "Survival: spears and nets river fish for the camp's stores"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Elf mountain herb gatherer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet elf herb gatherer who walks the high passes alone and fears no weather.",
+  "personality": "quiet, steady, fearless, patient",
+  "expression": "calm, composed look with a softly closed mouth",
+  "face": "an adult elf face with fair skin lightly pink across the cheeks, long pointed ears, broad high cheekbones, a long straight nose and a smooth strong chin; dark blonde hair pulled back from the forehead into a single tight plait down her back; calm slate-grey eyes under level brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong walker's legs; fair skin all over",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close wool tunic with tight leggings",
+  "clothes": "a close-fitting alpine-green wool tunic to the upper thigh with long sleeves and a high neck, a short snow-white felt shoulder cape fastened with a plain round horn clasp, a broad mountain-grey belt, tight mountain-grey leggings wrapped from ankle to knee with snow-white wool bands, sturdy grey hide walking boots; covered from neck to toe with her figure clear under the wool",
+  "palette": [
+   [
+    "alpine green",
+    "#5c8f6b"
+   ],
+   [
+    "snow",
+    "#eef2f3"
+   ],
+   [
+    "mountain grey",
+    "#6a7079"
+   ]
+  ],
+  "kit": "a small curved herb sickle and a light wooden pack frame hung with bundles of mountain herbs",
+  "variant": "herb sickle",
+  "work": "Survival: gathers and dries wild mountain herbs for the herbalist's hut"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Elf scout turned hunter",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary elf scout who hunts for the camp now and still listens for old enemies.",
+  "personality": "weary, alert, solitary, dutiful, gentle underneath",
+  "expression": "tired, distant gaze with slightly parted lips",
+  "face": "an ageless adult elf face with deep brown skin, long pointed ears, sharply cut high cheekbones, a slender nose, full lips and faint shadows under the eyes; ash-white hair, uneven and shoulder-length, with a long lock falling beside one eye; haunted hazel eyes",
+  "body": "slender",
+  "bodyText": "tall and lean with long legs, a narrow waist, a graceful bare back and light, wiry muscle in the arms; deep brown skin all over",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back, torn tunic under a cloak",
+  "clothes": "a long shadow-green hooded cloak with a frayed hem, clasped at the throat and falling behind the shoulders, a torn pale-sand sleeveless tunic with a high neck, a fully open back and a ragged hem at mid-thigh, a wide dead-leaf-brown leather belt, fitted shadow-green breeches, dead-leaf-brown forearm wraps and tall soft boots; her arms, sides of the waist and back are bare",
+  "palette": [
+   [
+    "dead leaf",
+    "#9c6b3c"
+   ],
+   [
+    "shadow green",
+    "#2c3b30"
+   ],
+   [
+    "pale sand",
+    "#dccdb0"
+   ]
+  ],
+  "kit": "a long straight hunting knife in a worn sheath and a loop of braided game cord for carrying the catch",
+  "variant": "long hunting knife",
+  "work": "Survival: stalks deer and wildfowl and supplies the camp with meat"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Elf hide tanner",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty elf tanner who tracks deer on foot and races anyone who will join her.",
+  "personality": "sporty, friendly, competitive, straightforward",
+  "expression": "wide, confident grin",
+  "face": "an adult elf face with fair skin freckled across the nose and cheeks, long pointed ears, a slightly upturned nose, defined cheekbones and a wide mouth; auburn hair in a short bob flipped outward at the ends; grinning green eyes under lively arched brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips, a lightly toned stomach and firm runner's thighs; fair skin with freckles on the shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "a short sleeveless fox-red suede vest edged with birch-white fur and closed down the front with three wooden toggles, full-length heather-purple dyed hide trousers sitting low on the waist and fitted through the leg, a braided birch-white belt, a heather-purple cloth band on one wrist, flat fox-red suede shoes; her arms, shoulders and whole midriff are bare",
+  "palette": [
+   [
+    "fox red",
+    "#c65a2b"
+   ],
+   [
+    "heather",
+    "#9a72ad"
+   ],
+   [
+    "birch",
+    "#dfe0d0"
+   ]
+  ],
+  "kit": "a two-handled curved hide scraper and a small wooden stretching frame with a deer hide laced into it",
+  "variant": "two-handled hide scraper",
+  "work": "Survival: scrapes, stretches and tans deer hides at the tannery"
+ }
+]

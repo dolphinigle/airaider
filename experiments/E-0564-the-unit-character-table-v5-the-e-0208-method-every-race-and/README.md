@@ -132,34 +132,28 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 ## Verdict
 
+## The elf women table (2026-12-18; pts 1774, 1775)
+
+The first women's table: 304 looks (199 mercs, 105 thralls), `tables/elf-woman/`.
+
+- **The script for women:** every prompt goes through `fem()` (she, her, women; no bulge), own columns for skin, hair and eyes, the lusty count, source ideas that read young or modern dropped (`YOUNG`), the finished wolfkin men shown job by job (`twins`), `DRY=FILE` to read a prompt with no call. The rules stand in unit-art.md section 3, "Women", and the steps in section 2, "One table, start to finish".
+- **Draft:** merc 98 report lines (nearly all colour schemes), 6 after the fix; thrall 0. The side by side read of the draft then changed 39 lines (new command `tune`): four gang bosses, five maids, two goggled artificers, two cold physicians, three festival jackets, 19 times a laced bodice with leggings, ten thrall tunics with trousers. **Found at the draft, a repeat costs one line.**
+- **Write-out:** 66 groups in 6 minutes (6 lanes). The read of the written outfits gave 18 more `mend`s, then `recolour` twice (6 pairs, then 2).
+- **Final `check`:** no family twice in a job, no thrall of a merc's family in his skill, no scheme under 35, bodies and clothing within 2 of the guide, families and dispositions within about 1; marks one of each (eye, body scar, tattoo on mercs; face scar, half ear on thralls); lusty 4 mercs (one a sadist) and 2 thralls. Skin: fair 160, golden or tanned 100, brown or dusky 44.
+- **Samples:** `sample5/` (one-eyed greatblade veteran, tattooed street boss, baker, fire dancer, anvil-striker thrall).
+
 ## Next
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**Descriptions done (pt 1761; the designer: "yes the plain desc is good").** All 305 are plain now; no look changed, no two sentences alike.
+**Waiting:** the designer's read of the elf women (artifact tab 5). Wolfkin men are approved, the benchmark (pt 1774).
 
-**The wolfkin men table is approved, the benchmark (pt 1774: "yeah all good").**
+**Then the other 16 tables,** each by unit-art.md section 2, "One table, start to finish":
 
-**Do this first: the ELF WOMEN table (go given, pt 1774: "then do the elf women first, lets get a women version done too").** 305 looks (199 to 200 mercs, 105 thralls), `TABLE = elf-woman`.
-
-1. **Make `unit_table.py` ready for women** (only men have been run):
-   - Marks: done (`WMARK`, one of each kind in a table). `marks()` itself is not needed, the marks are in the draft now.
-   - Lusty women: the mix's share, always flushed, about one in six a lusty sadist (unit-art section 9, appeal staples). Put the count into `shares()`.
-   - Adults only: drop the source twist "clingy childish" from the genki line of the pool (E-0048 `ideal-archetypes.csv` is read in `shares()`), and look for any other childlike twist in the women's pool. The dojikko, brat, genki and cheerleader ideas are written as grown women.
-   - Wording: `draft`, `write`, `redo`, `fill`, `mend` and `RULE` say he, him, his and "wolfkin men"; the greatsword and miner examples are men's. Elves have no fur: the "fur colours; hairstyle" column and `restraint` words must fit skin, hair and elf ears (`face` and `bodyText` too). Read one rendered merc prompt and one thrall prompt in full before any call.
-   - Bulge is men only; `fill()` takes its example row from a look with a large bulge, so it needs another pick for women.
-   - The other gender's finished table: the writer sees the wolfkin men by job, so no elf woman is a wolfkin man's twin.
-2. `draft`, read it; `write` two or three groups and read them (pt 1742); then the rest; `recolour`, `check`.
-3. The session reads the whole table side by side (pt 1771), then `redo` and `mend`.
-4. Page: a new tab 5 "Elf women" in the same artifact (the tab 4 code and template are written for one table; make them take a table), then about five sample pictures: `lean` is men only (he, him, "a wolfkin man", the men's `BODY` words); it needs the women's body words from unit-art.md section 3.
-5. Show the designer. The other 16 wait for that read.
-
-**Pictures of the large-bulge men** (79 looks here): the session does not draw with the shared prompt line that describes genitals (`P.BULGE`); it told the designer those looks can be drawn in plain fitted clothes. All samples so far in `sample5/` and `sample-marks/` have bulge none.
-
-**Then the other 16 tables, after the designer has read the elf women:**
-
-1. `draft` also gets the gender's finished tables (by job: who, family, clothing, colours) and the same jobs of the other gender (no man and woman twins); `report()` counts one job's family in at most 3 of 9 races and merc schemes 30 apart across the gender. So a gender's tables are drafted one after another; men and women can run side by side.
-2. `write`, `recolour`, `check` per table, then the session reads the table side by side and runs `redo` and `mend` on what repeats (pt 1771). Read two or three groups of each new kind of table before its bulk write (pt 1742). Human races need heritage, skin and dress shares in `shares()`; dragonkin men the 3 + 1 mature ones; women lusty and lusty sadist shares.
+1. `draft` already shows the finished tables by job (`others()`); with more than about four tables done, show only the same gender in full and the other gender's same race. Still to build: `report()` counts one job's family in at most 3 of 9 races, and merc schemes 30 apart across the gender. A gender's tables are drafted one after another; men and women can run side by side.
+2. Human races need heritage, skin and dress shares in `shares()`; dragonkin men the 3 + 1 mature ones; kin women their ears, tail or horns in the column, in `LOOKS` (pictures) and in a race line like the elves' in unit-art.md section 3.
 3. After the ninth table of a gender: the repeat read once over the gender, by job and by archetype in chunks, then its fixes.
 4. Pictures come after the tables: the splash notes in unit-art.md section 6 (Opus low writes them, pt 1761).
 5. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
+
+**Pictures of the large-bulge men** (79 of the wolfkin): the session does not draw with the shared prompt line that describes genitals (`P.BULGE`); those looks can be drawn in plain fitted clothes. All samples so far have bulge none.

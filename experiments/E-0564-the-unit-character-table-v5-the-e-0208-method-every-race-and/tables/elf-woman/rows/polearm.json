@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Elf festival halberdier",
+  "archetypeFamily": "genki",
+  "twist": "A laughing elf who spins her halberd like a festival baton and loves every fight.",
+  "personality": "cheerful, tireless, bold, friendly",
+  "expression": "a wide open laugh, eyes bright",
+  "face": "an adult elf face with light tan skin, full cheeks, high cheekbones and a broad smile with a dimple on each side; long pointed ears; sunny yellow hair in a short, bouncy side tail with loose strands at the temples; large bright brown eyes under thick golden brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm dancer's thighs; light tan skin on her bare shoulders, belly and legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bra top with a short skirt and a parade cape",
+  "clothes": "a sturdy festival-blue bra top edged in white braid, a short vermilion parade cape tied at the collar and ending at the shoulder blades, a white pleated short skirt with a blue hem over fitted blue shorts, a vermilion cord belt, white wrist cuffs and knee-high white leather boots with vermilion laces; bare midriff and thighs",
+  "palette": [
+   [
+    "festival blue",
+    "#1e6fe0"
+   ],
+   [
+    "vermilion",
+    "#f04a2a"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a light halberd with a slim steel axe blade, a white-painted shaft and short blue and vermilion ribbons tied below the head",
+  "variant": "ribboned halberd",
+  "work": "Athletics: chops and stacks firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Elf winged-spear line guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast elf guard who holds the line with a winged spear and wastes no words.",
+  "personality": "steadfast, quiet, disciplined, protective",
+  "expression": "calm and level, mouth closed, gaze steady",
+  "face": "an adult elf face with sun-bronzed skin, a strong square jaw, a straight nose and sharp high cheekbones; long pointed ears swept straight back; black hair pulled into a high warrior's topknot bound with a bronze ring, the sides smooth; steady grey-green eyes under straight black brows",
+  "body": "athletic",
+  "bodyText": "tall and toned, with firm square shoulders, defined arms, a flat hard stomach and strong thighs; sun-bronzed skin on her upper arms and thighs",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar",
+  "clothes": "a fitted sleeveless cuirass of small polished bronze lamellar plates laced with cream cord, layered bronze shoulder guards, a deep sea-blue split skirt to mid-thigh over dark blue fitted shorts, a broad cream sash under a bronze-buckled belt, bronze forearm guards and plated bronze greaves over dark leather boots; bare upper arms and a band of bare thigh",
+  "palette": [
+   [
+    "bronze",
+    "#b5803a"
+   ],
+   [
+    "deep sea",
+    "#1b4a5c"
+   ],
+   [
+    "cream",
+    "#ede1c9"
+   ]
+  ],
+  "kit": "a winged spear with a broad leaf-shaped steel head, two bronze side lugs and a dark ash shaft wrapped in blue cord",
+  "variant": "winged spear",
+  "work": "Mining: cuts and hauls building stone from the quarry face"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Elf sea-silk trident princess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal elf princess who fights with a silver trident and treats the battlefield as her court.",
+  "personality": "regal, proud, gracious, demanding",
+  "expression": "a small superior smile, chin lifted",
+  "face": "an adult elf face with fair, cool-toned skin, a long slender oval shape, a fine narrow nose, arched brows and softly tinted lips; very long pointed ears with small pearl drops; aqua hair in smooth waist-long waves beneath a small, low silver tiara; pale pink eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, a graceful neck and light muscle; smooth fair skin on her arms and bare sides",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with side cutouts",
+  "clothes": "a long, opaque lagoon-blue sea-silk gown with a structured high-necked bodice, oval cutouts baring both sides of the waist and one slit to mid-thigh, a pearl-pink inner skirt showing at the slit, small silver pauldrons shaped like ridged scallop shells, a slim silver chain belt, pearl-pink fingerless silk gloves to the elbow and silver heeled sandals; bare upper arms and sides",
+  "palette": [
+   [
+    "lagoon",
+    "#49c5c9"
+   ],
+   [
+    "pearl pink",
+    "#f6dce1"
+   ],
+   [
+    "silver",
+    "#bfc9d4"
+   ]
+  ],
+  "kit": "a slender silver trident with three fine barbed prongs, a wave-chased collar and a single pink pearl set below the head",
+  "variant": "silver trident",
+  "work": "Negotiation: bargains with visiting merchants over pearls, silk and supply contracts at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Elf palace maid partisan fighter",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous elf palace maid who trips on her hem and fights surprisingly well with a partisan.",
+  "personality": "nervous, dutiful, kind, braver than she thinks",
+  "expression": "a worried, flustered half-smile, brows raised",
+  "face": "an adult elf face with fair skin and a warm flush, a soft heart shape, a small pointed chin, a slightly upturned nose and full lips; long pointed ears that droop a little; warm brown hair in two braids looped and pinned behind the ears, with a wispy parted fringe; wide, panicky blue eyes",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist, round hips and quietly strong arms; fair skin, pink at the shoulders and knees",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's dress",
+  "clothes": "an ankle-length palace-navy wool maid's dress with a full skirt, long sleeves and a buttoned high neck, a starched white collar and cuffs, a long white bib apron tied in a large bow at the back, a fresh-mint ribbon at the throat, a small silver leaf badge pinned to the apron bib, a plain white cap and black buckled shoes; only her face and hands show",
+  "palette": [
+   [
+    "palace navy",
+    "#2a3d73"
+   ],
+   [
+    "starch white",
+    "#fcfcfa"
+   ],
+   [
+    "fresh mint",
+    "#8fd8a8"
+   ]
+  ],
+  "kit": "a palace guard's partisan with a broad, polished, leaf-etched blade, two small curved side points, a navy-painted shaft and a short mint tassel",
+  "variant": "palace partisan",
+  "work": "Cooking: prepares and serves the company's meals in the mess hall"
+ }
+]

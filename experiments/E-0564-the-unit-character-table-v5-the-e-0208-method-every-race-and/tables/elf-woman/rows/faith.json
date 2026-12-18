@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Elf lantern ascetic",
+  "archetypeFamily": "holy saint",
+  "twist": "A humble elf ascetic who owns only a lantern and gives her blessing to everyone.",
+  "personality": "humble, peaceful, generous, patient",
+  "expression": "a soft, peaceful smile with relaxed eyes",
+  "face": "an ageless adult elf face with warm golden skin, long pointed ears, high cheekbones, a slim straight nose and a full, gentle mouth; white hair cropped very short and close to the head; peaceful brown eyes under fine white brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth golden skin on her bare shoulder, arm and side",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered drape with a bare side",
+  "clothes": "a long drape of undyed cream linen pinned over her left shoulder with a plain wooden pin, leaving the right shoulder, right arm and right side of the waist bare, over a snug quiet-brown linen breast wrap and matching short wrapped breeches; a thin braided brown cord belt gathers the drape at the waist, and its skirt falls to the ankles with one slit to mid-thigh; simple brown leather sandals laced around the ankles, no jewellery",
+  "palette": [
+   [
+    "undyed linen",
+    "#e6dcc3"
+   ],
+   [
+    "lantern glow",
+    "#ffcb6b"
+   ],
+   [
+    "quiet brown",
+    "#8a6a4d"
+   ]
+  ],
+  "kit": "a small round pilgrim's lantern of pale horn panes in a worn wooden frame with a rope handle, its warm golden flame giving off drifting motes of blessing light",
+  "variant": "blessing lantern",
+  "work": "Doctor: washes and tends the sick in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Elf temple guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient elf temple guard who treats the high priestess's every word as sacred law.",
+  "personality": "obedient, devoted, formal, unquestioning",
+  "expression": "a composed, unwavering stare with a closed mouth",
+  "face": "a smooth adult elf face with fair, cool-toned skin, long pointed ears, a straight nose, a firm rounded chin and level brows; dark blonde hair in a perfectly straight blunt cut to the shoulders, parted in the middle; large, unwavering violet eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and upright shoulders, fair smooth skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple guard's tabard dress",
+  "clothes": "a long, straight temple-violet wool tabard dress falling loose to the ankles, with a broad celadon border down the front and around the hem, over a loose high-necked celadon under-dress with full-length sleeves; a wide deep-teal cloth sash tied flat at the waist, a short deep-teal shoulder cape closed with a plain round silver clasp, pale celadon cloth gloves and flat dark teal ankle boots",
+  "palette": [
+   [
+    "temple violet",
+    "#7358a8"
+   ],
+   [
+    "celadon",
+    "#cfe8c0"
+   ],
+   [
+    "deep water",
+    "#14566a"
+   ]
+  ],
+  "kit": "a heavy, book-sized tablet of pale stone with a smooth blank face, bound shut in deep-teal cord with a plain violet wax seal, a calm violet light glowing along its edges",
+  "variant": "sealed scripture tablet",
+  "work": "Cooking: cooks the plain daily porridge and serves equal bowls in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Elf choir singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A soulful elf choir singer whose hymns fill the battlefield and steady every heart.",
+  "personality": "soulful, warm, confident, uplifting",
+  "expression": "a radiant, open smile with shining eyes",
+  "face": "a striking adult elf face with deep brown skin, long pointed ears with small gold hoops, high round cheekbones, a broad soft nose and full lips tinted dark red; long, thick black curls falling past the shoulders, swept back from one temple with gold pins; radiant amber eyes with long lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth deep brown skin with a warm sheen",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted choir gown",
+  "clothes": "a floor-length choir-crimson velvet gown cut close from the shoulders to the knees and flaring at the hem, with a modest square neckline edged in gold braid; sleeves tight to the elbow, then opening into wide bells lined with sky-silver satin; a long cream-gold silk stole embroidered with simple sunrays, resting around the neck and held flat by a narrow gold belt; crimson heeled slippers",
+  "palette": [
+   [
+    "choir crimson",
+    "#a31f3c"
+   ],
+   [
+    "cream gold",
+    "#f6e2a6"
+   ],
+   [
+    "sky silver",
+    "#b9cfe0"
+   ]
+  ],
+  "kit": "a pair of polished brass hand bells with crimson leather handles, soft rings of golden light spreading from them with her singing",
+  "variant": "hand bells and hymns",
+  "work": "Artistry: sings for the company and its guests in the evenings"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Elf inquisitor",
+  "archetypeFamily": "sadist",
+  "twist": "A cold elf inquisitor who believes in pain and prayer and enjoys giving both.",
+  "personality": "cruel, devout, controlled, proud",
+  "expression": "a thin, cold smile with a lowered, cutting gaze",
+  "face": "a sharp, beautiful adult elf face with pale fair skin, long pointed ears, hollow cheeks under high cheekbones, a narrow high-bridged nose and ash-rose lips; straight platinum hair to the middle of the back with severe bangs cut level above the brows; cruel, heavy-lidded blue eyes",
+  "body": "voluptuous",
+  "bodyText": "a tall, statuesque figure with a very full bust, a narrow waist, wide hips and soft strong thighs, pale fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "form-fitted cassock",
+  "clothes": "a severe inquisitor-purple wool cassock cut skintight from throat to knee and narrow to the ankle, closed down the front by one long row of small sulphur-yellow buttons, with a stiff standing collar, long tight sleeves ending in points over the hands and a back vent to the knee; a broad black leather corset belt with a plain iron buckle, fitted ash-rose leather gloves and pointed black heeled boots",
+  "palette": [
+   [
+    "inquisitor purple",
+    "#4b1d6b"
+   ],
+   [
+    "sulphur",
+    "#d9d23a"
+   ],
+   [
+    "ash rose",
+    "#b98a94"
+   ]
+  ],
+  "kit": "a thick, closed prayer book in plain dark violet leather with iron corners and a locked clasp, fixed to a long iron chain whose links glow with sulphur-yellow light",
+  "variant": "chained prayer book",
+  "work": "Intimidation: disciplines unruly captives as a thrall master"
+ }
+]

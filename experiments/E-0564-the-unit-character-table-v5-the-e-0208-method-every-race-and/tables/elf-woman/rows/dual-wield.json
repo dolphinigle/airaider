@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Elf twin-dagger thief",
+  "archetypeFamily": "trickster",
+  "twist": "A sly elf thief who fights with twin daggers and steals whatever is in reach.",
+  "personality": "sly, playful, quick-witted, greedy, bold",
+  "expression": "a sly, lopsided grin with one raised brow",
+  "face": "a fair-skinned adult elf face with long pointed ears, high cheekbones and a narrow chin; violet hair in a short asymmetrical bob, one side to the jaw and the other cut above the ear; impish yellow eyes with a foxlike upward tilt, thin arched brows, a small gold hoop in each ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted knit and hose",
+  "clothes": "a close-fitting midnight-blue knitted jersey with long sleeves and a high neck, cropped to bare the midriff, high-waisted opaque hose striped in midnight blue and smoke lilac, a smoke-lilac hooded half-cape with a lemon lining fastened over one shoulder, a slim lemon sash, fingerless midnight-blue gloves and soft ankle boots",
+  "palette": [
+   [
+    "midnight blue",
+    "#1a2350"
+   ],
+   [
+    "smoke lilac",
+    "#a79cc0"
+   ],
+   [
+    "lemon",
+    "#f6ec6b"
+   ]
+  ],
+  "kit": "two matching short curved daggers with lilac-wrapped grips, and a small loot pouch on the belt",
+  "variant": "twin curved daggers",
+  "work": "Roguery: a courtier in the Salon who charms the guests with flattery and witty talk"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Elf knife-dance star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling elf stage star who performs a knife dance and bows after every victory.",
+  "personality": "dazzling, confident, warm, proud, hard-working",
+  "expression": "a brilliant, inviting stage smile",
+  "face": "a golden-skinned adult elf face with long pointed ears, full lips painted ruby and softly rounded cheekbones; bright red hair in a long, thickly curled high ponytail with loose curls at the temples; sparkling amber eyes with long lashes and black winged eyeliner, ruby drop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and toned dancer's legs, glowing golden skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short skirt",
+  "clothes": "a structured ruby halter top covered in sequins with a black band beneath, a bare midriff, a short ruby skirt with swinging rose-champagne fringe over fitted black shorts, long rose-champagne ribbons tied around both upper arms, a black ribbon choker and black heeled dance sandals laced to the knee",
+  "palette": [
+   [
+    "ruby sparkle",
+    "#e0184f"
+   ],
+   [
+    "rose champagne",
+    "#f7d9c4"
+   ],
+   [
+    "black",
+    "#231a1f"
+   ]
+  ],
+  "kit": "a pair of polished crescent-shaped dance knives with ruby-wrapped grips and short champagne tassels",
+  "variant": "paired crescent knives",
+  "work": "Artistry: performs songs and dances for the company and its paying guests"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Elf hatchet-and-sword fighter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-eyed elf fighter who uses hatchet and short sword and never wastes a movement.",
+  "personality": "ruthless, practical, blunt, disciplined",
+  "expression": "a flat, measuring stare with a closed mouth",
+  "face": "an adult elf face with dusky brown-grey skin and long pointed ears, a strong straight nose, a firm square jaw and full unsmiling lips; black hair cropped close to the neck with a short side-swept fringe; flat grey eyes under heavy straight brows",
+  "body": "curvy",
+  "bodyText": "a solid hourglass figure with a full bust, a clear waist, round hips, firm shoulders and strong thighs, dusky brown-grey skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "plain hide bodysuit under a cropped half coat",
+  "clothes": "a plain slate bodysuit of thick matte hide, skin-close from its high neck to the ankles, with flat seams and no trim, under a cut-down dull-olive canvas half coat that ends at the ribs, with a square stand collar, the right sleeve cut away at the shoulder and the front held shut by one broad iron-red strap across the chest; a low iron-red weapon belt with two empty loops, flat slate ankle boots",
+  "palette": [
+   [
+    "slate",
+    "#4d545e"
+   ],
+   [
+    "dull olive",
+    "#7a7850"
+   ],
+   [
+    "iron red",
+    "#7f2f25"
+   ]
+  ],
+  "kit": "a plain straight short sword and a one-handed hatchet with a hooked back, both with iron-red leather grips",
+  "variant": "short sword and hatchet",
+  "work": "Smithing: grinds, rivets and repairs the company's blades in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Elf black-sword doomsayer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical elf who wields twin black swords and announces her doom before each battle.",
+  "personality": "theatrical, proud, imaginative, fearless, loyal",
+  "expression": "a grand, ominous smirk with blazing eyes",
+  "face": "a pale, fair-skinned adult elf face with very long pointed ears, sharp high cheekbones, a slim nose and dark violet lips; silver-white hair in long straight twin tails falling past the waist, with a jagged fringe; one red eye and one blue eye, both rimmed in smoky black",
+  "body": "slender",
+  "bodyText": "tall and willowy, very long legs, a narrow waist and lean sword-trained arms, smooth pale skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open coat over a cutout bodice",
+  "clothes": "a long pitch-black leather coat with a tall collar, bone-silver buckles and an electric-violet lining, worn fully open over a structured black bodice with violet lacing and cutouts at the sides and midriff, fitted black shorts with a bone-silver buckled belt, bare upper thighs and black thigh-high boots with violet laces",
+  "palette": [
+   [
+    "pitch",
+    "#0f0f14"
+   ],
+   [
+    "electric violet",
+    "#8b2cff"
+   ],
+   [
+    "bone silver",
+    "#c9c6cf"
+   ]
+  ],
+  "kit": "two matched slender longswords with black blades, bone-silver crossguards and violet-wrapped grips",
+  "variant": "twin black longswords",
+  "work": "Lore: a scribe who copies old prophecies and battle chronicles for the company library"
+ }
+]

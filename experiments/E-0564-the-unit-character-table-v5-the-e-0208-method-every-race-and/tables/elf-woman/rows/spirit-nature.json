@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Elf wind-spirit forest warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A watchful elf forest warden who moves with a wind spirit and never startles the deer.",
+  "personality": "watchful, quiet, steady, protective",
+  "expression": "calm, level gaze with closed lips",
+  "face": "fair skin, long pointed elf ears, a long fine-boned adult face with high cheekbones, a straight narrow nose and straight dark-green brows; moss-green hair combed back smooth from a high forehead into a long low tail; quiet deep-brown eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle in the shoulders and thighs, fair smooth skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered high-cut leotard with half-skirt",
+  "clothes": "a close-fitting bark-brown leotard of soft matte hide with a grain like tree bark, cut high at the leg, one shoulder and arm bare and the other arm in a long tight sleeve, a narrow moss-gold belt holding a long half-skirt of overlapping moss-gold cloth leaves that falls only behind her, a wind-blue cord wound around the bare upper arm, and soft bark-brown thigh-high boots that leave a band of bare thigh",
+  "palette": [
+   [
+    "old bark",
+    "#5c4a35"
+   ],
+   [
+    "wind blue",
+    "#9cc6e8"
+   ],
+   [
+    "moss gold",
+    "#8f9e2e"
+   ]
+  ],
+  "kit": "a hawk-sized wind spirit shaped from pale blue streaming air, and a small carved wooden calling whistle on a cord",
+  "variant": "wind hawk spirit",
+  "work": "Nature: tends the farm's young trees and windbreak hedges"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Elf blossom druid",
+  "archetypeFamily": "onee-san",
+  "twist": "A generous elf druid who calls flowers from the ground and mothers every lost creature.",
+  "personality": "generous, warm, teasing, nurturing",
+  "expression": "tender, inviting smile with soft eyes",
+  "face": "sun-bronzed skin with a warm glow on the cheeks, long pointed elf ears, a soft oval adult face with full lips, a gently rounded nose and long lashes; dark green-brown hair, very long, thick and wavy, parted in the middle and full of orange and white flowers; tender gold eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft strong thighs, sun-bronzed skin all over",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with low wrap skirt",
+  "clothes": "a short structured strapless top of deep-leaf-green cloth laced at the back and covered in overlapping orange silk blossoms with a few lily-white ones, bare shoulders and a bare midriff, a low-slung deep-green wrap skirt tied at one side with a braided vine and open to mid-thigh over fitted green shorts, lily-white ribbon wraps on both forearms and flat laced sandals",
+  "palette": [
+   [
+    "blossom orange",
+    "#ff9e6d"
+   ],
+   [
+    "deep leaf",
+    "#2d7040"
+   ],
+   [
+    "lily white",
+    "#fdf7ee"
+   ]
+  ],
+  "kit": "a slender living vine spirit with leafy tendrils and opening orange blossoms, and a small woven seed pouch",
+  "variant": "blooming vine spirit",
+  "work": "Nature: raises seedlings and flowering crops in the garden beds"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Elf raven-spirit prophetess",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A self-declared elf prophetess of the ancient wood who speaks grandly for a raven spirit.",
+  "personality": "theatrical, proud, imaginative, sincere",
+  "expression": "intense stare with a grand, knowing smile",
+  "face": "pale ash-grey skin, long pointed elf ears with small silver rings, a sharp heart-shaped adult face with a pointed chin, thin arched brows and dark violet-painted lips; glossy blue-black hair in long feathery layers with uneven side-swept bangs; intense green eyes lined in black",
+  "body": "slender",
+  "bodyText": "slim and long-limbed with a narrow waist, elegant collarbones and lightly toned legs, pale ash-grey skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slit gown with cleavage window",
+  "clothes": "a wide shoulder mantle of layered raven-black feathers with a blue sheen, falling to the calves behind and open in front, over a fitted sleeveless witchwood-green gown with a firm laced bodice, a narrow keyhole neckline and two slits to mid-thigh, a hex-violet sash knotted at the waist, long raven-black fingerless gloves and black laced ankle boots",
+  "palette": [
+   [
+    "raven sheen",
+    "#1b2431"
+   ],
+   [
+    "witchwood green",
+    "#4e9a5e"
+   ],
+   [
+    "hex violet",
+    "#9c6fd0"
+   ]
+  ],
+  "kit": "a raven spirit made of dark shadowed leaves with violet eyes, and a short twisted blackwood wand",
+  "variant": "shadow-leaf raven spirit",
+  "work": "Lore: copies and recites the old forest legends as the company's scribe"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Elf bear-spirit berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A peaceful elf who turns savage when her bear spirit takes hold of her in battle.",
+  "personality": "peaceful, patient, kind, savage in battle",
+  "expression": "serene, relaxed face with a faint smile",
+  "face": "sun-bronzed skin, long pointed elf ears, a strong square-jawed adult face with broad cheekbones, thick brows and a wide mouth; wild light-brown hair to the waist, coarse and untamed, swept back off the brow; calm dark-brown eyes",
+  "body": "athletic",
+  "bodyText": "toned, powerful muscle with firm shoulders, defined abs and strong thighs, sun-bronzed skin, three pale healed claw scars running across her bare belly",
+  "mark": "body scar: three pale claw scars across her bare belly",
+  "heightCm": 178,
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian fur and partial plate",
+  "clothes": "a single iron-black shoulder plate backed with thick russet bear fur on a wide leather strap, a fitted hardened-leather chest guard in russet with spirit-aqua stitching that ends at the ribs, a fully bare midriff, a short split iron-black hide skirt over russet fitted shorts with a broad iron-buckled belt, fur-topped iron-black greaves over sturdy boots, and spirit-aqua cord wrapped around both bare upper arms",
+  "palette": [
+   [
+    "russet bear",
+    "#8f4423"
+   ],
+   [
+    "spirit aqua",
+    "#5fe0d8"
+   ],
+   [
+    "iron black",
+    "#2a2a30"
+   ]
+  ],
+  "kit": "a pair of large translucent aqua bear-paw gauntlets of spirit light with long claws, and a carved black bear charm on her belt",
+  "variant": "spectral bear paws",
+  "work": "Animal Handling: feeds and grooms the farm's oxen and draught horses"
+ }
+]

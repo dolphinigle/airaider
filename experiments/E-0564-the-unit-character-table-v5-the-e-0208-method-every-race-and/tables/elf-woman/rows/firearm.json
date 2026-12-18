@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Elf hand-cannon outlaw captain",
+  "archetypeFamily": "delinquent",
+  "twist": "A loud elf outlaw captain who fires a hand cannon and shares every spoil fairly.",
+  "personality": "loud, reckless, generous, fair, stubborn",
+  "expression": "a wide, daring grin with one brow raised",
+  "face": "a bold adult elf face with bronzed skin, high cheekbones, a strong jaw and a full, wide mouth; long pointed ears with small iron hoops; tousled dark-blonde hair falling to the shoulders from a rough side parting; reckless blue eyes under thick straight brows",
+  "body": "voluptuous",
+  "bodyText": "a tall voluptuous figure with a very full bust, wide hips, soft strong thighs and firm shoulders, bronzed skin all over",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front coat over a midriff top",
+  "clothes": "a long tobacco-brown leather coat with a broad turned-down collar and sleeves rolled to the elbow, worn open over a short flag-red sleeveless top laced down the front with a low neckline and bare midriff, fitted gunpowder-grey breeches, a wide brown belt with an iron buckle, a flag-red neckerchief, heavy brown boots with folded tops",
+  "palette": [
+   [
+    "tobacco",
+    "#7c5228"
+   ],
+   [
+    "gunpowder",
+    "#3b3d42"
+   ],
+   [
+    "flag red",
+    "#d62b23"
+   ]
+  ],
+  "kit": "a short, thick-barrelled iron hand cannon with a worn wooden stock, a powder horn and a leather pouch of iron shot",
+  "variant": "iron hand cannon",
+  "work": "Smithing: casts shot and forges gun barrels for the company's armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Elf hussar pistol gunslinger",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic elf gunslinger who names her shots and swears destiny guides every bullet.",
+  "personality": "dramatic, proud, imaginative, sincere, brave",
+  "expression": "a solemn, knowing half-smile with a narrowed eye",
+  "face": "a fine-boned adult elf face with pale fair skin, a narrow chin, a straight slim nose and dark crimson lips; long pointed ears; dark crimson hair in long straight layers to the waist, a heavy sweep of it covering her right eye; the left eye bright gold with long dark lashes",
+  "body": "slender",
+  "bodyText": "a tall and willowy figure with long legs, a narrow waist and light muscle, smooth pale fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted hussar cavalry jacket with half cloak",
+  "clothes": "a close-fitted hussar-black jacket buttoned to a high stiff collar, with dense rows of gold braid across the front and gold-trimmed cuffs, a hip-length black half cloak lined in deep crimson and held over the left shoulder by a gold cord, a short black pleated riding skirt with a gold hem, opaque deep crimson stockings, black knee-high boots with gold edging, black gloves",
+  "palette": [
+   [
+    "hussar black",
+    "#1c1a24"
+   ],
+   [
+    "braid gold",
+    "#e8c14b"
+   ],
+   [
+    "deep crimson",
+    "#8a0f28"
+   ]
+  ],
+  "kit": "a matched pair of slim flintlock duelling pistols with gold-engraved barrels and dark wooden grips, and a black belt with two holsters",
+  "variant": "paired duelling pistols",
+  "work": "Artistry: performs dramatic recitals and heroic ballads for the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Elf blunderbuss powder gunner",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, careless elf who loves the bang of her blunderbuss more than hitting anything.",
+  "personality": "cheerful, careless, friendly, easily distracted",
+  "expression": "a bright open-mouthed smile and a faraway look",
+  "face": "a soft oval adult elf face with golden skin, rounded cheekbones, a small straight nose and full rosy lips; long pointed ears tilted slightly outward; fluffy blonde hair in low twin tails tied with strawberry-pink ribbons, with light wispy bangs; big, vacant green eyes under pale arched brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and smooth thighs, warm golden skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a short cotton-candy-blue cotton blouse with puffed elbow sleeves, its front tied in a firm knot above a bare midriff, tiny high-waisted strawberry-and-pale-blue striped shorts with brass buttons, two slim tan leather powder belts crossed low at the waist and hung with small brass flasks, bare legs, short tan ankle boots with folded strawberry cuffs",
+  "palette": [
+   [
+    "cotton candy blue",
+    "#9adcf7"
+   ],
+   [
+    "strawberry",
+    "#ff6f91"
+   ],
+   [
+    "brass",
+    "#cfa13f"
+   ]
+  ],
+  "kit": "a stout flintlock blunderbuss with a wide flared brass mouth and a honey-coloured wooden stock, and small brass powder flasks",
+  "variant": "wide-mouthed blunderbuss",
+  "work": "Cooking: fries pancakes and serves breakfast in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Elf long-rifle sharpshooter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf sharpshooter who waits for hours behind her long gun without complaint.",
+  "personality": "silent, patient, disciplined, dependable",
+  "expression": "calm and closed-lipped, with a steady, focused gaze",
+  "face": "a long, sculpted adult elf face with dusky violet-grey skin, sharp high cheekbones, a high-bridged nose and a firm, quiet mouth; very long pointed ears swept straight back; smoke-grey hair drawn smoothly off the forehead into one long thin braid; narrow, focused yellow eyes under slim dark brows",
+  "body": "slender",
+  "bodyText": "a very tall, willowy figure with long legs, a narrow waist, toned arms and light muscle, dusky violet-grey skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight diagonal-fastened coat-dress",
+  "clothes": "a long-sleeved sniper's coat-dress of matte tarnished-brown suede, drawn skin-tight and fastened on a long diagonal from the left shoulder to the right hip with flat horn toggles, its narrow skirt ending at the knee with a slit to mid-thigh for kneeling; a quilted muted-violet shooting pad over the right shoulder and matching padded elbows, a deep frost-green wool cowl folded round the neck, close frost-green wool stockings and flat brown ankle boots",
+  "palette": [
+   [
+    "tarnished brown",
+    "#4f4034"
+   ],
+   [
+    "frost green",
+    "#a9c4b4"
+   ],
+   [
+    "muted violet",
+    "#6b5f86"
+   ]
+  ],
+  "kit": "a very long-barrelled flintlock rifle with a slender dark walnut stock and plain iron sights, a small powder horn and a flat leather pouch of lead balls",
+  "variant": "long flintlock rifle",
+  "work": "Survival: hunts game and brings back meat and hides for the camp"
+ }
+]

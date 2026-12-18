@@ -1,5 +1,6 @@
 """E-0564 Stage 3: one full race and gender table, text only (D-1103 pts 1749, 1757, 1758). The AI makes it; code only counts. TABLE = e.g. wolfkin-man.
   python3 unit_table.py draft TABLE        -> tables/TABLE/draft-merc.txt, draft-thrall.txt  (one Opus medium call each: a line a look, the whole table planned side by side; then one fix call on the code's report)
+  python3 unit_table.py tune TABLE         -> tune.json {id: what to change}: chosen draft lines made new, before the write-out
   python3 unit_table.py write TABLE [KEY.. | all] [LANES] -> tables/TABLE/rows/<group>.json  (one Opus medium call a group, from its draft lines, seeing the whole draft; skips what is written)
   python3 unit_table.py audit TABLE        -> audit.json: the same guy or outfit again (Opus low reads, Opus medium rewrites the lesser one)
   python3 unit_table.py redo TABLE ID..    -> chosen looks made new as other people, beside the finished rows (draft, code report, one fix, write-out)
@@ -158,6 +159,23 @@ def draft():
                 txt, tok = ask(system(kind), fix, effort='medium'); c = parse(txt, kind, set(want)); assert c, 'nothing parsed'; return c
             c = tries(again, 'fix ' + kind); keep = {k + '-1' for t, k in KEEP if t == T}; d.update({k: v for k, v in c.items() if k not in keep}); b2 = report(d, kind); print(len(c), 'lines changed;', len(b2), 'left:', *b2, sep='\n  ', flush=True)
         open(f, 'w').write(show() + '\n')
+def tune():
+    """tables/TABLE/tune.json {id: what to change} -> those draft lines made new before the write-out (one Opus medium call a kind, one fix); their written groups are removed so `write` makes them again"""
+    N = json.load(open(D + '/tune.json'))
+    def one(kind):
+        d = drafts(kind); ii = [i for i in d if i in N]; show = lambda k: '\n'.join(' | '.join(d[i][c] for c in COL[kind]) for i in k)
+        if not ii: return
+        msg = (f'THE DRAFT of a table ({RACE} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}), one line a look:\n{show(d)}\n\nRead side by side, these looks repeat others. Write their lines new, as each note asks:\n' + '\n'.join(f'- {i}: {N[i]}' for i in ii)
+               + '\n\nUnless a note says so, keep the person, archetype family, body, clothing family or rags cut, colours, hair and mark. A new outfit has another main garment, cut and silhouette than everyone in the table, and suits the person and the job; read the new ones against each other too. A new person keeps the archetype family, with another idea, job history and outfit. '
+               f'Reply with only these {len(ii)} lines, whole, {len(COL[kind])} fields split by " | ", no header, no bold:\n{cols(kind)}')
+        def go():
+            txt, tok = ask(system(kind), msg, effort='medium'); c = parse(txt, kind, set(ii)); assert set(c) == set(ii), set(ii) - set(c); return c
+        c = tries(go, f'tune {len(ii)} {kind}'); [print(i, '|', d[i]['who'], '|', d[i]['clothing'], '\n   ->', c[i]['who'], '|', c[i]['clothing']) for i in ii]; d.update(c); print(kind, 'left:', *report(d, kind), sep='\n  ', flush=True)
+        open(f'{D}/draft-{kind}.txt', 'w').write(show(d) + '\n')
+        for i in ii:
+            p = f'{D}/rows/{i.rsplit("-", 1)[0]}.json'
+            if os.path.exists(p): os.remove(p); print('  to write again', i.rsplit('-', 1)[0])
+    with cf.ThreadPoolExecutor(2) as ex: list(ex.map(one, ('merc', 'thrall')))
 def drafts(kind): return parse(open(f'{D}/draft-{kind}.txt').read(), kind, {i for g in groups(kind) for i in ids(g)})
 def write(only, lanes):
     DR = {k: drafts(k) for k in ('merc', 'thrall') if os.path.exists(f'{D}/draft-{k}.txt')}
@@ -220,7 +238,7 @@ def check():
                 if x[f] != d[x['id']][df]: print('  moved from the draft', x['id'], f, d[x['id']][df], '->', x[f])
             t = json.dumps(x, ensure_ascii=False); bad = re.findall(r'\b(petite|child\w*|teen\w*|kid|kids|boyish|slave|latex|denim|zipper\w*|tank top' + (r'|girl\w*|lass|school\w*|student|doll\w*|tiny|little one' if GEN == 'woman' else '') + r')\b', ' '.join(str(x.get(k, '')) for k in ('name', 'face', 'bodyText', 'clothes', 'kit', 'expression', 'twist')), re.I)
             if bad: print('  word', x['id'], bad)
-            if GEN == 'woman' and not x.get('mark') and re.search(r'\b(scar\w*|nick\w*|notch\w*|tattoo\w*)\b', x['face'] + x['bodyText']): print('  a mark not counted', x['id'], x['face'], '|', x['bodyText'])
+            if GEN == 'woman' and not x.get('mark') and re.search(r'\b(scar(?:s|red)?|nick\w*|notch\w*|tattoo\w*)\b', x['face'] + x['bodyText']): print('  a mark not counted', x['id'], x['face'], '|', x['bodyText'])
             if RACE == 'elf' and not re.search(r'\bears?\b|eared', x['face']): print('  no ears', x['id'])
             if GEN == 'man' and x.get('bulge') == 'large' and (x.get('lowerGarment') or '#') not in x['clothes']: print('  lowerGarment not in clothes', x['id'])
             if x.get('bulge') == 'large' and x['body'] in ('lean', 'slender', 'mature'): print('  bulge on', x['body'], x['id'])
@@ -290,6 +308,7 @@ def norm(x):
     """one spelling for the fixed words of a row"""
     x['clothingFamily'] = re.sub(r'^(non-revealing|uniform) (?=body|plain)', r'\1, ', x['clothingFamily'].replace('armoured', 'armored')); a, b = x['work'].split(':', 1); g = x['group'].removeprefix('thrall-')
     if x['kind'] == 'thrall': a = {'animal-handling': 'Animal Handling'}.get(g, g.capitalize())
+    if isinstance(x['personality'], list): x['personality'] = ', '.join(x['personality'])
     x['work'] = a.replace('Animal handling', 'Animal Handling') + ':' + b; return x
 def mend():
     """tables/TABLE/mend.json {id: what its outfit repeats} -> a new outfit for the same person (one Opus medium call)"""
@@ -416,4 +435,4 @@ if __name__ == '__main__':
     elif c == 'redo': redo(a)
     elif c == 'lean': lean(a[0], a[1:])
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
-    else: {'draft': draft, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()
+    else: {'draft': draft, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()

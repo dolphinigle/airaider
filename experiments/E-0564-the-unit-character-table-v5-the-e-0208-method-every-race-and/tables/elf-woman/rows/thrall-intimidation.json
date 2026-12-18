@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Elf raider thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A savage elf raider whose sudden rages make her the most feared trainer in the pit.",
+  "personality": "savage, quick to rage, fearless, proud, blunt",
+  "expression": "a fierce glare with bared teeth",
+  "face": "a striking adult elf face with fair, wind-flushed skin, long pointed ears, high sharp cheekbones and a strong jaw; three long healed claw marks run across her left cheek and over her nose; pale yellow eyes under thick, low red brows; wild, tangled blood-red hair falling past her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear firm waist, round hips and strong thighs, fair skin on her bare shoulders, midriff and legs",
+  "mark": "face scar: three long healed claw marks across her left cheek and nose",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn raw-hide chest wrap, thick and firmly bound, edged with matted dark-brown fur, its ends tied at the back with dried-red cord; a short ragged raw-hide skirt with an uneven hem over snug dark-brown shorts, held by a twisted dried-red cloth belt; strips of dark fur tied round her calves, her midriff, arms and thighs bare, her feet bare",
+  "palette": [
+   [
+    "raw hide",
+    "#8c6c4a"
+   ],
+   [
+    "dark fur",
+    "#4b3d35"
+   ],
+   [
+    "dried red",
+    "#853c33"
+   ]
+  ],
+  "kit": "a thick wooden practice club, its head dented and its grip bound with dried-red cord",
+  "variant": "wooden practice club",
+  "work": "Intimidation: trains new fighters in the Training Pit",
+  "disposition": "Violent",
+  "before": "A raider who led attacks on border forts",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of rough dark iron bands crosses over her chest wrap and closes round her ribs, a spiked iron collar sits round her neck, and a heavy iron cuff is locked on each wrist.",
+  "jobPiece": "a dented wooden practice club",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Elf prison-warden thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A smiling elf prison warden whose gentle advice is always wise to follow at once.",
+  "personality": "composed, warm, teasing, observant, firm",
+  "expression": "a soft, knowing smile with steady half-lowered eyes",
+  "face": "a beautiful mature adult elf face with smooth dusky violet-grey skin, long pointed ears with small plain silver hoops, high rounded cheekbones, a straight nose and full lips; calm lilac eyes with long lashes; long dark-plum hair parted at one side and gathered in a loose low tail, a few strands free by her cheek",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs, smooth dusky violet-grey skin on her neck, shoulders and legs",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "wrap coat-dress with a cleavage window and thigh slit",
+  "clothes": "a faded navy wool wrap coat-dress, close at the waist and falling to mid-calf, with a deep crossed neckline, broad dove-grey lapels and turned-back dove cuffs, one slit to mid-thigh; a wide dusty-violet cloth sash knotted at the side, darned elbows, a frayed hem and pale patches where old badges were removed; scuffed low navy boots",
+  "palette": [
+   [
+    "faded navy",
+    "#3e4862"
+   ],
+   [
+    "dove",
+    "#c4bfb6"
+   ],
+   [
+    "dusty violet",
+    "#8a7399"
+   ]
+  ],
+  "kit": "an unlit iron hand lantern with a ring handle and cloudy glass panes",
+  "variant": "unlit iron lantern",
+  "work": "Intimidation: keeps order among the captives for the thrall master",
+  "disposition": "Unruffled",
+  "before": "A warden who ran a quiet mountain prison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin, plain rawhide collar sits low round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "an unlit iron lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Elf rebel-general thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A fearless elf rebel general who protects the weaker captives and makes the guards lower their eyes.",
+  "personality": "fearless, commanding, protective, proud, just",
+  "expression": "a hard, level glare with her chin high",
+  "face": "a handsome, noble adult elf face with golden skin, long pointed ears, a high-bridged nose, a firm square chin and straight dark-blonde brows; piercing storm-grey eyes; thick dark-blonde hair pulled back from her forehead into a high warrior braid that falls to the middle of her back",
+  "body": "athletic",
+  "bodyText": "a tall, toned build with firm broad shoulders, defined arms, a flat hard stomach and strong thighs, golden skin on her arms and legs",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over a padded tunic",
+  "clothes": "a dented breastplate of verdigris-green bronze with scraped dented-steel edging, strapped over a sleeveless verdigris padded tunic, its quilting torn and its ragged hem ending at mid-thigh; snug dented-steel-grey breeches to the knee, one battered steel greave on her left shin, worn flat hide boots, her arms bare; a faded scarlet sash tied round her waist",
+  "palette": [
+   [
+    "verdigris",
+    "#5f8576"
+   ],
+   [
+    "dented steel",
+    "#898c8e"
+   ],
+   [
+    "faded scarlet",
+    "#a23f3b"
+   ]
+  ],
+  "kit": "a plain ash training pole, shoulder-high, its ends capped with worn steel",
+  "variant": "long training pole",
+  "work": "Intimidation: drills groups of captives in the Training Pit",
+  "disposition": "Defiant",
+  "before": "A general who led a rebellion against a tyrant",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound several times round her breastplate and upper arms, pinning them to her sides while her forearms stay free, and a broad flat iron collar is locked round her neck.",
+  "jobPiece": "a shoulder-high wooden training pole",
+  "keepsake": "the faded scarlet sash of her rebel army"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Elf dungeon-mistress thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing elf dungeon mistress who enjoys a good struggle and never hides it.",
+  "personality": "bold, flirtatious, wicked, merry, shameless",
+  "expression": "a deep blush, a wide wicked grin and heavy-lidded eyes",
+  "face": "a seductive adult elf face with fair skin flushed deep pink over the cheeks, nose and ear tips, long pointed ears, a narrow chin, arched brows and full lips; gleaming ruby eyes with heavy lids; hot-pink hair in two high sleek tails that reach her waist, with a smooth side-swept fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist, round hips and long smooth legs, fair skin flushed pink at the shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short split skirt over shorts",
+  "clothes": "a structured faded-crimson hide halter top, laced at the front with blush-pink cord, its surface cracked and its edges rubbed pale; a short faded-crimson skirt split at both sides over fitted dark-brown shorts, a frayed blush-pink lining showing at the hem; scuffed dark-brown hide boots to just above the knee, one with a patched shaft; her shoulders, midriff and upper thighs bare",
+  "palette": [
+   [
+    "faded crimson",
+    "#9b3440"
+   ],
+   [
+    "dark brown",
+    "#43312c"
+   ],
+   [
+    "blush",
+    "#d69a91"
+   ]
+  ],
+  "kit": "a slim dark-brown riding crop with a worn wrapped handle and a flat hide tip",
+  "variant": "riding crop",
+  "work": "Intimidation: breaks the nerve of stubborn captives for the thrall master",
+  "disposition": "Menacing",
+  "before": "A mistress of a warlord's castle dungeon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff is locked on each wrist, the two joined by a short chain, and a rough hide collar tied with cord sits round her neck.",
+  "jobPiece": "a worn riding crop",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Elf doomsayer thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand elf doomsayer who frightens new captives with prophecies and believes each of them completely.",
+  "personality": "theatrical, solemn, intense, proud, sincere",
+  "expression": "wide, burning eyes and a grave, knowing smile",
+  "face": "a dramatic, fine-boned adult elf face with pale skin, very long pointed ears, hollow high cheekbones, a slim straight nose and thin dark brows; intense violet eyes ringed with smudged charcoal; straight black hair to her waist, parted in the centre, with one bright white lock falling beside her right eye",
+  "body": "slender",
+  "bodyText": "a tall and willowy figure with long legs, a narrow waist and light muscle, pale skin on her collarbones, hands and one bare shoulder",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "unevenly black-dyed linen wrappings wound tight and opaque round her torso from chest to hips and down both forearms, belted with a grave-grey cloth strip; a tattered dull-violet half-cape covering her left shoulder and ending in ragged points at the waist, her right shoulder bare; slim grave-grey trousers bound close from knee to ankle with black strips, black cloth foot wraps",
+  "palette": [
+   [
+    "uneven black",
+    "#3a373b"
+   ],
+   [
+    "grave grey",
+    "#85817f"
+   ],
+   [
+    "dull violet",
+    "#66517c"
+   ]
+  ],
+  "kit": "a short blackened-wood staff topped with a carved raven, its wings folded",
+  "variant": "raven-topped short staff",
+  "work": "Intimidation: frightens new captives into obedience for the thrall master",
+  "disposition": "Dramatic",
+  "before": "A wandering prophet who foretold the fall of kings",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron is closed round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a short staff topped with a carved raven",
+  "keepsake": ""
+ }
+]
