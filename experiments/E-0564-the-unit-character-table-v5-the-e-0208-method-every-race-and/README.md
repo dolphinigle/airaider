@@ -83,10 +83,19 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
   - Page tab 2.
   - **Round 2 (pt 1745):** perfectly trained, content in slavery, blind loyalty and violent at Serene's share. The keepsake is optional.
   - **Round 3 (pt 1746):** clothes are half rags, half worn-out clothes; the worn-out half takes its family from the merc clothing table.
-- **Page:** claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo (tab 1; samples go on tab 2 later). Waiting on the designer.
+  - The loose, low collar rule is removed (pt 1747).
+- **Page:** claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo (tab 1 mercs, tab 2 thralls). **Approved by the designer (pt 1748: "looks fine").**
+
+**Stage 0 done (2026-12-18).** `unit-art.md` sections 2 to 7 and 9 are rewritten from the original briefs by a fresh Opus agent and read by the coordinator; the approved mix in section 9 matches `distribution-proposal.json` on every number (checked by script). `stage0-changes.md` lists what changed against the E-0208 brief, Claude's own additions apart. Open, set in the pilot or after it: how strongly a human race's leaning families are weighted up, and the looser limits inside a group (clothing, body, family), both Claude's.
 
 ## Result
 
 ## Verdict
 
 ## Next
+
+**Pilot of about ten units with pictures (pt 1748), before any bulk writing.** The designer: "after this i want u to pilot around 10 units with images to see the direciton".
+1. Pick about ten looks across races, genders, jobs and styles, mercs and a few thralls (both rags and worn-out clothes). Deal their fields by the approved mix (`distribution.py`, `distribution-proposal.json`).
+2. Write each character with one Opus medium call on the rewritten `unit-art.md`: character first (archetype, body, outfit, colours). Then its pose, then a place that fits the character (pt 1741, D-1254).
+3. Draw on the Codex subscription (E-0563 `draw.sh`), check with `check_pics.py`. No vision read by Opus or Sonnet; hold any refusal.
+4. Put them on tab 3 of claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo and wait for the designer.
