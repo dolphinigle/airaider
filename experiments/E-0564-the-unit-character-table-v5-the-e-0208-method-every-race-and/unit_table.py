@@ -55,7 +55,8 @@ YOUNG = r'child|\bkid|student|class president|kouhai|sukeban|magical girl|cheer 
 def others():
     """the drafted tables a player meets beside this one: every race of the same gender, and this race's other gender; {table: {job: [draft lines]}}"""
     out = {}
-    for d in sorted(glob.glob(HERE + '/tables/*-*')):
+    for d in sorted(glob.glob(HERE + '/tables/*-*/')):
+        d = d.rstrip('/')
         t = os.path.basename(d); rc, gn = t.split('-')
         if t == T or not (gn == GEN or rc == RACE) or not (os.path.exists(d + '/tune.done') or t in ('wolfkin-man', 'elf-woman')): continue
         g = defaultdict(list)
@@ -229,7 +230,7 @@ def outfits():
     if not os.path.exists(D + '/mend.done'):
         if json.load(open(D + '/mend.json')): mend()
         open(D + '/mend.done', 'w').write('')
-def finish(lanes=3):
+def finish(lanes=int(os.environ.get('LANES', 3))):
     """a drafted and tuned table to the end: write-out, outfits, recolour, check"""
     for _ in range(3):
         if len(rows()) < sum(g[3] for g in groups()): write([], lanes)
