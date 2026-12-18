@@ -27,7 +27,16 @@ NEW = {  # name: (men %, women %, near look today (LOOK_AS), why)
  'brainwashed':        (0.2, 0.3, 'stepford smiler', 'fixed bright smile; mostly a thrall disposition'),
 }
 LUSTY = 2.2   # women: E-0208 lusty pass, one lusty woman per race in each 45 (1/45)
-CAP = 6 / 45  # at most 6 of one family in a 45-row table (E-0208 rule 7)
+CAP = 6 / 45
+# The designer's adjustments (D-1103 pt 1744). Numbers are % of the gender; 'as:X' ties a row to family X's final share.
+# "lower" / "slightly lower" set by Claude: lower = about half, slightly lower = about 12% off.
+ADJUST = {
+ 'man': {'genius scientist': 2.2, 'stoic warrior': 7.0, 'gentle giant': 6.0, 'daddy': 2.7, 'innocent sweetheart': 3.2,
+         'berserker': 'as:wild barbarian', 'scary softie': 'as:wild barbarian', 'haunted veteran': 'as:wild barbarian',
+         'ruthless pragmatist': 'as:golden himbo', 'reluctant hero': 'as:golden himbo'},
+ 'woman': {'genki': 'as:onee-san', 'kuudere': 'as:onee-san',
+           'free spirit': 'as:brat', 'haunted veteran': 'as:brat', 'ruthless pragmatist': 'as:brat'},
+}  # at most 6 of one family in a 45-row table (E-0208 rule 7)
 
 ideal = list(csv.DictReader(open(f'{E48}/ideal-archetypes.csv')))
 orig = collections.defaultdict(collections.Counter)
@@ -53,6 +62,19 @@ for g in ('man', 'woman'):
     for n, v in NEW.items():
         fam.append({'family': n, 'ideal': 0, 'proposed': v[0 if g == 'man' else 1], 'original': 0, 'twists': '',
                     'note': f'new since the table; today borrows {v[2]}\'s looks. {v[3]}', 'kind': 'new'})
+    # adjustments: fixed rows keep their value, tied rows take their reference's share, the other ideal rows rescale to fill 100
+    adj = ADJUST[g]; by = {x['family']: x for x in fam}
+    for _ in range(50):
+        for n, v in adj.items():
+            by[n]['proposed'] = by[v[3:]]['proposed'] if isinstance(v, str) else v
+        fixed = sum(x['proposed'] for x in fam if x['family'] in adj or x['kind'] != 'ideal')
+        free = [x for x in fam if x['family'] not in adj and x['kind'] == 'ideal']
+        base = sum(x['ideal'] for x in free)
+        for x in free: x['proposed'] = x['ideal'] * (100 - fixed) / base
+    for x in fam:
+        x['proposed'] = round(x['proposed'], 1)
+        if x['family'] in adj: x['adjusted'] = True
+    new_tot = sum(x['proposed'] for x in fam if x['kind'] != 'ideal')
     per_gender = MERCS / 2
     for x in fam: x['mercs'] = round(per_gender * x['proposed'] / 100)
     extra = sorted(set(orig[g]) - {x['family'] for x in fam})

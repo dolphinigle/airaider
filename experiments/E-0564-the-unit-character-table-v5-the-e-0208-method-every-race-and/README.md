@@ -67,7 +67,7 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 `audit-original-rules.md`: the fresh agent's audit (2026-12-18) of every rule of E-0048, E-0208, E-0213, E-0354 and E-0206 against `unit-art.md` and E-0563 `build.py`: what was carried, partial, missing or contradicted. E-0563's 723 groups stay in its `rows/` (git) as history; nothing is reused.
 
-**Stage 1 proposal (2026-12-18, D-1103 point 1743).** The designer: "remove the ban on mature dragonkin men, just make them very vewry fwe. also there are some new archetypes, do put them into the distribution. first propose the distribution table via an artifact." `distribution.py` writes `distribution-proposal.json`:
+**Stage 1 proposal (2026-12-18, D-1103 point 1743; adjusted by point 1744)** The designer: "remove the ban on mature dragonkin men, just make them very vewry fwe. also there are some new archetypes, do put them into the distribution. first propose the distribution table via an artifact." `distribution.py` writes `distribution-proposal.json`:
 - **Archetypes:** E-0048 ideal family shares, scaled to make room for the others, with each family capped at 13% of a table.
   - The 16 game archetypes made after the table (points 1145, 1203, 1290, 1386; today they borrow `LOOK_AS` looks) get Claude's weights: 10.6% of men and 10.8% of women.
   - Lusty women get 2.2% (the E-0208 lusty pass, one in 45).

@@ -39,14 +39,15 @@ footer{margin:40px 0 30px;color:var(--mut);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}.r{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.6em}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <div class="w">
-<nav><a href="#distribution" class="on">1. The mix (proposal)</a></nav>
+<nav><a href="#distribution" class="on">1. The mix (round 2)</a></nav>
 <section id="distribution">
-<h1>Archetypes follow the research's ideal; the 16 new ones get about a tenth</h1>
-<p class="lede">This is the proposed mix for the new unit character table (E-0564), before anything is written. Each archetype family's share comes from the E-0048 popularity census ideal. The 16 archetypes the game gained after the original table get their own looks. Bodies and clothing keep the original table's quotas.</p>
-<div class="ask"><b>Your calls:</b><ol>
-<li><b>Ideal or the original table's mix?</b> I propose the ideal, as you asked. It is sharper at the top than the original writers were. Genki women are 12.5% here against 7.7% in the original table; kuudere women 8.6% against 5.2%. The black tick on each bar is the original table's share, so you can compare.</li>
-<li><b>My weights for the 16 new archetypes</b> (orange). None has a census behind it, so together they take about a tenth of each gender. Only berserker, scary softie, rival and born leader go above 1%. These numbers are mine.</li>
-<li><b>Mature dragonkin men:</b> 3 of about 255 merc looks and 1 of 105 thralls. Catkin and wolfkin men keep the ban.</li>
+<h1>Archetypes follow the research's ideal, with your adjustments</h1>
+<p class="lede">This is the proposed mix for the new unit character table (E-0564), before anything is written. Each archetype family's share comes from the E-0048 popularity census ideal. The 16 archetypes the game gained after the original table get looks of their own. Bodies and clothing keep the original table's quotas.</p>
+<div class="ask"><b>Round 2: your adjustments are in</b> (marked ✎ on the bars).<ol>
+<li><b>Men:</b> genius scientist is down to 2.2%. Stoic warrior is 7.0%, gentle giant 6.0%, daddy 2.7% and innocent sweetheart 3.2%, each a little lower. Berserker, scary softie and haunted veteran now match wild barbarian at 2.9%. Ruthless pragmatist and reluctant hero match golden himbo at 1.8%.</li>
+<li><b>Women:</b> genki and kuudere are down to onee-san's 5.8%. Free spirit, haunted veteran and ruthless pragmatist match brat at 2.7%.</li>
+<li>For "lower" and "slightly lower", the amounts are mine: genius scientist about half, the others about 12% off. Every family you didn't name keeps its ideal proportion and fills the rest. New archetypes are now 18% of each gender (women's 18.9% includes lusty).</li>
+<li><b>Still open:</b> are 3 + 1 mature dragonkin men "very very few"? Catkin and wolfkin men keep the ban.</li>
 </ol></div>
 <div class="figs" id="figs"></div>
 <div class="cols" id="arch"></div>
@@ -71,7 +72,7 @@ const D=__DATA__;
 const G={man:'Men',woman:'Women'};
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const max=14;
-const row=(x,m)=>`<div class="r ${x.kind==='new'?'new':''}" tabindex="0"><span class="n">${esc(x.family)}</span><span class="t"><span class="p" style="width:${x.proposed/m*100}%"></span>${x.original?`<span class="o" style="left:${x.original/m*100}%"></span>`:''}${x.ideal?`<span class="i" style="left:${x.ideal/m*100}%"></span>`:''}</span><span class="v">${x.proposed.toFixed(1)}%</span></div><div class="d">${x.mercs!=null?`About ${x.mercs} merc looks. `:''}Ideal ${x.ideal}% · original table ${x.original}%. ${x.note?esc(x.note)+'. ':''}${x.twists?'<br>Twists: '+esc(x.twists):''}</div>`;
+const row=(x,m)=>`<div class="r ${x.kind==='new'?'new':''}" tabindex="0"><span class="n">${x.adjusted?'✎ ':''}${esc(x.family)}</span><span class="t"><span class="p" style="width:${x.proposed/m*100}%"></span>${x.original?`<span class="o" style="left:${x.original/m*100}%"></span>`:''}${x.ideal?`<span class="i" style="left:${x.ideal/m*100}%"></span>`:''}</span><span class="v">${x.proposed.toFixed(1)}%</span></div><div class="d">${x.mercs!=null?`About ${x.mercs} merc looks. `:''}Ideal ${x.ideal}% · original table ${x.original}%. ${x.note?esc(x.note)+'. ':''}${x.twists?'<br>Twists: '+esc(x.twists):''}</div>`;
 const key=`<p class="key"><span><i style="background:var(--bar)"></i>proposed</span><span><i style="background:var(--new)"></i>new archetype</span><span><i style="background:var(--ink);width:3px"></i>original table</span><span><i style="border-left:3px dotted var(--acc);width:3px;border-radius:0"></i>E-0048 ideal</span></p>`;
 document.getElementById('arch').innerHTML=Object.entries(D.archetypes).map(([g,a])=>`<div class="panel"><h3>${G[g]}: ${a.families.length} families</h3>${key}${a.families.slice().sort((p,q)=>q.proposed-p.proposed).map(x=>row(x,max)).join('')}</div>`).join('');
 const A=D.archetypes;
