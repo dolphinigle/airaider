@@ -12,6 +12,14 @@ def allowed(pid, trigger):  # D-1103 point 1688: a building is shown only when t
     if not p: return False
     if p['where'] != 'fort': return True
     return p['group'] in START or p['group'] in t or (p['group'] == 'Prison' and re.search(r'captive|thrall|Broker', t, re.I) is not None)
+TAGS = {'restraint': {'none', 'collar', 'cuffs or chains', 'rope', 'cage', 'stocks or yoke', 'gag, hood or muzzle'}, 'marks': {'none', 'scars or lash marks', 'bandages', 'blood', 'dirt, soot or sweat'},
+        'doing': {'work', 'fight', 'play', 'eat or drink', 'rest or sleep', 'talk', 'travel', 'hunt', 'care for someone', 'celebrate', 'sneak', 'punish', 'search'}}  # BRIEF-WRITE.md Output
+def tally(E):  # the tags' spread: all tellings, and the thrall ones apart
+    out = {}
+    for th in (False, True):
+        ts = [t for i, e in E.items() for t in e.get('tellings') or [] if t and isinstance(t.get('tags'), dict) and (not th or D.get(i, {}).get('source') in ('thrall', 'merc and thrall') or 'thrall' in str(D.get(i, {}).get('trigger')))]
+        out['thrall' if th else 'all'] = {'n': len(ts), **{f: C(x for t in ts for x in (t['tags'].get(f) if f == 'restraint' else [t['tags'].get(f)]) or []).most_common() for f in TAGS}}
+    return out
 def faults(e, d):  # one event's rule breaks, each as a line its writer can act on
     bad = []; T = e.get('tellings') or []
     if len(T) != len(d['tellings']): return [f'{len(T)} tellings, not {len(d["tellings"])}']
@@ -39,6 +47,8 @@ def faults(e, d):  # one event's rule breaks, each as a line its writer can act 
         for p in f['people']:  # D-1103 point 1696: beast men said to be furry or scaled, in words
             if p['gender'] == 'man' and p['race'] in ('wolfkin', 'catfolk', 'dragonkin') and not t.get('changed') and not re.search(r'scal' if p['race'] == 'dragonkin' else r'fur', t['scene'], re.I): bad.append(f'telling {k}: say the {p["race"]} man is ' + ('scaled all over' if p['race'] == 'dragonkin' else 'furry, fur all over')); break
         if f['people'] and len(t.get('faces') or []) < min(2, len(f['people'])): bad.append(f'telling {k}: faces missing')
+        g = t.get('tags') if isinstance(t.get('tags'), dict) else {}  # the designer: "TAG each event too eg restraints, etc and later you can check variety with the tags"
+        if 'tags' in t and not (isinstance(g.get('restraint'), list) and g['restraint'] and set(g['restraint']) <= TAGS['restraint'] and g.get('marks') in TAGS['marks'] and g.get('doing') in TAGS['doing']): bad.append(f'telling {k}: `tags` not from the lists (BRIEF Output)')  # missing tags: an untagged older telling, filled by a tag pass later
     return bad
 if __name__ == '__main__':
     E, bad, titles = {}, [], C()
@@ -73,4 +83,5 @@ if __name__ == '__main__':
     stop = set('that this with from they them their have been were when what into onto over then than only everyone company week while after before until there every other nobody somebody gains gain morale loses lose both'.split())
     top('story words', [w for *_, t in T for w in set(re.findall(r"[a-z]{4,}", t['text'].lower())) - stop], .08); top('openings', [' '.join(t['text'].split()[:2]).lower() for *_, t in T], .04)
     print('frames changed', sum(bool(t.get('changed')) for *_, t in T), 'of', n)
+    for k, v in tally(E).items(): print('tags,', k, v)
 
