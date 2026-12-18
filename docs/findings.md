@@ -301,6 +301,7 @@ Rules:
 - **Interesting AI stories come from who the people are, not from odd places, props or twists.** Pushed for different, an Opus writer reached for oddities and the stories stopped making sense; the designer: interesting means related to who they are and makes sense (D-1103 point 1735) (E-0553)
 - **Hand-inked cel C restores the early merc rendering with full settings.** The designer chose it across units and events after comparing seven units and five events, including Blidger’s actual redraw. (E-0565)
 - **Use the painted panel to choose the full-scene crop and preserve the portrait column’s own alpha.** All seven E-0566 drawings exported opaque scenes and 28 transparent portraits, while checking alpha across the entire PNG routed them to the old vignette cutter. (E-0567)
+- **Compare sprite treatments on their own splashes at room scale.** Two poses per character on four- and three-column sheets gave 56 separable figures across seven designs and four styles. The chunky faces read well at small size while the fine ink was clearest in close-up. (E-0569)
 
 ## Doesn't work
 
