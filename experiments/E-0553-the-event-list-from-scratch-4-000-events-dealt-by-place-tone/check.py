@@ -7,6 +7,7 @@ SEEN = {'wolfkin': r'\bwolf', 'catfolk': r'\bcat', 'elf': r'\belf|\belven|pointe
 GONE = {13, 21, 25, 26, 27, 28, 29, 30, 33, 35, 39}
 ROWS = {1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 14, 15, 17, 18, 19, 20, 22, 24, 31, 32, 34, 36, 37, 38}
 START = {'The fort', 'Dormitory', 'Work Yard', 'War Room'}  # every company has these from the start (params start.buildings)
+MOODS = ('funny', 'warm', 'tender', 'proud', 'rowdy', 'hopeful', 'cool', 'strange', 'tense', 'eerie', 'menacing', 'grim')
 def allowed(pid, trigger):  # D-1103 point 1688: a building is shown only when the trigger names it
     p = P.get(pid); t = str(trigger).replace('\u2019', "'")
     if not p: return False
@@ -25,6 +26,7 @@ def faults(e, d):  # one event's rule breaks, each as a line its writer can act 
         if not 30 <= s <= 95: bad.append(f'telling {k}: the scene has {s} words, 40-80 wanted')
         if not 1 <= len(t['title'].split()) <= 7: bad.append(f'telling {k}: the title has {len(t["title"].split())} words')
         if 'gives' not in d and not re.search(r"[Cc]aptive|Prison|Broker's Hall|Training Pit", json.dumps(d.get('effects', '')) + str(d.get('trigger'))) and re.search(r'\bcaptives?\b', both + t['scene'], re.I): bad.append(f'telling {k}: a captive, and the trigger names none')
+        if t and 'tellings' in d and t.get('mood') not in MOODS: bad.append(f'telling {k}: `mood` must be one of ' + ', '.join(MOODS))  # point 1750
         if t and 'tellings' in d and t.get('place') not in P: bad.append(f'telling {k}: `place` must be an id from the place list')  # point 1742: the writer picks it
         if t.get('place') and not allowed(t['place'], d.get('trigger')): bad.append(f'telling {k}: the place {t["place"]} is a building the trigger does not name')
         if re.search(r'\{\w+\}', t['scene']): bad.append(f'telling {k}: a name slot in the scene')

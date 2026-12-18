@@ -35,7 +35,7 @@ def frame(i):
     for k, t in enumerate(d['tellings'], 1):
         if k in KEEP.get(i, {}): y = KEEP[i][k][0]; o.append(f'telling {k} KEEP, already written: "{y["title"]}": {y["text"]}'); continue
         ppl = '; '.join(f'{x["gender"]}, {x["race"]}' + (f', {x["build"]}' if x.get('build') else '') for x in t['people']) or 'nobody'
-        o.append(f'telling {k}: tone {t["tone"]}' + (' | a slice of life' if t['kind'] == 'a slice of life' else '') + f' | picture: {t["light"]} | {t["frame"]} | {t["cast"]}: {ppl}')  # point 1742: no place, no kind but a slice of life; the writer picks the place
+        o.append(f'telling {k}: tone {t["tone"]}' + (' | a slice of life' if t['kind'] == 'a slice of life' else '') + f' | picture: {t["frame"]} | {t["cast"]}: {ppl}')  # point 1750: no dealt light  # point 1742: no place, no kind but a slice of life; the writer picks the place
     return '\n'.join(o)
 MODEL, EFFORT = 'opus', 'medium'  # the writer (point 1706: medium, the designer's pick over low) (the reader is Opus always)
 BUILD = 'Builds in ordinary words: Hunk = tall and muscular; Bara = big and heavily muscled; Musclegut = strong with a belly; Bear = broad and burly; Chubby = round and soft; Lean = lean; Mature = a fit older man or woman; Slender, Curvy, Athletic as they say; Voluptuous = full-figured; Thick = strong, heavy thighs and hips.'

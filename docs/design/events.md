@@ -272,17 +272,26 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
   - So the earlier plans are rejected: sprites in a bare room (MomentScene's room backdrop), and sprites standing in a people-free painted backdrop (E-0514 round 2).
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
 - **Four versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."; then: "i think you want four versions, since some are asymmetric (eg merc vs thrall). so male merc vs female thrall"):
-  - a picture with people in it is drawn four times: **male only, female only, and the two mixed ones**: the event's first role male and its second female, and the other way round (a male merc with a female thrall; a female merc with a male thrall);
+  - **The four versions, by cast (points 1500, 1586, 1754, 1755; the one table to trust):**
+
+    | Cast | 1 | 2 | 3 | 4 |
+    |---|---|---|---|---|
+    | Nobody named (a group, the squad, everyone) | all men | all women | mixed | mixed |
+    | {A} alone | all men | all women | {A} a man, the rest mixed | {A} a woman, the rest mixed |
+    | {A} and {B} (a pair, a merc and a thrall) | all men | all women | {A} a man, {B} a woman, the rest mixed | {A} a woman, {B} a man, the rest mixed |
+    | Nobody in the picture at all | four plain variations | | | |
+
+    **Background figures** follow the version: all men in 1, all women in 2, mixed in 3 and 4 (point 1755).
   - for a symmetric event (two friends, a feast) the two mixed pictures are simply two variations of the mixed scene;
   - a picture with no people in it gets **four plain variations** instead, picked by hash.
   - **The four are four different takes on the event, not one scene with the genders swapped** (the designer: "and do VARY them so its less boring, i.e., dont have them in the same "scenario" just different genders"): each version shows the moment its own way (another place in the scene, another moment of it, another framing or action), so the same event seen twice looks new. The picture prompt deals a different take for each version.
 - **The art follows the merc art rules** (D-1103 point 1486, the designer: "for artwork, do follow guidelines from merc too. Eg we want the art to be beautiful, and MAY feature hot men/women as apporpriate. and most improtantly: VARIETY"): beautiful pictures; people drawn hot but SFW where the moment suits it (the unit art's appeal rules); and above all variety across events and versions: places, times of day, weather, framing, moods and peoples.
 - **The art's mood, by event: a third each** (point 1494, the designer on tab 7: "ok the hot take one is pretty good. i think you want to vary it then, some are hot take some not. pls decide which ones to make hot or not DEPENDING on the event. I think: 33% slice of life, 33% hot/sexy, 33% is middle ground."): each event carries an art mood, slice of life, middle or hot, picked by what its moment suits (a sweaty brawl or a bathhouse hot, a stray dog slice of life), about a third each over the list. **Vary the races** in every picture and across pictures (the designer: "also do vary the races involved in the iamges."): the painted people beyond the cast come from all nine peoples, never one look repeated. Orc women come up less often than the rest (the designer: "and give orc women lower piroity").
-- **The event's cast picks the version** (the designer: "yea so for example, say a wedding. then it should pick the genders that match"):
-  - a wedding of a man and a woman shows a mixed picture, of two men the male-only one, of two women the female-only one;
-  - an asymmetric event shows the mixed picture whose roles match: a male merc comforting a female thrall the "first role male" one, a female merc with a male thrall the other;
-  - a one-unit event shows its unit's gender;
-  - a company-wide event (a feast, a snowball fight) shows the company's mix (Claude's reading).
+- **The event's cast picks the version; the game does it, never a writer's guess** (D-1103 point 1586, the designer: "for those without, it should randomly draw two mercs/thralls from the roster, and use the image based on the randomly drawn merc/thrall, e.g., male-male, male-female, female-male, and female-famele"; point 1755: "we already decided this. just trust the system"). Built in `events/list/fire.ts` `pickTake`:
+  - {A} and {B}: their genders: man-man 1, woman-woman 2, man-woman 3, woman-man 4 (a wedding of a man and a woman shows 3 or 4 by who is {A});
+  - {A} alone: the game draws one other unit of the company; the same gender as {A} shows {A}'s own-gender version (1 or 2), the other gender the mixed one with {A}'s gender (3 or 4);
+  - nobody named: the game draws two units of the company, and their genders pick the version as for a pair;
+  - nobody in the picture: one of the four plain variations by hash.
   - The picture is drawn to its cast's genders throughout, background figures included, so it never contradicts the sprites in its corner.
   - Mock: E-0514, tab 5 of the events artifact.
 
@@ -295,6 +304,13 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 - **The rulings, in order:** D-1103 points 1481-1506 (the first list), 1640-1696 (the new list) (the decision log's running list); D-1261, D-1262.
 
 ### How events are made now (E-0553)
+
+**The pipeline from point 1750 on (the designer: "you should start with event concepts ONLY. once we have that table fixed THEN..."; replaces the one-pass deal-and-write below).** Each phase reads only the phase before it, and each runs: a pilot of the real script, my own read and statistics, the designer's OK, then the bulk (point 1742).
+1. **The event table** (written from scratch by the writer; nothing dealt, the old events not carried over): ID, star, good or bad, triggers (at most three, from "Every trigger"), cast (merc or thrall roles), effects (reward rows summed to the star), the event's general line (what the in-game AI is given), and **four variations**, each with its who (the four versions above), title and card text (the text shown with the AI off, and retold by the AI when on). No family, no event name, no place, mood or picture. With statistics (stars, good share, trigger kinds, no-trigger share, effects, repeated incidents, the reader's fails). The designer fixes it.
+2. **The art director table:** for each variation, the moment shown, the place (picked to fit the story), the people (genders from the version; races and builds dealt for variety, orc women at half), the mood, the hour and weather, the view. With statistics. The designer fixes it.
+3. **The pictures:** code makes each prompt from its art row; a pilot of about ten checked by Haiku; the bulk on Codex with no Haiku (the designer: "just dont haiku when we generate the thousands of images later").
+4. **Into the game:** events-list data, the new triggers, the pictures.
+
 
 The second list, written from scratch (the designer, D-1103 point 1651: "just draft the list of alle vents from scratch again, and make them vary by tone, location, everything that was already varied"). It replaces the first list's concepts and takes (E-0516, the sections after "The writing rules", kept as history). The work folder is `experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/`; its README has the commands and the state. The writers' own text is its `BRIEF.md` and `BRIEF-WRITE.md`; this page holds the rules, and the briefs say them to the writer.
 

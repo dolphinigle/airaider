@@ -1,6 +1,6 @@
 # How this batch works
 
-You get about a dozen events. Each telling's frame is written out: its people, a tone, and the picture's hour and view. What happens and where are yours. Two kinds:
+You get about a dozen events. Each telling's frame is written out: its people, a tone and the picture's view. What happens, where, the hour and weather, and the picture's mood are yours. Two kinds:
 
 - **A new event** has no `effects`: choose one or two from the reward list below, right for the star and side, and name them in `effects`.
 - **A 1★ event is low stakes** (the designer: "1* mostly should be low stake events right? so slice of life things are great"): a small, ordinary moment of the company's days, mostly a slice of life; when something goes wrong, someone wins or two of them quarrel, a small one (a burned supper, a bet won), never a fight, a theft, a rescue, an escape or a scare.
@@ -68,7 +68,7 @@ Spread them: no row more than three times in one batch, Morale at most twice.
 # Output
 
 Only JSON lines, one an event, in the order given, nothing before or after:
-{"id":"...","name":"what the event is, 3-8 words","ai":"one plain line, 6-18 words: what happened in general and what came of it, true of all four tellings","effects":[{"row":3,"what":"Farm","sign":"+"}],"tellings":[{"title":"...","text":"...","scene":"...","faces":["one for each person described"],"free":"","changed":""}, ...]}
-- An old event leaves `effects` out. `free`: "A", "B" or "AB" when only a free merc could do that person's part, else "". `changed`: the frame field you changed and to what, else "". `place`: the id of the place you picked.
+{"id":"...","name":"what the event is, 3-8 words","ai":"one plain line, 6-18 words: what happened in general and what came of it, true of all four tellings","effects":[{"row":3,"what":"Farm","sign":"+"}],"tellings":[{"title":"...","text":"...","scene":"...","faces":["one for each person described"],"mood":"one of: funny, warm, tender, proud, rowdy, hopeful, cool, strange, tense, eerie, menacing, grim","free":"","changed":""}, ...]}
+- An old event leaves `effects` out. `free`: "A", "B" or "AB" when only a free merc could do that person's part, else "". `changed`: the frame field you changed and to what, else "". `place`: the id of the place you picked. `mood`: the picture's mood, the mood of what happens in your story (a light, funny story is funny, never grim because of the weather or the place).
 - A telling marked KEEP is already written and drawn: put null for it, and make the others as good and different from it.
 - Use plain straight quotes inside texts only when somebody speaks, escaped as JSON needs.
