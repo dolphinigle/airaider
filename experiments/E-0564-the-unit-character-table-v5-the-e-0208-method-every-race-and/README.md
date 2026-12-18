@@ -103,6 +103,20 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 - **Pictures:** five rows, picked by the session for spread (two from one group, a worker, a slender mage, a heavy thrall); pose, place and faces by one **Opus low** call (51 s), to test the designer's "for poses / sprites can just use opus low correct?" against pt 1720's medium.
 - Page tab 4: claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo#wolfkin-men. **The designer's read (pt 1760): "looks good."**
 
+**Four prompts for the same five pictures (2026-12-18).** The designer: "can you also show the prompts etc. for example the locations. because in my experiment with events, giving them plain loations is usually better than detailed", "also the four face squares are often not cut cleanly. if you add a cyan border between two adjacent faces can you try if it will make it cut better", "im worried you over spec some other things too". Prompts in `tables/wolfkin-man/pics/prompts*`, pictures in `raw/wolfkin-man*`, measured by `faces_check.py` (code only, five pictures a set, one draw each):
+
+| Set | Words | Faces split into four | Faces fully clean (clear of the divider, edge and line) |
+|---|---|---|---|
+| 1 detailed location | about 740 | 5 of 5 | 8 of 20 |
+| 2 plain location (pt 1762) | about 720 | 4 of 5 | 11 of 20 |
+| 3 lean (short outfit, subject, pose, faces; also a shorter face-layout paragraph) | about 350 | 2 of 5 | 3 of 20 |
+| 4 as 2, cyan lines between the faces | about 765 | 5 of 5, all three lines drawn every time | 3 of 20: the chest fills down to the line and ear tips reach the line above on 11 of 15 |
+
+- The commonest fault in every set is broad shoulders running into the cyan divider, which lines between faces do not touch.
+- The lean set lost the gaps because its face-layout paragraph was shortened too, so that paragraph stays; whether the rest should be lean is the designer's read of the pictures.
+- Earlier, on another model setup, lines gave 0 of 8 clean and gaps 8 of 8 (pt 862).
+- The stage prompt now asks for a plain place (pt 1762). Waiting on the designer: which set looks best.
+
 ## Verdict
 
 ## Next

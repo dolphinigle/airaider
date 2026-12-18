@@ -25,7 +25,15 @@ if os.path.exists(p4 + '/stage.json'):
     for i in [x['id'] for x in json.load(open(p4 + '/table.json'))]:
         f = f'{HERE}/raw/wolfkin-man/{i}.png'; pic = ''
         if os.path.exists(f): pic = f'pilot/wolfkin-man-{i}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{pic}', quality=88)
-        pics.append(by[i] | {'pic': pic, 'job': by[i]['job'].split(' (')[0]} | {k: S4[i][k] for k in ('pose',)})
+        shots = []; plain = json.load(open(p4 + '/plain-places.json'))[i]
+        for key, d, raw, title, note in (('a', 'prompts', 'wolfkin-man', '1. Detailed location', S4[i]['setting']), ('b', 'prompts-plain', 'wolfkin-man-plain', '2. Plain location', plain),
+                                         ('c', 'prompts-lean', 'wolfkin-man-lean', '3. Lean prompt, plain location', plain), ('d', 'prompts-lines', 'wolfkin-man-lines', '4. As 2, with cyan lines between the faces', plain)):
+            f2 = f'{HERE}/raw/{raw}/{i}.png'; src = ''
+            if os.path.exists(f2):
+                src = f'pilot/{raw}-{i}.jpg'; Image.open(f2).convert('RGB').save(f'{out}/{src}', quality=86); import faces_check as FC; r = FC.look(f2)
+                face = f'{sum(x == "clean" for x in r[3])} of 4 faces clean' if r[1] == 4 else f'{r[1]} faces found'
+            pr = open(f'{p4}/{d}/{i}.txt').read(); shots.append({'title': title, 'place': note, 'src': src, 'prompt': pr, 'words': len(pr.split()), 'faces': face if src else ''})
+        pics.append(by[i] | {'shots': shots, 'pic': pic, 'job': by[i]['job'].split(' (')[0]} | {k: S4[i][k] for k in ('pose',)})
 def against(R, f, want, rest=True):
     c = Counter(f(x) for x in R); return [[k, c.get(k, 0), want.get(k, 0)] for k in dict.fromkeys(list(want) + (list(c) if rest else []))]
 M, TH = [x for x in R if x['kind'] == 'merc'], [x for x in R if x['kind'] == 'thrall']; q = TB.Q[TB.T]; cw = {k: v for k, v in q['clothing'].items() if v}; fam = TB.MIX['archetypes'][TB.GEN]['families']; worn = [x for x in TH if x['clothesKind'] == 'worn-out']
