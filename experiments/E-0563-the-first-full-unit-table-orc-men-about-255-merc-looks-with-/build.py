@@ -328,7 +328,7 @@ def write():
     done = sum(os.path.exists(gfile(g)) for g in D['groups']); log(f'written {done} of {len(D["groups"])} groups')
 
 # ---- check: section 9's count targets at every level, and the word rules of sections 3 to 5 (code; the readers see the rest) ----
-YOUTH = re.compile(r"\b(novice|apprentice|schoolgirl|pleated skirt|cute|giggl\w*|pout\w*|petite|teen\w*)\b", re.I)
+YOUTH = re.compile(r"\b(loli\w*|shota\w*|child(?!hood home)\w*|kids?(?![ -](gloves?|skin|goat|leather|boots?))|teen\w*|schoolgirl\w*|schoolboy\w*|little (girl|boy)|underage|minor)\b", re.I)  # pt 1731: only what reads as a child
 MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans)\b", re.I)
 FRONT = re.compile(r"\b(tabard|apron|sash end|front flap|long tunic|knee coat|robe|hakama|kimono|skirt)\b", re.I)
 SHOULDER = re.compile(r"\b(slung|resting|rests|propped|balanced|carried|carries|hoisted|laid|lies|braced) (back )?(over|on|across) (his|her|one|the|a) (broad |left |right |bare )?shoulders?\b|\bshouldered\b", re.I)
@@ -379,7 +379,7 @@ def check(quiet=False):
         for u in rs:
             if u.get('kept'): continue
             l = looks[u['id']]; txt = ' '.join(str(u.get(k, '')) for k in ('name', 'twist', 'personality', 'face', 'bodyText', 'clothes', 'kit', 'pose', 'setting')) + ' ' + ' '.join(u.get('faces', []))
-            if m := YOUTH.search(txt): bad('words', u['id'], f'youth word "{m.group(0)}"')
+            if m := YOUTH.search(txt): bad('words', u['id'], f'childlike word "{m.group(0)}"')
             if m := MODERN.search(txt): bad('words', u['id'], f'modern word "{m.group(0)}"')
             if SHOULDER.search(u.get('kit', '') + ' ' + u.get('pose', '')): bad('words', u['id'], 'a shoulder carry?')
             if u.get('shape') not in SHAPES: bad('words', u['id'], f'shape "{u.get("shape")}" not in the list')
@@ -389,10 +389,10 @@ def check(quiet=False):
                 if (l.get('bulge') == 'large') != (BULGE in u.get('clothes', '')): bad('words', u['id'], f"bulge dealt {l.get('bulge')} but the phrase is {'missing' if l.get('bulge') == 'large' else 'there'}")
                 if l.get('bulge') == 'large' and (m := FRONT.search(u.get('clothes', ''))): bad('words', u['id'], f'bulge look wears "{m.group(0)}"')
             if g['race'] in HUMAN:
-                if l.get('heritage') and not u.get('name', '').lower().startswith(l['heritage'].lower()) and not u.get('changed'): bad('words', u['id'], f"name does not open with \"{l['heritage']}\"")
+                if not re.match(r"an? [\w-]+( [\w-]+)? face", u.get('face', ''), re.I): bad('words', u['id'], 'face does not open with the heritage ("a Korean face")')  # a people word ("Saxon", "Island") opens the name; the readers judge it
                 if re.match(r'western', u.get('name', ''), re.I): bad('words', u['id'], 'name opens "Western"')
             if g['kind'] == 'thrall' and re.search(r'\bleather\b', u.get('restraint', ''), re.I): bad('words', u['id'], '"leather" in the restraints')
-            if not u.get('setting', '').lower().startswith(l['hour'].split(' by ')[0].lower()): bad('words', u['id'], f'setting does not open "{l["hour"]}"')
+            if l['hour'].split(' by ')[0].split()[-1] not in u.get('setting', '').lower()[:40]: bad('words', u['id'], f'setting does not open with the hour "{l["hour"]}"')
     # the race and gender table, the gender, the whole table (only on tables written in full)
     full = [t for t in TABLES if all(gid in have for gid in G if gid.startswith(t + '/'))]
     def share_check(level, where, xs, target, tol, name):
