@@ -1,0 +1,179 @@
+# E-0553 phase 1 (D-1103 points 1750, 1754, 1755): the event table, written from scratch, a category at a time.
+#   python3 table.py write [cat ...]   Opus medium writes each category's slots -> table/pilot/<cat>.jsonl
+#   python3 table.py check             code checks + statistics -> table/pilot/stats.json
+#   python3 table.py read              a zero-context Opus (low) reads every card -> table/pilot/reads.json
+#   python3 table.py brief CAT         prints the rendered prompt
+import json, re, sys, os, collections, concurrent.futures as cf
+here = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(here + '/../..'); OUT = here + '/table/' + os.environ.get('TABLE_RUN', 'pilot')
+sys.path.insert(0, here); C = collections.Counter
+# The pilot's categories (point 1762's lesson: a few from each first). A map of where events come from, not a quota.
+CATS = {
+    'none': ('No trigger: it fits any company in any week (the people it names are any merc or thrall)', '1g 1b 2g'),
+    'job': ('Somebody works a Job at a building (a workplace trigger, alone or with one trait of the worker)', '1g 2b 3g'),
+    'quest': ("One of the squad on this week's quest: the quest's region, biome, weather, faction or outcome", '1g 2g 3b'),
+    'trait': ("A unit's own data: a personality trait, a body trait, a mood trait, a background, a level", '1g 1b 2g'),
+    'people': ("One of the nine peoples with a season, the fort's biome or a building, told as only that people would live it", '1g 1g 2b'),
+    'need': ('A need item served this week or a building toggle on: an ordinary day with it, never its arrival', '1g 1g 1b'),
+    'pair': ('A relationship or kin between two of the company (friends, rivals, lovers, married, exes, parent and child, siblings)', '1g 1b 2g'),
+    'mercthrall': ("A merc and a thrall together (each one's trait, background or disposition)", '1b 2g 2b'),
+    'thrall': ("A thrall's own disposition or Terror, or the thralls as a group", '1b 1g 2b'),
+    'company': ('The company: the calendar or season, the stock, gold, a Prestige standing, a building standing', '2g 3b 4g'),
+    'captives': ("The Broker's Hall and the captives in training (reward row 34 at 1-2★ only; row 40 at 2-3★ only)", '1g 2b 3g'),
+    'factions': ("A faction's favour with the company, or two factions' relation (war, alliances, cold war)", '2g 3b 4g'),
+    'rare': ('The big rare events: any trigger that suits a huge event', '4b 5g 5b'),
+}
+def section(path, head, drop=()):  # a heading's text, down to the next heading of its level or higher
+    L = open(path).read().split('\n'); i = next(n for n, l in enumerate(L) if l.startswith(head)); lev = len(L[i].split()[0]); out = [L[i]]
+    for l in L[i + 1:]:
+        if l.startswith('#') and len(l.split()[0]) <= lev: break
+        out.append(l)
+    return '\n'.join(l for l in out if not any(l.startswith(d) for d in drop)).strip()
+def brief():
+    ev, pr = ROOT + '/docs/design/events.md', ROOT + '/docs/design/prompts.md'
+    many = [l for l in section(ev, '### How many events').split('\n') if l.startswith(('- **A reward comes', '- **Many events may', '- **How the list is written', '- **Repeats'))]
+    E = '## The events: values, rewards and triggers (from the game\'s design document)\n\n' + '\n\n'.join(
+        [section(ev, h) for h in ('### Good and bad sides', '### Many small 1★ events', '### Growing and flat effects')] + ['### Notes\n' + '\n'.join(many)] +
+        [section(ev, '### Every reward and penalty'), section(ev, '### Every trigger')])
+    R = ('## The writing rules (from the game\'s prompt document)\n\nNothing but the slots is dealt to you: the tone of each variation is yours, varied across the batch (rule 5 of "Writing events" below). '
+         'Rule 9 (the picture) is for a later step: write no picture.\n\n' + '\n\n'.join(
+        [section(pr, '### The core tenet'), section(pr, '### What good writing is'), section(pr, '### Writing events', drop=('9. **The picture', 'The event writers\' rules, moved'))]))
+    builds = sorted({json.loads(l)['group'] for l in open(here + '/places.jsonl') if json.loads(l)['where'] == 'fort'} - {'The fort'})
+    E += ('\n\n### The game\'s names\n- **Buildings** (a workplace or building trigger names one): ' + ', '.join(builds) + '. Every company has the Dormitory, the Work Yard and the War Room from the start.'
+          '\n- **Biomes** (the fort\'s, or the quest\'s): plains, forest, jungle, riverlands, savanna, hills, mountains, waterside, marsh, taiga, tundra, desert, volcanic.'
+          '\n- **Factions:** the Northern Jarldom, the Western Kingdom, the Eastern Empire, the Southern Isles, the Wolfkin Tribes, the Catfolk Bazaar, the Elven Woods, the Dragon Throne, the Orc Horde. '
+          'A faction trigger names which one by a slot, {faction} (and {other} for the second of two); the text may use the slots.')
+    return open(here + '/BRIEF-TABLE.md').read().replace('{EVENTS}', E).replace('{RULES}', R)
+def slots(cat):
+    return [{'slot': n, 'star': int(s[0]), 'side': {'g': 'good', 'b': 'bad'}[s[1]]} for n, s in enumerate(CATS[cat][1].split(), 1)]
+def user(cat):
+    extra = ''
+    if cat == 'need': extra = '\n\nThe need items and toggles (a trigger is one of them: kind "need item" or "toggle", value as written here):\n' + '\n'.join(json.loads(l)['trigger'] for l in open(here + '/deals-upkeep.jsonl'))
+    return f'Category: {CATS[cat][0]}.{extra}\n\nSlots:\n' + '\n'.join(f'{s["slot"]}. {s["star"]}★ {s["side"]}' for s in slots(cat)) + '\n\nWrite one JSON line for each slot, in order, and nothing else.'
+def write(cat):
+    from llm import ask, lines
+    text, k = ask(brief(), user(cat), effort='medium'); ev = lines(text)
+    for e in ev: e['id'] = f'{cat}-{e.get("slot")}'; e['cat'] = cat
+    os.makedirs(OUT, exist_ok=True); open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in ev))
+    return cat, len(ev), k
+# ---- checks
+def known():
+    ev = open(ROOT + '/docs/design/events.md').read()
+    bg = re.search(r'\*\*Background\*\* \(28\) \| ([^|]+)\|', ev).group(1); pers = re.search(r'\*\*Personality\*\* \(12 pairs, 24 traits\) \| ([^|]+)\|', ev).group(1)
+    builds = {json.loads(l)['group'] for l in open(here + '/places.jsonl') if json.loads(l)['where'] == 'fort'}
+    return {'background': {x.strip() for x in bg.split(',')}, 'personality': set(re.findall(r'[A-Z][a-z]+', pers)),
+            'race': {'northerner', 'westerner', 'easterner', 'southerner', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc'},
+            'mood trait': {'Depressive', 'Pessimist', 'Optimist', 'Sanguine'}, 'workplace': builds}
+KINDS = {'background', 'personality', 'body', 'mood trait', 'race', 'archetype', 'disposition', 'level', 'morale or terror', 'time in the company', 'level-up or first kill', 'workplace', 'on the quest', 'away', 'idle', 'living',
+         'relationship', 'kin', 'same background or race', 'traits together', 'merc and thrall', 'group', 'buildings', 'stock', 'needs', 'need item', 'toggle', 'prestige', 'gold', 'calendar', 'region and world', 'factions', 'captives and thralls', 'chains'}
+ROWS = {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 28, 31, 32, 33, 34, 36, 37, 38, 40}
+PER = {3: .0757, 5: .0863, 11: .325}  # % of the company's week for 1% for a week (events.md's row values, the four tier middles averaged)
+BAND = {1: (0, 4.5), 2: (4, 8.5), 3: (8.5, 17), 4: (17, 35), 5: (35, 70)}
+WHO = {'nobody named': ['all men', 'all women', 'mixed', 'mixed'], 'A': ['all men', 'all women', '{A} a man, the rest mixed', '{A} a woman, the rest mixed'],
+       'A+B': ['all men', 'all women', '{A} a man, {B} a woman, the rest mixed', '{A} a woman, {B} a man, the rest mixed'], 'nobody in the picture': ['plain'] * 4}
+def value(x):  # the code's own estimate where the row has a formula, else the writer's
+    r, p, w = x.get('row'), x.get('x'), x.get('weeks') or 1
+    try:
+        if r in PER and p is not None: return abs(p) * PER[r] * w
+        if r == 6 and p is not None: return abs(p) * .0863 * (x.get('units') or 1) * w
+        if r == 7: return 9.96 * w
+        if r == 8 and x.get('m'): return abs(x['m'] - 1) * 9.96 * w
+        if r == 19: return 8.63 * w
+        if r in (36, 37, 38): return 0
+    except TypeError: pass
+    return abs(float(x.get('pct') or 0))
+def faults(e, K):
+    bad = []; V = e.get('variations') or []; T = e.get('triggers') or []; cast = e.get('cast')
+    if len(V) != 4: return [f'{len(V)} variations, not 4']
+    if len(T) > 3: bad.append(f'{len(T)} triggers, at most 3')
+    for t in T:
+        k, v = str(t.get('kind', '')).lower(), t.get('value')
+        if k not in KINDS: bad.append(f'trigger kind "{k}" is not on the list')
+        elif k in K and v not in K[k]: bad.append(f'trigger {k} "{v}" is not one of the game\'s')
+    if cast not in WHO: bad.append(f'cast "{cast}" is not one of the four'); return bad
+    rows = [x.get('row') for x in e.get('effects') or []]
+    if not rows or any(r not in ROWS for r in rows): bad.append(f'effect rows {rows} not on the reward list')
+    if len(rows) > 2: bad.append(f'{len(rows)} effect rows, one or two wanted')
+    tot = sum(value(x) for x in e.get('effects') or []); lo, hi = BAND.get(e.get('star'), (0, 0)); e['_value'] = round(tot, 1)
+    if not lo <= tot <= hi: bad.append(f'the effects are worth {tot:.1f}% of the week, {e.get("star")}★ wants {lo}-{hi}%')
+    for x in e.get('effects') or []:
+        if x.get('row') in PER and x.get('pct') is not None and abs(abs(float(x['pct'])) - value(x)) > max(1, .3 * value(x)): bad.append(f'row {x["row"]}: pct {x["pct"]} but the row values give {value(x):.1f}')
+        if x.get('row') == 34 and e.get('star') not in (1, 2): bad.append('row 34 is 1-2★ only')
+        if x.get('row') == 40 and e.get('star') not in (2, 3): bad.append('row 40 is 2-3★ only')
+    if not 6 <= len((e.get('general') or '').split()) <= 20: bad.append('the general line is not 6-18 words')
+    for n, v in enumerate(V, 1):
+        ti, tx = v.get('title') or '', v.get('text') or ''; w = len(tx.split())
+        if not 2 <= len(ti.split()) <= 5: bad.append(f'variation {n}: the title has {len(ti.split())} words, 2-5 wanted')
+        if not 15 <= w <= 40: bad.append(f'variation {n}: the text has {w} words, 15-40 wanted')
+        if cast in ('A', 'A+B') and '{A}' not in tx: bad.append(f'variation {n}: the text never names {{A}}')
+        if cast == 'A+B' and '{B}' not in tx: bad.append(f'variation {n}: the text never names {{B}}')
+        if cast in ('nobody named', 'nobody in the picture') and re.search(r'\{[AB]\}', tx): bad.append(f'variation {n}: {{A}} or {{B}} in an event with nobody named')
+        if cast == 'A' and '{B}' in tx: bad.append(f'variation {n}: {{B}} in a one-person event')
+        if re.search(r'\d', tx): bad.append(f'variation {n}: a number in figures')
+        if re.search(r'\b(Morale|Terror|XP|Effectiveness|WP|Obedience)\b', ti + ' ' + tx): bad.append(f'variation {n}: a game term in the text')
+        if re.search(r'\b(child|children|kids?|boys?|girls?|baby|babies)\b', tx, re.I): bad.append(f'variation {n}: a child in the text (the pictures are adults only)')
+        low = ' ' + tx.lower() + ' '
+        if n == 1 and cast != 'nobody in the picture' and re.search(r"\b(she|her|hers|herself|woman|women|girl)\b", low): bad.append('variation 1 (all men) has a woman in it')
+        if n == 2 and cast != 'nobody in the picture' and re.search(r"\b(he|him|his|himself|man|men|boy)\b", low): bad.append('variation 2 (all women) has a man in it')
+        if cast == 'A' and n in (3, 4):  # {A}'s gender: flagged only when the text has none of {A}'s pronouns at all
+            he, she = re.search(r'\b(he|him|his|himself)\b', low), re.search(r'\b(she|her|hers|herself)\b', low)
+            if (n == 3 and she and not he) or (n == 4 and he and not she): bad.append(f'variation {n}: {{A}} should be a {"man" if n == 3 else "woman"}')
+    ts = [v.get('title', '').lower() for v in V]
+    if len(set(ts)) < 4: bad.append('two variations share a title')
+    return bad
+def load():
+    E = []
+    for c in CATS:
+        if os.path.exists(f'{OUT}/{c}.jsonl'): E += [json.loads(l) for l in open(f'{OUT}/{c}.jsonl') if l.strip()]
+    return E
+def check():
+    K = known(); E = load(); S = {}
+    for e in E: e['_faults'] = faults(e, K)
+    seen = C(v.get('title', '').lower() for e in E for v in e.get('variations') or [])  # a title once in the whole table
+    for e in E: e['_faults'] += [f'the title "{v.get("title")}" is used elsewhere in the table' for v in e.get('variations') or [] if seen[v.get('title', '').lower()] > 1]
+    n = len(E); V = [v for e in E for v in e.get('variations') or []]
+    S['events'] = n; S['variations'] = len(V); S['with faults'] = sum(bool(e['_faults']) for e in E)
+    S['stars'] = dict(sorted(C(e.get('star') for e in E).items())); S['good'] = sum(e.get('side') == 'good' for e in E)
+    gv = sum(e['_value'] for e in E if e.get('side') == 'good'); bv = sum(e['_value'] for e in E if e.get('side') == 'bad'); S['good share of value %'] = round(100 * gv / max(1e-9, gv + bv))
+    S['triggers per event'] = dict(sorted(C(len(e.get('triggers') or []) for e in E).items())); S['trigger kinds'] = dict(C(str(t.get('kind')).lower() for e in E for t in e.get('triggers') or []).most_common())
+    S['cast'] = dict(C(e.get('cast') for e in E).most_common()); S['effect rows'] = dict(C(x.get('row') for e in E for x in e.get('effects') or []).most_common())
+    S['morale-only'] = sum(all(x.get('row') in (36, 37, 38) for x in e.get('effects') or [{}]) for e in E)
+    w = [len(v.get('text', '').split()) for v in V]; S['text words min/avg/max'] = [min(w), round(sum(w) / len(w)), max(w)] if w else []
+    stop = set('that this with from they them their have been were when what into onto over then than only everyone company week while after before until there every other nobody somebody about could would because'.split())
+    S['title words used 3+'] = [k for k, c in C(x for v in V for x in set(re.findall(r"[a-z']{4,}", v.get('title', '').lower()))).most_common() if c >= 3]
+    S['story words in 15%+'] = [k for k, c in C(x for v in V for x in set(re.findall(r"[a-z]{4,}", v.get('text', '').lower())) - stop).most_common() if c >= .15 * len(V)]
+    S['openings used 3+'] = [k for k, c in C(' '.join(v.get('text', '').split()[:2]).lower() for v in V).most_common() if c >= 3]
+    json.dump({'stats': S, 'faults': {e['id']: e['_faults'] for e in E if e['_faults']}, 'values': {e['id']: e['_value'] for e in E}}, open(f'{OUT}/stats.json', 'w'), indent=1, ensure_ascii=False)
+    for k, v in S.items(): print(f'{k}: {v}')
+    for e in E:
+        for b in e['_faults']: print(f'  {e["id"]}: {b}')
+# ---- the reader (point 1690): a player who sees only the card; and whether the four are four incidents
+RSYS = 'You are a player of a fantasy mercenary-company game. Each week an event card shows why it came (its "needs"), a title, a short text and the effect. {A} and {B} stand for the names of the company\'s people (its mercs and thralls).'
+def read_cat(cat):
+    from llm import ask, lines
+    E = [json.loads(l) for l in open(f'{OUT}/{cat}.jsonl') if l.strip()]; cards = []
+    for e in E:
+        chips = '; '.join(x.get('what', '') for x in e.get('effects') or [])
+        cards.append(f'== Event {e["id"]} | needs: {e.get("needs") or "nothing"} | effect: {chips}\n' + '\n'.join(f'[{e["id"]} {n}] {v.get("title")}: {v.get("text")}' for n, v in enumerate(e.get('variations') or [], 1)))
+    q = ('Each event below has four variations; a player sees only one of them. Read each variation as a player who sees only that card, and be strict: a player shrugs at a card that needs explaining. '
+         'A card fails if what happened, or why it led to the effect, is not plain from the card; if the "needs" is not plainly why it happened (a player must see from the words why this card came); if it brings in a thing from nowhere or rests on a custom, saying, omen or sign the card does not explain; '
+         'if a step has no cause a player can see (a gift with no reason; somebody does a strange thing nobody would do); if it is absurd rather than funny or uncanny; if its interest is an odd place, prop or twist rather than who the people are; if a sentence is clumsy so that a player would read it twice; '
+         'or if the effect does not follow plainly from the story (the size and kind of the chip fit what happened). Then, for each event, say whether its four variations are four different incidents (not one incident retold with other props).\n'
+         'Answer with JSON lines only: one {"card":"<id> <number>","ok":true or false,"why":"a few words when false"} for every card, in order, and after each event\'s four one {"event":"<id>","distinct":true or false,"why":"a few words when false"}.\n\n' + '\n\n'.join(cards))
+    text, k = ask(RSYS, q, effort='low'); out = {'cards': {}, 'events': {}}
+    for x in lines(text):
+        if 'card' in x: out['cards'][x['card']] = x
+        elif 'event' in x: out['events'][x['event']] = x
+    return cat, out, k
+if __name__ == '__main__':
+    cmd, args = sys.argv[1], sys.argv[2:]
+    if cmd == 'brief': print(brief()); print('\n---- user\n' + user(args[0] if args else 'none')); print(len(brief().split()), 'words')
+    elif cmd == 'write':
+        with cf.ThreadPoolExecutor(4) as ex:
+            for r in ex.map(write, args or list(CATS)): print(*r, flush=True)
+    elif cmd == 'check': check()
+    elif cmd == 'read':
+        R = json.load(open(f'{OUT}/reads.json')) if os.path.exists(f'{OUT}/reads.json') else {}
+        with cf.ThreadPoolExecutor(4) as ex:
+            for cat, out, k in ex.map(read_cat, args or [c for c in CATS if os.path.exists(f'{OUT}/{c}.jsonl')]):
+                R[cat] = out; print(cat, sum(not x.get('ok') for x in out['cards'].values()), 'cards failed,', sum(not x.get('distinct') for x in out['events'].values()), 'events not distinct', flush=True)
+        json.dump(R, open(f'{OUT}/reads.json', 'w'), indent=1, ensure_ascii=False)

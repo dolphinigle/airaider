@@ -1,0 +1,158 @@
+{
+ "stats": {
+  "events": 39,
+  "variations": 156,
+  "with faults": 6,
+  "stars": {
+   "1": 17,
+   "2": 12,
+   "3": 5,
+   "4": 3,
+   "5": 2
+  },
+  "good": 23,
+  "good share of value %": 53,
+  "triggers per event": {
+   "0": 3,
+   "1": 9,
+   "2": 22,
+   "3": 5
+  },
+  "trigger kinds": {
+   "personality": 12,
+   "workplace": 6,
+   "on the quest": 6,
+   "background": 6,
+   "buildings": 5,
+   "disposition": 5,
+   "race": 4,
+   "factions": 4,
+   "calendar": 3,
+   "captives and thralls": 3,
+   "body": 2,
+   "need item": 2,
+   "relationship": 2,
+   "traits together": 1,
+   "toggle": 1,
+   "kin": 1,
+   "region and world": 1,
+   "prestige": 1,
+   "stock": 1,
+   "time in the company": 1,
+   "morale or terror": 1
+  },
+  "cast": {
+   "A": 22,
+   "A+B": 9,
+   "nobody named": 8
+  },
+  "effect rows": {
+   "5": 7,
+   "3": 7,
+   "36": 6,
+   "11": 4,
+   "6": 3,
+   "20": 3,
+   "2": 3,
+   "1": 1,
+   "38": 1,
+   "17": 1,
+   "31": 1,
+   "34": 1,
+   "40": 1,
+   "8": 1
+  },
+  "morale-only": 7,
+  "text words min/avg/max": [
+   28,
+   35,
+   41
+  ],
+  "title words used 3+": [
+   "steam",
+   "song",
+   "short",
+   "last",
+   "game",
+   "yard",
+   "over",
+   "water",
+   "night",
+   "meat",
+   "before"
+  ],
+  "story words in 15%+": [
+   "women",
+   "work"
+  ],
+  "openings used 3+": [
+   "greedy {a}",
+   "gregarious {a}",
+   "{a} was",
+   "{a}, once",
+   "the northerners",
+   "after a"
+  ]
+ },
+ "faults": {
+  "job-3": [
+   "variation 3: the text has 41 words, 15-40 wanted"
+  ],
+  "people-2": [
+   "the title \"Last Man in the Steam\" is used elsewhere in the table"
+  ],
+  "need-1": [
+   "the title \"Last Man in the Steam\" is used elsewhere in the table"
+  ],
+  "mercthrall-3": [
+   "variation 1: the text has 41 words, 15-40 wanted"
+  ],
+  "captives-3": [
+   "variation 4: the text has 41 words, 15-40 wanted"
+  ],
+  "rare-3": [
+   "variation 3: a child in the text (the pictures are adults only)"
+  ]
+ },
+ "values": {
+  "none-1": 0,
+  "none-2": 2.6,
+  "none-3": 6.0,
+  "job-1": 0,
+  "job-2": 6.1,
+  "job-3": 12.0,
+  "quest-1": 0,
+  "quest-2": 6.0,
+  "quest-3": 11.4,
+  "trait-1": 0,
+  "trait-2": 3.0,
+  "trait-3": 6.1,
+  "people-1": 3.0,
+  "people-2": 0,
+  "people-3": 6.1,
+  "need-1": 3.0,
+  "need-2": 0,
+  "need-3": 2.6,
+  "pair-1": 0,
+  "pair-2": 3.0,
+  "pair-3": 6.0,
+  "mercthrall-1": 2.6,
+  "mercthrall-2": 6.0,
+  "mercthrall-3": 6.0,
+  "thrall-1": 3.0,
+  "thrall-2": 3.0,
+  "thrall-3": 5.2,
+  "company-1": 6.1,
+  "company-2": 11.4,
+  "company-3": 25.0,
+  "captives-1": 3.0,
+  "captives-2": 5.7,
+  "captives-3": 12.0,
+  "factions-1": 6.1,
+  "factions-2": 11.4,
+  "factions-3": 25.0,
+  "rare-1": 24.4,
+  "rare-2": 50.0,
+  "rare-3": 50.7
+ }
+}

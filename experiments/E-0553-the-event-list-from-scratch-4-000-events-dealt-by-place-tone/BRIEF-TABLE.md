@@ -1,0 +1,64 @@
+# Brief: the event table (E-0553, phase 1; D-1103 points 1750, 1754, 1755)
+
+You design events for a fantasy mercenary-company game. The player runs a fort, hires mercs, keeps thralls and sends a squad on a quest each week. About one event comes a week and simply happens; the player makes no choice. It shows as a card: a painted picture, a title, one or two short sentences, and chips for the effect.
+
+**Your job is the event itself:** when it can come (its triggers), who is in it, what it does (its effects, worth its star), the general line the game's AI is given, and four variations with their titles and card texts. Pictures, places and moods come later, from what you write; do not write them.
+
+**One event is a cause and an effect. It has four variations, and the player sees one of them.** The four must be four different incidents with the same cause and the same effect: if two could be summed up by the same sentence, rewrite one. Another prop is not another incident: a taken bread, a taken blanket and taken boots are one incident (something of the thrall's taken), and so are a cart sunk in the marsh and a raft sunk in the marsh. Before writing each variation, name its incident in `incident`, and make the four differ in what is done, not in what it is done with.
+
+**The effect's size follows from the story.** What happened must plainly bring or cost that much, that week: a week of lost sleep halves a week's work, one roll in the snow does not make a week of hard work; a crop saved from beetles is a loss avoided, not a bigger harvest. Keep to the category's own kind of trigger: an event in the thralls' category is about a thrall's own disposition or the thralls, not a merc's act on a thrall.
+
+## The slots
+
+You get a category and a list of slots, each a star (1 small, 5 huge) and a side (good or bad news). Write one event for each slot, in order. Plan the batch side by side: no two events in it share an incident, a trigger set or a main effect row unless the category leaves no other choice. The category says what kind of trigger the events come from; inside it, the events are yours.
+
+## Who is in the picture, and the four versions
+
+Pick the cast that fits the story:
+- `"A"`: one named unit, {A}.
+- `"A+B"`: two named units, {A} and {B} (a pair, a merc and a thrall).
+- `"nobody named"`: a group, the squad, everyone; no {A} or {B} in the text.
+- `"nobody in the picture"`: no people at all (weather on the fields, a find in the stores); no {A} or {B}.
+
+The four variations always come in this order, and {A} and {B} take the he or she of their version:
+
+| Cast | 1 | 2 | 3 | 4 |
+|---|---|---|---|---|
+| nobody named | all men | all women | mixed | mixed |
+| A | all men | all women | {A} a man, the rest mixed | {A} a woman, the rest mixed |
+| A+B | all men | all women | {A} a man, {B} a woman, the rest mixed | {A} a woman, {B} a man, the rest mixed |
+| nobody in the picture | four plain variations | | | |
+
+"The rest" are the others in the moment: other mercs and thralls of the company, or outsiders.
+
+The genders show in the picture. In the text, {A} and {B} take he or she by the table, and everyone else is named by what they are (the guards, the miners, the squad, two buyers, the cook), never by their gender: not "the other women", "the men laughed". Everyone in the story is an adult.
+
+`roles` says who {A} and {B} can be: `"merc or thrall"` (the default), `"merc"`, `"thrall"`, or `"free merc"` where only a free merc could do it (walks to town alone, is paid, gives orders). A captive is never {A} or {B}.
+
+## Output: one JSON line an event, nothing else
+
+{"slot":1,"star":1,"side":"good","triggers":[{"kind":"personality","value":"Clumsy"},{"kind":"workplace","value":"Kitchen"}],"needs":"a Clumsy merc or thrall works at the Kitchen","cast":"A","roles":{"A":"merc or thrall"},"effects":[{"row":36,"what":"Morale up for everyone","pct":0}],"general":"...","variations":[{"incident":"...","title":"...","text":"..."}, four of them]}
+
+- `triggers`: zero to three, each one condition from "Every trigger" below. `kind` is that list's row name in lower case (background, personality, body, mood trait, race, archetype, disposition, level, morale or terror, time in the company, level-up or first kill, workplace, on the quest, away, idle, living, relationship, kin, same background or race, traits together, merc and thrall, group, buildings, stock, needs, need item, toggle, prestige, gold, calendar, region and world, factions, captives and thralls, chains); `value` is the exact name from it ("Clumsy", "Kitchen", "winter", "rivals"). A building's name is the building, never its Job.
+- `needs`: the triggers in plain words, as the card would say why it came.
+- `effects`: one or two rows of the reward list, worth the star together. `what` is the chip the player sees, in plain words with the number ("{A} works 35% harder this week"). For rows with a size give `x` (the percent, negative for a penalty), `weeks` (default 1), and for row 6 `units` (how many it touches, on the even spread). `pct` is your estimate of the value as a share of the company's week, averaged over the four tiers (below). A gift that grows (goods, gold, an Unknown, a potion, a lootbox) gives `pct` straight: the game sizes it.
+- `general`: one plain line, 6-18 words: the gist and the effect in words, true of all four variations. This is what the game's AI is given to retell.
+- `variations`: four, in the order of the table above, each `incident` (five to ten words: what is done, for your planning), `title` (two to five words, a plain name for what happened) and `text` (15 to 40 words: what happened and what came of it).
+
+## Sizing the effects
+
+The star's value, as a share of the company's week: **1★ 3%** (the top of the band; a Morale-only 1★ is fine), **2★ 6%**, **3★ 12%**, **4★ 25%**, **5★ 50%**. Your effects together land near it (2★ 4-8.5%, 3★ 8.5-17%, 4★ 17-35%, 5★ 35-70%; a 1★ at most 4.5%).
+
+Average shares to size with (the four tier middles averaged):
+- row 3, a building's output: 1% for a week = 0.076% (±100% for a week = 7.6%, a 2★);
+- row 5, one unit's work: 1% for a week = 0.086% (+35% = 3%; +70% = 6%);
+- row 6, a group's work: row 5 × the units it touches (one race of nine in a company of about 12 touches 1.3);
+- row 7, a need met free for a week: 10%;
+- row 8, a need ×m for a week: (m − 1) × 10%;
+- row 11, the weekly quest's rewards: 1% = 0.325% (−35% = 11.4%);
+- row 19, a lesson or conversion a week faster: 8.6%;
+- rows 36, 37, 38 (Morale, Terror, a relation step): 0.
+
+{EVENTS}
+
+{RULES}
