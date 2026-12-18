@@ -101,7 +101,7 @@ def render():
     for c, (t, kind, job) in zip(C, UNITS):
         u = c; s = S[u['id']]; r, g = t.split('-'); cl = c['clothes']
         if u.get('bulge') == 'large':
-            assert cl.count(c['lowerGarment']) == 1, (u['id'], c['lowerGarment']); cl = cl.replace(c['lowerGarment'], c['lowerGarment'] + BULGE)
+            assert cl.count(c['lowerGarment']) == 1, (u['id'], c['lowerGarment']); cl = cl.replace(c['lowerGarment'], c['lowerGarment'] + BULGE); cl = re.sub(re.escape(BULGE) + r'(?= )', lambda m: m.group(0) + ',', cl)
         kin = {'man': f', a furry anthro {ANIMAL.get(r)}' if r != 'dragonkin' else ', a fully scaled anthro dragon', 'woman': f', human-skinned, with {ANIMAL.get(r)} ears and a tail'}[g] if r in ANIMAL else ''
         who = f'{PEOPLE.get(r, r)} {g}'; sub = f'an attractive {c["name"]}, {"an" if who[0].lower() in "aeiou" else "a"} {who}{kin}: {c["face"].rstrip(".")}; {c["bodyText"].rstrip(".")}.' + (SCALES if r == 'dragonkin' and g == 'man' else '')
         kit = '; '.join(x.rstrip('.') for x in dict.fromkeys([c['kit'], c.get('jobPiece') or '']) if x); res = c.get('restraint') or 'none'

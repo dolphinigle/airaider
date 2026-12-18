@@ -1,0 +1,364 @@
+[
+ {
+  "id": "northerner-man-two-handed-heavy",
+  "name": "Slavic headsman greatsword warrior",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A royal headsman who refused to behead an innocent girl's father, walked off the scaffold with the sword, and now swings it only at those he judges guilty",
+  "personality": "Speaks little, weighs everyone fairly, and stands in front of whoever is being wronged without a word about it",
+  "expression": "calm, level stare, mouth set",
+  "face": "a Slavic face with fair, wind-ruddied skin, broad high cheekbones, a strong straight nose and deep-set pale grey eyes; ash-blond hair swept back to the nape, a short thick ash-blond beard, a thin old scar through the left eyebrow",
+  "body": "bara",
+  "bodyText": "massive sculpted build with huge shoulders and hard abs, fair ruddy skin, thick ash-blond hair over the chest and forearms",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long greatcoat with winter fur",
+  "clothes": "a heavy spruce-green wool greatcoat falling to the shins, buttoned across his huge chest with dark brass buttons, a deep silver wolf-fur collar, a wide dark brown belt cinching the waist, black wool trousers, tall black boots and thick black gloves; only the face and throat show",
+  "palette": [
+   [
+    "spruce green",
+    "#1f4d3f"
+   ],
+   [
+    "silver fur",
+    "#c3c7c9"
+   ],
+   [
+    "dark brass",
+    "#a67c3a"
+   ]
+  ],
+  "kit": "a huge two-handed headsman's greatsword with a broad, blunt, square-tipped blade and a worn black grip",
+  "variant": "headsman's greatsword",
+  "work": "Animal handling: feeds, brushes and milks the camp's livestock in the barn, where the beasts go quiet for him",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "northern"
+ },
+ {
+  "id": "westerner-woman-weapon-and-shield",
+  "name": "European rose-knight heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A duke's heiress who entered her own betrothal tourney in a closed helm, flattened the groom with a mace, and was disinherited before the cheering stopped",
+  "personality": "Grand, haughty and generous; insists on tea before battle and takes every blow meant for the people she calls her household",
+  "expression": "chin up, proud half-smile",
+  "face": "a European face with fair skin, a slim high-bridged nose, a beauty mark under the right eye and bright green eyes with long lashes; long dark-gold hair in thick ringlet curls tied with a burgundy ribbon",
+  "body": "athletic",
+  "bodyText": "toned athletic build with firm shoulders, a tight waist and strong thighs, fair smooth skin",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "battle gown with cleavage window and slits",
+  "clothes": "a rose-pink silk battle gown with a structured boned bodice and a cleavage window under a white steel gorget, a burgundy laced corset belt, a skirt slit to mid-thigh on both sides over white stockings, white steel pauldrons, gauntlets and knee-high greaves edged in burgundy",
+  "palette": [
+   [
+    "rose pink",
+    "#e58fa6"
+   ],
+   [
+    "white steel",
+    "#eceef2"
+   ],
+   [
+    "burgundy",
+    "#6e1a35"
+   ]
+  ],
+  "kit": "a flanged white steel mace and a kite shield painted with a thorned pink rose",
+  "variant": "flanged mace, kite shield",
+  "work": "Negotiation: brokers the company's contracts and trade deals at the trading post, and has never once accepted a first offer",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "id": "southerner-man-smithing",
+  "name": "Island forge-boss blacksmith",
+  "archetypeFamily": "daddy",
+  "twist": "A shipwright-smith who forged anchors for a whole island fleet, and now treats every mercenary who carries his steel as one of his own kids",
+  "personality": "Warm, loud and unhurried; teases everyone, feeds everyone, and melts down any blade he would not trust with a friend's life",
+  "expression": "broad easy grin, crinkled eyes",
+  "face": "a Polynesian islander face with warm brown skin, a broad soft nose, full lips, a heavy jaw and dark brown eyes with laugh lines; thick black hair greying at the temples in a high topknot, a full short black beard with a grey streak",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy chest, warm brown skin with bold black wave tattoos over the left shoulder and arm",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless work vest",
+  "clothes": "a sleeveless cobalt-blue cotton vest hanging open over his bare chest and round belly, low-slung fitted sand-coloured cotton work trousers on a plain rope belt with nothing hanging from it, copper bands on both upper arms, thick brown hide forge gloves and sturdy sandals",
+  "palette": [
+   [
+    "cobalt blue",
+    "#2450a8"
+   ],
+   [
+    "sand",
+    "#d3b587"
+   ],
+   [
+    "copper",
+    "#b8683a"
+   ]
+  ],
+  "kit": "a heavy cross-peen smith's hammer and long iron tongs",
+  "variant": "cross-peen hammer, tongs",
+  "work": "Smithing: forges and tempers the company's blades and armour plates at the forge",
+  "heritage": "island",
+  "skin": "brown",
+  "dress": "southern",
+  "lowerGarment": "low-slung fitted sand-coloured cotton work trousers"
+ },
+ {
+  "id": "elf-woman-frost-magic",
+  "name": "Elf overheated frost enchantress",
+  "archetypeFamily": "lusty",
+  "twist": "Her blood runs so hot that frost magic is the only thing that cools her, and she happily tells everyone exactly what heats her up again",
+  "personality": "Bawdy, frank and merry; flirts with friend and foe alike, laughs at her own filthy jokes, and is never ashamed of any of it",
+  "expression": "deeply flushed, heavy-lidded smile",
+  "face": "an elegant elven face with long pointed ears pink at the tips, pale skin flushed across the cheeks and nose, full parted lips and heavy-lidded ice-blue eyes; long loose wavy wine-red hair with a few frosted strands",
+  "body": "slender",
+  "bodyText": "long slender build with a narrow waist, a soft bust and long legs, pale skin flushed pink at the shoulders and chest",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut laced leotard with stockings under an open coat",
+  "clothes": "an orchid-violet soft hide leotard, high-cut at the hips and laced tight up the front to a low neckline, sheer-topped frost-white stockings, a long frost-white silk coat worn open and slipped off both shoulders, icy-mint ribbon ties and heeled violet ankle boots",
+  "palette": [
+   [
+    "orchid violet",
+    "#8e5bb5"
+   ],
+   [
+    "frost white",
+    "#eaf3fa"
+   ],
+   [
+    "icy mint",
+    "#a5ded6"
+   ]
+  ],
+  "kit": "a folding war fan with silver ribs and blades of clear ice, trailing cold mist",
+  "variant": "ice-bladed fan",
+  "work": "Alchemy: blends massage oils, salves and warming potions in the alchemy workshop"
+ },
+ {
+  "id": "orc-woman-cooking",
+  "name": "Orc camp-kitchen matron",
+  "archetypeFamily": "onee-san",
+  "twist": "A siege-camp cook who ended a mutiny by refusing to serve stew until both sides said sorry, and has run every camp she joined since",
+  "personality": "Tender, teasing and utterly in charge; calls warlords 'dear', remembers everyone's favourite dish, and nobody argues with her twice",
+  "expression": "warm, knowing smile",
+  "face": "a handsome adult orc face with smooth sage-green skin, two small neat tusks, full lips, soft round cheeks and warm amber eyes; glossy black hair in one thick braid over the shoulder, small gold hoops in pointed ears",
+  "body": "voluptuous",
+  "bodyText": "tall voluptuous build with a heavy bust, wide hips and strong soft arms, smooth sage-green skin",
+  "heightCm": 183,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's coat and apron",
+  "clothes": "a buttercream double-breasted cook's coat with wooden buttons, roomy but filled out at the bust, sleeves rolled above the elbows, a tomato-red neckerchief and matching headscarf, a long chestnut-brown wool skirt, a clean buttercream waist apron and sturdy brown boots; forearms and throat show",
+  "palette": [
+   [
+    "buttercream",
+    "#f3e3b5"
+   ],
+   [
+    "tomato red",
+    "#d1402f"
+   ],
+   [
+    "chestnut brown",
+    "#6b3f2a"
+   ]
+  ],
+  "kit": "a long iron ladle and a lidded copper stewpot",
+  "variant": "ladle and stewpot",
+  "work": "Cooking: runs the kitchen, simmering great stews and roasts for the mess hall"
+ },
+ {
+  "id": "wolfkin-man-natural-weapons",
+  "name": "Wolfkin pit-brawler scrapper",
+  "archetypeFamily": "bad boy",
+  "twist": "Thrown out of every honest fighting ring for biting, he wins dirty, grins about it, then buys the loser a drink and means it",
+  "personality": "Cocky, rowdy and quick to bare his teeth; breaks rules for sport but has never left a packmate behind",
+  "expression": "crooked fanged smirk",
+  "face": "a wolf's head with slate-grey fur, a silver-white muzzle and cheeks, a nicked left ear with two bone rings, a scar across the bridge of the muzzle and bright yellow eyes; a black mohawk crest of hair growing out of his crown fur, swept back between the ears",
+  "body": "hunk",
+  "bodyText": "hunky furry build with broad shoulders, defined abs and a tapered waist, slate-grey fur with a silver-white furry chest and belly, a thick grey tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness over a bare torso",
+  "clothes": "a black hide strap harness crossing his bare furry chest with bone toggles, close-fitting crimson wool breeches torn at the knees, a wide black belt with a bone buckle, crimson cloth wraps on both forearms that leave the clawed hands bare, black foot wraps",
+  "palette": [
+   [
+    "crimson",
+    "#b01e2e"
+   ],
+   [
+    "black hide",
+    "#1d1b1e"
+   ],
+   [
+    "bone",
+    "#e3d8bf"
+   ]
+  ],
+  "kit": "his own long black claws and bared fangs, with a carved bone ring on each thumb",
+  "variant": "claws and fangs",
+  "work": "Intimidation: trainer at the Training Pit, where he snarls the fight into recruits and the laziness out of them"
+ },
+ {
+  "id": "catkin-woman-crossbow",
+  "name": "Catkin fairground sharpshooter",
+  "archetypeFamily": "genki",
+  "twist": "She won so many prizes at so many fair stalls that every showman in the land banned her, so she went looking for targets that pay",
+  "personality": "Bright, bouncy and fiercely competitive; calls her shots aloud, celebrates every hit, and bets her supper on the next one",
+  "expression": "beaming grin, one fang showing",
+  "face": "a lively adult woman's face with light golden-tan skin, big round orange eyes with slit pupils, a small upturned nose and one little fang; chin-length tousled calico hair in ginger, cream and black patches, tall ginger cat ears with a small brass bell on the left one",
+  "body": "curvy",
+  "bodyText": "curvy hourglass build with a full bust, a soft toned midriff and round hips, smooth light golden-tan skin, a long ginger-and-cream cat tail",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts under an open bolero",
+  "clothes": "a snug turquoise laced crop bodice with a sweetheart neckline, a short open white bolero jacket with puffed sleeves, high-waisted marigold cotton shorts with a turquoise sash tied at the hip, one white thigh stocking and soft brown ankle boots; midriff and thighs bare",
+  "palette": [
+   [
+    "turquoise",
+    "#1fb5b0"
+   ],
+   [
+    "marigold",
+    "#f2a71b"
+   ],
+   [
+    "white",
+    "#faf7f0"
+   ]
+  ],
+  "kit": "a lever-worked repeating crossbow with a painted turquoise stock, and a hip quiver of bolts fletched in marigold",
+  "variant": "repeating crossbow",
+  "work": "Artistry: juggles and performs knockabout tricks for the tavern crowd on the stage"
+ },
+ {
+  "id": "dragonkin-man-mining-thrall",
+  "name": "Dragonkin tunnel-warden thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "He held a falling tunnel roof on his back until the last of his crew had crawled out, and was too spent to lift a hand when the slavers came",
+  "personality": "Patient and soft-spoken; bears the work without complaint and quietly takes the heaviest load so someone weaker need not",
+  "expression": "tired, steady, kind eyes",
+  "face": "a young adult dragon's head with vivid emerald-green scales, a pale gold muzzle and throat, a broad blunt snout, gentle golden eyes and thick ridged dark horns swept back, the left tip chipped; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "towering sculpted build with an enormous back, thick arms and hard abs, vivid emerald-green scales with a pale gold scaled chest and belly, a heavy green tail",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "short ash-grey sackcloth trousers frayed off above the knee and tied with a twist of dirt-brown cloth, dirt-brown rag wraps round both palms and shins; his scaled chest, back and arms bare",
+  "palette": [
+   [
+    "ash grey",
+    "#8f8c86"
+   ],
+   [
+    "dirt brown",
+    "#6a5340"
+   ],
+   [
+    "old brass",
+    "#b08d3c"
+   ]
+  ],
+  "kit": "a heavy iron pickaxe with a worn ash-wood haft",
+  "variant": "heavy pickaxe",
+  "work": "Mining: breaks stone and hauls ore at the mine",
+  "disposition": "Enduring",
+  "before": "Warden of a deep mountain mine, who checked every prop and beam and knew each digger's family by name",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "He wears a pair of broad riveted cuffs of rough dark iron, one on the left wrist and one on the right wrist, with no chain between them.",
+  "jobPiece": "a heavy iron pickaxe",
+  "keepsake": "a tiny old brass mine bell on a cord round his neck, a gift from the crew he saved"
+ },
+ {
+  "id": "easterner-woman-tailoring-thrall",
+  "name": "Chinese court-embroideress thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Ordered to sew a general's victory robe, she embroidered his real defeats into the hem in tiny perfect pictures, and he wore it before the whole court",
+  "personality": "Cool, exact and deadpan; gives her captors nothing but flawless seams, and mends another thrall's sleeve when she thinks no one is looking",
+  "expression": "cool, blank, faintly unimpressed",
+  "face": "a Chinese face with fair porcelain skin, single-lidded dark grey eyes, a small straight nose, a soft oval jaw and a tiny mole below the lower lip; long blue-black hair with blunt bangs, coiled into a low bun held by two plain bone pins",
+  "body": "curvy",
+  "bodyText": "curvy build with a full bust, a narrow waist and rounded hips, fair smooth skin on the arms and shoulders",
+  "heightCm": 167,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted high-collared qipao",
+  "clothes": "a worn, faded persimmon cotton qipao with a high collar, cut close to every curve, its short sleeves frayed, its side seams patched in neat ink-grey darning, slit to mid-thigh over close-fitting ink-grey leggings, a scuffed bone-white cloth sash and flat worn cloth shoes; forearms bare",
+  "palette": [
+   [
+    "faded persimmon",
+    "#c98058"
+   ],
+   [
+    "ink grey",
+    "#4a4b54"
+   ],
+   [
+    "bone white",
+    "#ddd2bd"
+   ]
+  ],
+  "kit": "a long steel needle and a wooden spool of pale thread",
+  "variant": "needle and spool",
+  "work": "Tailoring: sews, darns and embroiders at the loom house",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "First embroideress of an imperial wardrobe, sold off when a general finally looked closely at his own hem",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a single thin hemp cord knotted round her left wrist.",
+  "jobPiece": "a long steel needle and a wooden spool of pale thread",
+  "keepsake": ""
+ },
+ {
+  "id": "catkin-man-melee-thrall",
+  "name": "Catkin arena-villain gladiator thrall",
+  "archetypeFamily": "showman",
+  "twist": "The white tiger the crowd pays to boo: he plays the villain for them with relish, and saves his real hatred for the owner's box",
+  "personality": "Theatrical, proud and unbroken; taunts the stands, salutes his rivals, and has never once bowed to the man who holds his chain",
+  "expression": "mocking sneer, burning glare",
+  "face": "a young adult white tiger's head with white fur and bold black stripes, a pure white muzzle, full cheek ruffs, a torn right ear and piercing ice-blue eyes; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunky furry build with a broad chest, carved abs and powerful thighs, white fur with bold black stripes, a snow-white furry chest, a long striped tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "gladiator arm-guard and greaves over a bare chest",
+  "clothes": "battered arena armour: a dented, tarnished-bronze segmented guard down the right arm from below the shoulder to the wrist, a broad scuffed bronze girdle over a knee-length kilt of cracked brown hide strips, a frayed, faded purple sash at the waist, dented bronze greaves and worn brown sandals; his furry chest and shoulders bare",
+  "palette": [
+   [
+    "tarnished bronze",
+    "#94713a"
+   ],
+   [
+    "faded purple",
+    "#77597f"
+   ],
+   [
+    "hide brown",
+    "#5a3d2b"
+   ]
+  ],
+  "kit": "a shoulder-high gladiator's trident with nicked iron prongs",
+  "variant": "gladiator's trident",
+  "work": "Melee: fights for show in the arena as its star villain",
+  "disposition": "Defiant",
+  "before": "Star of a travelling fighting troupe who played the villain in every staged duel, until a rich patron bought the troupe to own him",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, crossing at an iron ring between his shoulder blades and pulled taut so it frames his bare chest, with a broad hinged iron collar round his neck, its front smooth and plain all the way round, and one thick iron cuff on his left wrist.",
+  "jobPiece": "a shoulder-high gladiator's trident with nicked iron prongs",
+  "keepsake": ""
+ }
+]

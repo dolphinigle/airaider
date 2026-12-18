@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Unit character table</title>
-<meta name="claude:search" content="The proposed mix for a fantasy game's unit character table: how many looks of each personality archetype, body type and clothing family, for men and women. Bars compare the proposal with a popularity census ideal and the earlier table, with new archetypes marked. A design review page for game character art distribution.">
+<meta name="claude:search" content="The proposed mix for a fantasy game's unit character table: how many looks of each personality archetype, body type and clothing family, for men and women. Bars compare the proposal with a popularity census ideal and the earlier table, with new archetypes marked. A third tab shows a pilot of ten characters with pictures, their table and their counts. A design review page for game character art.">
 <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;800&family=Alegreya:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#f2ede4,#15121b);--card:light-dark(#fffaf2,#211b2a);--ink:light-dark(#1d1822,#efe9f4);--mut:light-dark(#5d5466,#b3a9bd);--acc:light-dark(#7a2f86,#d58be0);--new:light-dark(#c2410c,#fb923c);--line:light-dark(#d9cfc2,#3a3046);--chip:light-dark(#ece3f0,#2e2638);--bar:light-dark(#b98bc2,#8a5a94)}
@@ -9,7 +9,7 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
 .w{max-width:1240px;margin:0 auto;padding:0 18px}
-nav{display:flex;gap:6px;padding-top:16px}nav a{padding:8px 14px;border-radius:8px;color:var(--ink);text-decoration:none;background:var(--chip);min-height:40px}nav a.on{background:var(--acc);color:var(--bg);font-weight:800}
+nav{display:flex;flex-wrap:wrap;gap:6px;padding-top:16px}nav a{padding:8px 14px;border-radius:8px;color:var(--ink);text-decoration:none;background:var(--chip);min-height:40px}nav a.on{background:var(--acc);color:var(--bg);font-weight:800}
 h1{font:700 clamp(30px,4.6vw,48px)/1.05 Alegreya,serif;margin:22px 0 12px}
 h2{font:700 26px/1.15 Alegreya,serif;margin:34px 0 8px}
 h3{margin:0 0 8px;font-size:19px}
@@ -35,11 +35,19 @@ h3{margin:0 0 8px;font-size:19px}
 table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:800}
 td.num{text-align:right;font-variant-numeric:tabular-nums}
 ul.rules{padding-left:20px}ul.rules li{margin:5px 0}
+.units{display:grid;gap:26px}.u{display:grid;grid-template-columns:minmax(0,11fr) minmax(0,9fr);background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.u img{display:block;width:100%;height:auto}.u .x{padding:18px 22px}.u h3{font:700 25px/1.12 Alegreya,serif;margin:0 0 8px}.u p{margin:0 0 10px}.u .who{font-size:18px}
+.u .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.u .chips span{background:var(--chip);border-radius:6px;padding:3px 9px;font-size:15px}
+.u .sw{display:flex;flex-wrap:wrap;gap:6px 16px;margin:0 0 12px;font-size:15px}.u .sw i{display:inline-block;width:20px;height:20px;border-radius:4px;border:1px solid var(--line);vertical-align:-5px;margin-right:6px}
+.u dl{margin:0;display:grid;grid-template-columns:6.2em minmax(0,1fr);gap:6px 10px;font-size:15px}.u dt{color:var(--mut)}.u dd{margin:0}
+.nopic{display:grid;place-items:center;min-height:260px;background:var(--chip);color:var(--mut);padding:20px;text-align:center}
+td a{color:var(--acc)}
+@media(max-width:820px){.u{grid-template-columns:minmax(0,1fr)}}
 footer{margin:40px 0 30px;color:var(--mut);font-size:14px}
 @media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal}.stack td:empty{display:none}.r{grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 3.6em}}
 </style><script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script></head><body>
 <div class="w">
-<nav><a href="#distribution">1. Mercs: the mix (round 2)</a><a href="#thralls">2. Thralls: dispositions and clothes (round 3)</a></nav>
+<nav><a href="#distribution">1. Mercs: the mix (round 2)</a><a href="#thralls">2. Thralls: dispositions and clothes (round 3)</a><a href="#pilot">3. Pilot: ten units</a></nav>
 <section id="distribution">
 <h1>Archetypes follow the research's ideal, with your adjustments</h1>
 <p class="lede">This is the proposed mix for the new unit character table (E-0564), before anything is written. Each archetype family's share comes from the E-0048 popularity census ideal. The 16 archetypes the game gained after the original table get looks of their own. Bodies and clothing keep the original table's quotas.</p>
@@ -88,7 +96,19 @@ footer{margin:40px 0 30px;color:var(--mut);font-size:14px}
 <li>Each group of 5 has at least three weights, at least one none or very light, and at least one middle or heavy.</li>
 </ul></div></div>
 </section>
-<footer>E-0564 Stage 1 proposal · D-1103 points 1741, 1743 · computed by distribution.py from E-0048 ideal-archetypes.csv, ideal-mix.csv and the E-0354 table and quotas-v4.json. Merc counts assume 4,599 merc looks, half men and half women.</footer>
+<section id="pilot" hidden>
+<h1>Ten units, the table made by the AI</h1>
+<p class="lede">The AI writer got ten empty slots (race, gender, job, merc or thrall) and your approved distribution. It chose every archetype, body, outfit and colour itself, the person first. Code only counted the result. Poses and places were picked afterwards, to fit each finished character.</p>
+<div class="ask"><b>For you to judge:</b> do you like these people, and is the table going the right way? If yes, the full table of 6,489 looks is made like this. These are first draws with no re-rolls.</div>
+<h2>The table</h2>
+<table class="stack" id="ptab"><thead><tr><th>Character</th><th>Race and job</th><th>Archetype</th><th>Body</th><th>Clothing</th><th>Colours</th></tr></thead><tbody></tbody></table>
+<h2>Against your distribution</h2>
+<p class="lede">With ten units, "target" is your share rounded to whole units, within 1. Archetypes are a pool, so each one shows its share of the full table.</p>
+<div class="cols" id="pcnt"></div>
+<h2>The ten</h2>
+<div class="units" id="units"></div>
+</section>
+<footer>E-0564 · D-1103 points 1741, 1743 to 1749 · computed by distribution.py from E-0048 ideal-archetypes.csv, ideal-mix.csv and the E-0354 table and quotas-v4.json. Merc counts assume 4,599 merc looks, half men and half women.</footer>
 </div>
 <script>
 {
@@ -110,7 +130,14 @@ document.getElementById('trags').innerHTML=['man','woman'].map(g=>`<div class="p
 document.getElementById('tclothes').innerHTML=`<div class="panel"><h3>Both genders: kind of clothes</h3>${Object.entries(T.man.clothes).map(([k,v])=>`<div class="r"><span class="n">${esc(k)}</span><span class="t"><span class="p" style="width:${v}%"></span></span><span class="v">${v}%</span></div>`).join('')}</div>`;
 document.getElementById('trags').innerHTML+=['man','woman'].map(g=>`<div class="panel"><h3>${G[g]}: the worn-out half, by merc clothing family</h3>${T[g].worn.map(x=>`<div class="r"><span class="n">${esc(x.label)}</span><span class="t"><span class="p" style="width:${x.proposed/40*100}%"></span></span><span class="v">${x.proposed.toFixed(1)}%</span></div>`).join('')}</div>`).join('');
 document.getElementById('trest').innerHTML=[['none',20,'rags only'],['very light',18,'a cord round one wrist, a thin hide collar'],['light',22,'one piece, no chain'],['middle',24,'chained or roped wrists, a collar half the time'],['heavy',16,'a signature piece plus one or two more']].map(([k,v,w])=>`<div class="r"><span class="n">${k}</span><span class="t"><span class="p" style="width:${v/30*100}%"></span></span><span class="v">${v}%</span></div><div class="d" style="display:block">${w}</div>`).join('');
-const show=()=>{const h=location.hash.slice(1)==='thralls'?'thralls':'distribution';for(const id of ['distribution','thralls'])document.getElementById(id).hidden=id!==h;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h))};
+const P=__PILOT__;
+const cl=u=>(u.clothingFamily||'rags, '+u.ragsCut)+(u.clothesKind==='worn-out'?' (worn-out)':'');
+document.querySelector('#ptab tbody').innerHTML=P.rows.map(u=>`<tr><td><a href="#pilot" data-u="${esc(u.id)}">${esc(u.name)}</a></td><td>${esc(u.id.split('-').slice(0,2).join(' '))}, ${esc(u.job)}${u.kind==='thrall'?', thrall':''}</td><td>${esc(u.archetypeFamily)}${u.disposition?' ('+esc(u.disposition)+')':''}</td><td>${esc(u.body)}</td><td>${esc(cl(u))}</td><td>${u.palette.map(c=>esc(c[0])).join(', ')}</td></tr>`).join('');
+document.getElementById('pcnt').innerHTML=['man','woman'].map(g=>`<div class="panel"><h3>${G[g]}: 5 units</h3><table><thead><tr><th>Body</th><th>Made</th><th>Target</th></tr></thead><tbody>${P.counts[g+'|body'].map(x=>`<tr><td>${esc(x[0])}</td><td class="num">${x[1]}</td><td class="num">${x[2]}</td></tr>`).join('')}</tbody></table><table><thead><tr><th>Clothing</th><th>Made</th><th>Target</th></tr></thead><tbody>${P.counts[g+'|clothingFamily'].map(x=>`<tr><td>${esc(x[0])}</td><td class="num">${x[1]}</td><td class="num">${x[2]}</td></tr>`).join('')}</tbody></table><table><thead><tr><th>Archetype</th><th>Share of the full table</th></tr></thead><tbody>${P.counts[g+'|archetype'].map(x=>`<tr><td>${esc(x[0])}</td><td class="num">${x[1].toFixed(1)}%</td></tr>`).join('')}</tbody></table></div>`).join('');
+const dd=(k,v)=>v&&v!=='none'?`<dt>${k}</dt><dd>${esc(v)}</dd>`:'';
+document.getElementById('units').innerHTML=P.rows.map(u=>`<article class="u" id="u-${esc(u.id)}">${u.pic?`<img src="${esc(u.pic)}" alt="${esc(u.name)}: ${esc(u.pose)}" loading="lazy">`:'<div class="nopic">No picture: the draw was refused or failed.</div>'}<div class="x"><h3>${esc(u.name)}</h3><div class="chips"><span>${esc(u.archetypeFamily)}</span>${u.disposition?`<span>${esc(u.disposition)} thrall</span>`:''}<span>${esc(u.body)}, ${u.heightCm} cm</span><span>${esc(cl(u))}</span><span>${esc(u.job)}</span></div><p class="who">${esc(u.twist)}.</p><div class="sw">${u.palette.map(c=>`<span><i style="background:${/^#[0-9a-f]{6}$/i.test(c[1])?c[1]:'none'}"></i>${esc(c[0])}</span>`).join('')}</div><dl>${dd('Manner',u.personality)}${dd('Outfit',u.clothes)}${dd('Carries',u.kit)}${dd('Restraint',u.restraint)}${dd('Keepsake',u.keepsake)}${dd('Before',u.before)}${dd('Camp work',u.work)}${dd('Why this scene',u.why)}</dl></div></article>`).join('');
+document.getElementById('ptab').addEventListener('click',e=>{const a=e.target.closest('[data-u]');if(a){e.preventDefault();document.getElementById('u-'+a.dataset.u).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})}});
+const show=()=>{const q=location.hash.slice(1),h=['thralls','pilot'].includes(q)?q:'distribution';for(const id of ['distribution','thralls','pilot'])document.getElementById(id).hidden=id!==h;document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h))};
 addEventListener('hashchange',show);show();
 document.addEventListener('click',e=>{const r=e.target.closest('.r');if(r&&r.nextElementSibling?.classList.contains('d'))r.classList.toggle('open')});
 document.addEventListener('keydown',e=>{if(e.key==='Enter'){const r=e.target.closest?.('.r');if(r)r.click()}});
