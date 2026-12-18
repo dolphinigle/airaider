@@ -1,0 +1,891 @@
+{
+ "none": {
+  "cards": {
+   "none-1 1": {
+    "card": "none-1 1",
+    "ok": true
+   },
+   "none-1 2": {
+    "card": "none-1 2",
+    "ok": true
+   },
+   "none-1 3": {
+    "card": "none-1 3",
+    "ok": true
+   },
+   "none-1 4": {
+    "card": "none-1 4",
+    "ok": true
+   },
+   "none-2 1": {
+    "card": "none-2 1",
+    "ok": true
+   },
+   "none-2 2": {
+    "card": "none-2 2",
+    "ok": true
+   },
+   "none-2 3": {
+    "card": "none-2 3",
+    "ok": true
+   },
+   "none-2 4": {
+    "card": "none-2 4",
+    "ok": true
+   },
+   "none-3 1": {
+    "card": "none-3 1",
+    "ok": true
+   },
+   "none-3 2": {
+    "card": "none-3 2",
+    "ok": true
+   },
+   "none-3 3": {
+    "card": "none-3 3",
+    "ok": true
+   },
+   "none-3 4": {
+    "card": "none-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "none-1": {
+    "event": "none-1",
+    "distinct": true
+   },
+   "none-2": {
+    "event": "none-2",
+    "distinct": false,
+    "why": "all four are one incident: something ruins sleep, so too tired to work; only the cause is swapped"
+   },
+   "none-3": {
+    "event": "none-3",
+    "distinct": true
+   }
+  }
+ },
+ "job": {
+  "cards": {
+   "job-1 1": {
+    "card": "job-1 1",
+    "ok": true
+   },
+   "job-1 2": {
+    "card": "job-1 2",
+    "ok": true
+   },
+   "job-1 3": {
+    "card": "job-1 3",
+    "ok": true
+   },
+   "job-1 4": {
+    "card": "job-1 4",
+    "ok": true
+   },
+   "job-2 1": {
+    "card": "job-2 1",
+    "ok": true
+   },
+   "job-2 2": {
+    "card": "job-2 2",
+    "ok": true
+   },
+   "job-2 3": {
+    "card": "job-2 3",
+    "ok": true
+   },
+   "job-2 4": {
+    "card": "job-2 4",
+    "ok": false,
+    "why": "hiding a failed brew reads as sneaky, not Reckless; 'too Reckless to ask first' is unclear (ask what?), and pouring it into the good vat is an odd way to hide it"
+   },
+   "job-3 1": {
+    "card": "job-3 1",
+    "ok": true
+   },
+   "job-3 2": {
+    "card": "job-3 2",
+    "ok": true
+   },
+   "job-3 3": {
+    "card": "job-3 3",
+    "ok": true
+   },
+   "job-3 4": {
+    "card": "job-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "job-1": {
+    "event": "job-1",
+    "distinct": true
+   },
+   "job-2": {
+    "event": "job-2",
+    "distinct": true
+   },
+   "job-3": {
+    "event": "job-3",
+    "distinct": false,
+    "why": "1 and 4 are the same incident: a merchant's gold is left at the Market, handed back untouched, and rewarded"
+   }
+  }
+ },
+ "quest": {
+  "cards": {
+   "quest-1 1": {
+    "card": "quest-1 1",
+    "ok": true
+   },
+   "quest-1 2": {
+    "card": "quest-1 2",
+    "ok": true
+   },
+   "quest-1 3": {
+    "card": "quest-1 3",
+    "ok": true
+   },
+   "quest-1 4": {
+    "card": "quest-1 4",
+    "ok": true
+   },
+   "quest-2 1": {
+    "card": "quest-2 1",
+    "ok": true
+   },
+   "quest-2 2": {
+    "card": "quest-2 2",
+    "ok": true
+   },
+   "quest-2 3": {
+    "card": "quest-2 3",
+    "ok": false,
+    "why": "clumsy: 'a coat' is unclear as to whose, and 'that way' points to a trick not yet told, so it needs a second read"
+   },
+   "quest-2 4": {
+    "card": "quest-2 4",
+    "ok": true
+   },
+   "quest-3 1": {
+    "card": "quest-3 1",
+    "ok": true
+   },
+   "quest-3 2": {
+    "card": "quest-3 2",
+    "ok": false,
+    "why": "the squad said the fish was bad, yet everyone ate it with no reason given"
+   },
+   "quest-3 3": {
+    "card": "quest-3 3",
+    "ok": true
+   },
+   "quest-3 4": {
+    "card": "quest-3 4",
+    "ok": false,
+    "why": "the squad knew the reeds itch, yet everyone slept on them with no reason given"
+   }
+  },
+  "events": {
+   "quest-1": {
+    "event": "quest-1",
+    "distinct": true
+   },
+   "quest-2": {
+    "event": "quest-2",
+    "distinct": true
+   },
+   "quest-3": {
+    "event": "quest-3",
+    "distinct": false,
+    "why": "2 and 4 are one incident with other props: brings home a bad marsh thing, ignores the squad's warning, everyone suffers"
+   }
+  }
+ },
+ "trait": {
+  "cards": {
+   "trait-1 1": {
+    "card": "trait-1 1",
+    "ok": true
+   },
+   "trait-1 2": {
+    "card": "trait-1 2",
+    "ok": true
+   },
+   "trait-1 3": {
+    "card": "trait-1 3",
+    "ok": true
+   },
+   "trait-1 4": {
+    "card": "trait-1 4",
+    "ok": true
+   },
+   "trait-2 1": {
+    "card": "trait-2 1",
+    "ok": true
+   },
+   "trait-2 2": {
+    "card": "trait-2 2",
+    "ok": true
+   },
+   "trait-2 3": {
+    "card": "trait-2 3",
+    "ok": true
+   },
+   "trait-2 4": {
+    "card": "trait-2 4",
+    "ok": true
+   },
+   "trait-3 1": {
+    "card": "trait-3 1",
+    "ok": true
+   },
+   "trait-3 2": {
+    "card": "trait-3 2",
+    "ok": false,
+    "why": "keeping a merchant's books reads as a clerk, not a former Merchant, so the need is not plain"
+   },
+   "trait-3 3": {
+    "card": "trait-3 3",
+    "ok": true
+   },
+   "trait-3 4": {
+    "card": "trait-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "trait-1": {
+    "event": "trait-1",
+    "distinct": true
+   },
+   "trait-2": {
+    "event": "trait-2",
+    "distinct": true
+   },
+   "trait-3": {
+    "event": "trait-3",
+    "distinct": true
+   }
+  }
+ },
+ "people": {
+  "cards": {
+   "people-1 1": {
+    "card": "people-1 1",
+    "ok": true
+   },
+   "people-1 2": {
+    "card": "people-1 2",
+    "ok": true
+   },
+   "people-1 3": {
+    "card": "people-1 3",
+    "ok": true
+   },
+   "people-1 4": {
+    "card": "people-1 4",
+    "ok": true
+   },
+   "people-2 1": {
+    "card": "people-2 1",
+    "ok": true
+   },
+   "people-2 2": {
+    "card": "people-2 2",
+    "ok": true
+   },
+   "people-2 3": {
+    "card": "people-2 3",
+    "ok": true
+   },
+   "people-2 4": {
+    "card": "people-2 4",
+    "ok": true
+   },
+   "people-3 1": {
+    "card": "people-3 1",
+    "ok": true
+   },
+   "people-3 2": {
+    "card": "people-3 2",
+    "ok": false,
+    "why": "'offered to track for the hunters' reads as an outsider helping, not someone who works at the Lodge"
+   },
+   "people-3 3": {
+    "card": "people-3 3",
+    "ok": true
+   },
+   "people-3 4": {
+    "card": "people-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "people-1": {
+    "event": "people-1",
+    "distinct": true
+   },
+   "people-2": {
+    "event": "people-2",
+    "distinct": false,
+    "why": "1, 2 and 3 are one incident: southerner shares a home trick for beating the heat, everyone cheers up; only 4 differs"
+   },
+   "people-3": {
+    "event": "people-3",
+    "distinct": true
+   }
+  }
+ },
+ "need": {
+  "cards": {
+   "need-1 1": {
+    "card": "need-1 1",
+    "ok": true
+   },
+   "need-1 2": {
+    "card": "need-1 2",
+    "ok": true
+   },
+   "need-1 3": {
+    "card": "need-1 3",
+    "ok": true
+   },
+   "need-1 4": {
+    "card": "need-1 4",
+    "ok": true
+   },
+   "need-2 1": {
+    "card": "need-2 1",
+    "ok": true
+   },
+   "need-2 2": {
+    "card": "need-2 2",
+    "ok": false,
+    "why": "working for three does not fit 35% harder; doing others' chores only shifts work between thralls"
+   },
+   "need-2 3": {
+    "card": "need-2 3",
+    "ok": true
+   },
+   "need-2 4": {
+    "card": "need-2 4",
+    "ok": true
+   },
+   "need-3 1": {
+    "card": "need-3 1",
+    "ok": true
+   },
+   "need-3 2": {
+    "card": "need-3 2",
+    "ok": true
+   },
+   "need-3 3": {
+    "card": "need-3 3",
+    "ok": true
+   },
+   "need-3 4": {
+    "card": "need-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "need-1": {
+    "event": "need-1",
+    "distinct": true
+   },
+   "need-2": {
+    "event": "need-2",
+    "distinct": false,
+    "why": "2 and 4 are the same bargain: extra work promised for extra roast, with only the other party changed"
+   },
+   "need-3": {
+    "event": "need-3",
+    "distinct": true
+   }
+  }
+ },
+ "pair": {
+  "cards": {
+   "pair-1 1": {
+    "card": "pair-1 1",
+    "ok": true
+   },
+   "pair-1 2": {
+    "card": "pair-1 2",
+    "ok": true
+   },
+   "pair-1 3": {
+    "card": "pair-1 3",
+    "ok": true
+   },
+   "pair-1 4": {
+    "card": "pair-1 4",
+    "ok": true
+   },
+   "pair-2 1": {
+    "card": "pair-2 1",
+    "ok": true
+   },
+   "pair-2 2": {
+    "card": "pair-2 2",
+    "ok": true
+   },
+   "pair-2 3": {
+    "card": "pair-2 3",
+    "ok": true
+   },
+   "pair-2 4": {
+    "card": "pair-2 4",
+    "ok": true
+   },
+   "pair-3 1": {
+    "card": "pair-3 1",
+    "ok": true
+   },
+   "pair-3 2": {
+    "card": "pair-3 2",
+    "ok": true
+   },
+   "pair-3 3": {
+    "card": "pair-3 3",
+    "ok": true
+   },
+   "pair-3 4": {
+    "card": "pair-3 4",
+    "ok": false,
+    "why": "story shows more careful, fault-free work, not harder work or more of it, so the 35% harder effect does not plainly follow"
+   }
+  },
+  "events": {
+   "pair-1": {
+    "event": "pair-1",
+    "distinct": true
+   },
+   "pair-2": {
+    "event": "pair-2",
+    "distinct": true
+   },
+   "pair-3": {
+    "event": "pair-3",
+    "distinct": true
+   }
+  }
+ },
+ "mercthrall": {
+  "cards": {
+   "mercthrall-1 1": {
+    "card": "mercthrall-1 1",
+    "ok": true
+   },
+   "mercthrall-1 2": {
+    "card": "mercthrall-1 2",
+    "ok": true
+   },
+   "mercthrall-1 3": {
+    "card": "mercthrall-1 3",
+    "ok": true
+   },
+   "mercthrall-1 4": {
+    "card": "mercthrall-1 4",
+    "ok": false,
+    "why": "'her old cloak' is unclear: whose cloak it is must be read twice"
+   },
+   "mercthrall-2 1": {
+    "card": "mercthrall-2 1",
+    "ok": true
+   },
+   "mercthrall-2 2": {
+    "card": "mercthrall-2 2",
+    "ok": true
+   },
+   "mercthrall-2 3": {
+    "card": "mercthrall-2 3",
+    "ok": false,
+    "why": "shows a lifting knack, not earnestness; sharp tools have nothing to do with lifting loads"
+   },
+   "mercthrall-2 4": {
+    "card": "mercthrall-2 4",
+    "ok": true
+   },
+   "mercthrall-3 1": {
+    "card": "mercthrall-3 1",
+    "ok": true
+   },
+   "mercthrall-3 2": {
+    "card": "mercthrall-3 2",
+    "ok": true
+   },
+   "mercthrall-3 3": {
+    "card": "mercthrall-3 3",
+    "ok": true
+   },
+   "mercthrall-3 4": {
+    "card": "mercthrall-3 4",
+    "ok": false,
+    "why": "'She' could be either woman; no reason shown why the thrall brought the stranger or what she gained"
+   }
+  },
+  "events": {
+   "mercthrall-1": {
+    "event": "mercthrall-1",
+    "distinct": true
+   },
+   "mercthrall-2": {
+    "event": "mercthrall-2",
+    "distinct": true
+   },
+   "mercthrall-3": {
+    "event": "mercthrall-3",
+    "distinct": false,
+    "why": "3 and 4 are the same con: thrall pitches an outsider's deal, merc hands over company gold, outsider leaves with it"
+   }
+  }
+ },
+ "thrall": {
+  "cards": {
+   "thrall-1 1": {
+    "card": "thrall-1 1",
+    "ok": true
+   },
+   "thrall-1 2": {
+    "card": "thrall-1 2",
+    "ok": true
+   },
+   "thrall-1 3": {
+    "card": "thrall-1 3",
+    "ok": true
+   },
+   "thrall-1 4": {
+    "card": "thrall-1 4",
+    "ok": true
+   },
+   "thrall-2 1": {
+    "card": "thrall-2 1",
+    "ok": true
+   },
+   "thrall-2 2": {
+    "card": "thrall-2 2",
+    "ok": false,
+    "why": "the cold comes from nowhere; nothing ties it to having many thralls"
+   },
+   "thrall-2 3": {
+    "card": "thrall-2 3",
+    "ok": false,
+    "why": "no reason the strongest would give up their extra bread"
+   },
+   "thrall-2 4": {
+    "card": "thrall-2 4",
+    "ok": true
+   },
+   "thrall-3 1": {
+    "card": "thrall-3 1",
+    "ok": true
+   },
+   "thrall-3 2": {
+    "card": "thrall-3 2",
+    "ok": true
+   },
+   "thrall-3 3": {
+    "card": "thrall-3 3",
+    "ok": true
+   },
+   "thrall-3 4": {
+    "card": "thrall-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "thrall-1": {
+    "event": "thrall-1",
+    "distinct": true
+   },
+   "thrall-2": {
+    "event": "thrall-2",
+    "distinct": true
+   },
+   "thrall-3": {
+    "event": "thrall-3",
+    "distinct": false,
+    "why": "1, 2 and 3 are one sabotage story with picks, ore or tunnel swapped; only 4 differs"
+   }
+  }
+ },
+ "company": {
+  "cards": {
+   "company-1 1": {
+    "card": "company-1 1",
+    "ok": true
+   },
+   "company-1 2": {
+    "card": "company-1 2",
+    "ok": true
+   },
+   "company-1 3": {
+    "card": "company-1 3",
+    "ok": true
+   },
+   "company-1 4": {
+    "card": "company-1 4",
+    "ok": true
+   },
+   "company-2 1": {
+    "card": "company-2 1",
+    "ok": true
+   },
+   "company-2 2": {
+    "card": "company-2 2",
+    "ok": true
+   },
+   "company-2 3": {
+    "card": "company-2 3",
+    "ok": true
+   },
+   "company-2 4": {
+    "card": "company-2 4",
+    "ok": true
+   },
+   "company-3 1": {
+    "card": "company-3 1",
+    "ok": true
+   },
+   "company-3 2": {
+    "card": "company-3 2",
+    "ok": false,
+    "why": "'our share' comes from nowhere; no deal is mentioned, so actors handing over a chest of gold lacks a plain reason"
+   },
+   "company-3 3": {
+    "card": "company-3 3",
+    "ok": true
+   },
+   "company-3 4": {
+    "card": "company-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "company-1": {
+    "event": "company-1",
+    "distinct": true
+   },
+   "company-2": {
+    "event": "company-2",
+    "distinct": true
+   },
+   "company-3": {
+    "event": "company-3",
+    "distinct": true
+   }
+  }
+ },
+ "captives": {
+  "cards": {
+   "captives-1 1": {
+    "card": "captives-1 1",
+    "ok": true
+   },
+   "captives-1 2": {
+    "card": "captives-1 2",
+    "ok": true
+   },
+   "captives-1 3": {
+    "card": "captives-1 3",
+    "ok": false,
+    "why": "only one captive eats again; doesn't show why all the captives become more obedient"
+   },
+   "captives-1 4": {
+    "card": "captives-1 4",
+    "ok": true
+   },
+   "captives-2 1": {
+    "card": "captives-2 1",
+    "ok": true
+   },
+   "captives-2 2": {
+    "card": "captives-2 2",
+    "ok": false,
+    "why": "no reason given for swapping names; unclear why that makes the lessons wrong and ruins a week"
+   },
+   "captives-2 3": {
+    "card": "captives-2 3",
+    "ok": true
+   },
+   "captives-2 4": {
+    "card": "captives-2 4",
+    "ok": true
+   },
+   "captives-3 1": {
+    "card": "captives-3 1",
+    "ok": true
+   },
+   "captives-3 2": {
+    "card": "captives-3 2",
+    "ok": false,
+    "why": "no reason why the captive would write down the captain's hiding place, or who the letter was for"
+   },
+   "captives-3 3": {
+    "card": "captives-3 3",
+    "ok": true
+   },
+   "captives-3 4": {
+    "card": "captives-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "captives-1": {
+    "event": "captives-1",
+    "distinct": true
+   },
+   "captives-2": {
+    "event": "captives-2",
+    "distinct": true
+   },
+   "captives-3": {
+    "event": "captives-3",
+    "distinct": false,
+    "why": "all four are one incident: the merc tricks captives into revealing the captain's hideout, only the trick changes"
+   }
+  }
+ },
+ "factions": {
+  "cards": {
+   "factions-1 1": {
+    "card": "factions-1 1",
+    "ok": true
+   },
+   "factions-1 2": {
+    "card": "factions-1 2",
+    "ok": true
+   },
+   "factions-1 3": {
+    "card": "factions-1 3",
+    "ok": false,
+    "why": "no reason the officers give the wine free to the company rather than keep or sell it"
+   },
+   "factions-1 4": {
+    "card": "factions-1 4",
+    "ok": true
+   },
+   "factions-2 1": {
+    "card": "factions-2 1",
+    "ok": true
+   },
+   "factions-2 2": {
+    "card": "factions-2 2",
+    "ok": false,
+    "why": "unexplained 'others' appear from nowhere and take the loot"
+   },
+   "factions-2 3": {
+    "card": "factions-2 3",
+    "ok": false,
+    "why": "unclear why a loyal client hired a disliked company; 'wanted no friendship' does not plainly explain short pay, and the sentence is clumsy"
+   },
+   "factions-2 4": {
+    "card": "factions-2 4",
+    "ok": true
+   },
+   "factions-3 1": {
+    "card": "factions-3 1",
+    "ok": true
+   },
+   "factions-3 2": {
+    "card": "factions-3 2",
+    "ok": true
+   },
+   "factions-3 3": {
+    "card": "factions-3 3",
+    "ok": true
+   },
+   "factions-3 4": {
+    "card": "factions-3 4",
+    "ok": true
+   }
+  },
+  "events": {
+   "factions-1": {
+    "event": "factions-1",
+    "distinct": true
+   },
+   "factions-2": {
+    "event": "factions-2",
+    "distinct": true
+   },
+   "factions-3": {
+    "event": "factions-3",
+    "distinct": false,
+    "why": "3 and 4 are the same incident: company oversees a tense meeting, {A} calms both sides, both pay"
+   }
+  }
+ },
+ "rare": {
+  "cards": {
+   "rare-1 1": {
+    "card": "rare-1 1",
+    "ok": true
+   },
+   "rare-1 2": {
+    "card": "rare-1 2",
+    "ok": true
+   },
+   "rare-1 3": {
+    "card": "rare-1 3",
+    "ok": true
+   },
+   "rare-1 4": {
+    "card": "rare-1 4",
+    "ok": true
+   },
+   "rare-2 1": {
+    "card": "rare-2 1",
+    "ok": true
+   },
+   "rare-2 2": {
+    "card": "rare-2 2",
+    "ok": true
+   },
+   "rare-2 3": {
+    "card": "rare-2 3",
+    "ok": true
+   },
+   "rare-2 4": {
+    "card": "rare-2 4",
+    "ok": true
+   },
+   "rare-3 1": {
+    "card": "rare-3 1",
+    "ok": true
+   },
+   "rare-3 2": {
+    "card": "rare-3 2",
+    "ok": true
+   },
+   "rare-3 3": {
+    "card": "rare-3 3",
+    "ok": true
+   },
+   "rare-3 4": {
+    "card": "rare-3 4",
+    "ok": false,
+    "why": "no reason given why nobody mends or blocks the gate all week; the whole company standing guard every night seems strange"
+   }
+  },
+  "events": {
+   "rare-1": {
+    "event": "rare-1",
+    "distinct": true
+   },
+   "rare-2": {
+    "event": "rare-2",
+    "distinct": false,
+    "why": "1 and 2 are the same incident: spots a disturbed surface, opens it, finds hidden treasure"
+   },
+   "rare-3": {
+    "event": "rare-3",
+    "distinct": true
+   }
+  }
+ }
+}
