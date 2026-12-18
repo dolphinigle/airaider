@@ -1,5 +1,7 @@
 """E-0564 Stage 3: one full race and gender table, text only (D-1103 pts 1749, 1757, 1758). The AI makes it; code only counts. TABLE = e.g. wolfkin-man.
   python3 unit_table.py draft TABLE        -> tables/TABLE/draft-merc.txt, draft-thrall.txt  (one Opus medium call each: a line a look, the whole table planned side by side; then one fix call on the code's report)
+  python3 unit_table.py review TABLE       -> the side by side read of the draft by Opus -> tune.json, then tune
+  python3 unit_table.py finish TABLE       -> write-out, outfits read (mend.json, mend), recolour, check; every step skips what is done
   python3 unit_table.py tune TABLE         -> tune.json {id: what to change}: chosen draft lines made new, before the write-out
   python3 unit_table.py write TABLE [KEY.. | all] [LANES] -> tables/TABLE/rows/<group>.json  (one Opus medium call a group, from its draft lines, seeing the whole draft; skips what is written)
   python3 unit_table.py audit TABLE        -> audit.json: the same guy or outfit again (Opus low reads, Opus medium rewrites the lesser one)
@@ -38,11 +40,12 @@ def ask(sysm, msg, effort):
     return P.ask(sysm, msg, effort=effort)
 KEEP = {('wolfkin-man', 'melee-natural-or-beast'): 'the designer likes him, keep this very person, outfit and colours: ' + json.dumps(next(x for x in json.load(open(HERE + '/pilot/table.json')) if x['id'] == 'wolfkin-man-natural-weapons'), ensure_ascii=False),
         ('wolfkin-man', 'thrall-mining'): 'the designer: "wolfkin fallen tollmaster coal hauler is great". Keep this person, his look, clothes and restraints (the collar sits snug, not hanging low), as a heavy quiet grudge (Resentful): ' + json.dumps({k: v for k, v in next(x for x in json.load(open(glob.glob(X + 'E-0562-*/rows2/wolfkin-man-thrall-mining.json')[0]))['rows'] if 'tollmaster' in x['name']).items() if k in ('name', 'twist', 'personality', 'face', 'bodyText', 'heightCm', 'clothes', 'kit', 'palette', 'before', 'keepsake', 'restraint')}, ensure_ascii=False)}
-NOTE = {('wolfkin-man', 'two-handed-heavy'): ' [a fifth look already exists: a steady charcoal-black greatsword medic, hunk, gold-edged harness; do not repeat him]'}
+NOTE = {('wolfkin-man', 'two-handed-heavy'): ' [a fifth look already exists: a steady charcoal-black greatsword medic, hunk, gold-edged harness; do not repeat him]', ('catkin-man', 'frost-magic'): ' [a fifth look already exists: a drowsy-browed orange tiger frost sentinel, bara; do not repeat him]'}
 KINW = {'wolfkin': 'a furry anthro wolf', 'catkin': 'a furry anthro cat', 'dragonkin': 'a fully scaled anthro dragon'}
+RN = {'northerner': 'Northern human', 'westerner': 'Western human', 'easterner': 'Eastern human', 'southerner': 'Southern human'}
 COL = {'merc': ['id', 'who', 'family', 'body', 'bulge', 'clothing', 'colours', 'variant', 'fur', 'trade', 'mark'],
        'thrall': ['id', 'who', 'family', 'disposition', 'body', 'bulge', 'clothing', 'colours', 'restraint', 'keepsake', 'fur', 'jobPiece', 'mark']}
-if len(sys.argv) > 2: T = sys.argv[2]; RACE, GEN = T.split('-'); D = f'{HERE}/tables/{T}'; os.makedirs(D + '/rows', exist_ok=True)
+if len(sys.argv) > 2: T = sys.argv[2]; RACE, GEN = T.split('-'); RW = RN.get(RACE, RACE); HUM = RACE in B.HUMAN; D = f'{HERE}/tables/{T}'; os.makedirs(D + '/rows', exist_ok=True)
 MARK = {'eye': ('a damaged eye: scarred shut, half-closed, clouded or under a patch', 6), 'face scar': ('a big scar over the face: claw marks, a long slash, a burn', 5), 'body scar': ('a big scar on skin or fur his clothes leave bare', 4), 'tattoo': ('tattoos or tribal markings, seen on the face or bare body', 4), 'fang or ear': ('a broken or gold fang, or half an ear gone', 1)}  # looks per table of 305 (pt 1772)
 WMARK = {'merc': ('eye', 'body scar', 'tattoo'), 'thrall': ('face scar', 'fang or ear')}  # women: one of each kind in a whole table, split between the two drafts (pt 1774)
 def marks_guide(n, kind=None):
@@ -50,24 +53,34 @@ def marks_guide(n, kind=None):
     return 'Bold marks, seen at a glance, at most one a person: ' + ', '.join(f'{k} {max(round(v * n / 305), 1)} ({w})' for k, (w, v) in MARK.items()) + f'. Every other look has a clean face or one small detail, rarely a thin scar. Nicked and pierced ears together: about {round(50 * n / 305)}, not more.'
 YOUNG = r'child|\bkid|student|class president|kouhai|sukeban|magical girl|cheer captain|cheerleader|gremlin|hikikomori|bunny|pure idol|innocent|transfer|girlfriend|pervy|\bcop\b|CEO|tokusatsu|holiday'  # source ideas that read young or modern; the core doc says who these women are
 def others():
-    """the finished tables of other races and of the other gender, job by job, so nobody here is their twin"""
-    out = []
+    """the drafted tables a player meets beside this one: every race of the same gender, and this race's other gender; {table: {job: [draft lines]}}"""
+    out = {}
     for d in sorted(glob.glob(HERE + '/tables/*-*')):
-        t = os.path.basename(d); R = {os.path.basename(f)[:-5]: json.load(open(f)) for f in glob.glob(d + '/rows/*.json')}
-        if t != T and len(R) > 60: out.append((t, R))
+        t = os.path.basename(d); rc, gn = t.split('-')
+        if t == T or not (gn == GEN or rc == RACE) or not (os.path.exists(d + '/tune.done') or t in ('wolfkin-man', 'elf-woman')): continue
+        g = defaultdict(list)
+        for k in ('merc', 'thrall'):
+            for l in open(f'{d}/draft-{k}.txt'):
+                c = [x.strip() for x in l.strip().split('|')]; c += ['-'] * (len(COL[k]) - len(c)); x = dict(zip(COL[k], c)); g[x['id'].rsplit('-', 1)[0]].append(x)
+        out[t] = g
     return out
 def twins(key, full=False):
-    L = [f'- {key + ", " if not full else ""}{t.replace("-", " ")}: {x["archetypeFamily"]}; {x["twist"]} {x["variant"]}; {x["clothes"] if full else x["clothingSubtype"] or "rags"}' for t, R in others() for x in R.get(key, [])]
-    return '\n'.join(L)
+    return '\n'.join(f'- {key + ", " if not full else ""}{RN.get(t.split("-")[0], t.split("-")[0])} {t.split("-")[1]}: {x["family"]}; {x["who"]} {x["clothing"]}' + (f'; {x["variant"]}; {x["colours"]}' if full and 'variant' in x else '') for t, g in others().items() for x in g.get(key, []))
 def groups(kind=None):
     return [(k, key, what, 4 if lean == 'style' else n, lean) for k, key, what, n, lean in B.jobs(RACE, GEN) if kind in (None, k)]
 def ids(g): return [f'{g[1]}-{i + 1}' for i in range(g[3])]
 def shares(n, kind):
-    q = Q[T]; out = [f'Bodies: {say(counts(q["body"], n))}.' + (' Lean and chubby: one or two in the table each. Never mature.' if T in ('wolfkin-man', 'catkin-man') else '') + (' Thick: one or two.' if GEN == 'woman' and not q['body']['thick'] else '')]
+    q = Q[T]; out = [f'Bodies: {say(counts(q["body"], n))}.' + (lambda z: f' {", ".join(z).capitalize()}: one or two in the table each.' if z else '')([b for b in B.BODY_TYPES[GEN] if not q['body'].get(b) and b != 'mature']) + (' Never mature.' if T in ('wolfkin-man', 'catkin-man') else f' Mature: {"three looks" if kind == "merc" else "one look"}, no more.' if T == 'dragonkin-man' else '')]
     nc = n if kind == 'merc' else round(n / 2); out.append(f'Clothing families{" of the worn-out half" if kind == "thrall" else ""}: {say(counts({k: v for k, v in q["clothing"].items() if v}, nc))}.')
     if GEN == 'man': out.append(f'Bulge large: about {round(n * q["bulge"]["large"] / 45)} of the bara, musclegut, bear and chubby, and {round(n * q["bulge"].get("large_hunk", 0) / 45)} hunks; the rest none.')
     if GEN == 'woman': k = 2.2 * n / 100; out.append(f'Lusty women: about {round(k)}, always flushed' + (', one of them a lusty sadist.' if kind == 'merc' else '.'))
     if GEN == 'woman': out.append('Hair: nearly every woman has plenty of it. Bald or cropped to the scalp: ' + ('at most one in this table.' if kind == 'merc' else 'none here.') + f' Mohawks and shaved sides: about {round(2 * n / 100)}.')
+    if HUM:
+        h = B.HERITAGE[RACE]; out.append(f'Heritage: {say(counts(h, n))}.')
+        if RACE == 'southerner': k = counts(h, n)['Mediterranean']; out.append(f'Skin: the Mediterranean looks olive; the others {say(counts({"brown": 40, "tanned": 29, "fair": 11}, n - k))}; never black.')
+        if kind == 'merc': own = round(.55 * n); out.append(f'Dress culture: {B.OWN[RACE]} on about {own}; the other {n - own} spread over {", ".join(c for c in B.CULTURES if c != B.OWN[RACE])}, about {round((n - own) / 8)} each, as a traveller, an exile or a fashion, the face still of her own people.'.replace('her own', 'her own' if GEN == 'woman' else 'his own'))
+        if T == 'northerner-man': out.append(f'Body hair: {say(counts({"standard": 25, "light": 25, "none": 50}, n))}. About half bearded.')
+        out.append("Personalities lean the way section 3's table says for this race, as a lean only.")
     if RACE in B.HAIR and GEN == 'man': out.append(f'Head hair in its own style and colour: about {round(n * B.HAIR[RACE])}; the rest only short fur over the crown. Every one a furry anthro.' if RACE != 'dragonkin' else f'Head hair: about {round(n * B.HAIR[RACE])}.')
     tw = {x['family']: x['twists'] for x in csv.DictReader(open(glob.glob(X + 'E-0048-*/samples/ideal-archetypes.csv')[0])) if x['gender'] == GEN}; tw = {k: ' · '.join(y for y in v.split(' · ') if not re.search(YOUNG, y)) for k, v in tw.items()}; fam = sorted(MIX['archetypes'][GEN]['families'], key=lambda x: -x['proposed'])
     if kind == 'thrall':
@@ -121,6 +134,12 @@ def report(d, kind):
         if x['family'] not in pool: bad.append(f'{x["id"]}: "{x["family"]}" is not a family of the pool (name one exactly)')
         if x['body'] not in B.BODY_TYPES[GEN] or x['body'] == 'mature' and T in ('wolfkin-man', 'catkin-man'): bad.append(f'{x["id"]}: body "{x["body"]}"')
         if len(pal(x['colours'])) != 3: bad.append(f'{x["id"]}: needs three colours with hex')
+    if kind == 'merc':
+        O = {t: g for t, g in others().items() if t.endswith('-' + GEN)}
+        for x in d.values():
+            j = [y for g in O.values() for y in g.get(x['id'].rsplit('-', 1)[0], [])]; c = len({t for t, g in O.items() if any(y['family'] == x['family'] for y in g.get(x['id'].rsplit('-', 1)[0], []))})
+            if c >= 3: bad.append(f'{x["id"]}: {c} other races already have a {x["family"]} in this job, three is the most')
+            bad += [f'{x["id"]}: colours too near the same job in another race ({y["who"]} {y["colours"]})' for y in j if len(pal(x['colours'])) == len(pal(y['colours'])) == 3 and dist(pal(x['colours']), pal(y['colours'])) < 30]
     if kind == 'merc': bad += [f'colour schemes too near ({a}, floor 35): {b} and {c}' for a, b, c in near(d)]
     for f in ('family',) + (('trade',) if kind == 'merc' else ()):
         for v, c in Counter(x[f] for x in d.values() if f != 'trade' or not any(x['id'].startswith(g[1] + '-') for g in G if g[4] == 'work')).items():
@@ -132,7 +151,12 @@ COLS = {'merc': 'id | who: one simple, warm sentence of 9 to 18 words: his main 
 def cols(kind):
     c = COLS[kind]
     if GEN == 'woman': c = c.replace('bulge: none or large', '-')
-    if not (RACE in KINW and GEN == 'man'): c = c.replace('fur colours; hairstyle or "no hair"', 'skin; hair colour, cut and style; eyes')
+    look = {'catkin-man': 'kind of cat and fur colours; hairstyle or "no hair"; eyes', 'dragonkin-man': 'scale colours and horns; head hair or "no hair"; eyes', 'wolfkin-man': None, 'northerner-man': 'heritage; skin; hair colour and style, beard or clean-shaven; eyes; body hair: standard, light or none',
+            'catkin-woman': 'skin; hair colour, cut and style; cat ears and tail; eyes', 'wolfkin-woman': 'skin; hair colour, cut and style; wolf ears and tail; eyes', 'dragonkin-woman': 'skin; hair colour, cut and style; horns and scaled tail; eyes'}.get(T, 'heritage; skin; hair colour, cut and style; eyes' if HUM else 'skin; hair colour, cut and style; eyes')
+    if HUM and kind == 'merc': look += '; dress culture'
+    if look: c = c.replace('fur colours; hairstyle or "no hair"', look)
+    if HUM: c = c.replace('his main trait, race,', f'his main trait, heritage ({", ".join(B.HERITAGE[RACE])}; never "{RW.split()[0]}"),')
+    for w in ('wolfkin who', 'wolfkin miner'): c = c.replace(w, w.replace('wolfkin', {'northerner': 'Nordic', 'westerner': 'European', 'easterner': 'Korean', 'southerner': 'Indian'}.get(RACE, RACE)))
     return c
 def draft():
     for kind in ('merc', 'thrall'):
@@ -140,11 +164,11 @@ def draft():
         if os.path.exists(f): continue
         G = groups(kind); want = [i for g in G for i in ids(g)]; n = len(want)
         slots = '\n'.join(f'- {g[1]} ({g[2]}): {g[3]} looks, ids {g[1]}-1 to {g[1]}-{g[3]}' + NOTE.get((T, g[1]), '') + (f'\n  {g[1]}-1 is taken: {KEEP[(T, g[1])]}' if (T, g[1]) in KEEP else '') for g in G)
-        msg = (f'THE TABLE TO DRAFT: {RACE} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}, {n} looks in {len(G)} jobs.\n\n{slots}\n\nTHE DISTRIBUTION, a guide for these {n}: come close, not exact\n\n{shares(n, kind)}\n\n'
+        msg = (f'THE TABLE TO DRAFT: {RW} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}, {n} looks in {len(G)} jobs.\n\n{slots}\n\nTHE DISTRIBUTION, a guide for these {n}: come close, not exact\n\n{shares(n, kind)}\n\n'
                + (('THE MERCENARIES ALREADY DRAFTED for this race and gender; the thralls are other people:\n' + '\n'.join(f'- {x["who"]} ({x["family"]}, {x["clothing"]})' for x in parse(open(f'{D}/draft-merc.txt').read(), 'merc', {i for g in groups('merc') for i in ids(g)}).values()) + '\n\n') if kind == 'thrall' else '')
                + ('THE FINISHED TABLES of others, job by job, whom players meet beside these. Nobody here is their twin: where an archetype comes back in the same job, the idea, the weapon or tool and the outfit are others.\n' + RAW('\n'.join(twins(g[1]) for g in G)) + '\n\n' if others() else '')
                + (RULE + '\n\n' if kind == 'thrall' else '') + 'This is the draft of the whole table: one short line per look. Think of the person first, then what that person would really wear and carry for this job. '
-               f'Inside one job every look is a DIFFERENT archetype family: that is what makes the options of a job worth having. For {RACE} men with a greatsword one is a stoic warrior, one a golden himbo, one a bad boy, and so on; four or five different people, with different bodies, outfits and weapons. '
+               f'Inside one job every look is a DIFFERENT archetype family: that is what makes the options of a job worth having. For {RW} men with a greatsword one is a stoic warrior, one a golden himbo, one a bad boy, and so on; four or five different people, with different bodies, outfits and weapons. '
                'Across the table nobody is the same guy again: within one archetype family every man has another job, build, face, outfit and manner. Use the whole range of colours and hairstyles. Plan it, read the lines against each other and against the counts, fix what is off, then write the final table and nothing after it.\n\n'
                f'One line per look, in the order of the slots, {len(COL[kind])} fields split by " | ", no header, no table rules, no bold:\n{cols(kind)}')
         def go():
@@ -167,7 +191,7 @@ def tune():
     def one(kind):
         d = drafts(kind); ii = [i for i in d if i in N]; show = lambda k: '\n'.join(' | '.join(d[i][c] for c in COL[kind]) for i in k)
         if not ii: return
-        msg = (f'THE DRAFT of a table ({RACE} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}), one line a look:\n{show(d)}\n\nRead side by side, these looks repeat others. Write their lines new, as each note asks:\n' + '\n'.join(f'- {i}: {N[i]}' for i in ii)
+        msg = (f'THE DRAFT of a table ({RW} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}), one line a look:\n{show(d)}\n\nRead side by side, these looks repeat others. Write their lines new, as each note asks:\n' + '\n'.join(f'- {i}: {N[i]}' for i in ii)
                + '\n\nUnless a note says so, keep the person, archetype family, body, clothing family or rags cut, colours, hair and mark. A new outfit has another main garment, cut and silhouette than everyone in the table, and suits the person and the job; read the new ones against each other too. A new person keeps the archetype family, with another idea, job history and outfit. '
                f'Reply with only these {len(ii)} lines, whole, {len(COL[kind])} fields split by " | ", no header, no bold:\n{cols(kind)}')
         def go():
@@ -178,13 +202,49 @@ def tune():
             p = f'{D}/rows/{i.rsplit("-", 1)[0]}.json'
             if os.path.exists(p): os.remove(p); print('  to write again', i.rsplit('-', 1)[0])
     with cf.ThreadPoolExecutor(2) as ex: list(ex.map(one, ('merc', 'thrall')))
+SAME = ('Look for what counting cannot see. Read by archetype, then by job, then by garment:\n'
+        '- PERSON: two people a player would call the same one again: the same archetype with the same role, build and manner (two cold physicians, four gang bosses, two goggled tinkerers, three kind gods, two hunters of runaways), or one role worn out over the table (five maids, four river boatmen). Give the weaker one another role, job history and manner.\n'
+        '- OUTFIT: the same main garment in the same cut, however coloured (a laced bodice with leggings twelve times, a chest band with shorts, an open sleeveless vest over bare abs, a belted tunic with narrow trousers). At most four or five looks of the table share one garment idea; name another garment, cut and silhouette for the rest.\n'
+        '- FACE AND HAIR: two in one job with the same hair or fur and build.\n'
+        '- WORDS: an invented incident, quirky habit, odd detail or joke in the sentence, anything modern, anyone who reads younger than a grown adult, a mark beyond the bold ones allowed.\n')
+def review():
+    """the side by side read of a fresh draft (pts 1771, 1779): one Opus medium call writes tune.json, then tune makes those lines new"""
+    if not os.path.exists(D + '/tune.json'):
+        DR = {k: drafts(k) for k in ('merc', 'thrall')}; ok = set(DR['merc']) | set(DR['thrall'])
+        msg = (f'THE DRAFT of a whole table, {RW} {"men" if GEN == "man" else "women"}, one line a look.\n\nMERCENARIES\n' + '\n\nTHRALLS\n'.join('\n'.join(' | '.join(x[c] for c in COL[k] if c != 'colours') for x in DR[k].values()) for k in DR)
+               + '\n\nYou are the last reader before every line is written out in full; a repeat costs one line now and a whole character later. ' + SAME + '\nChange the fewest looks that make the table free of repeats, usually 20 to 45; a shared theme is no repeat, and popular archetypes come often on purpose. '
+               'Reply with one JSON object per look to change, each on ONE line: {"id", "note": what it repeats (the other ids) and what it becomes instead, in 10 to 40 words, concrete; say "same person" when only the outfit changes}.')
+        def go(): txt, tok = ask(system('merc'), msg, effort='medium'); x = {y['id']: y['note'] for y in P_lines(txt) if y.get('id') in ok and y.get('note')}; assert x, 'no notes'; return x
+        N = tries(go, 'review'); [N.pop(k + '-1', None) for t, k in KEEP if t == T]; json.dump(N, open(D + '/tune.json', 'w'), indent=1, ensure_ascii=False); print(len(N), 'notes'); [print(' ', i, '|', n) for i, n in N.items()]
+    if not os.path.exists(D + '/tune.done'): tune(); open(D + '/tune.done', 'w').write('')
+def outfits():
+    """the side by side read of the written outfits: one Opus medium call writes mend.json, then mend gives new ones"""
+    if not os.path.exists(D + '/mend.json'):
+        R = rows(); ok = {x['id'] for x in R}
+        msg = (f'EVERY OUTFIT of a finished table, {RW} {"men" if GEN == "man" else "women"}:\n' + '\n'.join(f'{x["id"]} | {x["body"]} | {x["clothingFamily"] or "rags, " + x["ragsCut"]} | {x["clothes"]}' for x in sorted(R, key=lambda x: (x['kind'], x['clothingFamily'] or x['ragsCut'], x['id'])))
+               + '\n\nFind the outfits that draw as the same main garment in the same cut as others, however coloured, and pick the fewest to change, at most 24, so that no garment idea is on more than about five looks and no two of one job dress alike. Shared accessories and themes are no repeat.\n'
+               'Reply with one JSON object per outfit to change, each on ONE line: {"id", "note": which ids it repeats, the garment they share, and another garment that would suit, in 10 to 35 words}.')
+        def go(): return {y['id']: y['note'] for y in P_lines(ask(system('merc'), msg, effort='medium')[0]) if y.get('id') in ok and y.get('note')}
+        N = tries(go, 'outfits'); keep = {k + '-1' for t, k in KEEP if t == T}; json.dump({i: n for i, n in N.items() if i not in keep}, open(D + '/mend.json', 'w'), indent=1, ensure_ascii=False); print(len(N), 'outfits to change')
+    if not os.path.exists(D + '/mend.done'):
+        if json.load(open(D + '/mend.json')): mend()
+        open(D + '/mend.done', 'w').write('')
+def finish(lanes=3):
+    """a drafted and tuned table to the end: write-out, outfits, recolour, check"""
+    for _ in range(3):
+        if len(rows()) < sum(g[3] for g in groups()): write([], lanes)
+    assert len(rows()) == sum(g[3] for g in groups()), 'groups missing'
+    outfits()
+    for _ in range(3):
+        if tooNear(rows('merc')): recolour()
+    check(); open(D + '/finish.done', 'w').write('')
 def drafts(kind): return parse(open(f'{D}/draft-{kind}.txt').read(), kind, {i for g in groups(kind) for i in ids(g)})
 def write(only, lanes):
     DR = {k: drafts(k) for k in ('merc', 'thrall') if os.path.exists(f'{D}/draft-{k}.txt')}
     todo = [g for g in groups() if g[0] in DR and (not only or g[1] in only) and not os.path.exists(f'{D}/rows/{g[1]}.json')]; SYS = {k: system(k) for k in DR}
     def one(g):
         kind, key, what, n, lean = g; d = DR[kind]; me = ids(g)
-        msg = (f'THE WHOLE DRAFT of this table ({RACE} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}), so you see who stands beside your looks:\n' + '\n'.join(' | '.join(x[c] for c in COL[kind]) for x in d.values())
+        msg = (f'THE WHOLE DRAFT of this table ({RW} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}), so you see who stands beside your looks:\n' + '\n'.join(' | '.join(x[c] for c in COL[kind]) for x in d.values())
                + f'\n\nYOUR JOB: write out these {n} looks of "{what}" in full:\n' + '\n'.join(' | '.join(d[i][c] for c in COL[kind]) for i in me)
                + (f'\n\n{key}-1: {KEEP[(T, key)]}' if (T, key) in KEEP else '')
                + ('\n\nTHE SAME JOB IN THE FINISHED TABLES of others (be nobody\'s twin):\n' + RAW(twins(key, True)) if others() else '')
@@ -192,7 +252,7 @@ def write(only, lanes):
                f'{n} clearly different people, faces, silhouettes and outfits, none close to another look of the draft. Then write one JSON object per look, each on ONE line:\n'
                '{"id", "name", "archetypeFamily", "twist": the draft\'s plain sentence, "personality": three to five plain traits, "expression": a few words, "face": the face as drawn, "body": the body type, "bodyText", "mark": the draft\'s bold mark, or "" (a mark also stands in "face" or "bodyText"), "heightCm", '
                + ('"bulge": "none" or "large", ' if GEN == 'man' else '') + '"clothingFamily": "" for rags, "clothingSubtype", "clothes": one line, concrete garments with their colours, fit and what shows, "palette": [["name", "#rrggbb"], x3], "kit": one line, what is carried, "variant": two or three words, "work": the skill and its job'
-               + (', "heritage", "skin", "dress"' if RACE in B.HUMAN else '') + (', "transform"' if key == 'melee-natural-or-beast' and RACE not in B.KIN else '')
+               + (', "heritage", "skin", "dress"' + (', "bodyHair": "standard", "light" or "none"' if T == 'northerner-man' else '') if HUM else '') + (', "transform"' if key == 'melee-natural-or-beast' and RACE not in B.KIN else '')
                + (', "disposition", "before", "clothesKind": "rags" or "worn-out", "ragsCut", "restraintWeight", "restraint": one sentence or "none", "jobPiece", "keepsake": or ""' if kind == 'thrall' else '')
                + (' [, a large bulge: "lowerGarment": the lower garment\'s words exactly as they stand in "clothes"]' if GEN == 'man' else '') + '}. No pose, no place, no scenery.')
         def go():
@@ -227,7 +287,7 @@ TONE = (('black', r'black|raven|ebony|\bjet\b|charcoal|ink'), ('white or silver'
         ('pink', r'pink|rose|magenta|raspberry|peach|fuchsia'), ('purple', r'purple|violet|lilac|lavender|plum|amethyst|indigo'), ('blue', r'blue|navy|azure|aqua|turquoise|teal|cyan'), ('green', r'green|mint|emerald|lime|moss'))
 def hair(x):
     """(cut, colour) of a draft line's "skin; hair; eyes" """
-    h = (x['fur'].split(';') + ['', ''])[1].lower(); t = re.split(r'\bhair\b', h)[0] if 'hair' in h else h
+    f = x['fur'].lower().split(';') + ['', '']; h = next((y for y in f if re.search(r'\bhair|\blocks\b|curls|braids|\bbob\b|ringlets', y)), f[1]); t = re.split(r'\bhair\b', h)[0] if 'hair' in h else h
     return next(k for k, p in HAIR if re.search(p, h)), min(((m.start(), k) for k, p in TONE if (m := re.search(p, t))), default=(0, 'other'))[1], h.strip()
 def hairs():
     """a women's table: who is cropped to the scalp, shaved at the sides or has a mohawk (pts 1776, 1778: the one hair rule)"""
@@ -259,6 +319,19 @@ def check():
         for f in ('name', 'twist'):
             for v, k in Counter(x[f] for x in R).items():
                 if k > 1: print('  twice', f, v)
+    R = rows(); lo, hi = {'elf-man': (165, 195), 'elf-woman': (160, 185), 'orc-man': (170, 200), 'orc-woman': (165, 190), 'catkin-man': (165, 195), 'catkin-woman': (155, 180), 'wolfkin-man': (170, 198), 'wolfkin-woman': (155, 180), 'dragonkin-man': (170, 200), 'dragonkin-woman': (165, 185)}.get(T, (165, 190) if GEN == 'man' else (155, 180))
+    print('heights outside', lo, hi, ':', [(x['id'], x['heightCm']) for x in R if not lo <= x['heightCm'] <= hi])
+    for f in ('heritage', 'skin', 'bodyHair') if HUM else (): print(f, dict(Counter(str(x.get(f)).lower() for x in R).most_common(12)))
+    if HUM:
+        print('dress', dict(Counter(str(x.get('dress')).lower() for x in R if x['kind'] == 'merc').most_common())); hw = '|'.join(list(B.HERITAGE[RACE]) + ['Island', 'Polynesian', 'Beach'])
+        for x in R:
+            if not re.match(hw, x['name']) or re.search(r'\b(Western|Latin|Northern|Southern|Eastern)\b', x['name']): print('  name', x['id'], x['name'])
+            if not re.match(r'(an? )?[^;,.]{0,60}\b(' + hw + r'|Bedouin|Persian|Arab\w*|Greek|desert|islander|tribal)\b', x['face'], re.I): print('  face without its people', x['id'], x['face'][:90])
+            if re.search(r'\b(black|ebony|jet)[- ]skin|prayer bead|hijab|crucifix|turban of', x['face'] + x['bodyText'] + x['clothes'], re.I): print('  word', x['id'])
+    if RACE in B.KIN and GEN == 'woman':
+        for x in R:
+            if not re.search('horn' if RACE == 'dragonkin' else r'\bears?\b', x['face']) or 'tail' not in x['face'] + x['bodyText']: print('  ears, horns or tail missing', x['id'])
+            if re.search(r'\bmuzzle|\bfurry|fur all over|snout', x['face'] + x['bodyText']): print('  furry woman', x['id'])
     print('schemes under 35:', tooNear(rows('merc')))
     if GEN == 'woman': hairs(); print('bald or cropped to the scalp (at most 1):', [x['id'] for x in rows() if re.search(r'\bbald\b|shaven head|buzz|cropped very short|close-cropped', x['face'])])
 def asdraft(x):
@@ -281,7 +354,7 @@ def redo(want):
                          + (f' Taken by the mercenaries of this skill: {", ".join(M[k[7:]].values())}.' if kind == 'thrall' and k[7:] in M else '') + (f' Taken by the thralls of this skill: {", ".join(x["archetypeFamily"] for x in R if x["group"] == "thrall-" + k)}.' if kind == 'merc' and G[k][4] == 'work' else ''))
         have = lambda fn: ', '.join(f'{a} {b}' for a, b in Counter(fn(x) for x in kept.values()).most_common())
         left = (f'The {len(kept)} looks that stay already hold: families: {have(lambda x: x["family"])}. Bodies: {have(lambda x: x["body"])}. ' + (f'Large bulges: {sum(x["bulge"] == "large" for x in kept.values())}. ' if GEN == 'man' else '') + f'Clothing: {have(lambda x: x["clothing"].split(":")[0])}.' + (f' Dispositions: {have(lambda x: x["disposition"])}. Restraint weights: {have(lambda x: famof(x["restraint"]))}. Keepsakes: {sum(x["keepsake"] != "-" for x in kept.values())}.' if kind == 'thrall' else ''))
-        msg = (f'A FINISHED TABLE WITH GAPS: {RACE} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}. {len(new)} of its {n} looks were taken out because they repeated somebody. You fill the gaps with NEW people.\n\nTHE MERCENARIES{", who stay" if kind == "thrall" else " that stay"}:\n'
+        msg = (f'A FINISHED TABLE WITH GAPS: {RW} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}. {len(new)} of its {n} looks were taken out because they repeated somebody. You fill the gaps with NEW people.\n\nTHE MERCENARIES{", who stay" if kind == "thrall" else " that stay"}:\n'
                + '\n'.join(L(asdraft(x), ['id', 'who', 'family', 'body', 'clothing'] if kind == 'thrall' else c1) for x in R if x['kind'] == 'merc' and x['id'] not in new) + '\n\nTHE THRALLS THAT STAY:\n' + '\n'.join(L(asdraft(x), c1 if kind == 'thrall' else ['id', 'who', 'family', 'body', 'clothing']) for x in R if x['kind'] == 'thrall' and x['id'] not in want)
                + '\n\nTAKEN OUT, not to be written again in other words:\n' + '\n'.join(f'{i}: {by[i]["twist"]} ({by[i]["archetypeFamily"]})' + (f' Why: {why[i]}.' if i in why else '') for i in new) + f'\n\nTHE GAPS:\n' + '\n'.join(slots) + f'\n\nTHE DISTRIBUTION, a guide for the whole {n}: come close, not exact\n\n{shares(n, kind)}\n\n{left}\n\nPick the new looks so the whole table ends near the guide.\n\n'
                + (RULE if kind == 'thrall' else '') + 'Inside one job every look is a DIFFERENT archetype family' + (' and disposition, with at least three restraint weights' if kind == 'thrall' else '') + '. Think of the person first: who would plausibly end up doing this work here, with which old job behind him, and what would he really wear and carry? Then give each a build, face, hair, outfit and manner that nobody else in the table has: read every new line against the same job, against the same family anywhere in the table, and against the outfits of both lists. '
@@ -450,4 +523,4 @@ if __name__ == '__main__':
     elif c == 'redo': redo(a)
     elif c == 'lean': lean(a[0], a[1:])
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
-    else: {'draft': draft, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()
+    else: {'draft': draft, 'review': review, 'outfits': outfits, 'finish': finish, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()
