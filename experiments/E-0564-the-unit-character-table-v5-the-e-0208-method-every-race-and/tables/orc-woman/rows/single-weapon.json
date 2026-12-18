@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Orc falchion war captain",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding orc captain who raises her broad falchion and pulls the whole line forward.",
+  "personality": "commanding, brave, confident, generous",
+  "expression": "a proud, sure smile with a steady gaze",
+  "face": "a handsome adult orc face with strong emerald-green skin, long pointed ears, a broad straight nose, high strong cheekbones, a firm square chin and full lips; two sturdy polished lower tusks; bold arched black brows over golden eyes; thick black hair pulled into a high tail that falls in heavy waves past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful, voluptuous build with a very full bust, wide hips, soft strong thighs and broad shoulders, smooth emerald-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry captain's coat",
+  "clothes": "a knee-length crimson war-captain's coat, fitted at the waist and flared below, with rows of gold frogging, dark bronze buttons and a thick cream fur collar open at the throat; a wide dark bronze-brown leather belt, snug cream-white riding breeches, crimson-cuffed leather gloves and tall dark brown boots",
+  "palette": [
+   [
+    "captain's crimson",
+    "#ba1f2d"
+   ],
+   [
+    "cream",
+    "#f5ead0"
+   ],
+   [
+    "dark bronze",
+    "#7c5a2a"
+   ]
+  ],
+  "kit": "a broad, heavy-bladed officer's falchion with a dark bronze knuckle guard, and a plain leather scabbard on her belt",
+  "variant": "broad officer's falchion",
+  "work": "Leadership: drill trainer, teaching recruits to march, hold a line and follow orders"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Orc spiked-mace guardian",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered orc who guards her friends with a spiked mace and calls it coincidence.",
+  "personality": "hot-tempered, proud, protective, easily flustered",
+  "expression": "a hot scowl with a blush across her cheeks",
+  "face": "a pretty, sharp-featured adult orc face with bright jade-green skin, darker green freckles over a short upturned nose, long pointed ears with small copper hoops and a stubborn pointed chin; small sharp lower tusks; thick slanted brows over vivid teal eyes; orange-red hair in two thick braids to the chest, with choppy bangs",
+  "body": "curvy",
+  "bodyText": "a firm hourglass figure with a full bust, a clear waist, round hips and strong thighs, bright jade-green skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "battle dress with side cutouts",
+  "clothes": "a short sleeveless poppy-red battle dress in thick wool, buckled down the front with milk-tea leather straps, with open cutouts baring both sides of her waist and a flared pleated skirt to mid-thigh over teal-grey shorts; one teal-grey leather shoulder guard, milk-tea fingerless gloves and heavy knee-high boots plated in teal-grey steel",
+  "palette": [
+   [
+    "poppy",
+    "#f04c3e"
+   ],
+   [
+    "teal grey",
+    "#557a80"
+   ],
+   [
+    "milk tea",
+    "#dcc1a0"
+   ]
+  ],
+  "kit": "a single one-handed mace with a round spiked steel head and a leather-wrapped haft",
+  "variant": "spiked ball-head mace",
+  "work": "Cooking: kitchen cook, making peppery stews and hot lunches for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Orc sword-cane bodyguard",
+  "archetypeFamily": "onee-san",
+  "twist": "A graceful orc bodyguard who carries one slim sword-cane and calls her clients dear.",
+  "personality": "graceful, warm, teasing, watchful",
+  "expression": "a soft, knowing smile under lowered lids",
+  "face": "an elegant adult orc face with smooth sage-green skin, long slender pointed ears with silver drop earrings, a long oval shape, a fine straight nose and full plum-tinted lips; two tiny neat tusks just showing at the lower lip; soft curved brows over warm violet eyes with heavy lids; plum-brown hair in a soft chignon at the nape, with one loose strand along each cheek",
+  "body": "curvy",
+  "bodyText": "a tall, graceful hourglass figure with a full bust, a narrow waist, round hips and long legs, smooth sage-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted bodyguard's coat and skirt",
+  "clothes": "a close-tailored charcoal-violet wool coat to the hip, with a high lapelled collar, long tight sleeves and two rows of polished silver buttons; a silk orchid-violet cravat with a silver pin, a slim charcoal-violet skirt to mid-calf with a short back slit, pale silver-grey gloves, dark stockings and low-heeled buttoned boots",
+  "palette": [
+   [
+    "charcoal violet",
+    "#453f55"
+   ],
+   [
+    "orchid",
+    "#c77bd1"
+   ],
+   [
+    "polished silver",
+    "#cfd3d8"
+   ]
+  ],
+  "kit": "a slim straight sword-cane with a round polished silver head, its narrow blade housed in a dark wooden cane sheath",
+  "variant": "silver-headed sword-cane",
+  "work": "Roguery: Salon courtier, charming guests with gentle talk and keeping them at ease"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Orc messer sellsword",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical orc sellsword who uses a plain short cleaver-sword and fights only for pay.",
+  "personality": "practical, unsentimental, blunt, disciplined",
+  "expression": "a flat, level stare with a closed mouth",
+  "face": "a lean, striking adult orc face with clay grey-green skin, hollow cheeks, a long narrow nose with a slight bump, a sharp jaw and thin, well-cut lips; short blunt lower tusks; straight low brows over narrow flat grey eyes; pointed ears, the left with one plain copper ring; dark brown hair in a short blunt crop with a straight fringe above the brows",
+  "body": "slender",
+  "bodyText": "a tall and willowy build with long legs, a narrow waist and light, wiry muscle, matt clay grey-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted leather jacket-romper",
+  "clothes": "a plain dun leather jacket-romper cut close to the body, with a short standing collar, long tight sleeves and a row of coin-copper buckles down the front, ending in short legs at the upper thigh; cold-black leather straps around both bare thighs, a narrow black belt with a copper-clasped coin purse, black gloves and flat black boots to just above the knee",
+  "palette": [
+   [
+    "dun",
+    "#a08a6c"
+   ],
+   [
+    "cold black",
+    "#1e2224"
+   ],
+   [
+    "coin copper",
+    "#c57b45"
+   ]
+  ],
+  "kit": "a plain short messer with a single-edged cleaver-like blade, a simple crossguard and a riveted wooden grip, with a black leather sheath",
+  "variant": "plain short messer",
+  "work": "Negotiation: contract broker, settling fees and terms with the company's clients"
+ }
+]

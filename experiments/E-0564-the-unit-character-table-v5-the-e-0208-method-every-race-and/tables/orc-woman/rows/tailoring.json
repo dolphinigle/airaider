@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Orc sock-and-scarf knitter",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-spoken orc who knits thick socks and scarves so the whole camp stays warm.",
+  "personality": "gentle, patient, soft-spoken, generous",
+  "expression": "a small, tender smile with soft, lowered eyes",
+  "face": "pale moss green skin, a broad round adult face with full cheeks, a wide soft nose and short, thick, rounded tusks; warm brown eyes under heavy straight brows; fluffy brown hair in a big loose bun with wisps at the temples; long pointed ears",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft, a round belly, broad shoulders, thick strong arms, broad hips and thighs, pale moss green skin",
+  "mark": "",
+  "heightCm": 188,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted long knitted jumper",
+  "clothes": "a chunky cable-knit wool cream jumper reaching mid-thigh, snug over her round belly and upper arms, with a wide rolled collar and cranberry bands at the cuffs and hem, over close heather woollen hose and thick folded cranberry socks in soft brown leather ankle shoes; only her face and hands show",
+  "palette": [
+   [
+    "wool cream",
+    "#efe3c9"
+   ],
+   [
+    "heather",
+    "#9a7bb0"
+   ],
+   [
+    "cranberry",
+    "#a82a45"
+   ]
+  ],
+  "kit": "a pair of long wooden knitting needles with a half-finished cranberry scarf, and a wicker basket of wool balls",
+  "variant": "long knitting needles",
+  "work": "Tailoring: knits socks, scarves and mittens for the camp in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Orc tent-and-sail stitcher",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy orc who stitches tents and sails and dares any storm to tear them.",
+  "personality": "rowdy, bold, stubborn, loyal",
+  "expression": "a cocky, crooked grin with one brow raised",
+  "face": "dark olive green skin, a square-jawed adult face with a strong straight nose, high cheekbones and sharp upright tusks; narrow red eyes under thick angled brows; black hair with shaved sides and a long top swept over to one side; iron rings in her long pointed ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear firm waist and round hips, strong shoulders and forearms, dark olive green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front sleeveless coat over a laced band",
+  "clothes": "a knee-length sleeveless coat of heavy canvas sailcloth with thick hot red seams and brass eyelets, worn wide open over a sturdy hot red band laced up the front, with fitted charcoal canvas trousers, a knotted rope belt and scuffed charcoal boots; her arms and midriff are bare",
+  "palette": [
+   [
+    "canvas",
+    "#cdbd97"
+   ],
+   [
+    "hot red",
+    "#d4261f"
+   ],
+   [
+    "charcoal",
+    "#35343a"
+   ]
+  ],
+  "kit": "a big curved sailmaker's needle with waxed red cord, a leather sewing palm strapped to one hand, and a roll of sailcloth",
+  "variant": "sailmaker's needle",
+  "work": "Tailoring: cuts, stitches and patches the company's tents and sails in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Orc uniform fitter",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing orc who fits the company's uniforms and makes every nervous recruit stand taller.",
+  "personality": "warm, teasing, confident, attentive",
+  "expression": "a knowing, affectionate half-smile",
+  "face": "jade green skin, a smooth oval adult face with full lips, a softly arched nose and small, neat polished tusks; almond-shaped green eyes with long lashes and a beauty spot under the left one; glossy dark brown waves swept over one shoulder; small brass hoops in her pointed ears",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, a defined waist, wide hips and soft strong thighs, smooth jade green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "tailor's fitted waistcoat dress",
+  "clothes": "a pine green wool waistcoat dress with fine rose beige pinstripes, double-buttoned in brass and cut close to the knee, over a crisp rose beige blouse with an open collar and sleeves pinned back at the elbow, with dark green stockings, heeled brass-buckled shoes and a pincushion cuff on one wrist; her throat and forearms show",
+  "palette": [
+   [
+    "pine green",
+    "#1f5a4c"
+   ],
+   [
+    "rose beige",
+    "#d9b0a0"
+   ],
+   [
+    "brass",
+    "#b98b34"
+   ]
+  ],
+  "kit": "a pair of large brass-handled tailor's shears and a long plain cloth measuring tape",
+  "variant": "shears and tape",
+  "work": "Tailoring: measures, cuts and fits the company's uniforms in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Orc prophecy-tapestry weaver",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical orc who weaves dark tapestries and insists each one foretells the fall of kings.",
+  "personality": "theatrical, proud, imaginative, intense",
+  "expression": "a grand, ominous smirk with gleaming eyes",
+  "face": "dusky grey-green skin, a long, narrow adult face with sharp cheekbones, a high-bridged nose, a pointed chin and slim tusks capped in silver; hooded silver eyes lined in dark violet; violet-black hair, centre-parted and perfectly straight to the waist; long pointed ears with silver drop earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle and long elegant hands, dusky grey-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-collared mermaid gown",
+  "clothes": "an indigo mermaid gown of heavy tapestry cloth, fitted from its stiff high collar to the knee and flaring below, woven with blood orange flames and toppling crowns along the flare, with long tight sleeves ending in points over the hands, a thin silver grey chain girdle and pointed indigo shoes; only her face and fingers show",
+  "palette": [
+   [
+    "indigo",
+    "#2e2a78"
+   ],
+   [
+    "blood orange",
+    "#e0552b"
+   ],
+   [
+    "silver grey",
+    "#b9bec7"
+   ]
+  ],
+  "kit": "a long dark wooden tapestry shuttle wound with blood orange thread, and a silver-toothed loom comb",
+  "variant": "shuttle and loom comb",
+  "work": "Tailoring: weaves tapestries and heavy hangings at the loom in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Orc singing laundress",
+  "archetypeFamily": "genki",
+  "twist": "A chirpy orc who runs the laundry tubs and sings until every shirt is clean.",
+  "personality": "cheerful, tireless, friendly, loud",
+  "expression": "a wide, sunny open-mouthed smile",
+  "face": "bright spring green skin, a heart-shaped adult face with dimpled cheeks, a short upturned nose, darker green freckles and small, blunt white tusks; large, lively pink-brown eyes; teal hair in twin buns with a loose fringe and damp strands at the neck; pointed ears with coral bead earrings",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure with a full bust, a clear waist and round hips, firm scrubbing arms and sturdy legs, bright spring green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tied crop blouse with short bloomers",
+  "clothes": "a damp white linen blouse with rolled sleeves, knotted high above the waist over a thick coral laced bodice band, with short soap blue cotton bloomers gathered at the upper thigh by coral drawstrings, and wooden sandals with white straps; her midriff and legs are bare",
+  "palette": [
+   [
+    "soap blue",
+    "#a6dcf0"
+   ],
+   [
+    "coral",
+    "#f47c64"
+   ],
+   [
+    "white",
+    "#ffffff"
+   ]
+  ],
+  "kit": "a ridged wooden washboard, a small round laundry tub full of suds and a plain bar of soap",
+  "variant": "washboard and tub",
+  "work": "Tailoring: washes, wrings and presses the company's shirts and linens in the laundry"
+ }
+]

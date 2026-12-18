@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Catkin cart-builder thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A tough catkin cart builder who glares at every order and builds wheels that never break.",
+  "personality": "tough, stubborn, rebellious, proud of her work",
+  "expression": "a hard glare with one lip curled off a small fang",
+  "face": "a strong adult face with tan skin, a square jaw, high cheekbones and thick straight brows; dark red hair shaved close on one side, the rest swept over to the other in a heavy chin-length fall; black-and-ginger tortoiseshell cat ears; fierce yellow eyes with slit pupils",
+  "body": "athletic",
+  "bodyText": "tall and toned, tan skin, firm shoulders, defined arms, a flat muscled stomach and strong thighs; a black-and-ginger tortoiseshell tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ragged charcoal sackcloth bib overalls, one strap undone so that half the bib folds down, the wide legs torn off unevenly at mid-calf and stained with sawdust; under them a torn sawdust-coloured undershirt, opaque and close, with a deep ragged neckline and no sleeves; a dull red cloth strip tied round one thigh as a tool loop, bare arms and collarbones, worn rope-soled shoes",
+  "palette": [
+   [
+    "charcoal",
+    "#45433f"
+   ],
+   [
+    "sawdust",
+    "#cbaa74"
+   ],
+   [
+    "dull red",
+    "#8f423a"
+   ]
+  ],
+  "kit": "a small spoked wooden cart wheel with an iron rim",
+  "variant": "spoked cart wheel",
+  "work": "Crafting: shapes spokes and builds cart wheels in the workshop",
+  "disposition": "Defiant",
+  "before": "A cart builder who led a rowdy street crew",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to an iron ring between her shoulder blades, with iron manacles on both wrists joined by a short chain and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "spoked cart wheel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Catkin cradle-maker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy catkin cradle maker who hides behind her workbench and sands every edge smooth.",
+  "personality": "shy, gentle, careful, quietly kind",
+  "expression": "lowered eyes, a faint blush and a small unsure smile",
+  "face": "a soft oval adult face with fair skin, a slim straight nose, fine pale brows and a full lower lip; long silvery-lavender hair, straight and silky, falling over one eye; pale grey cat ears; lowered lavender eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, fair skin, long legs, a narrow waist, slim arms with light muscle; a soft grey tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow knee-length pinafore shift of dusty blue rough cloth, laced snug up the back with cord and patched at the hem, over a close linen-coloured undershirt with long fitted sleeves; bare calves and simple cloth shoes",
+  "palette": [
+   [
+    "dusty blue",
+    "#7f93a8"
+   ],
+   [
+    "linen",
+    "#d8ceb4"
+   ],
+   [
+    "pine",
+    "#b08d5c"
+   ]
+  ],
+  "kit": "a small pine rocking cradle, sanded smooth and light enough for one arm",
+  "variant": "wooden rocking cradle",
+  "work": "Crafting: joins and sands cradles and small furniture in the workshop",
+  "disposition": "Shy",
+  "before": "A cradle maker in a quiet forest village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "small wooden rocking cradle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Catkin lacquer-artist thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined catkin lacquer artist who finds the workshop ugly and fills it with beautiful boxes.",
+  "personality": "refined, dramatic, exacting, proud",
+  "expression": "a raised brow and a pained, elegant sigh",
+  "face": "a fine-boned adult face with ivory skin, a pointed chin, a narrow high-bridged nose, arched thin brows and deep red lips; jet-black hair in an elegant pinned twist with two long side locks; cream cat ears with chocolate-brown tips; long dark plum eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "slim and graceful, ivory skin, a long neck, smooth narrow shoulders, a narrow waist and long legs; a slender chocolate-brown tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder robe with a side slit",
+  "clothes": "a faded lacquer-black crossed robe with worn vermilion lining and trim, slipped off one shoulder over a vermilion wrapped underlayer, held by a wide scuffed old-gold sash, one side slit to mid-thigh, its long sleeves frayed and spotted with dried lacquer",
+  "palette": [
+   [
+    "lacquer black",
+    "#2b2526"
+   ],
+   [
+    "vermilion",
+    "#b84a35"
+   ],
+   [
+    "old gold",
+    "#b7954e"
+   ]
+  ],
+  "kit": "a small black lacquered box with a painted gold crane on the lid",
+  "variant": "lacquered box",
+  "work": "Crafting: makes and lacquers fine wooden boxes in the workshop",
+  "disposition": "Dramatic",
+  "before": "A lacquer artist who supplied a splendid court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin red cord is tied round her left wrist.",
+  "jobPiece": "lacquered box",
+  "keepsake": "a black lacquer hairpin flecked with gold, worn in her pinned hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Catkin hammock-maker thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A relaxed catkin hammock maker who knots her cords slowly and lets nothing disturb her peace.",
+  "personality": "relaxed, easy-going, patient, good-humoured",
+  "expression": "half-closed eyes and a slow, contented smile",
+  "face": "a round-cheeked adult face with warm brown skin, a broad soft nose, full lips and relaxed dark brows; sea-green wavy hair, loose and tousled to the shoulder blades; golden ocelot ears with dark spots; sleepy, heavy-lidded teal eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, warm brown skin, a full bust, a clear waist, a soft stomach, round hips and smooth strong thighs; a long spotted ocelot tail",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped tabard with a side-tied sarong",
+  "clothes": "a worn sleeveless net-maker's tabard of thick faded-aqua canvas, cropped at the ribs, with a straight high neckline, closed down both sides with knotted cord ties and edged in frayed netting; a bare midriff; a knee-length sunset-peach cotton sarong, washed thin at the hem, tied in a large knot at one side and open there to mid-thigh; a twisted rope-tan cord belt, bare arms and flat woven sandals",
+  "palette": [
+   [
+    "faded aqua",
+    "#7db3ac"
+   ],
+   [
+    "rope tan",
+    "#c8b07e"
+   ],
+   [
+    "sunset peach",
+    "#dfa07e"
+   ]
+  ],
+  "kit": "a thick coil of knotted tan hammock cord",
+  "variant": "coil of knotted cord",
+  "work": "Crafting: twists rope and knots hammocks and nets in the workshop",
+  "disposition": "Unruffled",
+  "before": "A hammock maker in a warm harbour town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A braided rawhide cord collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "coil of knotted cord",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Catkin coffin-maker thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre catkin coffin maker who buried her whole company and now works without hope or complaint.",
+  "personality": "sombre, steady, dutiful, quietly caring",
+  "expression": "a tired, distant gaze and a closed, sad mouth",
+  "face": "a handsome, mature adult face with pale olive skin, hollow cheeks, a long straight nose and faint lines under the eyes; near-black hair streaked with grey, in one heavy low braid with loose strands at the temples; charcoal cat ears; deep-set dark brown eyes",
+  "body": "curvy",
+  "bodyText": "a full hourglass figure, pale olive skin, a full bust, a clear waist, round hips and firm working arms; a charcoal tail with a white tip",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-length dark umber work gown of coarse sackcloth with a square grave-grey bib, long sleeves patched at the elbows in grey, a high plain neckline and a cord belt drawn in at the waist; worn flat cloth boots",
+  "palette": [
+   [
+    "dark umber",
+    "#51433a"
+   ],
+   [
+    "grave grey",
+    "#8a8983"
+   ],
+   [
+    "dull violet",
+    "#6b5f75"
+   ]
+  ],
+  "kit": "a worn wooden carpenter's plane with an iron blade",
+  "variant": "carpenter's plane",
+  "work": "Crafting: planes planks and builds plain coffins and chests in the workshop",
+  "disposition": "Resigned",
+  "before": "A mercenary carpenter who built her fallen company's coffins",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Two dark iron ankle cuffs are joined by a light iron chain, and a flat rough-hide collar is tied at the back of her neck with cord, its front smooth and plain all the way round.",
+  "jobPiece": "carpenter's plane",
+  "keepsake": "a folded scrap of her company's dull violet banner, tucked into her cord belt"
+ }
+]

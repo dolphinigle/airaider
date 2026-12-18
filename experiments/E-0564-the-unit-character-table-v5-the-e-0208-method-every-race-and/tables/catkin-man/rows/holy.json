@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Catkin scornful healer-priest",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful catkin healer-priest who complains of every sinner and heals them anyway.",
+  "personality": "scornful, sharp-tongued, weary, dependable, secretly kind",
+  "expression": "one brow raised, a sour half-smirk",
+  "face": "an anthro tiger's face with light gold fur, a cream-white muzzle and cheeks, and crisp dark brown stripes over the brow; a broad nose, a strong square jaw and heavy-lidded, sarcastic amber eyes; dark brown hair slicked back from the crown between round, clear ears",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge pecs and sculpted abs, thick arms; light gold fur with dark brown stripes, cream-white furry chest and belly, striped tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, priest's vestment",
+  "clothes": "a long dark-wine priest's vestment with wide turned-back sleeves hanging fully open over his bare chest and abs, a pale-lemon stole with plain woven edges loose around his neck, fitted slate-blue trousers with a broad leather belt, worn brown ankle boots",
+  "palette": [
+   [
+    "dark wine",
+    "#7a2140"
+   ],
+   [
+    "pale lemon",
+    "#f2e67a"
+   ],
+   [
+    "slate blue",
+    "#4a5f96"
+   ]
+  ],
+  "kit": "warm pale-yellow healing light gathered around his bare hands, a small brass flask of anointing oil at his belt",
+  "variant": "healing light",
+  "work": "Doctor: treats the sick and changes dressings in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Catkin sunlit banner captain",
+  "archetypeFamily": "born leader",
+  "twist": "A brave catkin banner captain whose holy light shines brightest when his friends falter.",
+  "personality": "brave, confident, warm, steady, inspiring",
+  "expression": "a bold, reassuring smile",
+  "face": "an anthro lion's face with amber fur, a pale cream muzzle and chin, and a straight, noble nose; clear, confident blue eyes under strong brows; a proud golden-brown mane swept back from the brow and falling full to the shoulders, round ears clear of it",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, broad shoulders, firm chest and narrow waist; short amber fur, pale cream furry chest, tail with a golden-brown tuft",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate with half-cape",
+  "clothes": "a bright rose-gold half-plate with a shaped breastplate, rounded pauldrons and gauntlets, a sunlight-yellow enamel gorget with a plain sun emblem, a turquoise half-cape hanging from the left shoulder, close turquoise breeches and rose-gold greaves over tall boots",
+  "palette": [
+   [
+    "rose gold",
+    "#e8a58f"
+   ],
+   [
+    "turquoise",
+    "#1fa3b8"
+   ],
+   [
+    "sunlight",
+    "#ffe566"
+   ]
+  ],
+  "kit": "a straight steel longsword with a rose-gold crossguard, its blade shining with clear sunlight-yellow holy light",
+  "variant": "shining longsword",
+  "work": "Negotiation: bargains for contracts and supplies at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Catkin playful sun god",
+  "archetypeFamily": "divine entity",
+  "twist": "A radiant, playful sun god in catkin form who enjoys sweets, songs and worship.",
+  "personality": "radiant, playful, proud, generous, indulgent",
+  "expression": "a dazzling, pleased grin",
+  "face": "an anthro leopard's face with gleaming gold fur, dark rosettes along the cheeks and a creamy white muzzle; a sleek, handsome snout, dark-rimmed eyes and bright golden irises that glow like the sun; long straight black hair threaded with gold beads, falling behind rounded ears with small gold hoops",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge round pecs, sculpted abs and powerful thighs; glossy gold fur with dark rosettes, creamy white furry chest and belly, long spotted tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with divine jewellery",
+  "clothes": "a wide gold sun-disc collar inlaid with lapis blue over a bare chest, gold armlets and wrist cuffs set with lapis stones, a short fitted white linen loincloth under a slim gold belt with nothing hanging from it, bare thighs, gold anklets and bare paws",
+  "lowerGarment": "a short fitted white linen loincloth",
+  "palette": [
+   [
+    "divine gold",
+    "#ffc936"
+   ],
+   [
+    "linen white",
+    "#fff9ea"
+   ],
+   [
+    "lapis",
+    "#1d3fa0"
+   ]
+  ],
+  "kit": "a miniature blazing sun, the size of an apple, floating over his open palm",
+  "variant": "miniature sun",
+  "work": "Cooking: bakes honey cakes and sweet breads in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Catkin stout reliquary guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful, stout catkin reliquary guard who has never left his saint's side.",
+  "personality": "faithful, humble, stubborn, patient, protective",
+  "expression": "a calm, earnest look with a small closed-mouth smile",
+  "face": "an anthro white cat's face, broad and full-cheeked, with snow-white fur, a paler soft muzzle and a wide pink nose; loyal round green eyes and thick white whiskers; short sleek fur over his crown, no head hair, small upright ears with pink insides",
+  "body": "musclegut",
+  "bodyText": "stout musclegut furry build, big muscles with a big round belly, thick neck and heavy forearms; dense snow-white fur, softer ivory furry chest and belly, thick white tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled breastplate over quilting",
+  "clothes": "a rounded pale blue enamel breastplate with candle-gold rims curving over his big belly, a knee-length quilted white tunic with full sleeves, a low rounded open-faced pale blue helm with ear openings, gold-rimmed elbow guards, a wide deep brown leather belt, deep brown trousers and sturdy boots",
+  "palette": [
+   [
+    "saint blue",
+    "#a5c9ee"
+   ],
+   [
+    "candle gold",
+    "#e2bb5c"
+   ],
+   [
+    "deep brown",
+    "#4d362a"
+   ]
+  ],
+  "kit": "a short heavy mace with a candle-gold reliquary head, warm holy light glowing through its small crystal windows",
+  "variant": "reliquary mace",
+  "work": "Crafting: carves wooden bowls, boxes and chests in the workshop"
+ }
+]

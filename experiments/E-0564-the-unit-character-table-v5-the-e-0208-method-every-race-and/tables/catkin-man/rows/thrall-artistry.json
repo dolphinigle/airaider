@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Catkin jester thrall",
+  "archetypeFamily": "joker",
+  "twist": "A cheerful, round catkin jester who keeps everyone laughing through the hardest days.",
+  "personality": "cheerful, playful, generous, resilient",
+  "expression": "a wide, warm grin with bright, laughing eyes",
+  "face": "a broad, friendly adult calico cat face, mostly orange fur with a black patch over one eye and a white patch over the other, a short white muzzle, full round cheeks, a pink nose, thick white whiskers, one green eye and one gold eye, one orange ear and one black ear; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big, heavy-set furry bear build, thick arms and broad shoulders, a wide furry chest and a big round belly in white fur, orange back and sides with black patches, a thick orange tail with a black tip",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged sleeveless motley vest patched in washed-red, washed-green and dull-cream diamonds, too small to close and gaping wide over his furry chest and round belly, with loose patched trousers, one leg washed red and one leg washed green, frayed at the ankles, bare paws",
+  "palette": [
+   [
+    "washed red",
+    "#a4564a"
+   ],
+   [
+    "washed green",
+    "#66805f"
+   ],
+   [
+    "dull cream",
+    "#cfc19e"
+   ]
+  ],
+  "kit": "three worn wooden juggling pins with faded red bands",
+  "variant": "juggling pins",
+  "work": "Artistry: juggles and clowns for the evening shows",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling jester who played village fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope cord is tied round his left wrist.",
+  "jobPiece": "three wooden juggling pins",
+  "keepsake": "a single brass jester's bell sewn to the edge of his vest"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Catkin fire-juggler thrall",
+  "archetypeFamily": "showman",
+  "twist": "A daring catkin fire juggler who smiles brilliantly and lives for a gasping crowd.",
+  "personality": "daring, theatrical, confident, passionate",
+  "expression": "a brilliant, fang-tipped stage smile with one brow raised",
+  "face": "a handsome adult leopard face, dark gold fur with crisp black rosettes, a cream muzzle and chin, a strong square jaw, dark-rimmed bright gold eyes, rounded ears with black backs; thick chestnut hair growing out of his crown fur, swept back between the ears",
+  "body": "hunk",
+  "bodyText": "muscular furry hunk build, round firm pecs, defined abs and strong thighs, a cream furry chest and belly, dark gold fur with black rosettes over the shoulders, arms and legs, a long spotted tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "stage trunks, bare-chested",
+  "clothes": "fitted tarnished-gold cotton trunks with a flat faded-magenta waistband, missing half their sewn-on spangles, his furry chest, belly and thighs bare, one long soot-black cloth sleeve on the right arm with a singed edge, and scuffed sandals laced high up the calves with faded-magenta cords",
+  "palette": [
+   [
+    "tarnished gold",
+    "#b08f47"
+   ],
+   [
+    "soot",
+    "#3f3a36"
+   ],
+   [
+    "faded magenta",
+    "#94506f"
+   ]
+  ],
+  "kit": "two unlit juggling torches with wooden handles and charred cloth heads",
+  "variant": "juggling torches",
+  "work": "Artistry: juggles torches in the fire show",
+  "disposition": "Dramatic",
+  "before": "The star fire juggler of a travelling circus",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a thin hammered ring of rough dark iron as a collar, with one small iron ring at the front.",
+  "jobPiece": "two unlit juggling torches",
+  "keepsake": "",
+  "lowerGarment": "fitted tarnished-gold cotton trunks"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Catkin war-singer thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thunderous catkin war singer whose tribal chants make the whole audience hold its breath.",
+  "personality": "fierce, proud, intense, commanding",
+  "expression": "a hard, burning stare with his fangs bared",
+  "face": "a fierce adult tiger face, tawny orange fur with bold black stripes, a broad white muzzle, white cheek ruffs, a heavy brow, long fangs, piercing green eyes; long black hair growing out of his crown fur in many braids with bone and ochre-red beads, falling behind his ears",
+  "body": "bara",
+  "bodyText": "massive furry bara build, huge pecs, sculpted abs, thick neck and powerful arms, a white furry chest and belly, tawny orange fur with black stripes, bold dark blue tribal bands dyed into the fur over his chest and arms, a thick striped tail",
+  "mark": "tattoo: bold dark blue tribal bands over chest and arms",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "tribal kilt, bare-chested",
+  "clothes": "a short, scuffed dusty-blue hide kilt to mid-thigh, its hem trimmed with broken ochre-red feathers, a narrow strip of cracked old-bone plates lying over his collarbones, his chest, abs and legs bare, frayed ochre-red cloth bands round the calves, bare paws",
+  "palette": [
+   [
+    "dusty blue hide",
+    "#506a7c"
+   ],
+   [
+    "old bone",
+    "#cfc2a2"
+   ],
+   [
+    "ochre red",
+    "#95513a"
+   ]
+  ],
+  "kit": "a large dried-gourd rattle with a wooden handle and a net of bone beads",
+  "variant": "gourd rattle",
+  "work": "Artistry: sings war chants for the evening shows",
+  "disposition": "Menacing",
+  "before": "A war singer who led his tribe's battle chants",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rope coils wind round his bare chest, muscle swelling between them, his wrists are tied together in front with rope, and a rawhide cord collar sits close round his neck above the bone plates.",
+  "jobPiece": "a gourd rattle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Catkin court-zither-player thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, distant catkin court zither player whose music says everything that he will not.",
+  "personality": "cool, reserved, graceful, sensitive",
+  "expression": "a calm, level gaze with a closed mouth",
+  "face": "an elegant adult snow leopard face, silver-white fur with soft grey rosettes at the brow and cheeks, a slim white muzzle, a pale pink nose, long dark lashes, narrow ice-blue eyes, small rounded ears; straight pale blue hair growing out of his crown fur, parted in the middle and falling to his waist behind the ears",
+  "body": "lean",
+  "bodyText": "lean, long-limbed furry build, light defined muscle, a narrow waist and slender clawed hands, a white furry chest, silver-white fur with grey rosettes on the arms, back and legs, a very long plush tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced silk performer's suit",
+  "clothes": "a close-fitting one-piece performer's suit of faded frost-lilac silk, its high throat fastened with pale-jade cloth knots, pewter lacing down both sides from ribs to hips showing thin lines of white fur, long tight sleeves with ripped cuffs, snagged narrow legs, and worn pewter cloth slippers",
+  "palette": [
+   [
+    "frost lilac",
+    "#a49db8"
+   ],
+   [
+    "pewter",
+    "#76787f"
+   ],
+   [
+    "pale jade",
+    "#9db3a0"
+   ]
+  ],
+  "kit": "a small dark-wood zither with silk strings",
+  "variant": "small zither",
+  "work": "Artistry: plays the zither at evening concerts",
+  "disposition": "Cold",
+  "before": "A zither player at a royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A narrow plain iron collar sits over his high silk throat, its front smooth and plain all the way round, and a slim iron cuff on each wrist is joined to the other by a fine dark iron chain with slack.",
+  "jobPiece": "a small zither",
+  "keepsake": "a pale jade string peg on a thin cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Catkin tragic-actor thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary catkin tragic actor who finds life sadder than any play he performed.",
+  "personality": "weary, dry, eloquent, melancholic",
+  "expression": "a tired, heavy-lidded look with a faint, bitter smile",
+  "face": "a handsome adult house cat face, charcoal-grey fur, a pale grey muzzle, sharp high cheekbones, a straight nose, dark shadows under heavy-lidded yellow eyes, long pale whiskers, tall pointed ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall, muscular furry hunk build, broad shoulders, a firm pale grey furry chest and strong arms, charcoal-grey fur over the back and limbs, a long sleek tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, full mourning toga made from old bedsheets dyed washed black, pinned at both shoulders with plain wooden pins and draped in deep folds over the chest to a frayed trailing hem, undyed bedsheet-grey showing along the inner folds, a twisted dull-wine cloth cord round the waist, his muscular forearms bare, simple rope sandals",
+  "palette": [
+   [
+    "washed black",
+    "#4a474a"
+   ],
+   [
+    "bedsheet grey",
+    "#a9a59c"
+   ],
+   [
+    "dull wine",
+    "#74424c"
+   ]
+  ],
+  "kit": "a carved wooden tragedy mask with a downturned mouth and chipped pale paint",
+  "variant": "tragedy mask",
+  "work": "Artistry: performs tragic plays for the evening crowd",
+  "disposition": "Resigned",
+  "before": "A leading tragic actor in a city theatre",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden tragedy mask",
+  "keepsake": ""
+ }
+]

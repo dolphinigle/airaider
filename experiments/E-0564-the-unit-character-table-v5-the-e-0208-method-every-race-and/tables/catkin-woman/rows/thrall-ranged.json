@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Catkin steppe-archer thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A free-hearted catkin steppe archer who fights in the arena and never accepts its walls.",
+  "personality": "free-hearted, proud, restless, stubborn",
+  "expression": "an angry, burning glare with her chin up and teeth just showing",
+  "face": "an adult woman's face with wind-tanned golden skin, high wide cheekbones, a short straight nose and strong dark brows; wild bright blue eyes with slit pupils; black hair parted in the middle into two long thin plaits; small, round, thick-furred grey cat ears set low on her head",
+  "body": "slender",
+  "bodyText": "lean and wiry, light muscle in the shoulders and arms, a narrow waist and long firm legs; wind-tanned golden skin on her bare arms, midriff and calves; a thick grey tail with black rings",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug breast wrap of braided russet wool strips tied at the back, midriff bare, a short slashed riding skirt in faded steppe gold with frayed edges over close knee-length dust-grey breeches, bare feet",
+  "palette": [
+   [
+    "wool russet",
+    "#a0603d"
+   ],
+   [
+    "steppe gold",
+    "#c4a55e"
+   ],
+   [
+    "dust grey",
+    "#8e8a80"
+   ]
+  ],
+  "kit": "a short curved horn bow with a worn cord grip",
+  "variant": "short horn bow",
+  "work": "Ranged: gladiator, shows off fast archery in arena bouts and drills",
+  "disposition": "Defiant",
+  "before": "A steppe rider who guarded her clan's herds",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut against her bare skin, with a riveted iron collar, its front smooth and plain all the way round, and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "short horn bow",
+  "keepsake": "a blue horsehair tassel tied to the end of one plait"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Catkin bounty-tracker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold catkin former bounty tracker who studies each opponent patiently before she takes her shot.",
+  "personality": "cold, patient, observant, exact",
+  "expression": "a cool, level stare with closed lips and no hint of feeling",
+  "face": "an adult woman's face with smooth brown skin, a long oval shape, a fine high-bridged nose, sharp cheekbones and straight thin brows; level pale grey eyes with slit pupils; dark red hair drawn back into one long tight braid; neat upright brown cat ears with rust-coloured spots",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light firm muscle; smooth brown skin on her neck, bare right arm and thighs; a slim brown tail with rust-coloured spots",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar with one armoured arm",
+  "clothes": "a scratched dark blue lamellar chest guard laced close at the sides with frayed cord, a worn steel shoulder plate and arm guard on the left arm only, the right arm bare, a narrow frost-grey surcoat skirt split to mid-thigh at both sides, scuffed dark blue knee boots",
+  "palette": [
+   [
+    "dark blue",
+    "#35435f"
+   ],
+   [
+    "worn steel",
+    "#8e949a"
+   ],
+   [
+    "frost grey",
+    "#c6cbcd"
+   ]
+  ],
+  "kit": "a light wooden crossbow with a worn steel bow",
+  "variant": "light crossbow",
+  "work": "Ranged: gladiator, fights marksman's bouts and drills at the targets",
+  "disposition": "Cold",
+  "before": "A bounty tracker who hunted deserters for pay",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "light crossbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Catkin herder thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle catkin herder who trembles before each bout and throws her bolas without harming anyone.",
+  "personality": "gentle, kind, nervous, caring",
+  "expression": "a worried, wide-eyed look with raised brows and softly parted lips",
+  "face": "an adult woman's face with warm brown skin, a soft heart shape, full cheeks, a broad soft nose and full lips; large soft brown eyes with long lashes; long dark honey hair in one loose thick braid tied with a faded sage ribbon; fawn cat ears with pale spots, turned slightly down",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with soft arms and strong calves from walking; warm brown skin on her forearms and lower legs; a fawn tail with pale spots, tucked close",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft heather-brown poncho-dress to the knee with a modest round neck, wide elbow sleeves and a thick fleece-cream fringe, gathered with a plain cloth belt, over loose dull sage trousers ending at mid-calf, flat cloth shoes",
+  "palette": [
+   [
+    "heather brown",
+    "#95776c"
+   ],
+   [
+    "fleece",
+    "#dfd5c0"
+   ],
+   [
+    "dull sage",
+    "#86927a"
+   ]
+  ],
+  "kit": "a set of bolas, three hide-wrapped weights on braided cords",
+  "variant": "three-weight bolas",
+  "work": "Ranged: gladiator, catches opponents with bolas in arena bouts and drills",
+  "disposition": "Fearful",
+  "before": "A hill herder who tended her village's goats",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A soft, thick rope cuff is knotted round each wrist, the two not joined.",
+  "jobPiece": "set of bolas",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Catkin jungle-huntress thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed catkin jungle huntress who winks at the crowd and wins with a single blowpipe dart.",
+  "personality": "relaxed, teasing, confident, warm",
+  "expression": "a slow, knowing smile under half-lowered lids",
+  "face": "a mature adult woman's face with rich brown skin, a rounded jaw, a broad elegant nose, high cheekbones and full lips; languid green-gold eyes with slit pupils; wine-brown hair in heavy curls pinned up loosely, a few falling at her neck; large rounded tawny cat ears with dark margay spots, carved wooden hoops in the lobes",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips, a soft waist and strong smooth thighs; rich brown skin on her bare shoulders, back and arms; a very long, thick tawny tail with dark spots",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter gown with a high split",
+  "clothes": "a faded leaf-green halter gown with a lined, gathered front and a fully bare back, knotted at one hip with a faded orchid sash, the ankle-length skirt split to mid-thigh on one side with a frayed hem, flat jungle-brown hide sandals laced up the calf",
+  "palette": [
+   [
+    "leaf green",
+    "#5f8650"
+   ],
+   [
+    "jungle brown",
+    "#5d4532"
+   ],
+   [
+    "orchid",
+    "#b87494"
+   ]
+  ],
+  "kit": "a long smooth cane blowpipe bound with orchid thread",
+  "variant": "long cane blowpipe",
+  "work": "Ranged: gladiator, wins arena bouts with blunt blowpipe darts and drills her aim",
+  "disposition": "Unruffled",
+  "before": "A jungle huntress who guided river traders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle sits on each wrist, the two joined by a long loose chain, and a broad rough hide collar has a short length of iron chain hanging from its front.",
+  "jobPiece": "long blowpipe",
+  "keepsake": "a pair of carved wooden hoop earrings"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Catkin pistol-shooter thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A fashionable, talkative catkin pistol shooter who befriends her rivals and adores the arena's attention.",
+  "personality": "chatty, friendly, stylish, confident",
+  "expression": "a bright, open grin with sparkling eyes",
+  "face": "an adult woman's face with deeply tanned skin, a defined jaw, a small upturned nose, arched brows, glossy full lips and one small fang in her grin; pink-brown eyes with long dark lashes; long honey-blonde hair with big curled ends and a side-swept fringe; golden leopard-spotted cat ears with small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a trim waist, round hips and toned legs; deeply tanned skin on her bare shoulders, midriff and thighs; a sleek golden tail with leopard spots",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a faded violet-pink satin cropped top tied in a large front bow over a lined band, midriff bare, a tiered faded lemon mini skirt with a frayed hem over short fitted violet-pink shorts, stacks of scratched brass bangles on both forearms, scuffed pistol-brown ankle boots",
+  "palette": [
+   [
+    "violet pink",
+    "#bd6fa2"
+   ],
+   [
+    "faded lemon",
+    "#ddca78"
+   ],
+   [
+    "pistol brown",
+    "#6a4836"
+   ]
+  ],
+  "kit": "a flintlock pistol with a polished brown wooden grip",
+  "variant": "flintlock pistol",
+  "work": "Ranged: gladiator, shoots trick shots in arena shows and drills with the pistol",
+  "disposition": "Cheerful survivor",
+  "before": "A fairground sharpshooter who drew crowds in every town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided cord is tied round her left wrist, just below the bangles.",
+  "jobPiece": "flintlock pistol",
+  "keepsake": ""
+ }
+]

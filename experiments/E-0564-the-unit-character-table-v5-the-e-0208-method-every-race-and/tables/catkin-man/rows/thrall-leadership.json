@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Catkin fortress-captain thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady catkin fortress captain who directs the work crews and never abandons a man.",
+  "personality": "steady, loyal, patient, quietly commanding",
+  "expression": "calm, level gaze, firm closed mouth",
+  "face": "a handsome adult lion's face with dark brown fur, a lighter tan muzzle and chin, a broad straight nose, a strong square jaw, steady gold eyes under heavy brows, and a heavy black mane combed back from his forehead, his round ears clear of it",
+  "body": "bara",
+  "bodyText": "massive bara furry build, dark brown fur with a tan chest and sculpted tan abs, very broad shoulders, thick arms, a tufted black tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar, battered",
+  "clothes": "a dented dark-green lacquered lamellar coat to mid-thigh, several plates missing over the ribs, tan rope tied in place of its lost straps, thick bare arms, worn iron-grey trousers and scuffed tan cloth boots",
+  "palette": [
+   [
+    "dark green lacquer",
+    "#3d5546"
+   ],
+   [
+    "cord tan",
+    "#b09a72"
+   ],
+   [
+    "iron grey",
+    "#696b6c"
+   ]
+  ],
+  "kit": "a long knotted tally rope for counting the work crews",
+  "variant": "knotted tally rope",
+  "work": "Leadership: steward who assigns the work crews and counts every man back in",
+  "disposition": "Enduring",
+  "before": "A captain who held a border fortress",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a short chain, and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a knotted tally rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Catkin windmill-master thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm catkin windmill master who looks after his crew like a houseful of sons.",
+  "personality": "warm, fatherly, dependable, good-humoured",
+  "expression": "a broad, kind smile with crinkled eyes",
+  "face": "a friendly, rugged adult house cat's face with cream-orange fur and soft ginger stripes on the brow, a white muzzle, full cheek ruffs, a wide pink nose, kind brown eyes, and short tidy copper hair brushed to one side between his ears",
+  "body": "bear",
+  "bodyText": "big, heavy bear furry build, cream-orange fur with faint ginger stripes, a thick white-furred chest and a large round white belly, strong rounded arms, a thick ringed tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a flour-grey wool tunic torn away from the right shoulder so half his white-furred chest is bare, one loose elbow-length sleeve left on the other arm with a warm brown patch, its hem ripped off in a ragged slant above his bare round belly; snug faded-blue trousers with warm brown patches at the knees, a plain brown cloth belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "flour grey",
+    "#c3bcae"
+   ],
+   [
+    "faded blue",
+    "#61778d"
+   ],
+   [
+    "warm brown",
+    "#7d5b42"
+   ]
+  ],
+  "kit": "a wide cord ring strung with plain wooden crew tokens",
+  "variant": "wooden crew tokens",
+  "work": "Leadership: crew steward who hands out the day's jobs and sees that everyone rests",
+  "disposition": "Devoted",
+  "before": "A windmill master with a large crew",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ring of wooden crew tokens",
+  "keepsake": "",
+  "lowerGarment": "snug faded-blue trousers with warm brown patches at the knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Catkin rebel-lieutenant thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A passionate catkin rebel lieutenant who rallies the prisoners and refuses to be broken.",
+  "personality": "passionate, brave, stubborn, inspiring",
+  "expression": "a blazing glare with bared fangs",
+  "face": "a striking young adult tiger's face with bright orange fur and bold black stripes, a white muzzle and white cheek ruffs, a nicked left ear, a sharp jaw, long fangs, blazing blue eyes under slanted black brow stripes, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "muscular hunk furry build, bright orange fur with black stripes, a white-furred chest and firm white abs, a trim waist, powerful thighs, a long striped tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, torn open at the collar",
+  "clothes": "a ripped faded-vermilion infantry jacket with the collar torn open over a white-furred upper chest, one epaulette hanging by its threads, one sleeve torn off at the shoulder, dirty white cloth cross-belts over the chest, fitted tan breeches split at one knee, worn black boots",
+  "palette": [
+   [
+    "faded vermilion",
+    "#a94f3a"
+   ],
+   [
+    "dirty white",
+    "#cfc7b4"
+   ],
+   [
+    "tan",
+    "#a2845f"
+   ]
+  ],
+  "kit": "a rolled paper work roster marked with small ink pictures of tools",
+  "variant": "rolled work roster",
+  "work": "Leadership: drill trainer who leads the labour crews through their shifts",
+  "disposition": "Defiant",
+  "before": "A lieutenant who led a soldiers' rebellion",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut against his broad chest, with an iron cuff on each wrist and iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a rolled work roster with picture marks",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Catkin household-steward thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm catkin steward, trained long ago to obey, who guides workers with soft smiles.",
+  "personality": "calm, obedient, gentle, distant",
+  "expression": "a soft, empty smile and an unfocused gaze",
+  "face": "a beautiful, smooth adult house cat's face with pure white fur, a refined narrow muzzle, a pale pink nose, pink inner ears, high cheekbones, blank pink-red eyes with half-lowered lids, and neat short white hair parted exactly in the middle",
+  "body": "hunk",
+  "bodyText": "well-proportioned hunk furry build, short pure white fur all over with a softer white chest, square shoulders, firm arms, a long smooth white tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a smooth chalk-white ankle-length robe with long straight sleeves and a plain square neckline, closed down the front with three dull-lavender cord knots, pale grey patches sewn flat at the elbows and hem, thin pale grey cloth slippers",
+  "palette": [
+   [
+    "chalk white",
+    "#d9d5c8"
+   ],
+   [
+    "pale grey",
+    "#a9aaa8"
+   ],
+   [
+    "dull lavender",
+    "#8f86a0"
+   ]
+  ],
+  "kit": "a small plain wooden hand bell",
+  "variant": "wooden hand bell",
+  "work": "Leadership: household steward who calls the workers and guides them to their duties",
+  "disposition": "Brainwashed",
+  "before": "A steward raised to obedience in a noble house",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A thin seamless band of dark iron sits close round his neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden hand bell",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Catkin quartermaster thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard catkin quartermaster who counts every loaf and carries out orders without question.",
+  "personality": "hard, disciplined, practical, unquestioning",
+  "expression": "a cold, measuring stare with a set jaw",
+  "face": "a severe, handsome adult panther's face with black fur and a brown-black muzzle, a long flat nose bridge, hollow cheeks, a heavy jaw, hard pale yellow eyes, small rounded ears, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, glossy black fur with a brown-black chest, huge pecs and sculpted abs, thick bare upper arms, a long sleek black tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a tight sleeveless tent-canvas vest strained across the chest and fastened with a row of wooden peg toggles, neat dull-brick patches at the sides, dull-brick cloth wraps on both forearms, straight dark-grey trousers, plain canvas foot wraps",
+  "palette": [
+   [
+    "tent canvas",
+    "#a99f7d"
+   ],
+   [
+    "dark grey",
+    "#46484a"
+   ],
+   [
+    "dull brick",
+    "#8c5745"
+   ]
+  ],
+  "kit": "a long wooden storeroom tally stick cut with rows of notches",
+  "variant": "notched tally stick",
+  "work": "Leadership: storehouse steward who rations the food and directs the porters",
+  "disposition": "Blind loyalty",
+  "before": "A quartermaster who supplied a marching army",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single rawhide cord is knotted round his left wrist, just below the forearm wrap.",
+  "jobPiece": "a storeroom tally stick",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Elf demon-roaring exorcist",
+  "archetypeFamily": "scary softie",
+  "twist": "A fierce-faced elf exorcist who roars at demons and hums softly beside the beds of the sick.",
+  "personality": "fierce, loud, tender, protective",
+  "expression": "a hard glare under lowered brows, jaw set",
+  "face": "tanned elf face with long pointed ears, a heavy square jaw under white stubble, thick white brows drawn low, a strong straight nose, glaring gold eyes, long white hair slicked back from the forehead to the shoulders",
+  "body": "bara",
+  "bodyText": "massive bara build, huge tanned chest and shoulders, thick arms, sculpted abs",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, torn vestment",
+  "clothes": "dark storm-teal vestment with broad pale-heather borders, torn open from collar to waist over his bare chest and abs, wide sleeves ripped short at the elbow, a heavy iron chain belt with an amber sun clasp, thick storm-teal trousers, heavy black buckled boots",
+  "palette": [
+   [
+    "storm teal",
+    "#0f3d3a"
+   ],
+   [
+    "pale heather",
+    "#d8c4e8"
+   ],
+   [
+    "halo amber",
+    "#f6a623"
+   ]
+  ],
+  "kit": "roaring bursts of golden holy light, a small brass hand bell at the belt",
+  "variant": "roaring light bursts",
+  "work": "Doctor: nurses the feverish and lifts bedridden patients in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Elf dawn-sword commander",
+  "archetypeFamily": "born leader",
+  "twist": "A radiant elf commander who lifts his shining sword and carries frightened soldiers forward.",
+  "personality": "brave, warm, confident, steady",
+  "expression": "a bright, sure smile with a clear, steady look",
+  "face": "fair elf face with long pointed ears, high cheekbones, a clean-shaven strong chin, a slim high-bridged nose, clear gold-green eyes, long flowing pale copper hair falling from under an open-faced silver helm",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad fair shoulders, firm full chest, narrow waist, strong long legs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, enamelled, with a long cape",
+  "clothes": "polished silver full plate with dawn-pink enamel on the breastplate, shoulder plates and knees, the breastplate shaped to his chest, a sunrise crest in raised silver, an open-faced silver helm with low swept wings, a long ivory cape with a pink hem",
+  "palette": [
+   [
+    "dawn pink",
+    "#f3b9a8"
+   ],
+   [
+    "bright steel",
+    "#cdd5dc"
+   ],
+   [
+    "ivory",
+    "#f7f1e0"
+   ]
+  ],
+  "kit": "a straight silver longsword whose blade shines with sunlight",
+  "variant": "sunlit longsword",
+  "work": "Leadership: drills new recruits and builds their courage as the company's drill trainer"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Elf last-light crusader",
+  "archetypeFamily": "haunted veteran",
+  "twist": "An old elf crusader who outlived his cause and keeps his small light for the dying.",
+  "personality": "gentle, weary, faithful, quiet",
+  "expression": "a tired, kind look with a faint sad smile",
+  "face": "fair, weathered elf face with long pointed ears, hollow cheeks, fine lines around the eyes, a long noble nose, a short white beard, tired pale blue eyes, silver hair in one long thin braid with loose strands at the temples",
+  "body": "mature",
+  "bodyText": "mature build, still broad in the shoulder, lean firm chest and strong forearms, fair weathered skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded cloak over a long robe",
+  "clothes": "long faded madder-red crusader's cloak with a lowered hood and a worn, pale sun emblem on the shoulder, over a loose ankle-length grey-green robe with neat patches at the elbows and hem, a plain pale cord at the waist, old brown leather boots",
+  "palette": [
+   [
+    "faded madder",
+    "#b98078"
+   ],
+   [
+    "pale dawn",
+    "#f2e6b8"
+   ],
+   [
+    "old grey-green",
+    "#4f6b6a"
+   ]
+  ],
+  "kit": "a small, warm healing light the size of a candle flame",
+  "variant": "small healing light",
+  "work": "Doctor: keeps the night watch over the dying and eases their pain in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Elf hired exorcist",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold elf who sells blessings and banishings by the hour and works without any faith.",
+  "personality": "cold, businesslike, precise, unsentimental",
+  "expression": "a bored, level stare with one brow slightly raised",
+  "face": "dusky grey-skinned elf face with long pointed ears, a lean clean-shaven jaw, sharp cheekbones, a narrow straight nose, thin pale brows, indifferent white-gold eyes, short pale blond hair combed into a sharp side part",
+  "body": "hunk",
+  "bodyText": "trim hunk build, firm dusky grey chest, square shoulders, hard narrow waist, muscular thighs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hip-length coat and tight trousers",
+  "clothes": "white hip-length exorcist's coat with cold mulberry shoulders, cuffs and standing collar, buttoned close over his chest and narrow waist, a mulberry leather belt hung with gold coins at one side, tight dark mulberry trousers, white gloves, polished knee boots",
+  "palette": [
+   [
+    "cold mulberry",
+    "#6e1450"
+   ],
+   [
+    "lit white",
+    "#fbfbf8"
+   ],
+   [
+    "coin gold",
+    "#d8ab2f"
+   ]
+  ],
+  "kit": "a stack of round gold wax seals stamped with a plain sun, each flashing with blinding white light",
+  "variant": "flashing sun-seals",
+  "work": "Negotiation: sets fees and closes contracts with clients as the company's broker"
+ }
+]

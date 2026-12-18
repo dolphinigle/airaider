@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Elf dungeon-interrogator thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A patient elf interrogator who only whispers and enjoys watching strong captives lose their nerve.",
+  "personality": "patient, cruel, soft-spoken, observant",
+  "expression": "a thin, knowing smile under cold, steady eyes",
+  "face": "long pointed ears, smooth olive skin, short dark-copper hair oiled back from a widow's peak, a thin pointed beard, narrow cold hazel eyes, high sharp cheekbones and a long straight nose",
+  "body": "hunk",
+  "bodyText": "trim, hard-muscled build with a firm chest, flat stomach and narrow waist, smooth olive skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide vest with fitted breeches",
+  "clothes": "scraped oxblood hide vest laced tight up to the throat with bone-coloured cord, bare olive arms, torn black hide gloves with two fingers gone, narrow faded-black breeches and scuffed black boots",
+  "palette": [
+   [
+    "scraped oxblood",
+    "#713036"
+   ],
+   [
+    "black",
+    "#343136"
+   ],
+   [
+    "bone",
+    "#cdc1a8"
+   ]
+  ],
+  "kit": "a coiled braided hide whip",
+  "variant": "coiled whip",
+  "work": "Intimidation: breaks the nerve of stubborn new captives for the thrall master",
+  "disposition": "Menacing",
+  "before": "An interrogator in a border lord's dungeon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short iron chain, and an iron collar with short blunt spikes round his neck.",
+  "jobPiece": "coiled braided hide whip",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Elf forest-chieftain thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage elf forest chieftain who roars at new captives and attacks any hand that commands him.",
+  "personality": "savage, proud, fearless, hot-tempered",
+  "expression": "a furious glare with bared teeth",
+  "face": "long pointed ears pushing through a huge tangled moss-green mane, tanned weathered skin, a rough moss-green beard, bright amber eyes, heavy brows, a broad strong nose and a wide jaw",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build with a huge chest, sculpted abs and thick thighs, tanned skin with dried mud rubbed over the shins",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "shaggy loincloth",
+  "clothes": "shaggy bark-brown fur loincloth with ragged dead-leaf-coloured hide edges, held by a torn moss-green vine-cord belt, his chest, arms, legs and feet bare",
+  "palette": [
+   [
+    "bark brown",
+    "#69503a"
+   ],
+   [
+    "dead leaf",
+    "#a4743f"
+   ],
+   [
+    "moss",
+    "#65703f"
+   ]
+  ],
+  "kit": "a thick, battered wooden training club",
+  "variant": "wooden training club",
+  "work": "Intimidation: trains fighters in the Training Pit as the opponent they must learn to face",
+  "disposition": "Violent",
+  "before": "A chieftain of a wild forest clan",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to an iron ring between his shoulder blades, taut across his straining chest muscles, with an iron fetter on each ankle joined by a short chain and an open iron muzzle hanging by its strap at his throat, his face uncovered.",
+  "jobPiece": "thick wooden training club",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Elf tavern-bouncer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A giant, good-natured elf tavern bouncer whose shadow alone quiets every quarrel in the pit.",
+  "personality": "good-natured, calm, obedient, protective",
+  "expression": "a sleepy, friendly half-smile",
+  "face": "long pointed ears, fair ruddy skin, short-cropped strawberry-blond hair, a huge strawberry-blond beard in one thick braid, sleepy blue eyes, full ruddy cheeks and a broad, slightly crooked nose",
+  "body": "bear",
+  "bodyText": "enormous, heavy-set build with a wide thick chest, big solid belly and tree-trunk arms, fair ruddy skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "open sleeveless shirt",
+  "clothes": "sleeveless stone-grey shirt ripped wide open over his chest and big belly, its torn hem ending at the waist, snug chestnut-brown trousers with dull-blue knee patches, a plain rope belt with nothing hanging from it, worn brown boots",
+  "lowerGarment": "snug chestnut-brown trousers with dull-blue knee patches",
+  "palette": [
+   [
+    "stone grey",
+    "#87857f"
+   ],
+   [
+    "chestnut brown",
+    "#70482f"
+   ],
+   [
+    "dull blue",
+    "#61738a"
+   ]
+  ],
+  "kit": "a heavy oak door bar with iron-capped ends",
+  "variant": "oak door bar",
+  "work": "Intimidation: keeps order among the fighters in the Training Pit and stops their quarrels",
+  "disposition": "Docile",
+  "before": "A bouncer at a rowdy harbour tavern",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A wide, flat dark iron collar round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "heavy oak door bar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Elf bodyguard thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A brooding elf bodyguard who trains fighters in silence until old anger takes hold of him.",
+  "personality": "brooding, silent, bitter, fierce",
+  "expression": "a clenched jaw and a hard, smouldering one-eyed stare",
+  "face": "long pointed ears, dusky ash-grey skin, long white hair in a high warrior tail with loose strands at the temples, one burning orange left eye, the right eye scarred shut by one deep healed cut from brow to cheek, a clean-shaven square jaw and a straight, strong nose",
+  "body": "hunk",
+  "bodyText": "athletic, powerful build with broad shoulders, hard obliques and corded forearms, smooth dusky ash-grey skin",
+  "mark": "eye: his right eye scarred shut by one deep cut",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "slashed sleeveless faded-bronze silk guard's tunic with a high collar and frayed brick-red edging, its side panels gone so his flanks show bare from armpit to hip, a worn brick-red waist sash, fitted night-brown trousers and soft dark boots",
+  "palette": [
+   [
+    "faded bronze",
+    "#8f7248"
+   ],
+   [
+    "night brown",
+    "#453a36"
+   ],
+   [
+    "brick",
+    "#94503f"
+   ]
+  ],
+  "kit": "a thick padded striking shield of scuffed hide",
+  "variant": "padded striking shield",
+  "work": "Intimidation: trains fighters to strike hard and hold their nerve in the Training Pit",
+  "disposition": "Resentful",
+  "before": "A bodyguard whose lord sold him",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope wound tight round each muscled forearm with a short slack length joining the two, and a broad rough-hide collar with a short broken iron chain hanging from its front.",
+  "jobPiece": "padded striking shield",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Elf night-watchman thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A devoted elf night watchman who frightens captives because his master wishes it, and asks nothing.",
+  "personality": "devoted, stern, unquestioning, disciplined",
+  "expression": "a severe, unblinking stare with a closed mouth",
+  "face": "long pointed ears, light tan skin, severely buzzed brown hair, unblinking dark green eyes under straight low brows, a clean-shaven angular jaw, hollow cheeks and a narrow, high-bridged nose",
+  "body": "hunk",
+  "bodyText": "upright, solid build with square shoulders, a firm chest and strong hands, light tan skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "long watch robe",
+  "clothes": "long blackened-green watch robe to the ankles with frayed hems and straight full-length sleeves, a stiff wrapped grey-felt collar open at the throat, a wide grey-felt cloth belt drawn firm at the waist, plain dark cloth shoes",
+  "palette": [
+   [
+    "blackened green",
+    "#3f4b43"
+   ],
+   [
+    "grey felt",
+    "#8c8b86"
+   ],
+   [
+    "dull copper",
+    "#9a6646"
+   ]
+  ],
+  "kit": "an iron-caged lantern with a warm flame",
+  "variant": "iron-caged lantern",
+  "work": "Intimidation: watches over the new captives for the thrall master and keeps them obedient",
+  "disposition": "Blind loyalty",
+  "before": "A night watchman of a walled town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar round his bare throat, its front smooth and plain all the way round.",
+  "jobPiece": "iron-caged lantern",
+  "keepsake": "a dull copper watch badge with a plain owl shape"
+ }
+]

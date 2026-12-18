@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Catkin merchant-heiress thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A dignified catkin merchant-house heiress who sells her captors' silver as carefully as her own.",
+  "personality": "dignified, proud, careful, well-mannered",
+  "expression": "chin level, a cool and gracious half-smile",
+  "face": "an elegant adult face with fair golden skin, high cheekbones, a straight fine nose and full composed lips; proud emerald eyes with slit pupils under arched brows; honey-blonde hair in an elaborate braided updo with two soft strands at the temples; long-furred Persian-cream cat ears",
+  "body": "voluptuous",
+  "bodyText": "fair golden skin, a very full bust, a defined waist, wide hips and soft strong thighs, smooth rounded shoulders; a long plumed cream tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a deep square neckline and bare upper arms",
+  "clothes": "a once-costly faded emerald velvet gown with a deep square neckline and structured bodice, separate velvet lower sleeves that leave the upper arms bare, the pile rubbed thin at the waist, and a long full skirt with a torn, tarnished gold hem over a pearl-coloured underskirt",
+  "palette": [
+   [
+    "faded emerald",
+    "#3f7560"
+   ],
+   [
+    "tarnished gold",
+    "#b0914f"
+   ],
+   [
+    "pearl",
+    "#e5ddcd"
+   ]
+  ],
+  "kit": "a small pair of brass hand scales with two shallow pans",
+  "variant": "brass scales",
+  "work": "Negotiation: weighs, prices and sells the household's silver at the trading post",
+  "disposition": "Captured noble",
+  "before": "The heiress of a wealthy silver merchant house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Fine dark iron manacles on both wrists joined by a short chain, and a hinged iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "small brass scales",
+  "keepsake": "a single pearl earring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Catkin fishmonger thrall",
+  "archetypeFamily": "genki",
+  "twist": "A loud, friendly catkin fishmonger who praises every fish and knows each customer by name.",
+  "personality": "loud, friendly, tireless, good-humoured",
+  "expression": "a wide open grin, bright-eyed",
+  "face": "a lively adult face with warm tanned skin, rounded cheekbones, a short broad nose and a wide mouth with one small fang showing; bright orange eyes with slit pupils and thick brows; short turquoise hair flipping outward at the ends; silver tabby cat ears with dark stripes",
+  "body": "curvy",
+  "bodyText": "tanned skin, an hourglass figure with a full bust, a clear waist and round hips, firm arms used to lifting baskets; a lively silver tail with dark stripes",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted sleeveless tunic with a hip wrap and leggings",
+  "clothes": "a snug sea-grey sleeveless sackcloth tunic knotted behind the neck, its shoulders bare and hem frayed, a patched yellow oilcloth wrap belted close round the hips to mid-thigh, and worn shell-pink leggings darned at the knees",
+  "palette": [
+   [
+    "sea grey",
+    "#7f9296"
+   ],
+   [
+    "oilcloth yellow",
+    "#c5a951"
+   ],
+   [
+    "shell pink",
+    "#d7aa9d"
+   ]
+  ],
+  "kit": "a round wicker basket of fresh silver fish",
+  "variant": "fish basket",
+  "work": "Negotiation: sells the household's daily catch to traders and townsfolk at the market stall",
+  "disposition": "Cheerful survivor",
+  "before": "A fishmonger with a busy harbour stall",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A broad rough hide cuff tied with cord round each ankle, the two cuffs not joined.",
+  "jobPiece": "basket of fresh fish",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Catkin tea-seller thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A soft-spoken catkin tea seller who blushes at bargaining and wins customers with her honesty.",
+  "personality": "shy, honest, gentle, attentive",
+  "expression": "a small bashful smile, a faint blush, eyes slightly lowered",
+  "face": "a delicate-featured adult face with light tan skin, a long oval shape, a slim nose and soft lips, a faint blush across the cheeks; shy moss-green eyes with slit pupils and long lashes; long straight olive-brown hair with a blunt fringe; slim fawn cat ears tilted slightly outward",
+  "body": "slender",
+  "bodyText": "light tan skin, tall and willowy with long legs, a narrow waist, light muscle and graceful hands; a slim fawn tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "covered hooded wrap dress",
+  "clothes": "a pale green-grey hooded wrap dress of soft worn linen, crossed high at the neck and falling to the ankle, with wide frayed bell sleeves, warm grey patches at the elbows, the hood lying down her back, and a knotted faded plum cloth belt",
+  "palette": [
+   [
+    "tea green",
+    "#a3aa83"
+   ],
+   [
+    "warm grey",
+    "#93897b"
+   ],
+   [
+    "faded plum",
+    "#85647a"
+   ]
+  ],
+  "kit": "a plain wooden tray holding small clay tea bowls",
+  "variant": "tea tray",
+  "work": "Negotiation: serves samples and agrees fair prices with tea buyers at the trading post",
+  "disposition": "Shy",
+  "before": "A tea seller with a quiet mountain-road stall",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "tray of tea bowls",
+  "keepsake": "a small tea tin painted with faded plum blossoms, tied to her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Catkin horse-auctioneer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling catkin horse auctioneer who turns every sale into a performance and expects applause.",
+  "personality": "dazzling, vain, dramatic, quick-tongued",
+  "expression": "a brilliant showwoman's smile, one brow raised",
+  "face": "a striking adult face with deep brown skin, high wide cheekbones, a broad soft nose and full lips; large sparkling amber eyes with slit pupils and dark winged lashes; a big halo of golden-blonde curls falling round her shoulders; rounded lion-tan cat ears",
+  "body": "curvy",
+  "bodyText": "deep brown skin, a tall hourglass figure with a full bust, a clear waist, round hips and long firm legs; a lion-tan tail ending in a golden tuft",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced tail-jacket bodice with fitted breeches",
+  "clothes": "a faded scarlet long-sleeved bodice laced tight down the front, with a low notched collar and two short frayed tails at the back, its black piping coming loose, worn with scuffed white close-fitting breeches patched at one knee and cracked black knee-high boots",
+  "palette": [
+   [
+    "faded scarlet",
+    "#b2413c"
+   ],
+   [
+    "scuffed white",
+    "#ddd6c8"
+   ],
+   [
+    "boot black",
+    "#33302f"
+   ]
+  ],
+  "kit": "a turned wooden auctioneer's gavel",
+  "variant": "auction gavel",
+  "work": "Negotiation: runs the livestock auctions and drives up the bids at the trading post",
+  "disposition": "Dramatic",
+  "before": "The star auctioneer of a great horse fair",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A riveted band of rough dark iron round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "auctioneer's wooden gavel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Catkin salt-trader thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned catkin salt trader who teaches younger captives to bargain and never loses her patience.",
+  "personality": "patient, shrewd, steady, dry-humoured",
+  "expression": "a calm, knowing smile with narrowed eyes",
+  "face": "a handsome mature face with weathered brown skin, strong cheekbones, a high-bridged nose, a firm jaw and fine laugh lines; shrewd dark brown eyes under heavy brows; iron-grey hair in a thick rolled bun; large grey-brown Maine Coon cat ears with long tufts",
+  "body": "thick",
+  "bodyText": "weathered brown skin, heavy-set and soft with a full bust, a round belly, broad hips and thighs, and strong forearms; a big bushy grey-brown tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "open-necked wrap blouse with a tiered skirt",
+  "clothes": "a loose madder-brown wrap blouse crossed low at the neck, with wide sleeves rolled to the elbow, a broad quilted salt-white cloth belt with split seams, and a heavy dark olive skirt in three frayed, patched tiers to the ankle",
+  "palette": [
+   [
+    "madder brown",
+    "#8d5243"
+   ],
+   [
+    "salt white",
+    "#dcd6c9"
+   ],
+   [
+    "dark olive",
+    "#5a5c3d"
+   ]
+  ],
+  "kit": "a small tied sackcloth bag of coarse salt",
+  "variant": "salt sack",
+  "work": "Negotiation: trades salt and bulk goods with visiting merchants at the trading post",
+  "disposition": "Enduring",
+  "before": "A salt trader who led desert caravans",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt tied over her quilted belt, with one small blank wooden tag hanging at the side of her hip.",
+  "jobPiece": "small sack of salt",
+  "keepsake": ""
+ }
+]

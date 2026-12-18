@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Orc bounty-hunter archer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cool-headed orc, once a bounty hunter, who plans every shot and wastes no arrow.",
+  "personality": "cool-headed, calculating, patient, unsentimental",
+  "expression": "a level, measuring look, lips closed",
+  "face": "a long, sharp-boned adult orc face with grey-green skin, high cheekbones, a narrow straight nose and small neat tusks; narrow pale blue eyes under thin straight brows; rust-brown jaw-length hair, sleek and parted at the side; pointed ears with small plain steel hoops",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle in the arms and shoulders, smooth grey-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted jerkin and hose",
+  "clothes": "a close heath-purple felt jerkin with a short stand collar, buttoned down one side in cold-stone grey horn buttons and cut to the hip, tight ribbed lichen-green hose, a long grey leather bracer on one forearm, a slim grey belt and flat soft grey ankle boots; covered from neck to toe, every line fitted",
+  "palette": [
+   [
+    "heath purple",
+    "#5d4a66"
+   ],
+   [
+    "lichen green",
+    "#b7c25a"
+   ],
+   [
+    "cold stone",
+    "#a9b0b3"
+   ]
+  ],
+  "kit": "a short horn recurve bow with a dark grip, and a slim hip quiver of grey-feathered arrows",
+  "variant": "horn recurve bow",
+  "work": "survival: tracks and hunts game for the camp's meat and hides"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Orc trick-shot archer",
+  "archetypeFamily": "brat",
+  "twist": "A cocky orc who splits arrows for applause and pouts whenever somebody else is watched.",
+  "personality": "cocky, spoiled, playful, competitive, sharp-tongued",
+  "expression": "a smug, sidelong smirk, one brow raised",
+  "face": "a grown woman's heart-shaped orc face with bright spring-green skin, a defined chin, full glossy lips and short polished tusks; bold gold eyes with long lashes and a sweep of pink eye paint; thick bubblegum-pink hair in two high, heavy curled tails with a side-swept fringe; pointed ears with gold drop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear bare waist, round hips and strong thighs, smooth bright spring-green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short culottes",
+  "clothes": "a bubblegum-pink archer's crop jacket with ruffled cuffs and hem, fastened across the front with leaf-gold toggles, a bare midriff, short cream-white pleated culottes on a wide gold-buckled belt, one white shooting glove and tall cream-white leather boots to the knee with pink laces; waist and thighs bare",
+  "palette": [
+   [
+    "bubblegum",
+    "#ff9ac6"
+   ],
+   [
+    "cream white",
+    "#fffaf0"
+   ],
+   [
+    "leaf gold",
+    "#c9b037"
+   ]
+  ],
+  "kit": "a gilded short bow with curled tips, and a white hip quiver of pink-feathered arrows",
+  "variant": "gilded short bow",
+  "work": "negotiation: sells the company's goods at the trading counter and talks the price up"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Orc war-bow archer",
+  "archetypeFamily": "kuudere",
+  "twist": "A taciturn orc who draws a bow no one else can bend and never boasts.",
+  "personality": "taciturn, modest, steady, disciplined",
+  "expression": "calm and blank, with a steady gaze",
+  "face": "a strong, handsome adult orc woman's face with slate-green skin, a square jaw, a broad straight nose and sturdy blunt tusks; hooded light grey eyes under straight white brows; white hair in a short, layered wolf-like cut, rough at the crown and longer at the nape; pointed ears, unadorned",
+  "body": "athletic",
+  "bodyText": "toned, powerful muscle, broad firm shoulders, strong back and arms, a flat hard stomach and strong thighs, slate-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit and breeches",
+  "clothes": "a tight ribbed knit-grey wool jersey with a high rolled neck and long sleeves that strain over the arms, a dark plum leather chest guard buckled over one shoulder, a pale sky-blue waist sash tied flat, slim dark plum breeches, a thick leather draw glove and plain grey lace-up boots; fully covered, the muscle showing through the knit",
+  "palette": [
+   [
+    "knit grey",
+    "#8a8f99"
+   ],
+   [
+    "pale sky",
+    "#cfe4f2"
+   ],
+   [
+    "dark plum",
+    "#452a4d"
+   ]
+  ],
+  "kit": "a massive steel war bow with a thick plum leather grip, and a broad quiver of heavy arrows with pale blue feathers",
+  "variant": "steel war bow",
+  "work": "crafting: splits and shapes staves into planks, tool handles and bows at the woodworking bench"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Orc black-arrow huntress",
+  "archetypeFamily": "tsundere",
+  "twist": "A grumbling orc who covers her comrades with black arrows and denies watching over them.",
+  "personality": "grumbling, proud, protective, easily flustered",
+  "expression": "a cross frown with a faint blush",
+  "face": "a striking adult orc face with jade-green skin, a faint blush over rounded cheekbones, a proud high-bridged nose, full lips and small curved tusks; large deep green eyes under heavy, slanted dark raspberry brows; raspberry-red hair in one long thick braid, loose strands at the temples; pointed ears with small black stud earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft defined waist, wide hips and soft strong thighs, smooth jade-green skin over bare round shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress",
+  "clothes": "a raspberry-red wool hunting dress worn off both shoulders, its neckline edged in thick misty-blue fur, long fitted sleeves, a dark umber leather waist-cincher laced up the front, a full knee-length skirt with one slit to mid-thigh, and high dark umber boots with misty-blue fur cuffs; shoulders, collarbones and a little thigh bare",
+  "palette": [
+   [
+    "raspberry red",
+    "#c2185b"
+   ],
+   [
+    "misty blue",
+    "#a9c3d9"
+   ],
+   [
+    "dark umber",
+    "#4a3424"
+   ]
+  ],
+  "kit": "a tall yew longbow with an umber leather grip, and a fur-trimmed back quiver of black arrows with black feathers",
+  "variant": "tall yew longbow",
+  "work": "tailoring: mends and lines the company's winter cloaks at the sewing table"
+ }
+]

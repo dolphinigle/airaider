@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Elf slate-splitter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet elf slate splitter who meets every long shift with the same unbroken patience.",
+  "personality": "quiet, patient, steady, dignified",
+  "expression": "calm and level, lips closed, a tired but unbroken gaze",
+  "face": "a long, handsome adult elf face with warm brown skin, long pointed ears, high cheekbones, a straight broad nose and a firm square chin; pale grey eyes under straight dark brows; long near-black hair braided in tight rows over the scalp and tied back; clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall and muscular with wide shoulders, strong corded arms and a narrow waist, warm brown skin with a little pale slate dust on the forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close-fitting sleeveless slate-grey linen tunic to the hip, bound snug from ribs to hips with a wide dull-violet belly cloth, narrow dust-grey trousers torn at the knees and frayed at the ankles, plain cloth foot wraps; the arms bare to the shoulder",
+  "palette": [
+   [
+    "slate",
+    "#5c6570"
+   ],
+   [
+    "dust grey",
+    "#a09d96"
+   ],
+   [
+    "dull violet",
+    "#6b5f75"
+   ]
+  ],
+  "kit": "a broad flat iron slate chisel with a worn wooden grip",
+  "variant": "slate chisel",
+  "work": "Mining: splits slate blocks into clean roofing sheets at the quarry",
+  "disposition": "Enduring",
+  "before": "A slate splitter from a mountain roofing village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron manacle on each wrist, the two joined by a short iron chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a broad iron slate chisel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Elf gold-panner thrall",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy elf gold panner who loves hard digging and asks for the heaviest shovel.",
+  "personality": "loud, cheerful, tireless, hardy toiler",
+  "expression": "a huge open grin, bright eyes, flushed from hard work",
+  "face": "a lively, handsome adult elf face with sun-bronzed skin, long pointed ears, a strong jaw, a short straight nose and deep smile lines; bright turquoise eyes under thick blond brows; short bright-blond hair, wet and pushed up in spikes; clean-shaven",
+  "body": "hunk",
+  "bodyText": "compact and muscular with a deep chest, defined abs, thick forearms and powerful thighs, sun-bronzed skin shining with sweat and river water",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "short river-ochre linen trousers, stained silt brown and ragged at mid-thigh, held by a knotted dull-turquoise cloth belt; the chest, midriff, legs and feet bare",
+  "palette": [
+   [
+    "river ochre",
+    "#b38a4a"
+   ],
+   [
+    "silt brown",
+    "#6a5642"
+   ],
+   [
+    "dull turquoise",
+    "#5f8c89"
+   ]
+  ],
+  "kit": "a heavy wide-bladed iron shovel with a thick ash-wood handle",
+  "variant": "heavy shovel",
+  "work": "Mining: digs and washes gold-bearing gravel",
+  "disposition": "Masochistic",
+  "before": "A gold panner who worked cold mountain rivers",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "He wears a rough dark iron cuff on each bare ankle, with no chain between them.",
+  "jobPiece": "a heavy iron shovel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Elf obsidian-miner thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A furious elf obsidian miner who smashes rock and fights anyone who raises a whip.",
+  "personality": "furious, fearless, proud, violent",
+  "expression": "a bared-teeth snarl, brows drawn hard down, a burning glare",
+  "face": "a fierce, rugged adult elf face with fair skin smudged with soot, long pointed ears, a heavy brow, a strong hooked nose and a wide hard jaw under dark red stubble; pale yellow eyes; a wild crimson mane of hair falling to the shoulders",
+  "body": "bara",
+  "bodyText": "towering and massively muscled with a huge chest, sculpted abs, thick arms and heavy thighs, fair sooty skin, a wide healed burn scar across the chest and ribs",
+  "mark": "body scar: a wide healed burn scar across his chest and ribs",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a ragged, snug obsidian-black hide loincloth under a wide cracked tan hide miner's belt with nothing hanging from it, heavy scuffed tan hide knee guards lashed on with dried-blood-red cloth, battered black hide boots; the chest, abs and thighs bare",
+  "palette": [
+   [
+    "obsidian black",
+    "#35323a"
+   ],
+   [
+    "dried-blood red",
+    "#7f3c38"
+   ],
+   [
+    "hide tan",
+    "#94714f"
+   ]
+  ],
+  "kit": "a short-handled iron maul and a black obsidian splitting wedge",
+  "variant": "maul and wedge",
+  "work": "Mining: breaks raw obsidian out of the rock with wedge and maul",
+  "disposition": "Violent",
+  "before": "An obsidian miner who fought the slavers barehanded",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "He wears a rough iron chest harness, its flat bands running over both shoulders and under the chest to a plain ring at the breastbone, a thick weighted iron collar, its front smooth and plain all the way round, and a heavy iron manacle on each wrist, joined by a short chain.",
+  "jobPiece": "a short iron maul and an obsidian wedge",
+  "keepsake": "",
+  "lowerGarment": "a ragged, snug obsidian-black hide loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Elf clay-pit foreman thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly elf clay-pit foreman who protects the younger diggers and misses his own sons.",
+  "personality": "fatherly, protective, warm, wistful",
+  "expression": "a gentle half-smile with a faraway sadness in the eyes",
+  "face": "a broad, kind adult elf face with tanned skin, long pointed ears, a wide nose, full cheeks and fine lines at the eyes; warm hazel eyes under thick brows; short wavy salt-and-pepper brown hair brushed back; a thick full beard streaked with grey",
+  "body": "bear",
+  "bodyText": "big, broad and heavy with thick arms, sloping strong shoulders and a solid round belly, tanned skin, dried clay on the hands and forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long fired-clay-red linen smock to the knees, open down both sides and caked with clay at the hem, sleeves pushed up to the elbows, tied round the middle with a thick knotted faded-indigo cloth belt, over loose wet-clay-brown trousers and old cloth-wrapped shoes; only the forearms and throat show",
+  "palette": [
+   [
+    "fired clay",
+    "#a96b4c"
+   ],
+   [
+    "wet clay",
+    "#7a6355"
+   ],
+   [
+    "faded indigo",
+    "#55617f"
+   ]
+  ],
+  "kit": "a long narrow clay spade with a worn wooden handle",
+  "variant": "clay spade",
+  "work": "Mining: cuts clay for bricks and pots and leads the digging crew",
+  "disposition": "Longing",
+  "before": "A clay-pit foreman and father of two sons",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "He wears one thin rough-hide collar tied with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a long clay spade",
+  "keepsake": "a simple woven indigo bracelet made by his sons"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Elf tin-miner thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A willing elf tin miner who is new to the dark and works hard to belong.",
+  "personality": "earnest, willing, modest, hopeful",
+  "expression": "an attentive, hopeful look with a small determined smile",
+  "face": "an open, handsome adult elf face with fair skin, long pointed ears, a clean square jaw, a straight nose and a faint smudge of soot on one cheek; round amber eyes under straight blue brows; short fluffy sky-blue hair; clean-shaven",
+  "body": "hunk",
+  "bodyText": "well-built and muscular with a full chest, round shoulders, strong upper arms and a trim waist, fair skin with soot on the hands",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "padded hide tunic strapped at the ribs",
+  "clothes": "a scuffed ochre hide miner's tunic padded in broad upright ridges, hip-length with a plain round neck, short sleeves tight on the upper arms, strapped close down both ribs with short soot-black straps and worn tin buckles, bare forearms, snug tin-grey wool trousers with patched seams, scuffed soot-black hide boots",
+  "palette": [
+   [
+    "miner's ochre",
+    "#b5944f"
+   ],
+   [
+    "tin grey",
+    "#8b8f92"
+   ],
+   [
+    "soot",
+    "#47434a"
+   ]
+  ],
+  "kit": "a plain iron pickaxe with a new pale-wood handle",
+  "variant": "pickaxe",
+  "work": "Mining: picks tin ore from the seam and sorts it into baskets",
+  "disposition": "Earnest worker",
+  "before": "A newly hired tin miner from a hill town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an iron pickaxe",
+  "keepsake": ""
+ }
+]

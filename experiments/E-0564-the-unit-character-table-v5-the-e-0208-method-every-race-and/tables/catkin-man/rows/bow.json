@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Catkin cheetah battlefield sniper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A calculating catkin sniper who chooses the shot that ends the battle soonest.",
+  "personality": "calculating, patient, blunt, unsentimental",
+  "expression": "a cool, level stare, mouth set and unreadable",
+  "face": "a handsome adult cheetah face, dust-coloured fur with small dark spots, pale cream muzzle, bold black tear lines from eye to jaw, small rounded ears, a strong narrow muzzle, unblinking orange eyes; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build with broad shoulders, a tight waist and long runner's legs, dust-coloured spotted fur, pale cream chest and belly, a long tail ringed black at the tip",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "dun cloth strips wound tightly from neck to ankle over every line of his chest, arms and thighs, a short dun shoulder hood, close night-indigo hip wraps under a narrow indigo belt, one long indigo shooting glove, ice-mint cord bindings at the upper arm and calves, soft split-toed dun shoes",
+  "palette": [
+   [
+    "dun",
+    "#a58f6c"
+   ],
+   [
+    "night indigo",
+    "#35336b"
+   ],
+   [
+    "ice mint",
+    "#a9ecd2"
+   ]
+  ],
+  "kit": "a composite recurve bow of horn and dark wood, and a slim indigo hip quiver of mint-fletched arrows",
+  "variant": "composite recurve bow",
+  "work": "Survival: hunts game and brings in meat and hides for the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Catkin calico shortbow guardian",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle, hopeful catkin archer who aims for shields and worries about every arrow.",
+  "personality": "gentle, hopeful, caring, honest, anxious",
+  "expression": "a soft, hopeful smile with slightly worried brows",
+  "face": "a sweet, handsome adult calico cat face, white fur with a pale orange patch over one eye and both ears, white muzzle, pink nose, full cheeks over a firm jaw, large gentle green eyes; soft tousled cream hair growing out of his crown fur and falling between his upright ears",
+  "body": "hunk",
+  "bodyText": "fit, muscular furry build with a full firm chest, defined stomach and rounded shoulders, white fur with pale orange patches on the shoulders and back, a fluffy white chest, a plump orange-tipped tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a soft white wrap shirt hanging open from collar to waist over his bare furry chest, elbow-length sleeves with small pink stitched flowers at the hems, a wide blossom-pink sash, loose meadow-green trousers gathered at the ankle, a plain white cloth arm guard, flat green cloth shoes",
+  "palette": [
+   [
+    "blossom pink",
+    "#f7bccb"
+   ],
+   [
+    "white",
+    "#fdfbf6"
+   ],
+   [
+    "meadow green",
+    "#6fa85a"
+   ]
+  ],
+  "kit": "a slim yew shortbow with a pink-wrapped grip, and a small white cloth quiver of blunt-tipped arrows",
+  "variant": "yew shortbow",
+  "work": "Tailoring: mends shirts and sews warm blankets in the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Catkin court longbow noble",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty catkin noble archer who never hurries and speaks to almost no one.",
+  "personality": "haughty, composed, reserved, exacting",
+  "expression": "a cool, half-lidded look down his nose, lips closed",
+  "face": "an elegant adult shorthaired cat face, solid blue-grey fur with a silvery sheen, a paler grey muzzle, high cheekbones, a fine straight nose, tall neat ears, almond-shaped aloof violet eyes; a short, smooth dark blue crop of hair growing out of his crown fur, combed flat behind the ears",
+  "body": "slender",
+  "bodyText": "tall, slender furry build with a long neck, straight shoulders, light muscle and a narrow waist, plush solid blue-grey fur, paler silver-grey chest, a long slim tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "kimono and hakama",
+  "clothes": "a stiff pale-celadon formal hunting jacket with a round collar and very wide hanging sleeves, court-crimson cords threaded through the cuffs and ending in tassels, a thin crimson under-collar, wide pleated ink-blue hakama to the ankle, white split-toed socks and black lacquered sandals",
+  "palette": [
+   [
+    "pale celadon",
+    "#c3e6c8"
+   ],
+   [
+    "court crimson",
+    "#b3203c"
+   ],
+   [
+    "ink blue",
+    "#243a7a"
+   ]
+  ],
+  "kit": "a tall asymmetric longbow lacquered ink blue with crimson bindings, and a flat lacquered quiver of white-feathered arrows",
+  "variant": "tall asymmetric longbow",
+  "work": "Artistry: plays slow court music on the bamboo flute for the evening audience in the theatre"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Catkin lion warbow giant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A towering, shy catkin whose warbow few can draw and whose voice barely carries.",
+  "personality": "shy, gentle, steady, modest",
+  "expression": "a small bashful smile, eyes lowered, a faint blush under the fur",
+  "face": "a broad, handsome adult lion face, muted gold fur, a cream muzzle and chin, a wide flat nose, heavy brows, a strong square jaw, small rounded ears, shy blue eyes; a short, tidy dark-brown mane framing his cheeks and neck, trimmed close over his crown",
+  "body": "bara",
+  "bodyText": "towering, massively muscled furry build with an enormous chest, thick archer's back and arms, sculpted abs and heavy thighs, muted gold fur, cream chest and belly, a long tail with a dark-brown tuft",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a moss-green wool archer's tunic to the upper thigh, strained tight over his chest, abs and upper arms, with misty-lilac stitching at the closed round collar and hem, wide hazelnut leather bracers, a broad hazelnut belt, close brown leggings, sturdy laced hazelnut boots",
+  "palette": [
+   [
+    "archer moss",
+    "#5f7a3a"
+   ],
+   [
+    "hazelnut",
+    "#9c6b42"
+   ],
+   [
+    "misty lilac",
+    "#cfc3e2"
+   ]
+  ],
+  "kit": "a massive, thick-limbed ash warbow with a leather grip, and a big hazelnut leather back quiver of heavy lilac-fletched arrows",
+  "variant": "massive ash warbow",
+  "work": "Crafting: planes planks and carves wooden bowls in the woodworking shop"
+ }
+]

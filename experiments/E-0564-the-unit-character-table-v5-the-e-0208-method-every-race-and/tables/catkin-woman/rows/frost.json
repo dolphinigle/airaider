@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Catkin mountain-guard frost defender",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast catkin mountain guard who raises walls of ice and stands in front of them.",
+  "personality": "steadfast, calm, protective, plain-spoken",
+  "expression": "level, steady gaze with a closed, calm mouth",
+  "face": "a strong, handsome adult face with wind-tanned skin, a square jaw, a straight nose and full, firm lips; clear blue eyes with slit pupils under thick white brows; white hair in one long, heavy braid with a few loose strands at the temples; rounded snow-leopard ears, pale grey with dark rosettes",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips, firm shoulders and strong thighs; wind-tanned skin; a long, very thick snow-leopard tail with dark rosettes",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale mail with fur",
+  "clothes": "a fitted sleeveless coat of ice-violet scale mail belted at the waist and split at the sides to mid-thigh, a heavy brown bear-fur mantle over both shoulders, bare upper arms, brown hide bracers, snow-white wool leggings and white-enamelled steel greaves over brown boots",
+  "palette": [
+   [
+    "ice violet",
+    "#7d7fd6"
+   ],
+   [
+    "snow white",
+    "#f0f3f5"
+   ],
+   [
+    "bear fur",
+    "#7a4f35"
+   ]
+  ],
+  "kit": "a broad round shield of clear frozen ice with a steel grip, and thick walls of ice raised by her magic",
+  "variant": "ice walls",
+  "work": "Survival: hunts mountain game and brings back hides and meat for the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Catkin snowball-skater frost mage",
+  "archetypeFamily": "genki",
+  "twist": "A laughing catkin who throws magical snowballs and skates circles around the enemy line.",
+  "personality": "cheerful, tireless, loud, friendly",
+  "expression": "wide, open laugh with bright eyes and wind-pinked cheeks",
+  "face": "a lively adult face with rosy fair skin, high cheekbones, a slim upturned nose, a wide mouth and one small fang; bright teal eyes with slit pupils; a short, fluffy light blue bob that flicks out at the jaw; white ears with long, fluffy inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy with long skater's legs, a narrow waist and light muscle; rosy fair skin; a big, fluffy white tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter furs",
+  "clothes": "a big, quilted mitten-red winter coat to mid-thigh with wooden toggles and a thick snow-blue fur collar and cuffs, a long scarf striped in pine green and snow blue, pine-green wool leggings, red mittens and shaggy snow-blue fur boots",
+  "palette": [
+   [
+    "mitten red",
+    "#f04a4a"
+   ],
+   [
+    "snow blue",
+    "#dcecf8"
+   ],
+   [
+    "pine",
+    "#1f5c46"
+   ]
+  ],
+  "kit": "iron-bladed ice skates strapped under her fur boots, and round, glowing magical snowballs",
+  "variant": "magic snowballs",
+  "work": "Athletics: saws firewood and hauls loaded log sledges in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Catkin crystal-voiced frost singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A luminous catkin singer whose high notes freeze the air into glittering stars.",
+  "personality": "radiant, confident, generous, hard-working",
+  "expression": "dazzling stage smile with sparkling, half-lowered eyes",
+  "face": "a glamorous adult face with light brown skin, soft high cheekbones, a small rounded nose and full, glossy pink lips; large pink-violet eyes with slit pupils, long lashes and a shimmer of silver on the lids; pale turquoise hair in two very long, wavy twin tails with side-swept bangs; sleek silver ears with small crystal earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear, toned waist, round hips and shapely dancer's legs; smooth light brown skin; a long, sleek silver tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped fur-edged jacket with short laced breeches",
+  "clothes": "a cropped crystal-cyan velvet jacket edged all round in white fur, closed down the front with three large crystal clasps, its long sleeves flaring wide at the wrist over a prism-pink lining; a bare midriff; high-cut deep-blue satin breeches laced at both sides with prism-pink ribbon, bare upper thighs, and tall deep-blue boots to above the knee with crystal buckles and white fur tops",
+  "palette": [
+   [
+    "crystal cyan",
+    "#a8f0f5"
+   ],
+   [
+    "prism pink",
+    "#f5a8e0"
+   ],
+   [
+    "deep frost",
+    "#2a5fa5"
+   ]
+  ],
+  "kit": "star-shaped ice crystals formed by her singing, and a slim silver tuning fork on a ribbon",
+  "variant": "song-shaped crystals",
+  "work": "Artistry: sings for the evening crowd on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Catkin ice-needle frost tormentor",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel, beautiful catkin who pins her victims with ice needles and admires their shivers.",
+  "personality": "cruel, elegant, patient, amused, proud",
+  "expression": "slow, cold smile with narrowed, delighted eyes",
+  "face": "a striking, mature adult face with porcelain skin, sharp cheekbones, a slim, high-bridged nose, thin arched brows and dark plum lips; icy magenta eyes with narrow slit pupils; long, glossy silver-white hair swept over to one side, baring one temple; small, plush white Persian ears",
+  "body": "voluptuous",
+  "bodyText": "a tall, statuesque figure with a very full bust, a narrow waist, wide hips and soft, strong thighs; flawless porcelain skin; a long, plumed white Persian tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat with fitted breeches",
+  "clothes": "a long snow-white wool coat moulded to the waist with a high collar, ice-mint piping and a row of silver hooks, split at the front from the waist down over tight frozen-plum breeches, with plum kid gloves and tall, heeled white leather boots laced in ice mint",
+  "palette": [
+   [
+    "snow white",
+    "#ffffff"
+   ],
+   [
+    "frozen plum",
+    "#5b2a4d"
+   ],
+   [
+    "ice mint",
+    "#bfeee6"
+   ]
+  ],
+  "kit": "a fan of long, thin ice needles that float at her fingertips",
+  "variant": "ice needles",
+  "work": "Intimidation: breaks the will of defiant captives for the thrall master with cold words and a colder stare"
+ }
+]

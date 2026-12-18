@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Catkin Salon dance hostess",
+  "archetypeFamily": "genki",
+  "twist": "A sparkling catkin hostess who starts every dance in the Salon and leaves nobody sitting.",
+  "personality": "bright, tireless, welcoming, bold",
+  "expression": "a wide, sparkling grin with a small fang showing",
+  "face": "a lively adult face with warm brown skin, a rounded nose, full cheeks with deep dimples and a wide mouth; bubbly golden-brown curls to the shoulders; leopard-spotted cat ears; bright hazel eyes with slit pupils and flamingo-pink eyelids",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong dancer's calves, warm brown skin, a long leopard-spotted tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short feathered skirt over shorts",
+  "clothes": "a canary-yellow satin halter top, lined and firmly boned, tied behind the neck; a short skirt of layered flamingo-pink feathers over fitted teal satin shorts; a teal satin waistband, a bare midriff and shoulders, and teal heeled dancing shoes with ankle ribbons",
+  "palette": [
+   [
+    "canary",
+    "#ffe14a"
+   ],
+   [
+    "flamingo",
+    "#fb7d9c"
+   ],
+   [
+    "satin teal",
+    "#0f8f8b"
+   ]
+  ],
+  "kit": "a wide flamingo-feather fan with a teal handle and a ribbon strung with small brass party bells",
+  "variant": "feather fan, bells",
+  "work": "Roguery: Salon dance hostess, who opens the dancing and draws shy guests onto the floor"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Catkin veiled Salon companion",
+  "archetypeFamily": "mysterious",
+  "twist": "A veiled catkin companion who speaks in half-answers and leaves her guests longing for more.",
+  "personality": "secretive, soft-spoken, patient, alluring",
+  "expression": "a faint, knowing smile under lowered lashes",
+  "face": "a long, fine-boned adult face with light brown skin, high cheekbones, a narrow straight nose and dark plum lips; very long straight indigo hair parted in the centre; smoky-black cat ears; almond-shaped silver eyes with slit pupils, seen through a sheer mist-grey veil",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, smooth light brown skin, a slim smoky-black tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer gown over an opaque slip, waist cutouts",
+  "clothes": "a floor-length gown of layered dusk-plum and mist-grey gauze with loose open sleeves, worn over an opaque dark jade silk slip; cutouts at both sides of the waist, a silver clasp at the collarbone, a sheer mist-grey veil held by a thin silver chain, and flat jade sandals",
+  "palette": [
+   [
+    "dusk plum",
+    "#5c3a5e"
+   ],
+   [
+    "mist",
+    "#c9ccd8"
+   ],
+   [
+    "dark jade",
+    "#1c5c4e"
+   ]
+  ],
+  "kit": "a teardrop perfume vial of dark jade glass on a silver chain and a spare length of sheer scented veil",
+  "variant": "perfume vial, veil",
+  "work": "Roguery: Salon companion, who keeps noble guests intrigued with quiet talk and rare perfumes"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Catkin board-game courtesan",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed catkin courtesan who plays board games with nobles and melts only for a few.",
+  "personality": "composed, clever, reserved, quietly tender",
+  "expression": "cool and level, with the slightest softness at the mouth",
+  "face": "a smooth oval adult face with porcelain skin, a small straight nose, slim arched brows and pale rose lips; silver hair, straight and hip-length, tucked behind one shoulder; silver tabby cat ears with graphite stripes; calm glacier-blue eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "slim and long-limbed, with a narrow waist, a graceful bare back and light muscle, porcelain skin, a sleek silver tabby tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "evening sheath dress with an open back",
+  "clothes": "a close-cut platinum satin evening sheath, long-sleeved, with a high graphite collar and a hem at the ankle; the back open from the nape to the waist under three fine graphite cords; a narrow glacier-blue sash, small ice-blue drop earrings and graphite satin heels",
+  "palette": [
+   [
+    "platinum",
+    "#dfe3e8"
+   ],
+   [
+    "graphite",
+    "#3b4149"
+   ],
+   [
+    "glacier",
+    "#8cc3d9"
+   ]
+  ],
+  "kit": "a folding ivory game board with carved ivory and graphite-stone playing pieces in a blue silk pouch",
+  "variant": "ivory game board",
+  "work": "Roguery: Salon courtesan, who entertains nobles over long board games and refined conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Catkin cruel-hearted courtesan",
+  "archetypeFamily": "sadist",
+  "twist": "A cruelly elegant catkin courtesan who enjoys watching powerful guests beg for a kind word.",
+  "personality": "cruel, elegant, commanding, amused",
+  "expression": "a slow, scornful smile with half-lidded eyes",
+  "face": "a striking, mature face with fair skin, a strong high-bridged nose, sharp cheekbones and full garnet lips; glossy black hair in a high tail with sharp straight bangs; pure white cat ears; narrow crimson eyes with slit pupils and black winged eyeliner",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, with a very full bust, a cinched waist, wide hips and soft strong thighs, fair skin, a long sleek white tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset gown with a narrow hem",
+  "clothes": "a strapless chartreuse satin gown with a boned corset bodice laced in black up the back, close through the skirt to a narrow ankle hem with a short black kick pleat; black satin opera gloves above the elbow, a black choker with one garnet, bare shoulders and pointed garnet heels",
+  "palette": [
+   [
+    "chartreuse satin",
+    "#cdd645"
+   ],
+   [
+    "raven",
+    "#14121c"
+   ],
+   [
+    "garnet",
+    "#9c1444"
+   ]
+  ],
+  "kit": "a folded black silk fan with slender silver ribs and a garnet tassel",
+  "variant": "silver-ribbed folding fan",
+  "work": "Roguery: Salon courtesan, who humbles proud lords and keeps them coming back for her favour"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Catkin Salon gossip beauty",
+  "archetypeFamily": "gyaru",
+  "twist": "A fashionable catkin who knows all the Salon gossip and dresses to start some herself.",
+  "personality": "chatty, stylish, confident, friendly",
+  "expression": "a playful, glossy-lipped smile with one brow raised",
+  "face": "a glamorous heart-shaped adult face with deep tan skin, a short upturned nose, glossy pink lips and long curled lashes; peach-blonde hair in long feathered layers with pink tips; fluffy cream cat ears with small gold hoops; large bright blue eyes with slit pupils and shimmering gold eyelids",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a trim waist and round hips, smooth deep tan skin, a thick fluffy cream tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short draped dress with side cutouts",
+  "clothes": "a short bubblegum-pink silk party dress, draped from one gold shoulder clasp to a mid-thigh hem over matching shorts; cutouts at both sides of the waist edged in champagne-gold chain and electric-blue gems; stacked gold bracelets, a blue gem necklace, bare legs and gold strapped heels",
+  "palette": [
+   [
+    "bubblegum",
+    "#ff9ccf"
+   ],
+   [
+    "champagne gold",
+    "#e2c27e"
+   ],
+   [
+    "electric blue",
+    "#2f7bf0"
+   ]
+  ],
+  "kit": "a round gold powder compact set with blue gems, a small mirror inside, and a wristful of jewelled bracelets",
+  "variant": "jewelled powder compact",
+  "work": "Roguery: Salon courtier, who charms guests with fashion and court gossip and learns who favours whom"
+ }
+]

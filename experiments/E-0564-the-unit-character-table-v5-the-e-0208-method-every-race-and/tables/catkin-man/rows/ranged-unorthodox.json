@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Catkin desert sling-staff hermit",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet catkin desert hermit whose spinning sling-staff has guarded one well for years.",
+  "personality": "quiet, steadfast, patient, watchful",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "a broad adult lion face with dusty beige fur, a paler sand muzzle and chin, a wide flat nose bridge and a dark brown nose, strong cheekbones, weathered amber eyes under heavy straight brows; a heavy dark-brown mane flowing out from under his headcloth and over his collar, rounded ears clear of the cloth",
+  "body": "bear",
+  "bodyText": "big, heavy-set bear furry build, thick arms and a solid round belly, dusty beige fur with a pale sand chest and belly, a long tail with a dark-brown tuft",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered desert robe",
+  "clothes": "a heavy, loose sun-bleached blue robe to the shins with wide sleeves over a dune-coloured under-robe, a broad dark-fig cloth sash wound around the waist, a layered headcloth in dune and sun-bleached blue tied with a dark-fig cord, flat rope sandals; only his face, mane, hands and feet show",
+  "palette": [
+   [
+    "sun-bleached blue",
+    "#9fb8bd"
+   ],
+   [
+    "dune",
+    "#d8b57c"
+   ],
+   [
+    "dark fig",
+    "#52304a"
+   ]
+  ],
+  "kit": "a shoulder-high wooden sling-staff with a braided leather sling at its tip, and a dune-coloured pouch of smooth round stones",
+  "variant": "sling-staff",
+  "work": "animal-handling: waters, feeds and milks the camp's goats and camels"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Catkin firework rocketeer",
+  "archetypeFamily": "bad boy",
+  "twist": "A mischievous catkin who launches fireworks at his enemies and enjoys the chaos.",
+  "personality": "mischievous, reckless, cocky, playful",
+  "expression": "wide wicked grin showing one fang, eyes alight",
+  "face": "a sharp, handsome adult leopard face with orange-gold fur and black rosettes, a cream muzzle and chin, a black nose, lean cheeks, slanted gleeful pink-amber eyes and arched dark brows; a spiky bleached pale-blond head of hair swept up from his crown, tall ears clear of it, two small gold hoops in the left ear",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk furry build, defined furry chest and tight abs, orange-gold fur with black rosettes, cream chest and belly, a long spotted tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, short festival happi",
+  "clothes": "a short night-black cotton happi coat printed with magenta and spark-yellow firework bursts, ending at the waist and hanging fully open over his bare furry chest and abs, sleeves pushed to the elbows, a twisted spark-yellow cord around his neck, tight firework-magenta wool breeches, a narrow black belt with nothing hanging from it, black split-toed ankle boots",
+  "palette": [
+   [
+    "firework magenta",
+    "#e0218a"
+   ],
+   [
+    "night black",
+    "#1e1b2a"
+   ],
+   [
+    "spark yellow",
+    "#ffe14a"
+   ]
+  ],
+  "kit": "a thick bamboo firework rocket tube bound with magenta cord, and a bundle of paper-wrapped stick rockets",
+  "variant": "firework rocket tube",
+  "work": "alchemy: mixes and bottles lamp oils and coloured potions in the alchemy workshop",
+  "lowerGarment": "tight firework-magenta wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Catkin bladed-kite maker",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn catkin kite maker who fights with bladed kites built from his own frames.",
+  "personality": "stubborn, exacting, proud, hard-working",
+  "expression": "focused frown, jaw set",
+  "face": "a square-jawed adult tiger face with pale orange fur and slim dark stripes, white cheeks, brows and muzzle, a broad pink-brown nose, short thick cheek ruffs, concentrated gold eyes under low brows; dark-brown hair drawn up from his crown into a tight topknot tied with yellow cord, round ears clear",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders, thick arms, heavy chest and sculpted abs, pale orange fur with dark stripes, white chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight work shirt",
+  "clothes": "a tight wind-violet cotton work shirt with a short stand collar, side-buttoned and stretched over his chest and upper arms, long sleeves bound at the forearms with yellow cord, a wide kite-yellow leather reel belt with spare line spools at the hips, sturdy fitted bamboo-brown canvas trousers tucked into plain brown work boots",
+  "palette": [
+   [
+    "wind violet",
+    "#7a6ff0"
+   ],
+   [
+    "kite yellow",
+    "#ffcc1f"
+   ],
+   [
+    "bamboo brown",
+    "#8a6a3f"
+   ]
+  ],
+  "kit": "a shield-sized violet-and-yellow diamond fighting kite with thin steel blades along its bamboo frame, and a large wooden hand reel of strong line",
+  "variant": "bladed fighting kite",
+  "work": "crafting: splits bamboo, twists rope and builds wooden frames in the crafting workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Catkin throwing-hoop recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager catkin who trains with throwing hoops borrowed from a circus and never gives up.",
+  "personality": "eager, determined, honest, modest",
+  "expression": "bright, determined smile",
+  "face": "a fresh, good-looking young adult tabby face with grey-brown fur, dark forehead bars and cheek stripes, a pale cream muzzle and chin, a small brick-pink nose, a firm jaw, wide keen green eyes; short messy dark-blond hair falling forward over his brow, pointed ears standing clear",
+  "body": "hunk",
+  "bodyText": "compact, well-trained hunk furry build, firm chest, strong shoulders and thighs, grey-brown fur with dark tabby bars, cream chest and belly, a striped tail",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "light lacquered half-armour",
+  "clothes": "a light, smooth lacquer-teal chest plate shaped to his torso and laced at the sides with yellow cord, over a clay-coloured padded jacket with quilted sleeves, a scarf-yellow cotton scarf knotted at the neck, fitted clay-brown breeches, short lacquer-teal greaves over soft leather boots, fingerless leather gloves",
+  "palette": [
+   [
+    "lacquer teal",
+    "#1c8f88"
+   ],
+   [
+    "scarf yellow",
+    "#ffd75a"
+   ],
+   [
+    "clay",
+    "#b9694b"
+   ]
+  ],
+  "kit": "three forearm-wide wooden throwing hoops weighted with iron bands and wrapped in faded yellow and teal ribbon",
+  "variant": "weighted throwing hoops",
+  "work": "athletics: chops firewood, hauls water and stacks logs in the Work Yard"
+ }
+]

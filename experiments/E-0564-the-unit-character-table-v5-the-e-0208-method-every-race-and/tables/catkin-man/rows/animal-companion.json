@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Catkin monkey-partner thief",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly catkin thief whose clever monkey picks the locks while he does the talking.",
+  "personality": "sly, charming, quick-witted, easygoing",
+  "expression": "a sly half-smile, one brow raised",
+  "face": "a cheetah's face with dusky gold fur and small dark spots, a cream muzzle, crisp black tear lines, a slim nose, rounded ears free of the cloth, sly amber eyes, dark brown curls spilling out from under a spice-orange headscarf, a small gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build with a trim waist, dusky gold fur with small dark spots, cream furry chest and belly, a long ringed tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, patched vest",
+  "clothes": "a short sleeveless vest of bright purple, orange and teal patches worn open over his bare furry chest and abs, a wide sea-teal and orange striped sash around the waist, loose patch-purple trousers gathered at the ankles, soft brown leather shoes, a spice-orange headscarf",
+  "palette": [
+   [
+    "patch purple",
+    "#7a3f9d"
+   ],
+   [
+    "spice orange",
+    "#ea8b2d"
+   ],
+   [
+    "sea teal",
+    "#2b8a8a"
+   ]
+  ],
+  "kit": "a small brown capuchin monkey in a tiny teal waistcoat with a ring of lockpicks, and a curved knife with a brass hilt",
+  "variant": "clever monkey",
+  "work": "negotiation: brokers deals between travelling merchants at the trading post"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Catkin golden-eagle falconer",
+  "archetypeFamily": "showman",
+  "twist": "A grand catkin falconer who performs with his golden eagle and adores the applause.",
+  "personality": "grand, confident, generous, theatrical",
+  "expression": "a broad, dazzling grin, chin high",
+  "face": "a lion's face with vivid gold fur, a broad pale-cream muzzle, a strong square jaw, a wide rosy-brown nose, theatrical green eyes under bold brows, an enormous blond mane swept back in glossy, styled waves with the round ears clear",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled furry build with massive pecs, thick arms and sculpted abs, vivid gold fur, pale-cream furry chest, a long tail with a blond tuft",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, stage falconer",
+  "clothes": "a wide lime-gold collar with short gold tassels over a bare furry chest and abs, a fitted ultramarine wool loincloth with a lime-gold waistband and nothing hanging from it, bare thighs, one long ultramarine leather falconer's glove to the elbow, knee-high pale-rose boots with gold trim",
+  "palette": [
+   [
+    "ultramarine",
+    "#3a2fd0"
+   ],
+   [
+    "lime gold",
+    "#d8e04a"
+   ],
+   [
+    "pale rose",
+    "#f7d6de"
+   ]
+  ],
+  "kit": "a proud golden eagle with lime-gold ankle ribbons, and a pale-rose silk lure on a cord",
+  "variant": "golden eagle",
+  "work": "artistry: performs trained-eagle shows on the tavern stage",
+  "lowerGarment": "a fitted ultramarine wool loincloth with a lime-gold waistband and nothing hanging from it"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Catkin raven scout",
+  "archetypeFamily": "cool guy",
+  "twist": "A calm, easy catkin scout who understands his raven with a glance and never rushes.",
+  "personality": "calm, relaxed, observant, dependable",
+  "expression": "a relaxed, level gaze with a faint smile",
+  "face": "a puma's face with plain cool-tan fur, a white muzzle edged in dark grey, a long straight nose, high cheekbones, small rounded dark-backed ears, relaxed grey eyes, loose dark brown hair falling to the shoulders behind the ears",
+  "body": "hunk",
+  "bodyText": "tall, well-cut muscular furry build with broad shoulders and long legs, plain cool-tan fur, off-white furry chest and throat, a long thick dark-tipped tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide, feathered mantle",
+  "clothes": "a close-fitting raven-black hide top laced up the front with dusk-coral cord, showing every line of the chest and abs, matching tight black hide trousers laced down the outer thighs, a short mantle of glossy black feathers over the shoulders, slate-grey cloth wraps on the forearms and shins, soft black boots",
+  "palette": [
+   [
+    "raven",
+    "#202127"
+   ],
+   [
+    "slate wrap",
+    "#6b7684"
+   ],
+   [
+    "dusk coral",
+    "#e58a6b"
+   ]
+  ],
+  "kit": "a large, watchful black raven with a coral leg band, and a short straight blade in a slate-grey sheath",
+  "variant": "scouting raven",
+  "work": "survival: tracks game and gathers wild herbs for the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Catkin boar-herder berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken catkin boar herder who charges in a blind rage beside his tusked friend.",
+  "personality": "soft-spoken, loyal, humble, furious in battle",
+  "expression": "a quiet, brooding look with a tense jaw",
+  "face": "a tiger's face with deep red-brown fur and thick black stripes, a heavy cream muzzle, a broad flat nose, full cream cheek ruffs, long lower fangs, bloodshot gold eyes under a heavy brow, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive, thickly muscled furry build with a bull neck, heavy shoulders and sculpted abs, red-brown fur with black stripes, cream furry chest, a thick striped tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "padded jerkin straining over the chest",
+  "clothes": "a tight boar-grey quilted jerkin with long sleeves, closed with horn toggles and straining over the chest and upper arms, a lichen-yellow wool neck scarf, a broad leather belt set with boar tusks, thick acorn-brown wool trousers close on the thighs, heavy dark-brown herder's boots",
+  "palette": [
+   [
+    "boar grey",
+    "#6a6a72"
+   ],
+   [
+    "acorn",
+    "#b07a3c"
+   ],
+   [
+    "lichen yellow",
+    "#c9cf6a"
+   ]
+  ],
+  "kit": "a bristling, big-tusked boar in riveted iron head and shoulder plates, and a broad-bladed hand axe",
+  "variant": "armoured boar",
+  "work": "nature: turns the soil and grows root crops on the farm"
+ }
+]

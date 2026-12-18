@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Elf rapier gambler",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-fingered elf gambler who fights with a thin rapier and always has an exit.",
+  "personality": "sly, charming, quick-witted, daring",
+  "expression": "a lazy half-smile with one brow raised",
+  "face": "smooth golden skin, a lean adult face with a sharp jaw and high cheekbones, long pointed ears with a small gold hoop in one, glossy black waves to the shoulder, a thin neat black moustache, narrow sly green eyes under arched brows",
+  "body": "lean",
+  "bodyText": "lean and wiry, golden skin, a defined flat chest and tight abs, narrow hips, long nimble hands",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "ruffled absinthe-green silk shirt open to the lower ribs over a bare golden chest, full sleeves with ruffled cuffs, short wine velvet cape over one shoulder on a thin gold cord, tight trousers striped in wine and pale violet, slim dark wine ankle boots",
+  "palette": [
+   [
+    "absinthe",
+    "#7fae2e"
+   ],
+   [
+    "wine velvet",
+    "#6a1f3c"
+   ],
+   [
+    "pale violet",
+    "#c9b6e8"
+   ]
+  ],
+  "kit": "a slim rapier with a swept basket hilt, a slender wine leather scabbard and a small dice pouch on the belt",
+  "variant": "basket-hilted rapier",
+  "work": "Roguery: courtier at the Salon, charming guests over cards and wine"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Elf silver-sabre heir",
+  "archetypeFamily": "aloof prince",
+  "twist": "A haughty elf heir who draws his silver sabre rarely and has never apologised for winning.",
+  "personality": "haughty, composed, proud, exacting",
+  "expression": "a cool look down his nose, lips barely curved",
+  "face": "fair porcelain skin, a fine-boned ageless adult face with a long straight nose and a narrow chin, very long pointed ears with silver cuffs, long ice-blond hair to the waist with one half braided back from the temple, pale lashes, cold aquamarine eyes",
+  "body": "slender",
+  "bodyText": "tall and slender, fair skin, straight shoulders, a narrow waist, long legs, light smooth muscle",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted cavalry parade uniform",
+  "clothes": "fitted ivory parade jacket buttoned to a high ice-blue collar, ice-blue cuffs and silver aiguillettes across the chest, white half cape lined in ice blue over one shoulder, steel-navy waist sash, close ivory breeches, polished steel-navy knee boots, white gloves",
+  "palette": [
+   [
+    "ivory",
+    "#f5f0e4"
+   ],
+   [
+    "ice blue",
+    "#a9d0ea"
+   ],
+   [
+    "steel navy",
+    "#2c3f63"
+   ]
+  ],
+  "kit": "a slender, gently curved silver sabre with a leaf-shaped knuckle guard, a steel-navy scabbard with silver fittings",
+  "variant": "slender silver sabre",
+  "work": "Lore: curator of the library, keeping the old chronicles and noble family rolls in order"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Elf curved-sword drifter",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed elf drifter who rests a hand on his curved sword and seldom needs it.",
+  "personality": "relaxed, confident, quiet, easygoing",
+  "expression": "a calm, half-lidded look with a faint smile",
+  "face": "warm brown skin, a ruggedly handsome adult face with a broad jaw and a strong nose, pale stubble, long pointed ears showing below the hat brim, shaggy white hair to the neck falling over his brow, cool teal eyes",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered, brown skin, a strong neck, a solid muscular chest, thick brown forearms, a trim waist",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose travelling poncho",
+  "clothes": "loose cactus-green woven wool poncho to the hips with broad sunset-coral stripes and a short fringe, wide flat-brimmed straw hat with a dusk-violet band, long loose dusk-violet travel trousers, worn brown leather sandals with wrapped ankles; only the neck and strong forearms show",
+  "palette": [
+   [
+    "cactus green",
+    "#5d8a4a"
+   ],
+   [
+    "sunset coral",
+    "#f0866a"
+   ],
+   [
+    "dusk violet",
+    "#4c3a66"
+   ]
+  ],
+  "kit": "a single long curved sword with a plain round guard and coral-wrapped grip, a dark wooden scabbard",
+  "variant": "curved longsword",
+  "work": "Animal Handling: herdsman at the stable, feeding and brushing the mules and goats"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Elf longsword blademaster",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A demanding elf blademaster who corrects his students' grips and polishes his own form nightly.",
+  "personality": "strict, disciplined, precise, dedicated",
+  "expression": "a level, judging stare with a firm mouth",
+  "face": "fair skin, a severe and handsome clean-shaven adult face with a square chin, hollow cheeks and straight heavy brows, long pointed ears, black hair pulled into a tight high topknot with no strand loose, exacting dark eyes",
+  "body": "hunk",
+  "bodyText": "upright and powerfully built, fair skin, square shoulders, a firm muscular chest, a hard narrow waist, corded forearms",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar vest",
+  "clothes": "slim sleeveless lapis-blue lamellar vest laced in copper red and fitted close to the chest and waist, crisp pale celadon linen sleeves bound at the wrists, flat copper-red waist sash, formal wide split trousers in deep lapis with sharp pleats, plain black cloth boots",
+  "palette": [
+   [
+    "lapis",
+    "#24459a"
+   ],
+   [
+    "pale celadon",
+    "#c2dcc4"
+   ],
+   [
+    "copper red",
+    "#b5482e"
+   ]
+  ],
+  "kit": "a straight single-edged longsword with a small square copper guard, a lapis-lacquered scabbard",
+  "variant": "straight single-edged longsword",
+  "work": "Tailoring: weaver at the loom, making fine even cloth for the company's uniforms"
+ }
+]

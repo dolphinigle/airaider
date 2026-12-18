@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Orc wine-merchant thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A husky-voiced orc wine merchant who bargains with a slow smile and openly admires handsome buyers.",
+  "personality": "bold, flirtatious, warm, shrewd, generous",
+  "expression": "flushed cheeks, half-lidded eyes and a slow, inviting smile",
+  "face": "a mature, handsome orc woman's face with deep olive-green skin and a strong blush over full cheeks; sleek black hair cut straight at the chin and tucked behind one long pointed ear; half-lidded dark brown eyes under heavy lashes, a broad soft nose, full wine-dark lips and two small, neat white tusks",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, with a round belly, broad hips and thighs, strong round shoulders and smooth deep olive-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front robe-gown over a low-cut bodice",
+  "clothes": "a faded plum wool robe-gown, open all the way down the front, with wide elbow sleeves and a frayed hem, over a low-cut wine-dark laced bodice and a full wine-dark underskirt; pale cork-coloured cord lacing, a patched elbow, old wine stains at the cuffs, scuffed flat shoes; neckline, collarbones and forearms bare",
+  "palette": [
+   [
+    "faded plum",
+    "#7a4a66"
+   ],
+   [
+    "wine dark",
+    "#4a2733"
+   ],
+   [
+    "pale cork",
+    "#cdb08a"
+   ]
+  ],
+  "kit": "a round-bellied stoneware wine jug with a cork stopper",
+  "variant": "stoneware wine jug",
+  "work": "Negotiation: trader who sells the household's wine by the barrel and agrees prices with tavern buyers",
+  "disposition": "Willing",
+  "before": "A wine merchant who supplied the river taverns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stoneware wine jug",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Orc honey-seller thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, dreamy orc honey seller whom buyers trust because she could never cheat them.",
+  "personality": "sweet, dreamy, honest, trusting, cheerful",
+  "expression": "a wide, dreamy smile with bright, wondering eyes",
+  "face": "a soft, pretty adult orc woman's face with warm yellow-green skin; thick golden hair in two fluffy, loose tails that fall past her shoulders, with wavy strands at the temples; wide sky-blue eyes, golden brows, high round cheekbones, a short straight nose, a generous mouth and two tiny, rounded tusks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm legs, smooth warm yellow-green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a faded honey-yellow ruffled cotton top tied in a bow at the front, and a short skirt of overlapping petal-shaped panels in honey yellow and warm white over bee-brown cotton bloomers; a mended ruffle, thin worn edges, patched bee-brown ankle boots; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "honey",
+    "#cfa047"
+   ],
+   [
+    "warm white",
+    "#e6dcc4"
+   ],
+   [
+    "bee brown",
+    "#65472f"
+   ]
+  ],
+  "kit": "a glass jar of golden honey with a cloth cover tied on",
+  "variant": "honey jar",
+  "work": "Negotiation: trader who sells the household's honey and beeswax to market buyers at an honest price",
+  "disposition": "Cheerful survivor",
+  "before": "A beekeeper's daughter who sold honey at country markets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin band of rough hide is tied round her left wrist, with one small blank wooden tag hanging from it.",
+  "jobPiece": "a jar of honey",
+  "keepsake": "a small brass bee charm on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Orc weights-inspector thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict orc weights inspector who keeps every bargain honest and every scale perfectly level.",
+  "personality": "strict, honest, exact, diligent, composed",
+  "expression": "a level, searching look with one brow slightly raised and lips pressed firm",
+  "face": "an elegant, stern adult orc woman's face with cool grey-green skin; dark brown hair drawn back into a tight, smooth chignon with a clean hairline; sharp brown eyes under straight dark brows, high angular cheekbones, a long narrow nose, a firm, finely shaped mouth and two slim, pointed tusks",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, straight shoulders and light muscle, smooth cool grey-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close-fitted coat-dress cut from grey sackcloth, pressed flat, its lapels held with two plain brass pins, its sleeves rolled into even cuffs and its straight hem at the knee; a narrow dark brown cloth belt, neat dark brown patches at the elbows, dark brown foot wraps; throat, forearms and calves bare",
+  "palette": [
+   [
+    "pressed grey",
+    "#8c8b88"
+   ],
+   [
+    "dark brown",
+    "#54443a"
+   ],
+   [
+    "brass",
+    "#a98a4a"
+   ]
+  ],
+  "kit": "a small brass balance scale with two hanging pans",
+  "variant": "brass balance scale",
+  "work": "Negotiation: broker who weighs the goods, checks each deal and settles fair prices between buyer and seller",
+  "disposition": "Earnest worker",
+  "before": "A market inspector who checked the merchants' weights",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A neat riveted iron collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a brass balance scale",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Orc fur-heiress thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug orc fur merchant's heiress who flatters buyers until they pay twice the price.",
+  "personality": "smug, spoiled, charming, sharp-tongued, confident",
+  "expression": "a smug, closed-lip smile with a sideways, knowing look",
+  "face": "a glamorous adult orc woman's face with bright mint-green skin; very long, smooth platinum hair, parted at one side and curled at the ends; narrow plum-coloured eyes with long pale lashes, finely arched brows, sculpted cheekbones, a small beauty spot under one eye, glossy plum lips and two small, polished tusks",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs, smooth bright mint-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted satin sheath gown with fur cuffs",
+  "clothes": "a scuffed ice-blue satin shopgown, seamed to fit closely from the shoulders to the knee, with a wide boat neckline, long narrow sleeves and a kick-pleated calf-length hem; moulting white fur cuffs worn thin, a plum satin belt with a frayed end, plum heeled shoes with scraped toes; collarbones and shoulder tops bare",
+  "palette": [
+   [
+    "faded ice blue",
+    "#93adbd"
+   ],
+   [
+    "moulting white",
+    "#dcd8cf"
+   ],
+   [
+    "plum",
+    "#6d4560"
+   ]
+  ],
+  "kit": "a soft silver-grey fox pelt",
+  "variant": "fox pelt",
+  "work": "Negotiation: trader who shows the household's furs to wealthy buyers and talks the price up",
+  "disposition": "Charmer",
+  "before": "A fur merchant's heiress who ran the city showroom",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears one slim, smooth iron cuff on each wrist, with no chain between them.",
+  "jobPiece": "a silver-grey fox pelt",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Orc rug-peddler thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A nimble-tongued orc rug peddler who sells fairly today and watches the gate for tomorrow.",
+  "personality": "quick-witted, talkative, sly, patient, lively",
+  "expression": "a crooked, friendly grin with alert, sidelong eyes",
+  "face": "a lively, striking adult orc woman's face with tawny green skin; loose dark red curls spilling out from under a faded teal headscarf knotted at the nape; mischievous orange eyes, thick expressive brows, a strong hooked nose, a wide mouth and two short tusks showing in her grin; small brass hoops in her ears",
+  "body": "curvy",
+  "bodyText": "a full bust, a clear waist, round hips, toned arms and a firm midriff, smooth tawny green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless waistcoat pieced from carpet-red and saffron rug scraps with a fringed lower edge, hanging open over a tight faded teal chest band; full, flowing saffron cotton trousers gathered at the ankle, patched at one knee, with a knotted carpet-red cloth belt; flat rope sandals; arms and midriff bare",
+  "palette": [
+   [
+    "carpet red",
+    "#94473c"
+   ],
+   [
+    "saffron",
+    "#c39340"
+   ],
+   [
+    "faded teal",
+    "#4b7474"
+   ]
+  ],
+  "kit": "a small rolled rug with a red and teal diamond pattern, tied with cord",
+  "variant": "rolled patterned rug",
+  "work": "Negotiation: trader who sells the household's rugs and barters with passing caravans",
+  "disposition": "Schemer",
+  "before": "A rug peddler who worked the caravan roads",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist with a forearm's length of slack between them, and a flat iron collar sits round her neck with a short chain of a few links hanging loose from its front.",
+  "jobPiece": "a rolled patterned rug",
+  "keepsake": ""
+ }
+]

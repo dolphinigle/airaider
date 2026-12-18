@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Elf bass-lute spellplayer",
+  "archetypeFamily": "cool guy",
+  "twist": "An easy, unhurried elf whose enchanted bass lute shakes walls while he hardly moves.",
+  "personality": "relaxed, confident, unhurried, quietly charming",
+  "expression": "half-lidded eyes and a slow, lazy half-smile",
+  "face": "a handsome adult elf face with fair skin, long pointed ears with small silver hoops, a loose full copper mane falling past the shoulders, half-lidded rose eyes, a long straight nose, a strong smooth jaw and full lips",
+  "body": "hunk",
+  "bodyText": "tall and muscular with broad shoulders, a firm chest, defined abs and strong forearms, fair skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a deep indigo one-shouldered stage tunic cut away over the ribs on both sides, leaving one shoulder, half the chest and the flanks bare, fine silver chains linking the cut edges, narrow black trousers, a silver-buckled belt and soft black ankle boots with bright rose stitching",
+  "palette": [
+   [
+    "deep indigo",
+    "#2d2f78"
+   ],
+   [
+    "chain silver",
+    "#c4cad3"
+   ],
+   [
+    "bright rose",
+    "#f04f86"
+   ]
+  ],
+  "kit": "an enchanted long-necked bass lute of dark indigo wood with silver pegs and thick strings that glow rose, giving off low ripples of rose light",
+  "variant": "enchanted bass lute",
+  "work": "Artistry: plays slow evening music for the company and its guests in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Elf paper-hero summoner",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited elf who folds paper heroes into life and shouts their famous lines.",
+  "personality": "enthusiastic, imaginative, talkative, loyal",
+  "expression": "wide shining eyes and a thrilled open grin",
+  "face": "a bright, good-looking young adult elf face with fair skin, long pointed ears, messy dark brown bangs falling over the brows, large shining blue eyes, thick lively eyebrows, a slim nose and a neat, angular jaw",
+  "body": "lean",
+  "bodyText": "lean and wiry with light, defined muscle, a trim waist and nimble hands, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hero tabard-vest and tight hose",
+  "clothes": "a snug bright yellow tabard-vest with white panels and a plain white star on the chest, fitted close over a white long-sleeved shirt, a wide brown leather shoulder belt covered in small enamelled star and beast badges, tight champion-green hose that show his legs, and white turned-down boots",
+  "palette": [
+   [
+    "hero yellow",
+    "#ffd23f"
+   ],
+   [
+    "champion green",
+    "#1fae6a"
+   ],
+   [
+    "paper white",
+    "#fdfbf4"
+   ]
+  ],
+  "kit": "a flat leather case of blank folding papers, with a small enchanted folded-paper lion and a folded-paper hawk, both white with glowing yellow creases",
+  "variant": "living folded paper",
+  "work": "Lore: copies and repairs worn books of old legends in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Elf ink-stroke calligrapher",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf calligrapher whose single ink strokes cut like swords and then fade.",
+  "personality": "silent, disciplined, calm, steadfast",
+  "expression": "a level, composed gaze and a closed, firm mouth",
+  "face": "a rugged, handsome adult elf face with tanned skin, long pointed ears, long black hair in a loose topknot with heavy strands falling beside the cheeks, calm black eyes under straight dark brows, high cheekbones, a square jaw and light stubble",
+  "body": "hunk",
+  "bodyText": "broad-shouldered and powerful with a deep chest, a firm waist and thick, steady forearms, tanned skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "scholar's robe",
+  "clothes": "a long, broad-shouldered scholar's robe in soft wisteria with a crossed collar, wide sleeves and a hem that darkens into ink black, a wide seal-vermilion sash wrapped flat at the waist, a plain black under-robe showing at the neck and cuffs, and black cloth boots",
+  "palette": [
+   [
+    "wisteria",
+    "#a895dc"
+   ],
+   [
+    "sumi ink",
+    "#1b1b1d"
+   ],
+   [
+    "seal vermilion",
+    "#d8452a"
+   ]
+  ],
+  "kit": "a great calligraphy brush as long as a sword, with a black lacquered handle, vermilion bands and a thick ink-wet tip, trailing one sweeping sword-sharp stroke of black ink",
+  "variant": "great ink brush",
+  "work": "Tailoring: paints patterns on cloth and embroiders over them in the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Elf cauldron battle cook",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly elf battle cook whose enchanted cauldron throws steam dragons and fills every bowl.",
+  "personality": "jolly, generous, hearty, brave",
+  "expression": "a broad, warm grin with happy, crinkled eyes",
+  "face": "a cheerful, handsome adult elf face with golden skin and ruddy cheeks, long pointed ears, short light brown curls pushed up by a cloth headband, a full round curly beard, happy brown eyes, a broad nose and thick brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, a thick chest, huge arms and sturdy thighs, golden skin with a ruddy warmth",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness with a short waist wrap",
+  "clothes": "two crossed brown leather straps holding small stoppered spice jars over a bare chest and bare round belly, a short turmeric-yellow waist wrap with a chilli-red border tied low on the hips and ending at mid-thigh, a herb-green cloth headband, leather wrist guards and sturdy brown sandals",
+  "palette": [
+   [
+    "turmeric",
+    "#e6a117"
+   ],
+   [
+    "chilli",
+    "#cc3b22"
+   ],
+   [
+    "herb green",
+    "#5c8f3c"
+   ]
+  ],
+  "kit": "an enchanted round iron cauldron with two handles, small enough to carry, a long iron ladle, and a small dragon of white steam curling up from the stew",
+  "variant": "enchanted cauldron",
+  "work": "Cooking: cooks great pots of spiced stew for the company in the mess hall"
+ }
+]

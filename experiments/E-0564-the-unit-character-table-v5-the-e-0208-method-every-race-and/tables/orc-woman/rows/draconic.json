@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Orc dragon-spirit foster mother",
+  "archetypeFamily": "onee-san",
+  "twist": "A cheerful orc who raised three small dragon spirits and scolds them all with a smile.",
+  "personality": "cheerful, warm, teasing, patient, capable",
+  "expression": "a broad, fond smile with one eyebrow raised",
+  "face": "a mature, handsome orc face with warm jade skin, full cheeks, a soft rounded nose and full lips over two small neat tusks; amber eyes with laugh lines; long pointed ears with plain gold hoops; deep orange-brown hair in thick waves, gathered in a side tail over one shoulder",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs; smooth warm jade skin, rounded shoulders and strong arms",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrap sheath gown with flared hem",
+  "clothes": "a sunset-orange wrap gown in a small overlapping scale pattern, crossed low at the neck and close-fitted down to the knee, where it flares into a dusk-purple pleated hem; short tight sleeves edged in hatchling cream, a broad dusk-purple waist sash, one padded cream leather shoulder guard as a dragon's perch, flat purple ankle boots",
+  "palette": [
+   [
+    "sunset scale",
+    "#f0704a"
+   ],
+   [
+    "dusk purple",
+    "#7a3f82"
+   ],
+   [
+    "hatchling cream",
+    "#fbe8c6"
+   ]
+  ],
+  "kit": "three cat-sized, glowing dragon spirits, one orange, one purple and one cream, with a small brass calling whistle on a cord",
+  "variant": "three small dragons",
+  "work": "Animal Handling: feeds and grooms the young livestock in the animal pens"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Orc dragon-emperor heiress",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical orc who declares herself the last dragon emperor's rightful and terrible heir.",
+  "personality": "theatrical, proud, fearless, sincere",
+  "expression": "a grand, fanged smirk with her chin lifted",
+  "face": "a striking adult orc face with rich emerald skin, a sharp chin, high cheekbones, a proud straight nose and bold arched brows; slender, sharp upturned tusks and dark purple lips; gold eyes with slit pupils, lined in black; purple-black hair with a pointed fringe, in two long, sweeping tails tied high with gold clasps",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; glossy emerald skin, toned stomach and firm thighs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front armoured bodice with split skirt and half cape",
+  "clothes": "a structured emperor-gold scaled bodice, open in a narrow laced window from collar to navel; a dread-purple half cape cut like a folded dragon wing, with gold ribs, hanging from one shoulder to the waist; a long dread-purple skirt split to mid-thigh on both sides over jade-green shorts; one gold clawed gauntlet, jade scale-patterned knee boots",
+  "palette": [
+   [
+    "emperor gold",
+    "#d9a400"
+   ],
+   [
+    "dread purple",
+    "#3c0f5c"
+   ],
+   [
+    "scale jade",
+    "#2fa07a"
+   ]
+  ],
+  "kit": "a long, slim golden dragon spirit the size of a big dog, and a short gilded sceptre with a dragon's-claw head",
+  "variant": "golden imperial dragon",
+  "work": "Smithing: forges and gilds ornate helmets and armour fittings at the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Orc mist-dragon dream priestess",
+  "archetypeFamily": "mysterious",
+  "twist": "A whispering orc priestess who serves a blind white dragon and reads dreams in its breath.",
+  "personality": "quiet, enigmatic, serene, observant",
+  "expression": "a distant, knowing gaze with the faintest smile",
+  "face": "a long, fine-boned adult orc face with pale slate-green skin, hollow cheeks, a narrow nose and thin, dark grey-green lips; tiny, straight ivory tusks; heavy-lidded misty lilac eyes under pale brows; colourless white hair, centre-parted and perfectly straight, falling out of her hood to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; cool pale slate-green skin, a long neck and slim, long-fingered hands",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered hooded ritual robes",
+  "clothes": "a floor-length dragon-pearl outer robe with a deep soft hood and wide sleeves, its hem stitched with rows of overlapping scales; a slate-violet straight under-robe showing at the open front and cuffs; a narrow misty-jade sash knotted at the waist, a matching misty-jade cord closing the collar, soft pale slippers; only her face and hands show",
+  "palette": [
+   [
+    "dragon pearl",
+    "#e9e6f0"
+   ],
+   [
+    "slate violet",
+    "#5e5a8a"
+   ],
+   [
+    "misty jade",
+    "#8fd0b0"
+   ]
+  ],
+  "kit": "a wolf-sized white dragon spirit of pale mist with clouded, sightless eyes, and a shallow silver bowl for its breath",
+  "variant": "blind mist dragon",
+  "work": "Alchemy: brews sleeping potions and calming oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Orc dragon-fire berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A calm, mild orc who fights with dragon fire and turns fearsome when her red dragon wakes.",
+  "personality": "calm, mild, humble, fearsome in battle",
+  "expression": "a level, quiet stare with a smouldering glow in the eyes",
+  "face": "a strong, square-jawed adult orc face with deep green skin, a broad flat-bridged nose, thick straight brows and a wide, calm mouth; stout, blunt tusks, larger than most women's; burning orange eyes; smoke-black hair pulled straight back into a long, tight plait whose end glows ember-red",
+  "body": "athletic",
+  "bodyText": "toned, powerful muscle, broad firm shoulders, a hard defined stomach and strong thighs; deep green skin with a warm sheen over bare arms and midriff",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "dragon-scale half armour over a hide skirt",
+  "clothes": "heavy dragon-red scale pauldrons with glowing sulphur-yellow cracks, strapped over a thick ash-blue leather chest guard that ends above a bare midriff; a broad girdle of the same cracked red scales; a knee-length ash-blue hide skirt split at one side to mid-thigh over dark shorts; bare upper arms, red scale bracers, heavy hide boots with sulphur-yellow lacing",
+  "palette": [
+   [
+    "dragon red",
+    "#d0181c"
+   ],
+   [
+    "ash blue",
+    "#7c93b0"
+   ],
+   [
+    "sulphur yellow",
+    "#e6e04a"
+   ]
+  ],
+  "kit": "bare fists wreathed in red-and-yellow dragon fire, with a tiger-sized, broad-horned red dragon spirit",
+  "variant": "dragon-fire fists",
+  "work": "Mining: breaks and hauls coal in the mine"
+ }
+]

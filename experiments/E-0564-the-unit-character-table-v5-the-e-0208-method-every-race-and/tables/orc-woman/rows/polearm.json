@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Orc veteran pike sergeant",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary orc sergeant who still carries her regiment's old pike and remembers every name.",
+  "personality": "weary, loyal, dutiful, quietly kind",
+  "expression": "a tired, steady gaze with a faint, sad smile",
+  "face": "a handsome mature orc face with ashen olive skin, long pointed ears and small neat tusks; high cheekbones, a straight nose, fine lines at the corners of tired grey eyes; dark hair greying at the temples, parted in the middle and tied in a low knot with a few loose strands",
+  "body": "slender",
+  "bodyText": "tall and spare, long legs, a narrow waist, light wiry muscle under ashen olive skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, worn",
+  "clothes": "a worn knee-length infantry-brown wool coat, buttoned and belted close at the waist, with patched elbows and dull grey metal buttons, a faded red scarf wound at the throat, rain-grey wool breeches and buttoned grey gaiters over scuffed brown boots; only her face and hands show",
+  "palette": [
+   [
+    "infantry brown",
+    "#74583c"
+   ],
+   [
+    "faded red",
+    "#b5544c"
+   ],
+   [
+    "rain grey",
+    "#9aa5ad"
+   ]
+  ],
+  "kit": "an old regimental pike with a smooth-worn ash shaft, a narrow steel leaf point and a strip of faded red cloth tied below the head",
+  "variant": "regimental pike",
+  "work": "Leadership: drill trainer, teaching recruits to march and hold a line together"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Orc bardiche caravan guard",
+  "archetypeFamily": "onee-san",
+  "twist": "A charming orc caravan guard who leans on her bardiche and invites bandits to reconsider.",
+  "personality": "charming, warm, teasing, confident, protective",
+  "expression": "a warm, knowing smile with one eyebrow raised",
+  "face": "a beautiful adult orc face with warm jade skin, long pointed ears with small gold hoops and small polished tusks; full lips, a softly rounded jaw, long-lashed violet eyes under arched brows; chocolate-brown hair in heavy waves past her shoulders, swept over to one side",
+  "body": "voluptuous",
+  "bodyText": "tall and lush, a very full bust, a soft waist, wide hips and soft strong thighs, smooth warm jade skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front coat over a laced bodice, slit skirt",
+  "clothes": "a long pine-green wool caravan coat with apricot-embroidered cuffs, worn fully open over a dusk-violet velvet bodice laced up the front with a low square neckline, a long apricot skirt slit to mid-thigh on one side, a wide violet sash and tall dark green leather boots; cleavage and one thigh show",
+  "palette": [
+   [
+    "dusk violet",
+    "#5d4777"
+   ],
+   [
+    "apricot",
+    "#f2a45c"
+   ],
+   [
+    "caravan pine",
+    "#2c5a3e"
+   ]
+  ],
+  "kit": "a bardiche with a long, broad, curved steel blade on a stout dark wooden shaft wrapped in violet cord",
+  "variant": "broad-bladed bardiche",
+  "work": "Negotiation: trader, agreeing prices and bulk orders with visiting merchants at the market"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Orc goedendag shepherdess",
+  "archetypeFamily": "airhead",
+  "twist": "A big, beaming orc who whirls a goedendag club-spear and waves at friends between swings.",
+  "personality": "cheerful, friendly, carefree, trusting",
+  "expression": "a wide, beaming smile with bright, open eyes",
+  "face": "a broad, pretty adult orc face with light leaf-green skin, pointed ears and short blunt tusks; full cheeks with a warm flush, a wide soft nose, a strong rounded chin and bright blue eyes; sunny-blonde hair in two short thick pigtails tied with baby-blue cord, a loose fringe across her brow",
+  "body": "thick",
+  "bodyText": "big, heavy-set and soft, a round belly, strong upper arms, broad hips and thighs, smooth light leaf-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts",
+  "clothes": "a sunflower-yellow woolly sleeveless vest top, cropped short and tied at the front with thick cords, short padded baby-blue breeches ending high on the thigh, a wide brown leather belt, brown leather wristguards and sturdy ankle boots with yellow wool cuffs; round belly, arms and thighs bare",
+  "palette": [
+   [
+    "sunflower",
+    "#fcc72e"
+   ],
+   [
+    "baby blue",
+    "#9fd3f5"
+   ],
+   [
+    "brown leather",
+    "#85552f"
+   ]
+  ],
+  "kit": "a goedendag, a stout wooden club-spear thickening toward an iron-banded head with one short steel spike, its grip wrapped in brown leather",
+  "variant": "goedendag club-spear",
+  "work": "Animal Handling: shearing, feeding and brushing the sheep in the livestock barn"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Orc war-bill tournament champion",
+  "archetypeFamily": "rival",
+  "twist": "A fierce orc champion who trains with her hooked bill until no rival can match her.",
+  "personality": "competitive, proud, disciplined, fearless",
+  "expression": "a sharp, challenging smirk with a fixed stare",
+  "face": "a striking adult orc face with vivid green skin, long pointed ears and slim, sharp white tusks; a defined jaw, a narrow high-bridged nose, strong straight white brows over deep blue eyes; pure white hair pulled back into one tight, high braid that falls to her waist",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm, trained thighs, smooth vivid green skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "halved corset-jacket with riding breeches",
+  "clothes": "a boned tournament corset-jacket split down the middle into one scarlet half and one white half, laced tight up the back with deep cobalt cord, with a low stand collar, tight sleeves in the opposite colours and a pointed hip-length hem, over snug plain white riding breeches, a small white-enamelled steel guard on the left shoulder, cobalt gloves and knee-high cobalt boots",
+  "palette": [
+   [
+    "tourney scarlet",
+    "#e0262b"
+   ],
+   [
+    "pure white",
+    "#fafafa"
+   ],
+   [
+    "deep cobalt",
+    "#123f8c"
+   ]
+  ],
+  "kit": "a war bill with a hooked steel blade, a top spike and a short back spur on a cobalt-painted shaft",
+  "variant": "hooked war bill",
+  "work": "Athletics: chopping and splitting logs for the Work Yard's timber stacks"
+ }
+]

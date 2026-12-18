@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Elf silk-painter thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined elf silk painter who mourns every ugly thread and makes sackcloth look beautiful.",
+  "personality": "refined, sensitive, theatrical, proud of his art",
+  "expression": "a wounded, soulful look with brows drawn up and lips slightly parted",
+  "face": "a fine-boned adult elf face with light brown skin, long pointed ears with small plain studs, high cheekbones, a slim straight nose and full lips; soft pink-brown eyes under long dark lashes; short wavy dark-blue hair in a bob tucked behind one ear",
+  "body": "slender",
+  "bodyText": "tall slender build with light lean muscle, a narrow waist, smooth light brown shoulders and a long bare back",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, backless silk tunic",
+  "clothes": "a faded saffron silk tunic painted with worn celadon reeds, sleeveless and tied at the nape, the whole back bare to the waist, its hem frayed and water-stained; slim ivory trousers with darned knees; flat worn cloth slippers",
+  "palette": [
+   [
+    "faded saffron",
+    "#d0a050"
+   ],
+   [
+    "ivory",
+    "#ddd2bb"
+   ],
+   [
+    "celadon",
+    "#94aa94"
+   ]
+  ],
+  "kit": "a fine silk brush with a slim bamboo handle, its tip wet with celadon dye",
+  "variant": "silk-painting brush",
+  "work": "Tailoring: paints and dyes patterns on finished cloth in the tailor's workshop",
+  "disposition": "Dramatic",
+  "before": "A silk painter who decorated gowns for noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Slim rough iron manacles on both wrists, joined by a short dark iron chain.",
+  "jobPiece": "a fine silk brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Elf cloak-embroiderer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless elf cloak embroiderer who works flawlessly and never says what he feels.",
+  "personality": "cold, exact, silent, self-controlled",
+  "expression": "a blank, level stare with a closed, unreadable mouth",
+  "face": "a striking adult elf face with dusky ash-grey skin, long pointed ears, a sharp jaw, a straight narrow nose and thin straight white brows; ice-blue eyes; long white hair in one thick side braid falling over the chest",
+  "body": "hunk",
+  "bodyText": "athletic, defined hunk build with firm pecs, a tight waist and one strong bare arm, dusky ash-grey skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight body wraps of cloth offcuts",
+  "clothes": "overlapping bands of faded brick-red cloth offcuts wound tight around the chest, waist, one arm and both thighs, a few strips still carrying worn frost-white embroidery, frayed at every edge and pinned at the left shoulder with a plain bone pin, the neck left open and the right arm bare to the shoulder, close ink-dark hose showing between the thigh bands, low scraped hide boots",
+  "palette": [
+   [
+    "faded brick red",
+    "#9a5145"
+   ],
+   [
+    "ink",
+    "#363a48"
+   ],
+   [
+    "frost white",
+    "#d3d9da"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop stretched with dark cloth, a frost-white pattern half stitched on it",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: embroiders cloaks and trims in the tailor's workshop",
+  "disposition": "Cold",
+  "before": "An embroiderer of winter cloaks for a northern court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each ankle over the boots, joined by a dark iron chain, and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden embroidery hoop",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Elf wool-spinner thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, bashful elf wool spinner who hides behind his wheel and blushes at kind words.",
+  "personality": "bashful, gentle, patient, easily flustered",
+  "expression": "a shy half-smile with blushing cheeks and eyes glancing aside",
+  "face": "a broad, handsome adult elf face with fair skin and rosy cheeks, long pointed ears flushed pink at the tips, a strong rounded nose and heavy soft brows; shy dark eyes; shaggy brown hair falling over his brow and a full brown beard",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round belly, massive shoulders and thick forearms, fair rosy skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized thigh-length cowl tunic of soft, lumpy undyed wool, rounded over the belly, the thick collar slouching at the neck and the long sleeves reaching over the knuckles, dusty-blue patches at the elbows; wide bark-brown trousers with frayed hems; coarse wool foot wraps",
+  "palette": [
+   [
+    "undyed wool",
+    "#cdbfa6"
+   ],
+   [
+    "dusty blue",
+    "#7d8d9c"
+   ],
+   [
+    "bark",
+    "#6e5a47"
+   ]
+  ],
+  "kit": "a wooden drop spindle wound with fluffy undyed wool yarn",
+  "variant": "drop spindle",
+  "work": "Tailoring: spins raw fleece into yarn for the looms in the tailor's workshop",
+  "disposition": "Shy",
+  "before": "A wool spinner from a quiet hill village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A soft rawhide cord collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden drop spindle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Elf sock-knitter thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A cheerful elf sock knitter who likes his warm corner and keeps every thrall's feet dry.",
+  "personality": "cheerful, kind, contented, generous",
+  "expression": "a warm, easy smile with bright, friendly eyes",
+  "face": "a friendly, handsome adult elf face with tanned skin, long pointed ears, a square clean-shaven jaw, a slightly broad nose and dimples; friendly brown eyes under thick auburn brows; short wavy auburn hair brushed loosely off his forehead",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a broad tanned chest, defined abs and strong bare arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless hip-length cardigan of patchy berry-red knitting with uneven oatmeal squares, no fastenings, hanging open over a bare chest and abs, its edges unravelling; soft pine-green trousers rolled to mid-calf; thick mismatched oatmeal and berry-red knitted socks",
+  "palette": [
+   [
+    "berry red",
+    "#97505a"
+   ],
+   [
+    "oatmeal",
+    "#c9b892"
+   ],
+   [
+    "pine",
+    "#566a58"
+   ]
+  ],
+  "kit": "a big ball of oatmeal yarn trailing a half-knitted sock",
+  "variant": "yarn and sock",
+  "work": "Tailoring: knits and mends socks and warm underlayers in the tailor's workshop",
+  "disposition": "Content in slavery",
+  "before": "A sock knitter who sold at winter markets",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ball of yarn with a half-knitted sock",
+  "keepsake": "a pair of old bone knitting needles on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Elf tent-maker thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf army tent maker who teaches strong knots and scolds careless young hands.",
+  "personality": "seasoned, gruff, steady, practical",
+  "expression": "a stern, knowing look with one brow raised and a faint dry smile",
+  "face": "a rugged, handsome mature elf face with weathered tan skin, long pointed ears, a strong hooked nose, hollow cheeks and deep lines beside the mouth; one brown eye and a plain dark patch over his left eye; short steel-grey hair brushed back and a trimmed grey goatee",
+  "body": "mature",
+  "bodyText": "mature, solid build with wide shoulders, a firm chest and sinewy forearms, weathered tan skin",
+  "mark": "eye: a plain dark patch over his left eye",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long campaign coat",
+  "clothes": "a loose knee-length campaign coat in faded sand, buttoned to the chest, with square canvas-grey patches sewn on in heavy rust thread and the cuffs turned back; a faded rust neckcloth; baggy canvas-grey trousers tucked into old cracked hide boots",
+  "palette": [
+   [
+    "campaign sand",
+    "#b39c74"
+   ],
+   [
+    "canvas grey",
+    "#8f8b7e"
+   ],
+   [
+    "rust",
+    "#8e553b"
+   ]
+  ],
+  "kit": "a roll of heavy grey tent canvas tied with cord, a thick sail needle stuck through its edge",
+  "variant": "tent canvas roll",
+  "work": "Tailoring: cuts and sews tents, packs and heavy canvas in the tailor's workshop",
+  "disposition": "Enduring",
+  "before": "An army tent maker through many long campaigns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord tied round his right wrist.",
+  "jobPiece": "a roll of tent canvas",
+  "keepsake": ""
+ }
+]

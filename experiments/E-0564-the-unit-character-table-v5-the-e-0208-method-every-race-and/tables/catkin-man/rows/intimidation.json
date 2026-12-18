@@ -1,0 +1,263 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Catkin lion warlord pit trainer",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thundering catkin warlord who trains pit fighters with roars, slaps and real affection.",
+  "personality": "loud, fierce, proud, warm-hearted",
+  "expression": "a wide, fanged battle grin",
+  "face": "a lion's face with dark bronze fur, a paler tan muzzle and chin, a broad flat nose, heavy brows and fierce orange eyes; an enormous black mane-like head of hair growing out of his crown fur, with copper and bone beads in its thick locks, round ears clear above it",
+  "body": "bara",
+  "bodyText": "massive, broad-shouldered furry build in dark bronze, huge pecs and sculpted abs, a paler tan furry chest, thick arms and thighs; white tribal bands dyed into the fur across chest and arms",
+  "mark": "tattoo: white tribal bands dyed across chest and arms",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with hide shorts, tribal",
+  "clothes": "a heavy lion-tooth collar over a bare chest, fitted violet-dyed hide shorts laced at the sides, a burnt-copper chain belt with nothing hanging from it, lichen-green cloth wraps from wrist to elbow, bare thighs and bare paws",
+  "lowerGarment": "fitted violet-dyed hide shorts laced at the sides",
+  "palette": [
+   [
+    "war violet",
+    "#4f2d8f"
+   ],
+   [
+    "burnt copper",
+    "#c2703a"
+   ],
+   [
+    "lichen green",
+    "#8fae5a"
+   ]
+  ],
+  "kit": "a thick wooden war club studded with copper nails",
+  "variant": "studded war club",
+  "work": "Intimidation: trains the pit fighters at the Training Pit"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Catkin cell-block warden",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe catkin warden who inspects every cell twice and never once raises his hand.",
+  "personality": "strict, exact, controlled, fair",
+  "expression": "a cool, level, judging look",
+  "face": "a pointed cat's face with short silver fur, a crisp dark grey mask over a narrow muzzle, dark grey ears, a straight nose, sharp cheekbones and icy blue eyes; short grey hair growing from his crown fur, slicked straight back",
+  "body": "hunk",
+  "bodyText": "tall, trim, muscular furry build in short silver fur, square shoulders, firm pale silver chest, narrow waist, dark grey hands and tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted buttoned warden's uniform",
+  "clothes": "an iron-green warden's uniform jacket buttoned to a stiff high collar and fitted close at the waist, citron piping along the seams and cuffs, straight iron-green trousers tucked into tall polished black boots, dark plum leather gloves, a narrow plum belt",
+  "palette": [
+   [
+    "iron green",
+    "#3f5a4f"
+   ],
+   [
+    "citron",
+    "#d7dd5c"
+   ],
+   [
+    "dark plum",
+    "#5a2145"
+   ]
+  ],
+  "kit": "a slim riding crop and a leather-bound cell register with a blank cover",
+  "variant": "riding crop",
+  "work": "Intimidation: inspects the cells and keeps order for the thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Catkin arena champion trainer",
+  "archetypeFamily": "showman",
+  "twist": "A swaggering catkin arena trainer who frightens newcomers with grand speeches and bigger flexing.",
+  "personality": "boastful, theatrical, generous, good-humoured",
+  "expression": "a cocky, toothy showman's smile",
+  "face": "a ginger cat's broad face with bright orange striped fur, a white muzzle and chin, full cheeks, a pink nose and showy green eyes; a tall bright-orange mohawk crest of hair rising from his crown fur, ears clear on either side",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy ginger-striped furry build, white furry chest and belly, thick upper arms and strong legs",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested champion wrestler",
+  "clothes": "bare chest and bare round belly over a broad emerald champion sash-belt with a round silver buckle and nothing hanging from it, snug silver-grey wool breeches ending at the knee, hot-pink fur cuffs at wrists and ankles, bare paws",
+  "lowerGarment": "snug silver-grey wool breeches ending at the knee",
+  "palette": [
+   [
+    "emerald",
+    "#1e9e5a"
+   ],
+   [
+    "silver",
+    "#c9ccd2"
+   ],
+   [
+    "hot pink",
+    "#ee4c93"
+   ]
+  ],
+  "kit": "a short iron training chain with a round weight at its end, and a brass whistle on a cord",
+  "variant": "weighted chain",
+  "work": "Intimidation: toughens up new fighters at the Training Pit"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Catkin black panther guard",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool catkin guard who leans back, says one quiet sentence and ends the argument.",
+  "personality": "relaxed, confident, quiet, dry",
+  "expression": "half-lidded calm with a faint smirk",
+  "face": "a black panther's face with sleek black fur and faint rosettes showing in the sheen, a charcoal muzzle, a strong jaw, small round ears and half-closed blue eyes; long dark hair growing from his crown fur, tied low at the nape with a few loose strands by the cheek",
+  "body": "hunk",
+  "bodyText": "sleek, hard-muscled furry build in black with faint rosettes, a slightly lighter charcoal chest, wide shoulders, defined bare arms, long legs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted hide coat-tunic with slanting buckles",
+  "clothes": "a long-sleeved matt midnight-blue hide coat-tunic, skin-close from the shoulders over the chest and waist to mid-thigh, closed from the left collarbone to the right hip by a slanting row of amber buckles, a low notched neckline showing his dark throat, steel-blue seams down the arms, steel knuckle guards over the cuffs, matching close midnight hose and soft steel-blue ankle boots",
+  "palette": [
+   [
+    "midnight",
+    "#1c2440"
+   ],
+   [
+    "steel blue",
+    "#6d8fae"
+   ],
+   [
+    "amber",
+    "#e39a2d"
+   ]
+  ],
+  "kit": "a pair of steel knuckle guards and a set of iron shackles",
+  "variant": "steel knuckles",
+  "work": "Intimidation: guards the thralls and settles trouble for the thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Catkin lynx night jailer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A gaunt-eyed catkin who was once a prisoner and now keeps order without any cruelty.",
+  "personality": "sombre, patient, merciful, watchful",
+  "expression": "a tired, gentle, faraway gaze",
+  "face": "a lynx's face with grey-brown fur, a pale grey muzzle, a heavy layered cheek ruff, black-tufted ears, dark shading around deep-set shadowed silver eyes; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big, burly, thick-bodied furry build in shaggy grey-brown, a pale grey chest and soft heavy belly, sloping shoulders, large hands, a short bobbed tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hooded cloak over a tunic",
+  "clothes": "a long faded-brown wool jailer's cloak with a lowered hood and an iron clasp, a loose coarse dull-blue tunic to mid-thigh, a plain rope belt, roomy cold-grey trousers, heavy worn brown boots",
+  "palette": [
+   [
+    "faded brown",
+    "#7b6250"
+   ],
+   [
+    "cold grey",
+    "#9aa1a6"
+   ],
+   [
+    "dull blue",
+    "#4a5f7e"
+   ]
+  ],
+  "kit": "an iron candle lantern and a large ring of iron keys",
+  "variant": "lantern and keys",
+  "work": "Intimidation: keeps the night watch over the thrall quarters"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Catkin snow leopard attendant guard",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm, smiling catkin guard, trained long ago to obey, who repeats every order softly.",
+  "personality": "obedient, serene, polite, unshakeable",
+  "expression": "a soft, empty smile",
+  "face": "a snow leopard's handsome face with clean white-grey fur and soft dark rosettes, a pure white muzzle, a broad nose, small rounded ears and wide, blank violet eyes; short sleek fur over his crown, no head hair, neat white cheek ruffs",
+  "body": "bara",
+  "bodyText": "towering, heavily muscled furry build in white-grey with dark rosettes, a white chest with huge pecs and sculpted abs, powerful arms, a long thick spotted tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted attendant's jacket",
+  "clothes": "a pearl-grey attendant's jacket buttoned down one side and pulled tight over his chest and arms, a stiff deep-violet collar and cuffs, a smooth violet waistband, spotless pale-mint trousers with a pressed crease, clean pearl-grey slippers",
+  "palette": [
+   [
+    "pearl grey",
+    "#d3d3d8"
+   ],
+   [
+    "deep violet",
+    "#4b2a7a"
+   ],
+   [
+    "pale mint",
+    "#c4e8d8"
+   ]
+  ],
+  "kit": "a polished chest-high wooden restraint staff with a blunt, padded iron fork at its end",
+  "variant": "restraint staff",
+  "work": "Intimidation: escorts and calms new thralls for the thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Catkin tiger gatekeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin gatekeeper whose steady stare makes troublemakers lower their weapons.",
+  "personality": "silent, steady, disciplined, dutiful",
+  "expression": "a still, unblinking stare",
+  "face": "a tiger's face with red-orange fur and thick black stripes, a white muzzle and brows, a square jaw, short cheek ruffs and unblinking gold eyes; black hair growing from his crown fur, pulled up into a tight topknot between his ears",
+  "body": "hunk",
+  "bodyText": "solid, athletic, muscular furry build in red-orange with thick black stripes, a white chest, strong neck, firm forearms, a striped tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar with armoured skirt",
+  "clothes": "a dark bronze lamellar cuirass laced with vermilion cord, a broad flared bronze neck guard, a knee-length split skirt of bronze lamellar plates over loose black trousers, vermilion cords bound around bare striped upper arms, black forearm guards, black split-toed boots",
+  "palette": [
+   [
+    "dark bronze",
+    "#6e5530"
+   ],
+   [
+    "vermilion",
+    "#e0452b"
+   ],
+   [
+    "black",
+    "#2b2829"
+   ]
+  ],
+  "kit": "a matched pair of dark hardwood tonfa bound with iron rings",
+  "variant": "iron-ringed tonfa",
+  "work": "Intimidation: guards the gate of the Training Pit and turns troublemakers away"
+ }
+]

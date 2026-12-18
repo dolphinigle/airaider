@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Elf twin-pistol showman",
+  "archetypeFamily": "showman",
+  "twist": "A dashing elf gunslinger who spins two pistols for applause and salutes the crowd afterwards.",
+  "personality": "dashing, confident, playful, generous",
+  "expression": "a bright, winning grin with one brow raised",
+  "face": "a handsome adult elf face with warm golden skin, long pointed ears with small gold hoops, golden-red hair swept back into a long high tail with loose strands at the temples, bright amber eyes, high cheekbones, a straight nose, a clean-shaven strong jaw",
+  "body": "hunk",
+  "bodyText": "a fit, muscular build with a broad golden chest, defined abs, a narrow waist and long legs",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped stage jacket",
+  "clothes": "a cropped parade-white jacket with kingfisher-blue lapels, cuffs and gold buttons, worn open on a bare chest and abs, a wide flamingo-pink sash tied in a big bow at the back, tight white trousers with a kingfisher side stripe, two holsters on a slim belt, polished white knee boots",
+  "palette": [
+   [
+    "parade white",
+    "#fbf7ee"
+   ],
+   [
+    "kingfisher",
+    "#0fa3b8"
+   ],
+   [
+    "flamingo",
+    "#ff7f9a"
+   ]
+  ],
+  "kit": "a pair of ornate flintlock pistols with pearl grips and gilded barrels",
+  "variant": "twin ornate pistols",
+  "work": "Artistry: performs juggling and pistol-spinning tricks on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Elf veteran musket grenadier",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grizzled elf grenadier who fires his long musket in silence and steadies the whole line.",
+  "personality": "silent, steady, disciplined, dependable",
+  "expression": "a calm, level gaze with a closed mouth",
+  "face": "a ruggedly handsome mature elf face with fair, weathered skin, long pointed ears, short white hair brushed back, a full trimmed white beard, steady grey eyes under heavy white brows, fine lines at the eyes, a strong aquiline nose",
+  "body": "mature",
+  "bodyText": "a solid, mature build with wide square shoulders, a deep fair chest, thick forearms and a firm waist",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry, long grenadier coat",
+  "clothes": "a calf-length faded brick-rose grenadier coat buttoned close over the broad chest, deep turned-back midnight-blue cuffs and a standing midnight-blue collar, a wide pale pipe-clayed cross-belt with a black cartridge box, pale fitted breeches, tall black gaiters over sturdy shoes",
+  "palette": [
+   [
+    "brick rose",
+    "#b0505a"
+   ],
+   [
+    "midnight blue",
+    "#1b2550"
+   ],
+   [
+    "pipe clay",
+    "#dfe8ea"
+   ]
+  ],
+  "kit": "a long flintlock musket with a dark walnut stock and plain steel fittings",
+  "variant": "long flintlock musket",
+  "work": "Mining: sets blasting powder in the quarry and breaks out the loosened stone"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Elf hand-cannon siege gunner",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A ruthless elf siege gunner who counts powder, walls and odds before he counts men.",
+  "personality": "ruthless, calculating, blunt, composed",
+  "expression": "a cool, measuring stare with a faint hard smirk",
+  "face": "a hard, handsome adult elf face with tanned skin, long pointed ears, short black hair with close-cropped sides, dark stubble, narrow calculating brown eyes, low straight brows, sharp cheekbones, a heavy square jaw",
+  "body": "hunk",
+  "bodyText": "a powerful, muscular build with heavy shoulders, thick tanned arms, a hard flat stomach and strong thighs",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "blackened breastplate over a padded gunner's coat",
+  "clothes": "a blackened iron breastplate shaped to the chest, thick quilted dun sleeves strapped tight at the upper arms, a warning-orange neckcloth tucked into a low black gorget, a knee-length split skirt of heavy black leather with orange stitched edges over dun trousers, long black gunner's gloves, iron-toed boots",
+  "palette": [
+   [
+    "powder black",
+    "#29292b"
+   ],
+   [
+    "dun",
+    "#b79e72"
+   ],
+   [
+    "warning orange",
+    "#d9662b"
+   ]
+  ],
+  "kit": "a heavy iron hand cannon with a thick banded barrel and a short wooden stock, a leather pouch of iron shot",
+  "variant": "heavy hand cannon",
+  "work": "Smithing: casts iron shot and forges gun barrels at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Elf carbine recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A nervous but determined elf recruit who reloads carefully and improves with every volley.",
+  "personality": "earnest, nervous, determined, careful",
+  "expression": "a shy, hopeful smile with determined eyes",
+  "face": "a fresh, good-looking young adult elf face with fair skin, freckles across the nose and cheeks, long pointed ears flushed pink at the tips, short light brown hair with a cowlick at the crown, big earnest blue eyes, thick soft brows, a clean-shaven firm jaw",
+  "body": "hunk",
+  "bodyText": "a fit, sturdy build with a full freckled fair chest, rounded shoulders, firm arms and strong thighs",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug quilted jacket and tight breeches",
+  "clothes": "a snug hip-length fawn quilted jacket pulled tight over the chest and arms, wooden toggles down the front, a recruit-blue neckerchief knotted at the throat, a narrow brown powder-horn strap across the chest, tight moss-grey breeches, blue knitted stockings, plain brown ankle boots",
+  "palette": [
+   [
+    "fawn",
+    "#d2ad7b"
+   ],
+   [
+    "recruit blue",
+    "#3c6bb0"
+   ],
+   [
+    "moss grey",
+    "#838b72"
+   ]
+  ],
+  "kit": "a light flintlock training carbine with a plain beech stock, a small powder horn",
+  "variant": "light training carbine",
+  "work": "Cooking: peels vegetables, kneads bread and serves bowls in the mess hall"
+ }
+]

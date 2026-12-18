@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Orc clan-genealogist thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm orc clan genealogist who knows everyone's ancestors and teases their descendants kindly.",
+  "personality": "warm, teasing, unhurried, capable",
+  "expression": "a relaxed, knowing smile with soft, amused eyes",
+  "face": "a mature adult orc face with golden olive skin, long pointed ears, full cheeks, a broad soft nose, full lips and two small rounded tusks; long loose cinnamon hair swept over to one side in deep waves; warm honey eyes under thick arched brows",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, a soft waist, wide hips and soft strong thighs, golden olive skin all over",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "wrap dress with a plunging neckline and a side slit",
+  "clothes": "a faded heather wool wrap dress with a soft plunging shawl collar showing cleavage, sleeves rolled above the elbows, a worn cinnamon cloth sash at the waist, the skirt gathered up at one side to bare a leg to mid-thigh over a frayed parchment-coloured underskirt, and scuffed flat hide shoes",
+  "palette": [
+   [
+    "faded heather",
+    "#8c7796"
+   ],
+   [
+    "cinnamon",
+    "#9c6446"
+   ],
+   [
+    "parchment",
+    "#d9c9a3"
+   ]
+  ],
+  "kit": "a long family scroll on a plain wooden roller, painted with a branching tree of ink lines and small leaves",
+  "variant": "family scroll",
+  "work": "Lore: curator, keeping and mending the household's family records",
+  "disposition": "Unruffled",
+  "before": "A clan genealogist who settled inheritance quarrels",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long family scroll",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Orc law-princess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A once-mighty orc law princess who copies other people's rulings now with weary elegance.",
+  "personality": "elegant, weary, proud, exact",
+  "expression": "a composed, tired look with lowered lids and a faint, sad smile",
+  "face": "a refined adult orc face with pale grey-jade skin, long pointed ears, high sharp cheekbones, a straight narrow nose, dark lips and two slim, neat tusks; long glossy raven hair worn half up in a smooth knot, the rest falling straight down her back; sad emerald eyes under fine straight brows",
+  "body": "slender",
+  "bodyText": "tall and willowy with a long neck, a narrow waist, long legs and light muscle, pale grey-jade skin all over",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath court gown with a lace throat",
+  "clothes": "a faded midnight-green damask court gown fitted closely from shoulder to knee, with a sculpted seamed bodice, a worn old-lace panel over the throat and upper chest, long narrow sleeves frayed at the wrists, dull bronze thread along the seams and a threadbare hem falling straight to the ankles",
+  "palette": [
+   [
+    "midnight green",
+    "#2f4c46"
+   ],
+   [
+    "old lace",
+    "#d2c5a8"
+   ],
+   [
+    "dull bronze",
+    "#8c6d45"
+   ]
+  ],
+  "kit": "a long dark quill and a small bronze inkwell",
+  "variant": "quill and inkwell",
+  "work": "Lore: scribe, copying out the household's rulings and contracts",
+  "disposition": "Resigned",
+  "before": "A princess who judged her people's highest court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slender hinged collar of rough dark iron sits around her neck over the lace, its front smooth and plain all the way round.",
+  "jobPiece": "a quill and inkwell",
+  "keepsake": "a cracked bronze signet ring with a worn, blank face"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Orc fossil-scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A timid orc fossil scholar who loves ancient bones and loses her voice among strangers.",
+  "personality": "timid, curious, gentle, absorbed",
+  "expression": "a shy sideways glance with a light blush and lips pressed together",
+  "face": "a soft adult orc face with sage skin speckled in darker green across the nose and cheeks, long pointed ears that droop slightly, a rounded jaw, a short broad nose and two very small tusks; bushy mossy-green hair in thick waves past the shoulders, a heavy fringe fallen over one brow; large hazel eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and soft arms, sage skin speckled darker green over the shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose dust-brown sackcloth tunic falling to the shins, with a deep hood lying back on the shoulders, two bulging patched chest pockets in fossil cream, long wide sleeves with frayed ends, faded moss knitted fingerless mitts and cloth-wrapped feet",
+  "palette": [
+   [
+    "dust brown",
+    "#8d765b"
+   ],
+   [
+    "fossil cream",
+    "#d5c7a6"
+   ],
+   [
+    "faded moss",
+    "#6f7a57"
+   ]
+  ],
+  "kit": "a large ridged fossil shell and a small soft-bristled brush",
+  "variant": "fossil and brush",
+  "work": "Lore: curator, cleaning and sorting the museum's fossils",
+  "disposition": "Shy",
+  "before": "A scholar who dug fossils from sea cliffs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a fossil shell and brush",
+  "keepsake": "a small cream spiral fossil on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Orc registry-clerk thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent orc registry clerk who finishes each page before supper and asks for another.",
+  "personality": "diligent, honest, eager, tidy",
+  "expression": "a bright, attentive look with a small, hopeful smile",
+  "face": "a fresh, open adult orc face with clean apple-green skin, long pointed ears, a firm chin, a small upturned nose, wide cheekbones and two short, neat tusks; light auburn hair parted in the centre, its two braids looped up and pinned behind the ears; earnest blue-green eyes under straight auburn brows",
+  "body": "curvy",
+  "bodyText": "a neat hourglass figure with a full bust, a trim waist, round hips and firm forearms, clean apple-green skin all over",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug tan sackcloth waist-vest closed with mismatched wooden buttons over a close washed-blue cotton shift with a round neck and short frayed sleeves, an ink-brown knee-length skirt fitted at the waist and neatly patched in tan, and plain rope sandals",
+  "palette": [
+   [
+    "tan",
+    "#b1946b"
+   ],
+   [
+    "washed blue",
+    "#7d93a6"
+   ],
+   [
+    "ink brown",
+    "#4a3a32"
+   ]
+  ],
+  "kit": "a thick stack of blank parchment sheets tied with string",
+  "variant": "parchment stack",
+  "work": "Lore: scribe, copying and filing the household's registers",
+  "disposition": "Earnest worker",
+  "before": "A town clerk who recorded births and land",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A slim band of plain rawhide is tied around her left wrist.",
+  "jobPiece": "a stack of parchment",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Orc legend-collector thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A cheerful orc wanderer who collected legends in every land and shares them at supper.",
+  "personality": "cheerful, curious, easy-going, talkative",
+  "expression": "a wide, easy grin with lively eyes",
+  "face": "a lively adult orc face with sun-browned olive skin, long pointed ears, a strong jaw, a long straight nose, laugh lines and two medium tusks showing in her grin; sun-bleached brown hair in loose, messy waves to the shoulder blades with a few small brown and white feathers tied in; bright aqua eyes",
+  "body": "athletic",
+  "bodyText": "long-legged and toned, with firm shoulders, a lightly muscled midriff and strong thighs and calves, sun-browned olive skin all over",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a travel-worn sleeveless caftan in faded marigold, unlaced to the ribs over a sea-blue cloth chest band, its ragged hem ending at mid-thigh and split at both sides, a twisted sea-blue cloth belt, slim road-dust leggings patched at the knees, and bare feet",
+  "palette": [
+   [
+    "faded marigold",
+    "#c5924a"
+   ],
+   [
+    "road dust",
+    "#a08e72"
+   ],
+   [
+    "sea blue",
+    "#51788a"
+   ]
+  ],
+  "kit": "a thick, battered travel journal with a plain cover and a cord tie",
+  "variant": "travel journal",
+  "work": "Lore: barkeep, pouring drinks and telling legends to the household",
+  "disposition": "Cheerful survivor",
+  "before": "A wanderer who gathered legends from many lands",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied around each ankle with a slack length of rope between them, and a broad rawhide collar around her neck has a short broken iron chain hanging from its front.",
+  "jobPiece": "a battered travel journal",
+  "keepsake": ""
+ }
+]

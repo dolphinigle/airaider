@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Orc well-keeper",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle, devoted orc who works the well windlass and makes sure nobody goes thirsty.",
+  "personality": "gentle, devoted, patient, dependable",
+  "expression": "a soft, caring smile",
+  "face": "soft moss-green skin, a round adult face with full cheeks and a small dimpled chin, a short broad nose, long pointed ears, two small neat white tusks, large clear blue eyes under soft straight brows, warm brown hair in a thick crown braid with a few loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm forearms from rope work, smooth soft moss-green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug work shirt with a high-waisted skirt",
+  "clothes": "a snug sky-blue ribbed wool shirt with a short row of wooden buttons at the neck and sleeves pushed to the elbows, tucked into a high-waisted chestnut wool work skirt to mid-calf, a broad buttermilk leather belt, chestnut ankle boots; only the forearms and throat show",
+  "palette": [
+   [
+    "sky blue",
+    "#8fc3e8"
+   ],
+   [
+    "chestnut",
+    "#7a4526"
+   ],
+   [
+    "buttermilk",
+    "#f3e3ae"
+   ]
+  ],
+  "kit": "a thick coil of well rope and a pair of iron-hooped wooden buckets",
+  "variant": "well rope and buckets",
+  "work": "Athletics: winds water up from the well and hauls it around the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Orc stump-puller",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent, exact orc who drags stumps from the ground and never shows the strain.",
+  "personality": "silent, exact, composed, tireless",
+  "expression": "a level, unreadable stare with closed lips",
+  "face": "cool grey-green skin, a long angular adult face with high sharp cheekbones and a strong square jaw, a straight narrow nose, long pointed ears, two slim upright tusks, narrow pale yellow eyes under flat dark brows, iron-brown hair in two flat cornrow braids tied together at the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm round shoulders, defined arms, a flat hard stomach and strong thighs, cool grey-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide with a hauling harness",
+  "clothes": "a close graphite hide work one-piece, sleeveless and high-necked, ending at the knee with lichen-yellow stitched seams, a wide leather hauling harness with iron rings buckled over the shoulders and waist, icy-lavender cloth wraps around the forearms and shins, heavy graphite boots; the arms and knees are bare",
+  "palette": [
+   [
+    "graphite",
+    "#43474d"
+   ],
+   [
+    "icy lavender",
+    "#cfc8f0"
+   ],
+   [
+    "lichen yellow",
+    "#b5b23a"
+   ]
+  ],
+  "kit": "a heavy iron stump chain with a grab hook and a long iron lever",
+  "variant": "stump chain and lever",
+  "work": "Athletics: clears stumps and drags timber for the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Orc log-tossing champion",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glowing orc who tosses logs like a festival champion and waves to her cheering crew.",
+  "personality": "radiant, confident, generous, proud",
+  "expression": "a dazzling, open smile",
+  "face": "bright jade skin, a heart-shaped adult face with high full cheekbones and full lips painted crimson, a small upturned nose, long pointed ears with gold hoop earrings, two short polished tusks, bright golden eyes with long lashes and a line of gold paint on the lids, long glossy crimson hair in a high tail that falls to the waist",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, powerful rounded shoulders and upper arms, a softly muscled bare midriff, gleaming bright jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short kilt over shorts",
+  "clothes": "a sturdy crimson halter top edged in gold braid and tied behind the neck, a short white pleated strongwoman's kilt with a crimson hem band over fitted crimson shorts, a wide gold-studded champion's belt with short ribbons at one side, white wrist wraps, gold-laced white knee boots; the shoulders, midriff and thighs are bare",
+  "palette": [
+   [
+    "champion gold",
+    "#e8b92e"
+   ],
+   [
+    "crimson",
+    "#b81e34"
+   ],
+   [
+    "white",
+    "#fbf8f0"
+   ]
+  ],
+  "kit": "a stout peeled tossing log with a gold ribbon tied around it",
+  "variant": "tossing log",
+  "work": "Athletics: carries, tosses and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Orc veteran plank-sawyer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet orc veteran who saws planks all day because steady work keeps old battles away.",
+  "personality": "quiet, weary, steady, kind",
+  "expression": "a distant, tired look with a faint trace of a smile",
+  "face": "clay-brown green skin, a lean oval adult face with hollow cheeks and a fine pointed chin, a long nose with a slight bend, long pointed ears set low, two small worn tusks, heavy-lidded tired green eyes with faint shadows beneath, ash-grey hair worn loose to the shoulders and parted off centre",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle in the arms and stomach, clay-brown green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open shirt over a chest band",
+  "clothes": "a faded khaki army shirt with rolled sleeves and worn shoulder tabs, hanging open over a wide washed-rose linen chest band, loose long ink-blue wool trousers with a drawstring waist, scuffed khaki canvas gaiters over old marching boots; the stomach and collarbones show",
+  "palette": [
+   [
+    "faded khaki",
+    "#a39b6e"
+   ],
+   [
+    "washed rose",
+    "#c08a86"
+   ],
+   [
+    "ink blue",
+    "#27324f"
+   ]
+  ],
+  "kit": "a long two-handed pit saw with wooden grips",
+  "variant": "two-handed pit saw",
+  "work": "Athletics: saws logs into planks in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Orc crane forewoman",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling orc who runs the loading crane and complains until every barrel sits right.",
+  "personality": "gruff, blunt, thorough, loyal",
+  "expression": "a grumpy frown with one raised eyebrow",
+  "face": "deep olive-green skin, a broad square adult face with a firm jaw and a wide flat nose, freckles of darker green over the cheeks, short thick pointed ears, two stout blunt tusks pushing up from a stubborn lower lip, sharp brown eyes under heavy dark red brows, dark red hair piled in a messy knot with strands falling loose",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and broad round hips, thick strong forearms, deep olive-green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "yard foreman's work uniform",
+  "clothes": "roomy navy heavy-canvas dungarees with wide shoulder straps, brass buckles and deep tool pockets, over a loose brick-and-navy checked flannel shirt with sleeves rolled to the elbow, a mustard neckerchief knotted at the throat, thick brown leather work gloves tucked in the belt, stout boots; only the forearms show",
+  "palette": [
+   [
+    "brick",
+    "#a3472f"
+   ],
+   [
+    "navy",
+    "#24385c"
+   ],
+   [
+    "mustard",
+    "#cfa132"
+   ]
+  ],
+  "kit": "a big iron crane hook on a wooden pulley block with a length of hoisting rope",
+  "variant": "crane hook and pulley",
+  "work": "Athletics: runs the loading crane and stacks barrels in the Work Yard"
+ }
+]

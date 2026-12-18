@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Catkin leopard nodachi ronin",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sardonic catkin swordsman who calls honour nonsense and still draws his nodachi for the weak.",
+  "personality": "sardonic, blunt, world-weary, secretly kind",
+  "expression": "a scornful half-smile under lowered lids",
+  "face": "an adult leopard's face with dark gold fur and bold black rosettes, a cream muzzle and chin, a strong square jaw, a broad dark nose, heavy brows and scornful green eyes; black hair growing out of his crown fur, tied in a loose topknot with stray locks falling beside his rounded ears",
+  "body": "hunk",
+  "bodyText": "broad-shouldered hunk furry build, firm pecs and defined abs, dark gold fur with black rosettes, a cream furry chest and belly, a long spotted tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ronin kimono",
+  "clothes": "a worn plum kimono with frayed cuffs hanging open to the belt over his bare furry chest, a fog-grey cloth wrap low around his ribs, a burnt orange sash belt, wide pleated fog-grey hakama and straw sandals",
+  "palette": [
+   [
+    "worn plum",
+    "#5a3350"
+   ],
+   [
+    "fog",
+    "#c5c7c4"
+   ],
+   [
+    "burnt orange",
+    "#cc5c22"
+   ]
+  ],
+  "kit": "a very long curved nodachi with a burnt orange cord-wrapped grip and a plain dark wooden scabbard",
+  "variant": "long nodachi",
+  "work": "Lore: copies and mends old sword manuals and chronicles as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Catkin snow leopard glaive dancer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet catkin glaive dancer whose rare praise means more than any medal.",
+  "personality": "cool, quiet, disciplined, observant, quietly caring",
+  "expression": "calm and unreadable, with a level gaze",
+  "face": "an adult snow leopard's face with near-white fur and faint smoke-grey rosettes, a pure white muzzle, a slim straight nose bridge, high cheekbones, long pale lashes and cool blue eyes; straight silver hair growing out of his crown fur and falling smoothly to his waist behind small rounded ears",
+  "body": "lean",
+  "bodyText": "tall lean furry build, long legs, a narrow waist and a dancer's toned muscle, near-white fur with faint grey rosettes, a pure white chest, a very long thick tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped silk, dancer",
+  "clothes": "a glacier-violet suit of overlapping wrapped silk bands fitted close from a high collar to the ankles, long mist-green sleeves split open from the shoulder to show his furry arms, a narrow dark berry waist cord, dark berry ribbons tied around the ankles and soft violet slippers",
+  "palette": [
+   [
+    "glacier violet",
+    "#9d8cf5"
+   ],
+   [
+    "mist green",
+    "#d6f0e0"
+   ],
+   [
+    "dark berry",
+    "#7a2f4a"
+   ]
+  ],
+  "kit": "a long glaive with a slender crescent blade, a pale lacquered shaft and a dark berry tassel below the blade",
+  "variant": "crescent glaive",
+  "work": "Artistry: performs slow ribbon and fan dances for the evening crowd in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Catkin fox-masked miaodao duellist",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked, graceful catkin who duels under the moon and answers every question with a bow.",
+  "personality": "mysterious, graceful, courteous, patient",
+  "expression": "hidden by the mask, with a soft, steady gaze",
+  "face": "a smooth moon-yellow fox mask covering his brow, cheeks and nose, with shining azure eyes clear through the eye holes; below it a slim adult pointed cat's muzzle in dark charcoal fur with a fine chin, and long dark pointed ears standing through slits in his hat; short sleek dark fur over his crown, no head hair",
+  "body": "slender",
+  "bodyText": "slender furry build, narrow shoulders, long limbs and light muscle, soft pale grey fur with a lighter silver chest, charcoal hands and feet and a slim charcoal tail",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robes, veiled hat",
+  "clothes": "flowing layered midnight-pine robes closed high at the neck, with wide sleeves and a long loose hem, a moon-yellow sash, a moon-yellow fox mask, a wide flat midnight-pine hat with a sheer foxfire-violet veil falling at the sides and back, and soft dark cloth boots",
+  "palette": [
+   [
+    "midnight pine",
+    "#16433f"
+   ],
+   [
+    "moon yellow",
+    "#f3e7a0"
+   ],
+   [
+    "foxfire violet",
+    "#a57be0"
+   ]
+  ],
+  "kit": "a slim miaodao with a long, gently curved blade, a long two-hand grip wrapped in foxfire-violet cord and a midnight-pine lacquered scabbard",
+  "variant": "slim miaodao",
+  "work": "Roguery: receives guests as a masked courtier in the Salon, charming them with quiet manners"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Catkin black panther zweihander officer",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A smiling catkin officer who praises his rivals kindly while his zweihander circles closer.",
+  "personality": "polite, calculating, confident, charming, ruthless",
+  "expression": "a pleasant closed-mouth smile with narrowed eyes",
+  "face": "an adult black panther's face with smooth glossy black fur, a slightly lighter charcoal muzzle, a long elegant jaw, sharp cheekbones, fine dark whiskers and narrow gold eyes; sleek dark violet hair growing out of his crown fur, swept to one side between his neat rounded ears",
+  "body": "hunk",
+  "bodyText": "tall athletic hunk furry build, square shoulders, a full firm chest and a trim waist, glossy black fur with a charcoal chest, a long sleek black tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's long coat",
+  "clothes": "a long wine-red officer's coat buttoned close over the chest and cut in at the waist, with wide black lapels, champagne-gold shoulder cords and buttons, a high black collar, slim black trousers, fitted black gloves and polished black knee boots",
+  "palette": [
+   [
+    "wine red",
+    "#7d1c33"
+   ],
+   [
+    "black",
+    "#26222a"
+   ],
+   [
+    "champagne gold",
+    "#e8cd92"
+   ]
+  ],
+  "kit": "an elegant steel zweihander with a long wavy-edged blade, a champagne-gold crossguard and a black leather grip",
+  "variant": "wavy-edged zweihander",
+  "work": "Negotiation: brokers the company's contracts and supply deals with merchants at the trading house"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Orc dye-mixer thrall",
+  "archetypeFamily": "genki",
+  "twist": "An excitable orc dye mixer who loves bright colours and turns work into a celebration.",
+  "personality": "excitable, cheerful, generous, tireless",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "an adult orc face with lively lime-green skin, high cheekbones, a short straight nose and two small neat white tusks; magenta hair with blue tips in a short cut flicked out at the ends; large yellow-green eyes under thin arched brows; long pointed ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, lime-green skin, long legs, a narrow waist, a flat toned midriff, light muscle in the arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an undyed linen halter twisted at the front and tied behind the neck, splashed with magenta and blue dye, a tiny rough hide apron at one hip, frayed short linen trousers with a cord waist; midriff, back and legs bare, feet bare",
+  "palette": [
+   [
+    "linen",
+    "#cfc09f"
+   ],
+   [
+    "splashed magenta",
+    "#ad4f7d"
+   ],
+   [
+    "splashed blue",
+    "#4a77a3"
+   ]
+  ],
+  "kit": "a round glass jar of bright magenta dye with a cork lid",
+  "variant": "dye jar",
+  "work": "Alchemy: mixes dyes and coloured soaps in the alchemy workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A dye mixer for a travelling festival troupe",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin blue-dyed cord is knotted round her left wrist.",
+  "jobPiece": "a jar of bright dye",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Orc lamp-oil scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bashful orc lamp-oil scholar who studies glowing mosses and whispers happily about her discoveries.",
+  "personality": "shy, curious, studious, gentle",
+  "expression": "a small bashful smile, a faint blush, eyes glancing aside",
+  "face": "an adult orc face with bluish sage skin, a soft oval jaw, a rounded nose, full lips and two tiny blunt tusks; dark green-black hair in a long messy plait with loose strands over the brow; luminous yellow eyes with heavy dark lashes; pointed ears that tip slightly down",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, bluish sage skin, a full bust, a clear waist, round hips, soft arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "lamp-maker's work dress",
+  "clothes": "a faded navy wool lamp-maker's dress, loose and ankle-long, belted at the waist, with a small flat collar and long sleeves buttoned at the wrist, a scuffed oil-yellow oilcloth apron over it, pale moss patches at the elbows, worn ankle boots; fully covered",
+  "palette": [
+   [
+    "faded navy",
+    "#434f6b"
+   ],
+   [
+    "oil yellow",
+    "#b79c46"
+   ],
+   [
+    "pale moss",
+    "#95a37c"
+   ]
+  ],
+  "kit": "a small glass hand lamp filled with golden oil",
+  "variant": "glass oil lamp",
+  "work": "Alchemy: presses and refines lamp oil in the alchemy workshop",
+  "disposition": "Shy",
+  "before": "A scholar who made lamp oil from glowing moss",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A narrow hinged iron collar sits round her neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "a glass lamp of oil",
+  "keepsake": "a small brass-rimmed reading lens on a pale moss-green cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Orc massage-oil maker thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, playful orc massage-oil maker who praises fine bodies and tests every blend herself.",
+  "personality": "flirtatious, merry, frank, confident",
+  "expression": "deeply flushed cheeks, heavy-lidded eyes, a slow inviting smile",
+  "face": "a mature adult orc face with glossy olive-jade skin and flushed cheeks, a broad graceful nose, very full lips and two small polished tusks; wine-red hair in long loose waves tumbling over one side; heavy-lidded violet eyes, strong dark brows; pointed ears with small bronze hoops",
+  "body": "voluptuous",
+  "bodyText": "a lush figure, glossy olive-jade skin, a very full bust, wide hips, soft strong thighs, smooth round shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open robe over a laced slip, cleavage and side slit",
+  "clothes": "a faded magenta velvet robe with worn cuffs, hanging open off the shoulders, over an opaque rose-oil satin slip with a firm laced bodice and a low neckline, the long skirt split up one side to mid-thigh, a loose dark bronze sash, flat bronze-brown slippers; shoulders, cleavage and one leg show",
+  "palette": [
+   [
+    "faded magenta",
+    "#9b4a74"
+   ],
+   [
+    "rose oil",
+    "#d09a8d"
+   ],
+   [
+    "dark bronze",
+    "#7c5b3b"
+   ]
+  ],
+  "kit": "a round stoppered glass flask of rose-coloured massage oil",
+  "variant": "rose oil flask",
+  "work": "Alchemy: blends massage oils and bath oils in the alchemy workshop",
+  "disposition": "Charmer",
+  "before": "A massage-oil maker with her own bathhouse stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stoppered flask of rose oil",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Orc siege-fire maker thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre orc siege-fire maker who now brews burn salve for the people her work hurt.",
+  "personality": "sombre, patient, remorseful, steady",
+  "expression": "a tired level gaze, lips closed, faintly sad",
+  "face": "a handsome mature orc face with ashy olive skin, hollow cheeks, a long straight nose, a strong narrow jaw and two slim ivory tusks; smoky white hair cut to the chin with uneven ends; weary burnt-orange eyes with faint shadows beneath; long pointed ears",
+  "body": "slender",
+  "bodyText": "tall and spare, ashy olive skin, long limbs, a narrow waist, lean wiry muscle in the shoulders and arms",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed sand-coloured linen under-tunic, hip-length and close to the body, held by two smoke-grey cloth bands crossed over the front and tied at the waist, the short sleeves scorched at the hem, smoke-grey cloth wraps on the forearms, narrow smoke-grey trousers with dull flame-orange knee patches, plain cloth shoes; neck and upper arms bare",
+  "palette": [
+   [
+    "singed sand",
+    "#ae9874"
+   ],
+   [
+    "smoke",
+    "#625d5a"
+   ],
+   [
+    "dull flame",
+    "#a85a35"
+   ]
+  ],
+  "kit": "a heavy grey stone mortar and pestle with pale green salve in it",
+  "variant": "mortar and pestle",
+  "work": "Alchemy: grinds and brews burn salve in the alchemy workshop",
+  "disposition": "Enduring",
+  "before": "A maker of siege fire for an orc army",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist over the cloth wraps, with a long slack length of rope between them, and a riveted dark iron band collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a mortar and pestle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Orc tonic-inspector thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A meticulous orc tonic inspector who tests each bottle honestly and teaches others to do likewise.",
+  "personality": "meticulous, honest, strict, fair",
+  "expression": "a cool appraising look, one brow raised, lips pressed firm",
+  "face": "a sharp, elegant adult orc face with smooth moss-jade skin, a high-bridged nose, a defined square jaw, a firm mouth and two short even tusks; dark violet hair in a tight, smooth French twist; exacting clear blue eyes under straight brows; neat pointed ears",
+  "body": "curvy",
+  "bodyText": "an upright hourglass figure, smooth moss-jade skin, a full bust, a firm narrow waist, round hips, toned calves",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted dispenser's waistcoat and skirt",
+  "clothes": "a faded violet wool dispenser's waistcoat, closely tailored and neatly darned, over a high-necked white cotton blouse with dark brown sleeve garters, a narrow dark brown skirt buttoned down the side to below the knee, scuffed laced brown boots; covered to the throat, the fit close",
+  "palette": [
+   [
+    "faded violet",
+    "#6f6192"
+   ],
+   [
+    "white",
+    "#ddd8cb"
+   ],
+   [
+    "dark brown",
+    "#4d3b33"
+   ]
+  ],
+  "kit": "a small wooden carrying rack of corked medicine bottles, plain glass with no labels",
+  "variant": "medicine bottle rack",
+  "work": "Alchemy: tests tonics and potions and trains helpers in the alchemy workshop",
+  "disposition": "Earnest worker",
+  "before": "A tonic inspector for a city apothecaries' guild",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A neat narrow rawhide band is tied round her right wrist over the blouse cuff.",
+  "jobPiece": "a rack of medicine bottles",
+  "keepsake": ""
+ }
+]

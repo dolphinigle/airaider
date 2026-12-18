@@ -1,0 +1,290 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Catkin velvet thrall mistress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced catkin thrall mistress whose slow smile unsettles captives more than any threat.",
+  "personality": "seductive, patient, confident, dangerous",
+  "expression": "a slow, knowing smile under lowered lids",
+  "face": "deep brown skin, an adult oval face with high cheekbones, a straight nose and full wine-tinted lips; heavy-lidded copper eyes with slit pupils; long glossy dark wine-red waves parted at the side; sleek black cat ears with small rose-gold hoops",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs; smooth deep brown skin; a long sleek black cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "wrap coat-dress with a cleavage window",
+  "clothes": "a long-sleeved burgundy velvet wrap coat-dress with a deep neckline over a structured smoke-grey satin bodice, closed by a wide rose-gold clasp belt, the skirt open in front from just above the knee; smoke-grey stockings and heeled burgundy ankle boots",
+  "palette": [
+   [
+    "burgundy velvet",
+    "#6d1030"
+   ],
+   [
+    "smoke",
+    "#8b8589"
+   ],
+   [
+    "rose gold",
+    "#dba28d"
+   ]
+  ],
+  "kit": "a fine silver leash chain with a small ornate silver key",
+  "variant": "silver leash chain",
+  "work": "Intimidation: thrall mistress, breaking in new captives for the thrall master's house"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Catkin crop-wielding sadist",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, lusty catkin sadist who loves breaking proud captives and laughs with open pleasure.",
+  "personality": "lusty, cruel, playful, shameless",
+  "expression": "deeply flushed, with a wide, delighted, hungry grin",
+  "face": "fair skin with a deep flush over the cheeks and nose, an adult heart-shaped face with a pointed chin, arched brows and one small fang showing; bright rose eyes with slit pupils; long raspberry-pink hair with bangs parted into a heart shape; pale grey snow-leopard ears with dark rosettes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair skin flushed pink at the shoulders; a long, thick, rosetted snow-leopard tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness bodice with shorts",
+  "clothes": "a black hide bodice with firm moulded cups and crossed straps over a bare midriff, high-cut black hide shorts with hot pink side lacing, a short white fur collar, black wrist cuffs and tight black thigh boots with hot pink linings",
+  "palette": [
+   [
+    "hot pink",
+    "#ef3f8f"
+   ],
+   [
+    "boot black",
+    "#1c1418"
+   ],
+   [
+    "white fur",
+    "#f3ecef"
+   ]
+  ],
+  "kit": "a short black riding crop with a hot pink leather tip",
+  "variant": "short riding crop",
+  "work": "Intimidation: thrall breaker, humbling the proudest captives for the thrall master"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Catkin tiger-striped pit trainer",
+  "archetypeFamily": "genki",
+  "twist": "A tireless, cheerful catkin pit trainer who runs every fighter into the ground and cheers them.",
+  "personality": "cheerful, tireless, loud, encouraging",
+  "expression": "a huge, bright, open-mouthed grin",
+  "face": "dark tan skin, an adult round-cheeked face with a firm jaw, a short broad nose and thick lively brows; bright orange eyes with slit pupils; black hair in two tightly braided buns with loose strands at the temples; orange tiger ears with black stripes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with a firm midriff, strong shoulders and powerful thighs; dark tan skin; a black-striped orange tiger tail",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped band top with a short fight skirt over shorts",
+  "clothes": "a snug tangerine cloth training top with wide cobalt bands and a thick underband, bare midriff and arms, a short pleated cobalt fight skirt over fitted tangerine shorts, white bandage wraps on the forearms and shins, and flat laced cobalt ankle boots",
+  "palette": [
+   [
+    "tangerine",
+    "#ff9326"
+   ],
+   [
+    "cobalt",
+    "#2350c0"
+   ],
+   [
+    "bandage white",
+    "#f2ead9"
+   ]
+  ],
+  "kit": "a pair of thick padded leather striking mitts",
+  "variant": "padded striking mitts",
+  "work": "Intimidation: Training Pit trainer, drilling fighters in stamina and striking"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Catkin abyss jailer",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grandiose catkin jailer who proclaims herself warden of the abyss and means every word.",
+  "personality": "theatrical, proud, intense, sincere",
+  "expression": "a grand, ominous smirk with one blazing eye",
+  "face": "pale skin, a long elegant adult face with sharp cheekbones, a narrow nose and dark blue lips; acid-green eyes with slit pupils, the left hidden by hair; long straight midnight-blue hair swept over one eye; tall black ears with very long tufts",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; pale skin; a thin black cat tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutout dress under a long cape",
+  "clothes": "a long-sleeved near-black abyss-blue dress with a structured covered bodice, cutouts at both sides of the waist and a skirt slit to mid-thigh; an ankle-long abyss-blue cape with poison-green lining and a high collar edged in iron spikes; iron finger rings and pointed high boots",
+  "palette": [
+   [
+    "abyss blue",
+    "#0d1b3e"
+   ],
+   [
+    "poison green",
+    "#7bd22c"
+   ],
+   [
+    "iron",
+    "#6d7178"
+   ]
+  ],
+  "kit": "a giant ornate iron dungeon key as long as her arm, set with a poison-green stone",
+  "variant": "giant dungeon key",
+  "work": "Intimidation: jailer, keeping the thrall master's cells and cowing unruly captives"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Catkin seasoned pit fighter",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned catkin pit fighter who trains newcomers hard and quietly celebrates when they win.",
+  "personality": "seasoned, demanding, fair, quietly proud",
+  "expression": "a calm, measuring look with a dry half-smile",
+  "face": "olive skin, a handsome mature face with a square jaw, a strong slightly hooked nose and fine lines at the eyes; calm amber eyes with slit pupils; iron-grey hair in a thick short braid with loose strands at the brow; brown ears grizzled with grey",
+  "body": "curvy",
+  "bodyText": "a full, solid hourglass figure with a firm waist, round hips and fighter's muscle in the arms and shoulders; olive skin; a brown cat tail grizzled with grey",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather gladiator armour with one pauldron",
+  "clothes": "a worn brown leather cuirass shaped to the body and buckled at the sides, a single dented iron pauldron on the left shoulder, the right arm bare to a leather bracer, a faded scarlet sash and a knee-length battle skirt of studded leather strips over faded scarlet cloth, with iron greaves and strapped sandals",
+  "palette": [
+   [
+    "worn leather",
+    "#7c5230"
+   ],
+   [
+    "gunstone grey",
+    "#596066"
+   ],
+   [
+    "faded scarlet",
+    "#b5483f"
+   ]
+  ],
+  "kit": "a heavy, well-used wooden training sword with a leather-wrapped grip",
+  "variant": "wooden training sword",
+  "work": "Intimidation: Training Pit trainer, teaching newcomers swordplay and nerve"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Catkin massive gatekeeper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A massive, silent catkin gatekeeper who folds her arms and lets nobody pass without leave.",
+  "personality": "silent, steadfast, watchful, unshakable",
+  "expression": "a level, unblinking stare with a closed mouth",
+  "face": "warm brown skin, a broad, handsome adult face with full cheeks, a wide nose and heavy straight brows; dark gold eyes with slit pupils; black hair drawn back into a very thick waist-length braid; large shaggy dark brown Maine-coon ears with tufted tips",
+  "body": "thick",
+  "bodyText": "heavy-set and powerful, with broad shoulders, a soft round belly, big arms and broad hips and thighs; warm brown skin; a huge bushy brown tail with dark rings",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "military",
+  "clothingSubtype": "gate guard's infantry greatcoat",
+  "clothes": "a heavy spruce-green greatcoat buttoned to the neck with two rows of polished brass buttons, a broad dark brown belt with a brass buckle, a short shoulder cape, large brass-plated leather gauntlets, dark brown wool trousers and thick-soled boots",
+  "palette": [
+   [
+    "spruce",
+    "#1d4434"
+   ],
+   [
+    "polished brass",
+    "#c8a24a"
+   ],
+   [
+    "dark earth",
+    "#43322a"
+   ]
+  ],
+  "kit": "a stout shoulder-high oak staff shod with iron at both ends",
+  "variant": "iron-shod staff",
+  "work": "Intimidation: gatekeeper of the thrall master's house, turning back intruders and runaways"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Catkin brass-knuckle gang boss",
+  "archetypeFamily": "delinquent",
+  "twist": "A swaggering catkin gang boss who trains brawlers and settles every argument with her fists.",
+  "personality": "brash, bold, hot-tempered, loyal to her crew",
+  "expression": "a cocky, lopsided smirk with her chin up",
+  "face": "tan skin, a bold adult face with a strong jaw, a short straight nose, full lips and slanted dark brows; violet eyes with slit pupils; bleached-white hair shaved close on the left side and swept over to the right in a jaw-length fall; white tiger ears with black stripes and steel ear rings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, strong heavy thighs and firm brawler's arms; tan skin; a white tiger tail with black stripes",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leathers with a chain belt",
+  "clothes": "a sleeveless high-necked bone-white leather top laced tightly up the front with violet cord, close-fitting violet leather trousers with white side lacing, a belt of heavy steel chain, violet hand wraps and steel-toed white boots",
+  "palette": [
+   [
+    "bone white",
+    "#ece6d8"
+   ],
+   [
+    "violent violet",
+    "#7a2be0"
+   ],
+   [
+    "steel",
+    "#98a3ad"
+   ]
+  ],
+  "kit": "a pair of heavy steel-studded brass knuckles",
+  "variant": "brass knuckles",
+  "work": "Intimidation: Training Pit trainer, teaching brawlers to fight with their fists"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Catkin ambitious overseer",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven catkin overseer who studies her superiors carefully and plans to replace each one.",
+  "personality": "driven, observant, disciplined, cunning",
+  "expression": "a cool, polite smile with sharply watchful eyes",
+  "face": "light brown skin, a narrow adult face with a fine pointed nose, a small firm mouth and thin angled brows; keen amber eyes with slit pupils; sleek shoulder-length dark copper hair tucked behind one shoulder; tall red caracal ears with long black tufts",
+  "body": "slender",
+  "bodyText": "slim and upright with long legs, a narrow waist and light muscle; light brown skin; a smooth short-furred red caracal tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted overseer's jacket and narrow skirt",
+  "clothes": "a close-cut claret wool jacket with two rows of small dark buttons and a stiff parchment collar and cuffs, a pencil-slim gunsmoke-blue skirt to below the knee with a short back slit, a narrow claret belt, dark blue stockings, parchment gloves and neat heeled lace-up boots",
+  "palette": [
+   [
+    "claret",
+    "#8f1e2e"
+   ],
+   [
+    "parchment",
+    "#e8d8b4"
+   ],
+   [
+    "gunsmoke blue",
+    "#40536b"
+   ]
+  ],
+  "kit": "a slim dark overseer's cane with a steel cap, and a rolled blank duty roll tied with claret ribbon",
+  "variant": "overseer's cane",
+  "work": "Intimidation: overseer for the thrall master, keeping work gangs obedient and on task"
+ }
+]

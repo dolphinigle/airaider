@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Catkin greatsword captain",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin captain who holds the breach alone with his huge slab of a greatsword.",
+  "personality": "silent, steadfast, brave, protective",
+  "expression": "solemn, level gaze, mouth closed",
+  "face": "a lion's head with dusky tan fur, a paler sand muzzle and chin, a broad straight nose, a strong square jaw, heavy brows over solemn amber eyes, rounded ears standing clear of a long, thick black mane that falls past his shoulders",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge shoulders and arms, deep chest, sculpted abs, dusky tan fur with a pale sand chest and belly, a black-tufted lion's tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, black knight",
+  "clothes": "broad black full plate with aged-gold edges, a deep rounded breastplate, wide layered pauldrons, heavy gauntlets and plated boots, a long torn crimson cloak clasped at both shoulders, head bare",
+  "palette": [
+   [
+    "black plate",
+    "#24252b"
+   ],
+   [
+    "crimson",
+    "#a3162a"
+   ],
+   [
+    "aged gold",
+    "#bd9440"
+   ]
+  ],
+  "kit": "a huge slab-bladed greatsword, broad and thick, with a plain gold crossguard and a black leather grip",
+  "variant": "slab-bladed greatsword",
+  "work": "Leadership: drill trainer, teaching recruits to hold a line in the drill yard"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Catkin great-club chieftain",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A wild, laughing catkin chieftain who swings a spiked great club and loves a hard fight.",
+  "personality": "wild, loud, fearless, generous",
+  "expression": "wide, fanged, laughing grin",
+  "face": "a tiger's head with vivid orange fur and bold black stripes, a white muzzle and cheeks crossed by three healed claw marks, a broad pink nose, long fangs, blazing yellow eyes, wild red-black hair bursting from his crown and tied with small bones, round ears clear of it",
+  "body": "bara",
+  "bodyText": "massive bara furry build, thick neck, heavy pecs and sculpted abs, powerful thighs, vivid orange fur with black stripes, white chest and belly, a thick ringed tail",
+  "mark": "face scar: three healed claw marks over the muzzle",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso, barbarian",
+  "clothes": "an ivory bone-ring harness crossed over a bare chest and bare abs, paprika-red cord wraps on both upper arms, a snug jungle-green striped hide breechclout laced at both hips, a plain hide belt with nothing hanging from it, bare thighs, ivory fur boots bound with paprika-red cord",
+  "palette": [
+   [
+    "jungle green",
+    "#31703b"
+   ],
+   [
+    "ivory bone",
+    "#f0e4c8"
+   ],
+   [
+    "paprika",
+    "#cf4a23"
+   ]
+  ],
+  "kit": "a huge ironwood great club studded with thick iron spikes, its long grip bound in paprika-red cord",
+  "variant": "spiked great club",
+  "work": "Survival: hunter, bringing in big game and curing the hides at the hunting lodge",
+  "lowerGarment": "a snug jungle-green striped hide breechclout laced at both hips"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Catkin battle-cleaver butcher",
+  "archetypeFamily": "scary softie",
+  "twist": "A terrifying catkin camp butcher with a giant cleaver who always serves the hungriest first.",
+  "personality": "gruff, intimidating, kind, dependable",
+  "expression": "heavy-browed glower, one fang showing",
+  "face": "a black cat's head with coal-black fur, a smoky dark-grey muzzle, ragged tufted cheek fur, a wide blunt nose, a heavy brow, piercing yellow eyes with narrow slit pupils, tall pointed ears, short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "hulking musclegut furry build, big muscles with a big round belly, thick forearms and broad shoulders, coal-black fur with a smoky dark-grey chest and belly, a long thick black tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a sleeveless iron-grey hide tunic with a riveted iron collar and a large round window baring his whole belly, bare arms with broad iron wristbands, a wildflower-blue cloth sash knotted at one hip, heavy meat-red wool trousers tucked into thick grey boots",
+  "palette": [
+   [
+    "iron grey",
+    "#62686f"
+   ],
+   [
+    "wildflower blue",
+    "#6f86e0"
+   ],
+   [
+    "meat red",
+    "#9c2b2b"
+   ]
+  ],
+  "kit": "a man-high battle cleaver with a broad rectangular blade, a hole near its tip and a long two-handed wooden haft",
+  "variant": "giant battle cleaver",
+  "work": "Cooking: butcher, cutting meat for the kitchen and serving it in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Catkin warhammer champion",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted catkin champion whose great warhammer stands between his queen and every enemy.",
+  "personality": "devoted, honourable, courteous, determined",
+  "expression": "warm, resolute look with a faint smile",
+  "face": "a handsome white cat's head with snow-white fur, long silky cheek ruffs, a refined straight muzzle, a small pink nose, devoted bright-blue eyes, upright ears with pale pink insides, short platinum hair swept back from his brow between them",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, broad shoulders, firm chest, trim waist and long strong legs, snow-white fur with a softer ivory muzzle and chest, a long plumed white tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, paladin",
+  "clothes": "polished rose-silver full plate fitted close at the waist, low winged pauldrons with white-enamelled feathers, slim gauntlets and greaves, a deep royal-blue tabard with a white border and a plain white crown emblem, belted in white leather, head bare",
+  "palette": [
+   [
+    "rose silver",
+    "#d9bfc2"
+   ],
+   [
+    "royal blue",
+    "#24409a"
+   ],
+   [
+    "white",
+    "#f8f8fb"
+   ]
+  ],
+  "kit": "a long-hafted great warhammer with a square rose-silver head, a short back spike and a royal-blue leather grip",
+  "variant": "long-hafted great warhammer",
+  "work": "Smithing: armourer, shaping and fitting plate at the armoury"
+ }
+]

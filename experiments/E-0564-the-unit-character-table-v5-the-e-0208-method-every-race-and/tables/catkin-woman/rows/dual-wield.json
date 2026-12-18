@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Catkin punch-dagger dancer",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly catkin who darts in with twin punch daggers and giggles through every dodge.",
+  "personality": "bubbly, quick, fearless, friendly",
+  "expression": "a wide, open-mouthed grin with bright eyes",
+  "face": "a lively adult face with warm brown skin, high round cheekbones, a short straight nose and full lips; large mango-gold eyes with slit pupils, one small fang showing in her grin; glossy black hair tied up in two high loops with small brass bells; upright golden-brown cat ears with dark bengal spots",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; smooth brown skin on bare shoulders, midriff and thighs; a long golden-brown tail with dark bengal rosettes",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, knotted top with short trunks",
+  "clothes": "a mango silk top knotted firmly at the front, short loose vivid violet silk trunks with jade mint hems, a jade mint sash sewn with small brass bells tied at one side, violet cloth forearm wraps and flat mango ankle-laced shoes; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "mango",
+    "#ffab3d"
+   ],
+   [
+    "vivid violet",
+    "#8a3fd1"
+   ],
+   [
+    "jade mint",
+    "#86dcb4"
+   ]
+  ],
+  "kit": "a pair of broad triangular steel punch daggers with brass crossbar grips and violet cord wrapping",
+  "variant": "twin punch daggers",
+  "work": "Animal Handling: feeds and grooms the goats and donkeys in the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Catkin two-longsword wanderer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin wanderer who carries two longswords and draws both only to protect others.",
+  "personality": "silent, steady, protective, patient",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a composed, handsome adult face with tanned skin, a long straight nose, strong dark brows and a firm jaw; calm green almond eyes with slit pupils; long dark grey hair tied low at the nape, a few loose strands by her cheeks; grey cat ears with white tips, standing up through two openings in her straw hat",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm swordswoman's shoulders; even tanned skin; a long smooth grey tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "travelling robe with cloak",
+  "clothes": "a long road-dust linen robe crossed over at the front and falling loose to the shins, a broad faded indigo cloth belt, a wide dark pine wool cloak with a plain turned collar, a broad flat straw hat, dark pine leg wraps and worn leather boots; only her face, throat and hands show",
+  "palette": [
+   [
+    "road dust",
+    "#b09a7a"
+   ],
+   [
+    "dark pine",
+    "#20392f"
+   ],
+   [
+    "faded indigo",
+    "#55608c"
+   ]
+  ],
+  "kit": "a matched pair of straight cross-hilted longswords with faded indigo leather grips and plain dark scabbards",
+  "variant": "paired longswords",
+  "work": "Survival: gathers wild herbs and roots and brings fish back for the camp stores"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Catkin rapier-and-dagger duellist",
+  "archetypeFamily": "tsundere",
+  "twist": "A proud catkin duellist with rapier and parrying dagger who hotly denies protecting anyone.",
+  "personality": "proud, hot-tempered, loyal, easily flustered",
+  "expression": "a haughty frown with blushing cheeks",
+  "face": "an elegant, sharp-chinned adult face with fair skin, a fine upturned nose, arched brows and a blush across high cheekbones; narrow, upswept turquoise eyes with slit pupils; long golden-orange twin tails curling at the ends, a side-swept fringe; orange cat ears with white inner fur and white tips",
+  "body": "slender",
+  "bodyText": "tall and slim with a long neck, a narrow waist, long legs and a fencer's light muscle; fair skin on her bare back and upper thighs; a sleek orange tail with a white end",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short dress with an open back",
+  "clothes": "a short flame pink fencing dress with a fitted, buttoned front, a high cream white collar and a fully open back, puffed cream white sleeves gathered at the elbow, a flared skirt over dark cherry shorts, dark cherry thigh-high stockings, cream white fencing gloves and heeled dark cherry ankle boots; her back and a band of thigh bare",
+  "palette": [
+   [
+    "flame pink",
+    "#f2557c"
+   ],
+   [
+    "cream white",
+    "#fff6e4"
+   ],
+   [
+    "dark cherry",
+    "#5e1226"
+   ]
+  ],
+  "kit": "a slim cup-hilted rapier and a matching parrying dagger with long curved crossguards",
+  "variant": "rapier, parrying dagger",
+  "work": "Tailoring: sews and mends the company's shirts and linings with fine needlework"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Catkin hook-sword challenger",
+  "archetypeFamily": "rival",
+  "twist": "A driven catkin who trains twin hooked swords until sunset to beat her old partner.",
+  "personality": "driven, competitive, disciplined, honest",
+  "expression": "a fierce, focused stare with a confident half-smile",
+  "face": "a strong, striking adult face with light brown skin, a square chin, a straight broad-bridged nose and thick angled brows; sharp blue eyes with slit pupils; royal-blue hair pulled into a high ponytail that reaches her shoulder blades, short loose strands at the temples; black cat ears with white lower edges",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined arms, a flat hard stomach and strong thighs; light brown skin on her bare arms; a long black tail with white bands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth fighting suit with one armoured shoulder",
+  "clothes": "a sleeveless racing blue fighting suit of tightly wrapped cotton bands from a high collar to the ankles, crossed with bright white binding at the waist and shins, a layered slate steel guard strapped over the left shoulder, slate leather bracers and flat split-toed cloth boots; both arms bare from shoulder to bracer",
+  "palette": [
+   [
+    "racing blue",
+    "#1c6fe0"
+   ],
+   [
+    "slate",
+    "#454f5a"
+   ],
+   [
+    "bright white",
+    "#f9fbff"
+   ]
+  ],
+  "kit": "a pair of steel hook swords with crescent handguards and bright white cloth-bound grips",
+  "variant": "twin hook swords",
+  "work": "Mining: cuts ore from the rock face with a pickaxe and loads it into the carts"
+ }
+]

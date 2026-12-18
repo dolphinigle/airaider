@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Elf fish-smoker thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A fearsome elf fish smoker who growls at everyone and quietly saves the best portions for tired workers.",
+  "personality": "gruff, intimidating, watchful, secretly kind",
+  "expression": "a low-browed glare, jaw set, a hint of teeth",
+  "face": "deep bronze skin, long pointed ears with a small nick in the left one, dark green hair slicked straight back, a short boxed dark green beard, piercing yellow eyes under heavy brows, a strong straight nose, a broad square jaw",
+  "body": "bara",
+  "bodyText": "towering, massive build, huge chest and shoulders, thick arms, sculpted abs, deep bronze skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a smoke-black sackcloth wrap top with large ash-grey patches, crossing the body on a slant and tied in a thick knot over the left shoulder, leaving the right shoulder, both arms and half the huge chest bare, its ragged edge ending at the waist above a twisted ash-grey cloth belt, rough kipper-brown trousers with frayed hems, scuffed ankle boots",
+  "palette": [
+   [
+    "smoke black",
+    "#45403f"
+   ],
+   [
+    "kipper brown",
+    "#8a5c3a"
+   ],
+   [
+    "ash",
+    "#a49e95"
+   ]
+  ],
+  "kit": "a bundle of long iron fish skewers threaded with smoked herring",
+  "variant": "long fish skewers",
+  "work": "Cooking: smokes and grills the fish in the kitchen",
+  "disposition": "Menacing",
+  "before": "A fish smoker who ran a harbour smokehouse",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted collar of rough dark iron with a long heavy chain running from it to the iron hearth ring, and a thick iron manacle on each wrist.",
+  "jobPiece": "long iron fish skewers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Elf village-miller thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A humble elf village miller who never wished to feed an army but bakes its flatbread anyway.",
+  "personality": "humble, dependable, weary, good-hearted",
+  "expression": "a tired, gentle half-smile with lowered brows",
+  "face": "light tan skin, long pointed ears, wavy brown hair falling loosely to the cheekbones, short brown beard stubble, soft grey-green eyes, a straight nose, thick even brows, a firm chin",
+  "body": "hunk",
+  "bodyText": "tall, strong build with broad shoulders, a full chest and muscular forearms, light tan skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "loose flour-cream linen smock to mid-thigh with wide sleeves rolled above the elbows, a patched crust-brown apron tied over it, baggy dull-olive trousers cropped above the ankles, worn straw sandals",
+  "palette": [
+   [
+    "flour cream",
+    "#d8ccb2"
+   ],
+   [
+    "crust brown",
+    "#8f6a45"
+   ],
+   [
+    "dull olive",
+    "#77754f"
+   ]
+  ],
+  "kit": "a long-handled wooden bread peel holding round flatbreads",
+  "variant": "flat bread peel",
+  "work": "Cooking: bakes the flatbread for the mess hall",
+  "disposition": "Resigned",
+  "before": "A miller who ground grain for his village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each ankle joined by a short iron chain, and a rawhide collar tied with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden flat bread peel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Elf monastery-cook thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf monastery cook who brews tea and rice broth with steady, unhurried hands.",
+  "personality": "silent, disciplined, patient, steady",
+  "expression": "calm and unreadable, with a level gaze",
+  "face": "golden skin, long pointed ears, silver hair drawn up into a tight topknot, a trimmed silver moustache, calm brown eyes with fine lines at the corners, high sharp cheekbones, a long straight nose",
+  "body": "mature",
+  "bodyText": "handsome older man's build, upright and firm, with solid shoulders, a flat waist and sinewy forearms, golden skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "monk's robe",
+  "clothes": "long faded-persimmon monk's robe crossed at the chest, patched at the elbows and knees, its wide sleeves tied back with tea-brown cords to bare the forearms, a worn tea-brown cloth belt, loose temple-grey under-trousers, plain straw sandals",
+  "palette": [
+   [
+    "faded persimmon",
+    "#b8744d"
+   ],
+   [
+    "temple grey",
+    "#85827e"
+   ],
+   [
+    "tea brown",
+    "#5d4836"
+   ]
+  ],
+  "kit": "a heavy black iron tea kettle with an arched handle",
+  "variant": "iron tea kettle",
+  "work": "Cooking: brews the tea and rice broth in the kitchen",
+  "disposition": "Enduring",
+  "before": "A cook who fed a mountain monastery",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single broad flat collar of rough hide tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "an iron tea kettle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Elf oyster-seller thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A charming elf oyster seller who shucks shellfish neatly and always knows the kitchen gossip.",
+  "personality": "charming, sly, observant, talkative",
+  "expression": "a lopsided, knowing smile with one brow raised",
+  "face": "tanned skin, long pointed ears, the right one pierced with a small plain ring, loose black curls down to the neck, bright sea-green eyes, a slim nose, a clean-shaven sharp jaw, a wide expressive mouth",
+  "body": "hunk",
+  "bodyText": "athletic, well-cut build with firm pecs, clearly defined bare abs and a trim waist, tanned skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "faded sea-green shirt with salt-white stripes, knotted high above bare abs, its open collar showing the collarbones and its frayed sleeves pushed up, slim navy trousers stained with salt and rolled at the calf, a thin rope belt, bare feet",
+  "palette": [
+   [
+    "sea green",
+    "#7ba394"
+   ],
+   [
+    "salt white",
+    "#d7d5ca"
+   ],
+   [
+    "navy",
+    "#3c475e"
+   ]
+  ],
+  "kit": "a small wooden bucket of oysters with a short, blunt oyster knife stuck among the shells",
+  "variant": "bucket of oysters",
+  "work": "Cooking: shucks and prepares the shellfish in the kitchen",
+  "disposition": "Schemer",
+  "before": "An oyster seller with a busy quayside stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin collar of rough hide tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a bucket of oysters",
+  "keepsake": "a pearl button on a blue thread around his wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Elf sausage-maker thrall",
+  "archetypeFamily": "joker",
+  "twist": "A dry-witted elf sausage maker who teases the whole kitchen while he works at his mincing block.",
+  "personality": "dry-witted, cheerful, teasing, hardy",
+  "expression": "a broad smirk under the moustache, eyes narrowed in amusement",
+  "face": "olive-tan skin, long pointed ears, smooth black hair pulled back into a short tail, a big black moustache curled up at the tips, twinkling dark eyes, a strong hooked nose, broad cheeks, a clean-shaven heavy chin",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest, thick arms and strong thighs, olive-tan skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "faded paprika-red butcher's shirt stretched tight over the chest and round belly, its buttons straining, mended sleeves rolled over thick forearms, a small faded-mustard neckerchief, tight oak-brown wool trousers with patched knees, the shirt tucked into a plain rope belt with nothing hanging from it, battered work boots",
+  "palette": [
+   [
+    "faded paprika",
+    "#b5573f"
+   ],
+   [
+    "oak brown",
+    "#77573a"
+   ],
+   [
+    "mustard",
+    "#c19a48"
+   ]
+  ],
+  "kit": "a long string of plump red sausages",
+  "variant": "string of sausages",
+  "work": "Cooking: minces meat and makes the sausages in the kitchen",
+  "disposition": "Cheerful survivor",
+  "before": "A sausage maker with a popular market shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a string of sausages",
+  "keepsake": "",
+  "lowerGarment": "tight oak-brown wool trousers with patched knees"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Orc camp quartermaster",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent orc quartermaster who counts every blanket and never goes to bed before her soldiers.",
+  "personality": "diligent, caring, orderly, modest",
+  "expression": "an attentive, slightly tired, kind smile",
+  "face": "an adult orc face with fresh moss-green skin, a round jaw, full cheeks, a short broad nose and straight thick brows; small, even white tusks; warm brown eyes; long pointed ears; black hair combed smooth into a neat side braid over one shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, sturdy working forearms, fresh moss-green skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's sleeveless robe and trousers",
+  "clothes": "a steward's long sleeveless robe in cobalt wool, hanging loose and straight to the shins, open down the front and edged in army tan, with two deep ledger pockets, over a full-sleeved linen shirt gathered at the wrists and wide straight army-tan trousers, a soft tan cloth belt under the robe and flat brown shoes; only her face, throat and hands show",
+  "palette": [
+   [
+    "army tan",
+    "#b39a6a"
+   ],
+   [
+    "cobalt",
+    "#2557a6"
+   ],
+   [
+    "linen",
+    "#f1eadb"
+   ]
+  ],
+  "kit": "a thick leather-bound stores ledger with a plain cover and a big iron ring of storeroom keys",
+  "variant": "ledger and keys",
+  "work": "Leadership: steward, running the company's stores and sharing out bedding and rations"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Orc black-coat recruiter",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold orc recruiter who hires convicts, deserters and killers as long as they obey.",
+  "personality": "cold, calculating, blunt, fearless",
+  "expression": "a level, measuring stare with closed lips",
+  "face": "a mature, handsome adult orc face with dark slate-green skin, a long narrow jaw, hollow cheeks, a straight high-bridged nose and thin arched brows; slim, sharp tusks; pale red eyes under heavy lids; long pointed ears; steel-grey hair slicked flat from the brow into a low tail",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle, dark slate-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted long officer's coat",
+  "clothes": "a long ink-black wool officer's coat, double-breasted and cut close to the waist, with a high collar, oxblood lining and a plain oxblood cloth knotted around one upper sleeve, over a parchment neckcloth, slim black riding breeches and tall polished black boots; fully covered, the coat open below the waist to show the long legs",
+  "palette": [
+   [
+    "ink black",
+    "#1b1c22"
+   ],
+   [
+    "oxblood",
+    "#7a1620"
+   ],
+   [
+    "parchment",
+    "#e7d7b1"
+   ]
+  ],
+  "kit": "a flat black leather contract case with a brass clasp and a slim officer's cane with a plain steel knob",
+  "variant": "contract case, cane",
+  "work": "Leadership: recruiter, interviewing and signing new hands at the recruiting office"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Orc veteran drill trainer",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened orc drill trainer who teaches recruits the few tricks that kept her alive.",
+  "personality": "tough, blunt, watchful, patient",
+  "expression": "a hard, steady look with a crooked half-smile",
+  "face": "a strong adult orc face with deep olive skin, a square jaw, high wide cheekbones, a flat-bridged nose and heavy dark brows; stout, slightly uneven tusks; narrow hazel eyes; pointed ears; dark brown hair in a rough crop that falls to the jaw, pushed back with the fingers",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle with firm shoulders, defined arms, a flat strong stomach and powerful thighs, deep olive skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless with side cutouts",
+  "clothes": "a battered weathered-tan hide jerkin, sleeveless and hip-length, open down both sides and held by crossed dried-red laces over a snug storm-grey linen chest band, with full-length storm-grey canvas trousers patched in tan hide at the knees, a dried-red cloth belt and scuffed flat boots; bare arms, shoulders and sides of the waist show",
+  "palette": [
+   [
+    "weathered tan",
+    "#a87d4f"
+   ],
+   [
+    "storm grey",
+    "#6c7885"
+   ],
+   [
+    "dried red",
+    "#8c2f2b"
+   ]
+  ],
+  "kit": "a heavy wooden practice sword with a hide-wrapped grip",
+  "variant": "wooden practice sword",
+  "work": "Leadership: drill trainer, teaching new recruits to fight together in the drill yard"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Orc great-hall chatelaine",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty orc who manages the great hall and expects each servant to notice her glance.",
+  "personality": "haughty, elegant, exacting, self-assured",
+  "expression": "a raised chin and a cool, superior little smile",
+  "face": "a regal adult orc face with pale jade skin, a smooth oval jaw, a small proud nose, full lips painted deep green and one finely arched brow; small, polished tusks; large golden eyes with dark lashes; long pointed ears with gold drop earrings; chestnut hair in a sculpted high roll held by a gold comb",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a cinched waist, wide hips and soft strong thighs, smooth pale jade skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned corset bodice with narrow trousers",
+  "clothes": "a boned imperial-green brocade bodice, laced tight down the back, with bright gold scrollwork, a square neckline and close sleeves to the wrist, narrow ebony silk trousers fitted to the ankle, a short green brocade train falling behind from the waist and ebony heeled shoes with gold buckles; the collarbones and upper chest show",
+  "palette": [
+   [
+    "imperial green",
+    "#0c7a55"
+   ],
+   [
+    "bright gold",
+    "#f0c43a"
+   ],
+   [
+    "ebony",
+    "#231c1a"
+   ]
+  ],
+  "kit": "a shoulder-high ebony steward's staff with a gilded round head",
+  "variant": "gilded steward's staff",
+  "work": "Leadership: steward, directing the servants, seating and feasts of the great hall"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Orc easy-going house steward",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A lazy orc steward who runs everything from her couch because she chose good people.",
+  "personality": "relaxed, shrewd, trusting, good-humoured",
+  "expression": "half-closed eyes and a slow, contented smile",
+  "face": "a soft, pretty adult orc face with sage-green skin, a heart-shaped jaw, a wide mouth with a full lower lip, a rounded nose and relaxed low brows; short, blunt tusks; sleepy green eyes; pointed ears with small teal studs; dark blonde hair in long tousled waves, parted loosely to one side",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist, round hips and smooth arms with little visible muscle, soft sage-green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder open robe",
+  "clothes": "a loose dusty-peach silk robe lined and edged in brown fur, sliding off one shoulder and open at the front over a structured deep-teal laced bodice, with wide deep-teal silk trousers gathered at the ankle, a soft fur-brown sash and flat embroidered slippers; one bare shoulder, the neckline and a strip of waist show",
+  "palette": [
+   [
+    "dusty peach",
+    "#e0a98d"
+   ],
+   [
+    "deep teal",
+    "#1d5f6b"
+   ],
+   [
+    "fur brown",
+    "#6f5138"
+   ]
+  ],
+  "kit": "a small scroll of duties marked only with tally strokes and a wide pewter wine cup",
+  "variant": "duty scroll, wine cup",
+  "work": "Leadership: steward, choosing capable people and handing out the household's daily duties"
+ }
+]

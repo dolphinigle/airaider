@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Orc ice-shield officer",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued orc officer whose ice shields always appear in front of the people she scolds.",
+  "personality": "sharp-tongued, proud, protective, easily flustered",
+  "expression": "a cross frown with a faint blush",
+  "face": "pale jade skin with a darker green flush over the cheeks, a heart-shaped adult face with a pointed chin, a short straight nose, thin arched red brows, icy blue eyes with long lashes, small neat white tusks, long pointed ears with silver studs, holly-red hair in one thick side braid with a few loose strands at the temple",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm upright shoulders, smooth pale jade skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted winter officer's coat",
+  "clothes": "a pale winter-blue officer's coat of thick wool, double-breasted and cut close at the waist, with braid-silver frogging, silver epaulettes and a knee-length flared skirt lined in holly red, over white breeches and tall white leather boots, with a holly-red waist sash, white gloves and a low round white fur hat; only her face and throat show",
+  "palette": [
+   [
+    "winter blue",
+    "#8ec5ee"
+   ],
+   [
+    "braid silver",
+    "#dfe5ea"
+   ],
+   [
+    "holly red",
+    "#b7283a"
+   ]
+  ],
+  "kit": "three clear, thick ice shields hovering in the air, shaped like small heater shields with frosted rims",
+  "variant": "hovering ice shields",
+  "work": "Doctor: cools fevers and packs sprains with clean ice in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Orc snow-veil mage",
+  "archetypeFamily": "dandere",
+  "twist": "A bashful orc who speaks in small white breaths and wraps her friends in gentle snow.",
+  "personality": "shy, gentle, attentive, loyal",
+  "expression": "a small shy smile, eyes slightly lowered",
+  "face": "pale mint green skin with a soft blush across the nose, a long oval adult face with high cheekbones, a slim nose with a rounded tip, full soft lips, shy pale green eyes under straight dark brows, slender little tusks, soft dark brown hair in a short rounded cut that covers the tops of her ears, its ends snow white",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, a long neck and light muscle in the arms, pale mint green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded winter cloak over a wool gown",
+  "clothes": "an ankle-length soft-snow cream wool cloak with a deep hood and a carved bone clasp, loose over a layered powder-violet wool gown with a high folded collar and long wide sleeves, with knitted mitten-red mittens, a narrow red woven belt and cream felt boots; covered from chin to toe, only her face shows",
+  "palette": [
+   [
+    "soft snow",
+    "#f6f7fb"
+   ],
+   [
+    "powder violet",
+    "#b8b4e0"
+   ],
+   [
+    "mitten red",
+    "#d9576a"
+   ]
+  ],
+  "kit": "a long, thin veil of drifting snow, light as gauze, with large soft snowflakes along its edge",
+  "variant": "drifting snow veil",
+  "work": "Tailoring: weaves thick wool blankets and winter cloaks at the loom"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Orc frozen-siege veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim orc who survived a frozen siege and now commands the cold that took her comrades.",
+  "personality": "grim, steadfast, quiet, dutiful",
+  "expression": "a heavy, distant stare, mouth set",
+  "face": "ashen slate green skin, a broad, handsome mature face with a strong square jaw, a high-bridged nose, deep-set pale grey eyes with shadows beneath them, heavy dark brows, full unsmiling lips, strong blunt ivory tusks, long near-black hair, loose and heavy past the shoulders, its ends frost white",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs on a tall, powerful frame, with solid shoulders and thick forearms, ashen slate green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "armored",
+  "clothingSubtype": "dark plate with a torn surcoat and fur mantle",
+  "clothes": "frozen-iron grey plate with a rounded breastplate, broad layered pauldrons and full gauntlets, white frost creeping along every edge, under a torn siege-blue surcoat belted at the waist and split at both sides, with a thick wolf-grey fur mantle over the shoulders, plated greaves and dark quilted hose; a glimpse of thigh shows between surcoat and greaves",
+  "palette": [
+   [
+    "frozen iron",
+    "#55657a"
+   ],
+   [
+    "siege blue",
+    "#1f3c66"
+   ],
+   [
+    "pale breath",
+    "#d9ecf2"
+   ]
+  ],
+  "kit": "a shoulder-high war spear sheathed in pale jagged ice, with a small torn plain blue banner tied below the spearhead",
+  "variant": "ice-sheathed banner spear",
+  "work": "Intimidation: trains fighters in the Training Pit and keeps order with a quiet word"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Orc frost-ski wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A bold orc wanderer who skis over her own ice and follows the winter wherever it goes.",
+  "personality": "bold, restless, cheerful, independent",
+  "expression": "a wide, easy grin, bright eyes",
+  "face": "fresh moss green skin with a wind-flushed nose and a scatter of darker green freckles, a lively adult face with wide cheekbones, a broad short nose, light blue eyes with laugh lines, thick bright green brows, medium tusks curving outward, pointed ears with small bone hoops, aurora-green hair in one long loose braid to the waist with windblown strands around the face",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a flat defined stomach and strong thighs, fresh moss green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open hide coat over a banded chest",
+  "clothes": "a hip-length reindeer-brown hide coat with a shaggy pale fur lining, worn wide open over a thick aurora-green wool chest band, with snug ice-lilac wool trousers laced at the sides, a braided leather belt and fur-cuffed brown snow boots; her collarbones, stomach and waist are bare",
+  "palette": [
+   [
+    "reindeer brown",
+    "#94694a"
+   ],
+   [
+    "aurora green",
+    "#4be3a1"
+   ],
+   [
+    "ice lilac",
+    "#d3d6ff"
+   ]
+  ],
+  "kit": "a pair of short carved wooden skis edged with sharp blue ice, and a curling stream of frost wind",
+  "variant": "ice-edged skis",
+  "work": "Nature: tends the winter cabbages and kale on the farm and covers the beds against frost"
+ }
+]

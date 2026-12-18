@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Elf soul-crystal warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A solemn elf warden who wears his ancestors' crystal-bound souls and lets them guide his hand.",
+  "personality": "solemn, dutiful, patient, steadfast",
+  "expression": "grave and composed, a level, knowing gaze",
+  "face": "a handsome, ageless older elf face with fair skin, long pointed ears, high cheekbones, a straight narrow nose and fine lines at the eyes; long straight white hair falling past the shoulders, a long, neatly trimmed white beard, straight white brows, softly glowing pale green eyes",
+  "body": "mature",
+  "bodyText": "tall, upright mature build, broad shoulders, firm chest and strong arms, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "ancient crystal-set full plate",
+  "clothes": "ancient pale tomb-green full plate with softly worn edges, violet crystals set in the breastplate, pauldrons and gauntlets, a high gorget, a long burial-grey mantle clasped at both shoulders and falling to the heels, a plain grey metal crown band; only the face shows",
+  "palette": [
+   [
+    "tomb green",
+    "#8fb5a0"
+   ],
+   [
+    "crystal violet",
+    "#a88be0"
+   ],
+   [
+    "burial grey",
+    "#5b5d66"
+   ]
+  ],
+  "kit": "a cluster of glowing violet ancestral soul crystals, each as big as a fist, floating free of the armour",
+  "variant": "ancestral soul crystals",
+  "work": "Smithing: restores old armour and sets its fittings at the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Elf soul ferryman",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind elf ferryman of lost souls who lights small boats and talks them safely home.",
+  "personality": "kind, friendly, attentive, steady",
+  "expression": "a warm, reassuring smile",
+  "face": "a friendly, handsome young adult elf face with golden-tan skin, long pointed ears, a strong jaw, a straight nose and a dimple in one cheek; short wavy dark brown hair pushed off the forehead, light stubble, thick soft brows, kind blue eyes",
+  "body": "hunk",
+  "bodyText": "athletic, muscular build with a rower's broad back, full chest and strong forearms, a trim waist, golden-tan skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted boatman's jersey",
+  "clothes": "trim dusk-blue knitted boatman's jersey stretched over the chest and arms, sleeves pushed to the elbows, a river-mist neckcloth, a wide leather belt with a small peach-glowing lantern at one hip, fitted mist-grey trousers rolled to mid-calf, flat rope-soled shoes",
+  "palette": [
+   [
+    "dusk blue",
+    "#4a5f94"
+   ],
+   [
+    "lantern peach",
+    "#ffc793"
+   ],
+   [
+    "river mist",
+    "#cbd6d8"
+   ]
+  ],
+  "kit": "a small fleet of folded paper boats, each bearing a peach-coloured spirit flame",
+  "variant": "paper boat lights",
+  "work": "Tailoring: washes, dries and mends the company's linen at the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Elf scarecrow spirit-binder",
+  "archetypeFamily": "scary softie",
+  "twist": "A grim-looking elf who commands angry scarecrow spirits and patches their torn clothes lovingly.",
+  "personality": "grim-looking, gentle, gruff, caring",
+  "expression": "a dark, heavy-browed glower with soft corners to the mouth",
+  "face": "a stark, handsome elf face with ash-grey skin, long pointed ears, a broad square jaw, hollow cheeks and a strong hooked nose; long ragged black hair hanging in uneven locks around the face, heavy black brows, sunken, fierce white eyes with dark shadows beneath",
+  "body": "bara",
+  "bodyText": "massive bara build, huge shoulders, heavy chest, sculpted abs and thick arms, ash-grey skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged open coat",
+  "clothes": "long ragged crow-black coat split wide open over the bare chest and abs, torn hem and frayed cuffs, golden straw bursting from its high stuffed collar, a rope belt, loose crow-black trousers with large stitched red patches, heavy worn boots",
+  "palette": [
+   [
+    "crow black",
+    "#28262c"
+   ],
+   [
+    "straw",
+    "#e2c25f"
+   ],
+   [
+    "patch red",
+    "#b3473d"
+   ]
+  ],
+  "kit": "three knee-high straw scarecrow effigies with burning eyes and little patched red coats, a big curved mending needle with red thread",
+  "variant": "straw effigy spirits",
+  "work": "Tailoring: patches worn coats and blankets at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Elf moon-tide god",
+  "archetypeFamily": "divine entity",
+  "twist": "A revived elf moon god who commands tides of ghostly light and is curious about mortals.",
+  "personality": "serene, curious, proud, gentle",
+  "expression": "a faint, fascinated smile, head high",
+  "face": "a strikingly beautiful adult elf face with dusky blue-grey skin, very long pointed ears, high sharp cheekbones, a long straight nose and full lips; luminous white hair, ankle-long and floating as if underwater, slim white brows, glowing silver eyes without pupils",
+  "body": "hunk",
+  "bodyText": "tall, sculpted hunk build, full chest, defined abs, long strong legs, dusky blue-grey skin with a soft silver glow across the chest",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "draped loincloth with jewellery",
+  "clothes": "broad crescent-shaped moon-silver collar over a bare chest and bare arms, short draped tide-indigo loincloth on a slim silver hip chain, thighs and legs bare, silver anklets set with orchid-violet jewels, bare feet",
+  "palette": [
+   [
+    "moon silver",
+    "#e1e6f2"
+   ],
+   [
+    "tide indigo",
+    "#343a8e"
+   ],
+   [
+    "night orchid",
+    "#a45cc0"
+   ]
+  ],
+  "kit": "flowing tides of ghostly silver moonlight edged in orchid violet, no weapon",
+  "variant": "ghostly moonlight tides",
+  "work": "Artistry: performs slow moonlit dances for the evening crowd on the company stage"
+ }
+]

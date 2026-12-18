@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Catkin musket sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold catkin mercenary who reloads without hurry and counts bodies like coins.",
+  "personality": "cold, patient, greedy, unsentimental",
+  "expression": "blank, level stare, mouth closed",
+  "face": "an adult snow leopard's face, dirty-white fur with smudged charcoal rosettes over the brow and cheeks, a paler white muzzle, a broad grey nose, a strong square jaw, small rounded ears, heavy straight brows over emotionless pale grey eyes; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall hunky furry build, broad shoulders, firm chest and narrow waist, dirty-white fur with charcoal rosettes on the arms and back, clean white chest and belly, a long thick spotted tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "musketeer's cuirass over a long coat",
+  "clothes": "dark steel cuirass strapped over a knee-length powder-brown wool coat, plain steel gorget at the throat, leather bandolier of small wooden powder flasks across the breastplate, dried-crimson sash at the waist, dark grey breeches, tall brown boots and worn brown gloves; only his head and tail show",
+  "palette": [
+   [
+    "powder brown",
+    "#5a4636"
+   ],
+   [
+    "dark steel",
+    "#4b545e"
+   ],
+   [
+    "dried crimson",
+    "#b01c2e"
+   ]
+  ],
+  "kit": "a long-barrelled matchlock musket with a dark walnut stock, a ramrod and a pouch of lead balls",
+  "variant": "long-barrelled musket",
+  "work": "Mining: breaks and hauls ore at the mine, paid by the cartload"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Catkin blunderbuss stormer",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A hot-headed catkin who storms forward with a blunderbuss whenever a friend is in danger.",
+  "personality": "hot-headed, brave, loyal, loud",
+  "expression": "fierce, fanged grin, brows drawn down",
+  "face": "an adult lion's face, red-gold fur, a lighter cream muzzle and chin, a broad dark nose, strong cheekbones, thick slanted brows, big white fangs, fiery yellow eyes; a wild crimson-brown mane swept back from the brow in thick uneven locks, rounded ears clear of the hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and arms, heavy pecs and sculpted abs, red-gold fur with a cream furry chest and belly, a long tail with a crimson-brown tuft",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped gunner's coat",
+  "clothes": "waist-length flame-orange wool coat with wide turned-back cuffs and gold buckles, hanging fully open over his bare furry chest and abs, tight black wool breeches, a black belt with a warm-gold buckle and nothing hanging from it, black knee boots with gold buckles",
+  "lowerGarment": "tight black wool breeches",
+  "palette": [
+   [
+    "flame orange",
+    "#ff5e1a"
+   ],
+   [
+    "black",
+    "#222023"
+   ],
+   [
+    "warm gold",
+    "#ddb04f"
+   ]
+  ],
+  "kit": "a stout blunderbuss with a wide flared brass muzzle and a dark wooden stock",
+  "variant": "flared blunderbuss",
+  "work": "Cooking: grills meat over the big kitchen fire and serves it in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Catkin pistol ambassador",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant catkin ambassador who carries a jewelled pistol and never needs to mention it.",
+  "personality": "pleasant, calculating, polite, confident",
+  "expression": "smooth closed-mouth smile, eyes slightly narrowed",
+  "face": "an adult pointed cat's face, light cream fur with a dark seal-brown mask over the muzzle and around the eyes, tall dark brown ears, a long elegant nose, high cheekbones, smiling almond-shaped blue eyes; smooth brown hair combed back from the brow into a low tail at the nape",
+  "body": "hunk",
+  "bodyText": "trim hunky furry build, square shoulders, firm chest and flat stomach, light cream fur with a paler ivory chest, dark seal-brown hands, feet and slim tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long robe with a mantle",
+  "clothes": "ankle-length rose-red diplomat's robe in heavy silk, straight-cut with wide sleeves and a row of small bronze buttons, a mist-blue mantle embroidered with leaf vines resting over both shoulders, a layered olive-bronze collar necklace, a narrow bronze belt, soft olive-brown shoes; covered from throat to ankle",
+  "palette": [
+   [
+    "diplomat rose",
+    "#c8385a"
+   ],
+   [
+    "mist blue",
+    "#c5d8f2"
+   ],
+   [
+    "olive bronze",
+    "#6e6a2c"
+   ]
+  ],
+  "kit": "a slim wheel-lock pistol with a bronze-inlaid grip set with small red and blue jewels",
+  "variant": "jewelled wheel-lock pistol",
+  "work": "Lore: scribe who copies treaties and letters for the company archive"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Catkin hand-mortar gunner",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle, towering catkin gunner who covers everyone's ears before his hand mortar fires.",
+  "personality": "gentle, careful, protective, quiet",
+  "expression": "soft, slightly worried smile",
+  "face": "an adult grey cat's face, plush mid-grey fur, a pale silver muzzle and chin, full broad cheeks, a wide blunt nose, a heavy jaw, gently sloping brows, large careful green eyes; short thick dark-grey hair brushed forward under his cap, ears standing clear",
+  "body": "bara",
+  "bodyText": "towering bara furry build, very broad back and shoulders, thick arms, deep chest and sculpted abs, plush mid-grey fur with a pale silver chest and belly, big paws, a thick grey tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "buttoned artillery jacket",
+  "clothes": "broad hip-length lavender-blue artillery jacket buttoned to a standing collar, pumpkin-orange facings and cuffs, a wide soot-black leather belt, loose soot-grey trousers tucked into heavy black boots, thick black gunner's gloves, a low flat lavender-blue cap with a pumpkin band; covered, with his great shoulders filling the jacket",
+  "palette": [
+   [
+    "lavender blue",
+    "#8a86dc"
+   ],
+   [
+    "pumpkin",
+    "#e87722"
+   ],
+   [
+    "soot",
+    "#39363a"
+   ]
+  ],
+  "kit": "a hand mortar with a short, very wide bronze barrel on a wooden shoulder stock, and a leather satchel of round iron grenades",
+  "variant": "shoulder-stocked hand mortar",
+  "work": "Crafting: saws planks and builds sturdy wooden crates and barrels in the workshop"
+ }
+]

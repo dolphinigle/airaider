@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Catkin mountain-hunter thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin mountain hunter who tracks through any snowstorm and endures captivity with quiet dignity.",
+  "personality": "silent, patient, dignified, steadfast",
+  "expression": "calm and level, lips closed, a steady far-off gaze",
+  "face": "a handsome adult face with wind-reddened fair skin, high cheekbones, a straight nose and a firm jaw; white hair in a single thick war braid; rounded snow leopard ears, pale grey with dark rosettes, and a very long, thick spotted tail; pale blue slit-pupilled eyes under straight white brows",
+  "body": "athletic",
+  "bodyText": "tall and toned, firm shoulders, strong archer's arms, a flat hard stomach and powerful climber's thighs, fair skin reddened by wind at the hands and neck",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket with tight trousers",
+  "clothes": "a battered slate-blue quilted jacket cut close to the body, with a high collar, side ties, patched elbows and matted worn-fur cuffs; close dark-bark wool trousers, darned at the knee; scuffed dark-bark boots laced to mid-calf",
+  "palette": [
+   [
+    "slate blue",
+    "#5f7286"
+   ],
+   [
+    "worn fur",
+    "#a89880"
+   ],
+   [
+    "dark bark",
+    "#4d4036"
+   ]
+  ],
+  "kit": "a plain wooden hunting bow with a worn cord grip",
+  "variant": "hunting bow",
+  "work": "Survival: hunts deer and hare for the household's meat and hides",
+  "disposition": "Enduring",
+  "before": "A mountain hunter who fed a snowbound village",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rawhide band is tied snugly round her left wrist.",
+  "jobPiece": "hunting bow",
+  "keepsake": "a carved bone arrowhead on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Catkin hunting-chief thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A proud catkin hunting chief who shares her catch first and still leads her captured people.",
+  "personality": "proud, commanding, generous, unbowed",
+  "expression": "an angry, commanding glare, chin high, one fang showing",
+  "face": "a striking adult face with deep brown skin, broad cheekbones, a wide strong nose and full lips; long black hair in rows of narrow braids strung with bone and ochre-red beads; golden jaguar ears with black rosettes and a strong, heavy spotted tail; commanding amber eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with strong arms and thighs, deep brown skin over bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad hide-tan chest band closed at the front with bone toggles; a short, ragged hide-tan kilt with a patchy fur hem over brown hide shorts; hide calf wraps painted with ochre-red stripes; midriff, shoulders and thighs bare",
+  "palette": [
+   [
+    "hide tan",
+    "#a67c52"
+   ],
+   [
+    "bone",
+    "#d9ccad"
+   ],
+   [
+    "ochre red",
+    "#a04f33"
+   ]
+  ],
+  "kit": "a wooden fishing spear with a barbed bone head",
+  "variant": "barbed fishing spear",
+  "work": "Survival: spears river fish for the household's kitchen",
+  "disposition": "Defiant",
+  "before": "A hunting chief who led her river clan",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain winds several times round her torso and pins her upper arms to her sides, a heavy iron cuff sits on each wrist, and a hinged iron collar closes round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "fishing spear",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Catkin mushroom-scholar thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A timid catkin mushroom scholar who can name every fungus and forgets that people are listening.",
+  "personality": "timid, learned, absorbed, gentle",
+  "expression": "a shy sideways glance with a faint blush and a small, unsure smile",
+  "face": "a soft-featured adult face with pale skin, freckles over the nose and cheeks, a slender jaw and a slightly upturned nose; fluffy russet-brown hair, collarbone length, its long fringe falling over her eyes; brown ears with cream insides and a puffy brown-and-cream tail; round hazel eyes",
+  "body": "slender",
+  "bodyText": "a slim grown woman's figure, a narrow waist, long legs and light muscle, pale skin freckled across the shoulders and forearms",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a lichen-green buttoned shift to above the knee, cinched close at the waist with rope, one sleeve long and mushroom-beige, the other green and rolled to the elbow; thick bark-brown tights darned at both knees; flat cloth shoes",
+  "palette": [
+   [
+    "lichen green",
+    "#8e9b6f"
+   ],
+   [
+    "mushroom",
+    "#b8a48f"
+   ],
+   [
+    "bark",
+    "#664e3c"
+   ]
+  ],
+  "kit": "a wicker basket of brown and cream wild mushrooms",
+  "variant": "mushroom basket",
+  "work": "Survival: gathers and sorts safe wild mushrooms and herbs for the household",
+  "disposition": "Shy",
+  "before": "A scholar who studied fungi in old forests",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "basket of mushrooms",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Catkin truffle-hunter thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious catkin truffle hunter who makes herself indispensable and studies how the household is run.",
+  "personality": "ambitious, clever, observant, smooth",
+  "expression": "a pleasant half-smile with sharp, measuring eyes",
+  "face": "a sleek adult face with light bronze skin, arched brows, a narrow nose, a pointed chin and a small fang at the corner of her smile; smooth dark brown hair pulled into a high braided tail; glossy chocolate ears and a long glossy chocolate tail; hungry gold-green eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm thighs, smooth light bronze skin on the neck and bare forearms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted suede bodice and breeches",
+  "clothes": "a scuffed olive-gold suede bodice with a stand collar and elbow sleeves, fastened down the front with small hooks and edged in dull burgundy; tight matching olive-gold suede breeches with rubbed knees; worn truffle-brown gaiters buckled to the knee over low shoes",
+  "palette": [
+   [
+    "olive gold",
+    "#94823f"
+   ],
+   [
+    "truffle brown",
+    "#463830"
+   ],
+   [
+    "dull burgundy",
+    "#7b3f47"
+   ]
+  ],
+  "kit": "a small iron root trowel with a worn wooden handle",
+  "variant": "root digging trowel",
+  "work": "Survival: digs truffles and wild roots for the household's table and trade",
+  "disposition": "Schemer",
+  "before": "A truffle hunter who supplied rich noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron cuff on each wrist is joined to the other by a short rough chain, and a riveted iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "root digging trowel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Catkin swamp-trapper thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming catkin swamp trapper who calls every eel a dread serpent and herself its destined slayer.",
+  "personality": "theatrical, booming, fearless, warm-hearted",
+  "expression": "a grand, fierce grin with blazing eyes and one brow raised",
+  "face": "a bold adult face with tan skin, strong dark brows, a proud curved nose and a wide mouth with two neat fangs; dark green-black hair in long untamed waves past her waist; black-smoke ears with silvery roots and a thick bristling black tail; vivid violet eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, sturdy arms, warm tan skin at the throat and neckline",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "long coat open over a low-necked bodice",
+  "clothes": "a faded bog-violet hunter's coat to the calf, with a ragged hem, wide turned-back cuffs and dull-bronze buttons, hanging open over a swamp-green laced bodice with a low neckline that shows cleavage; patched swamp-green short breeches with bare thighs; high, water-stained dark boots",
+  "palette": [
+   [
+    "bog violet",
+    "#5c4b6d"
+   ],
+   [
+    "swamp green",
+    "#5b6b45"
+   ],
+   [
+    "dull bronze",
+    "#9a7a48"
+   ]
+  ],
+  "kit": "a long wicker eel trap with a rope handle",
+  "variant": "wicker eel trap",
+  "work": "Survival: traps eels and marsh fish for the household's kitchen",
+  "disposition": "Dramatic",
+  "before": "A swamp trapper who sold eels downriver",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough iron cuff is locked round each ankle over her boots, with no chain between them.",
+  "jobPiece": "wicker eel trap",
+  "keepsake": "a curved eel-bone comb in her hair"
+ }
+]

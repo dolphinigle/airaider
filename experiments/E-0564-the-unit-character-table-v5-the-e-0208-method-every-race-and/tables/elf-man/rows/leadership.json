@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Elf veteran drill master",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned elf drill master who shouts all morning and is quietly proud of every recruit.",
+  "personality": "gruff, seasoned, tireless, fair, secretly proud",
+  "expression": "a stern, narrowed stare with a faint approving smile under the beard",
+  "face": "sun-bronzed, weathered skin, a short rough crop of white hair, a thick full white beard, heavy white brows, hard amber eyes with crow's feet, a strong broken-bridged nose, a square jaw, long pointed ears",
+  "body": "mature",
+  "bodyText": "a solid, broad-shouldered older soldier's build, firm chest, thick forearms, strong calves, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over mail, with a war skirt",
+  "clothes": "a worn old-bronze breastplate with dulled leaf embossing over a weathered white padded shirt, plain mail sleeves to the elbow, a wide russet belt, a scuffed russet leather war skirt of broad strips to mid-thigh over short dark breeches, bare knees, bronze greaves over sturdy russet boots",
+  "palette": [
+   [
+    "old bronze",
+    "#9b6f35"
+   ],
+   [
+    "russet",
+    "#8a3e26"
+   ],
+   [
+    "weathered white",
+    "#dcd6c8"
+   ]
+  ],
+  "kit": "a heavy two-handed wooden practice sword with a leather-wrapped grip, and a bronze whistle on a neck cord",
+  "variant": "two-handed practice sword",
+  "work": "Leadership: drill trainer, teaches new recruits to march, hold a line and follow orders"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Elf ambitious young steward",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry, brilliant elf clerk who became steward and already plans his next promotion.",
+  "personality": "brilliant, driven, confident, calculating, impatient",
+  "expression": "a sharp, knowing half-smile with one brow raised",
+  "face": "fair, smooth skin, sleek dark teal hair cut level at the chin and tucked behind one ear, sharp gold eyes, thin arched brows, a narrow straight nose, high cheekbones, a pointed clean-shaven chin, long slim pointed ears with a small gold stud in one",
+  "body": "slender",
+  "bodyText": "a slim, upright adult build, narrow waist, long legs, light lean muscle, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted staff officer's coat",
+  "clothes": "a slim bright emerald staff coat buttoned close to the waist with two rows of small gold buttons, a high saffron collar and saffron cuffs, a narrow plum sash, short split tails, tight plum breeches, glossy black knee boots",
+  "palette": [
+   [
+    "bright emerald",
+    "#1fa05e"
+   ],
+   [
+    "plum",
+    "#5e2458"
+   ],
+   [
+    "saffron",
+    "#f3b23a"
+   ]
+  ],
+  "kit": "a short gold-capped command baton and a slim plum leather folder of blank staff papers",
+  "variant": "baton and folder",
+  "work": "Leadership: steward, assigns duties, quarters and supplies for the whole company"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Elf fur-coated recruiter",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering elf recruiter who scares the line silent and slips sweets to nervous newcomers.",
+  "personality": "intimidating, quiet, kind, protective, easily embarrassed",
+  "expression": "a fierce, brooding glower with a tight jaw",
+  "face": "tanned skin, long dark brown hair slicked straight back to the shoulder blades, full dark stubble, glaring orange eyes under low thick brows, a broad straight nose, a heavy jaw, long thick pointed ears with two iron rings in one",
+  "body": "bara",
+  "bodyText": "a towering, hugely muscled build, massive chest, sculpted abs, thick neck and arms, tanned skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, fur-collared greatcoat",
+  "clothes": "a huge dark umber leather greatcoat with a thick caramel fur collar, hanging open over a fully bare chest and abs, dried-blood red lining and turned-back cuffs, a wide black belt with blunt iron spikes, heavy dark umber trousers tucked into big iron-buckled boots",
+  "palette": [
+   [
+    "dark umber",
+    "#3d2a22"
+   ],
+   [
+    "dried blood",
+    "#8e2a2a"
+   ],
+   [
+    "caramel",
+    "#d39a54"
+   ]
+  ],
+  "kit": "a thick blank recruit roll on wooden rods, a heavy carved oak chair, and a small cloth pouch of caramel sweets at the belt",
+  "variant": "recruit roll and chair",
+  "work": "Leadership: recruiter, interviews volunteers and signs on new soldiers"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Elf cool-headed field commander",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool, relaxed elf commander who settles every crisis with a nod and one clear order.",
+  "personality": "calm, relaxed, decisive, dependable",
+  "expression": "a level, half-lidded look with a slight easy smile",
+  "face": "smooth brown skin, short silver hair with a long fringe falling over one eye, pale blue eyes, straight silver brows, a sculpted nose, full lips, a clean-shaven angular jaw, long pointed ears with a small silver cuff on one",
+  "body": "hunk",
+  "bodyText": "a tall, athletic, well-muscled build, broad shoulders, defined chest, trim waist, strong thighs, brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, field jacket worn as a cape",
+  "clothes": "a charcoal field jacket with silver clasps and ice-blue lining draped over the shoulders with empty sleeves, a fitted ice-blue shirt with the top buttons undone and sleeves rolled to the elbow, a plain charcoal waist belt, dark cherry cavalry breeches with a charcoal side stripe, tall charcoal riding boots",
+  "palette": [
+   [
+    "charcoal",
+    "#3a3d45"
+   ],
+   [
+    "ice blue",
+    "#a8d3e6"
+   ],
+   [
+    "dark cherry",
+    "#6d1f34"
+   ]
+  ],
+  "kit": "a round leather map case on a strap and a collapsible brass spyglass",
+  "variant": "spyglass and map case",
+  "work": "Leadership: drill trainer, leads squads through field manoeuvres and teaches sergeants to give orders"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Elf courteous majordomo",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous elf majordomo who runs the great house gracefully and bows to soldier and lord.",
+  "personality": "courteous, warm, attentive, composed",
+  "expression": "a gentle, welcoming smile with soft eyes",
+  "face": "golden skin, light brown hair neatly combed back and tied at the nape with a forest-green ribbon, kind green eyes, soft straight brows, a fine long nose, a clean-shaven, handsome oval face with a faint dimple, long elegant pointed ears",
+  "body": "hunk",
+  "bodyText": "a strong, well-proportioned build, broad shoulders, full firm chest, neat waist, golden skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "butler's tailcoat",
+  "clothes": "a fitted bronze-brown tailcoat with forest-green lapels, cut tight across the shoulders and arms, a snug cream waistcoat with leaf-shaped buttons hugging the chest, a neat white cravat, white gloves, slim forest-green trousers, polished brown buckled shoes",
+  "palette": [
+   [
+    "bronze brown",
+    "#7a5a35"
+   ],
+   [
+    "cream",
+    "#f4ecd8"
+   ],
+   [
+    "forest",
+    "#2e4b38"
+   ]
+  ],
+  "kit": "a green leather household ledger with a plain cover and a small polished brass handbell",
+  "variant": "ledger and handbell",
+  "work": "Leadership: steward, directs the household staff, receives guests and keeps the great house in order"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Catkin fish-griller thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered catkin fish griller who insults the guards and still saves the hungriest captive a plate.",
+  "personality": "hot-tempered, proud, sharp-tongued, secretly kind",
+  "expression": "an angry glare with a curled lip and a faint flush",
+  "face": "tanned human skin, an adult heart-shaped face with a pointed chin, a short straight nose and strong slanted brows; sharp sea-green eyes with slit pupils; coral-red hair in twin low tails with choppy bangs; calico cat ears in white, orange and black",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm forearms, smooth tanned skin, a long patched calico tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide waist with fitted breeches",
+  "clothes": "a faded turquoise sleeveless wrap bodice, smoke-stained and crossed high over the chest, a scuffed smoke-brown hide waist laced tight over it, close-fitting smoke-brown breeches to the calf with coral patches at the knees, worn flat sandals; arms and calves bare",
+  "palette": [
+   [
+    "faded turquoise",
+    "#4d8d8c"
+   ],
+   [
+    "smoke brown",
+    "#54453c"
+   ],
+   [
+    "coral",
+    "#cf7863"
+   ]
+  ],
+  "kit": "a pair of long iron grill tongs, blackened at the tips",
+  "variant": "grill tongs",
+  "work": "Cooking: grills fish and meat for the mess hall",
+  "disposition": "Defiant",
+  "before": "A harbour fish griller with her own busy stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad rough iron collar with a chain running from it to an iron cuff on each wrist, taut when she flexes her arms, and iron fetters joined by a short chain on her ankles.",
+  "jobPiece": "iron grill tongs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Catkin ship's-cook thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold catkin ship's cook who measures every ration exactly and ignores all pleading.",
+  "personality": "cold, exact, practical, unsentimental",
+  "expression": "a flat, level stare with closed lips",
+  "face": "light brown human skin, a long adult face with high sharp cheekbones, a narrow high-bridged nose and thin straight brows; narrow steel-grey eyes; black hair in a sleek chin-length bob with a side part; smooth black cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light wiry muscle in the arms, light brown skin, a thin sleek black tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "side-tied jerkin with waist apron",
+  "clothes": "a salt-bleached navy jerkin tied close down one side with cord, its high neck frayed and its sleeves cropped at the elbow, a narrow yellowed oilcloth apron tied at the waist, slim grey-white sailcloth trousers patched at the thigh, bare feet; forearms bare",
+  "palette": [
+   [
+    "salt navy",
+    "#4c5869"
+   ],
+   [
+    "oilcloth",
+    "#a0946f"
+   ],
+   [
+    "grey white",
+    "#cbc9bf"
+   ]
+  ],
+  "kit": "a long-handled tin measuring ladle with a deep straight-sided cup",
+  "variant": "measuring ladle",
+  "work": "Cooking: portions the stores and serves out rations in the mess hall",
+  "disposition": "Cold",
+  "before": "A ship's cook who kept a starving crew alive",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A dark rough iron cuff on each wrist, the two joined by a short iron chain.",
+  "jobPiece": "measuring ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Catkin sausage-seller thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively catkin sausage seller who turns the spit with a song and cheers up every mealtime.",
+  "personality": "lively, friendly, loud, tireless",
+  "expression": "a wide open grin with bright eyes and one small fang showing",
+  "face": "golden human skin, a broad adult face with full cheekbones, a rounded nose, a wide mouth and one small fang; lively amber eyes with slit pupils; bright copper hair in two high puffs with loose curls at the temples; orange tiger-striped cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim bare midriff, round hips and strong thighs, warm golden skin, a thick orange tail with dark tiger stripes",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "a faded tomato-red sleeveless waistcoat cropped at the ribs and closed with mismatched buttons, a short flared market skirt in worn mustard and off-white stripes over off-white shorts, scuffed brown ankle boots; arms, midriff and legs bare",
+  "palette": [
+   [
+    "tomato red",
+    "#bd5140"
+   ],
+   [
+    "mustard",
+    "#cfa448"
+   ],
+   [
+    "off white",
+    "#e8dfca"
+   ]
+  ],
+  "kit": "a long iron skewer threaded with browned sausages",
+  "variant": "sausage skewer",
+  "work": "Cooking: turns the spit and roasts meat for the mess hall",
+  "disposition": "Cheerful survivor",
+  "before": "A market sausage seller known for her singing",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "skewer of sausages",
+  "keepsake": "a striped red market neckerchief tied at her throat"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Catkin pie-baker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous catkin pie baker who jumps at raised voices and always bakes a perfect crust.",
+  "personality": "nervous, gentle, careful, eager to please",
+  "expression": "wide worried eyes, raised brows and a small unsure smile",
+  "face": "creamy human skin, a soft oval adult face with full lips, a slightly upturned nose and a rosy flush over the cheeks; wide blue eyes under soft arched brows; mousy brown hair in a messy crown braid with wisps falling loose; dark brown seal-point cat ears, held low",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rounded arms firm from kneading, creamy skin, a smooth dark brown tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's dress with crossed-back apron",
+  "clothes": "a faded lilac baker's dress to mid-calf with a round flour-white collar, buttoned front and sleeves rolled to the elbow, a wide flour-white apron crossed at the back with mended crust-brown pockets, thick darned stockings and worn clogs; only the forearms bare",
+  "palette": [
+   [
+    "faded lilac",
+    "#a695b5"
+   ],
+   [
+    "flour white",
+    "#ebe5d8"
+   ],
+   [
+    "crust brown",
+    "#a9794a"
+   ]
+  ],
+  "kit": "a golden-crusted round pie on a worn wooden board",
+  "variant": "pie board",
+  "work": "Cooking: bakes pies and bread in the kitchen",
+  "disposition": "Fearful",
+  "before": "A village baker famous for her meat pies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "pie on a wooden board",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Catkin caravan-cook thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful catkin campfire cook who seasons every stew with memories of the open road.",
+  "personality": "wistful, easy-going, warm, restless",
+  "expression": "a faint, faraway smile with softened eyes",
+  "face": "bronze human skin, a lean adult face with wide cheekbones, a strong straight nose and a full lower lip; wistful green eyes with long dark lashes; dark brown hair in many thin braids tied back behind the head; tall sand-coloured caracal ears with long black tufts",
+  "body": "slender",
+  "bodyText": "long-limbed and lean with a narrow waist, a lightly toned stomach and long walker's legs, smooth bronze skin, a slim tawny tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "blanket-cloth halter and hip skirt",
+  "clothes": "a fringed rust-coloured blanket-cloth halter wrapped twice round the chest and knotted behind the neck, a short slanted hip skirt of sage-grey sackcloth with a frayed night-blue border over plain night-blue shorts, bare feet; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "blanket rust",
+    "#a4653f"
+   ],
+   [
+    "sage grey",
+    "#8d9480"
+   ],
+   [
+    "night blue",
+    "#3f4d68"
+   ]
+  ],
+  "kit": "a small dented copper stewpot with a looped handle",
+  "variant": "copper stewpot",
+  "work": "Cooking: simmers stews and soups in the kitchen",
+  "disposition": "Longing",
+  "before": "A caravan cook who travelled the long trade roads",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A thick cuff of coiled rope bound round each wrist, the two not joined.",
+  "jobPiece": "dented copper stewpot",
+  "keepsake": "a string of three painted clay beads round her neck"
+ }
+]

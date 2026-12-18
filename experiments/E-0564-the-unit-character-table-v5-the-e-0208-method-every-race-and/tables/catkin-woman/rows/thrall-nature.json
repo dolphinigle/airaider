@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Catkin cabbage-grower thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle catkin cabbage grower who obeys without complaint and treats every plant kindly.",
+  "personality": "gentle, obedient, patient, kind",
+  "expression": "a soft, placid smile with lowered eyes",
+  "face": "a broad, handsome adult face with warm tan skin, full cheeks, a soft rounded nose and a wide calm mouth; soft hazel eyes with slit pupils under thick straight brows; honey-brown hair in one thick loose side braid; round brown tabby cat ears",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, a round belly, broad hips and thighs, strong rounded arms, warm tan skin; a full brown tabby tail with dark stripes",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad oatmeal sack dress falling loose to mid-calf from a gathered yoke, with wide elbow-length sleeves, two deep moss-brown patch pockets and dull cream mending along the hem; forearms and calves bare",
+  "palette": [
+   [
+    "oatmeal",
+    "#cbbd9c"
+   ],
+   [
+    "moss brown",
+    "#6b6141"
+   ],
+   [
+    "dull cream",
+    "#e3dac2"
+   ]
+  ],
+  "kit": "a large green cabbage with loose outer leaves",
+  "variant": "large cabbage",
+  "work": "Nature: grows and harvests the cabbages on the farm",
+  "disposition": "Docile",
+  "before": "A cabbage grower on a quiet village farm",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a large green cabbage",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Catkin rose-grower thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A beguiling catkin rose grower who flatters every guard and seldom has to carry water herself.",
+  "personality": "charming, confident, sly, flirtatious",
+  "expression": "a slow, knowing half-smile under heavy lids",
+  "face": "a striking adult face with fair skin, high cheekbones, a slim straight nose and full rose-red lips; heavy-lidded green eyes with slit pupils and long dark lashes; dark copper hair in a low coiled braid with one loose strand at the cheek; pointed tortoiseshell cat ears in black and copper",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, smooth fair skin; a sleek tail mottled black and copper",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced bodice with fitted breeches",
+  "clothes": "a faded rose-red brocade riding bodice laced close down the front, with a high dusty-black collar and long tight sleeves snagged by thorns, over matching close-fitted breeches with old-pink patches at the knees and scuffed dusty-black ankle boots",
+  "palette": [
+   [
+    "faded rose red",
+    "#a3414e"
+   ],
+   [
+    "dusty black",
+    "#2f2a2d"
+   ],
+   [
+    "old pink",
+    "#d2a0a0"
+   ]
+  ],
+  "kit": "a pair of iron pruning shears with worn wooden grips",
+  "variant": "pruning shears",
+  "work": "Nature: prunes and tends the rose beds in the garden",
+  "disposition": "Charmer",
+  "before": "A rose grower who supplied noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist, the two joined by a short iron chain, and a thin hammered iron collar over her high cloth collar, its front smooth and plain all the way round.",
+  "jobPiece": "iron pruning shears",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Catkin rice-terrace warden thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin rice terrace warden who plants in the rain and never asks for rest.",
+  "personality": "silent, steady, disciplined, enduring",
+  "expression": "a calm, level gaze with a closed mouth",
+  "face": "a lean, composed adult face with deep brown skin, a long straight nose, sharp cheekbones and a firm jaw; calm amber slit-pupilled eyes under low straight brows; dark blue-black hair pulled into a tight low knot; upright smoky grey cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light wiry muscle in the arms and shoulders, deep brown skin; a slim smoky grey tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless mud-grey vest crossed high over the chest and bound flat round the ribs with reed-brown cloth strips, and close reed-brown trousers tied under the knee; arms, shins and feet bare",
+  "palette": [
+   [
+    "mud grey",
+    "#7d776b"
+   ],
+   [
+    "reed brown",
+    "#8f7a4f"
+   ],
+   [
+    "faded teal",
+    "#4f7775"
+   ]
+  ],
+  "kit": "a tied bundle of green rice seedlings",
+  "variant": "rice seedlings",
+  "work": "Nature: plants and tends the rice on the farm",
+  "disposition": "Enduring",
+  "before": "A warden who guarded and planted mountain rice terraces",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff locked round each bare ankle, the two not joined.",
+  "jobPiece": "a bundle of rice seedlings",
+  "keepsake": "a faded teal cloth wristband"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Catkin turnip-farmer thrall",
+  "archetypeFamily": "joker",
+  "twist": "A funny catkin turnip farmer who keeps the whole field crew laughing until the evening bell.",
+  "personality": "funny, warm, talkative, resilient",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a lively adult face with freckled fair skin, a wide mouth, a short upturned nose and deep laugh lines at the cheeks; bright blue eyes with slit pupils under arched ginger brows; a bouncy carrot-orange curly bob; ginger cat ears, a small fang showing in her grin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and sturdy calves, fair skin freckled over the shoulders and chest; a ginger tail with darker rings",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched straw-yellow shirt unlaced to the breastbone with its sleeves rolled to the elbow, and baggy sack-brown breeches to the shin with washed-red knee patches, held up by rope braces; neckline, forearms and feet bare",
+  "palette": [
+   [
+    "straw yellow",
+    "#c2a860"
+   ],
+   [
+    "sack brown",
+    "#86694a"
+   ],
+   [
+    "washed red",
+    "#a35a4a"
+   ]
+  ],
+  "kit": "a bunch of purple-and-white turnips tied by their green tops",
+  "variant": "bunch of turnips",
+  "work": "Nature: sows, weeds and pulls the turnips on the farm",
+  "disposition": "Cheerful survivor",
+  "before": "A turnip farmer who worked her family's small field",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope tied round each wrist with a loose length of rope joining them, and a knotted rawhide cord collar round her neck.",
+  "jobPiece": "a bunch of turnips",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Catkin flower-festival queen thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glamorous catkin flower festival queen who waters the tulips as though crowds still admired her.",
+  "personality": "glamorous, theatrical, proud, warm-hearted",
+  "expression": "a radiant stage smile with a lifted chin",
+  "face": "a glamorous adult face with light golden skin, an elegant oval shape, a fine narrow nose, defined cheekbones and glossy pink lips; large violet eyes with slit pupils under slim arched brows; strawberry-blonde hair in long ringlets past the shoulders; soft cream cat ears, a small silk tulip pinned beside one",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a narrow waist, round hips and shapely legs, smooth light golden skin on bare shoulders; a long plumed cream tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder dress with a torn layered skirt",
+  "clothes": "a faded tulip-pink pageant dress with a structured bodice of overlapping cloth petals, bare shoulders, a leaf-green sash and a torn, layered knee-length skirt over frayed aged-ivory petticoats, with worn ivory slippers",
+  "palette": [
+   [
+    "tulip pink",
+    "#d98398"
+   ],
+   [
+    "leaf green",
+    "#6d8a56"
+   ],
+   [
+    "aged ivory",
+    "#e8dfc8"
+   ]
+  ],
+  "kit": "a dented brass watering can with a long spout",
+  "variant": "brass watering can",
+  "work": "Nature: waters and tends the tulip beds in the garden",
+  "disposition": "Dramatic",
+  "before": "A celebrated queen of the yearly flower festival",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin green cord knotted round one wrist.",
+  "jobPiece": "a brass watering can",
+  "keepsake": "a small silk tulip pinned in her hair"
+ }
+]

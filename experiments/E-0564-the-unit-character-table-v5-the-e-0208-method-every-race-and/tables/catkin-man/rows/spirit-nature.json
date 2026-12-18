@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Catkin tiger-spirit berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A gentle catkin herbalist until the forest is harmed, when its tiger spirit takes him.",
+  "personality": "gentle, protective, wild when roused, devoted",
+  "expression": "a soft closed-mouth smile under burning, intent eyes",
+  "face": "a tiger's face with forest-orange fur and bold black stripes, a creamy white muzzle and cheek ruffs, a broad dusty-pink nose, strong jaw, heavy brow, long fangs just showing, glowing green eyes, rounded black-backed ears; a mane-like head of long wild dark-brown hair growing out of his crown fur, falling behind the ears to his shoulder blades with small green leaves caught in it",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders and arms, heavy pecs, sculpted abs, thick thighs; forest-orange fur with black stripes, creamy white furry chest and stomach, long striped tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a low-slung, fitted brown bark-cloth breechclout on a plaited vine belt with nothing hanging from it, living green vines wound around his forearms, upper arms and calves, a low crown of broad green leaves with teal buds, bare furry chest, bare thighs and bare paws",
+  "palette": [
+   [
+    "vine green",
+    "#3c8a2e"
+   ],
+   [
+    "bark",
+    "#5b4030"
+   ],
+   [
+    "spirit teal",
+    "#5cf0c8"
+   ]
+  ],
+  "kit": "a raging tiger spirit of glowing teal light with leaf-shaped stripes, the size of a real tiger",
+  "variant": "tiger spirit",
+  "work": "Alchemy: presses forest herbs into healing oils and salves in the alchemy workshop",
+  "lowerGarment": "a low-slung, fitted brown bark-cloth breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Catkin snail-spirit gardener",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, quiet catkin whose snail spirit and slow blessings make gardens bloom behind him.",
+  "personality": "quiet, patient, kind, unhurried",
+  "expression": "a drowsy, peaceful smile with half-lowered eyes",
+  "face": "a broad, round-cheeked tabby cat's face with grey fur lightly tinted moss green, soft charcoal bars on the brow and cheeks, a pale grey muzzle, a wide blunt pink nose, long white whiskers, peaceful hazel eyes; a shaggy brown mop of hair growing out of his crown fur, fringe brushing his brows, small white daisies tucked through it, big soft ears clear at the sides",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, sloping shoulders, thick forearms, large soft paws; moss-tinted grey fur with charcoal tabby bars, pale grey furry chest and belly, thick ringed tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a soft fern-green linen wrap jacket with wide elbow-length sleeves and shell-pink lining, hanging open over his bare furry chest and round belly, a cord of shell-pink flowers tied low under the belly, very wide wet-earth brown trousers gathered at the ankles, bare paws",
+  "palette": [
+   [
+    "fern",
+    "#86b36a"
+   ],
+   [
+    "shell pink",
+    "#f3cdbd"
+   ],
+   [
+    "wet earth",
+    "#54402f"
+   ]
+  ],
+  "kit": "a giant hip-high snail spirit with a glossy shell-pink spiral shell, moss and tiny flowers growing along its back",
+  "variant": "snail spirit",
+  "work": "Nature: tends the vegetable beds and flower borders in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Catkin tree-spirit woodcutter",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid catkin woodcutter chosen by a tree spirit who protects the forest he once felled.",
+  "personality": "timid, humble, conscientious, brave when needed",
+  "expression": "a worried, lopsided half-smile with raised brows",
+  "face": "a handsome lynx's face with russet fur, a cream muzzle and a full cream cheek ruff edged in dark brown, long black ear tufts, a straight narrow nose bridge, a brick-pink nose, dark lines at the eye corners, anxious gold eyes; short sleek russet fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest, narrow waist, strong woodcutter's arms and thighs; russet fur with faint darker flecks, cream furry chest and stomach, short black-tipped tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-laced felt jerkin and fitted hose",
+  "clothes": "a close autumn-red felt jerkin laced down both sides, with a smooth front, a small notched neckline and a hip-length hem cut into scalloped leaf shapes, over tight autumn-gold wool sleeves that follow his arms to the wrist, close-fitting spruce-green wool hose with leather knee patches, soft brown turned-down ankle boots",
+  "palette": [
+   [
+    "autumn red",
+    "#b5482a"
+   ],
+   [
+    "autumn gold",
+    "#d9a032"
+   ],
+   [
+    "spruce shade",
+    "#2d4a40"
+   ]
+  ],
+  "kit": "a waist-high walking sapling spirit with root legs, twig arms and a crown of golden leaves, and a small woodcutter's hatchet",
+  "variant": "sapling spirit",
+  "work": "Crafting: splits fallen timber into planks and shapes them into buckets and bowls in the crafting workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Catkin heron-spirit river druid",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed catkin river druid who lets his heron spirit do most of the talking.",
+  "personality": "composed, laconic, observant, easy-going",
+  "expression": "a relaxed, level gaze with the faintest smile",
+  "face": "a sleek snow leopard's face with pale blue-grey fur and small smoky rosettes on the brow and cheeks, a white muzzle and chin, high cheekbones, a long straight nose bridge with a slate-grey nose, relaxed silver eyes; smooth dark-blue hair growing out of his crown fur, long bangs swept over one eye, the back cut short at the nape, small rounded ears clear above it",
+  "body": "hunk",
+  "bodyText": "hunk furry build, long-limbed, square shoulders, defined chest and stomach, trim waist; pale blue-grey fur with smoky rosettes, white furry chest, a very long, thick plush tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long kimono over loose trousers",
+  "clothes": "a long, loose reed grey-green kimono patterned with slender heron-blue reeds, closed high at the chest over a white under-collar, broad straight sleeves, a flat heron-blue sash, loose white linen trousers showing below the hem, woven straw sandals",
+  "palette": [
+   [
+    "reed grey green",
+    "#8a9c8b"
+   ],
+   [
+    "heron blue",
+    "#5c7fa3"
+   ],
+   [
+    "white feather",
+    "#f4f6f7"
+   ]
+  ],
+  "kit": "a slim, chest-high blue heron spirit with softly glowing white plumes and water rippling at its feet",
+  "variant": "heron spirit",
+  "work": "Survival: catches river fish and gathers waterside herbs for the hunting lodge"
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Catkin strike-leader miner thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave catkin miner who led a strike and still stands up for every worker.",
+  "personality": "brave, stubborn, fair, protective, outspoken",
+  "expression": "a steady, angry glare with his jaw set",
+  "face": "a lion's head with brown-gold fur and a pale cream muzzle, a thick auburn mane swept back and tied behind the neck, round ears clear of the mane, a broad straight nose, heavy brows, bright orange eyes",
+  "body": "bara",
+  "bodyText": "bara furry build, brown-gold fur, a broad pale cream furry chest, sculpted abs, massive shoulders and thick forearms, a tufted auburn tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded iron-red miner's work coat with a worn dust-tan lining, hanging open and slipped off one shoulder to bare his chest and abs, straight coal-black trousers patched with dust tan at the thighs, scuffed black work boots",
+  "palette": [
+   [
+    "faded iron red",
+    "#8b4a3b"
+   ],
+   [
+    "coal black",
+    "#35322f"
+   ],
+   [
+    "dust tan",
+    "#ad977a"
+   ]
+  ],
+  "kit": "a heavy iron pickaxe with a worn ash-wood handle",
+  "variant": "heavy pickaxe",
+  "work": "Mining: cuts coal from the seam in the mine",
+  "disposition": "Defiant",
+  "before": "A coal miner who led a strike",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad riveted iron collar sits round his neck, an iron cuff on each wrist is held up close to the collar by a short rough chain, and an iron fetter on each ankle is joined to the other by a chain.",
+  "jobPiece": "a heavy iron pickaxe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Catkin ore-hauler thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, mild catkin ore hauler who finds honest happiness in heavy, tiring work.",
+  "personality": "mild, hardy, hardworking, content, kind",
+  "expression": "a warm, tired, satisfied smile",
+  "face": "a house cat's head with dense blue-grey fur and a lighter silver-grey muzzle, wide full cheeks, a short broad nose, small rounded ears, short sleek fur over his crown, no head hair, round copper eyes",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, plush blue-grey fur, a lighter silver-grey furry chest and belly, enormous arms and thighs, a thick blue-grey tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "snug ore-brown short trousers rolled at the thigh, a plain dull-grey cloth waistband with nothing hanging from it, faded mustard cloth knee pads, dull-grey foot wraps, chest, round belly and thighs bare",
+  "palette": [
+   [
+    "ore brown",
+    "#765440"
+   ],
+   [
+    "dull grey",
+    "#83807a"
+   ],
+   [
+    "faded mustard",
+    "#a98f4d"
+   ]
+  ],
+  "kit": "a bulging sackcloth sack of raw ore",
+  "variant": "ore sack",
+  "work": "Mining: hauls the broken ore out of the mine",
+  "disposition": "Masochistic",
+  "before": "An ore hauler at a mountain copper mine",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A broad, rough iron cuff sits tight round each thick wrist, with no chain between them.",
+  "jobPiece": "a sack of raw ore",
+  "keepsake": "",
+  "lowerGarment": "snug ore-brown short trousers rolled at the thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Catkin tunnel-fighter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A savage catkin tunnel fighter who attacks the rock as fiercely as his old enemies.",
+  "personality": "savage, fearless, hot-tempered, relentless",
+  "expression": "a wild snarl with his fangs bared",
+  "face": "a lynx's head with smoky brown fur, a pale grey-cream muzzle and a thick pale cheek ruff, long black ear tufts, short sleek fur over his crown, no head hair, a broad healed burn over the left cheek and brow where the skin is smooth and dark pink, a hard square jaw, burning red-orange eyes, both open",
+  "body": "hunk",
+  "bodyText": "hunk furry build, smoky brown fur with faint darker flecks, a pale grey-cream furry chest, hard abs, powerful shoulders and corded arms, a short black-tipped bobtail",
+  "mark": "face scar: a broad healed burn over the left cheek and brow",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate, battered",
+  "clothes": "crushed, rust-brown iron shoulder plates strapped over a sleeveless padded grey shirt torn open down the chest, a frayed dark pine-green cloth belt, fitted padded-grey breeches stained with rust, dented iron shin guards",
+  "palette": [
+   [
+    "rust iron",
+    "#7b5a4a"
+   ],
+   [
+    "padded grey",
+    "#8f8c86"
+   ],
+   [
+    "dark pine",
+    "#3f4f45"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer with a chipped iron head",
+  "variant": "long sledgehammer",
+  "work": "Mining: breaks hard rock to open new tunnels in the mine",
+  "disposition": "Violent",
+  "before": "A siege soldier who fought in enemy tunnels",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to an iron ring between his shoulder blades, an iron cuff on each wrist is joined to the other by a chain, a dark iron collar with short blunt spikes sits round his neck, and old rope burns ring both upper arms.",
+  "jobPiece": "a long-handled sledgehammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Catkin salt-miner thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively catkin salt miner who whistles through every shift and lifts his friends' spirits.",
+  "personality": "lively, cheerful, friendly, tireless",
+  "expression": "a wide, bright grin",
+  "face": "a grown house cat's head with flame-ginger fur, soft darker ginger stripes and a white muzzle, spiky bright orange hair growing out of his crown fur, tall pointed ears clear of the hair, a pink nose, a strong chin, sparkling green eyes",
+  "body": "hunk",
+  "bodyText": "hunk furry build, flame-ginger striped fur, a paler ginger furry chest, firm pecs and defined abs, strong arms, white paws, a long ringed ginger tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed salt-white cloth wrap with a loose hood worn down, slung round the shoulders and open at the front over his bare chest and abs, loose blue-grey trousers cropped below the knee with a faded orange patch on one leg, a salt-white cord belt, bare feet",
+  "palette": [
+   [
+    "salt white",
+    "#d5d0c2"
+   ],
+   [
+    "blue grey",
+    "#6f7d88"
+   ],
+   [
+    "faded orange",
+    "#bd7a48"
+   ]
+  ],
+  "kit": "a rough block of pale pink-white rock salt",
+  "variant": "rock-salt block",
+  "work": "Mining: cuts and carries blocks of rock salt in the mine",
+  "disposition": "Cheerful survivor",
+  "before": "A salt miner from a busy mountain town",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a block of rock salt",
+  "keepsake": "a faded orange cloth headband worn below his spiky hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Catkin tomb-robber thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A bitter catkin tomb robber who knows every tunnel trick and forgives none of his captors.",
+  "personality": "bitter, clever, proud, unforgiving",
+  "expression": "a cold sideways scowl with one lip curled",
+  "face": "a black panther's head with sleek, glossy black fur and a charcoal-grey muzzle, jagged black bangs falling over the left eye, a small iron ring in the right ear, a long narrow nose, sharp cheekbones, violet eyes",
+  "body": "lean",
+  "bodyText": "lean furry build, sleek black fur, a charcoal-grey furry chest, narrow waist, tight wiry muscle, long legs, a long smooth black tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "a scuffed dusky-teal suit of cloth wrapped close from the base of the neck to the ankles, following his chest, waist and thighs, torn open at both knees, tomb-dust tan bindings at the forearms, worn-black cloth straps round the shins, a narrow worn-black sash tied flat, soft black split-toed shoes",
+  "palette": [
+   [
+    "dusky teal",
+    "#3f5f63"
+   ],
+   [
+    "tomb dust",
+    "#b0a084"
+   ],
+   [
+    "worn black",
+    "#37373a"
+   ]
+  ],
+  "kit": "a short iron hammer and a steel stone chisel",
+  "variant": "hammer and chisel",
+  "work": "Mining: chips gems free from the rock in the mine",
+  "disposition": "Resentful",
+  "before": "A tomb robber who opened sealed royal graves",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron manacle on each wrist is joined to the other by a short rough chain, and a thin hinged iron collar sits round his neck with one broken chain link hanging from its front.",
+  "jobPiece": "a hammer and stone chisel",
+  "keepsake": ""
+ }
+]

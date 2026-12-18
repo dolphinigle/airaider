@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Catkin ranseur knight",
+  "archetypeFamily": "kuudere",
+  "twist": "A frost-calm catkin knight who holds the bridge with her long ranseur and says nothing.",
+  "personality": "calm, silent, disciplined, loyal",
+  "expression": "cool, level gaze, lips closed, unreadable",
+  "face": "an adult woman's fine oval face with porcelain skin, high cheekbones, a straight narrow nose and pale lips; pale grey almond eyes with slit pupils under straight light brows; ice-blonde hair drawn back into one long smooth braid to the hips, a few fine strands at the temples; upright silver-shaded cat ears with white inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle, porcelain skin; a long sleek silver-shaded cat tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a surcoat",
+  "clothes": "slim fluted bright-silver breastplate, small layered pauldrons and slender plated forearms with pale gold edging, worn over a sleeveless storm-blue wool surcoat that falls to the shins and splits at the sides to mid-thigh, a narrow pale gold belt, storm-blue hose, silver greaves and pointed steel shoes, no helmet",
+  "palette": [
+   [
+    "bright silver",
+    "#d0d7de"
+   ],
+   [
+    "storm blue",
+    "#4c6587"
+   ],
+   [
+    "pale gold",
+    "#e9d79d"
+   ]
+  ],
+  "kit": "a long ranseur with a slim central spike and two upswept side prongs of bright steel, on a storm-blue shaft with a pale gold collar",
+  "variant": "three-pronged ranseur",
+  "work": "Leadership: steward who sets the guard rosters and keeps the company's stores in order"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Catkin red-spear vanguard",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A roaring catkin who charges first with her red spear and lifts everyone's courage.",
+  "personality": "fiery, brave, loud, generous",
+  "expression": "a wide fierce grin with one small fang showing, eyes blazing",
+  "face": "an adult woman's strong heart-shaped face with warm tan skin, a short broad nose, full cheeks and a firm chin; large blazing gold eyes with slit pupils under thick, slanted orange-red brows; a wild orange-red mane of hair, thick and swept back from the brow, spilling to the shoulders; rounded orange tiger ears with black stripes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm arms and shoulders, warm tan skin; a thick orange tiger tail with black stripes",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front battle coat",
+  "clothes": "sleeveless fire-red battle coat to the knee with a short standing collar and sun-yellow lining, worn fully open over a firmly wound sun-yellow linen chest wrap, bare midriff and arms, wide charcoal-brown trousers gathered into red shin wraps, a broad sun-yellow waist sash, charcoal-brown hide wrist guards and flat soft boots",
+  "palette": [
+   [
+    "fire truck red",
+    "#e62117"
+   ],
+   [
+    "sun yellow",
+    "#ffc21a"
+   ],
+   [
+    "charcoal brown",
+    "#35261f"
+   ]
+  ],
+  "kit": "a long spear with a leaf-shaped steel head, a thick red horsehair tassel below it and a red-lacquered shaft",
+  "variant": "red-tasselled long spear",
+  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Catkin glaive huntress",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming catkin spear hunter who follows the herds and sleeps wherever sunset finds her.",
+  "personality": "independent, easy-going, alert, warm",
+  "expression": "a relaxed half-smile, bright watchful eyes",
+  "face": "an adult woman's long, elegant face with deep brown skin, wide cheekbones, a broad soft nose and full lips; amber upturned eyes with slit pupils and long dark lashes; black hair in many thin braids to the waist, strung with earth-red and sky-blue beads; small round cheetah ears, golden with black spots, a plain bone ring in one",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat defined stomach, long strong runner's thighs, deep brown skin; a long golden cheetah tail with black spots and a ringed tip",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, band top and hip cloth over shorts",
+  "clothes": "thick earth-red hide band top laced at the back and trimmed along the upper edge with short feather-green plumes, bare shoulders, midriff and legs, a low feather-green hip cloth with a long hide fringe over short earth-red hide shorts, a braided belt with two sky-blue feathers, a feather-green band on one upper arm and laced hide sandals wrapped to the calf",
+  "palette": [
+   [
+    "feather green",
+    "#3fa34d"
+   ],
+   [
+    "earth red",
+    "#963f22"
+   ],
+   [
+    "sky plume",
+    "#7cc4ec"
+   ]
+  ],
+  "kit": "a hunting glaive with a long curved blade of polished bone bound by earth-red cord to a dark wooden shaft, two sky-blue feathers at the binding",
+  "variant": "bone-bladed hunting glaive",
+  "work": "Survival: tracks and hunts game for the camp and dresses the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Catkin palace halberdier",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern catkin palace guard whose halberd stands perfectly straight and whose orders allow no delay.",
+  "personality": "strict, exacting, proud, dependable",
+  "expression": "a stern, commanding stare, chin high, mouth firm",
+  "face": "a mature adult woman's striking square-jawed face with olive skin, a high-bridged nose, sharply arched dark brows and full, firm lips; cold blue hooded eyes with slit pupils; dark brown hair in tight braids coiled flat at the back of the head, not a strand loose; neat seal-brown cat ears, a small gold stud in each",
+  "body": "voluptuous",
+  "bodyText": "tall, with a very full bust, wide hips, soft strong thighs and a straight back, olive skin; a smooth seal-brown cat tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "palace guard's fitted tabard coat",
+  "clothes": "palace-blue wool tabard coat cut tight to the body, buttoned to a high gold-edged collar, with broad gold panels down the front, close long sleeves with gold cuffs and a short split skirt to the upper thigh, tight hose with one leg palace blue and one leg gold, a wide plum-brown belt with a plain gold buckle, plum-brown gloves and polished knee boots",
+  "palette": [
+   [
+    "palace blue",
+    "#2b3fa8"
+   ],
+   [
+    "trim gold",
+    "#dcb33c"
+   ],
+   [
+    "plum brown",
+    "#4c2a30"
+   ]
+  ],
+  "kit": "a parade-polished halberd with a broad mirror-bright axe blade, a straight top spike and a back hook, gold studs down its plum-brown shaft",
+  "variant": "parade-polished halberd",
+  "work": "Intimidation: trainer in the Training Pit who drills new thralls into obedience"
+ }
+]

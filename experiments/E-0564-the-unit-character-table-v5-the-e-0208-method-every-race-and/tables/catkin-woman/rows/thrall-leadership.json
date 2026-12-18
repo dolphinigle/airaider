@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Catkin kitchen-steward thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly catkin head cook's steward who resents her captors and secretly improves everyone's rations.",
+  "personality": "prickly, proud, capable, secretly caring",
+  "expression": "a sharp sideways frown with a faint blush",
+  "face": "fair skin, an adult heart-shaped face with a pointed chin, a small straight nose and fine arched brows; flashing teal eyes with slit pupils; crimson hair in one long high tail with a few loose strands at the temples; dark seal-brown cat ears",
+  "body": "slender",
+  "bodyText": "slim and straight-backed, long legs, a narrow waist and light muscle, fair skin, a sleek dark seal-brown tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted steward's jacket and skirt",
+  "clothes": "a faded teal steward's short jacket, closely cut, with two crossing rows of dull brass buttons and worn elbows, a smoke-white shirt collar, a close faded teal knee skirt with a patched hem, darned smoke-white stockings and scuffed low shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#3f7177"
+   ],
+   [
+    "dull brass",
+    "#aa8b4d"
+   ],
+   [
+    "smoke white",
+    "#d9d5ca"
+   ]
+  ],
+  "kit": "a large iron ring of pantry keys",
+  "variant": "pantry key ring",
+  "work": "Leadership: steward of the household, running the pantry staff and sharing out the stores",
+  "disposition": "Resentful",
+  "before": "A head cook's steward in a lord's manor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short chain, and a flat rough hide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "ring of pantry keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Catkin hospice-keeper thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind catkin hospice keeper who runs the household gently and loves everyone in her care.",
+  "personality": "kind, devoted, patient, quietly firm",
+  "expression": "a tender, open smile",
+  "face": "peachy fair skin, an adult oval face with soft full cheeks, a gently rounded nose and full lips; warm honey eyes under soft straight brows; light brown hair parted in the middle into two long soft braids; cream tabby cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, peachy fair skin, a fluffy cream tabby tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft fawn kirtle laced snugly up the front with cord, frayed at the calf-length hem, over a patched cream shift with a round neckline and full sleeves tied at the elbow, simple cloth shoes",
+  "palette": [
+   [
+    "fawn",
+    "#b99b76"
+   ],
+   [
+    "cream",
+    "#e6dcc4"
+   ],
+   [
+    "faded rose",
+    "#b98585"
+   ]
+  ],
+  "kit": "a stack of folded wool blankets",
+  "variant": "folded blankets",
+  "work": "Leadership: steward of the household, settling newcomers and directing the house servants",
+  "disposition": "Devoted",
+  "before": "The keeper of a roadside hospice for travellers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "stack of folded blankets",
+  "keepsake": "a faded rose handkerchief with embroidered roses, tucked into her kirtle lacing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Catkin mercenary-captain thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary catkin mercenary captain who lost her company and still keeps every work crew alive.",
+  "personality": "weary, steadfast, protective, blunt",
+  "expression": "a tired, level gaze with a set jaw",
+  "face": "weathered tan skin, a handsome mature face with a square jaw, strong cheekbones and faint lines at the eyes; haunted golden eyes; a long healed slash running from her brow across the nose to the opposite cheek; dark hair streaked with grey, tied low at the nape; grey lynx ears with black tufts",
+  "body": "curvy",
+  "bodyText": "a full, solid hourglass figure with firm shoulders, a clear waist and strong thighs, weathered tan skin, a short bobbed grey lynx tail",
+  "mark": "face scar: a long healed slash from brow to opposite cheek",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry captain's long coat",
+  "clothes": "a frayed burgundy-brown captain's long coat with dull gold braid, belted closed at the waist, one epaulette missing and the other tarnished, patched field-grey breeches and cracked tall riding boots",
+  "palette": [
+   [
+    "burgundy brown",
+    "#69403c"
+   ],
+   [
+    "field grey",
+    "#7b7d7a"
+   ],
+   [
+    "dull gold",
+    "#a68c50"
+   ]
+  ],
+  "kit": "a small wooden roster board marked only with rows of tally strokes",
+  "variant": "tally roster board",
+  "work": "Leadership: crew captain, dividing the day's labour and drilling new workers",
+  "disposition": "Enduring",
+  "before": "A mercenary captain whose company was destroyed",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A worn hemp cord tied round her left wrist.",
+  "jobPiece": "wooden work roster board with tally strokes",
+  "keepsake": "a bent dull gold captain's badge pinned to her coat lapel"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Catkin smuggler-boss thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A defiant catkin smuggler boss who keeps the dock workers loyal and laughs at punishment.",
+  "personality": "defiant, bold, mocking, loyal to her crew",
+  "expression": "a mocking, sharp-toothed sneer under a hard glare",
+  "face": "dark brown skin, a striking adult face with high wide cheekbones, a broad nose, full lips and one raised brow; mocking gold eyes with slit pupils; white-blonde hair in thick locks tied back behind her head; black cat ears",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips, strong soft thighs and firm arms, dark brown skin, a thick powerful black tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped midnight-blue sailor's shirt, its broad collar torn wide open over a thick sailcloth chest band, sleeves ragged at the elbow, tar-brown flared trousers with frayed hems held by a rope belt, bare feet",
+  "palette": [
+   [
+    "midnight blue",
+    "#39445f"
+   ],
+   [
+    "sailcloth",
+    "#cbbf9f"
+   ],
+   [
+    "tar brown",
+    "#4c3d33"
+   ]
+  ],
+  "kit": "a brass boatswain's whistle",
+  "variant": "boatswain's whistle",
+  "work": "Leadership: gang boss of the labour crews, calling the shifts and keeping the workers together",
+  "disposition": "Defiant",
+  "before": "A smuggler boss who ran a harbour's docks",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged wooden wrist stock bound in rough dark iron holds both wrists in front of her, a broad flat iron collar sits round her neck, its front smooth and plain all the way round, and an iron fetter on each ankle is joined to the other by a short heavy chain.",
+  "jobPiece": "brass boatswain's whistle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Catkin royal-adviser thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken catkin royal adviser who serves her new household well and plans several moves ahead.",
+  "personality": "soft-spoken, clever, patient, calculating",
+  "expression": "a small knowing smile with half-lowered eyes",
+  "face": "light brown skin, a long elegant adult face with a slim high-bridged nose, sculpted cheekbones and a fine mouth; knowing topaz almond-shaped eyes; dark violet hair in a smooth coiled chignon at the nape; large ruddy Abyssinian cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, a long neck, graceful bare shoulders and back, a narrow waist and long legs, light brown skin, a slender ruddy tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "court robe with bare shoulders and open back",
+  "clothes": "a faded saffron court robe that leaves the shoulders and back bare, held up by a fitted deep maroon bodice, with long mended hanging sleeves tied on at the upper arms, worn bronze embroidery at the edges, a wide maroon sash and a straight floor-length skirt with a frayed hem",
+  "palette": [
+   [
+    "faded saffron",
+    "#cf9a45"
+   ],
+   [
+    "deep maroon",
+    "#64303a"
+   ],
+   [
+    "bronze",
+    "#927044"
+   ]
+  ],
+  "kit": "a thick household ledger with a plain unmarked cover",
+  "variant": "household ledger",
+  "work": "Leadership: steward and recruiter, planning the household's duties and judging who suits each post",
+  "disposition": "Schemer",
+  "before": "A trusted adviser at a royal court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar round her neck, rough and dark, its front smooth and plain all the way round.",
+  "jobPiece": "household ledger",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Catkin lighthouse-keeper fire guardian",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, kindly catkin lighthouse keeper whose warm flames shelter friends from the dark.",
+  "personality": "kind, patient, protective, soft-spoken",
+  "expression": "a warm, gentle smile with soft eyes",
+  "face": "handsome snow leopard face, smoke-grey fur with dark charcoal rosettes on the brow and cheeks, a broad white muzzle, a wide grey-pink nose, small rounded ears; long loose white hair growing out of his crown fur and falling behind the ears to his shoulders; heavy soft brows, warm orange eyes",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge shoulders and chest, sculpted abs, thick arms; smoke-grey fur with charcoal rosettes, white chest and belly, a very long thick tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "rounded cuirass with lantern pauldrons",
+  "clothes": "rounded polished copper cuirass moulded over the chest, big copper pauldrons built like lanterns with glowing yellow glass panes, thick night-blue knitted wool sleeves, a wide night-blue belt, heavy night-blue wool trousers tucked into copper-capped boots",
+  "palette": [
+   [
+    "lantern copper",
+    "#c97345"
+   ],
+   [
+    "night sea",
+    "#1d3550"
+   ],
+   [
+    "glow yellow",
+    "#ffe08a"
+   ]
+  ],
+  "kit": "a big copper storm lantern whose warm yellow fire spreads into sheltering walls of flame",
+  "variant": "lantern-fire walls",
+  "work": "mining: digs and hauls coal at the coal mine for the camp's fires"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Catkin blue-flame fire dancer",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky catkin fire dancer who plays with blue flames and smirks at every warning.",
+  "personality": "cocky, daring, flirtatious, restless",
+  "expression": "a lopsided smirk showing one fang, one brow raised",
+  "face": "sharp, handsome black cat face, sleek soot-black fur, a slightly lighter charcoal muzzle, a black nose, tall pointed ears with two small silver hoops in one; electric-blue hair growing out of his crown fur, undercut at the sides and swept back on top between the ears; slanted, daring bright blue eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, broad shoulders, a tight waist, defined arms and long strong legs; short glossy soot-black fur, charcoal chest, a slim whip-like tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced scaled-hide top and close trousers",
+  "clothes": "sleeveless high-collared top of matt black scaled hide laced tight down both sides, bright blue flame stitching climbing from the waist to the chest, bare arms with hot-white cloth wraps from wrist to elbow, close black hide trousers with blue flame stitching down the outer legs, soft black ankle boots",
+  "palette": [
+   [
+    "soot black",
+    "#1f2023"
+   ],
+   [
+    "flame blue",
+    "#2e7bff"
+   ],
+   [
+    "hot white",
+    "#f4f8ff"
+   ]
+  ],
+  "kit": "a pair of short black whip handles with long lashes of blue flame",
+  "variant": "blue flame whips",
+  "work": "roguery: a courtier at the Salon who charms guests with bold flirting and quick talk"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Catkin sacred-flame monk",
+  "archetypeFamily": "zealot",
+  "twist": "A humble, burning-eyed catkin monk who believes every flame is a sacred gift.",
+  "personality": "humble, fervent, disciplined, generous",
+  "expression": "an intense, wide-eyed gaze with a faint, blissful smile",
+  "face": "strong, lean-cheeked puma face, reddish-tan fur, a pale cream muzzle with dark edges beside the nose, a straight broad nose bridge, round dark-backed ears; no head hair, short sleek fur over his crown; one line of pale ash drawn down the brow, burning orange eyes under straight brows",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, heavy furry chest, sharply sculpted abs, thick shoulders and thighs; short reddish-tan fur, cream chest and belly striped with smeared grey ash, a long dark-tipped tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a wrapped waistcloth",
+  "clothes": "bare furry chest with broad stripes of grey ash, a heavy plain iron collar with small flames burning along its rim, a saffron waistcloth wrapped in thick folds to mid-thigh and tied with a dark blood-red rope sash, dark blood-red cloth wraps on the forearms and shins, bare feet",
+  "palette": [
+   [
+    "monk saffron",
+    "#f29a1d"
+   ],
+   [
+    "ash",
+    "#a7a29c"
+   ],
+   [
+    "dark blood",
+    "#65131a"
+   ]
+  ],
+  "kit": "a floating ring of golden sacred flame and a small iron fire bowl",
+  "variant": "sacred flame ring",
+  "work": "cooking: tends the kitchen's ovens and simmers big pots of porridge for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Catkin ember-silk fire mage",
+  "archetypeFamily": "lecher",
+  "twist": "A lusty catkin fire mage who flirts openly and heats the air with every grin.",
+  "personality": "lusty, bold, merry, shameless",
+  "expression": "a flushed, hungry grin with half-lidded eyes",
+  "face": "broad, handsome lion face, coppery fur, a pale apricot muzzle, a wide dark nose, full cheeks with a visible flush, rounded ears with a gold ring in each; a thick dark-red mane growing from his crown, oiled and combed slickly back, full along the jaw; heavy-lidded gold eyes, thick dark brows",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, big muscles with a big round belly, a heavy furry chest and thick arms; coppery fur, pale apricot chest and belly, a tail with a dark-red tuft",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open silk robe over a bare chest and belly",
+  "clothes": "loose crimson silk robe with wide sleeves and gold-edged lapels, falling open over the bare furry chest and round belly and slipping off one shoulder, a fine gold chain draped around the belly, wide smoky-mauve silk trousers gathered at the ankles, a broad gold-clasped waistband, flat crimson slippers",
+  "palette": [
+   [
+    "lust crimson",
+    "#c01048"
+   ],
+   [
+    "gold chain",
+    "#d7a537"
+   ],
+   [
+    "smoky mauve",
+    "#8a6577"
+   ]
+  ],
+  "kit": "long, silky ribbons of glowing embers that coil from his gold finger rings",
+  "variant": "coiling ember ribbons",
+  "work": "alchemy: blends warming massage oils and scented soaps in the alchemy workshop"
+ }
+]

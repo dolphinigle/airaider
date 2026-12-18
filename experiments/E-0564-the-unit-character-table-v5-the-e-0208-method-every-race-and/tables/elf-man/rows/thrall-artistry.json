@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Elf hurdy-gurdy wanderer thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering elf hurdy-gurdy player who fills the yard with road songs and longs to leave.",
+  "personality": "restless, warm, dreamy, independent",
+  "expression": "a wistful half-smile, eyes on the distance",
+  "face": "a golden-tan adult elf face with long pointed ears, high cheekbones, a straight narrow nose and a wide, easy mouth; clear green eyes under light brows; long windblown light-brown hair with a few small braids",
+  "body": "lean",
+  "bodyText": "a lean, wiry build with a flat, defined stomach, long legs and golden-tan skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless traveller's waistcoat of dusty-teal, road-brown and faded-plum patches, frayed at the hem and worn open on bare skin, with loose road-brown trousers tied at the ankles",
+  "palette": [
+   [
+    "dusty teal",
+    "#5d8583"
+   ],
+   [
+    "road brown",
+    "#86694a"
+   ],
+   [
+    "faded plum",
+    "#7d5a70"
+   ]
+  ],
+  "kit": "a worn wooden hurdy-gurdy with a small hand crank",
+  "variant": "hurdy-gurdy",
+  "work": "Artistry: plays road songs and dance tunes for the household",
+  "disposition": "Longing",
+  "before": "A travelling musician who played at village fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff closes round his left ankle with a long chain hanging from it, and rope binds his two wrists with enough slack between them to play.",
+  "jobPiece": "a worn wooden hurdy-gurdy",
+  "keepsake": "a brown hawk feather on a string round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Elf ballad-singer thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter elf ballad singer who mocks kings in his verses and defends every beaten servant.",
+  "personality": "bitter, sharp-tongued, principled, protective",
+  "expression": "a scornful stare with one corner of the mouth curled",
+  "face": "a pale adult elf face with long pointed ears pierced with small gold rings, a sharp jaw, hollow cheeks and an arched nose; scornful red-brown eyes under straight black brows; chin-length black hair with one white streak at the front",
+  "body": "hunk",
+  "bodyText": "a muscular, tapered build with a firm chest, strong arms, a narrow waist and pale skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced stage vest with fitted hose",
+  "clothes": "a sleeveless stage vest of rubbed black satin laced tight from waist to throat, with a high torn collar and tarnished-gold edging, over close wine-dark hose worn thin at the knees and scuffed black ankle boots",
+  "palette": [
+   [
+    "rubbed black",
+    "#3a363c"
+   ],
+   [
+    "wine dark",
+    "#66394a"
+   ],
+   [
+    "tarnished gold",
+    "#a08549"
+   ]
+  ],
+  "kit": "a roll of song sheets covered in small ink pictures",
+  "variant": "satirical ballads",
+  "work": "Artistry: sings ballads and satires for the evening crowd",
+  "disposition": "Resentful",
+  "before": "A tavern balladeer arrested for mocking the king",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron collar sits round his neck, short chains hold the iron cuff on each wrist up close to it, pulling taut against his flexed arms, and a cloth gag hangs loose below his chin.",
+  "jobPiece": "a roll of song sheets with ink pictures",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Elf bass-singer thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "An enormous, placid elf bass singer whose deep voice calms the whole house at night.",
+  "personality": "placid, gentle, patient, obedient",
+  "expression": "a soft, sleepy smile",
+  "face": "a broad, deep-brown adult elf face with long pointed ears, a wide nose, full lips and heavy, calm brows; gentle dark eyes; short black curls and a neat rounded black beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a massive chest, thick arms and thighs, and deep-brown skin",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide dusky-blue loincloth tied at the hips, frayed at the edges, with dark-brown ties and sackcloth wraps round the forearms, leaving his chest, round belly, legs and feet bare",
+  "palette": [
+   [
+    "dusky blue",
+    "#596a86"
+   ],
+   [
+    "sackcloth",
+    "#b7a580"
+   ],
+   [
+    "dark brown",
+    "#584536"
+   ]
+  ],
+  "kit": "a round wooden hand drum with a plain hide skin",
+  "variant": "bass singing, drum",
+  "work": "Artistry: sings slow evening songs to a soft drumbeat",
+  "disposition": "Docile",
+  "before": "A bass singer in a river-town choir",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is tied round his right wrist, just above the cloth wrap.",
+  "jobPiece": "a round wooden hand drum",
+  "keepsake": "",
+  "lowerGarment": "a wide dusky-blue loincloth tied at the hips"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Elf bronze-chime player thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed elf chime player who taps quiet melodies on bronze bowls and lets nothing trouble him.",
+  "personality": "relaxed, composed, quiet, self-assured",
+  "expression": "half-lidded calm with a faint smile",
+  "face": "a smooth violet-grey adult elf face with very long pointed ears, a long oval shape, high cheekbones, a slim straight nose and a defined jaw; half-lidded gold eyes; long straight silver-lavender hair falling over one shoulder",
+  "body": "slender",
+  "bodyText": "a tall, slender build with light muscle, long limbs, elegant hands and violet-grey skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose wide-sleeved robe",
+  "clothes": "a loose ankle-length musician's robe in faded ink blue with wide drooping sleeves and smoke-violet lining, patched at the elbows and frayed at the hem, closed with a broad worn moon-cream sash, and flat cloth shoes",
+  "palette": [
+   [
+    "faded ink",
+    "#505a70"
+   ],
+   [
+    "moon cream",
+    "#d8d0b4"
+   ],
+   [
+    "smoke violet",
+    "#857d92"
+   ]
+  ],
+  "kit": "a small wooden rack of tuned bronze bowls with a slim wooden striker",
+  "variant": "bronze bowl chimes",
+  "work": "Artistry: plays quiet chime music for meals and late evenings",
+  "disposition": "Unruffled",
+  "before": "A chime player at a mountain teahouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a small rack of tuned bronze bowls with a wooden striker",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Elf belly-dancer thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A shameless elf belly dancer who flirts with every watcher and enjoys their hungry looks.",
+  "personality": "shameless, flirtatious, confident, playful",
+  "expression": "a heated, inviting grin with a light flush",
+  "face": "a bronzed adult elf face with long pointed ears pierced with small brass hoops, a strong square jaw, a full lower lip and thick, arched dark-red brows; bold violet eyes; loose dark-red waves to the shoulders",
+  "body": "hunk",
+  "bodyText": "a muscular dancer's build with a full chest, sculpted abs, a supple waist, strong thighs and bronzed skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with dancer's trousers",
+  "clothes": "a faded tangerine hip scarf edged with brass coins, many of them missing, tied over low-slung opaque magenta dancer's trousers with mended seams and gathered ankles, his chest, stomach and feet bare",
+  "palette": [
+   [
+    "faded tangerine",
+    "#cf8a55"
+   ],
+   [
+    "coin brass",
+    "#b29147"
+   ],
+   [
+    "magenta",
+    "#9c5274"
+   ]
+  ],
+  "kit": "two pairs of small brass finger cymbals",
+  "variant": "belly dance, cymbals",
+  "work": "Artistry: dances for guests and evening crowds",
+  "disposition": "Charmer",
+  "before": "A belly dancer at a busy harbour tavern",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A snug, thin collar of rough dark iron sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "two pairs of small brass finger cymbals",
+  "keepsake": "an anklet of old brass coins from his first dance costume"
+ }
+]

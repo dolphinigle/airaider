@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Catkin cheetah sabre duellist",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive catkin sabre fighter who cannot rest until he beats the reigning champion.",
+  "personality": "competitive, proud, driven, hot-tempered, fair",
+  "expression": "a sharp, challenging grin with burning eyes",
+  "face": "a handsome adult cheetah face with bright gold fur and small black spots, a short cream muzzle, bold black tear lines running from the eyes to the mouth, small rounded ears, strong dark brows, burning orange eyes, and swept-back dark brown hair with one broad blond streak growing out of his crown fur, the ears clear",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build with firm pecs, a narrow waist and powerful sprinter's thighs, bright gold fur with black spots, a cream furry chest and belly, a long spotted tail with a ringed tip",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced fencing suit in two halves",
+  "clothes": "a skintight fencing suit of fitted hide divided down the middle, duel red on one side and fencing white on the other, laced up the front to a short standing collar, every line of his chest and thighs showing, with a single long dark teal leather glove on the sword hand and knee-high dark teal boots",
+  "palette": [
+   [
+    "duel red",
+    "#d51f3a"
+   ],
+   [
+    "fencing white",
+    "#faf7f3"
+   ],
+   [
+    "dark teal",
+    "#15525a"
+   ]
+  ],
+  "kit": "a slim curved duelling sabre with a polished steel knuckle guard and a dark teal grip",
+  "variant": "curved duelling sabre",
+  "work": "Athletics: chops and stacks firewood at the Work Yard, always trying to finish the biggest pile"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Catkin white-furred sword prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "A proud, withdrawn catkin prince whose slender sword leaves its sheath only for worthy foes.",
+  "personality": "proud, reserved, elegant, disciplined",
+  "expression": "a cool, distant gaze with a closed, unsmiling mouth",
+  "face": "a beautiful, fine-boned adult white cat face with plush snow-white fur, a narrow muzzle with a pale pink nose, long cheek fur, tall pointed ears, long-lashed, distant jade-green eyes, and long straight black hair growing out of his crown fur, the upper half pinned up with a plain silver hairpin and the rest falling down his back behind the ears",
+  "body": "lean",
+  "bodyText": "tall, lean furry build with light, defined muscle, straight shoulders and a long neck, plush white fur all over with a softer, brighter white chest, a long, full white tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered hanfu robes",
+  "clothes": "a long, loose ice-green hanfu in flowing layers with wide trailing sleeves, crossed high at the chest over a deep-ink inner robe with a silver-lilac collar edge, closed by a broad silver belt, the hem reaching his soft deep-ink boots, only his face and hands showing",
+  "palette": [
+   [
+    "ice green",
+    "#cfe9dc"
+   ],
+   [
+    "deep ink",
+    "#1f2b38"
+   ],
+   [
+    "silver lilac",
+    "#bdb5d6"
+   ]
+  ],
+  "kit": "a slender straight double-edged jian with a small silver guard and a silver-lilac tassel, and its deep-ink lacquered sheath",
+  "variant": "slender straight jian",
+  "work": "Lore: copies and restores old scrolls as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Catkin tiger headsman swordsman",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A foul-mouthed catkin executioner's son who despises killers and spares everyone he can.",
+  "personality": "bitter, blunt, foul-mouthed, merciful, stubborn",
+  "expression": "a sour scowl with one lip curled over a fang",
+  "face": "a rugged, handsome adult tiger face with brownish-orange fur and heavy black stripes, a broad cream muzzle, a strong square jaw with thick cream cheek ruffs, rounded ears, heavy brows, bitter green eyes, and messy dark brown hair growing out of his crown fur and falling over one eye, the ears clear",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled furry build with huge pecs, sculpted abs, thick bare arms and a broad back, brownish-orange fur with black stripes, a cream furry chest and stomach, a thick striped tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless leather coat",
+  "clothes": "a long sleeveless oxblood leather coat with a tall turned-up collar and pale slate lining, hanging wide open over his bare furry chest and abs, sturdy lichen-green trousers held by a heavy belt with an iron chain looped around it, pale slate cloth wraps on both forearms and worn oxblood boots",
+  "palette": [
+   [
+    "oxblood",
+    "#5c1f24"
+   ],
+   [
+    "lichen",
+    "#93a36b"
+   ],
+   [
+    "pale slate",
+    "#aebfd0"
+   ]
+  ],
+  "kit": "an executioner's sword with a broad, straight, flat-tipped blade, a short plain crossguard and an oxblood leather grip",
+  "variant": "flat-tipped executioner's sword",
+  "work": "Tailoring: cuts and stitches heavy coats and patches worn clothes at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Catkin ginger longsword squire",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A determined catkin squire who swings his first longsword carefully and dreams of knighthood.",
+  "personality": "determined, honest, careful, hopeful",
+  "expression": "a focused, hopeful look with a small, firm smile",
+  "face": "a fresh, good-looking young adult ginger cat face with warm orange tabby fur, a clean white muzzle and chin, a pink nose, a firm jaw, upright pointed ears, wide-set, determined blue eyes under straight brows, and short, bright-orange hair growing out of his crown fur in a neat, slightly ruffled crop",
+  "body": "hunk",
+  "bodyText": "solid, well-trained furry build with broad shoulders, a firm chest and strong forearms, orange tabby fur with darker bands, a white furry chest and belly, a banded orange tail with a white tip",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "simple breastplate over a tunic",
+  "clothes": "a plain, well-polished bright steel breastplate buckled with brown leather straps over a spring-green wool tunic with sleeves rolled to the elbow, one borrowed steel pauldron a size too large on the left shoulder, a brown sword belt, fitted brown breeches and sturdy brown boots",
+  "palette": [
+   [
+    "spring green",
+    "#9ccf54"
+   ],
+   [
+    "bright steel",
+    "#b5c0c9"
+   ],
+   [
+    "brown",
+    "#6e4a2f"
+   ]
+  ],
+  "kit": "a plain steel longsword with a straight crossguard, a round pommel and a brown leather grip, and its simple brown scabbard",
+  "variant": "plain longsword",
+  "work": "Smithing: works the bellows and hammers out dented armour at the armoury"
+ }
+]

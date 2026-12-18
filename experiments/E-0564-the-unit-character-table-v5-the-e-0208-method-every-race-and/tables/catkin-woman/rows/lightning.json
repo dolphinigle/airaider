@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Catkin thunder-fist brawler",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A blazing-hearted catkin who wraps her fists in thunder and never turns down a challenge.",
+  "personality": "fiery, brave, loud, loyal",
+  "expression": "a wide, fierce grin with bright eyes",
+  "face": "warm brown skin, a strong adult face with a firm jaw, a broad straight nose and thick dark-gold brows; short spiky yellow-blonde hair swept up from the forehead; gold cat ears with black stripes; electric yellow eyes with slit pupils, a small fang showing in her grin",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms and abs, strong thighs, smooth brown skin, a gold cat tail with black stripes",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over bare skin, bare midriff",
+  "clothes": "a short polished copper chest plate ending above a bare midriff, round layered copper shoulder guards, bare upper arms, big riveted copper gauntlets to the elbow, a flash-yellow cloth sash, fitted thunder-navy breeches and navy hide boots with copper shin plates",
+  "palette": [
+   [
+    "conductive copper",
+    "#d0703a"
+   ],
+   [
+    "flash yellow",
+    "#fff04d"
+   ],
+   [
+    "thunder navy",
+    "#202c50"
+   ]
+  ],
+  "kit": "a pair of heavy copper gauntlets wrapped in crackling yellow lightning",
+  "variant": "thunder gauntlets",
+  "work": "Mining: breaks copper ore out of the rock face at the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Catkin storm-beacon keeper",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A devoted catkin beacon keeper who catches storms with her iron staff and lights the coast.",
+  "personality": "diligent, dependable, kind, modest",
+  "expression": "a warm, attentive look with a small, steady smile",
+  "face": "peach skin with rosy, wind-flushed cheeks, a soft oval adult face, a gently rounded nose and full lips; wavy brown hair to the shoulders, tucked behind one side; grey cat ears with white inner fur and white tips; large yellow-brown eyes under straight brown brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth peach skin, a fluffy grey-and-white cat tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "beacon keeper's long oilcloth coat-dress",
+  "clothes": "a calf-length rain grey-blue oilcloth coat-dress with a double row of beacon-gold buttons, a wide shoulder cape with a lowered hood lined in gold, a broad wet-slate belt at the waist, turned-back slate cuffs and tall slate rain boots of waxed hide",
+  "palette": [
+   [
+    "rain grey-blue",
+    "#6f8ea0"
+   ],
+   [
+    "beacon gold",
+    "#f7c948"
+   ],
+   [
+    "wet slate",
+    "#2f3b42"
+   ]
+  ],
+  "kit": "a shoulder-high iron lightning-rod staff with a forked tip and a golden spark held between its prongs",
+  "variant": "lightning-rod staff",
+  "work": "Smithing: forges iron lantern frames and brackets at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Catkin static-spark trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A teasing catkin who startles her foes with snapping sparks and slips away grinning.",
+  "personality": "playful, sly, quick-witted, cheeky",
+  "expression": "a lopsided, knowing grin with one brow raised",
+  "face": "tan skin, a narrow adult face with high cheekbones, a pointed chin and a slim, slightly upturned nose; frizzy violet-black hair standing out in a loose cloud to the shoulders; grey cat ears with white tips; narrow, upswept teal eyes and thin arched brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth tan skin, a long grey cat tail with dark stripes",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted doublet with trunk hose and stockings",
+  "clothes": "a close-cut spark-teal doublet quilted in zigzag lines, with a small chalk-yellow standing collar and tight sleeves, short puffed trunk hose in purple with chalk-yellow slashes, tall ribbed purple stockings tied above the knee with teal ribbons, a strip of bare thigh, and soft teal ankle shoes",
+  "palette": [
+   [
+    "spark teal",
+    "#12c2a9"
+   ],
+   [
+    "purple static",
+    "#6a3bd0"
+   ],
+   [
+    "chalk yellow",
+    "#f4f0a0"
+   ]
+  ],
+  "kit": "small snapping violet-white static sparks at her bare fingertips and an amber rubbing stone on a wrist cord",
+  "variant": "static sparks",
+  "work": "Roguery: entertains guests with teasing wit and flirtation as a courtier at the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Catkin lightning artillery commander",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "An exacting catkin artillery commander who aims her lightning carefully and accepts no careless work.",
+  "personality": "exacting, composed, commanding, fair",
+  "expression": "a cool, level stare with firmly closed lips",
+  "face": "fair skin, a mature, handsome adult face with sharp cheekbones, a long straight nose and full, firm lips; iron-grey hair cut to the jaw and combed back from the forehead; upright dark brown cat ears; piercing bright cyan eyes under angular dark brows",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure, a very full bust, wide hips, soft strong thighs, smooth fair skin, a sleek dark brown cat tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted artillery officer's coat",
+  "clothes": "a fitted artillery-maroon officer's coat with a high collar, storm-cyan piping and cuffs, and brass buttons, crossed white belts over the chest and a white waist belt, fringed white epaulettes, a long maroon skirt split to mid-thigh over white breeches, white gloves and tall black riding boots",
+  "palette": [
+   [
+    "artillery maroon",
+    "#7b2633"
+   ],
+   [
+    "belt white",
+    "#f1ece0"
+   ],
+   [
+    "storm cyan",
+    "#3fb0d6"
+   ]
+  ],
+  "kit": "a brass gunner's quadrant with a plain notched arc and a plumb weight, a thin line of cyan lightning running along its sighting arm",
+  "variant": "gunner's quadrant",
+  "work": "Leadership: drills recruits in formation and discipline as the company's drill trainer"
+ }
+]

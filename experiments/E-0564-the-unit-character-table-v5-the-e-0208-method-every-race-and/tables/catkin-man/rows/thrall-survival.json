@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Catkin forest-guide thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A protective catkin forest guide who shares his fire and brings every traveller home.",
+  "personality": "protective, patient, warm, steadfast",
+  "expression": "a tired, fatherly half-smile with steady eyes",
+  "face": "a brown forest lynx face with a broad cream muzzle, a full cream cheek ruff, long black ear tufts, dark brow stripes and warm amber eyes; short thick fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big, heavy bear furry build with thick arms and a solid round belly, warm brown fur with faint darker spots, cream chest and belly, short black-tipped tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick moss-green wool cape-tunic to the knees, its wide shoulder cape frayed at the edge and its stitched hood down, patched with wool grey, with wool-grey cloth leg wraps and soft acorn-brown moccasins; only his hands and throat show",
+  "palette": [
+   [
+    "moss dye",
+    "#6a7049"
+   ],
+   [
+    "wool grey",
+    "#918b7e"
+   ],
+   [
+    "acorn",
+    "#8a6340"
+   ]
+  ],
+  "kit": "a tied bundle of fresh green forest herbs",
+  "variant": "herb bundle",
+  "work": "Survival: gathers healing herbs in the forest for the herb store",
+  "disposition": "Enduring",
+  "before": "A forest guide who led travellers through deep woods",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single rawhide cord is knotted round his left wrist.",
+  "jobPiece": "a tied bundle of fresh herbs",
+  "keepsake": "a small carved acorn pendant of brown wood on a cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Catkin crag-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce catkin mountain hunter who stalks the high crags and bares his fangs at orders.",
+  "personality": "fierce, proud, untamed, fearless",
+  "expression": "a low snarl with bared fangs and a hard stare",
+  "face": "a smoke-grey puma face with a pale ash muzzle, dark lines beside the nose, a heavy brow, a strong square jaw, long white fangs and piercing green-gold eyes; a rough black crop of hair growing out of his crown fur between rounded ears",
+  "body": "bara",
+  "bodyText": "towering bara furry build with a huge pale ash chest, sculpted abs, massive shoulders and powerful thighs, sleek smoke-grey fur, long heavy dark-tipped tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "ragged goat-hide leggings, close over the hips and shaggy with long pale hair from thigh to calf, laced down both outer sides with clay-red cord, a flat hide waistband with nothing hanging from it, lichen-green cloth armbands set with rings of dark horn, his chest, belly and back bare, bare feet",
+  "lowerGarment": "ragged goat-hide leggings",
+  "palette": [
+   [
+    "goat hide",
+    "#a8935f"
+   ],
+   [
+    "lichen green",
+    "#5c6b45"
+   ],
+   [
+    "clay red",
+    "#965a43"
+   ]
+  ],
+  "kit": "a roped bundle of raw mountain hides",
+  "variant": "raw hide bundle",
+  "work": "Survival: hunts mountain game and brings in the raw hides",
+  "disposition": "Menacing",
+  "before": "A clan hunter from the high mountain crags",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to an iron ring between his shoulder blades, pulled taut against his bare chest muscles, and thick rope binds his wrists with a short slack length between them.",
+  "jobPiece": "a roped bundle of raw hides under one arm",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Catkin forest-poacher thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A crafty catkin poacher who knows the king's forest better than any of his wardens.",
+  "personality": "crafty, quick, charming, watchful",
+  "expression": "a sly sideways smirk with narrowed eyes",
+  "face": "a brownish-black house cat face with a slim dark muzzle, fine pale whiskers, high cheekbones, large pointed ears, the left one nicked, and sly green eyes; choppy dark brown hair falling in uneven layers between his ears",
+  "body": "lean",
+  "bodyText": "lean, wiry furry build with a narrow waist, tight abs and long nimble legs, glossy brownish-black fur with a rusty chest and belly, slender tail",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a close-fitting fern-brown deerhide suit laced up the front and down the outer thighs with faded-orange cord, patched with dark-earth hide at the shoulder and knees, a torn faded-orange lined half-hood lying back, scuffed soft dark-earth knee boots; the open top lacing shows his rusty collarbones",
+  "palette": [
+   [
+    "fern brown",
+    "#6f6644"
+   ],
+   [
+    "dark earth",
+    "#43382e"
+   ],
+   [
+    "faded orange",
+    "#b2713f"
+   ]
+  ],
+  "kit": "a looped wire snare and two caught brown hares tied by the feet",
+  "variant": "wire snare",
+  "work": "Survival: sets snares and brings small game for the kitchen",
+  "disposition": "Schemer",
+  "before": "A poacher who lived off the king's deer",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A plain dark iron cuff is locked round each ankle over his boots, with no chain between them.",
+  "jobPiece": "a wire snare with two caught hares",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Catkin ice-fisher thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A tranquil catkin ice fisherman who waits for hours and takes only what is needed.",
+  "personality": "tranquil, patient, modest, strong",
+  "expression": "a calm, level gaze with a closed, peaceful mouth",
+  "face": "a white tiger face with soft charcoal stripes over the brow and cheeks, a broad white muzzle, a pink nose, full cheek ruffs, small round ears and clear blue eyes; short sleek striped fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "massive musclegut furry build with big muscles and a big round belly, thick arms and broad back, pale white fur with charcoal stripes, pure white chest and belly, thick ringed tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a padded blanket-blue wool jerkin without sleeves, wrapped snugly over his round belly and tied at the side with cord, close quilted-grey trousers with mismatched patches, brown fur-scrap wrist warmers and stuffed cloth boots; his thick striped arms are bare",
+  "palette": [
+   [
+    "blanket blue",
+    "#7389a0"
+   ],
+   [
+    "quilted grey",
+    "#9c9a94"
+   ],
+   [
+    "fur brown",
+    "#73594a"
+   ]
+  ],
+  "kit": "a cord strung with silver lake fish",
+  "variant": "string of fish",
+  "work": "Survival: catches fish through the ice for the mess hall",
+  "disposition": "Serene",
+  "before": "An ice fisherman on a far northern lake",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a string of silver fish",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Catkin royal-huntsman thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise catkin royal huntsman who tracks perfectly and returns the moment he is called.",
+  "personality": "precise, obedient, disciplined, alert",
+  "expression": "an attentive, composed look with the chin level",
+  "face": "a deep gold cheetah face with crisp black spots, sharp black tear lines, a neat cream muzzle, a straight nose, small rounded ears and attentive copper eyes; short sleek spotted fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk furry build with a firm chest, trim waist and long runner's legs, deep gold fur with crisp black spots, cream chest and belly, long tail ringed in black",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted jacket and tight trousers",
+  "clothes": "a faded hunting-scarlet riding jacket cut close over his chest and waist, buttoned to the throat, with dark-moss cuffs and mended dark-moss piping, tight dove-grey riding breeches worn thin at the knees, and cracked but brushed dark-moss tall boots; covered, with the build showing through",
+  "palette": [
+   [
+    "faded hunting scarlet",
+    "#9d4a43"
+   ],
+   [
+    "dove grey",
+    "#a19e98"
+   ],
+   [
+    "dark moss",
+    "#4b5640"
+   ]
+  ],
+  "kit": "a neatly folded knotted-cord hunting net",
+  "variant": "hunting net",
+  "work": "Survival: tracks and nets game for the household's larder",
+  "disposition": "Perfectly trained",
+  "before": "A royal huntsman who led the queen's hunts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle closes round each wrist with a short chain between them, and a broad flat iron collar sits at his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a folded hunting net over one arm",
+  "keepsake": "a small silver hunting whistle on a cord from his jacket button"
+ }
+]

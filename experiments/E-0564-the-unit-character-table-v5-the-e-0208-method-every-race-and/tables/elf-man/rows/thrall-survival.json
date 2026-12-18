@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Elf river-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud elf river god who catches fish with his hands and still expects offerings.",
+  "personality": "proud, regal, demanding, composed, generous when honoured",
+  "expression": "chin high, a cool and expectant look down his nose",
+  "face": "pale elf face with a cool bluish sheen, long pointed ears, waist-long flowing aquamarine hair parted in the middle, glowing teal eyes, high sharp cheekbones, a straight fine nose, full pale lips, smooth jaw",
+  "body": "hunk",
+  "bodyText": "tall muscular build, broad smooth shoulders, defined chest and abs, long strong legs, pale skin with a cool sheen",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a draped hip wrap",
+  "clothes": "tattered blue-green ripple-silk hip drape, opaque and knotted low at one side, its torn hem at the knee, a cracked shell-white neckpiece of overlapping shells, plaited reed armbands, bare chest and bare feet",
+  "palette": [
+   [
+    "river blue-green",
+    "#4c8087"
+   ],
+   [
+    "shell white",
+    "#d8d2c2"
+   ],
+   [
+    "reed",
+    "#a39a5c"
+   ]
+  ],
+  "kit": "a woven reed fish trap",
+  "variant": "woven fish trap",
+  "work": "Survival: catches river fish and sets the traps for the kitchen",
+  "disposition": "Captured noble",
+  "before": "A river god worshipped by the fishing villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds his wrists together with a hand's length of slack, and a dark iron cuff sits on each ankle, the two joined by a short iron chain.",
+  "jobPiece": "a woven reed fish trap",
+  "keepsake": "a carved blue-green river-stone bead on a thin cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Elf cliff-climber thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient elf cliff climber who gathers seabird eggs and never looks down or complains.",
+  "personality": "patient, steady, fearless, quiet",
+  "expression": "calm and level, eyes slightly narrowed as if against the wind",
+  "face": "weathered bronze elf face, long pointed ears, sun-streaked brown hair in a short tail with loose strands at the temples, light brown stubble, far-seeing blue eyes with fine lines at the corners, a strong narrow nose, lean cheeks",
+  "body": "lean",
+  "bodyText": "lean wiry climber's build, ropy forearms, strong shoulders, narrow waist, weathered bronze skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "wind-worn gull-grey hooded tunic to mid-thigh, the hood down, frayed at the hem and patched at the elbows, tied with a faded lichen-orange cord belt, legs wrapped to the knee in cliff-brown cloth strips over loose brown trousers, rope-soled shoes",
+  "palette": [
+   [
+    "gull grey",
+    "#9a9d9c"
+   ],
+   [
+    "cliff brown",
+    "#7a6554"
+   ],
+   [
+    "lichen orange",
+    "#b57a42"
+   ]
+  ],
+  "kit": "a straw-lined wicker basket of speckled seabird eggs",
+  "variant": "egg basket",
+  "work": "Survival: gathers seabird eggs and cliff herbs for the kitchen",
+  "disposition": "Enduring",
+  "before": "An egg gatherer on the sea cliffs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "One wide rawhide cuff is buckled like a belt round his left wrist, with no chain.",
+  "jobPiece": "a straw-lined wicker egg basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Elf seal-hunter thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A quiet, indifferent elf seal and otter hunter who works for whoever pays or owns him.",
+  "personality": "indifferent, quiet, practical, unsentimental",
+  "expression": "flat and unmoved, heavy-lidded, mouth closed in a straight line",
+  "face": "tanned elf face, long pointed ears, jaw-length straight black hair tucked behind one ear, dark stubble, icy grey eyes under low straight brows, a square jaw, a strong bridged nose",
+  "body": "hunk",
+  "bodyText": "solid muscular build, thick chest and arms, broad back, strong thighs, tanned skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted padded jacket with tight trousers",
+  "clothes": "faded bracken-green padded trapper's jacket, close over the chest and arms, belted tight at the waist, frayed cuffs and a patched cold-grey collar, snug trapper-brown trousers, scuffed brown hide boots",
+  "palette": [
+   [
+    "bracken green",
+    "#76784c"
+   ],
+   [
+    "trapper brown",
+    "#6a4d37"
+   ],
+   [
+    "cold grey",
+    "#82868a"
+   ]
+  ],
+  "kit": "a short barbed iron harpoon with a wooden shaft",
+  "variant": "short barbed harpoon",
+  "work": "Survival: hunts seals and otters and brings in their hides and meat",
+  "disposition": "Resigned",
+  "before": "A hired seal and otter hunter for fur traders",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short barbed harpoon",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Elf siege-forager thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard elf siege forager who finds food anywhere and rations it without pity.",
+  "personality": "hard, watchful, sparing, clear-headed",
+  "expression": "cool and measuring, lips pressed thin",
+  "face": "pale elf face, long pointed ears, short ash-brown hair with a flat straight fringe above the brows, watchful copper eyes, thin arched brows, a narrow pointed chin, hollow handsome cheeks, clean-shaven",
+  "body": "slender",
+  "bodyText": "slender narrow build, light firm muscle, long arms and legs, slim waist, pale skin",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "straight lichen-grey tunic to the hip, wrapped close to the body and tied down one side with dull-moss cloth tapes, neat rough patches, long narrow sleeves, narrow dun-brown trousers, dull-moss cloth foot wraps",
+  "palette": [
+   [
+    "lichen grey",
+    "#9ba08c"
+   ],
+   [
+    "dun brown",
+    "#7b6650"
+   ],
+   [
+    "dull moss",
+    "#68704f"
+   ]
+  ],
+  "kit": "a tied bundle of wild roots with their green tops",
+  "variant": "wild root bundle",
+  "work": "Survival: forages edible roots and herbs for the stores",
+  "disposition": "Cold",
+  "before": "A forager who fed a besieged fortress",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single plain cord is knotted round his right wrist.",
+  "jobPiece": "a tied bundle of wild roots",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Elf village-bowman thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A passionate elf bowman who hunted to feed his village and vows to see it again.",
+  "personality": "passionate, brave, stubborn, loyal, quick to anger",
+  "expression": "a burning glare, brows drawn down, teeth set",
+  "face": "sun-bronzed elf face, long pointed ears, wild flame-orange hair standing up over a torn red headband strip, blazing gold eyes, thick orange brows, a bold straight nose, a strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "athletic muscular build, an archer's wide back and shoulders, hard chest, carved abs, strong arms, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged madder-red hide poncho, narrow across the shoulders and ending at the waist in uneven points, open down both sides to show the bare flanks and arms, its neck torn deep down the middle to bare the chest and upper abs, coarse hay-gold stitching along the tears, tight bark-brown wool trousers with torn knees, a plain hay-gold rope belt with nothing hanging from it, worn bark-brown ankle boots",
+  "palette": [
+   [
+    "madder red",
+    "#a34b3d"
+   ],
+   [
+    "bark",
+    "#5f4a39"
+   ],
+   [
+    "hay gold",
+    "#c0a057"
+   ]
+  ],
+  "kit": "a short skinning knife with a wooden handle",
+  "variant": "skinning knife",
+  "work": "Survival: hunts game, then skins it and prepares the hides",
+  "disposition": "Defiant",
+  "before": "A bowman who hunted to feed his village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops over each shoulder of the poncho and through each armpit to a ring between his shoulder blades, pulled taut so it presses the hide against his chest muscles, with a riveted iron collar trailing a short broken chain at the front and an iron manacle on each wrist, the two joined by a short chain.",
+  "jobPiece": "a short skinning knife",
+  "keepsake": "a faded green ribbon from his village tied round his left upper arm",
+  "lowerGarment": "tight bark-brown wool trousers with torn knees"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Catkin white-tiger storm caller",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A booming catkin storm caller who beats his chest and pulls lightning from the clouds.",
+  "personality": "loud, fearless, proud, big-hearted",
+  "expression": "a wide, roaring grin with bared fangs",
+  "face": "a white tiger's head with bold black stripes over the brow and cheeks, a broad snowy muzzle, a pink nose and strong fangs; thick black mane-like hair growing out of his crown fur and standing up in wild electrified spikes, round striped ears clear of it; bright blue eyes under heavy brows",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders and arms, a huge chest and sculpted abs; white fur with black stripes, a pure white furry chest and belly, a thick striped tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with hide trunks",
+  "clothes": "a broad raw-bronze collar with jagged lightning-shaped points resting on his bare chest, short fitted storm-blue hide trunks laced at both hips with lightning-yellow cord, a plain bronze-studded belt with nothing hanging from it, raw-bronze bands on the upper arms, storm-blue hide wraps on the shins, bare paws; chest, abs and thighs all show",
+  "palette": [
+   [
+    "storm blue",
+    "#2a4a8a"
+   ],
+   [
+    "lightning yellow",
+    "#fff04d"
+   ],
+   [
+    "raw bronze",
+    "#9f6b35"
+   ]
+  ],
+  "kit": "bare hands and thick bolts of yellow lightning called down from the sky",
+  "variant": "sky-called lightning",
+  "work": "animal-handling: drives the cattle in, feeds them and leads the bulls to their stalls",
+  "lowerGarment": "short fitted storm-blue hide trunks"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Catkin lion thunder-bearer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A soft-hearted giant catkin who carries a thunderstorm inside and apologises for every boom.",
+  "personality": "gentle, shy, considerate, patient",
+  "expression": "a small, apologetic smile with raised brows",
+  "face": "a broad, kind lion's head with light tan fur, a wide cream muzzle and a big soft brown nose; a full, fluffy cloud-grey mane billowing round his cheeks and jaw like a raincloud, rounded tan ears showing through it; large, warm, apologetic brown eyes",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy sloping shoulders and thick arms; light tan fur, a cream furry chest and belly, a long tail with a cloud-grey tuft",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted wool straining over the belly",
+  "clothes": "a thick cloud-lavender knitted wool jumper stretched tight over his chest, arms and round belly, with a wide rolled collar and soft-lemon zigzag bands at the cuffs, big rain-grey rubbed-hide mittens, sturdy fitted rain-grey wool trousers, a broad hide belt with a horn buckle, round-toed grey hide boots with soft-lemon laces; fully covered, with the heavy build plain under the wool",
+  "palette": [
+   [
+    "cloud lavender",
+    "#a9a9cc"
+   ],
+   [
+    "rain grey",
+    "#606b78"
+   ],
+   [
+    "soft lemon",
+    "#f9f0a0"
+   ]
+  ],
+  "kit": "no weapon, only his mittened hands and round, rolling pulses of pale lemon thunder",
+  "variant": "rolling thunder pulses",
+  "work": "nature: waters the vegetable beds and carries in the harvest on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Catkin black-panther battle mage",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, efficient catkin battle mage who uses exactly enough lightning to stop each heart.",
+  "personality": "cold, efficient, precise, unsentimental",
+  "expression": "a level, unreadable stare with a closed mouth",
+  "face": "a sleek black panther's head with a cold blue sheen on the fur, a long, narrow charcoal muzzle, high sharp cheekbones and neat upright ears; short sleek fur over his crown, no head hair; pale cyan eyes, narrow and steady",
+  "body": "hunk",
+  "bodyText": "hunk furry build, square shoulders, firm chest, narrow waist and long strong legs; short glossy black fur, a softer charcoal furry chest, a long slim black tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "insulated half-plate",
+  "clothes": "a fitted half-plate of insulated-violet enamelled steel with live-copper edges and rivets, a high gorget, layered plates on both shoulders, slim copper grounding chains running from the shoulders to the belt, a quilted dark-violet coat to mid-thigh beneath, one long dark hide glove to the elbow, close dark-violet trousers and copper-capped boots, small spark-cyan glass studs down the breastplate; only his head shows",
+  "palette": [
+   [
+    "insulated violet",
+    "#3c2a5c"
+   ],
+   [
+    "live copper",
+    "#d57a3c"
+   ],
+   [
+    "spark cyan",
+    "#5ff0f0"
+   ]
+  ],
+  "kit": "a heavy clawed copper gauntlet on one hand, with thin, exact threads of cyan lightning between its fingers",
+  "variant": "copper lightning gauntlet",
+  "work": "doctor: sorts the wounded by need and sets broken bones in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Catkin marbled-tabby storm scholar",
+  "archetypeFamily": "rival",
+  "twist": "A competitive catkin storm scholar who fights with lightning and means to outshine every other mage.",
+  "personality": "competitive, confident, quick-witted, hard-working",
+  "expression": "a sharp, challenging smirk with one brow raised",
+  "face": "a handsome silver marbled tabby's head with bold black swirls on the cheeks and a dark line from each eye, a short, pale silver muzzle, a brick-pink nose and long white whiskers; a short, neat black crop growing out of his crown fur, tall pointed ears standing clear; keen amber eyes",
+  "body": "hunk",
+  "bodyText": "hunk furry build, trim and well cut, a firm chest, a tight waist and a strongly muscled back; silver fur with large black swirls, a pale silver furry chest, a ringed black-and-silver tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "backless silk tunic-suit",
+  "clothes": "a sleeveless amber-flash silk tunic-suit cut close from a high buttoned neck to the ankles, the whole back open from nape to waist to show his swirled fur, quick-silver cord piping along the seams, a narrow deep-maroon waist sash, pointed quick-silver finger guards joined by fine chains to silver wristbands, close knee-high deep-maroon hide boots; arms and back bare, chest and thighs closely outlined",
+  "palette": [
+   [
+    "quick silver",
+    "#cdd3da"
+   ],
+   [
+    "amber flash",
+    "#ffab1f"
+   ],
+   [
+    "deep maroon",
+    "#5c1526"
+   ]
+  ],
+  "kit": "pointed silver finger guards on both hands, with branching chains of amber lightning leaping from fingertip to fingertip",
+  "variant": "finger-guard chain lightning",
+  "work": "smithing: forges silver and copper fittings and finishes fine armour parts in the armoury"
+ }
+]

@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Tiger catkin temple guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave catkin temple guardian who needs no blade, only patience and his great claws.",
+  "personality": "grave, patient, disciplined, protective",
+  "expression": "grave and composed, mouth closed, steady gaze",
+  "face": "a handsome adult tiger face with golden fur, bold black stripes, white cheeks and a white muzzle, a broad straight nose, a strong square jaw, full cheek ruffs and grave amber eyes under heavy brows; one long healed slash runs down the brow and cheek; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and chest, sculpted abs, thick arms, golden fur with black stripes, white chest and belly fur, a heavy striped tail",
+  "mark": "face scar: one long healed slash down the brow and cheek",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled half-plate with temple cords",
+  "clothes": "malachite-enamelled half-plate with a fitted breastplate and broad layered shoulder plates, malachite gauntlets open at the fingers to free his claws, thick vermilion cords knotted across the chest and waist, temple-black trousers gathered into malachite greaves, bare striped upper arms and bare paws",
+  "palette": [
+   [
+    "malachite",
+    "#0f8a6a"
+   ],
+   [
+    "vermilion",
+    "#e8402c"
+   ],
+   [
+    "temple black",
+    "#25262c"
+   ]
+  ],
+  "kit": "his own heavy, thick-curved natural claws, bared through open malachite gauntlets",
+  "variant": "heavy claws",
+  "work": "crafting: carves wooden bowls and planes planks in the woodshop"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Lion catkin gentle wrestler",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, kind catkin who pins enemies beneath his weight and keeps his claws sheathed.",
+  "personality": "kind, patient, gentle, steady",
+  "expression": "a soft, warm smile with relaxed brows",
+  "face": "a broad, friendly adult lion face with sandy fur, a cream muzzle and chin, a wide soft nose, rounded ears, full cheeks and tender brown eyes; a thick light-brown mane, brushed back from the brow and falling full around his neck and shoulders",
+  "body": "musclegut",
+  "bodyText": "huge musclegut furry build, big muscles with a big round belly, heavy chest, thick arms and very large soft paws, sandy fur, cream chest and belly fur, a tufted tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered shawl over a bare belly",
+  "clothes": "a thick rose-brown wool poncho-shawl pinned on the left shoulder with a round wooden pin, draped across half his furry chest and open down the whole right side, its pale-wheat fringed edge ending above his bare round belly, the right arm and flank bare; loose pale-wheat trousers with a flat forest-shadow green waistband, forest-shadow green ankle wraps, bare paws",
+  "palette": [
+   [
+    "rose brown",
+    "#b07a70"
+   ],
+   [
+    "pale wheat",
+    "#f3e0b1"
+   ],
+   [
+    "forest shadow",
+    "#34493a"
+   ]
+  ],
+  "kit": "his own big soft paws with the claws sheathed, and his great bodyweight",
+  "variant": "paws and bodyweight",
+  "work": "nature: digs, plants and waters the vegetable beds on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Black panther catkin assassin",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold catkin assassin whose claws are his only tools and whose price never changes.",
+  "personality": "cold, precise, detached, professional",
+  "expression": "blank and cold, eyelids slightly lowered",
+  "face": "a sharp, handsome adult black panther face with ink-black fur, a charcoal-grey muzzle, a long straight nose, high hard cheekbones, a lean jaw, small rounded ears and empty pale-yellow eyes with thin slit pupils; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tall, hard hunk furry build, defined chest and abs, broad shoulders, a narrow waist, strong thighs, ink-black fur with a charcoal-grey chest, a long smooth tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide with a tall collar",
+  "clothes": "matt shadow-grey hide wrapped close around the torso, arms and legs so every muscle shows, a stiff tall collar up to the jaw lined in poison violet, thin poison-violet stitching along the wraps, small dull-steel buckles down one side of the ribs, a flat hide belt, fingers and toes left open for his claws",
+  "palette": [
+   [
+    "shadow grey",
+    "#2c2e36"
+   ],
+   [
+    "poison violet",
+    "#b23cf0"
+   ],
+   [
+    "dull steel",
+    "#868d95"
+   ]
+  ],
+  "kit": "his own slim natural claws, filed razor-sharp on hands and feet",
+  "variant": "razor-filed claws",
+  "work": "roguery: serves as a cool, elegant courtier who keeps guests company in the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Cheetah catkin wandering fighter",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree catkin wanderer who pounces from rooftops, fights with fangs and follows the wind.",
+  "personality": "carefree, curious, bold, easygoing",
+  "expression": "an open, carefree grin that shows his fangs",
+  "face": "a bright, handsome adult cheetah face with sunlit-gold fur, small black spots, black tear lines from eyes to mouth, a cream muzzle, a short neat nose, long white fangs and lively green eyes; windblown long blond hair growing from his crown fur, swept back between his clear rounded ears and falling past his shoulders",
+  "body": "hunk",
+  "bodyText": "long-legged hunk furry build, firm chest, defined abs, powerful runner's thighs and calves, sunlit-gold fur with small black spots, cream chest and belly fur, a long tail with a ringed tip",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrapped loincloth with a neck scarf",
+  "clothes": "a fitted azure cotton wrapped loincloth tied at one hip, a poppy-red neck scarf with wind-torn ends thrown behind his shoulders, sun-tan cords bound around both calves and wrists, bare furry chest, abs, thighs and paws",
+  "lowerGarment": "a fitted azure cotton wrapped loincloth tied at one hip",
+  "palette": [
+   [
+    "azure wind",
+    "#45a6e8"
+   ],
+   [
+    "sun tan",
+    "#d4a566"
+   ],
+   [
+    "poppy",
+    "#ee4d3d"
+   ]
+  ],
+  "kit": "his own long fangs and strong, clawed feet for leaping kicks",
+  "variant": "fangs and kicks",
+  "work": "survival: gathers wild herbs and forages for the camp's stores"
+ }
+]

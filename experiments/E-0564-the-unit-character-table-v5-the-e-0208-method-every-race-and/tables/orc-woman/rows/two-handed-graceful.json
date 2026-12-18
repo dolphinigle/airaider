@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Orc glaive-sword war-noble",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A dignified orc who wields a long glaive-sword calmly and bows to every worthy opponent.",
+  "personality": "dignified, calm, honourable, disciplined",
+  "expression": "composed, level gaze, lips closed",
+  "face": "a handsome adult orc face with deep pine-green skin, a long oval shape, high cheekbones and a straight nose; small neat white tusks; long pointed ears; straight dark brows over steady amber eyes; glossy black hair pulled into a high, waist-long warrior's tail with two loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips, firm shoulders and strong forearms, smooth deep pine-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lacquered plate over a war-robe",
+  "clothes": "a fitted cuirass, broad shoulder guards and hip plates of glossy blue lacquer laced with pale celadon cord, over a long turmeric-yellow war-robe split at the sides for walking, sleeves tied back to bare the forearms, a celadon waist sash, dark blue trousers and lacquered shin guards",
+  "palette": [
+   [
+    "lacquer blue",
+    "#1d3f7a"
+   ],
+   [
+    "turmeric",
+    "#d99a1c"
+   ],
+   [
+    "pale celadon",
+    "#c5dccb"
+   ]
+  ],
+  "kit": "a long-hafted glaive-sword with a gently curved single-edged blade, its long grip wrapped in blue and celadon cord",
+  "variant": "long-hafted glaive-sword",
+  "work": "smithing: forges and polishes long blades for the company at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Orc great-sabre drifter",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An unhurried orc whose enormous curved sabre drifts through a fight like a lazy river.",
+  "personality": "relaxed, unhurried, good-natured, confident",
+  "expression": "sleepy half-smile, heavy-lidded eyes",
+  "face": "a soft, round adult orc face with warm olive-green skin, full cheeks, a broad soft nose and full lips; short blunt tusks; pointed ears with small copper hoops; half-closed gold eyes under relaxed, thick brows; long, loose brown waves, a little tousled, parted off-centre and falling past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a tall, generous figure with a very full bust, a soft waist, wide hips and soft strong thighs, rounded powerful shoulders, warm olive-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front robe over a band top",
+  "clothes": "a loose pond-green cotton robe patterned with pale lilac-grey water ripples, worn open with wide sleeves and slipping a little at one shoulder, over a snug dusty-orange wrapped band top that leaves the midriff bare, baggy pale lilac-grey trousers gathered at the ankles, a knotted orange sash and flat straw sandals",
+  "palette": [
+   [
+    "pond green",
+    "#6f9f86"
+   ],
+   [
+    "dusky orange",
+    "#d9814a"
+   ],
+   [
+    "pale lilac grey",
+    "#cfc9da"
+   ]
+  ],
+  "kit": "a giant two-handed curved sabre with a broad, sweeping blade and a long orange-wrapped grip",
+  "variant": "giant curved sabre",
+  "work": "nature: tends the water gardens and rice beds on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Orc estoc fencer",
+  "archetypeFamily": "dandere",
+  "twist": "A shy orc who hardly speaks, yet her slim two-handed estoc moves with perfect confidence.",
+  "personality": "shy, quiet, precise, gentle, brave",
+  "expression": "bashful, faint blush, lips softly closed",
+  "face": "a fine-boned adult orc face with pale sage-green skin, a narrow jaw, a slim nose and a faint blush over the cheekbones; very small, neat tusks; slender pointed ears; large pale blue eyes with long lashes under soft, straight brows; short, silky tawny hair tucked behind both ears, ending at the nape",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light fencer's muscle in the arms and thighs, smooth pale sage-green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted fencing doublet and laced hose",
+  "clothes": "a close-cut dove-grey quilted fencing doublet with a standing collar, narrow sleeves and a row of small dark rosewood buttons, its waist laced by powder-blue points to close-fitting powder-blue hose, with dark rosewood leather fencing gloves, a slim belt and soft knee-high boots",
+  "palette": [
+   [
+    "dove grey",
+    "#b4b6ba"
+   ],
+   [
+    "powder blue",
+    "#a9cbea"
+   ],
+   [
+    "dark rosewood",
+    "#5a2b30"
+   ]
+  ],
+  "kit": "a slim two-handed estoc with a long, stiff, needle-pointed blade, a simple steel cross-guard and a rosewood grip",
+  "variant": "two-handed estoc",
+  "work": "tailoring: sews fine seams and mends quilted jackets at the needle table"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Orc ribbon-sword trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A playful orc who twirls a long ribboned sword and strikes from wherever nobody is looking.",
+  "personality": "playful, quick-witted, bold, teasing",
+  "expression": "sly open grin, one brow raised",
+  "face": "a lively, heart-shaped adult orc face with bright jade-green skin, a pointed chin, a short upturned nose and a wide, mobile mouth; small sharp tusks; pointed ears with gold drop earrings; bright, slanted green eyes under arched brows; deep purple hair swept to one side in a long, thick swinging braid tied with a mandarin-orange cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a toned bare waist, round hips and springy dancer's legs, glowing bright jade-green skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top and short sarong",
+  "clothes": "a parrot-green silk halter crossed over the front and tied behind the neck, leaving the shoulders, back and midriff bare, a short mandarin-orange sarong knotted at one side over fitted deep purple shorts, purple cloth wraps at the wrists and ankles, and light flat slippers",
+  "palette": [
+   [
+    "parrot green",
+    "#2fbf5a"
+   ],
+   [
+    "mandarin",
+    "#ff8a2a"
+   ],
+   [
+    "deep purple",
+    "#4a1f66"
+   ]
+  ],
+  "kit": "a long, slender straight sword with a two-handed purple grip and two mandarin-orange silk ribbons tied to the pommel",
+  "variant": "ribboned long sword",
+  "work": "artistry: performs sword dances and sleight-of-hand tricks for the tavern crowd"
+ }
+]

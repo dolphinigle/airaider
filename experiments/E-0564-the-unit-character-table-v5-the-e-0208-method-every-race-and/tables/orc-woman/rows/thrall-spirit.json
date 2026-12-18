@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Orc sun-clan heiress thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal orc sun-clan heiress whose golden lion spirit answers to her and nobody else.",
+  "personality": "proud, composed, commanding, loyal to her clan",
+  "expression": "chin high, a cool level gaze, lips closed in quiet disdain",
+  "face": "an adult orc woman's face with radiant golden-olive skin, high broad cheekbones, a straight proud nose, full lips over two small neat white tusks, long pointed ears, arched dark brows, long sapphire-blue eyes, dark gold hair in long regal ringlets swept back from her forehead",
+  "body": "voluptuous",
+  "bodyText": "tall and stately, a very full bust, wide hips, soft strong thighs, smooth golden-olive shoulders and back",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "pleated gown with a bare back and side slits",
+  "clothes": "a torn sun-gold pleated gown with a low draped neckline, sand-white straps set with small dull blue stones, the back bare to the waist, a wide sand-white waistband, a long skirt open at both sides to mid-thigh with a frayed, dusty hem, flat worn gold sandals",
+  "palette": [
+   [
+    "sun gold",
+    "#c49b45"
+   ],
+   [
+    "sand white",
+    "#dfd2b4"
+   ],
+   [
+    "faded lapis",
+    "#43598a"
+   ]
+  ],
+  "kit": "a short bronze sceptre with a lion's head, with a glowing golden lion spirit at her side",
+  "variant": "lion-headed sceptre",
+  "work": "Spirit: a gladiator who drills and fights for show in the arena with her lion spirit",
+  "disposition": "Captured noble",
+  "before": "The heiress of a powerful desert sun clan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat collar of rough dark iron sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a lion-headed short sceptre",
+  "keepsake": "a faded lapis-blue clan armband on her upper left arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Orc forest hermit thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful orc hermit whose pale deer spirit walks beside her and calms the fighters.",
+  "personality": "peaceful, patient, kind, forgiving",
+  "expression": "a soft closed-lip smile, calm warm eyes",
+  "face": "an adult orc woman's face with gentle moss-green skin, a round full face, a broad soft nose, smile lines beside kind pale-green eyes, two short blunt tusks, long drooping pointed ears, silver-green hair in one very long, loose, thick braid draped forward",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, plump strong arms, smooth moss-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose pilgrim robe",
+  "clothes": "a wide ankle-length birch-brown pilgrim robe, faded and patched at the elbows, with a round neck and roomy straight sleeves, a layered lichen-green wool shawl with a milk-white fringe round the shoulders, a knotted milk-white cloth belt, soft worn brown felt boots",
+  "palette": [
+   [
+    "birch brown",
+    "#8f7a62"
+   ],
+   [
+    "lichen",
+    "#a3ab8b"
+   ],
+   [
+    "milk white",
+    "#ded6c5"
+   ]
+  ],
+  "kit": "a shoulder-high carved wooden staff topped with a small deer antler, with a small pale glowing deer spirit at her side",
+  "variant": "deer-antler staff",
+  "work": "Spirit: a gladiator who drills and fights for show in the arena with her deer spirit",
+  "disposition": "Serene",
+  "before": "A forest hermit who sheltered lost travellers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a carved deer-antler staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Orc ghost-keeper thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel orc ghost keeper who smiles softly while her restless dead frighten her opponents.",
+  "personality": "cruel, patient, elegant, soft-spoken",
+  "expression": "a soft, pleased smile under cold half-lidded eyes",
+  "face": "an adult orc woman's face with smooth grey-teal skin, a narrow jaw, sharp cheekbones, a slim nose, dark full lips over two slender pointed tusks, long pointed ears, thin arched brows, cruel lilac eyes with dark lashes, pale teal hair, long and perfectly straight with a blunt fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a sharply clear waist, round hips, smooth grey-teal shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide corset gown",
+  "clothes": "a strapless black hide corset gown, cracked with wear, its raised bone-white seams running down the bodice like ribs, ghost-teal lacing up the back, the skirt close to the knee and flaring into a narrow ragged black fishtail, bare shoulders and arms, scuffed black ankle boots",
+  "palette": [
+   [
+    "worn black",
+    "#302e35"
+   ],
+   [
+    "bone",
+    "#cdc2a7"
+   ],
+   [
+    "ghost teal",
+    "#5c8584"
+   ]
+  ],
+  "kit": "a small black iron hand lantern filled with pale teal ghostly light, with thin faceless wisps of spirit mist curling out of it",
+  "variant": "ghost lantern",
+  "work": "Spirit: a gladiator who drills and fights for show in the arena with her ghosts",
+  "disposition": "Menacing",
+  "before": "A ghost keeper paid to haunt rich families",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A dark wooden wrist stock with rough iron edges holds both wrists in front of her with her hands free to grip, a hinged iron collar closes round her neck, and an iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a lantern of ghostly light",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Orc swamp-outlaw thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A vicious, hissing orc swamp outlaw who fights beside a viper spirit as fierce as herself.",
+  "personality": "vicious, reckless, fearless, untamed",
+  "expression": "a wide-eyed glare, teeth bared in a hiss",
+  "face": "an adult orc woman's face with acid-tinged green skin, a lean angular face, hollow cheeks, a sharp hooked nose, two long thin curved tusks, long pointed ears with small bone rings, wild pale-orange eyes with slit pupils, lime-green hair in a tall ragged mohawk with shaved sides",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, lean wiry muscle on the arms and belly, acid-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close sleeveless vest pieced from tan snakeskin scraps and pinned shut down the front with bone pins, ending above a bare strip of midriff, tight dark umber trousers slashed across the thighs and knees, acid-green cloth strips wound round the waist and calves, bare feet",
+  "palette": [
+   [
+    "snakeskin tan",
+    "#ab8959"
+   ],
+   [
+    "dark umber",
+    "#46362c"
+   ],
+   [
+    "acid green",
+    "#8a9a48"
+   ]
+  ],
+  "kit": "a bone rattle with a short cord-wrapped handle, with a glowing acid-green viper spirit coiling beside her",
+  "variant": "bone rattle",
+  "work": "Spirit: a gladiator who drills and fights for show in the arena with her viper spirit",
+  "disposition": "Violent",
+  "before": "An outlaw who robbed trade boats in the swamps",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A rough harness of thick rope and dark iron rings frames her shoulders and ribs and pulls tight across her back, an iron manacle on each wrist is joined to the other by a long chain, and a wooden bit gag on a rope hangs loose below her chin.",
+  "jobPiece": "a bone rattle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Orc hearth-priestess thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving orc hearth priestess who prays for her household and shields it with gentle light.",
+  "personality": "loving, devoted, gentle, brave",
+  "expression": "a tender, open smile with a faint blush",
+  "face": "an adult orc woman's face with warm leaf-green skin, a soft heart-shaped face, a small rounded nose, faintly blushing cheeks, two tiny neat tusks, pointed ears, glowing honey-gold eyes under soft straight brows, maple-brown hair in shoulder-length soft waves tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft warm leaf-green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long warm-brown homespun dress with a hearth-cream shawl front crossed and sewn down over the chest, full sleeves gathered at the wrists, a cord-tied waist, soft-orange flame-shaped patches stitched by hand round the frayed ankle hem, simple brown cloth shoes",
+  "palette": [
+   [
+    "warm brown",
+    "#8b644a"
+   ],
+   [
+    "hearth cream",
+    "#dfcfac"
+   ],
+   [
+    "soft orange",
+    "#c58651"
+   ]
+  ],
+  "kit": "a small clay oil lamp whose flame spreads a gentle golden light",
+  "variant": "clay oil lamp",
+  "work": "Spirit: a gladiator who drills and fights for show in the arena with her shielding hearth light",
+  "disposition": "Devoted",
+  "before": "A village priestess who tended the shared hearth",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided rawhide collar sits loosely round her neck, its front plain.",
+  "jobPiece": "a clay oil lamp",
+  "keepsake": "a small soft-orange clay hearth charm on a cord at her waist"
+ }
+]

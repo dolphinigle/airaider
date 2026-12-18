@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Orc war-hound trainer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A crushed orc war-hound trainer who lost her whole pack and feeds the kennels in silence.",
+  "personality": "silent, grieving, dutiful, gentle with dogs",
+  "expression": "an empty, faraway stare, lips closed",
+  "face": "a handsome adult orc face with dull moss-green skin, a strong square jaw, high cheekbones and a straight broad nose; two medium tusks, long pointed ears; dark brown hair, unkempt and shoulder length, falling across her brow; empty grey eyes with tired shadows under them",
+  "body": "athletic",
+  "bodyText": "tall, toned build with firm shoulders, strong forearms and long powerful thighs, dull moss-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long rough kennel-brown sackcloth coat worn as a dress, toggled shut down the front to mid-thigh and open below over bare strong legs, with a drooping fog-grey collar, dull green patches at the elbows, lower sleeves bound close with grey cloth strips, and worn ankle boots",
+  "palette": [
+   [
+    "kennel brown",
+    "#6e5a47"
+   ],
+   [
+    "fog grey",
+    "#a09e99"
+   ],
+   [
+    "dull green",
+    "#5c6650"
+   ]
+  ],
+  "kit": "a wooden bucket of kennel feed with a rope handle",
+  "variant": "feed bucket",
+  "work": "Animal Handling: feeds and grooms the household's hounds in the kennels",
+  "disposition": "Broken will",
+  "before": "A war-hound trainer who lost her pack",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, joined by a short chain, and a wide rawhide collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden bucket of kennel feed",
+  "keepsake": "an old brass dog tag, blank and worn smooth, on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Orc rabbit-breeder thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A happy, simple-hearted orc rabbit breeder who loves her soft charges and her regular meals.",
+  "personality": "happy, simple-hearted, affectionate, trusting",
+  "expression": "a dreamy, contented smile, eyes half lost in thought",
+  "face": "a pretty, full-cheeked adult orc face with light spring-green skin, full lips and a soft rounded nose; two small neat tusks, pointed ears; cotton-pink hair in soft cloudlike curls to her shoulders; dreamy violet eyes with long lashes and a faint pink blush",
+  "body": "voluptuous",
+  "bodyText": "a mature, voluptuous figure with a very full bust, wide hips, a soft waist and soft strong thighs, light spring-green skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged fluffy-white fleece tunic hung from one shoulder, sewn closed across the front, open all the way down the other side and held there by two faded clover-pink cloth ties, its uneven woolly hem ending at the upper thigh over brief hay-coloured shorts, simple straw sandals; one shoulder, both arms, one side and the legs bare",
+  "palette": [
+   [
+    "fluffy white",
+    "#ddd4c3"
+   ],
+   [
+    "clover pink",
+    "#c2929b"
+   ],
+   [
+    "hay",
+    "#c4aa6c"
+   ]
+  ],
+  "kit": "a round wicker basket heaped with fresh clover",
+  "variant": "clover basket",
+  "work": "Animal Handling: feeds, brushes and breeds the rabbits in the hutches",
+  "disposition": "Content in slavery",
+  "before": "A village rabbit breeder who sold soft wool",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wicker basket of clover",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Orc duck-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A caring orc duck keeper who calls every animal and every guard her dear.",
+  "personality": "caring, unhurried, warm, quietly confident",
+  "expression": "a warm, knowing smile with relaxed eyes",
+  "face": "a lovely, broad adult orc face with hearty olive-green skin, round cheeks, a wide smiling mouth and laugh lines at the eyes; two short, thick, blunt tusks, pointed ears; nut-brown hair in a big soft bun with loose strands at her temples and nape; smiling brown eyes under thick brows",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, with a full bust, a round belly, broad hips and thighs and strong plump arms, hearty olive-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "farmer's smock-frock and breeches",
+  "clothes": "a very wide thigh-length smock-frock in faded pond-green linen, gathered into a stitched cream yoke with a broad flat collar, its full sleeves pushed up over the forearms and one hem corner water-stained, over baggy cream breeches patched in green and tall yellow oilcloth mud boots cracked at the ankles",
+  "palette": [
+   [
+    "pond green",
+    "#6b8773"
+   ],
+   [
+    "oilcloth yellow",
+    "#c2a655"
+   ],
+   [
+    "cream",
+    "#dcd0b5"
+   ]
+  ],
+  "kit": "a wide, shallow tin pan full of grain",
+  "variant": "grain pan",
+  "work": "Animal Handling: feeds the ducks, gathers their eggs and cleans the duck house",
+  "disposition": "Unruffled",
+  "before": "A farmwife who kept a large duck pond",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt tied round her waist over the smock-frock, gathering it in, with a small blank wooden tag hanging from it.",
+  "jobPiece": "a wide pan of grain",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Orc yak-drover thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A weathered orc yak drover who crossed frozen passes alone and trusts patience over force.",
+  "personality": "patient, hardy, self-reliant, watchful",
+  "expression": "a steady, narrow-eyed look, mouth calm and firm",
+  "face": "a striking, lean adult orc face with wind-darkened grey-green skin, sharp high cheekbones, a long straight nose and a firm narrow chin; two slim, upright tusks, long pointed ears; deep brown hair in two long, thick rope braids reaching her waist; narrow ice-blue eyes with fine weather lines at the corners",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and wiry light muscle, wind-darkened grey-green skin",
+  "mark": "",
+  "heightCm": 188,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted drover's jacket and tight trousers",
+  "clothes": "a scuffed yak-brown hide drover's jacket, hip length and strapped close to the body with three faded orange woven bands, its shaggy fur collar worn thin, over narrow glacier-grey felt trousers patched at the knees and flat soft hide boots",
+  "palette": [
+   [
+    "yak brown",
+    "#5b4436"
+   ],
+   [
+    "glacier grey",
+    "#95a0a6"
+   ],
+   [
+    "faded orange",
+    "#b47443"
+   ]
+  ],
+  "kit": "a large brass yak bell on a thick woven strap",
+  "variant": "yak bell",
+  "work": "Animal Handling: leads the yaks and oxen to pasture, milks them and combs out their wool",
+  "disposition": "Enduring",
+  "before": "A yak drover on the high mountain passes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron fetter round each ankle, joined by a chain long enough to walk with, and a thin hammered iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a brass yak bell",
+  "keepsake": "a short string of faded orange felt tassels tied to one braid"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Orc owl-keeper thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A frightened orc owl keeper who flinches at shouting and handles her birds with perfect gentleness.",
+  "personality": "fearful, quiet, gentle, careful",
+  "expression": "a wide-eyed, wary look with parted lips",
+  "face": "a delicate, heart-shaped adult orc face with pale moss-green skin, a fine narrow nose and soft lips; two tiny, neat, pointed tusks, slightly drooping pointed ears; tawny hair streaked with cream, cut in feathery layers to her collarbones; huge golden eyes under fine, worried brows",
+  "body": "curvy",
+  "bodyText": "a womanly hourglass figure with a full bust, a clear waist and round hips, smooth pale moss-green skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a feather-brown quilted bodice with a square neckline, tied snugly down both sides with cord, over a barn-white shift with close sleeves, a trim dusk-blue knee-length skirt with a frayed hem, brown footwraps, and one long, scratched brown hide falconer's glove on the left hand",
+  "palette": [
+   [
+    "feather brown",
+    "#876a4d"
+   ],
+   [
+    "barn white",
+    "#d8cfbb"
+   ],
+   [
+    "dusk blue",
+    "#596784"
+   ]
+  ],
+  "kit": "a small wooden feed pail with a fitted lid",
+  "variant": "covered feed pail",
+  "work": "Animal Handling: feeds the owls, cleans their perches and tends their feathers at the zoo",
+  "disposition": "Fearful",
+  "before": "An owl keeper at a remote mountain tower",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A cuff of rough rope wound snugly round each wrist, the two cuffs separate and not joined.",
+  "jobPiece": "a covered wooden feed pail",
+  "keepsake": ""
+ }
+]

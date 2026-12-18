@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Catkin desert-guardian thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet catkin desert guardian who raises walls of sand without changing his expression.",
+  "personality": "quiet, steady, patient, dependable",
+  "expression": "calm and level, mouth closed, eyes steady",
+  "face": "adult sand cat face, pale sandy-gold fur, white muzzle and chin, two faint reddish-brown stripes across each cheek, broad low-set ears with dark tips, a strong square jaw, steady olive-green eyes; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, very broad shoulders, thick chest and sculpted abs, heavy arms, pale sandy fur with a white chest, faint brown bars on the upper arms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a layered desert-dun headcloth wound round the crown and neck with both ears free, a long wrapped dun desert gown crossed over the chest and falling to the shins, a wide sun-faded brown cloth belt, forearms bound in dull blue cloth strips, a sand-worn fringe along the hem; only the face, hands and feet show",
+  "palette": [
+   [
+    "desert dun",
+    "#bfa274"
+   ],
+   [
+    "sun-faded brown",
+    "#8a6a4a"
+   ],
+   [
+    "dull blue",
+    "#5f7688"
+   ]
+  ],
+  "kit": "a round-bellied clay urn with a stream of golden sand rising from its mouth",
+  "variant": "sand urn",
+  "work": "Magic: gladiator drills, practising sand walls for arena shows",
+  "disposition": "Unruffled",
+  "before": "A desert guardian who protected caravans from raiders",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin rope cord is tied round his left wrist, over the blue cloth.",
+  "jobPiece": "a clay sand urn",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Catkin moth-light mage thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender-hearted catkin light mage who makes glowing moths to comfort the other fighters.",
+  "personality": "tender, trusting, devoted, gentle",
+  "expression": "a soft, warm smile with a faint blush",
+  "face": "adult house cat face, plush snow-white fur, a pink nose, full round cheeks and a broad muzzle, pink inner ears, pale green eyes with long white lashes; a head of soft white-blond curls growing out of his crown fur, falling between and behind the ears",
+  "body": "bear",
+  "bodyText": "bear furry build, big and heavy with a wide chest, a large soft belly, thick arms and thighs, long plush snow-white fur, fluffiest on the chest and throat",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a downy off-white wool tunic, patched at the sides and fitted snugly round the chest and belly, fastened down the front with faded moonlight-yellow yarn bows, short frayed sleeves that show the thick forearms, snug lavender-grey trousers darned at the knees, soft grey cloth foot wraps",
+  "palette": [
+   [
+    "downy white",
+    "#d8d2c2"
+   ],
+   [
+    "lavender grey",
+    "#8c879c"
+   ],
+   [
+    "faded moonlight yellow",
+    "#c9b873"
+   ]
+  ],
+  "kit": "a small paper lamp shaped like a moth, glowing pale yellow, with three little moths of light beside it",
+  "variant": "paper moth lamp",
+  "work": "Magic: gladiator drills, practising light spells for arena shows",
+  "disposition": "Devoted",
+  "before": "A light mage who lit lamps in a hill village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a glowing paper moth lamp",
+  "keepsake": "a small locket of faded yellow glass with a pressed flower inside, on a thin cord round the neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Catkin lightning-showman thrall",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling catkin lightning mage who thinks only of creating the perfect final strike.",
+  "personality": "dazzling, driven, proud, single-minded",
+  "expression": "a wide, fanged grin, eyes bright and fixed",
+  "face": "adult tiger face, vivid orange fur with bold black stripes, white muzzle, brows and cheek ruffs, a strong jaw, long fangs, electric violet eyes; thick white hair with violet tips, swept straight up and back from his crown fur between the ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, wide shoulders, full firm chest, defined abs and a narrow waist, vivid orange fur with black stripes, white furry chest and belly",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, stage magician",
+  "clothes": "a scorched electric-violet stage coat with a short attached shoulder cape, high turned-back lapels and singed, ragged tails, open in front from the throat to the waist over a bare furry chest and abs, faded spark-yellow lining, fitted dull-silver trousers with thin violet stripes, scuffed black ankle boots",
+  "palette": [
+   [
+    "scorched violet",
+    "#694a8b"
+   ],
+   [
+    "dull silver",
+    "#a6a6ac"
+   ],
+   [
+    "spark yellow",
+    "#cbae49"
+   ]
+  ],
+  "kit": "an arm-long copper lightning rod with a round knob at the tip, small violet sparks jumping round it",
+  "variant": "copper lightning rod",
+  "work": "Magic: gladiator drills, practising lightning strikes for arena finales",
+  "disposition": "Obsessive",
+  "before": "A stage mage famous for his lightning shows",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron manacle on each wrist, joined by a long chain that hangs in a loose curve before his bare chest, and a riveted dark iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a copper lightning rod",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Catkin card-mage thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant catkin card mage who enjoys arena life and quietly wins every wager.",
+  "personality": "pleasant, clever, patient, contented",
+  "expression": "a small, pleased smile, eyes narrowed",
+  "face": "adult red-pointed house cat face, cream fur with a soft russet mask over the muzzle and nose, russet ears, a slim straight nose and neat cheekbones, narrow clear blue eyes; smooth side-swept russet hair growing out of his crown fur, tucked behind one ear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, trim and well-muscled, firm chest, narrow waist and strong thighs, short cream fur with russet forearms and tail, a paler cream chest",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced waistcoat and tight trousers",
+  "clothes": "a faded coral brocade waistcoat with worn leaf patterns, laced tight up the front to shape the chest and waist, a yellowed white shirt with full puffed sleeves and mended cuffs, the shirt neck open a little at the throat, slim ink-blue trousers close on the thighs and patched at one knee, scuffed low ink-blue shoes",
+  "palette": [
+   [
+    "faded coral",
+    "#bb6f5c"
+   ],
+   [
+    "ink blue",
+    "#39465f"
+   ],
+   [
+    "yellowed white",
+    "#d7cdb0"
+   ]
+  ],
+  "kit": "a fan of five painted picture cards showing a sun, a moon, a tower, a rose and a sword, edges glowing soft gold",
+  "variant": "glowing picture cards",
+  "work": "Magic: gladiator drills, practising card spells for arena bouts",
+  "disposition": "Content in slavery",
+  "before": "A travelling card mage who played in river taverns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a slim, rough dark iron collar with one small iron ring at the front and no chain.",
+  "jobPiece": "a fan of glowing picture cards",
+  "keepsake": "one old gilt-edged picture card of a red bird, tucked into the waistcoat lacing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Catkin masked frost-mage thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked catkin frost mage who has forgotten his past and follows each command softly.",
+  "personality": "soft-spoken, obedient, distant, gentle",
+  "expression": "blank and peaceful, lips slightly parted, a faraway gaze",
+  "face": "adult snow leopard face, blue-tinged white fur with smoky grey rosettes on the brow and cheeks, a smooth plain wooden mask covering the face from the brow to the bridge of the nose, glowing pale blue eyes behind its two eye holes, a bare white muzzle with a grey nose and a strong chin, small round ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders, thick neck and chest, sculpted abs, powerful arms, dense blue-white fur with grey rosettes and a pure white chest, a long thick tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long frost-grey penitent's gown of coarse stiff cloth, straight from the shoulders to the ankles, with a high folded neck, sleeves torn off ragged at the elbows to show the powerful forearms, a faded slate cloth sash tied flat at the waist, pale frost along the frayed hem, and a smooth plain wooden mask over the eyes",
+  "palette": [
+   [
+    "frost grey",
+    "#a3adb2"
+   ],
+   [
+    "faded slate",
+    "#596672"
+   ],
+   [
+    "plain wood",
+    "#a98c66"
+   ]
+  ],
+  "kit": "a hand-long shard of clear ice glowing pale blue, with fine frost drifting from it",
+  "variant": "glowing ice shard",
+  "work": "Magic: gladiator drills, practising frost spells on command",
+  "disposition": "Brainwashed",
+  "before": "A mountain frost mage whose past is forgotten",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "heavy",
+  "restraint": "A thick, rough wooden stock with dark iron hinges locks round his neck and holds one wrist at each side of it, and a dark iron fetter sits on each ankle, the two joined by a short chain.",
+  "jobPiece": "a shard of glowing ice",
+  "keepsake": ""
+ }
+]

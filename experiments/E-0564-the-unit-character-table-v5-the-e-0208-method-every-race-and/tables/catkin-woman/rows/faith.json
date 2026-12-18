@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Catkin bread-sharing hermit",
+  "archetypeFamily": "holy saint",
+  "twist": "A patient catkin hermit who shares her bread, prays for strangers and fears nothing.",
+  "personality": "patient, generous, fearless, humble",
+  "expression": "a soft, steady smile with calm, kind eyes",
+  "face": "an adult woman's face with warm dark brown skin, a broad soft nose, full lips and rounded cheekbones; gentle brown eyes with slit pupils under thick natural brows; long dark brown hair with a loose wave, simply tied at the nape with a clay-red cord; sandy cat ears with pale inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth dark brown shoulders and arms, strong walker's calves, a slim sandy cat tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided draped wrap",
+  "clothes": "a plain sleeveless wrap of raw linen pinned at both shoulders and falling to mid-calf, its sides open from underarm to hip over a snug linen chest band and short linen breeches, belted with a thick clay-red cord, a narrow quiet-blue scarf looped at the neck, shoulders and arms bare, bare feet in simple rope sandals",
+  "palette": [
+   [
+    "raw linen",
+    "#dccfae"
+   ],
+   [
+    "clay",
+    "#b5705a"
+   ],
+   [
+    "quiet blue",
+    "#6b8fb5"
+   ]
+  ],
+  "kit": "a smooth shoulder-high wooden staff with a blue cloth strip tied near the top, and a small linen bag of round blessed loaves that glow faintly gold",
+  "variant": "staff and blessed bread",
+  "work": "Cooking: bakes the daily bread in the kitchen and hands it out in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Catkin temple banner guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unwavering catkin temple guard who carries the high priest's banner and questions nothing.",
+  "personality": "obedient, unwavering, devout, formal",
+  "expression": "a composed, distant gaze with a faint, certain smile",
+  "face": "an elegant adult woman's oval face with light tan skin, a straight narrow nose, high smooth cheekbones and a small composed mouth; blank pale grey eyes with slit pupils under thin level brows; black hair, perfectly straight and parted in the centre, falling to the waist; white cat ears with round orange spots showing through a cloth cap",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a very upright back, light tan skin, a smooth orange cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple guard's robe",
+  "clothes": "a long straight sky-blue temple robe of heavy cotton, closed to the throat and falling to the ankle, with wide marigold cuffs, a broad marigold sash wound flat around the waist, a soft sky-blue cloth cap with a marigold band and two ear openings, dark brown wooden shoulder guards and plain dark leather shoes, only the hands and face uncovered",
+  "palette": [
+   [
+    "temple sky",
+    "#4aa3e0"
+   ],
+   [
+    "marigold",
+    "#f2a21c"
+   ],
+   [
+    "dark wood",
+    "#4f3524"
+   ]
+  ],
+  "kit": "a short dark wooden banner staff, shoulder-high, with a small marigold banner bearing a plain sunburst, and a palm-sized carved wooden shield charm on a cord that casts a pale gold ward",
+  "variant": "banner and shield charm",
+  "work": "Crafting: carves wooden charms, banner poles and bowls in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Catkin sackcloth penitent",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful catkin who once sold out her comrades and now prays where danger is worst.",
+  "personality": "remorseful, brave, quiet, stubborn",
+  "expression": "sorrowful, steady eyes and a firmly closed mouth",
+  "face": "a striking adult woman's face with olive skin, sharp cheekbones, a strong high-bridged nose, a defined jaw and a wide, serious mouth; large sorrowful deep blue eyes with slit pupils and heavy dark lashes under straight dark brows; dark hair cropped to the scalp, showing the fine shape of her head; tall ash-grey cat ears",
+  "body": "slender",
+  "bodyText": "slim and long-limbed with a narrow waist, lean muscle in the arms and thighs, a long graceful neck, olive skin, a thin ash-grey cat tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted belted tunic",
+  "clothes": "a rough sackcloth-tan tunic with long close sleeves and a wide plain neckline, pulled tight to the waist by a triple-wound rope cord and ending at mid-thigh, over snug penance-purple wool leggings, sackcloth strips wrapped from ankle to knee, a short penance-purple shoulder cowl and worn flat soot-black leather boots with blackened copper buckles",
+  "palette": [
+   [
+    "sackcloth tan",
+    "#c2a878"
+   ],
+   [
+    "penance purple",
+    "#7d2a80"
+   ],
+   [
+    "soot black",
+    "#1c1a1e"
+   ]
+  ],
+  "kit": "a heavy iron prayer lantern on a short chain, its soot-blackened copper frame holding a steady pale flame that brightens with her prayers",
+  "variant": "iron prayer lantern",
+  "work": "Mining: cuts coal in the deepest, most dangerous seams of the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Catkin honey-voiced high priestess",
+  "archetypeFamily": "schemer",
+  "twist": "A honeyed catkin high priestess who leads her flock with sweet prayers and private plans.",
+  "personality": "charming, calculating, graceful, ambitious",
+  "expression": "a sweet, knowing smile with half-lowered eyes",
+  "face": "a beautiful mature-looking adult face with rich brown skin, arched black brows, a softly curved nose, full plum-tinted lips and smooth high cheeks; purple almond-shaped eyes with slit pupils and gold-dusted lids; glossy black hair in deep waves down her back, swept off the forehead under a slim gold circlet; cream cat ears darkening to seal-brown tips",
+  "body": "voluptuous",
+  "bodyText": "tall with a very full bust, a defined waist, wide hips and soft strong thighs, rich brown skin, a sleek cream cat tail darkening to seal brown at the end",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted vestment gown",
+  "clothes": "a floor-length vestment gown of heavy violet silk, seamed close from shoulder to knee and flaring at the hem, with long tight sleeves, a tall stiff collar lined in altar white, dense gold embroidery of curling smoke down the front panel, a narrow white stole edged in gold hanging from the shoulders, a slim gold chain belt and gold-heeled violet slippers, covered from throat to floor",
+  "palette": [
+   [
+    "vestment violet",
+    "#6f34a8"
+   ],
+   [
+    "incense gold",
+    "#d4a52f"
+   ],
+   [
+    "altar white",
+    "#f7f1ea"
+   ]
+  ],
+  "kit": "an ornate pierced golden censer on a long fine chain, trailing glowing violet-gold incense smoke that carries her blessings",
+  "variant": "golden censer",
+  "work": "Leadership: serves as the company's recruiter, winning new members with warm speeches and well-chosen promises"
+ }
+]

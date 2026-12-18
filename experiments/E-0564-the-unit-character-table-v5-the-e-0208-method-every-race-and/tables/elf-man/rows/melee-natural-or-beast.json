@@ -1,0 +1,155 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Elf lion-form chieftain",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring elf chieftain who becomes a huge maned lion and loves nothing more than battle.",
+  "personality": "loud, fearless, proud, generous",
+  "expression": "a wide, fierce grin with bared teeth",
+  "face": "sun-bronzed skin, long pointed ears, a fiery orange mane of hair, huge and thick, falling past the shoulders, heavy orange brows, bright gold eyes, a strong straight nose, a broad square jaw, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, powerful hunk build, broad sun-bronzed chest, defined abs, thick shoulders and strong bare thighs",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a purple-dyed hide loincloth with a ragged hem under a wide rust-brown belt set with big beast fangs, broad gold bands on both upper arms, rust-brown suede sandals laced up to the knee, chest, belly and thighs bare",
+  "palette": [
+   [
+    "chieftain purple",
+    "#5a2a8a"
+   ],
+   [
+    "lion gold",
+    "#e8b84c"
+   ],
+   [
+    "savanna rust",
+    "#b0552a"
+   ]
+  ],
+  "kit": "bare fists",
+  "variant": "maned lion form",
+  "work": "Mining: breaks ore out of the rock face and hauls the full carts at the mine",
+  "transform": "a huge golden lion-man, massively muscled, with short golden fur, a great fiery orange mane, heavy claws, long fangs and burning gold eyes, the purple loincloth and gold arm bands stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Elf hound-form bodyguard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dutiful elf bodyguard who becomes a black hound beast and never leaves his master's side.",
+  "personality": "loyal, alert, disciplined, quietly warm",
+  "expression": "calm and attentive, with a faint, steady smile",
+  "face": "fair skin, long pointed ears, short smooth black hair combed neatly to one side, straight black brows, loyal amber eyes, a narrow straight nose, a clean firm jaw, clean-shaven",
+  "body": "hunk",
+  "bodyText": "trim, solid hunk build, fair skin, full chest, square shoulders, narrow waist and strong legs",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted guard jacket",
+  "clothes": "a sleek grey-green wool guard jacket cut close over the chest and arms, closed with a single row of dull silver buttons, a plain black leather collar band at the throat with a silver buckle, fitted black trousers, a narrow black belt and polished black knee boots, only face and hands bare",
+  "palette": [
+   [
+    "guard green",
+    "#54695a"
+   ],
+   [
+    "collar black",
+    "#1f2023"
+   ],
+   [
+    "dull silver",
+    "#aab0b3"
+   ]
+  ],
+  "kit": "a short black wooden cudgel with a dull silver cap",
+  "variant": "black hound form",
+  "work": "Cooking: carves the roasts and serves the tables in the mess hall",
+  "transform": "a tall, sleek black hound-man, lean-waisted and deep-chested, with short glossy black fur, upright pointed ears, strong jaws, dark claws and glowing amber eyes, the green jacket strained open at the chest and the black collar band still on"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Elf stag-form hermit",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf hermit who becomes a tall white-antlered stag beast to defend sacred ground.",
+  "personality": "silent, patient, solemn, protective",
+  "expression": "still and composed, with a level, distant gaze",
+  "face": "warm brown skin, long pointed ears, pale grey hair, long and loosely bound low at the back with strands falling beside the cheeks, pale green eyes under straight grey brows, high sharp cheekbones, a long fine nose, a quiet full mouth, clean-shaven",
+  "body": "lean",
+  "bodyText": "tall, lean build, warm brown skin, wiry arms, long legs and a flat, lightly muscled torso",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "an ankle-length wrap robe of undyed raw linen, loose and wide-sleeved, crossed high over the chest above a lichen-blue under-robe, a loose linen hood lying down on the shoulders with a lichen-blue lining, a thick dark brown rope girdle wound twice around the waist, plain dark brown leather sandals",
+  "palette": [
+   [
+    "raw linen",
+    "#e0d6bf"
+   ],
+   [
+    "lichen blue",
+    "#7f9fa6"
+   ],
+   [
+    "deep bark",
+    "#51392b"
+   ]
+  ],
+  "kit": "a plain dark wooden walking stick, waist-high",
+  "variant": "white-antlered stag form",
+  "work": "Nature: prunes the orchard trees and gathers the fruit on the farm",
+  "transform": "a tall, graceful stag-man, long-limbed and sinewy, with dark brown fur, a pale grey ruff at the neck, white antlers swept back over the head, black hooves and softly glowing pale green eyes, the linen robe drawn tight across the shoulders"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Elf satyr-form reveller",
+  "archetypeFamily": "lecher",
+  "twist": "A lusty, laughing elf who becomes a horned satyr beast and flirts before every fight.",
+  "personality": "lusty, merry, shameless, good-natured",
+  "expression": "flushed cheeks, an open, hungry grin and half-lidded eyes",
+  "face": "tanned skin flushed across the cheeks and nose, long pointed ears, thick dark brown curls tumbling over the forehead, a short curly dark beard, hungry violet eyes, thick arched brows, a broad nose, full lips",
+  "body": "bara",
+  "bodyText": "massive bara build, tanned skin, huge heavy chest, sculpted abs, thick arms and powerful thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a grape-purple festival toga pinned at the left shoulder with a bronze vine-leaf brooch, crossing the back and tucked behind the hip so that most of the chest and the whole belly stay bare, tight low tan breeches of fitted wool on a narrow vine-green belt with nothing hanging from it, a vine-green cord around one upper arm, soft tan ankle boots",
+  "palette": [
+   [
+    "grape",
+    "#6a2f74"
+   ],
+   [
+    "vine green",
+    "#9bbf45"
+   ],
+   [
+    "tan fur",
+    "#c69c6d"
+   ]
+  ],
+  "kit": "bare hands",
+  "variant": "ram-horned satyr form",
+  "work": "Alchemy: boils, scents and cuts herbal soap in the alchemy workshop",
+  "transform": "a towering, handsome satyr with a massive bare tanned chest, thick curled ram horns, shaggy tan fur from the hips down, dark cloven hooves, a short tufted tail and glowing violet eyes, the grape toga still pinned at one shoulder and the tan breeches stretched tight and torn off at the knee",
+  "lowerGarment": "tight low tan breeches of fitted wool"
+ }
+]

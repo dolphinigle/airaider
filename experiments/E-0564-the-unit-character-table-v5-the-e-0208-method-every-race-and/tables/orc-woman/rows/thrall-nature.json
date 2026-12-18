@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Orc flax-grower thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, exact orc flax grower who tends long blue rows and offers no opinions.",
+  "personality": "cool, exact, quiet, self-contained",
+  "expression": "level, unreadable gaze, lips closed",
+  "face": "an adult orc woman's face with pale sage skin, a long oval shape, high smooth cheekbones and a straight narrow nose; ice-grey eyes under thin straight brows; two small, neat white tusks; long pointed ears; ash-blue hair in a straight blunt bob that ends at the jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms, smooth pale sage skin",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a flax-grey sleeveless sackcloth sheath with a straight high neckline, spiral-bound from ribs to knees with slate-blue cord, a frayed bone-coloured hem at mid-calf, bare arms, flat woven straw sandals",
+  "palette": [
+   [
+    "flax grey",
+    "#a39b86"
+   ],
+   [
+    "slate blue",
+    "#56657a"
+   ],
+   [
+    "bone",
+    "#d3c8b0"
+   ]
+  ],
+  "kit": "a bundled sheaf of cut flax with a few small blue flowers, tied with twine",
+  "variant": "flax sheaf",
+  "work": "Nature: sows, weeds and pulls the flax on the farm",
+  "disposition": "Cold",
+  "before": "A flax grower who supplied a town's linen weavers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle on each wrist, joined by a short chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a bundled sheaf of flax",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Orc melon-grower thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy, contented orc melon grower who likes her warm field and her full bowl.",
+  "personality": "drowsy, contented, easy-going, good-natured",
+  "expression": "sleepy half-lidded smile",
+  "face": "an adult orc woman's face with warm olive skin, full cheeks, a broad soft nose and a wide, generous mouth; sleepy amber eyes with heavy lids; two short, rounded tusks; dark green hair in loose tousled waves past the shoulders",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong full arms, warm olive skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a huge sleeveless shirt of faded melon-orange linen, its wide neckline drooping low in front to show cleavage, the armholes deep and frayed, over baggy moss-brown trousers with a straw-coloured drawstring, patched at the knees and rolled above bare feet",
+  "palette": [
+   [
+    "faded melon",
+    "#c98f6b"
+   ],
+   [
+    "straw",
+    "#c9b27a"
+   ],
+   [
+    "moss brown",
+    "#6b6142"
+   ]
+  ],
+  "kit": "a big ripe melon with dark green stripes",
+  "variant": "striped melon",
+  "work": "Nature: waters, turns and picks the melons on the farm",
+  "disposition": "Content in slavery",
+  "before": "A melon grower on a sleepy riverside farm",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ripe striped melon",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Orc bean-grower thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy orc bean grower who speaks softly and ties every vine with careful fingers.",
+  "personality": "shy, gentle, careful, soft-spoken",
+  "expression": "a small bashful smile, faint blush, eyes lowered",
+  "face": "an adult orc woman's face with grey-green skin, a heart-shaped outline, a small rounded nose and soft full lips; large violet eyes with long lashes and a faint blush under them; two tiny, neat tusks; lilac hair in long twin braids with loose wisps at the temples, a violet ribbon tied on one braid",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft grey-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long dusty-lilac smock with a round neck, gathered at the chest and falling full to the ankles, long sleeves closed in oat-coloured cuffs, two big faded-violet seed pockets sewn on the front, small darned patches along the hem, simple cloth shoes",
+  "palette": [
+   [
+    "dusty lilac",
+    "#8f829c"
+   ],
+   [
+    "oat",
+    "#cbbd9f"
+   ],
+   [
+    "faded violet",
+    "#6d5a86"
+   ]
+  ],
+  "kit": "a round wicker basket full of green bean pods",
+  "variant": "bean basket",
+  "work": "Nature: ties up the bean vines and picks the pods in the garden",
+  "disposition": "Shy",
+  "before": "A bean grower with a small hillside garden",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord tied round her left wrist.",
+  "jobPiece": "a basket of bean pods",
+  "keepsake": "a violet ribbon in her hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Orc olive-orchard keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing orc olive orchard keeper who settles the whole field crew with one smile.",
+  "personality": "warm, teasing, capable, unhurried",
+  "expression": "a knowing, relaxed smile, one brow raised",
+  "face": "a mature adult orc woman's face with deep olive skin, strong rounded cheekbones, an elegant arched nose and full lips; bright green eyes with soft laugh lines; two smooth medium tusks; plum-black hair in a thick braid over one shoulder, a few loose strands at the brow",
+  "body": "voluptuous",
+  "bodyText": "tall and full-figured, a very full bust, wide hips, soft strong thighs, firm shoulders, deep olive skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder dress with a hitched skirt",
+  "clothes": "a faded olive-green linen harvest dress with a wide square neckline that shows cleavage, worn off both bare shoulders, short cream sleeves gone soft with washing, a scuffed worn-plum cloth girdle at the waist, the patched full skirt hitched up over one knee, old rope-soled sandals",
+  "palette": [
+   [
+    "faded olive",
+    "#7f7d4a"
+   ],
+   [
+    "cream",
+    "#dccfae"
+   ],
+   [
+    "worn plum",
+    "#6f4658"
+   ]
+  ],
+  "kit": "a shoulder-high wooden olive rake with a wide comb of smooth teeth",
+  "variant": "olive rake",
+  "work": "Nature: prunes the orchard trees and brings in the fruit on the farm",
+  "disposition": "Unruffled",
+  "before": "The keeper of a big family olive orchard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar closed with rivets, its front smooth and plain all the way round.",
+  "jobPiece": "a long olive rake",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Orc barley-farmer thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy orc barley farmer who outlasted three famines and works on through any weather.",
+  "personality": "hardy, stubborn, practical, patient",
+  "expression": "a steady, determined look, jaw set",
+  "face": "an adult orc woman's face with clay-brown skin, a strong square jaw, broad cheekbones and a straight blunt nose; narrow hazel eyes under thick dark brows; two sturdy tusks, plain and slightly uneven; sun-streaked brown hair in a rough shoulder-length shag",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a firm waist, round hips, work-hardened arms and calves, clay-brown skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbed knit field dress",
+  "clothes": "a snug field dress of thick ribbed earth-brown knit with a scooped neckline, long sleeves thinned at the elbows and a calf-length skirt hitched up to one knee by a dull-barley cord, a square barley-coloured darn over the ribs and another at the thigh, close soot-dark footless hose beneath and worn ankle boots",
+  "palette": [
+   [
+    "earth brown",
+    "#6a4f38"
+   ],
+   [
+    "dull barley",
+    "#b79a5c"
+   ],
+   [
+    "soot",
+    "#3b3531"
+   ]
+  ],
+  "kit": "a worn iron sickle with a smooth wooden grip",
+  "variant": "grain sickle",
+  "work": "Nature: ploughs, sows and reaps the barley on the farm",
+  "disposition": "Enduring",
+  "before": "A barley farmer who lived through three famines",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Coarse rope tied round each wrist over the knitted cuffs with a short slack length between them, and a rawhide cord collar knotted at the side of the bare neck.",
+  "jobPiece": "a worn sickle",
+  "keepsake": ""
+ }
+]

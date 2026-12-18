@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Catkin jewellery seller",
+  "archetypeFamily": "gyaru",
+  "twist": "A glamorous, chatty catkin who sells jewellery by wearing all of it herself with delight.",
+  "personality": "chatty, glamorous, generous, confident",
+  "expression": "a bright, delighted smile with sparkling eyes",
+  "face": "deep tan skin, a heart-shaped adult face with full glossy lips and high round cheekbones, long-lashed pink-brown eyes with slit pupils and a shimmer of gold on the lids, bleached-blonde hair in big waves past the shoulders, golden ocelot ears with dark spots and rows of gold earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth deep tan skin, a long golden ocelot tail with dark spots and bands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped bolero with low-slung slashed trousers",
+  "clothes": "a cropped orchid pink brocade merchant's bolero, lined and buttoned shut with round gold buttons from its square neckline to the ribs, with short aqua-banded sleeves; a bare midriff crossed by fine gold chains; low-slung orchid pink silk trousers, opaque and wide-legged, slashed down the outer sides from mid-thigh to a gold cuff at the ankle; a wide aqua silk waistband, stacked gold bangles and rings, flat gold sandals",
+  "palette": [
+   [
+    "bright gold",
+    "#f4c430"
+   ],
+   [
+    "orchid pink",
+    "#e268b8"
+   ],
+   [
+    "aqua",
+    "#56d0d8"
+   ]
+  ],
+  "kit": "a velvet-lined tray of rings, necklaces and earrings, and a gilded hand mirror",
+  "variant": "jewellery tray",
+  "work": "Negotiation: trader who sells jewellery and gems at the company's market stall"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Catkin spice merchant",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling catkin spice merchant who knows what every buyer needs before they admit it.",
+  "personality": "perceptive, patient, charming, calculating",
+  "expression": "a warm, knowing smile with half-lowered eyes",
+  "face": "rich brown skin, an oval adult face with a long elegant nose, strong arched brows and full lips, almond-shaped amber eyes lined in kohl with slit pupils, glossy black hair in one thick braid to the hips set with small gold and violet jewels, large ruddy brown Abyssinian ears with darker tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rich brown skin, a slim ruddy brown tail with a dark tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered draped dress with a bare waist",
+  "clothes": "a fitted deep violet short-sleeved bodice, a long cinnamon silk drape with a cardamom green border pleated into an ankle-length skirt and swept over one shoulder, a broad belt of gold coins low at the waist, gold armlets and soft slippers; one shoulder and the whole waist bare",
+  "palette": [
+   [
+    "cinnamon",
+    "#a5522a"
+   ],
+   [
+    "deep violet",
+    "#4b2a78"
+   ],
+   [
+    "cardamom",
+    "#b9c07c"
+   ]
+  ],
+  "kit": "small brass spice scales and a stack of carved wooden sample boxes filled with coloured spices",
+  "variant": "spice scales",
+  "work": "Negotiation: trader who buys and sells spices for the company's kitchens and market"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Catkin boat trader",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going catkin who trades boats and sailcloth and seals every deal with a handshake.",
+  "personality": "easy-going, honest, sporty, friendly",
+  "expression": "a wide, relaxed grin",
+  "face": "tanned skin with freckles across the nose and cheeks, a square-jawed, handsome adult face with a straight nose and thick brows, clear blue eyes with slit pupils, one small fang showing in her grin, sun-bleached brown hair in a short, rough ponytail with loose strands at the temples, grey ears with darker stripes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong forearms and thighs, tanned skin with freckled shoulders, a grey tail with dark stripes",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug waistcoat with fitted trousers",
+  "clothes": "a snug harbour blue wool waistcoat with two rows of horn buttons over a sail white linen shirt rolled above the elbows, fitted high-waisted tar brown sailor trousers with a buttoned front, a braided rope belt and worn brown deck boots; covered, with the toned waist, arms and legs showing through the fit",
+  "palette": [
+   [
+    "sail white",
+    "#f1eee2"
+   ],
+   [
+    "harbour blue",
+    "#2d6a99"
+   ],
+   [
+    "tar brown",
+    "#3c2a22"
+   ]
+  ],
+  "kit": "a roll of sailcloth samples tied with cord, and a notched wooden tally stick",
+  "variant": "sailcloth samples",
+  "work": "Negotiation: broker who trades boats, rope and sailcloth for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Catkin carpet seller",
+  "archetypeFamily": "brat",
+  "twist": "A pampered catkin carpet seller who mocks poor offers and nearly always gets her price.",
+  "personality": "spoiled, sharp-tongued, proud, quick-witted",
+  "expression": "a smug smirk with one raised brow",
+  "face": "light brown skin, a narrow adult face with a pointed chin, a small straight nose and sharp cheekbones, vivid blue upturned eyes with slit pupils, apricot-tinted lips, plum-black hair in two long braids looped up and pinned behind the ears with peacock ribbons, cream Siamese ears darkening to deep brown at the tips",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, light brown skin, a slim cream tail darkening to deep brown at the end",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-buttoned brocade tunic with tight trousers",
+  "clothes": "a sleeveless high-necked carpet crimson brocade tunic, cut close and fastened down one side with small gold buttons, ending at the upper thigh, over tight peacock trousers embroidered with apricot vines, a narrow apricot sash and curled-toe crimson ankle boots; bare arms, every line of the waist and legs showing",
+  "palette": [
+   [
+    "carpet crimson",
+    "#a81e3a"
+   ],
+   [
+    "peacock",
+    "#137f8e"
+   ],
+   [
+    "apricot",
+    "#f7b27e"
+   ]
+  ],
+  "kit": "two small rolled carpets with fringed ends, and a pattern book of painted carpet designs",
+  "variant": "rolled carpets",
+  "work": "Negotiation: trader who sells carpets and fine weavings and haggles over the price"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Catkin grain factor",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cool, calculating catkin who supplies armies with grain and lets no debt go unpaid.",
+  "personality": "calculating, cold, disciplined, direct",
+  "expression": "a level, unblinking stare with closed lips",
+  "face": "pale olive skin, a long, angular adult face with hollow cheeks, a high-bridged nose and thin, straight brows, narrow steel-grey eyes with slit pupils, dark grey hair slicked back smoothly from the forehead to the nape, upright blue-grey Russian Blue ears with a silver sheen",
+  "body": "slender",
+  "bodyText": "tall and lean with long legs, a narrow waist, straight shoulders and light muscle, pale olive skin, a sleek blue-grey tail with a silver sheen",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted merchant's coat with narrow trousers",
+  "clothes": "a close-cut flint grey hip-length coat with a stiff collar and a single row of pewter buttons, a ledger cream shirt with crisp cuffs, a barley green silk cravat with a plain pewter pin, narrow flint grey trousers, thin cream gloves and polished black knee boots; fully covered, cut sharply to the waist and legs",
+  "palette": [
+   [
+    "flint",
+    "#4d5257"
+   ],
+   [
+    "barley green",
+    "#a9b84a"
+   ],
+   [
+    "ledger cream",
+    "#efe6d0"
+   ]
+  ],
+  "kit": "a flat leather contract case with a plain brass clasp, and a polished steel grain scoop",
+  "variant": "contract case",
+  "work": "Negotiation: broker who arranges grain supply contracts and collects what is owed"
+ }
+]

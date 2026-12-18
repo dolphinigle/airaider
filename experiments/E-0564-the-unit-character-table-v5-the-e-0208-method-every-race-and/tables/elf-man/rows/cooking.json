@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Elf charcoal-grill cook",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky elf who grills meat over open coals and flirts with the whole supper line.",
+  "personality": "cocky, flirtatious, hot-tempered, generous",
+  "expression": "a lopsided, daring smirk with one brow raised",
+  "face": "tanned skin, long pointed ears with two small dark rings in one, black hair with a bold red streak in an undercut swept over to one side, narrow amber eyes, thick angled brows, a strong straight nose and a sharp clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "tall muscular build, broad tanned chest, cut abs, strong bare arms with a light sheen from the heat",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "raspberry linen shirt hanging fully open over a bare chest and abs, its sleeves torn off at the shoulder, fitted smoked-violet trousers, a low pale lemongrass hip apron tied behind, a smoked-violet cloth wrapped around one wrist, dark leather boots",
+  "palette": [
+   [
+    "raspberry",
+    "#c22f5a"
+   ],
+   [
+    "smoked violet",
+    "#4d4660"
+   ],
+   [
+    "pale lemongrass",
+    "#cfe39a"
+   ]
+  ],
+  "kit": "long iron grill tongs and a bundle of meat skewers",
+  "variant": "grill tongs",
+  "work": "Cooking: grills the meat for supper in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Elf army stew cook",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet old campaigner of an elf who cooks plain army stew and remembers hungry winters.",
+  "personality": "quiet, steady, thrifty, caring",
+  "expression": "a tired, gentle look with the faintest smile",
+  "face": "fair weathered skin, long pointed ears, ash-brown hair streaked with white and tied low at the nape with a few loose strands, a short greying beard, tired grey-green eyes with fine lines at the corners, hollow cheeks and a long straight nose",
+  "body": "mature",
+  "bodyText": "solid, seasoned build, firm fair chest, square shoulders, sinewy forearms, a trim waist just starting to thicken",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted undercoat",
+  "clothes": "faded campaign-blue quilted undercoat with its collar cut off, fitted close over the chest and shoulders and buttoned down the front, sleeves pushed up to the elbows, a plain barley linen waist apron, fitted dark plum wool trousers, old marching boots",
+  "palette": [
+   [
+    "faded campaign blue",
+    "#7c86b0"
+   ],
+   [
+    "barley",
+    "#cdb07a"
+   ],
+   [
+    "dark plum",
+    "#4a2b3a"
+   ]
+  ],
+  "kit": "a dented iron field cauldron and a long wooden ladle",
+  "variant": "field cauldron",
+  "work": "Cooking: cooks the daily stew for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Elf breakfast cook",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly elf who runs the breakfast kitchen and greets every soldier with a hot plate.",
+  "personality": "friendly, dependable, cheerful, attentive",
+  "expression": "a bright, welcoming smile",
+  "face": "fair skin with a healthy flush on the cheeks, long pointed ears, light brown hair in a short neat side part, friendly round hazel eyes, soft straight brows, a dimple in each cheek and a smooth square chin",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled build, full fair chest, thick upper arms, narrow waist, strong thighs",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "cook's tunic",
+  "clothes": "fitted periwinkle cook's tunic with a small stand collar and a row of cloth buttons down one side, short sleeves snug around the upper arms, a neat egg-yolk-yellow waist apron, pressed toast-brown trousers cut close to the leg, clean brown shoes",
+  "palette": [
+   [
+    "periwinkle",
+    "#9aa4f0"
+   ],
+   [
+    "egg yolk",
+    "#ffc53d"
+   ],
+   [
+    "toast brown",
+    "#8a5530"
+   ]
+  ],
+  "kit": "a heavy iron skillet and a wicker basket of eggs",
+  "variant": "iron skillet",
+  "work": "Cooking: cooks and serves breakfast in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Elf sugar sculptor",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe elf who makes sugar sculptures and sends back anything with a single crack.",
+  "personality": "strict, precise, proud, patient",
+  "expression": "a cool, judging stare with lips pressed thin",
+  "face": "fair porcelain skin, very long slim pointed ears, short platinum hair combed back flat, sharp pale blue eyes under thin straight brows, high cheekbones, a narrow nose and a fine pointed chin",
+  "body": "lean",
+  "bodyText": "tall lean build, long limbs, smooth fair skin over tight light muscle, straight shoulders, slim waist",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "confectioner's coat",
+  "clothes": "long starched ice-white confectioner's coat falling straight to the shins, buttoned from the hem to a stiff high collar edged in rose madder, a narrow rose-madder cloth belt, spotless white gloves, straight silver-grey trousers, polished grey shoes",
+  "palette": [
+   [
+    "ice white",
+    "#eef3f6"
+   ],
+   [
+    "rose madder",
+    "#b23a5c"
+   ],
+   [
+    "silver grey",
+    "#9ba4ab"
+   ]
+  ],
+  "kit": "slim silver sugar tongs and a fine cloth piping bag",
+  "variant": "sugar tongs",
+  "work": "Cooking: makes sugar sculptures and sweets in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Elf cheesemaker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, soft-spoken elf who makes cheese in great wheels and shares the first slice.",
+  "personality": "gentle, soft-spoken, generous, patient",
+  "expression": "a shy, warm smile with soft eyes",
+  "face": "golden skin, long pointed ears poking out through shaggy brown hair that falls to the shoulder, a full short brown beard, soft brown eyes under heavy brows, a broad nose and round, rosy cheeks",
+  "body": "bear",
+  "bodyText": "huge, heavy build, wide golden chest, thick round arms, a big solid belly, broad back",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "loose pale rose smock-shirt unlaced from the collar to the belly, showing the broad chest and the top of a round stomach, wide sleeves rolled above the elbows, bottle-green cloth braces over the shoulders, roomy bottle-green trousers, a cheese-gold kerchief knotted loosely at the neck, wooden clogs",
+  "palette": [
+   [
+    "pale rose",
+    "#f0c4bc"
+   ],
+   [
+    "bottle green",
+    "#2f6a4c"
+   ],
+   [
+    "cheese gold",
+    "#e9b948"
+   ]
+  ],
+  "kit": "a small wooden cheese press and a long curd paddle",
+  "variant": "curd paddle",
+  "work": "Cooking: makes the cheese for the kitchen and the mess hall"
+ }
+]

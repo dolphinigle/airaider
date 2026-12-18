@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Catkin great-bell ringer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A giant, soft-spoken catkin bell ringer who fights with the great bell of his lost town.",
+  "personality": "gentle, patient, soft-spoken, loyal",
+  "expression": "a small, tender smile with lowered eyes",
+  "face": "a grey cat's head with plush dove-grey fur, a pale silver muzzle and cheeks, a broad soft nose in dusky pink, rounded upright ears, a strong square jaw, soft yellow eyes under heavy brows, and a shaggy ash-brown mop of hair growing out of his crown fur and falling between his ears",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge rounded shoulders, thick arms, a deep silver-furred chest and sculpted abs, dove-grey fur all over and a long thick grey tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a soft violet linen tunic with a deep draped neckline that leaves both shoulders and the upper chest bare, gathered at the waist by a thick bell-bronze rope belt, over wide pale-moss linen trousers tied at the ankles, with plain bronze cuffs on both wrists and flat leather sandals",
+  "palette": [
+   [
+    "soft violet",
+    "#8474b8"
+   ],
+   [
+    "bell bronze",
+    "#a87a2c"
+   ],
+   [
+    "pale moss",
+    "#d3e0b0"
+   ]
+  ],
+  "kit": "a great bronze town bell, big as a barrel, with a plain banded rim, on a heavy iron chain",
+  "variant": "chained bronze bell",
+  "work": "artistry: plays handbells and sings slow old songs for the tavern's evening crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Lynx catkin ferry-oar boatman",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly catkin ferryman who fights with his long oar and gives free crossings.",
+  "personality": "friendly, generous, steady, easygoing",
+  "expression": "a warm, open smile",
+  "face": "a lynx's head with chocolate-brown fur, a wide tan cheek ruff and tan muzzle, long black tufts on his ears, a blunt brown nose, friendly amber eyes with smile creases, and a short thick black crop of hair on his crown",
+  "body": "bear",
+  "bodyText": "broad, heavy bear furry build, thick rower's shoulders and forearms, a full chest and a solid round belly, chocolate-brown fur with a tan chest and belly, big paws and a short bobbed lynx tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "coat straining over the chest and belly",
+  "clothes": "a fitted river-blue wool boatman's coat with two rows of dark wooden buttons, snug over his chest and belly and belted tight with a wide wet-wood-brown leather belt, a reed-yellow neckerchief knotted at the throat, sleeves turned back to the elbow, reed-yellow canvas breeches cropped at the knee, furry shins bare above brown deck shoes",
+  "palette": [
+   [
+    "river blue",
+    "#3c7bb0"
+   ],
+   [
+    "reed yellow",
+    "#d6c56a"
+   ],
+   [
+    "wet wood",
+    "#57483d"
+   ]
+  ],
+  "kit": "a heavy shoulder-high wooden ferry oar with a broad blade edged in iron and an iron-shod butt",
+  "variant": "iron-shod oar",
+  "work": "crafting: shapes planks and twists rope for boats and bridges in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Catkin fairground strongman",
+  "archetypeFamily": "showman",
+  "twist": "A dignified catkin fairground strongman who fights with a giant barbell and salutes every crowd.",
+  "personality": "proud, courteous, confident, theatrical",
+  "expression": "a proud, gracious smile with his chin lifted",
+  "face": "a tabby cat's head with silver-grey fur barred in charcoal, a clean white muzzle and chin, long curled white whiskers, a pink nose, high striped cheeks, proud blue eyes, and silver hair slicked back from his brow between neat upright ears",
+  "body": "bara",
+  "bodyText": "massive bara furry build with a sweeping V-shaped torso, enormous shoulders and arms, a white furry chest over sculpted white-furred abs, powerful thighs, grey tabby stripes over the back and limbs and a ringed tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "fitted star-gold cotton wrestling trunks in a leopard print, with one matching strap running up over his left shoulder and the rest of his chest, abs and back bare, a wide ring-purple leather champion's belt with a plain round gold buckle and nothing hanging from it, sea-mint wrist wraps, and tall ring-purple boots laced to the knee with sea-mint cord",
+  "palette": [
+   [
+    "star gold",
+    "#ffcf33"
+   ],
+   [
+    "ring purple",
+    "#6b1fa8"
+   ],
+   [
+    "sea mint",
+    "#8fe3c0"
+   ]
+  ],
+  "kit": "an oversized black iron barbell with a thick bar and a solid round iron globe at each end",
+  "variant": "globe-ended barbell",
+  "work": "athletics: splits and stacks heavy logs at the Work Yard",
+  "lowerGarment": "fitted star-gold cotton wrestling trunks in a leopard print"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "White catkin giant-key locksmith",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scathing catkin locksmith who fights with a giant iron key and frees unjust prisoners.",
+  "personality": "scathing, clever, stubborn, secretly just",
+  "expression": "a crooked grin with one brow raised",
+  "face": "a white cat's head with short snowy fur, a lean angular muzzle, a pale pink nose, one small fang showing in his crooked grin, sharp slanted gold eyes, tall pointed ears with pink insides, and black-dyed hair tied back in a short rough tail with a few loose strands at his brow",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, square shoulders, a firm chest, a trim waist and strong forearms, short white fur all over and a slim white tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine",
+  "clothes": "a fitted lockwork-green brigandine with rows of oiled-iron rivets, closed down the front with small iron latches, one large square oiled-iron pauldron shaped like a lock plate with a keyhole on his right shoulder, warm-amber shirt sleeves beneath, long black leather gloves to the elbow, a belt ring of small keys at the hip, slim iron-grey trousers and buckled black boots",
+  "palette": [
+   [
+    "lockwork green",
+    "#2b4a36"
+   ],
+   [
+    "oiled iron",
+    "#5a5e63"
+   ],
+   [
+    "warm amber",
+    "#df9f3c"
+   ]
+  ],
+  "kit": "a giant, nearly man-long iron key with a ring-shaped bow for a grip and heavy square teeth at the striking end",
+  "variant": "giant iron key",
+  "work": "smithing: forges locks, hinges and keys at the forge"
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Catkin sunflower grower",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, dreamy catkin who grows tall sunflowers and smiles at everyone who passes.",
+  "personality": "sunny, dreamy, friendly, trusting",
+  "expression": "a wide, warm smile with dreamy, half-focused eyes",
+  "face": "a soft oval adult face with golden-tan skin, full cheeks, a small rounded nose and full smiling lips; large, gentle green eyes under light brows; honey-blonde hair in loose waves to the waist; ginger tabby cat ears with cream inner fur",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth golden-tan skin, a bare golden back, a long ginger tabby tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter dress",
+  "clothes": "a sunflower-yellow cotton halter sundress with a structured, seamed bodice tied behind the neck, the back bare to the waist, a full skirt buttoned down the front and open from the knee down, a wide leaf-green cloth belt, a cream petticoat hem and cream canvas ankle boots",
+  "palette": [
+   [
+    "sunflower yellow",
+    "#f2b91d"
+   ],
+   [
+    "leaf green",
+    "#4f8a3a"
+   ],
+   [
+    "cream",
+    "#f7efd8"
+   ]
+  ],
+  "kit": "a long-spouted tin watering can and a pair of flower shears",
+  "variant": "watering can",
+  "work": "Nature: grows and cuts tall sunflowers for seed and oil in the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Catkin barley-field veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet catkin veteran who ploughs the barley fields and still wakes before every dawn.",
+  "personality": "quiet, watchful, steady, weary, kind",
+  "expression": "a calm, tired gaze with a faint, guarded softness",
+  "face": "a mature, handsome adult face with light olive skin, a straight nose, defined cheekbones and a firm, quiet mouth; tired grey eyes with heavy lids and faint shadows beneath; ash-brown hair in a low braid with loose strands around the face; grey tabby cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working forearms, light olive skin, a grey tabby tail with dark rings",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry jacket over a field skirt",
+  "clothes": "a faded brick-red wool infantry jacket with dull buttons and worn shoulder straps, fitted at the waist, its sleeves rolled above the elbows and its collar open over a barley-straw linen shirt, a long heavy slate-blue field skirt, a plain brown army belt and scuffed marching boots",
+  "palette": [
+   [
+    "faded brick",
+    "#9c5a48"
+   ],
+   [
+    "barley straw",
+    "#d4bd84"
+   ],
+   [
+    "slate blue",
+    "#4a5a70"
+   ]
+  ],
+  "kit": "a wooden hand plough with an iron share and a canvas seed bag on a strap",
+  "variant": "hand plough",
+  "work": "Nature: ploughs and sows the barley fields of the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Catkin red-pepper outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky catkin outlaw who grows fierce red peppers and dares everyone to taste them.",
+  "personality": "cocky, rowdy, daring, loyal",
+  "expression": "a lopsided, challenging grin showing one small fang",
+  "face": "a sharp, striking adult face with warm brown skin, high cheekbones, a strong jaw and thick, angled brows; narrow amber eyes with slit pupils; black rough-cut hair to the shoulders with an uneven fringe; sleek black cat ears and small brass hoop earrings",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat defined midriff and strong thighs, warm brown skin, a sleek black tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short bib dungarees with bare sides and back",
+  "clothes": "short dusty-khaki canvas bib dungarees worn with nothing under them, the narrow, double-lined bib laced firmly at both edges with pepper-red cord and held by two thin buckled straps, the back and sides bare, the legs rolled thick at the upper thigh; a pepper-red patterned bandana knotted round one upper arm, dark green canvas gardening gauntlets to the elbow, dark green knee socks slouched over heavy worn boots",
+  "palette": [
+   [
+    "pepper red",
+    "#cf2a1e"
+   ],
+   [
+    "dusty khaki",
+    "#a8946a"
+   ],
+   [
+    "dark green",
+    "#23402b"
+   ]
+  ],
+  "kit": "a short-handled hoe and a small wooden crate of bright red peppers",
+  "variant": "short hoe",
+  "work": "Nature: plants, weeds and picks hot red peppers on the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Catkin vineyard keeper",
+  "archetypeFamily": "lusty",
+  "twist": "A merry, flushed catkin who keeps the vineyard and enjoys wine, sunshine and handsome pickers.",
+  "personality": "merry, lusty, frank, generous",
+  "expression": "deeply flushed cheeks, a lazy inviting smile and bright, hungry eyes",
+  "face": "a heart-shaped adult face with warm peach skin, always flushed across the cheeks and nose, a slightly upturned nose, plump wine-tinted lips and a soft chin; heavy-lidded hazel eyes with long lashes; dark auburn hair in heavy curls past the shoulders; calico cat ears, one mostly orange and one mostly black",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and shapely strong calves, warm peach skin flushed at the shoulders, a fluffy calico tail in white, orange and black",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder top with a hitched skirt",
+  "clothes": "a blush-linen harvest blouse worn off both shoulders with short gathered sleeves and a low neckline, a firm grape-purple waist corset laced at the front, a full vine-green skirt hitched up on one side to mid-thigh over a short linen underskirt, bare lower legs and simple leather sandals",
+  "palette": [
+   [
+    "grape purple",
+    "#6b2f6e"
+   ],
+   [
+    "vine green",
+    "#8aa84a"
+   ],
+   [
+    "blush linen",
+    "#f0d3c6"
+   ]
+  ],
+  "kit": "a hooked pruning knife and a wicker basket of dark grapes",
+  "variant": "vine pruning knife",
+  "work": "Nature: prunes the vines and harvests the grapes of the vineyard"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Catkin orchid botanist",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, precise catkin botanist who tends the hothouse orchids and rarely says a word.",
+  "personality": "cool, precise, reserved, patient",
+  "expression": "a level, unreadable look with closed, relaxed lips",
+  "face": "a long, refined adult face with porcelain-fair skin, a slim straight nose, a narrow chin and thin, neatly arched brows; cool pale violet eyes with slit pupils; silver-lilac hair in a straight blunt bob at the jaw; short-furred white cat ears with pale pink inner skin",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, light muscle and elegant hands, porcelain-fair skin, a slim white tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted keeper's waistcoat, breeches and gaiters",
+  "clothes": "a sharply fitted hothouse keeper's waistcoat in bottle-green wool, long in the front points and fastened with orchid-fuchsia covered buttons, over a fine pale-citron blouse with a pleated front, a small round collar and full sleeves caught in deep buttoned cuffs; trim, tapered bottle-green breeches and close fuchsia-buttoned bottle-green gaiters from knee to ankle over polished dark shoes; a slim orchid-fuchsia neck ribbon",
+  "palette": [
+   [
+    "orchid fuchsia",
+    "#c23fa0"
+   ],
+   [
+    "bottle green",
+    "#0f4a3c"
+   ],
+   [
+    "pale citron",
+    "#e6ec9a"
+   ]
+  ],
+  "kit": "a small brass plant mister and a pair of fine steel tweezers",
+  "variant": "mister and tweezers",
+  "work": "Nature: pollinates, mists and raises rare orchids for the garden"
+ }
+]

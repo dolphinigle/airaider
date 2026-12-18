@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Orc toll-road enforcer thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold orc toll-road enforcer who breaks resistance quickly and wastes no words on pity.",
+  "personality": "cold, efficient, controlled, unsentimental",
+  "expression": "a flat, level stare, lips closed, one brow slightly raised",
+  "face": "an adult orc woman's long, sharp-boned face, dark grey-green skin, high hard cheekbones, a straight narrow nose, thin arched brows, pale ice-green eyes, two small neat tusks, pointed ears, ash-blonde hair scraped back into a long, straight high tail",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle, dark grey-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide riding sheath",
+  "clothes": "a scraped dark-olive hide riding sheath, sleeveless and high-necked, close from throat to calf, zigzag-laced down both sides with dried-blood-brown cord over an ash linen lining, a high split at the back for riding, long scuffed brown hide gauntlets to the upper arms, worn flat riding boots",
+  "palette": [
+   [
+    "dark olive",
+    "#4c4e38"
+   ],
+   [
+    "dried-blood brown",
+    "#6b3a32"
+   ],
+   [
+    "ash",
+    "#9b958a"
+   ]
+  ],
+  "kit": "a short, plain wooden baton with a cord-wrapped grip",
+  "variant": "short baton",
+  "work": "Intimidation: the thrall master's enforcer, who brings unruly new captives to order",
+  "disposition": "Cold",
+  "before": "An enforcer who collected tolls on a mountain road",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle on each wrist over the gauntlets, joined by a long, slack iron chain, and a riveted iron band collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a short wooden baton",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Orc prison-rebel thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery orc prison rebel who roars at overseers and stirs courage in frightened captives.",
+  "personality": "fiery, brave, loud, stubborn, rousing",
+  "expression": "a blazing glare with bared teeth, half snarl and half grin",
+  "face": "an adult orc woman's broad, striking face, vivid green skin, strong cheekbones, a short wide nose, thick slanted red brows, burning orange eyes, full lips, two stout upright tusks, pointed ears, flame-red hair in a huge untamed mane past her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm arms and strong thighs, vivid green skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scorched tan hide tabard, one long panel hanging from a closed neckline to the knee in front with a burnt, jagged lower edge, bare across the back and at both sides, roped twice round the waist over short scorched-red cloth breeches with torn cuffs, soot-dark cloth wound round the knuckles; shoulders, sides, back and legs bare, bare feet",
+  "palette": [
+   [
+    "scorched red",
+    "#a04532"
+   ],
+   [
+    "hide tan",
+    "#a17c55"
+   ],
+   [
+    "soot",
+    "#39322f"
+   ]
+  ],
+  "kit": "a thick training rope with big knots along its length",
+  "variant": "knotted rope",
+  "work": "Intimidation: the Training Pit's trainer, who toughens frightened captives with rope pulls and shouted challenges",
+  "disposition": "Defiant",
+  "before": "A prisoner who led an uprising in the cells",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Worn over the tabard, a rough, dark iron body harness with a flat strap over each bare shoulder meeting at a ring on her breastbone and a band round her ribs, framing her strong shoulders, with a heavy iron manacle on each wrist joined by a chain and a short-spiked iron collar round her neck.",
+  "jobPiece": "a knotted training rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Orc ferry-dock bouncer thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A relaxed orc, once a ferry-dock bouncer, who teaches newcomers holds and falls with easy patience.",
+  "personality": "relaxed, friendly, patient, confident",
+  "expression": "an easy, lopsided grin with bright eyes",
+  "face": "an adult orc woman's open, handsome face, sea-green skin with darker freckles over the nose, a firm square jaw, a slightly upturned nose, straight teal brows, cheerful brown eyes, two small rounded tusks showing in her grin, pointed ears, teal hair in a short tousled crop falling over the forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, a flat defined stomach, strong thighs, sea-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn sailor's jersey in faded navy and sail-white stripes, its armholes cut down to the waist over snug white chest bindings, the sides of her ribs bare, short tar-brown canvas trousers with rolled hems and a rope belt, bare legs, flat rope-soled shoes",
+  "palette": [
+   [
+    "faded navy",
+    "#46587a"
+   ],
+   [
+    "sail white",
+    "#d8d0bd"
+   ],
+   [
+    "tar brown",
+    "#4e4037"
+   ]
+  ],
+  "kit": "a heavy stuffed canvas training sack with a rope handle",
+  "variant": "training sack",
+  "work": "Intimidation: the Training Pit's trainer, who teaches new captives holds, throws and safe falls",
+  "disposition": "Cheerful survivor",
+  "before": "A bouncer who kept order on a ferry dock",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A thick, dark iron cuff on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a heavy canvas training sack",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Orc bandit-hunter thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring orc bandit hunter whose growl silences a room and whose heart is soft.",
+  "personality": "gruff, fearsome, protective, tender-hearted",
+  "expression": "a fierce, heavy-browed glare with a low growl",
+  "face": "an adult orc woman's strong, wide face, dark pine-green skin, three healed claw marks across one cheek and the nose, heavy dark brows, fierce amber eyes, a broad nose, full lips, two long curved tusks, pointed ears, dark brown hair in thick, tousled wolfish layers to the shoulders",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful, a very full bust, wide hips, broad shoulders, soft strong thighs, dark pine-green skin",
+  "mark": "face scar: three healed claw marks across one cheek and nose",
+  "heightCm": 187,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy dark canvas corselet set with dull iron-grey studs, wide straps over the shoulders, fitted close and tied at both hips with cord, iron-grey cloth bindings wound from wrist to elbow, a thick patched dark canvas skirt to the knee, old fur-topped hide boots, shoulders and upper arms bare",
+  "palette": [
+   [
+    "dark canvas",
+    "#57503f"
+   ],
+   [
+    "iron grey",
+    "#76777a"
+   ],
+   [
+    "dusty pink",
+    "#b5838a"
+   ]
+  ],
+  "kit": "a heavy wooden practice club, thick and rounded at the end",
+  "variant": "practice club",
+  "work": "Intimidation: the thrall master's guard, who quiets brawling captives with one growl",
+  "disposition": "Menacing",
+  "before": "A hunter who tracked bandits for village bounties",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle on each wrist, joined by a short iron chain, and a thick, weighted iron collar resting low round her neck.",
+  "jobPiece": "a heavy wooden practice club",
+  "keepsake": "a dusty pink knitted ribbon tied in a lock of her hair"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Orc fortress-guard thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave orc fortress guard who remembers too many prisoners and disciplines without any cruelty.",
+  "personality": "grave, fair, steady, weary, humane",
+  "expression": "a tired, steady gaze with a faint, sad softness at the mouth",
+  "face": "a mature orc woman's calm oval face, muted olive-grey skin, a long straight nose, soft straight brows, tired green eyes with faint shadows beneath, a wide quiet mouth, two short blunt tusks, pointed ears, near-black hair with one white streak from the temple, gathered in a loose knot at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm soldier's arms, muted olive-grey skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "military",
+  "clothingSubtype": "sleeveless infantry greatcoat",
+  "clothes": "a frayed faded-slate garrison greatcoat, double-breasted and buttoned to the collarbone, the sleeves torn off at the shoulder, a faded rust-red collar lining, two worn rust-red hide belts crossed over the chest, the coat skirts open in front over long worn-grey wool trousers, scuffed marching boots, strong arms bare",
+  "palette": [
+   [
+    "faded slate",
+    "#5c6672"
+   ],
+   [
+    "worn grey",
+    "#918f89"
+   ],
+   [
+    "rust red",
+    "#87483b"
+   ]
+  ],
+  "kit": "an unlit iron guard's lantern with a ring handle",
+  "variant": "guard's lantern",
+  "work": "Intimidation: the thrall master's warden, who keeps the captives' discipline firm and fair",
+  "disposition": "Enduring",
+  "before": "A guard who watched prisoners in a border fortress",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope tied round one wrist with a small, blank wooden token hanging from it.",
+  "jobPiece": "an unlit guard's lantern",
+  "keepsake": ""
+ }
+]

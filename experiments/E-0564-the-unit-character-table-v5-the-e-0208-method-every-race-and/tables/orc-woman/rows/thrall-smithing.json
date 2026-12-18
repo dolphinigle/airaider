@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Orc ploughshare smith thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent orc ploughshare smith who works steadily at the heat and never bends her back.",
+  "personality": "silent, steady, patient, proud",
+  "expression": "calm and level, lips closed, eyes steady",
+  "face": "a strong, handsome adult orc face, deep olive skin touched with soot on one cheek, a broad jaw, high cheekbones, a straight wide nose, full lips over small neat tusks, long pointed ears, heavy-lidded steady grey eyes, thick black hair tied in a high topknot",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and a smith's solid shoulders and arms, deep olive skin with a light sheen of sweat and soot on the forearms",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a fitted singed-brown sackcloth dress with a stitched hide front panel and a modest square neckline, held by two crossed back straps, pulled in by a wide iron-black hide belt, its scorched hem ending at the knee over dull-ochre wrapped shins and heavy worn boots, arms bare",
+  "palette": [
+   [
+    "singed brown",
+    "#65492f"
+   ],
+   [
+    "iron black",
+    "#37363a"
+   ],
+   [
+    "dull ochre",
+    "#a8843f"
+   ]
+  ],
+  "kit": "a heavy long-handled forging hammer with a square iron head",
+  "variant": "forging hammer",
+  "work": "Smithing: forges ploughshares and heavy farm iron at the forge",
+  "disposition": "Enduring",
+  "before": "A village smith who made ploughshares for farmers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a long working chain, and a riveted iron band collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy forging hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Orc kettle-maker thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind orc kettle maker who is proud to keep every kitchen in the household supplied.",
+  "personality": "kind, devoted, careful, quietly proud",
+  "expression": "a soft, warm smile with bright, attentive eyes",
+  "face": "a gentle, pretty adult orc face, warm sage skin with a rosy glow across the cheeks, a soft oval jaw, a rounded nose, full smiling lips with two tiny white tusks, pointed ears, gentle amber eyes under soft brows, caramel hair in a loose thick braid over one side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, toned forearms from hammering, smooth warm sage skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "tinsmith's work dress",
+  "clothes": "a faded copper-red wool tinsmith's dress with a wide wheat-coloured square collar, sleeves rolled above the elbow and a full mid-calf skirt with neat darns, under a scorched forge-brown hide bib apron tied at the waist, with scuffed brown ankle boots",
+  "palette": [
+   [
+    "faded copper",
+    "#b2714f"
+   ],
+   [
+    "wheat",
+    "#d8c08e"
+   ],
+   [
+    "forge brown",
+    "#553f31"
+   ]
+  ],
+  "kit": "a shining round copper kettle with a curved handle",
+  "variant": "copper kettle",
+  "work": "Smithing: beats and mends kettles, pots and pans at the forge",
+  "disposition": "Devoted",
+  "before": "A tinsmith who sold kettles in a market town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a shining copper kettle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Orc axe-smith thrall",
+  "archetypeFamily": "rival",
+  "twist": "A fierce orc axe smith who means to outwork every other hammer in the forge.",
+  "personality": "fierce, competitive, proud, tireless",
+  "expression": "a hard glare with a challenging, mocking sneer",
+  "face": "a sharp, striking adult orc face, bright emerald skin, a lean angular jaw, a short straight nose, slanted black brows, pointed ears, polished white tusks showing in a sneer, intense scarlet eyes, jet-black hair in a short spiky ponytail with loose jagged bangs",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle, firm shoulders, defined arms and abs, strong thighs, bright emerald skin gleaming with sweat",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap top with a short kilt over shorts",
+  "clothes": "a scuffed burnt-orange hide top of broad crossed straps fully covering the chest, a short black pleated kilt with two iron side buckles over close sand-coloured shorts, battered black hide forearm guards and sand-wrapped calves above heavy black boots, midriff, shoulders and thighs bare",
+  "palette": [
+   [
+    "burnt orange",
+    "#b5652f"
+   ],
+   [
+    "black iron",
+    "#35343a"
+   ],
+   [
+    "sand",
+    "#c5ad82"
+   ]
+  ],
+  "kit": "an unfinished bearded axe head gripped in long iron tongs",
+  "variant": "axe head, tongs",
+  "work": "Smithing: forges axe heads and blades for the armoury",
+  "disposition": "Defiant",
+  "before": "A guild axe smith who won every forging contest",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, framing her bare shoulders, with a thick iron manacle on each wrist joined by a chain and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "an unfinished axe head in tongs",
+  "keepsake": "a black forge-guild ribbon tied round her ponytail"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Orc locksmith thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A touchy orc locksmith who snaps at praise and mends broken tools when nobody is looking.",
+  "personality": "touchy, proud, skilled, secretly kind",
+  "expression": "a cross frown and a sideways look, cheeks faintly flushed",
+  "face": "a lovely, sulky adult orc face, cool moss skin with a faint flush, a heart-shaped face with a firm chin, a small upturned nose, pursed full lips with one tusk peeking out on each side, pointed ears, sharp magenta eyes under knitted brows, rose-violet hair in two short low twin tails with a side-swept fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft clear waist and round hips, nimble strong hands, cool moss skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a grey-violet work shirt with rolled, frayed sleeves, worn unbuttoned over snug pale-ash cloth chest bindings, and loose rusty-brown overalls with hide-patched knees, the bib folded down and the straps knotted low round the waist, midriff bare, with flat worn shoes",
+  "palette": [
+   [
+    "grey violet",
+    "#756c85"
+   ],
+   [
+    "rusty brown",
+    "#86563a"
+   ],
+   [
+    "pale ash",
+    "#bab3a6"
+   ]
+  ],
+  "kit": "a palm-sized half-built iron lock with its springs and bolt showing",
+  "variant": "iron lock",
+  "work": "Smithing: builds locks and mends broken tools at the forge",
+  "disposition": "Resentful",
+  "before": "A locksmith who built strongboxes for rich merchants",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each ankle, the two joined by a short walking chain, and a knotted rawhide cord collar close round her neck.",
+  "jobPiece": "a half-built iron lock",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Orc shackle-smith thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful orc shackle smith who once served slavers and now forges only honest tools.",
+  "personality": "remorseful, humble, honest, hardworking",
+  "expression": "quiet and sorrowful, eyes lowered, mouth soft",
+  "face": "a fine-boned, beautiful adult orc face, pale slate-green skin, a long slender jaw, hollow cheeks under high cheekbones, a narrow straight nose, thin calm lips with slim small tusks, long pointed ears, downcast blue eyes with dark lashes, dark ash hair parted in the centre into one plain waist-length plait",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light wiry muscle in the arms, pale slate-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a plain ash-dark sackcloth smock falling straight to mid-calf, with a wide boat neck showing the collarbones, full sleeves tied at the wrist with bone-grey tapes, a faded-blue cloth sash round the waist and bone-grey patches along the frayed hem, with simple rope-soled shoes",
+  "palette": [
+   [
+    "ash dark",
+    "#4f4c4b"
+   ],
+   [
+    "bone grey",
+    "#b9b0a0"
+   ],
+   [
+    "faded blue",
+    "#66768a"
+   ]
+  ],
+  "kit": "a newly forged garden spade with a plain ash-wood handle",
+  "variant": "garden spade",
+  "work": "Smithing: forges spades, hoes and other plain tools at the forge",
+  "disposition": "Resigned",
+  "before": "A smith who forged shackles for slave traders",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff on each ankle, the two separate with no chain between them.",
+  "jobPiece": "a newly forged garden spade",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Catkin singing rice chef",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling catkin chef who sings over her great rice pans while the hall applauds.",
+  "personality": "dazzling, confident, generous, dramatic",
+  "expression": "a wide, radiant stage smile",
+  "face": "golden-tan skin, glossy black waves pinned to one side and falling over one shoulder, ginger cat ears, large golden eyes with slit pupils, strong arched brows, full red lips, a rounded adult face with high cheekbones and small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, golden-tan skin, a long sleek ginger tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "cook's coat, gold-braided",
+  "clothes": "a chef-white double-buttoned chef's jacket cut tight to the waist, with saffron-gold braid across the front and cuffs and the collar open at the throat, a broad tomato-red sash, a close white knee-length skirt with a red hem and red heeled ankle boots",
+  "palette": [
+   [
+    "chef white",
+    "#faf6ee"
+   ],
+   [
+    "tomato red",
+    "#d93b2b"
+   ],
+   [
+    "saffron",
+    "#f0a52a"
+   ]
+  ],
+  "kit": "a huge shallow iron pan of saffron rice and a long-handled brass ladle",
+  "variant": "giant rice pan",
+  "work": "Cooking: head chef of the mess hall, cooking great pans of saffron rice for the whole company"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Catkin noble cake maker",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud catkin lady who makes splendid tiered cakes and permits only perfect compliments.",
+  "personality": "proud, elegant, exacting, secretly pleased by praise",
+  "expression": "a haughty little smile with her chin raised",
+  "face": "fair skin with a light rose flush on the cheeks, golden ringlets falling to the chest, long-haired cream cat ears, violet eyes under long lashes, a slim straight nose, a refined heart-shaped adult face and a beauty spot under the left eye",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, smooth fair shoulders, a long plumed cream tail",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with a cleavage window",
+  "clothes": "a floor-length rose-cream satin tea gown worn off both shoulders, with a keyhole opening in the boned bodice, chocolate-brown ribbon lacing and elbow sleeves with lace falls, a small white lace apron and a pistachio silk bow at the back of the waist",
+  "palette": [
+   [
+    "rose cream",
+    "#f3c6cd"
+   ],
+   [
+    "chocolate",
+    "#52301f"
+   ],
+   [
+    "pistachio",
+    "#a9c48a"
+   ]
+  ],
+  "kit": "a cloth icing bag with a silver nozzle and a long silver cake knife",
+  "variant": "icing bag, cake knife",
+  "work": "Cooking: cake maker of the kitchen, baking and icing tiered cakes for feasts and officers' tables"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Catkin pancake cook",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, dreamy catkin who flips pancakes all morning and loses count of every order.",
+  "personality": "cheerful, dreamy, kind, forgetful",
+  "expression": "a soft open smile and a faraway look",
+  "face": "warm peach skin, fluffy pale pink waves to the shoulders under a sky-blue headscarf knotted at the top, white cat ears standing clear of the scarf, big drowsy aqua eyes, a small upturned nose, full cheeks and soft lips on a gentle adult face",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and plush thighs, smooth peach skin, a fluffy white tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a sky-blue and white checked cotton crop top with short puffed sleeves, tied in a firm knot at the front, a bare midriff, snug butter-yellow linen shorts under a short frilled butter hip apron with cherry-red trim, bare legs and cherry-red laced shoes",
+  "palette": [
+   [
+    "sky blue",
+    "#86c5ea"
+   ],
+   [
+    "butter",
+    "#f8dd8b"
+   ],
+   [
+    "cherry",
+    "#c42847"
+   ]
+  ],
+  "kit": "a long-handled iron pancake pan and a flat wooden turner",
+  "variant": "long-handled pancake pan",
+  "work": "Cooking: breakfast cook, frying stacks of pancakes for the mess hall every morning"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Catkin black-curry cook",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical catkin who stirs black spiced curry and calls it the feast of doom.",
+  "personality": "theatrical, grandiose, sincere, passionate",
+  "expression": "a dark, knowing smirk with one eye gleaming",
+  "face": "light brown skin, long straight bone-white hair sweeping over the right eye with one violet streak, smoky seal-brown cat ears with darker tips, a narrow violet eye with a slit pupil, sharp cheekbones, a long fine nose, dark plum lips and a small fang showing in a lean adult face",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, light brown skin, a slim seal-brown tail darkening to the tip",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset sheath dress",
+  "clothes": "a sleeveless soot-black sheath dress with a high collar, cut close down to mid-calf with a short side slit, its front built as a stiff black hide apron-corset laced in turmeric cord, one long aubergine glove to the upper arm, the other arm bare, and pointed black boots",
+  "palette": [
+   [
+    "soot black",
+    "#1e1a20"
+   ],
+   [
+    "turmeric",
+    "#dd9a14"
+   ],
+   [
+    "aubergine",
+    "#5a2a56"
+   ]
+  ],
+  "kit": "a round black iron cauldron of dark curry and a long bone-handled spoon",
+  "variant": "iron curry cauldron",
+  "work": "Cooking: spice cook of the kitchen, grinding spices and simmering black curry for the evening meal"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Catkin mess-hall soup cook",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working catkin who peels, boils and ladles soup until the last soldier is full.",
+  "personality": "hard-working, warm, honest, dependable",
+  "expression": "a warm, determined smile with flushed cheeks",
+  "face": "rosy fair skin, bright copper hair in a round bun on top of the head with short wisps at the temples, orange tabby cat ears, friendly round brown eyes, thick copper brows, a broad soft nose and full rosy cheeks on a handsome adult face",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a round belly, a full bust, broad hips and thighs and strong forearms, rosy fair skin, a thick orange tabby tail",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's dress with apron",
+  "clothes": "a loose potato-brown wool dress with a round neck and a full ankle-length skirt, its sleeves rolled above the elbows, a broad dairy-white bib apron tied at the back, a cabbage-green kerchief at the neck and sturdy brown leather clogs",
+  "palette": [
+   [
+    "potato brown",
+    "#a57f52"
+   ],
+   [
+    "dairy white",
+    "#f6f1e3"
+   ],
+   [
+    "cabbage green",
+    "#7fa356"
+   ]
+  ],
+  "kit": "a big lidded copper soup pot, a tin serving ladle and a short peeling knife",
+  "variant": "soup pot, peeling knife",
+  "work": "Cooking: mess cook, peeling vegetables, boiling soup and serving it in the mess hall"
+ }
+]

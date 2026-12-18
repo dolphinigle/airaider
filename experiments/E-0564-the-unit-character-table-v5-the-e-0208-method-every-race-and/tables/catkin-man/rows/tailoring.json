@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Catkin silk-robe couturier",
+  "archetypeFamily": "narcissist",
+  "twist": "A beautiful, vain catkin who models every robe he sews and waits for compliments.",
+  "personality": "vain, elegant, charming, demanding",
+  "expression": "a pleased, self-admiring half-smile with lowered lashes",
+  "face": "an adult pointed-cat face with a long slim muzzle, ivory fur and a chocolate-brown mask over the nose and cheeks; tall chocolate ears; long straight platinum hair growing out of his crown fur, parted in the middle and falling behind the ears to his waist; almond-shaped sapphire eyes with dark lashes",
+  "body": "slender",
+  "bodyText": "tall, slender furry build with a long neck, narrow waist and light muscle; short ivory fur, a paler cream chest, chocolate-brown hands, feet and slim tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, silk gown",
+  "clothes": "a floor-length peacock-blue silk gown open in a deep V down his furry chest to the navel, with sheer peacock sleeves gathered at the wrists, a wide magenta silk sash tied at the side of the waist, a broad collar of pearls, slim pearl-white silk trousers and pointed peacock slippers",
+  "palette": [
+   [
+    "peacock blue",
+    "#126e9c"
+   ],
+   [
+    "pearl",
+    "#f1ebe4"
+   ],
+   [
+    "magenta",
+    "#c93a86"
+   ]
+  ],
+  "kit": "a long silver sewing needle with magenta thread and two bolts of fine silk",
+  "variant": "silver needle",
+  "work": "tailoring: cuts and sews silk robes and fine gowns at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Catkin master tailor",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud catkin master tailor who cuts cloth by eye and stands behind every stitch.",
+  "personality": "proud, skilled, honest, exacting",
+  "expression": "a confident, measuring look with a small closed-mouth smile",
+  "face": "an adult black-panther face with a strong square muzzle, glossy black fur with a blue sheen and a softer smoke-grey muzzle; small rounded ears; short, neat black hair with a clean side part, growing out of his crown fur; level golden eyes under heavy brows",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build with broad shoulders, firm pecs and a trim waist; short blue-black fur, a smoke-grey chest, strong forearms and a long sleek tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "master tailor's fitted waistcoat",
+  "clothes": "a close-fitted charcoal wool waistcoat with a marigold back and horn buttons over a crisp white linen shirt tight across the chest, sleeves folded above the elbows, a marigold silk cravat, a plain unmarked marigold measuring tape around the neck, pressed slim charcoal trousers and polished black shoes",
+  "palette": [
+   [
+    "charcoal",
+    "#3d4048"
+   ],
+   [
+    "white",
+    "#ffffff"
+   ],
+   [
+    "marigold",
+    "#f2b632"
+   ]
+  ],
+  "kit": "a pair of heavy long-bladed steel tailor's shears with black handles",
+  "variant": "heavy tailor's shears",
+  "work": "tailoring: measures, cuts and fits coats and uniforms at the cutting table"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Catkin laundry master",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling catkin laundry master who complains about every stain and mends clothes for free.",
+  "personality": "grumpy, blunt, hard-working, secretly generous",
+  "expression": "a sour frown with one brow raised",
+  "face": "an adult silver tabby face with a broad blunt muzzle, dark charcoal bars on the cheeks and brow, a white chin and thick cheek ruffs; short sleek fur over his crown, no head hair; narrow yellow eyes, a wide pink nose and heavy whiskers",
+  "body": "musclegut",
+  "bodyText": "heavy furry build, big muscles with a big round belly, thick arms and wide shoulders; silver fur with dark bars on the arms and back, a white furry chest and belly, and a thick ringed tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose work tunic",
+  "clothes": "a loose wash-blue linen tunic hanging to the hips over his round belly, wide sleeves pushed up to the elbows, wide moss-green cotton trousers rolled to mid-calf, a pale pink headcloth knotted behind the ears and plain wooden clogs",
+  "palette": [
+   [
+    "wash blue",
+    "#7fa0e0"
+   ],
+   [
+    "moss green",
+    "#5f7d2a"
+   ],
+   [
+    "bubble pink",
+    "#f6d7ee"
+   ]
+  ],
+  "kit": "a round wooden washtub full of suds and a flat wooden laundry paddle",
+  "variant": "washtub and paddle",
+  "work": "tailoring: washes, presses and mends the company's clothes at the laundry"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Catkin apprentice quilter",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An earnest catkin apprentice tailor who practises every seam hard and welcomes each correction.",
+  "personality": "earnest, diligent, hopeful, modest",
+  "expression": "an open, hopeful smile with attentive eyes",
+  "face": "a young adult cheetah face with a short rounded muzzle, sandy fur with fine dark spots, black tear lines from eyes to mouth and a cream muzzle; small round ears; short, tufted blond hair sticking up from his crown fur; bright copper eyes and a firm adult jaw",
+  "body": "hunk",
+  "bodyText": "fit, muscular furry build with defined shoulders, a firm chest, long runner's legs and a tight waist; sandy fur with fine dark spots, a cream chest and a long tail with dark rings at the tip",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "knitted-cloth one-piece",
+  "clothes": "a sleeveless apricot knitted-wool one-piece fitted closely from neck to ankle, fastened with three large ivory buttons at one shoulder, bare furry arms, quilted smoke-blue patches sewn over both knees, a narrow smoke-blue cloth belt, an ivory pincushion strapped to one wrist and soft ivory cloth shoes",
+  "palette": [
+   [
+    "apricot",
+    "#f4ae72"
+   ],
+   [
+    "smoke blue",
+    "#46618f"
+   ],
+   [
+    "ivory",
+    "#f6eedc"
+   ]
+  ],
+  "kit": "a threaded steel needle and a stack of smoke-blue and ivory quilt squares",
+  "variant": "needle and quilt squares",
+  "work": "tailoring: stitches quilts, bedding and padded linings for the barracks"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Catkin carpet weaver",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed catkin carpet weaver who works the great loom coolly and speaks only when needed.",
+  "personality": "relaxed, quiet, confident, steady",
+  "expression": "a cool, half-lidded gaze with a faint smirk",
+  "face": "an adult leopard face with a broad heavy muzzle, amber fur with dark rosettes and a cream muzzle and chin; rounded ears; long black braids with gold rings, growing out of his crown fur and falling behind the ears to his shoulders; hooded green eyes and a strong jaw",
+  "body": "bara",
+  "bodyText": "huge, powerful furry build with massive pecs, sculpted abs, very broad shoulders and thick arms; amber fur with dark rosettes, a cream furry chest and stomach, and a long heavy spotted tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter waistcoat",
+  "clothes": "a thick terracotta woven halter waistcoat fastened behind the neck, with a deep plunging neckline that bares the middle of his furry chest, no back at all, and a straight hem at the waist, his great arms and spotted back bare; close-fitting cream wool trousers with a woven midnight-blue diamond border down each outer leg, a plain midnight-blue leather belt with nothing hanging from it, low midnight-blue leather boots",
+  "palette": [
+   [
+    "terracotta",
+    "#c0603c"
+   ],
+   [
+    "cream",
+    "#f5ead2"
+   ],
+   [
+    "midnight blue",
+    "#1e2a4d"
+   ]
+  ],
+  "kit": "an upright wooden loom with a half-woven patterned carpet and a heavy wooden wool comb",
+  "variant": "loom and wool comb",
+  "work": "tailoring: weaves carpets, blankets and wall hangings at the great loom",
+  "lowerGarment": "close-fitting cream wool trousers with a woven midnight-blue diamond border down each outer leg"
+ }
+]

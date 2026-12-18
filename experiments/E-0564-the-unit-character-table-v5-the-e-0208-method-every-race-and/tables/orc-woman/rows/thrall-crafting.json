@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Orc arrow-shaft maker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cold, exact orc arrow-shaft maker who shaves each piece true and asks for nothing.",
+  "personality": "cold, exact, self-contained, proud",
+  "expression": "cool, level stare, lips closed, no smile",
+  "face": "an adult orc woman's long, elegant face with smooth slate-grey skin, high sharp cheekbones, a straight narrow nose, two small neat white tusks, pointed ears, thin pale brows, steel-blue eyes, white-blonde hair combed back into a sleek low tail",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, smooth slate-grey skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted fletcher's uniform dress",
+  "clothes": "a faded forest-green fletcher's tunic-dress cut close to the body, buttoned along one shoulder, with a low stand collar, slim wrist-length sleeves and a straight knee hem, birch-pale patches at the elbows, two narrow steel-blue cloth straps buckled round the waist, worn birch-coloured stockings and scuffed flat ankle boots",
+  "palette": [
+   [
+    "faded forest",
+    "#4d6450"
+   ],
+   [
+    "birch",
+    "#cdbfa2"
+   ],
+   [
+    "steel blue",
+    "#6f8394"
+   ]
+  ],
+  "kit": "a tied bundle of smooth, pale, unfinished arrow shafts",
+  "variant": "arrow shafts",
+  "work": "Crafting: shaves and straightens arrow shafts in the workshop",
+  "disposition": "Cold",
+  "before": "A master arrow-shaft maker for a forest garrison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A dark, rough iron cuff riveted shut round her left wrist and a matching one round her right wrist, with no chain between them.",
+  "jobPiece": "a bundle of arrow shafts",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Orc barrel maker thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy orc barrel maker who hammers hoops well and bows to nobody in the workshop.",
+  "personality": "rowdy, stubborn, fearless, loyal to her own",
+  "expression": "angry glare with a mocking, crooked sneer",
+  "face": "an adult orc woman's bold, square-jawed face with bright moss-green skin, a strong short nose, full lips, thick angled brows, fierce yellow eyes, one small white tusk whole and the other snapped off short, pointed ears, purple-black hair in a spiky, uneven crop",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, hard shoulders and strong upper arms from hammering, bright moss-green skin",
+  "mark": "fang or ear: one small tusk snapped off short",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "torn chest wrap and ragged breeches",
+  "clothes": "a torn washed-black cloth chest wrap wound in thick, firm layers, midriff and shoulders bare, ragged oak-brown breeches with one leg torn off at mid-thigh and the other at the knee, held by a knotted rope belt, strips of black cloth bound round bare feet and ankles",
+  "palette": [
+   [
+    "washed black",
+    "#3a3638"
+   ],
+   [
+    "oak",
+    "#8f6c45"
+   ],
+   [
+    "dull red",
+    "#8c3e38"
+   ]
+  ],
+  "kit": "a heavy wooden cooper's mallet with an iron-banded head",
+  "variant": "cooper's mallet",
+  "work": "Crafting: raises barrels and buckets and drives their hoops tight in the workshop",
+  "disposition": "Defiant",
+  "before": "A dockside barrel maker who led a street gang",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough, dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, framing her bare shoulders, with a broad rawhide collar, its front smooth and plain all the way round, and an iron manacle on each wrist joined by a short chain.",
+  "jobPiece": "a cooper's mallet",
+  "keepsake": "a dull red bandanna tied round her brow"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Orc loom builder thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in orc loom builder who adores clever wooden parts and hides from noisy visitors.",
+  "personality": "shy, clever, absorbed, gentle",
+  "expression": "bashful sidelong look, faint blush, small uncertain smile",
+  "face": "an adult orc woman's soft oval face with pale olive-green skin, a rounded nose, full cheeks with a faint blush, two very small blunt tusks, pointed ears, large brown eyes magnified behind round wire spectacles, long untidy teal waves with a heavy fringe down to the brows",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded shoulders, clever long-fingered hands, pale olive-green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "oversized patchwork robe",
+  "clothes": "an oversized dusty-teal house robe pieced with patch-brown and faded-cream squares, closed high across the front and tied with a soft brown cloth belt, deep sagging pockets at both sides, long sleeves rolled into thick cream cuffs, a frayed shin-length hem over worn felt slippers",
+  "palette": [
+   [
+    "dusty teal",
+    "#5f7f80"
+   ],
+   [
+    "patch brown",
+    "#8a6a50"
+   ],
+   [
+    "faded cream",
+    "#d6c9aa"
+   ]
+  ],
+  "kit": "a smooth, boat-shaped wooden loom shuttle wound with cream thread",
+  "variant": "loom shuttle",
+  "work": "Crafting: carves shuttles, pegs and frames and builds looms in the workshop",
+  "disposition": "Shy",
+  "before": "A reclusive loom builder for a weaving town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar sits loosely round her neck, knotted at the back, its front smooth and plain.",
+  "jobPiece": "a wooden loom shuttle",
+  "keepsake": "her old round wire spectacles"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Orc millwright thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling orc millwright who curses her captors and still builds wheels that turn perfectly.",
+  "personality": "gruff, bitter, skilled, blunt",
+  "expression": "sour scowl, one brow lowered, jaw set",
+  "face": "a mature orc woman's handsome, broad-cheeked face with dark clay-green skin, a strong hooked nose, firm wide mouth, two sturdy ivory tusks, pointed ears, heavy straight brows, stormy grey eyes with fine lines at the corners, greying chestnut hair pinned in a rough bun with loose strands",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a firm waist and broad round hips, thick working forearms, dark clay-green skin",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work jacket and close trousers",
+  "clothes": "a pitch-brown wool work jacket cut close through the body, buttoned to a short collar with every button pulled tight, faded-brick patches at the shoulders and elbows, sleeves pushed up to the forearms, thick flour-grey wool trousers fitted along the legs with brick knee patches, a wide brown cloth belt and battered hobnailed boots",
+  "palette": [
+   [
+    "pitch brown",
+    "#4b3a2e"
+   ],
+   [
+    "faded brick",
+    "#97563f"
+   ],
+   [
+    "flour grey",
+    "#b5aea0"
+   ]
+  ],
+  "kit": "a large wooden brace drill with a worn round handle and an iron bit",
+  "variant": "wooden brace drill",
+  "work": "Crafting: bores and fits mill wheels, gears and planks in the workshop",
+  "disposition": "Resentful",
+  "before": "A millwright who kept a whole valley's mills running",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron manacle on each wrist, the two joined by a long, rough, dark chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden brace drill",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Orc bangle carver thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty, stylish orc bangle carver who decorates everyone and loves hearing the household news.",
+  "personality": "chatty, stylish, generous, cheerful",
+  "expression": "bright, open grin, lively eyes",
+  "face": "an adult orc woman's striking heart-shaped face with golden-green skin, high cheekbones, a slim upturned nose, glossy coral lips, two small polished tusks, pointed ears with little wooden hoop earrings, long-lashed turquoise eyes, blonde hair with pink ends in a long side tail",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, a lightly toned bare midriff, smooth golden-green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "beaded halter slip",
+  "clothes": "a very short halter slip of knotted faded-citrus cord netting strung with hot coral and sky blue wooden beads, over an opaque citrus cotton lining, tied behind the neck and bare across the whole back, its beaded fringe swinging at the upper thigh with gaps where strands have snapped, mended flat cord sandals; shoulders, back and long legs bare",
+  "palette": [
+   [
+    "faded citrus",
+    "#c9b04a"
+   ],
+   [
+    "hot coral",
+    "#cc6b5c"
+   ],
+   [
+    "sky",
+    "#7fa3b5"
+   ]
+  ],
+  "kit": "a wide, half-carved wooden bangle with a leaf pattern cut round one side",
+  "variant": "half-carved bangle",
+  "work": "Crafting: carves and paints bangles, beads and small woodenware in the workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A bangle carver with a busy market stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a half-carved wooden bangle",
+  "keepsake": "a stack of painted wooden bangles in coral, citrus and sky blue on one forearm"
+ }
+]

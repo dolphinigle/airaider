@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Elf explosive-salts inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "A reckless elf inventor who mixes explosive salts and grins through every cloud of smoke.",
+  "personality": "brilliant, reckless, curious, cheerful",
+  "expression": "a wide, excited grin with bright eyes",
+  "face": "a sharp, handsome adult elf face with fair skin and a smudge of soot on one cheek, long pointed ears, wild purple hair standing straight up, bright yellow eyes, thin arched brows, a narrow straight nose and a pointed chin",
+  "body": "lean",
+  "bodyText": "lean, wiry build with fair skin, a flat defined stomach, a lightly muscled chest and sinewy forearms",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-sleeved coat",
+  "clothes": "a waist-length sulphur-orange coat with singed edges and only one long sleeve, the other arm bare to the shoulder, held by a single strap across his bare chest and open down to the stomach, a wide scorched-black tool belt with violet pouches, tight scorched-black trousers with smoke-violet knee patches and black ankle boots",
+  "palette": [
+   [
+    "sulphur orange",
+    "#f0962e"
+   ],
+   [
+    "violet smoke",
+    "#8a6fb0"
+   ],
+   [
+    "scorched black",
+    "#2d2724"
+   ]
+  ],
+  "kit": "a twin-necked glass flask of bubbling violet salts, small corked flasks on his belt and a pair of round brass goggles",
+  "variant": "explosive salt flasks",
+  "work": "Alchemy: mixes blasting salts and smoke potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Elf master perfumer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exact, dry-mannered elf who distils fine perfumes and measures every drop twice.",
+  "personality": "exact, composed, dry, demanding",
+  "expression": "a cool, level look with one brow slightly raised",
+  "face": "an elegant adult elf face with smooth brown skin, long pointed ears, short black hair in a crisp side part, cool green eyes under straight dark brows, high cheekbones, a long refined nose and a clean-shaven narrow jaw",
+  "body": "slender",
+  "bodyText": "tall, slender build with smooth brown skin, a narrow waist, straight shoulders and long, graceful hands",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted guild waistcoat uniform",
+  "clothes": "a bottle-green guild waistcoat tailored close to his narrow waist, high-collared and double-buttoned to the throat, over a crystal-white shirt with full sleeves buttoned into tight long cuffs, slim graphite-blue trousers with a sharp crease and polished graphite-blue shoes",
+  "palette": [
+   [
+    "bottle green",
+    "#1d5c48"
+   ],
+   [
+    "crystal white",
+    "#f2f7f6"
+   ],
+   [
+    "graphite blue",
+    "#3b4a5e"
+   ]
+  ],
+  "kit": "a small copper perfume still with a curved spout and a slim glass dropper",
+  "variant": "copper perfume still",
+  "work": "Alchemy: distils perfumes and scented waters in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Elf potion showman",
+  "archetypeFamily": "showman",
+  "twist": "A flashy elf who sells coloured potions from a wagon and performs a trick with each.",
+  "personality": "flashy, charming, confident, playful",
+  "expression": "a dazzling smile and a wink",
+  "face": "a bold, handsome adult elf face with golden-tan skin, long pointed ears with small gold hoops, pink-red hair swept up in a big glossy quiff, vivid cyan eyes, thick expressive brows, a strong straight nose, a dimpled chin and a clean-shaven square jaw",
+  "body": "hunk",
+  "bodyText": "tall, muscular hunk build with golden-tan skin, a broad full chest, clear abs, round shoulders and strong thighs",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandolier over a bare torso, wrestling trunks",
+  "clothes": "a wide candy-red leather bandolier hung with small cyan potion bottles across his bare chest, short fitted trunks in candy-red and cream vertical stripes with a cyan waistband, bare thighs, elbow-length cream gloves with red buckles and tall candy-red boots with cream turned-down cuffs",
+  "palette": [
+   [
+    "candy red",
+    "#e23b4e"
+   ],
+   [
+    "potion cyan",
+    "#35c3d6"
+   ],
+   [
+    "cream",
+    "#fff1d6"
+   ]
+  ],
+  "kit": "a small wooden carrying rack of round potion bottles glowing in bright colours, with plain blank labels",
+  "variant": "glowing potion rack",
+  "work": "Alchemy: brews coloured tonics and potions in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Elf oil-press guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent elf oil presser who guards the company's fire stores and checks each seal himself.",
+  "personality": "silent, steady, watchful, dependable",
+  "expression": "a calm, unreadable gaze with a closed mouth",
+  "face": "a rugged adult elf face with deep brown skin, long pointed ears, black hair in a close short crop, a light black beard along a heavy jaw, steady golden eyes under low thick brows, a broad straight nose and full lips",
+  "body": "hunk",
+  "bodyText": "powerful, broad-shouldered hunk build with deep brown skin, a thick chest, a tight waist and heavy forearms",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close leather tunic over tight trousers",
+  "clothes": "a hip-length oil-gold leather tunic fitted tight over his chest and arms, fastened up one shoulder with a low collar edged in pale verdigris, thick blackened-plum wrist guards, a wide blackened-plum belt with a verdigris copper buckle, fitted blackened-plum trousers and heavy dark boots",
+  "palette": [
+   [
+    "oil gold",
+    "#b8901e"
+   ],
+   [
+    "blackened plum",
+    "#38202e"
+   ],
+   [
+    "pale verdigris",
+    "#9cc9b4"
+   ]
+  ],
+  "kit": "a squat stone oil press with an iron screw handle and wax-sealed clay oil jars",
+  "variant": "stone oil press",
+  "work": "Alchemy: presses lamp oil and fire oil and seals the jars in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Elf massage-oil blender",
+  "archetypeFamily": "lecher",
+  "twist": "An openly thirsty elf who blends massage oils and compliments every body that tries them.",
+  "personality": "lustful, warm, shameless, generous",
+  "expression": "flushed cheeks, hooded eyes and a hungry, lazy smile",
+  "face": "a handsome, mature elf face with golden skin flushed across the cheeks, long pointed ears, long loose dark-honey hair with one grey streak falling from the temple, hooded amber eyes with fine lines at the corners, a slightly hooked nose, full lips and neat stubble",
+  "body": "mature",
+  "bodyText": "mature, solid build with warm golden skin, a broad firm chest, thick shoulders and a strong, slightly softened waist",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open robe off both shoulders",
+  "clothes": "a loose amber silk robe with blush-pink lining sliding off both shoulders, baring his chest, upper arms and upper back, gathered at the waist by a broad gold belt, over soft dark-cocoa silk trousers, with flat cocoa leather sandals",
+  "palette": [
+   [
+    "amber",
+    "#d98f2b"
+   ],
+   [
+    "dark cocoa",
+    "#4a2c24"
+   ],
+   [
+    "blush",
+    "#f0b7a6"
+   ]
+  ],
+  "kit": "a set of slim stoppered glass vials of golden scented oil in a small padded leather case",
+  "variant": "scented massage oils",
+  "work": "Alchemy: blends massage oils and body salves in the alchemy workshop"
+ }
+]

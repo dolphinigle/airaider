@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Orc wandering flatbread baker",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering orc who bakes flatbread on hot stones and feeds whoever shares her fire.",
+  "personality": "easy-going, generous, curious, independent",
+  "expression": "a relaxed, open half-smile",
+  "face": "tan olive-green skin, a long oval adult face with high cheekbones, a broad straight nose and full lips, small slim tusks, bright turquoise eyes under straight dark brows, long pointed ears with small wooden hoops, long black dreadlocks to the mid-back threaded with terracotta and turquoise beads",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms and back, tan olive-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back",
+  "clothes": "a sleeveless terracotta cook's tunic with a high halter neck and a fully covered front, backless to the waist and tied at both sides with turquoise cords, over loose flour-white linen trousers gathered at the ankle, a turquoise woven sash and flat leather sandals; bare arms, back and slivers of the sides show",
+  "palette": [
+   [
+    "terracotta",
+    "#cc6b43"
+   ],
+   [
+    "turquoise",
+    "#35b0ab"
+   ],
+   [
+    "flour white",
+    "#f5efe3"
+   ]
+  ],
+  "kit": "a round flat baking stone in a rope sling and a long wooden dough paddle",
+  "variant": "baking stone",
+  "work": "Cooking: bakes fresh flatbread for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Orc master cheesemaker",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, precise orc who ages fine cheeses and judges every slice without a smile.",
+  "personality": "cool, precise, honest, quietly caring",
+  "expression": "a level, unreadable gaze, lips closed",
+  "face": "pale sage skin, a smooth heart-shaped adult face with a small straight nose and a neat pointed chin, short polished white tusks, heavy-lidded ice-blue eyes with pale lashes, thin arched brows, silver-blonde hair drawn into a smooth low bun with a clean side parting",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth pale sage skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "dairy cook's fitted jacket",
+  "clothes": "a milk-white dairy cook's jacket cut tight to the waist, with a short stand collar, a slanted row of slate buttons and cheese-yellow piping, close long sleeves, a slim slate apron skirt to just below the knee, a folded cheese-yellow neckerchief, white stockings and low slate shoes; covered throughout, the fit shows her figure",
+  "palette": [
+   [
+    "cheese yellow",
+    "#f2d25c"
+   ],
+   [
+    "slate",
+    "#5a6672"
+   ],
+   [
+    "milk white",
+    "#fdfaf0"
+   ]
+  ],
+  "kit": "a long-bladed curd cutter and a cheese wire with two wooden handles",
+  "variant": "curd cutter",
+  "work": "Cooking: makes, ages and slices cheese for the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Orc rib-roasting cook",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty orc who roasts glazed ribs and enjoys hungry admirers as much as supper.",
+  "personality": "bold, merry, flirtatious, generous, frank",
+  "expression": "deeply flushed, a hungry grin and half-lowered eyes",
+  "face": "warm leaf-green skin with a deep rosy flush across the cheeks and nose, a broad, handsome adult face with a strong jaw, a wide full-lipped mouth and a dimpled chin, short curved tusks, glowing amber eyes with thick dark lashes, thick auburn curls tumbling loose past the shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, round firm arms, warm leaf-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leather sheath dress",
+  "clothes": "a sleeveless glaze-red leather cook's dress, close from shoulder to knee, with a low neckline laced in dark walnut cord over a honey-coloured linen inset, a short slit at the back hem, a broad dark walnut belt with a honey cloth tucked in it, and walnut ankle boots; bare arms, shoulders and cleavage show",
+  "palette": [
+   [
+    "glaze red",
+    "#9c2a1c"
+   ],
+   [
+    "honey",
+    "#e5a23c"
+   ],
+   [
+    "dark walnut",
+    "#40291c"
+   ]
+  ],
+  "kit": "a long-handled basting brush and a pair of iron rib tongs",
+  "variant": "basting brush",
+  "work": "Cooking: roasts and glazes the meat for supper"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Orc mess hall mistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict orc who runs the mess hall and serves every dumpling equal, hot and on time.",
+  "personality": "strict, fair, punctual, proud, dependable",
+  "expression": "a stern, appraising look with one brow raised",
+  "face": "jade-green skin, a square, mature-featured adult face with a firm jaw, a high-bridged nose and a straight unsmiling mouth, short upright tusks, sharp steel-grey eyes under strong black brows, black hair pinned in a tight coil at the nape below a crisp white headcloth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist and round hips, straight shoulders, strong forearms, jade-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "starched mess dress",
+  "clothes": "a starch-white calf-length mess dress with a high buttoned collar, a full pleated skirt and long sleeves ending in stiff plum cuffs, a wide cabbage-green apron with straps crossed over the back, a plum waistband, a plain starched white headcloth and polished dark boots; only the face and hands show",
+  "palette": [
+   [
+    "starch white",
+    "#f4f4f0"
+   ],
+   [
+    "cabbage green",
+    "#5f8f5a"
+   ],
+   [
+    "plum",
+    "#6d3552"
+   ]
+  ],
+  "kit": "a long iron serving ladle and a round lidded dumpling steamer",
+  "variant": "serving ladle",
+  "work": "Cooking: runs the mess hall and portions out every meal"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Orc meat-pie baker",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, kindly orc who bakes meat pies and gives second helpings to everyone.",
+  "personality": "kind, patient, motherly, strong, modest",
+  "expression": "a soft, warm smile with crinkled eyes",
+  "face": "mossy-green skin, a wide, round adult face with full cheeks, a broad soft nose and laugh lines, large blunt ivory tusks, gentle soft brown eyes under thick light brown brows, light brown hair in two heavy braids falling over the front of the shoulders",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft, a round belly, broad hips and thighs, big strong arms and hands, mossy-green skin",
+  "mark": "",
+  "heightCm": 189,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "ribbed wool dress",
+  "clothes": "a berry-blue ribbed wool dress stretched snugly over her round belly and down to mid-calf, with a soft cream roll collar and sleeves pushed up to the elbow, a small piecrust-brown apron tied high at the waist, thick cream wool stockings and sturdy brown clogs; covered, with only the forearms bare",
+  "palette": [
+   [
+    "piecrust",
+    "#d49a52"
+   ],
+   [
+    "berry blue",
+    "#4b4f8f"
+   ],
+   [
+    "soft cream",
+    "#f6e7c8"
+   ]
+  ],
+  "kit": "a giant wooden rolling pin and a stack of deep pie tins",
+  "variant": "giant rolling pin",
+  "work": "Cooking: bakes meat pies for the kitchen and the mess hall"
+ }
+]

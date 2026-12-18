@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Catkin rookie pickaxe miner",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager catkin who swings his first pickaxe with all his might and never complains.",
+  "personality": "eager, honest, hard-working, humble",
+  "expression": "bright, determined smile",
+  "face": "a young adult puma's face with short sandy fur, a white chin and muzzle, dark brown marks beside a pink-brown nose, rounded ears with dark backs, a strong clean jaw, bright hazel eyes, short tousled brown hair growing out of his crown fur and falling between his ears",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build, broad shoulders, firm chest and defined abs, sandy fur with a white furry chest and belly, long sandy tail with a dark brown tip",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with work shorts",
+  "clothes": "bare-chested, baggy slate-grey canvas work shorts to the knee held by a plain rope belt, thick lamp-yellow cloth wraps around both knees, an oversized russet leather miner's cap, sturdy russet ankle boots",
+  "palette": [
+   [
+    "lamp yellow",
+    "#f7cf4a"
+   ],
+   [
+    "slate",
+    "#59636e"
+   ],
+   [
+    "russet",
+    "#9a4a2c"
+   ]
+  ],
+  "kit": "a plain iron pickaxe with a new pale ash-wood handle",
+  "variant": "iron pickaxe",
+  "work": "mining: breaks ore from the rock face in the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Catkin veteran coal digger",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary catkin who has dug coal forever, expects nothing and always finishes his shift.",
+  "personality": "weary, dry, dependable, stubborn",
+  "expression": "tired, unimpressed half-lidded look",
+  "face": "a grown grey cat's face with thick dusty-grey fur, a paler ash muzzle smudged with coal, full cheek ruffs, a broad dark nose, heavy brows, half-lidded yellow eyes, short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big, heavy-set furry build, thick arms, a wide heavy chest and a solid round belly, dense dusty-grey fur with a paler ash chest and belly, thick grey tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted one-piece quilted pit suit",
+  "clothes": "a one-piece soot-grey quilted pit suit from neck to ankle, buttoned up the front to a short ash-grey collar and drawn tight over his heavy chest and round belly, long close sleeves, thick ochre hide pads stitched over the knees and elbows, a flat ash-grey cloth belt under the belly, heavy black boots",
+  "palette": [
+   [
+    "soot grey",
+    "#4c4a4d"
+   ],
+   [
+    "ash",
+    "#b8b3ab"
+   ],
+   [
+    "ochre",
+    "#b98531"
+   ]
+  ],
+  "kit": "a broad, worn coal shovel and a small brass oil lamp",
+  "variant": "coal shovel",
+  "work": "mining: digs and loads coal in the coal mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Catkin lion mine foreman",
+  "archetypeFamily": "daddy",
+  "twist": "A big-hearted catkin foreman who checks every tunnel prop and looks after his whole crew.",
+  "personality": "warm, protective, steady, generous",
+  "expression": "warm, reassuring smile",
+  "face": "a handsome adult lion's face with deep-gold fur, a cream muzzle and chin, a broad straight nose, a strong square jaw, warm amber eyes under thick brows, a thick brown mane growing from his crown and cheeks, tied back at the nape with a copper ring, rounded ears clear of it",
+  "body": "bara",
+  "bodyText": "towering, massively muscled furry build, huge shoulders and arms, a deep chest and sculpted abs, deep-gold fur with a cream furry chest and flanks, golden tail with a brown tuft",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, open sides",
+  "clothes": "sleeveless forest-green linen work shirt cut away down both sides from armpit to waist, showing his bare flanks and the edges of his chest, tucked into fitted tan wool trousers, a plain brown belt with a copper buckle and nothing hanging from it, copper-studded leather wristbands, brown work boots",
+  "palette": [
+   [
+    "forest green",
+    "#2e5e3a"
+   ],
+   [
+    "tan",
+    "#cfa66e"
+   ],
+   [
+    "copper",
+    "#b86a3c"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer and a pair of short timber tunnel props",
+  "variant": "sledgehammer and props",
+  "work": "mining: foreman who sets and checks the timber props in the stone mine",
+  "lowerGarment": "fitted tan wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Catkin tiger geode breaker",
+  "archetypeFamily": "showman",
+  "twist": "A loud, dazzling catkin who cracks open geodes before a crowd and roars with delight.",
+  "personality": "loud, proud, generous, playful",
+  "expression": "huge, fanged, delighted grin",
+  "face": "a striking adult tiger's face with golden-orange fur, narrow black stripes, white cheeks and muzzle, a pink nose, flared cheek ruffs, long white fangs, sparkling violet eyes, a tall spiked tuft of white hair growing out of his crown fur between rounded ears",
+  "body": "bara",
+  "bodyText": "hugely muscled furry build, massive chest, thick arms and thighs, sculpted abs, golden-orange fur with narrow black stripes, a white furry chest and belly, striped tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a dark leather chest harness studded with cyan crystals over his bare torso, short amethyst-purple cloth trunks with a broad gold waistband, bare thighs, gold bracers set with purple gems, tall purple leather boots with gold buckles",
+  "palette": [
+   [
+    "amethyst",
+    "#8c4fc4"
+   ],
+   [
+    "crystal cyan",
+    "#8fe6ee"
+   ],
+   [
+    "gold",
+    "#e0b13a"
+   ]
+  ],
+  "kit": "a gold-banded geode hammer and a split geode full of glittering cyan and purple crystals",
+  "variant": "geode hammer",
+  "work": "mining: digs out and cracks open geodes in the gem mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Catkin snow leopard shaft warden",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard, practical catkin who closes dangerous shafts without argument and counts only living miners.",
+  "personality": "hard, practical, blunt, responsible",
+  "expression": "cold, level stare",
+  "face": "a lean-jawed adult snow leopard's face with smoky-white fur, charcoal rosettes over the brow and cheeks, a pale muzzle, a grey-pink nose, small rounded ears, one steel-blue right eye, a black leather patch over the left eye, short sleek spotted fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "powerful, trim furry build, square shoulders, hard chest and strong forearms, smoky-white fur with charcoal rosettes, a clean white chest and belly, a long, very thick spotted tail",
+  "mark": "eye: a black leather patch over the left eye",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over quilted padding",
+  "clothes": "a plain blackened-iron breastplate with a high neck guard over a fitted mauve-slate quilted jacket with long sleeves, close mauve-slate padded trousers, blackened-iron knee plates, a thick warning-yellow rope wound twice around the waist as a belt, black leather gloves and iron-toed boots",
+  "palette": [
+   [
+    "blackened iron",
+    "#2f3236"
+   ],
+   [
+    "warning yellow",
+    "#e5c31c"
+   ],
+   [
+    "mauve slate",
+    "#7c6e8e"
+   ]
+  ],
+  "kit": "a long iron rock drill bar and a set of heavy iron wedges",
+  "variant": "rock drill bar",
+  "work": "mining: splits stone and closes unsafe shafts in the stone mine"
+ }
+]

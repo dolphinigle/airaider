@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Catkin fairy-tea sage",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ageless catkin who has drunk tea with fairy kings and gives advice in riddles.",
+  "personality": "wise, unhurried, kindly, playful, mysterious",
+  "expression": "a slow, knowing smile with half-lowered eyes",
+  "face": "a broad grey cat's face with smoke-grey fur frosted silver at the brows and cheeks, a paler silver-white muzzle, full soft cheek ruffs, a wide grey nose and deep violet eyes; long silver hair growing out of his crown fur in loose thick braids that fall behind his upright ears",
+  "body": "bear",
+  "bodyText": "big, heavy bear furry build with a broad soft chest, a large round belly and thick arms, smoke-grey fur with a silver-white chest and belly, a long plush grey tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robes with a shawl",
+  "clothes": "a loose dusk-pink wool robe crossed high at the chest over a longer moss-green under-robe that reaches the ankles, wide sleeves turned back to show the moss lining, a heavy mushroom-brown knitted shawl around the shoulders, a broad moss cloth belt, a short necklace of carved wooden acorn beads, soft brown felt shoes; only his head, hands and tail show",
+  "palette": [
+   [
+    "dusk pink",
+    "#d9a0a8"
+   ],
+   [
+    "moss",
+    "#6b7f45"
+   ],
+   [
+    "mushroom",
+    "#a38c78"
+   ]
+  ],
+  "kit": "a round fairy teapot of pale pink porcelain with a curling twig handle, with three small will-o'-wisps glowing in its steam",
+  "variant": "fairy teapot",
+  "work": "Nature: grows mint, chamomile and other tea herbs in the garden beds"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Catkin flower-court knight",
+  "archetypeFamily": "gentleman",
+  "twist": "A charming catkin knight of the flower court who greets friend and foe with equal courtesy.",
+  "personality": "courteous, charming, gallant, composed",
+  "expression": "a warm, polite smile with a direct gaze",
+  "face": "a fine-boned pointed cat's face with smooth cream fur, a soft lilac-grey mask over the muzzle and around the eyes, tall lilac-grey ears, a slim straight nose and clear blue almond-shaped eyes; wavy pale-gold hair growing from his crown, swept back between the ears and tied low at the nape, one loose wave beside his cheek",
+  "body": "lean",
+  "bodyText": "lean, long-legged furry build with a trim waist and neat firm muscle, short cream fur with a paler ivory chest, lilac-grey hands, feet and slender tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted doublet and hose",
+  "clothes": "a close-fitted petal-lilac silk doublet quilted in overlapping petal shapes and laced to a high collar, tight sleeves ending in leaf-dark green cuffs, skintight white hose showing every line of his legs, a thorn-silver belt worked as a briar stem, tall slim leaf-dark green boots",
+  "palette": [
+   [
+    "petal lilac",
+    "#c79be6"
+   ],
+   [
+    "thorn silver",
+    "#b9c4bd"
+   ],
+   [
+    "leaf dark",
+    "#24533a"
+   ]
+  ],
+  "kit": "a slender silver rapier with a blade like one long rose thorn and a guard of curling briar, pale lilac petals of glamour drifting from its edge",
+  "variant": "rose-thorn rapier",
+  "work": "Tailoring: embroiders flowers and leaves on dress clothes at the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Catkin butterfly-glamour champion",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A star-struck catkin who copies his fairy queen's champion in every gesture and spell.",
+  "personality": "adoring, eager, loyal, brave, earnest",
+  "expression": "a wide, shining-eyed grin with lifted brows",
+  "face": "a handsome young adult ginger cat's face with glowing copper fur, faint darker stripes on the brow and cheeks, a pale cream muzzle and chin, a strong jaw, a pink nose and big bright green eyes; short leafy-green hair growing out of his crown fur, swept up and forward in soft layered tufts between his ears",
+  "body": "hunk",
+  "bodyText": "muscular hunk furry build with a full firm chest, clear abs and strong thighs, glowing copper fur with a pale cream furry chest and stomach, a ringed copper tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a shoulder cape and short breeches",
+  "clothes": "a short butterfly-wing cape in orange with dark green veins and dew-pale edges, fastened across the collarbones by a beetle-green cord and lying behind the shoulders, bare furry chest, stomach and arms, short fitted iridescent beetle-green breeches ending at mid-thigh, a narrow orange belt with nothing hanging from it, dew-pale wrist wraps, soft green ankle boots",
+  "lowerGarment": "short fitted iridescent beetle-green breeches ending at mid-thigh",
+  "palette": [
+   [
+    "beetle green",
+    "#18a06a"
+   ],
+   [
+    "butterfly orange",
+    "#f79a3a"
+   ],
+   [
+    "dew",
+    "#dff5ee"
+   ]
+  ],
+  "kit": "borrowed butterfly glamour: a small swarm of glowing orange butterflies and a ribbon of shimmering dew-pale dust around his open hands",
+  "variant": "butterfly glamour",
+  "work": "Artistry: dances heroic tales for the evening crowd in the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Catkin fairy-court outlaw",
+  "archetypeFamily": "bad boy",
+  "twist": "A mischievous catkin outlaw of the fairy court who steals its wine and shares it.",
+  "personality": "mischievous, bold, rebellious, generous",
+  "expression": "a crooked, wicked grin with one fang showing",
+  "face": "a rugged black cat's face with glossy black fur that shines green in the light, a slightly lighter charcoal muzzle, a heavy square jaw, thick brows, a black nose and wicked yellow eyes; messy dark-green hair growing out of his crown fur, falling in rough locks over his left eye and between his ears",
+  "body": "bara",
+  "bodyText": "massive bara furry build with a huge chest, sculpted abs, thick arms and broad shoulders, black fur with a green sheen and a charcoal chest, a long sleek black tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a fitted midnight-green velvet doublet with large leaf-shaped cutouts baring the middle of his chest, his abs and both flanks, the cutouts edged in fairy-wine red silk, short puffed sleeves slashed with the same red over bare muscular forearms, a belt of woven ivy, dark green-black wool trousers, worn black folded-top boots",
+  "palette": [
+   [
+    "midnight green",
+    "#0f3b33"
+   ],
+   [
+    "fairy wine",
+    "#9b1f5c"
+   ],
+   [
+    "firefly",
+    "#e6f06a"
+   ]
+  ],
+  "kit": "a stolen fairy lantern of twisted black twigs and glass with a bright firefly-yellow will-o'-wisp inside, and a small wine flask at his belt",
+  "variant": "will-o'-wisp lantern",
+  "work": "Roguery: charms guests as a roguish courtier and pours their wine at the Salon"
+ }
+]

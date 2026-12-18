@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Catkin log-sledge driver",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, strong catkin who drives the log sledges and looks after the whole yard crew.",
+  "personality": "warm, capable, teasing, protective",
+  "expression": "a fond, knowing smile",
+  "face": "tan skin, a soft oval adult face with full cheeks, a straight nose and full lips; warm brown eyes with slit pupils under thick, gentle brows; chestnut hair in one thick side braid, loose strands at the temples; brown tabby cat ears with dark stripes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong shoulders and firm upper arms, tan skin all over, a brown tabby tail with dark rings",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "work shirt straining at the arms, fitted trousers",
+  "clothes": "a soft brick-orange wool work shirt, snug through the body and straining at the upper arms, collar open one button and cuffs turned back, wide deep-teal braces, close-fitting oat canvas trousers with stitched knee patches, a deep-teal neckerchief and sturdy brown laced boots",
+  "palette": [
+   [
+    "brick orange",
+    "#c8663a"
+   ],
+   [
+    "oat",
+    "#e0d0b0"
+   ],
+   [
+    "deep teal",
+    "#1d5a60"
+   ]
+  ],
+  "kit": "a coil of thick sledge ropes and an iron timber hook with a wooden handle",
+  "variant": "log-sledge hauling",
+  "work": "Athletics: drives the log sledges that bring timber into the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Catkin treetop lopper",
+  "archetypeFamily": "brat",
+  "twist": "A smug catkin who climbs the tallest trunks to lop them and expects everyone to watch.",
+  "personality": "smug, daring, vain, sharp-tongued",
+  "expression": "a smug, one-sided smirk with a small fang showing",
+  "face": "fair skin, a sharp heart-shaped adult face with high cheekbones, a narrow nose and a pointed chin; bright blue almond eyes with slit pupils and arched brows; strawberry-blonde hair in high twin tails falling past the shoulders, a parted fringe; cream pointed cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with very long legs, a narrow waist and light climber's muscle in the arms and thighs, fair skin, a slim cream tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide one-piece with stockings",
+  "clothes": "a sleeveless one-piece climbing suit of soft lime-dyed hide, high-necked and laced down both sides, cut to short legs at the upper thigh, a dark-bark leather waist harness with iron rings, ribbed coral-pink stockings with a band of bare thigh above them, dark-bark fingerless gloves and ankle boots",
+  "palette": [
+   [
+    "lime",
+    "#a9c938"
+   ],
+   [
+    "dark bark",
+    "#4b3426"
+   ],
+   [
+    "coral pink",
+    "#f07f74"
+   ]
+  ],
+  "kit": "iron climbing spikes strapped to her boots and a curved lopping saw with a wooden grip",
+  "variant": "treetop lopping",
+  "work": "Athletics: climbs and lops tall trunks for the Work Yard's timber"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Catkin winter wood-splitter",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened catkin who splits the winter firewood and has never let a camp go cold.",
+  "personality": "hardy, stubborn, watchful, dependable",
+  "expression": "a hard, level stare with a firm mouth",
+  "face": "deep brown skin, a lean, strong-jawed adult face with high wide cheekbones, a broad nose and full lips; piercing gold eyes with slit pupils under straight black brows; black hair in tight cornrows running back to the nape; rounded leopard ears, golden with black spots",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, defined shoulders and arms, a firm flat midriff and strong thighs, deep brown skin, a long golden tail with black leopard spots",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "chest band with a short kilt over shorts",
+  "clothes": "a broad ash-white linen band wrapped firmly in several layers around the chest, bare shoulders and midriff, a hip-slung knee-length work kilt of weathered umber hide split at one side over short umber breeches, a wide rust-red cloth belt, ash-white linen forearm wraps and heavy umber hide boots",
+  "palette": [
+   [
+    "weathered umber",
+    "#6e4f37"
+   ],
+   [
+    "ash white",
+    "#dcd8cc"
+   ],
+   [
+    "rust red",
+    "#a0402a"
+   ]
+  ],
+  "kit": "a heavy splitting maul with a long ash handle and a belt loop of iron wedges",
+  "variant": "maul and wedges",
+  "work": "Athletics: splits and stores the winter firewood in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Catkin river raftswoman",
+  "archetypeFamily": "tomboy",
+  "twist": "A relaxed catkin who steers log rafts down the river and races the crew home.",
+  "personality": "easy-going, sporty, frank, friendly",
+  "expression": "a broad, relaxed grin",
+  "face": "sun-tanned skin, a square-cheeked, open adult face with a short straight nose, a wide mouth and a firm chin; sea-green eyes with slit pupils and light sandy brows; sandy-blonde hair in a short tousled shag, longer at the nape; plain puma-tan cat ears with pale inner fur",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, broad swimmer's shoulders, a long back and strong thighs, sun-tanned skin, a long puma-tan tail with a dark tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a sleeveless river-blue canvas jerkin with a laced, closed front, open down both sides from armpit to hip and held by two rope ties, bare arms and flanks, loose pine-green long trousers rolled to the calf, a sand-coloured rope belt and flat sand-coloured sandals",
+  "palette": [
+   [
+    "river blue",
+    "#3f87b0"
+   ],
+   [
+    "pine",
+    "#2e5a3c"
+   ],
+   [
+    "sand",
+    "#dcc391"
+   ]
+  ],
+  "kit": "a raft pole with an iron tip, as tall as her shoulder, and a coiled mooring rope",
+  "variant": "log rafting",
+  "work": "Athletics: floats felled logs down the river to the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Catkin fence-post setter",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent catkin who sets the heavy fence posts in perfect lines and never seems tired.",
+  "personality": "quiet, precise, tireless, composed",
+  "expression": "a cool, unreadable calm",
+  "face": "light beige skin, a smooth, long oval adult face with a slim nose, a small still mouth and a beauty spot below the left eye; ice-blue eyes with slit pupils, half-lidded under fine dark brows; blue-black hair in a straight, hip-length ponytail with two long side locks; smoke-grey cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm forearms and quiet strength in the back, light beige skin, a sleek smoke-grey tail",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "yard keeper's fitted coverall",
+  "clothes": "a one-piece yard keeper's coverall of steel-grey twill, cut close from shoulder to ankle and buttoned up the front with chalk-white bone buttons, a neat chalk-white stand collar, sleeves rolled above the elbow, a narrow mustard leather belt, mustard work gloves and polished dark-grey ankle boots",
+  "palette": [
+   [
+    "steel grey",
+    "#7a8792"
+   ],
+   [
+    "chalk",
+    "#eef0ec"
+   ],
+   [
+    "mustard",
+    "#c99a2b"
+   ]
+  ],
+  "kit": "a heavy two-handled iron post driver and a brass plumb line on a cord",
+  "variant": "fence-post setting",
+  "work": "Athletics: drives and lines up the fence posts around the Work Yard"
+ }
+]

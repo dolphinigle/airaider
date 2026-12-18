@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Catkin lace-maker thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless catkin lace maker who follows every instruction exactly and never wastes a movement.",
+  "personality": "precise, quiet, obedient, composed",
+  "expression": "calm and attentive, lips closed, eyes level",
+  "face": "an elegant adult face with cool pale skin, high cheekbones, a slim straight nose and a small composed mouth; smooth white hair cut to a precise shoulder line and parted in the centre; neat blue-grey cat ears; pale silver eyes with slit pupils under long white lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy with cool pale skin, a long neck, a narrow waist, long legs and fine, steady hands; a neat blue-grey cat tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "seamstress's dress",
+  "clothes": "a faded dove-grey wool seamstress's dress fitted close from shoulder to shin, a row of tiny soft-black buttons down the front, a mended white lace collar, long narrow sleeves with worn cuffs, darned black stockings and scuffed black ankle boots",
+  "palette": [
+   [
+    "dove grey",
+    "#a1a3aa"
+   ],
+   [
+    "lace white",
+    "#e9e6dd"
+   ],
+   [
+    "soft black",
+    "#37363b"
+   ]
+  ],
+  "kit": "a round lace pillow with wooden bobbins and a strip of unfinished white lace",
+  "variant": "lace pillow",
+  "work": "Tailoring: makes lace collars, cuffs and trims in the sewing room",
+  "disposition": "Perfectly trained",
+  "before": "A lace maker in a strict noble household",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round lace pillow with wooden bobbins",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Catkin tent-maker thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty, broad-shouldered catkin tent maker who wrestles heavy canvas into shape and talks back to the overseer.",
+  "personality": "blunt, sporty, stubborn, loyal",
+  "expression": "an angry glare with a mocking, lopsided sneer",
+  "face": "a strong-jawed, handsome adult face with sun-kissed skin, freckles over the nose and cheeks, thick straight brows and a wide mouth; a short, tousled chestnut crop, thick and wavy; brown mackerel tabby cat ears; grass-green eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure with sun-kissed freckled skin, broad shoulders, firm bare arms, a full bust, a clear waist, round hips and sturdy thighs; a brown mackerel tabby tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless undyed tent-canvas jerkin with frayed armholes, laced to the collarbone and belted tight with rust-red cord, close faded-green knee breeches with canvas patches, shins bound in rust cloth strips, flat rope-soled shoes",
+  "palette": [
+   [
+    "tent canvas",
+    "#bfae86"
+   ],
+   [
+    "faded forest",
+    "#56694f"
+   ],
+   [
+    "rust",
+    "#9d5b3b"
+   ]
+  ],
+  "kit": "a thick roll of undyed tent canvas tied with cord",
+  "variant": "tent canvas roll",
+  "work": "Tailoring: cuts and sews tents, awnings and wagon covers in the sewing room",
+  "disposition": "Defiant",
+  "before": "A tent maker who followed the army camps",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, the two joined by a short chain, and a broad flat iron collar with a short broken chain hanging from its front ring.",
+  "jobPiece": "a roll of tent canvas",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Catkin hat-maker thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy, cheerful catkin hat maker who drops her pins often and always smiles about it.",
+  "personality": "cheerful, clumsy, kind, hopeful",
+  "expression": "a bright, slightly embarrassed smile with warm cheeks",
+  "face": "a warm, pretty adult face with peachy skin, full rosy cheeks, a softly rounded nose, a defined chin and a generous smile with dimples; bubbly caramel curls to the chin; cream-and-ginger cat ears; big brown eyes with soft laugh lines",
+  "body": "curvy",
+  "bodyText": "a soft, womanly hourglass figure with peachy skin, rounded shoulders, a full bust, a clear waist and round hips; a bushy cream-and-ginger tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "milliner's dress",
+  "clothes": "a faded cherry-and-white checked cotton milliner's dress with elbow-length puffed sleeves, a wide milk-white collar and a full calf-length skirt with a patched hem, a felt-green cloth sash stuck with pins, worn brown ankle shoes",
+  "palette": [
+   [
+    "cherry check",
+    "#bb5f66"
+   ],
+   [
+    "milk white",
+    "#eee6d8"
+   ],
+   [
+    "felt green",
+    "#6e8467"
+   ]
+  ],
+  "kit": "a half-trimmed wide-brimmed green felt hat with a loose end of cherry ribbon",
+  "variant": "half-trimmed hat",
+  "work": "Tailoring: shapes, trims and mends hats and caps in the sewing room",
+  "disposition": "Cheerful survivor",
+  "before": "A milliner with a small market-town shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord tied round one ankle.",
+  "jobPiece": "a half-trimmed felt hat",
+  "keepsake": "a small felt-green hat from her old shop, pinned at an angle in her curls"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Catkin tapestry-weaver thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive catkin tapestry weaver who knows hundreds of old patterns and dreads being watched.",
+  "personality": "shy, learned, absorbed, gentle",
+  "expression": "a shy sidelong look with a faint blush",
+  "face": "a long, delicate adult face with light tan skin, a narrow nose with a slight bridge, soft full lips and faint tired shadows under the eyes; inky blue hair, very long and unbrushed, loosely held by a loop of thread, with stray locks over the cheeks; dark tabby cat ears; shy indigo eyes",
+  "body": "slender",
+  "bodyText": "tall, lanky and willowy with light tan skin, slim shoulders, a narrow waist, long legs and long clever fingers; a fluffy dark tabby tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized blanket poncho pieced from faded wool squares in beige, indigo and moth brown, with a frayed fringe and a loose neck slipping toward one shoulder, over a plain wool-beige shift to the ankle, with soft brown cloth slippers",
+  "palette": [
+   [
+    "wool beige",
+    "#c0ad90"
+   ],
+   [
+    "faded indigo",
+    "#56628a"
+   ],
+   [
+    "moth brown",
+    "#7a6352"
+   ]
+  ],
+  "kit": "a long wooden weaving shuttle wound with indigo wool",
+  "variant": "weaving shuttle",
+  "work": "Tailoring: weaves tapestries and patterned blankets at the loom",
+  "disposition": "Shy",
+  "before": "A tapestry weaver in a remote hill workshop",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "One broad rough-hide cuff tied with cord on each wrist, the two cuffs not joined.",
+  "jobPiece": "a wooden weaving shuttle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Catkin corset-maker thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug catkin corset maker who flatters rich customers and has the other captives sew her seams.",
+  "personality": "smug, charming, spoiled, sharp-tongued",
+  "expression": "a teasing, self-satisfied smile with one brow raised",
+  "face": "a glamorous adult face with fair skin, sculpted cheekbones, an arched brow, a small upturned nose, full rose lips and one small fang showing in her smile; rose-gold hair in two long, glossy high tails with a side-swept fringe; white cat ears with peach tips; teasing pink-brown eyes with slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a lavish grown figure with fair skin, smooth round shoulders, a very full bust, a narrow waist, wide hips and soft strong thighs; a silky white tail with a peach tip",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset dress",
+  "clothes": "a faded apricot satin corset dress with a structured boned bodice, off-the-shoulder straps and antique-rose front lacing, the skirt close to the knee and flared below it with a frayed hem, worn ivory lace gloves to the elbow, scuffed rose heeled shoes",
+  "palette": [
+   [
+    "faded apricot",
+    "#dba275"
+   ],
+   [
+    "antique rose",
+    "#b56f78"
+   ],
+   [
+    "ivory",
+    "#ece0cb"
+   ]
+  ],
+  "kit": "a long antique-rose ribbon measuring tape with plain, unmarked cloth",
+  "variant": "measuring tape",
+  "work": "Tailoring: fits and finishes corsets and gowns for wealthy customers",
+  "disposition": "Charmer",
+  "before": "A corset maker to wealthy city ladies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron manacle padded with ivory cloth on each wrist over her gloves, the two joined by a short chain, and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a ribbon measuring tape",
+  "keepsake": ""
+ }
+]

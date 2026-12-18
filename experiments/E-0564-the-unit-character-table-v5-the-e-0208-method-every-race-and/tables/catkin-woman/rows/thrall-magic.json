@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Catkin water-mage thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing catkin water mage who calms the arena with slow waves and a patient smile.",
+  "personality": "calm, warm, patient, gently teasing",
+  "expression": "a soft, patient smile with relaxed eyes",
+  "face": "an adult woman's face with golden olive skin, a soft oval shape, full lips and a straight nose; long flowing aquamarine hair parted at the side and falling in loose waves to the waist; white cat ears; soft aqua eyes with slit pupils under long lashes",
+  "body": "voluptuous",
+  "bodyText": "a tall, full figure with a very full bust, wide hips and soft strong thighs; smooth golden olive shoulders and arms; a long, rippling white tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered wrap dress with a side slit",
+  "clothes": "a worn lagoon-blue bath-priestess wrap dress, its lined bodice folded firmly across the front and leaving the shoulders bare, with rippled foam-white cape sleeves hanging from the upper arms, a wet-sand cloth sash, and a long water-faded skirt open at one side to mid-thigh, its hem frayed and mended; flat rope sandals",
+  "palette": [
+   [
+    "lagoon blue",
+    "#4f97a8"
+   ],
+   [
+    "wet sand",
+    "#c6b188"
+   ],
+   [
+    "foam white",
+    "#e4ebe5"
+   ]
+  ],
+  "kit": "a clear glass water orb the size of a melon, with a ribbon of water curling round it",
+  "variant": "water orb",
+  "work": "Magic: water magic drills for the arena",
+  "disposition": "Unruffled",
+  "before": "A priestess who tended a healing bathhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin blue cord is tied round her left wrist.",
+  "jobPiece": "clear glass water orb",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Catkin stone-mage thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A crushed catkin stone mage who once held a mountain pass and now raises walls on command.",
+  "personality": "silent, worn down, obedient, dignified",
+  "expression": "a still, weary face with lowered, distant eyes",
+  "face": "a strong, handsome adult woman's face with dark brown skin, high wide cheekbones, a broad nose, a square jaw and full, closed lips; dark grey hair in short thick twists falling to the cheekbones; granite-grey cat ears tilted low; dim amber eyes with slit pupils",
+  "body": "athletic",
+  "bodyText": "a tall, powerful, toned build with firm shoulders, defined arms and strong thighs; dark brown skin dusted with pale stone powder; a heavy, drooping granite-grey tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "cord-bound sleeveless tunic",
+  "clothes": "a rough rock-grey sackcloth tunic, sleeveless and high-necked, bound snug to the body with flat dust-beige cloth cord crossed over the front, its armholes ragged; a heavy clay-red split skirt with a torn hem over close, patched rock-grey leggings; bare feet",
+  "palette": [
+   [
+    "rock grey",
+    "#797a78"
+   ],
+   [
+    "clay red",
+    "#95604d"
+   ],
+   [
+    "dust beige",
+    "#c1b296"
+   ]
+  ],
+  "kit": "a fist-sized carved stone cut with plain spiral grooves, small pebbles floating round it",
+  "variant": "carved stone",
+  "work": "Magic: stone magic drills for the arena",
+  "disposition": "Broken will",
+  "before": "A battle mage who guarded a mountain pass",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat band of rough dark iron circles her neck, an iron cuff on each wrist is chained up close to the collar so her flexed arms stay high at her chest, and an iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "fist-sized carved stone",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Catkin lightning-mage thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working catkin lightning mage who practises each spell all day and thanks her trainers.",
+  "personality": "diligent, sincere, polite, determined",
+  "expression": "a bright, determined look with a small eager smile",
+  "face": "a fresh-faced adult woman with light brown skin, a heart-shaped face, a short straight nose, strong straight brows and warm cheeks; short fluffy yellow-blonde hair with static flyaways lifting at the ends; sandy cat ears standing upright; determined bright blue eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; light brown skin, firm forearms from daily practice; a fluffed-up sandy tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "buttoned work smock over trousers",
+  "clothes": "a roomy, dull-yellow raincloth smock to mid-thigh, patched at the elbows and hem, with a wide flat collar, wooden buttons down the front and long sleeves folded and buttoned back at the forearm; loose storm-grey trousers, scorched at the cuffs; worn copper-brown cloth ankle boots",
+  "palette": [
+   [
+    "raincloth yellow",
+    "#c3a954"
+   ],
+   [
+    "storm grey",
+    "#6b7480"
+   ],
+   [
+    "copper",
+    "#a9693f"
+   ]
+  ],
+  "kit": "a forearm-long copper lightning rod with a wooden grip, small blue-white sparks running along it",
+  "variant": "lightning rod",
+  "work": "Magic: lightning magic drills for the arena",
+  "disposition": "Earnest worker",
+  "before": "A storm warden who protected a harbour town",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "copper lightning rod",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Catkin moon-mage thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An unreadable catkin moon mage who fights under silver light and never tells where she studied.",
+  "personality": "secretive, cold, composed, observant",
+  "expression": "a cool, unreadable gaze with closed lips",
+  "face": "an elegant adult woman's face with ash-brown skin, a long narrow shape, sharp cheekbones, a slim high-bridged nose and dark plum lips; floor-brushing midnight-blue hair, centre-parted and loosely bound with a strip of cloth below the shoulders; black cat ears with silver tips; pale moon-grey eyes with slit pupils, heavy-lidded",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; smooth ash-brown throat and collarbones; a long, slim black tail with a silver tip",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "open draped robe over wraps",
+  "clothes": "a tattered dusk-blue robe draped loosely to the ankle, falling open at the collarbone to show close-wound moon-grey cloth wraps across the chest, with long, torn, trailing sleeves; a dark plum cloth girdle holds it closed at the waist over a plain plum underskirt; thin cloth slippers",
+  "palette": [
+   [
+    "dusk blue",
+    "#4b5577"
+   ],
+   [
+    "moon grey",
+    "#b9bcc5"
+   ],
+   [
+    "dark plum",
+    "#493850"
+   ]
+  ],
+  "kit": "a round silver hand mirror with a plain handle, pale moonlight glowing from its blank face",
+  "variant": "moonlight mirror",
+  "work": "Magic: moon magic drills for the arena",
+  "disposition": "Cold",
+  "before": "A night mage from a hidden observatory",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A thin hammered ring of dark iron sits round her neck, its front smooth and plain all the way round, and an iron cuff on each wrist is joined to the other by a slim, slack chain.",
+  "jobPiece": "silver hand mirror",
+  "keepsake": "a small silver crescent-moon pendant on a thin cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Catkin ice-dancer thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated catkin ice dancer who glides through the arena and bows after every frozen spell.",
+  "personality": "theatrical, proud, graceful, hungry for applause",
+  "expression": "a dazzling stage smile with a lifted chin",
+  "face": "a striking adult woman's face with fair skin, a fine pointed chin, arched brows, a small beauty spot under one eye and berry-tinted lips; berry-pink hair in a sleek dancer's bun pinned at the crown; pure white cat ears; sparkling crystal-blue eyes with slit pupils and long lashes",
+  "body": "slender",
+  "bodyText": "a tall, graceful dancer's build with a long neck, a narrow waist, long legs and light, firm muscle; smooth fair skin; an elegant, long white tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "long-sleeved dance leotard with stockings",
+  "clothes": "a faded ice-mint dance leotard in thick, lined cloth, high-necked and long-sleeved, sewn with frosted-silver spangles that have fallen away in patches; a torn berry gauze train tied at the hips and trailing behind to the calf; opaque frosted-silver stockings with darned knees and scuffed berry dancing shoes",
+  "palette": [
+   [
+    "ice mint",
+    "#a9d2c8"
+   ],
+   [
+    "frosted silver",
+    "#bfc3c9"
+   ],
+   [
+    "faded berry",
+    "#a3476b"
+   ]
+  ],
+  "kit": "a slender wand tipped with a pointed ice crystal, snowflakes drifting from it",
+  "variant": "ice crystal wand",
+  "work": "Magic: ice magic drills for the arena",
+  "disposition": "Dramatic",
+  "before": "A star dancer of a royal winter theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim collar of rough dark iron circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "ice crystal wand",
+  "keepsake": ""
+ }
+]

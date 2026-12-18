@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Catkin leopard fish-slicer cook",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin cook who slices fish with a warrior's focus and wastes no motion.",
+  "personality": "silent, focused, disciplined, patient",
+  "expression": "calm, level gaze, closed mouth",
+  "face": "a handsome adult leopard's face, gold fur with crisp black rosettes, a cream muzzle and chin, a strong straight nose bridge, a square jaw, calm green eyes under heavy level brows, rounded black-backed ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "a tall hunk furry build, broad shoulders, firm chest, flat hard stomach, strong corded forearms, gold fur with black rosettes, a cream chest and belly, a long spotted tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "cook's coat, crossed front",
+  "clothes": "fitted deep indigo cook's jacket crossed at the chest and tied at the side, close sleeves ending at the elbow with bare spotted forearms, rice-white collar edge, short rice-white waist apron, slim indigo trousers, salmon cord belt",
+  "palette": [
+   [
+    "deep indigo",
+    "#2b2f6b"
+   ],
+   [
+    "rice white",
+    "#f6f3ea"
+   ],
+   [
+    "salmon",
+    "#f09a80"
+   ]
+  ],
+  "kit": "a long slender slicing knife and a cedar board with fillets of salmon",
+  "variant": "slicing knife",
+  "work": "cooking: cuts and prepares the fish for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Catkin black-cat stew cook",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued catkin stew cook who insults every guest and secretly adds extra meat.",
+  "personality": "sharp-tongued, grumpy, proud, secretly generous",
+  "expression": "a sour half-smirk, one brow raised",
+  "face": "a broad, rugged adult black cat's face, black fur with a softer charcoal muzzle, heavy cheeks, a wide blunt nose, long white whiskers, narrow yellow-green eyes, thick slicked-back black hair with a blue sheen growing out of his crown fur, upright ears clear of it",
+  "body": "musclegut",
+  "bodyText": "a musclegut furry build, big muscles with a big round belly, thick arms and heavy shoulders, black fur with a bold white chest patch, a thick black tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knit shirt straining over the belly",
+  "clothes": "tight burgundy knit shirt straining over his chest and round belly, open at the throat over the white chest patch, sleeves shoved above the elbows, greasy brown leather apron tied low, oatmeal wool trousers, verdigris neckerchief",
+  "palette": [
+   [
+    "burgundy",
+    "#6e1f33"
+   ],
+   [
+    "oatmeal",
+    "#d8c7a6"
+   ],
+   [
+    "verdigris",
+    "#4f9387"
+   ]
+  ],
+  "kit": "a giant iron ladle and a heavy black iron cauldron of thick meat stew",
+  "variant": "giant ladle",
+  "work": "cooking: simmers the daily stew and serves it in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Catkin calico pastry cook",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet, soft-hearted catkin pastry cook who bakes cream cakes for anyone having a hard day.",
+  "personality": "sweet, tender, trusting, generous",
+  "expression": "a soft, warm smile with a faint blush",
+  "face": "a soft, good-looking adult calico cat's face, white fur with an orange patch over one eye and a black patch over the other ear, full cheeks, a broad white muzzle, a pink nose, a rounded but firm jaw, round hazel eyes, fluffy cream curls growing out of his crown fur around his ears",
+  "body": "chubby",
+  "bodyText": "a chubby furry build, a big soft belly, full cheeks, thick soft arms, little visible muscle, white fur with large orange and black patches, a pure white chest and belly, a plump patched tail",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "baker's coat",
+  "clothes": "roomy strawberry-pink pastry coat with round cloth buttons and wide turned-back vanilla cuffs, clean white bib apron tied in a big bow behind, low puffed vanilla cap set between his ears, mint neckerchief, loose vanilla trousers",
+  "palette": [
+   [
+    "strawberry pink",
+    "#f2a0b0"
+   ],
+   [
+    "vanilla",
+    "#fff3d2"
+   ],
+   [
+    "mint",
+    "#a8dcc0"
+   ]
+  ],
+  "kit": "a wooden rolling pin and a small cake stand holding a strawberry cream cake",
+  "variant": "rolling pin",
+  "work": "cooking: bakes cakes and pastries in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Catkin hill-tribe tiger boar roaster",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring catkin of the hill tribes who roasts whole boars and shares every bite.",
+  "personality": "loud, wild, hearty, generous, fearless",
+  "expression": "a wide, fanged, roaring grin",
+  "face": "a fierce, handsome adult tiger's face, burnt-orange fur with bold black stripes, a white muzzle and thick white cheek ruffs, a broad nose, a massive jaw, strong white fangs, blazing gold eyes, a wild black mohawk crest of coarse hair running from his brow down his nape between clear ears",
+  "body": "bara",
+  "bodyText": "a towering bara furry build, huge shoulders and arms, a massive chest, sculpted abs, thick thighs, burnt-orange fur with black stripes, a white chest and belly, a heavy striped tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested barbarian hide shorts",
+  "clothes": "bare-chested with a bone-white boar-tusk necklace on an ember-orange cord, fitted brown hide shorts laced at both hips, a plain hide belt with nothing hanging from it, shaggy brown fur wraps from knee to ankle, ember-orange cord armbands, bare feet",
+  "palette": [
+   [
+    "hide brown",
+    "#6f4526"
+   ],
+   [
+    "ember orange",
+    "#f0631e"
+   ],
+   [
+    "bone",
+    "#e8dcc0"
+   ]
+  ],
+  "kit": "a long iron roasting spit with a whole roast boar and a broad cleaver carved from bone",
+  "variant": "roasting spit",
+  "work": "cooking: roasts whole boars and carves the meat for the mess hall",
+  "lowerGarment": "fitted brown hide shorts laced at both hips"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Catkin cheetah flatbread baker",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful, tireless catkin who tosses flatbreads high and greets the whole mess hall.",
+  "personality": "cheerful, tireless, friendly, outgoing",
+  "expression": "a bright, open-mouthed smile",
+  "face": "a lively, handsome young adult cheetah's face, pale gold fur with small dark spots, clean black tear lines from the eyes to the mouth, a short cream muzzle, high cheekbones, a lean jaw, bright amber eyes, small round ears, a short spiked tuft of dark brown hair swept up from his crown fur",
+  "body": "hunk",
+  "bodyText": "an athletic hunk furry build, broad shoulders tapering to a trim waist, a firm chest and defined stomach, long strong legs, pale gold fur with small dark spots, a cream chest and belly, a long tail ringed at the tip",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, knotted wrap shirt",
+  "clothes": "a saffron cotton wrap shirt with elbow-length bell sleeves and turquoise edging, crossed over the chest and knotted tight just beneath it so his whole spotted stomach is bare, a long crimson waist cloth wrapped low round the hips and falling to one knee with a border of small turquoise diamonds, slim turquoise trousers to the ankle, soft crimson slippers",
+  "palette": [
+   [
+    "turquoise",
+    "#2fb5b0"
+   ],
+   [
+    "saffron",
+    "#f3a81f"
+   ],
+   [
+    "crimson",
+    "#b32445"
+   ]
+  ],
+  "kit": "a long-handled wooden flatbread paddle with a round flatbread and a small domed clay oven",
+  "variant": "flatbread paddle",
+  "work": "cooking: bakes fresh flatbreads and hands them out in the mess hall"
+ }
+]

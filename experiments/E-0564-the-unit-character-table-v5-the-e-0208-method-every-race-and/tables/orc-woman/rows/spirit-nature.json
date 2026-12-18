@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Orc songbird-spirit singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A glowing orc singer whose songbird spirits fill the sky and lift tired hearts.",
+  "personality": "radiant, generous, confident, hard-working",
+  "expression": "a wide, dazzling smile with bright eyes",
+  "face": "bright emerald skin, a heart-shaped adult face with high round cheeks, large sky-blue eyes under long lashes, full lips and two small neat white tusks, long pointed ears with gold hoop earrings, long sunny-yellow waves falling past the shoulders with a side parting",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth bright emerald skin, toned legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapless feathered one-piece with an open train",
+  "clothes": "a strapless, firmly boned one-piece covered in overlapping songbird-blue feathers that turn canary yellow along the straight neckline, cut high at the legs, with a short open train of stiff new-leaf green leaf shapes fanning from the back of the waist to the knees, a separate yellow feather collar and soft green ankle boots; shoulders, arms and legs bare",
+  "palette": [
+   [
+    "songbird blue",
+    "#1e90d6"
+   ],
+   [
+    "canary yellow",
+    "#ffe45c"
+   ],
+   [
+    "new leaf",
+    "#62c04a"
+   ]
+  ],
+  "kit": "a flock of small glowing blue and yellow songbird spirits, a carved wooden bird whistle on a green cord",
+  "variant": "songbird flock",
+  "work": "Artistry: sings for the evening crowd at the tavern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Orc wolverine-spirit shaman",
+  "archetypeFamily": "delinquent",
+  "twist": "A rough-edged orc shaman who runs with a wolverine spirit and fears no fence.",
+  "personality": "defiant, blunt, fearless, loyal",
+  "expression": "a crooked, daring grin with a hard stare",
+  "face": "deep olive skin, a strong square-jawed adult face with a broad nose and sharp cheekbones, narrow yellow eyes under thick dark brows, two sturdy upward-curving tusks, long pointed ears with iron rings, dark brown hair in a tangled high tail with rough strands loose at the temples",
+  "body": "athletic",
+  "bodyText": "toned, hard muscle with firm shoulders, defined arms and strong thighs, deep olive skin, bold white tribal bands tattooed down the bare right arm",
+  "mark": "tattoo: bold white tribal bands down her bare right arm",
+  "heightCm": 180,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered hide body wrap",
+  "clothes": "a close one-shouldered body wrap of wolverine-brown bristle hide wound tight from chest to knee, a long sleeve on the left arm and the right arm and shoulder bare, wild-yellow lacing down one side, a blood-berry red cord wound three times around the waist, brown hide shin wraps and flat leather boots",
+  "palette": [
+   [
+    "wolverine brown",
+    "#4f3527"
+   ],
+   [
+    "wild yellow",
+    "#e0a500"
+   ],
+   [
+    "blood berry",
+    "#b01e4a"
+   ]
+  ],
+  "kit": "a stocky wolverine spirit with glowing yellow eyes and claws, a short claw-shaped bone charm on a red cord",
+  "variant": "wolverine spirit",
+  "work": "Animal Handling: feeds and grooms the strange beasts at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Orc heron-spirit marsh shaman",
+  "archetypeFamily": "mysterious",
+  "twist": "A dry, watchful orc marsh shaman whose silent heron spirit guides lost travellers to firm ground.",
+  "personality": "watchful, dry-humoured, reserved, patient",
+  "expression": "a level, knowing look with the faintest smile",
+  "face": "cool grey-green skin, a long oval adult face with a straight narrow nose and hollow cheeks, heavy-lidded pale silver eyes, thin arched brows, slim lips and two small slender tusks, long pointed ears with small shell earrings, short dark teal hair in wet-looking waves swept back from the forehead",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a long bare back, smooth grey-green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-back bodice with a long skirt",
+  "clothes": "a firm high-necked bodice woven from reed-green rushes, fully open at the back and tied with two heron-blue cords, bare arms, a straight calf-length wrapped skirt in heron blue with a pale-blossom pink hem and an overlap that opens to the knee, a flat plaited reed belt, reed-soled sandals",
+  "palette": [
+   [
+    "reed green",
+    "#8a9a3f"
+   ],
+   [
+    "heron blue",
+    "#5a86b5"
+   ],
+   [
+    "pale blossom",
+    "#f0d5df"
+   ]
+  ],
+  "kit": "a slim blue-grey heron spirit trailing pale mist, a small dried-gourd rattle",
+  "variant": "heron spirit",
+  "work": "Alchemy: brews salves and skin oils from marsh plants"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Orc tortoise-spirit earth-mother",
+  "archetypeFamily": "holy saint",
+  "twist": "A peaceful orc earth-mother whose mossy tortoise spirit shelters everyone behind its shell.",
+  "personality": "peaceful, forgiving, nurturing, steadfast",
+  "expression": "a soft, welcoming smile with calm eyes",
+  "face": "warm moss-green skin, a round, soft adult face with a wide gentle mouth and a short broad nose, large brown eyes with relaxed lids, two small rounded tusks, long pointed ears, very long dark-green hair flowing loose to the thighs with coral and lavender flowers woven through it",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, round smooth shoulders, warm moss-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered gown with a side cutout",
+  "clothes": "a floor-length moss-green velvet gown fastened on one shoulder with a blossom-coral cloth flower, the other shoulder and both arms bare, a long cutout showing one side of the waist, a wide belt of woven brown roots, soft folds lined in pale lavender with a slit to mid-thigh, bare feet with coral flower anklets",
+  "palette": [
+   [
+    "moss velvet",
+    "#55702f"
+   ],
+   [
+    "blossom coral",
+    "#f08a8a"
+   ],
+   [
+    "pale lavender",
+    "#cfc0ee"
+   ]
+  ],
+  "kit": "a broad, dog-sized tortoise spirit with a glowing mossy shell dotted with tiny flowers, a wooden bowl of seeds",
+  "variant": "tortoise spirit",
+  "work": "Nature: plants and tends the vegetable beds in the garden"
+ }
+]

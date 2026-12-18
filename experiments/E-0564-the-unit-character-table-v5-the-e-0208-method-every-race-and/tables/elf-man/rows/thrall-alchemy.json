@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Elf temple oil-keeper thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A serene elf temple oil keeper who treats pressing lamp oil as a quiet prayer.",
+  "personality": "serene, devout, patient, gentle",
+  "expression": "a calm, faint smile with a clear, steady gaze",
+  "face": "an ageless adult elf face with long pointed ears, dusky brown skin, high cheekbones, a long straight nose and full lips; head shaved at the sides, the white hair on top drawn back into one long braid; white brows over clear gold eyes",
+  "body": "slender",
+  "bodyText": "tall and slender with long limbs, a lightly muscled dusky brown chest, a flat stomach and a narrow waist, pale ash on both hands",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "draped loincloth",
+  "clothes": "a knee-length draped loincloth of lamp-smoke-grey linen with a frayed undyed white edge, held low on the hips by an oil-dark cord belt with dull oil-gold stains along the knot; chest, arms, legs and feet bare",
+  "palette": [
+   [
+    "lamp smoke",
+    "#6f6b69"
+   ],
+   [
+    "oil gold",
+    "#b7954a"
+   ],
+   [
+    "undyed white",
+    "#d4cbb5"
+   ]
+  ],
+  "kit": "a sealed round clay jar of lamp oil with a wax stopper",
+  "variant": "lamp oil jar",
+  "work": "Alchemy: presses and filters lamp oil in the alchemy workshop",
+  "disposition": "Serene",
+  "before": "Keeper of the lamp oil in an elf temple",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough cord is tied round his left ankle, with nothing hanging from it.",
+  "jobPiece": "a sealed clay oil jar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Elf syrup-maker thrall",
+  "archetypeFamily": "foodie",
+  "twist": "A contented elf jam and syrup maker who cooks slowly and shares every batch generously.",
+  "personality": "cheerful, generous, easy-going, warm",
+  "expression": "a broad, happy smile with bright eyes",
+  "face": "a handsome, round adult elf face with long pointed ears, golden tan skin, full cheeks, a short broad nose and a dimpled chin; straight black hair tied up in a small topknot; thick black brows over soft brown eyes",
+  "body": "chubby",
+  "bodyText": "a soft, heavy build with a big soft belly, a plump chest, thick round arms and little visible muscle, golden tan skin",
+  "mark": "",
+  "heightCm": 172,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted jersey snug over the belly",
+  "clothes": "a snug knitted jersey in faded cherry and cream stripes, stretched round over the belly, its darned sleeves rolled to the elbow with sticky cuffs, tucked into soft, worn cream breeches with a syrup-amber cloth waistband; patched knee stockings and scuffed low shoes",
+  "palette": [
+   [
+    "faded cherry",
+    "#a94e59"
+   ],
+   [
+    "syrup amber",
+    "#c18a3e"
+   ],
+   [
+    "cream",
+    "#dccfb0"
+   ]
+  ],
+  "kit": "a wide glass jar of red syrup with a cloth-tied lid",
+  "variant": "syrup jar",
+  "work": "Alchemy: boils fruit and herb syrups for potions in the alchemy workshop",
+  "disposition": "Cheerful survivor",
+  "before": "A jam and syrup maker with a village shop",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a glass jar of red syrup",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Elf bath-salt maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A broad, gentle elf bath-salt maker who does every heavy task slowly, kindly and well.",
+  "personality": "gentle, obedient, patient, kind",
+  "expression": "a mild, sleepy smile with lowered eyes",
+  "face": "a broad, kindly adult elf face with long pointed ears, golden tan skin, a strong wide nose, heavy soft brows and a square jaw under a soft, full ash-blond beard; long wavy ash-blond hair tied back at the nape; calm blue-green eyes",
+  "body": "musclegut",
+  "bodyText": "a huge build with big muscles and a big round belly, massive shoulders, thick forearms and large hands, golden tan skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "loose sack tunic",
+  "clothes": "a roomy, salt-crusted pale-blue sack tunic to mid-thigh with short wide sleeves and a patched round neck, tied under the belly with a knotted sack-tan rope girdle, over baggy sea-grey trousers with frayed hems; thick forearms bare, plain rope sandals",
+  "palette": [
+   [
+    "salt blue",
+    "#a4b5bd"
+   ],
+   [
+    "sack tan",
+    "#b29b76"
+   ],
+   [
+    "sea grey",
+    "#6d7c80"
+   ]
+  ],
+  "kit": "a large wooden scoop heaped with pale blue bath salts",
+  "variant": "salt scoop",
+  "work": "Alchemy: grinds and scents bath salts in the alchemy workshop",
+  "disposition": "Docile",
+  "before": "A bath-salt maker from a seaside salt works",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears one broad flat collar of rough dark iron, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden scoop of bath salts",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Elf pitch-boiler thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard elf tar and pitch boiler who takes the shortest way and never apologises for it.",
+  "personality": "cold, practical, blunt, unforgiving",
+  "expression": "a flat, cold stare with a closed mouth",
+  "face": "a hard, handsome adult elf face with long pointed ears, olive-tan skin, hollow cheeks, a sharp nose, a clean-shaven angular jaw and thin lips; closely cropped gunpowder-grey hair; straight dark brows over flat pale green eyes",
+  "body": "hunk",
+  "bodyText": "a tall, hard-cut muscular build with a broad chest, a tight waist and strong, veined bare arms, olive-tan skin smudged with pitch",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced one-piece work suit",
+  "clothes": "a one-piece work suit of scorched tan canvas, blackened with pitch, laced tight up the front and down both flanks with dull-cyan cord, its sleeves hacked off at the shoulder to bare the arms, the legs close-fitted and the shins bound tightly in pitch-black cloth strips; battered black hide boots",
+  "palette": [
+   [
+    "pitch",
+    "#39363a"
+   ],
+   [
+    "scorched canvas",
+    "#8d7756"
+   ],
+   [
+    "dull cyan",
+    "#5a8890"
+   ]
+  ],
+  "kit": "a long-handled iron ladle crusted with black pitch",
+  "variant": "pitch ladle",
+  "work": "Alchemy: boils tar, pitch and sealing oils in the alchemy workshop",
+  "disposition": "Cold",
+  "before": "A pitch boiler who supplied besieging armies",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted collar of rough dark iron has two chains running down from it across his chest, one to an iron cuff on each wrist, and an iron fetter on each ankle is joined by a short chain.",
+  "jobPiece": "an iron pitch ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Elf poison-taster thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A cynical elf, once a poison-taster, who mocks nobles and protects the old kitchen servants.",
+  "personality": "cynical, sharp-tongued, weary, protective",
+  "expression": "a tired, crooked smirk with one brow raised",
+  "face": "a lean, roguish adult elf face with long pointed ears, the left one pierced with a small plain ring, fair skin, high cheekbones, a slightly hooked nose and faint shadows under the eyes; loose shoulder-length maroon hair parted off-centre and a trimmed maroon goatee; mocking amber eyes",
+  "body": "hunk",
+  "bodyText": "a well-muscled build with firm shoulders, defined abs and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window",
+  "clothes": "a threadbare indigo court tunic with a high, frayed bottle-green collar and long close sleeves, a deep oval window cut open from below the chest to the waist that shows his bare abs, its hem tucked into a patched bottle-green sash, over narrow faded-rust trousers and scuffed ankle boots",
+  "palette": [
+   [
+    "threadbare indigo",
+    "#4d4f7c"
+   ],
+   [
+    "faded rust",
+    "#a7654a"
+   ],
+   [
+    "bottle green",
+    "#4f7a62"
+   ]
+  ],
+  "kit": "a small wooden crate of stoppered little bottles with blank labels",
+  "variant": "antidote bottles",
+  "work": "Alchemy: mixes antidotes and tests potions in the alchemy workshop",
+  "disposition": "Resigned",
+  "before": "A poison-taster at a noble's table",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles on both wrists are joined by a short chain, and he wears a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small crate of stoppered bottles",
+  "keepsake": "a small blue glass vial on a string"
+ }
+]

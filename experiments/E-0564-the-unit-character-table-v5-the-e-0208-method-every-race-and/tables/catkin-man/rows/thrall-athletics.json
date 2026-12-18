@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Catkin canal-digger thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin canal digger who carries water all day and never slows his step.",
+  "personality": "silent, steady, tireless, dignified",
+  "expression": "calm and unreadable, mouth closed, level gaze",
+  "face": "an adult lynx face with smoke-grey fur, a pale silver-white muzzle, long black ear tufts, thick pale cheek ruffs with a dark stripe, a strong square jaw and steady silver eyes; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, smoke-grey fur with faint darker flecks, a pale furry chest, huge pecs, sculpted abs, heavy shoulders and thick forearms, a short black-tipped tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "tight slate-grey trousers cut off at mid-thigh with frayed hems and one dull blue patch on the side of the thigh, a broad plain sackcloth waistband with nothing hanging from it, chest, arms and lower legs bare",
+  "palette": [
+   [
+    "slate grey",
+    "#5f666b"
+   ],
+   [
+    "sackcloth",
+    "#a8977a"
+   ],
+   [
+    "dull blue",
+    "#56697d"
+   ]
+  ],
+  "kit": "a full wooden water bucket with a rope handle",
+  "variant": "water bucket",
+  "work": "Athletics: hauls water and fills the troughs and barrels in the Work Yard",
+  "disposition": "Enduring",
+  "before": "A canal digger who worked the longest shifts",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Thick rope is bound round each wrist with a slack length of rope between them, and a broad flat collar of rough dark iron sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a full wooden water bucket",
+  "keepsake": "",
+  "lowerGarment": "tight slate-grey trousers cut off at mid-thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Catkin hill-chieftain thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A roaring catkin hill chieftain who splits logs furiously and stares down every guard.",
+  "personality": "fierce, proud, loud, fearless",
+  "expression": "a hard stare with a low snarl, fangs showing",
+  "face": "an adult lion face with tawny fur, a cream muzzle, a broad flat nose, heavy brows, long fangs and burning gold eyes; a huge wild dark brown mane growing out of his crown and cheeks, with two thick braids falling in front of the ears",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, tawny fur with a cream furry chest and belly, big muscles with a big round belly, massive arms and a thick neck, a long tail with a dark brown tuft",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches, barbarian",
+  "clothes": "a ragged strip of cream goat hair tied over one shoulder, chest and belly bare, tight rust-brown hide breeches with dark umber patches and a plain umber cloth belt with nothing hanging from it, scuffed dark umber shin wraps, bare feet",
+  "palette": [
+   [
+    "rust hide",
+    "#8a4b32"
+   ],
+   [
+    "goat-hair cream",
+    "#c8b898"
+   ],
+   [
+    "dark umber",
+    "#46362a"
+   ]
+  ],
+  "kit": "a heavy long-handled splitting axe with a wedge-shaped iron head",
+  "variant": "splitting axe",
+  "work": "Athletics: splits logs for firewood in the Work Yard",
+  "disposition": "Menacing",
+  "before": "A hill chieftain who led his clan's raids",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs over his left shoulder, taut across his bare chest and under his right arm, a thick iron cuff bites into each wrist, and a riveted iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a splitting axe",
+  "keepsake": "",
+  "lowerGarment": "tight rust-brown hide breeches with dark umber patches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Catkin lumberjack thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly catkin lumberjack who saws timber steadily and thinks fondly of his distant family.",
+  "personality": "fatherly, warm, patient, homesick",
+  "expression": "a soft, wistful smile, eyes a little far away",
+  "face": "an adult puma face with sandy fur, a white muzzle and chin, dark lines framing the muzzle, small rounded ears, full cheeks, a wide pink-brown nose and warm brown eyes; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "bear furry build, sandy fur with a white furry chest, a broad barrel torso with a solid soft belly, thick round shoulders and strong heavy arms, a long thick tail with a dark tip",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight double-breasted hauler's jacket",
+  "clothes": "a worn pine-green felted hauler's jacket, double-breasted with two rows of mismatched wooden buttons, cut at the waist and too tight over his barrel chest and belly, thick padded work-brown patches on both shoulders for carrying logs, darned cuffs and a wide flat collar rubbed thin; heavy work-brown wool trousers with worn knees, scuffed brown ankle boots",
+  "palette": [
+   [
+    "faded pine",
+    "#566b55"
+   ],
+   [
+    "work brown",
+    "#6b5340"
+   ],
+   [
+    "knitted red",
+    "#a8473f"
+   ]
+  ],
+  "kit": "a wooden-framed bow saw with a long toothed blade",
+  "variant": "bow saw",
+  "work": "Athletics: saws timber into even lengths in the Work Yard",
+  "disposition": "Longing",
+  "before": "A lumberjack who raised a big family",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar tied with cord sits loosely round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bow saw",
+  "keepsake": "a small red knitted wristband from home"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Catkin river-drifter thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree catkin river drifter who rolls logs cheerfully and dreams of the open road.",
+  "personality": "carefree, cheerful, restless, friendly",
+  "expression": "an easy open grin, bright relaxed eyes",
+  "face": "an adult cheetah face with pale gold fur and small black spots, bold black tear lines from the eyes to a cream muzzle, high cheekbones, a narrow nose and bright orange eyes; a shaggy sandy mop of hair growing out of his crown, tousled between and behind the round ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, pale gold fur with black spots and a cream furry chest, firm pecs, a tight waist, defined flanks and long runner's legs, a long spotted tail with black rings at the tip",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose washed-sky-blue poncho with a frayed hem, open down both sides so his muscled flanks and arms show bare, over patched dun trousers rolled to the knee and tied with a plain cord, bare feet",
+  "palette": [
+   [
+    "washed sky",
+    "#8ea5ad"
+   ],
+   [
+    "dun",
+    "#a08a68"
+   ],
+   [
+    "faded coral",
+    "#b87561"
+   ]
+  ],
+  "kit": "a shoulder-high wooden log-rolling pole with a blunt iron hook at the end",
+  "variant": "log-rolling pole",
+  "work": "Athletics: rolls and stacks logs in the Work Yard",
+  "disposition": "Cheerful survivor",
+  "before": "A drifter who rode timber rafts downriver",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a log-rolling pole",
+  "keepsake": "a faded coral shell on a string round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Catkin circus-strongman thrall",
+  "archetypeFamily": "showman",
+  "twist": "A boastful catkin circus strongman who stacks barrels as if thousands were watching him.",
+  "personality": "boastful, theatrical, hearty, vain",
+  "expression": "a wide dazzling stage smile, chin up, one brow raised",
+  "face": "an adult leopard face with rich golden fur and black rosettes, a cream muzzle, a broad strong jaw, long white whiskers, a small gold ring in his pierced left ear and bright green eyes; short sleek spotted fur over his crown, no head hair, neat cheek ruffs",
+  "body": "bara",
+  "bodyText": "bara furry build, golden fur with black rosettes and a cream furry chest, enormous round pecs, sculpted abs, boulder shoulders and huge upper arms, a long spotted tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered strongman's suit, open chest",
+  "clothes": "a fitted faded-scarlet strongman's suit of thick knitted wool with a single shoulder strap, one side of the chest and both arms bare, short legs ending at mid-thigh, frayed dull-gold braid along the edges and a wide dull-gold cloth belt, scuffed short black laced boots",
+  "palette": [
+   [
+    "faded scarlet",
+    "#a24a40"
+   ],
+   [
+    "dull gold",
+    "#ad8c4a"
+   ],
+   [
+    "boot black",
+    "#37312e"
+   ]
+  ],
+  "kit": "a stout iron-hooped wooden water barrel, small enough to carry under one arm",
+  "variant": "water barrel",
+  "work": "Athletics: carries and stacks water barrels in the Work Yard",
+  "disposition": "Dramatic",
+  "before": "A circus strongman who lifted horses for crowds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thick cuff of rough dark iron is locked round each wrist, the two cuffs separate, with no chain.",
+  "jobPiece": "a water barrel under one arm",
+  "keepsake": ""
+ }
+]

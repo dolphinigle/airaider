@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Catkin map collector",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive catkin map collector who knows every distant road and seldom leaves her room.",
+  "personality": "reclusive, curious, absorbed, gentle, stubborn about details",
+  "expression": "absorbed, with a small pleased smile",
+  "face": "an adult woman's soft oval face with fair skin and a light flush on the cheeks; messy dark-teal hair to the shoulder blades with uneven bangs; grey striped cat ears; large sea-green eyes with slit pupils behind round brass spectacles; a short straight nose, full lower lip and faint shadows under the eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft arms and thighs, fair skin, a long grey striped cat tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front robe over a short shift",
+  "clothes": "a long, chunky knitted robe in map tan, open at the front and slipping off both bare shoulders, over a short, opaque sea-green linen shift with a laced neckline and a mid-thigh hem; a loose dusty-plum sash, slouched plum knee stockings and soft felt slippers",
+  "palette": [
+   [
+    "map tan",
+    "#c9a56a"
+   ],
+   [
+    "sea green",
+    "#4c9a86"
+   ],
+   [
+    "dusty plum",
+    "#7d5570"
+   ]
+  ],
+  "kit": "a bundle of rolled parchment maps tied with plum ribbon and a pair of brass dividers",
+  "variant": "maps and dividers",
+  "work": "Lore: curator of the library's map collection, sorting, copying and mending its maps"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Catkin tale-spinning barkeep",
+  "archetypeFamily": "trickster",
+  "twist": "A grinning catkin barkeep who mixes true history with tall tales and lets guests guess.",
+  "personality": "playful, quick-witted, sociable, sly",
+  "expression": "a wide, sly grin with one small fang showing",
+  "face": "an adult woman's lively heart-shaped face with tan skin; smooth caramel hair swept into a long side ponytail with a loose lock at the temple; ginger-and-black patched cat ears, a small gold ring in one; narrow, mischievous green eyes with slit pupils; arched brows, a pointed chin and a small upturned nose",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth tan skin, a slim ginger-and-black patched cat tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced bodice with fitted breeches",
+  "clothes": "a close-fitting bodice in vertical ale-amber and bottle-green stripes, laced down the front over a thin candle-cream shirt with an open collar, its sleeves pushed up and held by amber garters; tight bottle-green wool breeches buttoned at the knee, cream stockings and buckled brown shoes",
+  "palette": [
+   [
+    "ale amber",
+    "#d98b1f"
+   ],
+   [
+    "bottle green",
+    "#17563a"
+   ],
+   [
+    "candle cream",
+    "#fbeecb"
+   ]
+  ],
+  "kit": "two foaming pewter tankards and a battered chronicle with a plain leather cover",
+  "variant": "tankards and chronicle",
+  "work": "Lore: barkeep at the tavern, serving ale and telling the guests old histories"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Catkin head librarian",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern catkin head librarian who demands silence, clean hands and books returned on time.",
+  "personality": "stern, orderly, proud, exacting, fair",
+  "expression": "a cool, level stare with one brow raised",
+  "face": "a mature, handsome adult face with rich brown skin; black hair drawn back into a tight, glossy twist; upright chocolate-brown cat ears; heavy-lidded bronze eyes with slit pupils behind narrow gold-rimmed spectacles; high cheekbones, a strong straight nose and full, firmly set lips in dark mahogany",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a firm waist, wide hips and soft strong thighs, an upright build, smooth brown skin, a sleek chocolate-brown cat tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "librarian's fitted waistcoat and slim skirt",
+  "clothes": "a vellum-cream blouse with a high buttoned collar and close sleeves, under a snug library-green waistcoat with a double row of small brass buttons; a long, slim dark-mahogany skirt fitted to the knee and falling to the ankle, with a short back vent, and polished mahogany heeled ankle boots; fully covered, with every line tailored close",
+  "palette": [
+   [
+    "library green",
+    "#3b5d44"
+   ],
+   [
+    "dark mahogany",
+    "#562018"
+   ],
+   [
+    "vellum",
+    "#efe3c2"
+   ]
+  ],
+  "kit": "a slim brass-tipped wooden pointing rod and a small wheeled book cart stacked with leather-bound volumes",
+  "variant": "pointing rod and book cart",
+  "work": "Lore: head librarian, cataloguing the library's books and tracking every loan"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Catkin night barkeep",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A slow-moving catkin night barkeep who knows all the old songs and pours without hurry.",
+  "personality": "easy-going, patient, warm, unhurried",
+  "expression": "a sleepy, half-lidded smile",
+  "face": "an adult woman's broad, relaxed face with golden-brown skin; thick dark brown waves, sea-tangled and falling past the shoulders, with a hibiscus-red flower tucked beside one ear; sandy cat ears with dark spots; sleepy brown eyes with slit pupils and long lashes; a soft broad nose, rounded cheeks and wide full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft waist and round hips, a smooth bare midriff, glowing golden-brown skin, a long sandy cat tail with dark spots",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted crop blouse with a low sarong",
+  "clothes": "a loose, opaque driftwood-tan cotton blouse with a wide neckline and short sleeves, cropped and knotted high above a bare midriff; a lagoon-blue sarong with large hibiscus-red flowers, tied low at one side and open to mid-thigh over short lagoon-blue shorts; a thin shell anklet and bare feet",
+  "palette": [
+   [
+    "lagoon",
+    "#2aa6a6"
+   ],
+   [
+    "hibiscus",
+    "#f0506a"
+   ],
+   [
+    "driftwood",
+    "#a88f74"
+   ]
+  ],
+  "kit": "a round-bellied clay wine jug and a short stack of small clay cups",
+  "variant": "wine jug and cups",
+  "work": "Lore: night barkeep at the tavern, pouring wine and passing on the old songs and their stories"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Catkin relic curator",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous catkin curator who knows every cursed relic by heart and handles each one anxiously.",
+  "personality": "nervous, careful, knowledgeable, conscientious",
+  "expression": "wide-eyed and worried, with a shy, uncertain smile",
+  "face": "an adult woman's slim, fine-boned face with pale skin and a faint blush; light orange hair in a loose pinned bun, with soft strands slipping out at the temples and nape; cream-and-orange cat ears tilted slightly back; round teal eyes with slit pupils; thin, anxious brows, a narrow nose and a delicate jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, slim shoulders and light muscle, pale skin, a fluffy cream-and-orange cat tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "curator's high-waisted gown",
+  "clothes": "a long, high-waisted curator's gown in deep museum-blue wool, falling straight and loose to the ankle, with a modest square neckline filled in by a white pleated collar; biscuit linen sleeve covers tied above the elbow, a biscuit ribbon sash, spotless white cotton gloves and flat biscuit leather shoes",
+  "palette": [
+   [
+    "museum blue",
+    "#5673a8"
+   ],
+   [
+    "biscuit",
+    "#dcb98a"
+   ],
+   [
+    "white",
+    "#ffffff"
+   ]
+  ],
+  "kit": "a small iron-bound wooden relic box with a heavy clasp and a soft white feather duster",
+  "variant": "relic box and duster",
+  "work": "Lore: museum curator, cleaning, cataloguing and safely storing the cursed relics"
+ }
+]

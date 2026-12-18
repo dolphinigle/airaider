@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Catkin pumpkin farmer",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly catkin who tends the pumpkin patch and feeds every helper at noon.",
+  "personality": "warm, fatherly, generous, steady",
+  "expression": "a broad, fond smile with crinkled eyes",
+  "face": "a brown tabby cat's face with dark forehead stripes, a broad cream muzzle and full cheek ruffs; short swept-back chestnut hair growing out of his crown fur, clear of rounded upright ears; warm green eyes, thick brows, a wide brick-pink nose",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy shoulders and thick forearms; brown tabby fur with dark bars on the arms, cream furry chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "quilted gilet straining over the belly",
+  "clothes": "a snug beet-purple quilted field gilet ending at the waist, closed over his chest and round belly with a row of wooden toggles, its short collar lined in leaf green, close ribbed cream knitted sleeves tight on his thick arms; fitted butternut wool knee breeches, leaf-green knitted stockings and sturdy brown field shoes",
+  "palette": [
+   [
+    "butternut",
+    "#e8b36a"
+   ],
+   [
+    "beet purple",
+    "#8a2f5e"
+   ],
+   [
+    "leaf green",
+    "#5f8f3a"
+   ]
+  ],
+  "kit": "a long-handled iron hoe and a wooden harvest barrow of ripe pumpkins",
+  "variant": "long-handled hoe",
+  "work": "Nature: grows and harvests the pumpkins at the farm",
+  "lowerGarment": "fitted butternut wool knee breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Catkin head gardener",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise catkin head gardener who clips every hedge perfectly and expects tidy paths.",
+  "personality": "precise, strict, proud, dutiful",
+  "expression": "a cool, appraising look with one brow raised",
+  "face": "a pointed cat's face, pale cream fur with a crisp seal-brown mask over a long, fine muzzle; tall seal-brown ears; short sleek fur over his crown, no head hair; almond-shaped ice-blue eyes, high cheekbones, a narrow dark nose",
+  "body": "lean",
+  "bodyText": "lean furry build, tall and narrow-waisted with light, firm muscle and long limbs; pale cream fur, lighter ivory chest, seal-brown forearms, lower legs and slim tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gardener's livery coat",
+  "clothes": "a long sage-green gardener's livery coat to the knee, straight cut and buttoned down the front with a neat stand collar, an ivory neckcloth folded at the throat, dark aubergine leather gloves, straight ivory trousers and polished aubergine ankle boots; only his face and tail show",
+  "palette": [
+   [
+    "sage",
+    "#8ea57f"
+   ],
+   [
+    "ivory",
+    "#f4efe0"
+   ],
+   [
+    "aubergine",
+    "#4a2c48"
+   ]
+  ],
+  "kit": "long-bladed steel topiary shears with slim wooden handles",
+  "variant": "topiary shears",
+  "work": "Nature: clips the hedges and keeps the beds of the garden"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Catkin pepper grower",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky catkin who grows fiery peppers and teases anyone who cannot handle them.",
+  "personality": "cocky, teasing, bold, hot-tempered",
+  "expression": "a lopsided smirk showing one fang",
+  "face": "a caracal's face, red-brown fur with a pale muzzle and dark lines from the eyes to the nose; long pointed ears with long black tufts; a short cream crop of hair growing out of his crown fur; narrow bright green eyes, a strong straight nose, a sharp jaw",
+  "body": "hunk",
+  "bodyText": "hunk furry build, defined chest and abs, broad shoulders and a trim waist; smooth red-brown fur, pale furry chest and stomach, a short red-brown tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare-chested, with loose chilli-red wrap trousers tied low on the hips by a charcoal cloth sash and gathered at the shins, a knotted lime-green headband below the ears, charcoal rope anklets and bare feet; chest, abs and arms all show",
+  "palette": [
+   [
+    "chilli red",
+    "#c8281e"
+   ],
+   [
+    "charcoal",
+    "#33302f"
+   ],
+   [
+    "lime",
+    "#a6c73a"
+   ]
+  ],
+  "kit": "a woven basket of red and green peppers and a small curved pruning knife",
+  "variant": "curved pruning knife",
+  "work": "Nature: grows and picks the hot peppers at the farm"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Catkin lion melon farmer",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple catkin who digs the melon fields and proudly carries the biggest ones.",
+  "personality": "sunny, simple, proud, friendly",
+  "expression": "a huge, open, beaming grin",
+  "face": "a young adult lion's face, golden fur with a cream muzzle and chin; a big tousled honey-coloured mane growing from his crown and cheeks, round ears showing clear of it; wide amber eyes, a broad flat nose, a square strong jaw",
+  "body": "bara",
+  "bodyText": "bara furry build, huge chest, sculpted abs, massive shoulders and arms, thick thighs; short golden fur, cream furry chest and stomach, a long tail with a honey tuft",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "a sleeveless straw-yellow cotton shirt hanging open over his bare chest, its short ends knotted above the navel so his abs show; a watermelon-pink neckerchief; snug melon-green wool breeches with a plain brown belt with nothing hanging from it; bare calves and low leather work shoes",
+  "palette": [
+   [
+    "straw yellow",
+    "#ecc95a"
+   ],
+   [
+    "melon green",
+    "#5d9a4a"
+   ],
+   [
+    "watermelon pink",
+    "#e8657a"
+   ]
+  ],
+  "kit": "a broad iron digging spade and giant striped melons",
+  "variant": "broad digging spade",
+  "work": "Nature: digs the melon fields and brings in the crop at the farm",
+  "lowerGarment": "snug melon-green wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Catkin lynx tea grower",
+  "archetypeFamily": "ancient sage",
+  "twist": "A wise, unhurried catkin who grows tea on the hills and shares quiet advice.",
+  "personality": "wise, unhurried, kind, quiet",
+  "expression": "a soft, knowing smile with half-lowered eyes",
+  "face": "an ageless adult lynx's face, silver-grey fur with faint darker flecks, a white muzzle and a thick white cheek ruff; black-tipped tufted ears; long white hair growing out of his crown fur, tied in a low tail; calm pale gold eyes, a broad grey-pink nose, a handsome heavy jaw",
+  "body": "bear",
+  "bodyText": "bear furry build, broad and heavy with a thick chest, strong arms and a soft, solid belly; dense silver-grey fur, white furry chest and belly, large paws, a short black-tipped tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered robe",
+  "clothes": "a loose moss-brown tea farmer's robe of coarse cotton, layered over a pale celadon under-robe that shows at the collar and cuffs, a wide plum cloth sash, wide ankle-length brown trousers, a wide woven straw hat with a plum cord and woven straw sandals; white ruff spilling over the collar",
+  "palette": [
+   [
+    "tea brown",
+    "#7a5c3a"
+   ],
+   [
+    "celadon",
+    "#a9c9ae"
+   ],
+   [
+    "plum",
+    "#6b3a55"
+   ]
+  ],
+  "kit": "a deep tea-picking basket of fresh green leaves and a light bamboo rake",
+  "variant": "bamboo rake",
+  "work": "Nature: grows and picks the tea at the farm"
+ }
+]

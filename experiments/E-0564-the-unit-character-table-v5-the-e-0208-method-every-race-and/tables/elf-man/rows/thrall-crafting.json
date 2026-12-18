@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Elf cooper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild elf cooper who bends barrel staves by hand and never argues with anyone.",
+  "personality": "mild, patient, obedient, kind",
+  "expression": "a soft, closed-mouth smile with calm, lowered eyes",
+  "face": "a broad, handsome adult elf face with fair skin, long pointed ears, a strong square jaw, a straight wide nose and high cheekbones; long dark-blond hair in one thick braid, a short dark-blond beard; mild blue eyes under heavy, relaxed brows",
+  "body": "bara",
+  "bodyText": "towering and massively muscled, huge shoulders, thick forearms, deep chest and sculpted abs, fair skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick walnut-brown sackcloth tunic to the knees, loose over his chest, with broad stave-tan patches on both shoulders and sleeves pushed up over his thick forearms, a plain iron-grey cloth belt, loose walnut-brown trousers rolled at the shins, bare feet",
+  "palette": [
+   [
+    "walnut",
+    "#6f5239"
+   ],
+   [
+    "stave tan",
+    "#b8945f"
+   ],
+   [
+    "iron grey",
+    "#6b6c6e"
+   ]
+  ],
+  "kit": "a heavy wooden cooper's mallet with a worn round head",
+  "variant": "cooper's mallet",
+  "work": "Crafting: bends staves and hoops barrels and buckets in the workshop",
+  "disposition": "Docile",
+  "before": "A village cooper who made ale barrels",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A broad, rough dark iron cuff sits on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "a wooden cooper's mallet",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Elf arrow-shaft maker thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A precise elf arrow-shaft maker who checks each one by eye and throws out crooked work.",
+  "personality": "precise, diligent, demanding, honest",
+  "expression": "a focused, narrowed look with lips pressed firmly together",
+  "face": "a sharp, elegant adult elf face with pale skin, long pointed ears, a narrow high-bridged nose, fine cheekbones and a clean-shaven, pointed chin; straight black hair in a sleek bob cut level at the jaw; sharp violet eyes under thin, straight brows",
+  "body": "lean",
+  "bodyText": "lean and upright, trim firm muscle, narrow waist, long sinewy arms, pale skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "waist-length jacket over high-waisted trousers",
+  "clothes": "a worn faded-fir wool jacket cut off exactly at the waist, with wide pointed cream lapels rubbed thin at the edges, three wooden buttons closing it snugly over the trim chest, long narrow sleeves with one darned elbow, above very high-waisted slim warm-grey trousers with a neat patch on one thigh, ending at the ankles, scuffed low grey shoes",
+  "palette": [
+   [
+    "faded fir",
+    "#587060"
+   ],
+   [
+    "cream",
+    "#d5c9ac"
+   ],
+   [
+    "warm grey",
+    "#857e76"
+   ]
+  ],
+  "kit": "a tied bundle of straight, pale wooden arrow shafts without heads or feathers",
+  "variant": "arrow shafts",
+  "work": "Crafting: planes, straightens and sorts arrow shafts in the workshop",
+  "disposition": "Earnest worker",
+  "before": "A master fletcher who supplied an archers' guild",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough cord is knotted round his left ankle.",
+  "jobPiece": "a tied bundle of arrow shafts",
+  "keepsake": "a slim bronze measuring ring for checking shafts, worn on one finger"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Elf basket-weaver thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A drowsy elf basket weaver who works at his own pace and lets no shouting bother him.",
+  "personality": "drowsy, easy-going, unhurried, good-natured",
+  "expression": "heavy-lidded eyes and a lazy half smile",
+  "face": "a relaxed, handsome adult elf face with golden-tan skin, long pointed ears, a long straight nose, full lips and a smooth, strong jaw; long messy sandy hair in a loose half bun with strands falling round his cheeks; sleepy green eyes under soft, low brows",
+  "body": "hunk",
+  "bodyText": "tall with broad shoulders, full firm pecs, defined abs and strong loose arms, smooth golden-tan skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rumpled willow grey-green linen shirt, unfastened and sliding off both shoulders to show his bare chest and abs, its tail half tucked into a twisted reed-yellow cloth belt, baggy clay-brown trousers cropped at mid-calf with ragged hems, bare feet",
+  "palette": [
+   [
+    "willow grey-green",
+    "#929a83"
+   ],
+   [
+    "reed yellow",
+    "#c4ad72"
+   ],
+   [
+    "clay",
+    "#9a7157"
+   ]
+  ],
+  "kit": "a round, half-woven willow basket with loose reed ends standing up from its rim",
+  "variant": "half-woven basket",
+  "work": "Crafting: weaves baskets and hampers from willow and reed in the workshop",
+  "disposition": "Unruffled",
+  "before": "A riverside basket weaver who sold at markets",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a half-woven willow basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Elf mill-engineer thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "An intense elf mill engineer who builds wooden model machines and can think of nothing else.",
+  "personality": "intense, brilliant, single-minded, restless",
+  "expression": "a wide, fixed stare with a thin, eager smile",
+  "face": "a lean, striking adult elf face with tanned skin, long pointed ears, hollow cheeks, a sharp aquiline nose and faint shadows under the eyes; short, uneven black hair sticking out at the crown, a thin black beard along his jaw; piercing dark green eyes under angled brows",
+  "body": "slender",
+  "bodyText": "slender and wiry, long limbs, a narrow waist, light taut muscle and nimble long-fingered hands, tanned skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work suit buttoned on the diagonal",
+  "clothes": "a worn one-piece faded-ultramarine cloth work suit, skin-close from the collarbones to the shins, long tight sleeves, closed by a slanting row of big pale-oak wooden buttons from the right shoulder to the left hip, the seat and elbows patched in pale-oak cloth, graphite ink smudges on the thighs, frayed graphite fingerless gloves, worn flat graphite shoes",
+  "palette": [
+   [
+    "faded ultramarine",
+    "#515f94"
+   ],
+   [
+    "pale oak",
+    "#c3a577"
+   ],
+   [
+    "graphite",
+    "#4d4e55"
+   ]
+  ],
+  "kit": "a small wooden model machine of interlocking gears with a hand crank",
+  "variant": "wooden gear model",
+  "work": "Crafting: cuts wooden gears, pulleys and crank parts in the workshop",
+  "disposition": "Obsessive",
+  "before": "An engineer who designed watermills for rich towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad rough-hide collar, its front smooth and plain all the way round, has a dark iron chain running from each side down to a rough iron cuff on each wrist, and iron fetters joined by a short chain close round both ankles.",
+  "jobPiece": "a wooden gear model",
+  "keepsake": "a small brass cogwheel on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Elf royal coach-builder thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful elf coach builder who served one royal house and now serves his master equally well.",
+  "personality": "faithful, courteous, dependable, proud of his work",
+  "expression": "a steady, warm gaze with a slight, respectful smile",
+  "face": "a noble, composed adult elf face with light brown skin, long pointed ears, a straight classical nose, a firm clean-shaven jaw and a small cleft in the chin; neat short dark-brown hair with a clean side part; steady grey eyes under well-shaped dark brows",
+  "body": "hunk",
+  "bodyText": "athletic and well proportioned, square shoulders, a firm full chest, strong arms and a trim waist, light brown skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a plum-grey coarse linen doublet fitted snugly to his chest and waist, tied down the front with undyed linen tape and neatly darned at the elbows, a small plain linen collar, straight close plum-grey trousers with linen patches at the knees, simple cloth shoes",
+  "palette": [
+   [
+    "plum grey",
+    "#75626f"
+   ],
+   [
+    "linen",
+    "#cabd9f"
+   ],
+   [
+    "dull gold",
+    "#a98c4e"
+   ]
+  ],
+  "kit": "a carved wooden wheel spoke with a smooth turned middle",
+  "variant": "carved wheel spoke",
+  "work": "Crafting: carves spokes, wheels and cart frames in the workshop",
+  "disposition": "Devoted",
+  "before": "A coach builder to one royal house",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is wound round each wrist with a short slack length between them, and a thin hammered iron collar sits at his neck with a short dark iron chain hanging from its front.",
+  "jobPiece": "a carved wooden wheel spoke",
+  "keepsake": "a scrap of dull-gold royal braid stitched inside his doublet's collar edge, its end showing"
+ }
+]

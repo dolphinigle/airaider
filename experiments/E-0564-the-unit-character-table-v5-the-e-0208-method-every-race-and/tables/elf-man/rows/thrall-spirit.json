@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Elf hermitage-keeper thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft, trusting elf hermitage keeper whose little sunbeam spirit follows him into every bout.",
+  "personality": "trusting, gentle, devoted, hopeful",
+  "expression": "a warm, open smile with soft, adoring eyes",
+  "face": "a handsome adult elf face with fair, rosy skin, full round cheeks, a soft strong jaw and a straight nose; long pointed ears; a fluffy golden bob to the jaw; gentle brown eyes under thick golden brows",
+  "body": "chubby",
+  "bodyText": "a big soft belly, round shoulders and thick soft arms, little visible muscle, fair rosy skin",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy butter-yellow homespun tunic to mid-thigh with rounded soft-white patches, a drooping wide collar showing his throat and wide sleeves pushed to the elbows, over soft loose homespun-brown trousers with frayed hems",
+  "palette": [
+   [
+    "butter yellow",
+    "#d3b96f"
+   ],
+   [
+    "homespun brown",
+    "#94795a"
+   ],
+   [
+    "soft white",
+    "#ded8c8"
+   ]
+  ],
+  "kit": "a short wooden staff topped with a carved sun disc, with a tiny round sunbeam spirit of warm golden light beside him",
+  "variant": "carved sun staff",
+  "work": "Spirit: a gladiator who drills and fights for show with his sunbeam spirit",
+  "disposition": "Devoted",
+  "before": "A keeper of a hermitage for travellers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short wooden staff topped with a carved sun disc",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Elf tree-speaker thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A peaceful old elf tree-speaker who asks each opponent's pardon before his tortoise spirit fights.",
+  "personality": "peaceful, wise, courteous, patient",
+  "expression": "a calm, kind gaze with a faint smile",
+  "face": "a distinguished mature elf face with golden skin, fine lines at the eyes, high cheekbones and a long noble nose; long pointed ears; long white hair swept back from a high forehead; a full white beard in one neat braid to the collarbone; deep moss-green eyes under white brows",
+  "body": "mature",
+  "bodyText": "a fit older build with broad shoulders, a firm chest and strong lean arms, golden, lightly weathered skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted druid's vest with close knitted sleeves",
+  "clothes": "a faded bark-green wrapped druid's vest, scuffed and patched, fitted close over the chest and waist, with darned birch-coloured knitted sleeves tight along the arms, a wide cracked acorn-brown hide belt, fitted bark-green trousers worn pale at the knees and old acorn-brown ankle boots",
+  "palette": [
+   [
+    "bark green",
+    "#617050"
+   ],
+   [
+    "birch",
+    "#d1c7b0"
+   ],
+   [
+    "acorn",
+    "#8f6841"
+   ]
+  ],
+  "kit": "a gnarled root staff no taller than his shoulder, with a small tortoise spirit of soft green light, moss growing on its shell",
+  "variant": "gnarled root staff",
+  "work": "Spirit: a gladiator who drills and fights for show with his tortoise spirit",
+  "disposition": "Serene",
+  "before": "A druid who tended an ancient grove",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope cord is tied round his left wrist.",
+  "jobPiece": "a gnarled root staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Elf shrine-dancer thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A nameless masked elf shrine dancer who sends out his fox spirit whenever a voice commands.",
+  "personality": "silent, obedient, graceful, distant",
+  "expression": "blank and calm, lips slightly parted, eyes unfocused",
+  "face": "a beautiful adult elf face with pale skin, a plain white fox half-mask over the brow and nose, a sharp clean jaw and full still lips below it; long pointed ears; straight black hair to the waist, tied low with a red cord; vacant pale-red eyes behind the mask",
+  "body": "hunk",
+  "bodyText": "a dancer's muscular build with firm shoulders, defined arms, a narrow waist and long strong legs, smooth pale skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lacquered half-plate over shrine cloth",
+  "clothes": "a cracked white lacquer chest plate and two chipped white shoulder plates tied with dusk-grey cords, over a faded shrine-red sleeveless robe with a frayed knee-length hem, his upper arms bare, with dusk-grey cloth wraps on the forearms and shins and worn straw sandals",
+  "palette": [
+   [
+    "cracked white",
+    "#d8d3c8"
+   ],
+   [
+    "shrine red",
+    "#a84c42"
+   ],
+   [
+    "dusk grey",
+    "#66646c"
+   ]
+  ],
+  "kit": "a wide folding fan hung with small brass bells, with a slim white fox spirit trailing pale red light at his side",
+  "variant": "bell-hung fan",
+  "work": "Spirit: a gladiator who drills and fights for show with his fox spirit",
+  "disposition": "Brainwashed",
+  "before": "A masked dancer at a fox shrine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a folding fan hung with small brass bells",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Elf mountain-raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thundering elf mountain raider who calls a curled-horned ram spirit and glares down the crowd.",
+  "personality": "fierce, loud, proud, fearless",
+  "expression": "a hard, threatening glare with bared teeth",
+  "face": "a rugged, handsome elf face with fair, wind-burned skin, a heavy brow, a broad straight nose and a square jaw; long pointed ears; long dark-red dreadlocks past the shoulders; a thick dark-red beard in two plaits; piercing pale blue eyes",
+  "body": "bara",
+  "bodyText": "a massive build with a huge chest, thick arms, sculpted abs and heavy thighs, fair, wind-burned skin with broad rust-red tribal bands tattooed over the chest and upper arms",
+  "mark": "tattoo: broad rust-red tribal bands over his chest and upper arms",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short matted goat-grey wool loincloth with ragged edges under a thick braided rust-red wool belt, chest, belly and thighs bare, feet wrapped in rough goat-grey hide tied with cord",
+  "palette": [
+   [
+    "goat grey",
+    "#7e7a75"
+   ],
+   [
+    "rust red",
+    "#9c4f35"
+   ],
+   [
+    "pale horn",
+    "#c8b690"
+   ]
+  ],
+  "kit": "a large curved pale war horn studded with bone, with a stocky ram spirit of grey mist and great curled horns at his side",
+  "variant": "bone-studded war horn",
+  "work": "Spirit: a gladiator who drills and fights for show with his ram spirit",
+  "disposition": "Menacing",
+  "before": "A raider chief from the high mountains",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain is wound several times round his bare chest and upper arms, tight across the swelling muscle, with a riveted iron collar round his neck and an iron manacle on each wrist.",
+  "jobPiece": "a curved war horn studded with bone",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Elf chapel-guard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A steadfast elf chapel guard who raises his shining shield for whoever his master names.",
+  "personality": "steadfast, obedient, earnest, protective",
+  "expression": "a firm, attentive look with a set jaw",
+  "face": "a clean-cut, handsome elf face with fair skin, a strong chin, a straight nose and level light brows; long pointed ears; short neat light-blond hair brushed off the forehead, clean-shaven; loyal sapphire-blue eyes",
+  "body": "hunk",
+  "bodyText": "a soldier's muscular build with square shoulders, a full chest, strong forearms and solid legs, fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "battered breastplate and mail, paladin",
+  "clothes": "a dented dull-pewter breastplate with one matching shoulder plate over a short-sleeved mail shirt with torn holes, his forearms bare, a frayed saffron half-cape over one shoulder, a scuffed deep-brown hide belt, patched deep-brown leggings close on the thighs and worn low boots",
+  "palette": [
+   [
+    "dull pewter",
+    "#8a8d90"
+   ],
+   [
+    "frayed saffron",
+    "#c6994a"
+   ],
+   [
+    "deep brown",
+    "#594639"
+   ]
+  ],
+  "kit": "a battered round steel shield shining with warm white holy light",
+  "variant": "holy round shield",
+  "work": "Spirit: a gladiator who drills and fights for show with his holy shield",
+  "disposition": "Blind loyalty",
+  "before": "A sworn guard of a hill chapel",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "An iron cuff is locked round each ankle with a short iron chain between them, and a hinged iron collar sits round his neck.",
+  "jobPiece": "a battered round steel shield",
+  "keepsake": "a plain silver oath ring on his right hand"
+ }
+]

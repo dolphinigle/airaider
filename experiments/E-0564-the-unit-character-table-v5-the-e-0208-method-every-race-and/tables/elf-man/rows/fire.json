@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Elf burning-armour fire mage",
+  "archetypeFamily": "scary softie",
+  "twist": "A menacing elf in burning armour who uses his flames to warm frozen travellers.",
+  "personality": "grim-looking, gruff, caring, protective",
+  "expression": "a hard glare under lowered brows",
+  "face": "tanned elf face with long pointed ears, a strong square jaw, heavy straight black brows, a high-bridged nose and glaring orange eyes; long thick black hair swept back from the forehead, its ends glowing ember red",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and defined abs, tanned skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, scorched black with glowing vents",
+  "clothes": "heavy scorched-iron plate shaped to a broad chest, narrow vents glowing orange along the ribs and shoulders, a high spiked iron collar open at the throat, dull garnet cloth tassets over dark iron leg plates, heavy iron boots",
+  "palette": [
+   [
+    "scorched iron",
+    "#38322f"
+   ],
+   [
+    "vent glow",
+    "#ff7a1f"
+   ],
+   [
+    "dull garnet",
+    "#7a2430"
+   ]
+  ],
+  "kit": "a pair of massive clawed iron gauntlets filled with smouldering orange fire",
+  "variant": "smouldering gauntlets",
+  "work": "Smithing: forges stove plates, kettles and tools at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Elf firebird showman",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling elf who swallows flame, breathes out birds of fire and bows very low.",
+  "personality": "flamboyant, charming, confident, generous",
+  "expression": "a dazzling open smile with one brow raised",
+  "face": "golden-skinned elf face with long slim pointed ears, high cheekbones, a narrow straight nose, a pointed chin and bright gold eyes lined in dark kohl; long feathered layers of hair fading from scarlet at the crown to gold at the tips; small gold ear hoops",
+  "body": "slender",
+  "bodyText": "tall and slender, a smooth lightly muscled golden chest, a flat stomach, a narrow waist and long legs",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, showman's tailcoat",
+  "clothes": "fuchsia tailcoat open over a bare golden chest, its long tails cut into layered feather shapes edged in gold, wide gold-lined cuffs, high-waisted deep teal trousers with two rows of gold buttons, polished teal ankle boots",
+  "palette": [
+   [
+    "fuchsia flame",
+    "#d42a8c"
+   ],
+   [
+    "phoenix gold",
+    "#f9bd3c"
+   ],
+   [
+    "deep teal",
+    "#0f4f5e"
+   ]
+  ],
+  "kit": "three small birds of living gold and scarlet flame, with a slim gold flask of fire-breather's oil at the hip",
+  "variant": "living flame birds",
+  "work": "Artistry: performs fire-breathing and flame-juggling shows for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Elf charcoal-burner berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A drowsy elf charcoal burner whose rage sets the ground alight and scares even his friends.",
+  "personality": "drowsy, quiet, good-natured, explosive when angered",
+  "expression": "sleepy, heavy-lidded, with a faint lazy smile",
+  "face": "brown-skinned elf face with long thick pointed ears, a broad jaw, a wide straight nose, full lips, a smear of soot on one cheek and heavy-lidded glowing red eyes; long dark red-brown hair, loose and uneven, its ends singed and faintly smoking",
+  "body": "bara",
+  "bodyText": "huge bara build, massive chest and shoulders, sculpted abs, thick arms and thighs, brown skin dusted with black soot across the chest and forearms",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare soot-marked chest and bare thighs, a snug charred hide loincloth with a lava-red stitched edge, a plain ash-beige rope belt with nothing hanging from it, broken dark iron cuffs on both wrists, ash-beige cloth wraps around the shins, bare feet",
+  "palette": [
+   [
+    "charcoal",
+    "#322e2d"
+   ],
+   [
+    "lava red",
+    "#e03a1c"
+   ],
+   [
+    "ash beige",
+    "#cbbfae"
+   ]
+  ],
+  "kit": "bare fists wreathed in lava-red fire, with cracks of molten light that burst from the ground",
+  "variant": "erupting fists",
+  "work": "Survival: smokes fish and game and cures hides for the camp",
+  "lowerGarment": "a snug charred hide loincloth with a lava-red stitched edge"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Elf novice flame mage",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hard-working elf novice who can light one steady flame and trains daily for two.",
+  "personality": "earnest, diligent, modest, hopeful",
+  "expression": "focused and hopeful, with a small determined smile",
+  "face": "young adult elf face with fair skin, long pointed ears, a clean firm jaw, a straight nose, thick expressive brows, cheeks slightly pink from heat and earnest orange-brown eyes; short untidy red-brown hair with a few strands falling over the forehead",
+  "body": "hunk",
+  "bodyText": "fit hunk build, firm full chest, solid shoulders and arms, a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted mage's tunic straining over the chest and arms",
+  "clothes": "hip-length brick-red wool novice mage's tunic fitted close over the chest and arms, a candle-cream stand collar and hem band, sleeves fastened with small brown leather buckles, a soft brown belt, close soft brown trousers, plain laced boots",
+  "palette": [
+   [
+    "brick",
+    "#b5472f"
+   ],
+   [
+    "candle cream",
+    "#fbe6b4"
+   ],
+   [
+    "soft brown",
+    "#86603f"
+   ]
+  ],
+  "kit": "a small brass hand lantern holding one steady magical flame",
+  "variant": "lantern flame",
+  "work": "Alchemy: tends the burners and boils soap and lamp oil in the alchemy workshop"
+ }
+]

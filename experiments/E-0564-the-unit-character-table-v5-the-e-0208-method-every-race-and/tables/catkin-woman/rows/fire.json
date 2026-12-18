@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Catkin hearth-flame keeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A tender catkin hearth keeper whose warm flames heat the camp and guard it at night.",
+  "personality": "warm, patient, teasing, protective",
+  "expression": "a soft, knowing smile with gentle eyes",
+  "face": "light brown human skin, a mature oval face with full cheeks, a softly rounded nose and full lips; glowing amber eyes with slit pupils under long lashes; dark red-brown hair in a loose low bun with wavy strands falling at the temples; smoky brown cat ears",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft, grown woman's figure with a very full bust, wide hips and soft strong thighs; smooth light brown skin; a long smoky brown cat tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "housekeeper's belted tunic-coat and shawl",
+  "clothes": "a thick, roomy housekeeper's tunic-coat of hearth russet felt, buttoned down the front with big wooden buttons and belted at the waist, reaching the knee, with two deep patch pockets and wide turned-back cuffs lined in ember yellow; a pleated soft-ash wool underskirt showing from knee to calf; a soft ash knitted shawl edged in ember yellow and pinned with a plain iron brooch, thick russet stockings and brown felt ankle boots",
+  "palette": [
+   [
+    "hearth russet",
+    "#b1532b"
+   ],
+   [
+    "ember yellow",
+    "#ffcb52"
+   ],
+   [
+    "soft ash",
+    "#cfc8c0"
+   ]
+  ],
+  "kit": "a round-bellied iron hearth lantern with a ring handle, rolling golden hearth flames pouring from its open door",
+  "variant": "lantern hearth flames",
+  "work": "Cooking: tends the great kitchen hearth and slow-cooks the stews for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Catkin white-flame war mage",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold catkin war mage who burns the supply lines first and considers honour a luxury.",
+  "personality": "cold, calculating, disciplined, blunt",
+  "expression": "a level, unimpressed stare with a closed mouth",
+  "face": "brown human skin, a lean adult face with sharp high cheekbones, a straight narrow nose and a firm jaw; narrow bright orange eyes with slit pupils and straight dark brows; short ash-white hair slicked back from the forehead; pointed charcoal cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, wiry muscle; smooth brown skin; a thin sleek charcoal cat tail",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "quilted cassock over tight breeches",
+  "clothes": "a close-cut cassock of cinder-grey wool quilted in narrow vertical channels, with a low round collar, tight sleeves and one unbroken row of small smoke-white buttons from throat to waist; below the waist it splits at the front and falls to the calf, showing a molten-orange lining and tight cinder breeches; a flat smoke-white sash, thin black gloves and slim black knee boots",
+  "palette": [
+   [
+    "cinder",
+    "#4e4a4a"
+   ],
+   [
+    "molten orange",
+    "#ff5a12"
+   ],
+   [
+    "smoke white",
+    "#dedbd6"
+   ]
+  ],
+  "kit": "a thin, blade-straight white-hot cutting flame with an orange edge, cast from her gloved fingertips; no staff or weapon",
+  "variant": "white-hot cutting flame",
+  "work": "Smithing: cuts and tempers steel plate with her flame at the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Catkin wildfire furnace stoker",
+  "archetypeFamily": "berserker",
+  "twist": "A loud, laughing catkin furnace stoker who hurls wildfire and throws herself into every fight.",
+  "personality": "loud, reckless, fearless, good-humoured",
+  "expression": "a huge fanged grin with wide, blazing eyes",
+  "face": "dark tan human skin with a smudge of soot on one cheek, a broad adult face with a strong chin, a short flat-bridged nose and a wide mouth with two small fangs; ember red-orange eyes with slit pupils under thick black brows; a wild, long black mane of hair, its ends glowing orange like coals; dark red cat ears",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist, round hips, and firm shoulders and arms from shovelling; dark tan skin dusted with soot; a bristling dark red cat tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped jacket with short breeches",
+  "clothes": "a burnt umber hide jacket cropped at the ribs with scorched ragged edges and rolled sleeves, buckled over a laced ash violet chest band, a bare midriff, short ash violet breeches slashed at the outer thigh to show wildfire orange lining, a heavy studded belt, thick stoker's gauntlets and iron-capped umber boots",
+  "palette": [
+   [
+    "burnt umber",
+    "#6a3519"
+   ],
+   [
+    "wildfire",
+    "#ff8a00"
+   ],
+   [
+    "ash violet",
+    "#8d7f93"
+   ]
+  ],
+  "kit": "bursts of roaring, ragged orange wildfire thrown from her stoker's gauntlets, trailing sparks and cinders",
+  "variant": "uncontrolled wildfire",
+  "work": "Mining: breaks and hauls coal from the seam to feed the furnaces"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Catkin candle-flame mage",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy catkin who talks to candle flames and is delighted when they talk back.",
+  "personality": "dreamy, sweet, trusting, easily delighted",
+  "expression": "a wide-eyed, delighted smile with parted lips",
+  "face": "fair human skin with rosy cheeks, a soft heart-shaped adult face with a small upturned nose and a full lower lip; big clear blue eyes with slit pupils and pale lashes; long, fluffy apricot hair with airy bangs, spreading over her back; cream-orange cat ears",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure with a full bust, a clear waist, round hips and smooth, rounded arms; fair skin with a rosy tint at the shoulders; a fluffy cream-orange cat tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with waist cutouts",
+  "clothes": "a candle yellow dress with a fitted, lined bodice worn off the shoulders, an oval cutout on each side of the waist, and a calf-length skirt of three soft layers deepening to warm peach at the hem, short loose peach sleeves on the upper arms, a dusk blue ribbon sash tied at the back, flat dusk blue laced sandals",
+  "palette": [
+   [
+    "candle yellow",
+    "#ffe9a3"
+   ],
+   [
+    "warm peach",
+    "#ffb080"
+   ],
+   [
+    "dusk blue",
+    "#596aa8"
+   ]
+  ],
+  "kit": "a small brass candle dish with one lit candle, and five little teardrop-shaped candle-flame sprites floating around it",
+  "variant": "candle-flame sprites",
+  "work": "Alchemy: blends scented lamp oils and warming salves"
+ }
+]

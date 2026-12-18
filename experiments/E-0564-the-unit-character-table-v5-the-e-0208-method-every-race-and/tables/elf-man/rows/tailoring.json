@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Elf glove maker",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly elf glove maker who blushes at thanks and insists the fine stitching was nothing.",
+  "personality": "prickly, proud, skilled, easily flustered, secretly kind",
+  "expression": "a cross little frown over a deep blush, eyes turned aside",
+  "face": "a fine-boned adult elf face with fair skin and a strong blush over the cheeks and the tips of his long pointed ears; strawberry-blond hair, short at the nape with long side-swept bangs; pink-brown eyes with pale lashes, thin arched brows, a straight narrow nose, a sharp chin",
+  "body": "slender",
+  "bodyText": "tall and slim with a narrow waist, long legs and light, neat muscle; smooth fair skin that flushes pink at the neck",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede doublet and close hose",
+  "clothes": "a dusty rose suede doublet laced tight down the front from collarbone to hip, its small stand collar open at the throat, burgundy lacing and piping, long matching rose suede gloves fitted to above the elbow over close cream sleeves, skin-close cream hose, slim burgundy ankle boots",
+  "palette": [
+   [
+    "dusty rose",
+    "#c9788a"
+   ],
+   [
+    "cream",
+    "#f5ead8"
+   ],
+   [
+    "burgundy",
+    "#6a1f33"
+   ]
+  ],
+  "kit": "a pair of wooden glove stretchers, a fine glover's needle with burgundy thread, and one unfinished suede glove",
+  "variant": "glove stretchers",
+  "work": "Tailoring: cuts and stitches fine gloves at the tailor's workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Silver-haired elf cloak maker",
+  "archetypeFamily": "daddy",
+  "twist": "A kind, silver-haired elf who sews winter cloaks for recruits and checks every collar himself.",
+  "personality": "kind, steady, protective, patient",
+  "expression": "a warm, knowing smile with crinkled eyes",
+  "face": "a handsome mature elf face with fair skin and fine lines at the eyes; long pointed ears; thick silver hair to the shoulders, brushed back from a high forehead; a neat full silver beard, warm blue eyes, strong straight brows, a long noble nose, a square jaw",
+  "body": "mature",
+  "bodyText": "a tall, solid older man's build with broad shoulders, a firm full chest and strong forearms; fair skin, lightly weathered at the hands and neck",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long wool house coat",
+  "clothes": "a long, soft warm-grey wool house coat falling loose to the shins, a thick pumpkin-orange knitted shawl collar, deep turned-back cuffs, a cream wool shirt buttoned to the neck beneath, loose cream wool trousers, soft grey felt boots",
+  "palette": [
+   [
+    "warm grey",
+    "#8d8880"
+   ],
+   [
+    "pumpkin",
+    "#d07a2d"
+   ],
+   [
+    "cream wool",
+    "#efe6d2"
+   ]
+  ],
+  "kit": "heavy iron cloak shears with long blades, and a folded winter cloak of thick wool",
+  "variant": "heavy cloak shears",
+  "work": "Tailoring: cuts and sews winter cloaks for the company's recruits"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Elf harness maker",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious elf leather tailor who makes daring harnesses and wears the boldest ones himself.",
+  "personality": "rebellious, bold, flirtatious, self-assured",
+  "expression": "a crooked, daring smirk with one brow raised",
+  "face": "a sharp, handsome elf face with fair, cool skin; long pointed ears with small steel rings; black hair shaved close at the sides, the long top swept back; narrow magenta eyes, thick angled brows, high hard cheekbones, full lips, a clean-shaven strong jaw",
+  "body": "hunk",
+  "bodyText": "a broad-shouldered, muscular build with a full chest, cut abs and thick arms; bare fair skin with black thorn vines tattooed over the left arm and shoulder",
+  "mark": "tattoo: black thorn vines over the left arm and shoulder",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "leather harness over a bare torso",
+  "clothes": "a fine black leather harness with hot magenta edging and steel buckles, crossing a bare chest and circling the ribs, one wide black leather cuff on the right wrist, low-slung tight matt black hide trousers with magenta side lacing, a slim steel-buckled belt with nothing hanging from it, heavy black boots",
+  "palette": [
+   [
+    "black hide",
+    "#1f1c20"
+   ],
+   [
+    "hot magenta",
+    "#c7317f"
+   ],
+   [
+    "steel",
+    "#a9b0b6"
+   ]
+  ],
+  "kit": "a steel leather punch, a wooden-handled awl, and a coil of magenta-edged leather strap",
+  "variant": "leather punch and awl",
+  "work": "Tailoring: cuts, punches and stitches leather harness and hide clothing in the tailor's workshop",
+  "lowerGarment": "low-slung tight matt black hide trousers with magenta side lacing"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Elf quilt maker",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender elf quilt maker who saves every scrap of cloth and gives warm blankets away.",
+  "personality": "tender, generous, trusting, cheerful",
+  "expression": "an open, gentle smile with bright eyes",
+  "face": "a soft-featured, handsome adult elf face with golden skin and a warm glow on the cheeks; long pointed ears, slightly lowered; honey-blond hair in short, fluffy waves over the brow; wide blue eyes, soft straight brows, a rounded nose, a dimple in each cheek, a broad clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "a big, well-muscled build with a broad chest, round shoulders and strong thighs; smooth golden skin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted waistcoat",
+  "clothes": "a snug quilted waistcoat of powder blue, peach and butter-yellow patches, its cloth buttons pulling over the chest, a fitted butter-yellow shirt tight on the upper arms with sleeves rolled to the elbow, close powder-blue corduroy breeches, peach wool stockings, soft tan shoes",
+  "palette": [
+   [
+    "powder blue",
+    "#a9c8e4"
+   ],
+   [
+    "peach",
+    "#f4b493"
+   ],
+   [
+    "butter",
+    "#f6e29a"
+   ]
+  ],
+  "kit": "a round wooden quilting hoop holding a half-sewn patchwork square, a quilting needle, and a small bag of cloth scraps",
+  "variant": "quilting hoop",
+  "work": "Tailoring: pieces and quilts warm blankets from saved scraps for the company's beds"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Elf sailmaker",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest elf sailmaker who wanted a quiet life and mends whatever the war tears up.",
+  "personality": "modest, dependable, quiet, stubborn",
+  "expression": "a small, tired half-smile with steady eyes",
+  "face": "a lean, weathered elf face with tanned skin; long pointed ears, sun-reddened at the tips; mouse-brown hair in a loose low tail with strands blown free at the temples; grey-blue eyes under straight heavy brows, a slightly crooked nose, hollow cheeks, a wide mouth, a clean-shaven narrow jaw",
+  "body": "lean",
+  "bodyText": "a lean, wiry build with ropy forearms, a flat hard stomach and defined ribs and flanks; evenly tanned skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless, open sides",
+  "clothes": "a sleeveless sailcloth-cream canvas tunic to the hip, open down both sides from armpit to waist so the bare flanks show, tarnished red cross-stitching at the edges, a thick rope belt, loose harbour-teal breeches rolled to the knee, bare calves, flat rope-soled sandals",
+  "palette": [
+   [
+    "sailcloth",
+    "#e9dfc6"
+   ],
+   [
+    "harbour teal",
+    "#2f7377"
+   ],
+   [
+    "tarnished red",
+    "#a0483f"
+   ]
+  ],
+  "kit": "a long, thick sail needle with waxed red twine, a leather sailmaker's palm guard, and a roll of torn canvas",
+  "variant": "sail needle and palm",
+  "work": "Tailoring: sews and patches sails, tents and wagon covers for the company"
+ }
+]

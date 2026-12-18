@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Catkin wine-server thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A shameless catkin wine server who flirts with every Salon guest and means each word.",
+  "personality": "flirtatious, shameless, warm, confident",
+  "expression": "a slow, inviting grin under half-closed eyes",
+  "face": "a handsome adult leopard face with rich gold fur and crisp black rosettes, a cream muzzle, a strong jaw, a broad dark pink nose, half-closed green eyes, a small brass ring in the right ear, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunky furry build, rich gold fur with black rosettes, cream furry chest, firm pecs, defined abs, a trim waist, a long spotted tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, satin shirt tied at the ribs",
+  "clothes": "a faded wine-red satin shirt with loose full sleeves, unbuttoned and knotted at the ribs over a bare chest and midriff, tight cream trousers of worn brushed cotton with scuffed knees, a narrow cloth belt with a dull brass buckle and nothing hanging from it, flat worn brown shoes",
+  "palette": [
+   [
+    "faded wine red",
+    "#8d3f4c"
+   ],
+   [
+    "old cream",
+    "#d3c5a2"
+   ],
+   [
+    "dull brass",
+    "#a5854a"
+   ]
+  ],
+  "kit": "a round-bellied clay wine jug with a dull brass rim",
+  "variant": "wine jug",
+  "work": "Roguery: serves wine and flirts with the guests in the Salon",
+  "disposition": "Charmer",
+  "before": "A tavern charmer who flirted secrets out of rich travellers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin rough-hide collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a clay wine jug",
+  "keepsake": "",
+  "lowerGarment": "tight cream trousers of worn brushed cotton"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Catkin portrait-model thrall",
+  "archetypeFamily": "narcissist",
+  "twist": "A vain catkin portrait model who lets Salon guests admire him and expects their sighs.",
+  "personality": "vain, theatrical, elegant, proud",
+  "expression": "a lofty, self-satisfied smile with a raised chin",
+  "face": "a beautiful adult snow leopard face with creamy white fur and soft grey rosettes, a pure white muzzle, high cheekbones, a neat grey-pink nose, long-lashed violet eyes, long glossy platinum hair growing from his crown fur and swept over one shoulder, both ears clear",
+  "body": "hunk",
+  "bodyText": "hunky furry build, creamy white fur with pale grey rosettes, white furry chest, sculpted shoulders and pecs, a narrow waist, a very long plush tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a length of bleached bedlinen twisted elegantly over one shoulder and wound snugly round the torso, its ends frayed, the other shoulder and arm bare, a faded rose cloth sash tied tight at the waist, slim pearl-grey trousers with a patched knee, bare feet",
+  "palette": [
+   [
+    "bleached linen",
+    "#d9d1bd"
+   ],
+   [
+    "pearl grey",
+    "#a3a4a6"
+   ],
+   [
+    "faded rose",
+    "#b47f83"
+   ]
+  ],
+  "kit": "a folding fan of plain faded-rose paper on thin wooden ribs",
+  "variant": "folding fan",
+  "work": "Roguery: poses as a living portrait and charms the guests in the Salon",
+  "disposition": "Dramatic",
+  "before": "A portrait model who charmed gifts from wealthy patrons",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single pale cord is tied round his left wrist.",
+  "jobPiece": "a folding fan",
+  "keepsake": "a small round silver hand mirror tucked into his sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Catkin court-matchmaker thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A charming catkin court matchmaker who smiles warmly and profits from every secret romance.",
+  "personality": "charming, cunning, attentive, patient",
+  "expression": "a warm closed-mouth smile with narrowed, knowing eyes",
+  "face": "a refined adult house cat face with ivory fur, a soft lilac-grey mask and lilac-grey ears, a slim muzzle, a small mauve nose, long white whiskers, narrow smiling blue eyes, short sleek fur over his crown, no head hair",
+  "body": "slender",
+  "bodyText": "slender furry build, ivory fur with lilac-grey forearms and lower legs, pale ivory chest, light muscle, long legs, a slim waist, a slim lilac-grey tail",
+  "mark": "",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced silk tunic-suit",
+  "clothes": "a faded emerald silk tunic-suit fitted close from high collar to ankle, laced up both sides with dusky pink cord, old-pearl piping at the collar and cuffs, snagged seams and a darned elbow, soft split old-pearl cloth slippers",
+  "palette": [
+   [
+    "faded emerald",
+    "#467a64"
+   ],
+   [
+    "old pearl",
+    "#cfcabd"
+   ],
+   [
+    "dusky pink",
+    "#a8727a"
+   ]
+  ],
+  "kit": "a small bouquet of dusky pink and cream paper flowers",
+  "variant": "paper bouquet",
+  "work": "Roguery: pairs lonely guests and smooths their courtships in the Salon",
+  "disposition": "Schemer",
+  "before": "A court matchmaker who sold the secrets of lovers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bouquet of paper flowers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Catkin palace-doorman thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A blunt catkin palace doorman who ridicules rich guests and kindly escorts the lonely ones.",
+  "personality": "blunt, sardonic, observant, secretly kind",
+  "expression": "a flat, unimpressed look with one raised brow",
+  "face": "a rugged adult black panther face with black fur and faint visible rosettes, a grey chin, a heavy brow, a broad square muzzle, a wide black nose, thick cheek ruffs, unimpressed amber eyes, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, glossy black fur with faint rosettes, charcoal furry chest, massive shoulders and pecs, sculpted abs, thick arms, a heavy black tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oversized sleeveless waistcoat cut from dull-gold curtain cloth, no buttons, hanging open over a bare chest and abs, a faded burgundy curtain cord tied as a belt, dark grey trousers with mismatched patches and frayed hems, worn flat cloth shoes",
+  "palette": [
+   [
+    "dull gold",
+    "#a68b52"
+   ],
+   [
+    "patched dark grey",
+    "#4a4a4d"
+   ],
+   [
+    "faded burgundy",
+    "#74404a"
+   ]
+  ],
+  "kit": "a round wooden serving tray with four small glasses",
+  "variant": "tray of glasses",
+  "work": "Roguery: welcomes the guests and keeps lonely ones company in the Salon",
+  "disposition": "Resigned",
+  "before": "A palace doorman who took bribes and kept secrets",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both thick wrists, joined by a short chain, and a broad flat rough-hide collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a tray of glasses",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Catkin card-dealer thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed catkin gambler who deals cards smoothly and charms guests without even trying.",
+  "personality": "composed, confident, quiet, quick-witted",
+  "expression": "a calm, level gaze with a faint half-smile",
+  "face": "a handsome adult house cat face with dense blue-grey fur, a white chin, a solid rounded muzzle, a slate-grey nose, a strong neck, cool silver eyes, loose dark navy hair growing from his crown fur and brushed back between the ears",
+  "body": "bara",
+  "bodyText": "bara furry build, dense blue-grey fur, paler grey furry chest, broad shoulders, big arms, full pecs, sculpted abs, a thick blue-grey tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted vest over a straining shirt",
+  "clothes": "a snug midnight-blue card dealer's vest buttoned over the chest, its edges rubbed pale, a faded grey shirt straining over the upper arms with sleeves rolled to the elbow, a frayed muted-red neckcloth, fitted midnight-blue trousers with a mended knee, scuffed black shoes",
+  "palette": [
+   [
+    "midnight blue",
+    "#35425c"
+   ],
+   [
+    "shirt grey",
+    "#a5a5a2"
+   ],
+   [
+    "muted red",
+    "#96494a"
+   ]
+  ],
+  "kit": "a worn deck of painted picture cards",
+  "variant": "picture-card deck",
+  "work": "Roguery: deals cards and entertains the guests at the Salon's tables",
+  "disposition": "Unruffled",
+  "before": "A professional gambler who emptied noblemen's purses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim rough iron cuff sits round each wrist, the two cuffs separate, with no chain between them.",
+  "jobPiece": "a deck of picture cards",
+  "keepsake": "a worn ivory die on a cord round his neck"
+ }
+]

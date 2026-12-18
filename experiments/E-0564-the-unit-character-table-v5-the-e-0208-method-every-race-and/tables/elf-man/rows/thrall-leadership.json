@@ -1,0 +1,227 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Elf forest-rebel thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A bold elf forest rebel who still gives the orders and puts his people's safety first.",
+  "personality": "bold, protective, stubborn, commanding",
+  "expression": "a fierce, level glare with a set jaw",
+  "face": "a handsome adult elf face with sun-bronzed skin, long pointed ears, one with a small nick in its edge, long golden-brown hair in thick warrior braids swept back from the brow, fierce green eyes, strong straight brows, high cheekbones and a firm square jaw",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular build, sun-bronzed skin, strong corded arms, firm chest and a narrow waist",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leaf-scale cuirass, one-shouldered",
+  "clothes": "a dented green leaf-scale cuirass fitted to his chest, its scales edged in scratched steel, a single leaf-shaped pauldron on the left shoulder and the right one gone, over a ripped tan tunic with the right sleeve torn off to bare the arm, patched tan trousers and scuffed brown boots",
+  "palette": [
+   [
+    "dented green",
+    "#5a7352"
+   ],
+   [
+    "tan",
+    "#b0936a"
+   ],
+   [
+    "steel",
+    "#8b9094"
+   ]
+  ],
+  "kit": "a small wooden work roster board marked with plain tally strokes",
+  "variant": "work roster board",
+  "work": "Leadership: foreman who shares out the day's work among the thralls",
+  "disposition": "Defiant",
+  "before": "A forest rebel captain who sheltered runaway villagers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough wooden neck-and-wrist stock holds his neck and both wrists in one plank at collarbone height, and a dark iron fetter sits on each ankle, the two joined by a short chain.",
+  "jobPiece": "a small wooden roster board with tally strokes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Elf house-steward thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid elf house steward, taught long ago to serve, who guides everyone with one gentle smile.",
+  "personality": "placid, obedient, gentle, orderly",
+  "expression": "a soft, unchanging smile under blank eyes",
+  "face": "a smooth, beautiful adult elf face with pale skin, long slender pointed ears, sleek white-blond hair cut level at the chin and parted in the centre, blank sky-blue eyes, thin pale brows, a long straight nose and fine high cheekbones",
+  "body": "slender",
+  "bodyText": "tall, willowy adult build with light muscle, pale smooth skin, long legs and a narrow waist",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's jacket",
+  "clothes": "a faded ivory steward's jacket buttoned close from waist to high collar and cut tight along his slim torso, dull rose piping rubbed thin, cuffs mended with small rose stitches, slim pale grey trousers with a darned knee and worn flat grey shoes",
+  "palette": [
+   [
+    "faded ivory",
+    "#dbd1b9"
+   ],
+   [
+    "pale grey",
+    "#a8aaac"
+   ],
+   [
+    "dull rose",
+    "#b08487"
+   ]
+  ],
+  "kit": "a large iron ring of old house keys",
+  "variant": "house key ring",
+  "work": "Leadership: steward who guides the household staff through their daily duties",
+  "disposition": "Brainwashed",
+  "before": "A house steward trained to serve since his youth",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ring of house keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Elf prince-regent thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A cold elf prince regent who assigns the day's work as though granting royal favours.",
+  "personality": "cold, proud, composed, exacting",
+  "expression": "a cool, downward look with a faintly raised brow",
+  "face": "a striking, aristocratic adult elf face with fair skin, long pointed ears, long platinum hair falling straight down his back with the upper half woven into a crown braid, cool violet eyes, arched brows, a high-bridged nose, sharp cheekbones and a thin, proud mouth",
+  "body": "hunk",
+  "bodyText": "tall, statuesque muscular build, fair skin, wide straight shoulders, defined chest and long strong legs",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "royal marshal's coat, fitted",
+  "clothes": "a torn faded-burgundy royal marshal's coat fitted at the waist, its tails ragged and one sleeve split at the shoulder seam, tarnished gold epaulettes and braid, the stiff collar ripped open to show his throat, dirt-marked pearl grey breeches close on the thighs and scuffed tall black boots",
+  "palette": [
+   [
+    "faded burgundy",
+    "#7e3f4c"
+   ],
+   [
+    "pearl grey",
+    "#c9c6bd"
+   ],
+   [
+    "tarnished gold",
+    "#a88b4b"
+   ]
+  ],
+  "kit": "a slim ivory pointing rod with a tarnished gold cap",
+  "variant": "ivory pointing rod",
+  "work": "Leadership: steward who assigns each work crew its task for the day",
+  "disposition": "Captured noble",
+  "before": "A prince regent who ruled for his absent king",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A broad flat dark iron collar, worn smooth, circles his bare throat with a short chain hanging from its front, and an iron manacle sits on each wrist, the two joined by a short chain.",
+  "jobPiece": "a slim ivory pointing rod",
+  "keepsake": "a tarnished gold signet ring with a worn leaf shape"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Elf watch-commander thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave elf watch commander who carries out his master's orders exactly and protects the household.",
+  "personality": "grave, loyal, disciplined, protective",
+  "expression": "a steady, serious gaze with a closed mouth",
+  "face": "a rugged, handsome adult elf face with dusky brown skin, long pointed ears, close-cropped black hair, a dense black beard trimmed square, steady copper eyes, heavy straight brows, a broad strong nose and a wide jaw",
+  "body": "bara",
+  "bodyText": "massive muscular build, dusky brown skin, huge shoulders, thick arms, a deep heavy chest and sculpted abs",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy dark-indigo sentry tunic of coarse cloth hanging to the knee, broad across his shoulders, with squared hemp-coloured patches sewn at the chest and elbows and a frayed hem, long sleeves pushed up over thick forearms, loose brown-black trousers bound below the knee with hemp strips and plain cloth foot wraps",
+  "palette": [
+   [
+    "dark indigo",
+    "#434a66"
+   ],
+   [
+    "hemp",
+    "#b5a27c"
+   ],
+   [
+    "brown-black",
+    "#463c36"
+   ]
+  ],
+  "kit": "a carved wooden signal whistle on a hemp cord",
+  "variant": "wooden signal whistle",
+  "work": "Leadership: drill trainer who teaches the household guards their watch duties",
+  "disposition": "Blind loyalty",
+  "before": "A watch commander who guarded a hill city's gates",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is knotted round his waist with one small blank wooden tag hanging at the hip.",
+  "jobPiece": "a wooden signal whistle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Elf magistrate thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scathing elf magistrate who despises all masters and divides the work fairly among the weak.",
+  "personality": "scathing, fair, weary, principled",
+  "expression": "a dry, tired frown with one corner of the mouth curled",
+  "face": "a distinguished, handsome mature elf face with fair skin, fine lines at the eyes and brow, long pointed ears, shoulder-length dark brown hair with grey temples brushed back, a neatly trimmed dark beard touched with grey, hard grey eyes, a long hooked nose and hollow cheeks",
+  "body": "mature",
+  "bodyText": "trim, firm mature build, fair skin, squared shoulders, a solid chest and lean strong forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rusty black court gown cut down to a hip-length tunic and belted snug with a twisted dull wine cloth strip, its raw hem fraying, a crumpled chalk-white neckband open at the throat, tight wrist-length sleeves faced in worn dull wine, narrow rusty black trousers patched at one knee and flat cloth shoes",
+  "palette": [
+   [
+    "rusty black",
+    "#4a3f40"
+   ],
+   [
+    "dull wine",
+    "#78464c"
+   ],
+   [
+    "chalk",
+    "#cfc9ba"
+   ]
+  ],
+  "kit": "a thick ration ledger with a blank dull wine cover",
+  "variant": "ration ledger",
+  "work": "Leadership: steward who divides rations and work fairly among the thralls",
+  "disposition": "Resigned",
+  "before": "A city magistrate who ruled against powerful lords",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered dark iron collar sits close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a ration ledger with a blank cover",
+  "keepsake": ""
+ }
+]

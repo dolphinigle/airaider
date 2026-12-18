@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Elf dragon-warden cynic",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour elf who calls dragons greedy old lizards and protects them from hunters anyway.",
+  "personality": "sour, sharp-tongued, stubborn, secretly caring",
+  "expression": "a scornful half-lidded look, one corner of the mouth turned down",
+  "face": "dusky deep brown skin, long pointed ears, a lean adult face with high cheekbones, a strong straight nose and a hard jaw under short white stubble; long white hair half tied back, loose strands at the temples; narrow scornful brass-coloured eyes under heavy white brows",
+  "body": "hunk",
+  "bodyText": "broad shoulders, firm chest and a tight waist, dusky deep brown skin over a muscular bare back, arms and flanks",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter with bare flanks",
+  "clothes": "a singed copper-red dragon-hide half-cape over one shoulder, a smoke-blue high-collared halter top with no back and open sides that bare his flanks, a broad dragon-brass belt, fitted dark brown trousers and worn copper-brown boots",
+  "palette": [
+   [
+    "singed copper",
+    "#9a3f22"
+   ],
+   [
+    "smoke blue",
+    "#6fa6c4"
+   ],
+   [
+    "dragon brass",
+    "#d8b04a"
+   ]
+  ],
+  "kit": "a gruff brass dragon spirit the size of a big dog, with blunt horns and smoke-blue breath, and a plain brass calling ring",
+  "variant": "brass smoke-dragon spirit",
+  "work": "Animal Handling: feeds and tends the strange scaled beasts at the zoo"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Elf earth-dragon heartbearer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A broad, peaceful elf who shares his heart with an earth dragon and walks very gently.",
+  "personality": "peaceful, patient, kind, steady",
+  "expression": "a calm, warm, closed-mouth smile",
+  "face": "tanned skin, long pointed ears, a broad adult face with full cheeks, a wide straight nose and soft laugh lines; dark blond hair in short thick waves, a full dark blond beard; calm amethyst eyes under thick brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick arms and legs, tanned skin",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knit tunic tight over the belly",
+  "clothes": "a thick sand-brown tunic knitted in a raised scale pattern, stretched snug over his chest, arms and round belly, a wide moss-green woven belt with an uncut amethyst clasp, sturdy fitted dark brown trousers and heavy flat leather boots",
+  "palette": [
+   [
+    "desert scale",
+    "#c2a06a"
+   ],
+   [
+    "moss belt",
+    "#5b6f35"
+   ],
+   [
+    "amethyst",
+    "#8c62b5"
+   ]
+  ],
+  "kit": "a slow, wingless brown earth-dragon spirit the size of a large hound, with a stony back, mossy spines and amethyst eyes",
+  "variant": "mossy earth-dragon spirit",
+  "work": "Mining: cuts building stone and hauls the heavy blocks out of the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Elf storm-drake racer",
+  "archetypeFamily": "rival",
+  "twist": "A driven elf who bonded a storm drake only to outfly the rider who once beat him.",
+  "personality": "competitive, driven, proud, restless",
+  "expression": "a sharp, challenging smirk with a fixed stare",
+  "face": "fair skin, long pointed ears, a sharp adult face with a narrow nose, angular cheekbones and a clean-shaven pointed chin; short silver-blue hair swept straight back; bright competitive orange eyes under slanted silver brows",
+  "body": "hunk",
+  "bodyText": "streamlined muscle, wide shoulders, a hard chest, a narrow waist and strong thighs, fair skin over a bare muscular back",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced scaled-hide riding suit with an open back",
+  "clothes": "a close-fitting violet-blue riding suit of fine matt scaled hide, laced down both sides with lightning-lime cord, a wide opening that bares his back, slipstream-silver leather shoulder and knee guards, brass-rimmed leather wind goggles hanging at his neck, fingerless gloves and tall laced riding boots",
+  "palette": [
+   [
+    "drake violet-blue",
+    "#5a52c8"
+   ],
+   [
+    "lightning lime",
+    "#d2f04a"
+   ],
+   [
+    "slipstream silver",
+    "#c6d0da"
+   ]
+  ],
+  "kit": "a swift, narrow violet-blue storm-drake spirit the size of a big eagle, with swept wings and lime sparks along its tail",
+  "variant": "winged storm-drake spirit",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard, faster than anyone beside him"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Elf golden-dragon dancer",
+  "archetypeFamily": "showman",
+  "twist": "A grand elf performer who dances with a golden dragon spirit and shares the applause with it.",
+  "personality": "grand, confident, generous, playful",
+  "expression": "a wide, dazzling stage smile with one brow raised",
+  "face": "golden skin, long pointed ears with small gold hoops, a handsome square-jawed adult face with a bold nose and full lips, clean-shaven; long bright red hair in a high tail bound with gold rings, a few loose strands at the brow; flashing jade eyes lined in red",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, a huge bare chest, carved abs, thick arms and powerful thighs, golden skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with festival trunks",
+  "clothes": "a wide collar of overlapping gold scales covering only the tops of his shoulders, a fully bare chest and belly, short fitted festival-red silk trunks with a gold waistband and jade-green side cords, gold wrist cuffs and knee-high red boots with jade tassels",
+  "palette": [
+   [
+    "festival red",
+    "#e0262f"
+   ],
+   [
+    "dragon gold",
+    "#f4b81f"
+   ],
+   [
+    "lucky jade",
+    "#2fa87b"
+   ]
+  ],
+  "kit": "a slender, coiling golden dragon spirit as long as a tiger, with a flowing red mane and jade eyes, and a small jade dancing pearl it follows",
+  "variant": "golden serpent-dragon spirit",
+  "work": "Artistry: performs dragon dances and tricks for the company and paying crowds"
+ }
+]

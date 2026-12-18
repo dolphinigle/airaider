@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Elf tunnel-rescue digger",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful elf who once buried a rival's tunnel and now digs trapped miners free.",
+  "personality": "remorseful, selfless, quiet, tireless",
+  "expression": "sorrowful, steady gaze with a slightly lowered brow",
+  "face": "ash-grey skin, long pointed ears, dark grey hair in a rough uneven crop, short dark stubble along a square jaw, sorrowful violet eyes under heavy straight brows, hollow cheeks and a straight narrow nose",
+  "body": "hunk",
+  "bodyText": "broad-shouldered muscular build with a firm chest, defined abs and strong forearms, ash-grey skin dulled with pale rock dust",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with ragged cut-off trousers",
+  "clothes": "bare dusty chest, a heavy dull-ochre rope wound three times around the waist as a belt, torn ash-grey canvas trousers cut off ragged at the knee, dried-wine cloth wraps on both forearms, bare calves and worn dark wine leather ankle boots",
+  "palette": [
+   [
+    "ash grey",
+    "#77746f"
+   ],
+   [
+    "dull ochre",
+    "#b98a3c"
+   ],
+   [
+    "dried wine",
+    "#5e2630"
+   ]
+  ],
+  "kit": "a short-handled iron pick and a thick coil of ochre rescue rope",
+  "variant": "short rescue pick",
+  "work": "Mining: clears fallen rock and reopens blocked ore tunnels in the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Elf master marble cutter",
+  "archetypeFamily": "craftsman",
+  "twist": "A proud elf marble cutter who reads each stone carefully and splits it with one clean blow.",
+  "personality": "proud, exacting, patient, dignified",
+  "expression": "a composed, appraising look with a faint satisfied smile",
+  "face": "fair skin with fine lines at the eyes, long pointed ears, white-blond hair combed back and tied at the nape, a trimmed white-blond moustache and short pointed beard, clear grey eyes, a long aquiline nose and high cheekbones",
+  "body": "mature",
+  "bodyText": "a fit older man's build, solid chest, thick working shoulders and strong wrists, a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted doublet with leather sleeves",
+  "clothes": "rose-marble linen doublet buttoned close over the chest and waist, thick moss-green leather sleeves laced on at the shoulders and tight over the arms, a moss-green neckcloth, snug violet-grey breeches, violet-grey leather boots to the knee",
+  "palette": [
+   [
+    "rose marble",
+    "#e3b9b4"
+   ],
+   [
+    "veined violet",
+    "#6f6a92"
+   ],
+   [
+    "moss vein",
+    "#8fa05c"
+   ]
+  ],
+  "kit": "a round-headed stone mallet and a set of iron splitting wedges",
+  "variant": "mallet and wedges",
+  "work": "Mining: splits and squares marble blocks in the quarry"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Elf coal-pit bruiser",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening elf coal digger who shouts at careless miners and feeds the tunnel ponies apples.",
+  "personality": "gruff, loud, protective, secretly tender",
+  "expression": "a fierce scowl with bared teeth",
+  "face": "brown skin, long pointed ears, a rough short black mohawk with the sides shaved, fierce yellow eyes under thick angled brows, a wide healed burn scar over the left cheek and jaw, a broad strong nose and a heavy clean-shaven chin",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, sculpted abs, thick arms and thighs, smooth brown skin smudged with coal dust",
+  "mark": "face scar: wide healed burn over the left cheek and jaw",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with tight breeches and spiked guards",
+  "clothes": "bare chest, an apple-green neckerchief knotted at the throat, a broad rust leather belt with iron studs and nothing hanging from it, tight dark violet wool breeches, rust leather knee guards with short iron spikes, rust wrist straps, heavy dark violet boots",
+  "palette": [
+   [
+    "pit violet",
+    "#3f2d5a"
+   ],
+   [
+    "apple green",
+    "#93c23e"
+   ],
+   [
+    "rust",
+    "#c0663a"
+   ]
+  ],
+  "kit": "a huge broad-bladed iron coal shovel",
+  "variant": "huge coal shovel",
+  "work": "Mining: digs coal at the pit face and loads the coal carts",
+  "lowerGarment": "tight dark violet wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Elf silver-vein miner",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sneering elf silver miner who trusts no mine owner and stands up for every worker.",
+  "personality": "scornful, sharp-tongued, stubborn, principled",
+  "expression": "a cold sneer with one raised brow",
+  "face": "dusky violet-grey skin, long pointed ears, choppy white hair cut to the jaw with uneven bangs, scornful pale yellow eyes, thin arched white brows, a sharp clean-shaven jaw and a narrow high-bridged nose",
+  "body": "hunk",
+  "bodyText": "tall muscular build with wide shoulders, a firm chest and a tight waist, dusky violet-grey skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered plate over padding",
+  "clothes": "dented tarnished-silver chest guard and one large silver shoulder plate strapped over a fitted midnight-blue padded jacket, silver plated gloves, a candle-yellow neck scarf, close midnight-blue padded trousers, dark blue boots with silver toe caps",
+  "palette": [
+   [
+    "tarnished silver",
+    "#8e959c"
+   ],
+   [
+    "midnight",
+    "#1f2740"
+   ],
+   [
+    "candle yellow",
+    "#f0c75a"
+   ]
+  ],
+  "kit": "a slim silver-headed pick and a hooded candle lantern",
+  "variant": "slim silver pick",
+  "work": "Mining: follows silver veins and cuts out the ore in the deep galleries"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Elf cave-in tunneller",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery elf tunneller who runs toward every cave-in and digs until everyone is safe.",
+  "personality": "fiery, brave, loud, loyal, stubborn",
+  "expression": "a bold, determined grin with blazing eyes",
+  "face": "warm tanned skin, long pointed ears, spiky crimson hair pushed up by a stone-coloured cloth headband, bright orange eyes, thick crimson brows, a short straight nose, a strong clean-shaven jaw and a wide mouth",
+  "body": "hunk",
+  "bodyText": "compact, powerful build with a full chest, hard abs, rounded shoulders and strong thighs, warm tanned skin",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped padded jacket",
+  "clothes": "a cropped signal-red padded miner's jacket ending at the ribs, buckled straight across the chest with two broad stone-coloured straps, thick stone-coloured shoulder pads, a low stand collar open at the throat, long sleeves with stone cuffs, the whole midriff and hard abs bare, a plain navy leather belt with nothing hanging from it, tight dark navy wool trousers, red-laced navy work boots",
+  "palette": [
+   [
+    "signal red",
+    "#d2352b"
+   ],
+   [
+    "stone",
+    "#a69c8c"
+   ],
+   [
+    "dark navy",
+    "#20304f"
+   ]
+  ],
+  "kit": "a heavy double-headed iron mattock with a red-wrapped grip",
+  "variant": "double-headed mattock",
+  "work": "Mining: drives new tunnels through rock and sets the timber props",
+  "lowerGarment": "tight dark navy wool trousers"
+ }
+]

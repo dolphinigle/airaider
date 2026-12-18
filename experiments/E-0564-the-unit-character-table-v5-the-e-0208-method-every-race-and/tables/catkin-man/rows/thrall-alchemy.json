@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Catkin ink-maker thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A curious catkin ink maker who tests every recipe carefully and delights in new colours.",
+  "personality": "curious, careful, hardworking, cheerful",
+  "expression": "bright, interested eyes and a small pleased smile",
+  "face": "a broad, handsome adult house-cat face, brown tabby fur marbled with dark swirls, a white muzzle and chin, a dark line sweeping back from each eye, keen yellow-green eyes, a brick-pink nose, full cheeks, upright rounded ears, short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy shoulders, marbled brown tabby fur with a paler buff chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, shin-length work gown of blotched undyed linen, splashed all over with violet and green ink, round-necked and roomy over his belly, its frayed sleeves folded up and clipped with small wooden pegs so his thick forearms show",
+  "palette": [
+   [
+    "blotched linen",
+    "#b9ad94"
+   ],
+   [
+    "ink violet",
+    "#574a72"
+   ],
+   [
+    "ink green",
+    "#49705f"
+   ]
+  ],
+  "kit": "a stoppered round glass bottle of violet ink",
+  "variant": "ink bottle",
+  "work": "Alchemy: boils and mixes coloured inks and dyes in the alchemy workshop",
+  "disposition": "Earnest worker",
+  "before": "An ink maker who supplied a scribes' hall",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "He wears a thin rough-hide collar tied with cord at the back, its front smooth and plain all the way round.",
+  "jobPiece": "a bottle of violet ink",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Catkin candle-maker thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A soft, trusting catkin candle maker who scents each one and gives comfort to everybody.",
+  "personality": "gentle, trusting, obedient, affectionate",
+  "expression": "a soft, open smile with warm cheeks",
+  "face": "a round, sweet-natured adult house-cat face, white calico fur with a ginger patch over one eye and a grey patch over the other ear, full cheeks, a short white muzzle, a pink nose, round hazel eyes, fluffy curled caramel hair growing out of his crown fur and falling between his clear, upright ears",
+  "body": "chubby",
+  "bodyText": "chubby furry build, a big soft belly, full cheeks, rounded arms and thighs with little visible muscle, plush white fur with ginger and grey patches, a pure white chest and belly, a fluffy ginger-tipped tail",
+  "mark": "",
+  "heightCm": 169,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a honey-yellow wool pullover worn thin and patched at the elbows, snug over his soft chest and belly, with a stretched round neck and a frayed hem, over close warm-brown knee trousers dotted with drips of cream wax, his furry calves bare",
+  "palette": [
+   [
+    "honey yellow",
+    "#c5a25a"
+   ],
+   [
+    "wax cream",
+    "#dccfa9"
+   ],
+   [
+    "warm brown",
+    "#7a5b42"
+   ]
+  ],
+  "kit": "a small wooden tray of plain cream beeswax candles",
+  "variant": "candle tray",
+  "work": "Alchemy: melts beeswax, blends scented oils and dips candles in the alchemy workshop",
+  "disposition": "Docile",
+  "before": "A candle maker in a quiet market town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tray of candles",
+  "keepsake": "a little beeswax flower pinned at the neck of his pullover"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Catkin oil-presser thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient catkin lamp-oil presser who turns the great press alone without one complaint.",
+  "personality": "patient, quiet, steadfast, strong-willed",
+  "expression": "a calm, level gaze with a closed, firm mouth",
+  "face": "a strong, square-jawed adult black panther face, glossy black fur with a deep brown muzzle, a broad flat nose bridge, a heavy brow, calm green eyes, short cheek ruffs, small rounded ears, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, a massive chest, very broad shoulders, sculpted abs, huge forearms and thick thighs, glossy black fur gleaming with oil, a deep brown chest and stomach, a long heavy black tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches",
+  "clothes": "fitted oil-brown wool breeches worn low on the hips, patched at the thighs and stained with olive oil, held by a plain cord belt with nothing hanging from it, a frayed grey cloth pad tied over one shoulder, his gleaming furry chest, sculpted abs and arms bare",
+  "palette": [
+   [
+    "oil brown",
+    "#4d3f2f"
+   ],
+   [
+    "olive oil",
+    "#8d8a4a"
+   ],
+   [
+    "frayed grey",
+    "#93908a"
+   ]
+  ],
+  "kit": "a two-handled clay amphora of lamp oil, plain and unpainted",
+  "variant": "oil amphora",
+  "work": "Alchemy: turns the oil press and fills the lamp-oil jars in the alchemy workshop",
+  "disposition": "Enduring",
+  "before": "An oil presser who worked a hillside mill",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron manacle on each thick wrist, the two joined by a chain with slack between them, and a riveted iron collar with a short chain hanging from its front onto his bare chest.",
+  "jobPiece": "an oil amphora",
+  "keepsake": "",
+  "lowerGarment": "fitted oil-brown wool breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Catkin antidote-brewer thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dutiful catkin antidote brewer who trusts his duke completely and drinks every test himself.",
+  "personality": "dutiful, faithful, composed, fearless",
+  "expression": "a steady, respectful look with a faint, certain smile",
+  "face": "a clean-cut, handsome adult snow leopard face, cool grey fur with small dark rosettes over the brow and cheeks, a pale muzzle, a straight nose bridge, high cheekbones, steady grey eyes rimmed in black, neat rounded ears, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, a full chest, a trim waist, firm shoulders and long strong legs, cool grey fur with dark rosettes, a pale chest and stomach, a very long thick tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted household tunic",
+  "clothes": "a hip-length faded navy household tunic cut close over his chest and arms, with tarnished silver buttons, worn dull-wine piping and a plain shield-shaped patch darned at the breast, over slim faded-navy trousers and scuffed silver-grey cloth gaiters buttoned to the knee",
+  "palette": [
+   [
+    "faded navy",
+    "#404e68"
+   ],
+   [
+    "household silver",
+    "#a9aaab"
+   ],
+   [
+    "dull wine",
+    "#78424d"
+   ]
+  ],
+  "kit": "a small stoppered glass vial of clear green antidote",
+  "variant": "antidote vial",
+  "work": "Alchemy: brews and tests antidotes and healing potions in the alchemy workshop",
+  "disposition": "Blind loyalty",
+  "before": "A duke's taster and household antidote brewer",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears a thin cord collar with one small blank wooden tag at the front.",
+  "jobPiece": "a stoppered antidote vial",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Catkin moonshiner thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky catkin moonshiner who brews strong spirits and always has another scheme bubbling.",
+  "personality": "cocky, cunning, charming, rebellious",
+  "expression": "a lopsided grin showing one fang, eyes half narrowed",
+  "face": "a lean, roguish adult lynx face, tawny fur with faint brown flecks, a cream muzzle, pointed cheek ruffs, long black ear tufts, a narrow nose bridge, roguish gold eyes under dark brows, wild dark blond hair growing out of his crown fur, swept back and tousled between his ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, a firm broad chest, hard abs, a narrow waist and strong bare arms, tawny fur with faint flecks, a cream furry chest and stomach, a short black-tipped bobtail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rough corn-brown sackcloth pullover with long loose sleeves and a huge ragged neck hole that has slipped off both shoulders to bare his collarbones and upper chest, its body torn short above his bare abs and one elbow patched in dull red; snug patched blue trousers worn low on the hips, a rope belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "corn brown",
+    "#a67f4f"
+   ],
+   [
+    "patched blue",
+    "#566d87"
+   ],
+   [
+    "dull red",
+    "#974d40"
+   ]
+  ],
+  "kit": "a round-bellied copper still flask with a narrow corked neck",
+  "variant": "copper still flask",
+  "work": "Alchemy: distils strong spirits for tinctures and cleaning wounds in the alchemy workshop",
+  "disposition": "Schemer",
+  "before": "A moonshiner who ran hidden stills in the hills",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "He wears a rigid dark iron bar between his wrists with a cuff at each end, a thick hinged iron collar with a short broken chain hanging from it, and one heavy iron fetter round his left ankle with no chain.",
+  "jobPiece": "a copper still flask",
+  "keepsake": "",
+  "lowerGarment": "snug patched blue trousers"
+ }
+]

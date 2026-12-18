@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Orc star auctioneer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant orc auctioneer whose ringing voice makes every buyer feel like the guest of honour.",
+  "personality": "radiant, confident, generous, theatrical",
+  "expression": "a dazzling open smile, eyes bright and inviting",
+  "face": "rich emerald skin with a soft sheen, a heart-shaped adult face, high round cheekbones, full fuchsia-painted lips, small polished white tusks, long-lashed violet eyes under arched brows, glossy black hair in a high tail of big curls, gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "tall and lush, a very full bust, a defined waist, wide hips, soft strong thighs, smooth rich emerald skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front coat-dress with a plunging collar",
+  "clothes": "a gilded yellow brocade coat-dress, fitted at the waist, with a wide fuchsia satin collar plunging to a midnight teal sash, its full skirt open at the front over short midnight teal hose, bare thighs above teal knee boots with gold heels",
+  "palette": [
+   [
+    "gilded yellow",
+    "#e0b020"
+   ],
+   [
+    "fuchsia",
+    "#c2187e"
+   ],
+   [
+    "midnight teal",
+    "#0b3b45"
+   ]
+  ],
+  "kit": "a polished dark wood auction gavel with gold bands and a small brass hand bell",
+  "variant": "auction gavel",
+  "work": "Negotiation: auctioneer, sells the company's goods to the highest bidder at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Orc honest-steel arms trader",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc arms trader who sells honest steel and hates being thanked for discounts.",
+  "personality": "prickly, honest, proud, secretly generous",
+  "expression": "a sharp sideways scowl with a faint blush",
+  "face": "jade green skin with darker green freckles over the nose, a pointed chin, a short straight nose, thick slanted scarlet brows, sharp orange eyes, neat small tusks pressing a pouting lower lip, scarlet hair in two low tails with a choppy parted fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm forearms, freckled jade green shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-shouldered wrapped leather sheath",
+  "clothes": "a one-shouldered dark aubergine leather sheath, wrapped diagonally across the body from the left shoulder and buckled at the right side with two large steel buckles, one long tight sleeve and one bare arm, the slanted overlap edged in glacier cyan and ending just above the knee, a short scarlet leather glove on the bare arm's hand, dark aubergine stockings and scarlet-laced ankle boots",
+  "palette": [
+   [
+    "scarlet",
+    "#d8281f"
+   ],
+   [
+    "glacier cyan",
+    "#9fd9e6"
+   ],
+   [
+    "dark aubergine",
+    "#3a1f4a"
+   ]
+  ],
+  "kit": "a flat leather sample case lined in cyan cloth, holding a short sword, a dagger and a sabre blade",
+  "variant": "sample sword case",
+  "work": "Negotiation: arms trader, buys and sells blades for the company at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Orc amber trader",
+  "archetypeFamily": "kuudere",
+  "twist": "A reserved orc amber trader who names one fair price and waits without a word.",
+  "personality": "reserved, patient, fair, unshakeable",
+  "expression": "a level, quiet gaze, lips closed, giving nothing away",
+  "face": "pale grey-green skin, a long oval face, a high-bridged narrow nose, smooth hollow cheeks, pale straight brows, heavy-lidded amber eyes, slim short tusks with thin amber rings, straight white-blonde hair to the waist, centre-parted",
+  "body": "slender",
+  "bodyText": "very tall and willowy, long legs, a narrow waist, light muscle, smooth pale grey-green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded mantle over a long gown",
+  "clothes": "a long loose winter blue wool mantle with a deep soft hood and wide sleeves, fastened at the throat by one large amber clasp, over a straight ankle-length deep taupe wool gown with a thin amber-beaded cord belt, flat taupe felt boots",
+  "palette": [
+   [
+    "amber",
+    "#e08e1b"
+   ],
+   [
+    "winter blue",
+    "#b5cfe0"
+   ],
+   [
+    "deep taupe",
+    "#5e5048"
+   ]
+  ],
+  "kit": "small brass weighing scales and a shallow wooden case of raw and polished amber pieces",
+  "variant": "scales and amber",
+  "work": "Negotiation: amber trader, weighs, prices and sells amber and fine goods at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Orc scrap dealer",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumpy orc scrap dealer who haggles over every nail and cheats nobody.",
+  "personality": "grumpy, stubborn, honest, shrewd",
+  "expression": "a doubtful frown, one brow raised, jaw set",
+  "face": "clay brown-green skin with light laugh lines, a broad square-jawed mature face, full cheeks, a wide flat nose, heavy brows, shrewd deep-set brown eyes, thick blunt tusks, grey-brown hair in a rough short tail with loose strands at the temples",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, thick strong arms, clay brown-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight waistcoat and straining shirt",
+  "clothes": "a scrap rust corduroy waistcoat buttoned tight over the belly, a dull tin-grey linen shirt straining at the shoulders with sleeves rolled above thick forearms, heavy oil green wool trousers snug on the thighs, a wide leather belt with tin rivets, scuffed brown work boots",
+  "palette": [
+   [
+    "scrap rust",
+    "#9b4a22"
+   ],
+   [
+    "oil green",
+    "#4a5a35"
+   ],
+   [
+    "dull tin",
+    "#a9aaa6"
+   ]
+  ],
+  "kit": "a short iron tally rod notched with plain strokes and an iron hook hand scale with a small sack of old nails",
+  "variant": "tally rod, hook scale",
+  "work": "Negotiation: scrap dealer, haggles for old iron and salvage at the trading house"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Orc rare-coin appraiser",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A keen-eyed orc who collects rare coins and forgets the customer when she finds one.",
+  "personality": "keen, absent-minded, eager, precise",
+  "expression": "wide shining eyes and a small delighted smile",
+  "face": "light olive green skin, a soft round adult face, a small upturned nose, ink-smudged cheek, large round gold eyes with faint tired shadows, thin curved brows, short rounded tusks, messy dark green hair in a bun held by a horn claw, long loose strands around the ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with soft lines, a full bust, a clear waist, round hips, little muscle, light olive green skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "appraiser's fitted jacket and narrow skirt",
+  "clothes": "a dusty plum wool appraiser's jacket cut close and fastened with old silver buttons, a small white neck bow, olive gold cloth sleeve guards from wrist to elbow, a narrow dusty plum skirt to just below the knee, old silver-grey stockings and buckled low shoes",
+  "palette": [
+   [
+    "dusty plum",
+    "#7c4a6b"
+   ],
+   [
+    "old silver",
+    "#bcbcb4"
+   ],
+   [
+    "olive gold",
+    "#a8912f"
+   ]
+  ],
+  "kit": "a brass-rimmed jeweller's lens on a neck chain and a felt-lined wooden tray of worn old coins",
+  "variant": "lens and coin tray",
+  "work": "Negotiation: coin appraiser, values and trades coins and small treasures at the trading house"
+ }
+]

@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Elf trapeze acrobat",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling elf acrobat who flies from rope to rope and lives for a gasping crowd.",
+  "personality": "bold, charming, energetic, generous",
+  "expression": "a bright, dazzling grin with lifted brows",
+  "face": "golden-skinned adult elf face, long pointed ears with small silver hoops, bright blond hair in a long high tail with a few loose strands at the brow, vivid blue eyes, straight nose, strong clean-shaven jaw, dimples beside a wide smile",
+  "body": "hunk",
+  "bodyText": "muscular gymnast's build, broad shoulders, powerful arms, defined chest and abs, narrow waist, strong thighs, smooth golden skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso with trunks",
+  "clothes": "glittering star-silver chest straps meeting at a star-cut plate over a bare torso, short fitted sapphire trunks with silver star trim and a narrow hot pink waistband, bare thighs, silver wrist wraps, soft sapphire ankle boots with hot pink laces",
+  "palette": [
+   [
+    "sapphire",
+    "#1f4fb5"
+   ],
+   [
+    "star silver",
+    "#d5dbe3"
+   ],
+   [
+    "hot pink",
+    "#ec5f97"
+   ]
+  ],
+  "kit": "a silver trapeze ring and a pair of hot pink silk ropes",
+  "variant": "aerial acrobatics",
+  "work": "Artistry: performs rope and trapeze acts for the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Elf ballet master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting elf ballet master who counts every beat and dances without one wrong step.",
+  "personality": "exacting, disciplined, proud, precise",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "fair-skinned adult elf face, long slim pointed ears, black hair pulled smoothly into a tight low knot, cool grey eyes, fine arched black brows, high sharp cheekbones, narrow straight nose, thin firm lips, clean-shaven",
+  "body": "slender",
+  "bodyText": "slender dancer's build, long neck, straight shoulders, narrow waist, long legs with lean firm muscle, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted dance doublet and hose",
+  "clothes": "high-necked pure black dance doublet cut close to the waist with a row of small dull gold buttons and long tight sleeves, pearl white hose fitted to the legs, black dance slippers laced around the ankles with dull gold ribbon",
+  "palette": [
+   [
+    "pure black",
+    "#17171b"
+   ],
+   [
+    "pearl white",
+    "#f4f1ea"
+   ],
+   [
+    "dull gold",
+    "#b59a4c"
+   ]
+  ],
+  "kit": "a thin black rhythm cane with a dull gold cap",
+  "variant": "classical ballet",
+  "work": "Artistry: dances solo ballets and leads the company's stage dances"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Elf hearthside cellist",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, easygoing elf who plays the cello by the hearth and teaches anyone who asks.",
+  "personality": "warm, easygoing, patient, encouraging",
+  "expression": "a soft, crinkle-eyed smile",
+  "face": "tanned mature elf face, long pointed ears, wavy brown hair to the shoulder with grey temples, short brown beard touched with grey, warm hazel eyes with laugh lines, thick brows, strong nose, broad jaw",
+  "body": "mature",
+  "bodyText": "solid mature build, broad shoulders, full firm chest, thick forearms, sturdy waist, tanned skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, laced velvet shirt",
+  "clothes": "peacock teal velvet shirt laced loosely and low so the tanned chest shows, full sleeves with apricot-lined cuffs rolled to the elbow, apricot cloth sash wrapped flat at the waist, soft cello-brown trousers, worn brown leather house shoes",
+  "palette": [
+   [
+    "peacock teal",
+    "#1f7f8c"
+   ],
+   [
+    "apricot",
+    "#f2b57c"
+   ],
+   [
+    "cello brown",
+    "#8a4a2a"
+   ]
+  ],
+  "kit": "an old, well-polished brown cello and its bow",
+  "variant": "cello",
+  "work": "Artistry: plays evening cello music for the tavern guests"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Elf hill-clan war chanter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A booming elf of the hill clans who sings war chants and stamps until floors shake.",
+  "personality": "loud, fierce, hearty, proud",
+  "expression": "a wild, open-mouthed grin with blazing eyes",
+  "face": "sun-bronzed rugged adult elf face, long thick pointed ears with bone rings, dark brown hair in many long braids strung with turquoise and terracotta beads, bright turquoise eyes, heavy dark brows, broad nose, square clean-shaven jaw, a band of turquoise paint across the cheekbones",
+  "body": "bara",
+  "bodyText": "massive bara build, huge chest and shoulders, thick arms, sculpted abs, heavy thighs, sun-bronzed skin with broad turquoise and terracotta paint bands across the chest",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, tribal festival dress",
+  "clothes": "short shoulder fringe of raven-black and turquoise feathers on a hide collar, bare painted chest and abs, terracotta hide breechclout on a wide raven leather belt, bare thighs, raven hide shin wraps hung with rows of small brass bells, bare feet",
+  "palette": [
+   [
+    "turquoise",
+    "#2fb0a8"
+   ],
+   [
+    "terracotta",
+    "#c2613d"
+   ],
+   [
+    "raven",
+    "#26242a"
+   ]
+  ],
+  "kit": "a great round skin hand-drum with a terracotta-painted rim and a padded beater",
+  "variant": "chant and hand-drum",
+  "work": "Artistry: performs clan chants and stamping dances at feasts"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Elf velvet-voiced singer",
+  "archetypeFamily": "narcissist",
+  "twist": "A beautiful, lazy elf singer who believes his voice and face are gifts to everyone.",
+  "personality": "vain, languid, charming, pampered",
+  "expression": "a lazy, self-satisfied half-smile under lowered lashes",
+  "face": "fair-skinned adult elf face with a faint rosy glow, long elegant pointed ears with small champagne-gold drops, glossy rose-gold hair in long waves over one shoulder, heavy-lidded lilac eyes with long lashes, smooth high cheekbones, slim nose, full lips, clean-shaven",
+  "body": "lean",
+  "bodyText": "lean, graceful build, smooth defined chest, flat toned stomach, slim waist, long limbs, fair skin",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sheer blouse",
+  "clothes": "sheer white blouse with billowing sleeves and champagne lace cuffs, open to the navel over a bare chest, a blush pink silk rose brooch at the collar, slim high-waisted violet trousers with champagne-gold buttons, blush pink heeled shoes",
+  "palette": [
+   [
+    "blush pink",
+    "#f2c1c9"
+   ],
+   [
+    "champagne",
+    "#ead9b0"
+   ],
+   [
+    "violet",
+    "#7d5bb0"
+   ]
+  ],
+  "kit": "a gilded hand mirror and a slender pale-wood lute",
+  "variant": "singing with lute",
+  "work": "Artistry: sings ballads to the lute for tavern and feast guests"
+ }
+]

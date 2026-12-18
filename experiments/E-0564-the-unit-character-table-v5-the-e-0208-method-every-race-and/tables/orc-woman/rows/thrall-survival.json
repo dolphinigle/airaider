@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Orc cliff-egg gatherer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A fearless, laughing orc cliff-egg gatherer who climbs fast and brings back breakfast for all.",
+  "personality": "fearless, cheerful, energetic, generous",
+  "expression": "a wide open laugh, bright eager eyes",
+  "face": "an adult orc face with sunny green skin, a light dusting of darker green freckles over a straight nose, strong cheekbones and a broad smiling mouth with two small neat tusks; sunflower-blonde hair in a short windblown bob; lively green eyes under thick blonde brows; pointed ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty climber's build, firm shoulders, strong forearms and thighs, sunny green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a gull-grey rough linen climbing tunic with frayed cropped sleeves, belted snug at the waist with several turns of cliff-brown rope, over close cliff-brown knee trousers with sunny yellow patches; forearms, calves and feet bare",
+  "palette": [
+   [
+    "gull grey",
+    "#9ea3a3"
+   ],
+   [
+    "cliff brown",
+    "#7b624c"
+   ],
+   [
+    "sunny yellow",
+    "#c7a748"
+   ]
+  ],
+  "kit": "a round wicker basket of speckled seabird eggs bedded in straw",
+  "variant": "egg-gathering basket",
+  "work": "Survival: gathers wild eggs and other food for the household",
+  "disposition": "Cheerful survivor",
+  "before": "An egg gatherer who climbed sea cliffs for her village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron band is locked round each bare ankle, the two not joined by any chain.",
+  "jobPiece": "a basket of seabird eggs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Orc mink-hunter thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive orc mink hunter who lures guards into small favours with a husky voice.",
+  "personality": "seductive, confident, patient, cunning",
+  "expression": "a slow knowing smile, smouldering half-lowered eyes",
+  "face": "an adult orc face with shadowy olive-green skin, high sculpted cheekbones, a slim arched nose and full dark lips over two small polished tusks; glossy black-brown hair in long waves from a deep side part, falling close to one eye; smouldering red-brown eyes with heavy dark lashes; long pointed ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth shadowy olive-green skin over a lightly muscled back",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless dress with a side slit",
+  "clothes": "a battered dark mink stole with worn bald patches, draped low round the elbows, over a faded claret wool hunting gown with a laced front and a deep neckline, the back bare to the waist, the long skirt split to mid-thigh with a frayed hem, and scuffed smoke-grey ankle boots",
+  "palette": [
+   [
+    "mink brown",
+    "#4b3830"
+   ],
+   [
+    "faded claret",
+    "#7f3644"
+   ],
+   [
+    "smoke",
+    "#9a9390"
+   ]
+  ],
+  "kit": "a tied bundle of sleek dark mink pelts",
+  "variant": "mink pelt bundle",
+  "work": "Survival: hunts and traps small fur animals and brings in the pelts",
+  "disposition": "Charmer",
+  "before": "A mink hunter who sold furs to nobles",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin braided rawhide collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bundle of mink pelts",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Orc crocodile-hunter thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A rugged orc crocodile hunter who laughs in her captors' faces and fears no river.",
+  "personality": "bold, stubborn, rowdy, fearless",
+  "expression": "a mocking sneer with bared tusks, a hard glare",
+  "face": "an adult orc face with dark olive-green skin, a square jaw, a broad nose and two strong, slightly uneven tusks; dirty-blonde hair in a short shaggy crop, rough over the brow; bold brown eyes under heavy straight brows; pointed ears",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a firm waist with a hint of abs, round hips, broad shoulders and powerful arms, dark olive-green skin",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ripped reed-brown river shirt with the sleeves torn off, hanging open at the neck and knotted high at the ribs over a sun-bleached white cloth chest band, the midriff bare, and loose reed-brown long trousers patched with croc-green hide, the hems ragged over bare feet",
+  "palette": [
+   [
+    "reed brown",
+    "#85704b"
+   ],
+   [
+    "croc green",
+    "#51624a"
+   ],
+   [
+    "sun-bleached white",
+    "#d5caaf"
+   ]
+  ],
+  "kit": "a thick coiled river rope with a running noose",
+  "variant": "river noose rope",
+  "work": "Survival: hunts river game and hauls in fish and hides",
+  "disposition": "Defiant",
+  "before": "A crocodile hunter who worked the great rivers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "One rough iron chain runs taut over her left shoulder, across her chest and under her right arm, with a hinged iron collar round her neck, an iron manacle on each wrist joined by a short chain, and an iron fetter on each ankle joined by a walking chain.",
+  "jobPiece": "a coiled river rope",
+  "keepsake": "a sun-bleached white crocodile tooth on a cord round her upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Orc hide-tanner thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable orc hide tanner who starts before sunrise and takes pride in useful work.",
+  "personality": "dependable, diligent, honest, modest",
+  "expression": "a small proud smile, clear steady eyes",
+  "face": "an adult orc face with warm tan-green skin, a soft oval shape, full cheeks, a rounded nose and two short neat tusks at a gentle mouth; reddish-brown hair in one thick braid pinned in a ring round the head, a few short wisps at the temples; clear hazel eyes under soft brows; pointed ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded sturdy arms and capable hands, warm tan-green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted bodice and skirt",
+  "clothes": "a snug faded rust wool bodice with a high neck and a row of straw-cream horn buttons, darned at the elbows, its long close sleeves trimmed with worn bark-brown hide, and a thick bark-brown wool skirt to the ankle, smooth at the waist, stained and patched at the hem, over sturdy old boots",
+  "palette": [
+   [
+    "faded rust",
+    "#9d5a3f"
+   ],
+   [
+    "bark",
+    "#5d4635"
+   ],
+   [
+    "straw cream",
+    "#d4c296"
+   ]
+  ],
+  "kit": "a deer hide laced tight on a small wooden stretching frame",
+  "variant": "hide stretching frame",
+  "work": "Survival: scrapes, stretches and tans the hunters' hides",
+  "disposition": "Earnest worker",
+  "before": "A hide tanner who supplied three market towns",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stretched deer hide",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Orc steppe-tracker thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful orc steppe tracker who gathers herbs obediently and always listens for the wind.",
+  "personality": "wistful, gentle, observant, quiet",
+  "expression": "a faint sad smile, a faraway gaze",
+  "face": "an adult orc face with wind-tanned sage-green skin, a long fine shape, wide flat cheekbones, a narrow nose and two slender small tusks; light brown hair, loose and straight to the hips, with one thin braid beside the face; distant turquoise eyes, slightly upturned, under thin brows; long pointed ears, a turquoise feather hanging from one",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle on the stomach and calves, wind-tanned sage-green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a backless apron-dress cut from one soft pale hide, its smooth high front held by a halter cord behind the neck and a second tie at the back of the waist, a line of steppe-green feather-shaped stitches running down one side, the ragged natural edge of the hide ending at mid-thigh over short steppe-green cloth drawers, flat worn sandals; shoulders, back, arms and long legs bare",
+  "palette": [
+   [
+    "pale hide",
+    "#bb9d74"
+   ],
+   [
+    "steppe green",
+    "#78825a"
+   ],
+   [
+    "faded turquoise",
+    "#5e9291"
+   ]
+  ],
+  "kit": "a tied bundle of flowering wild herbs and long grasses",
+  "variant": "wild herb bundle",
+  "work": "Survival: finds and gathers wild herbs for the household",
+  "disposition": "Longing",
+  "before": "A tracker who guided herds across the steppe",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rope loop is tied round each bare ankle with a slack length of rope between them, and a plain rawhide collar is knotted round her neck above the halter cord.",
+  "jobPiece": "a bundle of wild herbs",
+  "keepsake": "a faded turquoise feather earring"
+ }
+]

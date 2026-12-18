@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Orc incense-smoke alchemist",
+  "archetypeFamily": "mysterious",
+  "twist": "A faintly smiling orc, once a temple incense-maker, who brews coloured smokes and rarely explains them.",
+  "personality": "quiet, secretive, patient, observant",
+  "expression": "a faint closed-lip smile, steady half-lidded eyes",
+  "face": "slate green skin, a long oval adult face with high cheekbones and a straight narrow nose, cropped black curls close around long pointed ears, pale copper eyes under thin arched brows, two slim short tusks, full dark grey-rose lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle along the bare slate green arms and back",
+  "mark": "",
+  "heightCm": 183,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back",
+  "clothes": "a sleeveless charcoal tunic with a high closed neck and a fully open back, belted with a narrow electric violet sash, over wide flowing ash rose silk trousers gathered at the ankle, flat charcoal slippers, bare arms with one plain dark bangle",
+  "palette": [
+   [
+    "charcoal",
+    "#4a4c55"
+   ],
+   [
+    "electric violet",
+    "#8a3ffc"
+   ],
+   [
+    "ash rose",
+    "#c7a2a4"
+   ]
+  ],
+  "kit": "a pierced metal smoke censer on a short chain trailing violet smoke, and a row of small stoppered vials of coloured powder on her sash",
+  "variant": "smoke censer",
+  "work": "Alchemy: blends incense, coloured smokes and fragrant oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Orc grog distiller",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy orc distiller who brews fierce grog and drinks the first cup to prove it.",
+  "personality": "rowdy, bold, stubborn, generous",
+  "expression": "a wide cocky grin, one brow raised",
+  "face": "deep olive skin, a broad adult face with a strong square jaw and a short flat-bridged nose, thick green-black shoulder-length shag pushed back under a rolled acid green brewer's headband, bright orange eyes, heavy straight brows, two stout upright tusks, small copper hoops in her pointed ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm working arms and strong bare legs, deep olive skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide romper",
+  "clothes": "a close-fitted sleeveless romper of copper-brown hide, scorched dark at the hems, closed up the front with a row of heavy buckles and cut short at the upper thigh, a wide dark navy leather belt, bare legs, dark navy knee boots with turned-down tops, one long navy leather work glove",
+  "palette": [
+   [
+    "copper still",
+    "#b5622f"
+   ],
+   [
+    "acid green",
+    "#a4d52a"
+   ],
+   [
+    "dark navy",
+    "#1e2740"
+   ]
+  ],
+  "kit": "a small round-bellied copper still with a coiled pipe, and a big stoneware grog jug with a tin cup tied to its handle",
+  "variant": "copper pot still",
+  "work": "Alchemy: distils strong grog and cleaning spirits in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Orc hair-oil blender",
+  "archetypeFamily": "onee-san",
+  "twist": "A gracious orc who blends hair oils and combs every customer's hair while they talk.",
+  "personality": "gracious, warm, teasing, attentive",
+  "expression": "a soft knowing smile, warm eyes",
+  "face": "smooth jade green skin, a heart-shaped mature adult face with soft cheeks and a gently rounded nose, very long shining mahogany hair parted at the side and falling straight to her thighs, olive-gold eyes with long lashes, two small polished tusks, full rose-brown lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth oiled jade green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe dress with cleavage window and front slit",
+  "clothes": "a long pearl pink satin dressing gown-dress with wide elbow-length sleeves and olive green piping, its collar open over a laced mahogany bodice, tied at the waist with a broad mahogany sash, the skirt slit in front to mid-thigh, soft mahogany heeled slippers",
+  "palette": [
+   [
+    "pearl pink",
+    "#f5d5d8"
+   ],
+   [
+    "olive oil",
+    "#a9a13a"
+   ],
+   [
+    "mahogany",
+    "#5d2a22"
+   ]
+  ],
+  "kit": "a wide-toothed carved bone comb and a small tray of glass flasks filled with golden-green hair oil",
+  "variant": "hair oils and comb",
+  "work": "Alchemy: presses, scents and blends hair and skin oils in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Orc pastel candle maker",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy orc candle maker who pours pretty colours together and smiles at whatever comes out.",
+  "personality": "dreamy, cheerful, kind, carefree",
+  "expression": "a soft open smile, faraway eyes",
+  "face": "light sage green skin, a round-cheeked adult face with a small upturned nose and a rosy tint over the cheeks, a fluffy pastel pink bob curling out at the jaw under a puffed cap, large light green eyes with drooping outer corners, two short blunt tusks, a wide soft mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft light sage green arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "candle maker's smock",
+  "clothes": "a wide knee-length pastel blue smock with full sleeves gathered at the elbow, a waxed pale yellow apron splashed with drips of coloured wax and tied in a big bow behind, a puffed strawberry pink cloth cap, thick cream stockings and round-toed pink leather clogs",
+  "palette": [
+   [
+    "wax yellow",
+    "#fbeeb0"
+   ],
+   [
+    "pastel blue",
+    "#a8c8f5"
+   ],
+   [
+    "strawberry pink",
+    "#f792a5"
+   ]
+  ],
+  "kit": "a wooden dipping frame hung with half-finished pastel candles, and two small pots of melted coloured wax",
+  "variant": "candle dipping frame",
+  "work": "Alchemy: melts, tints and scents wax and dips candles in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Orc palace-soap maker",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven orc soap maker who plans to supply the palace and work late until she does.",
+  "personality": "driven, proud, disciplined, confident",
+  "expression": "a confident half-smile, a sharp direct gaze",
+  "face": "bright moss green skin, a lean angular adult face with a defined jaw and a high-bridged nose, black hair pulled into a sleek high tail that reaches her shoulder blades, keen green eyes under sharply angled brows, two neat pointed tusks, small silver studs in her long ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat hard stomach, strong thighs, bright moss green skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted workshop jacket",
+  "clothes": "a sharp-cut bright emerald workshop jacket fitted close to the waist, with a stand collar, a double row of dark buttons and sleeves folded to the elbow, a pale lilac shirt collar and cuffs showing, high-waisted narrow coffee-black trousers, polished coffee-black ankle boots, short pale lilac gloves",
+  "palette": [
+   [
+    "bright emerald",
+    "#18a36b"
+   ],
+   [
+    "black coffee",
+    "#33241c"
+   ],
+   [
+    "pale lilac",
+    "#ddd0ef"
+   ]
+  ],
+  "kit": "a long-handled wooden lye spoon, a brass soap stamp with a plain flower design, and a small stack of pale lilac soap bars",
+  "variant": "soap stamp and spoon",
+  "work": "Alchemy: boils, cuts and stamps fine soap in the alchemy workshop"
+ }
+]

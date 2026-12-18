@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Catkin crimson-thread blood mage",
+  "archetypeFamily": "sadistic villain",
+  "twist": "An elegant, cruel catkin blood mage who smiles sweetly while his enemies kneel.",
+  "personality": "elegant, cruel, confident, patient, vain",
+  "expression": "a sweet, cruel smile under half-lowered eyes",
+  "face": "a black panther face with short, polished black fur and a softer charcoal muzzle, a long refined snout, high cheekbones, upright rounded ears, narrow cruel red eyes with slit pupils, white fangs just showing; long sleek black hair with red tips growing out of his crown fur, falling behind the ears and down his back",
+  "body": "hunk",
+  "bodyText": "hunk furry build with broad shoulders, a firm chest, a narrow waist and long strong legs, polished black fur with a charcoal chest, a long sleek black tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset-vest with fitted trousers",
+  "clothes": "an orchid-purple brocade corset-vest laced tight down the front from chest to waist, close blood-scarlet silk sleeves with pointed cuffs, a high scarlet collar open at the throat, tight ash-mauve trousers, ash-mauve knee boots with a raised heel and orchid lacing",
+  "palette": [
+   [
+    "orchid purple",
+    "#a0309a"
+   ],
+   [
+    "blood scarlet",
+    "#e01830"
+   ],
+   [
+    "ash mauve",
+    "#5a4a5e"
+   ]
+  ],
+  "kit": "glowing crimson puppet threads of blood magic, tied to slim scarlet finger rings",
+  "variant": "crimson puppet threads",
+  "work": "intimidation: the thrall master's second, who teaches new thralls obedience and manners"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Catkin heart-pulse blood mage",
+  "archetypeFamily": "scary softie",
+  "twist": "A grim catkin blood mage who steadies weak hearts and speaks gently to frightened patients.",
+  "personality": "grim, gentle, patient, protective",
+  "expression": "a heavy, menacing frown with a soft look in the eyes",
+  "face": "a puma face with dark tan fur, a pale cream muzzle edged in black, a broad blunt snout, a heavy brow, a square jaw, small rounded ears, menacing deep-set orange eyes; a short black mohawk growing from his crown fur between the ears",
+  "body": "bara",
+  "bodyText": "bara furry build with massive shoulders, a huge chest, sculpted abs and thick arms, dark tan fur with a pale cream furry chest, a broad healed bite scar on the bare left shoulder, a long thick tail with a dark tip",
+  "mark": "body scar: a broad healed bite scar on the bare left shoulder",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-the-shoulder shirt",
+  "clothes": "a smoky-brown linen shirt cut off both shoulders, leaving the shoulders and upper chest bare, its short body tucked in at the waist, powder-blue knitted forearm sleeves, a plain smoky-brown belt with nothing hanging from it, snug heart-coral wool trousers, smoky-brown ankle boots",
+  "palette": [
+   [
+    "smoky brown",
+    "#4a3a34"
+   ],
+   [
+    "heart coral",
+    "#ff6f61"
+   ],
+   [
+    "powder blue",
+    "#b7d3ea"
+   ]
+  ],
+  "kit": "a glowing crimson heart of blood magic that beats in slow rings of light",
+  "variant": "crimson heart-pulse",
+  "work": "doctor: tends weak hearts and fevers in the infirmary",
+  "lowerGarment": "snug heart-coral wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Catkin crimson-globe hematurge",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A contemptuous catkin hematurge who mocks nobles' bloodlines and cures beggars without charge.",
+  "personality": "contemptuous, sharp-tongued, clever, secretly kind",
+  "expression": "a scornful sideways look with one corner of the mouth curled",
+  "face": "a grey cat face with dark smoke fur, a paler ash muzzle and chin, a short straight snout, lean cheeks, tall pointed ears, contemptuous heavy-lidded yellow eyes with faint shadows under them; messy black hair tied back at the nape, loose strands falling between the ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build with square shoulders, a solid chest and a flat hard stomach, thick dark smoke fur with a paler ash chest, a full smoke-grey tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat with a scarf",
+  "clothes": "a long, loose brick-grey wool coat worn to the shins with wide lapels, deep pockets and frayed cuffs, a thick crimson scarf wound twice round the neck, a pale-bone buttoned shirt, straight brick-grey trousers, worn pale-bone leather gloves, scuffed dark boots",
+  "palette": [
+   [
+    "brick grey",
+    "#7e6a66"
+   ],
+   [
+    "scarf crimson",
+    "#d01f35"
+   ],
+   [
+    "pale bone",
+    "#eae0ce"
+   ]
+  ],
+  "kit": "three floating crimson globes of blood magic, smooth and glowing like red glass",
+  "variant": "floating crimson globes",
+  "work": "doctor: sees the poorest patients in the infirmary and mixes their fever cures"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Catkin crimson-mist officer",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked, courtly catkin officer whose crimson mist hides everything except his glowing eyes.",
+  "personality": "courtly, secretive, calm, watchful",
+  "expression": "unreadable behind the mask, with a steady glowing gaze",
+  "face": "a white cat face with snow-white fur, covered from brow to chin by a smooth silver full mask shaped to his muzzle, glowing ruby eyes in its narrow eye slits, tall white ears with pink insides standing clear above it, fluffy white cheek fur at its edges; short sleek fur over his crown, no head hair",
+  "body": "lean",
+  "bodyText": "lean furry build with straight shoulders, a trim waist, light defined muscle and long legs, snow-white fur with a soft ivory chest, a long slender white tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "high-collared dress uniform with a short cape",
+  "clothes": "a fitted midnight-black officer's tunic buttoned to a high garnet collar, garnet chest panel and cuffs, silver buttons and silver shoulder cords, a short garnet-lined black cape to the elbows, a narrow garnet waist sash, slim black trousers with a garnet side stripe, black gloves, polished black riding boots",
+  "palette": [
+   [
+    "garnet",
+    "#6b0f2b"
+   ],
+   [
+    "mask silver",
+    "#cfd2d8"
+   ],
+   [
+    "midnight black",
+    "#17161d"
+   ]
+  ],
+  "kit": "a drifting veil of glowing crimson mist, poured from a small silver flask",
+  "variant": "crimson mist veil",
+  "work": "roguery: the Salon's masked courtier, who dances and talks with its guests"
+ }
+]

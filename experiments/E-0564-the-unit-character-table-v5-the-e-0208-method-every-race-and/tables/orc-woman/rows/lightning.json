@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Orc lightning signal runner",
+  "archetypeFamily": "genki",
+  "twist": "A speedy orc signal runner who flashes lightning across the valley and loves being first.",
+  "personality": "energetic, cheerful, competitive, reliable",
+  "expression": "a wide, eager grin with bright eyes",
+  "face": "an adult orc woman's face with bright green skin, darker green freckles over a short straight nose, high cheekbones, small neat white tusks, long pointed ears, thick blonde eyebrows, electric yellow eyes, and blonde hair in a windswept short tail with loose strands at the forehead",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle under bright green skin, firm shoulders, a flat strong stomach, long runner's legs with strong thighs and calves",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted messenger's uniform jacket",
+  "clothes": "a close-fitted storm-navy wool signal runner's jacket, waist-length, with signal-yellow piping, a short stand collar and two rows of brass buttons, sleeves rolled to the elbow, tight cloud-white knee breeches with a yellow side stripe, a slim navy belt with a rod holster, bare calves and light laced navy leather ankle boots",
+  "palette": [
+   [
+    "signal yellow",
+    "#ffe100"
+   ],
+   [
+    "storm navy",
+    "#22305c"
+   ],
+   [
+    "cloud white",
+    "#f2f5f8"
+   ]
+  ],
+  "kit": "a pair of short brass signal rods with glass tips that flash bright yellow lightning",
+  "variant": "flashing signal rods",
+  "work": "Athletics: hauls water and stacks split logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Orc thunder warchief",
+  "archetypeFamily": "born leader",
+  "twist": "A powerful orc warchief who calls the thunder and walks ahead of everyone who follows.",
+  "personality": "commanding, brave, steady, generous",
+  "expression": "a confident, level gaze with a slight proud smile",
+  "face": "a handsome mature orc woman's face with strong deep green skin, a firm square jaw, a broad straight nose, full dark lips, two large polished white tusks, long pointed ears with silver hoops, heavy black eyebrows, electric blue eyes, and long thick black braids threaded with silver rings",
+  "body": "curvy",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips, strong deep green shoulders and arms, powerful thighs",
+  "mark": "",
+  "heightCm": 188,
+  "clothingFamily": "armored",
+  "clothingSubtype": "riveted brigandine with mail sleeves",
+  "clothes": "a hip-length brigandine jacket in war-blue wool cloth, its front set with neat rows of storm-gold rivets over hidden plates and closed by three side buckles, full sleeves of fine thunder-steel mail, a dark fur collar, a wide gold-buckled belt, padded dark blue breeches, engraved steel knee guards and steel-capped fur boots",
+  "palette": [
+   [
+    "thunder steel",
+    "#8396ab"
+   ],
+   [
+    "war blue",
+    "#1a4fb3"
+   ],
+   [
+    "storm gold",
+    "#d9b430"
+   ]
+  ],
+  "kit": "a long-hafted steel war hammer with a gold-inlaid head crowned in crackling blue-white lightning",
+  "variant": "lightning-crowned war hammer",
+  "work": "Mining: breaks heavy stone and leads the ore haul at the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Orc spark-wand prodigy",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled orc prodigy who writes insults in sparks and expects everybody to be impressed.",
+  "personality": "smug, sharp-tongued, vain, clever",
+  "expression": "a smug half-smile with one eyebrow raised",
+  "face": "a grown orc woman's narrow, elegant face with light jade skin, a pointed chin, a slim upturned nose, sharp cheekbones, glossy plum lips, small pointed tusks, long pointed ears with gold studs, thin arched eyebrows, narrow violet eyes with long lashes, and lemon-blonde hair in two long, tightly coiled drill ringlets",
+  "body": "slender",
+  "bodyText": "tall and willowy with light jade skin, a long neck, a narrow waist, slim arms and long, lightly muscled legs",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk doublet and hose",
+  "clothes": "a tight spark-violet silk doublet buttoned up the front in gold, with a small white ruff and close sleeves, skintight hose in bold vertical lemon-yellow and inky-plum stripes with short plum trunk hose over the top, a puffed elbow-length plum cape lined in lemon silk, plum heeled shoes with gold buckles",
+  "palette": [
+   [
+    "spark violet",
+    "#9b4dff"
+   ],
+   [
+    "lemon flash",
+    "#fff25a"
+   ],
+   [
+    "inky plum",
+    "#2a1640"
+   ]
+  ],
+  "kit": "a slender dark-wood wand with a gold tip that throws thin violet-and-yellow lightning darts",
+  "variant": "lightning-dart wand",
+  "work": "Lore: copies and corrects old spell scrolls as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Orc storm-cloud caller",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, easy-going orc who calls soft lightning from a small cloud and greets everyone with open arms.",
+  "personality": "sunny, easy-going, affectionate, dreamy",
+  "expression": "a warm, dreamy open smile",
+  "face": "a grown orc woman's soft oval face with soft spring green skin, rosy-green cheeks, a broad rounded nose, full lips, short blunt white tusks, long drooping pointed ears, gentle heavy-lidded yellow-green eyes, and enormous fluffy pale-blue hair that billows around her head and shoulders like a cloud",
+  "body": "voluptuous",
+  "bodyText": "a soft, full figure with spring green skin, a very full bust, rounded arms, a soft bare waist, wide hips and soft strong thighs",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over a full-length skirt",
+  "clothes": "a thick fluffy cloud-white wool wrap top crossed over the chest and tied at the back, with wide elbow-length sleeves and bare shoulders, a bare waist, a high-waisted ankle-length spring-sky-blue skirt in light layered cotton, a wide buttercup-yellow sash knotted at the side, flat yellow leather sandals",
+  "palette": [
+   [
+    "fluffy white",
+    "#fdfdff"
+   ],
+   [
+    "spring sky",
+    "#7ac7ff"
+   ],
+   [
+    "buttercup",
+    "#ffe27a"
+   ]
+  ],
+  "kit": "a small, round, fluffy white storm cloud that floats beside her and crackles with soft yellow lightning",
+  "variant": "crackling static cloud",
+  "work": "Nature: waters and tends the vegetable beds on the farm"
+ }
+]

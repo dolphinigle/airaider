@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Catkin field surgeon",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin field surgeon whose steady hands calm the wounded better than words.",
+  "personality": "silent, steady, brave, reassuring",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "a snow leopard's face with cool grey fur and charcoal rosettes over the brow and cheeks, a broad white muzzle, a grey-pink nose, a strong square jaw, small rounded ears, calm pale-blue eyes under heavy brows; short white hair, thick and brushed back from the forehead",
+  "body": "bara",
+  "bodyText": "a towering bara furry build, huge shoulders and chest, sculpted abs, thick forearms; cool grey fur with charcoal rosettes, white furry chest and belly, a long, very thick ringed tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "field surgeon's smock",
+  "clothes": "a long, roomy slate-teal surgeon's smock buttoned down one side to the shins, a wide dark cherry sash tied at the waist, gull-white undersleeves rolled above the elbows to show thick grey forearms, plain gull-white trousers and sturdy dark boots",
+  "palette": [
+   [
+    "slate teal",
+    "#4d7f8c"
+   ],
+   [
+    "gull white",
+    "#dcdfe6"
+   ],
+   [
+    "dark cherry",
+    "#8c1f45"
+   ]
+  ],
+  "kit": "a leather surgical roll of steel instruments and a small brass field lantern",
+  "variant": "surgical roll",
+  "work": "Doctor: operates on the badly wounded in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Catkin bathhouse healer",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly catkin bathhouse healer who soaks tired soldiers and sends them home with soup.",
+  "personality": "fatherly, warm, hearty, patient",
+  "expression": "a broad, warm smile with crinkled eyes",
+  "face": "a ginger cat's face with bright orange fur and soft darker stripes on the forehead, full cream cheeks and muzzle, a wide pink nose, long white whiskers, thick brows, warm brown eyes; auburn hair pulled up into a small topknot with a few loose strands at the temples",
+  "body": "musclegut",
+  "bodyText": "a musclegut furry build, big muscles with a big round belly, heavy arms and wide shoulders; orange fur with darker stripes on the arms and sides, cream furry chest and belly, a plump striped tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, short bathhouse jacket",
+  "clothes": "a short herb-yellow cotton bathhouse jacket with wide elbow sleeves, hanging open to show the bare cream chest and round belly, snug deep teal trousers cropped at the calf, a plain deep teal belt with nothing hanging from it, a soap-pink towel around the neck, simple wooden sandals",
+  "palette": [
+   [
+    "herb yellow",
+    "#dfe08a"
+   ],
+   [
+    "deep teal",
+    "#1f6f78"
+   ],
+   [
+    "soap pink",
+    "#f2b8c6"
+   ]
+  ],
+  "kit": "a wooden pail of steaming herb bath water and a stack of folded towels",
+  "variant": "herb bath pail",
+  "work": "Doctor: prepares healing herb baths for sore and recovering soldiers in the bathhouse",
+  "lowerGarment": "snug deep teal trousers cropped at the calf"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Catkin veiled fever healer",
+  "archetypeFamily": "masked mystery",
+  "twist": "A mysterious veiled catkin healer who arrives at night, cures the fever and leaves quietly.",
+  "personality": "mysterious, quiet, gentle, private",
+  "expression": "an unreadable, gentle gaze above the veil",
+  "face": "a pointed cat's face with pale cream-grey fur and a deep seal-brown mask around the eyes and nose, a slim straight muzzle half seen beneath an embroidered veil, tall dark ears, long almond-shaped eyes glowing clear blue; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "a tall hunk furry build, broad shoulders, firm chest and a trim waist; short pale cream-grey fur, a lighter cream furry chest, dark seal-brown hands, feet and slender tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe with face veil",
+  "clothes": "loose, layered moon-grey robes falling to the ankles, a deep hood with openings for the ears, a night-teal veil embroidered in rose gold across the muzzle, a night-teal inner robe showing at the collar and hem, long night-teal gloves, a thin rose-gold cord at the waist; only the eyes and brow show",
+  "palette": [
+   [
+    "moon grey",
+    "#c3c8d4"
+   ],
+   [
+    "night teal",
+    "#173d47"
+   ],
+   [
+    "rose gold",
+    "#d79a86"
+   ]
+  ],
+  "kit": "a small silver incense burner on a chain and a set of stoppered glass fever vials",
+  "variant": "incense burner",
+  "work": "Doctor: treats fevers with medicinal smoke and tinctures on the infirmary's night round"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Catkin hot-stone masseur",
+  "archetypeFamily": "lecher",
+  "twist": "A shameless catkin masseur who flirts with every patient and truly cures their aching backs.",
+  "personality": "shameless, flirtatious, confident, skilled",
+  "expression": "a hungry, half-lidded grin with a light flush",
+  "face": "a leopard's face with tawny gold fur and dark rosettes along the cheeks and brow, a cream muzzle, a dark nose, a strong chin, one fang showing in his grin, half-lidded amber eyes; loose wavy brown hair falling to the jaw, swept to one side between the ears",
+  "body": "hunk",
+  "bodyText": "a hunk furry build, full chest, defined abs, strong hands and powerful thighs; glossy oiled tawny gold fur with dark rosettes, a cream furry chest and belly, a long spotted tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with fitted shorts",
+  "clothes": "a bare oiled chest with a short necklace of large jade-green beads, low fitted coral cotton shorts ending at mid-thigh, a narrow sandalwood-brown belt with nothing hanging from it, sandalwood-brown cloth wraps around both wrists, bare feet",
+  "palette": [
+   [
+    "coral",
+    "#ff7f66"
+   ],
+   [
+    "jade green",
+    "#3d9e7a"
+   ],
+   [
+    "sandalwood",
+    "#8f6142"
+   ]
+  ],
+  "kit": "a round clay jar of warm massage oil and a wooden tray of smooth hot stones",
+  "variant": "oil and hot stones",
+  "work": "Doctor: eases strained backs and stiff joints with massage in the bathhouse",
+  "lowerGarment": "low fitted coral cotton shorts ending at mid-thigh"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Catkin silk-clad needle physician",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A gently smiling catkin physician whose patients recover well and forever owe him something.",
+  "personality": "polite, clever, calculating, composed",
+  "expression": "a gentle closed-mouth smile with narrowed eyes",
+  "face": "a grey cat's face with smooth blue-grey fur tipped in silver, a paler silver muzzle, high cheekbones, a neat narrow chin, a small dark nose, fine upright ears, narrow green eyes with long lashes; smooth silver hair parted in the middle and tied in a low tail",
+  "body": "hunk",
+  "bodyText": "a compact hunk furry build, firm chest, flat hard stomach and a narrow waist; sleek blue-grey fur with silver tips, a pale silver furry chest, a slim smooth tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk tunic",
+  "clothes": "an ink-green silk tunic cut close to every line of the torso and arms, a high collar, a slanting row of pale gold frog clasps from throat to hip, mauve silk cuffs and edging, narrow ink-green trousers, soft black slippers; covered from neck to ankle",
+  "palette": [
+   [
+    "ink green",
+    "#17382f"
+   ],
+   [
+    "pale gold",
+    "#e9d08a"
+   ],
+   [
+    "mauve",
+    "#a56f9b"
+   ]
+  ],
+  "kit": "a slim case of fine gold acupuncture needles and a small lacquered medicine chest with many drawers",
+  "variant": "acupuncture needles",
+  "work": "Doctor: treats pain and lasting illness with needles and measured medicines in the infirmary"
+ }
+]

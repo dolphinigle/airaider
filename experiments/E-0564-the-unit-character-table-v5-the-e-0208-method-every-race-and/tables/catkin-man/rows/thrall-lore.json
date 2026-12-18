@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Catkin legend-keeper thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene catkin keeper of legends who remembers every old tale and shares them freely.",
+  "personality": "serene, wise, generous, patient",
+  "expression": "a soft, knowing smile with calm half-lowered eyes",
+  "face": "an elegant, ageless adult blue-pointed house cat face, pale ivory fur with a smoky blue-grey mask over the slim muzzle and blue-grey ears, very long silver hair growing out of his crown fur and loosely tied low behind his back, loose strands beside the cheeks, gentle blue eyes, long white whiskers",
+  "body": "lean",
+  "bodyText": "tall lean furry build, light wiry muscle, long neck and graceful hands, pale ivory fur with a cream chest, blue-grey forearms, feet and tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long wide-sleeved birch-brown robe of overlapping patched panels, some of them cream, crossed loosely at the collarbones and falling to the ankles, with a long knotted cream fringe along the hem and sleeves",
+  "palette": [
+   [
+    "birch brown",
+    "#9b8163"
+   ],
+   [
+    "cream",
+    "#d6caa9"
+   ],
+   [
+    "faded turquoise",
+    "#6b9691"
+   ]
+  ],
+  "kit": "a bundle of smooth wooden tale sticks carved with small animals and waves, tied with cord",
+  "variant": "tale sticks",
+  "work": "Lore: curator who keeps the old legends and tells them in the museum",
+  "disposition": "Serene",
+  "before": "A legend keeper for a wandering hill people",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bundle of carved wooden tale sticks",
+  "keepsake": "a string of faded turquoise beads round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Catkin map-painter thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A bashful, towering catkin map painter who hides behind his charts and whispers his answers.",
+  "personality": "shy, gentle, careful, kind",
+  "expression": "a bashful small smile, blushing, eyes glancing aside",
+  "face": "a broad, handsome adult tabby face, warm brown fur with dark brown stripes on the brow and cheeks, a cream muzzle, a strong square jaw, thick brown bangs growing out of his crown fur and falling over one eye, one soft green eye showing, large rounded ears tilted back, a warm blush across the cheeks",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge shoulders and heavy pecs, sculpted abs, thick arms, warm brown fur with dark tabby stripes, cream chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft parchment-grey knitted tunic drawn close over his heavy chest and arms, with loose threads at the neck and a frayed hip-length hem stained ink blue, snug soft-brown leggings darned at the knees, and parchment-grey cloth finger wraps spotted with ink",
+  "palette": [
+   [
+    "parchment grey",
+    "#b5ac98"
+   ],
+   [
+    "ink blue",
+    "#3f5270"
+   ],
+   [
+    "soft brown",
+    "#77604b"
+   ]
+  ],
+  "kit": "an unfinished picture map of painted mountains, rivers and trees on curling parchment",
+  "variant": "picture map",
+  "work": "Lore: scribe who paints and copies maps in the library",
+  "disposition": "Shy",
+  "before": "A map painter for a mountain survey",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A soft hide cord is tied loosely round his left wrist.",
+  "jobPiece": "an unfinished picture map",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Catkin barkeep thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "An unhurried catkin barkeep who leans on his counter and lets every problem pass by.",
+  "personality": "easy-going, lazy, good-humoured, unshakeable",
+  "expression": "a sleepy, contented half-smile with heavy eyelids",
+  "face": "a wide, good-looking adult ginger cat face, bright orange fur with broad darker orange stripes, full cheek ruffs, a cream muzzle and chin, short sleek fur over his crown and no head hair, sleepy gold eyes under heavy lids, a blunt pink nose",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick forearms and a broad back, bright orange fur with wide darker stripes, cream chest and belly, a plump striped tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a shirt straining over the arms and belly",
+  "clothes": "a worn faded-teal barkeep's shirt with thin cherry-red stripes, stretched tight over his arms and round belly, its top two buttons missing, rolled to the elbows and tucked in at the waist, with snug tan wool trousers patched at one knee, a plain cloth belt with nothing hanging from it, and scuffed brown shoes",
+  "palette": [
+   [
+    "faded teal",
+    "#55817f"
+   ],
+   [
+    "tan",
+    "#ae9169"
+   ],
+   [
+    "cherry red",
+    "#9a4a48"
+   ]
+  ],
+  "kit": "a big round-bellied clay beer jug",
+  "variant": "clay beer jug",
+  "work": "Lore: barkeep who pours the beer and hears the news in the tavern",
+  "disposition": "Unruffled",
+  "before": "A barkeep at a quiet harbour tavern",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears a thin rough iron cuff on each wrist, with no chain between them.",
+  "jobPiece": "a clay beer jug",
+  "keepsake": "",
+  "lowerGarment": "snug tan wool trousers patched at one knee"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Catkin saga-copyist thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excitable catkin saga copyist who knows every hero by heart and acts out their battles.",
+  "personality": "excitable, dramatic, devoted, imaginative",
+  "expression": "a thrilled open grin with shining wide eyes",
+  "face": "a lively, handsome adult cheetah face, light gold fur with small black spots, bold black tear lines from the eyes to the white muzzle, fluffy yellow-blond hair growing out of his crown fur and swept up off the brow, small round ears, wide orange eyes, expressive brows",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm chest, trim waist and long runner's legs, light gold fur with black spots, white chest and belly, a long spotted tail with a ringed tip",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a calf-length dusty-blue smock-tunic with a frayed hem and linen-coloured patches at the elbows, bound at the waist with a strip of linen, and a worn blanket-red wool blanket knotted at one shoulder like a hero's cape",
+  "palette": [
+   [
+    "dusty blue",
+    "#677d92"
+   ],
+   [
+    "blanket red",
+    "#95493f"
+   ],
+   [
+    "linen",
+    "#c9bd9e"
+   ]
+  ],
+  "kit": "a thick illustrated saga book open to a painted picture of a knight and a dragon",
+  "variant": "illustrated saga book",
+  "work": "Lore: scribe who copies the hero sagas and their pictures in the library",
+  "disposition": "Dramatic",
+  "before": "A saga copyist in a book-loving baron's hall",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are tied with rope, a long slack length running between them, and he wears a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "an illustrated saga book",
+  "keepsake": "a small wooden hero's star painted blanket red, pinned at the cape's knot"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Catkin court-clerk thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting catkin court clerk who files every document perfectly and corrects everyone's mistakes.",
+  "personality": "exacting, diligent, proud, orderly",
+  "expression": "a stern, focused look with one brow raised",
+  "face": "a sharp, handsome adult cat face, short dense slate-grey fur all over with a paler grey muzzle, high cheekbones and a firm chin, short sleek fur over his crown and no head hair, upright pointed ears, strict yellow eyes, straight dark brows, neat whiskers",
+  "body": "hunk",
+  "bodyText": "upright hunk furry build, square shoulders, firm chest and narrow waist, short plush slate-grey fur, paler grey chest, a slim smooth tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "a clerk's fitted frock jacket",
+  "clothes": "a fitted black-brown clerk's frock jacket cut close to the shoulders and waist, its elbows worn shiny and its cuffs neatly mended, over a tightly buttoned clerk-grey vest and a faded sealing-wax-red neckcloth, with narrow black-brown trousers ending above the ankles and worn flat black-brown shoes",
+  "palette": [
+   [
+    "black-brown",
+    "#43382f"
+   ],
+   [
+    "clerk grey",
+    "#8b8a85"
+   ],
+   [
+    "sealing-wax red",
+    "#8e3b36"
+   ]
+  ],
+  "kit": "a thick closed ledger with a plain blank cover, and a grey goose quill",
+  "variant": "ledger and quill",
+  "work": "Lore: scribe who keeps and corrects the records in the library",
+  "disposition": "Earnest worker",
+  "before": "A senior clerk in a royal law court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough iron cuff on each ankle, joined by a short chain, and a narrow hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a ledger and quill",
+  "keepsake": ""
+ }
+]

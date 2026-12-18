@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Elf peace broker",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A soft-voiced, smiling elf who brokers peace between rivals and profits quietly from both.",
+  "personality": "polite, patient, observant, calculating",
+  "expression": "a soft closed-lip smile, eyes curved shut",
+  "face": "fair porcelain skin, long slender pointed ears, a narrow adult face with high cheekbones, a fine straight nose and thin smiling lips; eyes curved shut in a smile, green when they open; pale green hair, long, straight and glossy, parted in the centre",
+  "body": "slender",
+  "bodyText": "tall and willowy, narrow waist, long neck and limbs, light lean muscle under smooth fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered ambassador's robe",
+  "clothes": "floor-length pearl-grey ambassador's robe in three loose layers, ink-dark under-robe showing at the crossed collar and hem, very wide sleeves falling past the fingertips, a long absinthe-green silk stole hanging straight down the front, flat ink-dark sash; only face and neck show",
+  "palette": [
+   [
+    "pearl grey",
+    "#c6c8ce"
+   ],
+   [
+    "absinthe",
+    "#9fb83b"
+   ],
+   [
+    "ink",
+    "#23263a"
+   ]
+  ],
+  "kit": "a slim ink-lacquered treaty scroll case with silver caps and a plain wax seal stamp on an absinthe cord",
+  "variant": "treaty scroll case",
+  "work": "Negotiation: brokers truces and treaty terms between rival houses at the trading office"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Elf fine-food trader",
+  "archetypeFamily": "foodie",
+  "twist": "A merry, round elf who trades in cheese, wine and honey and samples everything with joy.",
+  "personality": "merry, generous, sociable, shrewd about quality",
+  "expression": "a wide, rosy-cheeked grin",
+  "face": "rosy fair skin, long pointed ears flushed pink at the tips, a round handsome adult face with full cheeks, a dimpled chin and a short rounded nose; merry brown eyes with laugh lines, thick brows; short, curly brown hair",
+  "body": "chubby",
+  "bodyText": "a big soft belly, soft chest, thick arms and thighs, little visible muscle, rosy fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "stretched waistcoat",
+  "clothes": "plum wool waistcoat stretched snug over a big soft belly, its honey-gold buttons straining, over a biscuit linen shirt with full puffed sleeves and tight cuffs, a honey-yellow neckcloth, snug plum knee breeches, biscuit stockings and buckled brown shoes",
+  "palette": [
+   [
+    "plum",
+    "#7b3563"
+   ],
+   [
+    "honey",
+    "#eab64c"
+   ],
+   [
+    "biscuit",
+    "#e9d5ae"
+   ]
+  ],
+  "kit": "a shallow silver tasting cup on a neck chain and a small wooden sample crate of cheese wedges, honey jars and little wine bottles with no labels",
+  "variant": "tasting cup, sample crate",
+  "work": "Negotiation: buys and sells cheese, wine and honey at the trading post, setting prices by taste"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Elf flower trader",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A trusting elf flower trader who charges too little and wins customers with plain honesty.",
+  "personality": "trusting, honest, gentle, cheerful",
+  "expression": "an open, warm smile with bright eyes",
+  "face": "fair skin with freckles across the nose and cheeks, long pointed ears, a strong-jawed adult face softened by full lips and a straight, slightly upturned nose; large cornflower-blue eyes with pale lashes; pale gold hair in a soft bowl of loose waves over the brow",
+  "body": "hunk",
+  "bodyText": "broad shoulders, full firm chest, defined abs and strong arms, fair skin freckled over the shoulders and chest",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest wrap shirt",
+  "clothes": "pale primrose linen wrap shirt crossed loosely and open over the chest down to the upper abs, sleeves pushed to the elbows, a cornflower-blue sash knotted at one hip with fresh flowers and green leaves tucked in, fitted white breeches, soft fresh-green ankle boots",
+  "palette": [
+   [
+    "primrose",
+    "#f7e9a0"
+   ],
+   [
+    "cornflower",
+    "#6a8fdc"
+   ],
+   [
+    "fresh green",
+    "#86b86a"
+   ]
+  ],
+  "kit": "a small cloth-bound sales ledger with a pressed flower on its cover and a light brass hand scale for seeds and petals",
+  "variant": "flower ledger, hand scale",
+  "work": "Negotiation: sells cut flowers, bulbs and seed from the trading post's flower cart and agrees fair orders with growers"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Elf salt trader",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A shy elf salt trader who hates haggling but always speaks up for his poor village.",
+  "personality": "shy, modest, dutiful, quietly brave",
+  "expression": "a bashful half-smile with steady eyes",
+  "face": "warm brown skin, long pointed ears, a square adult face with a broad straight nose, full lips, a short cleft chin and heavy dark brows; soft green eyes, very bright against the skin; dark brown hair in short tight curls",
+  "body": "hunk",
+  "bodyText": "sturdy, load-carrying build, thick shoulders, firm chest, tight waist and powerful thighs, warm brown skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "skin-close long coat split over hose",
+  "clothes": "a narrow calf-length road-brown travelling coat of thin felted wool, buttoned skin-close from throat to hip with small salt-white bone buttons, long tight sleeves, split high at both sides to show its dull-teal lining and the legs, skintight salt-white hose, a flat dull-teal scarf folded inside the low stand collar, soft brown ankle boots",
+  "palette": [
+   [
+    "salt white",
+    "#eeeeea"
+   ],
+   [
+    "road brown",
+    "#7f6248"
+   ],
+   [
+    "dull teal",
+    "#477a7c"
+   ]
+  ],
+  "kit": "a folding iron salt balance with two small pans, a tied pouch of coarse white salt and a strapped leather travel ledger",
+  "variant": "salt balance, travel ledger",
+  "work": "Negotiation: trades salt by weight at the trading post and bargains for his village's share"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Elf contract master",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A stern elf contract master who reads every line aloud and tolerates no vague promise.",
+  "personality": "stern, exact, honest, demanding",
+  "expression": "a level, piercing look, lips pressed firm",
+  "face": "fair skin, long pointed ears, a handsome mature face with hollow cheeks, a high-bridged nose, a sharp clean-shaven jaw and fine lines at the eyes and mouth; piercing blue eyes under straight dark grey brows; steel-grey hair, short and precisely parted at the side",
+  "body": "mature",
+  "bodyText": "tall, upright and trim older build, square shoulders, firm chest, flat waist, fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "notary's gown coat",
+  "clothes": "calf-length aubergine notary's gown coat with straight loose sleeves and a row of small covered buttons, two crisp pale blue neck bands at a high collar, pale blue turned-back cuffs, narrow sealing-wax orange piping down the front, a heavy silver chain of office across the shoulders, straight aubergine trousers and polished black shoes",
+  "palette": [
+   [
+    "notary aubergine",
+    "#40234a"
+   ],
+   [
+    "sealing-wax orange",
+    "#d9542e"
+   ],
+   [
+    "pale blue",
+    "#bcd6ee"
+   ]
+  ],
+  "kit": "a thick contract ledger bound in aubergine leather with orange wax seals on ribbons, and a narrow silver quill case",
+  "variant": "contract ledger, quill case",
+  "work": "Negotiation: drafts, reads out and seals the company's hiring and trade contracts at the trading office"
+ }
+]

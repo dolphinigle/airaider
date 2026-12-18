@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Orc black-shield duelist",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool orc who waits behind a black kite shield and strikes exactly once.",
+  "personality": "cool, patient, precise, quietly loyal",
+  "expression": "level, unreadable gaze, lips closed",
+  "face": "pale slate-green skin, a smooth oval adult face with high cheekbones, a straight nose and full dark-green lips, small neat white tusks, long pointed ears, cool teal eyes under thin straight brows, platinum hair in a short sharp bob cut level with the jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms, smooth pale slate-green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth with armour pieces",
+  "clothes": "dark teal cloth body wraps wound close from chest to knee in neat overlapping bands with ice-mint edging, a high dull-silver steel collar, a segmented steel guard covering the whole shield arm, the other arm bare, dark teal ankle boots with steel toes",
+  "palette": [
+   [
+    "dark teal",
+    "#0f4a52"
+   ],
+   [
+    "ice mint",
+    "#cdeee2"
+   ],
+   [
+    "dull silver",
+    "#9ea7ab"
+   ]
+  ],
+  "kit": "a tall black kite shield with a plain silver rim and a slim steel war pick with a long beak",
+  "variant": "kite shield, war pick",
+  "work": "Lore: scribe, copying old chronicles and keeping the library's records in order"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Orc dented-shield veteran",
+  "archetypeFamily": "tough survivor",
+  "twist": "A stubborn orc who has survived many wars behind the same dented shield.",
+  "personality": "stubborn, tough, wary, dependable",
+  "expression": "hard, steady stare with a crooked half-smile",
+  "face": "clay-green skin, a strong, handsome adult face with a square jaw, a broad nose and heavy brows, sturdy medium tusks, pointed ears, one sharp amber eye and the left eye clouded white and long healed, rough rust-brown hair hanging shaggy to the shoulders",
+  "body": "athletic",
+  "bodyText": "toned, hard-worked muscle, broad firm shoulders, a flat strong stomach and powerful thighs, clay-green skin",
+  "mark": "eye: left eye clouded white, healed",
+  "heightCm": 182,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mismatched mail and leather armour",
+  "clothes": "a sleeveless mail shirt patched with dented steel plates and ochre boiled-leather pieces, bare shoulders and upper arms, one steel and one leather forearm guard, a mud-brown strapped hide skirt to mid-thigh over short leather breeches, odd greaves over worn boots",
+  "palette": [
+   [
+    "dented steel",
+    "#868c92"
+   ],
+   [
+    "dusty ochre",
+    "#bd8b45"
+   ],
+   [
+    "mud brown",
+    "#4c3a2c"
+   ]
+  ],
+  "kit": "a heavy round iron shield covered in old dents and a broad-bladed one-handed axe with a leather-bound haft",
+  "variant": "iron round shield, axe",
+  "work": "Survival: hunter, bringing in game and curing the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Orc gilded-shield noblewoman",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A grand orc noble who fights behind a gilded shield and expects enemies to kneel.",
+  "personality": "proud, gracious, demanding, fearless",
+  "expression": "chin high, a small superior smile",
+  "face": "pale jade skin, a long, elegant adult face with arched brows, a fine high-bridged nose and rose-tinted lips, slim tusks each ringed in gold, long pointed ears with small peacock-green drop earrings, bright blue eyes with long lashes, long golden hair in thick braids coiled at both sides of the head with loose lengths falling down the back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light fencer's muscle, smooth pale jade skin",
+  "mark": "",
+  "heightCm": 186,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slit battle gown with armour pieces",
+  "clothes": "a floor-length white silk battle gown with a structured sleeveless bodice and a side slit to mid-thigh showing one long leg, peacock-green lining and waist sash, an engraved rose-gold collar and a single rose-gold pauldron, long white gloves, rose-gold greaves over white heeled boots",
+  "palette": [
+   [
+    "regal white",
+    "#f9f6ee"
+   ],
+   [
+    "rose gold",
+    "#d98b6a"
+   ],
+   [
+    "peacock green",
+    "#0a8f6a"
+   ]
+  ],
+  "kit": "a gilded oval shield embossed with peacock feathers and a slender estoc with a rose-gold swept hilt",
+  "variant": "oval shield, estoc",
+  "work": "Leadership: steward, directing the household staff and receiving guests of rank"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Orc farmstead shieldbearer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant orc who would rather be home farming but raises her shield whenever trouble comes.",
+  "personality": "modest, kind, worried, brave when needed",
+  "expression": "worried brows over a small, brave smile",
+  "face": "moss-green skin, a round, warm adult face with full cheeks, a broad soft nose and a gentle mouth, short blunt tusks, pointed ears, large worried brown eyes under thick brows, plain brown hair in one loose braid with strands escaping at the temples",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong farmer's arms, moss-green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug padded jacket and fitted hose",
+  "clothes": "a hay-yellow padded farm jacket quilted in wide rows, buttoned snugly over the belly and ending at the hip, duck-egg-blue collar and turned-back cuffs, a wide barn-brown leather belt, sturdy close-fitting brown wool hose, duck-egg-blue knitted socks folded over heavy brown work boots",
+  "palette": [
+   [
+    "hay",
+    "#dcc47a"
+   ],
+   [
+    "barn brown",
+    "#6b4630"
+   ],
+   [
+    "duck egg blue",
+    "#a8cdc6"
+   ]
+  ],
+  "kit": "a thick round shield of plain oak planks with an iron boss and a short-handled farm billhook with a hooked blade",
+  "variant": "oak shield, billhook",
+  "work": "Nature: farmer, sowing and harvesting the barley fields"
+ }
+]

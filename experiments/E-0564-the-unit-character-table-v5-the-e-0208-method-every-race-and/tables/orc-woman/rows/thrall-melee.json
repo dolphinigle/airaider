@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Orc border-raider thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A savage orc raider who loses herself in battle and frightens even the arena guards.",
+  "personality": "savage, fearless, restless, proud",
+  "expression": "a bared-teeth snarl with a wild, fixed glare",
+  "face": "a fierce, striking adult orc face with stormy dark-green skin, high sharp cheekbones, a strong jaw, a short broad nose, heavy slanted brows, large curved lower tusks, long pointed ears, glaring white-gold eyes, and a waist-long, thick, tangled mane of blood-red hair",
+  "body": "athletic",
+  "bodyText": "stormy dark-green skin over hard, toned muscle, firm shoulders, a defined stomach, strong thighs",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a broad shredded strap of dark brown bear fur wound round the chest and up over one shoulder, ripped bear-brown hide shorts laced at both hips with bone toggles, dried-red cloth scraps trailing from the waist at the sides, bare midriff, arms and legs, bare feet",
+  "palette": [
+   [
+    "bear brown",
+    "#4d392b"
+   ],
+   [
+    "dried red",
+    "#853a30"
+   ],
+   [
+    "bone",
+    "#cdbf9e"
+   ]
+  ],
+  "kit": "a pair of short bearded hand axes with notched iron heads and cord-wrapped hafts",
+  "variant": "twin hand axes",
+  "work": "Melee: gladiator drills, fighting as the arena's raging axe fighter",
+  "disposition": "Violent",
+  "before": "A border raider who led every charge",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron collar with short blunt spikes, joined by two long slack chains to a thick iron manacle on each wrist, and iron fetters on both ankles with a walking chain between them.",
+  "jobPiece": "a pair of hand axes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Orc gladiator-queen thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling orc gladiator queen who fights for applause and salutes every side of the arena.",
+  "personality": "dazzling, proud, theatrical, generous",
+  "expression": "a brilliant, confident smile with her chin high",
+  "face": "a glamorous adult orc face with gleaming jade skin, full lips, a straight elegant nose, arched brows, small polished tusks each with a thin gilt ring, pointed ears, long-lashed magenta eyes, and bright orange hair in a voluminous high ponytail of big curls held by a gilt laurel clasp",
+  "body": "curvy",
+  "bodyText": "gleaming jade skin, an hourglass figure with a full bust, a clear waist and round hips, toned arms and a smooth strong back",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "arena gown with a bare back and side slits",
+  "clothes": "a faded royal purple arena dress with a structured bodice hung from a wide, worn gilt halter neckline, the back bare to the waist, a scuffed gilt girdle, a pleated skirt lined in ivory and split to mid-thigh on both sides with a frayed hem, strapped gilt sandals",
+  "palette": [
+   [
+    "royal purple",
+    "#664a87"
+   ],
+   [
+    "worn gilt",
+    "#b8954c"
+   ],
+   [
+    "ivory",
+    "#ddd2bb"
+   ]
+  ],
+  "kit": "a gilded trident with three slim prongs and a purple-wrapped shaft, its gilding rubbed thin at the grip",
+  "variant": "gilded trident",
+  "work": "Melee: gladiator drills, performing as the arena's star trident fighter",
+  "disposition": "Dramatic",
+  "before": "The celebrated champion of a great city arena",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad, dark iron cuff with a hammered wave pattern on each wrist, the two cuffs unjoined and without any chain.",
+  "jobPiece": "a gilded trident",
+  "keepsake": "a gilt laurel hair clasp"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Orc palace-guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "An unshakable orc palace guard who fights wherever her master points and asks no questions.",
+  "personality": "unshakable, obedient, disciplined, fearless",
+  "expression": "a level, steady gaze with a firm closed mouth",
+  "face": "a noble, strong-boned adult orc face with even dark-jade skin, a square chin, a straight broad nose, level brows, medium straight tusks, short pointed ears, steadfast teal eyes, and pale grey hair combed back into one thick low braid",
+  "body": "voluptuous",
+  "bodyText": "even dark-jade skin, a tall powerful figure with a very full bust, wide hips, soft strong thighs and solid upper arms",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "armored",
+  "clothingSubtype": "black lacquer half-plate",
+  "clothes": "a dented black lacquer breastplate with a high steel neck guard, matching square shoulder plates and forearm guards, the upper arms bare between them, a faded white tabard skirt split at both sides over dull teal quilted breeches, chipped black greaves and worn boots",
+  "palette": [
+   [
+    "worn black lacquer",
+    "#34343b"
+   ],
+   [
+    "faded white",
+    "#d4ccbd"
+   ],
+   [
+    "dull teal",
+    "#4a6c6b"
+   ]
+  ],
+  "kit": "a tall rectangular black lacquer shield with a plain scratched face, and a broad straight short sword",
+  "variant": "tower shield, short sword",
+  "work": "Melee: gladiator drills, holding the line as the arena's shield fighter",
+  "disposition": "Blind loyalty",
+  "before": "A palace guard who stood at the throne-room door",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a tall shield and short sword",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Orc fairground-wrestler thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A giggling, good-natured orc wrestler who enjoys the cheering and forgets which side is winning.",
+  "personality": "cheerful, friendly, scatterbrained, good-natured",
+  "expression": "a wide, merry grin with bright, slightly lost eyes",
+  "face": "a pretty, round-cheeked adult orc face with peachy-green skin, a soft wide nose, a deep dimple in each cheek, small rounded tusks, broad pointed ears, merry blue eyes under thick lashes, and bubblegum-pink hair in two loose fluffy braids with stray wisps at the brow",
+  "body": "thick",
+  "bodyText": "peachy-green skin, a heavy-set and soft grown woman's figure with a round belly, broad hips and thighs, and big strong arms",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless blue-and-cream checked shirt, faded and frayed at the armholes, open at the neck over a berry-red chest binding and knotted above her bare round belly, stretchy butter-cream knit breeches rolled at the knee with a berry patch on one thigh, bare calves, cloth-wrapped feet",
+  "palette": [
+   [
+    "faded check blue",
+    "#6b86a3"
+   ],
+   [
+    "butter cream",
+    "#ddcb9e"
+   ],
+   [
+    "berry",
+    "#9a4f63"
+   ]
+  ],
+  "kit": "a huge wooden club with a fat padded canvas head bound in rope",
+  "variant": "padded great club",
+  "work": "Melee: gladiator drills, wrestling and club bouts as the crowd's favourite",
+  "disposition": "Cheerful survivor",
+  "before": "A fairground wrestler who took on all comers",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin berry-red cord tied round her left wrist.",
+  "jobPiece": "a huge padded club",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Orc prize-spearwoman thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry orc spear fighter who studies every champion and means to win her freedom.",
+  "personality": "ambitious, observant, patient, determined",
+  "expression": "a narrow, measuring look with a faint, knowing smile",
+  "face": "a sharp, handsome adult orc face with burnished olive skin, a slim high-bridged nose, a pointed chin, thin angled brows, short neat tusks, slender pointed ears, calculating copper eyes, and bronze-brown hair in one sleek braid wound high round her head",
+  "body": "curvy",
+  "bodyText": "burnished olive skin, a compact hourglass figure with a full bust, a trim waist and round hips, firm forearms and strong calves",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a close worn-ochre linen fighting tunic with a square neck and cut-off sleeves, bound snug under the bust and at the waist by two copper-brown cloth straps, a short slate half-kilt hanging over the left hip only, patched slate leggings and rope-soled shoes",
+  "palette": [
+   [
+    "worn ochre",
+    "#b18b45"
+   ],
+   [
+    "slate",
+    "#525a66"
+   ],
+   [
+    "dull copper",
+    "#965f42"
+   ]
+  ],
+  "kit": "a long ash spear with a narrow leaf-shaped iron tip and a copper-brown cloth grip",
+  "variant": "long thrusting spear",
+  "work": "Melee: gladiator drills, fighting measured spear duels in the arena",
+  "disposition": "Schemer",
+  "before": "A prize spear fighter who climbed from village contests",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist joined by one long slack chain, and a flat riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long iron-tipped spear",
+  "keepsake": ""
+ }
+]

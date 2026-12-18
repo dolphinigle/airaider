@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Orc bone-setter thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A precise orc bone-setter who carries out every instruction perfectly and never raises her voice.",
+  "personality": "precise, composed, obedient, quiet",
+  "expression": "cool and attentive, lips closed, level gaze",
+  "face": "an elegant adult orc face with cool blue-green skin, high cheekbones, a straight narrow nose and two small neat tusks; long pointed ears; black hair in an immaculate jaw-length bob; clear silver-blue eyes under fine straight brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle in the arms, smooth cool blue-green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "physician's tunic and trousers",
+  "clothes": "a faded sea-green physician's tunic cut close to the body, buttoned down one side, with a low close collar and clean linen cuffs neatly darned, over slim graphite trousers worn pale at the knees and plain flat cloth shoes",
+  "palette": [
+   [
+    "faded sea green",
+    "#6f9488"
+   ],
+   [
+    "clean linen",
+    "#dcd5c5"
+   ],
+   [
+    "graphite",
+    "#55565b"
+   ]
+  ],
+  "kit": "a smooth wooden splint with a roll of clean linen bandage",
+  "variant": "splint and linen",
+  "work": "Doctor: setting and splinting broken bones in the infirmary",
+  "disposition": "Perfectly trained",
+  "before": "A bone-setter in a busy harbour town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a narrow dark iron collar close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden splint and a roll of linen",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Orc foot-bath attendant thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A smiling, scatterbrained orc foot-bath attendant who volunteers for every task and delights tired guests.",
+  "personality": "cheerful, scatterbrained, eager, generous",
+  "expression": "a wide sunny smile, bright eyes, warm cheeks",
+  "face": "a soft, pretty adult orc face with dewy mint skin, full rosy cheeks, a broad soft nose, full lips and two tiny rounded tusks; pointed ears; pastel aqua hair pinned up with loose ringlets falling round the face and neck; cheerful pink eyes with long lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, round shoulders, dewy mint skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a steam-pink cotton wrap dress made of old bath cloths, wrapped snug to the body and tied behind the neck, shoulders and arms bare, with a towel-white waist tie, a frayed aqua edge and a short fluted hem above bare legs and feet",
+  "palette": [
+   [
+    "steam pink",
+    "#cfa29a"
+   ],
+   [
+    "towel white",
+    "#e1dacb"
+   ],
+   [
+    "aqua",
+    "#7ba6a3"
+   ]
+  ],
+  "kit": "a round wooden basin of warm water",
+  "variant": "wooden foot basin",
+  "work": "Doctor: washing and rubbing tired feet in the bathhouse",
+  "disposition": "Willing",
+  "before": "A foot-bath attendant at a hot-spring inn",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basin of warm water",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Orc pilgrim-house healer thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene orc pilgrim-house healer who welcomes every sufferer and bears her chains without hatred.",
+  "personality": "serene, forgiving, kind, steadfast",
+  "expression": "a faint peaceful smile, soft steady eyes",
+  "face": "a gentle oval adult orc face with soft golden-green skin, a wide calm brow, a slightly flat nose, a full lower lip and two small smooth tusks; long pointed ears; pale gold hair worn long and loose from a centre parting; peaceful grey-green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong gentle hands, soft golden-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long undyed linen gown with loose cape sleeves falling past the elbows and a soft folded neckline, patched in soft grey at the knees, gathered at the waist by a plain pale-gold rope girdle, its frayed hem reaching her bare feet",
+  "palette": [
+   [
+    "undyed linen",
+    "#d2c6aa"
+   ],
+   [
+    "soft grey",
+    "#a6a29a"
+   ],
+   [
+    "pale gold",
+    "#c7ae72"
+   ]
+  ],
+  "kit": "a plain clay bowl of clear broth",
+  "variant": "clay broth bowl",
+  "work": "Doctor: feeding and nursing the weakest patients in the infirmary",
+  "disposition": "Serene",
+  "before": "A healer who ran a mountain pilgrim house",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "She wears one loose collar of soft twisted rope resting low round her neck.",
+  "jobPiece": "a bowl of clear broth",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Orc battlefield medic thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold orc battlefield medic who chooses quickly who can be saved and saves them.",
+  "personality": "cold, decisive, blunt, skilled",
+  "expression": "a hard, measuring stare, mouth set",
+  "face": "a striking, strong-jawed adult orc face with dark jade skin, hollow cheekbones, a high-bridged nose, heavy arched brows, dark lips and two sharp medium tusks; pointed ears; steel-grey hair in a swept-back wavy crop; piercing pale green eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, powerful soft thighs, broad shoulders, firm forearms, dark jade skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wound canvas bands over tight breeches",
+  "clothes": "broad bands of stained worn-black canvas wound close and flat from the base of the neck to the top of the thighs, crossing at a slant over the front and pinned down by three scuffed oxblood hide straps at the ribs and waist, shoulders and arms bare, over narrow, tight surgical-cream breeches with faded stains and a darned knee, tall worn black boots",
+  "palette": [
+   [
+    "worn black",
+    "#343338"
+   ],
+   [
+    "surgical cream",
+    "#cfc5b0"
+   ],
+   [
+    "oxblood",
+    "#713437"
+   ]
+  ],
+  "kit": "an unrolled oxblood hide roll of steel surgical tools, forceps and bone saw among them",
+  "variant": "surgical tool roll",
+  "work": "Doctor: surgery on the badly wounded in the infirmary",
+  "disposition": "Cold",
+  "before": "A field surgeon with a border army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "She wears a rough dark iron manacle on each bare wrist, joined by one long chain that leaves her hands free to work, and a heavy riveted iron collar round her neck above the canvas bands.",
+  "jobPiece": "a roll of surgical tools",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Orc palace bath nurse thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid orc palace bath nurse who recites soothing words and follows every command.",
+  "personality": "placid, obedient, soothing, distant",
+  "expression": "a small fixed smile, calm unfocused eyes",
+  "face": "a smooth, beautiful heart-shaped adult orc face with even pale-green skin, a small straight nose, soft parted lips and two short polished tusks; pointed ears; powder-blue hair in a smooth rounded bob tied with a pale teal ribbon; glassy rose eyes, half-lidded",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, rounded arms, even pale-green skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "bath nurse's robe-dress",
+  "clothes": "a faded coral bath nurse's robe-dress, loose and calf-length with wide elbow sleeves, an overlapping white bib front, a broad white sash wound flat round the waist, mended pale teal piping and simple wooden sandals",
+  "palette": [
+   [
+    "faded coral",
+    "#c98776"
+   ],
+   [
+    "white",
+    "#e2dccf"
+   ],
+   [
+    "pale teal",
+    "#86aaa5"
+   ]
+  ],
+  "kit": "a neat stack of folded white towels",
+  "variant": "folded towels",
+  "work": "Doctor: washing and drying bedridden patients in the infirmary",
+  "disposition": "Brainwashed",
+  "before": "A nurse in a palace bathhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stack of white towels",
+  "keepsake": ""
+ }
+]

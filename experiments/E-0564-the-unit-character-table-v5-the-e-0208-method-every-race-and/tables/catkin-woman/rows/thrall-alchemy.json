@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Catkin bath-salt maker thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A loving catkin bath-salt maker who blends soothing scents for her household with great devotion.",
+  "personality": "loving, devoted, gentle, attentive",
+  "expression": "a tender, adoring smile with softly lowered lashes",
+  "face": "a soft, heart-shaped adult face with light peach skin, rounded cheeks and full rosy lips; wavy lilac-brown hair past the shoulders, tied back with a soft salt-cream headscarf; blue-grey and cream patched cat ears standing clear of the scarf; gentle lilac eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, clear waist and round hips, smooth light peach skin, a fluffy blue-grey and cream cat tail",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded aqua-grey sleeveless linen tunic with an apron-like front panel, drawn snug to the waist and tied in cloth bows at both hips, a softly scooped neckline and bare arms, over a gathered petal-pink calf-length petticoat with a frayed, darned hem, and a salt-cream headscarf",
+  "palette": [
+   [
+    "aqua grey",
+    "#93aeab"
+   ],
+   [
+    "petal",
+    "#d9b3a9"
+   ],
+   [
+    "salt cream",
+    "#e6dfcf"
+   ]
+  ],
+  "kit": "a round glass jar of pale pink and white bath salts with a cork lid",
+  "variant": "bath-salt jar",
+  "work": "Alchemy: blends bath salts and scented oils in the alchemy workshop",
+  "disposition": "Devoted",
+  "before": "A bath-salt maker at a hot-spring town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round glass jar of bath salts",
+  "keepsake": "a dried lavender sprig in a small cloth pouch tied at her waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Catkin gunpowder maker thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant catkin gunpowder maker who wanted a quiet life and still guards everyone from accidents.",
+  "personality": "weary, dependable, careful, protective",
+  "expression": "a tired, level look with a faint wry half-smile",
+  "face": "a lean, handsome adult face with tan skin, a straight nose, hollow cheeks and dark, slightly heavy brows; smoky black hair in a loose nape tail with long strands escaping round the jaw; warm brown ticked cat ears; tired blue-green eyes with slit pupils and faint shadows beneath",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light working muscle in the arms, smooth tan skin, a slim brown ticked cat tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose scorch-grey work shirt with singed edges and sleeves rolled to the elbow, unbuttoned low over a wide sulphur-yellow cloth band, tucked into a long burnt-sienna skirt of heavy wool with rough hide patches at the knees and a ragged ankle hem, bare feet",
+  "palette": [
+   [
+    "scorch grey",
+    "#6e6b68"
+   ],
+   [
+    "sulphur",
+    "#c5b455"
+   ],
+   [
+    "burnt sienna",
+    "#8b5136"
+   ]
+  ],
+  "kit": "a small oak powder keg with wooden hoops and a tight plug",
+  "variant": "powder keg",
+  "work": "Alchemy: mixes and grains gunpowder in the alchemy workshop",
+  "disposition": "Enduring",
+  "before": "A village powder maker who wanted no war",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A plain, rough dark iron cuff sits round each bare ankle, the two separate with no chain between them.",
+  "jobPiece": "a small oak powder keg",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Catkin perfumer-duchess thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty catkin duchess who created court cosmetics and treats the workshop as her private laboratory.",
+  "personality": "haughty, refined, exacting, unbowed",
+  "expression": "a cool, superior smile with her chin lifted and one brow raised",
+  "face": "an aristocratic adult face with flawless ivory skin, high cheekbones, a small straight nose and full mauve-tinted lips; lavender-silver hair piled high in elegant ringlets, long curls falling beside the neck; plush chinchilla-silver cat ears with dark tips; long-lashed amethyst eyes with slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips and soft strong thighs, flawless ivory skin, a lavish long-haired silver cat tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cleavage-window gown with a side slit",
+  "clothes": "a faded orchid silk court gown gone shabby, with a firmly boned sweetheart bodice trimmed in tarnished old-silver braid, bare shoulders, torn sheer pale-blush sleeves from the upper arm, and a full floor-length skirt gathered up at one side into a mid-thigh split over a patched pale-blush underskirt, its hem frayed and stained",
+  "palette": [
+   [
+    "faded orchid",
+    "#b07aa8"
+   ],
+   [
+    "old silver",
+    "#a9a7ab"
+   ],
+   [
+    "pale blush",
+    "#e4cabf"
+   ]
+  ],
+  "kit": "a faceted crystal perfume flask with a glass stopper, half full of violet scent",
+  "variant": "perfume flask",
+  "work": "Alchemy: composes perfumes, creams and face powders in the alchemy workshop",
+  "disposition": "Captured noble",
+  "before": "A duchess who made cosmetics for the court",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Dark iron manacles, worn smooth, hold both wrists on a short chain, and a broad flat iron collar circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a crystal perfume flask",
+  "keepsake": "a small tarnished silver powder compact hanging from her waist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Catkin ink-mixer thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A carefree catkin ink mixer who paints her fingers by accident and loves every new colour.",
+  "personality": "carefree, dreamy, friendly, curious",
+  "expression": "a bright, open-mouthed smile with wide delighted eyes",
+  "face": "a lively adult face with caramel skin, a broad soft nose, full lips and a smudge of blue ink on one cheek; golden-blonde hair fading to bright blue tips, in two loose low buns with messy strands round the face; cream cat ears with brown spots; happy turquoise eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "a full bust, a soft clear waist, round hips and shapely legs, warm caramel skin with blue and pink ink on the fingers, a long cream cat tail with brown spots",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a cotton-grey halter top of thick folded cloth, knotted behind the neck and covering the chest firmly, splashed with ink blue and pink, with a bare midriff, and a short ink-blue wrap skirt with a ragged edge over patched cotton-grey shorts, bare legs and feet",
+  "palette": [
+   [
+    "cotton grey",
+    "#c9c3b5"
+   ],
+   [
+    "ink blue",
+    "#4a5f94"
+   ],
+   [
+    "splash pink",
+    "#c57a91"
+   ]
+  ],
+  "kit": "a squat glass bottle of vivid blue ink with a cork stopper and no label",
+  "variant": "ink bottle",
+  "work": "Alchemy: grinds pigments and mixes inks and dyes in the alchemy workshop",
+  "disposition": "Cheerful survivor",
+  "before": "An ink mixer for a busy sign painter",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A soft, rough-edged hide collar tied with cord at the back sits round her neck, its front smooth and plain.",
+  "jobPiece": "a squat bottle of blue ink",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Catkin apothecary thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A meticulous catkin apothecary who checks each dose three times and expects the same from others.",
+  "personality": "meticulous, strict, diligent, honest",
+  "expression": "a stern, appraising gaze with firmly closed lips",
+  "face": "a sharp, elegant adult face with cool light skin, a narrow high-bridged nose, a defined jaw and thin arched brows; dark olive-black hair drawn into a smooth high bun with not a strand loose; upright grey tabby cat ears; stern green-gold eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "tall and straight-backed with long legs, a narrow waist and light muscle, cool light skin, an upright grey tabby cat tail with dark rings",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted apothecary's coat-dress",
+  "clothes": "a faded forest-green wool apothecary's coat-dress cut close from shoulder to knee, with a high stand collar, two rows of dull brass buttons, long narrow sleeves with scuffed vellum-coloured cuffs and neatly darned elbows, over thick vellum-coloured stockings and worn flat ankle boots",
+  "palette": [
+   [
+    "faded forest",
+    "#49614d"
+   ],
+   [
+    "brass",
+    "#b29350"
+   ],
+   [
+    "vellum",
+    "#ddd1b1"
+   ]
+  ],
+  "kit": "a slim glass dropper bottle of clear green tincture with no label",
+  "variant": "dropper bottle",
+  "work": "Alchemy: measures and bottles medicines and tinctures in the alchemy workshop",
+  "disposition": "Earnest worker",
+  "before": "A head apothecary in a large city pharmacy",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin plain cord is knotted round her left wrist, over the cuff of the sleeve.",
+  "jobPiece": "a slim glass dropper bottle",
+  "keepsake": ""
+ }
+]

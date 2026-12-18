@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Catkin blasting-powder miner",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery catkin who sets the blasting powder and leads every charge into the dark.",
+  "personality": "brave, passionate, loud, loyal",
+  "expression": "a fierce, eager grin with blazing eyes",
+  "face": "tanned skin, a strong adult face with a square jaw and a straight nose, thick red brows, bright orange slit-pupilled eyes, one small fang showing, flame-red spiky hair pushed up by a knotted dust-beige cloth, upright red tabby cat ears",
+  "body": "athletic",
+  "bodyText": "toned, sporty build with firm shoulders, defined arms, a hard flat midriff and strong thighs, tanned skin, a long red tabby tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped sleeveless coatee with short breeches",
+  "clothes": "a sleeveless cropped blast-orange hide coatee with singed edges, buckled shut over a coal-black chest band, two crossed coal-black powder belts, short padded dust-beige breeches, coal-black hide shin guards and heavy boots; bare arms, midriff and thighs",
+  "palette": [
+   [
+    "blast orange",
+    "#f2601c"
+   ],
+   [
+    "coal",
+    "#2c2a2b"
+   ],
+   [
+    "dust beige",
+    "#cbb799"
+   ]
+  ],
+  "kit": "two small wooden powder kegs on a rope sling and a wooden reel of slow-burning fuse cord",
+  "variant": "powder kegs, fuse reel",
+  "work": "Mining: blasts open new coal and ore seams in the mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Catkin opal finder",
+  "archetypeFamily": "dandere",
+  "twist": "A shy catkin who finds opals in the deepest seams and shows them only to friends.",
+  "personality": "shy, gentle, patient, observant",
+  "expression": "a small shy smile with a faint blush",
+  "face": "pale skin, a slim adult face with high cheekbones, a narrow nose and soft full lips, opal-green eyes with long lashes, straight lavender-grey hair to the collarbones with long bangs brushing her eyes, soft lilac-grey cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy build with long legs, a narrow waist and light muscle, pale skin, a slim lilac-grey tail",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hooded knit tunic with snug trousers",
+  "clothes": "a soft opal-teal knit tunic with a loose ear-slitted hood, close-fitting through the body to the upper thigh, a narrow clay-pink belt, snug dusk-violet wool trousers with quilted clay-pink knee pads, fingerless violet gloves and soft laced ankle boots; only her face and fingers bare",
+  "palette": [
+   [
+    "opal teal",
+    "#8fd3c8"
+   ],
+   [
+    "dusk violet",
+    "#6a5f95"
+   ],
+   [
+    "clay pink",
+    "#cf9c8d"
+   ]
+  ],
+  "kit": "a small fine-pointed gem pick and a padded belt pouch of raw opals",
+  "variant": "small gem pick",
+  "work": "Mining: finds opals and works them free from the deep gem seams"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Catkin ore-cart driver",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy catkin who drives the ore carts and naps contentedly between each slow load.",
+  "personality": "relaxed, good-natured, unhurried, dependable",
+  "expression": "a sleepy, contented smile with half-closed eyes",
+  "face": "golden-brown skin, a broad, handsome adult face with a wide soft nose, full lips and heavy eyelids, half-closed golden eyes, long messy sandy hair falling past her shoulders in loose tufts, rounded lioness-tan ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs and a smooth bare back, golden-brown skin, a long lioness-tan tail with a dark tuft",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back work shirt with baggy trousers",
+  "clothes": "a loose copper-coloured sleeveless work shirt tied at the nape, fully open down the back over the ties of a firm bone-coloured linen band, baggy dull-turquoise canvas trousers gathered at the ankle, a wide bone-coloured cloth belt and scuffed brown boots; bare shoulders, arms and back",
+  "palette": [
+   [
+    "copper ore",
+    "#b8643c"
+   ],
+   [
+    "dull turquoise",
+    "#5e9c97"
+   ],
+   [
+    "bone",
+    "#ebe2ce"
+   ]
+  ],
+  "kit": "a long iron-tipped wooden brake lever for the ore cart and a round brass oil lantern",
+  "variant": "cart brake, lantern",
+  "work": "Mining: drives the loaded ore carts from the seams up to the mine head"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Catkin sulphur miner",
+  "archetypeFamily": "joker",
+  "twist": "A joking catkin sulphur miner who keeps the whole tunnel laughing through the longest shift.",
+  "personality": "funny, warm, talkative, tireless",
+  "expression": "a wide, laughing grin with crinkled eyes",
+  "face": "fair skin thick with freckles, a round-cheeked adult face with a slightly upturned nose, a wide mouth and laugh lines, merry brown eyes, a bouncy curly ginger bob to the jaw, ginger-and-white patched cat ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and sturdy calves, fair freckled shoulders and forearms, a ginger tail with a white tip",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece striped work hose",
+  "clothes": "a one-piece miner's hose of thick wool in broad sulphur-yellow and ink-blue upright stripes, fitted from neck to ankle, short-sleeved and laced up the front over a brick-pink linen panel, a brick-pink neckerchief, a wide brown belt, ink-blue work gloves and short brown boots; bare forearms",
+  "palette": [
+   [
+    "sulphur",
+    "#e6d22e"
+   ],
+   [
+    "ink blue",
+    "#27407a"
+   ],
+   [
+    "brick pink",
+    "#d1786a"
+   ]
+  ],
+  "kit": "a double-pointed iron pickaxe and a wicker back-basket of yellow sulphur lumps",
+  "variant": "pickaxe, sulphur basket",
+  "work": "Mining: breaks sulphur from the rock and carries it out for the powder makers"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Catkin silver-mine heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty catkin heiress who digs her own silver because nobody else does it properly.",
+  "personality": "proud, exacting, elegant, hard-working",
+  "expression": "a cool, superior half-smile with a raised chin",
+  "face": "fair skin, a fine-boned adult face with a long straight nose, arched pale brows and a pointed chin, cool ice-green eyes, sleek platinum hair drawn back into a long tail held in a silver net, silver-shaded cat ears with small silver earrings",
+  "body": "slender",
+  "bodyText": "tall and willowy build with long legs, a narrow waist, a straight bare back and lightly toned arms, fair skin, a sleek silver-shaded tail",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed riding coat with short skirt",
+  "clothes": "a sleeveless royal-blue riding coat with a high collar and two rows of silver buttons, tailored close in front and cut open across the whole back, a short black-cherry pleated skirt over matching shorts, black-cherry hide gloves and knee-high mining boots with silver buckles; bare shoulders, back and thighs",
+  "palette": [
+   [
+    "silver",
+    "#c4ccd6"
+   ],
+   [
+    "royal blue",
+    "#2747b8"
+   ],
+   [
+    "black cherry",
+    "#4a1428"
+   ]
+  ],
+  "kit": "a slim long-handled pick with an engraved silver head and a dark polished haft",
+  "variant": "silver-headed pick",
+  "work": "Mining: cuts silver ore from the richest veins and sorts it by quality"
+ }
+]

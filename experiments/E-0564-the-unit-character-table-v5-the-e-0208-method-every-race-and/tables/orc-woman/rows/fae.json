@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Orc mushroom-ring fairy dancer",
+  "archetypeFamily": "genki",
+  "twist": "A lively orc who dances in mushroom rings and brings the fairies along to every fight.",
+  "personality": "lively, friendly, tireless, brave",
+  "expression": "a wide, bright grin with eager eyes",
+  "face": "an adult orc woman's face with bright spring-green skin, strong rounded cheekbones, a short broad nose, small neat white tusks, long pointed ears, thick red brows, a fluffy toadstool-red bob to the jaw, and bright leaf-green eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm dancer's legs, bright spring-green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts under an open bolero",
+  "clothes": "a short toadstool-red felt bolero with white spots and rounded mushroom-cap shoulders, open over a thick moss-green band top sewn with leaves, a bare waist, puffed spot-white shorts gathered at the upper thigh with a red sash belt, bare legs and soft moss-green ankle boots",
+  "palette": [
+   [
+    "toadstool red",
+    "#e53935"
+   ],
+   [
+    "spot white",
+    "#fffaf2"
+   ],
+   [
+    "moss bright",
+    "#86b93f"
+   ]
+  ],
+  "kit": "a troop of hand-high dancing mushroom sprites with red spotted caps, and a small belt pouch of glowing spores",
+  "variant": "mushroom sprites",
+  "work": "Nature: grows mushrooms and salad greens in the garden beds"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Orc fairy-glamour enchantress",
+  "archetypeFamily": "femme fatale",
+  "twist": "An alluring, unhurried orc whose fairy glamour makes enemies lower their weapons.",
+  "personality": "alluring, unhurried, confident, calculating",
+  "expression": "a slow half-smile under heavy-lidded eyes",
+  "face": "a mature orc woman's face with dusky jade skin, high sculpted cheekbones, a long straight nose, full mauve-painted lips, slim tusks capped in copper, long pointed ears with thin silver hoops, long midnight-purple waves swept over one shoulder, and silver eyes under dark lashes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, a smooth broad back, dusky jade skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-back gown with slits",
+  "clothes": "a floor-length twilight-mauve spider-silk gown with a firm boned bodice and a halter neck, the back bare to the waist, opaque skirt slit to mid-thigh on one side, long silver side panels trailing from a fairy-copper girdle, fine silver web embroidery, copper arm cuffs and copper-strapped sandals",
+  "palette": [
+   [
+    "twilight mauve",
+    "#7d5ba6"
+   ],
+   [
+    "spider silver",
+    "#d7dbe3"
+   ],
+   [
+    "fairy copper",
+    "#c26a4a"
+   ]
+  ],
+  "kit": "a copper spindle of enchanted silver thread, with a soft shimmer of mauve fairy glamour drifting around it",
+  "variant": "silver-thread glamour",
+  "work": "Roguery: a courtier at the Salon who charms noble guests with conversation and court manners"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Orc fairy-bargain spirit caller",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A flustered orc who signed the wrong fairy bargain and somehow keeps winning because of it.",
+  "personality": "anxious, kind, clumsy, capable, determined",
+  "expression": "a worried, blushing half-smile with raised brows",
+  "face": "an adult orc woman's face with pale sage skin, a long oval shape, darker green freckles over a narrow upturned nose, a light blush, small slightly uneven tusks, long pointed ears that tilt down, light brown hair pinned half up with many strands flying loose, and wide-set pink-brown eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, pale sage skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted doublet-dress with stockings",
+  "clothes": "a close-fitting acorn-brown wool doublet-dress buttoned from collar to waist with carved acorn buttons, long tight sleeves with pale petal-pink cuffs and a small petal-pink collar, a short flared hem at mid-thigh over brown shorts, opaque clover-green stockings and brown buckled shoes",
+  "palette": [
+   [
+    "acorn",
+    "#9a6a35"
+   ],
+   [
+    "clover",
+    "#3fa34d"
+   ],
+   [
+    "pale petal",
+    "#fbdce4"
+   ]
+  ],
+  "kit": "three unruly palm-sized winged fairies with clover-green light, and a rolled fairy bargain tied with a vine and sealed with a plain leaf mark",
+  "variant": "unruly fairy helpers",
+  "work": "Alchemy: mixes salves and soothing potions at the alchemy bench"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Orc fairy-court handmaid",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid orc handmaid of the fairy court who smiles and obeys every silver whisper.",
+  "personality": "placid, obedient, polite, distant",
+  "expression": "a small, fixed, serene smile with an empty gaze",
+  "face": "a grown orc woman's face with pale mint-green skin, smooth symmetrical features, a strong square jaw, a straight flat-bridged nose, pale lips, small polished tusks of equal length, long pointed ears, perfectly straight pale gold hair parted in the centre and falling to the waist, and blank silver eyes with no visible pupils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong shoulders, flawless pale mint-green skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court handmaid's dress",
+  "clothes": "a long silver-blue court handmaid's gown with a high neck, long straight sleeves and a smooth skirt falling to the ankle, a crisp blank-white overapron edged in faint gold, a plain polished silver collar, spotless white gloves and white slippers",
+  "palette": [
+   [
+    "court silver blue",
+    "#c3d3e8"
+   ],
+   [
+    "blank white",
+    "#fcfcfd"
+   ],
+   [
+    "faint gold",
+    "#e8dca8"
+   ]
+  ],
+  "kit": "a circle of small whispering silver fairy lights, and a slim silver hand bell that calls them",
+  "variant": "whispering fairy lights",
+  "work": "Tailoring: sews fine hems and embroiders linen at the needle table"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Orc clan-chief thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A brave orc clan chief who led a great revolt and still stands before her people.",
+  "personality": "brave, proud, commanding, protective",
+  "expression": "a blazing, level glare with her chin high and her teeth just bared",
+  "face": "strong forest-green skin, a striking adult face with a square jaw, high broad cheekbones and a straight strong nose, two sturdy upright tusks, thick dark brows over blazing gold eyes, a wild dark copper mane to mid-back with one war braid at each temple, long pointed ears",
+  "body": "athletic",
+  "bodyText": "tall and powerfully toned, forest-green skin over firm shoulders, defined arms, a flat hard stomach and strong thighs",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale, sleeveless",
+  "clothes": "a battered iron scale corselet, fitted to the waist and missing a few scales, her arms and shoulders bare, a torn crimson war-sash wound round the waist, a scuffed brown hide skirt split at the side to mid-thigh over short hide breeches, worn hide boots",
+  "palette": [
+   [
+    "battered iron",
+    "#74767a"
+   ],
+   [
+    "torn crimson",
+    "#93333a"
+   ],
+   [
+    "hide brown",
+    "#6b4b34"
+   ]
+  ],
+  "kit": "a work-crew tally stick of pale wood cut with plain notches",
+  "variant": "notched tally stick",
+  "work": "Leadership: heads the household's work crews as steward, sharing out the day's labour",
+  "disposition": "Defiant",
+  "before": "A clan chief who led a great revolt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough hinged iron collar is chained down to the iron manacle on each wrist, the two chains taut over her scale corselet, and iron fetters joined by a short chain close round both ankles.",
+  "jobPiece": "a work-crew tally stick",
+  "keepsake": "a strip of crimson clan banner tied round her upper left arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Orc longhouse-matron thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A calm, motherly orc longhouse matron who shares out the chores and laughs at threats.",
+  "personality": "calm, motherly, teasing, fearless",
+  "expression": "a warm, amused smile with one brow lifted",
+  "face": "mellow olive-green skin, a handsome mature face with full cheeks, a soft rounded jaw and a broad gentle nose, two small smooth tusks beside full lips, kind dark eyes with fine laugh lines, black hair streaked with silver in a full loose braid with soft strands at the cheeks, pointed ears",
+  "body": "voluptuous",
+  "bodyText": "tall and generously built, mellow olive-green skin, a very full bust, wide hips, soft strong arms and thighs",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a frayed oatmeal shawl blouse draped loosely across the front with a low open neck and one shoulder slipping bare, a wide woven girdle in faded rust, a heavy patched pine-green skirt to the ankles, plain rope sandals",
+  "palette": [
+   [
+    "oatmeal",
+    "#c7b58f"
+   ],
+   [
+    "woven rust",
+    "#a2583c"
+   ],
+   [
+    "pine",
+    "#46584a"
+   ]
+  ],
+  "kit": "a big iron ring of household keys",
+  "variant": "household key ring",
+  "work": "Leadership: runs the household as steward, giving out the chores, the stores and the beds",
+  "disposition": "Unruffled",
+  "before": "A matron who ran a crowded clan longhouse",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a ring of household keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Orc guild-treasurer thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-voiced orc guild treasurer who serves politely and remembers every favour she is owed.",
+  "personality": "polite, patient, calculating, discreet",
+  "expression": "a small closed-lipped smile with watchful, half-lowered eyes",
+  "face": "pale jade-grey skin, a refined adult face with a pointed chin, hollow cheeks and a long slim nose, two tiny neat tusks, narrow golden eyes under thin arched brows, a sleek blue-black bob cut short on one side and falling to the collarbone on the other, long slender pointed ears",
+  "body": "slender",
+  "bodyText": "willowy and long-legged, pale jade-grey skin, narrow shoulders, a slim waist and light muscle",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow sleeveless gown sewn from ink-blue cloth remnants, pleated close to the body from a straight neckline to the shins, a frayed dove-grey panel draped across one hip, a faded gold cord at the waist, flat cloth shoes",
+  "palette": [
+   [
+    "ink blue",
+    "#3d4866"
+   ],
+   [
+    "dove grey",
+    "#a5a19c"
+   ],
+   [
+    "faded gold",
+    "#ae9256"
+   ]
+  ],
+  "kit": "a thick ledger with plain unmarked covers",
+  "variant": "plain-covered ledger",
+  "work": "Leadership: steward of the household purse, setting each crew's budget and supplies",
+  "disposition": "Schemer",
+  "before": "A treasurer who ran a rich merchants' guild",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin flat iron collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a ledger with plain covers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Orc palace-deputy thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless orc palace deputy who runs the household silently and never misses an hour.",
+  "personality": "composed, exact, quiet, dutiful",
+  "expression": "a cool, perfectly even look with her lips lightly closed",
+  "face": "smooth blue-jade skin, an elegant adult oval face with high cheekbones, a small straight nose and a defined chin, two short, slim polished tusks, cool lavender eyes with long lashes and straight brows, lavender-grey hair in a precise braided bun with no strand loose, neat pointed ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with upright shoulders, smooth blue-jade skin, a full bust, a clear waist and round hips",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "steward's coat, cut as a jacket-dress",
+  "clothes": "a faded aubergine chamberlain's jacket-dress fitted close from its high neck to a narrow knee-length hem, two rows of dull pewter buttons down the front, carefully darned elbows, worn white gloves, dark stockings and scuffed low-heeled shoes",
+  "palette": [
+   [
+    "faded aubergine",
+    "#594058"
+   ],
+   [
+    "worn white",
+    "#ddd8cd"
+   ],
+   [
+    "pewter",
+    "#8f8f92"
+   ]
+  ],
+  "kit": "a small brass hourglass with pale sand",
+  "variant": "brass hourglass",
+  "work": "Leadership: deputy steward, keeping the household staff and their duties to the hour",
+  "disposition": "Perfectly trained",
+  "before": "A deputy chamberlain in a great palace",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A narrow rough-hide collar is fastened neatly round the high neck of her dress.",
+  "jobPiece": "a small brass hourglass",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Orc captain's-aide thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager orc captain's aide who serves exactly as her idolised commander once taught her.",
+  "personality": "eager, loyal, admiring, disciplined",
+  "expression": "a bright, attentive look with a proud, hopeful smile",
+  "face": "fresh sage-green skin, an open adult face with a heart-shaped jaw, firm round cheekbones and a short broad nose, two small tusks showing in her smile, eager blue eyes under full brows, light brown hair in a smart high ponytail with a swept side fringe, short pointed ears",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure, fresh sage-green skin, a full bust, a firm waist, round hips and sturdy legs",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry tailcoat",
+  "clothes": "a faded burgundy aide's tailcoat buttoned snugly to the waist, with mended white facings and cuffs and frayed tails behind, tight patched navy breeches, scuffed knee-high black boots",
+  "palette": [
+   [
+    "faded burgundy",
+    "#7c3b44"
+   ],
+   [
+    "worn white",
+    "#d8d0c0"
+   ],
+   [
+    "navy",
+    "#3d4762"
+   ]
+  ],
+  "kit": "a rolled parchment duty chart tied with cord, its outside blank",
+  "variant": "rolled duty chart",
+  "work": "Leadership: drill trainer's aide, forming up the new crews and handing out their duties",
+  "disposition": "Blind loyalty",
+  "before": "An aide who served a famous army captain",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a rolled duty chart",
+  "keepsake": "her commander's brass button on a cord round her neck"
+ }
+]

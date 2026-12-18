@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-1",
+  "name": "Catkin spirit-mirror attendant",
+  "archetypeFamily": "brainwashed",
+  "twist": "A placid, smiling catkin attendant who lets the spirit in her hand mirror give every order.",
+  "personality": "placid, obedient, polite, untroubled",
+  "expression": "a soft, fixed smile with a blank, faraway gaze",
+  "face": "fair, smooth adult face with a soft oval shape, a small straight nose and full pale-pink lips; very neat pale brown bob curving in at the jaw, parted exactly in the middle; upright pale grey cat ears; wide-set, blank light-blue eyes with thin slit pupils under straight, calm brows",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair, even skin; a slim, smooth pale grey cat tail",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "attendant's dress",
+  "clothes": "pale grey calf-length attendant's dress with a pleated front, long straight sleeves and a full bell skirt, a broad white collar tied with a soft lilac ribbon, a wide lilac waistband with a mirror-blue cord, spotless white gloves, white stockings and grey buckled shoes",
+  "palette": [
+   [
+    "obedient grey",
+    "#c5c9cc"
+   ],
+   [
+    "mirror blue",
+    "#93b7d9"
+   ],
+   [
+    "soft lilac",
+    "#ddc8e8"
+   ]
+  ],
+  "kit": "a round silver hand mirror on a blue cord, its guardian spirit a small cat-shaped blue glow inside the glass",
+  "variant": "spirit hand mirror",
+  "work": "Cooking: lays the tables and serves the meals in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-2",
+  "name": "Catkin spirit-harp dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved catkin whose spirit harp plays by itself while she dances for living and dead.",
+  "personality": "radiant, generous, confident, passionate",
+  "expression": "a glowing stage smile with warm, inviting eyes",
+  "face": "warm brown adult face with high round cheekbones, a softly curved nose and full rose-painted lips; long wavy white hair to the waist, fading to mint at the ends and swept back behind one ear; white cat ears with grey spots and pearl drop earrings; long-lashed mint-green eyes with slit pupils and shimmering violet eyelids",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and strong dancer's thighs; glowing warm brown skin across the shoulders and back; a long white cat tail with grey spots",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "high-necked tailcoat-dress with an open back",
+  "clothes": "a stage-violet satin tailcoat-dress with a high neck closed by a pearl-rose bow, a smooth covered front with two rows of pearl buttons, and a large oval opening over the whole back; wide bell sleeves lined in spectral mint; the front hem short and layered in mint and pearl-rose ruffles to mid-thigh over fitted violet shorts, two long satin tails falling behind to the calf; bare legs and violet heeled dancing shoes",
+  "palette": [
+   [
+    "spectral mint",
+    "#bdf5dc"
+   ],
+   [
+    "stage violet",
+    "#5a35a0"
+   ],
+   [
+    "pearl rose",
+    "#f2d5d5"
+   ]
+  ],
+  "kit": "a small floating pearl-inlaid harp, its strings glowing mint and playing by themselves",
+  "variant": "self-playing spirit harp",
+  "work": "Artistry: dances and sings to her harp on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-3",
+  "name": "Catkin ancestor-bone reader",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene catkin bone reader who speaks kindly with the ancestors and brings their comfort.",
+  "personality": "serene, kind, wise, patient",
+  "expression": "a peaceful, gentle smile with softly lowered eyes",
+  "face": "dark brown, fine-boned adult face with high cheekbones, a broad soft nose and full calm lips; grey-white hair in many long thin braids to the hips, tipped with small bone beads; tawny-grey lynx ears with long black tufts; almond-shaped, peaceful pale-green eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "tall and willowy with a long neck, long legs, a narrow waist and light muscle; smooth dark brown skin; a short, thick tawny-grey lynx tail with a black tip",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered ritual robes",
+  "clothes": "loose ankle-length undyed bone-coloured linen robes in two layers with wide sleeves and burial-red stitched hems, a wide spirit-blue wool shawl draped around the shoulders, a broad collar necklace of carved bone beads, a red woven belt and simple hide sandals",
+  "palette": [
+   [
+    "ritual bone",
+    "#eadfc8"
+   ],
+   [
+    "spirit blue",
+    "#3b57b0"
+   ],
+   [
+    "burial red",
+    "#a03a2c"
+   ]
+  ],
+  "kit": "a set of small carved ancestor bones with a faint blue glow, and a red cloth pouch to keep them in",
+  "variant": "carved ancestor bones",
+  "work": "Lore: records family histories and tends the old relics as the museum's curator"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-unorthodox",
+  "job": "Unorthodox (Spirit fighting style: a strange weapon or school)",
+  "id": "spirit-unorthodox-4",
+  "name": "Catkin lantern-spirit walker",
+  "archetypeFamily": "kuudere",
+  "twist": "A reserved catkin who walks with floating lantern spirits and needs no other company.",
+  "personality": "reserved, composed, self-reliant, quietly caring",
+  "expression": "a cool, level look with closed lips",
+  "face": "pale beige adult face with a slim jaw, a narrow straight nose and a small beauty spot below the left eye; glossy black hair falling straight to the lower back, with even bangs and one small red lantern-shaped hairpin; sleek black cat ears; narrow, warm grey eyes with slit pupils and dark lashes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and firm legs; smooth pale beige skin; a long, sleek black cat tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-fitted long jacket and wrapped trousers",
+  "clothes": "dusk-grey high-collared jacket cut close to the body and reaching mid-thigh, closed with a slanting row of lantern-red cord toggles, split at both sides over a red lining, tight dark grey trousers bound from knee to ankle in paper-cream cloth wraps, and soft flat red boots",
+  "palette": [
+   [
+    "lantern red",
+    "#d94432"
+   ],
+   [
+    "dusk grey",
+    "#5a5f70"
+   ],
+   [
+    "paper glow",
+    "#ffe7b0"
+   ]
+  ],
+  "kit": "three small round floating paper lanterns, unmarked, each holding a warm golden spirit flame",
+  "variant": "floating lantern spirits",
+  "work": "Tailoring: sews and mends the company's coats by hand in the tailor's workshop"
+ }
+]

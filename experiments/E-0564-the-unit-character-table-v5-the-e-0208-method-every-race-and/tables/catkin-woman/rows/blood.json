@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Catkin blood seer",
+  "archetypeFamily": "mysterious",
+  "twist": "A soft-footed catkin blood mage who reads a life in one red glow and tells nobody.",
+  "personality": "quiet, perceptive, secretive, gentle",
+  "expression": "a faint closed-lip smile, knowing half-lowered eyes",
+  "face": "deep brown skin, a smooth oval adult face with high cheekbones, a soft broad nose and full dark lips; almond-shaped garnet eyes with slit pupils; dark burgundy hair, long and perfectly straight with a centre parting, falling to the waist; velvety chocolate-brown cat ears with small gold hoops",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth deep brown skin, a bare supple back, a long sleek chocolate-brown cat tail",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless dress under a hooded mantle",
+  "clothes": "a hooded old-blood crimson mantle with sand-coloured embroidered edges, clasped at the throat and open down the front, over a dark teal halter gown with a high neck, a fully bare back and a side slit to mid-thigh; a broad temple-sand sash and flat sand-coloured sandals",
+  "palette": [
+   [
+    "old blood",
+    "#5f0f1b"
+   ],
+   [
+    "temple sand",
+    "#d8c19a"
+   ],
+   [
+    "dark teal",
+    "#1b4b52"
+   ]
+  ],
+  "kit": "fine red threads of glowing light wound on a small bronze spindle",
+  "variant": "life-reading threads",
+  "work": "Alchemy: brews healing potions and strengthening tonics in the alchemy workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Catkin crimson-gauntlet survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A tough catkin fighter who hardens crimson magic into gauntlets and refuses to fall.",
+  "personality": "tough, stubborn, practical, loyal",
+  "expression": "a level, determined stare with a slight crooked smirk",
+  "face": "tan skin, a strong square-jawed adult face with a straight nose, thick dark brows and a small fang showing at the lip; narrow red-brown eyes with slit pupils; dark brown hair in a short rugged ponytail with rough strands loose at the temples; brown cat ears with dark stripes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined bare tan arms, a flat strong stomach and powerful thighs, a brown tail with dark stripes",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-sleeved wrapped jerkin with laced knee breeches",
+  "clothes": "a tight hide-grey wrapped jerkin that crosses slantwise from one shoulder to the opposite side of the waist and buckles there with three dark straps, with one long close sleeve to the wrist and the other arm bare from the shoulder; skintight dark moss knee breeches laced down the outer seams in vivid crimson cord; a narrow crimson belt, bare shins and short grey hide boots",
+  "palette": [
+   [
+    "hide grey",
+    "#83796d"
+   ],
+   [
+    "vivid crimson",
+    "#dc143c"
+   ],
+   [
+    "dark moss",
+    "#38402a"
+   ]
+  ],
+  "kit": "a pair of heavy faceted gauntlets of glowing crimson crystal, formed by her blood magic",
+  "variant": "crimson crystal gauntlets",
+  "work": "Survival: hunts game and cures the hides at the hunting lodge"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Catkin royal executioner turned blood warden",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave catkin, once a royal executioner, who now shields the living with red light.",
+  "personality": "grave, protective, composed, remorseful",
+  "expression": "a solemn, tired gaze with a trace of kindness",
+  "face": "light olive skin, a long elegant mature face with hollow cheeks, a narrow high-bridged nose and pale lips; deep-set shadowed blue eyes with slit pupils and faint tired lines beneath; ash-blonde hair in cropped soft waves swept back from the forehead; plain grey cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, smooth light olive skin, a long slim grey cat tail",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "executioner's long coat",
+  "clothes": "an ankle-length deep maroon wool executioner's coat, tailored close from shoulder to knee and fastened by one long row of small dull silver buttons, with a stiff collar-white high collar and white turned-back cuffs; a narrow tired-blue sash, tired-blue gloves and slim black boots; covered from throat to ankle",
+  "palette": [
+   [
+    "collar white",
+    "#eeeeea"
+   ],
+   [
+    "deep maroon",
+    "#5c1a2b"
+   ],
+   [
+    "tired blue",
+    "#7487a1"
+   ]
+  ],
+  "kit": "broad translucent walls of glowing red light, shaped by blood magic through a plain silver signet ring",
+  "variant": "red light walls",
+  "work": "Doctor: sets bones and nurses the badly wounded in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Catkin heart-cord runner",
+  "archetypeFamily": "genki",
+  "twist": "A tireless, cheerful catkin runner whose glowing red cord quickens the hearts of her friends.",
+  "personality": "energetic, cheerful, generous, brave",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "dark tan skin, a round-cheeked, lively adult face with a short broad nose, a wide mouth and one small fang; big scarlet eyes with slit pupils under expressive brows; bright red hair in a bouncy chin-length bob with side-swept bangs; orange cat ears with white tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips, strong runner's calves, warm dark tan skin, a fluffy orange-and-white cat tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "quilted jacket and fitted breeches",
+  "clothes": "a snug waist-length heartbeat-red quilted jacket with a short stand collar and cord-tan toggles, closed to the throat; close-fitting bright navy knee breeches, cord-tan ribbed stockings and ankle-high tan leather boots with red laces; fully covered but fitted to her figure",
+  "palette": [
+   [
+    "heartbeat red",
+    "#f5283c"
+   ],
+   [
+    "cord tan",
+    "#ecc9a0"
+   ],
+   [
+    "bright navy",
+    "#2c3c94"
+   ]
+  ],
+  "kit": "a long looping cord of glowing red light with a small pulsing heart-shaped knot at each end",
+  "variant": "glowing heart cord",
+  "work": "Athletics: hauls water and stacks logs in the Work Yard"
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-1",
+  "name": "Catkin puppet-theatre dancer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless catkin puppet-theatre dancer who moves with perfect precision and shares nothing of herself.",
+  "personality": "cold, precise, reserved, disciplined",
+  "expression": "blank and cool, lips closed, a level distant stare",
+  "face": "an adult oval face with very pale skin, high smooth cheekbones, a narrow straight nose and thin pale-rose lips; cobalt-blue hair in a smooth rounded bob with a straight fringe; white cat ears with pale pink insides; glassy blue eyes with slit pupils under straight fine brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, very pale skin, long legs, a narrow waist, a dancer's light muscle, a slender white cat tail",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced harlequin doublet with panelled hose",
+  "clothes": "a faded harlequin doublet split down the middle, one half chalk white and one half cobalt, laced tight from waist to collarbone with worn silver cord, with a flat scalloped collar, close sleeves in swapped colours and a short pointed hem; full-length, close-fitting opaque hose panelled in the same two colours, darned at one knee; limp chalk-white wrist ruffs and scuffed flat cobalt dance shoes; covered from collarbone to toe",
+  "palette": [
+   [
+    "chalk white",
+    "#e2dfd8"
+   ],
+   [
+    "cobalt",
+    "#40578f"
+   ],
+   [
+    "worn silver",
+    "#a4a7ad"
+   ]
+  ],
+  "kit": "a small wooden marionette, forearm-long, with a plain unpainted face and a crossbar of strings",
+  "variant": "wooden marionette",
+  "work": "Artistry: dances and works the marionette in puppet plays for the household",
+  "disposition": "Cold",
+  "before": "A lead dancer in a city puppet theatre",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar sits at the base of her bare neck just above the flat scalloped collar, its front smooth and plain all the way round.",
+  "jobPiece": "small wooden marionette",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-2",
+  "name": "Catkin tavern-singer thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed catkin tavern singer who belts out love songs and winks at the front row.",
+  "personality": "bold, flirtatious, merry, warm",
+  "expression": "cheeks deeply flushed, a wide inviting smile, half-lidded eyes",
+  "face": "an adult heart-shaped face with warm olive skin and cheeks always flushed, a full-lipped wide mouth, a soft rounded nose and a small fang in her smile; wheat-blonde hair, tousled and loose to the shoulders; smoke-grey cat ears; wine-brown eyes with long lashes and slit pupils",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, warm olive skin flushed at the shoulders, a long curling smoke-grey cat tail",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with a low neckline and bare back",
+  "clothes": "a faded burgundy tavern gown with a structured laced bodice and deep square neckline, an open back crossed by tawny-gold laces, long sleeves laced from elbow to wrist, a full ankle-length skirt with a smoky-rose underskirt showing at the frayed hem, worn brown ankle boots; cleavage and back show",
+  "palette": [
+   [
+    "burgundy",
+    "#7e3040"
+   ],
+   [
+    "tawny gold",
+    "#c19449"
+   ],
+   [
+    "smoky rose",
+    "#c48c8a"
+   ]
+  ],
+  "kit": "a wooden ale mug with dark hoops, used to beat time for her songs",
+  "variant": "singer's ale mug",
+  "work": "Artistry: sings love songs and drinking songs for the evening crowd",
+  "disposition": "Charmer",
+  "before": "A singer who filled a harbour tavern every night",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single thin red cord is knotted round her left wrist over the sleeve.",
+  "jobPiece": "wooden ale mug",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-3",
+  "name": "Catkin juggler thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A merry, dreamy catkin juggler who smiles through every show and makes hard throws look easy.",
+  "personality": "cheerful, dreamy, easy-going, kind",
+  "expression": "a bright open smile, dreamy eyes, brows lifted",
+  "face": "an adult round-cheeked face with tan skin, a short upturned nose, a broad smile and soft arched brows; long black hair in a loose high tail with stray strands at the temples; calico cat ears, one mostly orange and one mostly black, with white tufts inside; dreamy hazel eyes with round pupils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth tan skin, toned arms, a fluffy calico tail patched in white, orange and black",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short shorts",
+  "clothes": "a patched faded-yellow and soft-violet quartered cotton top, lined and high at the front and tied behind the neck and back, puffed violet bubble shorts gathered at the upper thigh with a yellow waistband, odd knitted leg warmers, one striped yellow and white, the other violet and white, flat cloth slippers; shoulders, midriff and thighs show",
+  "palette": [
+   [
+    "faded yellow",
+    "#dcc15b"
+   ],
+   [
+    "soft violet",
+    "#8d76a8"
+   ],
+   [
+    "cotton white",
+    "#ede6d5"
+   ]
+  ],
+  "kit": "three wooden juggling clubs painted in chipped yellow, violet and white bands",
+  "variant": "painted juggling clubs",
+  "work": "Artistry: juggles at mealtimes and on feast days",
+  "disposition": "Cheerful survivor",
+  "before": "A juggler with a travelling summer fair",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "three painted juggling clubs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-4",
+  "name": "Catkin shadow-theatre player thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand catkin shadow-theatre player who introduces each small show as the end of the world.",
+  "personality": "theatrical, grand, passionate, proud",
+  "expression": "a commanding smirk, chin high, eyes wide and blazing",
+  "face": "an adult angular face with dusky brown skin, sharp cheekbones, a strong arched nose, dark full lips and bold slanted brows; long spiky black hair with white ends, swept back from the brow; black cat ears; crimson eyes with thin slit pupils and smudged soot round the lids",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, strong round hips, dusky brown skin, a long black cat tail with a white tip",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged soot-black dyed linen shirt with a deep draped cowl, plunging open over a wide parchment-coloured chest band, long sleeves torn to tatters below the elbow, a ragged black overskirt split at the front over close parchment knee breeches, its hem dyed ember orange, a knotted ember-orange cloth belt, bare feet; collarbones, cleavage and shins show",
+  "palette": [
+   [
+    "soot black",
+    "#34313a"
+   ],
+   [
+    "ember orange",
+    "#b5633a"
+   ],
+   [
+    "old parchment",
+    "#d4c39c"
+   ]
+  ],
+  "kit": "a flat cut-hide shadow puppet of a horned dragon, hand-sized, on a short thin stick",
+  "variant": "dragon shadow puppet",
+  "work": "Artistry: performs shadow plays and voices every part",
+  "disposition": "Dramatic",
+  "before": "A shadow-play performer who toured the market towns",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron cuffs on both wrists are joined by one long chain that hangs in a deep curve across her front, and a riveted iron collar closes round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "shadow puppet on a stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-artistry",
+  "job": "Artistry (top skill of a thrall)",
+  "id": "thrall-artistry-5",
+  "name": "Catkin acrobat thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive catkin acrobat who practises every flip until nobody in the troupe can match her.",
+  "personality": "competitive, proud, stubborn, hard-working",
+  "expression": "an angry challenging glare, jaw set, one corner of the mouth curled",
+  "face": "an adult narrow face with light bronze skin, a firm pointed chin, a small flat-bridged nose, a wide firm mouth and straight dark brows drawn low; black hair parted in the centre into two tight coiled side buns; tall rounded serval ears, golden with black bars; keen upturned jade eyes with slit pupils",
+  "body": "slender",
+  "bodyText": "long and lithe, light bronze skin, a narrow waist, lean firm shoulders, a flat toned stomach, long springy legs, a golden serval tail ringed in black",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless one-piece tumbling suit of rough rust cloth, wrapped high across the chest and snug to the ankles, bound at ribs, hips and ankles with frayed stone-grey strips, mended at one knee with a faded jade patch, bare feet; shoulders and arms show",
+  "palette": [
+   [
+    "rust",
+    "#a05b3e"
+   ],
+   [
+    "stone grey",
+    "#8b8a84"
+   ],
+   [
+    "faded jade",
+    "#6d9a83"
+   ]
+  ],
+  "kit": "a plain bent-wood balance hoop, waist-wide, its grip bound in grey cloth",
+  "variant": "wooden balance hoop",
+  "work": "Artistry: performs tumbling and hoop balancing in the household's shows",
+  "disposition": "Defiant",
+  "before": "A star tumbler in a travelling acrobat troupe",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy dark iron chain runs over her right shoulder and under her left arm, pulled taut across her chest and back, with rough iron manacles on both wrists joined by a short chain and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "wooden balance hoop",
+  "keepsake": "a faded jade ribbon tied round one coiled bun"
+ }
+]

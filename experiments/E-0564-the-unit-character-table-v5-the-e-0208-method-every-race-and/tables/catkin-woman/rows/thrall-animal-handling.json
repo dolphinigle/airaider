@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Catkin peacock-keeper thrall",
+  "archetypeFamily": "yandere",
+  "twist": "An intense catkin peacock keeper who adores her flock's owner and resents every other servant.",
+  "personality": "intense, devoted, jealous, attentive, soft-spoken",
+  "expression": "a sweet closed-lip smile under a fixed, unblinking stare",
+  "face": "an adult catkin woman's face with porcelain skin, a narrow jaw, high cheekbones and a faint blush; long dark teal hair, perfectly straight, with a blunt fringe just above the eyes; tall black cat ears; large magenta-violet eyes with slit pupils and long dark lashes",
+  "body": "slender",
+  "bodyText": "tall and willowy, porcelain skin, a narrow waist, long legs and slim graceful arms; a sleek black cat tail that curls slowly at the tip",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "aviary maid's dress with a long apron",
+  "clothes": "a faded peacock-blue aviary maid's dress with a tall buttoned collar, long sleeves slightly puffed at the shoulder and a full ankle-length skirt, its hem mended in faded green thread, under a long stained cream bib apron with worn ruffled straps; only her face and hands show",
+  "palette": [
+   [
+    "peacock blue",
+    "#2f6f86"
+   ],
+   [
+    "stained cream",
+    "#ddd2b4"
+   ],
+   [
+    "faded green",
+    "#6f8f62"
+   ]
+  ],
+  "kit": "a round wicker basket of shed peacock feathers",
+  "variant": "feather basket",
+  "work": "Animal Handling: feeds the peacocks at the zoo, cleans their aviary and gathers their shed feathers",
+  "disposition": "Obsessive",
+  "before": "An aviary maid who raised a noble house's peacocks",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each wrist, the two joined by a short iron chain, and a flat iron collar over her dress collar, its front smooth and plain all the way round.",
+  "jobPiece": "a wicker basket of peacock feathers",
+  "keepsake": "one green-and-blue peacock feather tucked behind one ear"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Catkin snake-keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An unshakable catkin snake keeper who feeds the deadliest serpents and shows no trace of fear.",
+  "personality": "cold, fearless, precise, patient, quiet",
+  "expression": "a level, unreadable look with half-lowered lids",
+  "face": "an adult catkin woman's face with dusky brown skin, a long straight nose, sharp cheekbones and full, unsmiling lips; pale mint hair combed back smooth into a long sleek tail; very broad, pale sandy sand-cat ears set low and wide; cold yellow-green eyes with thin slit pupils",
+  "body": "slender",
+  "bodyText": "tall and lean, dusky brown skin, long light muscle in the shoulders, a narrow waist and long legs; a pale sandy tail with dark rings near the tip",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged khaki wrap sheath to the knee, printed with a faded sand-coloured scale pattern and wound close to the body, bare at the shoulders, with thick deep-green cloth arm guards bound from wrist to elbow and matching deep-green bound leggings, all frayed at the edges",
+  "palette": [
+   [
+    "khaki",
+    "#8f8a5c"
+   ],
+   [
+    "sand",
+    "#cdbb8d"
+   ],
+   [
+    "deep green",
+    "#3f5542"
+   ]
+  ],
+  "kit": "a long wooden snake stick with a small forked end, no taller than her shoulder",
+  "variant": "forked snake stick",
+  "work": "Animal Handling: feeds the venomous snakes at the zoo and cleans their enclosures",
+  "disposition": "Cold",
+  "before": "A desert snake catcher who supplied venom to healers",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin dark iron collar round her bare neck, its front smooth and plain all the way round.",
+  "jobPiece": "a forked wooden snake stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Catkin beast-trainer thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager catkin beast trainer who copies her famous mentor and devotes herself to the menagerie.",
+  "personality": "eager, loyal, brave, hard-working, admiring",
+  "expression": "a bright, open smile with shining eyes",
+  "face": "an adult catkin woman's face with golden tan skin, a broad friendly smile with one small fang, a short straight nose and strong brows; thick curly dark blonde hair, half tied up in a tail and the rest loose to the shoulders; rounded lion-gold ears; large shining brown eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with golden tan skin, firm working arms, a clear waist, round hips and strong thighs; a slim lion-gold tail with a dark brown tuft",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged wheat-brown sleeveless coat to mid-thigh with a wide turned collar and torn armholes, hanging open over thick chalk-white cloth chest bindings, with loose barn-red riding trousers patched at the knee and gathered at the calf; bare arms and midriff",
+  "palette": [
+   [
+    "wheat brown",
+    "#b08d58"
+   ],
+   [
+    "barn red",
+    "#98493b"
+   ],
+   [
+    "chalk",
+    "#dfd8c7"
+   ]
+  ],
+  "kit": "a sturdy wooden feeding bucket with a rope handle",
+  "variant": "feeding bucket",
+  "work": "Animal Handling: feeds and trains the big cats and strange beasts at the zoo",
+  "disposition": "Devoted",
+  "before": "Assistant to a famous travelling beast trainer",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden feeding bucket",
+  "keepsake": "her mentor's old red scarf, knotted loosely round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Catkin pony-groom thrall",
+  "archetypeFamily": "brat",
+  "twist": "A cheeky, pampered catkin pony groom who charms the stable hands into doing the mucking out.",
+  "personality": "cheeky, spoiled, charming, confident, sharp-tongued",
+  "expression": "a smug, teasing smirk with one raised eyebrow",
+  "face": "a grown catkin woman's face with fair skin, a defined chin, arched brows, a beauty spot under one eye and glossy lips; pale pink-blonde hair in one thick fishtail braid over the shoulder, with soft strands loose at the temples; pointed pure white cat ears; mischievous bright blue eyes with slit pupils",
+  "body": "curvy",
+  "bodyText": "a grown woman's hourglass figure with fair skin, smooth bare shoulders, a full bust, a neat waist, round hips and toned rider's thighs; a long, plumed pure white tail",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with bare shoulders and a cutaway skirt",
+  "clothes": "a faded periwinkle riding dress with a structured laced bodice, open shoulders and long fitted sleeves from the upper arm, its skirt cut away in front over short saddle-tan breeches and falling to the calf behind, trimmed with frayed ribbon-white edging, with scuffed saddle-tan hide riding boots to the knee; bare shoulders and a band of thigh show",
+  "palette": [
+   [
+    "periwinkle",
+    "#8592c0"
+   ],
+   [
+    "saddle tan",
+    "#b07d4e"
+   ],
+   [
+    "ribbon white",
+    "#e8e2d6"
+   ]
+  ],
+  "kit": "a wooden pony brush with stiff pale bristles",
+  "variant": "pony brush",
+  "work": "Animal Handling: brushes, braids and feeds the ponies in the stables",
+  "disposition": "Charmer",
+  "before": "A show rider pampered by a wealthy stable",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron cuff on each wrist, the two joined by a long, loose iron chain, and a broad rough-hide collar tied at the back with cord, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden pony brush",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Catkin shepherd thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy catkin shepherd who loves her quiet flock, her warm barn and her simple days.",
+  "personality": "drowsy, gentle, content, patient, affectionate",
+  "expression": "a slow, sleepy smile with half-closed eyes",
+  "face": "an adult catkin woman's face with warm brown skin, full cheeks, a broad soft nose and full, relaxed lips; very curly dark brown hair in a big soft cloud round her head and shoulders; cream cat ears that curl backward at the tips; half-closed green eyes with heavy lashes",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft and full adult figure with warm brown skin, a very full bust, rounded arms, wide hips and soft strong thighs; a thick cream tail with a woolly, curled coat",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a huge undyed cream wool tunic to the knee, fleece-lined and shaggy at the frayed hem, with a deep cowl neck, wide drooping sleeves pushed up to the elbow and meadow-grey patches, over thick earth-brown wrapped stockings and soft cloth shoes; only her forearms and neck show",
+  "palette": [
+   [
+    "undyed wool",
+    "#dacfb6"
+   ],
+   [
+    "earth brown",
+    "#7a5d43"
+   ],
+   [
+    "meadow grey",
+    "#8f9a82"
+   ]
+  ],
+  "kit": "a pair of old iron sheep shears",
+  "variant": "sheep shears",
+  "work": "Animal Handling: shears, feeds and milks the sheep in the barn",
+  "disposition": "Content in slavery",
+  "before": "A hill shepherd who tended her village's flock",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A soft rope belt tied loosely round the waist of her tunic, with one small blank wooden tag hanging from it.",
+  "jobPiece": "a pair of iron sheep shears",
+  "keepsake": "a small clay whistle shaped like a sheep, on a cord round her neck"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Catkin shadow healer",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant catkin healer who folds the dying in quiet shadow and takes away their pain.",
+  "personality": "distant, calm, gentle, patient, quietly kind",
+  "expression": "cool and composed, with soft, lowered eyes",
+  "face": "a mature oval face with dark brown skin, high rounded cheekbones, a broad soft nose and full dull-rose lips; heavy-lidded lilac eyes with slit pupils; long straight black hair parted in the middle, fading to silver at the ends; sooty black cat ears with pale grey inner fur",
+  "body": "voluptuous",
+  "bodyText": "tall, a very full bust, wide hips and soft strong thighs, smooth dark brown skin, a long sooty black cat tail",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "asymmetric gown with one bare shoulder",
+  "clothes": "a floor-length shadow-black crepe gown cut on a slant, one shoulder and upper back bare, a gathered bodice held by a wide dull-rose sash, loose sleeves of grey-lilac gauze tied at the wrists, a side slit to mid-thigh, flat black slippers",
+  "palette": [
+   [
+    "shadow black",
+    "#16161d"
+   ],
+   [
+    "grey lilac",
+    "#a39ab5"
+   ],
+   [
+    "dull rose",
+    "#b86f7e"
+   ]
+  ],
+  "kit": "soft veils of numbing shadow that gather around her open palms, a small silver pain-bell on her sash",
+  "variant": "numbing shadow",
+  "work": "Doctor: eases pain and tends the gravely ill in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Catkin shadow-hand housemaid",
+  "archetypeFamily": "yandere",
+  "twist": "A smiling catkin housemaid whose shadow hands hold fast to the one person she loves.",
+  "personality": "devoted, possessive, sweet-mannered, watchful, jealous",
+  "expression": "a sweet, fixed smile with wide, adoring eyes and a faint blush",
+  "face": "a slim adult face with pale cool skin, a pointed chin, a small straight nose and thin, neatly curved pink lips; deep pink almond eyes with slit pupils and long lower lashes; long pink-violet hair, smooth and layered, with side-swept bangs and a bright pink ribbon tied at the back; narrow, sleek black cat ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale skin, a thin sleek black cat tail with a pink ribbon near the tip",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "maid's dress",
+  "clothes": "an ankle-length deep purple wool maid's dress with a high buttoned collar, long sleeves puffed at the shoulder and white cuffs, a full starched white apron with wide straps, pink ribbons at the collar and apron back, black laced ankle boots",
+  "palette": [
+   [
+    "maid purple",
+    "#3d1f5c"
+   ],
+   [
+    "apron white",
+    "#fafafa"
+   ],
+   [
+    "ribbon pink",
+    "#ff5fa8"
+   ]
+  ],
+  "kit": "several long-fingered shadow hands rising from the hem of her skirt, a small silver serving tray",
+  "variant": "grasping shadow hands",
+  "work": "Cooking: prepares and serves meals in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Catkin midnight diva",
+  "archetypeFamily": "idol / diva",
+  "twist": "A sombre catkin diva who sings of midnight and makes the lamps go dark around her.",
+  "personality": "sombre, proud, passionate, dramatic, commanding",
+  "expression": "a smouldering, sorrowful gaze with parted lips",
+  "face": "a striking heart-shaped adult face with warm olive skin, strong arched brows, a high-bridged nose and full dark rose lips; dark red eyes with slit pupils under smoky teal eyeshadow; raven-black hair with blood-red streaks, piled high in heavy curls with a few loose at the neck; long-furred black cat ears with small gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth olive skin, a plush long-haired black cat tail",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "feathered corset with a fitted skirt",
+  "clothes": "a boned teal-black satin corset edged with short glossy raven feathers, bare shoulders, a tight dark rose satin skirt narrowing to the calf with a short back slit, elbow-length black lace gloves, an amber drop on a velvet choker, heeled teal shoes",
+  "palette": [
+   [
+    "raven teal",
+    "#0f4c5c"
+   ],
+   [
+    "mourning rose",
+    "#c2477a"
+   ],
+   [
+    "candle glow",
+    "#f0b45a"
+   ]
+  ],
+  "kit": "ribbons of darkness called by her singing, a small brass stage lamp with a dying amber flame",
+  "variant": "darkness by song",
+  "work": "Artistry: sings slow evening ballads on the tavern stage"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Catkin eclipse sorceress",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A booming catkin who claims the eclipse as her throne and hides the sun to prove it.",
+  "personality": "grandiose, loud, fearless, sincere, generous",
+  "expression": "a triumphant, fanged grin with blazing eyes",
+  "face": "a lean, sharp-jawed adult face with brown skin, angular cheekbones, a narrow straight nose and a wide mouth with small fangs; violet eyes with a bright gold ring around each slit pupil, lined in gold; deep purple hair in two high tails of thick, jagged spikes, with a swept-up fringe; large, wide-set black cat ears with several gold rings",
+  "body": "slender",
+  "bodyText": "tall and willowy, very long legs, a narrow waist and a lightly toned bare midriff, smooth brown skin, a long black cat tail with a gold band",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap top and short skirt under a great cape",
+  "clothes": "a sturdy black hide top of broad crossed straps over a solid band, bare midriff, a short black pleated skirt over fitted shorts with a gold sun-disc belt, an enormous floor-length void-purple cape lined in ash-rose silk with gold embroidered stars, knee-high black boots with gold toe caps",
+  "palette": [
+   [
+    "void purple",
+    "#2b1150"
+   ],
+   [
+    "corona gold",
+    "#ffb52b"
+   ],
+   [
+    "ash rose",
+    "#c99aa5"
+   ]
+  ],
+  "kit": "a floating black eclipse disc, as wide as a shield, with a burning gold rim and darkness falling from it",
+  "variant": "eclipse disc",
+  "work": "Lore: curates the star charts and old sky relics in the museum"
+ }
+]

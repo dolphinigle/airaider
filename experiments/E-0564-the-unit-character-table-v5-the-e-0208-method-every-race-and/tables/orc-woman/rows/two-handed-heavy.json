@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "Orc great-cleaver berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A neat, polite orc, once a butcher, who swings a monstrous cleaver and rages in battle.",
+  "personality": "polite, tidy, controlled, ferocious in battle",
+  "expression": "a courteous small smile under a burning stare",
+  "face": "dark green skin, a lean adult face with a strong square jaw, high cheekbones and a straight nose, small sharp white tusks, narrow red eyes under level dark brows, smooth ash-brown hair in a tidy crown braid with no strand loose",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong forearms and a hard flat stomach, dark green skin, three broad healed claw scars across the bare midriff",
+  "mark": "body scar: three broad claw scars across her bare midriff",
+  "heightCm": 181,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with low trousers, mail",
+  "clothes": "a cropped ash-grey mail top with a high mail collar over a raw red padded leather band, bare arms and bare midriff, low-slung fitted burnt-black leather trousers, a wide raw red belt wrapped with ash-grey iron chain, plain black ankle boots",
+  "palette": [
+   [
+    "raw red",
+    "#a3171a"
+   ],
+   [
+    "ash",
+    "#a6a29a"
+   ],
+   [
+    "burnt black",
+    "#221a18"
+   ]
+  ],
+  "kit": "a monstrous two-handed great cleaver with a slab-like rectangular steel blade and a long red-wrapped grip",
+  "variant": "great cleaver",
+  "work": "Crafting: splits and planes planks in the carpentry workshop, every board cut clean and even"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Orc war-maul protector",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind orc who carries a mighty war maul and always stands in front of her friends.",
+  "personality": "kind, brave, devoted, steady",
+  "expression": "a warm, reassuring smile",
+  "face": "soft sage green skin, a gentle heart-shaped adult face with full cheeks, a rounded nose and full lips, short blunt tusks, large warm hazel eyes with soft brown brows, light brown hair in a thick braided crown with a few loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and sturdy arms, smooth soft sage green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "armored",
+  "clothingSubtype": "rounded half-plate over a quilted skirt",
+  "clothes": "a rounded rose-tinted steel breastplate with smooth domed pauldrons and matching gauntlets, a short cream white tabard belted at the waist, a full knee-length spruce green quilted skirt, rose steel greaves over cream woollen stockings",
+  "palette": [
+   [
+    "rose steel",
+    "#d8a1a6"
+   ],
+   [
+    "cream white",
+    "#faf3e6"
+   ],
+   [
+    "spruce",
+    "#2f6650"
+   ]
+  ],
+  "kit": "a mighty two-handed war maul with a thick barrel-shaped oak head bound in broad steel bands",
+  "variant": "oak war maul",
+  "work": "Cooking: kneads the morning bread and stirs the big stew pots in the company kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "Orc stone-hammer fighter",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed orc who lifts a stone-headed great hammer and ends arguments with a single blow.",
+  "personality": "composed, quiet, blunt, dependable",
+  "expression": "cool and unreadable, with a level gaze",
+  "face": "slate grey-green skin, a long oval adult face with a pointed chin, a fine high-bridged nose and calm closed lips, slim neat tusks, heavy-lidded silver eyes with dark lashes, icy blue hair in a perfectly straight long bob parted in the middle",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with strong round shoulders, a full bust, a firm waist and round hips, smooth slate grey-green skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered dress with a waist cutout",
+  "clothes": "a heavy glacier blue wool dress fastened on one shoulder with a plain granite clasp, the other shoulder and both arms bare, a smooth curved cutout baring one side of the waist, the straight ankle-length skirt weighted with a deep granite grey fur hem and slit to mid-thigh on one side, off-black leather wrist guards and flat off-black boots",
+  "palette": [
+   [
+    "glacier blue",
+    "#7fa8c9"
+   ],
+   [
+    "granite",
+    "#6d6a68"
+   ],
+   [
+    "off-black",
+    "#23262b"
+   ]
+  ],
+  "kit": "a two-handed great hammer with a huge squared granite head lashed to a long dark ash haft",
+  "variant": "stone great hammer",
+  "work": "Mining: breaks granite blocks from the quarry face and squares them for the masons"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "Orc great-flail sadist",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, lusty orc sadist who swings a spiked great flail and savours every surrender.",
+  "personality": "lusty, cruel, bold, playful, patient",
+  "expression": "deeply flushed, with half-lidded eyes and a hungry, parted-lip smile",
+  "face": "rich emerald green skin with a deep rosy flush across the cheeks and nose, a striking mature face with sculpted cheekbones, arched black brows and full dark rose lips, slender curved tusks, half-lidded pink-red eyes with long lashes, long loose raven hair falling past the waist and fading to hot rose at the ends",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a cinched waist, wide hips and soft strong thighs, powerful shoulders, smooth rich emerald green skin",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced corset-leotard with thigh boots",
+  "clothes": "a deep oxblood leather corset-leotard, boned and laced up the front with hot rose cord, a structured covered neckline, a single spiked iron black pauldron on a chest strap, iron black elbow gloves, tall iron black thigh boots with rows of buckles, bare upper thighs and one bare shoulder",
+  "palette": [
+   [
+    "deep oxblood",
+    "#5e0f1c"
+   ],
+   [
+    "hot rose",
+    "#f0447a"
+   ],
+   [
+    "iron black",
+    "#2b2a30"
+   ]
+  ],
+  "kit": "a two-handed great flail with a long black iron-shod haft, a short heavy chain and one large spiked iron head",
+  "variant": "spiked great flail",
+  "work": "Intimidation: breaks in defiant new thralls for the thrall master until they follow orders"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Orc blood-magic countess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud orc countess who commands crimson light and believes every heartbeat owes her tribute.",
+  "personality": "proud, commanding, refined, demanding",
+  "expression": "a haughty half-smile, chin high, eyes looking down",
+  "face": "deep emerald green skin, a mature regal face with high cheekbones and a strong straight nose, long pointed ears with ruby drop earrings, two slim polished tusks at full dark-red lips, arched black brows, heavy-lidded ruby eyes, black hair in a grand high updo pinned with rubies and gold combs",
+  "body": "voluptuous",
+  "bodyText": "tall and stately, a very full bust, a firm waist, wide hips and soft strong thighs, smooth deep emerald skin over strong rounded shoulders",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder ball gown with open front skirt",
+  "clothes": "a ruby silk ball gown with a boned, gold-stitched bodice and a low blush-pink lace neckline, shoulders and collarbones bare, short puffed sleeves at the upper arms, a vast ruby overskirt parted at the front over a full peacock silk underskirt, peacock satin heeled shoes",
+  "palette": [
+   [
+    "countess ruby",
+    "#a30f45"
+   ],
+   [
+    "peacock",
+    "#0d5c73"
+   ],
+   [
+    "blush pink",
+    "#f4c3cf"
+   ]
+  ],
+  "kit": "a floating crown of crimson light and three slender lances of the same glowing light",
+  "variant": "crimson crown and lances",
+  "work": "Intimidation: thrall mistress who keeps the thralls obedient in the thrall quarters"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Orc heartbeat healer",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm orc healer who slows racing hearts with red light and a steady smile.",
+  "personality": "warm, steady, capable, gently teasing",
+  "expression": "a calm, knowing smile with soft eyes",
+  "face": "warm sage green skin, a soft oval adult face with a rounded nose and laugh lines at the eyes, pointed ears with small plain silver studs, short neat tusks beside a generous mouth, rose-brown eyes, dark cherry hair in a loose wavy side tail over one shoulder with a few strands free at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, warm sage skin, strong capable forearms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "ribbed sheath dress",
+  "clothes": "a dusty-rose ribbed wool healer's dress fitted close from its wide scooped neck to the ankles, sleeves pushed up to the elbows, two heart-red sashes crossed over the chest and tied at the waist, a slim warm-grey belt pouch, flat warm-grey leather ankle boots",
+  "palette": [
+   [
+    "dusty rose",
+    "#c9848c"
+   ],
+   [
+    "heart red",
+    "#e11d3a"
+   ],
+   [
+    "warm grey",
+    "#8b817c"
+   ]
+  ],
+  "kit": "long glowing ribbons of soft red light and a small belt pouch of clean linen",
+  "variant": "red light ribbons",
+  "work": "Doctor: infirmary healer who calms fevers and settles weak or racing hearts"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Orc crimson-petal dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A captivating orc dancer whose crimson petals follow the beat of the whole audience.",
+  "personality": "magnetic, confident, passionate, playful",
+  "expression": "a dazzling, inviting smile with bright, bold eyes",
+  "face": "bright jade green skin, a striking heart-shaped adult face with sharp cheekbones and a small straight nose, long pointed ears with stacked gold rings, tiny neat tusks, scarlet-painted lips, bright pink eyes lined in dark rose, sleek scarlet hair in a high tail to the thighs, wound with shell-white ribbons",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light dancer's muscle over the stomach, smooth bright jade skin with bare arms and back",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crossed-sash top with low dance trousers",
+  "clothes": "two broad scarlet silk sashes crossed firmly over the chest and knotted behind the neck, waist and back bare, low-slung flowing dance trousers in blackened rose with layered petal-cut scarlet hems, a shell-white silk cord at the hips, shell-white wrist ribbons, soft dark slippers",
+  "palette": [
+   [
+    "petal scarlet",
+    "#ff2846"
+   ],
+   [
+    "blackened rose",
+    "#6b1f33"
+   ],
+   [
+    "shell white",
+    "#fff0ea"
+   ]
+  ],
+  "kit": "a drifting swirl of glowing crimson petals made of blood magic",
+  "variant": "crimson petals",
+  "work": "Roguery: the Salon's star courtier who charms guests with dances and company"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Orc heart-bound maid",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet, possessive orc maid who knows her beloved's heartbeat from anywhere on the field.",
+  "personality": "sweet, devoted, possessive, attentive",
+  "expression": "a tender smile under a fixed, unblinking stare, cheeks faintly flushed",
+  "face": "light sage green skin with a faint blush, a smooth, narrow adult face with a fine pointed chin and a slim nose, pointed ears showing through the hair, small sharp white tusks, glowing red eyes with long dark lashes, glossy straight black hair to the shoulder blades with a blunt fringe cut just above the eyes",
+  "body": "curvy",
+  "bodyText": "a neat hourglass figure, a full bust, a small firm waist and round hips, smooth light sage skin, slim strong hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted maid's dress",
+  "clothes": "a bitter-chocolate maid's dress cut close through the bodice and long sleeves, a high sea-glass collar and matching cuffs, the back laced with heart-red cord in a heart-shaped pattern, a slim knee-length skirt with a short sea-glass half-apron, dark brown stockings and buckled shoes",
+  "palette": [
+   [
+    "heart red",
+    "#d8102f"
+   ],
+   [
+    "sea glass",
+    "#8fc9b5"
+   ],
+   [
+    "bitter chocolate",
+    "#3a221c"
+   ]
+  ],
+  "kit": "a beating heart-shaped crimson light the size of an apple, trailing one thin red thread",
+  "variant": "beating heart-light",
+  "work": "Alchemy: blends rose soaps, scented oils and salves in the alchemy workshop"
+ }
+]

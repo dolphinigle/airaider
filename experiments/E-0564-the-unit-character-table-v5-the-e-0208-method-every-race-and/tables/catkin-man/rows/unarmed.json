@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Catkin palm fighter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent catkin palm fighter who ends each bout with one exact strike and a bow.",
+  "personality": "silent, disciplined, exact, respectful",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "a handsome adult black cat's face with short dense jet fur, a soft charcoal muzzle, a straight narrow nose, strong cheekbones, upright ears and steady copper eyes; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest and a trim waist, dense jet-black fur with a charcoal furry chest, defined bare arms, a long smooth black tail",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted sleeveless martial jacket",
+  "clothes": "a fitted black cotton sleeveless martial jacket with a short stand collar, closed to the neck with deep amber knotted clasps and snug over the chest and waist, bare arms, separate white cotton wrist cuffs, a narrow amber cloth belt, slim black trousers bound white at the ankles, flat black cloth shoes",
+  "palette": [
+   [
+    "martial black",
+    "#232326"
+   ],
+   [
+    "cotton white",
+    "#f2f1ec"
+   ],
+   [
+    "deep amber",
+    "#c57b1d"
+   ]
+  ],
+  "kit": "no weapon, open palms wrapped in clean white cotton bands",
+  "variant": "open-palm strikes",
+  "work": "Doctor: sets joints and eases strained muscles in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Catkin dock boxer",
+  "archetypeFamily": "bad boy",
+  "twist": "A brawling catkin dock boxer who breaks every rule and buys his opponents supper.",
+  "personality": "cocky, rowdy, reckless, generous",
+  "expression": "insolent crooked grin, one fang showing",
+  "face": "a rugged adult puma's face with rough tan fur, a pale cream muzzle edged in dark brown, a broad flat nose, a heavy square jaw, rounded ears and insolent gold eyes; slicked-back black hair growing from his crown fur, a few strands loose at the brow",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders and arms, a massive chest and sculpted abs, rough tan fur with a pale cream furry chest, a long healed slash across the bare chest, a thick dark-tipped tail",
+  "mark": "body scar: a long healed slash across the bare chest",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ripped open shirt",
+  "clothes": "a ripped dock-teal linen shirt with the sleeves torn off, hanging open over the scarred chest and abs and ending at the waist, tight brown wool breeches, a plain leather belt with nothing hanging from it, scuffed brown ankle boots",
+  "palette": [
+   [
+    "dock teal",
+    "#2a7f86"
+   ],
+   [
+    "leather brown",
+    "#61402a"
+   ],
+   [
+    "tape white",
+    "#f0ece4"
+   ]
+  ],
+  "kit": "no weapon, big fists bound in off-white linen tape up to the mid-forearm",
+  "variant": "taped-fist boxing",
+  "work": "Animal Handling: feeds, brushes and waters the cart oxen in the stables",
+  "lowerGarment": "tight brown wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Catkin belly wrestler",
+  "archetypeFamily": "foodie",
+  "twist": "A merry catkin belly wrestler who trains on dumplings and throws opponents with a laugh.",
+  "personality": "merry, hearty, confident, friendly",
+  "expression": "wide, warm open-mouthed laugh",
+  "face": "a broad, handsome adult calico cat's face, white with a black patch over one ear and an orange patch across the other cheek, a white muzzle, a pink nose, full cheeks, a strong chin and cheerful brown eyes; glossy black hair pulled up from his crown fur into a neat topknot",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and powerful thighs, white fur with large black and orange patches over the shoulders and back, a creamy white furry chest and belly, a patched black and orange tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling loincloth",
+  "clothes": "a thick sky-violet cotton wrestling loincloth wound into a broad belt under the bare belly, with nothing hanging from it, bare chest, thighs and feet, scarlet-orange ribbons tied around both wrists, a dumpling-cream cord around the topknot",
+  "palette": [
+   [
+    "sky violet",
+    "#8d8bea"
+   ],
+   [
+    "dumpling cream",
+    "#f9eccb"
+   ],
+   [
+    "scarlet orange",
+    "#ee5730"
+   ]
+  ],
+  "kit": "no weapon, broad bare hands for heavy grapples and palm thrusts",
+  "variant": "belly wrestling",
+  "work": "Cooking: kneads dough and steams dumplings for the mess hall",
+  "lowerGarment": "a thick sky-violet cotton wrestling loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Catkin mountain wrestler",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A mighty catkin mountain wrestler who roars his clan's name and hugs whoever he defeats.",
+  "personality": "wild, proud, loud, big-hearted",
+  "expression": "fierce, fanged battle grin",
+  "face": "a powerful adult lynx's face with thick pale grey fur, a white muzzle, a wild white cheek ruff, long black ear tufts, a wide nose, heavy brows and fierce blue eyes; bristling brown mane-like hair growing from his crown fur and falling behind the ears to his shoulders",
+  "body": "bear",
+  "bodyText": "bear furry build, barrel chest, heavy round belly, enormous arms and wide thighs, shaggy pale grey fur with faint darker flecks, a thick white furry chest and belly, a short black-tipped bobtail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "barbarian fur and hide kilt",
+  "clothes": "a short snow-white fur cape over both shoulders, fastened with a glacier-blue braided cord, bare chest and belly, a knee-length pine-bark-brown hide kilt with a fringed hem, a wide glacier-blue woven belt, brown hide shin wraps, bare feet",
+  "palette": [
+   [
+    "snow fur",
+    "#f1f3f4"
+   ],
+   [
+    "pine bark",
+    "#5f3d2c"
+   ],
+   [
+    "glacier blue",
+    "#7cc3e0"
+   ]
+  ],
+  "kit": "no weapon, plain dark iron bands strapped across the knuckles of both hands with brown hide",
+  "variant": "iron-banded knuckles",
+  "work": "Athletics: fells, hauls and splits logs for the Work Yard"
+ }
+]

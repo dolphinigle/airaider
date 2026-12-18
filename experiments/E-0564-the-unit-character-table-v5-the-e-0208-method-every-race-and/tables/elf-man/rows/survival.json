@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Elf lost-patrol ranger",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A wary elf ranger who lost his patrol in these woods and now guides others through.",
+  "personality": "wary, quiet, dutiful, protective",
+  "expression": "a distant, watchful look, lips closed",
+  "face": "a fair-skinned adult elf face with long pointed ears, hollow cheeks, a straight narrow nose and a strong stubbled jaw; long dark ash hair with one rough braid at the side; distant grey eyes under low brows",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered hunk build, firm chest and defined abs, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather armour with one mail shoulder",
+  "clothes": "battered leaf-green leather plates fitted over the chest and thighs, a rain-grey mail guard on the left shoulder only, a frayed rain-grey hood with a short ragged cape, old brown leather bracers and belt, close dark grey trousers and worn brown knee boots",
+  "palette": [
+   [
+    "faded leaf",
+    "#6c7f4e"
+   ],
+   [
+    "rain grey",
+    "#8b9298"
+   ],
+   [
+    "old leather",
+    "#6a4a30"
+   ]
+  ],
+  "kit": "a notched wooden tracking staff and a coil of cord snares",
+  "variant": "tracking staff",
+  "work": "Survival: tracks and snares game for the camp's larder"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Elf berry gatherer",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle elf berry gatherer who follows the deer trails and never takes more than needed.",
+  "personality": "gentle, modest, trusting, caring",
+  "expression": "a soft, open smile with a faint blush",
+  "face": "a fair, freckled adult elf face with long pointed ears, high cheekbones, a slim straight nose and a clean, defined jaw; light auburn hair in loose curls to the neck; soft brown eyes with long lashes",
+  "body": "slender",
+  "bodyText": "tall, slender adult build with light muscle, a narrow waist and long toned legs, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered wrap tunic",
+  "clothes": "a fern-green wrap tunic ending at mid-thigh, fastened on one shoulder and leaving the other shoulder and half the chest bare, a wide berry-pink sash tied at the hip, close fern-green shorts beneath, bare legs and soft bark-brown suede ankle boots",
+  "palette": [
+   [
+    "berry pink",
+    "#c8477c"
+   ],
+   [
+    "fern",
+    "#7fae5c"
+   ],
+   [
+    "soft bark",
+    "#b59272"
+   ]
+  ],
+  "kit": "a round woven basket full of red and dark berries",
+  "variant": "berry basket",
+  "work": "Survival: gathers wild berries and herbs for the kitchen and the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Elf master tanner",
+  "archetypeFamily": "craftsman",
+  "twist": "A patient elf tanner who cures every hide by hand and is proud of his work.",
+  "personality": "patient, skilled, proud, steady",
+  "expression": "a calm, satisfied half-smile",
+  "face": "a sun-bronzed, mature elf face with long pointed ears, fine lines at the eyes, a strong hooked nose and a square jaw; grey-brown hair tied back at the nape; a short, neat grey beard; warm brown eyes",
+  "body": "mature",
+  "bodyText": "fit, mature build with a solid chest, thick forearms and strong hands, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hide shirt and tight leggings",
+  "clothes": "a smooth pale chamois hide shirt laced close up the front and tight over the chest and arms, sleeves pushed to the elbow, a broad damson tool belt, fitted damson leather leggings, soft sumac-orange suede cuffs and sumac-orange calf boots",
+  "palette": [
+   [
+    "pale chamois",
+    "#e8cf9a"
+   ],
+   [
+    "damson",
+    "#5a2b4a"
+   ],
+   [
+    "sumac orange",
+    "#c9622f"
+   ]
+  ],
+  "kit": "a curved two-handled fleshing knife and a small wooden hide frame with a laced deerskin",
+  "variant": "fleshing knife",
+  "work": "Survival: scrapes, cures and tans the hunters' hides into leather"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Elf river eel catcher",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy, good-humoured elf who catches eels with baited baskets and dozes on the riverbank.",
+  "personality": "lazy, good-humoured, easygoing, friendly",
+  "expression": "a sleepy, lopsided grin, eyes half closed",
+  "face": "a tanned adult elf face with long pointed ears, full cheeks, a broad straight nose and a wide stubbled jaw; blond-brown hair, loose and messy to the shoulder; sleepy green eyes with heavy lids",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest, thick arms and thighs, tanned skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a wide, shallow straw-coloured reed hat, a short reed-green neckerchief, bare chest and round bare belly, a low wrapped sea-green cotton loincloth snug around the hips, a plain rope belt with nothing hanging from it, a straw-coloured rope anklet and bare feet",
+  "palette": [
+   [
+    "reed green",
+    "#9db25a"
+   ],
+   [
+    "sea green",
+    "#3a8f7d"
+   ],
+   [
+    "straw",
+    "#e6cf8e"
+   ]
+  ],
+  "kit": "two long woven eel baskets and a coil of fishing line",
+  "variant": "eel baskets",
+  "work": "Survival: traps eels and river fish for the kitchen",
+  "lowerGarment": "a low wrapped sea-green cotton loincloth snug around the hips"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Elf cave-bear hunter",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fearless elf who hunts cave bears with a heavy spear and laughs on the trail.",
+  "personality": "fearless, loud, hearty, wild",
+  "expression": "a broad, fierce grin showing his teeth",
+  "face": "a sun-bronzed adult elf face with long pointed ears, sharp high cheekbones, a strong straight nose and a hard, clean-shaven jaw; a long, tangled platinum mane with brown and white feathers tied in; bright ice-blue eyes under thick pale brows",
+  "body": "hunk",
+  "bodyText": "towering, athletic hunk build with wide shoulders, carved abs and powerful thighs, sun-bronzed skin, three long pale claw scars across the ribs and side",
+  "mark": "body scar: three claw marks across the ribs and side",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fur hip wrap, bare-chested",
+  "clothes": "a short, shaggy dark brown bear-pelt hip wrap over close dark hide shorts, a wide belt of bone-white plates, bare chest and arms, war-blue cloth bands around the upper arms, and tall dark hide boots bound with war-blue cord",
+  "palette": [
+   [
+    "bear brown",
+    "#3f2d24"
+   ],
+   [
+    "war blue",
+    "#2c5fa0"
+   ],
+   [
+    "bone white",
+    "#ece2cc"
+   ]
+  ],
+  "kit": "a heavy bear spear with a broad steel blade and a crossbar below it",
+  "variant": "bear spear",
+  "work": "Survival: hunts bears and big game for meat and pelts"
+ }
+]

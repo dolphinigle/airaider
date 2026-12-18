@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Catkin court-recorder thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "An exact catkin court recorder who writes down every word and offers no opinion at all.",
+  "personality": "exact, reserved, observant, impartial",
+  "expression": "cool and blank, a level gaze, lips closed",
+  "face": "a composed adult face with pale cool skin, high cheekbones, a slim straight nose and thin dark brows; cool slate-blue eyes with slit pupils; ink-black hair, waist-length and perfectly straight, parted in the centre and tucked behind the shoulders; black cat ears with white inner fur and white tips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale cool skin, long fine hands, a sleek black cat tail with a white tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "court recorder's gown",
+  "clothes": "a long faded-black recorder's gown with a pleated front, straight loose sleeves and a thinning ankle hem, two linen-white neck bands at the closed throat, ink-blue stains on the right cuff, neatly darned elbows, plain worn black cloth shoes",
+  "palette": [
+   [
+    "faded black",
+    "#3a3a3e"
+   ],
+   [
+    "linen white",
+    "#e4dfd3"
+   ],
+   [
+    "ink blue",
+    "#3c4d6e"
+   ]
+  ],
+  "kit": "a grey goose quill and a small squat glass bottle of blue ink",
+  "variant": "quill and ink",
+  "work": "Lore: scribe, taking down the household's records and copying its documents",
+  "disposition": "Cold",
+  "before": "A court recorder who wrote down every trial",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain thin cord is tied once round her right wrist, with nothing hanging from it.",
+  "jobPiece": "quill and ink bottle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Catkin coast-storyteller thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing catkin storyteller who pours the wine and knows every legend of the coast.",
+  "personality": "warm, teasing, worldly, unhurried",
+  "expression": "a slow, amused smile with warm half-lowered eyes",
+  "face": "a mature, beautiful adult face with rich brown skin, full lips, a softly rounded nose and strong arched brows; smiling copper eyes with slit pupils; long dark brown wavy hair swept over one shoulder; tall tawny caracal ears with long black tufts",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth rich brown skin on bare shoulder and arms, a slim tawny caracal tail",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped one-shoulder gown with a deep neckline",
+  "clothes": "a faded terracotta wrap gown draped from one shoulder, the other shoulder and both arms bare, a deep folded neckline held by a firm lined bodice, a sand cloth girdle at the waist, a full ankle-length skirt with a worn sea-blue wave pattern at the frayed hem, flat rope sandals",
+  "palette": [
+   [
+    "terracotta",
+    "#bd7351"
+   ],
+   [
+    "sea blue",
+    "#4c7d92"
+   ],
+   [
+    "sand",
+    "#dcc9a2"
+   ]
+  ],
+  "kit": "a round-bellied clay wine jug with a single handle and a plain unmarked glaze",
+  "variant": "clay wine jug",
+  "work": "Lore: barkeep, pouring wine and telling the old coast legends to the household's guests",
+  "disposition": "Unruffled",
+  "before": "A storyteller who ran a harbour wine house",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "clay wine jug",
+  "keepsake": "a carved cream shell bracelet on her left wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Catkin temple-archivist thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "A secretive catkin temple archivist who guards old knowledge closely and answers every question with a calm smile.",
+  "personality": "secretive, patient, clever, composed",
+  "expression": "a faint closed-lipped smile under heavy lids",
+  "face": "a striking adult face with dusky golden skin, a long elegant nose, a defined jaw and dark-lined lids; heavy-lidded jade eyes with slit pupils; dark purple hair drawn smoothly back into one long, low rope braid; large bronze Mau cat ears with dark brown spots",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, dusky golden skin, a long bronze cat tail with dark spots and a dark tip",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "full-length body wraps with a short cape",
+  "clothes": "faded deep-turquoise temple wraps of thick opaque cloth bound closely round torso, arms and legs down to the ankle, the edges frayed and mended, a short pleated dusk-purple cape covering the shoulders, a broad waistband with tarnished copper thread, flat turquoise cloth slippers",
+  "palette": [
+   [
+    "deep turquoise",
+    "#2d6b73"
+   ],
+   [
+    "dusk purple",
+    "#574a6c"
+   ],
+   [
+    "tarnished copper",
+    "#a8704c"
+   ]
+  ],
+  "kit": "a tightly rolled old parchment scroll closed with a plain purple wax seal",
+  "variant": "sealed scroll",
+  "work": "Lore: curator, sorting and preserving the household's old scrolls and relics",
+  "disposition": "Schemer",
+  "before": "The keeper of a desert temple's closed archive",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "She wears a single thin hammered iron collar, its front smooth and plain all the way round, with no chain.",
+  "jobPiece": "sealed scroll",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Catkin travel-writer thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A restless catkin travel writer who copies old maps and dreams of the roads beyond them.",
+  "personality": "restless, curious, open-hearted, wistful",
+  "expression": "a wistful half-smile, eyes fixed on something far away",
+  "face": "a fresh, weather-touched adult face with tan skin freckled across the nose and cheeks, a slightly upturned nose and a wide expressive mouth; far-looking bright blue eyes; wind-tossed reddish-blonde hair to the shoulders, layered and uneven; sandy tabby cat ears with brown stripes",
+  "body": "slender",
+  "bodyText": "lean and long-limbed, a narrow waist, light muscle, a walker's firm calves, freckled tan skin on arms and shoulders, a slim sandy tabby tail with brown rings",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded sky-blue sleeveless tunic to the upper thigh with short split sides and a frayed hem, bound snugly at the waist by a long road-dust scarf, close dark-tan walking leggings with patched knees, worn soft ankle shoes",
+  "palette": [
+   [
+    "sky blue",
+    "#88a7bd"
+   ],
+   [
+    "road dust",
+    "#b49d7a"
+   ],
+   [
+    "dark tan",
+    "#775638"
+   ]
+  ],
+  "kit": "a thick travel journal with battered dark-tan covers, a cord tie and loose map sheets between its pages",
+  "variant": "travel journal",
+  "work": "Lore: scribe, copying the household's old maps and route books",
+  "disposition": "Longing",
+  "before": "A travel writer who walked the old trade roads",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "An iron cuff sits on each ankle, the two joined by a short rough chain, and a plain rawhide cord collar is tied round her neck with no chain on it.",
+  "jobPiece": "worn travel journal",
+  "keepsake": "a small round brass compass on a long cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Catkin forbidden-history scholar thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical catkin historian who studies forbidden ages and believes she once ruled one of them.",
+  "personality": "theatrical, proud, passionate, imaginative",
+  "expression": "a grand, knowing smirk with one brow raised",
+  "face": "a dramatic adult face with light skin, sharp cheekbones, a pointed chin and dark winged brows; one gold eye and one violet eye, both slit-pupilled; long white hair, full and layered to the middle of the back, with a single black streak from the brow; large black cat ears; one small fang showing at the lip",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth light skin, a huge bushy black cat tail",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched wine-dark robe to the floor, closed down the front and belted at the waist with a dusty-gold cord, a ragged stiff collar standing up behind the neck and open at the throat, one enormous trailing sleeve with a torn parchment-coloured lining, the other sleeve cut short at the elbow, plain cloth shoes",
+  "palette": [
+   [
+    "wine dark",
+    "#5d3445"
+   ],
+   [
+    "dusty gold",
+    "#b59a5c"
+   ],
+   [
+    "parchment",
+    "#dccdaa"
+   ]
+  ],
+  "kit": "a heavy old tome with cracked wine-dark covers, dull brass corners and a blank front",
+  "variant": "heavy old tome",
+  "work": "Lore: curator, studying and cataloguing the household's oldest books and relics",
+  "disposition": "Dramatic",
+  "before": "A historian who studied the forbidden ages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "An iron cuff on each wrist is joined to the other by a chain, and a hinged iron collar round her neck has a short loose chain hanging from its front.",
+  "jobPiece": "heavy old tome",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "Catkin kettle smith",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind catkin who forges kettles and pots and repairs old ones for free.",
+  "personality": "kind, patient, generous, quietly stubborn",
+  "expression": "a soft, welcoming smile",
+  "face": "a gentle adult face with peach skin, rounded cheekbones, a small straight nose and full lips; warm hazel eyes with slit pupils; soft brown hair in a low bun tied with a blue ribbon, loose wisps at the temples; brown tabby cat ears with white tips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, peach skin, softly strong forearms, a brown tabby tail with a white tip",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "tinsmith's work dress with bib apron",
+  "clothes": "a long soft blue wool dress with a round neck, a full ankle-length skirt and sleeves rolled to the elbow, under a thick hide-brown leather bib apron with copper rivets and wide crossed straps, sturdy brown ankle boots",
+  "palette": [
+   [
+    "copper",
+    "#c9733f"
+   ],
+   [
+    "soft blue",
+    "#8fb0d6"
+   ],
+   [
+    "hide brown",
+    "#5f4030"
+   ]
+  ],
+  "kit": "a round-faced planishing hammer and a bright copper kettle",
+  "variant": "planishing hammer",
+  "work": "Smithing: forges and mends kettles, pots and pans at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "Catkin chain forger",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy catkin chain forger who hammers loudly, laughs louder and never backs down.",
+  "personality": "rowdy, fearless, blunt, loyal to her own",
+  "expression": "a wide, daring grin with a small fang showing",
+  "face": "a bold adult face with deep brown skin, high cheekbones, a broad nose and a strong jaw; bright yellow eyes with slit pupils under thick dark brows; short white-blonde hair swept up and back on top, both sides shaved close; black leopard ears with faint darker spots and small iron hoop earrings",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, a strong bare back, a defined midriff and powerful thighs, deep brown skin, a long sleek black leopard tail",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter bib top with split skirt over shorts",
+  "clothes": "a forge-red leather bib halter buckled at the neck and lower back, leaving the back, sides and midriff bare, a short deep indigo hide skirt split at both sides over fitted indigo shorts, a wide belt with a chain-grey iron buckle, one thick red forge glove, heavy dark boots",
+  "palette": [
+   [
+    "forge red",
+    "#bb2d16"
+   ],
+   [
+    "chain grey",
+    "#9aa0a0"
+   ],
+   [
+    "deep indigo",
+    "#2a2458"
+   ]
+  ],
+  "kit": "a heavy cross-peen forge hammer and a short length of thick iron chain",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: forges and welds heavy iron chain at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Catkin doom-blade swordsmith",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic catkin swordsmith who swears each blade she makes will one day topple kings.",
+  "personality": "dramatic, proud, intense, sincere",
+  "expression": "a grand, knowing smirk with burning eyes",
+  "face": "a striking adult face with light beige skin, a narrow chin, a fine high-bridged nose and sharply arched brows; pale gold eyes with slit pupils and dark lined lids; steel-blue hair in a long side braid over one shoulder, a swept fringe above one brow; silver cat ears with charcoal stripes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, light beige skin, one lean bare arm, a long plain silver tail",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled hide forge suit with short cape",
+  "clothes": "a close-laced obsidian-black hide forge suit covered in small overlapping leather scales, high-collared, with one long sleeve and one bare arm, ember-orange lacing down the side, a short slanted black cape lined in spectral blue fastened at one shoulder, a long black forge glove and knee boots",
+  "palette": [
+   [
+    "obsidian",
+    "#22252e"
+   ],
+   [
+    "ember",
+    "#ff7138"
+   ],
+   [
+    "spectral blue",
+    "#7aa7e8"
+   ]
+  ],
+  "kit": "a black enchanted forging hammer veined with blue light and an unfinished sword blade glowing ember-orange",
+  "variant": "enchanted forging hammer",
+  "work": "Smithing: forges and tempers swords at the forge"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "Catkin wedding-ring goldsmith",
+  "archetypeFamily": "onee-san",
+  "twist": "A charming catkin goldsmith who makes wedding rings and gives every couple gentle advice.",
+  "personality": "charming, warm, teasing, wise",
+  "expression": "a warm, knowing smile with softly lowered eyes",
+  "face": "a lovely mature adult face with golden tan skin, soft full cheeks, a rounded nose and generous lips; green eyes with slit pupils and long lashes; long honey-brown hair in a loose plait, with long strands framing her face; golden cat ears shaded darker at the tips and small gold earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, a smooth bare back, golden tan skin, a plush golden tail shaded darker along the top",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed wrap dress",
+  "clothes": "a soft gold wrap dress with a crossed neckline, elbow-length sleeves and a fully open back, the calf-length skirt parting to mid-thigh, a seafoam silk sash tied at the side, a small aubergine velvet waist apron with narrow tool pockets, flat aubergine slippers",
+  "palette": [
+   [
+    "soft gold",
+    "#e8c266"
+   ],
+   [
+    "aubergine",
+    "#43203f"
+   ],
+   [
+    "seafoam",
+    "#a8dcc8"
+   ]
+  ],
+  "kit": "fine goldsmith's pliers and a tapered ring mandrel holding a few plain gold rings",
+  "variant": "pliers and mandrel",
+  "work": "Smithing: shapes, sizes and polishes gold rings at the forge's fine-metal bench"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Catkin plate armourer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed catkin armourer who tests her plate herself and scraps anything that merely looks good.",
+  "personality": "hard-headed, exacting, unsentimental, honest",
+  "expression": "a cool, measuring stare with one brow raised",
+  "face": "a severe, handsome adult face with olive skin, a square jaw, a strong aquiline nose and firm lips; steady grey eyes with slit pupils under straight black brows; black hair in a blunt chin-length cut, parted at the centre and tucked behind one side; slate-grey cat ears",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a firm waist and round hips, solid shoulders and strong hands, olive skin, a short-furred slate-grey tail",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "armored",
+  "clothingSubtype": "plain breastplate and plated sleeves over work clothes",
+  "clothes": "a plain raw steel breastplate with hammer-dimpled surface and no ornament, jointed steel plates strapped down both sleeves of a scorched tan shirt, a heavy scorched tan leather work skirt to the knee with darkened edges, an acid yellow neckcloth, dark leggings and steel-capped boots",
+  "palette": [
+   [
+    "raw steel",
+    "#8a949c"
+   ],
+   [
+    "scorched tan",
+    "#8d6b4a"
+   ],
+   [
+    "acid yellow",
+    "#d9d44a"
+   ]
+  ],
+  "kit": "a square-faced armourer's hammer and a belt pouch of steel rivets",
+  "variant": "armourer's hammer",
+  "work": "Smithing: shapes, rivets and proves plate armour in the armoury"
+ }
+]

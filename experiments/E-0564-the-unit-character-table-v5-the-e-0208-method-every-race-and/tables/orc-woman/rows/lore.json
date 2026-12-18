@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Orc battle chronicler",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned orc chronicler who teaches battle history sharply and beams when young officers remember it.",
+  "personality": "experienced, sharp, exacting, proud of her pupils",
+  "expression": "a keen, measuring look with a half-smile",
+  "face": "a handsome, mature orc face with weathered olive-green skin, a strong square jaw, high cheekbones, fine lines at the eyes, a straight broad nose, medium blunt tusks, long pointed ears, sharp hazel eyes under straight black brows, and silver-streaked black hair drawn back into one thick braid",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm square shoulders, strong thighs, weathered olive-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted scholar's doublet and tight trousers",
+  "clothes": "a close-fitted saddle-oak wool doublet with dark leather elbow patches and a high wax-red collar, buttoned to the throat, over snug map-blue trousers, with a plain leather belt and knee-high brown riding boots; only her face and hands show",
+  "palette": [
+   [
+    "saddle oak",
+    "#8b5a2f"
+   ],
+   [
+    "map blue",
+    "#5fa0cc"
+   ],
+   [
+    "wax red",
+    "#b5263a"
+   ]
+  ],
+  "kit": "a leather tube of rolled campaign maps drawn with ink hills, rivers and little tents, and a slim brass-tipped wooden pointer",
+  "variant": "campaign maps",
+  "work": "Lore: scribe who keeps the company's battle chronicle and teaches it to the officers"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Orc bone-carving scribe",
+  "archetypeFamily": "dandere",
+  "twist": "A shy orc scribe who carves clan runes on bone and whispers when she reads them.",
+  "personality": "shy, quiet, careful, devoted",
+  "expression": "a soft, bashful glance with a faint blush",
+  "face": "a gentle adult orc face with pale moss-green skin, a long oval shape, a slender nose, full lips with tiny neat tusks, long drooping pointed ears, soft blue eyes with long lashes, and smooth dark blue hair to the collarbone, its long side-swept front covering her right eye",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, pale moss-green skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scribe's layered robe",
+  "clothes": "a long, loose periwinkle wool robe layered over a bone-ivory underrobe that shows at the neck and hem, wide sleeves tied back with cords, a moss-ink leather carving apron with tool loops, bone-ivory fingerless knitted mitts and soft felt shoes; only her face, throat and fingers show",
+  "palette": [
+   [
+    "periwinkle",
+    "#8a93e0"
+   ],
+   [
+    "moss ink",
+    "#3d4a2f"
+   ],
+   [
+    "bone ivory",
+    "#ece3c8"
+   ]
+  ],
+  "kit": "a small hook-bladed carving knife and a corded bundle of flat bone tablets cut with simple animal pictures and tally notches",
+  "variant": "bone tablets",
+  "work": "Lore: scribe who carves and keeps the clan records in the archive"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Orc battle-song barkeep",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going orc barkeep who knows every battle song and arm-wrestles the regulars for fun.",
+  "personality": "easy-going, friendly, competitive, frank",
+  "expression": "a relaxed, lopsided grin",
+  "face": "a frank, good-looking adult orc face with bright leaf-green skin, a wide jaw, a short broad nose, darker green freckles over the cheeks, sturdy upturned tusks, pointed ears with small iron hoops, lively green eyes under thick red brows, and short wavy red hair tousled around the ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong rounded arms, bright leaf-green skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped shirt with short breeches",
+  "clothes": "a sleeveless lime linen tavern shirt knotted above a bare waist, short barrel-brown leather breeches laced at the front and ending high on the thigh, a wide belt with a red-clay bar towel tucked in at one side, and sturdy brown ankle boots; arms, midriff and legs are bare",
+  "palette": [
+   [
+    "barrel brown",
+    "#6a4022"
+   ],
+   [
+    "lime",
+    "#a9c93b"
+   ],
+   [
+    "red clay",
+    "#bb5138"
+   ]
+  ],
+  "kit": "a cluster of foaming wooden beer mugs and a short wooden tap mallet",
+  "variant": "mugs and tap mallet",
+  "work": "Lore: barkeep who pours the beer and passes on the company's battle songs"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Orc monster-skull curator",
+  "archetypeFamily": "genki",
+  "twist": "An excitable orc curator who shows visitors every monster skull and tells each story with gusto.",
+  "personality": "excitable, talkative, knowledgeable, warm",
+  "expression": "a wide, open-mouthed smile with shining eyes",
+  "face": "a lively, pretty adult orc face with vivid green skin, a heart-shaped outline with defined cheekbones, a slightly upturned nose, short pointed white tusks, long perky ears with skull-white bone studs, large bright yellow eyes, expressive dark violet brows, and curly violet hair gathered into a full side tail",
+  "body": "curvy",
+  "bodyText": "a trim hourglass figure, a full bust, a clear waist, round hips, firm legs, vivid green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted museum guide's jacket",
+  "clothes": "a museum-teal wool guide's jacket tailored close to the waist with brass buttons and marigold piping, a skull-white ruffled cravat, a short marigold pleated skirt over dark fitted shorts, skull-white opaque stockings, white gloves and tall brown laced boots; a narrow band of thigh shows",
+  "palette": [
+   [
+    "museum teal",
+    "#14807f"
+   ],
+   [
+    "marigold",
+    "#f7a928"
+   ],
+   [
+    "skull white",
+    "#f2eee1"
+   ]
+  ],
+  "kit": "a polished wooden pointer stick and a horned, long-fanged monster skull the size of a melon",
+  "variant": "monster skull",
+  "work": "Lore: curator who tends the museum's monster skulls and guides its visitors"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Orc wine-cellar secret-keeper",
+  "archetypeFamily": "femme fatale",
+  "twist": "A slow-smiling orc who keeps the wine cellar and trades old secrets for new ones.",
+  "personality": "seductive, patient, discreet, calculating",
+  "expression": "a slow, knowing smile under lowered lids",
+  "face": "a striking, mature orc face with deep jade skin, sculpted cheekbones, a long elegant nose, full dark-rose lips between small polished tusks, long pointed ears with bottle-green glass drops, heavy-lidded wine-red eyes, thin arched brows, and black hair falling past one shoulder in glossy side waves",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips, soft strong thighs, smooth deep jade skin",
+  "mark": "",
+  "heightCm": 185,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "off-the-shoulder sheath dress",
+  "clothes": "an ankle-length black-cherry satin sheath fitted from bodice to knee, its boned neckline set off the shoulders, a side slit to mid-thigh, a narrow bottle-glass green velvet belt, long smoky-rose gloves above the elbow and dark heeled shoes; shoulders, collarbones and one leg show",
+  "palette": [
+   [
+    "black cherry",
+    "#4a0f24"
+   ],
+   [
+    "smoky rose",
+    "#b87583"
+   ],
+   [
+    "bottle glass",
+    "#355e3b"
+   ]
+  ],
+  "kit": "a cut-glass decanter of dark red wine and a heavy old iron cellar key on a velvet ribbon",
+  "variant": "decanter and key",
+  "work": "Lore: barkeep who runs the wine cellar and gathers old stories and secrets from the guests"
+ }
+]

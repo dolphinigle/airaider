@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "Elf glacier king",
+  "archetypeFamily": "aloof prince",
+  "twist": "A distant elf king of a frozen valley who commands glaciers and expects silence.",
+  "personality": "distant, proud, composed, commanding",
+  "expression": "cool, level gaze with lowered lids and a closed, unsmiling mouth",
+  "face": "very fair, almost snow-pale skin, long pointed ears, a long fine-boned adult face with high sharp cheekbones, a straight narrow nose and thin pale lips; white-blue hair, perfectly straight, sweeping down to the floor; ice-white eyes under slim pale brows",
+  "body": "slender",
+  "bodyText": "tall, slender build with long limbs, a narrow waist and light, fine muscle under very pale skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "crystal plate over mail",
+  "clothes": "clear ice-crystal breastplate, faceted shoulder plates and greaves over a close white mail shirt and white mail leggings, a tall glacial-blue collar framing the jaw, and a long pale violet cape with a frosted hem; only the face and hands show",
+  "palette": [
+   [
+    "crystal",
+    "#dff0f7"
+   ],
+   [
+    "glacial blue",
+    "#5aa7d6"
+   ],
+   [
+    "pale violet",
+    "#b9b0dc"
+   ]
+  ],
+  "kit": "rising walls of blue-white glacier ice, commanded with bare hands",
+  "variant": "glacier walls",
+  "work": "Lore: curator of the old relics and royal records in the museum"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "Elf frost skater",
+  "archetypeFamily": "bad boy",
+  "twist": "A mischievous elf who skates circles around his enemies and freezes their boots for fun.",
+  "personality": "mischievous, cocky, playful, daring",
+  "expression": "lopsided, taunting grin with one brow raised",
+  "face": "fair skin, long pointed ears with small silver rings, a handsome adult face with a strong square chin, a sharp jaw and a slightly upturned nose; white hair with black roots in a messy undercut, the long top falling to one side; bright cyan eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a firm chest, defined abs and powerful skater's thighs, fair skin, blue frost patterns tattooed over the chest and down the left arm",
+  "mark": "tattoo: blue frost patterns over the chest and left arm",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short trunks",
+  "clothes": "tiny white fur shoulder cape tied with a black cord, bare chest and abs, short close-fitting frost-pink skating trunks with an ice-cyan waistband, and thigh-high black laced leather skate boots with cyan laces; a strip of bare thigh shows above the boots",
+  "palette": [
+   [
+    "ice cyan",
+    "#43c8de"
+   ],
+   [
+    "frost pink",
+    "#f29ac4"
+   ],
+   [
+    "black ice",
+    "#1e2730"
+   ]
+  ],
+  "kit": "steel ice skates on his boots and a pair of short curved blades made of cyan frost",
+  "variant": "skates, frost blades",
+  "work": "Roguery: courtier in the Salon, charming guests with teasing talk and flirtation"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "Elf living-ice sculptor",
+  "archetypeFamily": "craftsman",
+  "twist": "A careful elf ice sculptor who carves living statues and is proud of each one.",
+  "personality": "careful, patient, proud, warm",
+  "expression": "small, satisfied smile with attentive eyes",
+  "face": "fair skin with cold-rosy cheeks and nose, long pointed ears, a broad, open adult face with a strong straight nose and faint laugh lines; dark blond hair tied back in a short tail, a neat short beard; clear blue eyes under thick brows",
+  "body": "hunk",
+  "bodyText": "solid hunk build with broad shoulders, a full chest and thick, strong forearms, fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit shirt straining over the arms",
+  "clothes": "thick cranberry knit tunic stretched tight over the chest and upper arms, a smooth grey sealskin work apron tied close at the waist, long fitted clear-ice-blue mitts to the elbow, snug dark grey wool trousers and sealskin boots",
+  "palette": [
+   [
+    "cranberry",
+    "#b02f48"
+   ],
+   [
+    "clear ice",
+    "#bfe4f2"
+   ],
+   [
+    "sealskin",
+    "#6b686c"
+   ]
+  ],
+  "kit": "a broad steel ice chisel and small wooden mallet, with a living ice fox and ice hare he carved",
+  "variant": "chisel, living ice animals",
+  "work": "Crafting: carves wooden bowls, spoons and tool handles in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Elf blizzard guide",
+  "archetypeFamily": "gentle giant",
+  "twist": "A great, gentle elf who walks ahead in blizzards and opens a warm path for others.",
+  "personality": "gentle, steady, protective, patient",
+  "expression": "soft, reassuring smile with kind, crinkled eyes",
+  "face": "tanned skin with ruddy, wind-warmed cheeks, long pointed ears, a wide adult face with a heavy jaw, a broad nose and deep smile lines; white hair in thick short waves, a full white beard; soft green eyes under bushy white brows",
+  "body": "musclegut",
+  "bodyText": "huge musclegut build, big muscles with a big round belly, massive shoulders and thick arms, tanned, ruddy skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter coat",
+  "clothes": "huge, loose honey-coloured wool coat to the knee with a wide hood lined in snow-white fleece and big wooden toggles, thick mitts striped in juniper blue and white, loose juniper-blue wool trousers and heavy white fleece-topped snow boots",
+  "palette": [
+   [
+    "honey wool",
+    "#dba85c"
+   ],
+   [
+    "juniper blue",
+    "#34558a"
+   ],
+   [
+    "snow",
+    "#f2f5f6"
+   ]
+  ],
+  "kit": "a thick, shoulder-high pale wooden staff with a broad crosspiece that sweeps wind and snow aside",
+  "variant": "snow-sweeping staff",
+  "work": "Doctor: warms and tends chilled and feverish patients in the infirmary"
+ }
+]

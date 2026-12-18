@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Elf star-chart astronomer",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant, forgetful elf astronomer who maps the stars nightly and explains them much too fast.",
+  "personality": "brilliant, forgetful, excitable, friendly",
+  "expression": "wide-eyed, delighted half-open smile",
+  "face": "a fine-boned adult elf face with fair skin, high cheekbones and a long straight nose, long pointed ears, wide gold eyes under thin arched brows, faint tired shadows below them, long tangled lavender hair pinned up loosely with several quills, stray locks falling around the jaw",
+  "body": "slender",
+  "bodyText": "tall, slender build with long limbs, a narrow waist, light muscle and smooth fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "scholar's robe with shawl",
+  "clothes": "long loose star-blue robe embroidered with pale gold constellations and orbit lines, wide ink-marked cuffs, pale gold cord belt, a loose smoke-lilac wool shawl slipping off one shoulder, soft star-blue shoes; only the throat and hands show",
+  "palette": [
+   [
+    "star blue",
+    "#26387a"
+   ],
+   [
+    "pale gold",
+    "#eed88c"
+   ],
+   [
+    "smoke lilac",
+    "#a99bbd"
+   ]
+  ],
+  "kit": "a brass astrolabe and a bundle of rolled star charts drawn with dots and lines",
+  "variant": "brass astrolabe",
+  "work": "Lore: scribe who draws and copies the star charts in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Elf masked archivist",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked elf archivist who guards forbidden scrolls and never speaks above a whisper.",
+  "personality": "secretive, watchful, soft-spoken, composed",
+  "expression": "calm, unreadable gaze, lips barely parted",
+  "face": "a narrow adult elf face with fair skin, a smooth plain ivory half-mask covering the brow, nose and cheekbones, crimson eyes looking out through it, a bare fine mouth and sharp clean jaw, long pointed ears, straight glossy black hair drawn into a high knee-length tail",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a firm flat stomach, defined shoulders, long legs and fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "midnight-teal scholar's silks wrapped close around the torso, arms and legs in overlapping bands, high wrapped collar, narrow ivory sash tied flat at the waist, long tight orchid gloves past the elbow, soft midnight-teal boots; covered to the throat, with every line of the lean body showing",
+  "palette": [
+   [
+    "midnight teal",
+    "#0f4650"
+   ],
+   [
+    "ivory",
+    "#efe5cf"
+   ],
+   [
+    "orchid",
+    "#c765c9"
+   ]
+  ],
+  "kit": "a sealed ivory scroll tube with a plain wax seal and a small shuttered oil lamp",
+  "variant": "sealed scroll tube",
+  "work": "Lore: curator who keeps the locked scroll room of the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Elf map copier",
+  "archetypeFamily": "nice guy",
+  "twist": "A helpful elf map copier who answers every question kindly and always finds the right page.",
+  "personality": "helpful, patient, kind, dependable",
+  "expression": "warm, attentive smile",
+  "face": "a handsome open adult elf face with golden skin, a straight nose, a strong smooth jaw and soft smile lines, long pointed ears, short neat chestnut hair parted at the side, gentle brown eyes under thick straight brows",
+  "body": "hunk",
+  "bodyText": "fit, muscular build with broad shoulders, a full chest, strong forearms, a trim waist and golden skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket with shawl collar",
+  "clothes": "a fitted sage house jacket of soft cloth quilted in narrow upright lines, hip-length, with a broad ink-blue shawl collar crossing over a pale tan linen shirt, tied close at the waist with a flat ink-blue sash, three-quarter sleeves with turned-back ink-blue cuffs, slim tan trousers, soft tan ankle boots; the jacket shapes the broad chest and trim waist",
+  "palette": [
+   [
+    "sage",
+    "#93a888"
+   ],
+   [
+    "tan",
+    "#c8a677"
+   ],
+   [
+    "ink blue",
+    "#2d4a7c"
+   ]
+  ],
+  "kit": "a brass pair of map compasses, a roll of fine brushes and a folded map painted with hills and rivers, no writing",
+  "variant": "map compasses",
+  "work": "Lore: scribe who copies maps and finds pages for visitors in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Elf ledger scribe",
+  "archetypeFamily": "berserker",
+  "twist": "A mild, orderly elf scribe who loves quiet rooms and becomes a terror when battle starts.",
+  "personality": "mild, orderly, quiet, ferocious in battle",
+  "expression": "quiet, level look with a hint of heat in the eyes",
+  "face": "a strong-boned adult elf face with fair skin, a square jaw, a firm straight mouth and heavy dark brows, long pointed ears, quiet rust-red eyes, long dark red hair tied loosely low at the back with a few strands escaping over the temples",
+  "body": "hunk",
+  "bodyText": "powerful, muscular build with wide shoulders, a deep chest, thick arms, big strong hands and fair skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scribe's coat",
+  "clothes": "roomy knee-length maroon scribe's coat hanging straight from broad shoulders, a neat row of graphite buttons up to a closed standing collar, clean linen sleeve covers tied from wrist to elbow, plain graphite trousers and polished graphite shoes; only the face and big hands show",
+  "palette": [
+   [
+    "maroon",
+    "#6f2232"
+   ],
+   [
+    "linen",
+    "#eee3cd"
+   ],
+   [
+    "graphite",
+    "#55565c"
+   ]
+  ],
+  "kit": "a great iron-cornered ledger with a blank cover and a long grey quill",
+  "variant": "great ledger",
+  "work": "Lore: scribe who keeps the company's records in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Elf storytelling barkeep",
+  "archetypeFamily": "showman",
+  "twist": "A big-hearted elf barkeep who acts out old legends and has the whole tavern cheering.",
+  "personality": "big-hearted, theatrical, generous, loud",
+  "expression": "broad, beaming grin, one brow raised",
+  "face": "a broad, handsome adult elf face with tanned skin, a strong nose, laugh lines and a short golden-brown beard, long pointed ears with small gold hoops, bright hazel eyes, a thick golden-brown mane swept back from the forehead to the nape",
+  "body": "bara",
+  "bodyText": "massive, sculpted build with huge shoulders, heavy pecs, clear hard abs, thick arms and tanned skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest shirt",
+  "clothes": "stage-turquoise shirt with marigold-embroidered edges hanging open to the belt over bare pecs and abs, full sleeves rolled above thick forearms, wide mahogany leather belt with a round marigold buckle, mahogany-and-marigold striped trousers, mahogany boots",
+  "palette": [
+   [
+    "stage turquoise",
+    "#18b0b8"
+   ],
+   [
+    "marigold",
+    "#f2a93b"
+   ],
+   [
+    "mahogany",
+    "#7a2b22"
+   ]
+  ],
+  "kit": "two foaming wooden tankards and a shoulder-high carved tale-teller's staff with coloured ribbons",
+  "variant": "tale-teller's staff",
+  "work": "Lore: barkeep who pours drinks and tells the old legends in the tavern"
+ }
+]

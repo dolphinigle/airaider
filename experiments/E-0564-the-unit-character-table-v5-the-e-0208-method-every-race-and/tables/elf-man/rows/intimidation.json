@@ -1,0 +1,298 @@
+[
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-1",
+  "name": "Elf prison warden",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical elf warden who uses fear, food or silence, whichever works fastest.",
+  "personality": "practical, unsentimental, observant, efficient",
+  "expression": "flat, measuring look, mouth level",
+  "face": "fair, lightly lined skin, long pointed elf ears, salt-and-pepper hair cropped close, a short trimmed grey beard, flat grey eyes under straight dark brows, a narrow high-bridged nose, hollow cheeks",
+  "body": "mature",
+  "bodyText": "a fit older man's build, firm chest and solid shoulders, trim waist, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide coat",
+  "clothes": "a plain pewter-lilac hide coat cut close to the body and laced up the front to a high closed collar, ending at the hip, tight black-oxblood leather gloves to mid-forearm, close pewter-lilac hide breeches, a narrow sour-olive belt and plain black-oxblood boots",
+  "palette": [
+   [
+    "pewter lilac",
+    "#9c90ad"
+   ],
+   [
+    "black oxblood",
+    "#4a1a1c"
+   ],
+   [
+    "sour olive",
+    "#a9a83a"
+   ]
+  ],
+  "kit": "a short ring of iron cell keys and a short dark wooden baton",
+  "variant": "short baton",
+  "work": "Intimidation: thrall master, questioning new captives and settling them into obedience"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-2",
+  "name": "Elf captive-keeper",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A bitter, mocking elf who guards the captives and stops any guard who beats them.",
+  "personality": "bitter, mocking, stubborn, secretly decent",
+  "expression": "a crooked sneer, one brow raised",
+  "face": "fair skin with shadowed eyes, long pointed elf ears, long unkempt green-black hair falling past the shoulders with loose strands over the brow, sneering yellow-green eyes, a sharp jaw, a long straight nose, a wide sardonic mouth",
+  "body": "hunk",
+  "bodyText": "broad shoulders, full defined chest, firm abs and strong arms, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged neckline",
+  "clothes": "a dark bottle-green wool tunic with a torn neckline baring the chest to the sternum, sleeves pushed up to the elbows, a wide tarnish-coloured studded leather strap crossing from one shoulder to the belt, close wine-red breeches and tall scuffed tarnish-brown boots",
+  "palette": [
+   [
+    "bottle green",
+    "#1f4736"
+   ],
+   [
+    "tarnish",
+    "#8d8a5f"
+   ],
+   [
+    "wine",
+    "#6b2138"
+   ]
+  ],
+  "kit": "a wide iron ring of cell keys and a coiled leather whip",
+  "variant": "coiled whip",
+  "work": "Intimidation: thrall master, keeping order among the captives and rough guards in line"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-3",
+  "name": "Elf arena-door sentinel",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A still, watchful elf who stands at the arena door and moves only when he must.",
+  "personality": "still, watchful, disciplined, fair",
+  "expression": "calm, unblinking stare",
+  "face": "dusky deep brown skin, very long pointed elf ears, straight white hair to the middle of the back with a clean centre part, pale silver eyes, white brows, high carved cheekbones, a broad straight nose, full closed lips",
+  "body": "hunk",
+  "bodyText": "tall and powerful, wide shoulders, deep chest, long muscular legs, dusky deep brown skin",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leaf plate with mail skirt",
+  "clothes": "plum-black plate armour shaped in overlapping leaves over the chest, shoulders and arms, a high closed gorget up to the jaw, a long moon-silver mail skirt split at both sides over dark plum trousers, turquoise cords knotted at the shoulders and waist, plated plum-black boots",
+  "palette": [
+   [
+    "plum black",
+    "#2e1f38"
+   ],
+   [
+    "cold turquoise",
+    "#5cc4c0"
+   ],
+   [
+    "moon silver",
+    "#c3cad4"
+   ]
+  ],
+  "kit": "a shoulder-high dark wooden staff shod with iron at both ends",
+  "variant": "iron-shod staff",
+  "work": "Intimidation: Training Pit trainer, teaching new fighters to hold their nerve and facing down troublemakers"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-4",
+  "name": "Elf pit master",
+  "archetypeFamily": "zealot",
+  "twist": "A fervent elf pit master who believes hard trials save weak souls and endures them himself.",
+  "personality": "fervent, tireless, demanding, sincere",
+  "expression": "wide burning gaze, fierce certain smile",
+  "face": "tanned skin, long pointed elf ears, head shaved but for one long blond topknot bound in iron rings, burning orange eyes, heavy blond brows, a square clean-shaven jaw, a strong blunt nose",
+  "body": "bara",
+  "bodyText": "massive shoulders and arms, huge chest, deeply sculpted abs, thick thighs, smooth tanned skin",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with waistcloth",
+  "clothes": "a broad black iron collar hung with small rings, a fully bare torso, a heavy raw-white waistcloth wrapped to mid-thigh under a wide molten-orange sash, forearms bound in raw-white cloth with black iron bands at the wrists, black strapped sandals",
+  "palette": [
+   [
+    "raw white",
+    "#ebe6da"
+   ],
+   [
+    "molten orange",
+    "#e06c1f"
+   ],
+   [
+    "iron black",
+    "#2c2a2b"
+   ]
+  ],
+  "kit": "a waist-high wooden training post hung with iron rings and a plain wooden training rod",
+  "variant": "post and rod",
+  "work": "Intimidation: Training Pit trainer, driving fighters through endurance trials"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-5",
+  "name": "Elf reluctant jailer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A big, kind elf who became a jailer by accident and hates having to look fierce.",
+  "personality": "kind, anxious, honest, dependable",
+  "expression": "worried brows, an uncertain attempt at a frown",
+  "face": "fair ruddy skin with pink cheeks, long pointed elf ears that droop a little, short tousled sandy-brown hair, a short full sandy beard, worried blue eyes, thick soft brows, a broad rounded nose",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick arms and legs, fair ruddy skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over arms and belly",
+  "clothes": "a brick-pink wool jailer's tunic stretched tight over the chest, arms and round belly, buttoned to a small sage-green collar, a wide dark indigo leather belt under the belly, thick snug dark indigo trousers and sturdy sage-green turned-down boots",
+  "palette": [
+   [
+    "brick pink",
+    "#c46a62"
+   ],
+   [
+    "sage",
+    "#8fae8a"
+   ],
+   [
+    "dark indigo",
+    "#33365e"
+   ]
+  ],
+  "kit": "a round iron hand lantern and a heavy key ring",
+  "variant": "lantern and keys",
+  "work": "Intimidation: thrall master, watching over the captives and calming quarrels by sheer size"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-6",
+  "name": "Elf street fighter",
+  "archetypeFamily": "bad boy",
+  "twist": "A grinning elf street fighter who trains new pit fighters and picks quarrels with bullies.",
+  "personality": "cocky, rowdy, fearless, generous",
+  "expression": "a wide, daring grin showing teeth",
+  "face": "golden-tanned skin, long pointed elf ears with small scarlet-beaded rings, messy short bleached-white spikes with darker roots, bright red-brown eyes, dark slanted brows, a short straight nose, a strong chin",
+  "body": "hunk",
+  "bodyText": "athletic muscle, round shoulders, firm chest, cut abs and a narrow waist, golden-tanned skin, a long healed diagonal slash scar across the bare abdomen",
+  "mark": "body scar: long diagonal slash across the bare abdomen",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "scooped wrestler's singlet",
+  "clothes": "an acid-yellow knitted wool wrestler's singlet with narrow shoulder straps, its front scooped to the waist so the chest and abs show, the low open back laced with scarlet cord, worn under ripped asphalt-grey trousers with a scarlet rope belt, scarlet cloth wraps on the hands and low grey leather boots",
+  "palette": [
+   [
+    "acid yellow",
+    "#d9c62a"
+   ],
+   [
+    "asphalt grey",
+    "#3f4145"
+   ],
+   [
+    "scarlet",
+    "#cf2f36"
+   ]
+  ],
+  "kit": "a thick wooden training club wrapped in scarlet cloth",
+  "variant": "wrapped training club",
+  "work": "Intimidation: Training Pit trainer, sparring with new pit fighters and toughening them up"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-7",
+  "name": "Elf court usher",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal, grave elf court usher who escorts prisoners to judgement and watches them closely.",
+  "personality": "loyal, grave, attentive, courteous",
+  "expression": "composed and serious, eyes alert",
+  "face": "fair, clear skin, long slim pointed elf ears, smooth ash-blond hair combed back and tied at the nape, watchful light blue eyes, fine arched brows, a slender straight nose, a long oval clean-shaven face",
+  "body": "slender",
+  "bodyText": "tall and willowy, straight shoulders, light lean muscle, long legs, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "heraldic court usher's gown",
+  "clothes": "an ankle-length mist-blue heraldic tabard-gown falling straight from a wide deep navy yoke, a plain silver leaf emblem on the chest, full sleeves gathered at navy cuffs, a silver-edged hem, a slim silver chain belt and soft navy shoes",
+  "palette": [
+   [
+    "mist blue",
+    "#b4c3d1"
+   ],
+   [
+    "deep navy",
+    "#1c2a4a"
+   ],
+   [
+    "silver",
+    "#c9ced3"
+   ]
+  ],
+  "kit": "a ring of long silver keys and a short silver-capped ushering rod",
+  "variant": "ushering rod",
+  "work": "Intimidation: thrall master, escorting captives and holding them to strict courtly order"
+ },
+ {
+  "kind": "merc",
+  "group": "intimidation",
+  "job": "Intimidation (work skill)",
+  "id": "intimidation-8",
+  "name": "Elf runaway hunter",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold elf bounty hunter who brings back runaways for coin and forgets every face.",
+  "personality": "cold, patient, mercenary, detached",
+  "expression": "bored, icy half-lidded stare",
+  "face": "brown skin, long pointed elf ears, long black hair swept to one side with the other side shaved, cold pale green eyes, one of them half-closed under an old healed cut through the brow and lid, a lean angular face, a hooked nose, thin lips",
+  "body": "lean",
+  "bodyText": "rangy and wiry, tight lean muscle, long arms, flat stomach, brown skin",
+  "mark": "eye: one eye half-closed under an old cut",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hunter's cloak",
+  "clothes": "a long slate-blue wool hunter's cloak hanging loose to the calves, a thick dull-maroon scarf layered around the neck and shoulders, a loose slate-blue tunic with a sulphur-yellow cord belt, plain maroon-brown trousers and heavy undecorated boots",
+  "palette": [
+   [
+    "slate blue",
+    "#3c5570"
+   ],
+   [
+    "sulphur",
+    "#d8cf5a"
+   ],
+   [
+    "dull maroon",
+    "#7a3440"
+   ]
+  ],
+  "kit": "a shoulder-high catch-pole with a weighted rope loop and a pair of iron manacles",
+  "variant": "weighted catch-pole",
+  "work": "Intimidation: thrall master, bringing in runaways and breaking the will to run again"
+ }
+]

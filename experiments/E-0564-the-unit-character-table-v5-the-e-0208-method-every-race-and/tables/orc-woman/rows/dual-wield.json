@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Orc twin-machete outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A swaggering orc outlaw who fights with twin machetes and divides every prize with her gang.",
+  "personality": "brash, fearless, generous, loyal to her own",
+  "expression": "a cocky, lopsided grin, chin up",
+  "face": "bright olive-green skin, a strong adult face with a square jaw and a broad, slightly flat nose, thick arched brows, narrow yellow eyes, medium tusks jutting from a wide mouth, long pointed ears with iron hoops, dark violet-brown hair in a thick high knot with loose ropes falling behind",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a firm waist and round hips, bright olive-green skin, strong arms and solid thighs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with low breeches",
+  "clothes": "a cropped violet leather vest with dull grey studs, laced shut down the front, over low-slung dust-grey hide breeches laced at the sides, a wide belt with a steel skull buckle, a toxic-lime sash knotted at one side, fingerless gloves and scuffed ankle boots; bare arms and midriff",
+  "palette": [
+   [
+    "toxic lime",
+    "#b6e03a"
+   ],
+   [
+    "outlaw violet",
+    "#7a2fa0"
+   ],
+   [
+    "dust grey",
+    "#8f8a86"
+   ]
+  ],
+  "kit": "two heavy broad-bladed machetes with lime cord-wrapped grips, two hide sheaths on her belt",
+  "variant": "twin machetes",
+  "work": "mining: breaks coal from the seam and loads it into the carts"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Orc twin-kukri assassin",
+  "archetypeFamily": "femme fatale",
+  "twist": "A seductive orc assassin who hides two curved kukris and smiles before she draws them.",
+  "personality": "seductive, patient, composed, deadly",
+  "expression": "a slow, knowing half-smile under lowered lids",
+  "face": "smoky jade-green skin, a long, elegant adult face with high cheekbones and a slim straight nose, hooded grey eyes with dark lashes, full dark red lips around small neat tusks, slender pointed ears with gold drop earrings, rose-brown hair drawn smoothly back into a long sleek tail",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth smoky jade-green skin",
+  "mark": "",
+  "heightCm": 182,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk jacket with stockings",
+  "clothes": "a midnight-blue silk jacket crossed over the front and cut close to the hip, one long tight sleeve and one bare shoulder, blood-red lining and a narrow blood-red waist sash, fitted midnight-blue short hose beneath, opaque black stockings, muted-gold clasps and soft black ankle boots",
+  "palette": [
+   [
+    "midnight blue",
+    "#141c4a"
+   ],
+   [
+    "blood red",
+    "#b5122b"
+   ],
+   [
+    "muted gold",
+    "#bfa05a"
+   ]
+  ],
+  "kit": "two curved kukri knives with dark horn grips and muted-gold fittings, flat sheaths hidden at the back of her sash",
+  "variant": "twin kukris",
+  "work": "roguery: a Salon courtier who charms noble guests with wine and conversation"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Orc twin-mace festival fighter",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing orc who juggles two light maces and laughs louder with every clang.",
+  "personality": "cheerful, loud, tireless, friendly",
+  "expression": "a huge open laugh, eyes bright",
+  "face": "spring-green skin, a round-cheeked adult face with a short upturned nose and deep dimples, big orange eyes under lively brows, short blunt tusks in a wide smile, perky pointed ears with small brass rings, bright blue hair in two thick braided loops tied with orange ribbons",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft clear waist and round hips, warm spring-green skin, firm juggler's forearms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open coat, bare midriff over full-length trousers",
+  "clothes": "a sleeveless knee-length festival-blue coat with orange piping, worn open over a pale-yellow laced short bodice, bare midriff, popping-orange balloon trousers gathered at the ankle, a wide blue waistband with pale-yellow tassels, and soft curled-toe orange shoes",
+  "palette": [
+   [
+    "festival blue",
+    "#2f9be0"
+   ],
+   [
+    "popping orange",
+    "#ff7a1f"
+   ],
+   [
+    "pale yellow",
+    "#fff1a8"
+   ]
+  ],
+  "kit": "two light flanged steel maces with blue-and-orange wrapped handles and short ribbons at the pommels",
+  "variant": "twin flanged maces",
+  "work": "artistry: juggles clubs and painted balls for the tavern crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Orc sword-and-axe caravan shield-sister",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady orc caravan shield-sister who fights with sword and axe and wastes no strength.",
+  "personality": "steady, quiet, dependable, protective",
+  "expression": "a calm, level gaze, mouth closed and firm",
+  "face": "dark moss-green skin, a broad, handsome adult face with heavy cheekbones and a strong high-bridged nose, deep-set grey-green eyes under straight brows, long smooth tusks each capped with a copper band, pointed ears, dark red hair centre-parted into twin war braids bound with copper wire",
+  "body": "voluptuous",
+  "bodyText": "a tall, powerful frame with a very full bust, wide hips and soft strong thighs, dark moss-green skin, thick muscled shoulders and arms",
+  "mark": "",
+  "heightCm": 187,
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale hauberk",
+  "clothes": "a sleeveless hip-length hauberk of green-bronze scales over a black quilted undershirt, a broad black bear-fur belt with a copper buckle, a long copper-red wool skirt split to mid-thigh over black leggings, black leather bracers and heavy fur-topped boots; bare shoulders and upper arms",
+  "palette": [
+   [
+    "bronze green",
+    "#6d7a45"
+   ],
+   [
+    "bear black",
+    "#27211f"
+   ],
+   [
+    "copper red",
+    "#b8563a"
+   ]
+  ],
+  "kit": "a broad straight sword with a bronze hilt and a one-handed bearded axe on a dark ash haft, a scabbard and an axe loop on her belt",
+  "variant": "sword and bearded axe",
+  "work": "animal handling: feeds, waters and brushes down the caravan's oxen and pack horses"
+ }
+]

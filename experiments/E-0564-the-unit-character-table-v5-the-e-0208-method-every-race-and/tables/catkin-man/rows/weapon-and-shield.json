@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Catkin spiked-mace shieldman",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling catkin shieldman who frightens enemies and is endlessly patient with the people he protects.",
+  "personality": "gruff, patient, protective, soft-hearted",
+  "expression": "a heavy scowl with a steady, kind eye",
+  "face": "a broad tiger face with deep orange fur and bold black stripes, a cream-white muzzle and cheeks, a short black crop of head hair between rounded ears, a heavy brow, a strong square jaw, one fierce gold right eye, the left eye scarred shut",
+  "body": "bara",
+  "bodyText": "huge bara furry build, massive shoulders and arms, deep orange fur with thick black stripes, a cream-white furry chest over sculpted abs, a long striped tail",
+  "mark": "eye: the left eye scarred shut",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless spiked plate",
+  "clothes": "sleeveless rust-red plate cuirass moulded to his chest, short iron spikes on both shoulder plates, a thick wolf-grey fur collar, bare striped upper arms above rust-red plated bracers, a wide riveted dark leather belt, a pale yellow quilted skirt to mid-thigh, wolf-grey trousers and plated boots",
+  "palette": [
+   [
+    "rust red",
+    "#93391f"
+   ],
+   [
+    "wolf grey",
+    "#8f9296"
+   ],
+   [
+    "pale yellow",
+    "#f5e59b"
+   ]
+  ],
+  "kit": "a spiked iron mace and a rust-red kite shield with a riveted steel rim",
+  "variant": "spiked mace, kite shield",
+  "work": "crafting: shapes shield boards and sturdy wooden buckets in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Catkin heraldic household guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dutiful, broad-bellied catkin household guard whose shield has carried the same crest for life.",
+  "personality": "dutiful, loyal, steady, modest",
+  "expression": "a calm, attentive look with a small proud smile",
+  "face": "a broad, full-cheeked tabby face with grey fur and dark grey bars, a white muzzle and chin, a pink-grey nose, thick white whiskers, faithful green eyes, short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and a broad back, grey fur with dark tabby bars, a white furry chest and belly, a thick ringed tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail with heraldic surcoat",
+  "clothes": "polished silver mail shirt with sleeves to the elbow, a sleeveless knee-length surcoat quartered in forest green and heraldic gold and drawn snug over his round belly by a brown sword belt, an open-faced steel helm with openings for his ears, forest-green hose, steel knee plates and brown boots",
+  "palette": [
+   [
+    "forest heraldry",
+    "#1f5a35"
+   ],
+   [
+    "heraldic gold",
+    "#f0c03e"
+   ],
+   [
+    "mail silver",
+    "#aab0b6"
+   ]
+  ],
+  "kit": "a straight arming sword and a forest-green heater shield with a gold oak-leaf crest",
+  "variant": "arming sword, heater shield",
+  "work": "cooking: carves the roasts and serves hot meals in the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Catkin bronze-shield gladiator",
+  "archetypeFamily": "golden himbo",
+  "twist": "A beaming, simple catkin gladiator who blocks with a bronze shield and waves between blows.",
+  "personality": "cheerful, simple, friendly, brave",
+  "expression": "a wide, beaming open smile",
+  "face": "a handsome snow leopard face with warm white fur and soft brown rosettes, a pure white muzzle, a broad pink nose, short curly sandy hair growing out of his crown fur between small round ears, cheerful green eyes, fluffy cheeks and a strong chin",
+  "body": "bara",
+  "bodyText": "bara furry build, very broad shoulders, big round pecs and sculpted abs, warm white fur with soft brown rosettes, a pure white furry chest, a very thick, long spotted tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare chest with one-shouldered gladiator armour",
+  "clothes": "a single layered sun-bronze shoulder guard held by a brown leather strap across his bare chest, a cheerful red cloak fastened at the shoulders and hanging only down his back, tight white wool breeches, a plain bronze-buckled belt with nothing hanging from it, a bronze bracer, bronze greaves and open leather sandals",
+  "palette": [
+   [
+    "sun bronze",
+    "#c78a3b"
+   ],
+   [
+    "white",
+    "#fffdf5"
+   ],
+   [
+    "cheerful red",
+    "#e6392f"
+   ]
+  ],
+  "kit": "a short broad-headed spear and a round polished bronze shield with a raised sun",
+  "variant": "short spear, round shield",
+  "work": "athletics: chops firewood and stacks heavy logs in the Work Yard",
+  "lowerGarment": "tight white wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Catkin war-hammer shield veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet catkin, last of his shield line, who still leaves room for absent friends.",
+  "personality": "quiet, gentle, watchful, sorrowful",
+  "expression": "a distant, tired gaze with a faint, gentle smile",
+  "face": "a lean, handsome puma face with muted brown fur, a pale ash muzzle edged in dark brown, short brown hair brushed back from his brow, small rounded ears, a long straight nose, tired lids over far-off blue eyes",
+  "body": "hunk",
+  "bodyText": "hunk furry build, firm chest, trim waist and strong shoulders, short muted brown fur, a pale ash furry chest, a long tail with a dark brown tip",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted arming doublet",
+  "clothes": "close faded-blue quilted arming doublet buttoned to a short standing collar and tight over his chest and arms, two worn brown leather straps crossed over the front, a pale ash neck cloth, a broad leather belt, fitted grey hose and worn brown knee boots",
+  "palette": [
+   [
+    "faded blue",
+    "#7087a3"
+   ],
+   [
+    "worn leather",
+    "#7a5236"
+   ],
+   [
+    "pale ash",
+    "#cfcac0"
+   ]
+  ],
+  "kit": "a one-handed steel war hammer and a battered oval shield with faded blue paint and a dented iron rim",
+  "variant": "war hammer, oval shield",
+  "work": "doctor: changes dressings and tends the wounded in the infirmary"
+ }
+]

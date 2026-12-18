@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Catkin claw berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A mild catkin who carves wood all day and turns into a clawing fury in battle.",
+  "personality": "mild, patient, quiet, ferocious in battle",
+  "expression": "a calm, level look with the tips of her fangs showing",
+  "face": "an adult woman's face with light tan skin, a strong jaw, high cheekbones and a straight nose; burning red eyes with slit pupils under thick dark brows; long upper fangs; a crimson mohawk crest falling to the back of her neck, the sides cropped short and dark; dark brown cat ears with black stripes",
+  "body": "athletic",
+  "bodyText": "light tan skin, toned sporty muscle, firm shoulders, a flat defined midriff and strong thighs; bold black tiger stripes tattooed on both bare arms and shoulders; a long dark striped cat tail",
+  "mark": "tattoo: bold black tiger stripes on both bare arms and shoulders",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "ragged strap top with a fur hip wrap over shorts",
+  "clothes": "a torn blood-rust strap top of thick woven cloth, firmly bound across the chest with pitch-black cords, arms and midriff bare; a ragged raw-fur hip wrap, open at one side, over short pitch-black hide shorts; raw-fur shin wraps tied with blood-rust cord, feet bare",
+  "palette": [
+   [
+    "blood rust",
+    "#a32618"
+   ],
+   [
+    "raw fur",
+    "#8c7a66"
+   ],
+   [
+    "pitch",
+    "#151311"
+   ]
+  ],
+  "kit": "her own long black claws and sharp fangs, no other weapon",
+  "variant": "long black claws",
+  "work": "Crafting: carves wooden chests and bed posts in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Catkin pouncing brawler",
+  "archetypeFamily": "genki",
+  "twist": "A springy catkin who pounces with bright claws and lands laughing on her feet.",
+  "personality": "cheerful, energetic, friendly, fearless",
+  "expression": "a wide open grin with one small fang, eyes bright",
+  "face": "an adult woman's face with warm peach skin, full cheeks, a short upturned nose and a wide mouth with one small fang; large leaf-green eyes with slit pupils and lively arched brows; a bouncy chin-length orange bob with black streaks and a side-swept fringe; orange tiger-striped cat ears with cream insides",
+  "body": "curvy",
+  "bodyText": "smooth peach skin, an hourglass figure with a full bust, a clear waist, round hips and springy strong legs; a long orange tail with black tiger stripes",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "short laced jumpsuit",
+  "clothes": "a close-fitting sleeveless short jumpsuit of soft hide in wide tiger-orange and cream stripes, high round neck, laced down both sides with leaf-teal cord over narrow strips of bare skin, legs ending at the upper thigh; a leaf-teal cloth belt; elbow-length orange gloves with thick cream fur paw cuffs and open fingertips; soft leaf-teal ankle boots with cream fur tops",
+  "palette": [
+   [
+    "tiger orange",
+    "#f58220"
+   ],
+   [
+    "cream stripe",
+    "#fff0cc"
+   ],
+   [
+    "leaf teal",
+    "#1f8a70"
+   ]
+  ],
+  "kit": "her own short, bright, curved claws, showing through open-fingered paw-cuffed gloves",
+  "variant": "quick pouncing claws",
+  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Catkin gilded-claw assassin",
+  "archetypeFamily": "femme fatale",
+  "twist": "A purring catkin assassin whose lacquered claws are the last thing her targets admire.",
+  "personality": "seductive, patient, confident, merciless",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a mature adult face with deep brown skin, high sculpted cheekbones, a broad elegant nose and full lips painted dark plum; heavy-lidded amber eyes with slit pupils and a fine gold line along the lids; silver-white cropped waves brushed back from her forehead; round pale grey snow-leopard ears with black spots and small gold hoops",
+  "body": "voluptuous",
+  "bodyText": "smooth deep brown skin, a very full bust, a defined waist, wide hips and soft strong thighs; a very long, thick snow-leopard tail, pale grey with black rosettes",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk body wraps with a short cape",
+  "clothes": "opaque velvet-black silk wound in close overlapping bands from a high collar to the ankles, shoulders and upper arms bare, over a structured black bodice; a narrow antique-gold girdle at the waist; a short black velvet cape to the elbows, lined in emerald silk and held by an antique-gold clasp; flat black silk slippers",
+  "palette": [
+   [
+    "velvet black",
+    "#120f14"
+   ],
+   [
+    "emerald flash",
+    "#18b070"
+   ],
+   [
+    "antique gold",
+    "#b8923f"
+   ]
+  ],
+  "kit": "her own long, slender claws, lacquered in antique gold",
+  "variant": "gold-lacquered claws",
+  "work": "Roguery: charms noble guests as a courtier in the Salon"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Catkin butterfly chaser",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, scattered catkin who chases butterflies into battle and claws whatever gets in between.",
+  "personality": "sweet, dreamy, distractible, playful",
+  "expression": "a soft, delighted smile with parted lips and a wandering gaze",
+  "face": "a fine-boned adult face with fair skin, a long slim nose, soft pink lips and a light flush on the cheeks; one blue eye and one yellow eye, both with slit pupils, under pale arched brows; lemon-blonde straight hair falling loose past her waist, with thin petal-pink ribbons tied into the side locks; white cat ears with grey tips",
+  "body": "slender",
+  "bodyText": "fair skin, tall and willowy with long legs, a narrow waist, graceful shoulders and light muscle; a long, slim white tail with grey patches",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with corset and short skirt",
+  "clothes": "a loose butterfly-blue off-shoulder blouse with wide floating sleeves, collarbones and shoulders bare; a petal-pink corset laced at the front with grassy-green ribbon; a short ruffled skirt in butterfly blue and petal pink over fitted white shorts, thighs bare; grassy-green knee-high stockings and soft pink laced shoes",
+  "palette": [
+   [
+    "butterfly blue",
+    "#7fa8f5"
+   ],
+   [
+    "petal pink",
+    "#ffc9d8"
+   ],
+   [
+    "grassy green",
+    "#5fa544"
+   ]
+  ],
+  "kit": "her own small, pearly claws and long whipping tail, a grassy-green ribbon tied near the tail's tip",
+  "variant": "claws and whipping tail",
+  "work": "Tailoring: weaves patterned cloth at the loom"
+ }
+]

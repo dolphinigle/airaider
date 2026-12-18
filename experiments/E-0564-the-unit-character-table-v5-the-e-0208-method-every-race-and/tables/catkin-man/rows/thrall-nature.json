@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Catkin orchard-keeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle catkin orchard keeper who lifts every fallen branch with patient hands.",
+  "personality": "gentle, patient, obedient, soft-spoken",
+  "expression": "a soft, mild smile with lowered eyes",
+  "face": "a broad adult tabby cat face, brown mackerel-striped fur, a cream muzzle and chin, full cheek ruffs, a wide pink-brown nose, heavy soft brows, calm hazel eyes, rounded upright ears; short sleek striped fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "huge heavy bear furry build, thick arms and shoulders, a broad soft chest and big round belly in cream fur, brown mackerel stripes down the arms and flanks, a thick ringed tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a square bib of faded apple-green sacking with one undyed linen patch, held by a cord behind the neck and another across the back, ending above his bare round belly with his furry sides, shoulders and back bare; snug bark-brown breeches, frayed at the knee, on a plain rope belt with nothing hanging from it; bare feet",
+  "palette": [
+   [
+    "faded apple green",
+    "#8a9668"
+   ],
+   [
+    "bark brown",
+    "#5e4a38"
+   ],
+   [
+    "undyed linen",
+    "#cbbd9d"
+   ]
+  ],
+  "kit": "a round wicker basket full of red and green apples",
+  "variant": "wicker apple basket",
+  "work": "Nature: tends the farm's fruit trees, propping up branches and picking the apples",
+  "disposition": "Docile",
+  "before": "An orchard keeper on a quiet hill estate",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is tied loosely round his left wrist.",
+  "jobPiece": "a wicker apple basket",
+  "keepsake": "",
+  "lowerGarment": "snug bark-brown breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Catkin vineyard-owner thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful catkin vineyard owner who mocks his new masters and still saves every vine.",
+  "personality": "scornful, proud, bitter, sharp-tongued, diligent",
+  "expression": "a curled lip and a cold sidelong glare",
+  "face": "a handsome adult black panther face, glossy black fur, a charcoal muzzle, a long straight nose, high sharp cheekbones, narrow yellow eyes under slanted brows, one fang showing in his sneer; long black hair growing out of his crown fur, smoothed back between the ears into a low tail",
+  "body": "bara",
+  "bodyText": "big muscular bara furry build, wide shoulders, heavy pecs and sculpted abs in charcoal fur, glossy black fur over the arms and back, a long sleek black tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, doublet with bare flanks",
+  "clothes": "a once-fine faded grape-purple velvet doublet with a stiff standing collar, its sleeves lost and loose threads left at the shoulders, laced over the chest with rusty-wine cord, its side panels split away from armpit to hip so both furry flanks are bare; straight cream trousers stained with grape juice; scuffed low rusty-wine boots",
+  "palette": [
+   [
+    "faded grape",
+    "#6a4f6e"
+   ],
+   [
+    "stained cream",
+    "#c9bb9a"
+   ],
+   [
+    "rusty wine",
+    "#7c3f3f"
+   ]
+  ],
+  "kit": "a pair of iron pruning shears with worn wooden grips",
+  "variant": "pruning shears",
+  "work": "Nature: prunes and ties the farm's grapevines and nurses the sick ones",
+  "disposition": "Resentful",
+  "before": "A vineyard owner who lost his land to debt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists are joined by a short chain, and a thin hammered iron collar sits round his neck above the doublet's collar, its front smooth and plain all the way round.",
+  "jobPiece": "pruning shears",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Catkin rice-farmer thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager young catkin rice farmer who plants every row straight and gladly learns more.",
+  "personality": "eager, hardworking, honest, attentive",
+  "expression": "a bright, determined smile",
+  "face": "a fresh-faced adult ginger house cat with a firm jaw, warm orange fur with pale orange stripes, a white muzzle and chin, a small pink nose, straight earnest brows, large clear green eyes, tall alert ears; short sleek fur over his crown with a pale striped blaze, no head hair",
+  "body": "hunk",
+  "bodyText": "fit, well-muscled hunk furry build, firm chest and flat stomach in white fur, strong forearms and thighs, ginger fur with pale orange stripes, a slim striped tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short-sleeved crossover top of dull paddy-blue cotton, mended at the shoulder, wrapped snug over his chest and tied at the ribs, white chest fur showing at the neck; close mud-brown knee breeches; calves wrapped in straw-coloured cloth strips; bare feet",
+  "palette": [
+   [
+    "dull paddy blue",
+    "#62798a"
+   ],
+   [
+    "mud brown",
+    "#6d5844"
+   ],
+   [
+    "straw",
+    "#c4ab74"
+   ]
+  ],
+  "kit": "a tied bundle of bright green rice seedlings",
+  "variant": "rice seedling bundle",
+  "work": "Nature: raises rice seedlings and plants them out in the farm's wet fields",
+  "disposition": "Earnest worker",
+  "before": "A rice farmer from a small river village",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin rough hide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bundle of rice seedlings",
+  "keepsake": "a plaited straw-gold bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Catkin temple-gardener thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A peaceful catkin temple gardener who believes that tending plants is a form of worship.",
+  "personality": "peaceful, devout, kind, steady",
+  "expression": "a calm, faint smile with half-lowered eyes",
+  "face": "a refined adult white house cat face, pure white fur, a slender muzzle, a pink nose, long white whiskers, smooth high cheeks, almond-shaped pale blue eyes, large thin ears with pink insides; short sleek white fur over his crown, no head hair",
+  "body": "lean",
+  "bodyText": "lean, graceful furry build, long toned arms, a smooth lightly muscled chest, a narrow waist, pure white fur all over with softer, longer fur on the chest, a long slim white tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long one-piece wrap of flaxen cloth, worn thin and patched in ash grey, pinned at the left shoulder with a plain wooden pin, the right shoulder and part of his furry chest bare, falling in loose folds to the ankles with a wide folded ash-grey hem; bare feet",
+  "palette": [
+   [
+    "flaxen",
+    "#d0c19a"
+   ],
+   [
+    "ash grey",
+    "#8d8a80"
+   ],
+   [
+    "faded marigold",
+    "#b8893f"
+   ]
+  ],
+  "kit": "a wooden watering can with a long spout",
+  "variant": "wooden watering can",
+  "work": "Nature: waters and tends the garden's flower and herb beds",
+  "disposition": "Serene",
+  "before": "A gardener who tended a mountain temple's flowers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden watering can",
+  "keepsake": "a faded marigold cloth flower"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Catkin cane-cutter thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery catkin cane cutter who shields weaker workers and shouts back at every overseer.",
+  "personality": "fiery, brave, protective, stubborn, loud",
+  "expression": "an angry glare with bared fangs",
+  "face": "a fierce, handsome adult tiger face, vivid orange fur with bold black stripes, a white muzzle and cheeks, a broad nose, a strong square jaw, thick black brow markings, blazing amber eyes, rounded black-backed ears; short spiked dark red hair growing out of his crown fur, clear of the ears",
+  "body": "hunk",
+  "bodyText": "powerful athletic hunk furry build, broad shoulders, a firm white-furred chest and tight abs, hard arms and thighs, orange fur with bold black stripes, a thick striped tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "thin dull cane-green cotton field trousers, close over the hips, one leg rolled high on the striped thigh and the other torn off ragged at the knee, a long washed-red patch sewn down the outer thigh, a dirt-brown rope tied flat at the waist with nothing hanging from it; chest, belly, arms and calves bare; bare feet stained with earth",
+  "palette": [
+   [
+    "dull cane green",
+    "#7b8453"
+   ],
+   [
+    "dirt brown",
+    "#5f4b39"
+   ],
+   [
+    "washed red",
+    "#9a5046"
+   ]
+  ],
+  "kit": "a tied bundle of cut sugar cane stalks, no longer than his arm",
+  "variant": "sugar cane bundle",
+  "work": "Nature: cuts, strips and bundles sugar cane on the farm",
+  "disposition": "Defiant",
+  "before": "A cane cutter who stood up to cruel overseers",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, pulled taut beside his bare chest and crossing at an iron ring between the shoulder blades, with a separate heavy iron cuff on each wrist and a riveted iron collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a bundle of cut sugar cane",
+  "keepsake": "",
+  "lowerGarment": "thin dull cane-green cotton field trousers"
+ }
+]

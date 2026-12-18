@@ -1,0 +1,229 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-1",
+  "name": "Catkin stonemason thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gigantic, soft-hearted catkin stonemason who swings his great maul and apologises to opponents.",
+  "personality": "gentle, obedient, patient, soft-hearted",
+  "expression": "a mild, apologetic half-smile with lowered brows",
+  "face": "a broad adult snow leopard face, pale grey fur with smoky dark rosettes, a short wide white muzzle, a thick white ruff round the jaw, small rounded ears, a big soft grey-pink nose, heavy gentle brows, mild green eyes; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "massive, heavy bear furry build, thick arms and sloping shoulders, a big solid round belly, pale grey rosetted fur with a white furry chest and belly, a long thick banded tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "a wide scuffed-tan hide lifting girdle buckled high round the belly with nothing hanging from it, snug chalk-blue wool breeches patched at the knees, stone-dust white cloth wraps from wrist to elbow, worn tan ankle boots, chest and shoulders bare",
+  "palette": [
+   [
+    "chalk blue",
+    "#7d93a3"
+   ],
+   [
+    "scuffed tan",
+    "#9d7d58"
+   ],
+   [
+    "stone dust",
+    "#c9c3b5"
+   ]
+  ],
+  "kit": "a great wooden maul with a thick ash handle and an iron-banded oak head",
+  "variant": "great wooden maul",
+  "work": "Melee: gladiator drills with the heavy maul in the arena",
+  "disposition": "Docile",
+  "before": "A stonemason who set the blocks of bridges",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron cuff on each wrist, a short broken chain hanging from the left one, and a broad flat rawhide collar, its front smooth and plain all the way round.",
+  "jobPiece": "a great wooden maul",
+  "keepsake": "",
+  "lowerGarment": "snug chalk-blue wool breeches patched at the knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-2",
+  "name": "Catkin pit-champion thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A frenzied catkin pit champion who fights with two axes and forgets all fear.",
+  "personality": "violent, fearless, wild, proud",
+  "expression": "a wide, fanged battle grin with blazing eyes",
+  "face": "a fierce adult tiger face, dark rust fur with thick black stripes, a pale bone-coloured muzzle and chin, a strong square jaw, long white fangs, jagged cheek ruffs, a heavy striped brow, wild red eyes; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "hugely muscled bara furry build, broad shoulders, massive arms, sculpted abs and thick thighs, dark rust fur with heavy black stripes, a pale bone-coloured furry chest crossed by a huge healed slash from the left collarbone to the right hip, a heavy ringed tail",
+  "mark": "body scar: a huge healed slash from the left collarbone to the right hip",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "shredded blood-brown cloth trunks ending high on the thigh, a thick rag-grey waistband knotted at one side, bone-coloured linen bandages round the knuckles and palms, bare feet, chest, belly and legs bare",
+  "palette": [
+   [
+    "blood brown",
+    "#6e3a30"
+   ],
+   [
+    "rag grey",
+    "#8c877d"
+   ],
+   [
+    "bone",
+    "#cdc1a5"
+   ]
+  ],
+  "kit": "two short single-bladed iron axes with notched edges and cord-bound handles",
+  "variant": "twin short axes",
+  "work": "Melee: gladiator drills with paired axes in the arena",
+  "disposition": "Violent",
+  "before": "An undefeated champion of the illegal fighting pits",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "One thick dark iron chain crosses his bare chest over the right shoulder and under the left arm, with a rough iron cuff on each wrist and a riveted iron collar set with short blunt spikes.",
+  "jobPiece": "two short axes",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-3",
+  "name": "Catkin farmhand thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A determined young adult catkin farmhand who volunteers for every bout with sword and shield.",
+  "personality": "willing, determined, honest, hard-working",
+  "expression": "a bright, determined smile with raised brows",
+  "face": "a handsome young adult house cat face with a firm jaw, pale ginger fur with soft cream stripes, a white muzzle and chin, a straight pink nose, tall upright ears, eager blue eyes; tousled short strawberry-red hair growing out of his crown fur, falling between the ears",
+  "body": "hunk",
+  "bodyText": "fit, farm-strong hunk furry build, firm chest, strong forearms and solid calves, pale ginger striped fur with a white furry chest, a slim striped tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a double-layered sleeveless barley-coloured sackcloth tunic, rope-laced at both shoulders and belted snug at the waist with the hem at the hips, tight green-grey knee breeches with one darned knee, bare calves, plain straw-soled sandals, strong arms bare",
+  "palette": [
+   [
+    "barley",
+    "#c4a973"
+   ],
+   [
+    "green grey",
+    "#71796b"
+   ],
+   [
+    "faded sky",
+    "#82a0b0"
+   ]
+  ],
+  "kit": "a plain iron short sword and a round planked wooden shield with an iron rim",
+  "variant": "short sword and shield",
+  "work": "Melee: gladiator drills with sword and shield in the arena",
+  "disposition": "Willing",
+  "before": "A farmhand who brought in the barley harvest",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short sword and a round wooden shield",
+  "keepsake": "a faded sky-blue ribbon tied round his upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-4",
+  "name": "Catkin arena-veteran thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A spent catkin arena champion who swings his chained flail without hope of leaving.",
+  "personality": "weary, bitter, quiet, obedient",
+  "expression": "a tired, empty stare with a slack, closed mouth",
+  "face": "a rugged adult lion face, faded gold fur, a pale cream muzzle and chin, a long broad nose, hollow cheeks, heavy drooping lids over empty grey eyes, small nicks along both ears; a ragged ash-brown mane hanging in uneven locks to his shoulders",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, musclegut furry build, thick neck, heavy arms and broad back, faded gold fur with a cream furry chest, a long tail with an ash-brown tuft",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "gladiator half-plate over bare skin",
+  "clothes": "a tarnished brass plated guard on the left shoulder held by a frayed hide strap, a dented round brass belly plate, a torn faded-plum pleated battle skirt to the knees with dull iron studs on its belt, worn strapped sandals, the chest and right arm bare",
+  "palette": [
+   [
+    "tarnished brass",
+    "#94793f"
+   ],
+   [
+    "faded plum",
+    "#694a60"
+   ],
+   [
+    "dull iron",
+    "#65666a"
+   ]
+  ],
+  "kit": "a one-handed flail with a worn wooden handle, a short chain and a ridged iron ball",
+  "variant": "chained flail",
+  "work": "Melee: gladiator drills with the flail in the arena",
+  "disposition": "Broken will",
+  "before": "A celebrated arena champion whose patron sold him",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A heavy hinged collar of rough dark iron, its front smooth and plain all the way round.",
+  "jobPiece": "a chained flail",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-melee",
+  "job": "Melee (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-melee-5",
+  "name": "Catkin sabre-prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "A disdainful catkin prince who duels with a curved sabre and never begs for mercy.",
+  "personality": "proud, cold, disciplined, disdainful",
+  "expression": "a cool, level stare down his nose with a faint sneer",
+  "face": "an elegant adult black panther face, glossy blue-black fur, a slate-grey muzzle, a long straight nose, high sharp cheekbones, tall ears with a single sapphire earring in the left, narrow icy silver eyes; long sleek midnight-blue hair growing from his crown, swept behind the ears and falling down his back",
+  "body": "hunk",
+  "bodyText": "tall, athletic hunk furry build, defined chest and abs, long strong legs, glossy blue-black fur with a slate-grey furry chest, a long sleek tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a torn faded royal-blue silk jacket, waist-length and open over the bare chest, its right sleeve ripped away and its dull-gold embroidery fraying, a narrow dull-gold sash knotted flat at the side with nothing hanging from it, fitted dirty-white cotton trousers, scuffed blue court slippers",
+  "palette": [
+   [
+    "faded royal blue",
+    "#43598b"
+   ],
+   [
+    "dirty white",
+    "#d3ccb9"
+   ],
+   [
+    "dull gold",
+    "#b0904d"
+   ]
+  ],
+  "kit": "a slender curved sabre with a worn brass guard and a blue cord grip",
+  "variant": "curved sabre",
+  "work": "Melee: gladiator drills with the duelling sabre in the arena",
+  "disposition": "Captured noble",
+  "before": "A prince taken when his palace fell",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat iron collar with scratched gilding holds both iron-cuffed wrists close below it on two short chains, and an iron fetter on each ankle is joined to the other by a short chain.",
+  "jobPiece": "a curved sabre",
+  "keepsake": "a single sapphire earring from his royal house",
+  "lowerGarment": "fitted dirty-white cotton trousers"
+ }
+]

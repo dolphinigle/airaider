@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Orc infirmary surgeon",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady, silent orc surgeon who holds the saw firmly and the patient's hand gently.",
+  "personality": "steady, silent, brave, gentle",
+  "expression": "calm, level gaze with closed lips",
+  "face": "a handsome mature orc face with dark green skin, a broad strong jaw, full cheeks, a wide straight nose, heavy dark brows, calm brown eyes and two short blunt tusks; short practical grey-black hair brushed back from the forehead, long pointed ears",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong thick forearms, dark green skin",
+  "mark": "",
+  "heightCm": 184,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "wrapped surgeon's jacket, snug over the belly",
+  "clothes": "thick rust-red surgeon's jacket wrapped snugly across the front and over her round belly, linen-grey shirt sleeves rolled above the elbow, broad pine-green leather belt, close-fitting pine-green wool trousers, sturdy dark boots; forearms bare",
+  "palette": [
+   [
+    "surgeon's rust",
+    "#a5573f"
+   ],
+   [
+    "linen grey",
+    "#c9c5bb"
+   ],
+   [
+    "deep pine",
+    "#244a3a"
+   ]
+  ],
+  "kit": "a clean steel surgeon's bone saw with a wooden handle, and a linen roll of steel clamps",
+  "variant": "surgeon's bone saw",
+  "work": "Doctor: surgeon in the infirmary, setting bones and operating on the badly hurt"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Orc infirmary matron",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict orc matron who enforces clean sheets, clean hands and early bedtimes in the infirmary.",
+  "personality": "strict, orderly, sharp-eyed, dutiful, caring",
+  "expression": "stern look with one raised brow",
+  "face": "a striking adult orc face with sage green skin, high cheekbones, a narrow straight nose, thin arched brows, sharp grey-green eyes, firm dark rose lips and small neat polished tusks; dark brown hair in a tight, smooth chignon, small silver earrings in her pointed ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, upright shoulders, smooth sage green skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted matron's dress",
+  "clothes": "crisp white matron's dress cut close from its high collar to below the knee, two rows of navy buttons down the front, mint-green cuffs and collar edge, wide navy belt with a silver buckle, low stiff white cap with a navy band, white stockings, navy heeled shoes",
+  "palette": [
+   [
+    "hospital white",
+    "#f8f9f7"
+   ],
+   [
+    "navy",
+    "#1d2f5e"
+   ],
+   [
+    "mint",
+    "#9bd6bd"
+   ]
+  ],
+  "kit": "a brass ward bell with a wooden handle, and a slim navy leather case holding a glass thermometer",
+  "variant": "ward bell and thermometer",
+  "work": "Doctor: matron of the infirmary, running the ward and checking patients for fever"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Orc herb-compress healer",
+  "archetypeFamily": "dandere",
+  "twist": "A timid orc healer who makes warm herb compresses and blushes when patients thank her.",
+  "personality": "timid, gentle, attentive, quiet",
+  "expression": "shy small smile with a soft blush",
+  "face": "a delicate adult orc face with pale mint green skin, a long oval shape, a slim nose, soft straight brows, downturned violet eyes with long lashes, blushing cheeks and tiny rounded tusks; long straight lilac hair with a heavy fringe falling to her eyes, slender pointed ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, graceful long hands, pale mint green skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "herb-nurse's long robe",
+  "clothes": "loose ankle-length lavender robe with a round collar and wide sleeves tied back at the elbow with herb-green ribbons, long white bib apron with two deep pockets, herb-green cloth sash, soft white cloth shoes; only her face and forearms show",
+  "palette": [
+   [
+    "lavender",
+    "#b9a3dc"
+   ],
+   [
+    "white",
+    "#fcfbf7"
+   ],
+   [
+    "herb green",
+    "#6c9a4f"
+   ]
+  ],
+  "kit": "round linen compresses stuffed with green herbs, and a lidded ceramic steam bowl",
+  "variant": "herb compresses",
+  "work": "Doctor: herb nurse in the infirmary, steaming compresses and easing sore, swollen wounds"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Orc limb-stretching healer",
+  "archetypeFamily": "genki",
+  "twist": "A loud, hearty orc who stretches stiff limbs and gets injured soldiers walking again.",
+  "personality": "loud, hearty, tireless, encouraging",
+  "expression": "huge open grin with bright, wide eyes",
+  "face": "a lively adult orc face with bright spring green skin, round cheekbones, a short broad nose, thick expressive tangerine brows, big aqua eyes, a wide mouth with deep dimples and stout white tusks; short bouncy tangerine curls springing out around pointed ears with gold hoops",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm arms and a soft bare midriff, bright spring green skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped wrap jacket with low trousers",
+  "clothes": "short-sleeved clear-aqua wrap jacket cropped above the waist and knotted firmly in front, padded tangerine shoulder straps buckled over it, wide soft-white linen trousers slung low and gathered at the ankle, tangerine cloth belt, flat sandals; whole waist and lower arms bare",
+  "palette": [
+   [
+    "clear aqua",
+    "#7fdcdc"
+   ],
+   [
+    "tangerine",
+    "#ff9142"
+   ],
+   [
+    "soft white",
+    "#f7f5ef"
+   ]
+  ],
+  "kit": "a set of long woven stretching straps with wooden grips, and a padded wooden walking crutch",
+  "variant": "stretching straps and crutch",
+  "work": "Doctor: limb healer at the bathhouse, loosening stiff joints and teaching the injured to walk again"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Orc plague doctor",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A dramatic orc plague doctor who swears to duel death itself and usually saves the patient.",
+  "personality": "dramatic, fearless, proud, devoted",
+  "expression": "grand, confident smirk with gleaming eyes",
+  "face": "a glamorous adult orc face with grey-green skin, a heart-shaped outline, a fine hooked nose, sharply angled black brows, glowing yellow eyes lined in bruise purple, full plum lips and slender curved tusks; inky black hair pinned up behind, with long curled side locks framing her face, long pointed ears",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips, soft strong thighs, smooth grey-green skin",
+  "mark": "",
+  "heightCm": 181,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "waxed plague doctor's coat-dress",
+  "clothes": "raven-black waxed-cloth coat-dress fitted tightly from its tall collar to the knee, one close row of sickly-yellow buttons down the front, bruise-purple lining at the collar and turned-back cuffs, narrow black belt with brass hooks, long purple gloves, opaque black stockings, heeled black ankle boots",
+  "palette": [
+   [
+    "raven",
+    "#1a1d24"
+   ],
+   [
+    "sickly yellow",
+    "#d5d04a"
+   ],
+   [
+    "bruise purple",
+    "#6a4a7d"
+   ]
+  ],
+  "kit": "a black leather beaked plague mask hooked to her belt, and a round glass jar of leeches with a brass lid",
+  "variant": "beaked mask and leeches",
+  "work": "Doctor: plague doctor in the infirmary, treating fevers and contagion with leeches and medicines"
+ }
+]

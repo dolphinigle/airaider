@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Catkin plains-runner thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy catkin plains runner who throws boomerangs and laughs whenever one flies home.",
+  "personality": "cheerful, energetic, friendly, hopeful",
+  "expression": "a wide, bright grin with lively eyes",
+  "face": "a handsome adult cheetah face, bright yellow-gold fur with small black spots, crisp black tear lines from the eyes to the mouth, a white muzzle, a short broad nose, small round ears, lively orange eyes, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build with a runner's long strong legs, firm pecs and clear abs, bright yellow-gold spotted fur, a white furry chest and belly, a long tail ringed black at the tip",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a skirt",
+  "clothes": "a short bleached-tangerine running kilt with a frayed hem and a faded teal waistband, two worn cream cords crossed over his bare chest from the shoulders, woven cream and teal anklets, bare feet, his chest, belly and thighs showing",
+  "palette": [
+   [
+    "bleached tangerine",
+    "#c5834d"
+   ],
+   [
+    "cord cream",
+    "#d2c39c"
+   ],
+   [
+    "faded teal",
+    "#5d8a88"
+   ]
+  ],
+  "kit": "two curved wooden boomerangs with worn teal-painted tips",
+  "variant": "paired boomerangs",
+  "work": "Ranged: drills boomerang throws and catches for the arena shows",
+  "disposition": "Cheerful survivor",
+  "before": "A messenger runner for the plains tribes",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A snug cuff of coarse rope is wound round each wrist, the two cuffs separate with nothing tied between them.",
+  "jobPiece": "two wooden boomerangs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Catkin musketeer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A steady catkin musketeer who loads slowly, aims true and still hears old cannons.",
+  "personality": "steady, patient, weary, dependable",
+  "expression": "a calm, tired gaze with a firm mouth",
+  "face": "a rugged adult tabby cat face, grey fur with dark stripes across the brow and cheeks, a pale chin and muzzle, a strong square jaw, the right eye scarred shut under one old healed line, the left eye deep green, shoulder-length grey-brown hair growing from his crown fur and tied low at the nape, upright ears clear of the hair",
+  "body": "bara",
+  "bodyText": "bara furry build, very broad shoulders, heavy pecs and sculpted abs, thick arms, grey fur with dark stripes, a pale grey furry chest, a thick ringed tail",
+  "mark": "eye: the right eye scarred shut",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "infantry",
+  "clothes": "a long-skirted faded-green fusilier coat, fitted across the shoulders, its lost buttons replaced by cord loops and its sleeves patched at the elbows, the collar open on his pale furry throat, plain powder-black breeches, muddy white buttoned gaiters over worn black shoes",
+  "palette": [
+   [
+    "faded fusilier green",
+    "#58695a"
+   ],
+   [
+    "muddy white",
+    "#c7beaa"
+   ],
+   [
+    "powder black",
+    "#3d3a38"
+   ]
+  ],
+  "kit": "a long flintlock musket with a scratched walnut stock and a plain powder horn",
+  "variant": "flintlock musket",
+  "work": "Ranged: drills musket loading and target shooting for the arena shows",
+  "disposition": "Enduring",
+  "before": "A line musketeer through a long border war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide cord collar is tied round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a flintlock musket",
+  "keepsake": "a dented brass regimental button sewn to his cuff"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Catkin rodeo-star thrall",
+  "archetypeFamily": "showman",
+  "twist": "A grand catkin rodeo star who whirls his bolas and bows to every cheer.",
+  "personality": "grand, confident, warm, theatrical",
+  "expression": "a proud, dazzling smile with one brow raised",
+  "face": "a broad, handsome adult lion face, honey-gold fur, a cream muzzle and chin, a wide straight nose, strong cheekbones, proud amber eyes, a big golden-brown mane in thick glossy curls swept back from his brow and round his jaw, rounded ears clear of the mane",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, massive arms and thick thighs, honey-gold fur, a cream furry chest and belly, a long tail with a golden-brown tuft",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "slanting fringed chest sash with one sleeve",
+  "clothes": "a broad strip of crimson-brown blanket with faded cream fringe, slung slantwise from the left shoulder across his bare chest and knotted at the right ribs above his bare round belly, one long ragged fringed sleeve still sewn to it on the left arm and the right arm bare; tight hide-brown trousers with cream lacing down the outer seams, a plain rope belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "crimson brown",
+    "#8c4639"
+   ],
+   [
+    "hide brown",
+    "#765539"
+   ],
+   [
+    "faded cream",
+    "#d0c29c"
+   ]
+  ],
+  "kit": "a set of bolas, three round stone weights on braided cream cords",
+  "variant": "three-weight bolas",
+  "work": "Ranged: drills bolas throws and crowd-pleasing catches for the arena shows",
+  "disposition": "Dramatic",
+  "before": "A bull-roping star at the great cattle fairs",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a set of bolas",
+  "keepsake": "",
+  "lowerGarment": "tight hide-brown trousers with cream lacing down the outer seams"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Catkin hired-assassin thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold catkin assassin for hire who fires two hand crossbows and feels nothing afterwards.",
+  "personality": "cold, precise, detached, dangerous",
+  "expression": "a flat, icy stare with a still mouth",
+  "face": "a lean, sharp adult puma face, ash-brown fur, a pale muzzle edged in darker brown, high hard cheekbones, a small nick in the right ear, narrow frosty blue eyes, short jagged black hair growing from his crown fur and falling between his ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, firm pecs, hard abs and corded forearms, a tight waist, smooth ash-brown fur, a pale furry chest, a long dark-tipped tail",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "studded hide armour",
+  "clothes": "a close-fitting sleeveless black-blue hide jack set with dull iron studs, scuffed and split at one side seam, its neck open on his pale furry throat, bare upper arms, cracked brown hide bracers, empty knife sheaths sewn flat along the ribs, narrow flat-grey trousers, worn soft boots",
+  "palette": [
+   [
+    "black-blue",
+    "#343d4b"
+   ],
+   [
+    "cracked hide",
+    "#6a5442"
+   ],
+   [
+    "flat grey",
+    "#86878a"
+   ]
+  ],
+  "kit": "two small hand crossbows with dark wooden stocks and short iron bows",
+  "variant": "twin hand crossbows",
+  "work": "Ranged: drills quick paired crossbow shots for the arena shows",
+  "disposition": "Cold",
+  "before": "A paid killer for feuding merchant houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough-hide harness with dark iron rings is strapped over his jack, framing his chest and shoulders, with a separate rough iron cuff on each wrist above the hand and a thick weighted iron collar round his neck.",
+  "jobPiece": "two hand crossbows",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Catkin jungle-scout thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A practical catkin jungle scout who uses a silent blowpipe and follows orders exactly.",
+  "personality": "practical, obedient, alert, unsentimental",
+  "expression": "a level, watchful look, waiting for the word",
+  "face": "a strong adult tabby cat face, warm brown fur with rows of dark spots and two bold stripes up the brow, a buff muzzle, a heavy jaw, a broad dark nose, tall pointed ears, watchful yellow eyes, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders, thick pecs and sculpted abs, powerful calves, warm brown spotted fur, a buff furry chest, a thick dark-banded tail",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "hooded smock",
+  "clothes": "a loose thigh-length smock sewn from feed sacks and dyed in mottled leaf green over tan, its frayed hood down on his back, long sleeves pushed up over thick forearms, a dark bark-brown cloth belt, plain tan knee trousers, shins bound in dark bark-brown strips, bare feet",
+  "palette": [
+   [
+    "mottled green",
+    "#656d4d"
+   ],
+   [
+    "feed-sack tan",
+    "#b09a72"
+   ],
+   [
+    "dark bark",
+    "#4f4033"
+   ]
+  ],
+  "kit": "a long bamboo blowpipe and a small woven pouch of feathered darts",
+  "variant": "long blowpipe",
+  "work": "Ranged: drills blowpipe aim and silent footwork for the arena shows",
+  "disposition": "Blind loyalty",
+  "before": "A jungle scout for a conquering warlord",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A coarse rope is tied round each ankle with a short slack length between them, and a flat rough-hide collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long blowpipe and dart pouch",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Elf deer poacher",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky elf poacher who hunts the king's deer with a black bow and a grin.",
+  "personality": "cocky, daring, flirtatious, quick-witted",
+  "expression": "a crooked, daring grin with one brow raised",
+  "face": "tanned skin, long pointed ears, short dark red hair with long bangs falling to one side, cocky bright green eyes, sharp cheekbones, a straight narrow nose, a strong clean-shaven jaw",
+  "body": "hunk",
+  "bodyText": "athletic, muscular build with a defined chest, a tight waist and firm abs, warm tanned skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-sleeved hunting tunic",
+  "clothes": "poacher-brown hide hunting tunic laced wide with venison-red cord from collarbone to navel over a bare chest, one long sleeve and one bare arm, pale fern sash knotted at the hip, tight dark brown trousers, soft folded-down boots",
+  "palette": [
+   [
+    "poacher brown",
+    "#5a3b28"
+   ],
+   [
+    "venison red",
+    "#a8332f"
+   ],
+   [
+    "pale fern",
+    "#b9cc8a"
+   ]
+  ],
+  "kit": "a black recurve bow and a slim hip quiver of red-fletched arrows",
+  "variant": "black recurve bow",
+  "work": "Survival: hunts deer and small game for the company's kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Elf one-eyed war-bow marksman",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A one-eyed elf marksman who still aims true and still counts the archers he lost.",
+  "personality": "weary, steady, dutiful, protective",
+  "expression": "a tired, level gaze with a faint, sad smile",
+  "face": "fair skin, long pointed ears, long dark brown hair half tied back with loose strands at the temples, a plain leather patch over one eye, one weary blue eye under a heavy brow, a long straight nose, dark stubble on a lean jaw",
+  "body": "hunk",
+  "bodyText": "tall, muscular archer's build with broad shoulders, a strong back and powerful forearms, fair skin",
+  "mark": "eye: plain leather patch over one eye",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leaf-plated cuirass with a half-cloak",
+  "clothes": "dark bronze cuirass of overlapping leaf plates shaped to the chest, worn teal half-cloak over one shoulder, fog-grey padded shirt with sleeves to the elbow, strapped bronze-brown leather bracers, fitted grey trousers, tall scuffed boots",
+  "palette": [
+   [
+    "dark bronze",
+    "#6e5228"
+   ],
+   [
+    "worn teal",
+    "#3c7474"
+   ],
+   [
+    "fog",
+    "#c4c9c6"
+   ]
+  ],
+  "kit": "a tall yew war bow and a back quiver of long grey-fletched arrows",
+  "variant": "tall yew war bow",
+  "work": "Leadership: drill trainer who teaches the company's recruits to hold a line"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Elf archery teacher",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly elf archer who teaches beginners patiently and keeps every quiver in camp full.",
+  "personality": "fatherly, patient, generous, dependable",
+  "expression": "a warm, encouraging smile with crinkled eyes",
+  "face": "sun-bronzed skin, long pointed ears, short light brown hair greying at the sides, a full well-kept light brown beard, kind hazel eyes with smile lines, thick brows, a broad straight nose",
+  "body": "bara",
+  "bodyText": "massive, heavily muscled build with a huge chest, thick arms, very broad shoulders and sculpted abs, sun-bronzed skin",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knitted sweater straining over the chest and arms",
+  "clothes": "snug tawny knitted wool sweater stretched over the chest and arms, oat-coloured rolled collar and cuffs pushed up the forearms, brown leather archer's chest guard strapped over one side, strong fitted hunter-green trousers, broad belt, sturdy laced boots",
+  "palette": [
+   [
+    "tawny",
+    "#c98e4c"
+   ],
+   [
+    "hunter green",
+    "#3c5c34"
+   ],
+   [
+    "oat",
+    "#ecdfc0"
+   ]
+  ],
+  "kit": "a thick, broad-limbed flatbow and a big tied bundle of fresh arrows",
+  "variant": "thick flatbow",
+  "work": "Crafting: shapes arrow shafts, bow staves and wooden tool handles in the workshop"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Elf treetop sniper",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A motionless elf sniper who waits in the trees for days and needs only one arrow.",
+  "personality": "silent, patient, focused, self-controlled",
+  "expression": "a calm, unblinking stare above the scarf",
+  "face": "dusky deep brown skin, long pointed ears, white hair in one long tight braid, pale mint eyes under straight white brows, high cheekbones, a smooth brow, a shadow-green scarf covering the nose and mouth",
+  "body": "hunk",
+  "bodyText": "compact, hard-muscled build with round bare shoulders, strong arms and a narrow waist, dusky deep brown skin",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide with bare shoulders",
+  "clothes": "close-fitting sleeveless shadow-green hide jerkin laced up the front with cold mint cord, shoulders and upper arms bare, shadow-green scarf over the lower face, long dull brown archer's gloves, matching tight green hide leggings, dull brown leaf-cut gaiters over soft shoes",
+  "palette": [
+   [
+    "shadow green",
+    "#1d3b30"
+   ],
+   [
+    "cold mint",
+    "#b5dccb"
+   ],
+   [
+    "dull brown",
+    "#6a5441"
+   ]
+  ],
+  "kit": "a plain black longbow with a muffled string and a narrow quiver holding a few mint-fletched arrows",
+  "variant": "silent black longbow",
+  "work": "Survival: gathers wild herbs and roots from the deep forest for the infirmary and stores"
+ }
+]

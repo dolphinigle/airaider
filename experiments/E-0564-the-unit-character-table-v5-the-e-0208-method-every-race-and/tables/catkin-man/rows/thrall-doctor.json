@@ -1,0 +1,228 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Catkin anatomist thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant catkin anatomist who studies every bone and cannot think of anything else.",
+  "personality": "brilliant, obsessive, restless, blunt",
+  "expression": "a wide, fixed stare with a small fascinated smile",
+  "face": "a handsome adult snow leopard face, smoky grey fur with dark charcoal rosettes, a pale silver muzzle, a strong broad nose, small rounded ears, wild uncombed white hair growing out of his crown fur and falling between the ears, intense bright blue eyes under sharp brows",
+  "body": "hunk",
+  "bodyText": "hunk furry build, smoky grey fur with charcoal rosettes, a pale silver chest, firm square pecs, a trim waist, a long thick ringed tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long scholar's coat",
+  "clothes": "a long, loose bone-yellow scholar's coat, stained and patched, with ink-black cuffs and overfull sagging pockets, worn over a creased high-necked bone-yellow shirt, with wrinkled plum trousers and scuffed ink-black cloth shoes",
+  "palette": [
+   [
+    "bone yellow",
+    "#cdbb87"
+   ],
+   [
+    "wrinkled plum",
+    "#5d4459"
+   ],
+   [
+    "ink black",
+    "#35343a"
+   ]
+  ],
+  "kit": "a thick anatomical sketchbook filled with ink pictures of bones, and a stick of charcoal",
+  "variant": "anatomical sketchbook",
+  "work": "Doctor: examines broken bones and plans their treatment in the infirmary",
+  "disposition": "Obsessive",
+  "before": "An anatomist who taught surgeons about bones",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists, joined by a long, slack chain, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "an anatomical sketchbook",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Catkin bath-attendant thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, tender catkin bath attendant who washes the sick and never hurries anyone.",
+  "personality": "gentle, patient, obedient, caring",
+  "expression": "a soft, sleepy smile with lowered eyes",
+  "face": "a broad, kindly adult house cat face, plush dove-grey fur, a paler grey muzzle, full cheek ruffs, a wide dark grey nose, short sleek fur over his crown, no head hair, gentle orange eyes with heavy lids",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, dove-grey fur, a white chest and belly, massive shoulders and forearms, large soft paws, a thick grey tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick towel-white towelling-cloth wrap robe to the knees, sewn from old bath towels with faded steam-blue stripes, crossed over the chest and rounding over the belly, with wide sleeves pushed to the elbows, a damp frayed hem, bare shins and flat rope-tan sandals",
+  "palette": [
+   [
+    "towel white",
+    "#d2ccbb"
+   ],
+   [
+    "steam blue",
+    "#8ca0a6"
+   ],
+   [
+    "rope tan",
+    "#a88d64"
+   ]
+  ],
+  "kit": "a wide wooden wash basin with folded towels",
+  "variant": "wash basin",
+  "work": "Doctor: washes and soothes the sick in the bathhouse",
+  "disposition": "Docile",
+  "before": "A bath attendant at a hot spring",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A wide tan rope belt tied round his waist over the robe, with a small blank wooden tag hanging at one hip.",
+  "jobPiece": "a wash basin with towels",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Catkin court-physician thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A faultless catkin court physician who treats each patient correctly and answers only when asked.",
+  "personality": "precise, disciplined, quiet, obedient",
+  "expression": "a composed, attentive look with a closed mouth",
+  "face": "a refined adult house cat face, short glossy black fur, a charcoal muzzle, a straight narrow nose, high cheekbones, tall upright ears, neat white whiskers, short sleek fur over his crown, no head hair, exact copper eyes",
+  "body": "hunk",
+  "bodyText": "hunk furry build, short glossy black fur, a charcoal chest, compact defined muscle, a narrow waist, neat strong hands, a slim black tail",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a spotless off-white linen wrap top pieced from old bedsheets with tiny even mending, crossed high at the neck and fitted to the chest, with squared wrist-length cuffs and a faded-cherry cloth tie at the side, over close dark-olive trousers and plain cloth slippers",
+  "palette": [
+   [
+    "off-white",
+    "#dad2bb"
+   ],
+   [
+    "dark olive",
+    "#55593f"
+   ],
+   [
+    "faded cherry",
+    "#95504f"
+   ]
+  ],
+  "kit": "a small wooden tray of clean steel forceps, probes and a suture needle",
+  "variant": "instrument tray",
+  "work": "Doctor: stitches wounds and treats fevers in the infirmary",
+  "disposition": "Perfectly trained",
+  "before": "A physician at a strict royal court",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A pair of evenly matched dark iron cuffs, one on each wrist, with no chain between them.",
+  "jobPiece": "a tray of clean instruments",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Catkin soldier-medic thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A humble catkin soldier who became a medic by necessity and stays with every patient.",
+  "personality": "humble, dependable, resigned, kind",
+  "expression": "a tired, honest half-smile",
+  "face": "a rugged adult house cat face, warm ginger fur with darker orange stripes on the brow and cheeks, a white muzzle and chin, a square jaw, a broad pink-brown nose, short messy brown-red hair growing out of his crown fur between the ears, honest blue eyes",
+  "body": "bara",
+  "bodyText": "bara furry build, ginger striped fur, a white furry chest, heavy pecs, sculpted abs, thick bare arms and strong thighs, a striped ginger tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless hide cuirass",
+  "clothes": "a battered tan hide cuirass, sleeveless and ending above the waist, scuffed and patched, moulded to his chest with a strip of bare white-furred abs below, bandage-white linen rolls strapped at one shoulder, snug faded-blue wool trousers with a plain cloth belt with nothing hanging from it, and worn brown boots",
+  "lowerGarment": "snug faded-blue wool trousers",
+  "palette": [
+   [
+    "battered tan hide",
+    "#a17c55"
+   ],
+   [
+    "faded blue",
+    "#5a7290"
+   ],
+   [
+    "bandage white",
+    "#d7d0bf"
+   ]
+  ],
+  "kit": "a large roll of clean white bandages",
+  "variant": "bandage roll",
+  "work": "Doctor: dresses wounds and watches over patients in the infirmary",
+  "disposition": "Resigned",
+  "before": "A foot soldier who became his company's medic",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a roll of bandages",
+  "keepsake": "a blue soldier's neck cloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Catkin bone-setter thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A smooth, calm catkin bone-setter who eases stiff joints with sure hands and makes patients blush.",
+  "personality": "calm, smooth, confident, charming",
+  "expression": "a relaxed, knowing smile with half-lowered eyes",
+  "face": "a sleek, handsome adult cheetah face, pale honey fur with fine black spots, bold black tear lines, a cream muzzle, a long straight nose, a clean jaw, small round ears with a plain ring in the left one, short sleek fur over his crown, no head hair, relaxed amber eyes",
+  "body": "hunk",
+  "bodyText": "hunk furry build, pale honey fur with fine black spots, a cream chest and belly, broad shoulders, long toned arms, a defined back and flanks, a long spotted tail with a ringed tip",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a faded jade healer's jacket with a high collar and short sleeves, closed down the front with worn cloth knots and cut away at the back and sides to bare his spotted back and flanks, frayed dull-amber edging, a dull-amber cloth sash, loose washed-black trousers gathered at the ankles and flat black cloth shoes",
+  "palette": [
+   [
+    "faded jade",
+    "#64917b"
+   ],
+   [
+    "washed black",
+    "#3f3f41"
+   ],
+   [
+    "dull amber",
+    "#b5853f"
+   ]
+  ],
+  "kit": "a cloth roll of smooth wooden splints and linen straps",
+  "variant": "splint roll",
+  "work": "Doctor: sets bones and loosens stiff joints in the infirmary and bathhouse",
+  "disposition": "Charmer",
+  "before": "A bone-setter for dancers and acrobats",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist, joined by a short dark chain, and a broad flat rawhide collar, its front smooth and plain all the way round.",
+  "jobPiece": "a roll of wooden splints and linen straps",
+  "keepsake": ""
+ }
+]
