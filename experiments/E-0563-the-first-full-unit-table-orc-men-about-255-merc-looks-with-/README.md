@@ -32,6 +32,8 @@ E-0562 piloted the rules on four groups (36 looks); the designer: "ok looks good
 
 ## Verdict
 
+**Round 2 samples: the sexier ones (2026-12-18).** The designer: "can you demo a few samples again? in particular the sexier ones". Ten of the new-brief looks, chosen by me by ranking revealing cues in clothes and pose (cleavage, bare skin, slits, bulge), six women and four men across nine races. No thralls yet: their groups come later in the lanes. Prompts are in `prompts-s3/` and the ids in `samples-s3.json`. All ten drawn, one Codex call each, with no refusal. The code checks passed: 1254 square, separator at 71.7-75.1%, no magenta in the panel. They are on the samples page as a "Round 2" tab (X4LK3tVzR2oVSgAQCVQFzE).
+
 ## Next
 
 **Resume (the designer's go 2026-12-18; the designer: "short is better", "rewrite ALL the ones already written, just the settings though"):**
