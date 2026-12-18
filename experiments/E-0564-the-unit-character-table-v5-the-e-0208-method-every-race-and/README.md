@@ -149,12 +149,10 @@ The first women's table: 304 looks (199 mercs, 105 thralls), `tables/elf-woman/`
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**Waiting:** the designer's read of the elf women (artifact tab 5). Wolfkin men are approved, the benchmark (pt 1774).
+**Running (pt 1779: "go ahead and write for all tables i think"): the other 16 tables.** `nohup ./chain.sh man northerner catkin elf orc westerner dragonkin easterner southerner > tables/chain-man.log &` and the same for `woman easterner catkin orc northerner wolfkin westerner dragonkin southerner`. Each table: `draft`, `review` (Opus reads the draft side by side), `tune`, then `finish` behind the chain (write-out, `outfits`, `mend`, `recolour`, `check`); per table `run.log`. A stopped chain is started again with the same line; every step skips what is done.
 
-**Then the other 16 tables,** each by unit-art.md section 2, "One table, start to finish":
-
-1. `draft` already shows the finished tables by job (`others()`); with more than about four tables done, show only the same gender in full and the other gender's same race. Still to build: `report()` counts one job's family in at most 3 of 9 races, and merc schemes 30 apart across the gender. A gender's tables are drafted one after another; men and women can run side by side.
-2. Human races need heritage, skin and dress shares in `shares()`; dragonkin men the 3 + 1 mature ones; kin women their ears, tail or horns in the column, in `LOOKS` (pictures) and in a race line like the elves' in unit-art.md section 3.
+1. The session reads every table's notes, lines and `check`, and fixes what is left (`redo`, `mend`, or by hand). The first human drafts (Northern men, Eastern women) were read and are good.
+2. Each finished table is committed by path. **No `git pull --autostash` while the events run (E-0553) writes here:** commit, `git fetch`, push.
 3. After the ninth table of a gender: the repeat read once over the gender, by job and by archetype in chunks, then its fixes.
 4. Pictures come after the tables: the splash notes in unit-art.md section 6 (Opus low writes them, pt 1761).
 5. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
