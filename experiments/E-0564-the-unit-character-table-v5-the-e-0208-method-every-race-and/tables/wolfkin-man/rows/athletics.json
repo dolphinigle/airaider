@@ -34,7 +34,8 @@
   "kit": "a whole short, thick oak log with the bark still on, bound in a heavy rope sling",
   "variant": "log and sling",
   "work": "Athletics: hauls felled logs and stacks them for the saws",
-  "lowerGarment": "tight sunflower-yellow wool breeches"
+  "lowerGarment": "tight sunflower-yellow wool breeches",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -70,7 +71,8 @@
   ],
   "kit": "a matched pair of single-bit felling axes with orange cord bound around the ash handles",
   "variant": "twin felling axes",
-  "work": "Athletics: splits and stacks the Work Yard's firewood"
+  "work": "Athletics: splits and stacks the Work Yard's firewood",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -106,7 +108,8 @@
   ],
   "kit": "a carved wooden water yoke with two iron-hooped oak buckets on short ropes",
   "variant": "yoke and buckets",
-  "work": "Athletics: hauls well water to fill the troughs and barrels"
+  "work": "Athletics: hauls well water to fill the troughs and barrels",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -118,7 +121,7 @@
   "twist": "A gruff black-furred wolfkin who hauls stone and quietly helps others while pretending not to care.",
   "personality": "dry, blunt, cynical, secretly kind",
   "expression": "flat unimpressed stare, crooked half-smile",
-  "face": "black fur fading to a smoky grey muzzle, short sleek fur over his crown, no head hair, heavy-lidded pale yellow eyes under a heavy brow, a broad blunt muzzle, an old pale scar across the bridge of his nose, thick ragged cheek ruffs",
+  "face": "black fur fading to a smoky grey muzzle, short sleek fur over his crown, no head hair, heavy-lidded pale yellow eyes under a heavy brow, a broad blunt muzzle, thick ragged cheek ruffs",
   "body": "bara",
   "bodyText": "towering bara furry build, enormous back and thick neck, slab-like pecs, sculpted abs and tree-trunk thighs, black fur with a smoky grey furry chest, heavy black tail",
   "heightCm": 196,
@@ -142,7 +145,8 @@
   ],
   "kit": "a low wooden stone sledge loaded with rough-cut blocks, with a thick hauling rope",
   "variant": "stone sledge",
-  "work": "Athletics: drags building stone and stacks it for the masons"
+  "work": "Athletics: drags building stone and stacks it for the masons",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -179,6 +183,7 @@
   "kit": "a broad two-man crosscut saw with a turned wooden handle at each end, which he works alone",
   "variant": "two-man saw",
   "work": "Athletics: saws trunks into planks and leads the work songs",
-  "lowerGarment": "snug coral wool wrestling trunks"
+  "lowerGarment": "snug coral wool wrestling trunks",
+  "mark": ""
  }
 ]

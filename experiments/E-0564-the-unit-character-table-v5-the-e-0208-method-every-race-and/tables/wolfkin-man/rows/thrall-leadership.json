@@ -41,7 +41,8 @@
   "restraintWeight": "heavy",
   "restraint": "A rough dark iron chain is wound several times round his chest and upper arms, pinning them to his sides and pressing into the muscle, with a broad flat iron collar round his neck, its front smooth and plain all the way round, a heavy iron manacle on his left wrist and a matching iron manacle on his right wrist, the two joined by a short chain.",
   "jobPiece": "rolled parchment ledger",
-  "keepsake": "a gold signet ring set with a plain sapphire, worn on a cord round his neck"
+  "keepsake": "a gold signet ring set with a plain sapphire, worn on a cord round his neck",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -53,7 +54,7 @@
   "twist": "A seasoned wolfkin drillmaster who is hard on recruits and proud when they do well.",
   "personality": "gruff, steady, demanding, fair",
   "expression": "stern, level look with the start of an approving smile",
-  "face": "a rugged, weathered adult wolf face in his strong prime, grizzled grey-tan fur with a broad white muzzle, a wide heavy jaw, big shaggy white-tipped cheek ruffs, a long healed scar running down the left cheek, steel-blue eyes under bushy dark grey brows, the right ear torn at the edge; short coarse fur over his crown, no head hair",
+  "face": "a rugged, weathered adult wolf face in his strong prime, grizzled grey-tan fur with a broad white muzzle, a wide heavy jaw, big shaggy white-tipped cheek ruffs, a long, broad, healed slash running from the left temple down the cheek to the jaw, steel-blue eyes under bushy dark grey brows, broad upright ears; short coarse fur over his crown, no head hair",
   "body": "bear",
   "bodyText": "massive, thickset bear furry build, dense grizzled grey-tan fur with a white furry chest, a barrel chest over a solid heavy belly, huge round shoulders, thick forearms and sturdy legs",
   "heightCm": 186,
@@ -85,7 +86,8 @@
   "restraintWeight": "middle",
   "restraint": "A hinged dark iron collar sits round his thick neck, its front smooth and plain all the way round, with a rough iron manacle on his left wrist and a matching iron manacle on his right wrist, the two joined by a short chain.",
   "jobPiece": "blunt training spear",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": "face scar: long slash from the left temple to the jaw"
  },
  {
   "kind": "thrall",
@@ -129,7 +131,8 @@
   "restraintWeight": "light",
   "restraint": "A plain dark iron cuff sits on his left wrist and a matching iron cuff on his right wrist, with no chain between them.",
   "jobPiece": "wooden tally board",
-  "keepsake": "a woven clover-green band round his left forearm, above the cuff"
+  "keepsake": "a woven clover-green band round his left forearm, above the cuff",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -173,7 +176,8 @@
   "restraintWeight": "light",
   "restraint": "A single hinged iron collar sits close round his neck above his bare chest, dark and worn, its front smooth and plain all the way round.",
   "jobPiece": "a big iron ring of storehouse keys",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -217,6 +221,7 @@
   "restraintWeight": "none",
   "restraint": "none",
   "jobPiece": "wooden message tray",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  }
 ]

@@ -9,7 +9,7 @@
   "twist": "A soft-spoken wolfkin kennel hand who fights with two axes in a wild, howling rage.",
   "personality": "gentle, careful, apologetic, furious in battle",
   "expression": "worried brows, a small apologetic smile, one fang showing",
-  "face": "a wolf's face with storm-grey fur, a white muzzle and white cheeks, a broad blunt muzzle, heavy dark brows over warm amber eyes, a nick in the left ear; an untamed black mane of hair growing out of his crown fur and falling to mid-back, his ears standing clear of it",
+  "face": "a wolf's face with storm-grey fur, a white muzzle and white cheeks, a broad blunt muzzle, heavy dark brows over warm amber eyes; an untamed black mane of hair growing out of his crown fur and falling to mid-back, his ears standing clear of it",
   "body": "bara",
   "bodyText": "massive bara furry build, storm-grey fur with a white furry chest, huge pecs, sculpted abs, thick arms and a bushy grey tail",
   "heightCm": 193,
@@ -34,7 +34,8 @@
   "kit": "a pair of broad bearded axes with pale ash hafts and red-corded grips",
   "variant": "paired bearded axes",
   "work": "Animal Handling: feeds, brushes and beds down the company's hounds",
-  "lowerGarment": "fitted matte dark slate hide breeches"
+  "lowerGarment": "fitted matte dark slate hide breeches",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -70,7 +71,8 @@
   ],
   "kit": "a pair of broad cutlasses with brass shell guards and red-wrapped grips",
   "variant": "paired cutlasses",
-  "work": "Roguery: charms Salon guests with sleight of hand and sea stories"
+  "work": "Roguery: charms Salon guests with sleight of hand and sea stories",
+  "mark": "fang or ear: one gold fang"
  },
  {
   "kind": "merc",
@@ -106,7 +108,8 @@
   ],
   "kit": "twin slim, deeply curved dancing sabres with gilded hilts and short ruby tassels, and one red silk rose tucked into his belt",
   "variant": "twin dancing sabres",
-  "work": "Artistry: performs veil and drum dances in the tavern"
+  "work": "Artistry: performs veil and drum dances in the tavern",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -142,6 +145,7 @@
   ],
   "kit": "a plain straight longsword with a blackened crossguard, and a parrying dagger with long swept side-guards and a venom-green wrapped grip",
   "variant": "longsword and parrying dagger",
-  "work": "Intimidation: drills new thralls into obedience at the Training Pit"
+  "work": "Intimidation: drills new thralls into obedience at the Training Pit",
+  "mark": ""
  }
 ]

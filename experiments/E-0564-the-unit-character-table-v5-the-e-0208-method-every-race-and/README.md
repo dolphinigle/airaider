@@ -126,8 +126,9 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 - **Round 1:** 55 thralls and 3 mercs redone: 48 of the 50 family clashes, 7 thralls from the repeat read, and the mercs mining-3, mining-4 and ranged-unorthodox-2. The two other clashes were the liked tollmaster and strike leader; their mercs (mining-3, mining-4) were changed instead. One thrall draft call (301 s), 0 code findings, 19 write-out calls (83 s).
 - **The session read all the thralls and new mercs side by side** and found what code cannot: 4 repeated people and one crowd of river boatmen (redone), 7 repeated garments (mended; one call).
 - **Counts now:** 0 clashes, no family twice in a group, no merc schemes under 35 apart, no name or sentence twice; bodies within 4 of the guide, clothing within 2, families and dispositions within 1. Every signature restraint used, the shoulder loops most (4 of 19).
-- **Known gap:** lash marks, welts or rope burns are on 1 thrall; the restraint table asks about 15% of middle and heavy looks (about 6). Left for the designer.
 - **Five samples** (`sample5/`, the first real run of `lean`: one Opus low call, 13 s): frost-1, unarmed-4, spirit-nature-4, thrall-crafting-5, thrall-cooking-2, chosen by the session for spread; the last two are new people. Drawn 5 of 5 at the first try (110 to 207 s), 3 lines in every picture, faces 100% wide and 96% high (`faces_fill.py`); no vision read. Page tab 4, "Five new samples".
+
+**Bold marks (2026-12-18, pts 1772, 1773).** On the fixed table the designer missed real scars ("someone with a closed half eye is classic right?"; "the quality is great otherwise"). New command `marks TABLE` (one Opus medium call, 184 s): the writer picks who carries a mark and swaps exact phrases (`marks.jsonl`, `marks.log`), so nothing else in a row can move; drawn and kept looks stay. Result: damaged eye 6, big face scar 5, big body scar 4, tattoos 4, gold fang 1; 6 thralls with old lash or rope marks; face scars 63 to 29; nicked and pierced ears 113 to 49. Rows have a new field `mark`, drafts a last column; new tables get the guide in the draft. Three samples (`sample-marks/`): weapon-and-shield-4 (eye), two-handed-graceful-2 (chest scar), smithing-3 (tattoos). Drawn 3 of 3 at the first try, 3 lines each, faces 100% wide.
 
 ## Verdict
 
@@ -137,7 +138,7 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **Descriptions done (pt 1761; the designer: "yes the plain desc is good").** All 305 are plain now; no look changed, no two sentences alike.
 
-**Waiting (pt 1771): the designer's read of the fixed wolfkin men table and its five samples** (page tab 4). If it is good it is the benchmark.
+**Waiting (pts 1771, 1773): the designer's go for the other 17.** The quality is "great otherwise"; the marks are in, three samples on page tab 4.
 
 **Then the other 17 tables, when the designer says so:**
 

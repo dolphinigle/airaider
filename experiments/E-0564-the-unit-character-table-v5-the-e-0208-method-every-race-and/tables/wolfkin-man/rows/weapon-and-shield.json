@@ -9,7 +9,7 @@
   "twist": "A gentle, timid wolfkin giant who protects everyone around him with a shield as big as a door.",
   "personality": "gentle, shy, protective, caring",
   "expression": "shy, warm half-smile, brows slightly worried",
-  "face": "a broad wolf face with tan-grey fur, a cream muzzle and cream cheeks, a soft brown mop of hair growing out of his crown fur and tumbling over his forehead from under an open-faced helm, rounded ears standing clear through the helm's ear slots, large gentle hazel eyes, a wide dark nose, a small nick in the left ear",
+  "face": "a broad wolf face with tan-grey fur, a cream muzzle and cream cheeks, a soft brown mop of hair growing out of his crown fur and tumbling over his forehead from under an open-faced helm, rounded ears standing clear through the helm's ear slots, large gentle hazel eyes, a wide dark nose",
   "body": "bara",
   "bodyText": "towering bara furry build, massive shoulders and heavy pecs, sculpted abs, thick arms, tan-grey fur with a cream furry chest",
   "heightCm": 197,
@@ -33,7 +33,8 @@
   ],
   "kit": "a door-sized moss-green tower shield with a brass rim and a short round-headed brass mace",
   "variant": "tower shield, mace",
-  "work": "Cooking: serves stew and carries cauldrons in the mess hall"
+  "work": "Cooking: serves stew and carries cauldrons in the mess hall",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -69,7 +70,8 @@
   ],
   "kit": "a red-and-gold painted round wooden shield with an iron boss and a broad-bladed one-handed axe",
   "variant": "round shield, axe",
-  "work": "Leadership: drills recruits to hold a line and keep step"
+  "work": "Leadership: drills recruits to hold a line and keep step",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -105,7 +107,8 @@
   ],
   "kit": "a short broad-bladed gladius and a small polished bronze buckler with an embossed laurel wreath",
   "variant": "gladius, buckler",
-  "work": "Lore: cares for arena trophies and guides visitors at the museum"
+  "work": "Lore: cares for arena trophies and guides visitors at the museum",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -117,7 +120,7 @@
   "twist": "A gruff old wolfkin veteran who complains about everyone and still shields them from every arrow.",
   "personality": "gruff, cynical, dry, dependable",
   "expression": "flat, unimpressed stare, one brow raised",
-  "face": "a blunt, heavy wolf face with black-grey fur and a grizzled salt-and-pepper muzzle, short coarse fur over his crown, no head hair, thick cheek ruffs, a ragged notch torn from the right ear, half-lidded pale yellow-green eyes, a crooked once-broken nose bridge",
+  "face": "a blunt, heavy wolf face with black-grey fur and a grizzled salt-and-pepper muzzle, short coarse fur over his crown, no head hair, thick cheek ruffs, the left eye scarred shut under one straight pale slash, the right eye half-lidded and pale yellow-green, a crooked once-broken nose bridge",
   "body": "musclegut",
   "bodyText": "burly musclegut furry build, big muscles with a big round belly, barrel chest, thick forearms, black-grey fur with a grizzled grey belly",
   "heightCm": 186,
@@ -141,6 +144,7 @@
   ],
   "kit": "a battered grey steel kite shield covered in arrow dents and a one-handed flail with a ridged iron ball",
   "variant": "kite shield, flail",
-  "work": "Athletics: splits firewood and stacks logs in the Work Yard"
+  "work": "Athletics: splits firewood and stacks logs in the Work Yard",
+  "mark": "eye: left eye scarred shut under a straight slash"
  }
 ]

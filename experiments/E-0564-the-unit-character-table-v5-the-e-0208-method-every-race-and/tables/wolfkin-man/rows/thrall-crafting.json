@@ -41,7 +41,8 @@
   "restraintWeight": "light",
   "restraint": "A single broad cuff of rough dark iron is closed round his left ankle, with no chain on it.",
   "jobPiece": "spoked cart wheel",
-  "keepsake": "a round red wooden bead on a thin cord round his neck"
+  "keepsake": "a round red wooden bead on a thin cord round his neck",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -85,7 +86,8 @@
   "restraintWeight": "very light",
   "restraint": "A single hemp cord is knotted round his left wrist, its short frayed end hanging loose.",
   "jobPiece": "a carving gouge",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -129,7 +131,8 @@
   "restraintWeight": "middle",
   "restraint": "A rawhide cuff on each wrist, the two joined by a short rough iron chain, and a thin hammered band of dark iron round his neck, its front smooth and plain all the way round.",
   "jobPiece": "a small wooden brace drill",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -141,9 +144,9 @@
   "twist": "A reckless wolfkin brawler who laughs at his guards and is always ready for a fight.",
   "personality": "reckless, loud, defiant, shameless",
   "expression": "hot glare, mocking fanged sneer",
-  "face": "a rugged wolfkin face with storm-grey fur and black brindle stripes over the brow and cheeks, a pale ash-grey muzzle, a tall crimson-dyed mohawk crest growing out of his crown fur, fierce yellow eyes, a scar through the left brow, a heavy square jaw and one chipped fang",
+  "face": "a rugged wolfkin face with storm-grey fur and black brindle stripes over the brow and cheeks, a pale ash-grey muzzle, a tall crimson-dyed mohawk crest growing out of his crown fur, fierce yellow eyes, a heavy square jaw and one long fang showing",
   "body": "bara",
-  "bodyText": "bara furry build, huge shoulders, thick pecs, sculpted abs and massive arms, storm-grey fur with black brindle stripes on the flanks and arms and a pale ash-grey furry chest",
+  "bodyText": "bara furry build, huge shoulders, thick pecs, sculpted abs and massive arms, storm-grey fur with black brindle stripes on the flanks and arms and a pale ash-grey furry chest, long healed lash marks across the back",
   "heightCm": 191,
   "bulge": "large",
   "clothingFamily": "",
@@ -174,7 +177,8 @@
   "restraint": "Thick hemp rope is wound in tight coils round his bare chest and upper back, the muscle swelling between the coils, more rope binds his two wrists together, and a broad rawhide collar sits round his neck, its front smooth and plain all the way round.",
   "jobPiece": "a half-sawn plank",
   "keepsake": "",
-  "lowerGarment": "fitted river-mud-brown trousers"
+  "lowerGarment": "fitted river-mud-brown trousers",
+  "mark": "restraint: old healed lash marks across the back"
  },
  {
   "kind": "thrall",
@@ -218,6 +222,7 @@
   "restraintWeight": "none",
   "restraint": "none",
   "jobPiece": "half-carved wooden sword",
-  "keepsake": "a small gilt star pin from his old theatre, fastened at the collar of the cape"
+  "keepsake": "a small gilt star pin from his old theatre, fastened at the collar of the cape",
+  "mark": ""
  }
 ]

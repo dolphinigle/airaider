@@ -33,7 +33,8 @@
   ],
   "kit": "a shoulder-high ceremonial halberd with an engraved silver axe blade, a navy-wrapped shaft and a small sky-blue tassel",
   "variant": "ceremonial halberd",
-  "work": "Leadership: sets the guard rota and runs the household"
+  "work": "Leadership: sets the guard rota and runs the household",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -45,7 +46,7 @@
   "twist": "An eager young wolfkin farmhand who trains every day with a partisan made from his old pitchfork.",
   "personality": "eager, honest, tireless, grateful",
   "expression": "bright, determined grin, ears pricked",
-  "face": "wheat-tan wolf face with a white muzzle and white brow spots, a short broad snout, big warm hazel eyes, a small nick in the left ear, a young adult's firm jaw, one fang showing in his grin; springy light-brown head hair growing out of his crown fur, pushed up by a barn-red cloth headband, the ears clear",
+  "face": "wheat-tan wolf face with a white muzzle and white brow spots, a short broad snout, big warm hazel eyes, a young adult's firm jaw, one fang showing in his grin; springy light-brown head hair growing out of his crown fur, pushed up by a barn-red cloth headband, the ears clear",
   "body": "hunk",
   "bodyText": "hunky furry build, wheat-tan fur with a white chest, farm-built shoulders and forearms, firm pecs, defined abs, strong thighs, a bushy tan tail with a white tip",
   "heightCm": 179,
@@ -69,7 +70,8 @@
   ],
   "kit": "a shoulder-high partisan reforged from a pitchfork, a broad leaf blade between two shortened outer tines, on a worn hay-polished ash shaft",
   "variant": "pitchfork partisan",
-  "work": "Nature: ploughs, sows and brings in hay on the farm"
+  "work": "Nature: ploughs, sows and brings in hay on the farm",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -81,7 +83,7 @@
   "twist": "A gentle wolfkin pikeman, the last of his regiment, who quietly watches over his new comrades.",
   "personality": "quiet, gentle, watchful, mournful",
   "expression": "soft, faraway gaze, a tired half-smile",
-  "face": "grey-brown wolf face with a paler muzzle crossed by two thin white scars, a long handsome snout, heavy-lidded amber eyes with dark fur shadows beneath them, a torn tip on the right ear; overgrown near-black head hair growing out of his crown fur, tied in a loose low tail with strands falling beside one eye, the ears clear",
+  "face": "grey-brown wolf face with a paler muzzle, a long handsome snout, heavy-lidded amber eyes with dark fur shadows beneath them, a torn tip on the right ear; overgrown near-black head hair growing out of his crown fur, tied in a loose low tail with strands falling beside one eye, the ears clear",
   "body": "bara",
   "bodyText": "bara furry build, grey-brown fur with a paler chest streaked by white scars, wide heavy shoulders, thick pecs, sculpted abs, powerful forearms, a full dark-tipped tail",
   "heightCm": 188,
@@ -105,7 +107,8 @@
   ],
   "kit": "an ash pike cut down to shoulder height, with a narrow steel point, long iron cheek straps and a strip of faded green regimental cloth tied below the head",
   "variant": "cut-down ash pike",
-  "work": "Crafting: twists ropes and planes planks for boats and bridges"
+  "work": "Crafting: twists ropes and planes planks for boats and bridges",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -119,12 +122,12 @@
   "expression": "huge fanged grin, eyes alight with challenge",
   "face": "dark rust wolf face with a cream muzzle and cream cheek ruffs, a thick blunt snout, fierce golden-yellow eyes, bushy dark brows, big lower fangs, one orange paint stripe under each eye; a wild auburn mane of head hair growing out of his crown fur down past his shoulders, locks threaded through carved tusk rings, the ears clear",
   "body": "musclegut",
-  "bodyText": "musclegut furry build, dark rust fur with a cream chest and belly, big muscles with a big round belly, boulder shoulders, huge arms, tree-trunk thighs, a thick shaggy rust tail",
+  "bodyText": "musclegut furry build, dark rust fur with a cream chest and belly, big muscles with a big round belly, bold orange tribal tattoos in swirling bands round the belly and upper arms, boulder shoulders, huge arms, tree-trunk thighs, a thick shaggy rust tail",
   "heightCm": 192,
   "bulge": "large",
   "clothingFamily": "skimpy",
   "clothingSubtype": "barbarian loincloth",
-  "clothes": "a short fitted boar-hide loincloth in dark bristled brown on a thick hide belt with nothing hanging from it, a broad collar of curved ivory boar tusks resting on his bare chest, bold orange body paint in swirling bands round his bare belly and upper arms, boar-hide wrist guards, hide-wrapped shins and bare paws",
+  "clothes": "a short fitted boar-hide loincloth in dark bristled brown on a thick hide belt with nothing hanging from it, a broad collar of curved ivory boar tusks resting on his bare chest, boar-hide wrist guards, hide-wrapped shins and bare paws",
   "palette": [
    [
     "boar hide",
@@ -142,6 +145,7 @@
   "kit": "a heavy shoulder-high boar spear with a wide leaf blade, two iron stopping lugs and a thick shaft bound in boar hide",
   "variant": "lugged boar spear",
   "work": "Survival: hunts boar for meat and cures the hides",
-  "lowerGarment": "a short fitted boar-hide loincloth in dark bristled brown"
+  "lowerGarment": "a short fitted boar-hide loincloth in dark bristled brown",
+  "mark": "tattoo: swirling orange tribal bands round belly and upper arms"
  }
 ]

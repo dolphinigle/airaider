@@ -41,7 +41,8 @@
   "restraintWeight": "light",
   "restraint": "A broad flat collar of rough dark iron sits close round his neck, its front smooth and plain all the way round.",
   "jobPiece": "long-handled spade",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -85,7 +86,8 @@
   "restraintWeight": "none",
   "restraint": "none",
   "jobPiece": "clay watering jug",
-  "keepsake": "a moon-blue glass bead on a thin thread round his neck"
+  "keepsake": "a moon-blue glass bead on a thin thread round his neck",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -97,14 +99,14 @@
   "twist": "A proud wolfkin chieftain who works the fields in anger and forgives nobody for his capture.",
   "personality": "proud, bitter, hot-tempered, unforgiving",
   "expression": "smouldering glare, one fang bared",
-  "face": "a fierce adult wolf face, red-dun fur with a black stripe running from brow to nape and a paler sandy-red muzzle, a strong scarred muzzle with a nick across the bridge, burning yellow-amber eyes, a hard brow, ragged notched ears; a tall black mohawk crest growing out of his crown fur, threaded with small bone rings",
+  "face": "a fierce adult wolf face, red-dun fur with a black stripe running from brow to nape and a paler sandy-red muzzle, a strong heavy muzzle, burning yellow-amber eyes, a hard brow, ragged notched ears; a tall black mohawk crest growing out of his crown fur, threaded with small bone rings",
   "body": "bara",
-  "bodyText": "massive bara furry build, red-dun fur with a black stripe down the spine and a lighter sandy-red furry chest crossed by old pale scars, huge pecs, sharply sculpted abs, thick corded arms and thighs",
+  "bodyText": "massive bara furry build, red-dun fur with a black stripe down the spine and a lighter sandy-red furry chest, old healed lash marks over both shoulders, huge pecs, sharply sculpted abs, thick corded arms and thighs",
   "heightCm": 193,
   "bulge": "large",
   "clothingFamily": "skimpy",
   "clothingSubtype": "loincloth",
-  "clothes": "a cracked tan horsehide breechclout fitted snug across the front, held by a plain hide belt with nothing hanging from it, frayed dry-grass braid armbands tight round both upper arms, his scarred chest, belly, hips and legs all bare",
+  "clothes": "a cracked tan horsehide breechclout fitted snug across the front, held by a plain hide belt with nothing hanging from it, frayed dry-grass braid armbands tight round both upper arms, his chest, belly, hips and legs all bare",
   "palette": [
    [
     "horsehide tan",
@@ -130,7 +132,8 @@
   "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between his shoulder blades, pulled taut so it frames his bare chest, with a thick rawhide collar round his neck, a heavy iron cuff on his left wrist and a matching iron cuff on his right wrist.",
   "jobPiece": "iron-tipped hoe",
   "keepsake": "",
-  "lowerGarment": "a cracked tan horsehide breechclout fitted snug across the front"
+  "lowerGarment": "a cracked tan horsehide breechclout fitted snug across the front",
+  "mark": "restraint: old healed lash marks over both shoulders"
  },
  {
   "kind": "thrall",
@@ -142,7 +145,7 @@
   "twist": "A humble wolfkin farmer who gave himself up for his neighbours and misses his field every day.",
   "personality": "humble, plain-spoken, brave, homesick",
   "expression": "wistful half-smile, faraway eyes",
-  "face": "a friendly, rugged adult wolf face, wheat-gold fur with a white chin and throat, a sturdy square muzzle with a brown nose and a small scar on the lip, soft hazel-green eyes with tired creases, thick straw-coloured brows, broad ears set wide; a shaggy straw-brown mop of hair growing out of his crown fur, tumbling between the ears",
+  "face": "a friendly, rugged adult wolf face, wheat-gold fur with a white chin and throat, a sturdy square muzzle with a brown nose, soft hazel-green eyes with tired creases, thick straw-coloured brows, broad ears set wide; a shaggy straw-brown mop of hair growing out of his crown fur, tumbling between the ears",
   "body": "musclegut",
   "bodyText": "burly musclegut furry build, big muscles with a big round belly, wheat-gold fur with a white chest and belly, wide sloping shoulders, thick farmer's forearms",
   "heightCm": 187,
@@ -174,7 +177,8 @@
   "restraintWeight": "middle",
   "restraint": "His two wrists are bound together in front with thick hemp rope, a short slack length between them, and a rough rawhide collar sits round his neck with a cut-off end of rope leash hanging loose from it.",
   "jobPiece": "basket of turnips",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -219,6 +223,7 @@
   "restraint": "A thin braided hemp cord is tied round his left wrist.",
   "jobPiece": "big round pumpkin",
   "keepsake": "a short string of dried cream pumpkin seeds round his neck",
-  "lowerGarment": "snug leaf-stained green wool breeches fitted smooth across the front"
+  "lowerGarment": "snug leaf-stained green wool breeches fitted smooth across the front",
+  "mark": ""
  }
 ]

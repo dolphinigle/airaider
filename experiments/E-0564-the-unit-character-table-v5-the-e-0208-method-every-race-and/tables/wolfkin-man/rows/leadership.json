@@ -9,7 +9,7 @@
   "twist": "A warm and confident wolfkin commander who started as a clerk and is trusted by every soldier.",
   "personality": "warm, confident, quick, humble",
   "expression": "bright, confident half-grin, steady gaze",
-  "face": "a handsome wolf face with grey-brown fur, a clean white muzzle and white cheek ruffs, a strong square jaw, a small nick in the left ear, thick dark brows over clear amber-gold eyes; a windswept mane-like head of near-black brown hair growing out of his crown fur, blown back between upright ears",
+  "face": "a handsome wolf face with grey-brown fur, a clean white muzzle and white cheek ruffs, a strong square jaw, thick dark brows over clear amber-gold eyes; a windswept mane-like head of near-black brown hair growing out of his crown fur, blown back between upright ears",
   "body": "bara",
   "bodyText": "bara furry build, huge shoulders and heavy pecs, sculpted abs, thick arms and thighs, grey-brown fur with a white furry chest and white down the abs, a full grey-brown tail",
   "heightCm": 188,
@@ -34,7 +34,8 @@
   ],
   "kit": "a short gold-capped command baton and a rolled field map drawn with little ink hills and rivers",
   "variant": "command baton",
-  "work": "Leadership: runs the stores, sets duties and shares out supplies"
+  "work": "Leadership: runs the stores, sets duties and shares out supplies",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -46,7 +47,7 @@
   "twist": "A strict black wolfkin who drills recruits with a quiet voice and misses nothing.",
   "personality": "strict, exacting, dry, composed",
   "expression": "cool narrowed stare, one brow raised",
-  "face": "a sleek, sharp-cut wolf face with glossy jet black fur and a dark grey muzzle, a long straight nose bridge, tall perfectly upright ears, piercing ice-silver eyes with heavy lids, a thin pale scar through the right brow; short sleek fur over his crown, no head hair",
+  "face": "a sleek, sharp-cut wolf face with glossy jet black fur and a dark grey muzzle, a long straight nose bridge, tall perfectly upright ears, piercing ice-silver eyes with heavy lids; short sleek fur over his crown, no head hair",
   "body": "hunk",
   "bodyText": "hunk furry build, broad square shoulders tapering to a trim waist, firm chest and long strong legs, jet black fur with a dark grey furry chest, a smoothly brushed black tail",
   "heightCm": 182,
@@ -70,7 +71,8 @@
   ],
   "kit": "a slim black drill cane with a silver tip and a small silver whistle on a cord",
   "variant": "drill cane",
-  "work": "Leadership: teaches recruits marching, formations and kit inspection"
+  "work": "Leadership: teaches recruits marching, formations and kit inspection",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -82,7 +84,7 @@
   "twist": "A grave silver wolfkin captain who speaks little and always puts his soldiers before himself.",
   "personality": "grave, patient, steadfast, selfless",
   "expression": "calm, solemn, quietly tender eyes",
-  "face": "a noble, long-muzzled wolf face with silver-grey fur and a white muzzle, darker grey markings sweeping back from the eyes, a deep old sword scar across the bridge of the nose, deep-set moss-green eyes; long straight iron-grey hair growing out of his crown fur, tied back low with a leather cord, two loose strands framing the cheeks",
+  "face": "a noble, long-muzzled wolf face with silver-grey fur and a white muzzle, darker grey markings sweeping back from the eyes, deep-set moss-green eyes; long straight iron-grey hair growing out of his crown fur, tied back low with a leather cord, two loose strands framing the cheeks",
   "body": "bara",
   "bodyText": "bara furry build, towering, with massive shoulders, a deep powerful chest, sculpted abs and thick forearms, silver-grey fur with a white furry chest, a heavy silver tail",
   "heightCm": 196,
@@ -106,7 +108,8 @@
   ],
   "kit": "a captain's longsword with a worn leather grip, and the broken-off spearhead of his old company's banner sheathed at his belt",
   "variant": "captain's longsword",
-  "work": "Leadership: trains new squads to hold a shield line"
+  "work": "Leadership: trains new squads to hold a shield line",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -142,7 +145,8 @@
   ],
   "kit": "a thick enlistment ledger with a blank leather cover, a quill tucked in its strap, and a steaming clay mug",
   "variant": "enlistment ledger",
-  "work": "Leadership: interviews newcomers over supper and signs them on"
+  "work": "Leadership: interviews newcomers over supper and signs them on",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -178,6 +182,7 @@
   ],
   "kit": "a huge iron ring of mismatched keys and a bundle of notched wooden tally sticks",
   "variant": "key ring",
-  "work": "Leadership: hands out rooms and chores and settles quarrels"
+  "work": "Leadership: hands out rooms and chores and settles quarrels",
+  "mark": ""
  }
 ]

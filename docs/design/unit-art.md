@@ -61,6 +61,7 @@ One look = one concept row, drawn as two images and cut into game files:
 | `body`, `heightCm`, `bulge`, `furry`, `hair` | the dealt body; the height in the race's range; bulge none or large; fur, scales, ears or horns; a furry man's head hair, or none | section 3 |
 | `face` | the face in words: skin, fur or scale colours, markings, hair, eyes, two or three features; a human face opens with its heritage | E-0354 `look`, pt 1008 |
 | `bodyText` | the bare body in a few words: the build, the skin, fur or scales, a Northern man's body hair | E-0354 `body_note`, pt 1008 |
+| `mark` | the bold scar or mark, if any, as "<kind>: a few words"; it also stands in `face` or `bodyText` | pt 1772 |
 | `clothingFamily`, `clothingSubtype`, `clothes` | the dealt family; the subtype from section 4's vocabulary; the outfit in one line, concrete (garments, fit, what shows) | E-0208 |
 | `palette` | three `[name, "#rrggbb"]`, the scheme | E-0208 |
 | `kit`, `variant` | the weapon or tool in one line, a companion or spirit with it; what is carried, not how. The variant in a few words | E-0208 `gear`, pt 1718 |
@@ -423,6 +424,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 | **Body hair** (Northern men) | standard 25%, light 25%, none 50%; about half bearded (E-0354) | | ±4% | |
 | **Fur and hair** (kin men) | furry men with hair: wolfkin about 65%, catkin 50%, dragonkin 20%; ears-only men at most 4% (E-0213, E-0354) | | ±5% | |
 | **Bulge** (men) | large on a third of bara, musclegut, bear and chubby, plus hunks on about 2 looks in 45 (D-0838) | | ±3% | |
+| **Bold marks** (pt 1772: "someone with a closed half eye is classic right?") | seen at a glance, at most one a person; per table of 305 (pt 1773, "3-6 each"): a damaged eye (scarred shut, half-closed, clouded, patched) 6; a big face scar (claws, a slash, a burn) 5; a big scar on the bare body 4; tattoos or tribal markings 4; a broken or gold fang or half an ear gone **1**. **Nicked and pierced ears together about 50**, not more. Mostly veterans, berserkers, bad boys, barbarians, sellswords and scary softies, with a few surprises. Healed and striking, never a fresh wound. A thin scar across the nose or brow is a small detail, not a mark, and rare. **No missing hands or legs** (pt 1773) | no kind twice | near the guide | |
 | **Height** | inside the race range; spread so Tall and Short come from the top and bottom fifths (D-1212) | | no 2 cm band over 15% | |
 | **Weapon or tool** | the style's or trade's real kit, a different variant per look (two-handed heavy: greatsword, maul, great axe, warhammer, flail, cleaver...) | no two alike | no variant over 30% of a style's looks | no variant over 30% across a gender |
 | **Palette** (mercs) | three named colours as a scheme (E-0208 `color-check.mjs`) | no two schemes near (under 35) | none under 35 | none under 30 across a gender; every colour family used |

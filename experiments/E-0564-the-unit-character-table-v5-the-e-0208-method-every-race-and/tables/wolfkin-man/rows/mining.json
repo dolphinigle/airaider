@@ -34,7 +34,8 @@
   "kit": "a heavy broad-headed iron pick and a pair of short, stout timber pit props",
   "variant": "heavy pick",
   "work": "Mining: digs coal and sets the timber props",
-  "lowerGarment": "snug ochre wool work breeches"
+  "lowerGarment": "snug ochre wool work breeches",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -46,9 +47,9 @@
   "twist": "A soft-spoken wolfkin who breaks granite with a huge hammer in a wild fury.",
   "personality": "dreamy, shy, gentle, furious at work",
   "expression": "dreamy half-lidded calm, a fang just showing",
-  "face": "a rugged wolf face with dark russet fur, a tan muzzle, a strong square jaw, one ear notched at the edge, a pale scar through the left brow, and heavy-lidded garnet-red eyes; a wild crimson-brown mane growing out of his crown fur, tumbling past his shoulders behind clear upright ears",
+  "face": "a rugged wolf face with dark russet fur, a tan muzzle, a strong square jaw, tall dark-tipped ears, and heavy-lidded garnet-red eyes; a wild crimson-brown mane growing out of his crown fur, tumbling past his shoulders behind clear upright ears",
   "body": "bara",
-  "bodyText": "powerful bara furry build with sculpted abs, a deep chest and enormous forearms, dark russet fur with a tan furry chest crossed by old pale scars",
+  "bodyText": "powerful bara furry build with sculpted abs, a deep chest and enormous forearms, dark russet fur with a tan furry chest marked by one big, jagged, pale starburst scar over the left pec",
   "heightCm": 189,
   "bulge": "none",
   "clothingFamily": "skimpy",
@@ -70,7 +71,8 @@
   ],
   "kit": "a massive double-headed rock hammer with a wrapped ash-wood haft",
   "variant": "double-headed rock hammer",
-  "work": "Mining: breaks granite and ore-bearing rock for the carts"
+  "work": "Mining: breaks granite and ore-bearing rock for the carts",
+  "mark": "body scar: big jagged starburst scar over the left pec"
  },
  {
   "kind": "merc",
@@ -106,7 +108,8 @@
   ],
   "kit": "a small iron-hooped wooden powder keg, a long coil of hemp fuse cord and an iron rock chisel",
   "variant": "powder keg and rock chisel",
-  "work": "Mining: drills and blasts the rock face with black powder to open new seams of ore"
+  "work": "Mining: drills and blasts the rock face with black powder to open new seams of ore",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -142,7 +145,8 @@
   ],
   "kit": "a slim steel gem hammer with a square face, a chisel tail and a polished pearwood handle, and a round brass hand lens on a short cord",
   "variant": "gem hammer and hand lens",
-  "work": "Mining: finds gem veins, chips the rough stones free and sorts them by quality"
+  "work": "Mining: finds gem veins, chips the rough stones free and sorts them by quality",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -154,7 +158,7 @@
   "twist": "A silent wolfkin miner who works the deepest shafts and watches over his crew.",
   "personality": "silent, watchful, steady, loyal",
   "expression": "level, unreadable stare",
-  "face": "a stern, heavy-jawed wolf face with black-brown fur, a grey muzzle, high strong cheekbones, a straight scar down one cheek, deep-set pale teal eyes that catch the light, and thick upright ears with a bronze ring in one; short sleek fur over his crown, no head hair",
+  "face": "a stern, heavy-jawed wolf face with black-brown fur, a grey muzzle, high strong cheekbones, deep-set pale teal eyes that catch the light, and thick upright ears with a bronze ring in one; short sleek fur over his crown, no head hair",
   "body": "bara",
   "bodyText": "towering bara furry build with sculpted abs, a thick neck and slab-like chest and back, dense black-brown fur with a grey furry chest",
   "heightCm": 193,
@@ -178,6 +182,7 @@
   ],
   "kit": "a long-hafted spiked war-pick with a bronze-bound head and a small flat tapping hammer on the back",
   "variant": "spiked war-pick",
-  "work": "Mining: cuts ore from the deepest seams and tests the beams"
+  "work": "Mining: cuts ore from the deepest seams and tests the beams",
+  "mark": ""
  }
 ]

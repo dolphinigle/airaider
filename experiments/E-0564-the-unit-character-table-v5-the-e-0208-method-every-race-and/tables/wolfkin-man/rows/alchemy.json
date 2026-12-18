@@ -9,7 +9,7 @@
   "twist": "A boastful wolfkin alchemist who blows things up often and is proud of it every time.",
   "personality": "boastful, brilliant, excitable, reckless",
   "expression": "wild fanged grin, one bare brow cocked",
-  "face": "light grey wolf face with a paler muzzle singed sooty at the tip, two smooth bare patches where his eyebrows burned off, bright teal eyes with pinpoint pupils, a long sharp muzzle, a nick in the left ear; a wild upswept shock of white hair with acid-green tips growing out of his crown fur, ears clear",
+  "face": "light grey wolf face with a paler muzzle singed sooty at the tip, two smooth bare patches where his eyebrows burned off, bright teal eyes with pinpoint pupils, a long sharp muzzle; a wild upswept shock of white hair with acid-green tips growing out of his crown fur, ears clear",
   "body": "hunk",
   "bodyText": "athletic muscular furry build, light grey fur, paler grey chest with a few singed smudges, defined pecs and abs, quick wiry forearms",
   "heightCm": 183,
@@ -33,7 +33,8 @@
   ],
   "kit": "a leather bandolier of round corked flasks bubbling with teal and yellow brews",
   "variant": "flask bandolier",
-  "work": "Alchemy: invents and brews new potions at the laboratory"
+  "work": "Alchemy: invents and brews new potions at the laboratory",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -69,7 +70,8 @@
   ],
   "kit": "a faceted crystal perfume bottle with a silk-tasselled stopper, and a belt of smaller scent bottles",
   "variant": "crystal perfume bottles",
-  "work": "Alchemy: distils flower oils and blends perfumes"
+  "work": "Alchemy: distils flower oils and blends perfumes",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -106,7 +108,8 @@
   "kit": "a long wooden soap-stirring paddle and a small clay bubble pipe",
   "variant": "soap paddle",
   "work": "Alchemy: boils, stirs and cuts scented soap",
-  "lowerGarment": "a snug bubblegum-pink cotton fundoshi"
+  "lowerGarment": "a snug bubblegum-pink cotton fundoshi",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -143,7 +146,8 @@
   "kit": "a slim copper carrying case of wax-sealed remedy vials with plain blank labels",
   "variant": "sealed remedy vials",
   "work": "Alchemy: brews and seals fever remedies at the laboratory",
-  "lowerGarment": "fitted fog-grey wool trousers"
+  "lowerGarment": "fitted fog-grey wool trousers",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -179,6 +183,7 @@
   ],
   "kit": "a hand-hammered copper cauldron of golden salve and a long, worn beechwood paddle",
   "variant": "cauldron and paddle",
-  "work": "Alchemy: cooks and pots healing salves at the laboratory"
+  "work": "Alchemy: cooks and pots healing salves at the laboratory",
+  "mark": ""
  }
 ]

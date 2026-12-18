@@ -33,7 +33,8 @@
   ],
   "kit": "a long-handled pruning hook no taller than his shoulder and a woven basket of red apples",
   "variant": "pruning hook",
-  "work": "Nature: prunes and picks the fruit trees and raises saplings"
+  "work": "Nature: prunes and picks the fruit trees and raises saplings",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -69,7 +70,8 @@
   ],
   "kit": "a small round clay bee smoker and a carved wooden honey dipper, with a few friendly honeybees around him",
   "variant": "bee smoker",
-  "work": "Nature: tends the beehives and gathers the honeycomb"
+  "work": "Nature: tends the beehives and gathers the honeycomb",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -81,7 +83,7 @@
   "twist": "A silent wolfkin warrior who now ploughs the rice fields and guards them with the same patience.",
   "personality": "silent, patient, steady, protective",
   "expression": "a level, steady stare, mouth closed",
-  "face": "a strong square-jawed wolf face with iron-grey fur and a pale grey muzzle, a straight scar across the bridge of the nose, one notched ear, narrow pale amber eyes under stern dark brow markings; short sleek fur over his crown, no head hair",
+  "face": "a strong square-jawed wolf face with iron-grey fur and a pale grey muzzle, narrow pale amber eyes under stern dark brow markings; short sleek fur over his crown, no head hair",
   "body": "bara",
   "bodyText": "a massive bara furry build, a huge pale grey furry chest, sculpted abs, boulder shoulders and thick ploughman's thighs, iron-grey fur with old sword scars along the forearms, a heavy straight tail",
   "heightCm": 189,
@@ -106,7 +108,8 @@
   ],
   "kit": "a wooden ox-plough handle fitted with a broad steel blade reforged from his sword, the old sword guard still set at its base",
   "variant": "sword-blade plough",
-  "work": "Nature: ploughs and floods the grain fields and rebuilds terrace banks"
+  "work": "Nature: ploughs and floods the grain fields and rebuilds terrace banks",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -143,7 +146,8 @@
   ],
   "kit": "a small hooked grape knife and a wicker back-basket heaped with dark grapes",
   "variant": "grape knife",
-  "work": "Nature: trains, trims and harvests the grapevines"
+  "work": "Nature: trains, trims and harvests the grapevines",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -179,6 +183,7 @@
   ],
   "kit": "a curved sickle of living wood, its handle sprouting small green leaves",
   "variant": "living-wood sickle",
-  "work": "Nature: sows and reaps the garden beds and revives failing crops"
+  "work": "Nature: sows and reaps the garden beds and revives failing crops",
+  "mark": ""
  }
 ]

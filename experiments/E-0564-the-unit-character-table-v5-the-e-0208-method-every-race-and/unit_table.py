@@ -4,6 +4,7 @@
   python3 unit_table.py audit TABLE        -> audit.json: the same guy or outfit again (Opus low reads, Opus medium rewrites the lesser one)
   python3 unit_table.py redo TABLE ID..    -> chosen looks made new as other people, beside the finished rows (draft, code report, one fix, write-out)
   python3 unit_table.py mend TABLE         -> mend.json {id: what it repeats}: new outfits for the same people
+  python3 unit_table.py marks TABLE        -> bold scars and marks on a finished table (pt 1772)
   python3 unit_table.py recolour TABLE     -> fixes schemes under 35 apart (one Opus medium call)
   python3 unit_table.py pics TABLE ID..    -> tables/TABLE/pics/  (pose, place, faces and the prompts for a few chosen rows)
   python3 unit_table.py plain TABLE ID..   -> the descriptions made plain (pt 1761)
@@ -22,9 +23,11 @@ from pilot import HERE, ROOT, X, WORLD, MIX, Q, WHAT, ask, counts, dist, say, se
 KEEP = {('wolfkin-man', 'melee-natural-or-beast'): 'the designer likes him, keep this very person, outfit and colours: ' + json.dumps(next(x for x in json.load(open(HERE + '/pilot/table.json')) if x['id'] == 'wolfkin-man-natural-weapons'), ensure_ascii=False),
         ('wolfkin-man', 'thrall-mining'): 'the designer: "wolfkin fallen tollmaster coal hauler is great". Keep this person, his look, clothes and restraints (the collar sits snug, not hanging low), as a heavy quiet grudge (Resentful): ' + json.dumps({k: v for k, v in next(x for x in json.load(open(glob.glob(X + 'E-0562-*/rows2/wolfkin-man-thrall-mining.json')[0]))['rows'] if 'tollmaster' in x['name']).items() if k in ('name', 'twist', 'personality', 'face', 'bodyText', 'heightCm', 'clothes', 'kit', 'palette', 'before', 'keepsake', 'restraint')}, ensure_ascii=False)}
 NOTE = {('wolfkin-man', 'two-handed-heavy'): ' [a fifth look already exists: a steady charcoal-black greatsword medic, hunk, gold-edged harness; do not repeat him]'}
-COL = {'merc': ['id', 'who', 'family', 'body', 'bulge', 'clothing', 'colours', 'variant', 'fur', 'trade'],
-       'thrall': ['id', 'who', 'family', 'disposition', 'body', 'bulge', 'clothing', 'colours', 'restraint', 'keepsake', 'fur', 'jobPiece']}
+COL = {'merc': ['id', 'who', 'family', 'body', 'bulge', 'clothing', 'colours', 'variant', 'fur', 'trade', 'mark'],
+       'thrall': ['id', 'who', 'family', 'disposition', 'body', 'bulge', 'clothing', 'colours', 'restraint', 'keepsake', 'fur', 'jobPiece', 'mark']}
 if len(sys.argv) > 2: T = sys.argv[2]; RACE, GEN = T.split('-'); D = f'{HERE}/tables/{T}'; os.makedirs(D + '/rows', exist_ok=True)
+MARK = {'eye': ('a damaged eye: scarred shut, half-closed, clouded or under a patch', 6), 'face scar': ('a big scar over the face: claw marks, a long slash, a burn', 5), 'body scar': ('a big scar on skin or fur his clothes leave bare', 4), 'tattoo': ('tattoos or tribal markings, seen on the face or bare body', 4), 'fang or ear': ('a broken or gold fang, or half an ear gone', 1)}  # looks per table of 305 (pt 1772)
+def marks_guide(n): return 'Bold marks, seen at a glance, at most one a person: ' + ', '.join(f'{k} {max(round(v * n / 305), 1)} ({w})' for k, (w, v) in MARK.items()) + f'. Every other look has a clean face or one small detail, rarely a thin scar. Nicked and pierced ears together: about {round(50 * n / 305)}, not more.'
 def groups(kind=None):
     return [(k, key, what, 4 if lean == 'style' else n, lean) for k, key, what, n, lean in B.jobs(RACE, GEN) if kind in (None, k)]
 def ids(g): return [f'{g[1]}-{i + 1}' for i in range(g[3])]
@@ -38,6 +41,7 @@ def shares(n, kind):
         t = MIX['thralls'][GEN]; w = {'none': 20, 'very light': 18, 'light': 22, 'middle': 24, 'heavy': 20 if GEN == 'man' else 12}
         out += [f'Clothes: half rags, half worn-out. Rags by cut: {say(counts(t["rags"], n - nc))}.', f'Restraint weights: {say(counts(w, n))}.', 'A keepsake on about a third.',
                 'Dispositions (with the archetype families that usually live them): ' + '; '.join(f'{d["name"]} {round(d["share"] * n / 100) or 1}' + (f' ({", ".join(d["from"])})' if d['from'] else '') for d in t['dispositions']) + '.']
+    out.append(marks_guide(n))
     out.append('Archetype families, the pool, with about how many looks, and each one\'s meaning or twist ideas:\n' + '\n'.join(f'- {x["family"]} {max(round(x["proposed"] * n / 100, 1), .5):g}: {tw.get(x["family"]) or WHAT.get(x["family"], "")}' for x in fam))
     return '\n'.join(out)
 def system(kind):
@@ -49,6 +53,7 @@ def parse(txt, kind, want):
     out = {}
     for l in txt.splitlines():
         c = [x.strip() for x in l.strip().strip('|').split('|')]
+        if len(c) == len(COL[kind]) - 1: c.append('-')  # drafts made before the marks (pt 1772)
         if len(c) == len(COL[kind]) and c[0] in want: out[c[0]] = dict(zip(COL[kind], c))
     return out
 def pal(s): return [[m.group(1).strip(' ,;'), m.group(2)] for m in re.finditer(r'([^#]+?)\s*(#[0-9a-fA-F]{6})', s)]
@@ -95,8 +100,8 @@ def draft():
         if os.path.exists(f): continue
         G = groups(kind); want = [i for g in G for i in ids(g)]; n = len(want)
         slots = '\n'.join(f'- {g[1]} ({g[2]}): {g[3]} looks, ids {g[1]}-1 to {g[1]}-{g[3]}' + NOTE.get((T, g[1]), '') + (f'\n  {g[1]}-1 is taken: {KEEP[(T, g[1])]}' if (T, g[1]) in KEEP else '') for g in G)
-        cols = {'merc': 'id | who: one simple, warm sentence of 9 to 18 words: his main trait, race, what he does or fights with, his manner ("A cheerful wolfkin who fights with a greatsword as big as himself with a smile."); no incident, quirk, odd detail, pet name or joke | archetype family, exactly as in the pool | body | bulge: none or large | clothing family: the outfit idea in 5 to 12 words | three colours, each "name #rrggbb" | weapon, tool or magic variant, a few words | fur colours; hairstyle or "no hair" | camp trade (one of the 17 work skills; a worker\'s is his own)',
-                'thrall': 'id | who he is: one simple, warm sentence of 9 to 18 words: his main trait, race, his work or old job, his manner ("A brave wolfkin miner who always stands up for his fellow workers."); no incident, quirk, odd detail, pet name or joke | archetype family, exactly as in the pool | disposition, exactly as listed | body | bulge: none or large | "rags, <cut>: idea" or "worn-out, <clothing family>: idea", 5 to 14 words | the three colours, each "name #rrggbb" | restraint weight: the pieces in a few words (weight alone for none) | keepsake or - | fur colours; hairstyle or "no hair" | job piece in hand'}[kind]
+        cols = {'merc': 'id | who: one simple, warm sentence of 9 to 18 words: his main trait, race, what he does or fights with, his manner ("A cheerful wolfkin who fights with a greatsword as big as himself with a smile."); no incident, quirk, odd detail, pet name or joke | archetype family, exactly as in the pool | body | bulge: none or large | clothing family: the outfit idea in 5 to 12 words | three colours, each "name #rrggbb" | weapon, tool or magic variant, a few words | fur colours; hairstyle or "no hair" | camp trade (one of the 17 work skills; a worker\'s is his own) | bold mark, "<kind>: a few words", or -',
+                'thrall': 'id | who he is: one simple, warm sentence of 9 to 18 words: his main trait, race, his work or old job, his manner ("A brave wolfkin miner who always stands up for his fellow workers."); no incident, quirk, odd detail, pet name or joke | archetype family, exactly as in the pool | disposition, exactly as listed | body | bulge: none or large | "rags, <cut>: idea" or "worn-out, <clothing family>: idea", 5 to 14 words | the three colours, each "name #rrggbb" | restraint weight: the pieces in a few words (weight alone for none) | keepsake or - | fur colours; hairstyle or "no hair" | job piece in hand | bold mark, "<kind>: a few words", or -'}[kind]
         if GEN == 'woman': cols = cols.replace(' | bulge: none or large', ' | -').replace('have him', 'have her').replace('who he is', 'who she is').replace('his main trait', 'her main trait').replace('his manner', 'her manner').replace('his work', 'her work').replace('a worker\'s is his own', 'a worker\'s is her own')
         msg = (f'THE TABLE TO DRAFT: {RACE} {"men" if GEN == "man" else "women"}, {"mercenaries" if kind == "merc" else "thralls"}, {n} looks in {len(G)} jobs.\n\n{slots}\n\nTHE DISTRIBUTION, a guide for these {n}: come close, not exact\n\n{shares(n, kind)}\n\n'
                + (('THE MERCENARIES ALREADY DRAFTED for this race and gender; the thralls are other people:\n' + '\n'.join(f'- {x["who"]} ({x["family"]}, {x["clothing"]})' for x in parse(open(f'{D}/draft-merc.txt').read(), 'merc', {i for g in groups('merc') for i in ids(g)}).values()) + '\n\n') if kind == 'thrall' else '')
@@ -130,7 +135,7 @@ def write(only, lanes):
                + (f'\n\n{key}-1: {KEEP[(T, key)]}' if (T, key) in KEEP else '')
                + '\n\nKeep each person, archetype family, body, bulge, clothing family and scheme of the draft' + (', the disposition, clothes kind and restraint weight too' if kind == 'thrall' else '') + '. Make each one a real, attractive person a player would want. First sketch each look in a few words and read them against each other: '
                f'{n} clearly different people, faces, silhouettes and outfits, none close to another look of the draft. Then write one JSON object per look, each on ONE line:\n'
-               '{"id", "name", "archetypeFamily", "twist": the draft\'s plain sentence, "personality": three to five plain traits, "expression": a few words, "face": the face as drawn, "body": the body type, "bodyText", "heightCm", '
+               '{"id", "name", "archetypeFamily", "twist": the draft\'s plain sentence, "personality": three to five plain traits, "expression": a few words, "face": the face as drawn, "body": the body type, "bodyText", "mark": the draft\'s bold mark, or "" (a mark also stands in "face" or "bodyText"), "heightCm", '
                + ('"bulge": "none" or "large", ' if GEN == 'man' else '') + '"clothingFamily": "" for rags, "clothingSubtype", "clothes": one line, concrete garments with their colours, fit and what shows, "palette": [["name", "#rrggbb"], x3], "kit": one line, what is carried, "variant": two or three words, "work": the skill and its job'
                + (', "heritage", "skin", "dress"' if RACE in B.HUMAN else '') + (', "transform"' if key == 'melee-natural-or-beast' and RACE not in B.KIN else '')
                + (', "disposition", "before", "clothesKind": "rags" or "worn-out", "ragsCut", "restraintWeight", "restraint": one sentence or "none", "jobPiece", "keepsake": or ""' if kind == 'thrall' else '')
@@ -167,7 +172,7 @@ def check():
         R = rows(kind); n = len(R); d = drafts(kind); q = Q[T]; tab = lambda f, want: print(f'{kind} {f}:', ', '.join(f'{k} {c[k]} ({want.get(k, 0)})' for k in dict.fromkeys(list(want) + list(c))))
         if not R: continue
         c = Counter(x['body'] for x in R); tab('body', counts(q['body'], n)); c = Counter(x['clothingFamily'] or 'rags' for x in R); tab('clothing', counts({k: v for k, v in q['clothing'].items() if v}, sum(1 for x in R if x['clothingFamily'])))
-        c = Counter(x['archetypeFamily'] for x in R); tab('family', {x['family']: round(x['proposed'] * n / 100) for x in MIX['archetypes'][GEN]['families']}); print(kind, 'bulge', dict(Counter(x.get('bulge') for x in R)))
+        c = Counter(x['archetypeFamily'] for x in R); tab('family', {x['family']: round(x['proposed'] * n / 100) for x in MIX['archetypes'][GEN]['families']}); print(kind, 'marks', dict(Counter(x['mark'].split(':')[0] for x in R if x.get('mark')))); print(kind, 'bulge', dict(Counter(x.get('bulge') for x in R)))
         if kind == 'thrall':
             c = Counter(x['disposition'] for x in R); tab('disposition', {x['name']: round(x['share'] * n / 100) for x in MIX['thralls'][GEN]['dispositions']}); print('weights', dict(Counter(x['restraintWeight'] for x in R)), '| clothes', dict(Counter(x['clothesKind'] for x in R)), '| cuts', dict(Counter(x['ragsCut'] for x in R if x['clothesKind'] == 'rags')), '| keepsakes', sum(bool(x.get('keepsake')) for x in R))
         by = defaultdict(list); [by[x['group']].append(x) for x in R]
@@ -192,7 +197,7 @@ def asdraft(x):
     th = x['kind'] == 'thrall'; r = x.get('restraint') or ''
     return {'id': x['id'], 'who': x['twist'], 'family': x['archetypeFamily'], 'disposition': x.get('disposition', ''), 'body': x['body'], 'bulge': x.get('bulge', '-'), 'colours': ', '.join(f'{a} {b}' for a, b in x['palette']),
             'clothing': ((f'rags, {x["ragsCut"]}: ' if x['clothesKind'] == 'rags' else f'worn-out, {x["clothingFamily"]}: ') if th else x['clothingFamily'].replace(', ', ' ') + ': ') + x['clothes'], 'variant': x['variant'], 'restraint': x['restraintWeight'] + (': ' + r if r and r != 'none' else '') if th else '',
-            'keepsake': x.get('keepsake') or '-', 'fur': x['face'], 'jobPiece': x.get('jobPiece', ''), 'trade': x['work'].split(':')[0]}
+            'keepsake': x.get('keepsake') or '-', 'fur': x['face'], 'jobPiece': x.get('jobPiece', ''), 'trade': x['work'].split(':')[0], 'mark': x.get('mark') or '-'}
 def redo(want):
     """chosen looks made new, as other people, beside the finished rows (mercs first, so the thralls see them): one Opus medium draft call a kind and one fix call on the code's report, then one Opus medium call a group writes them out"""
     why = json.load(open(D + '/redo-notes.json')) if os.path.exists(D + '/redo-notes.json') else {}
@@ -222,6 +227,29 @@ def redo(want):
             if bad: d.update(tries(lambda: go(msg + '\n\nTHE LINES YOU WROTE:\n' + show() + '\n\nTHE COUNT CHECK FOUND (only your new lines can change):\n' + '\n'.join('- ' + b for b in bad) + '\n\nFix these, changing as few lines as you can: a new family means a new person. Reply with only the changed lines, whole, in the same form.', []), 'fix ' + kind)); print('left:', *report(whole(d), kind), sep='\n  ', flush=True)
             open(f, 'w').write(show() + '\n')
         fill(kind, gk, new, d, kept)
+EAR = r"\b(nick\w*|notch\w*|torn|ragged|clipped|missing)\b[^,;.]{0,30}\bears?\b|\bears?\b[^,;.]{0,40}\b(nick\w*|notch\w*|torn|ragged\w*|missing|clipped|rings?|studs?|cuff|hoops?|piercing)\b|\b(rings?|studs?|cuff|hoops?)\b[^,;.]{0,25}\bears?\b|earring"
+def marks():
+    """bold scars and marks for a finished table (pts 1772, 1773): the writer picks who carries one, clears about half of the thin scars and the surplus nicked and pierced ears, by swapping exact phrases; drawn and kept looks stay (one Opus medium call)"""
+    R = rows(); by = {x['id']: x for x in R}; stay = sorted({os.path.basename(f)[:-4] for f in glob.glob(D + '/*/prompts/*.txt')} | {k + '-1' for t, k in KEEP if t == T}); n = len(R); F = ('face', 'bodyText', 'clothes')
+    ear = [x['id'] for x in R if re.search(EAR, x['face'] + '; ' + x['clothes'])]; thin = [x['id'] for x in R if re.search(r'\bscar(s|red)?\b', x['face'])]; print(len(ear), 'ears,', len(thin), 'face scars before')
+    msg = ('THE FINISHED TABLE:\n' + '\n'.join(' | '.join(str(x.get(k) or '-') for k in ('id', 'archetypeFamily', 'disposition', 'twist', 'body') + F + ('restraintWeight',)) for x in R)
+           + f'\n\nThe designer loves the table but misses real scars ("someone with a closed half eye is classic right?"), and finds nicked and pierced ears far too common. Do four things.\n1. BOLD MARKS, a guide: {marks_guide(n)} An existing scar may grow into the bold one, and who already has a bold one counts. '
+           'The mark comes from who he is and what he lived through. Mostly veterans, berserkers, bad boys, barbarians, sellswords, scary softies, with one or two surprises; the beauties and the sweet ones stay clean. Both mercenaries and thralls, no two marks alike, never two of one kind in the same job. He stays as attractive as before: a healed, striking mark, never a fresh wound, never a lost limb. A body mark sits where his clothes leave him bare.\n'
+           f'2. EARS: code finds {len(ear)} looks with a nicked or pierced ear: {", ".join(ear)}. Bring it to about {round(50 * n / 305)}: keep it where it suits the person best (pirates, performers, fighters) and make the others\' ears whole and plain.\n'
+           f'3. THIN SCARS: of the face scars ({", ".join(thin)}) take about half of the thin ones away.\n4. RESTRAINT MARKS: about six thralls with middle or heavy restraints, the defiant or the long-held, show old healed lash marks or rope-worn fur on bare back, shoulders or wrists, kind "restraint". They have no bold mark.\n'
+           f'These looks are already drawn or kept and do not change: {", ".join(stay)}.\nWork by swapping phrases: copy the old phrase exactly from "face", "bodyText" or "clothes" and give the new one, so the sentence still reads well; to add a mark, swap a short phrase for itself plus the mark. Touch nothing else.\n\n'
+           'Reply with one JSON object per changed look, each on ONE line: {"id", "mark": "<kind>: a few words" or "", "swaps": [["face", "old phrase", "new phrase"], ...]}. For an unchanged look that already carries a bold mark: {"id", "mark", "swaps": []}.')
+    def go():
+        txt, tok = ask(system('merc'), msg, effort='medium'); r = [x for x in P_lines(txt) if x.get('id') in by]; print(len(r), 'lines', tok, 'tokens'); open(D + '/marks.jsonl', 'w').write('\n'.join(json.dumps(x, ensure_ascii=False) for x in r) + '\n'); assert len(r) > 40, len(r); return r
+    L = [json.loads(l) for l in open(D + '/marks.jsonl')] if os.path.exists(D + '/marks.jsonl') else tries(go, 'marks'); [x.setdefault('mark', '') for x in R]
+    for x in L:
+        o = by[x['id']]; o['mark'] = x['mark']
+        for k, a, b in x['swaps'] if x['id'] not in stay else []:
+            if k not in F or o[k].count(a) != 1: print('  NOT SWAPPED', x['id'], k, '|', a, '->', b); continue
+            o[k] = o[k].replace(a, b); print(x['id'], f'[{o["archetypeFamily"]}]', x['mark'] or '-', '|', a, '->', b)
+    for kind in ('merc', 'thrall'):  # the drafts carry the marks too
+        d = drafts(kind); [d[i].update(mark=by[i]['mark'] or '-') for i in d]; open(f'{D}/draft-{kind}.txt', 'w').write('\n'.join(' | '.join(x[c] for c in COL[kind]) for x in d.values()) + '\n')
+    save(R); print(sum(bool(re.search(EAR, x['face'] + '; ' + x['clothes'])) for x in R), 'ears,', sum(bool(re.search(r'\bscar(s|red)?\b', x['face'])) for x in R), 'face scars after;', dict(Counter(x['mark'].split(':')[0] for x in R if x['mark'])))
 def norm(x):
     """one spelling for the fixed words of a row"""
     x['clothingFamily'] = re.sub(r'^(non-revealing|uniform) (?=body|plain)', r'\1, ', x['clothingFamily'].replace('armoured', 'armored')); a, b = x['work'].split(':', 1); g = x['group'].removeprefix('thrall-')
@@ -322,11 +350,11 @@ def lean(folder, want):
     sysm = (f'You write the short lines of splash-art prompts for finished characters of {WORLD}. An image model draws each from your words alone. Short, plain words draw best: say only what makes this person recognisable and let the model compose the rest.\n'
             '- "out": the outfit in about 20 words, read after "He wears": the main garments with their colours. A bare chest is said as "nothing over his bare chest but ...", or "... over his bare chest". If the bulge is large, the lower garment is a plain fitted one and nothing hangs over it.\n'
             '- "lower": only for a large bulge, the lower garment\'s words exactly as they stand in "out"; else "".\n- "res": the restraints in under 20 words, every piece named, or "".\n- "kit": the weapon, tool or companion in under 10 words, read after "He has".\n'
-            '- "look": fur colours, eyes, hair, under 20 words, read after "a furry anthro wolf:". No build: the code adds it.\n'
+            '- "look": fur colours, eyes, hair and his bold mark if he has one, under 25 words, read after "a furry anthro wolf:". No build: the code adds it.\n'
             '- "pose": ONE sentence, 12 to 22 words. The set leans dynamic: most open with "Dynamic action shot:" and name one big movement and what flies with it, for fighters, workers and thralls alike ("Dynamic action shot: he spins low, the great axe sweeping around him in a wide circle, his cloak and hair flying, eyes cold." / a cook tossing a pan of flames / a smith mid-blow, sparks flying). A quiet person may have a calm moment, with no "Dynamic action shot:". The movement comes from who he is and what he does, uses the kit he has, and no two in the batch move alike. A restrained man can only do what his restraints allow.\n'
             '- "place": the hour, the weather if outdoors, and a PLAIN place in common words, 6 to 14 words ("At dusk, in rain, in a war camp in the woods."). Never its specific look. It fits the moment; no place twice.\n'
             '- "faces": four, each 2 to 5 words: neutral, happy, angry, shocked, in this person\'s own way ("a cold, bored look", "a thin, sure smirk").\nEveryone is a grown adult. No text or numbers in the picture.')
-    msg = '\n'.join(json.dumps({k: x[k] for k in ('id', 'name', 'twist', 'personality', 'job', 'disposition', 'face', 'clothes', 'bulge', 'kit', 'restraint', 'keepsake', 'body') if x.get(k)}, ensure_ascii=False) for x in pick) + '\n\nRead the poses and places against each other, then reply with one JSON object per character, each on ONE line: {"id", "out", "lower", "res", "kit", "look", "pose", "place", "faces"}.'
+    msg = '\n'.join(json.dumps({k: x[k] for k in ('id', 'name', 'twist', 'personality', 'job', 'disposition', 'face', 'clothes', 'bulge', 'kit', 'restraint', 'keepsake', 'body', 'mark') if x.get(k)}, ensure_ascii=False) for x in pick) + '\n\nRead the poses and places against each other, then reply with one JSON object per character, each on ONE line: {"id", "out", "lower", "res", "kit", "look", "pose", "place", "faces"}.'
     def go():
         r = P.lastjson(ask(sysm, msg, effort='low')[0], len(want)); assert [x['id'] for x in r] == want
         for x in r: assert len(x['faces']) == 4 and (by(x)['bulge'] != 'large' or x['out'].count(x['lower']) == 1 and x['lower']), x['id']
@@ -349,4 +377,4 @@ if __name__ == '__main__':
     elif c == 'redo': redo(a)
     elif c == 'lean': lean(a[0], a[1:])
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
-    else: {'draft': draft, 'audit': audit, 'recolour': recolour, 'mend': mend, 'check': check}[c]()
+    else: {'draft': draft, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()

@@ -34,7 +34,8 @@
   "kit": "a matched set of slim balanced steel throwing knives with red-wrapped grips, spares in a black forearm sheath",
   "variant": "balanced throwing knives",
   "work": "Artistry: performs knife juggling and throwing tricks in the tavern",
-  "lowerGarment": "tight high-waisted black wool trousers"
+  "lowerGarment": "tight high-waisted black wool trousers",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -46,7 +47,7 @@
   "twist": "A scary-looking wolfkin axe-thrower with a soft heart who takes good care of the forest.",
   "personality": "gruff, quiet, shy, gentle",
   "expression": "heavy murderous glare, ears tipped shyly back",
-  "face": "broad dark brown wolf face with a blunt square muzzle, three pale claw scars raked across it, a nick in the right ear, thick low brows over small amber eyes, full dark cheek ruffs; short sleek fur over his crown, no head hair",
+  "face": "broad dark brown wolf face with a blunt square muzzle, a nick in the right ear, thick low brows over small amber eyes, full dark cheek ruffs; short sleek fur over his crown, no head hair",
   "body": "bara",
   "bodyText": "massive bara furry build, huge shoulders and thick arms, dark brown fur, heavy tan furry chest and sculpted tan abs, thick bushy dark tail",
   "heightCm": 195,
@@ -71,7 +72,8 @@
   "kit": "six light one-handed throwing axes with silver heads and pale ash handles, and a roll of clean linen for the trees",
   "variant": "light throwing axes",
   "work": "Tailoring: mends torn blankets and work clothes with patches",
-  "lowerGarment": "snug pitch-brown wool trousers with neat lilac patches on the knees and thighs"
+  "lowerGarment": "snug pitch-brown wool trousers with neat lilac patches on the knees and thighs",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -107,7 +109,8 @@
   ],
   "kit": "weighted steel hand darts with bone flights and purple-stained tips, and a tiny stoppered poison vial",
   "variant": "weighted poison darts",
-  "work": "Alchemy: brews antidotes and numbing salves in the alchemy workshop"
+  "work": "Alchemy: brews antidotes and numbing salves in the alchemy workshop",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -143,6 +146,7 @@
   ],
   "kit": "a bundle of short shoulder-high javelins with blue-corded grips, tied with orange rope",
   "variant": "corded javelins",
-  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard"
+  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard",
+  "mark": ""
  }
 ]

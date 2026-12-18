@@ -9,7 +9,7 @@
   "twist": "A merry old wolfkin hermit who tends the forest with an oak spirit at his side.",
   "personality": "merry, stubborn, wise, grumbling",
   "expression": "wry half-smile, one brow raised",
-  "face": "an ageless, handsome wolf face with grey-brown fur, a broad white muzzle tinged faintly moss green and full white cheek ruffs; warm amber eyes with laughter creases, heavy expressive brows, a small nick in the left ear; a long silver mane growing out of his crown fur, swept back behind clear ears with a few oak leaves caught in it",
+  "face": "an ageless, handsome wolf face with grey-brown fur, a broad white muzzle tinged faintly moss green and full white cheek ruffs; warm amber eyes with laughter creases, heavy expressive brows; a long silver mane growing out of his crown fur, swept back behind clear ears with a few oak leaves caught in it",
   "body": "musclegut",
   "bodyText": "musclegut furry build, big muscles with a big round belly, heavy shoulders and thick forearms, grey-brown fur with a mossy white furry chest and belly",
   "heightCm": 186,
@@ -33,7 +33,8 @@
   ],
   "kit": "a gnarled shoulder-high oak staff with a small grumpy oak spirit's face in its knotted head and a few living leaves",
   "variant": "oak-spirit staff",
-  "work": "Nature: tends the orchard and plants oak saplings"
+  "work": "Nature: tends the orchard and plants oak saplings",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -70,7 +71,8 @@
   "kit": "a small glowing green stag spirit, hip-high, with tiny sparks of storm light between its antlers, and a carved antler calling charm",
   "variant": "small stag spirit",
   "work": "Survival: hunts game for meat and hides",
-  "lowerGarment": "a snug deerhide breechclout on a plain braided belt with nothing hanging from it"
+  "lowerGarment": "a snug deerhide breechclout on a plain braided belt with nothing hanging from it",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -82,7 +84,7 @@
   "twist": "A vain and playful river god in wolfkin form who fights with the water of his own river.",
   "personality": "vain, playful, fickle, charming, sulky",
   "expression": "sultry lidded gaze, teasing smirk",
-  "face": "a sleek, beautiful wolf face with teal-grey fur and a slim white muzzle; luminous pale aqua eyes with dark-lined lids, small wave-shaped deep blue markings beneath them, long tapered ears with silver hoops; long blue-green hair growing out of his crown fur and flowing like a current past his shoulders, glossy as if always wet",
+  "face": "a sleek, beautiful wolf face with teal-grey fur and a slim white muzzle; luminous pale aqua eyes with dark-lined lids, small wave-shaped deep blue markings beneath them, long tapered ears; long blue-green hair growing out of his crown fur and flowing like a current past his shoulders, glossy as if always wet",
   "body": "hunk",
   "bodyText": "hunk furry build, broad swimmer's shoulders, a defined white furry chest, tight abs and a narrow waist, sleek teal-grey fur with a wet sheen",
   "heightCm": 189,
@@ -107,7 +109,8 @@
   "kit": "an arm-long serpent of clear living water with reed-green fins, his own river in spirit form",
   "variant": "living water serpent",
   "work": "Animal Handling: waters, washes and grooms the horses and cattle",
-  "lowerGarment": "fitted deep-blue wool trousers with a woven fish-scale pattern"
+  "lowerGarment": "fitted deep-blue wool trousers with a woven fish-scale pattern",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -143,6 +146,7 @@
   ],
   "kit": "a knee-high bramble spirit, a fox-shaped tangle of thorny vines with wild-rose blossoms and glowing fern-green eyes, which guides him and tells him friend from foe",
   "variant": "bramble fox spirit",
-  "work": "Crafting: twists rope and weaves willow baskets by touch"
+  "work": "Crafting: twists rope and weaves willow baskets by touch",
+  "mark": "face scar: two old claw scars across the muzzle"
  }
 ]

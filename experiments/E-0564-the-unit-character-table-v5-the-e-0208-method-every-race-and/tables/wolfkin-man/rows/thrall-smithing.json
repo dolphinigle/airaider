@@ -41,7 +41,8 @@
   "restraintWeight": "light",
   "restraint": "A single heavy cuff of rough dark iron sits closed round his right wrist, broad and plain, with no chain on it.",
   "jobPiece": "small bronze handbell",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -85,7 +86,8 @@
   "restraintWeight": "none",
   "restraint": "none",
   "jobPiece": "polished steel helmet",
-  "keepsake": "his champion's crimson ribbon tied round one bicep"
+  "keepsake": "his champion's crimson ribbon tied round one bicep",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -97,9 +99,9 @@
   "twist": "A fearsome, scarred wolfkin chain maker who softens at once when he is shown kindness.",
   "personality": "gruff, intimidating, guarded, tender-hearted",
   "expression": "heavy threatening scowl, fangs just showing",
-  "face": "a fierce, ruggedly handsome adult wolf face with charred black fur and a vivid ember-red muzzle, the red rising in two points beneath the eyes, a long burn scar down the right cheek, piercing pale-green eyes under a hard low brow, a heavy angular jaw, jagged black cheek ruffs, a deep notch in the left ear; short sleek fur over his crown, no head hair",
+  "face": "a fierce, ruggedly handsome adult wolf face with charred black fur and a vivid ember-red muzzle, the red rising in two points beneath the eyes, piercing pale-green eyes under a hard low brow, a heavy angular jaw, jagged black cheek ruffs, tall black ears; short sleek fur over his crown, no head hair",
   "body": "bara",
-  "bodyText": "hulking bara furry build, charred black fur with an ember-red furry chest crossed by pale burn scars, huge pecs, deep-cut abs, bull neck, massive forearms and thick thighs",
+  "bodyText": "hulking bara furry build, charred black fur with an ember-red furry chest, a big pale burn scar splashed over the right pec and ribs, huge pecs, deep-cut abs, bull neck, massive forearms and thick thighs",
   "heightCm": 191,
   "bulge": "large",
   "clothingFamily": "skimpy",
@@ -130,7 +132,8 @@
   "restraint": "A thick riveted band collar of rough dark iron sits round his neck, its front smooth and plain all the way round, with a heavy iron cuff tight on his left wrist, a matching iron cuff tight on his right wrist, and an iron shackle round his right ankle from which a heavy chain runs to the forge.",
   "jobPiece": "heavy forge tongs",
   "keepsake": "",
-  "lowerGarment": "tight dark-olive wool breeches singed at the thighs and torn off below the knee"
+  "lowerGarment": "tight dark-olive wool breeches singed at the thighs and torn off below the knee",
+  "mark": "body scar: big splashed burn scar over the right pec and ribs"
  },
  {
   "kind": "thrall",
@@ -174,7 +177,8 @@
   "restraintWeight": "very light",
   "restraint": "A single rough rope belt is knotted loosely round his hips over the tunic, with one small blank wooden tag hanging at his side.",
   "jobPiece": "bucket of horseshoe nails",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -186,9 +190,9 @@
   "twist": "A sour wolfkin cannon founder who works the iron with skill and curses his guards.",
   "personality": "sour, sharp-tongued, defiant, secretly good-hearted",
   "expression": "an angry sidelong glare over a mocking sneer",
-  "face": "a roguish, weathered wolf face, pewter-grey fur with a black muzzle, a pale silver chin and throat, narrow ice-blue eyes with tired shadows beneath, a crooked scar through one brow, one ear torn at the edge; greasy grey-blue hair growing out of his crown fur, slicked straight back with a loose strand falling forward",
+  "face": "a roguish, weathered wolf face, pewter-grey fur with a black muzzle, a pale silver chin and throat, narrow ice-blue eyes with tired shadows beneath, a crooked scar through one brow; greasy grey-blue hair growing out of his crown fur, slicked straight back with a loose strand falling forward",
   "body": "musclegut",
-  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and a heavy chest, pewter-grey fur with a pale silver chest and belly, old powder burns on the forearms",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and a heavy chest, pewter-grey fur with a pale silver chest and belly, old rope-worn bands in the fur of both wrists",
   "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "non-revealing, body-hugging",
@@ -218,6 +222,7 @@
   "restraintWeight": "middle",
   "restraint": "A riveted band of rough dark iron circles his neck, and a heavy iron manacle is clamped tight over each thick wrist, a short length of snapped chain hanging from each one.",
   "jobPiece": "iron pincers holding a red-hot bar",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": "restraint: rope-worn fur round both wrists"
  }
 ]

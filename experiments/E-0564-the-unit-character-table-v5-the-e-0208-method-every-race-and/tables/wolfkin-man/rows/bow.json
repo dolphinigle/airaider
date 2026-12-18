@@ -9,7 +9,7 @@
   "twist": "A quiet wolfkin archer who has spent years watching over a mountain pass with his longbow.",
   "personality": "quiet, watchful, steady, caring",
   "expression": "calm, level gaze, mouth closed",
-  "face": "a handsome adult wolf face with grey-tan fur, a white muzzle and white cheeks, a darker grey stripe down the bridge of a long straight muzzle, narrow pale-amber eyes under heavy straight brows, a small nick in the left ear; dark brown hair growing out of his crown fur, drawn back between the ears into one narrow braid that falls to his collarbone",
+  "face": "a handsome adult wolf face with grey-tan fur, a white muzzle and white cheeks, a darker grey stripe down the bridge of a long straight muzzle, narrow pale-amber eyes under heavy straight brows; dark brown hair growing out of his crown fur, drawn back between the ears into one narrow braid that falls to his collarbone",
   "body": "hunk",
   "bodyText": "hunk furry build, square shoulders, firm chest, trim waist and strong climber's thighs, grey-tan fur with a white furry chest and belly",
   "heightCm": 186,
@@ -33,7 +33,8 @@
   ],
   "kit": "a tall plain yew longbow with a grey leather grip, and a hip quiver of long grey-feathered arrows",
   "variant": "yew longbow",
-  "work": "Survival: hunts mountain game and dresses the hides"
+  "work": "Survival: hunts mountain game and dresses the hides",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -69,7 +70,8 @@
   ],
   "kit": "a short curved recurve bow with a red-wrapped grip, a hip quiver of aqua-feathered arrows, and a small round wooden bullseye painted with red and white rings hanging from his belt at the hip",
   "variant": "short recurve bow",
-  "work": "Tailoring: stitches and patches the company's shirts and quilted coats"
+  "work": "Tailoring: stitches and patches the company's shirts and quilted coats",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -105,7 +107,8 @@
   ],
   "kit": "a slim black-lacquered asymmetric great bow with its grip set low and bound in ink-red cord, and a slender lacquered quiver of white-feathered arrows, each with a tiny blank white paper crane tied to the shaft",
   "variant": "asymmetric great bow",
-  "work": "Alchemy: presses lamp oils and blends salves in the workshop"
+  "work": "Alchemy: presses lamp oils and blends salves in the workshop",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -141,6 +144,7 @@
   ],
   "kit": "a broad oak flatbow carved with leaves and acorns along its limbs, and a brown leather back quiver of primrose-feathered arrows",
   "variant": "carved oak flatbow",
-  "work": "Crafting: carves bowls, ladles and tool handles in the woodshop"
+  "work": "Crafting: carves bowls, ladles and tool handles in the woodshop",
+  "mark": ""
  }
 ]

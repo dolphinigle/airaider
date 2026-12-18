@@ -9,7 +9,7 @@
   "twist": "A proud wolfkin shipwright who loves good timber and builds everything to last.",
   "personality": "proud, hearty, stubborn, skilled",
   "expression": "proud, easy grin with one fang showing",
-  "face": "a handsome wolf face with umber fur, a tan muzzle and tan brow spots; a strong square muzzle, a small nick in the left ear, bright sea-green eyes under thick dark brows; sun-bleached straw-blond hair growing out of his crown fur, tied back in a rough knot behind upright ears",
+  "face": "a handsome wolf face with umber fur, a tan muzzle and tan brow spots; a strong square muzzle, bright sea-green eyes under thick dark brows; sun-bleached straw-blond hair growing out of his crown fur, tied back in a rough knot behind upright ears",
   "body": "bara",
   "bodyText": "massive bara furry build, umber fur with a tan furry chest, heavy pecs, sculpted abs, thick shoulders and rope-strong forearms",
   "heightCm": 190,
@@ -34,7 +34,8 @@
   "kit": "a broad-bladed shipwright's adze with a long ash handle and a round wooden mallet branded with a plain pawprint",
   "variant": "adze and mallet",
   "work": "Crafting: shapes and joins planks and ship timbers with wooden pegs",
-  "lowerGarment": "snug pine-resin-yellow sailcloth trousers"
+  "lowerGarment": "snug pine-resin-yellow sailcloth trousers",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -70,7 +71,8 @@
   ],
   "kit": "a small hooked carving knife and a half-finished wooden toy horse with a cherry-red saddle",
   "variant": "carving knife",
-  "work": "Crafting: carves wooden toys, spoons and bowls"
+  "work": "Crafting: carves wooden toys, spoons and bowls",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -106,7 +108,8 @@
   ],
   "kit": "a wooden brace drill with a steel bit and a small wooden smoothing plane",
   "variant": "brace drill, plane",
-  "work": "Crafting: makes and mends doors, shutters, stools and roof shingles"
+  "work": "Crafting: makes and mends doors, shutters, stools and roof shingles",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -118,7 +121,7 @@
   "twist": "A weary wolfkin coffin maker who has seen it all and does his work calmly and well.",
   "personality": "deadpan, calm, jaded, thorough",
   "expression": "half-lidded eyes, one brow raised, dry crooked smirk",
-  "face": "a rugged, handsome wolf face with ashen-grey fur, an off-white muzzle and dark smudges around the eyes; a broad blunt muzzle, thick cheek ruffs, a notch torn from the right ear with a small iron ring beside it, heavy-lidded pale violet eyes; short sleek fur over his crown, no head hair",
+  "face": "a rugged, handsome wolf face with ashen-grey fur, an off-white muzzle and dark smudges around the eyes; a broad blunt muzzle, thick cheek ruffs, heavy-lidded pale violet eyes; short sleek fur over his crown, no head hair",
   "body": "musclegut",
   "bodyText": "musclegut furry build, ashen-grey fur with an off-white furry belly, big muscles with a big round belly, thick neck and heavy arms",
   "heightCm": 186,
@@ -142,7 +145,8 @@
   ],
   "kit": "a folding wooden measuring rule marked only with plain notches and a long wooden jointer plane",
   "variant": "folding rule, plane",
-  "work": "Crafting: builds coffins, chests and crates from pine planks"
+  "work": "Crafting: builds coffins, chests and crates from pine planks",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -178,6 +182,7 @@
   ],
   "kit": "an iron rope hook with a wooden grip, a polished steel marlinspike and a neat coil of hemp rope",
   "variant": "rope hook, marlinspike",
-  "work": "Crafting: makes rope and fits it to footbridges, hoists and cradles"
+  "work": "Crafting: makes rope and fits it to footbridges, hoists and cradles",
+  "mark": ""
  }
 ]

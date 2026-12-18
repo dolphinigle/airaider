@@ -41,7 +41,8 @@
   "restraintWeight": "middle",
   "restraint": "Rough rawhide cuffs tied with cord on both wrists, linked by a short iron chain, and a dark iron collar sitting snug round his neck with a small ring at the front",
   "jobPiece": "an iron coal shovel",
-  "keepsake": "a bright red woollen scarf from his old guard post, knotted loosely just below the collar"
+  "keepsake": "a bright red woollen scarf from his old guard post, knotted loosely just below the collar",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -88,7 +89,8 @@
   "restraint": "A single broad cuff of rough dark iron sits round his right ankle, closed with one thick rivet, with no chain on it.",
   "jobPiece": "small brass ore scales",
   "keepsake": "a chipped amethyst on a thin cord round his neck",
-  "lowerGarment": ""
+  "lowerGarment": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -133,7 +135,8 @@
   "restraint": "A dark iron chain runs over his right shoulder and under his left arm, taut across his bare chest, with a heavy iron manacle on each wrist joined by a short chain, and a riveted iron collar with a short broken chain hanging from its front",
   "jobPiece": "a heavy pickaxe",
   "keepsake": "",
-  "lowerGarment": "tight coal-dusted charcoal wool breeches"
+  "lowerGarment": "tight coal-dusted charcoal wool breeches",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -177,7 +180,8 @@
   "restraintWeight": "very light",
   "restraint": "A single braided hemp cord tied round his left wrist",
   "jobPiece": "a hammer and rock chisel in one hand",
-  "keepsake": "a bright green feather from his travels, tied behind one ear"
+  "keepsake": "a bright green feather from his travels, tied behind one ear",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -189,7 +193,7 @@
   "twist": "A quiet wolfkin veteran who props up the deepest tunnels and keeps the other miners safe.",
   "personality": "calm, quiet, dependable, careful, haunted",
   "expression": "a steady, tired, faraway stare",
-  "face": "Wolf head with dull sable fur, a soft fawn muzzle, a pale scar cutting through his left brow, deep-set storm-grey eyes with dark rims, a square jaw and tall alert ears; close-cropped black hair over his crown",
+  "face": "Wolf head with dull sable fur, a soft fawn muzzle, a dark cloth patch tied over his left eye, the right eye deep-set and storm-grey with a dark rim, a square jaw and tall alert ears; close-cropped black hair over his crown",
   "body": "bara",
   "bodyText": "bara furry build, broad and dense with muscle, a fawn furry chest, sculpted abs, a thick neck, huge back and arms from tunnel work, dull sable fur with a few pale scars, a heavy dark tail",
   "heightCm": 189,
@@ -221,6 +225,7 @@
   "restraintWeight": "none",
   "restraint": "none",
   "jobPiece": "a short timber prop and wedge under one arm",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": "eye: dark cloth patch over the left eye"
  }
 ]

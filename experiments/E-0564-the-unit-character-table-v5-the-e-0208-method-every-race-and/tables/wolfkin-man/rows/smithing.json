@@ -9,7 +9,7 @@
   "twist": "A proud wolfkin swordsmith who takes his time and only lets good blades leave his forge.",
   "personality": "proud, blunt, patient, exacting",
   "expression": "one brow raised, a wry appraising half-smile",
-  "face": "an anthro wolf face with black-brown fur and a broad singed-tan muzzle, warm amber eyes under heavy brows, a small burn nick on the bridge of the nose, one notched ear, thick cheek ruffs; thick black-brown hair with steel-grey streaks growing out of his crown fur, pulled into a long low tail with the ears clear",
+  "face": "an anthro wolf face with black-brown fur and a broad singed-tan muzzle, warm amber eyes under heavy brows, a small burn nick on the bridge of the nose, thick cheek ruffs; thick black-brown hair with steel-grey streaks growing out of his crown fur, pulled into a long low tail with the ears clear",
   "body": "musclegut",
   "bodyText": "musclegut furry build, big muscles with a big round belly, black-brown fur with a singed-tan chest and belly, heavy forearms flecked with small spark scars",
   "heightCm": 184,
@@ -34,7 +34,8 @@
   "kit": "a worn cross-peen forging hammer and long iron tongs gripping a glowing sword blank",
   "variant": "hammer and tongs",
   "work": "Smithing: forges swords and blades at the forge",
-  "lowerGarment": "low-slung fitted scorched-linen canvas work trousers singed at the knees"
+  "lowerGarment": "low-slung fitted scorched-linen canvas work trousers singed at the knees",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -71,7 +72,8 @@
   "kit": "a long two-handed sledgehammer, a squat horned anvil and one finished horseshoe",
   "variant": "two-handed sledge",
   "work": "Smithing: forges horseshoes, axles and gate irons",
-  "lowerGarment": "close-fitting heather-purple wool trousers"
+  "lowerGarment": "close-fitting heather-purple wool trousers",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -83,9 +85,9 @@
   "twist": "A loud, warm-hearted wolfkin from the hill clans who makes axes and loves every one of them.",
   "personality": "loud, warm, sincere, sentimental",
   "expression": "huge fanged grin, eyes shining",
-  "face": "an anthro wolf face with shaggy brown fur and a cream muzzle, bright sea-green eyes, a wide nose, one chipped fang, a woad-blue stripe painted down the forehead; a long copper mane of hair growing out of his crown fur, worn in thick braids with bone rings behind the ears",
+  "face": "an anthro wolf face with shaggy brown fur and a cream muzzle, bright sea-green eyes, a wide nose, a woad-blue stripe painted down the forehead; a long copper mane of hair growing out of his crown fur, worn in thick braids with bone rings behind the ears",
   "body": "bear",
-  "bodyText": "bear furry build, massive and thick all over with a heavy chest and solid soft belly, long shaggy brown fur with a fluffy cream chest, woad-blue swirls painted on both shoulders",
+  "bodyText": "bear furry build, massive and thick all over with a heavy chest and solid soft belly, long shaggy brown fur with a fluffy cream chest, bold woad-blue swirls tattooed over both shoulders",
   "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "skimpy",
@@ -107,7 +109,8 @@
   ],
   "kit": "a newly forged bearded axe with a knotwork-carved haft, small hide hand bellows and a mead horn",
   "variant": "bearded axe, bellows",
-  "work": "Smithing: forges axe heads and fits them to hafts"
+  "work": "Smithing: forges axe heads and fits them to hafts",
+  "mark": "tattoo: woad-blue swirls over both shoulders"
  },
  {
   "kind": "merc",
@@ -143,7 +146,8 @@
   ],
   "kit": "a small ball-faced riveting hammer and a half-finished articulated steel gauntlet",
   "variant": "riveting hammer, gauntlet",
-  "work": "Smithing: fits and repairs the company's plate armour"
+  "work": "Smithing: fits and repairs the company's plate armour",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -180,6 +184,7 @@
   "kit": "a matched pair of short-hafted striker's hammers and a bent horseshoe",
   "variant": "paired striker's hammers",
   "work": "Smithing: strikes hot iron for the master smith",
-  "lowerGarment": "tight cobalt-blue cotton trousers"
+  "lowerGarment": "tight cobalt-blue cotton trousers",
+  "mark": ""
  }
 ]

@@ -9,7 +9,7 @@
   "twist": "A grave wolfkin sentinel who keeps his oath to a dying dragon and never tells a lie.",
   "personality": "grave, honest, quiet, immovable",
   "expression": "level, unblinking stare, mouth firmly closed",
-  "face": "a handsome adult wolf face with dark grey fur, a smoke-pale muzzle and pale brows, a long straight muzzle, a strong square jaw, a notch in the left ear, narrow pale-green eyes with slit dragon pupils, a thin curl of smoke at the corner of the mouth; short sleek fur over his crown, no head hair",
+  "face": "a handsome adult wolf face with dark grey fur, a smoke-pale muzzle and pale brows, a long straight muzzle, a strong square jaw, narrow pale-green eyes with slit dragon pupils, a thin curl of smoke at the corner of the mouth; short sleek fur over his crown, no head hair",
   "body": "bara",
   "bodyText": "towering bara furry build, massive shoulders, thick arms and sculpted abs, dark grey fur with a smoke-pale furry chest",
   "heightCm": 192,
@@ -33,7 +33,8 @@
   ],
   "kit": "a slender translucent green dragon spirit, wolf-sized and long-bodied, and an old dragon fang set in a bronze hand-grip",
   "variant": "dragon spirit coil",
-  "work": "Lore: catalogues old oaths, relics and dragon records"
+  "work": "Lore: catalogues old oaths, relics and dragon records",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -45,7 +46,7 @@
   "twist": "A cold, polite wolfkin steward who guards a sleeping dragon's hoard with complete devotion.",
   "personality": "impeccable, polite, dry, dangerous, devoted",
   "expression": "cool half-lidded gaze, the faintest polite smile",
-  "face": "a sleek, elegant adult wolf face with silver-grey fur and a white muzzle, a slim refined muzzle, sharp cheek fur, tall neat ears with one small gold ear cuff, cold amethyst eyes under dark straight brows; long sleek plum-black hair growing out of his crown fur, combed back between the ears and tied in a low tail",
+  "face": "a sleek, elegant adult wolf face with silver-grey fur and a white muzzle, a slim refined muzzle, sharp cheek fur, tall neat ears, cold amethyst eyes under dark straight brows; long sleek plum-black hair growing out of his crown fur, combed back between the ears and tied in a low tail",
   "body": "hunk",
   "bodyText": "tall hunk furry build, broad chest, trim waist and firm thighs, silver-grey fur with a white furry chest",
   "heightCm": 185,
@@ -70,7 +71,8 @@
   "kit": "a heavy gold signet ring with a plain coiled-wyrm seal that pours violet dragon flame, and a small ring of hoard keys",
   "variant": "wyrm-seal signet",
   "work": "Leadership: runs the household staff, stores and duty roster",
-  "lowerGarment": "fitted black wool trousers"
+  "lowerGarment": "fitted black wool trousers",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -82,7 +84,7 @@
   "twist": "A wild, loud wolfkin who wrestles dragons, drinks with them afterwards and fights with a dragon's roar.",
   "personality": "loud, generous, fearless, boastful",
   "expression": "huge fanged grin, eyes blazing with delight",
-  "face": "a rugged, handsome adult wolf face with fiery russet fur and a cream muzzle, a broad blunt muzzle, one chipped fang, thick bristling brows, three pale claw scars over the nose, bright molten-gold eyes; a tall, wild orange-red mane growing out of his crown fur and sweeping back behind clear upright ears",
+  "face": "a rugged, handsome adult wolf face with fiery russet fur and a cream muzzle, a broad blunt muzzle, long white fangs, thick bristling brows, bright molten-gold eyes; a tall, wild orange-red mane growing out of his crown fur and sweeping back behind clear upright ears",
   "body": "musclegut",
   "bodyText": "musclegut furry build, big muscles with a big round belly, tree-trunk arms and thighs, fiery russet fur with a cream furry chest and belly",
   "heightCm": 188,
@@ -107,7 +109,8 @@
   "kit": "the dragon's borrowed roar, a blast of red-gold spirit flame from his own jaws, and an iron-hooped oak tankard",
   "variant": "borrowed dragon roar",
   "work": "Athletics: splits logs and stacks trunks in the Work Yard",
-  "lowerGarment": "snug oak-brown hide trunks cut high on the thigh"
+  "lowerGarment": "snug oak-brown hide trunks cut high on the thigh",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -144,6 +147,7 @@
   "kit": "long curved claws of ember-orange dragon fire burning over his own hands",
   "variant": "dragon-fire claws",
   "work": "Mining: cuts coal and breaks the hardest rock faces",
-  "lowerGarment": "tight charcoal wool breeches"
+  "lowerGarment": "tight charcoal wool breeches",
+  "mark": ""
  }
 ]

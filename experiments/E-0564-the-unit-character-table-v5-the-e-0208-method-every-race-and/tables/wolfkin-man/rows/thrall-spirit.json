@@ -9,7 +9,7 @@
   "twist": "A steady wolfkin grave watcher who carries a lantern and fights alongside the spirits he guarded.",
   "personality": "stoic, steady, quiet, respectful",
   "expression": "calm level gaze, mouth closed, quietly unbreakable",
-  "face": "a handsome adult wolf face, deep night-brown fur with crisp white skull-like markings round the eyes, down the cheeks and over the muzzle; pale lichen-green eyes, a strong straight muzzle, a heavy calm brow, tall upright ears with one small nick; short sleek fur over his crown, no head hair",
+  "face": "a handsome adult wolf face, deep night-brown fur with crisp white skull-like markings round the eyes, down the cheeks and over the muzzle; pale lichen-green eyes, a strong straight muzzle, a heavy calm brow, tall upright ears; short sleek fur over his crown, no head hair",
   "body": "bara",
   "bodyText": "towering bara furry build, huge square shoulders, thick pecs and sculpted abs, night-brown fur with a white muzzle and a smoky cream chest, heavy forearms, a long dark tail",
   "heightCm": 192,
@@ -41,7 +41,8 @@
   "restraintWeight": "middle",
   "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a collar of knotted rawhide cord round his neck, its front plain with no ring.",
   "jobPiece": "bone-handled spirit lantern",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -53,7 +54,7 @@
   "twist": "A menacing wolfkin raider who beats his war drum and calls on his ancestors for strength.",
   "personality": "loud, proud, menacing, fearless",
   "expression": "a slow fanged grin under a burning stare",
-  "face": "a fierce handsome adult wolf face, smoke-black fur with an ash-white muzzle and throat, smeared blue warpaint in a broad band across the eyes; blazing ice-blue eyes, a broad powerful muzzle, long fangs, a scar through one brow; a long mane of hair growing out of his crown fur in thick blue-painted braids with bone rings, falling behind his upright ears",
+  "face": "a fierce handsome adult wolf face, smoke-black fur with an ash-white muzzle and throat, smeared blue warpaint in a broad band across the eyes; blazing ice-blue eyes, a broad powerful muzzle, long fangs; a long mane of hair growing out of his crown fur in thick blue-painted braids with bone rings, falling behind his upright ears",
   "body": "bara",
   "bodyText": "massive bara furry build, enormous shoulders and arms, deep heavy pecs over hard sculpted abs, smoke-black fur with an ash-white chest and stomach, thick thighs, a bushy black tail",
   "heightCm": 197,
@@ -86,7 +87,8 @@
   "restraint": "A thick scarred wooden wrist stock bound with iron locks both wrists in front of his bare stomach, his big forearms straining against the wood, and a broad flat collar of rough dark iron circles his neck with a short broken chain hanging from its front.",
   "jobPiece": "small skin war drum, gripped by its rim in one paw",
   "keepsake": "",
-  "lowerGarment": "tight bear-brown hide trousers"
+  "lowerGarment": "tight bear-brown hide trousers",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -130,7 +132,8 @@
   "restraintWeight": "middle",
   "restraint": "A hinged rough dark iron collar sits round his neck inside the torn brocade, a short iron chain hanging loose from its front, with an iron manacle on his left wrist and a matching iron manacle on his right wrist, the two linked by a short iron chain.",
   "jobPiece": "ancestral silver sceptre",
-  "keepsake": "a small carved jade pendant of his family crest on a thin silver cord"
+  "keepsake": "a small carved jade pendant of his family crest on a thin silver cord",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -175,7 +178,8 @@
   "restraint": "A single thin hemp cord is tied round one thick wrist.",
   "jobPiece": "warm clay hearth-pot",
   "keepsake": "a lumpy necklace of bright green clay beads, one baked in the hearth-pot for each year of his ember spirit's life",
-  "lowerGarment": "snug oat-linen trousers knotted at one hip"
+  "lowerGarment": "snug oat-linen trousers knotted at one hip",
+  "mark": ""
  },
  {
   "kind": "thrall",
@@ -187,7 +191,7 @@
   "twist": "A disciplined wolfkin exorcist who follows every order and ends his fights as quickly as possible.",
   "personality": "precise, obedient, disciplined, unsentimental",
   "expression": "cool and composed, eyes half-lidded, faintly appraising",
-  "face": "a sleek, strikingly handsome adult wolf face, silver-white fur with a pure white muzzle and solid black ears; narrow garnet-red eyes with dark rims, a slim refined muzzle, sharp cheek fur, one thin scar along the jaw; sleek black hair growing out of his crown fur, tied in a tight topknot, the sides shaved short",
+  "face": "a sleek, strikingly handsome adult wolf face, silver-white fur with a pure white muzzle and solid black ears; narrow garnet-red eyes with dark rims, a slim refined muzzle, sharp cheek fur; sleek black hair growing out of his crown fur, tied in a tight topknot, the sides shaved short",
   "body": "hunk",
   "bodyText": "trim muscular hunk furry build, defined bare shoulders and arms, narrow waist, firm chest and flat abs, silver-white fur with a pure white chest, a smooth black tail",
   "heightCm": 180,
@@ -219,6 +223,7 @@
   "restraintWeight": "none",
   "restraint": "none",
   "jobPiece": "iron-ringed short staff",
-  "keepsake": ""
+  "keepsake": "",
+  "mark": ""
  }
 ]

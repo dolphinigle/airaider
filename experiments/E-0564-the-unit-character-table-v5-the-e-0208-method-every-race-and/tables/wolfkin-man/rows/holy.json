@@ -9,7 +9,7 @@
   "twist": "A cheerful, simple-hearted wolfkin strongman who heals his friends with the holy light of his muscles.",
   "personality": "cheerful, proud, sincere, simple-hearted",
   "expression": "huge open grin, bright trusting eyes",
-  "face": "a wolf's face with cream-gold fur, a white muzzle and white cheeks, a broad strong jaw, a honey-brown nose, round amber eyes under thick golden brows, one small notch in the left ear; a luminous golden head of hair growing out of his crown fur, swept up and back between his clear upright ears",
+  "face": "a wolf's face with cream-gold fur, a white muzzle and white cheeks, a broad strong jaw, a honey-brown nose, round amber eyes under thick golden brows; a luminous golden head of hair growing out of his crown fur, swept up and back between his clear upright ears",
   "body": "bara",
   "bodyText": "bara furry build, enormous rounded shoulders and arms, heavy white-furred chest, sculpted abs, thick thighs, cream-gold fur with white down the front, a full golden tail",
   "heightCm": 193,
@@ -34,7 +34,8 @@
   "kit": "no weapon: warm golden light shining from his bare forearms and fists",
   "variant": "radiant bare arms",
   "work": "Athletics: splits firewood and hauls water in the Work Yard",
-  "lowerGarment": "a snug holy-white wool loincloth wrapped close around his hips"
+  "lowerGarment": "a snug holy-white wool loincloth wrapped close around his hips",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -46,7 +47,7 @@
   "twist": "A solemn wolfkin paladin who carries a great hammer and judges everyone fairly.",
   "personality": "solemn, fair, patient, honourable",
   "expression": "calm level stare, mouth closed and firm",
-  "face": "a wolf's face with cool blue-silver fur, a clean white muzzle, a darker slate stripe running from brow to nose, a long straight muzzle, narrow ice-blue eyes, a thin old scar through the right brow, tall pointed ears; short sleek fur over his crown, no head hair",
+  "face": "a wolf's face with cool blue-silver fur, a clean white muzzle, a darker slate stripe running from brow to nose, a long straight muzzle, narrow ice-blue eyes, tall pointed ears; short sleek fur over his crown, no head hair",
   "body": "hunk",
   "bodyText": "hunk furry build, broad square shoulders, firm white-furred chest, flat defined stomach, long strong legs, blue-silver fur over the back and arms, a sleek straight tail",
   "heightCm": 187,
@@ -70,7 +71,8 @@
   ],
   "kit": "a long-hafted steel judgment hammer with a square head, white light burning in its seams",
   "variant": "radiant judgment hammer",
-  "work": "Leadership: settles company quarrels over pay, bunks and duties"
+  "work": "Leadership: settles company quarrels over pay, bunks and duties",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -106,7 +108,8 @@
   ],
   "kit": "a stout bronze mace whose caged head is a lantern glowing with steady golden light",
   "variant": "glowing lantern mace",
-  "work": "Doctor: tends the infirmary's long-stay beds and soaks sore feet"
+  "work": "Doctor: tends the infirmary's long-stay beds and soaks sore feet",
+  "mark": ""
  },
  {
   "kind": "merc",
@@ -142,6 +145,7 @@
   ],
   "kit": "a blunt steel training sword with a worn leather grip, its edges lined with pale golden light",
   "variant": "light-edged training sword",
-  "work": "Smithing: pumps the bellows, hammers nails and polishes plate"
+  "work": "Smithing: pumps the bellows, hammers nails and polishes plate",
+  "mark": ""
  }
 ]
