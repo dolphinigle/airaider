@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Japanese pumpkin-grower thrall",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Japanese pumpkin grower who works the fields with a bright laugh and muddy hands.",
+  "personality": "cheerful, energetic, friendly, hard-working",
+  "expression": "a wide, open laugh with bright eyes",
+  "face": "a Japanese adult woman's face with light tan skin, softly rounded cheeks, a small straight nose, a wide smiling mouth and thick straight brows; large amber eyes; chestnut hair in a short fluffy bob that ends at the jaw",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, light tan skin, firm working arms and strong bare legs",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a very short shift of straw-coloured hemp knotted in a big floppy knot on one shoulder, the other shoulder and both arms bare, its side torn open from ribs to hip and drawn together with two ties of rope over bare skin, the jagged hem ending at the top of the thigh over brief moss-brown shorts, one large pumpkin-rust patch on the front; bare legs, plain straw sandals",
+  "palette": [
+   [
+    "straw linen",
+    "#c9b27c"
+   ],
+   [
+    "moss brown",
+    "#6b6340"
+   ],
+   [
+    "pumpkin rust",
+    "#b5652f"
+   ]
+  ],
+  "kit": "a big round orange pumpkin with a curled green stem",
+  "variant": "harvested pumpkin",
+  "work": "Nature: grows and harvests pumpkins and squash on the farm",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A pumpkin grower on a small village farm",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a big round orange pumpkin",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Korean persimmon-orchard-keeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Korean persimmon orchard keeper who mothers the whole household and is glad to belong there.",
+  "personality": "warm, motherly, contented, gently teasing",
+  "expression": "a soft, fond smile with relaxed eyes",
+  "face": "a Korean adult woman's face with fair skin, a smooth oval shape, a soft low-bridged nose, full lips and gently arched brows; warm brown single-lidded eyes; black hair in a low loose bun with soft side locks, held by a carved persimmon-wood hairpin",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth fair shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress with a side slit",
+  "clothes": "a faded persimmon-orange hanbok dress worn off both shoulders, its high cream chest band tied firmly with a leaf-green ribbon, the full patched skirt pinned up at one side to mid-thigh over a frayed cream underskirt; shoulders, collarbones and one lower leg bare, feet in worn cloth shoes",
+  "palette": [
+   [
+    "faded persimmon",
+    "#c9774a"
+   ],
+   [
+    "cream",
+    "#e6d8bb"
+   ],
+   [
+    "leaf green",
+    "#6f8450"
+   ]
+  ],
+  "kit": "a long-handled wooden fruit picker with a small cloth catching bag, shoulder-high",
+  "variant": "fruit picker",
+  "work": "Nature: tends the orchard trees and picks the ripe fruit",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Content in slavery",
+  "before": "The keeper of a hillside persimmon orchard",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "She wears a thin rawhide collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled wooden fruit picker",
+  "keepsake": "a carved persimmon-wood hairpin, warm orange-brown"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Chinese border-soldier thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet, broken Chinese border soldier who waters the vegetable beds and rarely looks up.",
+  "personality": "quiet, weary, obedient, withdrawn",
+  "expression": "a distant, lowered gaze and a still mouth",
+  "face": "a Chinese adult woman's face with pale skin, long and fine-boned, with high cheekbones, slightly hollow cheeks, a slim straight nose and pale lips; tired grey eyes with faint shadows beneath; dark ash-brown hair, straight and loose to the shoulder blades, a few strands across her brow",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and a soldier's light lean muscle, pale skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long ash-grey quilted smock falling straight to the shins, its high neck fastened with mud-brown cloth ties, the side seams split to the knee, dull olive patches at the elbows and hem, frayed sleeves hanging past the wrists; loose mud-brown trousers and cloth-wrapped feet below, only her face, neck and hands showing",
+  "palette": [
+   [
+    "ash grey",
+    "#8d8b85"
+   ],
+   [
+    "mud brown",
+    "#5d5044"
+   ],
+   [
+    "dull olive",
+    "#74754f"
+   ]
+  ],
+  "kit": "a plain wooden watering bucket with a rope handle",
+  "variant": "watering bucket",
+  "work": "Nature: hauls water and tends the vegetable beds in the garden",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Broken will",
+  "before": "A border soldier whose whole garrison fell",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope is tied round each wrist over the sleeves with a slack length between them, and she wears a plain dark iron collar, its front smooth all the way round.",
+  "jobPiece": "a plain wooden watering bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Chinese peony-garden lady thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Chinese lady of a famous peony garden who tends the flower beds with perfect dignity.",
+  "personality": "proud, refined, composed, exacting",
+  "expression": "a cool, lifted look with a faint superior smile",
+  "face": "a Chinese adult woman's face with porcelain-fair skin, elegant high cheekbones, a slender high-bridged nose, a small pointed chin and fine arched brows; long violet eyes; plum-black hair in a high looped knot with long tails falling behind; a tarnished gold peony earring in one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a narrow waist and round hips, porcelain-fair skin, a long neck and graceful hands",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk bodice with a sheath skirt",
+  "clothes": "a scuffed peony-pink silk bodice, boned and closed up the front with dull gold knot buttons to a high collar, with long clinging sleeves worn thin at the elbows, and a narrow dusty ivory silk skirt fitted from waist to ankle, its torn hem split to the knee; every line close to the body, one calf showing above scuffed ivory slippers",
+  "palette": [
+   [
+    "faded peony",
+    "#b8587a"
+   ],
+   [
+    "dusty ivory",
+    "#ddd0bc"
+   ],
+   [
+    "dull gold",
+    "#a98b4a"
+   ]
+  ],
+  "kit": "a small pair of iron pruning shears",
+  "variant": "pruning shears",
+  "work": "Nature: prunes and tends the flower beds of the garden",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Captured noble",
+  "before": "The lady of a famous peony garden",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A slim dark iron cuff sits on each wrist over the sleeve ends, the two cuffs separate with no chain between them.",
+  "jobPiece": "a small pair of iron pruning shears",
+  "keepsake": "a single tarnished gold peony earring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Korean ginseng-grower thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Korean ginseng grower who speaks softly and handles every root with great care.",
+  "personality": "shy, gentle, careful, patient",
+  "expression": "a small, bashful smile with a light blush",
+  "face": "a Korean adult woman's face with fair skin and freckles across the nose and cheeks, a slim heart shape with defined cheekbones, a small soft nose and delicate lips; hazel single-lidded eyes under straight light brows; honey-brown hair parted in the centre into two low braids that rest on her collarbones",
+  "body": "slender",
+  "bodyText": "slim and long-legged, with a narrow waist, light muscle in the arms and fair skin freckled at the forearms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an earth-brown sackcloth tunic crossed at the chest and bound snugly at the waist with a wide oatmeal cloth strip, its fitted sleeves rolled to the elbow, over a straight oatmeal skirt to mid-calf with small sage patches near the hem; forearms and ankles bare, feet in woven straw shoes",
+  "palette": [
+   [
+    "earth brown",
+    "#75583f"
+   ],
+   [
+    "oatmeal",
+    "#cdbd9c"
+   ],
+   [
+    "sage",
+    "#8a9a78"
+   ]
+  ],
+  "kit": "a flat woven tray of pale ginseng roots with their fine root hairs",
+  "variant": "ginseng tray",
+  "work": "Nature: grows, digs and sorts ginseng and other root crops on the farm",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Shy",
+  "before": "A ginseng grower from a quiet mountain farm",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a flat woven tray of ginseng roots",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Korean crescent-spear outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Korean outlaw who leads with a crescent spear and never abandons her band.",
+  "personality": "rowdy, bold, loyal, quick-tempered",
+  "expression": "a cocky, toothy grin with one brow raised",
+  "face": "a Korean face with light tan skin, high wide cheekbones, a short straight nose and a strong rounded chin; bold dark single-lidded eyes under straight dark brows; ash-blonde hair in a messy layered wolf cut, choppy fringe, longer at the nape; small bone hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm light tan shoulders and arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a laced cleavage window and side split",
+  "clothes": "a sleeveless knee-length dress of shaggy fur-grey hide with a deep neckline laced in wild cherry cord, split up one side to mid-thigh over close moss-gold wool leggings, a wide cherry-red cloth belt strung with bone beads, grey hide wrist wraps and fur-topped ankle boots; arms, shoulders and cleavage bare",
+  "palette": [
+   [
+    "fur grey",
+    "#8a857f"
+   ],
+   [
+    "wild cherry",
+    "#d11f4f"
+   ],
+   [
+    "moss gold",
+    "#b5a52a"
+   ]
+  ],
+  "kit": "a long ash-wood spear with a steel point and a crescent-shaped side hook, the shaft bound in cherry-red cord",
+  "variant": "crescent-hooked spear",
+  "work": "animal handling: feeds and herds the camp's goats and cattle and milks them",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Japanese naginata gentlewoman",
+  "archetypeFamily": "sweetheart",
+  "twist": "A graceful Japanese lady who defends her household with a naginata and a gentle word.",
+  "personality": "gentle, devoted, graceful, steadfast",
+  "expression": "a soft, closed-lipped smile with a steady gaze",
+  "face": "a Japanese face with fair skin, a smooth oval shape, a slim high-bridged nose and small soft lips; soft dark almond eyes with long lashes under fine arched brows; glossy black hair, long and straight, parted in the centre and tied low with a white ribbon",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a graceful neck and light muscle, fair skin on slim forearms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "household retainer's kimono and hakama",
+  "clothes": "a pale apricot cotton retainer's kimono with a neat crossed collar and a small wisteria-flower pattern at the hem of the sleeves, the sleeves tied back with wisteria-purple cords, tucked into long pleated dark tea-green hakama with a flat wisteria waist sash, white split-toed socks and straw sandals; covered and loose, only the forearms and neck showing",
+  "palette": [
+   [
+    "pale apricot",
+    "#ffd2a8"
+   ],
+   [
+    "wisteria",
+    "#9f86d6"
+   ],
+   [
+    "dark tea green",
+    "#3c4a2c"
+   ]
+  ],
+  "kit": "a naginata with a slim curved steel blade, a small round guard and a dark green lacquered shaft with a wisteria silk tassel",
+  "variant": "lacquered naginata",
+  "work": "tailoring: sews and mends the company's kimono, shirts and bedding by needle",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Chinese crescent-blade general",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding Chinese general who raises her great-bladed polearm and steadies the whole line.",
+  "personality": "commanding, confident, fair, courageous",
+  "expression": "a level, confident gaze with a slight proud smile",
+  "face": "a Chinese face with fair skin, a well-defined jaw, a high straight nose and full lips painted deep red; confident brown eyes with upswept corners under strong dark brows; thick black hair drawn up into a full topknot bound with a short red tassel, a few long strands loose at the temples; jade drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a tall, statuesque figure with a very full bust, wide hips and soft strong thighs, fair skin on her neck and upper thighs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mountain-scale general's armour",
+  "clothes": "a fitted cuirass of interlocking gilded mountain scales with rounded shoulder guards over jade-white silk sleeves gathered into gilded bracers, a broad belt with a bronze lion-face buckle, a general's-red battle skirt split at both sides to mid-thigh over short jade-white trousers, and gilded greaves over red boots; a glimpse of thigh shows at the splits",
+  "palette": [
+   [
+    "gilded scale",
+    "#d6a02c"
+   ],
+   [
+    "general's red",
+    "#a3191f"
+   ],
+   [
+    "jade white",
+    "#dcebe0"
+   ]
+  ],
+  "kit": "a heavy polearm with a broad crescent-moon blade, a gilded lion-head socket and a thick red lacquered shaft",
+  "variant": "crescent-moon great blade",
+  "work": "leadership: drills the company's recruits in formation as their drill trainer",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Korean war-trident survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A stubborn Korean survivor who fights with a worn trident and has outlasted three armies.",
+  "personality": "stubborn, wary, resourceful, tough",
+  "expression": "a guarded, narrow-eyed look with a set jaw",
+  "face": "a Korean face with tanned skin, a square jaw, flat broad cheekbones, a slightly broad nose and a firm wide mouth; wary brown single-lidded eyes under thick straight brows, a dusting of sun freckles; black hair in a rough shoulder-length cut, tied back with uneven strands falling at the cheeks",
+  "body": "athletic",
+  "bodyText": "compact and toned with sporty muscle, firm shoulders, a flat hard stomach and strong thighs, tanned skin on one bare arm",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled hide bodice with leg wraps",
+  "clothes": "a high-necked black-green hide bodice fitted close and faced with small dull-bronze scales, one arm in a sleeve of overlapping bronze plates and the other bare to the shoulder, tight black-green hide breeches bound from mid-thigh to ankle in storm-lilac cloth wraps, a narrow knotted lilac sash and worn flat hide boots; every line of the build shows",
+  "palette": [
+   [
+    "dull bronze",
+    "#a37a44"
+   ],
+   [
+    "storm lilac",
+    "#8f8fc0"
+   ],
+   [
+    "black-green",
+    "#1d2b22"
+   ]
+  ],
+  "kit": "a worn three-pronged iron war trident with a notched middle prong and a dark wooden shaft patched with bronze bands and lilac cloth grip",
+  "variant": "three-pronged war trident",
+  "work": "survival: spears river fish and smokes them for the company's stores",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "dragonkin"
+ }
+]

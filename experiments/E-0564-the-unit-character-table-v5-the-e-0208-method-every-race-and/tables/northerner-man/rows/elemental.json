@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Nordic carpenter elementalist",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A humble Nordic carpenter who was chosen by the elements and would happily give them back.",
+  "personality": "humble, dutiful, uneasy, kind",
+  "expression": "an unsure half-smile under a worried brow",
+  "face": "a Nordic face with fair skin, a straight broad nose, high wide cheekbones and a strong square jaw; light brown-blond short hair combed loosely to one side, a short neat beard, thick brows drawn up in the middle, uneasy blue eyes",
+  "body": "bara",
+  "bodyText": "very broad shoulders, heavy chest and thick arms, sculpted abs, fair skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted leather waistcoat with sleeves",
+  "clothes": "a snug carpenter-blue leather waistcoat with long fitted sleeves, a high collar and a row of side buckles, drawn tight over the chest and arms, leaf-green leaf stitching along the seams; narrow sawdust-coloured knee breeches, pale sawdust wool stockings and plain blue leather shoes",
+  "palette": [
+   [
+    "carpenter blue",
+    "#6f8fae"
+   ],
+   [
+    "sawdust",
+    "#e1c089"
+   ],
+   [
+    "leaf rune green",
+    "#57a05a"
+   ]
+  ],
+  "kit": "four small floating element stones, one each of fire, water, wind and earth",
+  "variant": "floating element stones",
+  "work": "Crafting: saws planks and joins stools and tables in the workshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Slavic steam-bath stoker",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful Slavic steam-bath stoker who mixes fire and water and is proud of his hot stoves.",
+  "personality": "cheerful, simple, proud, generous",
+  "expression": "a wide, beaming grin",
+  "face": "a Slavic face with rosy fair skin, full ruddy cheeks, a broad soft nose and a wide chin with a dimple; brown cropped hair damp at the front, clean-shaven, thick straight brows, round cheerful blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, massive arms and thick thighs, rosy fair skin with a light trail of brown hair down the belly",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a short cape",
+  "clothes": "a short bright green wool shoulder cape closed with a round copper clasp, chest and round belly bare; a snug steam-white linen loincloth knotted at one hip; copper wrist cuffs and wooden clogs with copper studs, legs bare",
+  "palette": [
+   [
+    "bright green",
+    "#2fbf4a"
+   ],
+   [
+    "steam pearl",
+    "#eef3f1"
+   ],
+   [
+    "kettle copper",
+    "#c2693a"
+   ]
+  ],
+  "kit": "a small round copper kettle giving off bursts of hot steam, made from fire and water magic",
+  "variant": "steam kettle",
+  "work": "Athletics: chops stove wood and hauls water in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "a snug steam-white linen loincloth knotted at one hip"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Nordic fan elementalist",
+  "archetypeFamily": "cool guy",
+  "twist": "A composed Nordic wanderer who moves wind, rain and flame with a paper fan.",
+  "personality": "composed, unhurried, confident, observant",
+  "expression": "a level gaze with a faint, knowing smile",
+  "face": "a Nordic face with fair skin, a long high-bridged nose, sharp cheekbones and a clean narrow jaw; silver-blond hair tied in a short tail with loose strands at the temples, clean-shaven, slim pale brows, cool green eyes, a single maple-red drop earring",
+  "body": "hunk",
+  "bodyText": "athletic V-shaped build with a defined chest, firm abs and strong shoulders, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer gauze shirt with silk chest straps",
+  "clothes": "a sheer wind-teal gauze shirt with a crossed collar and fitted sleeves to the wrist, his chest and abs showing through it, tucked in at the waist under narrow maple-red silk straps that cross the chest and circle the ribs, slim dark rain-grey trousers, a flat maple-red belt with nothing hanging from it, dark grey split-toed cloth boots",
+  "palette": [
+   [
+    "wind teal",
+    "#2d9c9a"
+   ],
+   [
+    "rain grey",
+    "#78858f"
+   ],
+   [
+    "maple red",
+    "#cf3f2f"
+   ]
+  ],
+  "kit": "a maple-red paper folding fan painted with clouds, guiding thin streams of wind, rain and flame",
+  "variant": "paper folding fan",
+  "work": "Artistry: performs slow fan dances for the evening crowd on the stage",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none",
+  "lowerGarment": "slim dark rain-grey trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Slavic weather-keeper",
+  "archetypeFamily": "daddy",
+  "twist": "A protective Slavic weather-keeper who stops storms for travellers and reminds them to dress warmly.",
+  "personality": "protective, warm, steady, a little bossy",
+  "expression": "a fond, reassuring smile with crinkled eyes",
+  "face": "a Slavic face with ruddy skin, broad high cheekbones, a strong rounded nose and laugh lines; thick grey-brown hair swept back, a broad full beard greying at the chin, heavy brows, warm hazel-green eyes",
+  "body": "bear",
+  "bodyText": "big heavy-set build with a wide chest, thick arms and a solid belly, ruddy skin under thick grey-brown chest and body hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long winter coat with a hood",
+  "clothes": "a long, loose cloud-grey wool coat in three overlapping layers, closed to the neck with wooden toggles; a wide sunbreak-yellow shawl with grey stripes around the shoulders; a turf-green hood lined with pale fur, worn down; green wool mittens and sturdy grey felt boots",
+  "palette": [
+   [
+    "rain cloud",
+    "#7d7fa8"
+   ],
+   [
+    "sunbreak yellow",
+    "#f4d35e"
+   ],
+   [
+    "turf green",
+    "#3f7a2e"
+   ]
+  ],
+  "kit": "a thick knotted weather rope that looses earth, rain and wind from its knots",
+  "variant": "knotted weather rope",
+  "work": "Nature: waters the fields and shelters the seedlings from frost on the farm",
+  "heritage": "slavic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ }
+]

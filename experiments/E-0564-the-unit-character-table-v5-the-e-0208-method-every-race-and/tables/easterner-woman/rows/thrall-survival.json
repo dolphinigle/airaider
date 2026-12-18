@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Korean herb-gatherer thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming Korean herb gatherer who treats every mountain as home and every path as invitation.",
+  "personality": "carefree, curious, warm, hopeful",
+  "expression": "an open, sunny smile with bright, curious eyes",
+  "face": "a Korean face, an adult woman with sun-gold tan skin, high soft cheekbones, a small straight nose and full smiling lips; bright green single-lidded eyes under straight brows; long wavy chestnut hair falling loose past the shoulders with a few small white and violet wildflowers in it",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, strong walker's calves, sun-gold tan skin on the chest, arms and legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose grass-stained linen shirt with rolled sleeves, hanging open to the waist over a snug forest-green cloth band, midriff bare; a long faded violet skirt with a frayed hem, hitched up and tied at one side to show one leg to mid-thigh; bare feet in straw sandals",
+  "palette": [
+   [
+    "grass-stained linen",
+    "#bfb886"
+   ],
+   [
+    "forest",
+    "#5a6f4c"
+   ],
+   [
+    "faded violet",
+    "#85709a"
+   ]
+  ],
+  "kit": "a big tied bunch of fresh mountain herbs, leafy green with small violet flowers",
+  "variant": "herb bunch",
+  "work": "Survival: gathers wild herbs and roots for the household's stores",
+  "heritage": "korean",
+  "skin": "sun-gold tan",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A wandering herb gatherer who supplied mountain villages",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A single rough dark iron band is locked round her left ankle, with no chain on it.",
+  "jobPiece": "a bunch of mountain herbs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Japanese fur-trapper thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly Japanese fur trapper who denies caring and always leaves food for the others.",
+  "personality": "prickly, proud, stubborn, secretly caring",
+  "expression": "an angry sideways glare with set lips and a faint blush",
+  "face": "a Japanese face, an adult woman with fair skin, a pointed chin, a fine high-bridged nose and sharp slanting brows; fiery orange-brown upturned eyes; thick russet hair in two long side tails tied with cord, with a jagged fringe",
+  "body": "slender",
+  "bodyText": "tall-looking and lean with long legs, a narrow waist and light, wiry muscle, fair skin on the bare midriff",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff-baring hunting coat with shorts",
+  "clothes": "a short, scuffed fox-brown hunting coat with matted winter-white fur at the collar and cuffs, toggled shut across the chest and falling open below it over a bare midriff; tight, mended pine-green shorts over patched dark pine leggings; worn fur-topped hide boots",
+  "palette": [
+   [
+    "worn fox brown",
+    "#9b6b45"
+   ],
+   [
+    "winter white",
+    "#dcd6c8"
+   ],
+   [
+    "pine green",
+    "#43594a"
+   ]
+  ],
+  "kit": "a coiled wire snare with a small wooden peg",
+  "variant": "wire snare",
+  "work": "Survival: sets snares and brings in hides and small game",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A fur trapper who worked the snowy cedar forests",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit over her coat, crossing at an iron ring between her shoulder blades, and a thick rawhide cuff is laced tight round each wrist.",
+  "jobPiece": "a wire snare",
+  "keepsake": "a small russet fox-tail charm on a cord at her hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Chinese clam-digger thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sweet, trusting Chinese clam digger who follows every instruction and smiles at the tide.",
+  "personality": "sweet, trusting, dreamy, obedient",
+  "expression": "a soft, dreamy smile with relaxed, half-wandering eyes",
+  "face": "a Chinese face, a grown woman with sun-kissed tan skin, a smooth oval face, a soft rounded nose and full lips; dreamy blue eyes with long lashes under gently arched brows; long aqua-blue hair in a loose low tail threaded with small shell-white beads",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, sun-kissed tan skin on the shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soft shell-pink cotton halter, thick and opaque, tied behind the neck and back; a short, frayed sarong in faded sea blue knotted at one side over wet-sand-coloured cloth shorts; shoulders, midriff and legs bare, feet bare",
+  "palette": [
+   [
+    "shell pink",
+    "#cfa596"
+   ],
+   [
+    "wet sand",
+    "#a89272"
+   ],
+   [
+    "faded sea blue",
+    "#7197a6"
+   ]
+  ],
+  "kit": "a small wooden bucket full of clams",
+  "variant": "clam bucket",
+  "work": "Survival: digs clams and gathers shellfish for the kitchen",
+  "heritage": "chinese",
+  "skin": "sun-kissed tan",
+  "dress": "southern",
+  "disposition": "Docile",
+  "before": "A clam digger from a quiet fishing bay",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is knotted round her right ankle.",
+  "jobPiece": "a bucket of clams",
+  "keepsake": "a small pink spiral shell on a string round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Korean ice-fisher thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A resilient Korean exile who fished through frozen winters and trusts her own two hands.",
+  "personality": "resilient, self-reliant, steady, guarded",
+  "expression": "a level, steady gaze with a firm, closed mouth",
+  "face": "a Korean face, a grown woman with wind-reddened fair skin, broad high cheekbones, a strong jaw and a straight nose; pale blue single-lidded eyes under dark ash brows; ash-white hair in one thick short braid with loose wisps at the temples",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle with firm broad shoulders, a flat stomach and strong thighs, fair skin reddened by wind at the hands and throat",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hide jacket with snug trousers",
+  "clothes": "a close-fitting seal-grey hide jacket, side-fastened with whale-bone toggles, its elbows patched in frost blue and its collar worn low below the throat; snug, darned frost-blue wool trousers that follow the legs; battered seal-hide boots bound with bone-coloured cord",
+  "palette": [
+   [
+    "seal grey",
+    "#5d646b"
+   ],
+   [
+    "frost blue",
+    "#a2b4bf"
+   ],
+   [
+    "whale-bone",
+    "#d9cfb9"
+   ]
+  ],
+  "kit": "a short ice-fishing spear with a barbed three-pronged iron head and a worn wooden shaft",
+  "variant": "three-pronged fishing spear",
+  "work": "Survival: spears and nets fish, through the ice in winter",
+  "heritage": "korean",
+  "skin": "wind-reddened fair",
+  "dress": "northern",
+  "disposition": "Enduring",
+  "before": "An exile who lived by fishing a frozen coast",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle closes round each wrist with a chain of dark links between them, and a plain frost-dark iron collar sits round her neck, its front smooth all the way round.",
+  "jobPiece": "an ice-fishing spear",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Japanese eel-fisher thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A still, wordless Japanese eel fisher who waits in the reeds and never comes back empty-handed.",
+  "personality": "silent, patient, cold, watchful",
+  "expression": "a cool, blank stare with still lips",
+  "face": "a Japanese face, an adult woman with pale skin, a long narrow face, a slim straight nose and thin, well-shaped lips; heavy-lidded dark teal eyes under fine straight brows; jet-black hair, wet-sleek, cut to ear length at the back with one long side lock falling to the collarbone",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light swimmer's muscle, pale skin on the bare shoulders, arms and lower legs",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a strapless, ragged reed-green wading wrap wound in wide overlapping bands from the chest to the upper thighs like a close tube, held by a river-mud-brown cord belt; mist-grey cloth strips bound snugly round both thighs; shoulders and arms bare, lower legs and feet bare",
+  "palette": [
+   [
+    "reed green",
+    "#6d7a57"
+   ],
+   [
+    "river mud",
+    "#5b5146"
+   ],
+   [
+    "mist grey",
+    "#aeb5ae"
+   ]
+  ],
+  "kit": "a long, narrow eel trap of woven split bamboo",
+  "variant": "bamboo eel trap",
+  "work": "Survival: sets river traps and brings in eels and fish",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "An eel fisher who worked the marshes alone",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a long bamboo eel trap",
+  "keepsake": ""
+ }
+]

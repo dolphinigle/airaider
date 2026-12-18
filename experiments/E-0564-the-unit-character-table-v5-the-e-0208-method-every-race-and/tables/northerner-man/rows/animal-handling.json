@@ -1,0 +1,209 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Slavic lamb-rearing shepherd",
+  "archetypeFamily": "scary softie",
+  "twist": "A frightening Slavic with a thunderous voice who bottle-feeds orphaned lambs every night.",
+  "personality": "gruff, loud, protective, tender-hearted",
+  "expression": "a stern glower under heavy brows, with soft eyes",
+  "face": "a Slavic face with ruddy fair skin, broad high cheekbones, a wide strong nose and thick black brows; deep-set stern grey eyes; short bristly black hair standing up from the forehead; a huge, dense black beard down to the collarbones",
+  "body": "bear",
+  "bodyText": "a massive, heavy bear build with a thick chest, a solid round belly and big strong hands; ruddy fair skin under dense black chest and belly hair, hairy forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter furs",
+  "clothes": "an enormous knee-length raw-fleece sheepskin coat worn wool side out, shaggy and wide in the shoulders, closed with a broad dark peat leather belt; a pale sage wool scarf tucked in at the neck, loose dark peat wool trousers and thick pale sage felt boots with dark peat leather soles; only his face and hands show",
+  "palette": [
+   [
+    "raw fleece",
+    "#ede3cf"
+   ],
+   [
+    "dark peat",
+    "#43342a"
+   ],
+   [
+    "pale sage",
+    "#a7b899"
+   ]
+  ],
+  "kit": "a stoneware milk bottle with a soft leather teat, and a shoulder-high wooden shepherd's crook",
+  "variant": "lamb-feeding bottle",
+  "work": "Animal Handling: bottle-feeds orphaned lambs and tends the flock in the sheep barn",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Nordic goatherd",
+  "archetypeFamily": "nice guy",
+  "twist": "A good-natured Nordic goatherd who helps at every farm and is liked by every goat.",
+  "personality": "friendly, helpful, easy-going, dependable",
+  "expression": "a wide, open smile with crinkled eyes",
+  "face": "a Nordic face with fair, heavily freckled skin, round firm cheeks, a short broad nose and laugh lines; bright blue eyes under pale ginger brows; short ginger-blond curls; a full, curly ginger-blond beard, neatly rounded",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and sturdy thighs; fair freckled skin with curly ginger-blond hair over the chest, belly and forearms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the belly",
+  "clothes": "a tight rust and buttermilk checked wool shirt straining over his chest and round belly, sleeves rolled above the elbows and the hem tucked in; sturdy buttermilk cloth braces; snug meadow green wool trousers; thick buttermilk knitted socks folded over short rust-brown leather boots",
+  "palette": [
+   [
+    "checked rust",
+    "#c25b34"
+   ],
+   [
+    "meadow green",
+    "#5f9c46"
+   ],
+   [
+    "buttermilk",
+    "#f8ecc4"
+   ]
+  ],
+  "kit": "a brass goat bell on a leather strap, and a wooden milking pail",
+  "variant": "bell and pail",
+  "work": "Animal Handling: milks the goats and leads the herd in and out of the goat barn",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "snug meadow green wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Nordic horse breeder",
+  "archetypeFamily": "daddy",
+  "twist": "A calm, fatherly Nordic horse breeder who raises foals and stable hands with equal care.",
+  "personality": "calm, fatherly, patient, confident",
+  "expression": "a warm, knowing half-smile",
+  "face": "a Nordic face with sun-lined fair skin, a long straight nose, a strong square jaw and deep smile lines; crinkled blue eyes under straight silver brows; thick silver-blond hair swept back from the forehead; a short, well-kept silver beard",
+  "body": "mature",
+  "bodyText": "a fit, mature rider's build with broad shoulders, a firm chest, a trim waist and long strong legs; fair skin, sun-tanned at the throat and forearms, with a light dusting of silver-blond chest hair",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest shirt",
+  "clothes": "a soft riding sage linen shirt with full sleeves, unlaced halfway down to bare the middle of his chest and tucked in at the waist; a wide bay brown leather belt, close bay brown riding breeches and tall polished bay brown boots to the knee; fitted plum leather riding gloves",
+  "palette": [
+   [
+    "riding sage",
+    "#a9c48a"
+   ],
+   [
+    "bay brown",
+    "#703c22"
+   ],
+   [
+    "glove plum",
+    "#7a2f5a"
+   ]
+  ],
+  "kit": "a leather bridle with brass rings, and a wooden-backed horse grooming brush",
+  "variant": "bridle and brush",
+  "work": "Animal Handling: grooms the horses, raises the foals and teaches the stable hands in the stables",
+  "heritage": "nordic",
+  "skin": "sun-lined fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Slavic sled-dog trainer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet Slavic who trains sled dogs and shows them more warmth than people.",
+  "personality": "cool, quiet, disciplined, secretly affectionate",
+  "expression": "a calm, level stare with the faintest softness at the mouth",
+  "face": "a Slavic face with very pale skin, high wide cheekbones, a narrow straight nose and a clean, sharp jaw; pale blue, slightly slanted eyes with dark ash lashes; short, straight ash-silver hair with a fringe brushed across the forehead; clean-shaven",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build with a defined chest, flat hard abs, a narrow waist and strong runner's legs; very pale, cool-toned skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "a waist-length husky grey hide jacket fitted close to his chest and arms, fastened with carved bone toggles, aurora green lacing up both sides; matching skintight husky grey hide leggings with aurora green lacing down the outer thighs; black ice fur cuffs, a narrow black ice belt and close black ice hide boots with fur tops",
+  "palette": [
+   [
+    "husky grey",
+    "#8a97a5"
+   ],
+   [
+    "black ice",
+    "#2a3440"
+   ],
+   [
+    "aurora green",
+    "#6fe0b0"
+   ]
+  ],
+  "kit": "a padded leather sled-dog harness, and a hide feeding pouch of dried meat",
+  "variant": "sled-dog harness",
+  "work": "Animal Handling: feeds, grooms and harness-trains the sled dogs in the kennels",
+  "heritage": "slavic",
+  "skin": "very pale",
+  "dress": "wolfkin",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Nordic seal and turtle keeper",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy Nordic who minds the seals and turtles and naps beside them on warm sand.",
+  "personality": "lazy, mellow, good-humoured, unbothered",
+  "expression": "a sleepy, lopsided smile with half-lidded eyes",
+  "face": "a Nordic face with fair skin sunned pink across the cheeks and nose, a broad jaw, a straight blunt nose and full lips; sleepy green eyes under sun-bleached brows; shaggy, chin-length sun-bleached blond hair falling loosely around the face; light blond stubble",
+  "body": "bara",
+  "bodyText": "a huge, muscular bara build with a broad heavy chest, sculpted abs, thick arms and powerful thighs; fair skin sunned pink on the shoulders and chest",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare-chested and bare-legged in a short wrapped lagoon blue cotton loincloth, knotted at the hip with its ends tucked away; a driftwood brown cord strung with small shell pink seashells around his neck, a matching shell cord on one ankle, a woven driftwood brown band on one upper arm and flat driftwood brown rope sandals",
+  "palette": [
+   [
+    "lagoon",
+    "#2fa3c7"
+   ],
+   [
+    "shell pink",
+    "#f6cfc2"
+   ],
+   [
+    "driftwood",
+    "#9c8467"
+   ]
+  ],
+  "kit": "a wooden fish bucket with a rope handle, and a long-handled scrubbing brush",
+  "variant": "fish bucket, brush",
+  "work": "Animal Handling: feeds the seals and scrubs the turtles' shells at the zoo",
+  "heritage": "nordic",
+  "skin": "pink-sunned fair",
+  "dress": "southern",
+  "bodyHair": "none",
+  "lowerGarment": "a short wrapped lagoon blue cotton loincloth"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Japanese frying-pan tavern cook",
+  "archetypeFamily": "joker",
+  "twist": "A clowning Japanese cook who fights with a frying pan and worse jokes than soup.",
+  "personality": "playful, good-humoured, warm, shameless, brave",
+  "expression": "a wide, lopsided grin with one eyebrow raised",
+  "face": "a Japanese woman's adult face with fair skin and a warm flush on full cheeks, a soft rounded nose, a wide mouth with deep dimples, thick expressive eyebrows, merry brown eyes with laugh lines; brown hair in a crooked bun held by two wooden chopsticks, loose wisps at the temples and a short uneven fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair skin, firm forearms from kitchen work",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "tavern cook's kimono",
+  "clothes": "a loose green checked cotton kimono, calf-length, its sleeves rolled above the elbows and tied back with a tomato red cord, a big egg yellow apron with a deep front pocket over it, a tomato red sash, white split-toed socks and wooden sandals; forearms and a little collarbone show",
+  "palette": [
+   [
+    "checked green",
+    "#3fa06a"
+   ],
+   [
+    "egg yellow",
+    "#ffe27a"
+   ],
+   [
+    "tomato red",
+    "#e8432f"
+   ]
+  ],
+  "kit": "a large, heavy black iron frying pan with a long handle, and a long iron soup ladle tucked in her sash",
+  "variant": "iron frying pan",
+  "work": "cooking: fries eggs, noodles and fish in the kitchen and serves them out in the mess hall",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "Chinese silk-sleeve dancer",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny Chinese dancer who whirls weighted silk sleeves and seldom notices whom she hits.",
+  "personality": "sunny, dreamy, kind, trusting, carefree",
+  "expression": "a bright, open smile with a faraway look",
+  "face": "a Chinese woman's adult face with light tan skin, a smooth oval shape, high soft cheekbones, a small straight nose, full lips tinted papaya, long-lashed innocent brown eyes under softly arched brows; sleek black hair, centre parted, in one hip-length plait threaded with aqua and violet pink beads, small gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft figure with a very full bust, a smooth bare waist, wide hips and soft strong thighs, light tan skin on the midriff and shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over a full-length skirt",
+  "clothes": "a short fitted papaya silk choli, opaque and edged in gold thread, with violet pink silk sleeves that run far past her hands, a high-waisted aqua skirt in full knife pleats down to the ankle, a narrow violet pink waist sash with beaded ends, flat gold dancing slippers; the whole midriff and lower back are bare",
+  "palette": [
+   [
+    "papaya",
+    "#ff9f6b"
+   ],
+   [
+    "aqua",
+    "#6edfe0"
+   ],
+   [
+    "violet pink",
+    "#c45ab8"
+   ]
+  ],
+  "kit": "a pair of very long violet pink silk sleeves with small round brass weights sewn into the ends",
+  "variant": "weighted silk sleeves",
+  "work": "artistry: performs sleeve dances for the tavern and camp audiences",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "Korean iron-abacus paymistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern Korean army paymistress who fights with an iron abacus and corrects every stance.",
+  "personality": "strict, exact, fair, sharp-tongued, composed",
+  "expression": "a level, disapproving stare with lips pressed thin",
+  "face": "a Korean woman's mature adult face with fair skin, a long refined shape, high flat cheekbones, a slim straight nose, a firm narrow mouth in muted rose, straight dark brows, stern dark single-lidded eyes behind thin oval brass spectacles; steel-streaked brown hair combed smooth from a side parting into a plait coiled flat over one ear",
+  "body": "slender",
+  "bodyText": "tall and willowy with an upright back, long legs, a narrow waist and light muscle, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "paymaster's fitted coat",
+  "clothes": "a close-cut olive gold wool coat to mid-thigh, double-buttoned in brass up to a stiff ivory rose collar, with stiff turned-back ivory rose cuffs, a dark maroon leather belt lined with small coin pouches, narrow dark maroon trousers and polished low-heeled boots; fully covered, the cut follows her waist and long legs",
+  "palette": [
+   [
+    "olive gold",
+    "#8f8a2e"
+   ],
+   [
+    "ivory rose",
+    "#f3d3cc"
+   ],
+   [
+    "dark maroon",
+    "#4a1a2c"
+   ]
+  ],
+  "kit": "a heavy iron abacus as long as her forearm, with a thick riveted frame, steel rods and dark iron beads",
+  "variant": "iron abacus",
+  "work": "lore: keeps the company's pay records and copies its accounts as a scribe",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "Japanese anchor-swinging sailor",
+  "archetypeFamily": "tomboy",
+  "twist": "A breezy Japanese sailor who swings an anchor on its chain and laughs with her crew.",
+  "personality": "easy-going, bold, loyal, sporty, cheerful",
+  "expression": "a relaxed, toothy grin with sun-narrowed eyes",
+  "face": "a Japanese woman's adult face with tanned skin, a strong neat jaw, a short broad nose dusted with sun freckles, straight bold eyebrows, bright brown eyes, a wide easy mouth; sun-lightened brown hair, short, salty and wind-ruffled, pushed back off the forehead, a small gold hoop in each ear",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm round shoulders, defined arms, a flat strong stomach and strong thighs, tanned skin on the bare arms and calves",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted sailor's knit and tight trousers",
+  "clothes": "a sleeveless high-necked sailor's knit in bright aqua and deep navy stripes, close as a second skin, tight deep navy cotton trousers rolled to just below the knee, a broad sunset orange sash patterned with aqua waves and hung with two small brass bells, navy cloth wrist wraps and flat rope-soled shoes; arms, shoulders and calves are bare",
+  "palette": [
+   [
+    "bright aqua",
+    "#35c4d8"
+   ],
+   [
+    "sunset orange",
+    "#f4743b"
+   ],
+   [
+    "deep navy",
+    "#1d2f66"
+   ]
+  ],
+  "kit": "a small two-fluked iron ship's anchor on a long, thick iron chain",
+  "variant": "anchor on chain",
+  "work": "crafting: twists and splices rope and planes planks in the workshop",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "catfolk"
+ }
+]

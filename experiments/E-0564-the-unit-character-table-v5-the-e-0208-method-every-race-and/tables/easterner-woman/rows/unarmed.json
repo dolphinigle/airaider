@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Chinese high-kick boxer",
+  "archetypeFamily": "genki",
+  "twist": "A bubbling Chinese boxer who bounces on her toes and greets each opponent like a friend.",
+  "personality": "cheerful, tireless, friendly, fearless",
+  "expression": "a bright open smile, eyebrows raised, eager",
+  "face": "a Chinese face, a grown woman's, with fair skin and a light flush on high round cheekbones; a small straight nose, a wide smiling mouth, a neat pointed chin; cheerful brown almond-shaped eyes under straight dark brows; dark brown hair in a short feathery crop, with one long thin lock at the nape bound in raspberry pink ribbon",
+  "body": "athletic",
+  "bodyText": "fair skin, toned sporty muscle, firm shoulders, lean defined arms, a flat strong stomach, powerful kicker's thighs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "short side-buttoned fighting tunic",
+  "clothes": "a close-cut azure cotton fighting tunic with a low stand collar, cap sleeves and a slanting row of lime yellow knot buttons down one side, ending at the upper thigh with short side slits over fitted azure shorts; a narrow raspberry pink sash knotted at the waist, bare thighs, calves bound in lime yellow cloth strips, flat black cloth shoes",
+  "palette": [
+   [
+    "azure",
+    "#1e90d8"
+   ],
+   [
+    "lime yellow",
+    "#cdee5a"
+   ],
+   [
+    "raspberry pink",
+    "#f0568c"
+   ]
+  ],
+  "kit": "bare fists with raspberry pink cotton wraps around the wrists and knuckles",
+  "variant": "fast kick boxing",
+  "work": "athletics: hauls water and stacks split logs in the Work Yard",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Japanese joint-lock grappler",
+  "archetypeFamily": "kuudere",
+  "twist": "A calm Japanese grappler who throws people twice her weight and quietly helps them up.",
+  "personality": "calm, reserved, precise, quietly kind",
+  "expression": "cool and level, lips closed, a steady gaze",
+  "face": "a Japanese face, a grown woman's, with smooth fair skin; a long oval shape, a slim high-bridged nose, a small composed mouth, fine straight brows; pale blue narrow eyes with long lashes; blue-grey hair in a short tail at the back of the head, with long bangs falling past her cheekbones",
+  "body": "slender",
+  "bodyText": "fair skin, tall and willowy, long limbs, a narrow waist, light firm muscle in the forearms, shoulders and stomach",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open training jacket over a chest wrap",
+  "clothes": "a loose heavy-cotton training jacket in warm white, worn open with wide elbow-length sleeves, over a firm muted teal chest wrap that leaves her midriff bare; wide pleated aubergine-black hakama tied high at the waist with a flat teal cord, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "training white",
+    "#f0ede4"
+   ],
+   [
+    "aubergine black",
+    "#2a1c33"
+   ],
+   [
+    "muted teal",
+    "#6ba3a0"
+   ]
+  ],
+  "kit": "bare open hands, no weapon, a plain teal cloth band around each wrist",
+  "variant": "throws and joint locks",
+  "work": "doctor: tends sprains and strapped joints in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Korean belt-wrestling star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved Korean wrestler who blows kisses to the crowd before every spectacular throw.",
+  "personality": "glamorous, confident, generous, playful",
+  "expression": "a dazzling smile, chin up, warm inviting eyes",
+  "face": "a Korean face, a glamorous grown woman's, with light tan skin; broad smooth cheekbones, a soft rounded nose, full lips painted magenta, arched brows; large shining brown eyes lined in gold; golden-brown hair in long, thick glamorous waves swept back from the forehead and falling to mid-back; big gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "light tan skin, a very full bust, a soft strong waist, wide hips, thick powerful thighs, round solid shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with a short sarong",
+  "clothes": "a hot magenta wrestling two-piece: a structured, wide-strapped halter top with thick gold braid edging and snug matching shorts, the midriff bare; a short ocean blue sarong printed with gold flowers, knotted at one hip and open at the front over the shorts; a broad gold cloth wrestling belt, stacked gold bangles on the upper arms, bare legs, gold-laced flat sandals",
+  "palette": [
+   [
+    "bright gold",
+    "#ffce3a"
+   ],
+   [
+    "hot magenta",
+    "#e0218a"
+   ],
+   [
+    "ocean blue",
+    "#2277b5"
+   ]
+  ],
+  "kit": "bare hands, a thick gold cloth wrestling belt with strong side grips",
+  "variant": "belt wrestling",
+  "work": "artistry: sings and dances for the evening crowd on the stage",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Korean elbow-and-knee brawler",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty Korean brawler who boxes, wrestles and drinks with the whole squad as equals.",
+  "personality": "easy-going, sporty, frank, loyal",
+  "expression": "a broad, toothy grin, relaxed and ready",
+  "face": "a Korean face, a grown woman's, with warm tan skin; a strong square jaw, a short broad nose, wide cheekbones, thick straight black brows; grinning brown single-lidded eyes; black hair in a short spiky crop, pushed up off the forehead; a small bone stud in each ear",
+  "body": "curvy",
+  "bodyText": "tan skin, an hourglass figure, a full bust, a clear waist, round hips, solid upper arms and sturdy thighs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted fur-lined jerkin and trousers",
+  "clothes": "a snug chestnut hide jerkin, sleeveless and laced up the front to a short collar, with pale fur lining showing at the collar and armholes; a thick dark leather belt with a carved bone buckle, fitted charcoal navy wool trousers with stitched hide knee pads, bright mint cloth bands on the bare upper arms, sturdy fur-topped ankle boots",
+  "palette": [
+   [
+    "chestnut",
+    "#8b4a2b"
+   ],
+   [
+    "bright mint",
+    "#7fe0b8"
+   ],
+   [
+    "charcoal navy",
+    "#262d3d"
+   ]
+  ],
+  "kit": "thickly padded bright mint hand wraps reaching to mid-forearm, hide elbow guards",
+  "variant": "elbows and knees",
+  "work": "athletics: chops wood and saws timber in the Work Yard",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ }
+]

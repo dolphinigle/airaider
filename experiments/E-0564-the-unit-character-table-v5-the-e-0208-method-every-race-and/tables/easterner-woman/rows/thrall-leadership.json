@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Chinese palace etiquette-mistress thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A faultless Chinese palace etiquette mistress who corrects each bow and follows her own rules first.",
+  "personality": "strict, exact, composed, fair, obedient",
+  "expression": "level, appraising look, chin high, lips closed",
+  "face": "a Chinese face with fair skin, a long elegant oval shape, high smooth cheekbones, a slim straight nose, fine arched brows and neat dark red lips; sharp black single-lidded eyes; jet-black hair in a severe winged palace updo, every strand in place",
+  "body": "slender",
+  "bodyText": "tall and willowy, long neck and long legs, a narrow waist, light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted palace attendant's uniform",
+  "clothes": "a faded brick-red palace attendant's jacket cut close through the waist and arms, with a stiff bone-white standing collar, bronze knot buttons down one side and worn, carefully darned cuffs, over a narrow bone-white floor-length skirt with a faded brick hem band; only the hands and face show",
+  "palette": [
+   [
+    "faded brick",
+    "#95503f"
+   ],
+   [
+    "bone",
+    "#dfd3ba"
+   ],
+   [
+    "bronze",
+    "#8f7444"
+   ]
+  ],
+  "kit": "a slim wooden pointer",
+  "variant": "wooden pointer",
+  "work": "Leadership: steward who trains the household staff in service and manners",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Perfectly trained",
+  "before": "A palace mistress who taught court manners",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A hinged dark iron collar sits close over the base of her jacket collar, its front smooth and plain all the way round.",
+  "jobPiece": "a slim wooden pointer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Korean village-headwoman thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "An easy, motherly Korean village headwoman who settles the day's work before anybody can argue.",
+  "personality": "warm, unhurried, capable, teasing, fair",
+  "expression": "a broad, knowing smile with relaxed eyes",
+  "face": "a Korean face with light tan skin, a soft wide shape, full cheeks, a gently rounded nose, full lips and faint laugh lines; smiling amber-brown eyes; long dark brown hair in a thick side braid with loose strands at the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rounded capable arms, light tan skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched barley-coloured wrap blouse with a low crossed neckline showing cleavage and sleeves rolled above the elbows, a broad faded teal cloth belt wound twice round the waist, and a full earth-red skirt to the ankles with barley and teal patches; worn straw sandals",
+  "palette": [
+   [
+    "barley",
+    "#c6ab78"
+   ],
+   [
+    "faded teal",
+    "#5f7f7d"
+   ],
+   [
+    "earth red",
+    "#935443"
+   ]
+  ],
+  "kit": "a wooden duty board marked with rows of plain tally strokes",
+  "variant": "tally duty board",
+  "work": "Leadership: steward who shares out the household's daily duties",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A headwoman who ran a farming village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden duty board marked with rows of plain tally strokes",
+  "keepsake": "a small ring of old dark iron village keys tied to her belt"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Japanese standard-bearer thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager Japanese standard-bearer who copies her old commander's manner and obeys without a doubt.",
+  "personality": "eager, loyal, brave, trusting, proud",
+  "expression": "bright, earnest smile, wide shining eyes",
+  "face": "an adult Japanese face with fair skin, a firm heart shape, a small straight nose, strong straight brows and a wide, ready mouth; shining blue eyes; bright blonde-brown hair in a short, bouncy high tail with a swept fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm marching thighs, fair skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry jacket",
+  "clothes": "a faded pine-green infantry jacket fitted to the waist, with rows of frayed khaki cords across the front and a worn standing collar, belted with a plain khaki cloth belt over short patched khaki breeches ending high on the thigh; bare thighs above scuffed knee-high dark green canvas boots",
+  "palette": [
+   [
+    "faded pine",
+    "#51684e"
+   ],
+   [
+    "khaki",
+    "#b6a478"
+   ],
+   [
+    "dull crimson",
+    "#943f42"
+   ]
+  ],
+  "kit": "a short signal flag of plain dull crimson cloth on a wooden stick",
+  "variant": "short signal flag",
+  "work": "Leadership: drill trainer who teaches new recruits to follow signals",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Blind loyalty",
+  "before": "A standard-bearer in a famous infantry company",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is knotted round her left wrist.",
+  "jobPiece": "a short signal flag of plain dull crimson cloth on a wooden stick",
+  "keepsake": "the torn end of her commander's faded crimson sash, tied round her right upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Chinese salt-works-overseer thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Chinese salt-works overseer who divides the work by strength and ignores every excuse.",
+  "personality": "hard, practical, blunt, observant, unsentimental",
+  "expression": "flat, cold stare, mouth set in a straight line",
+  "face": "a Chinese face with tanned skin, a lean angular shape, sharp cheekbones, a strong straight nose, thin level brows and a firm thin mouth; pale grey narrow eyes; black hair slicked straight back from the forehead and cut short at the nape",
+  "body": "slender",
+  "bodyText": "lean and wiry, long legs, a narrow waist, defined shoulders and forearms, tanned skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless salt-grey jerkin of stiff rough cloth, wrapped across the front to a high neckline and knotted tightly at the back, its edges frayed and whitened by salt, bare arms, close iron-grey trousers with dull sand patches at the knees, and dull sand cloth wrappings round the feet",
+  "palette": [
+   [
+    "salt grey",
+    "#b1b0aa"
+   ],
+   [
+    "iron grey",
+    "#5b5f63"
+   ],
+   [
+    "dull sand",
+    "#c0a981"
+   ]
+  ],
+  "kit": "a thick work ledger bound in plain sand-coloured cloth, its cover blank",
+  "variant": "cloth-bound ledger",
+  "work": "Leadership: steward who sorts the labourers into work crews",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "An overseer who ran a coastal salt works",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles joined by a short chain hold both wrists, and a plain iron cuff is locked round each ankle.",
+  "jobPiece": "a thick work ledger bound in plain sand-coloured cloth, its cover blank",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Japanese castle-lady thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A noble Japanese castle lady who commands the household staff as calmly as her lost garrison.",
+  "personality": "noble, calm, proud, dutiful, commanding",
+  "expression": "composed, proud gaze with the faintest smile",
+  "face": "a Japanese face with pale skin, a refined adult oval shape, a delicate high-bridged nose, soft straight brows and full muted red lips; long-lashed red-brown eyes; very long, straight black princess-cut hair with a blunt fringe and cheek-length side locks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, graceful shoulders, smooth pale skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "armored",
+  "clothingSubtype": "samurai armour over a torn kimono",
+  "clothes": "a red-lacquered samurai cuirass, chipped and scratched, laced at the sides with dull black cord, over a torn aged-ivory silk kimono with one sleeve ripped away at the shoulder and the skirt split to mid-thigh, a single red-lacquered thigh guard on the left leg, dull black cloth shin wraps and worn straw sandals",
+  "palette": [
+   [
+    "chipped lacquer red",
+    "#93332f"
+   ],
+   [
+    "aged ivory",
+    "#dccfb2"
+   ],
+   [
+    "dull black",
+    "#3a3638"
+   ]
+  ],
+  "kit": "a folded command fan with dull black ribs",
+  "variant": "folded command fan",
+  "work": "Leadership: chief steward who commands the household staff",
+  "heritage": "japanese",
+  "skin": "pale",
+  "dress": "eastern",
+  "disposition": "Captured noble",
+  "before": "A castle lady who commanded its last garrison",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat collar of rough dark iron circles her neck, and a heavy iron cuff on each wrist is held up close to it by a short taut chain.",
+  "jobPiece": "a folded command fan with dull black ribs",
+  "keepsake": "a black lacquer comb with a simple painted flower crest, worn in her hair"
+ }
+]

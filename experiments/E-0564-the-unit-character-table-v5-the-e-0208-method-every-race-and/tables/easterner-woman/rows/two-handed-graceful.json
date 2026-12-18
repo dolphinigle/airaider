@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Japanese nodachi swordswoman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A serene Japanese swordswoman who carries a long nodachi and ends fights before they grow ugly.",
+  "personality": "serene, disciplined, merciful, quietly confident",
+  "expression": "calm, level gaze with softly closed lips",
+  "face": "a Japanese face, adult and refined, fair skin, a long oval shape with a slim straight nose, smooth single-lidded deep brown eyes, straight dark brows and a small composed mouth; black hair in a loose knot at the back of the crown, a long straight fall hanging from it and a few fine strands at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the fair bare shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth bindings with slim hakama-trousers",
+  "clothes": "thick paper-white cotton bindings wrapped flat and tight in many layers from chest to waist, shoulders, arms and upper back bare, slim black hakama-trousers pleated at the waist and tapered to the ankle, a narrow sky-indigo cord belt, white split-toed socks and black straw sandals",
+  "palette": [
+   [
+    "paper white",
+    "#f3efe6"
+   ],
+   [
+    "black",
+    "#111215"
+   ],
+   [
+    "sky indigo",
+    "#4460a8"
+   ]
+  ],
+  "kit": "a very long curved nodachi with a plain round iron guard and an indigo-wrapped grip, with its black lacquered scabbard",
+  "variant": "nodachi",
+  "work": "crafting: planes planks and shapes smooth wooden handles in the woodworking shop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Korean ribbon-sword dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A radiant Korean sword dancer who turns each battle into a performance and thanks her rivals.",
+  "personality": "radiant, gracious, expressive, proud of her art",
+  "expression": "a dazzling open smile with bright eyes",
+  "face": "a Korean face, adult and glamorous, fair skin with a rosy glow, a soft heart shape with high rounded cheeks, large bright hazel eyes with a gentle double lid, softly arched brows, a small straight nose and full rose-tinted lips; rose-brown hair in long bouncing curls, half pinned up with silver leaves",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair shoulders and graceful dancer's arms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-shouldered dance gown with split panels",
+  "clothes": "a spring-green dance gown with a firm pearl-white bodice embroidered with silver leaves, shoulders and collarbones bare, a rose silk sash tied high at the waist, a skirt of light floating panels split to mid-thigh over an opaque pearl-white underskirt, loose sheer sleeves fastened at the upper arm and soft rose ankle-laced shoes",
+  "palette": [
+   [
+    "spring green",
+    "#b5e07a"
+   ],
+   [
+    "rose",
+    "#ee6f92"
+   ],
+   [
+    "pearl white",
+    "#fbfaf4"
+   ]
+  ],
+  "kit": "a slender, straight two-handed sword with a silver leaf-shaped guard and long rose silk ribbons tied at the pommel",
+  "variant": "ribboned two-handed sword",
+  "work": "artistry: performs sword dances for the evening crowd on the tavern stage",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Japanese wandering glaive ronin",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Japanese ronin who wanders from war to war with a long glaive and no master.",
+  "personality": "carefree, independent, good-humoured, fearless",
+  "expression": "a lazy half-smile with relaxed eyes",
+  "face": "a Japanese face, adult and sun-warmed, tanned skin, a broad, gently squared shape with wide cheekbones, relaxed brown eyes with a slight droop at the outer corners, thick natural brows, a soft low-bridged nose and a wide, easy mouth; dark brown hair in loose windblown waves to the shoulder blades, parted to one side",
+  "body": "voluptuous",
+  "bodyText": "tall with a very full bust, wide hips, soft strong thighs, and firm tanned arms and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted travelling tunic and trousers",
+  "clothes": "a close-fitting sleeveless linen tunic in sun-bleached blue with a high notched neckline and a faded sand-coloured woven border, ending at the upper thigh, a wide dusk-red sash wound several times around the waist, fitted desert-sand cotton trousers, worn leather forearm wraps and flat strapped leather sandals",
+  "palette": [
+   [
+    "sun-bleached blue",
+    "#93b8c9"
+   ],
+   [
+    "desert sand",
+    "#dcb77b"
+   ],
+   [
+    "dusk red",
+    "#9c3b33"
+   ]
+  ],
+  "kit": "a long glaive with a broad, sweeping curved blade, a plain weathered wooden shaft and a dusk-red cloth grip, with a small water gourd at the sash",
+  "variant": "long curved glaive",
+  "work": "survival: catches and smokes river fish and gathers wild herbs for the camp stores",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Chinese long-sabre champion",
+  "archetypeFamily": "rival",
+  "twist": "A proud Chinese champion who perfects her long sabre only to defeat one old opponent.",
+  "personality": "proud, driven, competitive, honourable",
+  "expression": "a fierce, challenging stare with a confident smirk",
+  "face": "a Chinese face, adult and striking, light tan skin, a sharp angular shape with high cheekbones and a firm pointed chin, fierce upswept brown eyes, strong slanted brows, a high straight nose and defined lips; black hair pulled into a high warrior's tail bound with a coral cord, two long loose strands framing the face",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a trim waist, strong thighs, light tan skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "military",
+  "clothingSubtype": "one-sleeved cavalry jacket with wide pleated trousers",
+  "clothes": "a royal-indigo cavalry jacket cropped at the waist and buttoned to a stand collar, with one long fitted sleeve, the sword arm bare from the shoulder, flame-coral braid across the chest and looped coral cords hanging from a single epaulette; a broad flame-coral sash wound high at the waist, very wide pleated pale jade hakama falling to the ankle, an indigo wrist guard on the bare arm and flat black boots",
+  "palette": [
+   [
+    "royal indigo",
+    "#4a3fc0"
+   ],
+   [
+    "flame coral",
+    "#ff7352"
+   ],
+   [
+    "pale jade",
+    "#b9efd4"
+   ]
+  ],
+  "kit": "a long, gently curved two-handed sabre with an extra-long coral-corded hilt and a small disc guard, with its indigo scabbard",
+  "variant": "long-hilted two-handed sabre",
+  "work": "athletics: chops firewood and stacks heavy logs in the Work Yard",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]

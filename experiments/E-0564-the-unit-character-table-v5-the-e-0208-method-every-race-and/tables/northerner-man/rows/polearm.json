@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-1",
+  "name": "Nordic bronze-scale bridge warden",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic who holds the bridge with his bronze-bladed spear and never steps back.",
+  "personality": "silent, steadfast, patient, protective",
+  "expression": "calm, level stare, mouth closed",
+  "face": "a Nordic face with fair, lightly wind-reddened skin, broad high cheekbones, a strong straight nose and a heavy brow; steady grey eyes; dark blond hair in short tight braids swept back from the forehead; a full, neatly kept dark blond beard",
+  "body": "bara",
+  "bodyText": "massive shoulders, thick arms, a deep chest and sculpted abs, fair skin with a light dusting of dark blond hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "ancient bronze scale",
+  "clothes": "a sleeveless cuirass of large overlapping verdigris-green bronze scales shaped to his broad chest, dark bronze shoulder rims and a wide dark bronze belt, a short skirt of bronze-edged scales over deep green wool trousers, scaled dark bronze greaves over sturdy boots, a heavy deep green cloak pinned at both shoulders, thick upper arms bare above dark bronze bracers",
+  "palette": [
+   [
+    "verdigris",
+    "#4b9a86"
+   ],
+   [
+    "dark bronze",
+    "#7f5a25"
+   ],
+   [
+    "deep green",
+    "#163d31"
+   ]
+  ],
+  "kit": "a long spear with a broad leaf-shaped bronze blade and a dark ash shaft bound in green cord",
+  "variant": "broad-bladed spear",
+  "work": "Survival: spears river fish and cures the catch for the camp's stores",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-2",
+  "name": "Slavic hussar lance guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A loyal Slavic hussar who guards his commander's side and would follow him anywhere.",
+  "personality": "loyal, proud, warm-hearted, dependable",
+  "expression": "a proud, warm smile under his moustache",
+  "face": "a Slavic face with ruddy fair skin, wide cheekbones, a broad, slightly upturned nose and full cheeks; warm brown-green eyes under thick brows; a shaved head with one long dark brown scalp lock falling to the side; a thick, long dark brown moustache, chin clean-shaven",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick forearms, ruddy fair skin with a light trail of dark brown hair over the belly",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "hussar breastplate",
+  "clothes": "a bright steel hussar breastplate with a ridged, banded lower half curving over his big round belly, brass-gold edging, bright steel forearm guards, a knee-length hussar crimson wool coat worn under it with a collar and cuffs of spotted gold leopard fur, crimson breeches tucked into tall spotted-gold leather riding boots",
+  "palette": [
+   [
+    "hussar crimson",
+    "#9e1630"
+   ],
+   [
+    "bright steel",
+    "#b9c2c9"
+   ],
+   [
+    "spotted gold",
+    "#dca94a"
+   ]
+  ],
+  "kit": "a hussar lance cut short for fighting on foot, with a slim steel point, a round hand guard and a crimson-and-gold striped shaft",
+  "variant": "shortened hussar lance",
+  "work": "Cooking: roasts meat and stuffs dumplings in the kitchen, then serves them in the mess hall",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-3",
+  "name": "Nordic bill-hook raider",
+  "archetypeFamily": "bad boy",
+  "twist": "A swaggering Nordic raider who hooks shields with his bill and laughs at authority.",
+  "personality": "cocky, rebellious, daring, quick to laugh",
+  "expression": "a crooked, daring grin, one brow raised",
+  "face": "a Nordic face with fair skin, a sharp square jaw, high cheekbones and a slightly crooked, strong nose; bright blue eyes with a bold look; a strawberry-blond mohawk swept back between shaved sides; short strawberry-blond stubble",
+  "body": "bara",
+  "bodyText": "broad, heavy shoulders, a thick chest, sculpted abs and powerful arms, fair skin, black serpent knotwork tattoos winding down both arms from shoulder to wrist",
+  "mark": "tattoo: black serpent knotwork down both arms",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, torn mail",
+  "clothes": "a torn sleeveless shirt of dull grey mail hanging open down the front and ending at the hips, showing his bare chest and abs, an acid teal wool scarf knotted close at the neck, tight oil-black wool trousers with a plain black belt with nothing hanging from it, acid teal lacing on black leather boots, tattooed arms left bare",
+  "palette": [
+   [
+    "oil black",
+    "#222428"
+   ],
+   [
+    "acid teal",
+    "#21b59a"
+   ],
+   [
+    "dull mail",
+    "#7c848b"
+   ]
+  ],
+  "kit": "a hooked bill with a broad curved steel blade, a back spike and a black shaft wrapped in teal cord",
+  "variant": "hooked bill",
+  "work": "Athletics: fells and saws timber and stacks the logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "lowerGarment": "tight oil-black wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "polearm",
+  "job": "Polearm (Melee fighting style)",
+  "id": "polearm-4",
+  "name": "Slavic poleaxe sunshine fighter",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny Slavic with a heart of gold who spins his poleaxe just to see it shine.",
+  "personality": "sunny, kind, simple-hearted, trusting",
+  "expression": "a wide, beaming smile",
+  "face": "a Slavic face with fair, glowing skin, rosy broad cheekbones, a soft straight nose, a dimpled chin and full lips; big, bright green eyes; bouncy chestnut curls falling over the forehead; light chestnut stubble; a small gold hoop in one ear",
+  "body": "hunk",
+  "bodyText": "an athletic, well-muscled build with a full chest, defined abs, a trim waist and strong thighs, fair skin with a healthy glow",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare chest with beads and trunks",
+  "clothes": "two long strings of sunshine-yellow and azure beads crossed over his bare chest, a peach silk band tied around one upper arm, short fitted azure silk trunks patterned with sunshine-yellow suns on a narrow yellow waistband with nothing hanging from it, bare thighs, soft peach suede ankle boots with small gold bells at the cuffs",
+  "palette": [
+   [
+    "sunshine",
+    "#ffd23f"
+   ],
+   [
+    "azure",
+    "#2a9be8"
+   ],
+   [
+    "peach silk",
+    "#f6b48c"
+   ]
+  ],
+  "kit": "a brightly polished poleaxe with a gilded axe blade, a hammer back, a short top spike and an azure-painted shaft",
+  "variant": "gilded poleaxe",
+  "work": "Athletics: hauls water barrels and chops firewood in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk",
+  "bodyHair": "none",
+  "lowerGarment": "short fitted azure silk trunks patterned with sunshine-yellow suns"
+ }
+]

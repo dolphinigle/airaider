@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Nordic anchor-smith thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steadfast Nordic anchor smith who hammers through the longest shifts without a word.",
+  "personality": "steadfast, silent, patient, proud",
+  "expression": "calm, level gaze, jaw set",
+  "face": "a Nordic face with fair, forge-flushed skin, broad high cheekbones, a straight strong nose and a heavy jaw; long steel-blond hair in one thick braid, a full braided beard, calm blue eyes under thick fair brows",
+  "body": "bara",
+  "bodyText": "massive sculpted build with huge shoulders, thick forearms and hard carved abs; fair, heat-flushed skin streaked with soot, thick steel-blond hair over the chest and down the stomach",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "fitted scorched-brown wool breeches cut short at mid-thigh, with a folded iron-grey hide waistband and nothing hanging from it, singed ragged hems, soot-black cloth wraps round the shins, worn ankle boots; chest, arms and thighs bare",
+  "palette": [
+   [
+    "scorched brown",
+    "#5c4333"
+   ],
+   [
+    "soot",
+    "#3a3735"
+   ],
+   [
+    "iron grey",
+    "#86898b"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer with a blocky, battered iron head",
+  "variant": "anchor-forging sledgehammer",
+  "work": "Smithing: hammers out anchors, chain links and heavy ironwork at the forge",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "An anchor smith in a northern shipyard",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "Thick rough iron bracers cover both forearms, joined by a heavy dark chain, and a broad flat iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled sledgehammer",
+  "keepsake": "",
+  "lowerGarment": "fitted scorched-brown wool breeches cut short at mid-thigh"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Slavic coin-forger thrall",
+  "archetypeFamily": "bad boy",
+  "twist": "A hot-tempered Slavic coin forger who fights his guards and laughs at every punishment.",
+  "personality": "hot-tempered, reckless, mocking, fearless",
+  "expression": "a crooked, sneering grin, eyes burning",
+  "face": "a Slavic face with fair skin, sharp high cheekbones, a narrow straight nose and a lean, angular jaw; messy black-red hair falling over one eye, sharp dark stubble, mocking yellow-green eyes, one arched brow",
+  "body": "hunk",
+  "bodyText": "tight, powerful build with a defined chest, hard abs and corded arms; fair skin with a light trail of dark red hair from the chest down the stomach",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, backless silk waistcoat",
+  "clothes": "a once-fine bronze-green silk waistcoat with a high buttoned neck and no back, its narrow front peppered with burn holes and fastened behind by two thin straps, baring his shoulders, arms, flanks and whole back, ending at the waist over tight soot-black wool trousers, a narrow copper-buckled belt with nothing hanging from it, worn copper-coloured cloth bands above the elbows, scuffed tall boots",
+  "palette": [
+   [
+    "bronze green",
+    "#65704a"
+   ],
+   [
+    "soot black",
+    "#3b3836"
+   ],
+   [
+    "worn copper",
+    "#a66a45"
+   ]
+  ],
+  "kit": "a short coining hammer and a plain steel coin die",
+  "variant": "coining hammer and die",
+  "work": "Smithing: stamps buckles, rivets and metal fittings at the forge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Violent",
+  "before": "A coin forger who cheated three royal mints",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One rough dark iron chain runs over his left shoulder and under his right arm, taut across the front of his waistcoat and his bare back, with a separate iron cuff on each wrist and a wooden bit gag hanging loose on its cord at his neck.",
+  "jobPiece": "a short coining hammer and a plain steel coin die",
+  "keepsake": "",
+  "lowerGarment": "tight soot-black wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Nordic plough-smith thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Nordic plough smith who misses his family and looks after every young helper.",
+  "personality": "warm, fatherly, dependable, homesick",
+  "expression": "a gentle smile with wistful eyes",
+  "face": "a mature Nordic face with ruddy skin, broad cheekbones, a wide, slightly crooked nose and deep laugh lines; short sandy-grey hair brushed back, a thick blond beard greying at the chin, soft blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick, strong arms; ruddy fair skin with thick sandy-blond hair over the chest and belly",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a faded farm-blue homespun shirt with one long sleeve left, torn away on a slant from the right shoulder to the left hip, baring the left shoulder and arm, half the hairy chest and most of the round belly, its torn edge bound with rough ash-grey stitches, a scorched brown hide apron tied low at the waist, loose ash-grey homespun trousers with patched knees, heavy wooden-soled shoes",
+  "palette": [
+   [
+    "faded farm blue",
+    "#5f7690"
+   ],
+   [
+    "scorched hide",
+    "#755239"
+   ],
+   [
+    "ash",
+    "#b4afa5"
+   ]
+  ],
+  "kit": "a curved iron ploughshare gripped in long forge tongs",
+  "variant": "ploughshare and tongs",
+  "work": "Smithing: forges and mends ploughshares, hoes and farm tools at the forge",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Longing",
+  "before": "A village plough smith with a large family",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A single rough iron band is locked round his left ankle, with no chain.",
+  "jobPiece": "a curved iron ploughshare in long forge tongs",
+  "keepsake": "a small woven yellow bracelet from his family"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Slavic royal-armourer thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dutiful Slavic royal armourer who polishes each plate as though his lord still wore it.",
+  "personality": "dutiful, loyal, meticulous, solemn",
+  "expression": "solemn and attentive, with a faint proud smile",
+  "face": "a Slavic face with fair skin, high wide cheekbones, a long straight nose and a strong square chin; tidy chestnut-ash hair tied at the nape, a closely trimmed beard, solemn deep-set blue-green eyes under level brows",
+  "body": "bara",
+  "bodyText": "towering sculpted build with a deep broad chest, hard abs and great rounded shoulders; clean fair skin on the bare arms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless brigandine with a mail skirt",
+  "clothes": "a battered sleeveless brigandine covered in faded violet cloth, its rows of rivets dulled and some plates showing through worn patches, moulded to the chest and leaving the arms bare, over a dull mail skirt to mid-thigh with missing rings, darned worn-cream quilted trousers and scratched steel knee guards",
+  "palette": [
+   [
+    "faded violet",
+    "#65557c"
+   ],
+   [
+    "dull mail",
+    "#7e8184"
+   ],
+   [
+    "worn cream",
+    "#cfc5ad"
+   ]
+  ],
+  "kit": "a plain polished steel breastplate and a soft polishing cloth",
+  "variant": "breastplate and polishing cloth",
+  "work": "Smithing: repairs, fits and polishes armour in the armoury",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Blind loyalty",
+  "before": "A royal armourer who served one lord",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a plain steel breastplate and a polishing cloth",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Nordic kettle-smith thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively Nordic kettle smith who sings over his hammer and greets everyone with joy.",
+  "personality": "lively, cheerful, friendly, tireless",
+  "expression": "a wide, bright, open grin",
+  "face": "an adult Nordic face with fair skin thickly freckled over the nose and cheeks, broad cheekbones, a short straight nose and a firm, clean-shaven jaw with a dimpled chin; spiky bright-orange hair, lively green eyes",
+  "body": "hunk",
+  "bodyText": "athletic, well-muscled build with a firm chest, a trim waist and strong arms; fair skin with freckles across the shoulders and forearms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a copper-stained dull-orange tunic with short frayed sleeves, pulled snug to the chest and waist and knotted at one hip, oat-coloured cloth wraps round the forearms, close smoke-grey trousers ending at the calf with an oat patch on one knee, and simple rope-soled shoes",
+  "palette": [
+   [
+    "dull copper orange",
+    "#b0693f"
+   ],
+   [
+    "smoke grey",
+    "#6b6967"
+   ],
+   [
+    "oat",
+    "#d2c29d"
+   ]
+  ],
+  "kit": "a round hammered copper kettle and a small wooden mallet",
+  "variant": "copper kettle and mallet",
+  "work": "Smithing: beats out and mends kettles, pots and pans at the forge",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Cheerful survivor",
+  "before": "A travelling kettle smith known at every market",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough-hide collar tied with cord sits loosely round his neck, with no chain.",
+  "jobPiece": "a round hammered copper kettle",
+  "keepsake": "a tiny bright copper kettle charm on a cord at his hip"
+ }
+]

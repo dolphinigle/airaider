@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-1",
+  "name": "Slavic silk-embroiderer thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A delicate Slavic silk embroiderer who lives for beauty and sighs over every rough cloth.",
+  "personality": "refined, dramatic, sensitive, devoted to beauty",
+  "expression": "a wounded, theatrical sigh, fine brows raised, lips slightly parted",
+  "face": "a Slavic face, an elegant grown man with porcelain skin, high wide cheekbones, a slim straight nose, a soft full mouth and a clean-shaven, finely cut jaw; long loose silver-blond hair falling past his shoulders; long-lashed violet-grey eyes",
+  "body": "slender",
+  "bodyText": "slender and long-limbed, porcelain-pale bare shoulders and upper chest, clear collarbones, light muscle, a narrow waist, graceful hands",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "silk robe worn off the shoulders",
+  "clothes": "a threadbare faded-lilac silk robe slipping off both shoulders to bare his collarbones and upper chest, wrapped shut at the waist with a frayed old-silver sash, its embroidered hem torn and trailing threads, over loose pale pearl trousers worn thin at the knees",
+  "palette": [
+   [
+    "faded lilac",
+    "#a892b5"
+   ],
+   [
+    "pearl",
+    "#ddd6d0"
+   ],
+   [
+    "old silver",
+    "#9a9ba0"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop holding a half-finished silk flower, with a fine needle and violet thread",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: embroiders fine cloth, collars and hems",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Dramatic",
+  "before": "A silk embroiderer who dressed a duke's household",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin grey silk cord is knotted round his left wrist.",
+  "jobPiece": "a round wooden embroidery hoop with a half-finished silk flower",
+  "keepsake": "a small skein of violet thread tucked into his sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-2",
+  "name": "Nordic sailmaker thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grouchy Nordic sailmaker who scorns every captain and quietly mends the sailors' coats first.",
+  "personality": "grumpy, blunt, weary, fair, secretly kind",
+  "expression": "a sour, tired scowl, one brow raised, mouth pulled to one side",
+  "face": "a Nordic face with ruddy, sea-worn skin, a broad strong nose, heavy brows, wide cheekbones and deep creases beside the eyes; thinning sandy hair tied back in a small tail, a thick sandy chinstrap beard with a bare upper lip; narrow grey eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick forearms and heavy shoulders, ruddy fair skin, a light dusting of sandy hair on the chest and a trail down the belly",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless vest cut from old cream sailcloth, its rope lacing undone so it hangs open over his bare chest and round belly, a wide wrap belt in faded navy and rust stripes, and wide faded-navy trousers cropped ragged at mid-calf, bare feet",
+  "palette": [
+   [
+    "sailcloth",
+    "#c7bb9d"
+   ],
+   [
+    "faded navy",
+    "#3f4e66"
+   ],
+   [
+    "rust stripe",
+    "#94553b"
+   ]
+  ],
+  "kit": "a heavy steel sail needle threaded with waxed twine and a folded bundle of canvas",
+  "variant": "sail needle",
+  "work": "Tailoring: stitches canvas, heavy coats and work clothes",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Resigned",
+  "before": "A sailmaker who served on whaling ships",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff sits on each bare ankle, with no chain between them.",
+  "jobPiece": "a folded bundle of canvas with a sail needle stuck through it",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-3",
+  "name": "Slavic standard-bearer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow Slavic standard-bearer who mends old banners in silence and no longer hopes for much.",
+  "personality": "silent, mournful, gentle, worn down",
+  "expression": "a distant, empty gaze, lids low, mouth still",
+  "face": "a Slavic face, handsome and mature, with pale drawn skin, high broad cheekbones over hollow cheeks, a long straight nose, deep-set tired pale-blue eyes and a lined brow; long lank grey hair hanging from a centre parting, an unkempt grey beard",
+  "body": "mature",
+  "bodyText": "a tall older soldier's build, broad shoulders, still firm but leaner than it once was, pale skin, strong veined hands",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dust-brown wool blanket wrapped and pinned as a long hooded cloak to the ankles, its edges frayed and its hood pushed half back, over a plain loose dead-leaf-brown shift that reaches his shins, with worn cloth foot wraps",
+  "palette": [
+   [
+    "dust brown",
+    "#7d6a57"
+   ],
+   [
+    "dead leaf",
+    "#8f7448"
+   ],
+   [
+    "faded scarlet",
+    "#8e4742"
+   ]
+  ],
+  "kit": "a torn old war banner with a plain faded stag picture, folded over one arm, and a long mending needle",
+  "variant": "banner mending",
+  "work": "Tailoring: mends banners, blankets and cloaks",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Broken will",
+  "before": "A standard-bearer whose regiment was destroyed",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "His wrists are tied in front with a short slack length of rough rope between them, and a rope leash hangs loose from the broad rough-hide collar round his neck.",
+  "jobPiece": "a torn banner folded over one arm, with a mending needle",
+  "keepsake": "a small scrap of faded scarlet banner pinned inside the fold of his cloak at the chest"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-4",
+  "name": "Nordic glove-maker thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A diligent young Nordic glove maker who practises each stitch until his fingers know it.",
+  "personality": "diligent, eager, honest, modest",
+  "expression": "an earnest, focused look with a small hopeful smile",
+  "face": "a Nordic face, a young adult man with fair skin and freckles across the nose and cheeks, a strong square jaw, a straight blunt nose and thick sandy brows; short messy sandy-blond hair sticking up at the crown, clean-shaven; earnest green eyes",
+  "body": "bara",
+  "bodyText": "a compact, powerful build with a thick chest, sculpted abs, big shoulders and heavy arms, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short-sleeved doublet cut from old blue-grey blankets and patched with tan squares, tied snug down the front with chalk-white cord so it follows his chest and waist, close tan leggings darned at the knees, and simple wrapped cloth shoes",
+  "palette": [
+   [
+    "blanket blue-grey",
+    "#7b8796"
+   ],
+   [
+    "tan",
+    "#a98b66"
+   ],
+   [
+    "chalk",
+    "#d8d3c4"
+   ]
+  ],
+  "kit": "a half-sewn tan work glove with a needle and waxed thread still hanging from its thumb seam",
+  "variant": "glove sewing",
+  "work": "Tailoring: cuts and sews gloves, mittens and linings",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A glove maker's apprentice in a harbour town",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a half-sewn tan work glove with its needle and thread",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-tailoring",
+  "job": "Tailoring (top skill of a thrall)",
+  "id": "thrall-tailoring-5",
+  "name": "Nordic laundryman thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful, simple Nordic laundryman who wrings sheets dry with one twist and beams proudly.",
+  "personality": "cheerful, simple, obliging, proud of his strength",
+  "expression": "a wide, proud, sunny grin, eyes bright",
+  "face": "a Nordic face with glowing pink-fair skin, rosy cheeks, a broad jaw with a cleft chin, a short straight nose and wide cheekbones; thick wavy golden-blond hair swept back from the brow to the nape, clean-shaven; happy bright-blue eyes",
+  "body": "bara",
+  "bodyText": "a huge, sculpted build, a massive bare chest, sharply cut abs, enormous shoulders and forearms, pink-fair skin with a damp sheen",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches and braces",
+  "clothes": "bare-chested, with stretched worn-tan cloth braces over his bare shoulders holding up tight faded-aqua wool breeches rolled above the knee, the seams patched in soap white and the cuffs water-stained, bare calves and feet",
+  "palette": [
+   [
+    "faded aqua",
+    "#76a3a3"
+   ],
+   [
+    "soap white",
+    "#e0dccf"
+   ],
+   [
+    "worn tan",
+    "#9b7a57"
+   ]
+  ],
+  "kit": "a big wicker laundry basket piled with dripping white sheets",
+  "variant": "laundry basket",
+  "work": "Tailoring: washes, wrings and folds the laundry",
+  "heritage": "nordic",
+  "skin": "fair, pink",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Docile",
+  "before": "A washhouse laundryman in a busy port",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A wide rough-hide cuff is tied with cord round each wrist, and a slack length of thick rope joins the two cuffs.",
+  "jobPiece": "a wicker laundry basket of dripping white sheets",
+  "keepsake": "",
+  "lowerGarment": "tight faded-aqua wool breeches rolled above the knee"
+ }
+]

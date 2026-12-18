@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Japanese dock-boss thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A fierce Japanese dock boss who stacks timber with a glare and obeys nobody willingly.",
+  "personality": "fierce, proud, stubborn, loyal to her own crew",
+  "expression": "a hard glare with a curled lip",
+  "face": "a Japanese face, a grown woman's, with sun-tanned skin, a strong jaw, high cheekbones and a straight low-bridged nose; narrow dark brown eyes under sharp dark brows; bleached blond hair with dark roots, one side shaved close, the rest swept over to the other side down to the jaw",
+  "body": "athletic",
+  "bodyText": "toned, hard-working muscle, firm shoulders, defined arms and a flat strong stomach, sun-tanned skin all over",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn tar-black sleeveless dockhand's shirt hanging open over a tight faded-indigo cloth chest wrap, midriff and arms bare, with rough long sackcloth trousers tied at the waist and frayed at the hems",
+  "palette": [
+   [
+    "tar black",
+    "#35332f"
+   ],
+   [
+    "faded indigo",
+    "#4d5b78"
+   ],
+   [
+    "sackcloth",
+    "#b7a27c"
+   ]
+  ],
+  "kit": "an iron timber hook with a short wooden handle",
+  "variant": "timber hook",
+  "work": "Athletics: stacks heavy timber in the Work Yard",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A dock boss who ran the timber wharf",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut over her bare shoulders, with a riveted iron collar round her neck, its front smooth and plain, a heavy iron cuff on her left wrist and a heavy iron cuff on her right wrist.",
+  "jobPiece": "an iron timber hook",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Korean stone-hauler thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild Korean stone hauler who does what is asked and steadies anyone who stumbles.",
+  "personality": "mild, patient, obedient, kind",
+  "expression": "a soft, calm smile with lowered eyes",
+  "face": "a Korean face, a grown woman's, with light tan skin, a broad handsome shape, full cheeks, a soft rounded nose and full lips; gentle single-lidded soft brown eyes under straight thick brows; dark brown hair in one very thick braid down to the waist, a few loose strands at the temples",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, a round belly, broad hips and thighs, big strong arms and wide shoulders, light tan skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose undyed flax sack tunic with broad elbow-length sleeves and a wide neck, tied at the waist with a dull blue cloth belt, over wide clay-brown trousers with large dull blue patches on the knees",
+  "palette": [
+   [
+    "undyed flax",
+    "#c4b594"
+   ],
+   [
+    "clay brown",
+    "#8a6248"
+   ],
+   [
+    "dull blue",
+    "#62748a"
+   ]
+  ],
+  "kit": "a squared block of pale stone on one shoulder",
+  "variant": "stone block",
+  "work": "Athletics: hauls building stone in the Work Yard",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Docile",
+  "before": "A stone hauler for a fortress wall",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord is knotted round her left wrist.",
+  "jobPiece": "a squared stone block on one shoulder",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Chinese river-rafter thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful Chinese river rafter who carries water all day and still listens for the current.",
+  "personality": "wistful, gentle, restless, dreamy",
+  "expression": "a faraway look with a faint, sad smile",
+  "face": "a Chinese face, a grown woman's, with golden tan skin, a long oval shape, high cheekbones, a slim straight nose and a soft wide mouth; long, upswept teal eyes; sea-green hair, long, loose and wavy, parted at one side and falling past the shoulder blades",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light swimmer's muscle, golden tan skin on bare arms, midriff and legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with short trousers",
+  "clothes": "a sun-bleached teal river halter tied at the neck and back, midriff bare, with driftwood-brown short trousers rolled high on the thigh and a frayed faded-coral scarf knotted round the waist, all scuffed and water-worn",
+  "palette": [
+   [
+    "washed teal",
+    "#5f8c8c"
+   ],
+   [
+    "driftwood",
+    "#a8977c"
+   ],
+   [
+    "faded coral",
+    "#c47a66"
+   ]
+  ],
+  "kit": "a wooden water pail with a rope handle",
+  "variant": "water pail",
+  "work": "Athletics: hauls water for the Work Yard",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Longing",
+  "before": "A rafter who guided bamboo rafts downriver",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff sits on her left ankle and another on her right ankle, joined by a short iron chain, and a thin hammered iron collar circles her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden water pail",
+  "keepsake": "a blue river-glass bead on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Korean ferry-rower thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A tough Korean ferry rower who survived a great flood and chops wood without complaint.",
+  "personality": "tough, steady, quiet, practical",
+  "expression": "a level, steady gaze with a firm mouth",
+  "face": "a Korean face, a grown woman's, with tanned skin, a square jaw, wide cheekbones and a short straight nose; steady single-lidded steel-grey eyes under thick straight brows; black hair in a rough chin-length crop, uneven at the ends and pushed back from the forehead",
+  "body": "athletic",
+  "bodyText": "a rower's build, broad firm shoulders, a strong back, muscled arms and powerful thighs, tanned skin on bare shoulders and upper arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth body wraps",
+  "clothes": "an oarswoman's one-piece body wrap of weathered navy cloth strips wound close from neck to knee, shoulders and upper arms bare, patched with salt-grey cloth at the side and thigh, bound at the waist with tan rope, forearms wrapped in tan cloth strips",
+  "palette": [
+   [
+    "weathered navy",
+    "#3f4c5f"
+   ],
+   [
+    "salt grey",
+    "#a3a8a5"
+   ],
+   [
+    "rope tan",
+    "#b3966a"
+   ]
+  ],
+  "kit": "a long-handled woodcutter's axe with a worn iron head",
+  "variant": "woodcutter's axe",
+  "work": "Athletics: chops firewood in the Work Yard",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Enduring",
+  "before": "A ferry rower on a wide, dangerous river",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of rough dark iron closes round her neck over the top of the wraps, its front smooth and plain all the way round.",
+  "jobPiece": "a woodcutter's axe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Chinese porter thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy, good-humoured Chinese porter who drops her load, laughs and picks it all up again.",
+  "personality": "clumsy, cheerful, hard-working, good-humoured",
+  "expression": "a bright, sheepish laugh with pink cheeks",
+  "face": "a Chinese face, a grown woman's, with fair skin and flushed cheeks, a heart shape, defined cheekbones, a small rounded nose and a wide laughing mouth; large double-lidded golden-brown eyes; copper-brown hair in twin braids looped up behind the ears, with a wispy parted fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with strong calves and firm arms from carrying, fair skin",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug faded-rust sleeveless vest with a round neck, tied at both sides with bone-white cloth strips so a little skin shows between the ties, over close dirt-brown knee-length trousers with bone-white patches, calves bare",
+  "palette": [
+   [
+    "faded rust",
+    "#a5603f"
+   ],
+   [
+    "bone",
+    "#dcd0b4"
+   ],
+   [
+    "dirt brown",
+    "#655141"
+   ]
+  ],
+  "kit": "a rope-tied bundle of split logs under one arm",
+  "variant": "split-log bundle",
+  "work": "Athletics: carries split logs to the woodpiles of the Work Yard",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cheerful survivor",
+  "before": "A porter who carried goods over mountain roads",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cuff tied with cord sits on her left wrist and a matching rawhide cuff on her right wrist, with nothing joining them.",
+  "jobPiece": "a bundle of split logs under one arm",
+  "keepsake": "a red tassel from her old carrying pole, tied at her waist"
+ }
+]

@@ -1,0 +1,209 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Nordic clinker boatbuilder",
+  "archetypeFamily": "craftsman",
+  "twist": "A stubborn Nordic boatbuilder who trusts only his own hands and the old ways.",
+  "personality": "stubborn, proud, hard-working, honest",
+  "expression": "a firm, level look with a hint of pride",
+  "face": "a Nordic face with ruddy, wind-reddened skin, a broad straight nose, high wide cheekbones and heavy red-blond brows; red-blond hair cropped short and receding at the temples; a long, thick beard cut square at the end; clear blue eyes with creases at the corners",
+  "body": "bear",
+  "bodyText": "a big, burly bear build with a thick chest, heavy arms and a solid round belly; ruddy fair skin under thick red-blond chest and belly hair",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, work vest",
+  "clothes": "a thick sleeveless vest of undyed wool with sea-green braided edging, worn wide open over his bare hairy chest and belly; snug tar-black wool trousers; a plain wide leather belt with nothing hanging from it; sea-green wool leg wraps and sturdy tar-black boots",
+  "palette": [
+   [
+    "undyed wool",
+    "#cfc3ac"
+   ],
+   [
+    "tar black",
+    "#2a2523"
+   ],
+   [
+    "sea green",
+    "#3f8a7d"
+   ]
+  ],
+  "kit": "a broad-bladed boatbuilder's adze and a few curved oak hull planks",
+  "variant": "broad adze",
+  "work": "Crafting: hews and fits overlapping hull planks for boats in the workshop",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "snug tar-black wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Nordic palisade and shield builder",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic who builds palisades and shields with the same care he once gave to war.",
+  "personality": "silent, disciplined, careful, dependable",
+  "expression": "calm and unreadable, with a steady stare",
+  "face": "a Nordic face with pale, cool skin, a strong square jaw, sharp high cheekbones, a high-bridged nose and deep-set steel-grey eyes under straight pale brows; platinum hair shaved at both sides and bound in one thick braid down the back of his head; clean-shaven",
+  "body": "bara",
+  "bodyText": "a massive bara build with huge shoulders, a deep chest and sculpted abs; pale skin with a light dusting of platinum hair on the chest",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered leather armour",
+  "clothes": "an ox-hide leather half-cuirass banded with dark iron, strapped across one side of his chest and leaving the other side and one thick arm bare; a single spiked iron pauldron; heavy ox-hide work gloves to the forearm; a wide iron-studded belt, dull olive canvas trousers and iron-capped boots",
+  "palette": [
+   [
+    "iron grey",
+    "#575a5e"
+   ],
+   [
+    "ox hide",
+    "#7c4a2d"
+   ],
+   [
+    "dull olive",
+    "#7d7c42"
+   ]
+  ],
+  "kit": "a long two-man timber saw and a heavy iron mallet",
+  "variant": "two-man saw",
+  "work": "Crafting: saws palisade stakes and builds wooden shields in the workshop",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "orcish",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Slavic wooden-spoon carver",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple Slavic who carves wooden spoons and proudly flexes for anyone who asks.",
+  "personality": "sunny, simple, proud, generous",
+  "expression": "a wide, beaming grin with bright eyes",
+  "face": "a Slavic face with warm fair skin, broad high cheekbones, a short straight nose, a strong rounded jaw and dimples; fluffy short golden-blond hair; thick golden brows over big sky-blue eyes; clean-shaven",
+  "body": "bara",
+  "bodyText": "a towering bara build with a huge rounded chest, sculpted abs, a tight waist and very thick arms; warm fair skin with a healthy glow",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers",
+  "clothes": "bare from the waist up, with sky-blue woven bands around both wrists; tight poppy-red wool trousers; a narrow sky-blue belt with a big carved birch buckle and nothing hanging from it; knee-high birch-coloured felt boots with poppy-red stitching",
+  "palette": [
+   [
+    "poppy red",
+    "#e23a2c"
+   ],
+   [
+    "birch",
+    "#ecdcb4"
+   ],
+   [
+    "sky blue",
+    "#78b8e6"
+   ]
+  ],
+  "kit": "a short carving knife and a bundle of carved birch spoons",
+  "variant": "spoon-carving knife",
+  "work": "Crafting: carves spoons, ladles and bowls in the workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "lowerGarment": "tight poppy-red wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Slavic master cabinetmaker",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting Slavic cabinetmaker who measures everything twice and never accepts a crooked joint.",
+  "personality": "exacting, focused, proud, demanding",
+  "expression": "a cool, appraising look with one brow raised",
+  "face": "a Slavic face with fair skin, high cheekbones, a long narrow nose and a firm, defined jaw; thick auburn-brown hair brushed neatly back from his forehead; a short, full beard with clean-trimmed edges; sharp hazel eyes under straight dark brows",
+  "body": "hunk",
+  "bodyText": "a fit hunk build with square shoulders, a firm chest, a trim waist and strong forearms; fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight waistcoat and fitted shirt",
+  "clothes": "a buttoned plum wool waistcoat cut close to his chest and waist, with fine walnut-brown embroidery along the edges; a crisp white linen shirt with a high band collar, tight over the arms, the sleeves folded to the elbow; narrow walnut-brown trousers and polished walnut-brown ankle boots",
+  "palette": [
+   [
+    "plum",
+    "#5c2a5e"
+   ],
+   [
+    "crisp white",
+    "#f2f2f0"
+   ],
+   [
+    "walnut",
+    "#6e4a33"
+   ]
+  ],
+  "kit": "a wooden brace drill and a brass-edged set square",
+  "variant": "wooden brace drill",
+  "work": "Crafting: drills and joins fine cabinets and chests in the workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Slavic willow-basket weaver",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A soft, sleepy Slavic basket weaver who works slowly and enjoys every break.",
+  "personality": "easy-going, sleepy, gentle, unhurried",
+  "expression": "a drowsy, contented half-smile",
+  "face": "a Slavic face, plainly a grown man's, with fair skin, full cheeks, a broad soft nose, wide cheekbones and a rounded, solid jaw; messy light brown hair falling over his forehead and ears; heavy-lidded green eyes under thick, relaxed brows; clean-shaven",
+  "body": "chubby",
+  "bodyText": "a broad, chubby build with a big soft belly, a soft chest, round shoulders and thick arms, little visible muscle; fair skin with a rosy tint",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "short kimono-style robe",
+  "clothes": "a loose, wide-sleeved reed-green cotton robe to the hip, crossed over his belly and tied with a soft straw-coloured sash; a dusty lilac under-robe showing at the collar and cuffs; baggy dusty lilac trousers gathered at the ankle; woven straw sandals",
+  "palette": [
+   [
+    "reed green",
+    "#a9b36a"
+   ],
+   [
+    "dusty lilac",
+    "#b4a1c8"
+   ],
+   [
+    "straw",
+    "#e6cf8a"
+   ]
+  ],
+  "kit": "a bundle of long willow withies and a half-woven round basket",
+  "variant": "willow basketry",
+  "work": "Crafting: weaves baskets, trays and fish traps in the workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none"
+ }
+]

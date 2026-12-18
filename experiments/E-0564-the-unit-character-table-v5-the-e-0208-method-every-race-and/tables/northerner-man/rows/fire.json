@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Slavic hot-blooded fire brawler",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A hot-headed Slavic fire mage who leaps in front of danger with blazing fists.",
+  "personality": "brave, impulsive, loyal, loud",
+  "expression": "a fierce, eager grin",
+  "face": "a Slavic face with fair, flushed skin, high wide cheekbones, a straight short nose and a strong clean-shaven jaw; thick fire-red hair swept upward, heavy red brows, burning green eyes",
+  "body": "bara",
+  "bodyText": "broad, powerful bara build with a huge chest, sculpted abs and thick arms; fair skin flushed pink over the chest and shoulders",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, flame-cut tunic",
+  "clothes": "a fitted blazing red wool tunic with a high closed neck and sleeves to the elbow, ending at the waist, large flame-shaped cutouts edged in flame-yellow stitching licking up across the stomach and chest to show bare skin, fitted charcoal wool trousers, a plain black belt with nothing hanging from it, charcoal leather wrist wraps, sturdy black boots",
+  "palette": [
+   [
+    "blazing red",
+    "#f2301c"
+   ],
+   [
+    "char",
+    "#35302f"
+   ],
+   [
+    "flame yellow",
+    "#ffc33a"
+   ]
+  ],
+  "kit": "bare fists wreathed in bright yellow-red fire",
+  "variant": "blazing fists",
+  "work": "Smithing: fires the forge and hammers hot iron into tools at the smithy",
+  "heritage": "slavic",
+  "skin": "fair, flushed",
+  "dress": "northern",
+  "bodyHair": "none",
+  "lowerGarment": "fitted charcoal wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Nordic fire-breathing barbarian",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A booming Nordic who breathes fire from his mead horn and celebrates every blast.",
+  "personality": "boisterous, fearless, generous, wild",
+  "expression": "a wide, roaring laugh",
+  "face": "a Nordic face with ruddy, soot-marked skin, broad cheekbones, a big blunt nose and deep laugh lines; a wild orange mane of hair, a long orange beard in two thick braids with bone rings, bright blue eyes",
+  "body": "musclegut",
+  "bodyText": "massive musclegut build, big muscles with a big round belly, tree-trunk arms and thighs; ruddy skin smudged with soot under thick orange chest and belly hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a smoke-grey fur shoulder piece held by one wide leather strap with a carved bone buckle across a bare chest and belly; a short ember-brown hide breechclout on a mead-gold studded belt with nothing hanging from it, bare thighs, smoke-grey fur leg wraps and hide boots",
+  "palette": [
+   [
+    "ember hide",
+    "#a5401e"
+   ],
+   [
+    "smoke",
+    "#555052"
+   ],
+   [
+    "mead gold",
+    "#ebb04a"
+   ]
+  ],
+  "kit": "a huge gold-banded drinking horn that pours out roaring fire",
+  "variant": "fire-breathing horn",
+  "work": "Mining: breaks and hauls coal at the mine",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "a short ember-brown hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Nordic flame glassblower",
+  "archetypeFamily": "craftsman",
+  "twist": "A careful Nordic glassblower who shapes living flame as patiently as he shapes glass.",
+  "personality": "patient, precise, modest, steady",
+  "expression": "a calm, focused look with a faint smile",
+  "face": "a Nordic face with ruddy, heat-warmed skin, full cheeks, a broad straight nose and a heavy brow; short dark strawberry hair combed neatly back, a neat full beard of the same colour, attentive clear blue eyes",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with a thick chest, solid belly and strong round shoulders; ruddy skin with a light dusting of strawberry hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted leather work tunic",
+  "clothes": "a close-fitted dark leather work tunic to the hip, fastened at one shoulder with bronze scale-shaped clasps and snug over his chest and belly, with furnace-amber stitched edges; bronze scale-patterned arm guards, a broad belt set with one glass-aqua disc, thick dark brown trousers and heavy leather boots",
+  "palette": [
+   [
+    "furnace amber",
+    "#f08a2a"
+   ],
+   [
+    "glass aqua",
+    "#7fd3cf"
+   ],
+   [
+    "dark leather",
+    "#4a2e24"
+   ]
+  ],
+  "kit": "a long iron glassblower's blowpipe with a glowing bubble of molten fire at its end",
+  "variant": "molten-fire blowpipe",
+  "work": "Crafting: blows bottles, lamp glasses and bowls at the workshop",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "dragonkin",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Slavic weary cinder mage",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A burnt-out Slavic fire mage who lights battlefields and candles with the same sigh.",
+  "personality": "weary, dry, unhurried, dependable",
+  "expression": "a tired, half-lidded gaze with one brow slightly raised",
+  "face": "a Slavic face with pale skin, long hollow cheeks under high cheekbones, a narrow high-bridged nose and a stubbled square jaw; loose smoky brown hair falling to the collar, heavy-lidded amber-grey eyes with faint shadows beneath",
+  "body": "bara",
+  "bodyText": "tall bara build with very broad shoulders, a deep muscular chest and sculpted abs; pale skin",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "draped robe",
+  "clothes": "an ankle-length cinder-grey silk robe with wide loose sleeves, draped in soft folds and crossed closed at the chest; a broad ember-red sash patterned with pale smoke-blue diamonds and edged with tiny bells, a thin smoke-blue scarf around the neck and soft grey ankle boots",
+  "palette": [
+   [
+    "cinder grey",
+    "#8a8583"
+   ],
+   [
+    "dying ember",
+    "#b3472f"
+   ],
+   [
+    "pale smoke blue",
+    "#bccbd9"
+   ]
+  ],
+  "kit": "a small copper incense bowl with a drifting trail of glowing cinders",
+  "variant": "incense-bowl cinders",
+  "work": "Cooking: lights the ovens and slow-roasts meat in the kitchen",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "catfolk",
+  "bodyHair": "none"
+ }
+]

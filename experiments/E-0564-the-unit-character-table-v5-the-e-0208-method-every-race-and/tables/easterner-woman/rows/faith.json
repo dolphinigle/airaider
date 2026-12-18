@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Japanese white-robed ascetic",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Japanese ascetic who owns one white robe and blesses friends and enemies alike.",
+  "personality": "serene, humble, forgiving, steadfast",
+  "expression": "a calm gaze and a faint, peaceful smile",
+  "face": "a Japanese face, adult and finely drawn, fair skin, a long oval shape with a slim straight nose, single-lidded tranquil grey eyes, soft straight brows, pale lips, long black hair falling smooth to her hips, centre-parted and simply tied near the ends with a white cord",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair skin on her bare shoulder, arms and upper back",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered robe with bare back",
+  "clothes": "a single plain white robe of coarse cotton, wrapped across the chest and knotted on the left shoulder, the right shoulder, both arms and upper back bare, belted with a twisted pale blue cord, the straight skirt falling to the ankles with one slit to the knee, simple straw sandals",
+  "palette": [
+   [
+    "plain white",
+    "#f8f8f4"
+   ],
+   [
+    "pale blue",
+    "#b6d4e8"
+   ],
+   [
+    "weathered wood",
+    "#9a7f63"
+   ]
+  ],
+  "kit": "a shoulder-high staff of smooth weathered wood with a pale blue cloth strip tied near the top, a soft white glow of blessing around it",
+  "variant": "wooden blessing staff",
+  "work": "doctor: washes and tends the sick in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Korean temple cook",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A sturdy Korean temple cook whose honest prayers and full bowls keep the company standing.",
+  "personality": "honest, hard-working, generous, dependable",
+  "expression": "a broad, warm smile with rosy cheeks",
+  "face": "a Korean face, adult and open, fair skin with rosy cheeks and light freckles, a round shape with full cheeks, a small soft nose, single-lidded honest brown eyes, thick straight brows, warm brown hair in two sturdy braids pinned up over the crown with short wisps at the temples",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, strong rounded arms, fair skin flushed pink at the forearms",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple cook's smock",
+  "clothes": "a roomy knee-length smock of heavy blue wool with a warm red woven border at the collar and hem, sleeves rolled to the elbow over bare forearms, a broad barley-coloured linen apron tied with a red sash, thick barley wool stockings, brown fur-lined leather boots",
+  "palette": [
+   [
+    "heavy blue wool",
+    "#4f6fa5"
+   ],
+   [
+    "barley",
+    "#e8d6a0"
+   ],
+   [
+    "warm red",
+    "#c14b3b"
+   ]
+  ],
+  "kit": "a heavy iron hand bell with a worn wooden grip and a red cord, its rim glowing with warm hearth light, a wooden ladle tucked in her sash",
+  "variant": "iron prayer bell",
+  "work": "cooking: cooks barley porridge and stews for the mess hall",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Chinese gravekeeper",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A solemn Chinese gravekeeper who speaks for the dead because too many were her friends.",
+  "personality": "solemn, loyal, reserved, compassionate",
+  "expression": "a level, sorrowful look with closed lips",
+  "face": "a Chinese face, adult and striking, pale fair skin, high sculpted cheekbones and a pointed chin, a narrow high-bridged nose, long sorrowful dark eyes with faint shadows beneath them, slender arched brows, muted rose lips, black hair drawn into a low knot at the nape with a long white ribbon, one loose strand beside her cheek",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, upright soldier's shoulders, pale fair skin at her hands and throat",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "buttoned mourning coat-dress",
+  "clothes": "a long coat-dress of undyed hemp cut close from a high standing collar to the calf, a single row of knotted cloth buttons down the front, narrow sleeves to the wrist, a back slit to the knee, a wide ash-violet sash wound tightly at the waist, withered-green cuffs and collar edging, flat black cloth boots",
+  "palette": [
+   [
+    "undyed hemp",
+    "#c9b48a"
+   ],
+   [
+    "ash violet",
+    "#4b3f57"
+   ],
+   [
+    "withered green",
+    "#7f8f6a"
+   ]
+  ],
+  "kit": "a forearm-long dark wooden memorial tablet carved with plain willow branches and no writing, a pale green light in its grooves, a short stone chisel in her sash",
+  "variant": "carved memorial tablet",
+  "work": "mining: cuts and dresses stone blocks at the quarry",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Japanese lamp priestess",
+  "archetypeFamily": "onee-san",
+  "twist": "A tender Japanese priestess who hears every confession and answers with tea and a warm hand.",
+  "personality": "tender, patient, warm, gently teasing",
+  "expression": "a soft, knowing smile with warm, half-lowered eyes",
+  "face": "a Japanese face, adult and softly beautiful, sun-tanned skin, a heart-shaped face with smooth full cheeks, a small rounded nose, large motherly hazel eyes with long lashes, full lips, a small beauty spot below the left eye, dark brown hair in one thick braid over her shoulder with white blossoms woven through it",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a soft bare waist, sun-tanned shoulders and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown with open waist",
+  "clothes": "a two-part draped saffron temple gown, a lined, pleated bodice gathered into a broad dark maroon band under the chest, shoulders and waist bare, a full ankle-length saffron skirt on a wide maroon hip belt, one side slit to mid-thigh, a long soft-ivory shawl looped through both elbows, plain gold armlets, flat leather sandals",
+  "palette": [
+   [
+    "temple saffron",
+    "#f0921f"
+   ],
+   [
+    "soft ivory",
+    "#fdf3df"
+   ],
+   [
+    "dark maroon",
+    "#5c1a2b"
+   ]
+  ],
+  "kit": "a palm-sized brass oil lamp with a curved handle and a steady golden flame, a small flask of scented lamp oil at her belt",
+  "variant": "brass oil lamp",
+  "work": "alchemy: presses and blends lamp oils and calming balms",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

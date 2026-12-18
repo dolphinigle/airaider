@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Korean infirmary nurse",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender Korean nurse who cooks porridge for her patients and holds their hands through fever.",
+  "personality": "tender, patient, devoted, quietly strong",
+  "expression": "a soft, reassuring smile",
+  "face": "a Korean face with fair skin, a soft oval shape, full cheeks with a light natural flush, a small rounded nose and straight soft brows; gentle single-lidded brown eyes; light brown hair in a soft low bun, a few fine strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft fair arms and shoulders",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "nurse's hanbok",
+  "clothes": "a pale shell-pink nurse's hanbok with a short crossed-collar jacket and a full high-waisted skirt to the ankle, sleeves tied back to the elbow with fresh green ribbons, a clean white bib apron over it, a plain white headcloth and white cloth shoes; only her forearms and neck show",
+  "palette": [
+   [
+    "shell pink",
+    "#fbd9dc"
+   ],
+   [
+    "white",
+    "#fffefb"
+   ],
+   [
+    "fresh green",
+    "#62b37a"
+   ]
+  ],
+  "kit": "a lidded white porcelain medicine bowl with a wooden spoon and a stack of folded clean cloths",
+  "variant": "medicine bowl",
+  "work": "Doctor: nurses the sick in the infirmary, feeding them porridge and medicine and cooling their fevers",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Japanese bonesetter",
+  "archetypeFamily": "genki",
+  "twist": "An energetic Japanese bonesetter who cheers her patients on while putting their shoulders right.",
+  "personality": "energetic, encouraging, confident, quick-handed",
+  "expression": "a wide, bright grin",
+  "face": "a Japanese face with fair skin, a neat heart shape with defined adult cheekbones, a short straight nose, lively arched brows and a wide mouth; large sparkling brown eyes; strawberry-brown hair in a short bob with the ends flicked outward and a side-swept fringe",
+  "body": "slender",
+  "bodyText": "tall and slim with long legs, a narrow waist and light springy muscle, fair skin, firm forearms and strong hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "short wrap-coat over fitted leggings",
+  "clothes": "a short clean-white wrap-coat cut close to the body and ending at the hip, with a bright blue collar edge and sleeves cropped at the elbow, a broad tangerine sash tied tight at the waist, fitted bright blue cotton leggings, white ankle wraps and flat tangerine cloth shoes; her forearms are bare and the line of her legs shows",
+  "palette": [
+   [
+    "clean white",
+    "#f6fafb"
+   ],
+   [
+    "bright blue",
+    "#2f86e0"
+   ],
+   [
+    "tangerine",
+    "#ff9248"
+   ]
+  ],
+  "kit": "a bundle of smooth wooden splints, rolls of linen binding and a round tin of salve in a hip pouch",
+  "variant": "splints and linen",
+  "work": "Doctor: sets bones and joints in the infirmary, then splints and binds them",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Chinese field surgeon",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Chinese field surgeon who saves those she can and wastes no words on comfort.",
+  "personality": "cold, decisive, precise, blunt",
+  "expression": "a level, unsmiling stare",
+  "face": "a Chinese face with pale fair skin, a long narrow shape, high sharp cheekbones, a slim high-bridged nose, thin straight brows and a firm unpainted mouth; cold grey eyes, narrow and steady; black hair pulled into a tight twisted bun with no strand loose",
+  "body": "slender",
+  "bodyText": "lean and straight-backed with a narrow waist, long legs and slim hips, pale fair skin, wiry forearms and long fingers",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "surgeon's waistcoat and slim skirt",
+  "clothes": "a dark iodine-brown wool waistcoat buttoned high and fitted tight at the waist, over a pale ice-mint linen shirt with a stiff collar and sleeves rolled above the elbow, a steel-violet neckcloth, a slim iodine-brown skirt to mid-calf with a back pleat and laced black ankle boots; her bare forearms and narrow silhouette show",
+  "palette": [
+   [
+    "iodine brown",
+    "#7a3a1a"
+   ],
+   [
+    "ice mint",
+    "#c9f5ea"
+   ],
+   [
+    "steel violet",
+    "#6f6aa0"
+   ]
+  ],
+  "kit": "a leather instrument roll holding steel scalpels, forceps, a small bone saw and curved needles",
+  "variant": "surgical instrument roll",
+  "work": "Doctor: operates on the badly wounded in the infirmary and decides who is treated first",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Japanese acupuncturist",
+  "archetypeFamily": "mysterious",
+  "twist": "A mysterious Japanese acupuncturist who finds every hidden pain and never says who taught her.",
+  "personality": "secretive, perceptive, calm, alluring",
+  "expression": "a faint, knowing smile, one eye half-lidded",
+  "face": "a Japanese face with fair skin, a smooth oval shape, a slender nose, full plum-tinted lips and fine high brows; one long violet eye with dark lashes, the other hidden by her hair; deep purple hair, very long and straight, falling past her hips with one heavy lock over her left eye",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft narrow waist, wide hips and soft strong thighs, smooth fair shoulders and long neck",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless gown with a keyhole and open back",
+  "clothes": "a long dusk-violet silk physician's gown with a high pale gold collar, cut away at both shoulders, a keyhole neckline showing cleavage and the back open to the waist; a shaped smoke-grey waist-cincher with a row of narrow needle loops, small pale gold buttons running down one side of the skirt and left undone below mid-thigh, long smoke-grey silk gloves and flat black sandals; her shoulders, back and one leg show",
+  "palette": [
+   [
+    "dusk violet",
+    "#6a4a94"
+   ],
+   [
+    "smoke grey",
+    "#9b98a3"
+   ],
+   [
+    "pale gold",
+    "#f0d999"
+   ]
+  ],
+  "kit": "a slim lacquered case of long fine silver needles and a small brass incense burner",
+  "variant": "silver needles",
+  "work": "Doctor: treats pain and stiffness with acupuncture in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Chinese bathhouse physician",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumpy Chinese bathhouse physician who scolds bad backs and fixes them before supper.",
+  "personality": "grumpy, blunt, capable, caring underneath",
+  "expression": "a deep frown with one brow raised",
+  "face": "a handsome mature Chinese face with light tan skin, broad cheekbones, a strong jaw, a straight broad-tipped nose, thick expressive brows and fine lines at the eyes; frowning dark brown eyes; brown hair streaked with grey, piled in a messy high bun with loose ends sticking out",
+  "body": "curvy",
+  "bodyText": "a solid hourglass figure with a full bust, a firm waist and broad round hips, light tan skin, strong rounded shoulders and thick capable forearms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted sleeveless work dress",
+  "clothes": "a sleeveless bronze-green linen bathhouse dress, high-necked, cut close and ending at the knee, its collar edged with small bronze scale studs, a wide terracotta leather hip belt stamped with a dragon-scale pattern, a steam-white towel tucked in at one side and flat wooden bath sandals; her strong arms and bare calves show",
+  "palette": [
+   [
+    "terracotta",
+    "#c2683f"
+   ],
+   [
+    "steam white",
+    "#eef3f2"
+   ],
+   [
+    "bronze green",
+    "#56704c"
+   ]
+  ],
+  "kit": "a set of round glass cupping cups in a wooden rack and a stoppered flask of warm massage oil",
+  "variant": "glass cupping set",
+  "work": "Doctor: gives massage and cupping in the bathhouse for bad backs and sore muscles",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "dragonkin"
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Slavic blood-mage libertine",
+  "archetypeFamily": "lecher",
+  "twist": "A hungry-eyed Slavic blood mage who can hear a racing pulse and enjoys causing it.",
+  "personality": "lustful, confident, attentive, shameless",
+  "expression": "flushed cheeks, heavy-lidded eyes, a slow hungry half-smile",
+  "face": "a Slavic face with pale skin flushed across the cheeks, high wide cheekbones, a straight broad-bridged nose, a strong square jaw, full lips, clean-shaven; straight silver-ash hair cut to the jaw and tucked behind one ear; heavy-lidded dark amber eyes under thick ash brows",
+  "body": "bara",
+  "bodyText": "broad, heavily muscled build with thick pecs and sculpted abs, pale flushed skin under thick silver-ash chest hair that runs down over the stomach",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts",
+  "clothes": "a wine-red silk shirt with a high buttoned collar and a deep cut-out that bares the whole hairy chest, full sleeves with blush-pink silk cuffs, fitted black wool trousers, a plain black belt with nothing hanging from it, polished black ankle boots",
+  "palette": [
+   [
+    "vein red",
+    "#9a0f1f"
+   ],
+   [
+    "velvet black",
+    "#201a1e"
+   ],
+   [
+    "blush",
+    "#eaa69c"
+   ]
+  ],
+  "kit": "a loose skein of glowing crimson threads of blood magic",
+  "variant": "crimson threads",
+  "work": "Doctor: checks pulses and treats fevers in the infirmary",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "fitted black wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Nordic crimson count",
+  "archetypeFamily": "aloof prince",
+  "twist": "A cold Nordic count from an ancient bloodline who regards every battle as beneath him.",
+  "personality": "proud, cold, refined, composed",
+  "expression": "cool lowered gaze, chin high, lips closed in faint disdain",
+  "face": "a Nordic face with porcelain-pale skin, a long high-bridged nose, sharp high cheekbones, a narrow firm chin, thin pale lips, clean-shaven; short silver-white hair combed smoothly back from a high forehead; deep-set red-grey eyes under fine straight silver brows",
+  "body": "hunk",
+  "bodyText": "tall athletic build with square shoulders, a firm chest and a narrow waist, smooth lines of muscle under porcelain-pale skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted dress uniform",
+  "clothes": "a fitted crimson dress uniform coat buttoned to a stiff high collar, old-gold epaulettes and cuff braid, an old gold chain of office across the chest, a slate-blue cape fastened at both shoulders, slim slate-blue breeches, tall polished black riding boots, white gloves",
+  "palette": [
+   [
+    "count's crimson",
+    "#d0102f"
+   ],
+   [
+    "slate blue",
+    "#3a5a8a"
+   ],
+   [
+    "old gold",
+    "#c9a85a"
+   ]
+  ],
+  "kit": "a slender rapier shaped entirely from crimson light",
+  "variant": "blood-light rapier",
+  "work": "Lore: curator who catalogues old family records and relics in the museum",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Nordic blood-barrier guardian",
+  "archetypeFamily": "gentle giant",
+  "twist": "A quiet, protective Nordic giant who raises a crimson barrier around his weaker comrades.",
+  "personality": "quiet, protective, patient, kind",
+  "expression": "soft steady eyes and a small reassuring smile",
+  "face": "a Nordic face with ruddy skin, a broad blunt nose, full wind-reddened cheeks, a heavy brow; short thick dark ash hair brushed forward and a thick rounded dark ash beard; tender blue eyes with laugh lines at the corners",
+  "body": "bear",
+  "bodyText": "huge, heavy-set build with a wide chest, a solid round belly and thick arms, ruddy skin under dense dark ash hair on the chest, belly and forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "padded gambeson straining over the chest and belly",
+  "clothes": "a close soft-teal padded gambeson to the hip, quilted with heart-red stitching and stretched over the chest and belly, sleeves pushed to the elbow above brown leather forearm straps, a wide brown belt, sturdy oat-coloured wool trousers, heavy brown leather boots",
+  "palette": [
+   [
+    "soft teal",
+    "#5fa8a0"
+   ],
+   [
+    "heart red",
+    "#d8303a"
+   ],
+   [
+    "oat",
+    "#e8dcc0"
+   ]
+  ],
+  "kit": "a broad curved barrier of translucent crimson blood magic",
+  "variant": "crimson barrier",
+  "work": "Athletics: saws timber and stacks the heavy logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Slavic blood-mage disciple",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A devoted young Slavic who copies his blood-mage master in every word and gesture.",
+  "personality": "devoted, eager, diligent, sincere",
+  "expression": "bright admiring eyes, an earnest closed-mouth smile",
+  "face": "a Slavic face, a young adult man with pale skin, broad cheekbones, a short straight nose, a strong clean-shaven jaw with a cleft chin; dark red hair in a neat combed side part, trimmed short at the sides; wide-set admiring green eyes under straight dark red brows",
+  "body": "bara",
+  "bodyText": "compact, powerful build with big rounded shoulders, thick pecs, sculpted abs and strong thighs, even pale skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide vest and close trousers",
+  "clothes": "a skintight pale silver hide vest laced up the front and tooled with fine leaf lines, close-fitted rose-red cloth sleeves to the wrist, a low rose-red collar, close moss-grey trousers, a slim silver leaf-buckled belt, soft moss-grey knee boots",
+  "palette": [
+   [
+    "rose red",
+    "#d8455f"
+   ],
+   [
+    "pale silver",
+    "#d3d6dd"
+   ],
+   [
+    "moss grey",
+    "#6f7a68"
+   ]
+  ],
+  "kit": "a spinning ring of glowing crimson drops",
+  "variant": "ring of drops",
+  "work": "Tailoring: embroiders and mends fine garments in the tailor's workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "none"
+ }
+]

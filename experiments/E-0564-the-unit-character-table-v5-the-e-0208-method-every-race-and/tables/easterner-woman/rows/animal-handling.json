@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Chinese yak herder",
+  "archetypeFamily": "onee-san",
+  "twist": "A nurturing Chinese yak herder who talks to her animals and her friends in the same tone.",
+  "personality": "nurturing, warm, teasing, unflappable",
+  "expression": "a warm, knowing smile with soft eyes",
+  "face": "a Chinese highland face, a grown woman's, with tanned skin and a wind-warmed flush on high wide cheekbones; a straight low-bridged nose, full lips and warm brown almond eyes under soft arched brows; dark brown hair in many thin braids past the shoulders, strung with turquoise and brick-pink beads",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; tanned skin, strong forearms and a softly toned midriff",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top",
+  "clothes": "a thick shaggy yak-brown fur vest worn open over a turquoise cotton top wrapped crosswise and knotted under the ribs, bare arms and midriff, a wide belt of bone and turquoise beads, a long brick-pink wool skirt with a woven hem and one side slit to mid-thigh, soft brown hide boots",
+  "palette": [
+   [
+    "yak brown",
+    "#6e4c34"
+   ],
+   [
+    "turquoise",
+    "#2fb0a6"
+   ],
+   [
+    "brick pink",
+    "#cf6f66"
+   ]
+  ],
+  "kit": "an iron-hooped wooden milking pail and a stiff long-bristled yak brush",
+  "variant": "milk pail, yak brush",
+  "work": "Animal Handling: milks the yaks and brushes out their long coats",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "Japanese crane and silkworm keeper",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Japanese silkworm and crane keeper who whispers to her birds and smiles at them.",
+  "personality": "shy, gentle, attentive, quietly devoted",
+  "expression": "a small shy smile, eyes slightly lowered, a faint blush",
+  "face": "a Japanese face, a grown woman's, with pale fair skin, a long refined oval shape, a slim straight nose and a small soft mouth; long-lashed dark brown eyes under thin level brows; black hair falling straight to the hips, parted in the centre and loosely tied near the ends with a reed-green cord",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, a graceful long neck and light muscle; pale fair skin and slim, careful hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "animal keeper's work uniform",
+  "clothes": "a loose crane-white cotton keeper's jacket with a crossed collar and sleeves tied back by a red cord, showing her forearms, wide soft-red pleated trousers gathered at the ankle, a plain reed-green cloth apron with two deep pockets, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "crane white",
+    "#fbfbfb"
+   ],
+   [
+    "soft red",
+    "#d95c57"
+   ],
+   [
+    "reed green",
+    "#a3ad6b"
+   ]
+  ],
+  "kit": "a round woven feed basket of grain and a shallow bamboo tray of mulberry leaves with white silkworms",
+  "variant": "feed basket, silkworm tray",
+  "work": "Animal Handling: feeds the cranes and tends the silkworm trays",
+  "heritage": "japanese",
+  "skin": "pale fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "Korean horse groom",
+  "archetypeFamily": "tsundere",
+  "twist": "A hot-tempered Korean horse groom who scolds the whole stable and adores every horse inside.",
+  "personality": "hot-tempered, proud, hard-working, secretly tender",
+  "expression": "a sharp frown with flushed cheeks",
+  "face": "a Korean face, a grown woman's, with light tan skin, a defined jaw, smooth high cheekbones and a neat straight nose; sharp single-lidded brown eyes under strong angled brows and a firm rosy mouth; reddish-black hair in a high, thick riding tail bound with a cobalt ribbon, a few short strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist, round hips and firm rider's thighs; light tan skin and an upright back",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat-dress with fitted breeches",
+  "clothes": "a cobalt cotton riding coat-dress cut close from the shoulders to the waist, with a cream crossed collar tied by a long ribbon at the chest, narrow sleeves in laced tan hide cuffs, knee-length skirt panels slit to mid-thigh on both sides for the saddle, tight cream breeches showing at the slits, a saddle-tan belt and tall tan riding boots",
+  "palette": [
+   [
+    "saddle tan",
+    "#b87a45"
+   ],
+   [
+    "cobalt",
+    "#2350a8"
+   ],
+   [
+    "cream",
+    "#f7ecd6"
+   ]
+  ],
+  "kit": "an oval wooden curry brush with a hand strap and a tan leather bridle with brass rings",
+  "variant": "curry brush, bridle",
+  "work": "Animal Handling: grooms, feeds and bridles the company's horses",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "Chinese river duck herder",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering Chinese duck herder who follows the rivers and stays only while it pleases her.",
+  "personality": "independent, easy-going, curious, frank",
+  "expression": "a relaxed, open half-smile with a clear, faraway look",
+  "face": "a southern Chinese face, a grown woman's, with sun-browned tan skin, a lean heart shape, a pointed chin, a softly rounded nose and a wide, easy mouth; clear bright brown eyes with faint smile lines under straight dark brows; black hair loose and wind-tossed to the shoulders",
+  "body": "slender",
+  "bodyText": "lean and long-limbed with a narrow waist, a flat toned midriff, light muscle and long walker's legs; evenly tanned skin on her bare shoulders, back and legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped poncho with a short wrap skirt",
+  "clothes": "a light river-green cotton herder's poncho cut on the slant, one point at the ribs and the other side lifted to the shoulder, edged all round with long straw-coloured fringe, over a snug, lined faded-coral band top; a short straw-coloured soft hide riding skirt tied down one side with coral cords over close green shorts; bare midriff and legs, a wide woven straw hat with a green chin cord, bare feet with a braided straw anklet",
+  "palette": [
+   [
+    "river green",
+    "#6fa58f"
+   ],
+   [
+    "straw",
+    "#e9cf7c"
+   ],
+   [
+    "faded coral",
+    "#e48b72"
+   ]
+  ],
+  "kit": "a slim bamboo herding crook no taller than her shoulder and a small grain pouch, with two white ducks and a grey goose",
+  "variant": "bamboo crook, ducks",
+  "work": "Animal Handling: herds, feeds and pens the ducks and geese",
+  "heritage": "chinese",
+  "skin": "tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Japanese boar and beast keeper",
+  "archetypeFamily": "scary softie",
+  "twist": "A scowling Japanese beast keeper who wrestles wild boars and melts over every newborn piglet.",
+  "personality": "gruff, fearless, protective, soft-hearted",
+  "expression": "a fierce scowl under heavy brows",
+  "face": "a Japanese face, a mature grown woman's, with light tan skin, a broad strong jaw, bold cheekbones, a strong straight nose and full lips set hard; glaring amber eyes, narrow and heavy-lidded, under thick dark brows; black hair in rough wolfish layers to the collarbone, shaggy over the brow and flicked out at the ends",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful with a very full bust, wide hips and soft strong thighs, broad shoulders and solid arms; light tan skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic with tight leggings",
+  "clothes": "a thick dark-moss wool tunic, high-necked and close-fitting to the upper thigh, with burnt-red woven bands at collar and hem, long sleeves pushed up and straining over her forearms, a broad burnt-red hide belt with an iron buckle, tight wool-white knitted leggings, heavy dark hide boots topped with thick white fur",
+  "palette": [
+   [
+    "dark moss",
+    "#47532c"
+   ],
+   [
+    "wool white",
+    "#e9e4d8"
+   ],
+   [
+    "burnt red",
+    "#93331f"
+   ]
+  ],
+  "kit": "a bulging coarse-cloth feed sack and a short blunt wooden herding prod with an iron collar",
+  "variant": "feed sack, boar prod",
+  "work": "Animal Handling: feeds and pens the boars and looks after the zoo's strange beasts",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "northern"
+ }
+]

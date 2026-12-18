@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Slavic longbowman thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A disciplined Slavic longbowman who repeats each shot until his form is beyond fault.",
+  "personality": "disciplined, exact, obedient, quietly proud",
+  "expression": "composed and attentive, level eyes, closed mouth",
+  "face": "a Slavic face with fair skin, high wide cheekbones, a straight narrow nose and a clean-shaven, sharply cut jaw; pale brown hair pulled into a tight high tail; focused steel-blue eyes under straight brows",
+  "body": "hunk",
+  "bodyText": "tall, trim muscular build with broad archer's shoulders, a strong back, defined arms and a narrow waist, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a patched dull olive linen tunic folded flat across the chest and bound snug with birch-white cloth strips, the right shoulder and arm bare, straight narrow dark walnut trousers with neatly mended knees, plain cloth shoes",
+  "palette": [
+   [
+    "dull olive",
+    "#71704a"
+   ],
+   [
+    "birch white",
+    "#d8d1bd"
+   ],
+   [
+    "dark walnut",
+    "#4e3d33"
+   ]
+  ],
+  "kit": "a tall plain yew longbow and a hip quiver of white-feathered arrows",
+  "variant": "yew longbow",
+  "work": "Ranged: precise archery bouts and shooting drills for the arena",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Perfectly trained",
+  "before": "An archery master in a duke's guard",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A plain rough iron cuff on each wrist, the two cuffs separate with no chain between them.",
+  "jobPiece": "tall yew longbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Nordic axe-thrower thrall",
+  "archetypeFamily": "showman",
+  "twist": "A flashy Nordic axe thrower who juggles his hatchets and plays to every seat.",
+  "personality": "flashy, confident, playful, dramatic",
+  "expression": "a broad, dazzling grin with one raised brow",
+  "face": "a Nordic face with fair skin, broad cheekbones, a strong straight nose and deep smile lines; long golden-ash hair with a thin braided fringe swept to one side; a full beard combed and shaped to a point; laughing blue eyes",
+  "body": "bara",
+  "bodyText": "big, heavily muscled build with a thick chest, sculpted abs and powerful throwing arms, fair skin with a light dusting of golden hair on the chest",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "a sleeveless faded-emerald wool vest with long tattered fringe, hanging open over a bare chest, flared trousers in dull cream and faded emerald stripes with patched knees, a wide belt with a tarnished brass buckle, cracked brown boots",
+  "palette": [
+   [
+    "faded emerald",
+    "#43785c"
+   ],
+   [
+    "dull cream",
+    "#d7cbab"
+   ],
+   [
+    "tarnished brass",
+    "#ad8c47"
+   ]
+  ],
+  "kit": "three matching short throwing hatchets with worn brass-banded handles",
+  "variant": "throwing hatchets",
+  "work": "Ranged: axe-throwing show fights and target drills for the arena",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "light",
+  "disposition": "Dramatic",
+  "before": "The star axe thrower of a travelling fair",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "three throwing hatchets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Slavic gunner-captain thrall",
+  "archetypeFamily": "daddy",
+  "twist": "A protective Slavic gunner captain who teaches the younger fighters and shields them with his blunderbuss.",
+  "personality": "protective, patient, steady, warm",
+  "expression": "a calm, reassuring half-smile, tired but kind eyes",
+  "face": "a Slavic face with weathered fair skin, broad cheekbones, a strong blunt nose and crow's feet; short silver hair brushed back; a full, well-kept silver-black beard; kindly dark-blue eyes under heavy dark brows",
+  "body": "mature",
+  "bodyText": "solid, broad-shouldered older build with a deep chest, thick forearms and a sturdy waist, weathered fair skin under thick silver-black chest and body hair",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long iron-brown cape-coat sewn together from old blankets with thick visible stitches, its deep folded collar open at the throat over a little silver-black chest hair, a blanket-grey lining, loose patched grey trousers, cloth-wrapped boots",
+  "palette": [
+   [
+    "iron brown",
+    "#67544a"
+   ],
+   [
+    "blanket grey",
+    "#918e87"
+   ],
+   [
+    "dull mustard",
+    "#a98a47"
+   ]
+  ],
+  "kit": "a heavy flintlock blunderbuss with a flared iron muzzle and a scratched walnut stock",
+  "variant": "flintlock blunderbuss",
+  "work": "Ranged: gun bouts in the arena and firing drills with the newer fighters",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "A gunner captain at a border fortress",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist, the two joined by one long dark iron chain.",
+  "jobPiece": "flintlock blunderbuss",
+  "keepsake": "an empty powder horn on a dull mustard cord"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Nordic walrus-hunter thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A hulking Nordic javelin thrower who growls at everyone and melts at the sight of kittens.",
+  "personality": "gruff, intimidating, stubborn, secretly tender",
+  "expression": "a deep scowl with bared lower teeth",
+  "face": "a Nordic face with ruddy, wind-burned skin, a heavy brow, a broad nose and wide cheekbones; thick ash-red hair gathered in one heavy side braid; an enormous bushy ash-red beard; scowling green eyes",
+  "body": "bear",
+  "bodyText": "huge, heavy-set build with a barrel chest, a big solid belly, massive shoulders and thick arms, ruddy skin under thick ash-red chest and arm hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "one-shouldered hide armour",
+  "clothes": "a cracked brown walrus-hide cuirass set with rows of bone studs, moulded over his chest and belly, one shaggy grey-brown fur pauldron on the left shoulder, the right shoulder and both arms bare, thick patched storm-blue wool trousers, worn fur-topped boots",
+  "palette": [
+   [
+    "cracked hide",
+    "#6a503d"
+   ],
+   [
+    "bone",
+    "#d4c8ac"
+   ],
+   [
+    "storm blue",
+    "#4b5c6e"
+   ]
+  ],
+  "kit": "a corded bundle of heavy ash-wood javelins with broad iron heads",
+  "variant": "heavy javelins",
+  "work": "Ranged: javelin fights against armoured opponents and throwing drills for the arena",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Menacing",
+  "before": "A walrus hunter on the northern ice",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad rough iron collar with one dark chain running from its front ring to an iron cuff on the left wrist and another to an iron cuff on the right wrist, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "bundle of heavy javelins",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Slavic castle-crossbowman thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A faithful Slavic castle crossbowman who still guards whatever gate his master points to.",
+  "personality": "faithful, dutiful, trusting, brave",
+  "expression": "earnest and alert, with a small trusting smile",
+  "face": "a Slavic face with fair skin, a square jaw, high cheekbones and a slightly crooked broad nose; short dark brown hair showing at the temples under an open-faced helm; a neat full dark beard; trusting blue-grey eyes",
+  "body": "bara",
+  "bodyText": "big, powerfully muscled build with a wide chest, sculpted abs, thick neck and heavy arms, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale",
+  "clothes": "a dented round dull-steel helm with no visor that leaves the whole face clear, a sleeveless steel scale vest with several scales missing, worn over a patched gambeson with faded-orange quilted sleeves, a wide dark brown belt, dark brown wool trousers and scuffed boots",
+  "palette": [
+   [
+    "dull steel",
+    "#7d8286"
+   ],
+   [
+    "faded orange",
+    "#b5703f"
+   ],
+   [
+    "dark brown",
+    "#493930"
+   ]
+  ],
+  "kit": "a heavy windlass crossbow with a steel bow and a belt case of thick bolts",
+  "variant": "windlass crossbow",
+  "work": "Ranged: staged siege fights in the arena and crossbow loading drills",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Blind loyalty",
+  "before": "A gate guard at a hill castle",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "heavy windlass crossbow",
+  "keepsake": ""
+ }
+]

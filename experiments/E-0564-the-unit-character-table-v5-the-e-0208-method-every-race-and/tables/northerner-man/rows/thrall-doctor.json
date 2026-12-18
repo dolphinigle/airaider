@@ -1,0 +1,247 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Slavic plague-healer thrall",
+  "archetypeFamily": "zealot",
+  "twist": "A serene Slavic plague healer who believes that caring for the sick is his holy calling.",
+  "personality": "serene, devout, tireless, compassionate",
+  "expression": "a calm, radiant gaze with a faint smile",
+  "face": "a Slavic face with pale skin, broad high cheekbones, a strong straight nose and deep-set luminous grey eyes; long centre-parted silver-brown hair past the shoulders and a full flowing beard to the chest",
+  "body": "bear",
+  "bodyText": "a big, heavy bear build with thick arms, a broad chest and a solid round belly, pale skin under thick silver-brown chest and body hair",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a floor-length bleached linen robe, patched at the elbows, loose over his big frame, its frayed hem stained vinegar brown, wide sleeves pushed up off hairy forearms, a faded herb-green cord knotted as a belt",
+  "palette": [
+   [
+    "bleached linen",
+    "#d9d1bb"
+   ],
+   [
+    "vinegar brown",
+    "#8e6c4c"
+   ],
+   [
+    "herb green",
+    "#6d7d5b"
+   ]
+  ],
+  "kit": "a wooden washing basin with clean folded linen laid over its rim",
+  "variant": "basin and linen",
+  "work": "Doctor: washes and nurses the fever patients in the infirmary",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Serene",
+  "before": "A healer who ran a plague house",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden washing basin with clean folded linen",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Nordic army-surgeon thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A frank Nordic army surgeon who treats the worst wounds first and speaks plainly to everyone.",
+  "personality": "frank, cold, decisive, skilled",
+  "expression": "a cool, level stare with a firm mouth",
+  "face": "a Nordic face with fair skin, sharp high cheekbones, a narrow high-bridged nose, straight low brows and icy blue eyes; swept-back dark blond hair and a short beard trimmed to a sharp edge",
+  "body": "hunk",
+  "bodyText": "a trim, muscular hunk build with a firm chest, a narrow waist and strong veined forearms, fair skin on his bare arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "a shirt straining over the chest with tight trousers",
+  "clothes": "a fitted faded-oxblood linen shirt buttoned to the collarbones with steel-grey buttons, its sleeves cut off at the shoulder to bare his arms, the seams mended in grey thread, tucked into tight worn-black breeches and scuffed low black shoes",
+  "palette": [
+   [
+    "faded oxblood",
+    "#6e3a38"
+   ],
+   [
+    "worn black",
+    "#39383c"
+   ],
+   [
+    "steel",
+    "#90959a"
+   ]
+  ],
+  "kit": "a rolled canvas surgeon's kit with steel forceps and needles showing at one end",
+  "variant": "surgeon's kit",
+  "work": "Doctor: sets bones and stitches the badly wounded in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Cold",
+  "before": "A field surgeon in a northern army",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A dark iron fetter on each ankle, the two joined by a short chain, and a flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a rolled canvas surgeon's kit",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Slavic bathhouse-masseur thrall",
+  "archetypeFamily": "lecher",
+  "twist": "A bold Slavic bathhouse masseur who admires every guest openly and has wonderful hands.",
+  "personality": "bold, flirtatious, warm, confident",
+  "expression": "a slow, hungry grin with one raised brow and warm cheeks",
+  "face": "a Slavic face with warm rosy skin, wide cheekbones, a strong square jaw, a slightly broad nose, full lips and teasing blue eyes under thick dark brows; damp, tousled black hair falling over the forehead and trimmed black stubble",
+  "body": "bara",
+  "bodyText": "a massive bara build with a huge chest, sculpted abs, heavy shoulders and big strong hands, warm rosy skin with a light sheen of steam",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "a long faded-peach cotton bath sheet, washed thin and frayed along its edge, draped like a toga over the left shoulder and falling in soft folds to the shin, baring the right shoulder, both arms and half his big chest, gathered at the waist with a flat birch-brown cord, steam-creased off-white linen trousers showing at the calves, bare feet in old birch-bark sandals",
+  "palette": [
+   [
+    "faded peach",
+    "#d0a382"
+   ],
+   [
+    "steam white",
+    "#dfdbd0"
+   ],
+   [
+    "birch",
+    "#9c8a6c"
+   ]
+  ],
+  "kit": "a round glass bottle of golden massage oil with a cork stopper",
+  "variant": "massage oil",
+  "work": "Doctor: massages sore muscles and stiff backs in the bathhouse",
+  "heritage": "slavic",
+  "skin": "fair, warm and rosy",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Charmer",
+  "before": "A masseur at a busy city bathhouse",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin hemp cord tied round his left wrist.",
+  "jobPiece": "a glass bottle of massage oil",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Nordic barn-healer thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A humble Nordic barn healer who never wanted patients but turns nobody away.",
+  "personality": "humble, unsure, kind, dependable",
+  "expression": "a tired, uncertain half-smile with lifted brows",
+  "face": "a Nordic face with ruddy skin, a broad friendly nose, freckled round cheekbones, a heavy jaw and unsure hazel-blue eyes; short rumpled red-brown hair and a scruffy beard",
+  "body": "musclegut",
+  "bodyText": "a powerful musclegut build with thick arms, a wide chest and a big round belly, ruddy skin with a light dusting of red-brown hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose knee-length smock of dull pea-green homespun with an uneven hem and one barn-red patch on the chest, its rolled cuffs baring thick forearms, belted round his belly with a twisted strip of off-white bandage cloth, over baggy off-white trousers and straw-stuffed cloth shoes",
+  "palette": [
+   [
+    "dull pea green",
+    "#8a8f62"
+   ],
+   [
+    "bandage",
+    "#d7ccb3"
+   ],
+   [
+    "barn red",
+    "#86493f"
+   ]
+  ],
+  "kit": "a bundle of wooden splints tied together with rolls of clean bandage",
+  "variant": "splints and bandages",
+  "work": "Doctor: splints broken arms and legs in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Resigned",
+  "before": "A farmhand who treated his neighbours' injuries",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide rough-hide cuff tied with cord on each wrist, the two not joined.",
+  "jobPiece": "a bundle of wooden splints and bandage rolls",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Nordic infirmary-novice thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A keen young Nordic infirmary helper who learns every remedy and never forgets a patient.",
+  "personality": "earnest, eager, attentive, hopeful",
+  "expression": "a bright, attentive smile with wide-open eyes",
+  "face": "a handsome young adult Nordic face with fair, pink-cheeked skin, a firm square jaw, a straight nose with a few freckles and eager blue eyes; short fluffy butter-blond hair, clean-shaven",
+  "body": "bara",
+  "bodyText": "a tall, powerful bara build with broad shoulders, a deep chest, thick arms and sculpted abs, fair skin flushed pink at the neck and forearms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "a healer's coat",
+  "clothes": "a roomy, hip-length faded-mint cotton infirmary coat with a standing collar left unbuttoned at the throat, cocoa-brown wooden buttons down one side, two big mended pockets and sleeves turned up to the elbow, over loose sand-coloured trousers and worn cocoa-brown ankle boots",
+  "palette": [
+   [
+    "faded mint",
+    "#a3bba6"
+   ],
+   [
+    "sand",
+    "#c5b28c"
+   ],
+   [
+    "cocoa",
+    "#6a5143"
+   ]
+  ],
+  "kit": "a stone mortar and pestle with crushed green herbs inside",
+  "variant": "mortar and pestle",
+  "work": "Doctor: prepares poultices and gives them to patients in the infirmary",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Earnest worker",
+  "before": "A novice healer in a harbour town infirmary",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron ring collar sitting loose at the base of his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stone mortar and pestle",
+  "keepsake": "a folded blue handkerchief tucked in his coat pocket"
+ }
+]

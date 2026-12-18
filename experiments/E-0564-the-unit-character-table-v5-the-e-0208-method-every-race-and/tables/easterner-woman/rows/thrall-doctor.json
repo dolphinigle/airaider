@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Japanese physician's-attendant thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A precise Japanese court physician's attendant who hands over each tool before it is asked for.",
+  "personality": "precise, composed, attentive, quiet, obedient",
+  "expression": "cool and attentive, lips closed, eyes level",
+  "face": "a Japanese face with porcelain skin, a slim oval shape, a small straight nose and fine straight brows; clear grey single-lidded eyes; pale aqua hair in a tidy jaw-length bob, one side pinned back with a plain steel hairpin",
+  "body": "slender",
+  "bodyText": "tall and willowy adult figure, long legs, a narrow waist, light muscle, porcelain skin on the neck and forearms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight short jacket with high-waisted trousers",
+  "clothes": "a worn, waist-length pale grey silk healer's jacket, skin-close, with a low round neckline edged in clean linen, tight sleeves to the elbow and a straight row of tiny linen-covered buttons down one side from shoulder to waist, neatly darned at the seams; clinging faded teal trousers rising high over the waist in a deep band laced at the back and narrow to the ankle, flat grey cloth slippers",
+  "palette": [
+   [
+    "pale grey",
+    "#b9bec2"
+   ],
+   [
+    "faded teal",
+    "#4f787c"
+   ],
+   [
+    "clean linen",
+    "#e4ddcc"
+   ]
+  ],
+  "kit": "a small lacquered tray of steel tweezers and slim probes",
+  "variant": "tweezer tray",
+  "work": "Doctor: lays out and hands over the tools at the infirmary's treatment table",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Perfectly trained",
+  "before": "An attendant to a court physician",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad flat band of rough dark iron sits round her neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "a small lacquered tray of steel tweezers",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Chinese bathhouse-masseuse thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A relaxed Chinese bathhouse masseuse who loosens tight shoulders and hears everyone's worries with kindness.",
+  "personality": "relaxed, kind, teasing, good listener",
+  "expression": "an easy, knowing smile with soft half-lowered eyes",
+  "face": "a Chinese face with light tan skin, a soft heart shape, rounded cheekbones, full lips and a gently rounded nose; warm brown almond eyes; damp dark plum hair pinned up loosely, wet strands curling at the nape and temples",
+  "body": "voluptuous",
+  "bodyText": "mature adult figure with a very full bust, wide hips, soft strong thighs and firm masseuse's forearms, light tan skin with a warm sheen",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a steam-softened off-white wrap robe in thin, frayed cotton, deep-necked over a faded aqua breast band, the sleeves torn off at the shoulder, the ragged hem ending at mid-thigh over short aqua under-shorts, tied with a twisted cinnamon-brown cloth belt, arms and legs bare",
+  "palette": [
+   [
+    "steam white",
+    "#d9d5c9"
+   ],
+   [
+    "faded aqua",
+    "#86a9a8"
+   ],
+   [
+    "cinnamon",
+    "#9a6a4b"
+   ]
+  ],
+  "kit": "a stoppered glass bottle of golden massage oil",
+  "variant": "massage oil",
+  "work": "Doctor: eases sore backs and stiff joints with oil at the bathhouse",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Unruffled",
+  "before": "A masseuse at a busy city bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stoppered glass bottle of massage oil",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Korean mountain-healer thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Korean mountain healer who sits with the sickest patients and never loses hope.",
+  "personality": "serene, patient, compassionate, hopeful",
+  "expression": "a faint, peaceful smile and a tender gaze",
+  "face": "a Korean face with fair skin, a long graceful oval, high smooth cheekbones, a slim nose and soft straight brows; gentle silver eyes with pale lashes; cream-white hair falling to the floor, tied at intervals with thin pine-green cords",
+  "body": "slender",
+  "bodyText": "tall, slim adult figure with a long neck, graceful arms, a narrow waist and long legs, fair skin, bare feet",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long, loose robe of undyed white-grey hemp with a crossed collar and wide hanging sleeves, cloud-grey patches at the elbows and a frayed ankle-length hem, gathered at the waist by a knotted pine-green rope girdle, feet bare",
+  "palette": [
+   [
+    "undyed hemp",
+    "#d8ceb6"
+   ],
+   [
+    "cloud grey",
+    "#a9aaa6"
+   ],
+   [
+    "pine",
+    "#5d735f"
+   ]
+  ],
+  "kit": "a steaming earthenware bowl of herbal medicine",
+  "variant": "medicine bowl",
+  "work": "Doctor: brings medicine to the gravest patients and keeps watch over them in the infirmary",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Serene",
+  "before": "A healer who served remote mountain villages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is tied round her left wrist.",
+  "jobPiece": "a steaming earthenware medicine bowl",
+  "keepsake": "a small clay medicine bell tied to her girdle"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Japanese sickroom-companion thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet, possessive Japanese sickroom companion who adores one patient and lets nobody else near the bed.",
+  "personality": "sweet, devoted, jealous, possessive, watchful",
+  "expression": "a tender smile under a fixed, unblinking stare, cheeks faintly pink",
+  "face": "a Japanese face with pale skin, soft full cheeks over a defined adult jaw, a small nose and a neat bow-shaped mouth; intense grey-green eyes with long lower lashes; copper-brown hair in a loose side plait, soft strands falling along both cheeks",
+  "body": "curvy",
+  "bodyText": "adult hourglass figure with a full bust, a clear waist, round hips and smooth legs, pale skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "short open-collared kimono",
+  "clothes": "a faded pink ward kimono worn loose at the collar to show the collarbones and cleavage, its patched hem cut short at mid-thigh, a dark rose sash tied round the waist, a herb-stained off-white half-apron over the front and worn white thigh-high cloth stockings",
+  "palette": [
+   [
+    "faded ward pink",
+    "#d9a3a6"
+   ],
+   [
+    "worn white",
+    "#e6ded0"
+   ],
+   [
+    "dark rose",
+    "#8f3f50"
+   ]
+  ],
+  "kit": "a thick roll of clean linen bandage",
+  "variant": "bandage roll",
+  "work": "Doctor: changes dressings and tends the bedridden in the infirmary",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Obsessive",
+  "before": "A live-in companion to a wealthy invalid",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Soft rope is tied round each wrist with a slack length between them, and a rough hide collar with a smooth, plain band has one short iron chain hanging loose from its side.",
+  "jobPiece": "a thick roll of clean linen bandage",
+  "keepsake": "a patient's silver button, sewn to her sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Korean hospital-matron thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A firm Korean hospital matron who demands clean hands, quiet rooms and honest work from everyone.",
+  "personality": "firm, orderly, hardworking, fair, dependable",
+  "expression": "a stern, level look over her spectacles, mouth set",
+  "face": "a Korean face with fair skin, a strong square jaw, high wide cheekbones, a straight nose and firm arched brows; stern single-lidded hazel eyes behind narrow steel-rimmed spectacles; dark brown hair drawn back smoothly into a tight bun",
+  "body": "curvy",
+  "bodyText": "upright mature adult figure with a full bust, a clear waist, round hips and capable toned forearms, fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a stiff starch-grey sackcloth dress pinned close through the body, with a high linen collar, sleeves rolled to the elbow in broad linen cuffs, a wide navy cloth belt cinched at the waist, a straight calf-length skirt with navy patches and a frayed hem, and plain cloth shoes",
+  "palette": [
+   [
+    "starch grey",
+    "#a5a7a3"
+   ],
+   [
+    "navy",
+    "#3f4a5e"
+   ],
+   [
+    "linen",
+    "#d8cfb9"
+   ]
+  ],
+  "kit": "a tin wash basin with a folded linen cloth over its rim",
+  "variant": "wash basin",
+  "work": "Doctor: washes patients and keeps the infirmary ward clean and orderly",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "western",
+  "disposition": "Earnest worker",
+  "before": "The matron of a crowded harbour hospital",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A cuff of rough hide tied with cord sits round each wrist, the two cuffs separate and unjoined.",
+  "jobPiece": "a tin wash basin and linen cloth",
+  "keepsake": ""
+ }
+]

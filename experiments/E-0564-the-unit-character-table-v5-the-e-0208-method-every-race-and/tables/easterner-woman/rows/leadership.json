@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Korean parade recruiter",
+  "archetypeFamily": "idol / diva",
+  "twist": "A dazzling Korean recruiter whose stage smile fills the sign-up benches in every town.",
+  "personality": "radiant, confident, warm, persuasive",
+  "expression": "a dazzling open smile, bright eyes",
+  "face": "a Korean face, an adult woman with fair, clear skin, a softly rounded jaw, high smooth cheeks with a dimple on each side, a small straight nose and full rose lips; bright brown double-lidded eyes under soft straight brows; light brown hair in long bouncing curls, gathered in a high half-tail with a gold cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, toned dancer's legs, fair skin on her arms and thighs",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted parade jacket with short skirt",
+  "clothes": "a fitted parade-white jacket cropped at the waist, with a crossed Korean-style collar edged in sapphire, rows of gold-yellow cords and small gold epaulettes, a wide sapphire sash, a short pleated sapphire skirt over white shorts, bare thighs and knee-high white boots with gold laces",
+  "palette": [
+   [
+    "parade white",
+    "#f7f6f0"
+   ],
+   [
+    "sapphire",
+    "#1a4fc0"
+   ],
+   [
+    "gold yellow",
+    "#f3c12f"
+   ]
+  ],
+  "kit": "a small sapphire-painted hand drum with two slim drumsticks, and a thick enlistment book with a plain white cover and gold ribbon",
+  "variant": "recruiting drum",
+  "work": "Leadership: recruiter, drawing volunteers to the sign-up benches and enlisting them for the company",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Chinese company steward",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Chinese steward who runs the company's stores perfectly and never appears to hurry.",
+  "personality": "composed, precise, reserved, quietly caring",
+  "expression": "a cool, level gaze, lips closed and relaxed",
+  "face": "a Chinese face, an adult woman with fair, even skin, a long oval shape, a slim high-bridged nose, fine arched brows and thin, neatly drawn lips touched with vermilion; cool brown eyes, long and single-lidded; black hair in a smooth topknot held by a vermilion cord, with a long straight fall down her back",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, light muscle, a long neck and fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted court steward's robe",
+  "clothes": "a slim ankle-length dark jade court official's robe cut close to the body, with a round pale-ash collar, narrow sleeves with pale-ash cuffs, a stiff vermilion belt with plain square plaques, a side slit to the knee over pale-ash trousers, and flat black cloth boots",
+  "palette": [
+   [
+    "dark jade",
+    "#14594c"
+   ],
+   [
+    "pale ash",
+    "#d5d8d2"
+   ],
+   [
+    "vermilion",
+    "#d8432a"
+   ]
+  ],
+  "kit": "a large iron ring of storeroom keys on a vermilion cord, and a bundle of bamboo tally sticks cut with simple notches",
+  "variant": "keys and tally sticks",
+  "work": "Leadership: steward, keeping the company's stores, counting supplies and issuing rations",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Japanese lamellar drill captain",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A dignified Japanese drill captain who speaks rarely and leads every exercise from the front.",
+  "personality": "dignified, disciplined, steady, fair",
+  "expression": "a grave, steady look, jaw set",
+  "face": "a Japanese face, an adult woman with fair skin lightly flushed over the cheekbones, a firm squared jaw, a straight low-bridged nose, strong dark brows and an unpainted, serious mouth; steel-grey eyes, narrow and deep-lidded; black hair drawn back from a clear forehead into one thick braid over her shoulder, tied with a dark red cord",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, with a full bust, a firm waist, round hips, sturdy thighs, trained shoulders and fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar cuirass over clothes",
+  "clothes": "a fitted iron-blue lamellar cuirass laced with dark red cord, with a broad wolf-grey fur collar, over a knee-length belted blue wool tunic with dark red woven hems, plain iron forearm guards, a wide leather belt, fitted grey wool trousers and fur-topped leather boots",
+  "palette": [
+   [
+    "iron blue",
+    "#3c5873"
+   ],
+   [
+    "wolf grey",
+    "#a7a59f"
+   ],
+   [
+    "dark red",
+    "#7b1a1a"
+   ]
+  ],
+  "kit": "a heavy oak practice sword with a dark red cord grip, and a carved bone whistle on a neck cord",
+  "variant": "oak practice sword",
+  "work": "Leadership: drill trainer, teaching recruits formation, marching and sword drill",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Chinese campaign adjutant",
+  "archetypeFamily": "ambitious",
+  "twist": "An ambitious Chinese adjutant who turns every assignment into the next step upward.",
+  "personality": "ambitious, sharp, energetic, self-assured",
+  "expression": "a keen half-smile, one brow raised",
+  "face": "a Chinese face, an adult woman with fair skin, a heart-shaped outline with a pointed chin, high sharp cheekbones, a neat narrow nose and a wide mouth painted burnt orange; keen brown eyes with upturned corners and dark violet liner; dark auburn hair in a sleek collarbone-length cut, side-parted and tucked behind one ear with a small gold earring",
+  "body": "slender",
+  "bodyText": "slim and long-legged, with a narrow waist, light muscle, straight shoulders and fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "courtly coat-dress with side cutouts",
+  "clothes": "a tailored burnt-orange courtly coat-dress with a high cream collar above a keyhole neckline, open sides that bare the waist under midnight-violet lacing, long sleeves with turned-back cream cuffs, a flared knee-length skirt split at the front over midnight-violet breeches, and tall heeled violet boots",
+  "palette": [
+   [
+    "burnt orange",
+    "#c9571a"
+   ],
+   [
+    "cream white",
+    "#fdf5e2"
+   ],
+   [
+    "midnight violet",
+    "#2b1b4b"
+   ]
+  ],
+  "kit": "a cylindrical midnight-violet leather map case with brass caps, and a slim brass-tipped wooden pointer",
+  "variant": "map case and pointer",
+  "work": "Leadership: steward's adjutant, planning the company's marches, postings and daily assignments",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Korean household head",
+  "archetypeFamily": "schemer",
+  "twist": "A patient Korean household head who arranges everyone's duties and everyone's loyalties too.",
+  "personality": "patient, shrewd, gracious, controlling",
+  "expression": "a faint knowing smile, eyes half-lidded",
+  "face": "a Korean face, a mature adult woman with fair, powdered skin, a full oval shape with soft cheeks, a smooth rounded nose, slim low brows and plump rose-gold lips; half-lidded dark eyes with heavy lashes; black hair, centre-parted and polished into a low glossy chignon with a carved jade ornament",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips, soft strong thighs, rounded shoulders and fair skin",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "buttoned silk coat-dress",
+  "clothes": "a deep plum silk coat-dress fitted to every line, closed from its high collar to the knee by a row of small rose-gold buttons, with long tight sleeves, smoke-blue piping along the seams, a narrow smoke-blue waist cord with a rose-gold knot tassel, dark opaque stockings and low plum silk shoes",
+  "palette": [
+   [
+    "deep plum",
+    "#43163f"
+   ],
+   [
+    "rose gold",
+    "#d99a86"
+   ],
+   [
+    "smoke blue",
+    "#7389a3"
+   ]
+  ],
+  "kit": "a small lacquered seal box with rose-gold corners, and a hand-sized wooden rota board set with coloured pegs",
+  "variant": "seal box and peg board",
+  "work": "Leadership: household steward, assigning the staff's duties and settling the running of the house",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Nordic wolf-hunter thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A snarling Nordic wolf hunter whom beasts respect and stablemen carefully avoid.",
+  "personality": "fierce, proud, blunt, fearless",
+  "expression": "a low, threatening glare with bared teeth",
+  "face": "a rugged Nordic face with ruddy skin, a heavy brow, broad high cheekbones and a strong straight nose; a dark-blond mohawk with thin braids falling behind it, the sides of his head shaved; a long dark-blond beard strung with bone beads; pale wolfish grey eyes; a bold black tattoo of wolf jaws round his throat",
+  "body": "bear",
+  "bodyText": "a massive, heavy bear build with a thick chest, huge shoulders and a solid round belly, ruddy skin under thick dark-blond chest and belly hair, bold black wolf-jaw bands tattooed round both upper arms",
+  "mark": "tattoo: bold black wolf-jaw bands round the throat and both upper arms",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with trousers, barbarian fur",
+  "clothes": "a mangy dark-brown wolf-fur pelt over one shoulder only, his chest and belly bare, tight scuffed-tan hide trousers with a faded woad-blue cloth waistband, worn fur-topped boots",
+  "palette": [
+   [
+    "mangy fur",
+    "#544840"
+   ],
+   [
+    "scuffed tan",
+    "#8f6e4d"
+   ],
+   [
+    "woad blue",
+    "#47688a"
+   ]
+  ],
+  "kit": "a short wooden feeding trough heaped with raw meat",
+  "variant": "meat trough",
+  "work": "Animal Handling: feeds the wolves and other dangerous beasts at the zoo",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Menacing",
+  "before": "A wolf hunter who lived wild in the north",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of rough dark chains and iron rings frames his bare chest and shoulders, a thick iron cuff sits on each wrist, and a spiked iron collar sits low on his neck beneath the tattoo.",
+  "jobPiece": "a short wooden feeding trough of meat",
+  "keepsake": "",
+  "lowerGarment": "tight scuffed-tan hide trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Slavic reindeer-herder thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A soft-spoken Slavic reindeer herder who calms the herd with his quiet, steady voice.",
+  "personality": "gentle, patient, quiet, steady",
+  "expression": "a soft, calm smile with lowered eyes",
+  "face": "a broad, handsome Slavic face with fair, wind-pink skin, wide high cheekbones, a rounded straight nose and a square jaw; long straight dark-ash hair in two thick braids over his chest; a short soft beard; gentle grey eyes under thick level brows",
+  "body": "bara",
+  "bodyText": "a towering bara build with very broad shoulders, a deep chest, sculpted abs and thick arms, fair wind-pink skin with a light dusting of dark-ash hair on the chest",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick, loose lichen-grey felted tunic to the knees with a yoke pieced from peat-brown scraps and frayed long sleeves, peat-brown wool wraps from ankle to knee, soft felt shoes",
+  "palette": [
+   [
+    "lichen grey",
+    "#8f9683"
+   ],
+   [
+    "peat",
+    "#4f4035"
+   ],
+   [
+    "faded cranberry",
+    "#8c4a52"
+   ]
+  ],
+  "kit": "a big tied bundle of hay",
+  "variant": "hay bundle",
+  "work": "Animal Handling: feeds, milks and settles the herd in the barn",
+  "heritage": "slavic",
+  "skin": "fair, wind-pink",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Docile",
+  "before": "A reindeer herder on the snowy northern plains",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide rough-hide collar tied with cord sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a tied bundle of hay",
+  "keepsake": "a faded cranberry-red woven herder's band tied round one upper arm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Slavic falconer thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An admiring Slavic falconer who copies the great huntsman who taught him everything he knows.",
+  "personality": "loyal, eager, attentive, warm",
+  "expression": "a bright, admiring smile with wide open eyes",
+  "face": "a fine-cut adult Slavic face with fair skin, freckles across the nose and high cheekbones, a slim straight nose and a firm clean-shaven jaw; short copper-blond hair in feathered layers swept back from the brow; bright amber-brown eyes",
+  "body": "hunk",
+  "bodyText": "a trim, muscular hunk build with square shoulders, a firm chest, a narrow waist and strong forearms, fair skin freckled over the shoulders",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull russet-green tunic patched in pale fawn and strapped snug to his chest and waist with crossed hide cords, close pale-fawn breeches, one long scuffed hide falconer's glove to the elbow, the other arm bare, worn ankle boots",
+  "palette": [
+   [
+    "russet green",
+    "#6b6a42"
+   ],
+   [
+    "hide",
+    "#8d6a47"
+   ],
+   [
+    "pale fawn",
+    "#cdb98f"
+   ]
+  ],
+  "kit": "a falconry lure, a pair of bound brown wings on a long cord",
+  "variant": "falconry lure",
+  "work": "Animal Handling: feeds and trains the hawks and eagles at the zoo",
+  "heritage": "slavic",
+  "skin": "fair, freckled",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Devoted",
+  "before": "A falconer trained by a famous royal huntsman",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a falconry lure on a long cord",
+  "keepsake": "a brown hawk feather on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Nordic cavalryman thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary Nordic cavalryman who grooms the horses gently and remembers the ones who fell.",
+  "personality": "weary, kind, disciplined, quiet",
+  "expression": "a tired, steady look with a faint sad smile",
+  "face": "a long, noble Nordic face with fair skin, hollow cheeks, a high-bridged nose and fine lines at the eyes; ash-blond hair tied back in a short tail with a few loose strands; greying stubble along a strong jaw; distant, deep-set blue eyes",
+  "body": "bara",
+  "bodyText": "a powerful bara build with a broad upright back, a full chest, sculpted abs and a rider's thick thighs, fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted",
+  "clothes": "a faded sky-blue cuirassier's tunic cut to the waist and close over the chest, its high collar undone, dull-iron buttons and torn braid down the front, fitted buff riding breeches patched at the inner thighs, cracked knee-high riding boots",
+  "palette": [
+   [
+    "faded sky blue",
+    "#8199ad"
+   ],
+   [
+    "buff",
+    "#bda678"
+   ],
+   [
+    "dull iron",
+    "#6d6f72"
+   ]
+  ],
+  "kit": "a wooden grooming brush and a plain bridle",
+  "variant": "brush and bridle",
+  "work": "Animal Handling: grooms and tends the horses in the stable",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Enduring",
+  "before": "A heavy cavalryman who survived a lost war",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rope belt is knotted round his waist with one small blank wooden tag at the hip.",
+  "jobPiece": "a wooden grooming brush and a bridle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Slavic horse-thief thrall",
+  "archetypeFamily": "sly rogue",
+  "twist": "A crafty Slavic horse thief who gentles any stallion and watches every open gate.",
+  "personality": "crafty, charming, watchful, bold",
+  "expression": "a sly half-smile with a sidelong look",
+  "face": "a lean, foxy Slavic face with tanned fair skin, sharp high cheekbones, a narrow slightly hooked nose and a pointed chin with a patch of stubble; wavy chestnut-red hair tied back loosely, one lock falling by the cheek; narrow green eyes under arched brows",
+  "body": "hunk",
+  "bodyText": "a supple, athletic hunk build with a defined chest, tight abs, a narrow waist and a rider's firm thighs, tanned fair skin with a light trail of chestnut hair down the belly",
+  "mark": "",
+  "heightCm": 175,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rough sorrel-brown waistcoat with no buttons hanging open over his bare chest and belly, a small faded-yellow neckcloth knotted at the throat, snug dust-grey riding breeches with frayed knees, low scuffed boots",
+  "palette": [
+   [
+    "sorrel",
+    "#8f5638"
+   ],
+   [
+    "dust",
+    "#a99d88"
+   ],
+   [
+    "faded yellow",
+    "#c2a351"
+   ]
+  ],
+  "kit": "a worn brown riding saddle",
+  "variant": "riding saddle",
+  "work": "Animal Handling: gentles and saddle-trains young horses in the stable",
+  "heritage": "slavic",
+  "skin": "tanned fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Schemer",
+  "before": "A horse thief who robbed noble stables",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron manacle on each wrist is joined to the other by a long dark chain, and a plain iron band sits round each ankle.",
+  "jobPiece": "a worn riding saddle held under one arm",
+  "keepsake": "",
+  "lowerGarment": "snug dust-grey riding breeches"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Korean longsword veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A sombre Korean swordswoman who keeps one straight sword sharp and one old war close.",
+  "personality": "sombre, disciplined, watchful, quietly kind",
+  "expression": "distant, tired eyes and a still, closed mouth",
+  "face": "a Korean face, a grown woman in her thirties with pale fair skin, high smooth cheekbones, a slim straight nose and a softly pointed chin; single-lidded, distant dark eyes with faint shadows beneath them, straight black brows; black hair worn loose, parted off-centre and falling to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light swordswoman's muscle; pale fair shoulders and arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open robe slipped off one shoulder",
+  "clothes": "a long faded mourning-white robe with a frayed hem, worn on one wide sleeve and slipped off the other shoulder, over a broad storm-slate chest wrap that leaves the shoulder, arm and collarbones bare; a dried-rose sash tied in one long ribbon at the waist, loose slate trousers gathered at the ankle, a slate cloth bracer on the bare arm and plain dark boots",
+  "palette": [
+   [
+    "mourning white",
+    "#e5e3dd"
+   ],
+   [
+    "storm slate",
+    "#4d5a68"
+   ],
+   [
+    "dried rose",
+    "#a0636a"
+   ]
+  ],
+  "kit": "a straight double-edged longsword with a plain steel guard and a worn slate-wrapped grip, its dark wooden scabbard tied with a faded rose cord",
+  "variant": "straight longsword",
+  "work": "Nature: hoes and plants the bean and barley rows at the farm",
+  "heritage": "korean",
+  "skin": "pale fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Japanese katana attendant",
+  "archetypeFamily": "dandere",
+  "twist": "A timid Japanese attendant who draws her katana faster than she can finish a greeting.",
+  "personality": "timid, polite, attentive, brave when needed",
+  "expression": "a shy, lightly blushing half-smile with lowered eyes",
+  "face": "a Japanese face, a grown young woman with fair skin, a gentle oval shape, a small straight nose, soft full lips and a light blush over the cheeks; shy blue-grey eyes under fine arched brows; brown hair in a short neat bob that curves in at the jaw, tied with a leaf-teal ribbon at one side",
+  "body": "slender",
+  "bodyText": "slim and graceful with long legs, a narrow waist and light, firm muscle in the forearms; fair skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's tabard-coat over wide trousers",
+  "clothes": "a loose dove-grey wool steward's tabard-coat to the knee, with a plain round neck, straight panels front and back closed down each side with three leaf-teal cloth ties, and long, roomy white sleeves gathered into buttoned cuffs; wide white cotton trousers falling straight to the ankle, a leaf-teal band along the coat's hem and flat grey felt shoes; only the face, neck and hands show",
+  "palette": [
+   [
+    "dove grey",
+    "#a9adb5"
+   ],
+   [
+    "white",
+    "#fcfcfc"
+   ],
+   [
+    "leaf teal",
+    "#357f78"
+   ]
+  ],
+  "kit": "a slim katana in a plain pale wooden scabbard with a matching smooth wooden hilt and a leaf-teal carrying cord",
+  "variant": "plain-scabbard katana",
+  "work": "Cooking: cuts vegetables in the kitchen and serves the meals in the mess hall",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Chinese broadsword deserter",
+  "archetypeFamily": "delinquent",
+  "twist": "A brash Chinese deserter who wears her stolen officer's coat proudly and fights with a broadsword.",
+  "personality": "brash, proud, rebellious, loyal to friends",
+  "expression": "a cocky, crooked grin with one brow raised",
+  "face": "a Chinese face, a grown woman in her late twenties with light tan skin, wide cheekbones, a firm square jaw, a short rounded nose and full lips; bold brown eyes with upturned corners under thick dark brows; black hair with two blonde front streaks, the rest pulled into a loose, untidy tail; small brass hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, with strong forearms; light tan skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "military",
+  "clothingSubtype": "oversized infantry officer's coat, worn open",
+  "clothes": "an oversized regimental-blue officer's coat hanging open to the knee, with tarnished brass buttons, one crooked epaulette and thick rolled sleeves showing the cherry-red lining; under it a sleeveless cherry-red vest laced firmly up the front with a low square neckline, fitted dark blue breeches, a wide brass-buckled belt and scuffed black knee boots",
+  "palette": [
+   [
+    "regimental blue",
+    "#3567c9"
+   ],
+   [
+    "tarnished brass",
+    "#9c7a33"
+   ],
+   [
+    "cherry red",
+    "#d8283c"
+   ]
+  ],
+  "kit": "a heavy single-edged broadsword with a wide curved blade, a brass cup guard and a ring pommel tied with a cherry-red cloth, with a plain leather scabbard",
+  "variant": "heavy ring-pommel broadsword",
+  "work": "Mining: breaks ore from the rock face and hauls the loaded carts",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Korean sabre horsewoman",
+  "archetypeFamily": "free spirit",
+  "twist": "A roaming Korean horsewoman who lives by her curved sabre and sleeps under open sky.",
+  "personality": "independent, easy-going, curious, fearless",
+  "expression": "a relaxed, open smile with bright, far-looking eyes",
+  "face": "a Korean face, a grown woman in her twenties with warm tan skin, broad high cheekbones, a low-bridged nose with a sun-flushed tip and a wide, easy mouth; clear hazel eyes, long and single-lidded; brown hair in one long braid over the shoulder, with wind-loosened strands around the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and a rider's strong thighs; tan skin on the shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide riding bodice and fitted trousers",
+  "clothes": "a close-fitted steppe-green hide riding bodice, side-laced, with a short stand collar, bare shoulders and separate tight sleeves ending in thick red-fox fur cuffs; a pale sky-blue sash wound flat at the waist, snug red-fox brown riding trousers laced down the outer seams, and soft green knee boots with fox-fur tops",
+  "palette": [
+   [
+    "steppe green",
+    "#9bb04a"
+   ],
+   [
+    "red fox",
+    "#b7502a"
+   ],
+   [
+    "pale sky",
+    "#bfe1ee"
+   ]
+  ],
+  "kit": "a curved cavalry sabre with a slim steel crossguard and a horn grip, with a red-brown leather scabbard hung from two short straps",
+  "variant": "curved cavalry sabre",
+  "work": "Animal Handling: milks the mares and feeds and grooms the herd in the stables",
+  "heritage": "korean",
+  "skin": "tan",
+  "dress": "northern"
+ }
+]

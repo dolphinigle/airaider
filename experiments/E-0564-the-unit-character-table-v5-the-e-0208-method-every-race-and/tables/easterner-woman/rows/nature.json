@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "Korean tea gardener",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle, devoted Korean who tends the camp's tea garden and picks every leaf with care.",
+  "personality": "gentle, devoted, attentive, quietly firm",
+  "expression": "a soft, warm smile with lowered lashes",
+  "face": "a Korean face, adult and graceful, fair skin with a natural rose tint on the cheeks, a smooth oval shape, single-lidded soft brown eyes, straight gentle brows, a small straight nose and full plum-pink lips; dark brown hair parted in the centre and drawn into one long low braid tied with a plum pink ribbon",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair smooth skin, graceful neck and slim strong hands",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "tea picker's work hanbok",
+  "clothes": "a tea picker's cotton hanbok: a short cream jacket with a plum pink ribbon tie, its full sleeves gathered at the elbow with plum pink cords to bare the forearms, a high-waisted pale jade skirt falling loose to the ankle, a clean cream half-apron with a deep pocket, and simple cloth shoes",
+  "palette": [
+   [
+    "pale jade",
+    "#b8dcc4"
+   ],
+   [
+    "cream",
+    "#f5ecd7"
+   ],
+   [
+    "plum pink",
+    "#b5577f"
+   ]
+  ],
+  "kit": "a round woven leaf basket on a cloth strap and a pair of small iron tea shears",
+  "variant": "tea shears",
+  "work": "Nature: grows, prunes and picks the tea in the farm's garden",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Japanese bonsai keeper",
+  "archetypeFamily": "kuudere",
+  "twist": "A silent, exact Japanese who trains miniature pines and shows her affection only to her trees.",
+  "personality": "silent, exact, patient, reserved",
+  "expression": "a cool, level gaze with closed lips",
+  "face": "a Japanese face, adult and finely cut, fair cool-toned skin, a slim jaw and pointed chin, long narrow grey eyes with dark lashes, thin straight brows, a slender high nose and pale, finely drawn lips; blue-black hair in a sharp chin-length bob with one side tucked behind the ear",
+  "body": "slender",
+  "bodyText": "lean and long-lined, a narrow waist, light muscle in the arms, fair bare shoulders, clear collarbones and long slim legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced apron-bodice with leg wraps",
+  "clothes": "a deep indigo gardener's apron-bodice of thick cotton, high at the throat and laced close down the back, shoulders and arms bare, its short front panel ending at the upper thigh over tight indigo breeches, close indigo cloth wraps from knee to ankle, a narrow moss green sash with a tool loop, pale grey wrist wraps and split-toed boots",
+  "palette": [
+   [
+    "deep indigo",
+    "#27346b"
+   ],
+   [
+    "moss green",
+    "#7a8b3c"
+   ],
+   [
+    "pale grey",
+    "#cfd3d6"
+   ]
+  ],
+  "kit": "fine long-handled pruning scissors, a coil of soft copper training wire and a miniature pine in a shallow clay dish",
+  "variant": "bonsai scissors",
+  "work": "Nature: shapes and tends the miniature pines in the farm's garden",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "Chinese lotus-pond keeper",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "An unhurried Chinese who keeps the lotus ponds and believes flowers open best when left alone.",
+  "personality": "unhurried, easy-going, sensual, content",
+  "expression": "a slow, drowsy smile under heavy lids",
+  "face": "a Chinese face, adult and sultry, light tan skin with a warm glow, soft full cheeks, sleepy hazel eyes with heavy upper lids, softly arched brows, a rounded nose and wide, full lips; black hair in loose heavy waves past the shoulders, half pinned up with a plain wooden pin, a few strands falling by one cheek",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a smooth bare back and rounded shoulders, light tan skin all over",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered wrap dress with a bare back",
+  "clothes": "a lotus pink cotton wrap dress draped over one shoulder, its lined and firmly pleated bodice leaving the other shoulder and the whole back bare, a broad leaf green sash wound at the waist, the skirt gathered up and knotted at one knee to show the calves, a sand-coloured woven border along every edge, a thin green cord anklet and bare feet",
+  "palette": [
+   [
+    "lotus pink",
+    "#f29bb4"
+   ],
+   [
+    "leaf green",
+    "#3f8f5a"
+   ],
+   [
+    "sand",
+    "#e3c99a"
+   ]
+  ],
+  "kit": "a long bamboo reed hook and a wide flat basket of lotus pods and blossoms",
+  "variant": "reed hook",
+  "work": "Nature: keeps the farm's lotus ponds and gathers their roots, seeds and flowers",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "Japanese rice planter",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hard-working Japanese who plants the rice fields from dawn and encourages everyone beside her.",
+  "personality": "hard-working, encouraging, sincere, sturdy",
+  "expression": "a bright, determined smile",
+  "face": "a Japanese face, adult and open, light tan skin flushed at the cheeks from work, a softly rounded jaw, large warm brown eyes, thick straight brows, a short straight nose with a few light freckles and a broad, honest smile; chestnut hair in a short ponytail under a faded blue cloth band, loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm working forearms and strong calves, light tan skin",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted field jacket and work trousers",
+  "clothes": "a snug rice gold cotton field jacket wrapped across the front and closed to the collarbone, its sleeves tied back with faded blue cords over close blue forearm covers, a wide faded blue sash, close-fitting earth brown work trousers tucked into bound shins, and flat straw sandals over brown split-toed socks",
+  "palette": [
+   [
+    "rice gold",
+    "#d9b13b"
+   ],
+   [
+    "faded blue",
+    "#6d8fb3"
+   ],
+   [
+    "earth brown",
+    "#6b4a2f"
+   ]
+  ],
+  "kit": "a short curved rice sickle and tied bundles of green rice seedlings in a hip basket",
+  "variant": "rice sickle",
+  "work": "Nature: plants, weeds and harvests the farm's rice paddies",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Korean melon farmer",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Korean who grows sweet melons and jokes with the farmhands like old friends.",
+  "personality": "easy-going, friendly, sporty, frank",
+  "expression": "a wide, lopsided grin",
+  "face": "a Korean face, adult and boldly handsome, light tan skin, high wide cheekbones, a firm jaw, bright amber eyes with single lids, strong slanted brows, a straight nose and a wide mouth with a dimple on one side; copper-brown hair in a tousled short crop with a ragged fringe, small plain ring earrings",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, a flat defined midriff, strong thighs and long calves, light tan skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted shirt with shorts and braces",
+  "clothes": "a white linen shirt with short rolled sleeves, buttoned over the chest and knotted high to bare the midriff, washed blue linen shorts rolled to the upper thigh and held by melon orange cloth braces, a melon orange kerchief loose at the neck, bare legs, and sturdy brown leather ankle boots with white socks folded over",
+  "palette": [
+   [
+    "melon orange",
+    "#f08a3c"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ],
+   [
+    "washed blue linen",
+    "#40618c"
+   ]
+  ],
+  "kit": "a broad-bladed field hoe and a small wooden handcart loaded with striped melons",
+  "variant": "broad field hoe",
+  "work": "Nature: grows, hoes and harvests the farm's melon fields",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "western"
+ }
+]

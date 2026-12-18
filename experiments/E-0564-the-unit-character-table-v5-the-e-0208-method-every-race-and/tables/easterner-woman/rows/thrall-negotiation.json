@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Korean pawnshop-clerk thrall",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry Korean pawnshop clerk who counts every favour and plans to own the shop someday.",
+  "personality": "ambitious, shrewd, patient, hard-working",
+  "expression": "a small knowing smile, eyes sharp and measuring",
+  "face": "a Korean face, adult and finely cut, fair skin, a slim straight nose, high smooth cheekbones, a pointed chin, keen brown single-lidded eyes under straight brows, dark burgundy hair in a sleek shoulder-length cut tucked behind one ear",
+  "body": "slender",
+  "bodyText": "slim and upright, long neck, narrow waist, light muscle, slender legs, fair skin on arms and calves",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a neat grey-brown sackcloth vest pinned close down the front with plain iron pins, over a straight sleeveless chalk-coloured shift dress to the knee with faded plum patches at the hem, snug through the waist, arms and calves bare, flat straw sandals",
+  "palette": [
+   [
+    "taupe",
+    "#8b7a69"
+   ],
+   [
+    "chalk",
+    "#d5cdbb"
+   ],
+   [
+    "faded plum",
+    "#73556a"
+   ]
+  ],
+  "kit": "a small brass hand balance scale with two hanging pans",
+  "variant": "hand balance scale",
+  "work": "Negotiation: weighs and values goods for the trader and haggles over the price",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Schemer",
+  "before": "A pawnshop clerk who valued other people's treasures",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt knotted round her waist with one small blank wooden tag hanging at the side.",
+  "jobPiece": "a small brass hand balance scale",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Japanese rice-auctioneer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Japanese rice auctioneer who reads each bidder calmly and shows nothing of her own.",
+  "personality": "cool, observant, composed, exact",
+  "expression": "a level, unreadable gaze, lips closed",
+  "face": "a Japanese face, adult and smooth, porcelain skin, a soft oval jaw, a small straight nose, long narrow cool blue eyes with pale lashes, thin calm brows, ice-blue hair in a smooth low bun with a straight fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, straight shoulders, porcelain skin at the hands and nape",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted kimono coat",
+  "clothes": "a close, straight-cut kimono coat of faded navy cotton to the ankle, worn pale at the seams and patched at one elbow, over a high-necked rice-cream underlayer, a narrow pewter-grey sash wound flat at the waist, close sleeves frayed at the wrist, white split-toed socks and worn sandals, all covered but following her figure",
+  "palette": [
+   [
+    "faded navy",
+    "#47536b"
+   ],
+   [
+    "rice cream",
+    "#ddd2b5"
+   ],
+   [
+    "pewter",
+    "#86888a"
+   ]
+  ],
+  "kit": "a round bidding paddle of plain, unmarked wood",
+  "variant": "wooden bidding paddle",
+  "work": "Negotiation: runs the grain sales for the trader and draws out the best bid",
+  "heritage": "japanese",
+  "skin": "porcelain",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "An auctioneer at a great rice exchange",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rope tied round each wrist with a long slack length between them, and a plain rough iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a plain wooden bidding paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Chinese wine-boat hostess thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, hearty Chinese wine-boat hostess who bargains loudly and flirts with every buyer.",
+  "personality": "bold, flirtatious, hearty, generous, frank",
+  "expression": "deeply flushed cheeks, half-lidded eyes, a wide inviting grin",
+  "face": "a Chinese face, adult and lush, rosy fair skin with a deep flush over the cheeks and nose, full lips, a rounded jaw, warm hazel almond eyes with heavy lashes, thick arched brows, magenta-black hair in a tumbling half-up knot with loose waves down her back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, round shoulders, rosy fair skin flushed at the collarbones",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe with a cleavage window and slit skirt",
+  "clothes": "a faded cherry silk robe, wine-stained and mended at the cuffs, loosely crossed into a deep neckline with peach silk lining, wide sleeves, a broad river-green sash wrapped high at the waist, a long skirt slit to mid-thigh on one side, flat cloth slippers",
+  "palette": [
+   [
+    "faded cherry",
+    "#b04a57"
+   ],
+   [
+    "peach silk",
+    "#dfae8c"
+   ],
+   [
+    "river green",
+    "#5f7b68"
+   ]
+  ],
+  "kit": "a round brown-glazed wine jug with a cord handle",
+  "variant": "round wine jug",
+  "work": "Negotiation: sells wine for the broker, pouring samples and talking the price up",
+  "heritage": "chinese",
+  "skin": "rosy fair",
+  "dress": "eastern",
+  "disposition": "Charmer",
+  "before": "The hostess of a busy river wine boat",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A single rough hide collar round her neck with one small iron ring at the front, no chain.",
+  "jobPiece": "a round glazed wine jug",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Korean porcelain-seller thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A kind Korean porcelain seller who deals honestly and wants her household to do well.",
+  "personality": "kind, honest, devoted, careful",
+  "expression": "a soft, open smile with warm eyes",
+  "face": "a Korean face, adult and gentle, peach-fair skin, softly rounded cheeks, a small low-bridged nose, a full lower lip, gentle brown eyes with a slight downward tilt, soft curved brows, milk-tea brown hair in a loose low side braid with wisps at the temples",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips, peach-fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 159,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a full washed-blue linen smock dress to mid-calf with a softly gathered neck and long loose sleeves buttoned at the wrist, wide oat-coloured patches on the skirt, the hem mended with clay-pink thread, plain cloth shoes",
+  "palette": [
+   [
+    "washed blue",
+    "#93a7b8"
+   ],
+   [
+    "oat",
+    "#d6c8aa"
+   ],
+   [
+    "clay pink",
+    "#bb8c7a"
+   ]
+  ],
+  "kit": "a slender white porcelain vase without decoration",
+  "variant": "white porcelain vase",
+  "work": "Negotiation: sells fine wares at the trader's counter and agrees fair prices with buyers",
+  "heritage": "korean",
+  "skin": "peach-fair",
+  "dress": "eastern",
+  "disposition": "Devoted",
+  "before": "A porcelain seller with an honest market stall",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a slender white porcelain vase",
+  "keepsake": "a chipped blue-and-white teacup charm on a cord round her neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Chinese spice-trader thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Chinese spice trader who insults every offer and secretly protects the weaker captives.",
+  "personality": "sharp-tongued, proud, stubborn, secretly protective",
+  "expression": "a hot glare with a curled lip, a trace of colour in the cheeks",
+  "face": "a Chinese face, adult and sharp, golden tan skin, high angular cheekbones, a narrow straight nose, a firm chin, fierce green upswept eyes, thin slanted brows, bright ginger hair in long high twin tails with choppy strands framing the face",
+  "body": "slender",
+  "bodyText": "lean and wiry, long legs, a narrow waist, light muscle in the shoulders and arms, golden tan skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless turmeric-ochre shirt with darker spice stains, split at the neck to show a low neckline over a pepper-brown cloth band, tucked into a layered skirt of torn pepper-brown and chilli-red cloth, uneven from mid-thigh to the knee, bare arms and shins, worn straw sandals",
+  "palette": [
+   [
+    "turmeric ochre",
+    "#bb8a3c"
+   ],
+   [
+    "pepper brown",
+    "#5c4636"
+   ],
+   [
+    "chilli red",
+    "#a0483a"
+   ]
+  ],
+  "kit": "a long string of dried red chillies",
+  "variant": "string of chillies",
+  "work": "Negotiation: buys and sells spices for the broker and beats down every bad offer",
+  "heritage": "chinese",
+  "skin": "golden tan",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "A spice trader who ran her own caravan",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A riveted rough iron collar with a chain running from its front ring down to an iron cuff on her left wrist and an iron cuff on her right wrist, and a dark iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a string of dried red chillies",
+  "keepsake": "a small carved wooden spice box tied at her waist"
+ }
+]

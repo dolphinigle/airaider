@@ -1,0 +1,210 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Nordic master woodsplitter",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic who splits firewood from dawn to dusk with calm, perfect strokes.",
+  "personality": "silent, calm, disciplined, dependable",
+  "expression": "level, unreadable gaze, lips closed",
+  "face": "a Nordic face with fair, cool-toned skin, broad high cheekbones, a straight strong nose and a square jaw; ice-blond hair pulled back into a short warrior's tail, a closely trimmed ice-blond beard, straight pale brows over steady grey eyes",
+  "body": "bara",
+  "bodyText": "huge sculpted muscle, a deep chest, massive shoulders and forearms, hard-cut abs; fair skin with a light dusting of pale blond hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms and chest",
+  "clothes": "a tight charcoal wool undertunic with a high neck and long sleeves, stretched over the chest and arms, pine-green woven bands at the collar and cuffs, a broad dark leather belt with a plain iron buckle, fitted brown wool trousers, pale birch-coloured leg wraps and sturdy leather boots; only the face and hands are bare",
+  "palette": [
+   [
+    "charcoal",
+    "#34373b"
+   ],
+   [
+    "pine green",
+    "#2f5a46"
+   ],
+   [
+    "pale birch",
+    "#d9cdb2"
+   ]
+  ],
+  "kit": "a heavy iron splitting maul with a long pale birch haft",
+  "variant": "splitting maul",
+  "work": "Athletics: splits and stacks firewood in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Nordic clansman timber hauler",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud Nordic clansman who hauls whole tree trunks and roars with joy at the weight.",
+  "personality": "loud, wild, joyful, fearless, generous",
+  "expression": "a wide, roaring grin with bared teeth",
+  "face": "a Nordic face with ruddy, weather-reddened skin, a broad nose, heavy brows and full cheeks; a wild copper-red mane of hair falling past the shoulders, a long copper beard in thick braids held by iron rings, blazing green eyes",
+  "body": "bear",
+  "bodyText": "a massive, heavy-set build with a thick barrel chest, a solid round belly, huge arms and tree-trunk thighs; ruddy skin under thick copper-red hair on the chest, belly and forearms, with blue knotwork tattoos over the shoulders and chest",
+  "mark": "tattoo: blue knotwork over both shoulders and the chest",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a rust-brown leather chest harness joined by heavy iron rings over a bare torso, a short rust-brown hide breechclout on a thick iron-studded belt with nothing hanging from it, studded leather bracers with bone toggles, moss-green wool wraps below the knees and shaggy bone-coloured fur boots; the chest, belly and thighs are bare",
+  "palette": [
+   [
+    "rust iron",
+    "#8a4526"
+   ],
+   [
+    "bone",
+    "#e6dcc4"
+   ],
+   [
+    "moss",
+    "#66703a"
+   ]
+  ],
+  "kit": "heavy iron hauling chains and a pair of large iron log hooks",
+  "variant": "chains and log hooks",
+  "work": "Athletics: hauls felled tree trunks into the Work Yard for sawing",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "orcish",
+  "bodyHair": "standard",
+  "lowerGarment": "a short rust-brown hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Slavic gentle giant water carrier",
+  "archetypeFamily": "gentle giant",
+  "twist": "A gentle Slavic giant who carries water for everyone and never lets a bucket spill.",
+  "personality": "gentle, careful, patient, helpful",
+  "expression": "a soft, shy smile with kind eyes",
+  "face": "a Slavic face with clear fair skin, wide cheekbones, a soft rounded nose, a strong clean-shaven jaw and a faint pink flush over the cheeks; short, wavy light ash-brown hair falling loosely over the forehead, soft grey eyes under thick, gentle brows",
+  "body": "bara",
+  "bodyText": "towering and powerfully muscled, with very broad shoulders, a full heavy chest, sculpted abs and thick arms; fair skin",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, unlaced peasant shirt",
+  "clothes": "a loose pale water-blue linen shirt unlaced to the navel, with cherry-red embroidery along the open neckline and its full sleeves pushed up to the elbows, a narrow woven cherry-red belt, oat-coloured linen trousers rolled to mid-calf and simple woven bast shoes; the middle of the chest, the abs and the forearms show",
+  "palette": [
+   [
+    "water blue",
+    "#8ec1dc"
+   ],
+   [
+    "oat",
+    "#d8c6a0"
+   ],
+   [
+    "cherry",
+    "#9c2f45"
+   ]
+  ],
+  "kit": "a curved wooden shoulder yoke with two full oak water buckets",
+  "variant": "yoke and buckets",
+  "work": "Athletics: draws and carries water from the Work Yard well for the whole camp",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Slavic bad-boy dockhand",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky Slavic dockhand who stacks crates with one arm and grins at every onlooker.",
+  "personality": "cocky, flirtatious, rebellious, hard-working",
+  "expression": "a lopsided, knowing grin with one brow raised",
+  "face": "a Slavic face with lightly sun-tanned fair skin, sharp high cheekbones, a narrow straight nose and a lean, angular jaw with pale stubble; a platinum undercut swept back from the forehead, pale blue, slightly narrowed eyes, a small gold ring in one ear",
+  "body": "hunk",
+  "bodyText": "a tall, athletic V-shape with a firm chest, defined abs, strong rounded shoulders and veined forearms; lightly sun-tanned fair skin",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless open vest",
+  "clothes": "a short sleeveless coral cotton vest with deep teal edging, hanging open over a bare chest and ending above the waist, snug white linen trousers sitting low on the hips and cropped above the ankle, a thin deep teal cord belt with nothing hanging from it, a deep teal cloth band around one upper arm and flat rope sandals; the arms, chest and abs are bare",
+  "palette": [
+   [
+    "coral",
+    "#e8664f"
+   ],
+   [
+    "white linen",
+    "#f4efe6"
+   ],
+   [
+    "deep teal",
+    "#0f5a62"
+   ]
+  ],
+  "kit": "a short iron crate hook with a wooden grip and a coil of thick hemp rope",
+  "variant": "crate hook, rope",
+  "work": "Athletics: unloads wagons and stacks crates in the Work Yard",
+  "heritage": "slavic",
+  "skin": "lightly tanned fair",
+  "dress": "southern",
+  "bodyHair": "none",
+  "lowerGarment": "snug white linen trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Slavic showman strongman",
+  "archetypeFamily": "showman",
+  "twist": "A jolly Slavic strongman who turns every day of lifting stones into a show.",
+  "personality": "jolly, proud, theatrical, warm-hearted",
+  "expression": "a beaming, proud smile under his moustache",
+  "face": "a Slavic face with ruddy skin, round red-flushed cheeks, a broad blunt nose and a heavy, clean-shaven chin; glossy black hair slicked flat with a centre parting, a grand black moustache curled up at both tips, thick arched brows over merry hazel-green eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, enormous rounded shoulders and upper arms, a thick neck and powerful thighs; ruddy skin under thick black hair on the chest and belly",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with striped breeches",
+  "clothes": "a bare chest and belly above a wide carnival-red leather lifting belt with two brass buckles and nothing hanging from it, tight knee-length breeches in vertical royal-blue and cream stripes, broad royal-blue leather wrist cuffs with cream stitching and tall carnival-red boots laced to just below the knee",
+  "palette": [
+   [
+    "carnival red",
+    "#cf2436"
+   ],
+   [
+    "cream stripe",
+    "#f3e3c2"
+   ],
+   [
+    "royal blue",
+    "#27489a"
+   ]
+  ],
+  "kit": "a pair of round stone lifting weights with iron ring handles and a low wooden stone sledge",
+  "variant": "stone weights, sledge",
+  "work": "Athletics: lifts, loads and moves building stone in the Work Yard",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "tight knee-length breeches in vertical royal-blue and cream stripes"
+ }
+]

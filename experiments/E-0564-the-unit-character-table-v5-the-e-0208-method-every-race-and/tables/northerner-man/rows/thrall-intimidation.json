@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Nordic warlord thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A savage Nordic warlord who breaks every rule of captivity and answers orders with his fists.",
+  "personality": "savage, proud, fearless, quick to fight",
+  "expression": "a wild, bared-teeth snarl under lowered brows",
+  "face": "a rugged Nordic face with ruddy skin, a broad strong nose, high wide cheekbones and a heavy brow; a huge mane of flame-red hair, a long thick flame-red beard, wild bright blue eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build with massive shoulders, a deep chest, sculpted abs and thick thighs; ruddy skin under thick red chest and body hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged goat-grey goatskin loincloth, short and snug, held by a plain hide-brown cord belt with nothing hanging from it, a frayed dull-woad cloth band round one upper arm; chest, belly, thighs and feet bare",
+  "palette": [
+   [
+    "goat grey",
+    "#8f8a80"
+   ],
+   [
+    "hide brown",
+    "#664b38"
+   ],
+   [
+    "dull woad",
+    "#4a6078"
+   ]
+  ],
+  "kit": "a thick wooden training club with a cord-wrapped grip",
+  "variant": "training club",
+  "work": "Intimidation: the Training Pit's trainer, toughening new fighters",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Violent",
+  "before": "A warlord who led raids along the northern coast",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy wooden neck-and-wrist stock locks round his neck and both wrists, framing his broad shoulders and flexed arms, and rough dark iron fetters joined by a short chain hold his ankles.",
+  "jobPiece": "a thick wooden training club",
+  "keepsake": "",
+  "lowerGarment": "a ragged goat-grey goatskin loincloth"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Slavic headsman thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grim Slavic headsman who stands like a wall and hardly ever needs to speak.",
+  "personality": "grim, silent, steady, patient",
+  "expression": "a still, heavy stare with a closed mouth",
+  "face": "a stern Slavic face with pale skin, broad flat cheekbones, a straight heavy nose and thick black brows; short iron-black hair, a long full black beard, deep-set pale grey eyes",
+  "body": "bear",
+  "bodyText": "a huge, thick bear build with a wide chest, a solid heavy belly and massive forearms; pale skin under dense black body hair",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long straight charcoal sackcloth robe falling loose to the ankles, its rust-black hood lying down on the shoulders, sleeves cut off raggedly at the elbow to bare his hairy forearms, cold-grey patches at the hem, a plain rope belt",
+  "palette": [
+   [
+    "charcoal",
+    "#45434a"
+   ],
+   [
+    "rust black",
+    "#332c2b"
+   ],
+   [
+    "cold grey",
+    "#92939a"
+   ]
+  ],
+  "kit": "a large iron ring of heavy cell keys",
+  "variant": "cell key ring",
+  "work": "Intimidation: the thrall master's warder, keeping the thralls' quarters in order",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Enduring",
+  "before": "A headsman who served a city court",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on a short chain close round his thick bare wrists, and a thin hammered iron collar sits at his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a large iron ring of cell keys",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Slavic fortress-gaoler thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A booming Slavic fortress gaoler who scares every newcomer and slips the frightened ones sweets.",
+  "personality": "loud, gruff, protective, secretly kind",
+  "expression": "a fierce, wide-eyed glare with a jutting jaw",
+  "face": "a broad Slavic face with ruddy skin, full cheeks, a big rounded nose and bristling brows; a tall mohawk of dark ash hair with shaved sides, a huge walrus moustache over a bare chin, glaring amber eyes",
+  "body": "musclegut",
+  "bodyText": "a musclegut build, big muscles with a big round belly, heavy round shoulders and thick arms; ruddy skin with thick dark ash hair over chest and belly",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless gaoler's coat",
+  "clothes": "a worn sleeveless faded-maroon gaoler's coat cut short at the hip, hanging wide open over his bare chest and round belly, scuffed dull-brass buttons and a patched stand collar, tight worn-black wool trousers with mended knees, a plain belt with nothing hanging from it, battered black boots",
+  "palette": [
+   [
+    "faded maroon",
+    "#743d42"
+   ],
+   [
+    "worn black",
+    "#3a3739"
+   ],
+   [
+    "dull brass",
+    "#a58a52"
+   ]
+  ],
+  "kit": "a short, stout wooden cudgel",
+  "variant": "wooden cudgel",
+  "work": "Intimidation: the thrall master's overseer, receiving and settling new thralls",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Menacing",
+  "before": "Head gaoler of an old border fortress",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A broad dark iron collar set with blunt studs sits round his thick neck, with no chain.",
+  "jobPiece": "a stout wooden cudgel",
+  "keepsake": "a paper twist of pink sweets tucked in his coat's breast pocket",
+  "lowerGarment": "tight worn-black wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Nordic toll-collector thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scathing Nordic toll collector who scorns lords and merchants alike and could never be bribed.",
+  "personality": "scathing, honest, stubborn, weary",
+  "expression": "a dry, scornful look with one corner of the mouth curled",
+  "face": "a lean-cheeked Nordic face with fair skin, a long high-bridged nose, sharp cheekbones and a strong jaw; one long pale slash scar from brow to jaw down the left cheek, pale ash hair hanging loose to the shoulders, rough ash stubble, narrow scornful green eyes",
+  "body": "bara",
+  "bodyText": "a tall bara build with very broad shoulders, a thick chest, sculpted abs and powerful arms; fair skin",
+  "mark": "face scar: one long pale slash from brow to jaw",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long greatcoat",
+  "clothes": "a long, heavy faded-verdigris wool greatcoat buttoned across the chest and reaching the calves, its wide collar turned up, darned elbows and mismatched patches, a frayed fog-grey neckcloth, baggy saddle-brown trousers tucked into cracked brown boots",
+  "palette": [
+   [
+    "faded verdigris",
+    "#5b7f74"
+   ],
+   [
+    "saddle brown",
+    "#6f5039"
+   ],
+   [
+    "fog",
+    "#b5b8b4"
+   ]
+  ],
+  "kit": "a plain ash-wood quarterstaff with worn iron end caps, no taller than his shoulder",
+  "variant": "quarterstaff",
+  "work": "Intimidation: the Training Pit's staff trainer, drilling discipline into new fighters",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Resigned",
+  "before": "A toll collector on a busy mountain road",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A single rough cord is knotted round his right wrist.",
+  "jobPiece": "an ash-wood quarterstaff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Nordic bosun thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A blunt Nordic bosun who keeps order by the simplest means and wastes no words.",
+  "personality": "blunt, cold, practical, disciplined",
+  "expression": "a flat, level stare with a firm mouth",
+  "face": "a clean-cut Nordic face with weather-tanned fair skin, a straight narrow nose, hollow cheeks and a square, clean-shaven jaw; a white-blond buzz cut, pale brows, hard pale-blue eyes",
+  "body": "hunk",
+  "bodyText": "a trim, hard hunk build with square shoulders, a firm chest, a narrow waist and corded forearms; weather-tanned fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull-indigo sailor's shirt with frayed armholes, bound flat to his waist by a wide canvas wrap, arms bare, narrow tar-brown trousers cropped at mid-calf with a canvas patch on one knee, bare feet",
+  "palette": [
+   [
+    "dull indigo",
+    "#474f70"
+   ],
+   [
+    "canvas",
+    "#b8a886"
+   ],
+   [
+    "tar brown",
+    "#43372f"
+   ]
+  ],
+  "kit": "a bosun's starter, a short length of thick tarred rope with a heavy knot at the end",
+  "variant": "knotted rope",
+  "work": "Intimidation: the thrall master's deputy, keeping the work gangs in line",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Cold",
+  "before": "A bosun who ran a whaling ship's deck",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a short knotted length of tarred rope",
+  "keepsake": ""
+ }
+]

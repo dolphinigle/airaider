@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Korean palace shield guard",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Korean palace guard who stands behind her round shield like a closed gate.",
+  "personality": "silent, steadfast, watchful, disciplined",
+  "expression": "calm, level stare, lips closed",
+  "face": "a Korean face, adult and composed, fair skin, a long oval shape with high smooth cheekbones, single-lidded level dark eyes, straight black brows, a slim straight nose and muted rose lips; black hair in a tight low bun at the nape under her helmet",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light firm muscle in the arms and shoulders, fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine coat",
+  "clothes": "a knee-length brigandine coat of maroon cloth set with rows of small brass-studded plates, shaped at the waist by a dark maroon belt, over a grey-blue high-collared underrobe and grey-blue trousers; brass-edged plated arm guards, black leather boots, and a low rounded maroon helmet with a brass rim, open at the face, with a short grey-blue plume",
+  "palette": [
+   [
+    "brigandine maroon",
+    "#6a2420"
+   ],
+   [
+    "brass stud",
+    "#cda349"
+   ],
+   [
+    "clear grey-blue",
+    "#8fb8e0"
+   ]
+  ],
+  "kit": "a straight-backed single-edged sword with a brass guard, and a round wooden shield lacquered maroon with a brass boss and rim",
+  "variant": "sword and round shield",
+  "work": "Intimidation: keeps order among the new thralls at the thrall master's house",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Chinese rattan-shield tumbler",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy Chinese fighter who rolls behind her rattan shield and laughs at every near miss.",
+  "personality": "cheerful, tireless, daring, friendly",
+  "expression": "wide open-mouthed grin, bright eyes",
+  "face": "a Chinese face, adult and lively, light tan skin, a soft heart shape with full cheeks and deep dimples, large upturned gleeful brown eyes, short arched brows, a small rounded nose and a wide mouth; black hair in round twin buns tied with sky-cyan cords and small brass bells, loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear toned waist, round hips and strong springy thighs, light tan skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with short trunks",
+  "clothes": "a snug sleeveless crop top in orange cotton with black tiger stripes, a short stand collar and black knot buttons, the midriff bare; short loose black trunks with orange hems, a broad sky-cyan silk sash knotted at one side with a small bell, black cloth wrist wraps, bare legs and soft black ankle boots with striped cuffs",
+  "palette": [
+   [
+    "tiger orange",
+    "#f79a1d"
+   ],
+   [
+    "black stripe",
+    "#24201d"
+   ],
+   [
+    "sky cyan",
+    "#58cfe6"
+   ]
+  ],
+  "kit": "a broad-bladed cutlass with a cyan cloth-wrapped grip, and a domed round shield of woven rattan with a painted tiger face",
+  "variant": "cutlass and rattan shield",
+  "work": "Athletics: strips bark from felled logs and rolls them to the saw in the Work Yard",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Japanese kite-shield officer",
+  "archetypeFamily": "tsundere",
+  "twist": "A proud Japanese officer who shields her comrades and insists it is only good tactics.",
+  "personality": "proud, prickly, brave, secretly caring",
+  "expression": "sharp frown with a faint blush",
+  "face": "a Japanese face, adult and striking, fair skin with a faint blush, a neat pointed chin, sharp almond-shaped brown eyes with long lashes, slim angled brows, a small straight nose and firm coral lips; long auburn-dyed hair swept into one side tail that falls past her shoulder, tied with a burgundy ribbon, side-parted bangs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a trim waist, round hips and firm thighs, upright shoulders, fair skin",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry officer",
+  "clothes": "a waist-length sea-green regimental jacket, fitted and fully buttoned, with burgundy lapels, cuffs and high collar, small fringed epaulettes and two buff belts crossed over the front; close-fitting buff breeches, burgundy leather gloves and tall dark burgundy riding boots",
+  "palette": [
+   [
+    "sea green",
+    "#2f8f7a"
+   ],
+   [
+    "burgundy",
+    "#7d1c3c"
+   ],
+   [
+    "buff",
+    "#e6c88f"
+   ]
+  ],
+  "kit": "a straight sword with a steel basket hilt, and a polished steel kite shield with a sea-green painted border",
+  "variant": "basket-hilt and kite shield",
+  "work": "Smithing: rivets and straightens the company's shields and breastplates in the armoury",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Chinese tower-shield bodyguard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An unquestioning Chinese bodyguard who holds shield and mace exactly where her commander points.",
+  "personality": "obedient, devoted, literal, unshakeable",
+  "expression": "blank, attentive, faintly content",
+  "face": "a Chinese face, adult and smooth, fair skin, a soft square jaw, wide-set steady brown eyes with a blank, unblinking look, straight soft brows, a low gently rounded nose and full pale-pink lips; glossy black hair in a smooth helmet-like bob that curves in at the jaw, with a straight fringe above the brows",
+  "body": "slender",
+  "bodyText": "lean and straight-backed, long legs, a narrow waist, light wiry muscle in the shoulders and forearms, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted household guard uniform",
+  "clothes": "a close-cut dark violet guard tunic to the top of the thigh, fastened on one side with yellow knot buttons, with a signal-yellow stand collar and yellow-piped narrow sleeves; a flat stone-grey cloth belt, narrow dark violet trousers tucked into stone-grey shin wraps, plain black cloth shoes and grey fingerless gloves",
+  "palette": [
+   [
+    "guard violet",
+    "#3b2a6b"
+   ],
+   [
+    "signal yellow",
+    "#f2d21b"
+   ],
+   [
+    "stone grey",
+    "#a39a8c"
+   ]
+  ],
+  "kit": "a short ribbed iron mace with a violet cord-wrapped grip, and a tall rectangular wooden shield faced in stone-grey hide with a plain yellow border",
+  "variant": "mace and tower shield",
+  "work": "Leadership: drills recruits in holding formation, following the drill plan to the letter",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

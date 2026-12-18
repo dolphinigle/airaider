@@ -1,0 +1,207 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Nordic shield-hall jarl",
+  "archetypeFamily": "born leader",
+  "twist": "A steady Nordic jarl who leads recruits himself and carries the heaviest load of all.",
+  "personality": "steady, fair, warm, dependable",
+  "expression": "a calm, confident half-smile",
+  "face": "a Nordic face with fair skin, broad high cheekbones, a strong straight nose and a square jaw; gold-blond hair woven into a thick crown braid, a full gold beard in one heavy braid with a gilt ring, clear blue eyes under level brows",
+  "body": "bara",
+  "bodyText": "massive shoulders and heavy arms, a deep chest and sculpted abs, fair skin with a light dusting of gold chest hair",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "mail and lamellar",
+  "clothes": "a polished steel mail shirt with elbow-length sleeves, a fitted gilded lamellar chestpiece laced over it, a deep teal wool cloak pinned at one shoulder with a round gilt brooch, a broad leather belt, dark teal wool trousers and fur-topped boots; forearms bare above leather wrist guards",
+  "palette": [
+   [
+    "jarl teal",
+    "#006b6b"
+   ],
+   [
+    "gilt",
+    "#e8b030"
+   ],
+   [
+    "mail steel",
+    "#9aa3ab"
+   ]
+  ],
+  "kit": "a gilt-banded war horn on a strap and a plain ash drill staff, shoulder high",
+  "variant": "horn and staff",
+  "work": "Leadership: drill trainer who trains new recruits at the Training Pit",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Slavic camp adjutant",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Slavic adjutant who runs the camp perfectly so his captain never has to ask.",
+  "personality": "devoted, attentive, tidy, discreet",
+  "expression": "an attentive look with a faint, proud smile",
+  "face": "a Slavic face with pale smooth skin, high wide cheekbones, a slim straight nose and a clean-shaven, well-cut jaw; neat short dark brown hair under a peaked cap, long-lashed hazel-grey eyes, straight dark brows",
+  "body": "hunk",
+  "bodyText": "a trim, muscular build with square shoulders, a firm chest and a narrow waist, pale skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted adjutant's uniform",
+  "clothes": "a dark green officer's coat cut close to the chest and waist and ending at the hip, two rows of gold buttons, gold cords crossed over the chest, a parchment-cream stand collar and cuffs, a dark green peaked cap with a gold band, fitted parchment-cream breeches and tall black boots; fully covered, the build showing through the cut",
+  "palette": [
+   [
+    "regimental green",
+    "#1f4d36"
+   ],
+   [
+    "cord gold",
+    "#d9b554"
+   ],
+   [
+    "parchment",
+    "#ece0c0"
+   ]
+  ],
+  "kit": "a small wooden duty board with rows of plain coloured pegs and a brass whistle on a gold cord",
+  "variant": "duty board, whistle",
+  "work": "Leadership: steward who assigns the camp's daily duties and watches",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Slavic one-eyed drill sergeant",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A haunted Slavic sergeant who trains recruits hard because he remembers those he lost.",
+  "personality": "stern, haunted, protective, tireless",
+  "expression": "a hard, tired stare with a trace of sorrow",
+  "face": "a Slavic face with pale skin, broad cheekbones, a heavy brow and a strong, slightly crooked nose; thick swept-back black hair streaked with grey, a rough black beard greying at the chin, one piercing grey eye, the left eye scarred shut by one straight vertical cut",
+  "body": "bara",
+  "bodyText": "a powerful, thick-armed build with a broad chest and sculpted abs, pale skin under thick black chest and belly hair",
+  "mark": "eye: left eye scarred shut by one straight cut",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open greatcoat over a bare chest",
+  "clothes": "a worn ash-grey wool greatcoat hanging open over a bare hairy chest and abs, its turned-back cuffs and lining faded crimson, frayed at the hem, straight cold-navy wool trousers held by a wide black belt with a plain iron buckle, scuffed black boots",
+  "palette": [
+   [
+    "ash coat",
+    "#77787a"
+   ],
+   [
+    "faded crimson",
+    "#8c3a3d"
+   ],
+   [
+    "cold navy",
+    "#24304a"
+   ]
+  ],
+  "kit": "a blunt-edged training sabre and a small marching drum with two sticks",
+  "variant": "training sabre, drum",
+  "work": "Leadership: drill trainer who teaches recruits to march and hold a line",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Nordic naval quartermaster",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Nordic quartermaster who counts every coin and boot and keeps the army moving.",
+  "personality": "cold, exact, unsentimental, efficient",
+  "expression": "a cool, measuring look, lips pressed thin",
+  "face": "a handsome mature Nordic face with fair skin, fine lines at the eyes, hollow cheeks under sharp high cheekbones and a narrow high-bridged nose; a silver crew cut, a clipped silver moustache over a clean-shaven chin, ice-grey eyes",
+  "body": "mature",
+  "bodyText": "a fit older man's build, straight-backed, with firm shoulders, a solid chest and a flat waist, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "buttoned naval greatcoat",
+  "clothes": "a steel-blue naval greatcoat buttoned to the throat and falling to the knee, broad lapels, plain white epaulettes and a single row of pewter buttons, spotless white gloves, a gunpowder-grey belt, straight gunpowder-grey trousers and polished boots; fully covered, with a clean, severe line",
+  "palette": [
+   [
+    "steel blue",
+    "#4a6b8a"
+   ],
+   [
+    "white",
+    "#f7f7f5"
+   ],
+   [
+    "gunpowder",
+    "#3a3b40"
+   ]
+  ],
+  "kit": "a heavy iron ring of storeroom keys and a bundle of notched wooden tally sticks",
+  "variant": "keys, tally sticks",
+  "work": "Leadership: steward who runs the company's stores, pay and supplies",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Nordic throneless king",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A brooding Nordic king without a throne who rules the camp with few words.",
+  "personality": "brooding, dignified, patient, just",
+  "expression": "a grave, steady gaze, mouth set",
+  "face": "a Nordic face with pale skin, a broad forehead, deep-set blue eyes under heavy brows, a wide strong nose and weighty cheekbones; long loose dark-gold hair past the shoulders, a great full dark-gold beard spreading over the collar, a low bronze circlet",
+  "body": "bear",
+  "bodyText": "a huge, heavy build with thick arms, a barrel chest and a solid round belly, pale skin under dense dark-gold chest and belly hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "floor-length royal robe",
+  "clothes": "a heavy floor-length robe of crimson-black wool with wide sleeves, closed to the collar, large ancient-bronze shoulder clasps shaped like overlapping dragon scales, a dark jade sash and dark jade bands at the hem and cuffs, a low plain bronze circlet, dark boots; covered from neck to foot, broad and weighty",
+  "palette": [
+   [
+    "black cherry",
+    "#3f0f1c"
+   ],
+   [
+    "ancient bronze",
+    "#a9772f"
+   ],
+   [
+    "dark jade",
+    "#2f6a5a"
+   ]
+  ],
+  "kit": "a carved dark-wood ruling staff with a bronze dragon-head cap, shoulder high",
+  "variant": "ruling staff",
+  "work": "Leadership: steward who hears disputes and settles the camp's affairs",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "dragonkin",
+  "bodyHair": "standard"
+ }
+]

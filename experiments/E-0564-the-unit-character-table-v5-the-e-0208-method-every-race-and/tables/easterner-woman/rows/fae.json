@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Japanese flower-fairy charmer",
+  "archetypeFamily": "airhead",
+  "twist": "A beaming Japanese whom the fair folk adore because she accepts every gift without question.",
+  "personality": "cheerful, trusting, generous, absent-minded",
+  "expression": "a wide, beaming smile with bright, dreamy eyes",
+  "face": "a Japanese adult woman's face with fair, rosy skin, a soft oval shape, full cheeks, a small rounded nose and a full smiling mouth; large light green-brown eyes under soft straight brows; pale pink hair in very fluffy long curls down to her waist, with small white blossoms tucked in",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; fair skin with a rosy warmth on the shoulders, bare midriff and bare legs",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "a lined halter top of overlapping petal-pink silk petals tied at the neck, a short skirt of layered fresh-green cloth leaves over fitted butter-yellow shorts, a braided green cord belt, flower anklets and flat butter-yellow ribbon sandals; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "petal pink",
+    "#ffa9c6"
+   ],
+   [
+    "fresh leaf",
+    "#8ad34f"
+   ],
+   [
+    "butter",
+    "#fff6c2"
+   ]
+  ],
+  "kit": "a small woven pouch of glittering fairy dust, with three palm-sized flower sprites in petal dresses",
+  "variant": "flower sprites",
+  "work": "Nature: sows and waters the flower and bean beds in the farm garden",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Chinese fox-fire riddler",
+  "archetypeFamily": "trickster",
+  "twist": "A fox-smiled Chinese who trades riddles with the fair folk and usually comes out ahead.",
+  "personality": "sly, quick-witted, playful, confident",
+  "expression": "a narrow-eyed, knowing smile with one corner of the mouth raised",
+  "face": "a Chinese adult woman's face with fair skin, high cheekbones, a slim straight nose, a pointed chin and thin, curved lips; narrow, upswept golden eyes with a fine line of russet paint at the corners; russet hair in a sleek low tail to the middle of her back, with short, wispy bangs",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; fair skin on the neck and hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk tunic with leggings",
+  "clothes": "a russet silk tunic with a high collar and slanted knot buttons, cut close from throat to mid-thigh with narrow sleeves, a slim foxglove-purple sash, purple leggings patterned with fern-green fronds, soft russet ankle boots and a lacquered russet fox half mask worn at the side of her head, leaving her face clear",
+  "palette": [
+   [
+    "russet",
+    "#b4551f"
+   ],
+   [
+    "foxglove purple",
+    "#9a4fc4"
+   ],
+   [
+    "fern light",
+    "#7fd08a"
+   ]
+  ],
+  "kit": "a short lacquered wand tipped with a purple foxglove bell, with a few small floating fern-green fox-fire lights",
+  "variant": "fox-fire lights",
+  "work": "Roguery: entertains the Salon's guests as a courtier with riddles and clever talk",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Korean river-fairy hostess",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing Korean who invites river fairies to her table and fights beside them afterwards.",
+  "personality": "warm, calm, teasing, capable",
+  "expression": "a relaxed, tender smile with soft, half-lowered eyes",
+  "face": "a Korean adult woman's face with light tan skin, broad smooth cheekbones, a softly rounded jaw, a straight low-bridged nose and full lips; warm brown single-lidded eyes under gently arched brows; teal-black hair in long flowing waves to her hips, with small pale shells threaded through it",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft, strong thighs; light tan skin on the bare shoulder, arms and waist",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered drape with a bare waist",
+  "clothes": "a water-green silk drape pleated over one shoulder and wrapped into a long flowing skirt, over a fitted, lined lapis-blue short blouse with a single sleeve, a shell-coloured embroidered hem, a low lapis hip sash with small shell beads, shell armlets and flat sandals; one shoulder, both forearms and the waist bare",
+  "palette": [
+   [
+    "water green",
+    "#58c3a5"
+   ],
+   [
+    "shell",
+    "#fde6d8"
+   ],
+   [
+    "deep lapis",
+    "#1f3b8a"
+   ]
+  ],
+  "kit": "a wide, shell-rimmed bowl of charmed water that rises in ribbons, with two small, translucent river fairies",
+  "variant": "river fairies",
+  "work": "Cooking: simmers fish stews and broths in the kitchen and serves them in the mess hall",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Korean moon-court bride",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A lofty Korean bride of the moon court who expects fairies to carry her sleeves.",
+  "personality": "proud, elegant, demanding, composed",
+  "expression": "a cool, superior look with a raised chin and a faint smile",
+  "face": "a Korean adult woman's face with pale fair skin, a long, refined oval shape, high cheekbones, a slender high-bridged nose and small, full lips painted deep rose; light violet, almond-shaped eyes under thin, straight brows; lavender-dyed hair, long, smooth and straight to the waist, under a low crown of white and deep rose flowers",
+  "body": "slender",
+  "bodyText": "tall and willowy with a long neck, a narrow waist, slim arms and long legs; pale fair skin showing through the sheer shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer layer over an opaque gown, open overskirt",
+  "clothes": "a ceremonial hanbok with a short moon-lilac jacket, sheer at the shoulders and along its wide sleeves, over an opaque starlight-white strapless bodice, a long deep-rose chest ribbon, a high-waisted lilac overskirt open at the front and trailing behind, a straight white underskirt slit to mid-thigh and white silk slippers embroidered in silver",
+  "palette": [
+   [
+    "moon lilac",
+    "#d7c7f2"
+   ],
+   [
+    "deep rose",
+    "#b02a6b"
+   ],
+   [
+    "starlight",
+    "#f4f7ff"
+   ]
+  ],
+  "kit": "a round silver hand mirror that sheds pale moonlight glamour, with two tiny moon fairies in white",
+  "variant": "moon fairies",
+  "work": "Tailoring: weaves and embroiders fine ceremonial silks at the loom",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

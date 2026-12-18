@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-1",
+  "name": "Nordic hop-grower thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Nordic hop grower who works through every season and never asks for rest.",
+  "personality": "calm, steady, quiet, tireless",
+  "expression": "a level, composed gaze, mouth closed and firm",
+  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a straight strong nose and a heavy brow; ash-blond undercut with the long top tied back, a short full ash-blond beard, steady grey eyes",
+  "body": "bara",
+  "bodyText": "huge sculpted bara build, thick shoulders and heavy forearms, defined abs, ruddy fair skin, a light dusting of ash-blond hair on the chest",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless dull hop-green wool jerkin bound snug to the torso with rows of flax twine, frayed armholes baring the whole arms, close-fitting mud-brown trousers patched at the knees, worn ankle boots tied with flax cord",
+  "palette": [
+   [
+    "dull hop green",
+    "#6f7a4a"
+   ],
+   [
+    "mud brown",
+    "#5a4636"
+   ],
+   [
+    "flax",
+    "#c9b88a"
+   ]
+  ],
+  "kit": "a long-handled hoe with a worn ash-wood shaft and a broad iron blade",
+  "variant": "long-handled hoe",
+  "work": "Nature: hoes and tends the hop rows on the farm",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Enduring",
+  "before": "A hop grower on a cold northern hillside",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, the two joined by a short chain, and a broad flat iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a long-handled hoe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-2",
+  "name": "Slavic tax-collector thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Slavic tax collector who grows turnips for the poor and finds comfort in it.",
+  "personality": "remorseful, humble, gentle, willing",
+  "expression": "a soft, sorry smile with lowered brows",
+  "face": "a Slavic face with pale, finely lined skin, high wide cheekbones, a long narrow nose and deep-set pale blue eyes; silver hair combed neatly back, a trimmed grey beard; handsome and distinguished",
+  "body": "mature",
+  "bodyText": "fit mature build, broad straight shoulders, firm chest and lean strong forearms, pale skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an ankle-length ash-grey linen gown, loose and straight, with faded turnip-purple patches over the knees, full sleeves tied up at the elbow with bone-coloured strips to bare the forearms, a bone-coloured cloth belt, plain rope sandals",
+  "palette": [
+   [
+    "ash grey",
+    "#8d8a84"
+   ],
+   [
+    "turnip purple",
+    "#7a5a70"
+   ],
+   [
+    "bone",
+    "#d6cbb4"
+   ]
+  ],
+  "kit": "a round wicker basket of purple-topped turnips with their leaves on",
+  "variant": "turnip basket",
+  "work": "Nature: grows and lifts turnips in the farm's vegetable beds",
+  "heritage": "slavic",
+  "skin": "pale, lined",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Willing",
+  "before": "A tax collector who took too much from villages",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of turnips",
+  "keepsake": "a dull brass seal ring on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-3",
+  "name": "Slavic melon-grower thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "An easygoing Slavic melon grower who enjoys the sunshine and sees no reason to hurry.",
+  "personality": "easygoing, lazy, good-natured, contented",
+  "expression": "a sleepy, lopsided grin with half-closed eyes",
+  "face": "a Slavic face with sun-flushed fair skin, a wide jaw, a broad rounded nose and freckles over the cheeks; a shaggy strawberry-blond mop falling over the brow, strawberry-blond stubble, sleepy green eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy chest and thick arms, sun-flushed fair skin, thick strawberry-blond hair over the chest and belly",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short boxy tabard cut from a sun-bleached yellow straw sack, with a ragged neck hole and fringed straw edges, ending at the ribs and open down both sides with one loose straw-coloured tie under each arm, the arms, flanks and round belly bare, snug dusty-olive cotton trousers rolled to mid-calf, a plain straw-coloured cord belt with nothing hanging from it, bare feet",
+  "palette": [
+   [
+    "bleached yellow",
+    "#cdb873"
+   ],
+   [
+    "dusty olive",
+    "#6e6a48"
+   ],
+   [
+    "straw",
+    "#d9c78f"
+   ]
+  ],
+  "kit": "a dented tin watering can with a long spout",
+  "variant": "tin watering can",
+  "work": "Nature: waters and picks the melons in the garden beds",
+  "heritage": "slavic",
+  "skin": "sun-flushed fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Content in slavery",
+  "before": "A melon grower with a small riverside plot",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single loose cord tied round his left wrist.",
+  "jobPiece": "a watering can",
+  "keepsake": "",
+  "lowerGarment": "snug dusty-olive cotton trousers rolled to mid-calf"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-4",
+  "name": "Nordic rose-gardener thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A bashful Nordic rose gardener who speaks softly and handles every bush with great care.",
+  "personality": "shy, gentle, careful, kind",
+  "expression": "a small bashful smile, blushing, eyes glancing aside",
+  "face": "a Nordic face, a grown man's, with very fair skin, freckles across the nose and cheeks, a clean square jaw, a straight nose and full lips; soft platinum curls, clean-shaven, light blue eyes under pale lashes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, full firm chest, rounded shoulders and a trim waist, very fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a shrunken faded-rose knitted wool shirt stretched tight over the chest and upper arms, its long sleeves snagged and pulled by thorns, a worn cream linen collar and cuffs, tight moss-green breeches with mended knees, darned cream stockings and scuffed low shoes",
+  "palette": [
+   [
+    "faded rose",
+    "#b98a88"
+   ],
+   [
+    "moss",
+    "#5f6b4c"
+   ],
+   [
+    "cream",
+    "#ddd2bc"
+   ]
+  ],
+  "kit": "a pair of old iron pruning shears with wooden handles",
+  "variant": "pruning shears",
+  "work": "Nature: prunes and tends the rose bushes in the garden",
+  "heritage": "nordic",
+  "skin": "very fair, freckled",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Shy",
+  "before": "A rose gardener at a quiet country manor",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "pruning shears",
+  "keepsake": "a pressed pink ribbon tied round his right wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-nature",
+  "job": "Nature (top skill of a thrall)",
+  "id": "thrall-nature-5",
+  "name": "Slavic harvest-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud Slavic harvest god who blesses the fields and still expects everyone to bow.",
+  "personality": "proud, regal, generous, commanding",
+  "expression": "a lofty, half-lidded look down the nose, chin high",
+  "face": "a Slavic face with glowing fair skin, sharp high cheekbones, a high-bridged nose and strong arched brows; waist-long copper hair worn loose, a thick braided copper beard, luminous amber-green eyes",
+  "body": "bara",
+  "bodyText": "towering sculpted bara build, massive chest, carved abs and broad shoulders, glowing fair skin, a light trail of copper hair down the stomach",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a tattered wheat-gold wool mantle hanging open from both shoulders to the calves over a fully bare chest and abs, its frayed edges trimmed with dull ivory wheat-ear embroidery, fitted russet trousers worn thin at the knees, a wide dull ivory cloth waistband, scuffed russet boots",
+  "palette": [
+   [
+    "tarnished wheat gold",
+    "#b99a4e"
+   ],
+   [
+    "russet",
+    "#83492f"
+   ],
+   [
+    "dull ivory",
+    "#d8ceb2"
+   ]
+  ],
+  "kit": "a curved iron harvest sickle with a worn wooden grip",
+  "variant": "harvest sickle",
+  "work": "Nature: blesses and reaps the grain in the farm's fields",
+  "heritage": "slavic",
+  "skin": "glowing fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Captured noble",
+  "before": "A harvest god worshipped by farming villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "One heavy dark iron chain runs over his left shoulder, taut across the bare chest and under his right arm, with a rough iron cuff on each wrist and a hinged iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a sickle",
+  "keepsake": "a low crown of dried wheat, faded gold, worn close on the head"
+ }
+]

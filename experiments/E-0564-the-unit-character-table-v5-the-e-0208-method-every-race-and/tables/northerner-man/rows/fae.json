@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Nordic fae-glamour rogue",
+  "archetypeFamily": "sly rogue",
+  "twist": "A quick-witted Nordic who cheats the fair folk at their own games and wins kisses.",
+  "personality": "quick-witted, flirtatious, daring, charming",
+  "expression": "a sly half-smile with one brow raised",
+  "face": "a Nordic face with fair, freckled skin, high cheekbones, a straight narrow nose and a pointed chin; mischievous green eyes; loose copper waves to the shoulders, clean-shaven; a small silver leaf earring in one ear",
+  "body": "hunk",
+  "bodyText": "athletic hunk build with a defined chest, firm abs, a trim waist and long strong legs; fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced vest and fitted hose",
+  "clothes": "a sleeveless leaf-green suede vest laced tightly up the front and moulded to his chest and waist, bare freckled arms, skintight bark-brown hose, a slim silver vine belt, soft brown ankle boots with turned-down leaf-cut cuffs",
+  "palette": [
+   [
+    "faerie green",
+    "#37b36b"
+   ],
+   [
+    "bark hose",
+    "#6a4a33"
+   ],
+   [
+    "dew silver",
+    "#dbe9e6"
+   ]
+  ],
+  "kit": "a small silver-clasped pouch of stolen fae glamour dust that glitters pale green and silver",
+  "variant": "glamour dust",
+  "work": "Roguery: a courtier at the Salon who charms guests with flattery and lively company",
+  "heritage": "nordic",
+  "skin": "fair, freckled",
+  "dress": "elven",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Slavic fairy-tale knight",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited Slavic who believes himself the chosen knight of a fairy tale, and is right.",
+  "personality": "enthusiastic, brave, sincere, romantic",
+  "expression": "a wide, excited smile with shining eyes",
+  "face": "a Slavic face with fair skin and rosy cheeks, broad high cheekbones, a strong square jaw and a slightly upturned nose; shining hazel eyes under thick brows; short, light golden-brown hair swept up from the forehead, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive bara build with very broad shoulders, a huge chest, thick arms and sculpted abs; fair skin with a rosy flush",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "enamelled half-plate",
+  "clothes": "polished rose-pink enamelled half-plate with a breastplate shaped to his big chest, one large pauldron crested with sculpted white flowers, rose gauntlets, a white cape to the calf, a stem-green padded tunic with embroidered Slavic borders, fitted white breeches and rose-plated knee boots",
+  "palette": [
+   [
+    "rose enamel",
+    "#ee9ab0"
+   ],
+   [
+    "petal white",
+    "#fff6f7"
+   ],
+   [
+    "stem green",
+    "#4d8751"
+   ]
+  ],
+  "kit": "a one-handed fairy sword with a softly glowing pale pink blade and a green vine-shaped hilt",
+  "variant": "fairy sword",
+  "work": "Animal Handling: feeds, brushes and beds down the horses and ponies in the stable",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Slavic winter-fae envoy",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A soft-spoken Slavic envoy of the winter fae whose kindest offers hide the sharpest terms.",
+  "personality": "soft-spoken, patient, cunning, elegant",
+  "expression": "a gentle closed-lip smile with knowing, half-lowered eyes",
+  "face": "a Slavic face with smooth pale skin, high wide cheekbones, a long straight nose and a refined jaw; smiling almond-shaped lilac eyes with pale lashes; long, straight ash-silver hair parted in the middle and falling past his chest, clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall hunk build with square shoulders, a firm chest, a flat hard stomach and a narrow waist; smooth pale skin with a cool tone",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long fur-edged kaftan",
+  "clothes": "an ankle-length frost-blue brocade kaftan, straight cut and fully closed with a row of pale pink crystal buttons, thick white fur edging at the high collar, cuffs and hem, a broad twilight-blue sash at the waist, twilight-blue gloves and pointed boots",
+  "palette": [
+   [
+    "fae frost",
+    "#c6dcf5"
+   ],
+   [
+    "crystal pink",
+    "#e7b3dc"
+   ],
+   [
+    "twilight",
+    "#32356e"
+   ]
+  ],
+  "kit": "binding fairy contracts in the form of plain glowing ribbons of pale pink light, each closed with a snowflake-shaped crystal seal",
+  "variant": "contract ribbons",
+  "work": "Negotiation: a broker who settles prices and trade agreements at the trading house",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Nordic fairy-court innkeeper",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A grumbling Nordic innkeeper bound to a fairy court who protects his guests with its magic.",
+  "personality": "grumbling, dependable, protective, hospitable",
+  "expression": "a resigned frown with warm, tired eyes",
+  "face": "a Nordic face with ruddy skin, a broad strong nose, heavy brows and full cheeks; resigned deep-set blue eyes with light creases at the corners; rumpled dark blond hair to the ears and a full, thick dark blond beard",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with a thick chest, a solid round belly and powerful forearms; ruddy skin under thick dark blond hair on the chest, belly and arms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a brown wool shirt unbuttoned to the top of the belly with his broad hairy chest showing, sleeves rolled above the elbows, a candle-yellow linen waist apron with living green ivy twined around its ties, sturdy dark brown trousers and worn leather boots",
+  "palette": [
+   [
+    "inn brown",
+    "#7a573c"
+   ],
+   [
+    "ivy",
+    "#2f6b39"
+   ],
+   [
+    "candle yellow",
+    "#f6da7c"
+   ]
+  ],
+  "kit": "a swarm of small round candle-yellow fae lights that hover close around him, and an ivy-wrapped brass lantern they live in",
+  "variant": "fae lights",
+  "work": "Cooking: cooks the stews and roasts and serves the tables in the mess hall",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ }
+]

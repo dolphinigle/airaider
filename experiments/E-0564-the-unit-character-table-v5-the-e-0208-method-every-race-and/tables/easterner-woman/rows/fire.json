@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Japanese burning-fist pyromancer",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A passionate Japanese pyromancer who punches with burning fists and never does anything by halves.",
+  "personality": "passionate, brave, direct, loyal, impatient",
+  "expression": "a fierce, eager grin",
+  "face": "a Japanese face with light tan skin, a strong jaw, a short straight nose and high cheekbones; single-lidded burning amber eyes under thick, sharply angled dark red brows; bright red hair swept up into a spiky high tail with short loose strands at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, defined arms and back, strong thighs, light tan skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "fighting robe with a bare corded back",
+  "clothes": "a sleeveless flame-orange fighting robe with a high crossed collar and a jagged flame-shaped hem at the hip, its open back laced with pale pink cords over bare skin, a broad berry-wine cloth belt, loose berry-wine trousers split at the sides and ending at the knee, pale pink wrist wraps and flat black cloth boots; arms, back and calves bare",
+  "palette": [
+   [
+    "flame orange",
+    "#ff5a0a"
+   ],
+   [
+    "berry wine",
+    "#7d1f5a"
+   ],
+   [
+    "pale pink",
+    "#ffd0e0"
+   ]
+  ],
+  "kit": "bare fists wreathed in bright orange flame, with short bursts of fire from the knuckles",
+  "variant": "flaming fists",
+  "work": "Smithing: heats and hammers iron bars into tools at the forge",
+  "heritage": "japanese",
+  "skin": "light tan",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Korean fire marshal",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand Korean fire mage who proclaims herself marshal of the burning end times.",
+  "personality": "theatrical, proud, imaginative, fearless, generous",
+  "expression": "a lofty, dramatic smile with her chin raised",
+  "face": "a Korean face with fair, clear skin, a smooth oval shape, a slim straight nose and full dark red lips; large red-brown eyes with long lashes and straight, elegant brows; crimson-dyed hair, long and perfectly straight to the waist with blunt bangs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, hussar coat with fur half-cape",
+  "clothes": "a fitted ember-red hussar coat with a high collar, rows of molten-gold braid across the front and skirts flaring to mid-thigh, a black fur half-cape fastened over one shoulder with a gold cord, a wide black belt with a gold buckle, close black breeches, black gloves and tall black boots edged in gold; covered from throat to toe",
+  "palette": [
+   [
+    "ember red",
+    "#a1211b"
+   ],
+   [
+    "black fur",
+    "#1d1a1c"
+   ],
+   [
+    "molten gold",
+    "#f7a823"
+   ]
+  ],
+  "kit": "a gold sabre hilt with a curved blade of living flame, and two small, waist-high banners of plain fire",
+  "variant": "flame sabre",
+  "work": "Leadership: drills new recruits in marching and formation as a drill trainer",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Chinese stove-fire keeper",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A sleepy Chinese stove keeper whose little fire spirits do the fighting while she yawns.",
+  "personality": "drowsy, easy-going, kind, unflappable",
+  "expression": "a sleepy, contented half-smile",
+  "face": "a Chinese face with fair skin, a soft long oval shape, a low gentle nose bridge and a small mole beneath one eye; heavy-lidded, drowsy brown eyes with faint, relaxed brows; light brown hair in a loose bun drooping to one side, with long wisps falling along her cheeks and neck",
+  "body": "slender",
+  "bodyText": "tall and willowy for her height, long legs, a narrow waist, light soft muscle, fair skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "stove-tender's padded robe and apron",
+  "clothes": "a loose charcoal-brown quilted cotton robe, crossed at the front and falling to mid-calf, with wide sleeves turned back to show a warm apricot lining, a long plain brick-red apron tied with a soft apricot sash, loose charcoal trousers and thick padded brick-red slippers; only her neck, collarbones and forearms show",
+  "palette": [
+   [
+    "charcoal brown",
+    "#4d403a"
+   ],
+   [
+    "warm apricot",
+    "#ffbd80"
+   ],
+   [
+    "brick",
+    "#b34a35"
+   ]
+  ],
+  "kit": "a small round bronze hand brazier with a wooden handle, and four palm-sized floating flame spirits with simple, sleepy eyes",
+  "variant": "brazier flame spirits",
+  "work": "Cooking: tends the kitchen stoves and simmers porridge and broth for the mess hall",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Japanese slow-flame tormentor",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, lusty Japanese sadist who toys with slow flames and savours every begged mercy.",
+  "personality": "lustful, cruel, playful, patient, self-assured",
+  "expression": "deeply flushed, half-lidded eyes and a slow, wicked smile",
+  "face": "a mature Japanese face with fair skin and a deep flush across the cheeks and nose, a slender pointed chin, a fine high-bridged nose and full glossy lips; long, half-lidded rose-brown eyes with dark lashes and thin arched brows; long, sleek black hair past the waist with a vivid ember-red inner layer, parted to one side",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips, soft strong thighs, fair skin with a rosy flush at the shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled corset-leotard with thigh-high boots",
+  "clothes": "a dark scale-red corset-leotard of overlapping hide scales, firmly boned and laced up the front with hot pink cord, with a structured neckline and a high-cut leg, a brass-gold collar and a narrow brass-gold belt of scale-shaped links, long dark red hide gloves lined in hot pink and laced dark red thigh-high boots with brass-gold knee caps; shoulders, upper arms and upper thighs bare",
+  "palette": [
+   [
+    "dark scale red",
+    "#6e0f1f"
+   ],
+   [
+    "hot pink",
+    "#ff4f86"
+   ],
+   [
+    "brass gold",
+    "#cf9b32"
+   ]
+  ],
+  "kit": "a short brass whip handle trailing a long, slow-burning ribbon of pink-edged fire",
+  "variant": "fire whip",
+  "work": "Intimidation: breaks in and disciplines new captives as a thrall master",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

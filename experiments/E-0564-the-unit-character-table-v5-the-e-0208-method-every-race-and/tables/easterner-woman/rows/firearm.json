@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Japanese matchlock gunsmith",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in Japanese gunsmith who adores matchlocks and can explain each screw for hours.",
+  "personality": "shy, obsessive, clever, talkative about guns",
+  "expression": "bright-eyed and absorbed, a small eager smile",
+  "face": "a Japanese face, an adult woman with pale fair skin, a soft oval jaw, a small straight nose and faint shadows under her eyes; single-lidded hazel eyes behind round brass spectacles; dark brown hair in a messy half-tail, loose strands falling over her cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, pale fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted jacket with slim trousers",
+  "clothes": "a gun-brown quilted workshop jacket with a crossed collar, cut close through the waist and sleeves and edged in bright rust cord, a rust sash hung with small powder pouches, slim powder-grey trousers bound at the shins, soft brown split-toed boots; covered from neck to ankle with the slim build showing",
+  "palette": [
+   [
+    "gun brown",
+    "#5a3c2c"
+   ],
+   [
+    "powder grey",
+    "#b4b1ac"
+   ],
+   [
+    "bright rust",
+    "#dd6a33"
+   ]
+  ],
+  "kit": "a long matchlock musket with a dark wooden stock, brass flower inlay and a coiled slow match, with a small horn powder flask",
+  "variant": "ornate matchlock musket",
+  "work": "Smithing: builds and repairs gun locks and barrels for the company in the armoury",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Chinese twin-pistol officer",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling Chinese officer who carries paired pistols and has already bought the other side.",
+  "personality": "charming, calculating, patient, confident",
+  "expression": "a knowing, close-lipped smile, one brow slightly raised",
+  "face": "a Chinese face, an adult woman with smooth fair skin, high cheekbones, a slim high-bridged nose and full lips painted deep rose; long upswept dark eyes with a knowing look; glossy black hair swept into a low curled side tail over one shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's tailcoat",
+  "clothes": "a tailored ivory-white officer's tailcoat with regal violet lapels, cuffs and tail lining, two rows of bronze buttons and fringed bronze epaulettes, a violet cravat at the throat, close-fitting ivory breeches, violet gloves and tall polished violet boots with bronze buckles; fully buttoned and sharply cut to the waist",
+  "palette": [
+   [
+    "ivory white",
+    "#faf5ea"
+   ],
+   [
+    "regal violet",
+    "#6a35a8"
+   ],
+   [
+    "bronze",
+    "#b07b3e"
+   ]
+  ],
+  "kit": "a matched pair of flintlock pistols with engraved bronze locks and dark curved grips, with a double holster belt",
+  "variant": "paired flintlock pistols",
+  "work": "Negotiation: brokers the company's contracts and supply deals at the trading house",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Korean short-musket scavenger",
+  "archetypeFamily": "tough survivor",
+  "twist": "A scarcity-hardened Korean scavenger who trusts her short musket and counts every shot.",
+  "personality": "wary, thrifty, resourceful, stubborn",
+  "expression": "a level, watchful stare, lips pressed firm",
+  "face": "a Korean face, an adult woman with light tan skin, high wide cheekbones, a firm jaw and a short straight nose; narrow, watchful brown eyes under straight dark brows; dark brown hair shaved close on one side, the other side rough-cut to the chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm arms and strong thighs, light tan skin",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "patched hide one-piece",
+  "clothes": "a dust-coloured soft hide one-piece fitted close from collar to ankle, laced up the front and stitched with smoke-blue patches at the ribs, elbows and knees, a wide smoke-blue belt pulled tight, two crossed straps of paper cartridges, a faded red scarf at the neck, fingerless gloves and worn smoke-blue ankle boots; only the face and fingers bare",
+  "palette": [
+   [
+    "dust",
+    "#b9a27c"
+   ],
+   [
+    "smoke blue",
+    "#566b7d"
+   ],
+   [
+    "faded red",
+    "#b4463f"
+   ]
+  ],
+  "kit": "a flintlock musket sawn down to a short thick barrel, its worn stock wrapped in faded red cord, with a small pouch of lead shot",
+  "variant": "sawn short-barrelled musket",
+  "work": "Mining: digs coal and picks usable ore out of old spoil at the mine",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Korean pirate captain",
+  "archetypeFamily": "born leader",
+  "twist": "A bold Korean pirate captain who fires the first shot and shares the last loaf.",
+  "personality": "bold, generous, commanding, good-humoured",
+  "expression": "a broad, confident grin, chin high",
+  "face": "a Korean face, an adult woman with warm tanned skin, broad cheekbones, a strong straight nose and a wide mouth; commanding brown eyes under bold arched brows; sea-brown hair in long salty waves under a sun-yellow kerchief, with small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, firm shoulders, warm tanned skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder shirt with slit skirt",
+  "clothes": "a loose lagoon-green sailor's shirt worn off both shoulders with full sleeves gathered at the wrists, tucked into a dark wine laced bodice, a broad sun-yellow sash knotted at the hip, a long dark wine skirt slit to mid-thigh on one side, flat brown sandals laced up the calves; bare shoulders, cleavage and one leg showing",
+  "palette": [
+   [
+    "lagoon",
+    "#17a398"
+   ],
+   [
+    "sun yellow",
+    "#fbd24e"
+   ],
+   [
+    "dark wine",
+    "#651c32"
+   ]
+  ],
+  "kit": "a single long-barrelled naval flintlock pistol with a heavy brass butt cap, with a brass powder flask on a cord",
+  "variant": "long naval pistol",
+  "work": "Leadership: recruits new hands and assigns their duties at the recruiting office",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-1",
+  "name": "Slavic toy-maker thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, tender Slavic toy maker who carves wooden animals and smiles over every finished piece.",
+  "personality": "gentle, patient, obedient, warm-hearted",
+  "expression": "a soft closed-mouth smile with lowered, tender eyes",
+  "face": "a Slavic face with rosy fair skin, broad high cheekbones, a wide rounded nose and thick soft eyebrows; fluffy ash-brown hair falling over the ears, a full round ash-brown beard, gentle brown-green eyes",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear build with massive round shoulders, thick arms, a broad soft chest and a sturdy belly; rosy fair skin, a light dusting of ash-brown hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide oatmeal sackcloth smock hanging loose to mid-calf, big mismatched patches of faded brick and dull teal across the chest and hem, loose sleeves pushed up to thick forearms, a wide frayed neckline showing the collarbones, simple rag-wrapped shoes",
+  "palette": [
+   [
+    "oatmeal",
+    "#c2b190"
+   ],
+   [
+    "faded brick",
+    "#95594a"
+   ],
+   [
+    "dull teal",
+    "#58777a"
+   ]
+  ],
+  "kit": "a small carving chisel and a half-carved wooden bear",
+  "variant": "small carving chisel",
+  "work": "Crafting: carves wooden toys, spoons and bowls in the woodshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Docile",
+  "before": "A village toy maker who sold at winter fairs",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide rough hide collar tied with cord sits round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a small carving chisel and a half-carved wooden bear",
+  "keepsake": "a little painted wooden horse in faded red, hung on a cord round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-2",
+  "name": "Nordic rope-maker thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind Nordic rope maker who gladly helps every workmate finish the day's work.",
+  "personality": "kind, helpful, loyal, easygoing",
+  "expression": "a warm, open smile with friendly, attentive eyes",
+  "face": "a Nordic face with lightly tanned fair skin, a straight nose, a strong clean jaw and a dimple in one cheek; tousled wheat-blond hair, light blond stubble, friendly blue eyes",
+  "body": "hunk",
+  "bodyText": "an athletic hunk build with a firm full chest, defined abs, rope-strong forearms and a trim waist; lightly tanned fair skin over the chest and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a loose shirt of knotted hemp netting with a wide mesh, his bare chest, abs and arms showing through it, a frayed bone-coloured cloth edge at the neck and short wide sleeves, the hem ending ragged at the waist, snug dull-blue wool trousers, a plain rope belt with nothing hanging from it, worn rope sandals",
+  "palette": [
+   [
+    "hemp",
+    "#b59e74"
+   ],
+   [
+    "dull blue",
+    "#55697f"
+   ],
+   [
+    "bone",
+    "#d8ccb2"
+   ]
+  ],
+  "kit": "a thick coil of new hemp rope",
+  "variant": "rope coil",
+  "work": "Crafting: twists and lays hemp rope at the ropewalk",
+  "heritage": "nordic",
+  "skin": "tanned",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Devoted",
+  "before": "A harbour rope maker who supplied fishing boats",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a thick coil of new hemp rope",
+  "keepsake": "",
+  "lowerGarment": "snug dull-blue wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-3",
+  "name": "Nordic figurehead-carver thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering Nordic figurehead carver who resents his chains but treats every carving tenderly.",
+  "personality": "gruff, proud, resentful, secretly tender",
+  "expression": "a hard glower under heavy brows, jaw set",
+  "face": "a Nordic face with wind-burned fair skin, a strong hooked nose, heavy dark red brows and hard-cut cheekbones; long dark red hair half tied up, a thick braided dark red beard, fierce green eyes",
+  "body": "bara",
+  "bodyText": "a towering bara build with huge pecs, sculpted abs, broad shoulders and massive carver's arms; wind-burned fair skin under thick dark red hair on the chest and stomach",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with breeches and a single shoulder cape",
+  "clothes": "a single cracked umber hide cape covering the left shoulder and upper arm, fastened with a worn dull-gilt clasp, the chest and abs fully bare, tight weather-beaten teal wool breeches with salt-faded seams, a plain umber belt with nothing hanging from it, scuffed umber sea boots",
+  "palette": [
+   [
+    "weathered teal",
+    "#426a6d"
+   ],
+   [
+    "cracked umber",
+    "#5e4534"
+   ],
+   [
+    "dull gilt",
+    "#a88a4f"
+   ]
+  ],
+  "kit": "a heavy round-headed wooden carver's mallet",
+  "variant": "carver's mallet",
+  "work": "Crafting: carves beams, posts and ornamental woodwork in the woodshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Resentful",
+  "before": "A shipyard carver of dragon-headed prows",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough hide body harness with dark iron rings crosses his bare chest and frames his pecs and shoulders, a thick unchained iron cuff bites into each wrist, and a broad flat iron collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy round-headed wooden carver's mallet",
+  "keepsake": "",
+  "lowerGarment": "tight weather-beaten teal wool breeches"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-4",
+  "name": "Slavic sled-maker thrall",
+  "archetypeFamily": "joker",
+  "twist": "A round, merry Slavic sled maker who jokes through the day and lifts everyone's mood.",
+  "personality": "merry, sociable, resilient, good-natured",
+  "expression": "a wide laughing grin with crinkled eyes",
+  "face": "a Slavic face with fair skin and bright pink cheeks, full round clean-shaven cheeks, a short upturned nose and a soft chin; curly copper hair, light copper eyebrows, merry blue eyes of a grown man with laugh lines at the corners",
+  "body": "chubby",
+  "bodyText": "a chubby build with a big soft belly, round shoulders, thick soft arms and little visible muscle; fair skin flushed pink",
+  "mark": "",
+  "heightCm": 174,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter coat",
+  "clothes": "a baggy knee-length faded-plum wool winter coat with snow-grey fleece at the collar and cuffs, rubbed thin at the elbows and patched in mustard, a wide mustard wool sash round the belly, loose snow-grey trousers tucked into floppy worn felt boots",
+  "palette": [
+   [
+    "faded plum",
+    "#74506a"
+   ],
+   [
+    "mustard",
+    "#b38e45"
+   ],
+   [
+    "snow grey",
+    "#c9c9c4"
+   ]
+  ],
+  "kit": "a curved ash-wood sled runner",
+  "variant": "sled runner",
+  "work": "Crafting: steams and bends planks for sleds and carts in the woodshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Cheerful survivor",
+  "before": "A sled maker in a snowbound market town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt is knotted below his sash, with one small blank wooden tag hanging at the hip.",
+  "jobPiece": "a curved ash-wood sled runner",
+  "keepsake": "a small round brass sleigh bell tied to his sash"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-crafting",
+  "job": "Crafting (top skill of a thrall)",
+  "id": "thrall-crafting-5",
+  "name": "Nordic siege-builder thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A detached Nordic siege builder who made war engines for any lord who paid him.",
+  "personality": "detached, practical, unsentimental, resigned",
+  "expression": "a flat, cool stare with a level mouth",
+  "face": "a Nordic face with fair weathered skin, a long straight nose, hollow cheeks and a heavy square jaw; short swept-back ash-grey hair, a square ash-grey goatee, one cold blue eye, a black cloth patch over the left eye",
+  "body": "bara",
+  "bodyText": "a powerful bara build with a deep chest, sculpted abs, wide shoulders and thick corded forearms; fair weathered skin on the neck and hands",
+  "mark": "eye: a black cloth patch over the left eye",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over a padded jacket",
+  "clothes": "a dented plain dull-iron breastplate on frayed dark walnut straps, worn over a faded ochre quilted jacket with thick padded sleeves split at one elbow, scuffed dark walnut wool trousers patched at the knees, heavy battered boots",
+  "palette": [
+   [
+    "dull iron",
+    "#777a7c"
+   ],
+   [
+    "faded ochre",
+    "#a8803f"
+   ],
+   [
+    "dark walnut",
+    "#4a382c"
+   ]
+  ],
+  "kit": "a wooden brace drill with an iron bit",
+  "variant": "wooden brace drill",
+  "work": "Crafting: drills and joins heavy planks and beams in the woodshop",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Resigned",
+  "before": "A hired builder of catapults and siege towers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds both wrists with a short working length between them, and a hinged dark iron collar circles his neck with a short loose chain hanging from its front.",
+  "jobPiece": "a wooden brace drill with an iron bit",
+  "keepsake": ""
+ }
+]

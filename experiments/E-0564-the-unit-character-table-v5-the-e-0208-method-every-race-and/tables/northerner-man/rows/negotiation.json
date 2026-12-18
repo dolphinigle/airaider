@@ -1,0 +1,208 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Slavic moneylender",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A grumbling Slavic moneylender who insults his debtors and quietly forgives the desperate ones.",
+  "personality": "grumpy, sharp-tongued, shrewd, secretly kind",
+  "expression": "a sour frown with one brow raised",
+  "face": "a Slavic face with fair skin, broad high cheekbones, a strong hooked nose and heavy dark brows; dark brown hair receding from a high forehead and combed back; a full dark brown beard combed into two thick points; sharp green eyes with deep creases at the corners",
+  "body": "musclegut",
+  "bodyText": "big heavy muscles with a big round belly, thick arms and neck, fair skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long velvet kaftan",
+  "clothes": "a heavy ankle-length moss-green velvet kaftan, closed down the front and roomy over the belly, with dark sable trim at the collar, cuffs and hem, a broad old-gold sash set with metal rings, and dark brown leather boots; only the face and hands show",
+  "palette": [
+   [
+    "moss velvet",
+    "#556b2f"
+   ],
+   [
+    "sable",
+    "#3d2e2a"
+   ],
+   [
+    "old coin",
+    "#c7a94e"
+   ]
+  ],
+  "kit": "a brass balance scale for coins and a thick iron-cornered ledger with a plain cover",
+  "variant": "coin balance scale",
+  "work": "Negotiation: weighs coin and settles loans at the trading house",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Nordic fur trader",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Nordic fur trader who treats young merchants like sons and spoils them all.",
+  "personality": "warm, generous, protective, patient",
+  "expression": "a broad, fond smile",
+  "face": "a Nordic face with ruddy skin, a wide square jaw, a broad straight nose and laugh lines; silver-blond hair slicked back from the brow; a rich, full, well-groomed silver-blond beard; warm blue eyes under thick pale brows",
+  "body": "bear",
+  "bodyText": "a broad, heavy bear build with a thick chest, solid belly and big arms, ruddy skin under thick silver-blond chest and body hair",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter fur-collared coat",
+  "clothes": "a long, loose heather-purple wool coat fastened at the chest with a large round silver brooch, a very thick honey-coloured fur collar spread over both shoulders, a deep fjord-blue wool tunic and trousers beneath, and fur-cuffed leather boots; only the face and hands show",
+  "palette": [
+   [
+    "heather",
+    "#a05a9a"
+   ],
+   [
+    "honey fur",
+    "#e0b070"
+   ],
+   [
+    "deep fjord",
+    "#1f4a7a"
+   ]
+  ],
+  "kit": "a strapped bundle of fine fox and marten furs and a pouch of carved wooden trade tokens",
+  "variant": "fur bundle",
+  "work": "Negotiation: trades furs and agrees fair prices with merchants at the trading house",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Nordic amber dealer",
+  "archetypeFamily": "ambitious",
+  "twist": "A hungry young Nordic amber dealer who means to own the whole harbour one day.",
+  "personality": "ambitious, confident, charming, hard-working",
+  "expression": "a bright, hungry half-smile",
+  "face": "a Nordic face, a handsome young adult man with fair skin, high cheekbones, a straight narrow nose, a clean-cut jaw and a cleft chin; golden-blond hair swept neatly to one side; clean-shaven; bright grey eyes with a keen, direct look",
+  "body": "hunk",
+  "bodyText": "a tall, well-built hunk with broad shoulders, a firm chest and a trim waist, fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "merchant guild coat",
+  "clothes": "a sharply cut knee-length amber-brown merchant guild coat with two rows of amber buttons and chocolate-brown cuffs and lapels, a crisp white neckcloth, straight chocolate-brown trousers and tall polished brown boots; only the face and hands show",
+  "palette": [
+   [
+    "amber",
+    "#e39a1c"
+   ],
+   [
+    "chocolate",
+    "#4a2c1c"
+   ],
+   [
+    "clean white",
+    "#f8f6f0"
+   ]
+  ],
+  "kit": "a flat leather contract case and a small velvet-lined tray of polished amber pieces",
+  "variant": "amber sample tray",
+  "work": "Negotiation: sells amber and closes supply contracts at the trading house",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Slavic caravan broker",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A quiet Slavic caravan broker who names one fair price and never says more.",
+  "personality": "quiet, steady, honest, unshakable",
+  "expression": "a calm, level stare",
+  "face": "a Slavic face with fair skin reddened by the sun across the nose and cheeks, wide flat cheekbones, a blunt, strong nose and a heavy square jaw; dark ash hair cropped short; a short boxed dark ash beard; steady deep-set grey eyes",
+  "body": "bara",
+  "bodyText": "a massive bara build with a huge chest, sculpted abs and thick arms, fair skin sun-reddened on the forearms and neck, a light dusting of dark ash hair on the chest",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "light scale vest under a desert robe",
+  "clothes": "a sleeveless sand-coloured vest of small metal scales fitted over the chest and stomach, a long terracotta desert robe worn open over it with the sleeves rolled to the elbow, a deep turquoise scarf wrapped around the neck and shoulders, a wide leather belt, loose sand-coloured trousers and laced desert boots; the thick forearms show",
+  "palette": [
+   [
+    "desert sand",
+    "#dcbc86"
+   ],
+   [
+    "terracotta",
+    "#b4532f"
+   ],
+   [
+    "deep turquoise",
+    "#137a7f"
+   ]
+  ],
+  "kit": "a corded stack of clay trade tablets stamped with simple animal pictures and a leather water flask",
+  "variant": "clay trade tablets",
+  "work": "Negotiation: arranges caravan cargo and sets prices at the trading house",
+  "heritage": "slavic",
+  "skin": "fair, sun-reddened",
+  "dress": "southern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Nordic tea trader",
+  "archetypeFamily": "sly rogue",
+  "twist": "A grinning Nordic tea trader who gambles on every deal and usually comes out ahead.",
+  "personality": "sly, playful, daring, quick-witted",
+  "expression": "a lopsided, knowing grin",
+  "face": "a Nordic face with fair skin, a long straight nose, angular cheekbones and a strong chin with red-blond stubble; red-blond hair in a loose low tail with a few strands falling at the temples; narrow fox-green eyes; a jade drop earring in one ear",
+  "body": "bara",
+  "bodyText": "a powerful bara build with a big full chest, sculpted abs and heavy shoulders, fair skin with a light dusting of red-blond hair on the chest",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare midriff, cropped silk jacket",
+  "clothes": "a fitted jade-green silk jacket with a high closed collar and long narrow sleeves, fastened on a slant with blossom-pink silk knots and cropped just under the chest, the midriff and abs bare, blossom-pink turned-back cuffs, fitted cream wool trousers, a narrow tea-brown leather belt with nothing hanging from it, soft tea-brown ankle boots",
+  "palette": [
+   [
+    "jade silk",
+    "#1f9a6c"
+   ],
+   [
+    "tea brown",
+    "#7a5431"
+   ],
+   [
+    "blossom pink",
+    "#f3b6c4"
+   ]
+  ],
+  "kit": "a small lacquered wooden tea chest and a pair of ivory dice",
+  "variant": "tea chest and dice",
+  "work": "Negotiation: bargains over tea shipments at the trading house",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "light",
+  "lowerGarment": "fitted cream wool trousers"
+ }
+]

@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Slavic twin-hatchet miller",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Slavic miller who loses himself in red rage once his twin hatchets are drawn.",
+  "personality": "quiet, hard-working, shy, explosive in anger",
+  "expression": "a heavy, brooding stare from under lowered brows",
+  "face": "a Slavic face with ruddy fair skin, broad high cheekbones, a wide blunt nose and a heavy brow; short wild dark-ash hair, a thick full dark-ash beard, pale grey eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders; ruddy fair skin under thick dark-ash chest and belly hair, old pale claw scars raked across the belly",
+  "mark": "body scar: old claw scars raked over the belly",
+  "heightCm": 185,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged shirt",
+  "clothes": "a ripped flour-white linen shirt hanging open over his bare chest and belly, sleeves torn off at the elbow, cornflower-blue cloth braces, snug dark wine wool trousers, a plain leather belt with nothing hanging from it, flour-dusted brown ankle boots",
+  "palette": [
+   [
+    "flour white",
+    "#efe9dd"
+   ],
+   [
+    "dark wine",
+    "#5a0f3a"
+   ],
+   [
+    "cornflower",
+    "#6a8fe0"
+   ]
+  ],
+  "kit": "two matching broad-bladed hatchets with worn ash-wood handles",
+  "variant": "twin broad hatchets",
+  "work": "Mining: quarries stone at the mine and cuts it into millstones and building blocks",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "snug dark wine wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Nordic twin-dagger smuggler",
+  "archetypeFamily": "sly rogue",
+  "twist": "A smooth Nordic harbour smuggler who fights with two curved daggers and slips past every guard.",
+  "personality": "smooth, quick-witted, daring, greedy, charming",
+  "expression": "a sly half-smile with one brow raised",
+  "face": "a Nordic face with lightly tanned fair skin, high cheekbones, a long straight nose and a sharp jaw; straight dark-ash hair falling to the jaw from under a knotted headscarf, clean-shaven, narrow sly green eyes",
+  "body": "hunk",
+  "bodyText": "a fit, muscular build with firm pecs, defined abs and a trim waist; lightly tanned fair skin on the chest and forearms",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "costume",
+  "clothingSubtype": "pirate, short-coated corsair",
+  "clothes": "a corsair's waist-length velvet coat in plum and gold stripes with turned-back cuffs, a thin cream shirt open at the collar, a plum headscarf knotted at the side and edged with gold sequins, a wide turquoise silk sash, loose plum knee breeches, bare calves, flat leather sandals",
+  "palette": [
+   [
+    "turquoise sash",
+    "#23b8c4"
+   ],
+   [
+    "plum velvet",
+    "#55214f"
+   ],
+   [
+    "sequin gold",
+    "#e9bd4e"
+   ]
+  ],
+  "kit": "two curved daggers with gold-wired grips and slim turquoise sheaths",
+  "variant": "twin curved daggers",
+  "work": "Negotiation: haggles with ship captains and sells their cargo at the trading post",
+  "heritage": "nordic",
+  "skin": "lightly tanned fair",
+  "dress": "southern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Nordic twin-sword rival",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive Nordic who trains with twin swords to beat his own brother.",
+  "personality": "competitive, proud, driven, hot-tempered, honest",
+  "expression": "a blazing stare and a challenging grin",
+  "face": "a handsome adult Nordic face with fair skin, a strong square chin, a straight narrow nose and sharp cheekbones; short spiky ice-blond hair, thick pale brows, clean-shaven, blazing bright blue eyes",
+  "body": "hunk",
+  "bodyText": "an athletic, muscular build with square shoulders, hard defined abs and strong thighs; fair skin on one bare arm and shoulder",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "body wraps with one sleeve",
+  "clothes": "broad magenta cloth bands wrapped tightly from chest to hip, one long fitted ice-white sleeve fastened at the shoulder with the other arm bare, close-fitted midnight-blue wool leggings, ice-white cloth wraps around the shins, soft midnight leather boots",
+  "palette": [
+   [
+    "challenge magenta",
+    "#e0209a"
+   ],
+   [
+    "ice white",
+    "#dff2fa"
+   ],
+   [
+    "midnight",
+    "#1c2a50"
+   ]
+  ],
+  "kit": "two matched straight short swords with midnight leather grips and plain steel guards",
+  "variant": "matched short swords",
+  "work": "Athletics: saws and stacks logs at the Work Yard, always aiming for the biggest pile",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Slavic paired-sword wanderer",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Slavic swordsman with two long blades who never looks hurried or worried.",
+  "personality": "relaxed, confident, observant, quietly kind",
+  "expression": "a calm, level gaze with a faint smile",
+  "face": "a Slavic face with pale skin, wide high cheekbones, deep-set eyes and a strong, slightly hooked nose; long dark brown hair in a high ponytail with a few loose strands at the temples, light stubble, calm grey eyes",
+  "body": "bara",
+  "bodyText": "a very broad, powerful build with huge shoulders, heavy pecs and sculpted abs; pale skin with a light dusting of dark brown hair on the chest",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wuxia robe",
+  "clothes": "a loose, ankle-length soft-black wuxia robe with wide sleeves and a crossed collar edged in plum-blossom pink, a mist-grey inner robe showing at the neck and hem, a broad pale grey cloth belt, loose black trousers, black cloth boots, a plum-blossom pink hair ribbon",
+  "palette": [
+   [
+    "soft black",
+    "#2c2d34"
+   ],
+   [
+    "mist grey",
+    "#bfc6c9"
+   ],
+   [
+    "plum blossom",
+    "#c9547a"
+   ]
+  ],
+  "kit": "a pair of long, slim straight swords with mist-grey grips and short plum-blossom pink tassels",
+  "variant": "paired straight swords",
+  "work": "Artistry: plays slow bamboo flute melodies for the evening crowd on the tavern stage",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "eastern",
+  "bodyHair": "light"
+ }
+]

@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Slavic marsh-guide thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A crabby Slavic marsh guide who complains about travellers and never loses a single one.",
+  "personality": "crabby, blunt, watchful, dependable",
+  "expression": "a sour, resigned squint with one corner of the mouth pulled down",
+  "face": "a Slavic face with ruddy, weathered fair skin, broad high cheekbones, a thick slightly crooked nose and deep creases beside the mouth; straggly dark ash hair falling to the jaw, a patchy dark ash beard, squinting green eyes under heavy brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick shoulders and heavy forearms, ruddy fair skin with a light dusting of dark ash hair on the chest",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "a bulky knee-length reed-brown oilcloth coat, scuffed and patched, with a wide torn collar and wooden toggles, over a thick mist-grey wool shirt, and tall cracked bog-green waders reaching the thighs",
+  "palette": [
+   [
+    "reed brown",
+    "#7a6b45"
+   ],
+   [
+    "bog green",
+    "#4c5a45"
+   ],
+   [
+    "mist",
+    "#aeb4ad"
+   ]
+  ],
+  "kit": "a thick bundle of fresh marsh herbs and reeds tied with twine",
+  "variant": "marsh herb bundle",
+  "work": "Survival: gathers marsh herbs and reeds for the infirmary and the alchemist",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "western",
+  "bodyHair": "light",
+  "disposition": "Resigned",
+  "before": "A marsh guide who led travellers through the bogs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "One rough dark iron band is locked round his right ankle over the wader, with no chain.",
+  "jobPiece": "a bundle of marsh herbs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Nordic hide-tanner thrall",
+  "archetypeFamily": "craftsman",
+  "twist": "A sturdy Nordic hide tanner who relishes hard work and takes pride in tired muscles.",
+  "personality": "hardy, proud, hard-working, good-humoured",
+  "expression": "a broad, satisfied grin, flushed from hard work",
+  "face": "a Nordic face with ruddy fair skin, a strong straight nose, wide cheekbones and laugh lines; short wheat-red hair pushed back from the brow, a thick full wheat-red beard, bright hazel eyes",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with a deep chest, hard abs and thick arms, ruddy fair skin under thick wheat-red chest and belly hair, hands and wrists stained dark brown with tannin",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a short wrapped buckskin-tan kilt with frayed edges, tied at the hip with a tannin-brown cord, and dull sage cloth wraps round the shins; chest, arms and thighs bare",
+  "palette": [
+   [
+    "buckskin",
+    "#b08a5a"
+   ],
+   [
+    "tannin",
+    "#5a3b2a"
+   ],
+   [
+    "dull sage",
+    "#7f8a6b"
+   ]
+  ],
+  "kit": "a deer hide laced tight on a small wooden stretching frame",
+  "variant": "hide stretching frame",
+  "work": "Survival: scrapes, tans and stretches the hides the hunters bring in",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Masochistic",
+  "before": "A village tanner who supplied every saddler nearby",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough hide cuff tied with cord sits on each thick wrist, the two joined by a short rope, and a rawhide cord collar circles his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a stretched hide on a small frame",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Slavic boar-hunter thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A brooding Slavic boar hunter who seems calm until the scent of blood reaches him.",
+  "personality": "brooding, fierce, patient, intimidating",
+  "expression": "a low, unblinking stare with the teeth just showing",
+  "face": "a Slavic face with ruddy fair skin, a heavy brow, a broad flat-bridged nose and wide cheekbones, three old pale claw marks raked down the left cheek; a wild dark-brown mane to the shoulders, a heavy dark-brown beard, burning pale-gold eyes",
+  "body": "bear",
+  "bodyText": "a huge, heavy bear build with a thick chest, a big solid belly and massive arms, ruddy fair skin under dense dark-brown chest and belly hair",
+  "mark": "face scar: three old claw marks down the left cheek",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, parted boar-hide cape",
+  "clothes": "a battered bristle-brown boar-hide cape to the waist, a stiff ridge of bristles standing along the shoulders and the hem split and ragged, fastened at the throat with one tusk-coloured toggle and parted wide over his bare hairy chest and belly, bare arms with a worn hide wrap on each forearm, tight dark-pine wool trousers with patched knees, a plain rope belt with nothing hanging from it, scuffed brown hide boots",
+  "palette": [
+   [
+    "bristle brown",
+    "#5b4537"
+   ],
+   [
+    "dark pine",
+    "#3d5145"
+   ],
+   [
+    "tusk",
+    "#d5c7a2"
+   ]
+  ],
+  "kit": "a coiled rope boar snare and a bundle of sharpened wooden stakes",
+  "variant": "boar snare",
+  "work": "Survival: sets snares and hunts boar for the kitchen",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Menacing",
+  "before": "A boar hunter feared in three forest villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit, pulled tight against his bare chest under the cape and crossing at an iron ring between the shoulder blades, with a heavy iron cuff on each wrist and an unfastened rawhide muzzle hanging at his neck, his face uncovered.",
+  "jobPiece": "a rope boar snare with wooden stakes",
+  "keepsake": "an ivory boar tusk on a thong tied round his left upper arm",
+  "lowerGarment": "tight dark-pine wool trousers with patched knees"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Nordic plant-scholar thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "A tireless Nordic plant scholar who cannot rest until every forest herb is recorded.",
+  "personality": "brilliant, tireless, intense, curious",
+  "expression": "a wide-eyed, fixed look with a small eager smile",
+  "face": "a Nordic face with pale skin, a long narrow nose, high cheekbones, a clean-cut jaw and faint shadows under the eyes; untidy ice-blond hair tied back with twine, loose strands over the brow, faint pale stubble, wide bright-blue eyes",
+  "body": "hunk",
+  "bodyText": "a tall, well-cut muscular build with broad shoulders, a firm chest and a trim waist, pale skin on the neck and forearms",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long leaf-stained cream linen coat-shirt to the knees, buttoned to the collarbone with mismatched wooden buttons, many lichen-green patch pockets sewn over it, sleeves pushed up to the elbow, and loose graphite-grey trousers with frayed hems",
+  "palette": [
+   [
+    "leaf-stained cream",
+    "#c8c099"
+   ],
+   [
+    "lichen green",
+    "#78885d"
+   ],
+   [
+    "graphite",
+    "#5d5c60"
+   ]
+  ],
+  "kit": "a wooden plant press, two flat boards bound with cord, dried leaves and stems showing at the edges",
+  "variant": "plant press",
+  "work": "Survival: finds, sorts and dries forest herbs for the stores",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Obsessive",
+  "before": "A scholar who catalogued plants for a university",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin cord is knotted round his left wrist with a small blank wooden tag on it.",
+  "jobPiece": "a wooden plant press",
+  "keepsake": "a pressed blue flower in wax paper, showing at the top of his chest pocket"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Nordic berry-picker thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind Nordic berry picker who fills every basket and saves the sweetest for his friends.",
+  "personality": "kind, generous, gentle, trusting",
+  "expression": "a warm, dimpled smile with soft eyes",
+  "face": "a Nordic face of a grown man with rosy fair skin thick with freckles, a strong square jaw, a broad short nose and deep dimples; short curly light-red hair, clean-shaven, soft green eyes with pale red lashes",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with a broad chest, firm abs and thick arms and calves, rosy fair skin freckled over the shoulders and forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a boxy dull-bilberry-blue wool tunic to mid-thigh, splashed with lingonberry-red stains, with a big undyed-wool front pocket and wide elbow-length sleeves, over loose undyed-wool knee breeches, and soft woven bark shoes; forearms and calves bare",
+  "palette": [
+   [
+    "dull bilberry",
+    "#5d5f86"
+   ],
+   [
+    "undyed wool",
+    "#cbbd9c"
+   ],
+   [
+    "lingonberry",
+    "#984d50"
+   ]
+  ],
+  "kit": "a round woven basket heaped with red and blue berries",
+  "variant": "berry basket",
+  "work": "Survival: picks wild berries and mushrooms for the kitchen",
+  "heritage": "nordic",
+  "skin": "rosy fair, freckled",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Devoted",
+  "before": "A berry picker who sold fruit at market",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of berries",
+  "keepsake": ""
+ }
+]

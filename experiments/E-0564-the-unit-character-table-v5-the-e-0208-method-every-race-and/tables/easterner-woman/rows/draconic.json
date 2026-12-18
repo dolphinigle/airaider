@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Chinese azure-dragon princess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "An imperious Chinese dragon princess who commands her azure spirit like a favourite servant.",
+  "personality": "imperious, proud, elegant, demanding, brave",
+  "expression": "chin-high, cool, superior smile",
+  "face": "a Chinese face with fair, clear skin, a refined oval shape, high cheekbones, a slim straight nose and arched black brows; proud upswept blue eyes lined in red, full red lips; glossy black hair in a high smooth bun held by two short horn-shaped gold pins, with two long locks framing her cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair skin, firm thighs",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale breastplate over a silk gown",
+  "clothes": "a polished azure scale breastplate with a pearl-white collar edge and layered azure scale pauldrons over a sleeveless pearl silk gown, a wide imperial red sash at the waist, the long skirt split to mid-thigh on both sides over white silk shorts, azure scale bracers and red knee boots with scale shin guards",
+  "palette": [
+   [
+    "azure scale",
+    "#1f8ac9"
+   ],
+   [
+    "pearl",
+    "#f3f1ee"
+   ],
+   [
+    "imperial red",
+    "#cf1f2c"
+   ]
+  ],
+  "kit": "a slender azure river dragon spirit, as long as a tiger, with flowing water for a mane, and a short white jade command rod with a red tassel",
+  "variant": "azure river dragon",
+  "work": "Negotiation: brokers the company's silk and pearl contracts at the trading house",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Korean white-dragon oracle",
+  "archetypeFamily": "holy saint",
+  "twist": "A gentle Korean oracle whose old white dragon speaks only through her and only of peace.",
+  "personality": "gentle, serene, wise, compassionate",
+  "expression": "soft, peaceful smile with half-lowered eyes",
+  "face": "a Korean face with fair, luminous skin, a soft slender shape, smooth wide cheekbones, a small straight nose and gentle straight brows; calm single-lidded pale gold eyes, soft pink lips; white-blonde dyed hair, long and perfectly straight to the waist, centre parted, with small bronze beads threaded through the front locks",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, smooth fair shoulders and a long graceful bare back",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed ritual gown",
+  "clothes": "a floor-length dragon-white ritual gown hung from a broad engraved old-bronze collar, its back open down to the waist, with long wide sleeves lined in smoky orchid, a smoky orchid waist cord with bronze scale-shaped clasps, a straight opaque skirt with one slit to the knee, and flat bronze sandals",
+  "palette": [
+   [
+    "dragon white",
+    "#f1f5f1"
+   ],
+   [
+    "smoky orchid",
+    "#a86f9e"
+   ],
+   [
+    "old bronze",
+    "#7d6230"
+   ]
+  ],
+  "kit": "an old white cloud dragon spirit with a long misty beard and worn horns, small enough to curl around her, and a pale pearl orb in a bronze claw mount",
+  "variant": "white cloud dragon",
+  "work": "Lore: records old dragon sayings and translates ancient scrolls in the library",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Japanese red-dragon reveller",
+  "archetypeFamily": "lusty",
+  "twist": "A laughing, flushed Japanese who drinks with her red dragon spirit and flirts with everyone else.",
+  "personality": "bold, flirtatious, merry, frank, fearless",
+  "expression": "deeply flushed, laughing, with an inviting heavy-lidded look",
+  "face": "a Japanese face with light tan skin and a deep flush over her cheeks and nose, a strong rounded jaw, a short straight nose and thick dark brows; bright amber eyes with heavy lids, wide full lips in an open grin; dark red-brown hair in wild thick waves past her shoulders, a loose fringe falling across her brow",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, warm light tan skin flushed at the shoulders, a smooth bare waist, a coiling red and black dragon tattoo over her bare back and one shoulder",
+  "mark": "tattoo: a coiling red and black dragon over her bare back and shoulder",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "backless leather front-piece with low trousers",
+  "clothes": "a thick dragon-red leather front-piece, shaped and stitched to cover the whole chest, held by dark iron rings on straps at the neck and ribs, leaving her back, sides and waist bare, with loose dark iron-grey trousers slung low on a wide red belt with a gold buckle and gathered at the knee, one studded iron bracer and heavy ankle boots",
+  "palette": [
+   [
+    "dragon red",
+    "#c7231c"
+   ],
+   [
+    "dark iron",
+    "#43474b"
+   ],
+   [
+    "warm gold",
+    "#f5b94b"
+   ]
+  ],
+  "kit": "a stocky red ember dragon spirit the size of a big dog, with glowing gold cracks between its scales, and a large iron-banded drinking gourd",
+  "variant": "red ember dragon",
+  "work": "Roguery: entertains the Salon's guests as a courtesan and drinking companion",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Chinese festival dragon dancer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beloved Chinese dragon dancer whose spirit partner winds around her to the sound of cheers.",
+  "personality": "radiant, confident, hard-working, warm, showy",
+  "expression": "dazzling, open stage smile",
+  "face": "a Chinese face with fair skin, a neat heart shape with defined adult cheekbones, a delicate nose and fine lifted brows; large shining brown eyes with red and gold shadow at the corners, glossy coral lips; black hair in twin braids looped up behind her ears and tied with red and gold tassels, wispy bangs over her forehead",
+  "body": "slender",
+  "bodyText": "a tall-looking, lithe dancer's figure with long toned legs, a narrow waist, light muscle in the arms and stomach, and smooth fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "dance leotard with stockings",
+  "clothes": "a close-fitted high-necked festival green dance leotard patterned with bright gold scales, sleeveless and lined throughout, a narrow gold hip belt, opaque green stockings with gold scale bands at mid-thigh, long festival red silk streamers tied at the upper arms and waist, gold wrist cuffs and soft red dance boots",
+  "palette": [
+   [
+    "festival green",
+    "#23b04b"
+   ],
+   [
+    "bright gold",
+    "#ffd02b"
+   ],
+   [
+    "festival red",
+    "#e3342f"
+   ]
+  ],
+  "kit": "a slim green festival dragon spirit, no longer than she is tall, with a fluffy gold mane and ribbon whiskers, and a red silk dragon-dance ball on a short gilded stick",
+  "variant": "green festival dragon",
+  "work": "Artistry: performs dragon dances for the crowd on the tavern stage",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

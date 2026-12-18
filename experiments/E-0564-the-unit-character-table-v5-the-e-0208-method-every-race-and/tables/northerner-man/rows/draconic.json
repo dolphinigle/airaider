@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-1",
+  "name": "Nordic dragonfire reaver",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A thunderous Nordic who drank dragon's ale with a red wyrm and shares its fire.",
+  "personality": "loud, fearless, generous, hot-tempered",
+  "expression": "a wide, roaring grin",
+  "face": "a Nordic face with ruddy fair skin, broad high cheekbones, a strong straight nose and a heavy square jaw; a white-blond mohawk braided tightly back from the brow, the sides shaved close; a short thick white-blond beard; fiery green eyes under pale brows",
+  "body": "bara",
+  "bodyText": "massive bara build with huge shoulders, thick arms, a heavy chest and sculpted abs; ruddy fair skin under thick white-blond chest and belly hair",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-armed scale jacket",
+  "clothes": "a short wyrm-red dragon-scale jacket worn on the left arm only and held by a bronze-buckled strap across the back, the right shoulder, half the chest and the abs bare; fitted night-ash hide trousers laced at the sides; a plain belt with a round bronze buckle and nothing hanging from it; a bronze cuff on the bare right forearm; heavy dark boots with bronze toe caps",
+  "palette": [
+   [
+    "wyrm red",
+    "#b4231a"
+   ],
+   [
+    "bronze buckle",
+    "#ba8a3d"
+   ],
+   [
+    "night ash",
+    "#3b3a40"
+   ]
+  ],
+  "kit": "roaring red flames shaped like a horned wyrm's head, called from a bronze dragon-claw amulet",
+  "variant": "red dragon-head flames",
+  "work": "Smithing: heats and hammers axe heads and plough blades at the forge",
+  "heritage": "nordic",
+  "skin": "fair, ruddy",
+  "dress": "dragonkin",
+  "bodyHair": "standard",
+  "lowerGarment": "fitted night-ash hide trousers laced at the sides"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-2",
+  "name": "Slavic silver-dragon lancer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A grave Slavic lancer sworn to a silver dragon whose frost guards his every step.",
+  "personality": "grave, loyal, disciplined, quiet",
+  "expression": "a calm, level gaze with closed lips",
+  "face": "a Slavic face with pale cool skin, high wide cheekbones, a long straight nose, a clean-shaven narrow jaw and straight black brows; long black hair tied in a low tail at the nape; deep-set silver-grey eyes; an open-faced silver helm with small wings swept back close to its sides",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with square shoulders, a firm chest, a narrow waist and long strong legs; pale cool skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, dragon-scale",
+  "clothes": "fitted silver plate armour of overlapping dragon scales, with a ridged breastplate, layered pointed pauldrons, scaled gauntlets and slim greaves, all edged in pale brass; a high-collared old-blue tunic showing at the neck and hips; a long pale blue cloak held by two brass dragon-claw clasps; a low-winged open-faced silver helm",
+  "palette": [
+   [
+    "dragon silver",
+    "#b6c4d0"
+   ],
+   [
+    "old blue",
+    "#3f6ea5"
+   ],
+   [
+    "pale brass",
+    "#d9cb98"
+   ]
+  ],
+  "kit": "a slim silver lance cut to shoulder height, with a small silver dragon spirit trailing frost at his side",
+  "variant": "silver frost dragon",
+  "work": "Lore: copies and catalogues the old dragon chronicles in the library",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "dragonkin",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-3",
+  "name": "Nordic dragon-breath berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A calm Nordic who keeps a dragon's rage chained inside him until battle begins.",
+  "personality": "calm, controlled, intense, dangerous",
+  "expression": "a quiet, heavy-lidded stare with a tight jaw",
+  "face": "a Nordic face with pale skin, hard angular cheekbones, a strong brow and a slightly crooked nose; ash-white hair swept straight back to the nape; short ash-white stubble; grey eyes flecked with orange; a wide healed burn scar over the left side of the jaw and cheek",
+  "body": "bara",
+  "bodyText": "powerful bara build with a thick neck, broad back, big chest, heavy arms and sculpted abs; pale skin",
+  "mark": "face scar: wide healed burn over the left jaw and cheek",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced scaled hide",
+  "clothes": "a sleeveless scaled black hide top with a high collar, laced skintight down both sides so strips of bare skin show through the magma-orange cords; a heavy iron chain running from the right shoulder to the left ribs, fixed to a small iron shoulder plate; bare upper arms above long iron-violet hide bracers; tight black breeches with iron-violet side panels; a broad iron-plated belt and tall iron-shod boots",
+  "palette": [
+   [
+    "scaled black",
+    "#23262a"
+   ],
+   [
+    "magma",
+    "#f0501e"
+   ],
+   [
+    "iron violet",
+    "#5d5670"
+   ]
+  ],
+  "kit": "a dragon's burning breath, magma-orange fire breathed from his own mouth; no weapon",
+  "variant": "burning dragon breath",
+  "work": "Intimidation: drills new fighters to master their fear and temper in the Training Pit",
+  "heritage": "nordic",
+  "skin": "fair, pale",
+  "dress": "orcish",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "draconic",
+  "job": "Draconic (Spirit fighting style)",
+  "id": "draconic-4",
+  "name": "Slavic green-dragon friend",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A tender Slavic who befriended a young green dragon spirit and talks to it kindly.",
+  "personality": "tender, trusting, patient, cheerful",
+  "expression": "a soft, shy smile with warm cheeks",
+  "face": "a Slavic face with rosy fair skin, a broad soft nose, round cheekbones and a scatter of light freckles; a thick mop of curly light brown hair falling over the brow; a soft full light brown beard; large gentle blue eyes with laugh lines at the corners",
+  "body": "bear",
+  "bodyText": "big, sturdy bear build with round heavy shoulders, thick arms, a broad chest and a solid soft belly; rosy fair skin with a light dusting of brown chest hair",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted felt coat",
+  "clothes": "a fitted mint-green felt coat ending at the hip, snug over the chest and belly and closed with carved wooden toggles, its shoulders and cuffs covered in purple scale-pattern stitching; a warm sand fleece collar; close grey wool leggings over thick thighs; sand-coloured felt boots with purple stitched tops",
+  "palette": [
+   [
+    "hatchling mint",
+    "#8fdcb0"
+   ],
+   [
+    "warm sand",
+    "#e3cba0"
+   ],
+   [
+    "scale-stitch purple",
+    "#8a4fa3"
+   ]
+  ],
+  "kit": "a small green dragon spirit, cat-sized and softly glowing, with stubby horns and leaf-shaped wings",
+  "variant": "young green dragon",
+  "work": "Tailoring: sews and embroiders warm felt coats and blankets in the tailor's workshop",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "light"
+ }
+]

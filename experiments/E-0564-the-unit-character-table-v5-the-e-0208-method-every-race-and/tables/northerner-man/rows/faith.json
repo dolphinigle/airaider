@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Slavic snow hermit",
+  "archetypeFamily": "zealot",
+  "twist": "A burning-hearted Slavic hermit who prays in the snow and gives away all he owns.",
+  "personality": "fervent, generous, fearless, tender-hearted",
+  "expression": "wide, burning gaze with a faint rapt smile",
+  "face": "a Slavic face with ruddy, wind-reddened fair skin, broad high cheekbones, a strong straight nose and deep-set pale grey eyes under heavy black brows; long unkempt black hair falling past the shoulders and a long, full black beard",
+  "body": "bara",
+  "bodyText": "massive sculpted build with huge pecs, hard carved abs and thick thighs; ruddy fair skin, thick black hair over the chest and down the stomach, hairy forearms and legs",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso with a loincloth",
+  "clothes": "a rough hemp rope harness knotted in an X over the bare chest, a short plain loincloth of rough undyed linen tied with a thin rope at the hip with nothing hanging from it, snow-blue cloth wraps from wrist to elbow, bare thighs, simple linen foot wraps",
+  "lowerGarment": "a short plain loincloth of rough undyed linen",
+  "palette": [
+   [
+    "rough linen",
+    "#d6c7a5"
+   ],
+   [
+    "votive flame",
+    "#ff8a1e"
+   ],
+   [
+    "snowlight blue",
+    "#8fd0f5"
+   ]
+  ],
+  "kit": "a bright orange votive flame burning in a small open clay bowl",
+  "variant": "votive flame bowl",
+  "work": "Doctor: washes, warms and nurses the sick in the infirmary",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Nordic rebel preacher",
+  "archetypeFamily": "bad boy",
+  "twist": "A rebellious Nordic preacher who breaks every rule of his order except kindness.",
+  "personality": "defiant, charming, bold, kind",
+  "expression": "daring half-smile, one brow raised",
+  "face": "a Nordic face with fair, cool-toned skin, a sharp jaw, a narrow straight nose, high cheekbones and daring bright blue eyes; a messy platinum undercut with long strands falling across the forehead, clean-shaven, several small silver rings in both ears",
+  "body": "hunk",
+  "bodyText": "fit, well-cut build with firm pecs, defined abs and a narrow waist; fair skin with a cool pink tone",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, preacher's cassock",
+  "clothes": "a long fitted black cassock unbuttoned to the waist over a bare chest, its lining stained-glass blue, the turned-back cuffs and loosened standing collar edged in stained-glass rose, a narrow black belt, slim black trousers and polished black ankle boots",
+  "palette": [
+   [
+    "cassock black",
+    "#1b1b1f"
+   ],
+   [
+    "stained-glass blue",
+    "#2c7be0"
+   ],
+   [
+    "stained-glass rose",
+    "#e0527e"
+   ]
+  ],
+  "kit": "an old silver reliquary, a small hinged casket with blue and rose glass panes and a soft glow inside",
+  "variant": "silver reliquary",
+  "work": "Lore: copies and mends old sermon books as a scribe in the library",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Nordic hearth abbot",
+  "archetypeFamily": "daddy",
+  "twist": "A warm Nordic abbot who blesses soldiers, hears their troubles and cooks them supper.",
+  "personality": "warm, fatherly, patient, steady",
+  "expression": "kind, crinkle-eyed smile",
+  "face": "a Nordic face with rosy fair skin, full ruddy cheeks, a broad rounded nose, laugh lines and kindly blue eyes under thick grey-blond brows; short grey-blond hair brushed back and a big, soft grey beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders; rosy fair skin with a light dusting of grey-blond hair on the chest",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "a wide ankle-length robe of old-gold wool with roomy sleeves folded back to the forearm, a pale lilac hood and short shoulder cape lying loose around the neck, a plain broad oxblood leather belt around the belly, sturdy oxblood leather shoes",
+  "palette": [
+   [
+    "abbey gold",
+    "#a89a2a"
+   ],
+   [
+    "pale lilac",
+    "#c8c4e0"
+   ],
+   [
+    "oxblood",
+    "#7a2a2a"
+   ]
+  ],
+  "kit": "a blessed bronze hearth bell with a wooden handle, glowing softly like embers",
+  "variant": "hearth hand bell",
+  "work": "Cooking: cooks and serves supper in the mess hall",
+  "heritage": "nordic",
+  "skin": "rosy fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Slavic temple guard",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A solemn Slavic temple guard who has sworn his life to protecting his high priest.",
+  "personality": "devoted, solemn, disciplined, selfless",
+  "expression": "steady, solemn gaze, lips closed",
+  "face": "a Slavic face with pale skin, wide flat cheekbones, a square chin, a slightly hooked nose and devoted dark-lashed grey eyes under straight brows; short dark ash hair combed neatly forward and a closely trimmed beard",
+  "body": "hunk",
+  "bodyText": "tall, upright athletic build with square shoulders, a firm chest, defined abs and strong legs; smooth-toned pale skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "ceremonial cuirass with a cape",
+  "clothes": "a polished ceremonial bronze cuirass moulded to the chest with a fine scale pattern along its edges, a long temple-red cape fastened at both shoulders, a short-sleeved vow-violet under-tunic falling to mid-thigh, broad bronze rings on the bare upper arms, fitted violet trousers and bronze greaves over dark boots",
+  "palette": [
+   [
+    "ceremonial bronze",
+    "#bb8440"
+   ],
+   [
+    "temple red",
+    "#c2384a"
+   ],
+   [
+    "vow violet",
+    "#3a2a80"
+   ]
+  ],
+  "kit": "an oath relic on a chain, a fist-sized bronze orb with a steady red glow at its heart",
+  "variant": "chained oath relic",
+  "work": "Leadership: drills new recruits in formation and guard duty as the camp's drill trainer",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "dragonkin",
+  "bodyHair": "none"
+ }
+]

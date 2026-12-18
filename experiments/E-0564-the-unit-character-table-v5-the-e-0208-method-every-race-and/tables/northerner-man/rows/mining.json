@@ -1,0 +1,211 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Nordic gem cutter",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Nordic gem cutter who sneers at fortune seekers and quietly pulls them from trouble.",
+  "personality": "scornful, sharp-eyed, proud, secretly kind",
+  "expression": "a cool sneer, one brow raised",
+  "face": "a Nordic face with pale skin, high broad cheekbones, a long straight nose and a strong square jaw; shaggy dark-ash hair falling to the cheekbones, dark stubble, narrow bright green eyes under heavy brows, a small bronze ring in one ear",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle, broad heavy pecs and hard-cut abs, pale skin under thick dark-ash chest and belly hair, strong hairy forearms",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered armour over a bare chest",
+  "clothes": "an old-bronze shoulder guard of overlapping dragon scales on one arm, held by a garnet-red leather strap across the bare chest, a garnet cloth wrap around the other forearm, fitted soot-black wool breeches, a plain bronze-buckled belt with nothing hanging from it, soot-black knee boots with bronze toe caps",
+  "palette": [
+   [
+    "old bronze",
+    "#9a6b2f"
+   ],
+   [
+    "garnet",
+    "#7e1731"
+   ],
+   [
+    "soot",
+    "#2d2a30"
+   ]
+  ],
+  "kit": "a fine steel gem chisel and a small bronze-headed hammer, with a rough red garnet still in its stone",
+  "variant": "gem chisel and hammer",
+  "work": "Mining: cuts gems free from the rock at the mine",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "dragonkin",
+  "bodyHair": "standard",
+  "lowerGarment": "fitted soot-black wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Slavic ore breaker",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A boisterous Slavic who breaks ore with a giant pick and bellows songs down the shaft.",
+  "personality": "boisterous, fearless, hearty, stubborn",
+  "expression": "a wide, roaring grin",
+  "face": "a Slavic face with ruddy skin streaked with red ore dust, wide flat cheekbones, a broad strong nose and deep laugh lines; a thick black mohawk with the sides cropped short, a bushy black beard, bright grey eyes under thick black brows",
+  "body": "musclegut",
+  "bodyText": "huge shoulders and arms, big muscles with a big round belly, ruddy dust-streaked skin under thick black chest and belly hair, tree-trunk thighs",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso with a breechclout",
+  "clothes": "a coal-black leather chest harness studded with lumps of raw ore and brass rings over a bare torso and belly, a broad iron belt with nothing hanging from it, a short thick iron-red hide breechclout, bare thighs, brass-banded leather bracers, heavy coal-black boots with iron shin plates",
+  "palette": [
+   [
+    "iron ore red",
+    "#93392a"
+   ],
+   [
+    "coal",
+    "#222326"
+   ],
+   [
+    "brass",
+    "#c9a03f"
+   ]
+  ],
+  "kit": "an oversized double-headed iron pick with a thick brass-banded haft",
+  "variant": "giant double-headed pick",
+  "work": "Mining: breaks iron ore out of the rock face at the mine",
+  "heritage": "slavic",
+  "skin": "ruddy",
+  "dress": "orcish",
+  "bodyHair": "standard",
+  "lowerGarment": "a short thick iron-red hide breechclout"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Nordic salt miner",
+  "archetypeFamily": "nice guy",
+  "twist": "A kind Nordic salt miner who carries the lamp for his mates and shares his lunch.",
+  "personality": "kind, dependable, generous, easy-going",
+  "expression": "a warm, open smile",
+  "face": "a Nordic face with fair skin, full wind-pinked cheeks, a rounded nose and soft crinkles at the eyes; short sandy-blond hair brushed to one side, a full soft sandy beard, clear blue eyes under light brows",
+  "body": "bear",
+  "bodyText": "big and burly, a thick barrel chest, heavy round shoulders and a solid soft belly, fair skin under thick sandy-blond body hair",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "close padded jacket",
+  "clothes": "a salt-white padded miner's jacket quilted in broad bands and buttoned to the neck, close over his chest, arms and belly, a short ice-blue wool hood folded down around the shoulders, close ice-blue wool trousers, saddle-brown leather knee guards, a wide saddle-brown belt, sturdy brown boots",
+  "palette": [
+   [
+    "salt white",
+    "#eef0ee"
+   ],
+   [
+    "ice blue",
+    "#a5cbe0"
+   ],
+   [
+    "saddle brown",
+    "#8b5a36"
+   ]
+  ],
+  "kit": "a narrow-bladed salt pick and an iron hand lantern with a warm candle flame",
+  "variant": "salt pick and lantern",
+  "work": "Mining: cuts blocks of rock salt at the mine",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Nordic ore-cart pusher",
+  "archetypeFamily": "golden himbo",
+  "twist": "A cheerful Nordic who pushes the ore carts all day and thinks it is wonderful training.",
+  "personality": "cheerful, simple, tireless, good-hearted",
+  "expression": "a bright, beaming smile",
+  "face": "a handsome adult Nordic face with fair skin, pink cheeks, a wide square jaw, a cleft chin and a short straight nose; bright yellow-blond hair in thick upswept spikes, clean-shaven, round sky-blue eyes under thick blond brows",
+  "body": "bara",
+  "bodyText": "towering sculpted muscle, huge round shoulders and arms, deep pecs and a tight-cut stomach, fair pink-flushed skin with a light dusting of blond hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight sleeveless wool shirt",
+  "clothes": "a sleeveless bright-orange ribbed wool shirt stretched tight over the chest and stomach and tucked in at the waist, bare arms, snug navy wool trousers, a plain sand-coloured leather belt with nothing hanging from it, sand-coloured leather work gloves, navy boots with rolled sand wool socks",
+  "palette": [
+   [
+    "bright orange",
+    "#f07d22"
+   ],
+   [
+    "navy",
+    "#1f2f55"
+   ],
+   [
+    "sand",
+    "#dcc49a"
+   ]
+  ],
+  "kit": "a waist-high wooden ore cart on iron wheels, heaped with ore, and a broad iron shovel",
+  "variant": "ore cart and shovel",
+  "work": "Mining: loads the ore and hauls it out of the mine by cart",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "lowerGarment": "snug navy wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Slavic coal digger",
+  "archetypeFamily": "bad boy",
+  "twist": "A rowdy Slavic coal digger who breaks every rule except the one about helping friends.",
+  "personality": "rowdy, cocky, rebellious, loyal",
+  "expression": "a lopsided, daring smirk",
+  "face": "a Slavic face with fair skin smudged with coal, high sharp cheekbones, a slightly upturned nose and a lean angular jaw; an ash-grey undercut with the long top pushed back and one loose lock on the brow, clean-shaven, pale green eyes with dark lashes, two iron rings in one ear",
+  "body": "hunk",
+  "bodyText": "athletic and well-cut, firm chest, defined abs and a narrow waist, strong veined forearms, fair skin smudged with coal dust",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "ragged, one-strap leather bib",
+  "clothes": "a narrow coal-black leather miner's bib with torn, scorched edges, hung from one wide shoulder strap and tucked in at the waist, leaving the arms, back, flanks and one side of the chest bare, an ember-red neckerchief, low-slung fitted dust-grey wool trousers ripped at one knee, a plain black belt with nothing hanging from it, ember-red cloth wraps around the hands, scuffed black boots",
+  "palette": [
+   [
+    "coal black",
+    "#18191c"
+   ],
+   [
+    "ember red",
+    "#d8401f"
+   ],
+   [
+    "dust grey",
+    "#8f8d88"
+   ]
+  ],
+  "kit": "a long iron crowbar and a short-hafted coal pick",
+  "variant": "crowbar and coal pick",
+  "work": "Mining: digs and prises coal from the seam at the mine",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "lowerGarment": "low-slung fitted dust-grey wool trousers"
+ }
+]

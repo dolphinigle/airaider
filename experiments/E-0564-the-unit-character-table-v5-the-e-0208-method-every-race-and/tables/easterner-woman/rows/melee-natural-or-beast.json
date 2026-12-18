@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Chinese silver-fox guardian",
+  "archetypeFamily": "onee-san",
+  "twist": "A tender, teasing Chinese who becomes a great silver fox beast to protect her companions.",
+  "personality": "tender, teasing, protective, self-assured",
+  "expression": "a warm, knowing smile with softly lowered eyes",
+  "face": "a Chinese face with fair skin, a soft oval shape, a small straight nose and full peony-pink lips; long upswept golden eyes under gently arched brows; silver-grey hair in long flowing waves past her shoulder blades, parted to one side",
+  "body": "voluptuous",
+  "bodyText": "fair, smooth skin, a very full bust, a soft waist, wide hips and soft strong thighs, with a bare fair back and rounded shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless halter gown",
+  "clothes": "a fox-silver silk halter gown with a high closed throat and a firm lined front, shoulders bare and the back open to the waist; a broad peony-pink sash knotted at one side; a wrapped ankle-length skirt split at both sides to mid-thigh, showing its dark jade lining; flat dark jade silk shoes",
+  "palette": [
+   [
+    "fox silver",
+    "#d4d7de"
+   ],
+   [
+    "peony",
+    "#d94f7c"
+   ],
+   [
+    "dark jade",
+    "#1e5b50"
+   ]
+  ],
+  "kit": "bare hands, with a slim jade bangle on each wrist",
+  "variant": "silver fox beast",
+  "work": "Roguery: a Salon hostess who puts nervous guests at ease with gentle flattery and good company",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "transform": "a tall, curvy fox-woman beast with thick silver fur, a white throat and chest, a slim muzzle, tall ears, golden eyes, long dark claws and one huge full tail, her halter gown stretched to fit"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Japanese black-serpent wanderer",
+  "archetypeFamily": "mysterious",
+  "twist": "An unknowable Japanese wanderer who becomes a black serpent beast when the fighting starts.",
+  "personality": "secretive, composed, watchful, quietly amused",
+  "expression": "an unreadable half-smile and a steady, unblinking gaze",
+  "face": "a Japanese face with pale fair skin, a long narrow shape, high smooth cheekbones, a slender nose and thin dark-plum lips; narrow single-lidded yellow-green eyes; green-black hair, perfectly straight and glossy, falling to her ankles from a centre parting",
+  "body": "slender",
+  "bodyText": "pale fair skin, tall and willowy, with a long neck, a narrow waist, slim hips, long legs and light muscle",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath dress",
+  "clothes": "a long serpent-black sheath dress of small overlapping leaf-shaped silk scales, close from its high neck to the knee, with narrow full-length sleeves edged in pale moss; the hem opens in slim panels around bare calves; a thin amethyst cord belt with a silver leaf clasp; low black sandals",
+  "palette": [
+   [
+    "serpent black",
+    "#16201d"
+   ],
+   [
+    "pale moss",
+    "#bccf9a"
+   ],
+   [
+    "amethyst",
+    "#7a3fa0"
+   ]
+  ],
+  "kit": "a slender black wooden walking stick, chest high, with a plain silver cap",
+  "variant": "black serpent beast",
+  "work": "Alchemy: distils calming oils and blends healing salves for the company's stores",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "elven",
+  "transform": "a sleek serpent-woman beast with glossy black scales and a pale moss throat, a slender woman's upper body above long powerful coils, a smooth hooded head, curved fangs and yellow-green slit eyes, the scaled dress stretched over her torso and opening above the coils"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Korean tiger-beast scout",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A troubled Korean scout who returned from war with a tiger beast sleeping inside her.",
+  "personality": "guarded, weary, loyal, alert",
+  "expression": "a tired, wary stare with a firmly closed mouth",
+  "face": "a Korean face with light tan skin, broad cheekbones, a firm square jaw, a low straight nose and natural unpainted lips; haunted amber eyes with faint shadows beneath them, under strong straight brows; black hair streaked with amber, loose and roughly cut at the shoulders",
+  "body": "curvy",
+  "bodyText": "light tan skin, an hourglass figure with a full bust, a clear waist and round hips, over firm forearms and strong, well-walked legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "military",
+  "clothingSubtype": "scout's field coat",
+  "clothes": "a worn khaki scout's coat, crossed over at the front and cut to mid-thigh, its sleeves torn off ragged at the elbows; a wide tiger-amber sash wound twice around the waist; a faded black high-collared undershirt, fitted faded black trousers and scuffed knee boots laced up the front",
+  "palette": [
+   [
+    "worn khaki",
+    "#9b8b5d"
+   ],
+   [
+    "tiger amber",
+    "#e8901f"
+   ],
+   [
+    "faded black",
+    "#33312f"
+   ]
+  ],
+  "kit": "a plain single-edged scout's knife in a worn leather sheath",
+  "variant": "tiger beast",
+  "work": "Survival: tracks and hunts game for the camp and brings back the meat and hides",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "transform": "a broad, powerful tiger-woman beast with deep amber fur and bold black stripes, a cream muzzle and throat, round ears, heavy clawed paws, a long striped tail and burning amber eyes, her scout's coat strained across the shoulders"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Chinese golden-beast heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A majestic Chinese heiress who becomes a golden horned beast and expects the field to bow.",
+  "personality": "proud, commanding, refined, fearless",
+  "expression": "a lifted chin and a cool, superior smile",
+  "face": "a Chinese face with fair skin, a heart shape, a high-bridged nose, a pointed chin and crimson-painted lips; large, proud golden-brown eyes lined in red beneath fine high brows; black hair in a thick braid coiled high around her head like a crown, held by small gold pins",
+  "body": "curvy",
+  "bodyText": "fair skin, an hourglass figure with a full bust, a clear waist and round hips, an upright, elegant back and smooth bare shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-sided ceremonial gown",
+  "clothes": "a broad bronze collar of layered scales holding a stiff imperial-gold brocade bodice, with bare shoulders, a bare back and open sides at the waist; a wide lapis belt with a bronze buckle; a floor-length deep crimson skirt under straight gold front and back panels, slit at the sides to mid-thigh; gold-trimmed crimson boots",
+  "palette": [
+   [
+    "imperial gold",
+    "#e3b341"
+   ],
+   [
+    "deep crimson",
+    "#8c1127"
+   ],
+   [
+    "lapis",
+    "#2a4fa3"
+   ]
+  ],
+  "kit": "bare hands, with pointed gold finger guards and broad bronze cuffs",
+  "variant": "golden horned beast",
+  "work": "Negotiation: bargains with noble houses over the company's contracts and fees",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "dragonkin",
+  "transform": "a tall, regal dragon-like beast woman with gleaming golden scales and a pale cream belly, two swept-back bronze horns, a flowing crimson mane, long curved talons, a heavy scaled tail and bright golden eyes, her collar and brocade gown stretched to fit"
+ }
+]

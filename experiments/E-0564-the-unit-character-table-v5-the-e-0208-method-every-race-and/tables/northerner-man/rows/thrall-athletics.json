@@ -1,0 +1,249 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Slavic woodcutter thrall",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny Slavic woodcutter who loves hard labour and grins wider with every heavy log.",
+  "personality": "sunny, simple, tireless, good-natured, hardy toiler",
+  "expression": "a wide, bright grin with flushed cheeks",
+  "face": "a Slavic face with rosy fair skin, high wide cheekbones, a short straight nose, a strong square jaw and a dimpled chin, clean-shaven; short spiky ice-blond hair; bright blue eyes under thick pale brows",
+  "body": "bara",
+  "bodyText": "huge sculpted build, broad heavy chest, sharply cut abs, thick arms and powerful thighs, rosy fair skin flushed pink over the shoulders",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "fitted bark-brown trousers hacked off short at the thigh with frayed edges, a washed-red cloth waistband knotted at the side with nothing hanging from it, strips of undyed linen wrapped round both forearms, bare chest and bare legs, rough ankle-high work shoes",
+  "palette": [
+   [
+    "bark brown",
+    "#6b5140"
+   ],
+   [
+    "washed red",
+    "#9a5a4e"
+   ],
+   [
+    "linen",
+    "#cfc3a8"
+   ]
+  ],
+  "kit": "a long-handled felling axe with a broad worn iron head",
+  "variant": "felling axe",
+  "work": "Athletics: felling and splitting logs for firewood in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Masochistic",
+  "before": "A woodcutter who felled trees in the northern forests",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "A rough dark iron manacle on each wrist, joined by a long chain, and a plain iron cuff on each ankle with no chain between them.",
+  "jobPiece": "a felling axe",
+  "keepsake": "",
+  "lowerGarment": "fitted bark-brown trousers hacked off short at the thigh with frayed edges"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Nordic galley-rower thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Nordic galley rower who insults his crew and always takes the hardest bench.",
+  "personality": "sour, sharp-tongued, stubborn, secretly caring",
+  "expression": "a tired, scornful scowl with one brow raised",
+  "face": "a Nordic face with weathered ruddy skin, a heavy brow, a broad crooked nose, deep-set steel-grey eyes and creases at their corners; thick ash-brown hair streaked with grey, pushed back roughly; a full bushy beard in the same colours",
+  "body": "bear",
+  "bodyText": "big, burly, heavy-set build with a solid belly, massive rower's shoulders and thick forearms, weathered ruddy skin under dense ash-brown chest, belly and arm hair",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a wide, salt-stiff blue-grey sackcloth poncho hanging to the knees, with a ragged neck slit, frayed hem and tan sackcloth patches, over baggy tar-dark trousers rolled to mid-calf; thick hairy forearms and shins show, bare feet",
+  "palette": [
+   [
+    "salt blue-grey",
+    "#6f7c85"
+   ],
+   [
+    "sackcloth",
+    "#a08d6c"
+   ],
+   [
+    "tar",
+    "#3c3632"
+   ]
+  ],
+  "kit": "a pair of large wooden water buckets with rope handles",
+  "variant": "water buckets",
+  "work": "Athletics: hauling water from the well to the Work Yard's troughs and barrels",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Resigned",
+  "before": "A galley rower on a northern warship",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "One broad riveted band of rough dark iron round his left ankle, with no chain.",
+  "jobPiece": "a pair of wooden water buckets",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Nordic stone-lifter thrall",
+  "archetypeFamily": "rival",
+  "twist": "A driven Nordic stone-lifting champion who counts every load and must always carry the most.",
+  "personality": "driven, proud, competitive, focused, obsessive",
+  "expression": "a fixed, burning stare with a tight, challenging smile",
+  "face": "a Nordic face with clear fair skin, a long straight nose, sharp high cheekbones, a lean chiselled jaw and a cleft chin, clean-shaven; white-blond hair slicked straight back with shaved sides; intense ice-blue eyes under straight brows",
+  "body": "hunk",
+  "bodyText": "tall athletic build with wide shoulders, a firm full chest, defined abs, a narrow waist and strong lifter's legs, smooth-toned fair skin with a light sheen of sweat",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "scuffed, faded royal-blue wool wrestling trunks with worn chalk-white side bands, a wide cracked tan hide lifting belt, frayed chalk-white cloth bands round the wrists, battered tan ankle boots; chest, back and legs bare",
+  "palette": [
+   [
+    "faded royal blue",
+    "#4f648c"
+   ],
+   [
+    "scuffed tan",
+    "#a17d55"
+   ],
+   [
+    "chalk white",
+    "#dcd8cd"
+   ]
+  ],
+  "kit": "a heavy rounded grey lifting stone with no markings",
+  "variant": "lifting stone",
+  "work": "Athletics: carrying and stacking stone blocks and heavy logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Obsessive",
+  "before": "A stone-lifting champion at the northern fairs",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough hide cuff tied with cord on each wrist, the two joined by a length of rope, and a thin hammered iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy lifting stone",
+  "keepsake": "a faded blue victory ribbon tied round his right bicep"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Slavic raftsman thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A homesick Slavic raftsman who hauls timber quietly and thinks of his village by the river.",
+  "personality": "quiet, modest, dependable, homesick",
+  "expression": "a soft, faraway look with a faint sad smile",
+  "face": "a Slavic face with ruddy skin, a broad rounded nose, full cheeks, wide cheekbones and gentle downturned hazel-green eyes; dark ash hair to the chin, parted loosely in the middle; a thick drooping moustache over a shaven chin",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy sloping shoulders, thick arms and sturdy legs, ruddy skin with a light dusting of dark ash hair on the chest and a trail down the belly",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-laced porter's jerkin",
+  "clothes": "a snug sleeveless porter's jerkin of worn pale canvas, laced down both sides with rust-brown cord and close over the chest and round belly, thick faded river-green quilted pads on both shoulders flattened by years of loads, the arms bare, close-fitting faded river-green wool trousers with mended knees, water-stained rust-brown boots",
+  "palette": [
+   [
+    "faded river green",
+    "#5f7f73"
+   ],
+   [
+    "canvas",
+    "#b3a382"
+   ],
+   [
+    "rust",
+    "#8b5a3c"
+   ]
+  ],
+  "kit": "a thick coil of hemp hauling rope with an iron timber hook at one end",
+  "variant": "hauling rope",
+  "work": "Athletics: dragging felled timber and stacking logs in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Longing",
+  "before": "A raftsman who floated timber down the river",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a coil of hauling rope",
+  "keepsake": "a small carved wooden fish on a string round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Slavic barge-hauler thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Slavic barge hauler who led his crew's revolt and still shouts for freedom.",
+  "personality": "fiery, brave, loud, loyal, unbending",
+  "expression": "a blazing glare with bared teeth",
+  "face": "a Slavic face with flushed fair skin, freckles over a strong high-bridged nose, broad cheekbones and a heavy jaw; wild flame-red hair standing up over a red cloth headband; a short thick red beard; blazing green eyes under fierce slanted brows",
+  "body": "bara",
+  "bodyText": "towering sculpted build with a massive chest, hard-cut abs, bull neck and thick hauler's arms, flushed fair skin under thick flame-red chest and body hair",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare belly, cropped knitted jersey",
+  "clothes": "a faded crimson knitted wool jersey with a wide stretched neck and long sleeves pushed up the forearms, cropped ragged just under the chest with loose yarn ends, the hairy abs and waist bare, tight coal-grey wool trousers with dirty-white patches at the knees, a plain rope belt with nothing hanging from it, scuffed coal-grey boots",
+  "palette": [
+   [
+    "faded crimson",
+    "#98403c"
+   ],
+   [
+    "coal grey",
+    "#4c4a4b"
+   ],
+   [
+    "dirty white",
+    "#d0c8b8"
+   ]
+  ],
+  "kit": "a long two-man crosscut saw with a wooden handle at each end",
+  "variant": "two-man saw",
+  "work": "Athletics: sawing tree trunks into planks and firewood lengths in the Work Yard",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "disposition": "Defiant",
+  "before": "A barge hauler who led his crew's revolt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A dark iron chain loops round each shoulder and through each armpit, pulled taut over the jersey across his chest and crossing at an iron ring between the shoulder blades, with a rough iron manacle on each wrist joined by a short chain, and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a two-man saw",
+  "keepsake": "a red cloth headband",
+  "lowerGarment": "tight coal-grey wool trousers with dirty-white patches at the knees"
+ }
+]

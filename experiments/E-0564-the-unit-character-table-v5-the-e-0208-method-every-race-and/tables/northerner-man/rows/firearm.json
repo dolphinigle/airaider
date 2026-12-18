@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Slavic pistol duellist",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Slavic pistol duellist who wears foreign robes and never raises his voice.",
+  "personality": "cool, composed, confident, courteous, hard to impress",
+  "expression": "level gaze, the faintest half-smile",
+  "face": "a Slavic face with pale skin, high wide cheekbones, a straight narrow nose and a clean-cut jaw; level grey eyes under straight dark brows; black hair drawn back into a short tail with a few loose strands at the temples; clean-shaven",
+  "body": "hunk",
+  "bodyText": "tall, well-cut muscular build, pale defined chest and abs, broad shoulders, narrow waist",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "open officer's jacket, eastern cut",
+  "clothes": "a cool white officer's jacket with a crossed eastern collar, wide sleeves and gunsmoke-grey cord fastenings, worn open over a bare chest and abs; high-waisted dark violet pleated hakama trousers tied with a flat grey sash; black split-toed boots",
+  "palette": [
+   [
+    "cool white",
+    "#eceff3"
+   ],
+   [
+    "dark violet",
+    "#35245c"
+   ],
+   [
+    "gunsmoke",
+    "#8b8e96"
+   ]
+  ],
+  "kit": "a long-barrelled flintlock duelling pistol with a dark wood grip and plain silver fittings, a small powder flask at the sash",
+  "variant": "long duelling pistol",
+  "work": "Negotiation: brokers contracts and settles prices at the trading house",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "eastern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Slavic palace musket sentry",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A formal, gentle Slavic palace sentry with a musket who serves the family his father served.",
+  "personality": "loyal, formal, gentle, steady, dutiful",
+  "expression": "calm and attentive, a kind look in the eyes",
+  "face": "a Slavic face with fair skin, a broad square jaw, a strong straight nose, wide cheekbones and a cleft chin; steady blue eyes under thick light brown brows; light brown hair in a neat side parting under a flat cap; clean-shaven",
+  "body": "bara",
+  "bodyText": "massive, powerful build, fair skin, huge chest and shoulders, sculpted abs, thick thighs, a light dusting of brown hair across the chest",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry guard uniform",
+  "clothes": "a waist-length grenadier green guard jacket buttoned to a high collar, with a bright red buttoned front panel and red cuffs, close over the big chest; white crossed belts; fitted white breeches; black knee-high gaiters with white buttons over black shoes; a flat green cap with a red band",
+  "palette": [
+   [
+    "grenadier green",
+    "#2e6b34"
+   ],
+   [
+    "belt white",
+    "#f2efe4"
+   ],
+   [
+    "facing red",
+    "#c9302c"
+   ]
+  ],
+  "kit": "a long flintlock musket with a fixed bayonet and a polished walnut stock, a black leather cartridge box on the belt",
+  "variant": "bayonet musket",
+  "work": "Intimidation: stands guard over the thralls for the thrall master and keeps order by his presence",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Nordic wheellock marksman",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe Nordic marksman who weighs every charge of powder and accepts no misfire.",
+  "personality": "severe, exacting, disciplined, patient, proud",
+  "expression": "stern and appraising, one brow slightly raised",
+  "face": "a Nordic face with fair, finely lined skin, a long high-bridged nose, hollow cheeks and high cheekbones; piercing pale blue eyes under sharp grey brows; silver hair slicked straight back from a high forehead; a pointed grey beard and a trim moustache",
+  "body": "mature",
+  "bodyText": "a fit older man's build, upright and broad-shouldered, fair skin, firm chest, strong forearms, trim waist",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a buff coat",
+  "clothes": "polished steel half-plate of breastplate, shoulder plates and short thigh plates, worn over a knee-length pale buff leather coat with slim sleeves; a broad white lace collar over the steel; an oxblood waist sash; fitted oxblood breeches; tall brown cuffed riding boots and buff gauntlets",
+  "palette": [
+   [
+    "polished plate",
+    "#a7b0ba"
+   ],
+   [
+    "buff",
+    "#dcbf8e"
+   ],
+   [
+    "oxblood",
+    "#5f1a1f"
+   ]
+  ],
+  "kit": "a long wheellock rifle with a bone-inlaid stock, a brass powder measure and a ball pouch on the belt",
+  "variant": "long wheellock rifle",
+  "work": "Leadership: drill trainer who teaches recruits to load and fire in order",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Nordic hand-cannon whaler",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour Nordic whaler with a hand cannon who complains loudly and saves everyone quietly.",
+  "personality": "sour, blunt, stubborn, brave, secretly caring",
+  "expression": "a grumbling scowl, one corner of the mouth pulled down",
+  "face": "a Nordic face with ruddy, windburnt skin, a broad strong nose, heavy brows and deep creases beside the eyes; narrowed blue eyes; short, rough grey-red hair blown out of shape; a wild, full grey-red beard",
+  "body": "bear",
+  "bodyText": "big, heavy, thick-set build, strong round belly, barrel chest and massive arms, fair skin reddened at the neck and hands, thick grey-red hair over the chest and belly",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long oilskin sea coat",
+  "clothes": "a long, loose oilskin yellow coat to the calf with a wide collar and wooden toggles, hanging open over a thick sea-green knitted roll-neck jumper; loose dark grey wool trousers tucked into heavy barnacle-grey sea boots; a broad leather belt with an iron buckle",
+  "palette": [
+   [
+    "oilskin yellow",
+    "#e8c81e"
+   ],
+   [
+    "sea green",
+    "#2f9a90"
+   ],
+   [
+    "barnacle grey",
+    "#8a8592"
+   ]
+  ],
+  "kit": "a short, wide-mouthed iron hand cannon on a thick wooden stock bound with rope, a waxed powder horn and a pouch of iron shot",
+  "variant": "iron hand cannon",
+  "work": "Survival: catches and guts fish and renders whale fat for the camp's stores",
+  "heritage": "nordic",
+  "skin": "fair, windburnt",
+  "dress": "northern",
+  "bodyHair": "standard"
+ }
+]

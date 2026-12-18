@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Korean dusk shadow mage",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic Korean shadow mage who arrives with the dusk and answers questions with questions.",
+  "personality": "enigmatic, composed, observant, quietly amused",
+  "expression": "a faint closed-lip smile, steady unreadable gaze",
+  "face": "a Korean face, adult and elegant, pale fair skin, a smooth oval shape with high soft cheekbones, a slim straight nose, long single-lidded dark silver eyes, straight black brows, muted mauve lips; very long, smooth black hair parted in the centre, under a thin sheer black lace veil pinned back off the face with small silver leaves",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, pale fair skin on the neck, shoulders and hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted lace-sleeved gown",
+  "clothes": "a floor-length black silk gown cut close from collarbone to knee and falling straight to the hem, a shallow open neckline, long black lace sleeves that show the skin of the arms, dusk grey-violet silk panels down both sides, a low girdle of linked silver leaves, soft black slippers",
+  "palette": [
+   [
+    "dusk grey-violet",
+    "#57507a"
+   ],
+   [
+    "black",
+    "#131116"
+   ],
+   [
+    "silver leaf",
+    "#c8cfcb"
+   ]
+  ],
+  "kit": "no weapon in hand; ribbons of living shadow and a small dimmed crescent of moonlight that answer to her, a silver leaf ring on each forefinger",
+  "variant": "shadows and dimmed moonlight",
+  "work": "lore: scribe, copies the archive's old night tales and star records onto fresh scrolls",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Chinese cursed-lantern collector",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "An eager Chinese collector of cursed lanterns who commands the shadows sleeping inside them.",
+  "personality": "eager, curious, talkative, absent-minded, fearless",
+  "expression": "a wide delighted smile, bright fascinated eyes",
+  "face": "a Chinese face, adult and lively, pale fair skin with a light flush, a heart-shaped face with a pointed chin, a small straight nose, bright brown almond eyes behind round brass spectacles, thin arched brows, a wide expressive mouth; plum-brown hair in a blunt bob to the jaw with a straight full fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, pale fair skin, fine long-fingered hands",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "collector's coat over a plain gown",
+  "clothes": "a loose, calf-length ink-violet wool collector's coat with a stand collar, a row of cloth-knot buttons and four deep patch pockets stuffed with wicks and small brass tools, worn over a plain old-paper-coloured cotton gown to the ankle, wide turned-back cuffs lined in dull teal, flat dark cloth shoes; only the face, neck and hands show",
+  "palette": [
+   [
+    "ink violet",
+    "#2e2447"
+   ],
+   [
+    "old paper",
+    "#dccb9c"
+   ],
+   [
+    "dull teal",
+    "#487a7c"
+   ]
+  ],
+  "kit": "a round cursed paper lantern on a short wooden handle, its plain unmarked shade glowing dull teal, with soft long-armed shadows spilling out of it",
+  "variant": "cursed paper lantern",
+  "work": "lore: curator, catalogues, cleans and safely stores the museum's old lamps and relics",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Japanese shadow-cord magistrate",
+  "archetypeFamily": "sadist",
+  "twist": "A quiet, formal Japanese, once a magistrate, who passes sentence with shadow cords and enjoys it.",
+  "personality": "formal, quiet, cruel, patient, self-controlled",
+  "expression": "a cool downward look, a slight satisfied smile",
+  "face": "a Japanese face, mature and handsome, smooth fair skin, a long face with a firm jaw, a high-bridged narrow nose, hooded cold crimson eyes, sharp dark grey brows, full lips painted deep lilac; iron-grey hair combed back sleekly from the forehead into a high, straight tail that falls to the hips",
+  "body": "voluptuous",
+  "bodyText": "a tall, stately figure with a very full bust, wide hips and soft strong thighs, fair skin, one smooth bare arm and shoulder",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wound silk body wrap",
+  "clothes": "broad bands of opaque satin-black silk wound tightly and evenly from throat to ankle into one unbroken narrow dress, the left arm covered to the wrist and the right arm and shoulder bare, a flat venom-teal silk sash knotted at the side of the waist, thin cold-lilac edging along the bands, black lacquered sandals",
+  "palette": [
+   [
+    "satin black",
+    "#0d0c10"
+   ],
+   [
+    "venom teal",
+    "#1f6f63"
+   ],
+   [
+    "cold lilac",
+    "#e39af0"
+   ]
+  ],
+  "kit": "long braided cords of solid shadow with a cold lilac sheen, drawn from a black lacquered magistrate's baton with a teal tassel",
+  "variant": "binding shadow cords",
+  "work": "intimidation: thrall master, hears offences, sets the penalties and keeps the thralls in order",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Korean night-jewel curse caster",
+  "archetypeFamily": "gyaru",
+  "twist": "A fashionable, gossiping Korean who wears the night like jewellery and casts curses with style.",
+  "personality": "fashionable, chatty, confident, vain, generous with friends",
+  "expression": "a bright knowing grin, one brow raised",
+  "face": "a Korean face, adult and glamorous, warm tanned skin, wide cheekbones, a softly rounded nose, large upturned brown eyes with violet glints under gold-dusted lids and long dark lashes, neat dark brows, glossy rose-brown lips; bleached golden hair in long glossy curls swept to one side, large gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, warm tanned skin on the bare shoulders, back, arms and midriff",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "backless bib top with low-slung trousers",
+  "clothes": "a firm, lined night-black satin bib top hung from a broad glitter-gold collar and tied with one cord across the bare back, the midriff and arms bare, low-slung wide black silk trousers gathered on a hot-violet hip sash with deep gold-embroidered hems, stacked gold bangles, flat gold sandals",
+  "palette": [
+   [
+    "glitter gold",
+    "#e9b949"
+   ],
+   [
+    "night black",
+    "#1a1420"
+   ],
+   [
+    "hot violet",
+    "#a43be0"
+   ]
+  ],
+  "kit": "a set of large faceted jewels made of solid shadow, set in gold rings and a long loose chain, each with a hot violet curse-light inside",
+  "variant": "cursed shadow jewels",
+  "work": "negotiation: broker, buys and sells jewellery and fine silks for the company at the trading house",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

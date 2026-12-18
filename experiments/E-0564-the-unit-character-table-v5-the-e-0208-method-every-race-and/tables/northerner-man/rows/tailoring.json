@@ -1,0 +1,208 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Nordic wool-spinner sweetheart",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sweet Nordic who spins wool by the fire and smiles at everyone who visits.",
+  "personality": "sweet, trusting, shy, generous",
+  "expression": "a warm, bashful smile with blushing cheeks",
+  "face": "a Nordic face, a handsome grown man with fair skin and a pink blush over broad high cheekbones, a strong square jaw, a straight nose, clear blue eyes under pale brows, white-blond soft curls falling over the forehead, clean-shaven with a dimple in each cheek",
+  "body": "bara",
+  "bodyText": "huge rounded chest and shoulders, thick arms, sculpted abs, fair skin flushed pink at the shoulders, a light dusting of white-blond hair on the chest",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knitted jumper straining over the chest and arms",
+  "clothes": "a snug snow-cream wool jumper with a winterberry-red and soft-blue snowflake pattern across the chest, stretched tight over his pecs and upper arms, ribbed cuffs pushed up to the elbows, a narrow red woven belt, soft cream wool trousers, sheepskin slippers with blue stitching",
+  "palette": [
+   [
+    "snow cream",
+    "#f3ece0"
+   ],
+   [
+    "winterberry",
+    "#c23b50"
+   ],
+   [
+    "soft blue",
+    "#86a9cf"
+   ]
+  ],
+  "kit": "a wooden drop spindle wound with white yarn and a willow basket of fluffy raw wool",
+  "variant": "drop spindle",
+  "work": "Tailoring: spins raw wool into yarn for the loom",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Slavic uniform tailor",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe Slavic uniform tailor who rips out any seam that is not perfectly straight.",
+  "personality": "severe, exacting, proud, disciplined",
+  "expression": "a cool, critical stare with one brow slightly raised",
+  "face": "a Slavic face with pale, smooth skin, high sharp cheekbones, a long narrow nose, thin lips and a fine pointed jaw, cold blue eyes under straight pale brows, platinum hair combed flat from a razor-straight side parting, clean-shaven",
+  "body": "lean",
+  "bodyText": "tall lean build, narrow waist, straight shoulders, long wiry arms with fine hands, tight flat abs, pale cool-toned skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted kaftan-cut tailor's coat",
+  "clothes": "a narrow ink-violet kaftan-cut coat to the knee, closed to a high stiff collar by a straight row of silver clasps and cut close to his chest and waist, every seam picked out in acid-green thread, a silver-edged pin cuff on the left wrist, slim ink-violet trousers, polished black ankle boots",
+  "palette": [
+   [
+    "ink violet",
+    "#2e2266"
+   ],
+   [
+    "silver",
+    "#c3c8ce"
+   ],
+   [
+    "acid green thread",
+    "#9be03a"
+   ]
+  ],
+  "kit": "long silver tailor's shears and a plain unmarked linen measuring tape",
+  "variant": "long shears",
+  "work": "Tailoring: cuts and sews the company's uniforms",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Nordic berserker furrier",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken Nordic furrier who stitches hides calmly but goes wild in any battle.",
+  "personality": "soft-spoken, patient, intense, ferocious in battle",
+  "expression": "a quiet half-smile under a piercing, wild-eyed gaze",
+  "face": "a Nordic face with ruddy, wind-roughened skin, a heavy brow, a broad strong nose and wide cheekbones, pale green eyes, thick flame-red hair loose to below the shoulders, a full flame-red beard forked into two points",
+  "body": "bear",
+  "bodyText": "massive heavy-set build, thick shoulders and arms, a broad chest over a solid round belly, ruddy skin under thick flame-red chest and belly hair, one long pale healed slash running diagonally across the chest",
+  "mark": "body scar: one long pale healed slash across the chest",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, heavy fur coat",
+  "clothes": "a heavy knee-length silver-fox fur coat with a deep collar and pale fleece lining, worn wide open over his bare hairy chest and belly, a cord of carved bone beads at the throat, fitted berry-dyed suede trousers laced up the outer sides, a plain wide hide belt with nothing hanging from it, pale fleece boots bound with hide straps",
+  "palette": [
+   [
+    "silver fox",
+    "#8f86a0"
+   ],
+   [
+    "berry dye",
+    "#b01f5a"
+   ],
+   [
+    "pale fleece",
+    "#ead9b0"
+   ]
+  ],
+  "kit": "a long bone needle threaded with sinew and a curved furrier's knife with an antler handle",
+  "variant": "bone needle, fur knife",
+  "work": "Tailoring: cuts and stitches furs and hides into winter coats",
+  "heritage": "nordic",
+  "skin": "ruddy",
+  "dress": "wolfkin",
+  "bodyHair": "standard",
+  "lowerGarment": "fitted berry-dyed suede trousers laced up the outer sides"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Slavic gentleman lacemaker",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous Slavic lacemaker who dresses brides beautifully and treats every guest with respect.",
+  "personality": "courteous, attentive, patient, dignified",
+  "expression": "a kind, composed smile with softly creased eyes",
+  "face": "a Slavic face, a handsome older man with fair skin and fine lines at the eyes and brow, broad high cheekbones, a straight noble nose, warm grey eyes under dark-silver brows, thick silver hair swept back from the forehead, a neat short silver beard",
+  "body": "mature",
+  "bodyText": "well-kept older build, broad straight shoulders, a firm full chest, a trim solid waist, strong forearms and elegant hands, fair skin",
+  "mark": "",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long fur-collared kaftan",
+  "clothes": "an ankle-length dove-grey wool kaftan falling straight and loose from the shoulders, a deep pewter fur collar, antique-rose silk lining at the turned-back cuffs and hem, a band of fine white lace down the front edge, an antique-rose silk neckcloth, soft pewter kid gloves, grey leather boots",
+  "palette": [
+   [
+    "dove",
+    "#c9c6cf"
+   ],
+   [
+    "antique rose",
+    "#b9717c"
+   ],
+   [
+    "pewter",
+    "#6f7480"
+   ]
+  ],
+  "kit": "a round lace pillow with a half-made strip of white lace and a fringe of turned wooden bobbins",
+  "variant": "lace pillow, bobbins",
+  "work": "Tailoring: makes bobbin lace and trims wedding gowns",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Nordic indigo dyer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Nordic dyer who works among his indigo vats with a warrior's patience.",
+  "personality": "silent, patient, steady, self-controlled",
+  "expression": "a calm, level gaze with a closed, firm mouth",
+  "face": "a Nordic face with fair skin, a chiselled heavy jaw, a high-bridged nose, deep-set dark blue eyes under low straight brows, ash-blond hair pulled up into a tight topknot with a few loose strands at the temples, a short ash-blond beard",
+  "body": "bara",
+  "bodyText": "towering sculpted build, very broad shoulders, a massive bare chest, hard-cut abs, thick forearms, fair skin with fingers and palms stained indigo blue",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "kimono dropped to the waist, bare torso",
+  "clothes": "a bright indigo cotton kimono with a white resist-dyed wave pattern, dropped off both shoulders so the sleeves hang from his waist and his whole chest, abs and back are bare, tied with a thick rose-madder cord, wide pleated raw-hemp hakama with indigo-splashed hems, straw sandals",
+  "palette": [
+   [
+    "bright indigo",
+    "#3a3ec0"
+   ],
+   [
+    "raw hemp",
+    "#d8cfa0"
+   ],
+   [
+    "rose madder",
+    "#d94a7a"
+   ]
+  ],
+  "kit": "a long wooden dye-vat paddle stained blue at the blade and a folded length of wet indigo cloth",
+  "variant": "dye vat paddle",
+  "work": "Tailoring: dyes yarn and cloth in the indigo vats",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "eastern",
+  "bodyHair": "none"
+ }
+]

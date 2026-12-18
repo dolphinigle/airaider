@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Slavic bear-dog wanderer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A quiet, gentle Slavic giant who wanders with a young brown bear-dog at his heels.",
+  "personality": "quiet, gentle, patient, protective",
+  "expression": "a soft, closed-mouth smile with calm eyes",
+  "face": "a Slavic face with ruddy fair skin, broad high cheekbones, a wide straight nose and a heavy brow; soft dark blond hair falling loosely to the ears, a full dark blond beard, thick straight eyebrows and mild grey eyes",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge shoulders and thick arms, heavy pecs and carved abs, ruddy fair skin with a light dusting of dark blond hair across the chest",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long sheepskin winter coat",
+  "clothes": "a long, roomy brown sheepskin coat to mid-calf with pale fleece turned out at the collar, cuffs and hem, closed with wooden toggles, a chunky bilberry-blue knitted scarf wound around the neck, loose grey wool trousers and thick grey felt boots; only his face and big bare hands show",
+  "palette": [
+   [
+    "sheepskin",
+    "#c9aa82"
+   ],
+   [
+    "bilberry",
+    "#3f3a73"
+   ],
+   [
+    "felt grey",
+    "#8f918f"
+   ]
+  ],
+  "kit": "a big, shaggy young brown bear-dog with round ears, heavy paws and a plain rope collar",
+  "variant": "shaggy bear-dog",
+  "work": "Animal Handling: feeds, brushes and beds down the livestock in the barn",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Slavic royal borzoi huntsman",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted Slavic royal huntsman who commands his borzois with the smallest gesture.",
+  "personality": "devoted, disciplined, attentive, courteous",
+  "expression": "composed and attentive, with a faint, proud smile",
+  "face": "a Slavic face with pale, cool skin, high sharp cheekbones, a long straight nose and a clean square jaw; glossy black hair in a neat side parting, clean-shaven, slim dark eyebrows and attentive deep blue eyes",
+  "body": "hunk",
+  "bodyText": "tall, well-cut muscular build, square shoulders, firm chest, trim waist and long strong legs, pale smooth-toned skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted royal hunt uniform",
+  "clothes": "a fitted emerald green hunt coat, double-breasted with silver buttons and cut close at the waist, with a tall claret collar and claret cuffs, a narrow silver shoulder cord, slim silver-grey riding breeches, white gloves and polished black knee boots; fully covered, the coat tracing his shoulders and waist",
+  "palette": [
+   [
+    "hunt emerald",
+    "#0f7a4a"
+   ],
+   [
+    "horn silver",
+    "#c8ccd4"
+   ],
+   [
+    "claret",
+    "#8a1a3a"
+   ]
+  ],
+  "kit": "a pair of slender, silky white borzois in claret collars, and a small curved silver hunting horn",
+  "variant": "paired white borzois",
+  "work": "Leadership: steward who assigns the camp's daily duties and sees them done",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Nordic white-wolf scout",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager young Nordic scout who raised a wolf cub and now learns to hunt beside it.",
+  "personality": "eager, sincere, brave, hard-working",
+  "expression": "a bright, open grin with excited eyes",
+  "face": "a Nordic face, a grown young man with fair skin, freckles over the nose and cheeks, broad cheekbones, a strong chin and a short straight nose; short spiky golden-blond hair, clean-shaven, thick blond eyebrows and bright, excited blue eyes",
+  "body": "bara",
+  "bodyText": "big, powerful build, broad shoulders, full round pecs, sculpted abs and thick thighs, fair skin with freckles over the shoulders and upper arms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide and laced leggings",
+  "clothes": "a sleeveless tan hide top wrapped tightly around the chest and waist in broad overlapping bands, tracing his pecs and abs, close-fitted ember-brown hide leggings laced up the outer thighs, a sky-blue neckerchief, tan forearm wraps with bone beads and fur-tufted brown boots; freckled shoulders and upper arms bare",
+  "palette": [
+   [
+    "tan hide",
+    "#d0a06a"
+   ],
+   [
+    "scout blue",
+    "#3fb0e8"
+   ],
+   [
+    "ember brown",
+    "#6a3420"
+   ]
+  ],
+  "kit": "a long-legged young white wolf with golden eyes and a braided sky-blue cord collar",
+  "variant": "young white wolf",
+  "work": "Survival: tracks game and brings back meat and hides for the camp",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Nordic sea-eagle fisherman",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly Nordic fisherman whose loyal sea eagle fights beside him and eats from his hand.",
+  "personality": "friendly, generous, easy-going, dependable",
+  "expression": "a broad, warm smile with crinkled eyes",
+  "face": "a Nordic face with rosy, windburnt fair skin, round cheekbones, a broad, slightly upturned nose and laugh lines at the eyes; short, wind-ruffled light red hair, a full light red beard, pale red eyebrows and friendly blue eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick forearms and strong thighs, rosy fair skin under thick light red hair on the chest and belly",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open sailor's shirt over a bare chest and belly",
+  "clothes": "a blue-and-white striped linen shirt worn fully open with the sleeves rolled above the elbows, baring his hairy chest and round belly, snug pale canvas trousers, a plain narrow leather belt with nothing hanging from it, a beak-orange knitted cap and short brown sea boots",
+  "palette": [
+   [
+    "striped blue",
+    "#3e86c9"
+   ],
+   [
+    "canvas",
+    "#d9cfb8"
+   ],
+   [
+    "beak orange",
+    "#f0932b"
+   ]
+  ],
+  "kit": "a large white-tailed sea eagle with a strong orange-yellow beak, and a small wicker basket of fresh herring",
+  "variant": "white-tailed sea eagle",
+  "work": "Negotiation: trader who sells the camp's catch and bargains for supplies at the trading post",
+  "heritage": "nordic",
+  "skin": "fair, windburnt",
+  "dress": "northern",
+  "bodyHair": "standard",
+  "lowerGarment": "snug pale canvas trousers"
+ }
+]

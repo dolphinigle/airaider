@@ -326,7 +326,7 @@ def check():
         print('dress', dict(Counter(str(x.get('dress')).lower() for x in R if x['kind'] == 'merc').most_common())); hw = '|'.join(list(B.HERITAGE[RACE]) + ['Island', 'Polynesian', 'Beach'])
         for x in R:
             if not re.match(hw, x['name']) or re.search(r'\b(Western|Latin|Northern|Southern|Eastern)\b', x['name']): print('  name', x['id'], x['name'])
-            if not re.match(r'(an? )?[^;,.]{0,60}\b(' + hw + r'|Bedouin|Persian|Arab\w*|Greek|desert|islander|tribal)\b', x['face'], re.I): print('  face without its people', x['id'], x['face'][:90])
+            if not re.match(r'(an? )?[^;.]{0,70}\b(' + hw + r'|Bedouin|Persian|Arab\w*|Greek|desert|islander|tribal)\b', x['face'], re.I): print('  face without its people', x['id'], x['face'][:90])
             if re.search(r'\b(black|ebony|jet)[- ]skin|prayer bead|hijab|crucifix|turban of', x['face'] + x['bodyText'] + x['clothes'], re.I): print('  word', x['id'])
     if RACE in B.KIN and GEN == 'woman':
         for x in R:

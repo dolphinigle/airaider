@@ -1,0 +1,248 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Slavic stove-keeper thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "A soft-hearted Slavic stove keeper who carries his little hearth spirit into every battle.",
+  "personality": "gentle, obedient, caring, patient",
+  "expression": "a soft, warm smile with kind eyes",
+  "face": "a Slavic face with rosy fair skin, broad round cheekbones, a wide soft nose and thick pale brows; kind brown-green eyes; short messy flaxen hair; a soft bushy flaxen beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders and thick forearms, rosy fair skin with a light dusting of flaxen hair on chest and belly",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thick quilted brick-brown tunic to the shins, loose over the belly, with ash-grey marked cuffs pushed up the forearms, dull-yellow patches at the elbows and hem, and worn ash-grey felt shoes",
+  "palette": [
+   [
+    "brick brown",
+    "#87543f"
+   ],
+   [
+    "hearth ash",
+    "#a39c91"
+   ],
+   [
+    "dull yellow",
+    "#c5a657"
+   ]
+  ],
+  "kit": "a round clay hearth pot holding a small, friendly flame spirit with bright ember eyes",
+  "variant": "hearth pot spirit",
+  "work": "Spirit: fights for show in the arena beside his hearth spirit",
+  "heritage": "slavic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "light",
+  "disposition": "Docile",
+  "before": "A stove keeper who warmed a village bathhouse",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A wide cuff of rough hide tied with cord sits snug round each thick wrist, the two cuffs not joined.",
+  "jobPiece": "clay hearth pot with a small flame spirit",
+  "keepsake": "a chipped yellow clay cup tied at the hip"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Nordic rune-reader thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "A peaceful old Nordic rune reader who asks the mountain spirits before every fight.",
+  "personality": "wise, peaceful, patient, dignified",
+  "expression": "a calm, knowing look with a faint smile",
+  "face": "a Nordic face with lined fair skin, a long straight nose, high broad cheekbones and deep-set eyes under heavy grey brows; far-seeing white-blue eyes; long iron-grey hair bound back with cord; a long forked grey beard",
+  "body": "mature",
+  "bodyText": "a tall, strong older man's build, broad square shoulders, firm chest and sinewy arms, lined fair skin",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded cloak over a long tunic",
+  "clothes": "a worn grey-green wool cloak with its hood down, faded stitched spirals along the frayed edges, pinned at one shoulder with a weathered bronze ring brooch, over a long loose cream tunic with a darned hem and scuffed soft boots",
+  "palette": [
+   [
+    "faded spruce",
+    "#556e62"
+   ],
+   [
+    "worn cream",
+    "#d4c9ad"
+   ],
+   [
+    "weathered bronze",
+    "#92764a"
+   ]
+  ],
+  "kit": "a gnarled shoulder-high wooden staff hung with small smooth spirit stones that glow pale green",
+  "variant": "spirit-stone staff",
+  "work": "Spirit: fights for show in the arena with the mountain spirits",
+  "heritage": "nordic",
+  "skin": "fair, lined",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Serene",
+  "before": "A rune reader who advised mountain villages",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "gnarled staff hung with spirit stones",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Slavic spirit-medium thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A polite Slavic spirit medium who speaks for the dead and always profits from it.",
+  "personality": "polite, cunning, charming, greedy",
+  "expression": "a smooth, closed-mouth smile with narrowed eyes",
+  "face": "a Slavic face with pale skin, high wide cheekbones, a slim straight nose and arched brows; smiling narrow blue eyes; wavy dark-blond hair to the collar; a neat dark-blond goatee",
+  "body": "hunk",
+  "bodyText": "a handsome muscular build with a firm full chest, defined abs and a trim waist, pale skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cutouts, diamond-fronted velvet jacket",
+  "clothes": "a fitted faded-plum velvet jacket ending at the waist, with long narrow sleeves and rubbed dull-gold edging, buttoned at the base of the throat and again at the waist with one wide diamond-shaped opening between them baring the middle of his chest and upper abs, frayed black lace at the cuffs, tight worn-black wool trousers with mended knees, a plain black belt with nothing hanging from it, scuffed black ankle boots",
+  "palette": [
+   [
+    "faded plum",
+    "#6b4264"
+   ],
+   [
+    "worn black",
+    "#37343b"
+   ],
+   [
+    "dull gold",
+    "#ad9350"
+   ]
+  ],
+  "kit": "a bronze spirit bell with a dark wooden handle, pale blue ghostly wisps curling from its mouth",
+  "variant": "bronze spirit bell",
+  "work": "Spirit: fights for show in the arena with the spirits his bell calls",
+  "heritage": "slavic",
+  "skin": "fair, pale",
+  "dress": "western",
+  "bodyHair": "none",
+  "disposition": "Schemer",
+  "before": "A spirit medium who held seances for rich widows",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough iron cuff on each wrist is joined by a long dark chain, and a thin iron collar sits round his neck above the jacket, its front smooth and plain all the way round.",
+  "jobPiece": "bronze spirit bell",
+  "keepsake": "",
+  "lowerGarment": "tight worn-black wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Nordic river-shaman thrall",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed Nordic river shaman who fights beside an otter spirit and goes with the current.",
+  "personality": "relaxed, confident, easygoing, steady",
+  "expression": "a lazy half-smile with half-lidded eyes",
+  "face": "a Nordic face with fair sun-touched skin, a strong jaw, a straight nose and a few freckles over broad cheekbones; lazy sea-blue eyes; long damp ash-blond hair falling over one shoulder; light stubble",
+  "body": "bara",
+  "bodyText": "a huge, powerful build with a massive chest, broad swimmer's shoulders and sculpted abs, fair sun-touched skin",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a river-washed blue-green sleeveless tunic, open all the way down the front over a bare chest and abs, slit at both sides with frayed edges, loose driftwood-brown trousers rolled to the calf on a pebble-grey cloth waistband, and bare feet",
+  "palette": [
+   [
+    "river blue-green",
+    "#5c8487"
+   ],
+   [
+    "pebble",
+    "#a8a396"
+   ],
+   [
+    "driftwood brown",
+    "#7b6450"
+   ]
+  ],
+  "kit": "a large corked water gourd, with a sleek otter spirit of clear blue water at his side",
+  "variant": "otter water gourd",
+  "work": "Spirit: fights for show in the arena beside his otter spirit",
+  "heritage": "nordic",
+  "skin": "fair, sun-touched",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Unruffled",
+  "before": "A river shaman who guided boats through rapids",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "very light",
+  "restraint": "A single loose cord is knotted round his left wrist.",
+  "jobPiece": "water gourd with an otter spirit",
+  "keepsake": "a smooth green river stone on a string round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Slavic crow-shaman thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked Slavic crow shaman who obeys every order and has forgotten his own name.",
+  "personality": "silent, obedient, distant, eerie",
+  "expression": "a blank, distant stare with parted lips",
+  "face": "a Slavic face with ashen fair skin, sharp high cheekbones, a strong clean-shaven jaw and full pale lips; blank pale-grey eyes; straight black hair to the shoulders; a cracked bone-coloured wooden crow half-mask over the brow and nose, the eyes, mouth and jaw clear",
+  "body": "bara",
+  "bodyText": "a huge, sculpted build with a massive chest, hard abs, heavy shoulders and thick bare arms, ashen fair skin",
+  "mark": "",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale armour",
+  "clothes": "a sleeveless cuirass of tarnished black feather-shaped scales moulded to the chest and abs, several scales missing, a ragged crow-blue feather trim across the shoulders that leaves the throat bare, thick bare arms, worn black trousers with torn knees, scuffed black boots, and a cracked bone-coloured wooden crow half-mask",
+  "palette": [
+   [
+    "tarnished black",
+    "#33353c"
+   ],
+   [
+    "crow blue",
+    "#3f5170"
+   ],
+   [
+    "cracked bone",
+    "#cabfa5"
+   ]
+  ],
+  "kit": "a short dark wooden staff tied with crow feathers, with a smoky blue-black crow spirit at his side",
+  "variant": "feathered crow staff",
+  "work": "Spirit: fights for show in the arena with his crow spirit",
+  "heritage": "slavic",
+  "skin": "fair, ashen",
+  "dress": "northern",
+  "bodyHair": "none",
+  "disposition": "Brainwashed",
+  "before": "A crow shaman who guarded a forest shrine",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy wooden wrist stock holds both wrists in front of him, his thick forearms straining against the wood, with a broad rough iron collar round his bare throat, its front smooth and plain all the way round, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "short feathered staff with a crow spirit",
+  "keepsake": ""
+ }
+]

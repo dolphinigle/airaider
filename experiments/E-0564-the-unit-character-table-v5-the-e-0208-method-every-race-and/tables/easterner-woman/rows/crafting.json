@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Chinese bamboo furniture weaver",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Chinese who weaves bamboo furniture and lets her helpers talk about their troubles.",
+  "personality": "warm, teasing, patient, perceptive",
+  "expression": "a slow, knowing smile with soft eyes",
+  "face": "a Chinese face, mature and lovely, fair skin with a warm tint, a smooth oval shape, softly arched brows, long green-brown eyes with single lids, a small straight nose, full rose lips; black hair in loose waves swept over one side and held by a carved jade pin",
+  "body": "voluptuous",
+  "bodyText": "a tall, soft figure with a very full bust, a defined waist, wide hips and soft strong thighs; fair, smooth shoulders and arms, deft long-fingered hands",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "backless pinafore dress",
+  "clothes": "a bamboo-green heavy cotton carpenter's pinafore dress with a firm, lined square bib, broad straps crossed over a bare back and sides open from underarm to waist, a short flared skirt to mid-thigh with two deep tool pockets edged in pale straw braid, a dusky rose petticoat frill at the hem, dusky rose knee stockings and low woven straw shoes; her shoulders, arms, back and thighs show",
+  "palette": [
+   [
+    "bamboo green",
+    "#8fb25a"
+   ],
+   [
+    "dusky rose",
+    "#c77a86"
+   ],
+   [
+    "pale straw",
+    "#f1e3ae"
+   ]
+  ],
+  "kit": "a broad-bladed bamboo splitting knife with a wrapped handle and a coil of split bamboo strips",
+  "variant": "bamboo splitting knife",
+  "work": "Crafting: splits bamboo and weaves it into chairs, stools and screens in the workshop",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Japanese kite and toy maker",
+  "archetypeFamily": "genki",
+  "twist": "A lively Japanese who builds kites and wooden toys and tests each one herself with delight.",
+  "personality": "lively, curious, cheerful, tireless",
+  "expression": "a wide, bright grin with eager eyes",
+  "face": "a Japanese face, a bright young adult woman, fair skin with sun-pinked cheeks, high cheekbones, a neat pointed chin, lively brown almond eyes, a small low-bridged nose, a wide smiling mouth; orange-brown hair in a short bouncy bob with flicked ends, a twisted vermilion and white headband tied around it",
+  "body": "slender",
+  "bodyText": "a slim, long-legged adult figure with a narrow waist, a flat toned belly and light muscle in the arms and calves; fair skin, quick clever hands",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short open festival coat over chest wrap and shorts",
+  "clothes": "a hip-length sky-blue festival coat with vermilion collar bands and a pattern of white swirls, worn open over a firmly wound paper-white chest wrap, a bare midriff, short fitted vermilion cotton shorts with a white rope belt, bare legs, white split-toed socks and straw sandals",
+  "palette": [
+   [
+    "sky blue",
+    "#4db4ee"
+   ],
+   [
+    "vermilion",
+    "#ec4a2c"
+   ],
+   [
+    "paper white",
+    "#fffdf3"
+   ]
+  ],
+  "kit": "a small wooden block plane, a lidded glue pot with a brush, and a diamond-shaped paper kite painted with a red crane",
+  "variant": "small block plane",
+  "work": "Crafting: planes, glues and paints kites, spinning tops and wooden toys in the workshop",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Korean master joiner",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A demanding Korean master joiner who accepts no gap, no nail and no excuse.",
+  "personality": "demanding, precise, proud, fair-minded",
+  "expression": "a cool, level stare with one brow slightly raised",
+  "face": "a Korean face, elegant and stern, fair clear skin, high wide cheekbones, a firm slender jaw, straight dark brows, cool dark eyes with single lids, a high-bridged nose, closed deep-rose lips; black hair parted exactly in the centre and drawn into a severe low bun with a walnut pin",
+  "body": "curvy",
+  "bodyText": "an upright hourglass figure with a full bust, a clear narrow waist and round hips; fair skin, firm forearms and steady, strong hands",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted guild tunic with slim skirt",
+  "clothes": "a forest-green wool guild tunic cut close to the body, its high stiff collar and front fastened by a row of silver leaf clasps, narrow sleeves with silver-stitched cuffs, a slim walnut-brown leather belt with tool loops, a straight ankle-length forest-green skirt with a short back vent, polished walnut ankle boots",
+  "palette": [
+   [
+    "forest green",
+    "#215339"
+   ],
+   [
+    "silver",
+    "#c5ccd1"
+   ],
+   [
+    "walnut",
+    "#704a33"
+   ]
+  ],
+  "kit": "a walnut and steel try square and a square-headed wooden joiner's mallet",
+  "variant": "try square and mallet",
+  "work": "Crafting: cuts and fits nailless joints for cabinets, doors and beams in the workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Korean lacquer artisan",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Korean who lacquers bowls and boxes beautifully and blushes when people praise them.",
+  "personality": "shy, gentle, careful, sincere",
+  "expression": "a small, bashful smile with a faint blush",
+  "face": "a Korean face, delicate and adult, fair skin with a soft blush over the cheeks, a slim heart-shaped outline, soft straight brows, large dark brown eyes under long lashes, a fine small nose, soft pink lips; soft black hair falling long and loose down her back, with light bangs almost touching her eyes",
+  "body": "slender",
+  "bodyText": "a tall, willowy figure with a slim waist, long legs, gently sloping shoulders and light muscle; fair skin, slender and very steady fingers",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "loose one-piece workshop suit",
+  "clothes": "a roomy one-piece workshop suit of dove-grey canvas, buttoned down the front from a soft round pearl-white collar to the waist with glossy lacquer-red wooden buttons, full sleeves and wide straight legs rolled into broad pearl-white cuffs at the forearm and ankle, two big lacquer-red tool pockets on the hips, a loose matching half-belt at the back and lacquer-red wooden clogs",
+  "palette": [
+   [
+    "lacquer red",
+    "#8f1a22"
+   ],
+   [
+    "dove grey",
+    "#b7b3ad"
+   ],
+   [
+    "pearl",
+    "#f0eef5"
+   ]
+  ],
+  "kit": "a fine long-haired lacquer brush and a glossy red wooden bowl inlaid with pearl-shell flowers",
+  "variant": "fine lacquer brush",
+  "work": "Crafting: coats, polishes and inlays wooden bowls, trays and boxes in the workshop",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Chinese wagon wheelwright",
+  "archetypeFamily": "delinquent",
+  "twist": "A swaggering Chinese wagon builder who argues loudly and always delivers solid, honest wheels.",
+  "personality": "brash, stubborn, loud, honest",
+  "expression": "a cocky, lopsided smirk with a challenging look",
+  "face": "a Chinese face, bold and handsome, light tan skin, broad cheekbones, a strong square-tipped chin, thick slanted brows, narrow golden-brown eyes, a straight broad-tipped nose, a wide mouth; burgundy hair in a rough, layered shoulder-length mane pushed back from her forehead, small bronze hoop earrings",
+  "body": "curvy",
+  "bodyText": "a solid hourglass figure with a full bust, a firm waist, round hips and powerful thighs; light tan skin, bare toned shoulders and strong working arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hide",
+  "clothes": "a sleeveless oxblood hide one-piece fitted close from neck to mid-thigh, fastened down one side with bronze buckles and tooled with a scale pattern at the hips, a high hinged bronze collar, a wide turquoise cloth sash under a bronze-studded tool belt, one long oxblood work glove, bare arms and lower thighs, tall oxblood leather boots with bronze knee plates",
+  "palette": [
+   [
+    "bronze",
+    "#a8743a"
+   ],
+   [
+    "oxblood",
+    "#5b1620"
+   ],
+   [
+    "turquoise",
+    "#3fb5ab"
+   ]
+  ],
+  "kit": "a two-handled wheelwright's spokeshave and a heavy iron-bound wooden mallet",
+  "variant": "spokeshave and mallet",
+  "work": "Crafting: shapes spokes and hubs and assembles wagon wheels in the workshop",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "dragonkin"
+ }
+]

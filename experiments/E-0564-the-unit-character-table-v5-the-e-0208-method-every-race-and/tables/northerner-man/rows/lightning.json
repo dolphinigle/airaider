@@ -1,0 +1,167 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Nordic thunderclap brawler-mage",
+  "archetypeFamily": "genki",
+  "twist": "A loud, joyful Nordic who claps thunder between his hands and laughs with the storm.",
+  "personality": "loud, joyful, tireless, friendly",
+  "expression": "a huge open grin, bright wide eyes",
+  "face": "a Nordic face with fair skin and pink-flushed cheeks, a broad square jaw, high wide cheekbones, a straight strong nose, thick blond brows, electric blue eyes, spiky bright yellow-blond hair standing up from the brow, clean-shaven",
+  "body": "bara",
+  "bodyText": "massive bara build, huge round pecs, sculpted abs, thick arms and thighs, fair skin with a light dusting of blond hair on the chest and a thin trail down the abs",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short silk shorts",
+  "clothes": "bare chest and bare legs, a wide flat collar of orange and indigo beads around the neck, snug short shorts of thick yellow and indigo striped silk, a plain flat orange waistband with nothing hanging from it, orange cord wristbands, small brass bells on cord anklets, bare feet",
+  "palette": [
+   [
+    "thunder yellow",
+    "#ffe14a"
+   ],
+   [
+    "storm indigo",
+    "#3a3f9c"
+   ],
+   [
+    "tiger orange",
+    "#f0802e"
+   ]
+  ],
+  "kit": "no weapon, bare hands crackling with bright yellow thunderclap lightning",
+  "variant": "bare-handed thunderclaps",
+  "work": "Athletics: chops firewood and stacks logs in the Work Yard",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "catfolk",
+  "bodyHair": "light",
+  "lowerGarment": "snug short shorts of thick yellow and indigo striped silk"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Nordic thunder god",
+  "archetypeFamily": "divine entity",
+  "twist": "A proud old thunder god in Nordic form who enjoys mortal company and good mead.",
+  "personality": "proud, generous, hearty, commanding",
+  "expression": "a regal, amused half-smile, steady glowing gaze",
+  "face": "a Nordic face with radiant fair skin, ageless and handsome, a high-bridged nose, deep-set glowing blue eyes, heavy red-gold brows, strong high cheekbones, long flowing red-gold hair past the shoulders, a full majestic red-gold beard combed to the collarbone",
+  "body": "bara",
+  "bodyText": "towering bara build, vast shoulders, heavy pecs, carved abs, radiant fair skin under thick red-gold chest and belly hair",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, royal cloak",
+  "clothes": "a heavy floor-length storm-blue royal cloak edged in thick white fur, worn open over a bare chest and fastened with a red-gold chain between two round clasps, broad silver rings on both bare upper arms, straight dark blue wool trousers with red-gold knotwork down the side seams, a wide red-gold belt, white fur-topped boots",
+  "palette": [
+   [
+    "storm blue",
+    "#2b4c7e"
+   ],
+   [
+    "lightning white",
+    "#eaf4ff"
+   ],
+   [
+    "red gold",
+    "#c8743a"
+   ]
+  ],
+  "kit": "a short silver sceptre with a forked head, wreathed in white lightning",
+  "variant": "silver storm sceptre",
+  "work": "Nature: sows and waters the barley fields at the farm",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Slavic storm-rod cadet",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hard-working young Slavic cadet who carries storm rods and studies every spark.",
+  "personality": "earnest, diligent, curious, modest",
+  "expression": "an attentive, sincere look with a small hopeful smile",
+  "face": "a Slavic face of a young adult man, fair skin with freckles over the nose and cheeks, broad cheekbones, a slightly upturned nose, a firm clean jaw, straight light brows, sincere grey eyes, light brown windblown hair swept to one side, clean-shaven",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, firm chest, trim waist, strong shoulders and forearms, fair freckled skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry jacket",
+  "clothes": "a waist-length cobalt blue infantry jacket buttoned close over the chest, yellow piping along the seams and standing collar, two rows of small brass buttons, plain yellow shoulder straps, a brown leather cross-belt with two rod loops, fitted cobalt trousers with a yellow side stripe, brown leather gloves, knee-high brown boots",
+  "palette": [
+   [
+    "cobalt",
+    "#1f4fd0"
+   ],
+   [
+    "piping yellow",
+    "#f2cf3f"
+   ],
+   [
+    "boot leather",
+    "#8a5a3a"
+   ]
+  ],
+  "kit": "a pair of forearm-length copper storm rods with leather grips, blue-white sparks at the tips",
+  "variant": "twin copper rods",
+  "work": "Smithing: forges nails, hinges and copper fittings at the forge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Slavic lightning-jar scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A gleeful Slavic scholar who bottles lightning and can explain it for hours.",
+  "personality": "brilliant, gleeful, talkative, absent-minded",
+  "expression": "a delighted, toothy smile, brows raised, eyes alight",
+  "face": "a Slavic face with fair skin, full ruddy cheeks, a broad rounded nose, wide cheekbones, bushy brows, excited green eyes with laugh lines, frizzy dark blond hair tied up in a messy knot with copper pins and loose strands around the face, a short scruffy dark blond beard",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms, broad sloping shoulders, fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "scholar's coat",
+  "clothes": "a roomy knee-length grey wool scholar's coat with wide sleeves, closed over the round belly by a row of big copper buttons, a pale cyan linen neckcloth, thick elbow-length brown waxed-hide gloves, a copper-buckled belt with padded jar pouches at the hips, loose dark grey trousers, sturdy brown ankle boots",
+  "palette": [
+   [
+    "scholar grey",
+    "#969ba3"
+   ],
+   [
+    "spark cyan",
+    "#35e0e6"
+   ],
+   [
+    "copper coil",
+    "#b5622e"
+   ]
+  ],
+  "kit": "stout glass jars with copper lids and coiled copper wire, bright cyan lightning captured inside",
+  "variant": "bottled lightning jars",
+  "work": "Alchemy: distils lamp oils and mixes salves in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "none"
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-1",
+  "name": "Korean horseshoe-maker thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Korean horseshoe maker who arrives first at the forge and sweeps it last.",
+  "personality": "diligent, honest, modest, dependable",
+  "expression": "a small, earnest smile with attentive eyes",
+  "face": "a Korean face, adult and softly rounded, with light tan skin, single-lidded brown eyes, straight soft brows, a small low-bridged nose and full cheeks warm from the heat; dark honey hair in a tidy low bun under an ash linen headcloth, a few fine strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm working forearms, light tan skin on her bare arms and shoulders",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed brown sleeveless tunic wrapped close and bound snug by ash linen apron straps crossed over the chest and tied at the waist, close ash linen trousers with dull copper patches at the knees, an ash linen headcloth and plain straw shoes; arms and shoulders bare",
+  "palette": [
+   [
+    "singed brown",
+    "#715139"
+   ],
+   [
+    "ash linen",
+    "#bcb3a0"
+   ],
+   [
+    "dull copper",
+    "#a8714c"
+   ]
+  ],
+  "kit": "a newly forged iron horseshoe held in long iron tongs",
+  "variant": "horseshoe and tongs",
+  "work": "Smithing: forges horseshoes, nails and iron fittings at the forge",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "eastern",
+  "disposition": "Earnest worker",
+  "before": "A farrier who shod horses at a post station",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single thin cord is tied round her left wrist.",
+  "jobPiece": "a newly forged horseshoe in iron tongs",
+  "keepsake": "an old horseshoe nail bent into a finger ring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-2",
+  "name": "Japanese armour-smith thrall",
+  "archetypeFamily": "rival",
+  "twist": "A competitive Japanese armour smith who works furiously to surpass the master who once beat her.",
+  "personality": "competitive, proud, fierce, tireless",
+  "expression": "a hot, challenging glare with her teeth set",
+  "face": "a Japanese face, adult and sharp, with fair skin, a narrow jaw, high cheekbones, a slim straight nose, angled dark brows and burning red-brown eyes; black hair streaked with crimson, tied in a high spiky tail with jagged strands falling beside her face",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs and a narrow waist, light hard muscle in her shoulders and arms, fair skin on her bare arms with a faint sheen of sweat",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-laced sleeveless bodysuit with a hip guard",
+  "clothes": "a worn burnt-indigo sleeveless one-piece of thick woven cloth, high at the neck and fitted from throat to ankle, laced down both sides with ember-red cord over narrow strips of bare skin, a short scuffed scorched-tan hide guard over the hips and scorched-tan cloth foot wraps; arms and shoulders bare",
+  "palette": [
+   [
+    "burnt indigo",
+    "#3d4767"
+   ],
+   [
+    "scorched tan",
+    "#a98058"
+   ],
+   [
+    "ember red",
+    "#a64a36"
+   ]
+  ],
+  "kit": "a planishing hammer with a smooth round steel face and a short wooden handle",
+  "variant": "planishing hammer",
+  "work": "Smithing: shapes and smooths breastplates and helmets in the armoury",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Defiant",
+  "before": "An armour smith who challenged her own master",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A long rough iron chain runs from a broad iron belt locked round her waist to the anvil, with a riveted iron collar round her neck, its front smooth and plain all the way round, and a separate dark iron cuff on each wrist.",
+  "jobPiece": "a planishing hammer",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-3",
+  "name": "Chinese mirror-caster thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant Chinese bronze-mirror caster who polishes without pause and never glances at her reflection.",
+  "personality": "distant, calm, exacting, quiet",
+  "expression": "cool and blank, her eyes half lowered",
+  "face": "a Chinese face, adult and finely drawn, with fair skin, a long oval shape, a slender high-bridged nose, thin level brows, pale closed lips and cool pale gold eyes; silver-blue hair parted in the centre, smooth over the ears and tied in one long low tail",
+  "body": "slender",
+  "bodyText": "long-limbed and graceful with a narrow waist, a smooth lean back and slim toned arms, fair skin on her bare back, shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless open-backed robe",
+  "clothes": "a heat-faded sea-grey robe, sleeveless with a high closed collar and a back open to the waist, its long front panel tucked up into a broad dull bronze cloth work belt, over close pale ash trousers frayed at the ankles and worn cloth shoes; back, shoulders and arms bare",
+  "palette": [
+   [
+    "faded sea grey",
+    "#7b9296"
+   ],
+   [
+    "dull bronze",
+    "#8e7040"
+   ],
+   [
+    "pale ash",
+    "#d1cdc1"
+   ]
+  ],
+  "kit": "a round hand-sized bronze mirror with a plain cloudy face, and a soft polishing cloth",
+  "variant": "bronze mirror and cloth",
+  "work": "Smithing: casts and polishes bronze mirrors, bowls and fittings at the forge",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Cold",
+  "before": "A bronze caster who made mirrors for noble houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron manacles hold both wrists, one cuff on each, joined by a short chain, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a round bronze mirror",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-4",
+  "name": "Korean bellows-worker thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "A sporty Korean bellows worker who loves hard labour and grins at the hottest furnace.",
+  "personality": "sporty, hardy, cheerful, frank",
+  "expression": "a wide, satisfied grin with bright eyes",
+  "face": "a Korean face, adult and open, with tanned skin, wide cheekbones, a firm square chin, a short straight nose, thick dark brows and bright hazel eyes, a smudge of soot on one cheek; short tousled black hair pushed up by a faded orange cloth headband",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, defined arms, a flat hard stomach and strong thighs, tanned skin glowing with sweat and lightly smudged with soot",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soot-grey cloth band wrapped firmly round the chest, short sacking breeches with a rolled waist, rough brown hide patches and frayed thigh-length hems, faded orange cloth wraps on both forearms and a matching headband, bare feet; shoulders, midriff and legs bare",
+  "palette": [
+   [
+    "soot grey",
+    "#65615e"
+   ],
+   [
+    "faded orange",
+    "#b97548"
+   ],
+   [
+    "sacking",
+    "#c3ad86"
+   ]
+  ],
+  "kit": "a broad iron coal shovel with a worn wooden handle",
+  "variant": "coal shovel",
+  "work": "Smithing: works the bellows and feeds the furnace at the forge",
+  "heritage": "korean",
+  "skin": "tanned",
+  "dress": "eastern",
+  "disposition": "Masochistic",
+  "before": "A bellows worker at a large iron foundry",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "light",
+  "restraint": "A heavy dark iron cuff sits on each wrist over the cloth wraps, the two cuffs separate, with no chain.",
+  "jobPiece": "a coal shovel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-smithing",
+  "job": "Smithing (top skill of a thrall)",
+  "id": "thrall-smithing-5",
+  "name": "Chinese swordsmith thrall",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A grand Chinese swordsmith who declares every kitchen knife a blade of terrible and ancient fate.",
+  "personality": "theatrical, proud, passionate, good-hearted",
+  "expression": "a grand, knowing smirk with one brow raised",
+  "face": "a Chinese face, adult and striking, with fair skin, a strong high-bridged nose, full lips, long arched brows and mismatched eyes, one red and one gold; long wild black hair with bold white streaks, swept back from the brow and spilling past her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, with a smith's firm upper arms, fair skin on her bare arm, midriff and collarbones",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a ragged dull purple vest hanging open over a wide cinder-grey cloth wound firmly round the chest, one long torn purple sleeve on the left arm and the right arm bare, a ragged layered cinder-grey skirt split to mid-thigh over dark shorts, a tarnished-gold cloth sash and worn cloth boots; cleavage and midriff show",
+  "palette": [
+   [
+    "dull purple",
+    "#5f4a6d"
+   ],
+   [
+    "cinder",
+    "#474344"
+   ],
+   [
+    "tarnished gold",
+    "#a78b50"
+   ]
+  ],
+  "kit": "an oversized kitchen cleaver with a broad dark steel blade and a cord-wrapped handle",
+  "variant": "oversized cleaver",
+  "work": "Smithing: forges and sharpens kitchen knives and tools at the forge",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern",
+  "disposition": "Dramatic",
+  "before": "A swordsmith who forged blades for wandering duellists",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "an oversized kitchen cleaver",
+  "keepsake": "a broken sword tip on a tarnished-gold cord round her neck"
+ }
+]

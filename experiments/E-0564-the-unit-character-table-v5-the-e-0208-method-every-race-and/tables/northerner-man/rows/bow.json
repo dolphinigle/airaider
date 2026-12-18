@@ -1,0 +1,166 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Nordic forest-border archer",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient Nordic archer who walks the forest border alone and never wastes an arrow.",
+  "personality": "patient, quiet, watchful, steadfast",
+  "expression": "calm, level gaze, lips closed",
+  "face": "a Nordic face with fair skin, broad high cheekbones, a long straight nose and a strong clean-shaven jaw; deep-set green-grey eyes under straight ash brows; long ash-blond hair, the top half drawn back in a braid and the rest loose past the shoulders",
+  "body": "hunk",
+  "bodyText": "tall, well-muscled hunk build with square shoulders, a firm chest, defined abs and strong archer's arms; fair skin",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long hooded cloak over a loose tunic",
+  "clothes": "a long forest-teal hooded cloak with the hood down, loose over a knee-length moonlit-lilac tunic closed at the throat with small silver leaf clasps, an acorn-brown belt, loose teal trousers and soft acorn-brown suede boots; only the face and hands show",
+  "palette": [
+   [
+    "forest teal",
+    "#1f6a5a"
+   ],
+   [
+    "moonlit lilac",
+    "#cdb8ec"
+   ],
+   [
+    "acorn",
+    "#a5793c"
+   ]
+  ],
+  "kit": "a slender recurved forest longbow of pale wood and a slim acorn-brown leather quiver of lilac-fletched arrows",
+  "variant": "recurved forest longbow",
+  "work": "Nature: raises tree saplings and tends the herb beds in the camp garden",
+  "heritage": "nordic",
+  "skin": "fair",
+  "dress": "elven",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Slavic steppe horse-archer recruit",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A determined Slavic recruit of the steppe horse archers who drills daily with his horn bow.",
+  "personality": "determined, eager, honest, hard-working",
+  "expression": "bright, determined look with a small hopeful smile",
+  "face": "a Slavic face, a grown young man's, with fair wind-flushed skin, wide high cheekbones, a short straight nose, full lips and a square clean-shaven jaw; eager grey eyes under thick black brows; straight black hair tied in a short tail, a few strands loose at the temples",
+  "body": "bara",
+  "bodyText": "big, heavily muscled bara build with a thick chest, sculpted abs, broad back and powerful thighs; fair skin with a light dusting of black hair on the chest",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight side-fastened riding coat",
+  "clothes": "a close-fitting warm-tan hide riding coat cut to the hip, fastened down one side with bone toggles and stretched over the chest and arms, a narrow fur-trimmed collar, a wide bead-red beaded belt, fitted river-blue wool breeches and tan hide riding boots with red stitching; covered to the neck, with the muscle showing through the cut",
+  "palette": [
+   [
+    "warm hide",
+    "#b98350"
+   ],
+   [
+    "bead red",
+    "#d4402f"
+   ],
+   [
+    "river blue",
+    "#4a91b8"
+   ]
+  ],
+  "kit": "a short, deeply curved horn bow and a flat beaded hip quiver of red-fletched arrows",
+  "variant": "short horn bow",
+  "work": "Survival: scrapes, cures and stretches hides at the hunters' lodge",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "wolfkin",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Nordic rooftop assassin",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold Nordic assassin who shoots once from the rooftops and collects his fee.",
+  "personality": "cold, precise, detached, mercenary",
+  "expression": "blank, cool stare with slightly lowered lids",
+  "face": "a Nordic face with very pale skin, sharp high cheekbones, a narrow high-bridged nose, thin lips and a pointed clean-shaven chin; pale grey eyes with white-blond lashes; a straight white-blond bob cut level with the jaw",
+  "body": "lean",
+  "bodyText": "lean, wiry build with a narrow waist, tight defined abs, long limbs and corded forearms; very pale skin",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth with leather straps",
+  "clothes": "matt night-petrol cloth wrapped tightly around the torso, arms and legs so it follows every line, narrow signal-pink leather straps buckled across the chest, waist and one thigh, a short fog-lavender hood that covers only the shoulders, petrol fingerless gloves and soft petrol ankle boots; the fingers and throat show",
+  "palette": [
+   [
+    "night petrol",
+    "#0f3550"
+   ],
+   [
+    "signal pink",
+    "#ff5fa0"
+   ],
+   [
+    "fog lavender",
+    "#b9b4dc"
+   ]
+  ],
+  "kit": "a black horn-backed warbow and a slim covered quiver holding a few fog-lavender-fletched arrows",
+  "variant": "black horn-backed warbow",
+  "work": "Intimidation: questions stubborn captives for the thrall master",
+  "heritage": "nordic",
+  "skin": "very pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Slavic poacher bowman",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful Slavic poacher who mocks nobles and leaves game at hungry families' doors.",
+  "personality": "scornful, sharp-tongued, stubborn, secretly generous",
+  "expression": "crooked, mocking smirk with one brow raised",
+  "face": "a Slavic face with ruddy skin, broad cheekbones, a wide, slightly crooked nose, a heavy jaw under long dark-blond stubble and deep laugh lines; narrow, mocking green eyes; unwashed dark-blond hair pushed back in rough, uneven locks to the nape",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders; ruddy skin with a light trail of dark-blond hair down the belly",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "patched leather brigandine",
+  "clothes": "a patched-brown leather brigandine with mismatched panels and dull rivets, buckled snugly around the round belly, a thick hare-grey fur collar, a worn poacher-green hood pushed back, rolled green linen sleeves that bare the forearms, sturdy brown wool trousers and scuffed boots wrapped with grey cloth",
+  "palette": [
+   [
+    "poacher green",
+    "#5c6b2e"
+   ],
+   [
+    "patched brown",
+    "#7f5638"
+   ],
+   [
+    "hare grey",
+    "#b6b0a5"
+   ]
+  ],
+  "kit": "a heavy yew hunting bow with a worn leather grip, a rough hide quiver of grey-fletched arrows and a coil of snare cord on the belt",
+  "variant": "heavy yew hunting bow",
+  "work": "Survival: hunts and snares game for the camp's meat stores",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ }
+]

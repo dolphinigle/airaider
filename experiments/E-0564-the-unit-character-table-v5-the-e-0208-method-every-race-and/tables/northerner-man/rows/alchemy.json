@@ -1,0 +1,208 @@
+[
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-1",
+  "name": "Slavic wild-haired metal alchemist",
+  "archetypeFamily": "genius scientist",
+  "twist": "A wild-haired Slavic alchemist who melts metals into potions and laughs at caution.",
+  "personality": "brilliant, reckless, curious, proud",
+  "expression": "a wide, daring grin with bright, eager eyes",
+  "face": "a Slavic face with pale skin, high wide cheekbones and a strong straight nose; thick white-ash hair standing up in wild swept spikes, dark ash brows, short stubble along a square jaw; vivid green eyes, one pale and one deep emerald",
+  "body": "bara",
+  "bodyText": "huge sculpted build, pale broad chest, sharply cut abs, thick pale arms and a strong neck",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long coat",
+  "clothes": "a knee-length molten-bronze coat with a stand-up collar and scale-patterned hems, held by one bronze chain clasp at the collarbones and hanging wide open over his bare chest and abs, heavy red hide gloves to the elbow, a broad dark belt with a poison-green sash, fitted dark brown trousers and bronze-capped boots",
+  "palette": [
+   [
+    "molten bronze",
+    "#c47b27"
+   ],
+   [
+    "glove red",
+    "#a91e22"
+   ],
+   [
+    "poison green",
+    "#49c06a"
+   ]
+  ],
+  "kit": "a small iron crucible of bubbling green-glowing metal and a pair of long iron tongs",
+  "variant": "crucible and tongs",
+  "work": "Alchemy: melts metals and minerals into strong potions in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "dragonkin",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-2",
+  "name": "Nordic sleeping-draught brewer",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A deadpan Nordic who brews sleeping draughts and looks as if he needs one.",
+  "personality": "deadpan, weary, dry, dependable",
+  "expression": "a flat, half-lidded stare with one brow slightly raised",
+  "face": "a handsome Nordic face with pale skin, a long straight nose, hollow cheeks and a firm chin; limp ash-blond hair falling to the jaw and parted in the middle, light blond stubble; dull grey eyes with soft shadows beneath them",
+  "body": "hunk",
+  "bodyText": "tall, well-muscled build with square shoulders, a firm pale chest and lean strong forearms",
+  "mark": "",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded robe",
+  "clothes": "a long, loose dusky-blue wool robe to the ankles with a deep hood lying back on the shoulders, wide sleeves with dark ink-stained cuffs, a moth-grey linen undershirt showing at the open collar, a dull-plum leather belt slung loosely at the hips and soft plum boots",
+  "palette": [
+   [
+    "dusky blue",
+    "#50608a"
+   ],
+   [
+    "moth grey",
+    "#bdb6b0"
+   ],
+   [
+    "dull plum",
+    "#5a3850"
+   ]
+  ],
+  "kit": "a wooden rack of corked glass vials filled with pale violet sleeping draught, and a small glass dropper",
+  "variant": "sleeping draught vials",
+  "work": "Alchemy: brews sleeping draughts and calming potions in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "pale",
+  "dress": "northern",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-3",
+  "name": "Nordic fizzy-tonic brewer",
+  "archetypeFamily": "joker",
+  "twist": "A jolly Nordic brewer of fizzy tonics who jokes with every customer who walks in.",
+  "personality": "jolly, talkative, playful, generous",
+  "expression": "a broad, toothy laugh with crinkled eyes",
+  "face": "a Nordic face with fair rosy skin, round ruddy cheeks, a broad upturned nose and freckles; short orange-red hair sticking up in thick tufts, a full orange-red beard worn in one short fat braid; merry blue eyes under bushy brows",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, rosy fair skin, thick arms and calves, a light dusting of red-gold hair on the chest and a trail down the belly",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped bib, bare belly",
+  "clothes": "a cropped fizzy-lime waxed-cloth bib that ends above the ribs and ties behind the neck and back, bare shoulders, arms and round belly, snug cherry-red wool breeches cut short above the knee, a plain cork-brown belt with nothing hanging from it, lime and cherry striped knee stockings and brown buckled shoes",
+  "lowerGarment": "snug cherry-red wool breeches cut short above the knee",
+  "palette": [
+   [
+    "fizzy lime",
+    "#a4d83a"
+   ],
+   [
+    "cherry tonic",
+    "#d52a5a"
+   ],
+   [
+    "cork",
+    "#c9a67a"
+   ]
+  ],
+  "kit": "two round glass bottles of foaming cherry-red tonic with wired corks, and a small wooden bottle crate",
+  "variant": "fizzing tonic bottles",
+  "work": "Alchemy: brews and bottles fizzy health tonics in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "fair, rosy",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-4",
+  "name": "Slavic silk-clad poison seller",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A silky Slavic poison seller who speaks kindly and always has the right bottle ready.",
+  "personality": "smooth, polite, patient, cunning",
+  "expression": "a soft, knowing smile with narrowed eyes",
+  "face": "a Slavic face with pale skin, high sharp cheekbones, a slim arched nose and deep-set eyes; glossy black hair combed back and tied at the nape, thin arched brows, a neat pointed black beard; smiling green eyes, a magenta gem earring in one ear",
+  "body": "bara",
+  "bodyText": "powerful sculpted build with a massive chest, a tight waist and cut abs, pale skin over heavy shoulders and arms",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk and laced hide",
+  "clothes": "a high-necked silk vest in oil-black teal with a magenta flower pattern, cut close to the chest and waist and fastened with small pale-brass bells, over a thin sleeveless hide shirt laced down both sides, bare upper arms, long magenta silk gloves to above the elbow, tight dark-teal hide trousers laced along the outer legs, a narrow brass-buckled vial belt and soft pointed boots",
+  "palette": [
+   [
+    "oil-black teal",
+    "#0c3b3f"
+   ],
+   [
+    "magenta",
+    "#c02a87"
+   ],
+   [
+    "pale brass",
+    "#d8c27a"
+   ]
+  ],
+  "kit": "a set of tiny jewel-coloured glass vials with brass stoppers, in a slim velvet-lined case",
+  "variant": "tiny stoppered vials",
+  "work": "Alchemy: distils poisons, antidotes and fine oils in the alchemy workshop",
+  "heritage": "slavic",
+  "skin": "pale",
+  "dress": "catfolk",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "alchemy",
+  "job": "Alchemy (work skill)",
+  "id": "alchemy-5",
+  "name": "Nordic pine-tar soap boiler",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, mild Nordic who boils pine tar soap and salves for sore-handed workers.",
+  "personality": "mild, patient, kind, hard-working",
+  "expression": "a small, warm smile with calm eyes",
+  "face": "a Nordic face with ruddy skin, a wide brow, broad cheekbones and a big straight nose; short dark red hair brushed forward, a full dark red beard trimmed round; mild blue eyes with gentle creases at the corners",
+  "body": "bear",
+  "bodyText": "very large, heavy build with a thick chest, a solid belly and massive forearms, ruddy skin under dense dark red hair on the chest, belly and arms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight knitted shirt with work apron",
+  "clothes": "a tight pine-green ribbed wool shirt stretched over his chest, belly and upper arms, the sleeves rolled above hairy forearms and two horn buttons open at the neck, a long soap-ivory waxed apron tied at the waist with tar-amber leather straps, thick dark-brown wool trousers and sturdy amber-brown boots",
+  "palette": [
+   [
+    "pine",
+    "#24573c"
+   ],
+   [
+    "soap ivory",
+    "#f3ead2"
+   ],
+   [
+    "tar amber",
+    "#a8641f"
+   ]
+  ],
+  "kit": "a long wooden stirring paddle and a small iron soap kettle, with plain amber soap bars in a cloth bag",
+  "variant": "soap kettle and paddle",
+  "work": "Alchemy: boils pine tar soap and mixes hand salves in the alchemy workshop",
+  "heritage": "nordic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ }
+]

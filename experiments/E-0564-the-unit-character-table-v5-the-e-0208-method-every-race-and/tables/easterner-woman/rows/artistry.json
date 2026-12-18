@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Korean tavern-song diva",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated Korean singer whose powerful voice can make a whole tavern laugh and weep.",
+  "personality": "charismatic, warm, proud, generous",
+  "expression": "a wide, radiant stage smile",
+  "face": "a Korean face, a grown woman in her late twenties with fair, luminous skin, a soft oval face with high rounded cheekbones, a straight nose, full rose-pink lips and sparkling brown single-lidded eyes; glossy black hair in long, full waves, swept to one side with gold pins",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth fair shoulders and arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder stage hanbok with a slit skirt",
+  "clothes": "a hot pink short hanbok jacket worn off both shoulders with sheer ivory sleeves and a long royal blue ribbon tie, over a fitted ivory bodice band, and a full high-waisted royal blue hanbok skirt with a hot pink hem, slit to mid-thigh on one side, with ivory silk slippers; bare shoulders, collarbones and one leg show",
+  "palette": [
+   [
+    "hot pink",
+    "#ec3f8c"
+   ],
+   [
+    "royal blue",
+    "#2b46b8"
+   ],
+   [
+    "ivory",
+    "#fbf3e1"
+   ]
+  ],
+  "kit": "a large ivory folding fan painted with pink peonies, a blue silk tassel on its handle",
+  "variant": "singer's folding fan",
+  "work": "Artistry: sings long story songs for the evening crowd in the tavern",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Japanese koto virtuoso",
+  "archetypeFamily": "kuudere",
+  "twist": "A distant Japanese koto player whose face stays still while her music breaks hearts.",
+  "personality": "reserved, precise, composed, quietly tender",
+  "expression": "still and cool, eyes half lowered",
+  "face": "a Japanese face, a grown woman of about thirty with pale fair skin, a long refined face with a narrow high-bridged nose, thin straight brows, a small beauty spot below one eye, muted wine lips and long cool grey eyes; black hair streaked with white, perfectly straight, centre parted and falling to the waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist, a long neck and light muscle under pale fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted silk kimono-dress",
+  "clothes": "an ink black silk kimono-dress wrapped close from collar to ankle, with snow-white inner collar edges, narrow wrist-length sleeves, a slim wisteria sash tied flat and a narrow trailing hem embroidered with wisteria blossoms, worn with white split-toed socks and black lacquered sandals; only the neck and hands show",
+  "palette": [
+   [
+    "ink black",
+    "#101014"
+   ],
+   [
+    "snow",
+    "#f7f9fc"
+   ],
+   [
+    "wisteria",
+    "#8d7cc6"
+   ]
+  ],
+  "kit": "a long thirteen-string koto of pale polished wood with white bridges, and ivory finger picks on three fingers",
+  "variant": "thirteen-string koto",
+  "work": "Artistry: plays slow koto music for guests at the company's evening concerts",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Chinese waist-drum dancer",
+  "archetypeFamily": "genki",
+  "twist": "A joyful Chinese drum dancer who leaps across the stage and pulls the audience along.",
+  "personality": "joyful, tireless, bold, friendly",
+  "expression": "a big open-mouthed laugh, eyes bright",
+  "face": "a Chinese face, a grown woman in her mid-twenties with warm tan skin, a broad, lively face with wide cheekbones, a soft rounded nose, strong dark brows, deep dimples and upturned golden-brown eyes; dark brown hair in a long, thick high tail tied with a crimson cord, short wisps loose at the temples",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle with firm shoulders, a defined flat stomach and strong dancer's thighs, warm tan skin all over",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short choli with low dancing trousers",
+  "clothes": "a short saffron choli with cap sleeves and crimson embroidered edges, low-slung loose turquoise dancing trousers slit along the outer legs and gathered at the ankles, a knotted crimson hip sash, brass ankle bells and bare feet; the arms, whole midriff and flashes of the legs show",
+  "palette": [
+   [
+    "saffron",
+    "#ff9d1e"
+   ],
+   [
+    "turquoise",
+    "#12b5b8"
+   ],
+   [
+    "crimson",
+    "#b5172f"
+   ]
+  ],
+  "kit": "a crimson lacquered waist drum on a saffron strap and two short wooden drumsticks with turquoise ribbons",
+  "variant": "waist drum",
+  "work": "Artistry: performs acrobatic drum dances on the stage and at camp festivals",
+  "heritage": "chinese",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Japanese trick juggler",
+  "archetypeFamily": "brat",
+  "twist": "A smug Japanese juggler who performs impossible tricks and demands louder applause every time.",
+  "personality": "smug, sharp-tongued, spoiled, dazzlingly skilled",
+  "expression": "a smug, lopsided smirk with one brow raised",
+  "face": "a Japanese face, a grown woman in her mid-twenties with fair skin, a sharp, adult face with a pointed chin, defined cheekbones, a slim straight nose, glossy red lips and mischievous, winged amber eyes; sleek pink hair in an asymmetrical bob, one side chin-length, the other swept behind a belled gold comb",
+  "body": "slender",
+  "bodyText": "a lean, flexible adult figure with long toned legs, a narrow waist and slim strong arms, smooth fair skin",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "silk leotard with stockings",
+  "clothes": "a high-necked, long-sleeved silk leotard in a candy red and dark violet diamond pattern, a lime sash hung with little gold bells tied at one hip, one dark violet stocking and one lime-and-red striped stocking to mid-thigh, and violet low-heeled ankle boots; the hips and upper thighs show",
+  "palette": [
+   [
+    "candy red",
+    "#f04357"
+   ],
+   [
+    "lime",
+    "#b6dc3a"
+   ],
+   [
+    "dark violet",
+    "#3a1f5e"
+   ]
+  ],
+  "kit": "a red paper parasol with a lime rim, three painted juggling balls, and two porcelain plates with slender spinning sticks",
+  "variant": "parasol, balls and plates",
+  "work": "Artistry: performs juggling, plate spinning and parasol tricks for the tavern crowd",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Korean court fan dancer",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Korean fan dancer who judges all things by beauty, beginning with her own.",
+  "personality": "refined, vain, discerning, graceful",
+  "expression": "a faint, knowing smile with an appraising look",
+  "face": "a Korean face, a grown woman in her early thirties with fair, porcelain-smooth skin, a heart-shaped face with delicate high cheekbones, a fine straight nose, softly arched brows, coral-painted lips and almond-shaped light brown eyes shaded in soft lavender; dark plum hair in an elegant looped updo set with coral and white silk flowers",
+  "body": "curvy",
+  "bodyText": "a graceful hourglass figure with a full bust, a slim waist and rounded hips, a smooth fair back and long elegant arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer layered gown over an opaque slip, bare back",
+  "clothes": "a floor-length dancing robe of layered sheer pale lavender silk with wide floating sleeves, cut open down the back to the waist, over an opaque coral red silk slip with a straight neckline, belted high with a long sea green ribbon, with sea green silk slippers; the bare back shows, with the arms faintly seen through the sleeves",
+  "palette": [
+   [
+    "pale lavender",
+    "#dccdf3"
+   ],
+   [
+    "coral red",
+    "#ff6f61"
+   ],
+   [
+    "sea green",
+    "#5aa493"
+   ]
+  ],
+  "kit": "a matched pair of broad fans in pale lavender silk, edged with coral feathers, on sea green lacquered ribs",
+  "variant": "paired feathered fans",
+  "work": "Artistry: performs court fan dances for honoured guests and formal feasts",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "eastern"
+ }
+]

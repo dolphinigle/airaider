@@ -1,0 +1,207 @@
+[
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-1",
+  "name": "Slavic bell-and-ribbon dancer",
+  "archetypeFamily": "showman",
+  "twist": "A dazzling Slavic dancer who leaps and spins and lives for the crowd's applause.",
+  "personality": "dazzling, confident, passionate, generous",
+  "expression": "a bright, inviting smile with one brow raised",
+  "face": "a Slavic face with fair skin, high wide cheekbones and a strong straight nose; glossy black curls falling to the nape, a thin neat black moustache over full lips, dark grey eyes with thick lashes, a gold hoop earring",
+  "body": "bara",
+  "bodyText": "huge sculpted chest, hard-cut abs and thick round shoulders, powerful dancer's thighs, fair skin with a warm flush",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sleeveless",
+  "clothes": "a sleeveless scarlet silk vest patterned with gold flowers, worn fully open over the bare chest and abs, a broad night-purple sash hung with small gold bells, very full scarlet silk trousers gathered at the ankle, soft purple dancing boots, gold bangles on both bare arms",
+  "palette": [
+   [
+    "scarlet silk",
+    "#de1f3c"
+   ],
+   [
+    "gold",
+    "#e7b93c"
+   ],
+   [
+    "night purple",
+    "#3b2560"
+   ]
+  ],
+  "kit": "a pair of long night-purple and gold silk ribbons on short handles, and strings of small gold dancing bells",
+  "variant": "bells and ribbons",
+  "work": "Artistry: dances for the evening crowd on the tavern stage",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "catfolk",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-2",
+  "name": "Nordic saga skald",
+  "archetypeFamily": "ancient sage",
+  "twist": "An old Nordic skald who remembers every saga and sings them by the fire.",
+  "personality": "wise, patient, warm, dignified",
+  "expression": "a calm, knowing smile",
+  "face": "a handsome old Nordic face with pale, finely lined skin, a long high-bridged nose, broad cheekbones and deep-set pale blue eyes; long white hair to the chest with a few small braids tied in silver, thick white brows, a long well-combed white beard",
+  "body": "mature",
+  "bodyText": "tall, upright older build with broad shoulders and still-firm arms, pale lined skin, long strong hands",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robes",
+  "clothes": "a flowing floor-length leaf-green robe with wide sleeves and silver-thread leaf borders, a slim silver belt, a long dusk-blue mantle held at both shoulders by silver leaf clasps, soft grey shoes; only the face and hands show",
+  "palette": [
+   [
+    "leaf green",
+    "#5f9a5a"
+   ],
+   [
+    "silver",
+    "#d4dadd"
+   ],
+   [
+    "dusk blue",
+    "#55658c"
+   ]
+  ],
+  "kit": "a tall wooden lyre with silver strings and carved leaves along its frame",
+  "variant": "tall lyre",
+  "work": "Artistry: sings the old sagas to the lyre for the company's evening gatherings",
+  "heritage": "nordic",
+  "skin": "pale fair",
+  "dress": "elven",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-3",
+  "name": "Slavic bass singer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A shy, enormous Slavic bass singer whose deep, soft voice quiets every room.",
+  "personality": "shy, gentle, sincere, calm",
+  "expression": "a small bashful smile with blushing cheeks",
+  "face": "a broad Slavic face with fair skin and a steady blush over wide cheekbones, a soft rounded nose and heavy gentle brows; short chestnut-ash hair brushed forward, a broad full chestnut beard, soft brown-green eyes",
+  "body": "bear",
+  "bodyText": "enormous heavy build with a massive chest, a solid thick belly and great round arms, fair skin with a light dusting of chestnut hair on the chest and forearms",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tunic straining over the chest and belly",
+  "clothes": "a hip-length burgundy wool choir tunic stretched tight over the chest, belly and upper arms, a high standing collar and cuffs embroidered in antique gold, a narrow pale pink woven belt, fitted dark burgundy trousers, polished brown boots",
+  "palette": [
+   [
+    "burgundy",
+    "#6d1a30"
+   ],
+   [
+    "antique gold",
+    "#bf9a4a"
+   ],
+   [
+    "pale pink",
+    "#efc9c6"
+   ]
+  ],
+  "kit": "a small antique-gold hand bell with a turned wooden handle for giving the opening note",
+  "variant": "bass voice, hand bell",
+  "work": "Artistry: sings deep choral songs and ballads for the tavern's guests",
+  "heritage": "slavic",
+  "skin": "fair",
+  "dress": "northern",
+  "bodyHair": "light"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-4",
+  "name": "Nordic black-leather violinist",
+  "archetypeFamily": "cool guy",
+  "twist": "A cool Nordic violinist who plays with his eyes closed and never hurries a note.",
+  "personality": "cool, composed, self-assured, quietly romantic",
+  "expression": "relaxed half-lowered eyes and a faint smile",
+  "face": "a striking Nordic face with pale skin, a sharp jaw, a narrow straight nose and high cheekbones; smooth ice-blond hair swept down over one eye and short at the nape, clean-shaven, violet-grey eyes under long pale lashes",
+  "body": "hunk",
+  "bodyText": "tall, trim muscular build with a broad chest, a narrow waist and long strong legs, pale cool-toned skin, defined forearms",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight leathers",
+  "clothes": "a raven-black leather waistcoat laced tightly down the front and moulded to the chest and waist, bare arms with smoky-rose leather wrist cuffs, an aqua silk cravat tucked at the throat, close-fitted raven breeches with smoky-rose side lacing, black knee-high boots",
+  "palette": [
+   [
+    "raven",
+    "#23212b"
+   ],
+   [
+    "cool aqua",
+    "#6fd6e0"
+   ],
+   [
+    "smoky rose",
+    "#b07a8a"
+   ]
+  ],
+  "kit": "a dark lacquered violin and its slender bow",
+  "variant": "lacquered violin",
+  "work": "Artistry: plays slow violin pieces for the tavern's late-evening audience",
+  "heritage": "nordic",
+  "skin": "pale fair",
+  "dress": "western",
+  "bodyHair": "none"
+ },
+ {
+  "kind": "merc",
+  "group": "artistry",
+  "job": "Artistry (work skill)",
+  "id": "artistry-5",
+  "name": "Slavic tavern squeezebox player",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary Slavic accordion player who has seen every tavern and still plays till closing.",
+  "personality": "weary, dry, honest, steadfast",
+  "expression": "a tired, crooked half-smile",
+  "face": "a ruggedly handsome Slavic face with ruddy skin, a thick strong nose, broad cheekbones and a heavy jaw; tousled dark hair greying at the temples, thick salt-and-pepper stubble, tired grey eyes with deep creases at the corners",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest and thick forearms, ruddy skin under thick dark body hair lightly touched with grey",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare belly, cropped minstrel's doublet",
+  "clothes": "a cropped washed-out blue minstrel's doublet laced tight just under the chest, with a low square neckline showing the chest hair and short puffed sleeves slashed with pale lager-yellow cloth, the hairy round belly fully bare below it, old tobacco-brown wool trousers with a wide worn leather belt, scuffed brown ankle boots",
+  "palette": [
+   [
+    "washed-out blue",
+    "#7b86c2"
+   ],
+   [
+    "tobacco",
+    "#8c6239"
+   ],
+   [
+    "pale lager",
+    "#dfe08a"
+   ]
+  ],
+  "kit": "a small wooden squeezebox with worn leather hand straps and pale folded bellows",
+  "variant": "small squeezebox",
+  "work": "Artistry: plays dance tunes and drinking songs in the tavern until closing",
+  "heritage": "slavic",
+  "skin": "ruddy fair",
+  "dress": "northern",
+  "bodyHair": "standard"
+ }
+]

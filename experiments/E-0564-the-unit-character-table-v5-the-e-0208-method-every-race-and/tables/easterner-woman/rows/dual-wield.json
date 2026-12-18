@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Japanese twin-sword shadow agent",
+  "archetypeFamily": "kuudere",
+  "twist": "An expressionless Japanese shadow agent who uses twin short swords and leaves no sound behind.",
+  "personality": "silent, precise, composed, quietly loyal",
+  "expression": "blank and cool, a level unblinking gaze",
+  "face": "a Japanese face with pale fair skin, a slim oval shape, a straight narrow nose and a small still mouth; cool grey single-lidded eyes under fine straight brows; dark grey hair cut sharply at the chin, with two longer locks framing the cheeks",
+  "body": "slender",
+  "bodyText": "tall and willowy, pale fair skin, long legs, a narrow waist, light lean muscle in the arms and shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth, ninja garb",
+  "clothes": "shadow-grey cloth wound close around the torso over a fitted sleeveless tunic, a muted purple waist sash, opaque grey leggings bound with purple cords at thigh and shin, fine dark mesh sleeves showing the pale arms, steel-white hand guards, a short purple scarf at the throat and soft split-toed boots",
+  "palette": [
+   [
+    "shadow grey",
+    "#3a3d4a"
+   ],
+   [
+    "muted purple",
+    "#6b5a8e"
+   ],
+   [
+    "steel white",
+    "#d3d9df"
+   ]
+  ],
+  "kit": "a matched pair of straight single-edged short swords with small square guards and purple cord grips, with two plain dark scabbards",
+  "variant": "straight short swords",
+  "work": "roguery: a discreet Salon courtier who pours for noble guests and listens without a word",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Korean twin-sabre swordswoman",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Korean swordswoman who fights with twin curved sabres and compliments her opponents sincerely.",
+  "personality": "warm, teasing, generous, confident",
+  "expression": "a kind, knowing smile with softly lowered eyes",
+  "face": "a mature Korean face with fair skin, smooth high cheekbones, a soft rounded jaw, a gently rounded nose and full rosy lips; kind amber eyes with long lashes; dark chestnut hair in a long loose braid threaded with pink and gold ribbons, soft strands loose at the temples; small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "fair skin, a very full bust, a soft waist, wide hips, strong soft thighs, a smooth bare back and rounded shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-back silk wrap vest with full-length trousers",
+  "clothes": "a sleeveless sunset-pink silk wrap vest with saffron-gold patterned edges, crossed securely in front with a modest cleavage window and open across the whole back, a broad saffron-gold sash hung with small round bells, full flowing deep turquoise trousers gathered at the ankles, gold bangles and soft turquoise slippers",
+  "palette": [
+   [
+    "sunset pink",
+    "#f58a8f"
+   ],
+   [
+    "deep turquoise",
+    "#0c7c8c"
+   ],
+   [
+    "saffron gold",
+    "#eab02d"
+   ]
+  ],
+  "kit": "a pair of slim, deeply curved sabres with gilded knuckle guards and short pink silk tassels, with two turquoise scabbards",
+  "variant": "twin curved sabres",
+  "work": "doctor: bathes and massages sore fighters at the bathhouse and changes dressings in the infirmary",
+  "heritage": "korean",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Chinese butterfly-blade duellist",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Chinese duellist who flashes her twin butterfly blades and expects an audience.",
+  "personality": "spoiled, smug, quick-witted, fearless",
+  "expression": "a smug smirk with one brow raised",
+  "face": "an adult Chinese face with fair skin, a heart-shaped outline, defined cheekbones, a pointed chin and a neat high-bridged nose; cheeky brown upturned eyes lined in deep red, glossy rose lips curled at one corner; black hair in two polished braided loops behind the ears, tied with pink ribbons, with a side-swept fringe; jade drop earrings",
+  "body": "curvy",
+  "bodyText": "fair skin, an hourglass figure, a full bust, a clear narrow waist, round hips, toned arms and legs",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced brocade bodice with fitted trousers",
+  "clothes": "a stiff brocade-pink sleeveless bodice woven with butterflies, its high collar and slanted front closed with mint-jade silk knots, laced tight down both sides, with bare shoulders; close-fitting deep maroon trousers embroidered with pink flowers along the outer legs, a narrow mint-jade sash, matching jade wrist cuffs and low-heeled maroon ankle boots",
+  "palette": [
+   [
+    "brocade pink",
+    "#f268a8"
+   ],
+   [
+    "mint jade",
+    "#8fd9b6"
+   ],
+   [
+    "deep maroon",
+    "#4e1024"
+   ]
+  ],
+  "kit": "a matched pair of short, broad single-edged butterfly blades with polished brass knuckle guards and maroon-wrapped grips, with one shared maroon leather sheath",
+  "variant": "butterfly blades",
+  "work": "artistry: performs dazzling blade-juggling and ribbon dances on the tavern stage",
+  "heritage": "chinese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Japanese twin-axe berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Japanese who whittles by the fire and becomes a storm with two war axes.",
+  "personality": "quiet, patient, fierce, protective",
+  "expression": "a calm, closed mouth and a burning, intense stare",
+  "face": "a Japanese face with tanned skin, broad cheekbones, a strong square jaw, a straight low-bridged nose and thick dark brows; intense red-brown eyes, deep-set and sharp; black hair in a long, wild, thick mane falling past the shoulder blades, with rough uneven strands across the forehead",
+  "body": "athletic",
+  "bodyText": "tanned skin, firm broad shoulders, powerful toned arms, a hard muscled midriff crossed by one long healed slash scar, strong thighs",
+  "mark": "body scar: a long healed slash running across her bare midriff",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness top with loose trousers",
+  "clothes": "a sturdy top of wide crossed rust-hide leather straps over a fitted slate-violet chest band, the arms, midriff and upper back bare; one dark riveted iron cap on the left shoulder, a heavy rust-hide belt with a bitter-lime cloth knotted at the side, loose slate-violet trousers with ragged hems tied at the shins with bitter-lime cords, and worn hide boots",
+  "palette": [
+   [
+    "rust hide",
+    "#8a4b2e"
+   ],
+   [
+    "bitter lime",
+    "#a9c23a"
+   ],
+   [
+    "slate violet",
+    "#5b567e"
+   ]
+  ],
+  "kit": "a pair of one-handed bearded war axes with notched dark iron heads and hand-carved wooden hafts bound in lime cord, and a small whittling knife in a belt sheath",
+  "variant": "twin bearded axes",
+  "work": "crafting: carves bowls, spoons and tool handles in the woodworking shop",
+  "heritage": "japanese",
+  "skin": "tanned",
+  "dress": "orcish"
+ }
+]

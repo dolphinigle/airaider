@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-1",
+  "name": "Japanese thunder-song stage star",
+  "archetypeFamily": "idol / diva",
+  "twist": "A sparkling Japanese stage star who sings with the thunder and lights up the whole field.",
+  "personality": "radiant, confident, hard-working, generous, a little vain",
+  "expression": "a dazzling open smile with bright eyes",
+  "face": "a Japanese face, adult and lively, with fair skin, a softly tapered jaw, a small straight nose, high smooth cheeks and full rosy lips; large upturned golden eyes with long dark lashes; blonde hair in a long high side tail tied with a pink-violet ribbon, side-swept bangs",
+  "body": "slender",
+  "bodyText": "tall and willowy grown woman, long legs, a narrow waist, light dancer's muscle, fair skin on her bare midriff and shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a sleeveless electric yellow satin crop top edged with tiny brass bells, a bare midriff, a short pink-violet and deep blue striped skirt over fitted blue shorts, a deep blue silk sash knotted at one hip, loose pink-violet silk cuffs at the wrists and tall deep blue boots with yellow laces",
+  "palette": [
+   [
+    "electric yellow",
+    "#fff03a"
+   ],
+   [
+    "pink violet",
+    "#d25be0"
+   ],
+   [
+    "deep blue",
+    "#22309a"
+   ]
+  ],
+  "kit": "a short brass stage wand hung with bells and ribbons, with golden bolts of light that ring out from her singing",
+  "variant": "singing thunder",
+  "work": "Artistry: sings and dances for the evening crowd on the tavern stage",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-2",
+  "name": "Korean iron-knuckle storm brawler",
+  "archetypeFamily": "delinquent",
+  "twist": "A hell-raising Korean storm mage who fights with crackling iron knuckles and stands by her friends.",
+  "personality": "rowdy, fearless, loyal, blunt, quick to fight",
+  "expression": "a fierce, daring grin",
+  "face": "a Korean face, adult and bold, with light tan skin, high wide cheekbones, a strong jaw, a straight low-bridged nose and full lips; narrow single-lidded blue-grey eyes under thick straight black brows; a tall braided mohawk of black hair streaked electric blue, the sides shaved short, copper rings in both ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure on a strong grown woman, a full bust, a clear waist, round hips, firm shoulders and powerful thighs, light tan skin on her bare arms and leg",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide one-piece",
+  "clothes": "a sleeveless storm-black hide one-piece cut close, its closed front laced with scrap-copper chain over a black hide panel, one leg covered to the ankle and the other bare from mid-thigh, a wide iron-studded belt, a shock-blue cloth band tied around one upper arm and heavy black boots with iron plates and copper rivets",
+  "palette": [
+   [
+    "storm black",
+    "#1f2329"
+   ],
+   [
+    "shock blue",
+    "#3aa8ff"
+   ],
+   [
+    "scrap copper",
+    "#a55a2a"
+   ]
+  ],
+  "kit": "a pair of heavy iron knuckles with copper studs, crackling with blue chain lightning",
+  "variant": "crackling iron knuckles",
+  "work": "Smithing: hammers iron plates and rivets armour at the forge",
+  "heritage": "korean",
+  "skin": "light tan",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-3",
+  "name": "Japanese lightning-strike war mage",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Japanese war mage who strikes the commander first and considers the battle finished.",
+  "personality": "cold, decisive, efficient, disciplined, unsentimental",
+  "expression": "a level, measuring stare with a closed mouth",
+  "face": "a Japanese face, mature and elegant, with fair skin, a long oval shape, a slim high-bridged nose, defined cheekbones and thin, firm lips with muted rose colour; hard grey almond eyes under fine straight brows; dark grey-brown hair in a neat shoulder-length cut, parted at the side and tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure on a grown woman with upright shoulders, a full bust, a clear waist, round hips and long firm legs, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted field officer",
+  "clothes": "a tailored charcoal field coat with a high stiff collar and a double row of brass buttons, cut to the hip with ochre-yellow cuffs and cord trim, a wide black leather belt, a knee-length charcoal pleated wool skirt lined in pale blue-white, spotless white gloves, dark stockings and polished black riding boots",
+  "palette": [
+   [
+    "field charcoal",
+    "#3d4147"
+   ],
+   [
+    "pale lightning",
+    "#dbe4ff"
+   ],
+   [
+    "ochre yellow",
+    "#d8a520"
+   ]
+  ],
+  "kit": "a slim brass spyglass for marking her target, with one blinding pale lightning strike called from above",
+  "variant": "single aimed strike",
+  "work": "Leadership: drills the recruits as the company's drill trainer",
+  "heritage": "japanese",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "lightning",
+  "job": "Lightning (Magic fighting style)",
+  "id": "lightning-4",
+  "name": "Chinese storm-born field farmer",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A reluctant Chinese storm-born farmer who hates thunder but stands up whenever others need it.",
+  "personality": "modest, uneasy, kind, stubborn, brave when needed",
+  "expression": "a worried brow with a steady, determined mouth",
+  "face": "a Chinese face, adult and gentle, with light tan skin, a soft heart shape, a small rounded nose, sun-warmed cheeks and natural pink lips; wide-set brown eyes with an uneasy look under soft arched brows; black hair in a loose low tail with a few strands free at the temples",
+  "body": "slender",
+  "bodyText": "a slim, willowy grown woman with long legs, a narrow waist and lean working arms, light tan skin",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted gown",
+  "clothes": "a cloud-grey cotton field dress buttoned to the neck with field-green cloth knots, fitted through the long sleeves and waist, with a straight calf-length skirt, a field-green woven sash, pale gold piping at the collar and cuffs, ankles bound in pale gold cloth and flat black cotton shoes",
+  "palette": [
+   [
+    "cloud grey",
+    "#bfc7cf"
+   ],
+   [
+    "field green",
+    "#4e7c3f"
+   ],
+   [
+    "pale gold",
+    "#f5dd85"
+   ]
+  ],
+  "kit": "a worn wooden field hoe with an iron blade that throws unwilling pale gold sparks, and rolling thunderclaps that shield those near her",
+  "variant": "sheltering thunderclaps",
+  "work": "Nature: plants, weeds and harvests the vegetable fields on the farm",
+  "heritage": "chinese",
+  "skin": "light tan",
+  "dress": "eastern"
+ }
+]
