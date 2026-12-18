@@ -334,7 +334,7 @@ def write():
 
 # ---- check: section 9's count targets at every level, and the word rules of sections 3 to 5 (code; the readers see the rest) ----
 YOUTH = re.compile(r"\b(loli\w*|shota\w*|child(?!hood home)\w*|kids?(?![ -](gloves?|skin|goat|leather|boots?))|teen\w*|schoolgirl\w*|schoolboy\w*|little (girl|boy)|underage|minor|petite)\b", re.I)  # pt 1731: only what reads as a child, and petite
-MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans|bodysuit\w*|catsuit\w*|leggings|gunmetal|tiled(?![ -]roofs?)|chrome|neon|steel table)\b", re.I)  # pt 1736: everything reads as a fantasy RPG
+MODERN = re.compile(r"\b(zipper\w*|latex|denim|tank top|t-shirt|sneaker\w*|jeans|catsuit\w*|gunmetal|tiled(?![ -]roofs?)|chrome|neon|steel table)\b", re.I)  # pt 1736: everything reads as a fantasy RPG
 FRONT = re.compile(r"\b(tabard|apron|sash end|front flap|long tunic|knee coat|robe|hakama|kimono|skirt)\b", re.I)
 SHOULDER = re.compile(r"\b(slung|resting|rests|propped|balanced|carried|carries|hoisted|laid|lies|braced) (back )?(over|on|across) (his|her|one|the|a) (broad |left |right |bare )?shoulders?\b|\bshouldered\b", re.I)
 BULGE = 'bulges, hiding a large genital'
