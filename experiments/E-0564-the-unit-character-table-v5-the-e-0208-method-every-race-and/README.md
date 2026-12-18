@@ -109,6 +109,8 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
+**First: the descriptions (pt 1761).** The designer found the twists cheesy and wants one plain, warm sentence each. Only the five drawn rows are rewritten ("instead of doing 305, just try with the five drawn", "until i ok u"); **wait for the ok**, then the other 300 with `table.py plain TABLE [IDS]` (looks untouched). The draft and write prompts already ask for the plain sentence.
+
 **The first full table (wolfkin men) and its five pictures are liked (pt 1760). The designer will say when to draft more.**
 
 1. **Before the next draft, build variety ACROSS tables** (the designer: "the variety rule works ACROSS table right?"). `table.py` now sees one table only. Unit-art section 9 asks, per gender: one job's archetype family in at most 3 of the 9 races; no same person or outfit again; twists unique; merc schemes at least 30 apart. Plan (Claude's):

@@ -7,7 +7,7 @@ T = json.load(open(HERE + '/pilot/table.json')); S = {x['id']: x for x in json.l
 for c, (t, kind, job) in zip(T, P.UNITS):
     f = f'{HERE}/raw/pilot/{c["id"]}.png'; pic = ''
     if os.path.exists(f): pic = f'pilot/{c["id"]}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{pic}', quality=88)
-    rows.append(c | {'kind': kind, 'gender': t.split('-')[1], 'job': job.split(';')[0].split(' (')[0], 'pic': pic} | {k: S[c['id']][k] for k in ('moment', 'why', 'pose', 'setting')})
+    rows.append(c | {'kind': kind, 'gender': t.split('-')[1], 'job': job.split(';')[0].split(' (')[0], 'pic': pic} | {k: S[c['id']][k] for k in ('moment', 'pose', 'setting')})
 cnt = {}
 for g in ('man', 'woman'):
     us = [r for r in rows if r['gender'] == g]; n = len(us)
@@ -25,7 +25,7 @@ if os.path.exists(p4 + '/stage.json'):
     for i in [x['id'] for x in json.load(open(p4 + '/table.json'))]:
         f = f'{HERE}/raw/wolfkin-man/{i}.png'; pic = ''
         if os.path.exists(f): pic = f'pilot/wolfkin-man-{i}.jpg'; Image.open(f).convert('RGB').save(f'{out}/{pic}', quality=88)
-        pics.append(by[i] | {'pic': pic, 'job': by[i]['job'].split(' (')[0]} | {k: S4[i][k] for k in ('why', 'pose')})
+        pics.append(by[i] | {'pic': pic, 'job': by[i]['job'].split(' (')[0]} | {k: S4[i][k] for k in ('pose',)})
 def against(R, f, want, rest=True):
     c = Counter(f(x) for x in R); return [[k, c.get(k, 0), want.get(k, 0)] for k in dict.fromkeys(list(want) + (list(c) if rest else []))]
 M, TH = [x for x in R if x['kind'] == 'merc'], [x for x in R if x['kind'] == 'thrall']; q = TB.Q[TB.T]; cw = {k: v for k, v in q['clothing'].items() if v}; fam = TB.MIX['archetypes'][TB.GEN]['families']; worn = [x for x in TH if x['clothesKind'] == 'worn-out']

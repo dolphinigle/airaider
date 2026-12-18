@@ -88,10 +88,10 @@ def stage():
            + '\n\nTHE POSE SURVEY (E-0213): ideas by build and weapon, to adapt to the person.\n\n' + section(chart, 'Build tags:', '## Idle') + '\n\nTHE PLACES: a pool for inspiration, never a limit; you may name a plain fitting place of your own (a forge, a kitchen).\n' + places
            + '\n\nTHE CHARACTERS:\n' + '\n'.join(json.dumps(c | {'job': u['job'], 'kind': u['kind'], 'bulge': u.get('bulge')}, ensure_ascii=False) for u, c in zip(D, C))
            + '\n\nFirst plan: for each character, what moment shows best who they are, then which pose, then where that moment would truly happen. Read the ten against each other: no pose shape twice, no place twice, a mix of work, combat and quiet. '
-           'Then reply with one JSON object per character, each on ONE line:\n{"id", "moment": work, combat or quiet, "why": one line, how the pose and the place come from who they are, "shape": from the pose shapes, "surveyId": the pose idea adapted, or "", '
+           'Then reply with one JSON object per character, each on ONE line:\n{"id", "moment": work, combat or quiet, "shape": from the pose shapes, "surveyId": the pose idea adapted, or "", '
            '"pose": 30-60 words, one instant: weight and feet, both hands, the gear, the look on the face; no scenery, "setting": AT MOST 30 WORDS, the hour, the weather, the place in a few of its words, then at most one or two props the moment needs, "faces": [neutral, happy confident grin, serious angry, shocked flustered], short lines inside a chest-up crop}')
     rows = tries(lambda: lastjson(ask(sysm, msg, effort='medium')[0], len(D)), 'stage'); json.dump(rows, open(OUT + '/stage.json', 'w'), indent=1, ensure_ascii=False)
-    for x in rows: print('\n##', x['id'], '|', x['moment'], x['shape'], x['surveyId'], '|', x['why'], '\n  pose:', x['pose'], f'\n  setting ({len(x["setting"].split())}w):', x['setting'], '\n  faces:', x['faces'])
+    for x in rows: print('\n##', x['id'], '|', x['moment'], x['shape'], x['surveyId'], '\n  pose:', x['pose'], f'\n  setting ({len(x["setting"].split())}w):', x['setting'], '\n  faces:', x['faces'])
 ANIMAL = {'wolfkin': 'wolf', 'catkin': 'cat', 'dragonkin': 'dragon'}
 SCALES = ' Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.'
 BULGE = ' whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape'
