@@ -8,17 +8,29 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 | Art | Page | Finish |
 |---|---|---|
-| Merc and thrall splashes, faces, sprite sheets; the concept table | [unit-art.md](unit-art.md) (the in-game redraw: [unit-redraw.md](unit-redraw.md)) | splash: illustration; sheet: sprite |
+| Merc and thrall splashes, faces, sprite sheets; the concept table | [unit-art.md](unit-art.md) (the in-game redraw: [unit-redraw.md](unit-redraw.md)) | splash and faces: illustration; sheet: sprite |
 | Event pictures; quest (battle location) rooms; fort and building rooms, when redone | [scene-art.md](scene-art.md) (events: [events.md](events.md), [event-sop.md](event-sop.md)) | illustration |
 | Enemies: normal, elite and boss concepts, sheets, boss splashes | [enemy-art.md](enemy-art.md); they follow the unit rules of [unit-art.md](unit-art.md) (pt 1693) | as units: splash illustration, sheet sprite |
 | Icons, production tiles, chibi building icons, quest papers, faction marks | section 8 below | icon |
-| World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | its own painting (section 10) |
+| World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | illustration (section 10) |
 | The shared place list | [places.md](places.md) (built from the text concepts) | none: words for prompts |
 | Particles and effects | [presentation.md](presentation.md) "Effects" | code, never painted |
 
 ## 2. The finishes
 
-**Illustration** (splashes, event pictures, every scene; pts 1654, 1667, 1676, 1687). The style line, word for word:
+### Game-wide art style
+
+The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
+
+1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. A portrait cut out on magenta still uses the splash style.
+2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Keep the flat cel shapes readable in motion.
+3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size.
+
+For illustrations, return to the early mercs’ bright anime cel shading, crisp contours and expressive faces, including furry and scaled faces (D-0311, E-0041 run 11C). Keep the full backgrounds, material detail and light of the newer prompts. The place, hour and weather still set the palette. Compare the same treatment on faces and events before choosing the exact rendering words (E-0565). The comparison variants are alternatives for this single style.
+
+### Prompt lines
+
+**Illustration** (pts 1654, 1667, 1676, 1687). The current line is the control for the comparison. Keep it until the designer chooses the replacement:
 
 > Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; crisp dark lineart with soft shading, the light and colours fitting this scene's mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere.
 
@@ -30,7 +42,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 **Sprite** (every sprite sheet: mercs, thralls, enemies, bosses; pts 924, 1057, 1077, 1146, 1692: "sprite shoul keep their flat cel"). Flat cel: the `MINI` style line and the ink line in `v5/src/unitart/prompts.ts`: compact mini anime figures about 3.5 heads tall, a bold even near-black outline, flat colours with one hard shadow and one highlight, shapes that read small. The ink line is for sheets only, never a splash (pt 1146).
 
-**Icon** (D-0550, D-0551): one bold object filling about 70% of its square, a thick dark outline, chunky shapes, at most three objects, no small details, no text; drawn on a transparent background, the UI adds any backing colour.
+**Icon** (icons and chibis, D-0550, D-0551, pt 1783): one bold object filling about 70% of its square, a thick dark outline, chunky shapes, at most three objects, no small details, no text; drawn on a transparent background, the UI adds any backing colour.
 
 ## 3. Rules for every picture
 
@@ -86,7 +98,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 ## 5. Writing an image prompt: what makes a picture look good
 
-The house look is section 2's illustration line (splashes, scenes) or the flat cel sprite line (sheets). Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
+Use section 2’s illustration line for splashes, portraits and scenes, flat cel for sprites, and the icon treatment for icons and chibis. Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
 
 | # | Line | What it says | Source |
 |---|---|---|---|
@@ -155,14 +167,14 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 
 Art serves the screen: no rotated text, contrast per surface, unit faces big, readability over atmosphere (D-0637, memory).
 
-## 10. Not yet on the illustration finish
+## 10. Existing art
 
-These still use the old flat, saturated wording and wait for their redo; each redo follows section 2:
+Keep existing pictures until a redraw is requested. Each redraw follows section 2 (pt 1783).
 
 - Quest rooms, fort and building rooms, stairs, panoramas (FT-108; scene-art "For the rooms"). Who sets a room's light, its own mood line or the code's hour grading, is open.
 - Enemy sheets and boss splashes ([enemy-art.md](enemy-art.md)): drawn before the unit rules; they follow them when redrawn (pt 1693).
 - Curios: drawn in the sprite finish (pt 233); not named by pt 1654.
-- The world map: a soft painted atlas of its own.
+- The world map keeps its atlas layout. Its landscapes follow the illustration style on redraw.
 
 ## 11. Updating this document
 
