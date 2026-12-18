@@ -138,9 +138,25 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **Descriptions done (pt 1761; the designer: "yes the plain desc is good").** All 305 are plain now; no look changed, no two sentences alike.
 
-**Waiting (pts 1771, 1773): the designer's go for the other 17.** The quality is "great otherwise"; the marks are in, three samples on page tab 4.
+**The wolfkin men table is approved, the benchmark (pt 1774: "yeah all good").**
 
-**Then the other 17 tables, when the designer says so:**
+**Do this first: the ELF WOMEN table (go given, pt 1774: "then do the elf women first, lets get a women version done too").** 305 looks (199 to 200 mercs, 105 thralls), `TABLE = elf-woman`.
+
+1. **Make `unit_table.py` ready for women** (only men have been run):
+   - Marks: done (`WMARK`, one of each kind in a table). `marks()` itself is not needed, the marks are in the draft now.
+   - Lusty women: the mix's share, always flushed, about one in six a lusty sadist (unit-art section 9, appeal staples). Put the count into `shares()`.
+   - Adults only: drop the source twist "clingy childish" from the genki line of the pool (E-0048 `ideal-archetypes.csv` is read in `shares()`), and look for any other childlike twist in the women's pool. The dojikko, brat, genki and cheerleader ideas are written as grown women.
+   - Wording: `draft`, `write`, `redo`, `fill`, `mend` and `RULE` say he, him, his and "wolfkin men"; the greatsword and miner examples are men's. Elves have no fur: the "fur colours; hairstyle" column and `restraint` words must fit skin, hair and elf ears (`face` and `bodyText` too). Read one rendered merc prompt and one thrall prompt in full before any call.
+   - Bulge is men only; `fill()` takes its example row from a look with a large bulge, so it needs another pick for women.
+   - The other gender's finished table: the writer sees the wolfkin men by job, so no elf woman is a wolfkin man's twin.
+2. `draft`, read it; `write` two or three groups and read them (pt 1742); then the rest; `recolour`, `check`.
+3. The session reads the whole table side by side (pt 1771), then `redo` and `mend`.
+4. Page: a new tab 5 "Elf women" in the same artifact (the tab 4 code and template are written for one table; make them take a table), then about five sample pictures: `lean` is men only (he, him, "a wolfkin man", the men's `BODY` words); it needs the women's body words from unit-art.md section 3.
+5. Show the designer. The other 16 wait for that read.
+
+**Pictures of the large-bulge men** (79 looks here): the session does not draw with the shared prompt line that describes genitals (`P.BULGE`); it told the designer those looks can be drawn in plain fitted clothes. All samples so far in `sample5/` and `sample-marks/` have bulge none.
+
+**Then the other 16 tables, after the designer has read the elf women:**
 
 1. `draft` also gets the gender's finished tables (by job: who, family, clothing, colours) and the same jobs of the other gender (no man and woman twins); `report()` counts one job's family in at most 3 of 9 races and merc schemes 30 apart across the gender. So a gender's tables are drafted one after another; men and women can run side by side.
 2. `write`, `recolour`, `check` per table, then the session reads the table side by side and runs `redo` and `mend` on what repeats (pt 1771). Read two or three groups of each new kind of table before its bulk write (pt 1742). Human races need heritage, skin and dress shares in `shares()`; dragonkin men the 3 + 1 mature ones; women lusty and lusty sadist shares.

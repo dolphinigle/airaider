@@ -27,7 +27,10 @@ COL = {'merc': ['id', 'who', 'family', 'body', 'bulge', 'clothing', 'colours', '
        'thrall': ['id', 'who', 'family', 'disposition', 'body', 'bulge', 'clothing', 'colours', 'restraint', 'keepsake', 'fur', 'jobPiece', 'mark']}
 if len(sys.argv) > 2: T = sys.argv[2]; RACE, GEN = T.split('-'); D = f'{HERE}/tables/{T}'; os.makedirs(D + '/rows', exist_ok=True)
 MARK = {'eye': ('a damaged eye: scarred shut, half-closed, clouded or under a patch', 6), 'face scar': ('a big scar over the face: claw marks, a long slash, a burn', 5), 'body scar': ('a big scar on skin or fur his clothes leave bare', 4), 'tattoo': ('tattoos or tribal markings, seen on the face or bare body', 4), 'fang or ear': ('a broken or gold fang, or half an ear gone', 1)}  # looks per table of 305 (pt 1772)
-def marks_guide(n): return 'Bold marks, seen at a glance, at most one a person: ' + ', '.join(f'{k} {max(round(v * n / 305), 1)} ({w})' for k, (w, v) in MARK.items()) + f'. Every other look has a clean face or one small detail, rarely a thin scar. Nicked and pierced ears together: about {round(50 * n / 305)}, not more.'
+WMARK = {'merc': ('eye', 'body scar', 'tattoo'), 'thrall': ('face scar', 'fang or ear')}  # women: one of each kind in a whole table, split between the two drafts (pt 1774)
+def marks_guide(n, kind=None):
+    if GEN == 'woman': return 'Bold marks, seen at a glance: ' + ', '.join(f'{k} 1 ({MARK[k][0].replace("his ", "her ")})' for k in (WMARK[kind] if kind else MARK)) + ', each on another woman, and no more. Every other woman has a clean face, with no thin scars and no nicked ears. Earrings are fine.'
+    return 'Bold marks, seen at a glance, at most one a person: ' + ', '.join(f'{k} {max(round(v * n / 305), 1)} ({w})' for k, (w, v) in MARK.items()) + f'. Every other look has a clean face or one small detail, rarely a thin scar. Nicked and pierced ears together: about {round(50 * n / 305)}, not more.'
 def groups(kind=None):
     return [(k, key, what, 4 if lean == 'style' else n, lean) for k, key, what, n, lean in B.jobs(RACE, GEN) if kind in (None, k)]
 def ids(g): return [f'{g[1]}-{i + 1}' for i in range(g[3])]
@@ -41,7 +44,7 @@ def shares(n, kind):
         t = MIX['thralls'][GEN]; w = {'none': 20, 'very light': 18, 'light': 22, 'middle': 24, 'heavy': 20 if GEN == 'man' else 12}
         out += [f'Clothes: half rags, half worn-out. Rags by cut: {say(counts(t["rags"], n - nc))}.', f'Restraint weights: {say(counts(w, n))}.', 'A keepsake on about a third.',
                 'Dispositions (with the archetype families that usually live them): ' + '; '.join(f'{d["name"]} {round(d["share"] * n / 100) or 1}' + (f' ({", ".join(d["from"])})' if d['from'] else '') for d in t['dispositions']) + '.']
-    out.append(marks_guide(n))
+    out.append(marks_guide(n, kind))
     out.append('Archetype families, the pool, with about how many looks, and each one\'s meaning or twist ideas:\n' + '\n'.join(f'- {x["family"]} {max(round(x["proposed"] * n / 100, 1), .5):g}: {tw.get(x["family"]) or WHAT.get(x["family"], "")}' for x in fam))
     return '\n'.join(out)
 def system(kind):
