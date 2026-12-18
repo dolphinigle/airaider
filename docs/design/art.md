@@ -98,7 +98,8 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 
 **What made pictures look good, and what spoiled them:**
 
-- **Materials and objects nobody else has.** Name the place's stone, tile, cloth or metal and two or three props that say whose place it is; with nothing named the picture comes out plain wood (pt 1647). The [place list](places.md) gives each place these.
+- **One read** (pt 1734; the designer on event pictures: "hard to parse", "probably overspeccing the prompt"). A picture is understood in one look: one subject and one action, everything else setting. Each added prop, second action or listed feature of the place costs that read. The more people and the smaller the picture is shown, the fewer things the prompt names: an event picture (2 to 6 people, card size) names the place by what it is and one material, and props only where the action uses them.
+- **Materials and objects nobody else has.** Name the place's stone, tile, cloth or metal, and in a splash two or three props that say whose place it is; with nothing named the picture comes out plain wood (pt 1647). The [place list](places.md) gives each place these: a splash takes them, an event takes one material.
 - **Light from the place.** One hour, one weather, one light source that fits them; a hard key light cutting the figures out of the dark makes the drama (pt 1645, E-0559).
 - **A story moment, not a pose.** Mood comes from the story first and the mood line second (E-0551); write the most physical instant (pt 1658). People standing and looking read as flat.
 - **Words only.** An attached picture cut fine detail by 40% and got copied (E-0551, pt 1650).
