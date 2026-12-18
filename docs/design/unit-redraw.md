@@ -4,6 +4,8 @@ The build handover for v5's regenerate button (D-1215): what a unit stores, what
 
 **The art rules** (the splash, faces, sprite sheet, the concept table, thralls, variety, how the shared set is made) **are in [unit-art.md](unit-art.md)**, and the rules for every picture in [art.md](art.md) (D-1103 point 1689). This page keeps only the in-game redraw: what a unit stores, the buttons, the pipeline steps and their code.
 
+**Derived from the unit table (pt 1753, 2026-12-18):** the new unit table ([unit-art.md](unit-art.md), E-0564) is made first, by the AI alone; when it is approved, this page's look rules (what the engine passes, the suggestion pools, the writer's prompt) are rewritten from it. Until then the redraw stays as it is, and nothing here is used to make the table.
+
 **Start gate: open (2026-12-02).** Every pose source follows D-1103 point 864 (attack and wind-up effects at most a short burst at the hand or weapon; point 865): the E-0206 writer rules, examples and `prompt-final.mjs` attack wording, E-0429 `write.py` and `pose-archetypes.json`, and the stored lines of the E-0354 merc table (479 attack lines rewritten), the E-0359 thrall table (261) and the E-0213 pose chart. Enemy pose lines are not yet fixed (section 8).
 
 ## 1. Scope (D-1215)

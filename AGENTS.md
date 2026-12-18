@@ -98,7 +98,7 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 
 **Elite enemies have independent concepts (D-1257).** Author each elite as an entirely different concept within its enemy type and archetype, with its own visual identity and poses. Shared faction and role cues stay coherent. Adding equipment, ornaments, size or palette changes to the ordinary enemy does not satisfy this rule. The legacy elite builder reproduces earlier derived designs; review and replace those concepts before future elite draws. Existing images stay preserved until a redraw is requested.
 
-**Unit art** (merc and thrall concepts, splashes, faces, sprite sheets, appeal, thrall restraints, variety, the regeneration): [docs/design/unit-art.md](docs/design/unit-art.md). The rules for every picture: [docs/design/art.md](docs/design/art.md).
+**Unit art** (merc and thrall concepts, splashes, faces, sprite sheets, appeal, thrall restraints, variety, the regeneration): [docs/design/unit-art.md](docs/design/unit-art.md). **The unit table is made first, designed by the AI to the approved distribution (code rolls nothing, only counts); the in-game art creation rules are derived from the finished table, never the reverse (D-1103 points 1749 to 1753).** The rules for every picture: [docs/design/art.md](docs/design/art.md).
 
 ## Layout
 - `docs/`: vision, NOW, decisions, design, findings, reference, archive

@@ -98,6 +98,8 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 ## Next
 
+**The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
+
 **Pilot of about ten units with pictures (pt 1748), before any bulk writing.** The designer: "after this i want u to pilot around 10 units with images to see the direciton".
 1. Pick about ten looks across races, genders, jobs and styles, mercs and a few thralls (both rags and worn-out clothes). The AI writer makes their table to the approved mix (`distribution-proposal.json`; pt 1749: code rolls nothing).
 2. Write each character with one Opus medium call on the rewritten `unit-art.md`: character first (archetype, body, outfit, colours). Then its pose, then a place that fits the character (pt 1741, D-1254).
