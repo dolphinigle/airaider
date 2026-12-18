@@ -304,6 +304,7 @@ Rules:
 - **Compare sprite treatments on their own splashes at room scale.** Two poses per character on four- and three-column sheets gave 56 separable figures across seven designs and four styles. The chunky faces read well at small size while the fine ink was clearest in close-up. (E-0569)
 - **The free Codex subscription draws a building's full art set: a small sheet first as the reference, then each room tier alone.** A six-room sheet comes at about 1536 px wide, too small full screen; alone a room comes at 1672x941 (E-0568)
 - **A side-by-side loop of the four sprite pairs exposes continuity errors.** All 98 frames passed cell edge checks, yet Blidger’s sword disappears on his second idle. (E-0570)
+- **Match the pose text and references, then view the three sprite styles in sync.** Flat cel kept Blidger’s sword but lost the smith’s hammer on idle B. The first animated Mini prompt did the reverse. Neither the style nor the shared sheet ensures gear continuity. (E-0571, E-0572)
 
 ## Doesn't work
 
