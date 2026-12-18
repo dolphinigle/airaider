@@ -8,6 +8,10 @@ from reader import read as reader_read
 V5 = here + '/../../v5/src/engine/data'; F = open(V5 + '/factions.ts').read(); ns = {}; R = random.Random(1611)
 src = open(here + '/deal.py').read(); ns = {'__file__': here + '/deal.py'}; exec(src[:src.index("JOBS = [")], ns); bag = lambda xs, n: (lambda o: (R.shuffle(o), o)[1])([x for _ in range(n // len(xs) + 1) for x in xs])[:n]
 BASE = SYS[:SYS.index('# How this batch works')] + BUILD
+# point 1735: the cut above left out every writing rule of BRIEF-WRITE.md (sensible first, the trigger said in words, interesting = who they
+# are, no variety for its own sake, no thralls forced in); they go in here as they stand there
+_W = read('BRIEF-WRITE.md').split('\n\n'); _K = ('**The last sentence', '**Interesting means', '**Sensible and easy', '**The trigger is why', '**Different from each other', '**Read your line back')
+BASE += '\n\n# How to write them\n\n' + '\n\n'.join(x.strip() for x in _W if x.strip().startswith(_K)) + '\n\nA thrall is in a story only when the event is about thralls; everyone else is drawn free: no collar, no rags, no chains.'
 OUT = '\n\nOutput: only JSON lines, in the order given, nothing before or after:\n{"id":"...","t":"title, 2-5 words, none twice","l":"%s","scene":"40-80 words: one moment that reads at a glance, one action everyone in it is part of, the place in one short clause","faces":["..."],"changed":""}'
 def show(t): p = P[t['place']] if t.get('place') else None; return f'{t["tone"]} | {t["kind"]} | {t["light"]} | {t["frame"]} | ' + '; '.join(f'{x["gender"]}, {x["race"]}, {x["build"]}' for x in t['people']) + (f'\n  place {p["name"]} ({"inside" if p["inside"] else "outside"}): {p["look"]}' if p else '')
 def faction(f):
