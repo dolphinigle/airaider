@@ -81,6 +81,7 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
   - Rags follow the merc clothing (E-0359 `CUT`): men covered 34%, fitted 27%, open 22%, bare 17%; women fitted 35%, open 25%, covered 24%, bare 16%.
   - Restraints follow the ruled table (unit-art section 5).
   - Page tab 2.
+  - **Round 2 (pt 1745):** perfectly trained, content in slavery, blind loyalty and violent at Serene's share. Clothes are 40% worn job clothes and 60% rags (Claude's split). The keepsake is optional.
 - **Page:** claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo (tab 1; samples go on tab 2 later). Waiting on the designer.
 
 ## Result

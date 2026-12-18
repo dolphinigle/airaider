@@ -1241,7 +1241,7 @@
    "dispositions": [
     {
      "name": "Enduring",
-     "share": 9.2,
+     "share": 8.8,
      "kind": "temperament",
      "from": [
       "daddy",
@@ -1249,11 +1249,11 @@
       "old hand",
       "stoic warrior"
      ],
-     "looks": 87
+     "looks": 83
     },
     {
      "name": "Resigned",
-     "share": 8.6,
+     "share": 8.2,
      "kind": "temperament",
      "from": [
       "bishop cynic",
@@ -1262,11 +1262,11 @@
       "penitent",
       "reluctant hero"
      ],
-     "looks": 81
+     "looks": 77
     },
     {
      "name": "Earnest worker",
-     "share": 7.2,
+     "share": 6.9,
      "kind": "temperament",
      "from": [
       "craftsman",
@@ -1274,21 +1274,21 @@
       "genius scientist",
       "strict perfectionist"
      ],
-     "looks": 68
+     "looks": 65
     },
     {
      "name": "Docile",
-     "share": 6.9,
+     "share": 6.5,
      "kind": "temperament",
      "from": [
       "gentle giant",
       "golden himbo"
      ],
-     "looks": 65
+     "looks": 61
     },
     {
      "name": "Menacing",
-     "share": 6.5,
+     "share": 6.2,
      "kind": "temperament",
      "from": [
       "berserker",
@@ -1296,11 +1296,11 @@
       "scary softie",
       "wild barbarian"
      ],
-     "looks": 61
+     "looks": 59
     },
     {
      "name": "Devoted",
-     "share": 6.4,
+     "share": 6.1,
      "kind": "temperament",
      "from": [
       "blind loyalist",
@@ -1309,11 +1309,11 @@
       "loyal retainer",
       "nice guy"
      ],
-     "looks": 60
+     "looks": 58
     },
     {
      "name": "Defiant",
-     "share": 6.2,
+     "share": 6.0,
      "kind": "temperament",
      "from": [
       "bad boy",
@@ -1322,22 +1322,22 @@
       "rival",
       "tsundere"
      ],
-     "looks": 59
+     "looks": 57
     },
     {
      "name": "Dramatic",
-     "share": 4.5,
+     "share": 4.3,
      "kind": "temperament",
      "from": [
       "aesthete",
       "hero otaku",
       "showman"
      ],
-     "looks": 43
+     "looks": 41
     },
     {
      "name": "Captured noble",
-     "share": 4.2,
+     "share": 4.0,
      "kind": "temperament",
      "from": [
       "aloof prince",
@@ -1345,11 +1345,11 @@
       "gentleman",
       "narcissist"
      ],
-     "looks": 40
+     "looks": 38
     },
     {
      "name": "Cheerful survivor",
-     "share": 4.0,
+     "share": 3.9,
      "kind": "temperament",
      "from": [
       "foodie",
@@ -1357,49 +1357,77 @@
       "genki",
       "joker"
      ],
-     "looks": 38
+     "looks": 37
     },
     {
      "name": "Schemer",
-     "share": 4.0,
+     "share": 3.8,
      "kind": "temperament",
      "from": [
       "ambitious",
       "sly rogue",
       "smiling schemer"
      ],
-     "looks": 38
+     "looks": 36
     },
     {
      "name": "Cold",
-     "share": 3.7,
+     "share": 3.5,
      "kind": "temperament",
      "from": [
       "kuudere",
       "masked mystery",
       "ruthless pragmatist"
      ],
-     "looks": 35
+     "looks": 33
     },
     {
      "name": "Unruffled",
-     "share": 2.6,
+     "share": 2.5,
      "kind": "temperament",
      "from": [
       "cool guy",
       "lazy slacker"
      ],
-     "looks": 25
+     "looks": 24
     },
     {
      "name": "Serene",
-     "share": 2.6,
+     "share": 2.5,
      "kind": "temperament",
      "from": [
       "ancient sage",
       "zealot"
      ],
-     "looks": 25
+     "looks": 24
+    },
+    {
+     "name": "Perfectly trained",
+     "share": 2.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 24
+    },
+    {
+     "name": "Content in slavery",
+     "share": 2.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 24
+    },
+    {
+     "name": "Blind loyalty",
+     "share": 2.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 24
+    },
+    {
+     "name": "Violent",
+     "share": 2.5,
+     "kind": "captivity",
+     "from": [],
+     "looks": 24
     },
     {
      "name": "Shy",
@@ -1453,20 +1481,6 @@
      "looks": 14
     },
     {
-     "name": "Perfectly trained",
-     "share": 1.5,
-     "kind": "captivity",
-     "from": [],
-     "looks": 14
-    },
-    {
-     "name": "Content in slavery",
-     "share": 1.5,
-     "kind": "captivity",
-     "from": [],
-     "looks": 14
-    },
-    {
      "name": "Longing",
      "share": 1.5,
      "kind": "captivity",
@@ -1486,20 +1500,6 @@
      "kind": "captivity",
      "from": [],
      "looks": 14
-    },
-    {
-     "name": "Blind loyalty",
-     "share": 1.5,
-     "kind": "captivity",
-     "from": [],
-     "looks": 14
-    },
-    {
-     "name": "Violent",
-     "share": 1.5,
-     "kind": "captivity",
-     "from": [],
-     "looks": 14
     }
    ],
    "rags": {
@@ -1507,13 +1507,17 @@
     "fitted": 26.9,
     "open": 22.2,
     "bare": 17.3
+   },
+   "clothes": {
+    "rags": 60,
+    "worn job clothes": 40
    }
   },
   "woman": {
    "dispositions": [
     {
      "name": "Cheerful survivor",
-     "share": 11.2,
+     "share": 11.1,
      "kind": "temperament",
      "from": [
       "airhead",
@@ -1523,11 +1527,11 @@
       "gyaru",
       "joker"
      ],
-     "looks": 106
+     "looks": 105
     },
     {
      "name": "Defiant",
-     "share": 7.7,
+     "share": 7.6,
      "kind": "temperament",
      "from": [
       "born leader",
@@ -1537,22 +1541,22 @@
       "tomboy",
       "tsundere"
      ],
-     "looks": 73
+     "looks": 72
     },
     {
      "name": "Cold",
-     "share": 7.5,
+     "share": 7.4,
      "kind": "temperament",
      "from": [
       "kuudere",
       "mysterious",
       "ruthless pragmatist"
      ],
-     "looks": 71
+     "looks": 70
     },
     {
      "name": "Enduring",
-     "share": 6.8,
+     "share": 6.7,
      "kind": "temperament",
      "from": [
       "haunted veteran",
@@ -1560,39 +1564,39 @@
       "stoic warrior",
       "tough survivor"
      ],
-     "looks": 64
+     "looks": 63
     },
     {
      "name": "Unruffled",
-     "share": 6.7,
+     "share": 6.6,
      "kind": "temperament",
      "from": [
       "lazy / laid-back",
       "onee-san"
      ],
-     "looks": 63
+     "looks": 62
     },
     {
      "name": "Charmer",
-     "share": 5.9,
+     "share": 5.8,
      "kind": "temperament",
      "from": [
       "brat",
       "femme fatale",
       "lusty"
      ],
-     "looks": 56
+     "looks": 55
     },
     {
      "name": "Dramatic",
-     "share": 5.7,
+     "share": 5.6,
      "kind": "temperament",
      "from": [
       "aesthete",
       "chuunibyou",
       "idol / diva"
      ],
-     "looks": 54
+     "looks": 53
     },
     {
      "name": "Schemer",
@@ -1607,13 +1611,13 @@
     },
     {
      "name": "Shy",
-     "share": 4.8,
+     "share": 4.7,
      "kind": "temperament",
      "from": [
       "dandere",
       "otaku / NEET"
      ],
-     "looks": 45
+     "looks": 44
     },
     {
      "name": "Devoted",
@@ -1638,23 +1642,23 @@
     },
     {
      "name": "Captured noble",
-     "share": 3.2,
+     "share": 3.1,
      "kind": "temperament",
      "from": [
       "ojou-sama"
      ],
-     "looks": 30
+     "looks": 29
     },
     {
      "name": "Menacing",
-     "share": 2.6,
+     "share": 2.5,
      "kind": "temperament",
      "from": [
       "berserker",
       "sadist",
       "scary softie"
      ],
-     "looks": 25
+     "looks": 24
     },
     {
      "name": "Docile",
@@ -1717,21 +1721,35 @@
      "looks": 17
     },
     {
-     "name": "Broken will",
-     "share": 1.5,
-     "kind": "captivity",
-     "from": [],
-     "looks": 14
-    },
-    {
      "name": "Perfectly trained",
-     "share": 1.5,
+     "share": 1.8,
      "kind": "captivity",
      "from": [],
-     "looks": 14
+     "looks": 17
     },
     {
      "name": "Content in slavery",
+     "share": 1.8,
+     "kind": "captivity",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Blind loyalty",
+     "share": 1.8,
+     "kind": "captivity",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Violent",
+     "share": 1.8,
+     "kind": "captivity",
+     "from": [],
+     "looks": 17
+    },
+    {
+     "name": "Broken will",
      "share": 1.5,
      "kind": "captivity",
      "from": [],
@@ -1757,20 +1775,6 @@
      "kind": "captivity",
      "from": [],
      "looks": 14
-    },
-    {
-     "name": "Blind loyalty",
-     "share": 1.5,
-     "kind": "captivity",
-     "from": [],
-     "looks": 14
-    },
-    {
-     "name": "Violent",
-     "share": 1.5,
-     "kind": "captivity",
-     "from": [],
-     "looks": 14
     }
    ],
    "rags": {
@@ -1778,6 +1782,10 @@
     "open": 25.2,
     "covered": 24.2,
     "bare": 15.6
+   },
+   "clothes": {
+    "rags": 60,
+    "worn job clothes": 40
    }
   }
  }
