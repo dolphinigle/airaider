@@ -302,6 +302,7 @@ Rules:
 - **Hand-inked cel C restores the early merc rendering with full settings.** The designer chose it across units and events after comparing seven units and five events, including Blidger’s actual redraw. (E-0565)
 - **Use the painted panel to choose the full-scene crop and preserve the portrait column’s own alpha.** All seven E-0566 drawings exported opaque scenes and 28 transparent portraits, while checking alpha across the entire PNG routed them to the old vignette cutter. (E-0567)
 - **Compare sprite treatments on their own splashes at room scale.** Two poses per character on four- and three-column sheets gave 56 separable figures across seven designs and four styles. The chunky faces read well at small size while the fine ink was clearest in close-up. (E-0569)
+- **The free Codex subscription draws a building's full art set: a small sheet first as the reference, then each room tier alone.** A six-room sheet comes at about 1536 px wide, too small full screen; alone a room comes at 1672x941 (E-0568)
 
 ## Doesn't work
 
