@@ -42,6 +42,7 @@ def job(name, ids, note=''):  # note: a line for a sample batch only
     with lock: body = '\n\n'.join(frame(i) for i in ids)
     sys_ = system() + '\n\n' + BUILD + (GIFT if any(i[0] == 'G' and 'gives' in D[i] for i in ids) else ''); out, tok, t0 = {}, 0, time.time()
     def take(text, want):
+        os.makedirs(here + '/raw/replies', exist_ok=True); open(f'{here}/raw/replies/{name}-{int(time.time())}.txt', 'w').write(text)  # kept to see why an event is missing
         bad = {i: ['no line came back for it'] for i in want}
         for e in lines(text):
             i = e.get('id')
