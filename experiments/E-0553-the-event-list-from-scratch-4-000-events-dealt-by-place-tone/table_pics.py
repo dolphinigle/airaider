@@ -74,8 +74,23 @@ CARDS.update({
     'ts-6': ('none-130', 1, {'A': 'Draxos', 'B': 'Olaf'}, 'a country crossroads among hills', [('Draxos', 'dragonkin', 'man', 'athletic', 'pointing one way, laughing'), ('Olaf', 'northerner', 'man', 'chubby', 'pointing the other way, laughing')],
              'funny', 'dusk', 'full figures at the crossroads'),
 })
+# The light slice of life, first draft (the designer, 2026-12-18: "pls draft some first like 5-6 then create images then artifact"): table/six.
+CARDS.update({
+    'tu-1': ('job-1', 4, {'A': 'Nadia'}, "a fort's bathhouse", [('Nadia', 'westerner', 'woman', 'curvy', 'a bath attendant in a simple linen dress, sitting on the edge of the warm pool with her feet in the water, chatting'),
+             ('a bather', 'orc', 'man', 'burly', 'in the pool up to his chest'), ('a bather', 'elf', 'woman', 'slender', 'in a bathrobe, coming in with a towel')], 'relaxed, warm', 'evening, lamplight and steam', 'wide, the pool and the three of them'),
+    'tu-2': ('need-1', 2, {'A': 'Ilse'}, "a fort's common room on reading night", [('Ilse', 'northerner', 'woman', 'thick', 'curled in a chair in the corner by the fire, boots off, a thick book on her knees'),
+             ('a reader', 'catfolk', 'woman', 'slender', 'reading at a table behind'), ('a listener', 'southerner', 'woman', 'curvy', 'at a table behind')], 'cosy', 'evening, firelight', 'the corner by the fire, the room behind her'),
+    'tu-3': ('none-1', 3, {'A': 'Corwin', 'B': 'Mei'}, "a fort's common room", [('Corwin', 'wolfkin', 'man', 'burly', 'frowning at his cards'), ('Mei', 'easterner', 'woman', 'slender', 'grinning, laying down a winning hand')],
+             'funny', 'evening, candlelight', 'across the table, both of them'),
+    'tu-4': ('pair-1', 4, {'A': 'Freya', 'B': 'Bjorn'}, "a fort's kitchen", [('Freya', 'northerner', 'woman', 'athletic', 'standing back to back with her brother, chin up'), ('Bjorn', 'northerner', 'man', 'lean', 'standing back to back with his sister, on his toes'),
+             ('the cook', 'orc', 'woman', 'plump', 'holding a wooden spoon flat across the tops of their heads to judge')], 'funny', 'midday', 'full figures'),
+    'tu-5': ('people-1', 1, {'A': 'Vharun'}, "a fort's bathhouse", [('Vharun', 'dragonkin', 'man', 'burly', 'sitting happily in a steaming hot tub'), ('a merc', 'southerner', 'man', 'lean', 'pulling his toes back from the hot water, wincing'),
+             ('a merc', 'westerner', 'man', 'beefy', 'shaking his scalded hand')], 'funny', 'evening, thick steam', 'full figures, the tub in the middle'),
+    'tu-6': ('trait-1', 3, {'A': 'Pell'}, "the front step of a building in a fort's yard", [('Pell', 'southerner', 'man', 'muscular', 'an old sailor carving a small wooden ship'), ('a merc', 'elf', 'woman', 'curvy', 'sitting with a mug, watching'),
+             ('a merc', 'catfolk', 'man', 'lean', 'sitting, watching'), ('a merc', 'easterner', 'woman', 'athletic', 'leaning on the doorpost, watching')], 'peaceful', 'evening sun', 'the step and the group around him'),
+})
 def card(k):
-    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
+    ev, n, names, place, ppl, mood, hour, view = CARDS[k]; run = 'six' if k.startswith('tu') else 'full' if k.startswith(('tq', 'tr', 'ts')) else 'pilot2'
     e = next(json.loads(l) for l in open(f'{here}/table/{run}/{ev.split("-")[0]}.jsonl') if json.loads(l)['id'] == ev); v = e['variations'][n - 1]
     return dict(title=v['title'], text=v['text'], names=names, roles={}, people=ppl, mood=mood, hour=hour, view=view, place=place, ev=e)
 if __name__ == '__main__':

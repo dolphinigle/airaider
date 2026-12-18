@@ -1,0 +1,64 @@
+{
+ "stats": {
+  "events": 6,
+  "variations": 24,
+  "with faults": 0,
+  "stars": {
+   "1": 6
+  },
+  "good": 6,
+  "good share of value %": 0,
+  "triggers per event": {
+   "0": 1,
+   "1": 2,
+   "2": 3
+  },
+  "trigger kinds": {
+   "personality": 2,
+   "workplace": 1,
+   "background": 1,
+   "race": 1,
+   "buildings": 1,
+   "need item": 1,
+   "kin": 1
+  },
+  "cast": {
+   "A": 4,
+   "A+B": 2
+  },
+  "effect rows": {
+   "36": 6
+  },
+  "morale-only": 6,
+  "text words min/avg/max": [
+   29,
+   34,
+   40
+  ],
+  "title words used 3+": [
+   "warm"
+  ],
+  "story words in 15%+": [
+   "evening",
+   "water",
+   "bathers",
+   "night",
+   "side",
+   "laughed",
+   "both",
+   "supper",
+   "dragonkin",
+   "reading"
+  ],
+  "openings used 3+": []
+ },
+ "faults": {},
+ "values": {
+  "none-1": 0,
+  "job-1": 0,
+  "trait-1": 0,
+  "people-1": 0,
+  "need-1": 0,
+  "pair-1": 0
+ }
+}
