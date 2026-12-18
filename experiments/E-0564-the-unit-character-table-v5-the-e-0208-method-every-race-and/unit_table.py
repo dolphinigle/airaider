@@ -10,8 +10,7 @@
   python3 unit_table.py pics TABLE ID..    -> tables/TABLE/pics/  (pose, place, faces and the prompts for a few chosen rows)
   python3 unit_table.py plain TABLE ID..   -> the descriptions made plain (pt 1761)
   python3 unit_table.py lean TABLE FOLDER ID.. -> tables/TABLE/FOLDER/prompts/  (the lean picture prompts, pts 1764-1768)
-  python3 unit_table.py hair TABLE         -> hair variety of a women's table: the spread, two alike in a job (check runs it too)
-  python3 unit_table.py rehair TABLE ID..  -> new hair for chosen women
+  python3 unit_table.py hair TABLE         -> a women's table: who is cropped, shaved or has a mohawk (check runs it too)
   python3 unit_table.py check TABLE        -> counts against the guide
 DRY=FILE before any command writes the next prompt to FILE and stops, with no call made. Women: every prompt goes through fem() (unit-art section 3, "Women").
 The slots are E-0563 build.py jobs() (a plain list, no dealing), a fighting style at 4 looks (pt 1758)."""
@@ -68,7 +67,7 @@ def shares(n, kind):
     nc = n if kind == 'merc' else round(n / 2); out.append(f'Clothing families{" of the worn-out half" if kind == "thrall" else ""}: {say(counts({k: v for k, v in q["clothing"].items() if v}, nc))}.')
     if GEN == 'man': out.append(f'Bulge large: about {round(n * q["bulge"]["large"] / 45)} of the bara, musclegut, bear and chubby, and {round(n * q["bulge"].get("large_hunk", 0) / 45)} hunks; the rest none.')
     if GEN == 'woman': k = 2.2 * n / 100; out.append(f'Lusty women: about {round(k)}, always flushed' + (', one of them a lusty sadist.' if kind == 'merc' else '.'))
-    if GEN == 'woman': out.append('Hair: varied in length, cut, texture and colour, no cut or colour on more than a quarter of the table, and inside one job every woman another cut and colour; nearly every woman has plenty of it. Bald or cropped to the scalp: ' + ('at most one in this table.' if kind == 'merc' else 'none here.') + f' Mohawks and shaved sides: about {round(2 * n / 100)}.')
+    if GEN == 'woman': out.append('Hair: nearly every woman has plenty of it. Bald or cropped to the scalp: ' + ('at most one in this table.' if kind == 'merc' else 'none here.') + f' Mohawks and shaved sides: about {round(2 * n / 100)}.')
     if RACE in B.HAIR and GEN == 'man': out.append(f'Head hair in its own style and colour: about {round(n * B.HAIR[RACE])}; the rest only short fur over the crown. Every one a furry anthro.' if RACE != 'dragonkin' else f'Head hair: about {round(n * B.HAIR[RACE])}.')
     tw = {x['family']: x['twists'] for x in csv.DictReader(open(glob.glob(X + 'E-0048-*/samples/ideal-archetypes.csv')[0])) if x['gender'] == GEN}; tw = {k: ' · '.join(y for y in v.split(' · ') if not re.search(YOUNG, y)) for k, v in tw.items()}; fam = sorted(MIX['archetypes'][GEN]['families'], key=lambda x: -x['proposed'])
     if kind == 'thrall':
@@ -118,7 +117,6 @@ def report(d, kind):
             if c > 2: bad.append(f'{g[1]}: {c} looks in {v} clothing')
         if kind == 'thrall' and len({famof(x['restraint']) for x in r}) < 3: bad.append(f'{g[1]}: fewer than three restraint weights')
     if kind == 'thrall': bad += clash(d)
-    if GEN == 'woman': bad += hairbad(d)
     for x in d.values():
         if x['family'] not in pool: bad.append(f'{x["id"]}: "{x["family"]}" is not a family of the pool (name one exactly)')
         if x['body'] not in B.BODY_TYPES[GEN] or x['body'] == 'mature' and T in ('wolfkin-man', 'catkin-man'): bad.append(f'{x["id"]}: body "{x["body"]}"')
@@ -231,31 +229,10 @@ def hair(x):
     """(cut, colour) of a draft line's "skin; hair; eyes" """
     h = (x['fur'].split(';') + ['', ''])[1].lower(); t = re.split(r'\bhair\b', h)[0] if 'hair' in h else h
     return next(k for k, p in HAIR if re.search(p, h)), min(((m.start(), k) for k, p in TONE if (m := re.search(p, t))), default=(0, 'other'))[1], h.strip()
-def hairbad(d):
-    """two women of one job with the same hair, or one cut or colour over a quarter of the table"""
-    H = {i: hair(x) for i, x in d.items()}; n = len(H); bad = []
-    for j, what in ((0, 'cut'), (1, 'colour')):
-        c = Counter(h[j] for h in H.values()); bad += [f'{what} "{k}" on {v} of {n}, over a quarter' for k, v in c.items() if v > n / 4]
-    job = defaultdict(list); [job[i.rsplit('-', 1)[0]].append(i) for i in H]
-    for g, ii in job.items():
-        bad += [f'{a} and {b} (one job): {H[a][2]} / {H[b][2]}' for m, a in enumerate(ii) for b in ii[:m] if H[a][:2] == H[b][:2]]
-        bad += [f'{g}: {c} women with the cut "{k}"' for k, c in Counter(H[i][0] for i in ii).items() if c > 2]
-    return bad
 def hairs():
-    """hair variety of a women's table (pt 1777)"""
-    d = {i: x for k in ('merc', 'thrall') for i, x in drafts(k).items()}; H = {i: hair(x) for i, x in d.items()}; bad = hairbad(d); tw = defaultdict(list); [tw[h[:2]].append(i) for i, h in H.items()]
-    for j, what in ((0, 'cut'), (1, 'colour')): print(f'hair {what}:', ', '.join(f'{k} {v}' for k, v in Counter(h[j] for h in H.values()).most_common()))
-    print('most common pairs of cut and colour:', ', '.join(f'{a}, {b} {len(v)}' for (a, b), v in sorted(tw.items(), key=lambda x: -len(x[1]))[:8])); print(len(bad), 'hair repeats:', *bad, sep='\n  ')
-def rehair(want):
-    """new hair for chosen women, the rest of the face kept (one Opus medium call)"""
-    R = rows(); by = {x['id']: x for x in R}; DR = {k: drafts(k) for k in ('merc', 'thrall')}; d = DR['merc'] | DR['thrall']
-    msg = ('THE HAIR OF THE WHOLE TABLE:\n' + '\n'.join(f'{i}: {hair(x)[2]}' for i, x in d.items()) + '\n\nTHE CHECK FOUND THESE REPEATS:\n' + '\n'.join(hairbad(d)) + f'\n\nGive new hair to {", ".join(want)}, so that inside each job every cut and colour differs. It suits the person, her work and her colours, and her cut and colour are unlike anyone\'s in her job. Nobody bald, cropped to the scalp or shaved.\n'
-           + '\n'.join(json.dumps({k: by[i][k] for k in ('id', 'twist', 'face', 'clothes')}, ensure_ascii=False) for i in want) + '\n\nReply with one JSON object per woman, each on ONE line: {"id", "hair": colour, length and cut in 5 to 12 words, with the word "hair", "face": her face text with only the hair (and brows, where their colour follows it) changed}.')
-    def go(): r = P.lastjson(ask(system('merc'), msg, effort='medium')[0], len(want)); assert {x['id'] for x in r} == set(want) and all(';' not in x['hair'] for x in r); return r
-    for x in tries(go, f'rehair {len(want)}'):
-        o = by[x['id']]; k = o['kind']; f = DR[k][x['id']]['fur'].split(';'); print(x['id'], '|', f[1].strip(), '->', x['hair'], '\n   ', x['face']); f[1] = ' ' + x['hair']; DR[k][x['id']]['fur'] = ';'.join(f); o['face'] = x['face']
-    for k, dd in DR.items(): open(f'{D}/draft-{k}.txt', 'w').write('\n'.join(' | '.join(x[c] for c in COL[k]) for x in dd.values()) + '\n')
-    save(R); hairs()
+    """a women's table: who is cropped to the scalp, shaved at the sides or has a mohawk (pts 1776, 1778: the one hair rule)"""
+    d = {i: x for k in ('merc', 'thrall') for i, x in drafts(k).items()}; H = {i: hair(x) for i, x in d.items()}; c = [i for i, h in H.items() if h[0] == HAIR[0][0]]
+    print(f'cropped, shaved or mohawk: {len(c)} of {len(H)} (about {round(3 * len(H) / 100)} at most):', *c); print('hair cuts, for information:', ', '.join(f'{k} {v}' for k, v in Counter(h[0] for h in H.values()).most_common()))
 def check():
     out = {}
     for kind in ('merc', 'thrall'):
@@ -471,7 +448,6 @@ if __name__ == '__main__':
     if c == 'write': lanes = int(a[-1]) if a and a[-1].isdigit() else 3; write([x for x in a if not x.isdigit() and x != 'all'], lanes)
     elif c == 'pics': pics(a)
     elif c == 'redo': redo(a)
-    elif c == 'rehair': rehair(a)
     elif c == 'lean': lean(a[0], a[1:])
     elif c == 'plain': new = {x['id']: x for x in plain(set(a))}; save([new.get(x['id'], x) for x in rows()])
     else: {'draft': draft, 'hair': hairs, 'tune': tune, 'audit': audit, 'recolour': recolour, 'mend': mend, 'marks': marks, 'check': check}[c]()
