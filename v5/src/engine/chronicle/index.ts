@@ -172,7 +172,8 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
         remember(s, { kind: 'found', people: fromRun ? who(...run!.squad) : who(...by), ...(fromRun ? (questDir(run!.quest) ? { place: questDir(run!.quest)! } : {}) : by.length ? {} : { all: true }), about: { ref: e.kind, star: e.star } });
         break;
       }
-      case 'dismiss': case 'leave': left(gone(e.unit), 'left'); break;
+      // a captive let go stays in the chronicle but is no "left the company" notice in the paper (mercs and thralls only); an escape still is one
+      case 'dismiss': case 'leave': { const g = gone(e.unit); left(g, 'left', undefined, g?.was !== 'captive' || g.cause === 'escaped'); break; }
       // D-1103 point 1496 (the designer: "sold captive should not go to news btw unless its for side quest"): a plain sale stays in the
       // chronicle but is no paper notice; a sale to a Broker's Hall request (the 'contract' below) still is
       case 'sell': if (e.kind === 'thrall' || e.kind === 'captive') left(gone(e.id), 'sold', undefined, false); break;

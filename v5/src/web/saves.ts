@@ -5,7 +5,7 @@
 
 import type { GameState } from '../engine/types';
 import { SAVE_VERSION } from '../engine/types/core';
-import { mendBackgrounds } from '../engine/text/ai';
+import { mendSave } from '../engine/text/ai';
 
 export const SLOTS = 5;
 const KEY = 'airaider.v5.slot.';
@@ -24,7 +24,7 @@ export const isSave = (g: unknown): g is GameState => {
 };
 
 /** A read save as a game, or null. D-1103 point 1628: a save from before the background rework is mended as it loads (the renames). */
-export const asSave = (g: unknown): GameState | null => (isSave(g) ? mendBackgrounds(g) : null);
+export const asSave = (g: unknown): GameState | null => (isSave(g) ? mendSave(g) : null);
 
 export const slotName = (n: number, name: string): string => name.trim().slice(0, 40) || `Slot ${n}`;
 

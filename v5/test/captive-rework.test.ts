@@ -9,6 +9,8 @@ import { BROKER, BROKER_SECOND, askCap, brokerBonus, brokerPlaces, dealBroker, d
 import { PIT, buildingTicketOdds, ticketIr, captivePrice, fullyTrained, gainSkillXp, meanTicketStar, newMerc, sellables, skillXpNeed, skillXpTo, starPrice, trainNeed, unitStar, weeklyXp } from '../src/engine/roster';
 import { JOBS, RESEARCH_NODES, type SkillName } from '../src/engine/data';
 import { CAPTIVE_MARKET } from '../src/engine/base/tree';
+import { mendSave } from '../src/engine/text/ai';
+import { resolveWeek } from '../src/engine/week';
 import { clone, idNum } from '../src/engine/util';
 import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/engine/types';
 
@@ -299,5 +301,29 @@ describe("the Broker's Hall page is the captives' main menu (the designer, 2026-
     c15.obedience = trainNeed(c15);
     s.base.buildings[CAPTIVE_MARKET] ??= makeBuilding(CAPTIVE_MARKET);
     expect(choices(s).some(c => c.cmd.t === 'sell' && c.cmd.id === c15.id)).toBe(true);
+  });
+});
+
+describe('captives in old saves and in the notices (the designer, 2026-12-18)', () => {
+  it('an Obedience from before FT-109 (a skill), or the text the sums made of it, starts at 0 as the save loads; a number stays', () => {
+    const { s, c15, c2 } = hall();
+    Object.assign(c15, { obedience: { star: 2, level: 3, xp: 4 } }); c2.obedience = 1.5;
+    const broken = { ...clone(c15), id: 'm901', obedience: '[object Object]NaN' } as unknown as Merc;
+    s.roster.pens.push(broken);
+    const g = mendSave(clone(s));
+    expect(['m901', c15.id, c2.id].map(id => g.roster.pens.find(c => c.id === id)!.obedience)).toEqual([0, 0, 1.5]);
+    for (const n of queueWeeks(g).values()) expect(n === null || Number.isFinite(n)).toBe(true);
+  });
+
+  it('"left the company" is for mercs and thralls: no captive in the week report or, let go, in the paper', () => {
+    const { s, c2 } = hall();
+    s.phase = 'plan'; s.screen = { name: 'pens', from: 'base' };
+    const notices = (g: GameState): number => JSON.stringify(g).split('left the company').length;
+    const after = play(s, choices(s).find(x => x.id === `lg${idNum(c2.id)}`)!);
+    expect(notices(after)).toBe(notices(s));
+    const card = after.roster.fallen.at(-1)!;
+    after.roster.fallen = (['captive', 'thrall', 'merc'] as const).map(was => ({ ...card, id: `x${was}`, name: `Gone ${was}`, was, cause: was === 'merc' ? 'dismissed' : 'escaped', week: after.week }));
+    resolveWeek(after, [], []);
+    expect((after.report!.topics!.company ?? []).filter(f => f.kind === 'left').map(f => f.short)).toEqual(['Gone thrall left', 'Gone merc left']);
   });
 });
