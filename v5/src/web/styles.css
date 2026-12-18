@@ -218,7 +218,11 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
 .splash.zoomable:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
 .splash img { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: auto; max-width: none; }
 /* D-1103 point 1599: a full illustration fills its panel, edge to edge */
-.splash img[data-full] { inset: 0; left: 0; transform: none; width: 100%; object-fit: cover; object-position: 50% 50%; }
+.splash img[data-full] { inset: 0; left: 0; transform: none; width: 100%; object-fit: contain; object-position: 50% 50%; }
+/* the designer, 2026-12-19: the cards cut tall pictures (the drawn shapes vary, 1.34 to 1.44 tall; `cover` lost heads and feet): always the whole
+   picture. The big panels take its own shape, so it still runs edge to edge, up to the panel's max-height; a fixed panel (.mi-art) fits it inside */
+.splash:is(.mc-splashimg, .un-splash):has(> img[data-full]) { aspect-ratio: auto; display: grid; grid-template-columns: minmax(0, 1fr); place-items: center; }
+.splash:is(.mc-splashimg, .un-splash) > img[data-full] { position: static; display: block; width: auto; height: auto !important; max-width: 100%; max-height: inherit; } /* over the inline height (ui.tsx Splash) */
 /* where a full illustration must blend into the screen (the cut-in, the level-up), its edges fade here, never in the drawing (the designer:
    "for things where we need partial transparency (eg for displaying it for combat skills), we just programmatically make the borders fade") */
 .qp-cutin img[data-full], .rwp-ufig img[data-full] { --fx: 14%; --fy: 9%; filter: none;
