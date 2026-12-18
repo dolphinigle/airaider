@@ -70,8 +70,9 @@ def gated(*a, **k):
             except Exception as x: err = x; print('retry', t + 1, str(x)[:200], flush=True); time.sleep(120 * (t + 1))
         raise err
 BATCH = int(os.environ.get('TABLE_BATCH', '4'))
-def slots(cat):
-    return [{'slot': n, 'star': int(s[0]), 'side': {'g': 'good', 'b': 'bad'}[s[1]]} for n, s in enumerate(PLAN[cat].split(), 1)]
+def slots(cat):  # TABLE_SHARE=0.025: only each category's first slots (the plan is shuffled, so they are a fair sample): a pilot of the real run that the rest resumes from
+    S = [{'slot': n, 'star': int(s[0]), 'side': {'g': 'good', 'b': 'bad'}[s[1]]} for n, s in enumerate(PLAN[cat].split(), 1)]
+    import math; return S[:math.ceil(len(S) * float(os.environ.get('TABLE_SHARE', '1')))]
 def done_list(E, skip=None):  # the events written so far, one line each, so the next call writes other incidents
     return '\n'.join(f'- {e["id"]}: ' + '; '.join(f'{t.get("kind")} {t.get("value")}' for t in e.get('triggers') or []) + f' | {e.get("general")}' for e in E if e.get('id') != skip)
 def user(cat, part=None, prior=()):
@@ -314,6 +315,9 @@ if __name__ == '__main__':
     elif cmd == 'read':
         R = json.load(open(f'{OUT}/reads.json')) if os.path.exists(f'{OUT}/reads.json') else {}
         with cf.ThreadPoolExecutor(4) as ex:
-            for cat, out, k in ex.map(read_cat, args or [c for c in CATS if os.path.exists(f'{OUT}/{c}.jsonl')]):
-                R[cat] = out; print(cat, sum(not x.get('ok') for x in out['cards'].values()), 'cards failed,', sum(not x.get('distinct') for x in out['events'].values()), 'events not distinct', flush=True)
+            def unread(c):  # only events with no read yet (a resumed run reads its new events)
+                got = {k.split()[0] for k in R.get(c, {}).get('cards', {})}
+                return read_cat(c, {json.loads(l)['id'] for l in open(f'{OUT}/{c}.jsonl') if l.strip()} - got)
+            for cat, out, k in ex.map(unread, args or [c for c in CATS if os.path.exists(f'{OUT}/{c}.jsonl')]):
+                old = R.get(cat, {'cards': {}, 'events': {}}); out = {'cards': old['cards'] | out['cards'], 'events': old['events'] | out['events']}; R[cat] = out; print(cat, sum(not x.get('ok') for x in out['cards'].values()), 'cards failed,', sum(not x.get('distinct') for x in out['events'].values()), 'events not distinct', flush=True)
         json.dump(R, open(f'{OUT}/reads.json', 'w'), indent=1, ensure_ascii=False)

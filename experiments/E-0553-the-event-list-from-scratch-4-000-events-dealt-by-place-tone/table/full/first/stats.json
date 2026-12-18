@@ -1,0 +1,377 @@
+{
+ "stats": {
+  "events": 106,
+  "variations": 424,
+  "with faults": 25,
+  "stars": {
+   "1": 46,
+   "2": 27,
+   "3": 18,
+   "4": 10,
+   "5": 5
+  },
+  "good": 69,
+  "good share of value %": 57,
+  "triggers per event": {
+   "0": 20,
+   "1": 27,
+   "2": 53,
+   "3": 6
+  },
+  "trigger kinds": {
+   "personality": 31,
+   "workplace": 18,
+   "background": 14,
+   "on the quest": 13,
+   "disposition": 10,
+   "body": 9,
+   "relationship": 8,
+   "race": 7,
+   "calendar": 6,
+   "need item": 5,
+   "factions": 5,
+   "region and world": 4,
+   "buildings": 3,
+   "gold": 3,
+   "captives and thralls": 3,
+   "toggle": 2,
+   "kin": 2,
+   "mood trait": 2,
+   "morale or terror": 2,
+   "level": 1,
+   "prestige": 1,
+   "stock": 1,
+   "time in the company": 1
+  },
+  "cast": {
+   "A": 62,
+   "A+B": 21,
+   "nobody named": 21,
+   "nobody in the picture": 2
+  },
+  "effect rows": {
+   "5": 22,
+   "36": 21,
+   "2": 9,
+   "11": 9,
+   "20": 8,
+   "3": 8,
+   "38": 7,
+   "6": 6,
+   "8": 5,
+   "32": 5,
+   "1": 5,
+   "40": 2,
+   "18": 2,
+   "37": 2,
+   "17": 1,
+   "14": 1,
+   "22": 1,
+   "34": 1,
+   "7": 1
+  },
+  "morale-only": 23,
+  "text words min/avg/max": [
+   28,
+   35,
+   44
+  ],
+  "title words used 3+": [
+   "night",
+   "false",
+   "last",
+   "nobody",
+   "gate",
+   "never",
+   "before",
+   "with",
+   "wrong",
+   "home",
+   "good",
+   "every",
+   "everyone",
+   "first",
+   "yard",
+   "back",
+   "alone",
+   "lost",
+   "full",
+   "caught",
+   "coin",
+   "coins",
+   "work",
+   "beaten",
+   "their",
+   "more",
+   "right",
+   "short",
+   "came",
+   "long",
+   "wall",
+   "over",
+   "sleep",
+   "down",
+   "early",
+   "after",
+   "enough",
+   "impression",
+   "very",
+   "cart",
+   "returned",
+   "many",
+   "grain",
+   "without",
+   "lessons",
+   "chores",
+   "asked",
+   "away",
+   "asleep",
+   "burned",
+   "cooks",
+   "here",
+   "under",
+   "behind",
+   "open",
+   "nothing",
+   "that",
+   "tunnel",
+   "everybody",
+   "help",
+   "eating",
+   "leave",
+   "road",
+   "door",
+   "would",
+   "both",
+   "ambush",
+   "from",
+   "paid",
+   "snow",
+   "roof",
+   "missing",
+   "supper",
+   "well",
+   "sold"
+  ],
+  "story words in 15%+": [
+   "work"
+  ],
+  "openings used 3+": [
+   "{a}, a",
+   "{a} was",
+   "the squad",
+   "{a} is",
+   "{a} saw",
+   "a guard",
+   "the guards",
+   "{a}, once",
+   "{b}, a",
+   "{b} was",
+   "a visiting",
+   "on the",
+   "{a} and",
+   "the captives",
+   "the others",
+   "{b} had",
+   "a trader",
+   "a rich",
+   "{a} bet",
+   "{a} heard",
+   "the other",
+   "lazy {a}",
+   "{a} took",
+   "{a} used",
+   "{a}, an",
+   "{a} said"
+  ]
+ },
+ "faults": {
+  "none-1": [
+   "the title \"A Very Good Impression\" is used elsewhere in the table"
+  ],
+  "none-2": [
+   "the title \"False Coins\" is used elsewhere in the table"
+  ],
+  "none-8": [
+   "the title \"The False Tax Collector\" is used elsewhere in the table"
+  ],
+  "none-19": [
+   "the general line is not 6-18 words",
+   "the title \"No Treasure Here\" is used elsewhere in the table"
+  ],
+  "job-1": [
+   "variation 3: the text has 43 words, 15-40 wanted"
+  ],
+  "job-2": [
+   "variation 2: the text has 41 words, 15-40 wanted"
+  ],
+  "job-4": [
+   "variation 2: the text has 42 words, 15-40 wanted",
+   "the title \"Everybody Out\" is used elsewhere in the table"
+  ],
+  "job-5": [
+   "the title \"No Help Needed\" is used elsewhere in the table"
+  ],
+  "job-7": [
+   "the title \"Everybody Out\" is used elsewhere in the table"
+  ],
+  "quest-2": [
+   "the title \"No Help Needed\" is used elsewhere in the table"
+  ],
+  "quest-6": [
+   "variation 4: {A} should be a woman"
+  ],
+  "trait-8": [
+   "the title \"False Coins\" is used elsewhere in the table"
+  ],
+  "people-2": [
+   "variation 4: a child in the text (the pictures are adults only)"
+  ],
+  "pair-3": [
+   "variation 1: a child in the text (the pictures are adults only)"
+  ],
+  "mercthrall-3": [
+   "variation 1: the text has 41 words, 15-40 wanted",
+   "variation 4: the text has 42 words, 15-40 wanted"
+  ],
+  "mercthrall-4": [
+   "variation 3: the text has 41 words, 15-40 wanted"
+  ],
+  "mercthrall-6": [
+   "the title \"A Very Good Impression\" is used elsewhere in the table"
+  ],
+  "mercthrall-7": [
+   "the title \"No Treasure Here\" is used elsewhere in the table",
+   "the title \"The False Tax Collector\" is used elsewhere in the table"
+  ],
+  "thrall-2": [
+   "the general line is not 6-18 words"
+  ],
+  "company-1": [
+   "the title \"The Roof Came Down\" is used elsewhere in the table"
+  ],
+  "company-5": [
+   "the title \"Ambush on the Road\" is used elsewhere in the table"
+  ],
+  "captives-3": [
+   "variation 1: the text has 44 words, 15-40 wanted"
+  ],
+  "rare-1": [
+   "the title \"The Roof Came Down\" is used elsewhere in the table"
+  ],
+  "rare-3": [
+   "variation 4: {A} should be a woman"
+  ],
+  "rare-4": [
+   "the title \"Ambush on the Road\" is used elsewhere in the table"
+  ]
+ },
+ "values": {
+  "none-1": 0,
+  "none-2": 6.0,
+  "none-3": 3.0,
+  "none-4": 11.4,
+  "none-5": 0,
+  "none-6": 0,
+  "none-7": 6.0,
+  "none-8": 3.0,
+  "none-9": 3.0,
+  "none-10": 12.0,
+  "none-11": 6.0,
+  "none-12": 6.0,
+  "none-13": 3.0,
+  "none-14": 0,
+  "none-15": 3.0,
+  "none-16": 3.2,
+  "none-17": 0,
+  "none-18": 6.0,
+  "none-19": 6.2,
+  "none-20": 6.0,
+  "job-1": 6.0,
+  "job-2": 0,
+  "job-3": 3.0,
+  "job-4": 25.0,
+  "job-5": 11.4,
+  "job-6": 0,
+  "job-7": 6.1,
+  "job-8": 12.0,
+  "job-9": 3.0,
+  "job-10": 12.0,
+  "job-11": 0,
+  "quest-1": 5.2,
+  "quest-2": 11.4,
+  "quest-3": 12.0,
+  "quest-4": 6.0,
+  "quest-5": 12.1,
+  "quest-6": 25.0,
+  "quest-7": 6.0,
+  "quest-8": 12.0,
+  "quest-9": 24.4,
+  "trait-1": 3.0,
+  "trait-2": 0,
+  "trait-3": 3.0,
+  "trait-4": 3.0,
+  "trait-5": 6.0,
+  "trait-6": 3.0,
+  "trait-7": 12.0,
+  "trait-8": 11.4,
+  "trait-9": 3.0,
+  "trait-10": 25.0,
+  "trait-11": 0,
+  "trait-12": 3.0,
+  "people-1": 3.0,
+  "people-2": 0,
+  "people-3": 3.0,
+  "people-4": 12.0,
+  "need-1": 0,
+  "need-2": 4.5,
+  "need-3": 3.0,
+  "need-4": 6.0,
+  "need-5": 3.0,
+  "need-6": 6.0,
+  "need-7": 5.0,
+  "pair-1": 6.0,
+  "pair-2": 0,
+  "pair-3": 25.0,
+  "pair-4": 6.5,
+  "pair-5": 0,
+  "pair-6": 3.0,
+  "pair-7": 0,
+  "pair-8": 12.0,
+  "mercthrall-1": 12.0,
+  "mercthrall-2": 0,
+  "mercthrall-3": 6.0,
+  "mercthrall-4": 6.1,
+  "mercthrall-5": 6.0,
+  "mercthrall-6": 0,
+  "mercthrall-7": 6.0,
+  "thrall-1": 3.0,
+  "thrall-2": 0,
+  "thrall-3": 0,
+  "thrall-4": 3.0,
+  "thrall-5": 6.9,
+  "thrall-6": 0,
+  "thrall-7": 0,
+  "company-1": 51.8,
+  "company-2": 6.1,
+  "company-3": 50.0,
+  "company-4": 6.0,
+  "company-5": 25.0,
+  "company-6": 3.0,
+  "company-7": 12.0,
+  "captives-1": 3.0,
+  "captives-2": 12.1,
+  "captives-3": 6.0,
+  "captives-4": 0,
+  "factions-1": 0,
+  "factions-2": 24.4,
+  "factions-3": 10.0,
+  "factions-4": 12.0,
+  "rare-1": 51.8,
+  "rare-2": 24.4,
+  "rare-3": 25.0,
+  "rare-4": 50.0,
+  "rare-5": 25.9,
+  "rare-6": 50.0
+ }
+}
