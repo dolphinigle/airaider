@@ -48,6 +48,12 @@ The designer: "just draft the list of alle vents from scratch again, and make th
      - **B ignores the version.** It picks its own crowd: 5 men and 2 women where all men were wanted, and nearly all plain humans.
      - **C's words pull in props.** "Meals" drew a feast.
      - **A alone controls the people and the place.** Its misses are in the moment's wording: the pot was drawn beside him, and the onlookers were given food.
+     - **Then 8 more events, 10 in all, 30 pictures** (a thrall at the Laundry, dice, a hunt, lovers at the hot springs, desert thirst, hail with no people, a cruel merc and a defiant thrall, silver from home).
+       - **Haiku's average story score:** A 6.6, B 7.0, C 7.2.
+       - **B drew the wrong people in 4 of 10, and nearly everyone plain human.** The wrong four: women in all-men pictures, people in the no-people hail picture, and no rider.
+       - **A's place descriptions pulled in things the story doesn't have:** the springs' snow monkeys made a winter night, and the canyon got a falling boulder.
+       - **C drew a thrall in a revealing tunic.** The people line needs a "thralls are never sexual" clause.
+       - **The Haiku reads must run outside the repo:** the project's stop hook ate the answer.
      - Waiting on the designer's pick.
    - **Main run:** `nohup python3 write.py run 7 > raw/write.log 2>&1 &` (340 batches of `raw/plan.json`, about 12 events each, -> `written/b*.jsonl`; about 5 hours, a little more with the reader). Safe to stop and start: a finished batch is skipped, the brief is read afresh for every batch, the pilot's drawn tellings are kept. A usage limit: it retries for about 2 hours, then skips the batch; run it again for what is missing. After a subscription switch: kill it by PID and start it again (its waits grow to 32 minutes).
    - **Then:** `python3 write_more.py 3` -> `written/more-*.jsonl`: the factions' 225 firsts, the Prestige tiers' 342, the openings and winter (24). The 25 raids stay as they are (approved, point 1601), unless the designer says otherwise.
