@@ -1,0 +1,35 @@
+{
+ "id": "dragonkin-man-mining-thrall",
+ "name": "Dragonkin mine-surveyor thrall",
+ "archetypeFamily": "strict perfectionist",
+ "twist": "The old empire's most exacting mine surveyor, who still holds every tunnel to his own standard and re-cuts any prop a finger's width out of true, his own work first",
+ "personality": "Earnest, exact and tireless; corrects everyone's pick-work in a low patient rumble, then quietly does the hardest share himself and glows when someone says it is well done",
+ "expression": "a focused, level look, brows slightly knit, the faintest proud smile",
+ "face": "a handsome adult dragon's face with a strong square muzzle, deep teal-green scales, a pale gold muzzle and throat, a neat row of small copper scales along each brow ridge, sharp amber eyes with slit pupils, a thin old chip in the left one of two swept-back bronze-brown horns; no head hair: smooth scales over his crown between the horns",
+ "bodyText": "massive bara build with a broad heavy scaled chest, sculpted abs and thick forearms, deep teal-green scales with a pale gold scaled chest and belly, a heavy ridged tail",
+ "heightCm": 194,
+ "clothes": "a battered wine-red surveyor's coat with the sleeves torn off at the shoulder, its tarnished bronze scale-pattern trim fraying, worn wide open over his bare scaled chest and abs; patched slate-grey wool work breeches fitted close over heavy thighs, a wide scuffed brown hide belt with a plain bronze buckle, rough cloth wraps round his shins, clawed feet bare",
+ "clothingSubtype": "open chest (sleeveless officer-style coat)",
+ "palette": [
+  [
+   "faded wine red",
+   "#7a3b40"
+  ],
+  [
+   "slate grey",
+   "#5d636b"
+  ],
+  [
+   "old bronze",
+   "#a67c3d"
+  ]
+ ],
+ "kit": "a heavy iron miner's pick with a worn ash-wood haft, its edge kept perfectly even",
+ "variant": "heavy miner's pick",
+ "work": "Mining: cuts coal, stone and ore from the seam, and sorts the gems by grade",
+ "before": "Chief surveyor of a dragonkin bronze mine, who shut a rich shaft he judged unsafe and was sold off by the owners whose profits he had stopped",
+ "restraint": "none",
+ "jobPiece": "a heavy iron miner's pick in one hand",
+ "keepsake": "a small bronze plumb bob on a faded saffron cord round his neck",
+ "changed": "Blended in a little gentle mentor warmth, so the strictness reads as care; the open coat borrows an officer's cut"
+}

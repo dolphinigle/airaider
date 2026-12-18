@@ -74,17 +74,17 @@ One look = one concept row, drawn as two images and cut into game files:
 
 **The method is the first table's** (E-0208 concepts, E-0354 human races, E-0359 thralls; the designer's standard, E-0555; the designer: "pls pls pls just mimic how that table was created", E-0564). It differs in one way: **five or six looks share each job** (pts 1692, D-1250, D-1253, D-1265), so variety has to hold inside a group as well as across the table.
 
-1. **The steps:** code counts and deals each look's inputs; one writer call writes each group; code checks every row; the colour check and a recolour pass; the audit reader per gender compares pairs and fixes them; heights. A pilot of about ten units with pictures goes to the designer before the whole table (pt 1748), and one or two groups of the real run are read at random before any bulk run (pt 1742). Then the archetype and disposition mapping, then the later stages. The old builders (E-0473, E-0544, E-0520-0526, E-0563) are not rerun.
+1. **The steps** (pt 1749): **the AI writer makes the table**, as the first table was made: it gets a race and gender table's slots (every job, with its looks), the distribution of section 9 as counts and the archetype pool, and it chooses each look's archetype, body, clothing and colours itself. Code does not choose them; it only says the counts before and checks them after. Then one writer call writes out each group; code checks every row; the colour check and a recolour pass; the audit reader per gender compares pairs and fixes them; heights. A pilot of about ten units with pictures goes to the designer before the whole table (pt 1748), and one or two groups of the real run are read at random before any bulk run (pt 1742). Then the archetype and disposition mapping, then the later stages. The old builders (E-0473, E-0544, E-0520-0526, E-0563) are not rerun.
 2. **One writer call writes one whole group**, all its five or six looks together, so they are planned against each other: it first sketches each look in a few words (who, body, outfit, colours), reads the sketches against each other, then writes. It also gets the looks already written in the same race and gender table and the same job's looks in the other tables of that gender, each as name, family, twist, clothing subtype, outfit line and colours, so it repeats neither a person nor an outfit (E-0208 rule 7: "the same goes for its look"). Opus at medium (pt 1707).
-3. **Code deals each look's inputs** (the E-0208 quotas and E-0359 deal; variety comes from dealt inputs, E-0552):
+3. **The table first, to the distribution** (pt 1749; E-0208, where the writers filled 45 rows to the body and clothing counts with the archetypes as a pool). One call drafts a whole race and gender table, one short line per look (who the person is, family, body, clothing family, colours), then the groups are written out from it (the two passes are *Claude's*, since a table now holds about 255 looks, not 45). Person first, then what that person would wear and carry for the job. **Where this page says "dealt", it means chosen in this draft.** What the draft holds to:
    - **Counts per table:** the original quotas (E-0354 `quotas-v4.json`, the E-0208 counts with the human races added) scaled from 45 to the table's looks by largest remainder, as E-0359 scaled 45 to 21: body, clothing family, bulge, fur.
    - **Archetype family** (mercs): one per look, from the weighted pool of section 9: E-0048's ideal families, the 16 game archetypes made since (pt 1743) and lusty women. Popular families come often, the rest about once a table (pt 1741). The writer also gets the family's E-0048 twists as ideas (`ideal-archetypes.csv`); a newer archetype's meaning is its `what` in `archetypes.json` (*Claude's*). Each human race's leaning families (section 3) are weighted up (E-0354; how much is *Claude's*; the gender's shares hold).
    - **Archetype family and disposition** (thralls): the family from the merc table's own mix for that race and gender, its temperament as the disposition; looks move off the largest dispositions until every disposition leads some (E-0359), the captivity dispositions at the designer's shares (pt 1745).
    - **Body:** from the mix, leaning by style (section 3), spread inside a group (section 9).
    - **Clothing family** (mercs, and thralls in worn-out clothes, pt 1746): from the mix; at most two looks of a group in one family, in different subtypes. **Dress culture** (human races): about half in their own culture's dress (E-0354).
    - **Heritage and skin, body hair, fur and hair, bulge, thrall clothes, restraints:** by sections 3 and 5 and the targets of section 9.
-   - **Nothing else is dealt:** no place, hour, weather, moment or pose (pt 1741).
-4. **The writer keeps the deal.** It may swap a whole bundle between two looks of its group when one fits a job better (the body with its bulge and body hair; or the family with its disposition and restraints), and says why; never one field alone (E-0359). It may blend a second family or clothing idea into the dealt one (section 4).
+   - **Nothing about the picture:** no place, hour, weather, moment or pose (pt 1741).
+4. **The group writer keeps the draft.** It may swap two looks of its group when one fits a job better, and says why, so the counts hold (E-0359). It may blend a second family or clothing idea into the chosen one (section 4).
 5. **What the writer writes for each look:** `name`, `twist`, `personality`, `expression`; `face` and `bodyText`; `heightCm` in the race's range; `clothes` and `clothingSubtype`; `palette`; `kit` and `variant`; `work`; `transform` on Beast form; thralls also `before`, `restraint`, `jobPiece` and, on some, `keepsake`. Nothing about a pose, a place or the picture.
 6. **Five or six ways of the same job:** the looks of a group differ in person (family, twist), body, silhouette, outfit (family or subtype), palette, and weapon or tool variant within the style (two-handed heavy: greatsword, maul, great axe, warhammer, flail...). Read side by side, they are five or six different people, never one idea recoloured. **Each race its own take on a job:** a different garment, weapon or focus, spirit form; four Firearm looks are not four musketeers in four hats (E-0208 rule 7, E-0354; the first draft gave each new key one idea everywhere: six identical military crossbowmen).
 7. **The picture comes first** (pt 1718: "make sure the rules like 'the style shows' isnt lowering image quality"): the style and the trade show in the kit and the outfit, always, so the later pose is free. A fighter may later be drawn in a quiet beat, a cook may fight.
@@ -97,7 +97,7 @@ One look = one concept row, drawn as two images and cut into game files:
    - **Words that draw** (E-0206, E-0213, E-0354): name gear so it cannot be read as something else ("stiletto dagger", not "stiletto", which drew a shoe; "a wooden brace drill", not "hand drill"). Ask for no writing anywhere: a label that "reads" a word, a chalked number, a glowing name draws it; write tally strokes, ink pictures, a blank label, a plain brand mark. Tall headgear and back ornaments (hussar wings, a tall kokoshnik or crown, a banner on the back) at most a hand above the head: taller ones cross the sprite cell's top line.
 9. **Colours as schemes** (E-0208 `color-check.mjs`): each look's three colours are judged as one scheme (mean RGB distance after the best matching of the three). Within a race and gender table no two schemes under 35, across the gender none under 30; single colours may repeat; scarce colours and pastels come in, every colour family is used. Thrall schemes are not distance-checked (E-0359; section 5).
 10. **Checks:** code checks every row (fields, counts, the deal kept, words, colours, bodies, heights, restraint weights) until it prints ok, as the E-0208, E-0354 and E-0359 writers ran their checks; then the audit reader and the cross-table reader (section 9). The code check alone missed most sameness in the first table (one idea per key, recoloured outfits, the same hook in new words; E-0208).
-11. **Order** (E-0564): Stage 1 the counts and the deal, shown as distributions against their targets, then the designer; Stage 2 a pilot of about ten units, written and then taken through the later stages to a picture each (pt 1748), then the designer; Stage 3 every table in one run (pt 1728: "why dont you just build everything?"), since variety is checked across all races and genders: code deals all 18 tables at once, the writer goes job by job across them, and the first wave is checked by code before the rest goes on; then the checks, the recolour pass and heights, then the designer.
+11. **Order** (E-0564): Stage 1 the distribution, then the designer (approved, pt 1748); Stage 2 a pilot of about ten units, written and then taken through the later stages to a picture each (pt 1748), then the designer; Stage 3 every table in one run (pt 1728: "why dont you just build everything?"), since variety is checked across all races and genders: all 18 tables are drafted first and their counts checked, then the writer goes job by job across them, and the first wave is checked by code before the rest goes on; then the checks, the recolour pass and heights, then the designer.
 
 ### Who runs each step (pt 1720)
 
@@ -106,7 +106,7 @@ Every Claude call runs through the local `claude` CLI on the subscription login 
 | Step | Who |
 |---|---|
 | Build the builder and the section 9 checker | the coding session (Claude Code, Opus) |
-| Count and deal each look's inputs | code |
+| Draft each race and gender table to the distribution (pt 1749) | Opus at medium (pt 1707); code gives the counts and checks them |
 | Write the looks, one call per group | Opus at medium (pt 1707) |
 | Variety counts against the targets (section 9); the colour check | code |
 | The recolour pass | Opus at medium (pt 1707; E-0208 `recolor.py`) |
@@ -255,7 +255,7 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 
 ### Clothes (pts 1745, 1746; D-0861)
 
-The designer, verbatim: "i think having it be ALL rags is kinda boring. it can be their job uniform too just like rugged/used/worn", then "just make rags:worn out 50:50. for the worn out pick it from the merc clothing table". Code deals each look one of the two, half and half (`clothesKind`):
+The designer, verbatim: "i think having it be ALL rags is kinda boring. it can be their job uniform too just like rugged/used/worn", then "just make rags:worn out 50:50. for the worn out pick it from the merc clothing table". Each look is one of the two, half and half (`clothesKind`):
 - **Rags:** RimWorld or Kenshi prisoner rags (a sleeveless tunic, a torn shirt, a bare chest, sackcloth, a loincloth, shorts, long trousers...), not locked to race, touched by the old life and the job: a smith's scorched apron strip, a sailor's rolled trouser legs, a scribe's ink-stained sleeves, a cook's apron (the designer: "foor cooks can be rags with aprons"). "Sexy is good too for some" (D-0861). Only rags have a dealt cut (`ragsCut`, shares from the race's clothing mix, E-0359):
   - `bare`: the most skin: a man a loincloth or short trousers, his chest bare; a woman a short wrap top and a short skirt or shorts, midriff and legs bare (bare chests are men's, pt 1081);
   - `open`: a sleeveless or open shirt or vest showing the chest, or a low neckline with cleavage;
@@ -280,9 +280,9 @@ For both:
 - **Name every piece in every sheet cell**, each cuff on its own; the model drops pieces from a stacked list (D-0913, pt 1081).
 - **Restraints show off the body** (pts 1683, 1695): written so the gear frames the muscle: a chain taut across a straining chest, cuffs biting into flexed arms, a harness framing the shoulders. A restraint may tie the thrall to its work: a smith chained to the forge (pt 1695); what it is fixed to is drawn at the picture stage, where the place fits the thrall (pts 1691, 1741).
 
-### The restraint variety table (pts 1718, 1719; dealt by code, checked at every level, section 9)
+### The restraint variety table (pts 1718, 1719; checked at every level, section 9)
 
-Code deals each thrall look its weight, pieces, collar and, when heavy, its signature piece; the writer words them onto the body. The shares come from E-0359's deal and the designer's picks after it (D-0913, t7), accepted with the pilot (pt 1719).
+Each thrall look gets a weight, pieces, a collar or none and, when heavy, a signature piece, to these shares (pt 1749: the writer chooses, code counts); the writer words them onto the body. The shares come from E-0359's deal and the designer's picks after it (D-0913, t7), accepted with the pilot (pt 1719).
 
 | Weight | Share of a table | What it is |
 |---|---|---|
@@ -373,7 +373,7 @@ Every dealt or written part has a **target** and a **check**, at four levels: th
 
 ### The mix (approved, pt 1748: "looks fine. save and record into the unit table document"; pts 1741, 1743-1746)
 
-Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distribution.py`, which writes `distribution-proposal.json`; the deal reads that file, so a change is made there and here together. The base is E-0048's ideal mix of popular families, with the 16 game archetypes made after the first table (pt 1743), lusty women (E-0208) and the designer's adjustments (pt 1744).
+Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distribution.py`, which writes `distribution-proposal.json`; the writers' counts come from that file, so a change is made there and here together. The base is E-0048's ideal mix of popular families, with the 16 game archetypes made after the first table (pt 1743), lusty women (E-0208) and the designer's adjustments (pt 1744).
 
 | Part | Men | Women |
 |---|---|---|
@@ -383,7 +383,7 @@ Shares in % of a gender's looks, to one decimal. **Source:** E-0564 `distributio
 | **Thrall dispositions** | Enduring 8.8; Resigned 8.2; Earnest worker 6.9; Docile 6.5; Menacing 6.2; Devoted 6.1; Defiant 6.0; Dramatic 4.3; Captured noble 4.0; Cheerful survivor 3.9; Schemer 3.8; Cold 3.5; Unruffled, Serene, Perfectly trained, Content in slavery, Blind loyalty, Violent 2.5; Shy, Obsessive, Charmer, Fearful, Resentful, Masochistic 1.8; Broken will, Longing, Brainwashed, Willing 1.5 | Cheerful survivor 11.1; Defiant 7.6; Cold 7.4; Enduring 6.7; Unruffled 6.6; Charmer 5.8; Dramatic 5.6; Schemer 4.9; Shy 4.7; Devoted 4.1; Earnest worker 3.6; Captured noble 3.1; Menacing 2.5; Docile, Obsessive, Resigned, Serene, Fearful, Resentful, Masochistic, Perfectly trained, Content in slavery, Blind loyalty, Violent 1.8; Broken will, Longing, Brainwashed, Willing 1.5 |
 | **Thrall clothes** | rags 50, worn-out clothes 50; the rags half by cut: covered 33.6; fitted 26.9; open 22.2; bare 17.3 | rags 50, worn-out clothes 50; the rags half by cut: fitted 35.1; open 25.2; covered 24.2; bare 15.6 |
 
-- **A weighted pool:** code deals it over a gender's tables; popular families come often, the rest about once a table. The writer picks the twist and may blend families.
+- **A weighted pool:** the writer chooses from it (pt 1749), code counts; popular families come often, the rest about once a table. The writer picks the twist and may blend families.
 - **Caps and spread:** no family over 13% of a table (6 of 45, E-0208 rule 7); one job's family in at most 3 of the 9 races of a gender (E-0354; mercs only); twists unique.
 - **Bodies** here are the two genders' totals; each race has its own mix (`quotas-v4.json`), and a body with no share still appears rarely (pt 1342), chubby men among them (pt 1343).
 - **Mature dragonkin men:** 3 merc looks and 1 thrall look in all; no mature catkin or wolfkin men (pt 1743).

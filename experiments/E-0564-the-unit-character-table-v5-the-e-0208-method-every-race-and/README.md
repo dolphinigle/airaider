@@ -2,7 +2,7 @@
 id: E-0564
 title: The unit character table v5: the E-0208 method, every race and gender, mercs and thralls, character first (no poses or places)
 date: 2026-12-18
-status: planned           # planned | running | done | abandoned
+status: running           # planned | running | done | abandoned
 type: sim                 # sim | playtest | lab | judge | research
 question: Can the whole unit character table (6,489 looks; 4,599 mercs, 1,890 thralls) be made the way the original table was (E-0208, E-0354, E-0359), character first, before any pose, place or picture?
 verdict:                  # one line, filled in when done: the answer
@@ -88,6 +88,8 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **Stage 0 done (2026-12-18).** `unit-art.md` sections 2 to 7 and 9 are rewritten from the original briefs by a fresh Opus agent and read by the coordinator; the approved mix in section 9 matches `distribution-proposal.json` on every number (checked by script). `stage0-changes.md` lists what changed against the E-0208 brief, Claude's own additions apart. Open, set in the pilot or after it: how strongly a human race's leaning families are weighted up, and the looser limits inside a group (clothing, body, family), both Claude's.
 
+**Stage 2, the pilot, method corrected (pt 1749, 2026-12-18).** The first try had code roll each character's archetype, body, clothing, heritage and restraints (`superseded-code-dealt/`, dropped undrawn). The designer: "the ai writer should create the table with archetype body tyep etc distribution first right?", "code should NOT roll those". Now `pilot.py table` is one Opus medium call that gets ten slots (race, gender, merc or thrall, job; Claude's pick: all nine races, five men, five women, seven mercs, three thralls), the approved distribution as counts and the archetype pool, and makes the table itself; code only counts the result. `pilot.py stage` then chooses pose, place and faces for the finished characters, `render` writes the prompts (the E-0559 splash format), `pilot-draw.sh` draws on the Codex subscription. This also replaces "Code deals the counted fields" in Stage 1 above and "deal" in Stage 3: the whole table is drafted by the writer to the counts.
+
 ## Result
 
 ## Verdict
@@ -95,7 +97,7 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 ## Next
 
 **Pilot of about ten units with pictures (pt 1748), before any bulk writing.** The designer: "after this i want u to pilot around 10 units with images to see the direciton".
-1. Pick about ten looks across races, genders, jobs and styles, mercs and a few thralls (both rags and worn-out clothes). Deal their fields by the approved mix (`distribution.py`, `distribution-proposal.json`).
+1. Pick about ten looks across races, genders, jobs and styles, mercs and a few thralls (both rags and worn-out clothes). The AI writer makes their table to the approved mix (`distribution-proposal.json`; pt 1749: code rolls nothing).
 2. Write each character with one Opus medium call on the rewritten `unit-art.md`: character first (archetype, body, outfit, colours). Then its pose, then a place that fits the character (pt 1741, D-1254).
 3. Draw on the Codex subscription (E-0563 `draw.sh`), check with `check_pics.py`. No vision read by Opus or Sonnet; hold any refusal.
 4. Put them on tab 3 of claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo and wait for the designer.
