@@ -258,6 +258,7 @@ def fix(cats, passes=3):  # point 1770: up to three passes; an event still faili
         for f in os.listdir(OUT):
             if f.endswith(('.jsonl', '.json')): shutil.copy(f'{OUT}/{f}', f'{OUT}/first/{f}')
     H = collections.defaultdict(list); M = {}  # every version an event had, with its problems and its read
+    done = json.load(open(f'{OUT}/fixes.json')).get('best kept', {}) if os.path.exists(f'{OUT}/fixes.json') else {}  # had their three passes in an earlier run: never again
     def keep(P):
         R = json.load(open(f'{OUT}/reads.json'))
         for cat in cats:
@@ -265,7 +266,7 @@ def fix(cats, passes=3):  # point 1770: up to three passes; an event still faili
             for i, why in P[cat].items():
                 H[i].append({'event': E[i], 'why': why, 'cards': {k: v for k, v in R[cat]['cards'].items() if k.split()[0] == i}, 'ev': R[cat]['events'].get(i)})
     for p in range(1, passes + 1):
-        check(quiet=True); P = {c: problems(c) for c in cats}; n = sum(len(v) for v in P.values()); print(f'pass {p}: {n} events to fix', flush=True)
+        check(quiet=True); P = {c: {i: w for i, w in problems(c).items() if i not in done} for c in cats}; n = sum(len(v) for v in P.values()); print(f'pass {p}: {n} events to fix', flush=True)
         if not n: break
         keep(P)
         with cf.ThreadPoolExecutor(4) as ex: M[p] = dict(ex.map(lambda c: mend(c, P[c]), cats))
@@ -277,7 +278,7 @@ def fix(cats, passes=3):  # point 1770: up to three passes; an event still faili
             for cat, out, k in ex.map(lambda c: read_cat(c, set(P[c])), [c for c in cats if P[c]]):
                 R[cat]['cards'].update(out['cards']); R[cat]['events'].update(out['events'])
         json.dump(R, open(f'{OUT}/reads.json', 'w'), indent=1, ensure_ascii=False)
-    check(quiet=True); P = {c: problems(c) for c in cats}; left = {i for v in P.values() for i in v}
+    check(quiet=True); P = {c: {i: w for i, w in problems(c).items() if i not in done} for c in cats}; left = {i for v in P.values() for i in v}
     keep({c: {i: w for i, w in P[c].items()} for c in cats})
     R = json.load(open(f'{OUT}/reads.json')); chosen = {}
     for cat in cats:  # still failing: the version with the fewest problems stays (the latest on a tie)
@@ -289,7 +290,8 @@ def fix(cats, passes=3):  # point 1770: up to three passes; an event still faili
             if b['ev']: R[cat]['events'][e['id']] = b['ev']
         open(f'{OUT}/{cat}.jsonl', 'w').write(''.join(json.dumps(e, ensure_ascii=False) + '\n' for e in E))
     json.dump(R, open(f'{OUT}/reads.json', 'w'), indent=1, ensure_ascii=False)
-    json.dump({'passes': M, 'versions': H, 'best kept': chosen}, open(f'{OUT}/fixes.json', 'w'), indent=1, ensure_ascii=False)
+    if os.path.exists(f'{OUT}/fixes.json'): os.replace(f'{OUT}/fixes.json', f'{OUT}/fixes-{len(os.listdir(OUT))}.json')  # an earlier run's record kept
+    json.dump({'passes': M, 'versions': H, 'best kept': done | chosen}, open(f'{OUT}/fixes.json', 'w'), indent=1, ensure_ascii=False)
     check(quiet=True); print('still failing after', passes, 'passes:', len(chosen), 'events, best kept:', chosen)
 if __name__ == '__main__':
     cmd, args = sys.argv[1], sys.argv[2:]
