@@ -81,7 +81,7 @@ export const BUILDING_GLYPH: Record<string, string> = {
   Farm: '🌾', Pasture: '🐄', "Hunter's Lodge": '🏹', 'Work Yard': '🪵', Mine: '⛏️',
   Workshop: '🔧', Tailor: '🧵', Smithy: '⚒️', 'Alchemy Lab': '⚗️', Apothecary: '🌿', Kitchen: '🍳', Brewery: '🍺', Shrine: '⛩️', 'Mage Tower': '🔮', Scriptorium: '📜', Atelier: '🎨',
   'Mess Hall': '🍽️', Tavern: '🍻', Bathhouse: '🛁', Laundry: '🧺', Infirmary: '🏥', 'Common Room': '🛋️', Dormitory: '🏘️',
-  Prison: '🚪', 'Torture Chamber': '🗜️', 'Thrall Mess': '🥣', 'Discipline Yard': '🪢', 'Captive Yard': '🔒', 'Captive Market': '🏷️', "Broker's Hall": '💼',
+  Prison: '🚪', 'Torture Chamber': '🗜️', 'Pillory Hall': '🔨', Watchtower: '🗼', 'Thrall Mess': '🥣', 'Discipline Yard': '🪢', 'Captive Yard': '🔒', 'Captive Market': '🏷️', "Broker's Hall": '💼',
   'War Room': '🧭', Arsenal: '🛡️', Inn: '🏨', Reliquary: '🏺', 'Training Ground': '🎯', 'Training Pit': '🥊', Market: '🛒', 'Contracts Office': '📋', Warehouse: '📦', Embassy: '🏳️',
 };
 /** A building's glyph ('' for one with none). */

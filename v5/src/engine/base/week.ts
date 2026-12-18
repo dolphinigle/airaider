@@ -21,7 +21,7 @@ import { buildingWp, outputToggles, servicePoints, staffOf, staffTerror, toggleL
 import { unlockedGoods } from './tiles';
 import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
 import { uniqueBonus } from './bonus';
-import { TORTURE, mpText, weekControlShare } from './manpower';
+import { CONTROL_ROOMS, mpText, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
 import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, startItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems, startItems };
@@ -61,7 +61,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
   s.base.wp = {};
   s.base.made = {};
   s.base.starved = {};
-  s.base.control = 0; // D-1063: the Control the Torture Chamber's Thrall masters give this week (setMorale's share)
+  s.base.control = 0; // D-1063: the Control the Thrall masters give this week (setMorale's share)
   // D-0993: the battle items packed this week draw their upkeep first, from the stock the week's consumption draws on (Claude's
   // reading: the week the quest is sent); the pick was checked against the stock, so it is short only if the stock fell since
   for (const [g, n] of Object.entries(upkeep ?? {})) {
@@ -97,7 +97,7 @@ export function runHomeWork(s: GameState, away0: string[], ev: GameEvent[], upke
       }
     }
     const w = buildingWp(s, name, { ctx, act, staff: st, run }), out = w.wp; // D-0492: the one function for the building's work points
-    if (name === TORTURE) s.base.control = P.captives.controlPerWp * out; // D-1063: its Thrall masters' work (home mercs only) at its Effectiveness
+    if (CONTROL_ROOMS.includes(name)) s.base.control += P.captives.controlPerWp * out; // D-1063, D-1103 point 1786: every Control building's Thrall masters' work (home mercs only) at its Effectiveness
     s.base.wp[name] = { ...w, ...(charged ? { toggleWork: charged } : {}), each: present.map((_, i) => (raw > 0 ? (out * powers[i]!) / raw : 0)) }; // point 1251: each worker's own work (the Inn's and the Captive Market's tickets)
     s.base.output[name] = out;
     // D-0549: the tile plan buildingWp ran (D-0406's Output event is in its units, never in the work output) is the week's making

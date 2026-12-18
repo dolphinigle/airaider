@@ -404,7 +404,7 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - **Check:** `R38` (every Y_t is a thrall's Lv 21 dread goods over every dread option; the room check from T2; Terror's hull).
 - **Status:** holds from T2: the room check reads from T2, the designer on T1's few thralls: "eh its fine, T1 usually thrall is very few / non existant" (D-1103 point 1276); late in T1 a thrall's 1.96 WP of dread goods (Lv 6) outgrow T1's six dread items (1.54 WP), accepted.
 
-**R39. A thrall's Defiance = the row's Merc WP at its earned level; Control = 4 × its masters' WP at the Torture Chamber's Effectiveness,** a building like any other.
+**R39. A thrall's Defiance = the row's Merc WP at its earned level; Control = 4 × its masters' WP at their Control building's Effectiveness,** a building like any other (the Torture Chamber, Pillory Hall, the Watchtower; D-1103 point 1788: the purchases count one of the three, the Lv 21 workers split the masters evenly over them).
 - Designer: "yes defiance should read its earned level." (D-1063); "torture chamber toggle SHOULD BEHAVE EXACTLY LIKE OTHERS: ITS EFFECTIVENESS. at the GUIDE TABLE's standard level + effectiveness it should handle 4 thralls????" (D-1069).
 - **Reads:** every row.
 - **Check:** `R39` (the written Defiance = the Merc WP the written `contracts.effTarget` gives, read as the engine reads it, straight lines between its points; `captives.controlPerWp` 4).

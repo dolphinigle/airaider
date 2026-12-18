@@ -21,7 +21,7 @@ import { arsenalE, unlockedItems } from '../quest/items';
 import { needFree } from '../events/read';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BATTLE_ITEMS, BUILDINGS, DREADS, GOODS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
-import { controlNow, controlView, setControlProjector, TORTURE as TORTURE_ROOM, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
+import { controlNow, controlView, setControlProjector, builtControl, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt, standingOf, tierAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { starText } from '../text';
@@ -68,7 +68,7 @@ export const projectedState = (s: GameState): GameState => projectWeek(s).projec
  */
 export interface ControlAhead { control: number; defiance: number; share: number }
 // point 1532: the shown Control while planning is the projection's (the week's toggles on the week's stock), as the card and the week
-setControlProjector(s => (s.base.buildings[TORTURE_ROOM] ? P.captives.controlPerWp * (projectWeek(s).projected.base.wp[TORTURE_ROOM]?.wp ?? 0) : 0));
+setControlProjector(s => { const on = builtControl(s); if (!on.length) return 0; const wp = projectWeek(s).projected.base.wp; return on.reduce((a, n) => a + P.captives.controlPerWp * (wp[n]?.wp ?? 0), 0); });
 export function controlAhead(s: GameState): ControlAhead | null {
   if (s.phase !== 'plan') return null;
   // next week: the projected state read the same way (its own week as it will run: its toggles, its masters, its thralls' Defiance)
@@ -251,7 +251,7 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
   for (const x of parts.moodlets) rows.push({ kind: 'moodlet', label: x.label, icon: x.morale > 0 ? '☺' : '☹', value: x.morale, tip: [`moodlet: ${P.moodlets.kinds[x.kind]?.morale != null ? `a fixed ${x.morale > 0 ? '+' : ''}${x.morale} Morale at every level` : `${x.points > 0 ? '+' : ''}${n1(x.points)} points (1% of the level's Morale each)`}${x.left == null ? ', while it lasts' : `, ${x.left} week${x.left === 1 ? '' : 's'} left, fading`}`] });
   if (Math.abs(parts.relic) >= 0.005) rows.push({ kind: 'relic', label: 'Relic', icon: RUNG_GLYPH.relic!, value: parts.relic, tip: ['the Morale mod of the relic it holds'] });
   // D-1063: the Control shortfall cuts every thrall's Terror to Control / Defiance
-  if (terror && parts.control <= -0.005) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: parts.control, tip: ['Control short: more Thrall masters at the Torture Chamber (or its Effectiveness) bring it back'] });
+  if (terror && parts.control <= -0.005) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: parts.control, tip: ['Control short: more Thrall masters (or their buildings\' Effectiveness) bring it back'] });
   if (parts.prestige <= -0.005) rows.push({ kind: 'penalty', label: 'Prestige short', icon: '◆', value: parts.prestige, tip: [`Prestige held is short of the Prestige in use: ${terror ? 'Terror' : 'Morale'} at held / in use`, 'more Prestige (Prestige buildings, rungs) brings it back'] }); // D-1103 point 1291
   // The designer, 2026-11-15: "change \"no food\" to \"no mess hall\" or osmething, its misleading": the penalty row names its cause
   // ("Mess Hall has no worker", "Tavern not built"), or that the need's goods ran out, never a bare "No Food"

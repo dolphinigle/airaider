@@ -14,6 +14,7 @@ import { manpowerAt, rungAt, rungManpower, rungsHeld, rungsPaid } from './ladder
 import { buildingWp, figText, staffOf, wpCtx } from './wp';
 import { awayIds } from '../contracts/read';
 import { findUnit } from '../util';
+import { BUILDINGS } from '../data';
 import { jobsOf } from './rules';
 import { housingFull } from './actions';
 import { PRISON, bedWord, housingCapAt, treeOf } from './tree';
@@ -148,16 +149,26 @@ export function limitLines(s: GameState): string[] {
 // ------------------------------------------------------------ Control and Defiance (D-1063; supersedes D-0816's headcount)
 
 export const TORTURE = 'Torture Chamber';
-/** The Thrall masters at work: mercs in the Torture Chamber's worker Job, home (not on the quest or a loan, not taught). `away`: the
+/** D-1103 points 1784, 1786: the buildings whose Thrall masters give Control, each on its own skill (the Torture Chamber Intimidation, Pillory
+ *  Hall Melee, the Watchtower Ranged): every building whose card's output is Control. "Thrall masters" = all their workers (a Torturer, a
+ *  Punisher, an Overseer: the designer, "the jobs should be differently named"). Their Control sums; a company builds whichever fit its mercs. */
+export const CONTROL_ROOMS: readonly string[] = Object.values(BUILDINGS).filter(b => b.base.text === 'Control').map(b => b.name);
+export const builtControl = (s: GameState): string[] => CONTROL_ROOMS.filter(b => s.base.buildings[b]);
+const orList = (xs: readonly string[]): string => (xs.length > 1 ? `${xs.slice(0, -1).join(', ')} or ${xs[xs.length - 1]}` : xs[0] ?? '');
+/** The Control building a Control line opens: the built one with the most masters, else the first by name order of the cards. */
+export const controlRoom = (s: GameState): string => builtControl(s).sort((a, b) => workersAt(s, b) - workersAt(s, a))[0] ?? TORTURE;
+/** A Control building's Job name, for the words. */
+const masterName = (b: string): string => jobsOf(b).find(j => j.kind === 'worker')?.name ?? 'Thrall master';
+const workersAt = (s: GameState, b: string): number => s.base.buildings[b]!.jobs.reduce((a, j) => a + j.workers.length, 0);
+/** The Thrall masters at work: mercs in the Control buildings' worker Jobs, home (not on the quest or a loan, not taught). `away`: the
  *  units away (default: this plan's squad and loans while planning, nobody otherwise). */
 export function mastersAtWork(s: GameState, away: string[] = s.phase === 'plan' ? awayIds(s) : []): Merc[] {
-  const b = s.base.buildings[TORTURE];
-  return b ? staffOf(s, b, wpCtx(s, away)).present.filter(m => !m.thrall) : [];
+  return builtControl(s).flatMap(n => staffOf(s, s.base.buildings[n]!, wpCtx(s, away)).present.filter(m => !m.thrall));
 }
-/** D-1063: Control = P.captives.controlPerWp x the Torture Chamber's work points: its Thrall masters at work, at its Effectiveness
- *  (tier steps, toggles the stock covers, relic, gold levels), as buildingWp counts any building. No Torture Chamber: 0. */
+/** D-1063: Control = P.captives.controlPerWp x the Control buildings' work points: each one's Thrall masters at work, at its Effectiveness
+ *  (tier steps, toggles the stock covers, relic, gold levels), as buildingWp counts any building. None built: 0. */
 export function controlNow(s: GameState, away: string[] = s.phase === 'plan' ? awayIds(s) : []): number {
-  return s.base.buildings[TORTURE] ? P.captives.controlPerWp * buildingWp(s, TORTURE, { ctx: wpCtx(s, away) }).wp : 0;
+  return builtControl(s).reduce((a, n) => a + P.captives.controlPerWp * buildingWp(s, n, { ctx: wpCtx(s, away) }).wp, 0);
 }
 /** D-1063: a thrall's Defiance: P.captives.defiance at its EARNED level (never its Terror-capped one). */
 export const defianceOf = (m: Pick<Merc, 'level'>): number => {
@@ -173,7 +184,7 @@ export const weekControlShare = (s: GameState): number => controlShare(s.base.co
 
 /**
  * D-1103 point 1532 (the designer: "my torture chamber total Wp is 84, yet my control is 156?"; "im guessing its the toggles"; "thats bugged"):
- * while planning, Control is read on the week as planned (week/views registers it: the projection's Torture Chamber work, its toggles run
+ * while planning, Control is read on the week as planned (week/views registers it: the projection's Control buildings' work, their toggles run
  * on the stock as the week will have it, the number its card shows and the week applies), not recounted on today's stock, which dropped
  * the toggles whose goods the week makes first (+140% of Effectiveness gone from the shown Control). Null: no projection (controlNow).
  */
@@ -187,11 +198,11 @@ const plannedControl = (s: GameState): number | null => {
 
 /** Control and Defiance now; Control from this week as planned (the masters home). */
 export interface ControlView { control: number; defiance: number; share: number; masters: number; thralls: number; built: boolean; text: string }
-/** "Control 23 / Defiance 36: Terror at 64%", both UIs (the Torture Chamber, the thralls' Terror list, End week, the plan warning). */
+/** "Control 23 / Defiance 36: Terror at 64%", both UIs (the Control buildings, the thralls' Terror list, End week, the plan warning). */
 export function controlView(s: GameState, control = plannedControl(s) ?? controlNow(s)): ControlView {
-  const defiance = defianceSum(s), share = controlShare(control, defiance), thralls = s.roster.thralls.length, built = !!s.base.buildings[TORTURE];
+  const defiance = defianceSum(s), share = controlShare(control, defiance), thralls = s.roster.thralls.length, built = builtControl(s).length > 0;
   const head = `Control ${figText(control)} / Defiance ${figText(defiance)}`;
-  const text = !thralls ? `${head}: no thralls to hold` : `${head}: Terror at ${Math.round(share * 100)}%${built ? '' : ` (no ${TORTURE}: its Thrall masters give Control)`}`;
+  const text = !thralls ? `${head}: no thralls to hold` : `${head}: Terror at ${Math.round(share * 100)}%${built ? '' : ` (no ${orList(CONTROL_ROOMS)}: their Thrall masters give Control)`}`;
   return { control, defiance, share, masters: mastersAtWork(s).length, thralls, built, text };
 }
 /** End week's (the plan's) warning while the thralls' Defiance is over Control this week as planned; '' when Control covers it. */
@@ -199,9 +210,9 @@ export function controlWarning(s: GameState): string {
   const v = controlView(s);
   if (v.share >= 1 - EPS) return '';
   const short = v.defiance - v.control;
-  const fix = !v.built ? `Build the ${TORTURE}: its Thrall masters give Control`
-    : !v.masters ? `Put a merc on the ${TORTURE} as Thrall master: each gives ${figText(P.captives.controlPerWp)} Control a point of its work`
-    : (() => { const each = v.control / v.masters, more = Math.ceil(short / each - EPS); return `About ${more} more Thrall master${more === 1 ? '' : 's'} at your masters' ${figText(each)} Control each (or raise the ${TORTURE}'s Effectiveness)`; })();
+  const fix = !v.built ? `Build the ${orList(CONTROL_ROOMS)}: their Thrall masters give Control`
+    : !v.masters ? `Put a merc to work as ${orList(builtControl(s).map(b => `${masterName(b)} at the ${b}`))}: each gives ${figText(P.captives.controlPerWp)} Control a point of its work`
+    : (() => { const each = v.control / v.masters, more = Math.ceil(short / each - EPS); return `About ${more} more Thrall master${more === 1 ? '' : 's'} at your masters' ${figText(each)} Control each (or raise the ${orList(builtControl(s))}'s Effectiveness)`; })();
   return `Thralls under-held: ${v.text}; ${figText(short)} more Control needed. ${fix}.`;
 }
 

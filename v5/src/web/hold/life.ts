@@ -7,7 +7,7 @@
 
 import { useEffect, useRef } from 'react';
 import type { GameState } from '../../engine/types';
-import { P, activeLessons, awayIds, loanedOut, slotOf, type Cell } from '../../engine/index';
+import { CONTROL_ROOMS, P, activeLessons, awayIds, builtControl, loanedOut, slotOf, type Cell } from '../../engine/index';
 import { jobsOf } from '../../engine/base';
 import { BUILDINGS, DREADS, NEED_BUILDING } from '../../engine/data';
 
@@ -21,7 +21,7 @@ export const BREAK = { min: 20, max: 40, stay: 4 }; // seconds between breaks, a
 
 const isMorale = (name: string): boolean => BUILDINGS[name]?.category === 'Morale';
 const isPrestige = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
-const WAR_ROOM = 'War Room', DORM = 'Dormitory', PRISON = 'Prison', TORTURE_ROOM = 'Torture Chamber', PIT_ROOM = 'Training Pit';
+const WAR_ROOM = 'War Room', DORM = 'Dormitory', PRISON = 'Prison', PIT_ROOM = 'Training Pit';
 /** D-1103 point 1448 (the designer: "a torture chamber can have like 10 workers right? thats probably too crowded in the base sprites"): the
  *  Torture Chamber's workers drawn at their posts; the rest stand behind a thrall each, at work there. */
 export const TORTURE_POSTS = 3;
@@ -88,10 +88,11 @@ export function lifeOf(s: GameState): Body[] {
   for (const c of s.roster.pens ?? []) sparAt(c.id, true); // a captive trainee at the Pit (otherwise unseen in the pens)
   // D-1103 point 1448: the Torture Chamber's workers past its first TORTURE_POSTS (in their Job's order) each stand behind a thrall at home,
   // at work there (their work pose: a Thrall master's whip), one to a thrall, picked by hash for the week; with no thrall left, they lounge
-  const tc = s.base.buildings[TORTURE_ROOM], order = tc ? tc.jobs.flatMap(j => j.workers) : [];
-  const extra = at.filter(x => x.room === TORTURE_ROOM && x.pose === 'work').sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)).slice(TORTURE_POSTS);
+  // (point 1786: each Control building holds its own TORTURE_POSTS)
+  const extra = builtControl(s).flatMap(n => { const order = s.base.buildings[n]!.jobs.flatMap(j => j.workers);
+    return at.filter(x => x.room === n && x.pose === 'work').sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)).slice(TORTURE_POSTS); });
   if (extra.length) {
-    const free = at.filter(x => x.thrall && !x.away && x.room !== GATE && x.room !== TORTURE_ROOM && x.pose !== 'pit' && x.pose !== 'spar').map(x => x.id).sort((a, b) => hash(`${s.week}:${a}:whip`) - hash(`${s.week}:${b}:whip`));
+    const free = at.filter(x => x.thrall && !x.away && x.room !== GATE && !CONTROL_ROOMS.includes(x.room) && x.pose !== 'pit' && x.pose !== 'spar').map(x => x.id).sort((a, b) => hash(`${s.week}:${a}:whip`) - hash(`${s.week}:${b}:whip`));
     for (const w of extra) {
       const tid = free.shift(), tx = tid ? at.find(x => x.id === tid) : undefined;
       if (tx) Object.assign(w, { room: tx.room, behind: tx.id, flip: true, rank: tx.rank });

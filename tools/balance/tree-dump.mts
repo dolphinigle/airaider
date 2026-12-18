@@ -17,7 +17,7 @@ const { LEDGER, JOBS, RESEARCH, NEED_BUILDING } = D;
 
 const buildings = LEDGER.buildings.map((b: any) => ({
   name: b.name, category: b.category, buildTier: T.buildTier(b.name), production: T.isProduction(b.name), housing: T.isHousing(b.name),
-  prestige: T.isPrestigeBuilding(b.name), need: T.NEED_OF[b.name] ?? null, goldBranch: T.hasGoldBranch(b.name), baseGoods: b.base.goods,
+  prestige: T.isPrestigeBuilding(b.name), need: T.NEED_OF[b.name] ?? null, goldBranch: T.hasGoldBranch(b.name), control: b.base.text === 'Control', baseGoods: b.base.goods,
   jobs: (JOBS[b.name] ?? []).map((j: any, k: number) => ({ name: j.name, skill: j.skill, max: j.max, who: j.who, kind: j.kind, base: T.baseSlots(b.name, k) })),
   holdsPrestige: T.costsPrestige(b.name), // D-1103 point 1635: only a production building's purchases hold Prestige, its research too
   buildHalf: T.buildHalf(b.name), // D-1165: the half-tier its build is bought in (TX of its opening tier)

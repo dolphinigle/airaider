@@ -93,11 +93,11 @@ export interface JobDef { name: string; skill: SkillName | null; max: number | n
 // Trainer teaches on the skill it teaches (teacherSkill), so any merc may take the seat; its card's Leadership is only the seat's own skill
 // D-1244 (D-1103 point 1056): the Training Pit's Trainer too (it teaches what it is better at; Obedience and making a thrall need Intimidation)
 const ANY_HAND_JOBS = new Set(['Colosseum/Gladiator', 'Training Ground/Trainer', 'Training Pit/Trainer']);
-/** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Torture Chamber's Thrall master (D-0428);
+/** base.md table: the Jobs that take mercs only where the ledger card does not say it: the Control buildings' Thrall masters (D-0428, D-1103 point 1786: a Torturer, a Punisher, an Overseer);
  *  D-0845: the Recruiter, the Trader, the Broker and the Steward; D-1068: the Captive Market's Trafficker. D-1103 point 1095: both Trainers
  *  take a thrall too (it teaches any skill but Obedience; a captive's conversion stays a merc's). Points 1644, 1646: the Envoy and the Recruiter too.
  *  FT-109: the Broker's Hall's Handler (as the Captive Market's Trafficker). */
-const MERC_ONLY_JOBS = new Set(["Broker's Hall/Handler", 'Captive Market/Trafficker', 'Torture Chamber/Thrall master', 'Contracts Office/Broker', 'Guild Hall/Steward']);
+const MERC_ONLY_JOBS = new Set(["Broker's Hall/Handler", 'Captive Market/Trafficker', 'Torture Chamber/Torturer', 'Pillory Hall/Punisher', 'Watchtower/Overseer', 'Contracts Office/Broker', 'Guild Hall/Steward']);
 
 function normJob(building: string, j: JobRow): JobDef {
   const phrase = j.skill.split(';')[0]!.trim();
@@ -113,7 +113,7 @@ export const JOBS: Record<string, JobDef[]> = Object.fromEntries(LEDGER.building
 // ------------------------------------------------------------ research.json (docs/research-mock.html)
 
 export interface ResearchNode { id: string; parents: string[]; subtitle: string; start: boolean; anyParent?: boolean }
-/** A research node's parents are met: all of them, or any one for an `anyParent` node (none since D-1178: the Broker's Hall's Forge path went). */
+/** A research node's parents are met: all of them, or any one for an `anyParent` node (the thralls' three need buildings: any one Control building, D-1103 point 1786). */
 export const parentsMet = (n: Pick<ResearchNode, 'parents' | 'anyParent'> | undefined, owned: readonly string[]): boolean =>
   !n || !n.parents.length || (n.anyParent ? n.parents.some(p => owned.includes(p)) : n.parents.every(p => owned.includes(p)));
 export interface ResearchSection { name: string; note: string; ramp: boolean; nodes: ResearchNode[] }

@@ -22,7 +22,7 @@ import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
 import { buildingEff } from '../base/index';
-import { controlNow } from '../base/manpower';
+import { CONTROL_ROOMS } from '../base/manpower';
 import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, prestigeBar, projectedState, type CostItem } from './views';
 import { OFFICE, officeText } from '../contracts/index';
 import { lessonFor } from '../base/training';
@@ -83,7 +83,7 @@ const SERVICE_KEY: Record<string, Omit<KeyInfo, 'kind'>> = {
   'Training Ground': { label: 'XP', icon: '✦', unit: 'a student a week' },
   'Training Pit': { label: 'XP', icon: '✦', unit: 'a captive a week' },
   'Contracts Office': { label: 'Broker gold', icon: '🪙', unit: 'a week' }, // D-1019, D-1035: the Broker's work, paid as gold
-  'Torture Chamber': { label: 'Control', icon: '🔗', unit: 'over the thralls\' Defiance' }, // D-1063: its Thrall masters' work x P.captives.controlPerWp
+  ...Object.fromEntries(CONTROL_ROOMS.map(b => [b, { label: 'Control', icon: '🔗', unit: 'against the thralls\' Defiance' }])), // D-1063: its own Thrall masters' work x P.captives.controlPerWp
 };
 export function keyInfo(name: string): KeyInfo {
   const need = NEED_OF[name];
@@ -101,6 +101,7 @@ const meanStars = (kind: 'recruit' | 'captive', n: number): number => meanTicket
 /** A Quests building's key number this week as planned (the projection's output, read by the engine's own rules). */
 function serviceValue(s: GameState, name: string): number {
   const p = projectedState(s);
+  if (CONTROL_ROOMS.includes(name)) return r1(P.captives.controlPerWp * (p.base.wp[name]?.wp ?? 0)); // D-1063, D-1103 point 1786: its own share of the Control, this week as planned
   switch (name) {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
     case 'Inn': return r1(meanStars('recruit', ticketRolls(p, 'Inn'))); // D-1103 point 1499: the ticket's mean star, the best of its rolls
@@ -114,7 +115,6 @@ function serviceValue(s: GameState, name: string): number {
     case 'Training Pit': return pitXp(s);
     case 'Contracts Office': return Math.round(buildingEff(p, 'Contracts Office') * 100);
     case "Broker's Hall": return Math.round(buildingEff(p, "Broker's Hall") * 100);
-    case 'Torture Chamber': return r1(controlNow(s)); // D-1063: this week as planned (the masters home)
     default: return buildingKey(s, name).value;
   }
 }

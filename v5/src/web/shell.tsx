@@ -257,7 +257,7 @@ function ControlChip({ s }: { s: GameState }) {
   const c = controlView(s), a = controlAhead(s), short = c.share < 1 - 1e-9;
   const now = `${figText(c.control)} / ${figText(c.defiance)}`;
   return <span data-testid="control"><Chip icon="🔗" n={now} tone="terror" short={short}
-    tip={['Control / Defiance', c.text, a && `after this week: Control ${figText(a.control)} / Defiance ${figText(a.defiance)}${a.defiance > 0 ? ` (Terror at ${Math.round(a.share * 100)}%)` : ''}`, `the ${c.masters} Thrall master${c.masters === 1 ? '' : 's'} at the Torture Chamber against the ${c.thralls} thrall${c.thralls === 1 ? '\'s' : 's\''} Defiance (it grows with their level)`, short ? "short: every thrall's Terror falls in proportion" : 'held: the thralls\' Terror counts in full']} /></span>;
+    tip={['Control / Defiance', c.text, a && `after this week: Control ${figText(a.control)} / Defiance ${figText(a.defiance)}${a.defiance > 0 ? ` (Terror at ${Math.round(a.share * 100)}%)` : ''}`, `the ${c.masters} Thrall master${c.masters === 1 ? '' : 's'} against the ${c.thralls} thrall${c.thralls === 1 ? '\'s' : 's\''} Defiance (it grows with their level)`, short ? "short: every thrall's Terror falls in proportion" : 'held: the thralls\' Terror counts in full']} /></span>;
 }
 
 /** D-1103 point 1063 (the designer: "add a shortcut for captive list in ttop bar"): captives held / pens, shown once the Prison's pens

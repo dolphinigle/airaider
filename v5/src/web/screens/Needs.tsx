@@ -346,7 +346,7 @@ function Thralls({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
           tip={['Terror', `now ${num(terror)} → ${num(proj)} after this week`, top != null ? `the highest next level needs ${num(top)}` : 'top level']} />
         <span className="lv-marr"><MoraleArrow now={terror} after={proj} /></span>
       </div>
-      {(() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control" {...tip(['Control', 'the Torture Chamber\'s Thrall masters\' work against the thralls\' Defiance (it grows with their level)', 'short, every thrall\'s Terror falls in proportion'])}>🔗 {controlLine(s)}</p>; })()}
+      {(() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control" {...tip(['Control', 'the Thrall masters\' work against the thralls\' Defiance (it grows with their level)', 'short, every thrall\'s Terror falls in proportion'])}>🔗 {controlLine(s)}</p>; })()}
       <div className="lv-faces">
         {gs.map(({ m, g }) => {
           const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id);
@@ -405,7 +405,7 @@ function NeedsScreen({ s, cs, send, act, toast, who }: ScreenProps & { who: 'mer
         {list.map(n => <NeedDial key={n} s={s} need={n} selected={n === tab} onOpen={() => openNeed(n)} />)}
       </Panel>
       <ToggleList s={s} who={who} onOpen={openNeed} />
-      {thralls && units.length > 0 && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control" {...tip(['Control', 'the Torture Chamber\'s Thrall masters\' work against the thralls\' Defiance (it grows with their level)', 'short, every thrall\'s Terror falls in proportion'])}>🔗 {controlLine(s)}</p>; })()}
+      {thralls && units.length > 0 && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control" {...tip(['Control', 'the Thrall masters\' work against the thralls\' Defiance (it grows with their level)', 'short, every thrall\'s Terror falls in proportion'])}>🔗 {controlLine(s)}</p>; })()}
       <div className="lv-grid" data-testid="level-strip">
         {gates.map(({ m, g }) => <MercGate key={m.id} s={s} m={m} g={g} cs={cs} send={send} act={act} />)}
       </div>

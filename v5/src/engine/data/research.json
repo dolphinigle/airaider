@@ -70,7 +70,7 @@
   },
   {
    "name": "Captives",
-   "note": "Housing, Control and the thralls' three needs; thralls come around tier 2. point 1225: the Training Pit, then the Torture Chamber, then the thralls' three needs.: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control before the first thrall is made (in the Training Pit's conversion lesson).",
+   "note": "Housing, Control and the thralls' three needs; thralls come around tier 2. point 1225: the Training Pit, then a Control building (the Torture Chamber, Pillory Hall or the Watchtower, any one), then the thralls' three needs.: the Prison houses captives and thralls; the Control buildings' Thrall masters give Control before the first thrall is made (in the Training Pit's conversion lesson).",
    "ramp": false,
    "nodes": [
     {
@@ -92,32 +92,57 @@
      "parents": [
       "Training Pit"
      ],
-     "subtitle": "Thrall masters · Control",
+     "subtitle": "Control · Intimidation",
+     "start": false
+    },
+    {
+     "id": "Pillory Hall",
+     "parents": [
+      "Training Pit"
+     ],
+     "subtitle": "Control · Melee",
+     "start": false
+    },
+    {
+     "id": "Watchtower",
+     "parents": [
+      "Training Pit"
+     ],
+     "subtitle": "Control · Ranged",
      "start": false
     },
     {
      "id": "Captive Yard",
      "parents": [
-      "Torture Chamber"
+      "Torture Chamber",
+      "Pillory Hall",
+      "Watchtower"
      ],
      "subtitle": "Wellbeing",
-     "start": false
+     "start": false,
+     "anyParent": true
     },
     {
      "id": "Thrall Mess",
      "parents": [
-      "Torture Chamber"
+      "Torture Chamber",
+      "Pillory Hall",
+      "Watchtower"
      ],
      "subtitle": "Food · vegetables, water",
-     "start": false
+     "start": false,
+     "anyParent": true
     },
     {
      "id": "Discipline Yard",
      "parents": [
-      "Torture Chamber"
+      "Torture Chamber",
+      "Pillory Hall",
+      "Watchtower"
      ],
      "subtitle": "Discipline · wood, flax",
-     "start": false
+     "start": false,
+     "anyParent": true
     },
     {
      "id": "Captive Market",

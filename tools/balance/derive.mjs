@@ -805,7 +805,11 @@ function deriveOnce(C) {
   // the rooms are hold slots of base.housing.beds (D-1200; the audit, 2026-12-09: the paper still counted a one-bed room a manpower unit, so
   // T1-T4 had 6 / 11 / 10 / 8 rooms, not R121's 2 / 4 / 3 / 3 slots, and the weeks ran 3-4% long): the Dormitory's slots bought are R121's
   // (D.roomLevels, the first row whose manpower passes each slot's beds), each in its level's tier
+  // D-1103 point 1786: a company needs one Control building and picks it by its mercs, so the purchases count one of the three (the first); a
+  // second or third is the player's choice, paid like any building it could do without
+  const spareControl = new Set(C.buildings.filter(b => b.control).slice(1).map(b => b.name));
   for (const b of C.buildings) {
+    if (spareControl.has(b.name)) continue;
     // the research holds the Prestige, the Build takes the price; a building researched at the start (the engine's START_RESEARCH: the
     // Library) holds none, its Build still bought (the audit, 2026-12-09)
     if (!starts.has(b.name)) add(b.name, 'research + build', b.buildHalf ?? tierHalf(b.buildTier), 'build', !(C.startResearch ?? []).includes(b.name) && b.holdsPrestige); // D-1103 point 1635: only a production building's research holds Prestige
@@ -871,13 +875,12 @@ function deriveOnce(C) {
       spreadAll(dreadItems, c.thralls * dreadItems.length * th.inc[3]);
       const presT = C.buildings.filter(b => b.prestige && b.jobs.some(j => j.who !== 'merc')).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
       spreadAll(presT, r.pGoods); spreadAll(moraleToggles(t), r.dGoods);
-      const tc = C.buildings.find(b => b.name === 'Torture Chamber');
-      // D-1103 point 1786: C.controlToggles (the Production Chains page's, from balance-chains.mjs) = one list of toggle goods a Control building,
-      // the masters split evenly over them; without it the engine's one building
-      const ctl = C.controlToggles ?? [(tc?.nodes ?? []).filter(n => n.kind === 'toggle' && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0])];
-      for (const gs of ctl) spreadAll(gs, (c.masters * th.togGoods[L - 1]) / ctl.length);
+      // D-1103 point 1786 (the designer: "assume its equally distributed bteween the three control buildings"): the masters split evenly over the
+      // Control buildings (the Torture Chamber, Pillory Hall, the Watchtower), each drawing its own toggles' goods
+      const ctl = C.buildings.filter(b => b.control).map(b => [b.name, b.nodes.filter(n => n.kind === 'toggle' && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0])]);
+      for (const [, gs] of ctl) spreadAll(gs, (c.masters * th.togGoods[L - 1]) / ctl.length);
       const thrallAt = placesOf(L, at0), mercAt = placesOf(L), rnd = o => Object.fromEntries(Object.entries(o).map(([b, x]) => [b, Math.round(x * 100) / 100]));
-      D.workers21 = { L, merc: { at: rnd(mercAt), total: sum(Object.values(mercAt)), have: r.producers + r.sqWork - mo.staffN[L - 1], people: r.m, mercs: r.m, thralls: 0, masters: 0 },
+      D.workers21 = { L, control: ctl, merc: { at: rnd(mercAt), total: sum(Object.values(mercAt)), have: r.producers + r.sqWork - mo.staffN[L - 1], people: r.m, mercs: r.m, thralls: 0, masters: 0 },
         thrall: { at: rnd(thrallAt), total: sum(Object.values(thrallAt)), have: c.producers + r.sqWork - mo.staffN[L - 1], people: r.m, mercs: c.mercs, thralls: c.thralls, masters: c.masters } }; }
     let had = 0;
     D.placesBought = D.placesAt.map((at, i) => { const want = Math.max(had, sum(Object.values(at).map(x => Math.max(0, Math.round(x) - 1)))), n = want - had; had = want;

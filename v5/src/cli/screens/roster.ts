@@ -55,7 +55,7 @@ function moraleLines(s: GameState, m: Merc): string[] {
   return [
     `  ${ms.stat} after this week, where it comes from:`,
     ...ms.rows.map(r => `    ${r.icon} ${r.label} ${sg(r.value)}${tips(r) ? ` (${tips(r)})` : ''}`),
-    ...(m.thrall ? [`    Defiance ${r1(defianceOf(m))} (by its earned Lv ${m.level}; the thralls' Defiance against the Torture Chamber's Control: ${controlLine(s)})`] : []), // D-1063
+    ...(m.thrall ? [`    Defiance ${r1(defianceOf(m))} (by its earned Lv ${m.level}; the thralls' Defiance against the Thrall masters' Control: ${controlLine(s)})`] : []), // D-1063
     `    Total ${moraleArrowText(ms.now, ms.total)} · supports ${levelWords(ms.support)}${ms.level >= P.roster.topLevel ? ' (top level)' : ms.need == null ? ` · Lv ${ms.level + 1} out of reach` : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
   ];
 }

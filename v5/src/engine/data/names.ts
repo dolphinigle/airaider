@@ -110,10 +110,21 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     specials: { 'Second Request': 'one side quest more on the board' },
   },
   'Torture Chamber': {
-    icon: '🔗', gold: 'Sharper Irons', role: 'Thrall masters work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
+    icon: '🔗', gold: 'Sharper Irons', role: 'Torturers (Intimidation) work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A cold room under the keep.', noun: 'tools',
     steps: [s('Dungeon', 'Chains on the walls.'), s('Inquisitory', 'Questions, and the means to ask them.'), s('Black Keep', 'Nobody speaks of it above ground.')],
     items: { 'Rawhide Whips': 'Rawhide Whips', Chains: 'Chains', 'Shock Collars': 'Shock Collars' },
     specials: { 'Iron Locks': 'captives and thralls try to escape less often: at most once in 54 weeks instead of 36' }, // D-1103 point 1240
+  },
+  // D-1103 points 1784, 1786: the other two Control buildings (the steps' names Claude's)
+  'Pillory Hall': {
+    icon: '🔗', gold: 'Heavier Clubs', role: 'Punishers (Melee) work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'One pillory and a stout club.', noun: 'tools',
+    steps: [s('Punishment Hall', 'Pillories down both walls.'), s('Hall of Shame', 'Everyone walks past, so everyone learns.'), s('House of Correction', 'They come out very polite.')],
+    items: {},
+  },
+  Watchtower: {
+    icon: '🔗', gold: 'Sharper Eyes', role: 'Overseers (Ranged) work here. Their work is Control, which holds the thralls\' Defiance down.', build: 'A ladder, a platform and a bow.', noun: 'gear',
+    steps: [s('Guard Tower', 'Thick walls, narrow windows.'), s('Signal Tower', 'One flash and every guard comes running.'), s('Eagle Tower', 'Nothing in the yard moves unseen.')],
+    items: {},
   },
   'Thrall Mess': {
     icon: '🥣', gold: 'Fuller Troughs', role: 'Thralls eat here. What they eat is their Food Terror.', build: 'A trough and a ladle.', noun: 'rations',

@@ -34,7 +34,7 @@ export { RESEARCH_GROUPS, RESEARCH_ORDER, byPayback, foldText, groupLabel, resea
 export type { NodeView, OutlineGroup, OutlineRow, SinkSort, TierView } from './outline';
 export { boxRung, boxRungs, boxesPaid, type BoxRung } from './ladder';
 export { claimRungs, firstRelicRung, isMainRung, isRecruitRung, rungReward, limitAfter, manpowerAt, manpowerWords, nextRung, rung, rungAt, rungFor, rungManpower, rungsHeld, rungsPaid, rungsReached, paidAt, srcRung, prestigeTierOf, standingAt, standingOf, tierAt } from './ladder';
-export { TORTURE, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, manpowerFits, manpowerOver, manpowerWarn, overWarning, workBlock, workFits, overWork, workingIds, workingManpower, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './manpower';
+export { TORTURE, CONTROL_ROOMS, builtControl, controlRoom, controlNow, controlShare, controlView, controlWarning, defianceOf, defianceSum, weekControlShare, joinBlock, limitLines, manpowerFits, manpowerOver, manpowerWarn, overWarning, workBlock, workFits, overWork, workingIds, workingManpower, manpowerLimit, manpowerRung, manpowerTake, manpowerUsed, manpowerView, mastersAtWork, mpText, nextManpower, nextManpowerText, type ManpowerNext } from './manpower';
 export type { ControlView, ManKind, ManpowerView } from './manpower';
 export { warehouseE, decayFactor, decayLevels, decayRate, decayText, decayWeek, goldDecay, goodDecay } from './decay';
 export type { Rung, RungKind, RungView, Standing } from './ladder';

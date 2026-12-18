@@ -470,13 +470,14 @@ export const isPlaceNode = (building: string, id: string): boolean => {
   const n = treeOf(building).find(x => x.id === id);
   return !!n && (n.kind === 'room' || n.kind === 'slot' || n.id === PLACE_NODE);
 };
-/** A place node's buy in words, both UIs: "a room", "a cell", "a Thrall master place", "the Server place" (the first-place upgrade). */
+/** A place node's buy in words, both UIs: "a room", "a cell", "a Torturer place", "an Overseer place", "the Server place" (the first-place upgrade). */
 export function placeBuyName(building: string, id: string): string {
   const n = treeOf(building).find(x => x.id === id);
   if (!n) return id;
   if (n.kind === 'room') return `another ${building}`; // D-1103 point 936: "Another Dormitory (+4 beds)", not "another room"
   if (n.id === PLACE_NODE) return `the ${placeName(building)}`;
-  return `a ${JOBS[building]?.[n.job ?? 0]?.name ?? 'Worker'} place`;
+  const who = JOBS[building]?.[n.job ?? 0]?.name ?? 'Worker';
+  return `${/^[AEIOU]/.test(who) ? 'an' : 'a'} ${who} place`;
 }
 /** D-1016, D-0780: the building's worker place is shut: a Morale building before its place upgrade is bought, the Market below its Trader tier. */
 export const placeShut = (b: { name: string; tier: number; nodes: Record<string, number> }): boolean =>

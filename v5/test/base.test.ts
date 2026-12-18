@@ -91,7 +91,7 @@ const relic = (id: string, star: number, extra: Partial<Relic> = {}): Relic => (
 
 describe('buildings and the card (base.md B1–B8, B33)', () => {
   it('B1: all 50 buildings exist with the table\'s Job, skill and max', () => {
-    expect(LEDGER.buildings).toHaveLength(50); // D-1103 point 1268: the Armory back, the Port joined; D-1179: the Reliquary joined; D-1178: the Forge left; D-1136: the Brewery, Scriptorium and Atelier joined (D-1103 points 553, 558-562); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
+    expect(LEDGER.buildings).toHaveLength(52); // D-1103 point 1786: Pillory Hall and the Watchtower joined; D-1103 point 1268: the Armory back, the Port joined; D-1179: the Reliquary joined; D-1178: the Forge left; D-1136: the Brewery, Scriptorium and Atelier joined (D-1103 points 553, 558-562); // D-1122: the Embassy joined, last; D-1094 point 34: the Broker's Hall joined; D-1070: the Apothecary joined; D-1068: the Captive Market joined; D-1063: the Thrall Mess and the Discipline Yard joined; // D-0978: the Arsenal joined; D-0968: the Warehouse joined; D-0802: the Forge joined; D-0405: the Contracts Office joined the 38; D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory
     const job = (b: string, k = 0) => JOBS[b]![k]!;
     expect([job('Library').name, job('Library').skill, job('Library').max]).toEqual(['Librarian', 'Lore', 1]); // D-1017; D-1103 pt 562: Librarian
     expect([job('Apothecary').name, job('Apothecary').skill, job('Apothecary').max]).toEqual(['Apothecary', 'Doctor', null]); // D-1070: the Doctor skill's workshop
@@ -108,7 +108,9 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
     for (const b of ['War Room', 'Prison', 'Thrall Mess', 'Discipline Yard', 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone; FT-109: the Broker's Hall has its Handler
     expect([job('Embassy').name, job('Embassy').skill, job('Embassy').max]).toEqual(['Envoy', 'Negotiation', null]); // D-1122: Negotiation's Job, capped at half the factions in its tree
-    expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
+    expect([job('Torture Chamber').name, job('Torture Chamber').skill, job('Torture Chamber').max, job('Torture Chamber').who]).toEqual(['Torturer', 'Intimidation', null, 'merc']); // D-1063: unlimited places
+    expect([job('Pillory Hall').name, job('Pillory Hall').skill, job('Pillory Hall').max, job('Pillory Hall').who]).toEqual(['Punisher', 'Melee', null, 'merc']); // D-1103 point 1786
+    expect([job('Watchtower').name, job('Watchtower').skill, job('Watchtower').max, job('Watchtower').who]).toEqual(['Overseer', 'Ranged', null, 'merc']);
     expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Leadership', null, 'merc']); // D-1103 point 1499: unlimited // D-1068: the Inn for captives; D-1103 point 561: Leadership; point 1251: a second at T3
     expect([job('Dormitory').name, job('Dormitory').skill, job('Dormitory').max]).toEqual(['Maid', 'Athletics', 1]); // D-1103 point 542
     expect([job('Common Room').max, job('Brewery').skill, job('Scriptorium').name, job('Atelier').skill]).toEqual([1, 'Roguery', 'Scribe', 'Artistry']); // points 532, 559, 562, 553
@@ -727,12 +729,13 @@ describe('Prestige and research (prestige.md P1–P26)', () => {
     expect(parent('Colosseum')).toEqual(['Library']);
     // the whole section table (prestige.md "Section edges")
     const EDGES: Record<string, string[]> = {
-      Prison: ['Training Pit'], 'Training Pit': ['Torture Chamber'], 'Torture Chamber': ['Captive Yard', 'Thrall Mess', 'Discipline Yard'], // D-1063; D-1103 point 1225: the Pit, then the Chamber, then the needs
+      Prison: ['Training Pit'], 'Training Pit': ['Torture Chamber', 'Pillory Hall', 'Watchtower'], // D-1063; D-1103 point 1225: the Pit, then a Control building, then the needs
       Farm: ['Tailor', 'Kitchen', 'Brewery', 'Pasture', 'Alchemy Lab', 'Scriptorium'], Scriptorium: ['Atelier'], // D-1136: the new workshops
       'Work Yard': ['Hunter\'s Lodge', 'Mage Tower', 'Shrine', 'Workshop', 'Mine'], Mine: ['Smithy'], // D-1136: the Smithy follows the Mine (ore); D-1103 point 1169: the Mage Tower the Work Yard (stone)
       Library: ['Garden', 'Guild Hall', 'Museum', 'Tournament Grounds', 'Salon', 'Zoo', 'Colosseum'], 'War Room': ['Market'], Inn: ['Training Ground'],
     };
     for (const [p, kids] of Object.entries(EDGES)) for (const k of kids) expect(parent(k), k).toEqual([p]);
+    for (const n of ['Captive Yard', 'Thrall Mess', 'Discipline Yard']) expect(RESEARCH.sections.flatMap(x => x.nodes).find(x => x.id === n), n).toMatchObject({ parents: ['Torture Chamber', 'Pillory Hall', 'Watchtower'], anyParent: true }); // D-1103 point 1788: any one
     const roots = RESEARCH.sections.flatMap(x => x.nodes).filter(n => !n.parents.length).map(n => n.id).sort();
     expect(roots).toEqual(['Contracts Office', 'Dormitory', 'Farm', 'Inn', 'Library', 'Prison', 'Reliquary', 'War Room', 'Warehouse', 'Work Yard']); // D-1179: the Reliquary, a root beside the Inn // D-0968: the Warehouse too; D-0803: the Forge is a root of the Prestige tab; D-0409: the Contracts Office is a root of the Quest tab like the Farm and the Inn
     expect(newGame({ seed: 1 }).base.research.sort()).toEqual(['Dormitory', 'Library', 'War Room', 'Work Yard']);

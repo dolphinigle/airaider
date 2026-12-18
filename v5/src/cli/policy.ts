@@ -36,7 +36,7 @@ import {
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, rationUnlocked, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, autoLevel, autoNodeCost, autoNodeReady,
-  healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, workingIds, workingManpower, TORTURE,
+  healFee, dealtStar, injuryFee, itemGold, innSeekOpen, INN_SEEK_NODE, PLACE_NODE, placeShut, manpowerLimit, manpowerTake, manpowerUsed, workingIds, workingManpower, CONTROL_ROOMS, builtControl, TORTURE,
   supported, xpBar, defianceOf, defianceSum, mastersAtWork, convertForecast, convertLesson, convertSkill, convertTrainer, manpowerOver,
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, BUILDING_NAMES, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
@@ -647,7 +647,7 @@ export function keepScore(s: GameState, m: Merc): number {
   for (const b of jobBuildings(s)) for (const j of JOBS[b] ?? []) {
     if (j.kind !== 'worker' || !j.skill || !canWork(m, j)) continue;
     // E-0362: the Thrall masters the thralls need are each needed (seed 2's thrall company dismissed its second master a week after hiring it)
-    const need = b === TORTURE && HABITS.mastersAhead ? mastersNeeded(s) : 1;
+    const need = b === ctl(s) && HABITS.mastersAhead ? mastersNeeded(s) : 1;
     if (allUnits(s).filter(u => u.id !== m.id && canWork(u, j)).length < need) only++;
   }
   return mercScore(m) + HABITS.onlyWorkerBonus * only;
@@ -1099,7 +1099,7 @@ function unknownsAct(s: GameState): Act | null {
       continue;
     }
     // E-0355: a thrall company ('many') hires past its manyMercs only a fighter the squad lacks (a better recruit still replaces the weakest)
-    const capped = HABITS.thralls === 'many' && ro.mercs.length >= HABITS.manyMercs && !(m.battle.length && fighterShort(s)) && !(mastersShort(s) && JOBS[TORTURE]?.[0] && canWork(m, JOBS[TORTURE][0]));
+    const capped = HABITS.thralls === 'many' && ro.mercs.length >= HABITS.manyMercs && !(m.battle.length && fighterShort(s)) && !(mastersShort(s) && canMaster(s, m));
     const hire = capped || !fitsMine(s, 'merc') ? undefined : find(cs, { t: 'hire', unit: m.id }); // D-0840: never over the limit by choice
     if (hire) return { at, cmd: hire.cmd };
     // D-0813: over the manpower limit a room adds nobody: dismiss for a better one or pass (a full house, as a player would)
@@ -1112,7 +1112,7 @@ function unknownsAct(s: GameState): Act | null {
     // a room for a recruit while the base has Jobs waiting for hands (or the roster is small), or for a better one
     // E-0362: or for a Thrall master while the masters are short (thralls on the way): seed 2's thrall company passed
     // five Intimidation recruits in weeks 32-53 with its rooms full and 4 thralls on one master
-    if (room && !capped && (better || ro.mercs.length < 6 || spareHands(s) <= 0 || (HABITS.mastersAhead && mastersShort(s) && !!JOBS[TORTURE]?.[0] && canWork(m, JOBS[TORTURE][0])))) return room;
+    if (room && !capped && (better || ro.mercs.length < 6 || spareHands(s) <= 0 || (HABITS.mastersAhead && mastersShort(s) && canMaster(s, m)))) return room;
     if (better) { const a = listed(s, { screen: 'merc', id: weakest.id }, { t: 'dismiss', unit: weakest.id }); if (a) return a; }
     const pass = find(cs, { t: 'pass', unit: m.id });
     if (pass) return { at, cmd: pass.cmd };
@@ -1183,6 +1183,12 @@ function slotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): 
   return x.makers.has(b) ? Math.max(own, copy ? 70 : 90) : own;
 }
 /** E-0357: the rank of a Thrall master place past the first: a thrall company's above the Prestige holds, else below them. */
+const canMaster = (s: GameState, m: Merc): boolean => { const j = JOBS[ctl(s)]?.[0]; return !!j && canWork(m, j); };
+/** D-1103 point 1786: the auto-player keeps ONE Control building: the one it built, else the one most of its mercs can master. */
+function ctl(s: GameState): string {
+  const can = (b: string): number => s.roster.mercs.filter(m => canWork(m, JOBS[b]![0]!)).length;
+  return builtControl(s)[0] ?? [...CONTROL_ROOMS].sort((a, b) => can(b) - can(a))[0] ?? TORTURE;
+}
 const masterRank = (): number => (HABITS.thralls === 'many' ? HABITS.masterSlot : HABITS.masterSlotMore);
 function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx): number {
   const j = JOBS[b]![k]!, cat = category(b), wages = weeklyWages(s);
@@ -1191,7 +1197,7 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   // D-0426: the Mess Hall's Server outranks every slot (a merc short of Food leaves; a dimmed Prestige recovers)
   if (need === 'Food' && !copy && x.servable.has(need)) return HABITS.foodSlot;
   // D-1063: the Thrall masters: as many copies as Control needs to cover the thralls' Defiance rank as the first (mastersNeeded)
-  if (b === TORTURE) return copy < mastersNeeded(s) ? (copy ? masterRank() : HABITS.masterSlot) : 0;
+  if (b === ctl(s)) return copy < mastersNeeded(s) ? (copy ? masterRank() : HABITS.masterSlot) : 0;
   if (need) return !x.servable.has(need) ? (copy ? 0 : 15) : copy ? 30 : needPrio(need, s.roster.thralls.length);
   if (cat === 'Prestige') {
     if (copy) return x.prestigeWall ? 80 : 55; // D-0665: a second worker adds as much Prestige as the first (was 40 when the places divided it)
@@ -1549,7 +1555,7 @@ function thrallHandled(s: GameState): boolean {
   // E-0357: counting only the masters the wanted Jobs would give: the one on the place, the hands ranked under a further master place,
   // and with nobody on it the first (it outranks a Prestige hold); counting every Intimidation hand upgraded a fifth to eighth thrall
   // that the hand holding the Library never mastered (seed 1: 7 thralls, 1 master, handled 57%)
-  const tj = JOBS[TORTURE]?.[0], jobs = desiredJobs(s), key = `${TORTURE}#0`;
+  const tj = JOBS[ctl(s)]?.[0], jobs = desiredJobs(s), key = `${ctl(s)}#0`;
   const can = tj ? s.roster.mercs.filter(m => !s.quest.plan.squad.includes(m.id) && canWork(m, tj)) : [];
   const on = can.filter(m => jobs.want.get(m.id) === key).length, rank = (m: Merc): number => jobs.prio.get(m.id) ?? 0;
   const more = can.filter(m => jobs.want.get(m.id) !== key && rank(m) <= masterRank()).length;
@@ -1558,7 +1564,7 @@ function thrallHandled(s: GameState): boolean {
   const masters = on + Math.min(1, more + (!on && can.some(m => rank(m) > masterRank() && rank(m) <= HABITS.masterSlot) ? 1 : 0));
   // E-0355: and only while the Thrall master places can take them (each gives masterControl, D-1063); before the Torture Chamber stands, one
   // master's worth (it is researched once a thrall stands): without it the auto-player kept 8-10 thralls on one master or none
-  const places = s.base.buildings[TORTURE] ? Math.min(masters, s.base.buildings[TORTURE]!.jobs[0]?.slots ?? 0) : 1;
+  const places = s.base.buildings[ctl(s)] ? Math.min(masters, s.base.buildings[ctl(s)]!.jobs[0]?.slots ?? 0) : 1;
   return HABITS.thralls !== 'none' && defianceSum(s) + defianceOf({ level: 1 }) <= places * masterControl(s) + 1e-9;
 }
 
@@ -1585,7 +1591,7 @@ function convertOrders(s: GameState): Convert[] {
   if (freeRooms(s) > 0 && fitsMine(s, 'merc') && !capped && s.roster.pens.some(c => unitStar(c) > bar)) out.push('merc');
   // E-0363 (D-0919): at the limit (or the rooms full) a particularly good captive is still won over; the weakest merc goes when it converts
   else if (!capped && s.roster.pens.some(c => winAtLimit(s, c))) out.push('merc');
-  if (s.base.buildings['Prison'] && s.base.buildings[TORTURE] && freeCells(s) > 0 && fitsMine(s, 'thrall') && thrallHandled(s)) out.push('thrall');
+  if (s.base.buildings['Prison'] && s.base.buildings[ctl(s)] && freeCells(s) > 0 && fitsMine(s, 'thrall') && thrallHandled(s)) out.push('thrall');
   return out;
 }
 /** E-0363 (D-0919): the merc a won-over captive would replace at the limit (not on the squad, not a kept starter, not the converting Trainer), the weakest. */
@@ -1811,23 +1817,23 @@ function itemToggleAct(s: GameState, name: string, b: GameState['base']['buildin
  * Intimidation hands hired earlier were dismissed as the weakest while no built Job used them, and the Wanted notice waited on the Chamber).
  */
 function thrallsAhead(s: GameState): boolean {
-  if (!HABITS.mastersAhead) return !!s.base.buildings[TORTURE] && HABITS.thralls !== 'none'; // the E-0355 rule (the A/B)
+  if (!HABITS.mastersAhead) return !!s.base.buildings[ctl(s)] && HABITS.thralls !== 'none'; // the E-0355 rule (the A/B)
   if (HABITS.thralls === 'none' || HABITS.ignoreOptional || !s.base.buildings['Prison']) return false;
-  return s.roster.thralls.length > 0 || (!!s.base.buildings[TORTURE] && !!s.base.buildings[PIT] && s.roster.pens.length > 0);
+  return s.roster.thralls.length > 0 || (!!s.base.buildings[ctl(s)] && !!s.base.buildings[PIT] && s.roster.pens.length > 0);
 }
 /** Built buildings, and the Torture Chamber once thralls are on the way (its Thrall master is a Job the base will need). */
-const jobBuildings = (s: GameState): string[] => { const bs = Object.keys(s.base.buildings); return HABITS.mastersAhead && !s.base.buildings[TORTURE] && thrallsAhead(s) ? [...bs, TORTURE] : bs; };
+const jobBuildings = (s: GameState): string[] => { const bs = Object.keys(s.base.buildings); return HABITS.mastersAhead && !s.base.buildings[ctl(s)] && thrallsAhead(s) ? [...bs, ctl(s)] : bs; };
 function mastersShort(s: GameState): boolean {
-  const j = JOBS[TORTURE]?.[0];
+  const j = JOBS[ctl(s)]?.[0];
   if (!j || !thrallsAhead(s)) return false;
   return s.roster.mercs.filter(m => canWork(m, j)).length < mastersNeeded(s);
 }
 /** D-1063: the Control one Thrall master gives: the masters at work's mean (their work at the Torture Chamber), else the best hand who
  *  can master (before the Chamber stands, its base work), x P.captives.controlPerWp; a floor of a Lv 1 hand's. */
 function masterControl(s: GameState): number {
-  const j = JOBS[TORTURE]?.[0];
+  const j = JOBS[ctl(s)]?.[0];
   if (!j) return P.captives.controlPerWp;
-  const built = !!s.base.buildings[TORTURE], wp = (m: Merc): number => (built ? workerWp(s, m, TORTURE, 0) : workerW(m, j));
+  const built = !!s.base.buildings[ctl(s)], wp = (m: Merc): number => (built ? workerWp(s, m, ctl(s), 0) : workerW(m, j));
   const on = mastersAtWork(s, []), xs = on.length ? on : s.roster.mercs.filter(m => canWork(m, j)).sort((a, b) => wp(b) - wp(a)).slice(0, 1);
   const each = xs.length ? xs.reduce((a, m) => a + wp(m), 0) / xs.length : 0;
   return P.captives.controlPerWp * Math.max(each, P.base.wpBase);
@@ -1841,8 +1847,8 @@ function mastersNeeded(s: GameState, pending = s.roster.pens.length > 0): number
 function seekWanted(s: GameState): string | null {
   const units = [...allUnits(s), ...s.roster.met];
   // E-0355: masters short (one Intimidation merc for 8 thralls, the thrall company with 0-1 masters): the notice names their skill
-  const mj = JOBS[TORTURE]?.[0]?.skill;
-  if (mj && mastersShort(s) && !s.roster.met.some(m => !m.captive && canWork(m, JOBS[TORTURE]![0]!))) return mj;
+  const mj = JOBS[ctl(s)]?.[0]?.skill;
+  if (mj && mastersShort(s) && !s.roster.met.some(m => !m.captive && canWork(m, JOBS[ctl(s)]![0]!))) return mj;
   // D-0857, D-1188: captives wait in the pens and no hand converts one within the habit's weeks: the notice names Intimidation (Obedience's)
   if (!convDepth && s.base.buildings[PIT] && s.roster.pens.length && !convertingTrainer(s)) {
     convDepth++;
@@ -2344,13 +2350,13 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 || (HABITS.innForMasters && mastersShort(s)) ? 95 : 50; // D-0352: research the newly gated source of recruits; E-0362: and for its Wanted notice while masters are short
   else if (id === 'Mess Hall') v = 100;
   else if (id === 'Infirmary') v = s.roster.mercs.some(m => m.injuries.length >= 2) ? 98 : injured ? 85 : 55; // healing before fighters run out
-  else if (id === 'Captive Yard') v = s.base.buildings[TORTURE] && HABITS.thralls !== 'none' ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-1063: the thralls' Wellbeing, once Control stands (D-1188: thralls are made in the Pit)
+  else if (id === 'Captive Yard') v = s.base.buildings[ctl(s)] && HABITS.thralls !== 'none' ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-1063: the thralls' Wellbeing, once Control stands (D-1188: thralls are made in the Pit)
   else if (id === RELIQUARY) v = s.roster.relics.length || s.roster.tickets.some(t => t.kind === 'relic') ? HABITS.reliquaryWant : HABITS.reliquaryIdle; // D-1179: it opens the Relic menu
   else if (id === CAPTIVE_MARKET) v = keepsThralls(s) || s.base.buildings[BROKER] ? HABITS.captiveMarketWant : 0; // D-1068: once it keeps thralls; D-1095: or sells captives at the Broker's Hall
   else if (id === BROKER) v = pensOpen(s) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // FT-109 (D-1103 point 1682): it needs only the Prison: it trains the captives to sell
   else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
   // Terror, once there are thralls to level; E-0355: the Torture Chamber once one thrall stands (its masters are the thralls' Discipline)
-  else if (id === TORTURE) v = HABITS.thralls !== 'none' && (s.roster.thralls.length >= 1 || s.roster.pens.length >= 1) ? HABITS.tortureWant : 0; // D-1063: Control before the first thrall (captives in the pens)
+  else if (id === ctl(s)) v = HABITS.thralls !== 'none' && (s.roster.thralls.length >= 1 || s.roster.pens.length >= 1) ? HABITS.tortureWant : 0; // D-1063: Control before the first thrall (captives in the pens)
   else if (NEED_OF[id] && isDread(NEED_OF[id]!)) v = s.roster.thralls.length >= 2 ? 45 : 0; // the thralls' Food and Discipline (Wellbeing is the Captive Yard's)
   // a need whose tier-1 item the base can serve now (no goods, or goods it holds or makes) is Morale for everyone at once
   else if (sec === 'Morale' && NEED_OF[id]) v = needItems(NEED_OF[id]!).some(i => i.tier === 1 && (!i.goods.length || i.goods.some(g => makes(s, g)))) ? 75 : 62;
@@ -2469,7 +2475,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     case 'room': return !fitsMine(s, b === 'Dormitory' ? 'merc' : 'thrall') ? 0 : b === 'Dormitory' ? (freeRooms(s) <= 0 ? (handsShort ? 86 : 75) : 0) : freeCells(s) <= 0 ? (handsShort ? 82 : 45) : 0;
     // D-1063: a Thrall master place (unlimited, goods and gold) while the masters Control needs (a captive in the pens counted) outnumber the
     // places and a hand who can master is free for it
-    case 'slot': if (b === TORTURE) { const places = bs.jobs[n.job ?? 0]?.slots ?? 0, j = JOBS[TORTURE]![0]!; if (places < mastersNeeded(s) && s.roster.mercs.filter(m => canWork(m, j)).length > places) return HABITS.masterPlaceWant; }
+    case 'slot': if (b === ctl(s)) { const places = bs.jobs[n.job ?? 0]?.slots ?? 0, j = JOBS[ctl(s)]![0]!; if (places < mastersNeeded(s) && s.roster.mercs.filter(m => canWork(m, j)).length > places) return HABITS.masterPlaceWant; }
       return idle > 0 && staffed && slotFull(s, b, n.job ?? 0) ? (need || cat === 'Prestige' ? 60 : 45) : 0;
     // a staffed need building's next tier opens the next items: the Morale past each tier's levels (D-0300)
     // E-0357: the Market's step to the Guild Vaults' tier while a Vaults level would pay back (the step scored 35 and the Market stood at tier 3 to week 240: no Vault on any seed)
@@ -2687,7 +2693,7 @@ function rawCandidates(s: GameState): Candidate[] {
   const heldBars = moraleHeld(s);
   // E-0355: the Torture Chamber with thralls standing is not cut either (its masters are the thralls' Discipline; cut, it came about week 80)
   // E-0376 round 5: the Contracts Office deals its board unstaffed (D-0508), so it needs no hand either
-  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== 'Contracts Office' && !(b === TORTURE && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
+  const hands = (b: string): number => ((JOBS[b] ?? []).some(j => j.kind === 'worker') && !moraleFor(b) && b !== 'Contracts Office' && !(b === ctl(s) && s.roster.thralls.length) && spare <= 0 ? -HABITS.noHandsCut : 0);
   // a buy that earns Prestige (a Prestige building, its research or tier step) may spend the margin: it raises held
   const lack = (c: { prestige: number; gold: number; wp: number; materials: string[] }, earns = false, winterOff = 0): string[] => {
     const sh: string[] = [];
@@ -2702,7 +2708,7 @@ function rawCandidates(s: GameState): Candidate[] {
       if (!r.ready || ignored(r.id)) continue;
       if (category(r.id) === 'Prestige' && prestigeOpenBlocked(s, r.cost, heldAway)) continue; // D-0794
       // E-0362: the thralls' Discipline (the Torture Chamber with thralls standing) is not held back by "finish what it started" either
-      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || r.id === 'Contracts Office' || (heldBars && moraleFor(r.id)) || (r.id === TORTURE && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id);
+      const score = researchScore(s, r.id, wanted, foodBase.has(r.id) || rationMakers(s).has(r.id) || r.id === 'Contracts Office' || (heldBars && moraleFor(r.id)) || (r.id === ctl(s) && s.roster.thralls.length) ? 0 : unbuilt) + hands(r.id) + ladderPush(s, r.id);
       const bc = buildCost(r.id), price = { prestige: r.cost, gold: bc.gold + (roomFor(s, r.id)?.gold ?? 0), wp: bc.wp, materials: bc.materials }; // D-1192: the research and the build are one purchase; D-1200: its slot's gold
       out.push({ kind: 'research', building: r.id, label: `build ${r.id}`, score, ...price, short: lack(price, category(r.id) === 'Prestige', winterSource(s, { kind: 'build', building: r.id })) });
     }

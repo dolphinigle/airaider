@@ -7,7 +7,7 @@ import { EMBASSY, levelWords, stallUnlock, buildingFlows, buildingFlowsText, emb
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, slotOf, TORTURE, controlLine, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
+  P, SHORTAGE_RULE, slotOf, CONTROL_ROOMS, controlLine, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicLine, reliquaryE, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, needToggles, futureNeedItems, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
@@ -239,7 +239,7 @@ const BUILDING: Render = s => {
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} WP a week${lvOf((c.cmd as { unit: string }).unit)} (the building's work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
   out.push(...placeBuyLines(s, b.name, cs));
-  if (b.name === TORTURE) out.push(`  ${controlLine(s)} (Control = ${P.captives.controlPerWp} x the Thrall masters' work here; a thrall's Defiance grows with its level; short, every thrall's Terror falls in proportion)`); // D-1063
+  if (CONTROL_ROOMS.includes(b.name)) out.push(`  ${controlLine(s)} (Control = ${P.captives.controlPerWp} x the Thrall masters' work, summed over ${CONTROL_ROOMS.join(', ')}; a thrall's Defiance grows with its level; short, every thrall's Terror falls in proportion)`); // D-1063
   out.push(...tileLines(s, b, cs));
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]), items = toggles.filter(n => n.item), outs = toggles.filter(n => !n.item);
   if (items.length) out.push(`  Toggles: ${items.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);

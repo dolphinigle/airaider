@@ -114,7 +114,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     for (const [b, jobs] of Object.entries(JOBS)) for (const j of jobs) expect(canWork(c, j), `${b}/${j.name}`).toBe(false);
     expect(JOBS.Colosseum!.find(j => j.name === 'Gladiator')!.who).toBe('thrall');
     expect(JOBS[PIT]!.map(j => j.name)).toEqual(['Trainer']); // D-1096 point 22: no Trainee Job
-    expect(JOBS['Torture Chamber']!.find(j => j.name === 'Thrall master')!.who).toBe('merc');
+    expect(JOBS['Torture Chamber']!.find(j => j.name === 'Torturer')!.who).toBe('merc');
     s.base.buildings.Colosseum = makeBuilding('Colosseum');
     pit(s);
     for (const sc of [on(s, 'jobs'), on(s, 'building', 'Colosseum'), on(s, 'building', PIT)]) {

@@ -4,10 +4,10 @@
 // and ⤒ when the level-up is listed; a press opens the unit (through listed choices: back, the Roster door, its open). D-1179: each
 // bed shows its unit's relic read only (a press opens the Relic menu on it, once the Reliquary stands; no room or cell relic slot). The "+ room" / "+ cell block" tile shows the
 // next one's price and where it is built (D-1103 point 930: the build menu, no longer here or on its upgrades), and links to Research (🌳). The cells add the thralls' three need chips
-// (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
+// (dreadStatus), each opening its building, the Control line (a Control building) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, TORTURE, choices, controlView, controlLine, dreadStatus, housingCap, levelGate, limitLines, penCap } from '../../engine/index';
+import { NEED_GLYPH, controlRoom, choices, controlView, controlLine, dreadStatus, housingCap, levelGate, limitLines, penCap } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { walkToResearch } from '../researchView';
@@ -75,8 +75,8 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
             onClick={() => (d.built ? openBuilding(cs, act, d.building) : toResearch(cs, act, d.building))} />;
         })}
         {!dorm && (() => { const v = controlView(s); return <span data-testid="cells-control"><Chip icon="🔗" text={controlLine(s)} tone={v.share < 1 ? 'warn' : 'ok'}
-          tip={['Control', `the ${TORTURE}'s Thrall masters' work against the thralls' Defiance`, 'short, every thrall\'s Terror falls in proportion']}
-          onClick={() => (v.built ? openBuilding(cs, act, TORTURE) : toResearch(cs, act, TORTURE))} /></span>; })()}
+          tip={['Control', `the Thrall masters' work against the thralls' Defiance`, 'short, every thrall\'s Terror falls in proportion']}
+          onClick={() => (v.built ? openBuilding(cs, act, controlRoom(s)) : toResearch(cs, act, controlRoom(s)))} /></span>; })()}
         {!dorm && byId(cs, 'pens') && <button type="button" className="btn small" data-testid="cells-pens" onClick={() => send(byId(cs, 'pens')!)}
           {...tip(['Pens', `${s.roster.pens.length} of ${penCap(s)} captives`, 'the Prison holds the captives too'], { named: true })}>⛓ Pens {s.roster.pens.length}/{penCap(s)}</button>}
       </div>}

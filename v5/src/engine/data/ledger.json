@@ -3643,6 +3643,42 @@
    "good": "lightning essence"
   },
   {
+   "building": "Pillory Hall",
+   "tier": 2,
+   "label": "Bone Clubs",
+   "good": "bones"
+  },
+  {
+   "building": "Pillory Hall",
+   "tier": 3,
+   "label": "Branding Irons",
+   "good": "iron"
+  },
+  {
+   "building": "Pillory Hall",
+   "tier": 4,
+   "label": "Hardwood Pillories",
+   "good": "hardwood"
+  },
+  {
+   "building": "Watchtower",
+   "tier": 2,
+   "label": "Brick Battlements",
+   "good": "bricks"
+  },
+  {
+   "building": "Watchtower",
+   "tier": 3,
+   "label": "Signal Fires",
+   "good": "bombs"
+  },
+  {
+   "building": "Watchtower",
+   "tier": 4,
+   "label": "Silk Bowstrings",
+   "good": "silk"
+  },
+  {
    "building": "Training Ground",
    "tier": 2,
    "label": "Sparring",
@@ -3860,7 +3896,7 @@
   },
   {
    "name": "Captives",
-   "note": "The Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance; three thrall needs, Food, Discipline and Wellbeing, each with one core building (2 / 4 / 4 / 4 goods a tier)."
+   "note": "The Prison houses captives and thralls; the Control buildings' Thrall masters give Control against the thralls' summed Defiance; three thrall needs, Food, Discipline and Wellbeing, each with one core building (2 / 4 / 4 / 4 goods a tier)."
   },
   {
    "name": "Quest and other",
@@ -6440,7 +6476,7 @@
    "status": "draft",
    "jobs": [
     {
-     "name": "Thrall master",
+     "name": "Torturer",
      "skill": "Intimidation; mercs only",
      "slots": null,
      "note": ""
@@ -6479,6 +6515,98 @@
    ],
    "prestigeBonus": "",
    "note": "The masters serve no need: their WP (at the Chamber's Effectiveness) x 4 is the company's Control, the cap on its thralls' summed Defiance. Research: the Captive Yard comes after it."
+  },
+  {
+   "category": "Captives",
+   "name": "Pillory Hall",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Punisher",
+     "skill": "Melee; mercs only",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Control"
+   },
+   "opens": null,
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Bone Clubs",
+     "tier": 2,
+     "consumes": [
+      "bones"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Branding Irons",
+     "tier": 3,
+     "consumes": [
+      "iron"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Hardwood Pillories",
+     "tier": 4,
+     "consumes": [
+      "hardwood"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Control from Melee masters: thralls locked in the pillories, clubbed and branded. Works as the Torture Chamber does; the three buildings' Control adds up, and a company builds whichever fit its mercs."
+  },
+  {
+   "category": "Captives",
+   "name": "Watchtower",
+   "status": "settled",
+   "jobs": [
+    {
+     "name": "Overseer",
+     "skill": "Ranged; mercs only",
+     "slots": null,
+     "note": ""
+    }
+   ],
+   "base": {
+    "goods": [],
+    "text": "Control"
+   },
+   "opens": null,
+   "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Brick Battlements",
+     "tier": 2,
+     "consumes": [
+      "bricks"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Signal Fires",
+     "tier": 3,
+     "consumes": [
+      "bombs"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Silk Bowstrings",
+     "tier": 4,
+     "consumes": [
+      "silk"
+     ]
+    }
+   ],
+   "prestigeBonus": "",
+   "note": "Control from Ranged masters: bows trained on the thralls from above. Works as the Torture Chamber does, its Control added to the others'."
   },
   {
    "category": "Captives",

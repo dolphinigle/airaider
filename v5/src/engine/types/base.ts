@@ -182,7 +182,7 @@ export interface BaseState {
   /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
    * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection. */
   starved?: Record<string, Record<string, string[]>>;
-  /** D-1063: the Control the Torture Chamber's Thrall masters gave this week (controlPerWp x its work points), set by runHomeWork; setMorale reads the thralls' share. */
+  /** D-1063: the Control the Control buildings' Thrall masters gave this week (controlPerWp x their work points), set by runHomeWork; setMorale reads the thralls' share. */
   control?: number;
   /** D-0740: last week's goods flows line by line (who made or used a good, and how), written wherever `flows` is, so a good's
    * lines sum to its made (+) and used (−); a line with `short` is something that went without. */

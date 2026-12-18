@@ -3,7 +3,7 @@
 // Contracts Office's toggles (D-1026), and the buildings that have none.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step, workW } from '../src/engine';
-import { SUPPLIES_NAME, TOGGLE_LIFT, applyBaseCommand, buildingWp, goodValue, hasWorkerJob, runHomeWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, treeOf, nodeCost } from '../src/engine/base';
+import { CONTROL_ROOMS, SUPPLIES_NAME, TOGGLE_LIFT, applyBaseCommand, buildingWp, goodValue, hasWorkerJob, runHomeWork, toggleCap, toggleLevel, toggleNet, toggleShown, toggleText, toggleUnits, toggleWork, treeOf, nodeCost } from '../src/engine/base';
 import { activeNodes } from '../src/engine/base/rules';
 import { BUILDINGS, BUILDING_NAMES } from '../src/engine/data';
 import { effTarget, rowPay, stepTarget } from '../src/engine/params';
@@ -141,7 +141,7 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
 
 describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only', () => {
   const outs = (name: string): [string, number, string[]][] => treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => [n.label, n.tier, n.consumes ?? []]);
-  it('Morale and Captive buildings (the Torture Chamber aside; the Inn and the Captive Market have none, point 1069), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
+  it('Morale and Captive buildings (the three Control buildings aside, D-1103 point 1786; the Inn and the Captive Market have none, point 1069), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
     // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's toggles are Quarters need items, no output toggle;
     // point 1356: Plank bunks is Quarters' second T1 item, a T1 purchase
     expect(outs('Dormitory')).toEqual([]);
@@ -149,7 +149,7 @@ describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only'
     for (const [name, def] of Object.entries(BUILDINGS)) {
       if (name === 'Dormitory') continue; // checked above (point 982)
       if (name === 'Captive Market' || name === 'Inn') { expect(outs(name), name).toEqual([]); continue; } // D-1103 point 1069: no toggles
-      if (name === 'Torture Chamber') { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
+      if (CONTROL_ROOMS.includes(name)) { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
       if (def.category === 'Morale' || def.category === 'Captives' || ['Arsenal', 'Forge', 'Warehouse'].includes(name)) expect(outs(name), name).toEqual([]);
       if (def.category === 'Gatherers' || def.category === 'Workshops') { expect(outs(name).length, name).toBeGreaterThan(0); expect(Math.min(...outs(name).map(x => x[1])), name).toBeGreaterThanOrEqual(2); }
     }
