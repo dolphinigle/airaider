@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Dragonkin sailcloth weaver",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin who weaves heavy sailcloth at the loom and never drops a thread.",
+  "personality": "silent, steady, patient, dependable",
+  "expression": "calm, level gaze, mouth closed",
+  "face": "matt slate-grey scales with an off-white jaw and throat, a broad square snout, a strong chin, heavy straight horns sweeping back from a flat brow, steady grey eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "towering bara build, massive shoulders and forearms, huge scaled chest and sculpted abs, matt slate scales with an off-white belly, a thick heavy tail",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long weaver's robe",
+  "clothes": "a long loose robe of thick undyed wool falling straight to the ankles, wide sleeves tied back at the elbow with bark-brown cords, a broad indigo cloth wrapped many times round the waist, bark-brown felt shoes; only his forearms, throat and tail show",
+  "palette": [
+   [
+    "undyed wool",
+    "#d8cdb6"
+   ],
+   [
+    "indigo",
+    "#33407f"
+   ],
+   [
+    "bark",
+    "#6a4e38"
+   ]
+  ],
+  "kit": "a great polished wooden loom shuttle wound with thick sailcloth thread",
+  "variant": "great loom shuttle",
+  "work": "tailoring: weaves sailcloth and tent canvas on the great loom"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Dragonkin master hatter",
+  "archetypeFamily": "sly rogue",
+  "twist": "A sly dragonkin hatter who reads a customer's purse at a glance and always sells two hats.",
+  "personality": "sly, charming, observant, persuasive",
+  "expression": "crooked, knowing smile, one brow raised",
+  "face": "glossy copper scales with a peach muzzle and throat, a sleek tapered snout, ridged ram horns curling close beside his cheeks, narrow bright green eyes under slanted brow ridges; no head hair: smooth scales over his crown under the cap",
+  "body": "hunk",
+  "bodyText": "handsome hunk build, broad scaled chest, defined abs, trim waist, glossy copper scales with a peach chest and belly, a long supple tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open waistcoat over a bare chest",
+  "clothes": "an emerald brocade waistcoat with copper buttons worn open over his bare peach-scaled chest, bare arms, high-waisted emerald-and-copper plaid trousers, polished copper-brown shoes, a low soft emerald cap tilted between the horns with one short lemon feather",
+  "palette": [
+   [
+    "emerald",
+    "#157a54"
+   ],
+   [
+    "copper",
+    "#c0713c"
+   ],
+   [
+    "lemon",
+    "#f2de6b"
+   ]
+  ],
+  "kit": "a carved wooden hat block and a small tray of feather and ribbon trims",
+  "variant": "hat block and trims",
+  "work": "tailoring: shapes, trims and fits hats in the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Dragonkin quilt and pillow maker",
+  "archetypeFamily": "genki",
+  "twist": "A merry, tireless dragonkin who stuffs pillows and quilts and laughs through clouds of feathers.",
+  "personality": "merry, tireless, warm, talkative",
+  "expression": "wide open laugh, bright eyes",
+  "face": "soft pastel yellow scales with a white muzzle, a broad adult face with full cheeks, a blunt snout and a strong rounded jaw, laugh lines at the eyes, small nub horns, a fluffy cream mop of hair growing out of his crown around the horns, sparkling blue eyes",
+  "body": "chubby",
+  "bodyText": "chubby build, a big soft belly, full cheeks, little visible muscle, thick soft arms and thighs, pastel yellow scales with a smooth white belly, a plump tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knit shirt over the belly",
+  "clothes": "a snug cloud-blue knit shirt stretched round over his big soft belly, sleeves pushed up to the elbow, wide cherry-red braces with white polka dots, soft biscuit-coloured wool trousers cuffed at the ankle, cherry-red cloth slippers",
+  "palette": [
+   [
+    "cloud blue",
+    "#a9cdea"
+   ],
+   [
+    "cherry",
+    "#d4324b"
+   ],
+   [
+    "biscuit",
+    "#d9b584"
+   ]
+  ],
+  "kit": "a plump linen sack of white feathers and a roll of long quilting needles",
+  "variant": "feather sack, quilting needles",
+  "work": "tailoring: stuffs and stitches pillows, quilts and mattresses for the barracks"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Dragonkin guild coat-maker",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A scornful dragonkin who mocks rich men's uniforms and sews free coats for the gravediggers.",
+  "personality": "scornful, blunt, proud, secretly generous",
+  "expression": "curled lip, narrowed unimpressed eyes",
+  "face": "dusty purple scales with a grey muzzle and throat, a heavy hooked snout, deep creases beside the mouth, thick backswept horns with both tips broken off, a row of short spines along the jaw, narrowed orange eyes; no head hair: rough scales over his crown between the horns",
+  "body": "musclegut",
+  "bodyText": "musclegut build, big muscles with a big round belly, thick neck and heavy arms, dusty purple scales with a grey chest and belly, a stout tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "guild tailor's coat",
+  "clothes": "a roomy knee-length burgundy guild tailor's coat with wide lapels, buttoned over the belly, deep bone-white cuffs stuck full of steel pins, a bone-white linen shirt with an open collar, loose cool-grey wool trousers, plain dark burgundy shoes",
+  "palette": [
+   [
+    "burgundy",
+    "#6b2233"
+   ],
+   [
+    "cool grey",
+    "#8d939b"
+   ],
+   [
+    "bone",
+    "#e7e0cf"
+   ]
+  ],
+  "kit": "a pair of heavy iron tailor's shears and a plain unmarked cloth tape",
+  "variant": "heavy shears and tape",
+  "work": "tailoring: cuts and sews heavy coats and uniforms for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Dragonkin hero-costume tailor",
+  "archetypeFamily": "hero otaku",
+  "twist": "An excited dragonkin who sews famous heroes' costumes and knows the story behind every one.",
+  "personality": "excited, devoted, knowledgeable, friendly",
+  "expression": "thrilled open grin, shining eyes",
+  "face": "glossy sky-blue scales with a white muzzle and throat, a clean-cut handsome snout, a firm jaw, small fin-like ear frills, short upright horns, large shining gold eyes; no head hair: smooth glossy scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, broad chest, firm abs, strong thighs, glossy sky-blue scales with a white chest and belly, a smooth tapering tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced cloth hero suit",
+  "clothes": "a self-sewn bright white cloth suit fitted close from collar to ankle, ruby panels down the sides and across the shoulders, ruby lacing up the chest, a marigold sash knotted at one hip, ruby elbow gloves stitched with small marigold stars, soft ruby boots; only his head, throat and tail show",
+  "palette": [
+   [
+    "ruby",
+    "#c21f4a"
+   ],
+   [
+    "bright white",
+    "#fafafa"
+   ],
+   [
+    "marigold",
+    "#f3a92b"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop with a half-finished marigold star and a roll of cut cloth pattern pieces",
+  "variant": "embroidery hoop and patterns",
+  "work": "tailoring: embroiders and sews stage costumes, tabards and banners"
+ }
+]

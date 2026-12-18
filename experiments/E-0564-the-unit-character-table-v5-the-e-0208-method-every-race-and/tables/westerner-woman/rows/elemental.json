@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "European quartermaster elemental mage",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard European quartermaster mage who rations wind, mud and fire as strictly as bread.",
+  "personality": "hard, practical, strict, unsentimental",
+  "expression": "a cold, measuring stare, lips pressed flat",
+  "face": "a European face, fair cool-toned skin, chestnut hair cropped short and neat with a clean side part, cold hazel eyes under straight dark brows, a strong straight nose, a firm square jaw, a wide unsmiling mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, upright shoulders, fair skin on firm bare arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "sleeveless infantry field waistcoat with half-cape",
+  "clothes": "a sleeveless field-brown wool waistcoat with a stand collar, buttoned close to the waist, bare arms with brown leather bracers, a broad officer's sash banded in red and blue, a short brown half-cape lined in red over one shoulder, a full field-brown ankle skirt with a blue hem band, black marching boots",
+  "palette": [
+   [
+    "field brown",
+    "#77603f"
+   ],
+   [
+    "band red",
+    "#cc4434"
+   ],
+   [
+    "band blue",
+    "#3d78b8"
+   ]
+  ],
+  "kit": "a forearm-long iron rod with a four-sided head, each side glowing with its own charge: flame, wet mud, whirling wind and water",
+  "variant": "four-charged iron rod",
+  "work": "negotiation: buys the company's grain, cloth and iron in bulk and beats suppliers down to a fair price",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Roman aqueduct mage",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A diligent Roman aqueduct mage who moves water, stone and warm air wherever people need them.",
+  "personality": "diligent, helpful, steady, modest",
+  "expression": "a bright, willing look with a small honest smile",
+  "face": "a Roman face, warm fair skin with a rosy flush on the cheeks, dark brown hair in two practical braids looped up behind the ears, willing green eyes under thick soft brows, a high-bridged Roman nose, a rounded chin, full lips",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and round hips, warm fair skin, capable forearms and strong calves",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "public works tunic dress",
+  "clothes": "a loose stone-coloured linen tunic dress to mid-calf with elbow sleeves and a clay-red border at the hem, a water-blue cloth knotted over the shoulders, a wide clay-red leather tool belt with a plumb line, a small trowel and a mallet, bare forearms, laced leather work sandals",
+  "palette": [
+   [
+    "aqueduct stone",
+    "#c9bda4"
+   ],
+   [
+    "water blue",
+    "#4d9fd0"
+   ],
+   [
+    "clay",
+    "#b0623f"
+   ]
+  ],
+  "kit": "a shoulder-high wooden levelling staff with a bronze crossbar and plain notches, a ribbon of clear water and three smooth stones circling its top on a warm shimmer of air",
+  "variant": "aqueduct levelling staff",
+  "work": "nature: digs and waters the farm's irrigation channels and keeps the vegetable beds growing",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "European weather broker",
+  "archetypeFamily": "schemer",
+  "twist": "A gracious European weather broker who gives one army sunshine and sells the other umbrellas.",
+  "personality": "gracious, clever, patient, calculating",
+  "expression": "a gracious closed-lip smile with knowing, half-lowered eyes",
+  "face": "a European face, smooth ivory skin, long glossy burgundy-brown hair swept over one shoulder in a single deep wave, knowing grey-green eyes with long lashes, fine arched brows, high cheekbones, a slim straight nose, full rose-tinted lips, small gold leaf earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips and soft strong thighs, tall and poised, smooth ivory skin at the throat and collarbones",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "long satin sheath gown with a leaf-pointed hem",
+  "clothes": "an opaque opal satin gown with a faint colour-shifting sheen, cut close from shoulder to knee and falling to a leaf-pointed ankle hem edged in deep emerald, long fitted sleeves ending in points over the hands, a low leaf-shaped neckline baring the collarbones, a slim sunset-gold leaf girdle, emerald satin slippers",
+  "palette": [
+   [
+    "opal",
+    "#d7e6ea"
+   ],
+   [
+    "deep emerald",
+    "#0f5f4b"
+   ],
+   [
+    "sunset gold",
+    "#eba84e"
+   ]
+  ],
+  "kit": "four plum-sized elemental spheres hovering close to her: golden sunfire, rain, swirling wind and mossy earth",
+  "variant": "four elemental spheres",
+  "work": "alchemy: distils scented oils and fine soaps in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "European elemental dice trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A mischievous European who turns swords to ice, boots to mud and frowns into laughter.",
+  "personality": "mischievous, quick-witted, playful, good-hearted",
+  "expression": "an impish sideways grin, one brow raised",
+  "face": "a European face, fair skin with freckles thick across the nose and cheeks, light auburn hair in a short curly mop falling over the forehead, bright impish hazel eyes, a slightly upturned nose, a pointed chin, a wide grinning mouth with a dimple, one gold hoop earring",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, fair skin with freckles over the shoulders and bare back",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed halter jerkin over full-length trousers",
+  "clothes": "a fitted halter jerkin of lime, violet and rose silk patches, laced up the front to a high neck, bare arms and shoulders and a fully open back, a rose sash with small brass bells knotted at one side, wide silk trousers with one lime leg and one violet leg gathered at the ankles, soft rose slippers",
+  "palette": [
+   [
+    "patch lime",
+    "#a8d13a"
+   ],
+   [
+    "patch violet",
+    "#7b4fc4"
+   ],
+   [
+    "patch rose",
+    "#f28ca0"
+   ]
+  ],
+  "kit": "a drawstring silk pouch of large enchanted dice, their faces carved with little pictures of a flame, a snowflake, a mud splash and a gust of wind, each die trailing its own element",
+  "variant": "enchanted elemental dice",
+  "work": "cooking: cooks the mess hall's spiced stews and fried dumplings and serves them at the tables",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

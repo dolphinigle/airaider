@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-1",
+  "name": "Roman net-and-oar arena fighter",
+  "archetypeFamily": "genki",
+  "twist": "A loud, happy Roman who fights with net and oar and whoops at every catch.",
+  "personality": "loud, cheerful, tireless, generous",
+  "expression": "a wide open grin, eyes bright with excitement",
+  "face": "a Roman face with golden fair skin, a straight high-bridged nose, full cheeks and a wide mouth; thick dark-caramel brows, sparkling blue eyes; caramel hair in a bouncy curly bob held back by a lobster-red cloth headband",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm rower's shoulders, golden fair skin on bare arms, midriff and legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece, arena halter and split trunks",
+  "clothes": "a sturdy sea-blue arena halter with a thick laced front and lobster-red edging, short sea-blue trunks split at the outer thigh, a hemp cord net sash knotted at one side, a quilted hemp guard on one forearm and flat strapped sandals; midriff, shoulders and legs bare",
+  "palette": [
+   [
+    "arena blue",
+    "#1f86c9"
+   ],
+   [
+    "net hemp",
+    "#cdb682"
+   ],
+   [
+    "lobster",
+    "#ea5b3a"
+   ]
+  ],
+  "kit": "a hemp casting net edged with small lead weights and a short broad-bladed wooden oar with a lobster-red painted blade",
+  "variant": "weighted net and short oar",
+  "work": "mining: hauls baskets of coal up from the pit in rope nets",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-2",
+  "name": "European timber-hook bridge builder",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going European bridge builder who fights with a huge iron timber hook and easy good humour.",
+  "personality": "easy-going, friendly, sturdy, frank",
+  "expression": "a relaxed, lopsided smile",
+  "face": "a European face with ruddy fair skin, a strong square jaw, a short straight nose and a light dusting of freckles; friendly green eyes under straight dark-gold brows; dark gold hair in a rough short tail with loose ends around the ears",
+  "body": "athletic",
+  "bodyText": "tall and toned with sporty muscle, broad firm shoulders, strong forearms and thighs, a flat hard stomach, ruddy fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work suit, laced wool",
+  "clothes": "a close-fitting grey-blue thick wool one-piece with long legs, laced from the collarbone to the waist with dark cord and open at the throat, sleeves rolled above the elbows, a broad fox-fur belt with a dark iron buckle, dark leather knee patches and heavy fur-topped boots",
+  "palette": [
+   [
+    "work blue",
+    "#54718f"
+   ],
+   [
+    "fox fur",
+    "#c4702f"
+   ],
+   [
+    "dark iron",
+    "#3b3e42"
+   ]
+  ],
+  "kit": "a huge two-handed timber hook, a thick ash haft with a great curved dark iron hook and a blunt spike at its head",
+  "variant": "two-handed timber hook",
+  "work": "crafting: saws and planes bridge planks and twists heavy rope in the workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-3",
+  "name": "European prison-chain fighter",
+  "archetypeFamily": "tough survivor",
+  "twist": "A dogged European who fought her way out of prison with its chains and kept them.",
+  "personality": "dogged, wary, proud, resourceful",
+  "expression": "a hard, level stare with a set jaw",
+  "face": "a European face with pale skin, high angular cheekbones, a slightly aquiline nose and a firm full mouth; hard blue eyes under low dark brows; mahogany hair, ragged and shoulder-length, pushed roughly off her forehead",
+  "body": "curvy",
+  "bodyText": "an hourglass figure hardened by labour, a full bust, a clear waist and round hips, wiry muscle in her bare arms, smooth pale skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "armored",
+  "clothingSubtype": "mismatched iron plates over clothes",
+  "clothes": "a sleeveless prison-canvas tunic cut off at mid-thigh over snug canvas trousers, a dented raw-iron breastplate strapped on with rust-orange leather, one large riveted pauldron on the left shoulder, a single iron thigh plate on the right leg, a heavy belt of linked open shackles and iron-capped boots; both arms bare",
+  "palette": [
+   [
+    "prison canvas",
+    "#b3a78f"
+   ],
+   [
+    "raw iron",
+    "#4e5154"
+   ],
+   [
+    "rust orange",
+    "#b65a28"
+   ]
+  ],
+  "kit": "a long, thick iron prison chain with a heavy open wall-ring at its striking end",
+  "variant": "long prison chain",
+  "work": "survival: sets snares and gathers herbs and roots for the camp stores",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-unorthodox",
+  "job": "Unorthodox (Melee fighting style: a strange weapon or school)",
+  "id": "melee-unorthodox-4",
+  "name": "European brass-snuffer lamplighter",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed European lamplighter who fights with a long brass snuffer and leaves quiet darkness behind.",
+  "personality": "composed, quiet, precise, dutiful",
+  "expression": "a cool, distant gaze with a still mouth",
+  "face": "a European face with pale skin, a long fine oval shape, a narrow straight nose and thin, softly arched brows; distant grey-blue eyes with long lashes; light brown hair parted in the centre into two neat low braids lying over the front of her shoulders",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist, slim shoulders and light muscle, smooth pale skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted lamplighter's coat uniform",
+  "clothes": "a fog-grey lamplighter's coat cut close to the waist and hips, with a double row of brass buttons and a high collar, a short dark-moss shoulder cape lined in lamplight yellow, narrow dark-moss trousers, grey gloves, polished black ankle boots and a low grey top hat with a yellow band",
+  "palette": [
+   [
+    "lamplight",
+    "#f7d774"
+   ],
+   [
+    "fog grey",
+    "#8e959c"
+   ],
+   [
+    "dark moss",
+    "#35402e"
+   ]
+  ],
+  "kit": "a shoulder-high brass lamp snuffer pole with a heavy bell-shaped snuffer cap and a small curved wick hook at its head",
+  "variant": "brass snuffer pole",
+  "work": "tailoring: weaves lamp wicks on a small loom and sews the company's cloaks",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

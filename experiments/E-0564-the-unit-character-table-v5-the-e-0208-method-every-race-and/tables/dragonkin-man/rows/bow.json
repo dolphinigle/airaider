@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Dragonkin lacquer-bow hunter",
+  "archetypeFamily": "cool guy",
+  "twist": "A relaxed dragonkin archer who draws late, hits first and seems faintly surprised by the fuss.",
+  "personality": "relaxed, confident, quiet, observant",
+  "expression": "half-lidded calm, one brow slightly raised",
+  "face": "a handsome adult dragon's face with a long, smooth snout, matt violet-grey scales and a paler grey jaw and throat; sleek low horns sweeping close along the skull; loose dark violet hair growing from his crown between the horns and falling to his shoulders, a few strands beside one eye; lazy jade eyes with slit pupils",
+  "body": "hunk",
+  "bodyText": "tall, well-cut hunk build with broad shoulders, a firm scaled chest and defined abs; matt violet-grey scales, pale grey chest and belly, a long smooth tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, one-shouldered hunting robe",
+  "clothes": "a smoke-violet hunting robe worn off one shoulder, baring that arm and half his scaled chest, the other sleeve wide and loose, tied at the waist with a thick persimmon cord; straight pale jade trousers gathered into dark violet cloth shin wraps; a three-fingered smoke-violet hide shooting glove",
+  "palette": [
+   [
+    "smoke violet",
+    "#75688f"
+   ],
+   [
+    "pale jade",
+    "#b9ddc5"
+   ],
+   [
+    "cord persimmon",
+    "#e0823f"
+   ]
+  ],
+  "kit": "a tall asymmetrical black-lacquered bow with persimmon cord bindings, and a slim hip quiver of long jade-fletched arrows",
+  "variant": "asymmetrical lacquered bow",
+  "work": "survival: hunts ducks and deer for the company's kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Dragonkin hall-guard archer",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A dutiful dragonkin archer who stands above his lord's hall and answers every call by name.",
+  "personality": "dutiful, alert, steady, courteous",
+  "expression": "attentive and composed, a firm closed mouth",
+  "face": "a strong, square-jawed adult dragon's face with a broad snout, matt red-bronze scales and a sand-coloured muzzle underside and throat; thick horns curving forward past his temples like a helmet's cheek guards; a low ridge of brow scales; no head hair: smooth scales over his crown between the horns; alert clear blue eyes",
+  "body": "bara",
+  "bodyText": "massive bara build with a deep chest, heavy shoulders, thick arms and sculpted abs; matt red-bronze scales, sand-coloured chest and belly, a thick, heavy tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale cuirass with one long shoulder plate",
+  "clothes": "a fitted red-bronze scale cuirass over a hall-blue padded coat with close, full-length sleeves, one long layered bronze plate covering the left shoulder to the elbow, white-edged blue cloth panels at the hips, bronze bracers, dark blue trousers and bronze-capped boots",
+  "palette": [
+   [
+    "red bronze",
+    "#a2522f"
+   ],
+   [
+    "hall blue",
+    "#1d3a6b"
+   ],
+   [
+    "fletch white",
+    "#efece4"
+   ]
+  ],
+  "kit": "a strong horn-backed recurve bow with a hall-blue grip, and a bronze-banded back quiver of white-fletched arrows",
+  "variant": "horn-backed recurve bow",
+  "work": "animal handling: feeds and grooms the horses in the company stable"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Dragonkin whistling-arrow archer",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful, tireless dragonkin who shoots whistling arrows and runs to fetch each one himself.",
+  "personality": "cheerful, energetic, friendly, eager",
+  "expression": "a wide, bright, open grin",
+  "face": "a lively, handsome adult dragon's face with a short, blunt snout and strong jaw, glossy spring-green scales and a yellow chin and throat; perky short upright horns; broad fan-shaped ear frills with orange edges; small white fangs in his grin; no head hair: smooth glossy scales over his crown; lively orange eyes",
+  "body": "hunk",
+  "bodyText": "compact, springy hunk build with a full scaled chest, tight abs and powerful runner's thighs; glossy spring-green scales, bright yellow chest and belly, a quick, tapering tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "feathered chest strap, bare-chested with short breeches",
+  "clothes": "one light-sand hide strap crossing his bare scaled chest, trimmed at the shoulder with orange and green feathers; fitted bright green wool breeches cut short at mid-thigh, with a plain sand belt with nothing hanging from it; an orange hide arm guard, sand-coloured ankle wraps and bare clawed feet",
+  "palette": [
+   [
+    "feather green",
+    "#3ecf5d"
+   ],
+   [
+    "feather orange",
+    "#ff9330"
+   ],
+   [
+    "light sand",
+    "#f0dfb6"
+   ]
+  ],
+  "kit": "a short, light wooden bow and a small back quiver of orange-feathered arrows with carved bone whistle heads",
+  "variant": "short bow, whistling arrows",
+  "work": "crafting: carves wooden spoons, bowls and cups in the workshop",
+  "lowerGarment": "fitted bright green wool breeches cut short at mid-thigh"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Dragonkin greatbow archer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A towering, shy dragonkin who shoots an iron-tipped greatbow braced against his foot.",
+  "personality": "shy, gentle, patient, kind",
+  "expression": "a small, bashful smile, eyes slightly lowered",
+  "face": "a broad, gentle adult dragon's face with a wide, rounded snout and heavy jaw, matt terracotta scales and a cream muzzle underside and throat; big rounded horns sweeping back from his brow; soft, heavy brow ridges and a faint blush over the cheek scales; no head hair: smooth scales over his crown between the horns; bashful green eyes",
+  "body": "bara",
+  "bodyText": "towering bara build with enormous shoulders, a huge chest, sculpted abs and very thick arms; matt terracotta scales, cream chest and belly, a long, heavy tail",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted quilted doublet, one sleeve",
+  "clothes": "a wine-brown quilted archer's doublet buttoned to the neck and tight over his chest and waist, one full puffed sleeve in wine brown slashed with leaf green, the other arm bare from the shoulder to a wide leaf-green leather bracer; close sand-tan hose and soft, folded leaf-green boots",
+  "palette": [
+   [
+    "wine brown",
+    "#6f3034"
+   ],
+   [
+    "sand tan",
+    "#bb8a58"
+   ],
+   [
+    "leaf shade",
+    "#49693b"
+   ]
+  ],
+  "kit": "an enormous dark wood greatbow with iron-capped tips and an iron foot brace at the grip, and a large hip quiver of thick, spear-like arrows",
+  "variant": "foot-braced greatbow",
+  "work": "nature: prunes the farm's apple trees and picks the fruit"
+ }
+]

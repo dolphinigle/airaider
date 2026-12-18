@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "European coffin maker",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical European coffin maker who swears each lid she carves seals away a dark king.",
+  "personality": "theatrical, proud, imaginative, devoted to her craft",
+  "expression": "a grand, knowing smirk with gleaming eyes",
+  "face": "a European face with pale skin, a long narrow nose, high cheekbones and a pointed chin; intense violet eyes under thin arched brows, dark plum lips; straight black hair to the hips with a blunt fringe",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms, pale skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted frock dress",
+  "clothes": "a coffin-black long-waisted frock dress in fine wool, cut close from the shoulders to the ankles, a row of grave-light green glass buttons from collar to hem, a short slit at the back, narrow bone-pink cuffs and collar edge, a slim black tool belt, pointed black ankle boots",
+  "palette": [
+   [
+    "coffin black",
+    "#1d1a20"
+   ],
+   [
+    "grave-light green",
+    "#4fbf7a"
+   ],
+   [
+    "bone pink",
+    "#e3b7b0"
+   ]
+  ],
+  "kit": "a set of fine carving chisels and a small dark coffin lid carved with a crown and crescent moons",
+  "variant": "coffin-carving chisels",
+  "work": "crafting: builds coffins and carves their lids",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "European guild wheelwright",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly European wheelwright who calls every broken cart hopeless and fixes it by morning.",
+  "personality": "prickly, proud, skilled, secretly kind",
+  "expression": "a cross frown with a faint blush",
+  "face": "a European face with fair, freckled skin, a small upturned nose, full cheeks and a stubborn jaw; bright green eyes under sharp rust-coloured brows; thick rust-red hair swept into a long tail over one shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm forearms, fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "guild craftswoman's waistcoat",
+  "clothes": "a guild wheelwright's teal wool waistcoat fitted tight at the waist with copper buttons, a cream blouse with thin teal stripes and sleeves rolled to the elbow, a teal work skirt tucked up at one side to the knee over cream stockings, a copper-brown leather belt and sturdy laced boots",
+  "palette": [
+   [
+    "teal",
+    "#1f7a7a"
+   ],
+   [
+    "stripe cream",
+    "#f1e6cc"
+   ],
+   [
+    "copper",
+    "#b9683a"
+   ]
+  ],
+  "kit": "a two-handled spokeshave and a spoked wooden wagon wheel",
+  "variant": "wheelwright's spokeshave",
+  "work": "crafting: builds and mends cart and wagon wheels",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Roman flute carver",
+  "archetypeFamily": "airhead",
+  "twist": "A blissful, dreamy Roman who carves garden flutes and smiles even when they come out crooked.",
+  "personality": "dreamy, sweet, carefree, forgetful",
+  "expression": "a soft, faraway smile",
+  "face": "a Roman face with smooth ivory skin, a straight high-bridged nose, a rounded jaw and full soft lips; large, heavy-lidded pale green eyes under gentle brows; honey-brown hair in loose waves to the waist, tucked behind one ear",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, a soft waist, soft strong thighs, rounded ivory shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with side cutouts",
+  "clothes": "a pale mint elven gown with a firm, lined bodice, bare shoulders and arms, both sides open from ribs to hip and laced with lavender ribbon, a flowing skirt to the calf with a hem cut into silver-grey leaves, a slim silver leaf belt, soft lavender slippers",
+  "palette": [
+   [
+    "mint",
+    "#b7e0c4"
+   ],
+   [
+    "silver leaf",
+    "#aeb9b0"
+   ],
+   [
+    "lavender",
+    "#b79fd4"
+   ]
+  ],
+  "kit": "a small carving knife and a bundle of slightly crooked wooden flutes tied with ribbon",
+  "variant": "flute-carving knife",
+  "work": "crafting: carves wooden flutes and pipes",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "European bucket maker",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable European cooper's hand who makes buckets all day and never sends out a leak.",
+  "personality": "dependable, honest, patient, modest",
+  "expression": "a warm, steady smile",
+  "face": "a European face with fair, rosy skin, a broad friendly face, a short straight nose and a dimple in each cheek; clear brown eyes under thick straight brows; chestnut hair in a single thick braid with a few loose strands at the temples",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure, a full bust, a clear waist, broad round hips, strong working arms, rosy fair skin",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cooper's pinafore",
+  "clothes": "a broad barley-coloured canvas pinafore to the mid-calf with wide shoulder straps and two deep front pockets, a loose blue-and-cream checked blouse with long sleeves buttoned at the wrist, a wood-brown leather belt, thick blue stockings and carved wooden shoes",
+  "palette": [
+   [
+    "barley",
+    "#c9a75e"
+   ],
+   [
+    "check blue",
+    "#4f78a8"
+   ],
+   [
+    "wood brown",
+    "#7b5233"
+   ]
+  ],
+  "kit": "a two-handled drawknife and a half-built wooden bucket with loose staves",
+  "variant": "cooper's drawknife",
+  "work": "crafting: shapes staves and makes watertight buckets",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Roman siege engineer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, exact Roman siege engineer who builds what works and burns what does not.",
+  "personality": "cold, exact, decisive, unsentimental",
+  "expression": "a cool, measuring stare, lips pressed flat",
+  "face": "a Roman face with fair skin, a strong aquiline nose, hollow cheeks and a sharp, square jaw; narrow, cold hazel eyes under straight black brows; sleek black hair in a jaw-length bob, parted at the side",
+  "body": "slender",
+  "bodyText": "lean and straight-backed, long legs, a narrow waist, light wiry muscle in the shoulders and arms, fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "military",
+  "clothingSubtype": "engineer officer's short coat",
+  "clothes": "a short drab engineer officer's coat, double-buttoned and cut sharp at the waist, with scarlet piping on the stand collar, cuffs and front, a charcoal leather bandolier of small tools across the chest, close charcoal riding breeches, polished black knee boots and charcoal leather gloves",
+  "palette": [
+   [
+    "drab",
+    "#8b8058"
+   ],
+   [
+    "scarlet piping",
+    "#c3272b"
+   ],
+   [
+    "charcoal",
+    "#33353a"
+   ]
+  ],
+  "kit": "a pair of large iron dividers, a heavy wooden mallet and a notched siege timber",
+  "variant": "dividers and mallet",
+  "work": "crafting: measures and joins timbers for siege engines",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-1",
+  "name": "European snow-widow frost mage",
+  "archetypeFamily": "mysterious",
+  "twist": "A pale European widow who walks with the first snow and answers no questions.",
+  "personality": "secretive, composed, melancholy, patient",
+  "expression": "a distant, knowing gaze with a faint closed-lip smile",
+  "face": "a European face, grown and elegant, very pale cool skin, long black hair falling loose beneath a sheer white veil, silver-violet eyes under heavy lashes, a long straight nose, high cheekbones, soft grey-rose lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, very pale skin on the throat and hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "Gothic dress with a cape",
+  "clothes": "a layered Gothic mourning dress in snow white over mourning grey, with a high lace collar, long loose sleeves and a tiered floor-length skirt, a long grey cape lined in cold violet, a sheer white veil pinned with a small violet silk rose, grey lace gloves; only the face and throat show",
+  "palette": [
+   [
+    "snow veil",
+    "#eceff4"
+   ],
+   [
+    "mourning grey",
+    "#5e6370"
+   ],
+   [
+    "cold violet",
+    "#9a94c8"
+   ]
+  ],
+  "kit": "a small empty silver birdcage with snow falling endlessly from its open door",
+  "variant": "snowing birdcage",
+  "work": "alchemy: distils cold-pressed oils and sleeping potions in the alchemy workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-2",
+  "name": "European snow-cloak frost mage",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing European snow mage who cools every quarrel and wraps shivering soldiers in her cloak.",
+  "personality": "warm, soothing, teasing, capable",
+  "expression": "a tender, slightly teasing smile with soft eyes",
+  "face": "a European face, mature and lovely, rosy fair skin, chestnut hair in a long soft side tail over one shoulder with loose strands at the temples, kind blue eyes with gently drooping corners, full rosy lips, a soft rounded jaw, a small dimple in one cheek",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a defined waist, rosy fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted sheath gown",
+  "clothes": "a powder-blue fine wool gown cut close from shoulder to ankle, with long tight sleeves, cranberry embroidery down the front seam and a short back slit, a thick white fur collar, a narrow cranberry woven belt, a wide powder-blue wool cloak lined in cranberry and worn open, white felt ankle boots; covered from neck to ankle with every line of the figure showing",
+  "palette": [
+   [
+    "powder blue",
+    "#b5d3ec"
+   ],
+   [
+    "fur white",
+    "#fbfaf7"
+   ],
+   [
+    "cranberry",
+    "#a12540"
+   ]
+  ],
+  "kit": "bare-handed frost magic: a ribbon of glittering frost breath and a drift of rose-shaped ice petals",
+  "variant": "frost breath, ice petals",
+  "work": "doctor: cools fevers and tends patients in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-3",
+  "name": "European ice-slide courier",
+  "archetypeFamily": "genki",
+  "twist": "An unstoppable, cheerful European ice courier who slides down every slope and delivers orders laughing.",
+  "personality": "cheerful, tireless, bold, friendly",
+  "expression": "a wide, open-mouthed laugh with bright eyes",
+  "face": "a European face, a lively grown woman with fair skin flushed pink by the cold on the cheeks and nose, light brown hair in a swinging jaw-length bob under round brown fur earmuffs, lively green eyes, thick expressive brows, a short upturned nose, a broad smile",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, firm runner's thighs, cold-flushed fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "military",
+  "clothingSubtype": "short messenger's coat",
+  "clothes": "a short cranberry-red military messenger's coat, fitted at the waist and closed with bone toggles, with a brown fur collar and ice-mint cuffs and shoulder tabs, brown fur shorts over thick opaque ice-mint wool leggings, a bone-beaded leather belt, red mittens, sturdy brown fur-topped boots; covered, with the legs outlined by the leggings",
+  "palette": [
+   [
+    "messenger red",
+    "#d2304b"
+   ],
+   [
+    "ice mint",
+    "#c4efe6"
+   ],
+   [
+    "sled brown",
+    "#7c5638"
+   ]
+  ],
+  "kit": "spinning frozen throwing discs and a ribbon of conjured slide ice, with a brown leather dispatch satchel",
+  "variant": "ice slides, frozen discs",
+  "work": "athletics: hauls water and drags log sledges in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "frost",
+  "job": "Frost (Magic fighting style)",
+  "id": "frost-4",
+  "name": "Roman mountain-pass frost hermit",
+  "archetypeFamily": "holy saint",
+  "twist": "A gentle Roman hermit of the mountain pass whose quiet frost numbs pain and halts armies.",
+  "personality": "gentle, serene, merciful, steadfast",
+  "expression": "a calm, compassionate look with a small, peaceful smile",
+  "face": "a Roman face, grown and finely cut, luminous ivory skin, very short soft chestnut waves brushed back from the brow and leaving the ears and neck bare, serene aqua eyes, a high-bridged Roman nose, straight dark brows, a wide gentle mouth",
+  "body": "slender",
+  "bodyText": "lean and long-limbed, a graceful bare neck, a narrow waist, light walker's muscle, luminous ivory skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe with a cleavage window and slits",
+  "clothes": "a flowing ice-green robe sewn with overlapping pale green cloth leaves, with long wide sleeves, the front open in a narrow line down the breastbone over a firm silver-lilac laced underbodice, a silver leaf clasp at the waist, the hem split to mid-thigh over opaque silver-lilac stockings, soft pale green leather boots; the breastbone, collarbones and a glimpse of thigh show",
+  "palette": [
+   [
+    "ice green",
+    "#cfe9df"
+   ],
+   [
+    "pale leaf",
+    "#a9c9a4"
+   ],
+   [
+    "silver lilac",
+    "#c5bfdc"
+   ]
+  ],
+  "kit": "a cluster of glowing frost lilies with clear ice petals that shed a soft, healing cold",
+  "variant": "healing frost lilies",
+  "work": "nature: tends the winter beds and medicinal flowers in the garden",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

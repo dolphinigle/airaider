@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "European silk-stocking maker",
+  "archetypeFamily": "femme fatale",
+  "twist": "A velvet-voiced European who makes silk stockings and fits each pair with a slow smile.",
+  "personality": "seductive, patient, confident, perceptive",
+  "expression": "a slow, knowing smile under half-lowered lids",
+  "face": "a European face with pale, smooth skin, high cheekbones, a straight slim nose and full dark-red lips; almond-shaped green eyes with long lashes; long burgundy hair swept over one shoulder in a single deep, glossy wave; small jade drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a clear waist, wide hips and soft strong thighs, pale smooth skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "qipao sheath dress",
+  "clothes": "a close-fitting black-cherry silk qipao with a high collar, cap sleeves and jade piping along the slanted front closure, its narrow hem reaching the ankle with one side slit to mid-thigh, over sheer pearl silk stockings and black-cherry heeled shoes",
+  "palette": [
+   [
+    "black cherry",
+    "#3d0f1f"
+   ],
+   [
+    "jade",
+    "#3f9d7c"
+   ],
+   [
+    "pearl",
+    "#ece5dc"
+   ]
+  ],
+  "kit": "a small wooden stocking frame strung with pearl silk and a plain jade measuring ribbon",
+  "variant": "silk stocking frame",
+  "work": "Tailoring: knits and fits fine silk stockings at the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "European pattern collector",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A shut-in European pattern collector who knows every old stitch and seldom leaves her attic.",
+  "personality": "bookish, reclusive, obsessive, gentle",
+  "expression": "absorbed and a little startled, lips slightly parted",
+  "face": "an adult European face with very pale skin, a long oval shape, a narrow slightly upturned nose and faint shadows under the eyes; large grey eyes behind round brass spectacles; long, tangled mousy-brown hair in a lopsided coil pinned with sewing needles, loose strands down to her elbows",
+  "body": "slender",
+  "bodyText": "a willowy grown woman's figure with long legs, a narrow waist and slim shoulders, very pale skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "quilted house robe",
+  "clothes": "an oversized dusty-mauve quilted house robe, loosely belted and falling to the shins with wide turned-back sleeves, over a high-necked biscuit linen nightgown, with a thick bottle-green wool shawl and padded biscuit slippers",
+  "palette": [
+   [
+    "dusty mauve",
+    "#a48298"
+   ],
+   [
+    "biscuit",
+    "#dfc9a3"
+   ],
+   [
+    "bottle green",
+    "#23493c"
+   ]
+  ],
+  "kit": "two thick old pattern books filled with drawn garment shapes, a silver thimble and folded paper pattern pieces",
+  "variant": "pattern books",
+  "work": "Tailoring: drafts and cuts garment patterns for the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Roman cushion embroiderer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid Roman who embroiders cushions on her couch and always finishes exactly in time.",
+  "personality": "languid, unbothered, good-humoured, skilful",
+  "expression": "a drowsy, contented half-smile",
+  "face": "a Roman face with warm fair skin, a high-bridged nose, softly rounded cheeks and a full lower lip; drowsy, heavy-lidded brown eyes under thick dark brows; dark brown curls in a half-fallen updo, long ringlets slipping loose on one side; small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and plush strong thighs, warm fair shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered draped gown",
+  "clothes": "a loose saffron-cream draped linen gown with one side fallen off the shoulder and a low folded neckline, tied at the waist with a slack gold cord, a dusk-blue embroidered border along the long hem, a rose-clay wrap looped over the elbows and flat gold sandals",
+  "palette": [
+   [
+    "saffron cream",
+    "#f5d58d"
+   ],
+   [
+    "dusk blue",
+    "#5c6f9e"
+   ],
+   [
+    "rose clay",
+    "#c67b6e"
+   ]
+  ],
+  "kit": "a round wooden embroidery hoop with dusk-blue thread and a plump, half-finished rose-clay cushion",
+  "variant": "embroidery hoop",
+  "work": "Tailoring: embroiders cushions, covers and hangings at the tailor's workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "European dockside sailmaker",
+  "archetypeFamily": "tomboy",
+  "twist": "A breezy European sailmaker who stitches canvas on the dock and races the sailors to lunch.",
+  "personality": "breezy, sporty, friendly, competitive",
+  "expression": "a wide, open grin with bright eyes",
+  "face": "a European face with sun-flushed fair skin, freckles across a short straight nose, a strong jaw and a wide mouth; bright sea-blue eyes under straight fair brows; short, windblown wheat-gold hair, pushed back from the forehead and curling at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear firm waist, round hips and strong legs, sun-flushed fair skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with short trousers",
+  "clothes": "a coral cotton halter printed with sail-white island flowers and knotted at the front, a bare midriff, short sail-white canvas trousers cut high on the thigh and held by a deep-sea-blue rope-tied sash, a leather sailmaker's thimble strap around one palm, and flat rope sandals",
+  "palette": [
+   [
+    "coral",
+    "#f2745f"
+   ],
+   [
+    "sail white",
+    "#f1ede0"
+   ],
+   [
+    "deep sea",
+    "#16506b"
+   ]
+  ],
+  "kit": "a heavy curved sail needle threaded with waxed twine and a roll of white sail canvas",
+  "variant": "sail needle",
+  "work": "Tailoring: sews and patches sails, awnings and tent canvas for the tailor's workshop",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Roman mourning-clothes cutter",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Roman who cuts mourning clothes flawlessly and lets her careful hands offer the comfort.",
+  "personality": "cool, precise, reserved, quietly kind",
+  "expression": "composed and unsmiling, with a steady, gentle gaze",
+  "face": "a Roman face with pale ivory skin, a long high-bridged nose, sculpted cheekbones and a small firm mouth; pale grey eyes under fine level black brows; glossy black hair parted in the centre and drawn into a smooth low knot",
+  "body": "slender",
+  "bodyText": "a tall, willowy figure with long legs, a narrow waist and light muscle, pale ivory skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "draper's fitted jacket",
+  "clothes": "a soot-black wool draper's jacket cut close to the waist with sharp shoulders and a single row of cloth-covered buttons, a dove-grey silk cravat at a high white collar, a long narrow soot skirt to the ankle with a muted-violet waistband and matching cuffs, and polished black ankle boots",
+  "palette": [
+   [
+    "soot",
+    "#2a2a2f"
+   ],
+   [
+    "dove",
+    "#b9b8bd"
+   ],
+   [
+    "muted violet",
+    "#7a6890"
+   ]
+  ],
+  "kit": "long-bladed steel tailor's shears and a folded length of black mourning cloth",
+  "variant": "long tailor's shears",
+  "work": "Tailoring: cuts and fits mourning dress and formal coats at the tailor's workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

@@ -1,0 +1,150 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Dragonkin penitent longswordsman",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful dragonkin swordsman who once killed for a tyrant and now guards the roads for free.",
+  "personality": "remorseful, humble, protective, quiet",
+  "expression": "sorrowful, gentle, eyes slightly lowered",
+  "face": "a handsome dragon face with matt ash-grey scales and a white lower jaw, a long straight snout, strong cheekbones, one swept-back dark grey horn and the other cut off flat at the root, long grey hair growing from his crown and tied low at the nape with a few loose strands by the cheek, sorrowful deep-set blue eyes",
+  "body": "hunk",
+  "bodyText": "tall, muscular anthro dragon build, matt ash-grey scales all over, a smooth white scaled chest and belly with defined abs, broad shoulders, a narrow waist, a long heavy grey tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe dropped to the waist, bare torso",
+  "clothes": "plain ash-white robe dropped off both shoulders and hanging from the waist, scaled chest, back and arms bare, deep navy pleated hakama, thick hemp rope belt knotted at the side, simple straw sandals",
+  "palette": [
+   [
+    "ash white",
+    "#dedad2"
+   ],
+   [
+    "deep navy",
+    "#1b2440"
+   ],
+   [
+    "hemp",
+    "#b39b6c"
+   ]
+  ],
+  "kit": "a long plain executioner's longsword with a broad straight blade, a squared-off tip and a hemp-wrapped two-hand grip",
+  "variant": "executioner's longsword",
+  "work": "doctor: washes and dresses patients' wounds in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Dragonkin masked crescent-glaive dancer",
+  "archetypeFamily": "masked mystery",
+  "twist": "A masked dragonkin who fights with a long crescent glaive and speaks only through small bows.",
+  "personality": "silent, courteous, graceful, secretive",
+  "expression": "unreadable behind the mask, a calm closed mouth",
+  "face": "glossy black scales, a polished gold dragon mask covering his brow, eyes and upper snout, a faint red glow in its narrow eye slits, a sleek black jaw and deep red throat showing below it, long elegant S-curved black horns, no head hair: smooth scales over his crown",
+  "body": "hunk",
+  "bodyText": "tall, muscular anthro dragon build with long limbs, glossy black scales all over, a deep red scaled chest and belly, broad shoulders, a long slim black tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered court robes",
+  "clothes": "layered floor-length dark maroon robes with wide hanging sleeves, a high crossed lilac-mist under-collar, a wide lilac-mist sash edged in gold, black cloth gloves, soft black boots, only the jaw, throat and tail showing",
+  "palette": [
+   [
+    "dark maroon",
+    "#4f1527"
+   ],
+   [
+    "mask gold",
+    "#d6a936"
+   ],
+   [
+    "lilac mist",
+    "#c5b8d9"
+   ]
+  ],
+  "kit": "a long glaive with a crescent moon blade, a dark maroon shaft and a short lilac silk tassel",
+  "variant": "crescent moon glaive",
+  "work": "artistry: performs silent masked dances for the company"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Dragonkin willow-leaf greatsword master",
+  "archetypeFamily": "ancient sage",
+  "twist": "A serene old dragonkin master who moves slowly with his willow-leaf greatsword and is never hit.",
+  "personality": "serene, wise, patient, kind",
+  "expression": "calm, with a small knowing smile",
+  "face": "a distinguished, handsome older dragon face with faded jade scales and an ivory lower jaw, a long refined snout, fine lines at the eyes, long trailing ivory whiskers, long antler-like pale brown horns, white hair growing from his crown and tied in a neat topknot between the horns, calm jade eyes",
+  "body": "mature",
+  "bodyText": "upright, fit older anthro dragon build with lean, well-kept muscle, faded jade scales all over, a smooth ivory scaled chest and belly, firm shoulders, a long tail with a white tuft",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted crossover jacket and close trousers",
+  "clothes": "fitted bamboo-green crossover jacket with knotted cloth buttons, close over the chest and arms, turned-back white cuffs, narrow river-stone grey waist sash, close river-stone grey trousers, white ankle wraps, flat black cloth shoes",
+  "palette": [
+   [
+    "bamboo",
+    "#8bab4d"
+   ],
+   [
+    "cuff white",
+    "#f5f3ea"
+   ],
+   [
+    "river stone",
+    "#6f7f86"
+   ]
+  ],
+  "kit": "a slender two-handed sword with a gently curved willow-leaf blade, a small round guard and a long grey-corded grip",
+  "variant": "willow-leaf greatsword",
+  "work": "lore: copies and restores old sword manuals as a scribe in the library"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Dragonkin flame-blade longsword novice",
+  "archetypeFamily": "earnest rookie",
+  "twist": "A hard-working dragonkin who trains daily with a flame-bladed longsword and bows after every mistake.",
+  "personality": "hard-working, sincere, polite, determined",
+  "expression": "determined, brows drawn, mouth set firm",
+  "face": "a strong, open, adult dragon face with glossy coral scales and a cream lower jaw, a broad short snout, a square jaw, small cheek fins, short upright cream horns, no head hair: smooth scales over his crown, bright determined brown eyes",
+  "body": "bara",
+  "bodyText": "huge, heavily muscled anthro dragon build, glossy coral scales all over, a massive cream scaled chest, sculpted cream abs, thick arms and thighs, a sturdy coral tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wound cloth training wraps",
+  "clothes": "wide training-coral cloth bands wound tightly round the torso from chest to hips and down over both thighs, opaque deep-aqua knee-length hose beneath them, broad white cloth belt tied flat at the waist, deep-aqua wrist wraps, bare shoulders, arms, calves and clawed feet",
+  "palette": [
+   [
+    "training coral",
+    "#f0705e"
+   ],
+   [
+    "belt white",
+    "#f8f5ee"
+   ],
+   [
+    "deep aqua",
+    "#1a7f8c"
+   ]
+  ],
+  "kit": "a two-handed longsword with a wavy flame-shaped blade, a plain steel crossguard and a deep-aqua cloth-wrapped grip",
+  "variant": "flame-bladed longsword",
+  "work": "tailoring: washes, presses and mends the company's clothes in the laundry"
+ }
+]

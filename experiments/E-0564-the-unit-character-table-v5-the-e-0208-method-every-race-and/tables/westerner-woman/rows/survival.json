@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Roman mountain trail scout",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A watchful Roman trail scout who reads the mountain quietly and always brings people home.",
+  "personality": "calm, watchful, patient, dependable",
+  "expression": "level, quiet gaze, lips closed",
+  "face": "a Roman face with wind-flushed fair skin, a high-bridged aquiline nose, long straight dark brows, a firm jaw and steady grey-brown eyes; black hair drawn back from a centre parting into one long thick braid down her back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light climber's muscle in the shoulders and calves, fair skin flushed pink by the wind",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted wool tunic and tight wrapped trousers",
+  "clothes": "a close granite-grey wool tunic to the upper thigh with long tight sleeves and frost-green woven bands at cuffs and hem, a thick brown fur collar, a wide brown leather belt, snug grey trousers cross-wrapped from ankle to knee in frost-green cloth, fur-topped brown boots; fully covered, every line of her long figure showing",
+  "palette": [
+   [
+    "granite",
+    "#7a7d80"
+   ],
+   [
+    "fur brown",
+    "#6e4b32"
+   ],
+   [
+    "frost green",
+    "#b6cdb9"
+   ]
+  ],
+  "kit": "a plain ash walking spear with a narrow leaf-shaped iron head, shoulder high, and a bundle of cord snares at her belt",
+  "variant": "walking spear, snares",
+  "work": "Survival: scouts mountain trails and sets snares for small game",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "European butterfly and herb expert",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A solitary European butterfly and herb expert who forgets the rain when she finds something rare.",
+  "personality": "curious, solitary, absorbed, knowledgeable, earnest",
+  "expression": "wide-eyed, eager half-smile",
+  "face": "a European woman's face with freckled fair skin, a straight, slightly upturned nose, full cheekbones, thick soft brows and large eager hazel eyes; light chestnut hair in a big messy bun stuck with small twigs, loose strands at the temples and neck",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and firm walking thighs, fair skin freckled over the shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced field leotard with tall socks",
+  "clothes": "a leaf-green soft suede leotard laced up the front with pale cord, long fitted sleeves ending in leaf points, a high collar edged in wing blue, a pale bark leather harness of many small buttoned pouches over the shoulders and waist, wing-blue wool socks to mid-thigh, pale bark ankle boots; a band of bare thigh shows above the socks",
+  "palette": [
+   [
+    "leaf green",
+    "#4f9a4a"
+   ],
+   [
+    "wing blue",
+    "#4b86d1"
+   ],
+   [
+    "pale bark",
+    "#cbb493"
+   ]
+  ],
+  "kit": "a fine gauze specimen net on a short wooden handle and a small wooden herb press strapped with leather",
+  "variant": "specimen net, herb press",
+  "work": "Survival: finds, picks and presses rare wild herbs for the healers and alchemists",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Roman shore spear-fisher",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, vague Roman shore fisher who waves at the fish and somehow still catches them.",
+  "personality": "sunny, dreamy, friendly, carefree",
+  "expression": "soft open smile, faraway eyes",
+  "face": "a Roman face with sun-flushed fair skin, a straight classical nose, a full lower lip, softly rounded cheeks, pink across the nose, and dreamy aqua eyes under long lashes; long dark gold hair in heavy wet-look waves swept back from her brow",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, fair skin flushed rosy by the sun on the shoulders and stomach",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bandeau with a wrap skirt over shorts",
+  "clothes": "a thick, lined lagoon-blue cloth bandeau tied at the front with a cord of shells, a bright hibiscus-red wrap skirt with large shell-cream flowers knotted at one side and open to mid-thigh over short lagoon-blue shorts, a shell anklet, bare feet; shoulders, midriff and one leg bare",
+  "palette": [
+   [
+    "hibiscus",
+    "#f0475f"
+   ],
+   [
+    "lagoon",
+    "#37c2c0"
+   ],
+   [
+    "shell",
+    "#fbe6cf"
+   ]
+  ],
+  "kit": "a light three-pronged wooden fishing spear, shoulder high, and a round woven fish basket with a lid",
+  "variant": "three-pronged fishing spear",
+  "work": "Survival: spears fish and gathers shellfish for the kitchen",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "European oakwood mushroom forager",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A contented European charcoal-wood forager who naps under oaks and still fills her basket.",
+  "personality": "relaxed, contented, good-natured, unhurried",
+  "expression": "sleepy, satisfied little smile",
+  "face": "a European woman's face with clear fair skin, a soft oval shape, a small bump on the bridge of the nose, wide relaxed lips, low arched brows and heavy-lidded green eyes; mahogany hair in long, loose, slept-on waves falling over one side of her brow",
+  "body": "curvy",
+  "bodyText": "a soft hourglass figure, a full bust, a clear waist, round hips and smooth full thighs, fair skin with a warm glow on the bare shoulders",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with a laced vest and hitched skirt",
+  "clothes": "a loose cream linen blouse slipped off both shoulders with wide gathered sleeves, a firmly laced mulberry wool vest over it, a full oak-green skirt hitched up at one side to mid-thigh over a cream underskirt, mulberry knee stockings, worn soft brown shoes; neck, shoulders, upper chest and one thigh bare",
+  "palette": [
+   [
+    "oak green",
+    "#66733a"
+   ],
+   [
+    "cream",
+    "#f4e7c8"
+   ],
+   [
+    "mulberry",
+    "#7a2d52"
+   ]
+  ],
+  "kit": "a small curved mushroom knife with a wooden handle and a wide flat willow basket of brown mushrooms and kindling",
+  "variant": "mushroom knife, willow basket",
+  "work": "Survival: forages mushrooms, nuts and charcoal wood in the forest",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "European stag hunter",
+  "archetypeFamily": "rival",
+  "twist": "A fiercely competitive European hunter who must bring back the biggest stag every single season.",
+  "personality": "competitive, proud, driven, fearless, blunt",
+  "expression": "fierce, challenging grin",
+  "face": "a European woman's face with fair skin, sharp high cheekbones, a narrow straight nose, strong angled brows, a pointed chin and fierce gold-brown eyes; auburn hair pulled into a very high, long tail with a few short strands loose at the brow",
+  "body": "athletic",
+  "bodyText": "toned runner's muscle, firm shoulders, a flat hard stomach, strong thighs and calves, fair skin lightly flushed on the arms and legs",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "short-legged laced hide one-piece",
+  "clothes": "a close sleeveless one-piece of spotted tan hide, laced at both sides and cut short at the upper thigh, a high dark teal collar, a bright poppy-red silk sash tied at one hip with two small brass bells, dark teal leather bracers, dark teal laced boots to the knee; arms and thighs bare",
+  "palette": [
+   [
+    "spotted tan",
+    "#c99a5b"
+   ],
+   [
+    "poppy",
+    "#e6402f"
+   ],
+   [
+    "dark teal",
+    "#1a4a4f"
+   ]
+  ],
+  "kit": "a long broad hunting knife with an antler grip and a wide leather game sling for hauling a stag",
+  "variant": "hunting knife, game sling",
+  "work": "Survival: stalks stags and brings back venison and hides",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

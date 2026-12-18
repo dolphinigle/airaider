@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Dragonkin blade-tailed tormentor",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, elegant dragonkin who plays with his enemies and purrs while his tail tightens.",
+  "personality": "cruel, elegant, playful, patient, vain",
+  "expression": "a slow, pleased smile with narrowed eyes and one fang showing",
+  "face": "a handsome dragon head with a long, narrow snout, glossy black scales and a scarlet throat; thin horns curving cruelly back and in at the tips; high sharp cheek ridges; slit scarlet eyes under fine brow ridges; long straight black hair growing from between the horns and falling smoothly behind his shoulders",
+  "body": "hunk",
+  "bodyText": "a tall hunk build with broad shoulders, firm chest, narrow waist and long legs; glossy black scales all over, smooth scarlet belly scales, a long supple tail ending in a natural blade of black horn",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide corset with fitted trousers",
+  "clothes": "a high-necked, sleeveless imperial-purple hide corset with scarlet side panels, laced tightly down the front from collar to hips, bare black-scaled arms, long purple cut-finger gloves with antique-gold buckles, sleek dark purple trousers with scarlet side lacing, gold-buckled knee boots open at the clawed toes",
+  "palette": [
+   [
+    "imperial purple",
+    "#5b1a8a"
+   ],
+   [
+    "cruel scarlet",
+    "#d3142e"
+   ],
+   [
+    "antique gold",
+    "#b8964a"
+   ]
+  ],
+  "kit": "his own bladed tail and long scarlet-lacquered claws",
+  "variant": "bladed tail",
+  "work": "intimidation: thrall master, keeps new thralls obedient with his voice and his stare"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Dragonkin freed war-beast",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim dragonkin who was once a warlord's chained war-beast and now fights freely with his fangs.",
+  "personality": "grim, wary, stubborn, protective",
+  "expression": "a guarded, level stare with his jaw set",
+  "face": "a rugged dragon head with a broad, heavy snout and a massive square jaw, large lower fangs showing over the lip; matt dark brown scales, a tan chin and throat; thick, worn horns sweeping back with blunted tips; short spines along the jaw; deep-set, wary orange eyes; no head hair: rough scales over his crown",
+  "body": "bara",
+  "bodyText": "a massive bara build with a thick neck, huge shoulders, heavy chest and sculpted abs; matt dark brown scales, scuffed tan scaled chest and belly, a wide healed burn of smooth pale scales across the chest and left shoulder, a thick, strong tail",
+  "mark": "body scar: wide healed burn across the chest and left shoulder",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged tunic",
+  "clothes": "a frayed sand-coloured linen tunic ripped open from neck to waist over his bare scaled chest, its sleeves torn off at the shoulder, a broken iron collar with one snapped link, a wide iron-buckled hide belt, sturdy dark olive trousers tucked into sand cloth shin wraps, bare clawed feet",
+  "palette": [
+   [
+    "frayed sand",
+    "#c9b48d"
+   ],
+   [
+    "collar iron",
+    "#5b5f63"
+   ],
+   [
+    "dark olive",
+    "#3e4327"
+   ]
+  ],
+  "kit": "his own crushing jaws and heavy fangs",
+  "variant": "crushing bite",
+  "work": "survival: hunter, brings in game and cleans the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Dragonkin festival fire-breather",
+  "archetypeFamily": "showman",
+  "twist": "A grand, unhurried dragonkin who once breathed fire at temple festivals and now fights with it.",
+  "personality": "grand, confident, unhurried, generous, proud",
+  "expression": "a broad, knowing smile with a glow of fire behind his teeth",
+  "face": "a noble dragon head with a strong, blunt snout and iridescent scales turning from orange to violet; a golden jaw and throat; a huge theatrical fan of horns spreading behind the crown, violet at the base and orange at the tips; small frilled fins at the cheeks; glittering violet eyes; no head hair: smooth shining scales over his crown",
+  "body": "bara",
+  "bodyText": "a towering bara build with a huge bare scaled chest, sculpted abs, thick arms and powerful thighs; iridescent orange-violet scales, polished gold chest and belly, a heavy tail with a small violet fin at the tip",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a single strapped sleeve",
+  "clothes": "one long fire-opal silk sleeve with deep cream fringe along the arm, held by a slim violet strap across his bare gold-scaled chest, the other arm bare with a cream cord armlet, fitted violet cotton breeches laced up both hips, a narrow fire-opal belt with nothing hanging from it, bare calves and clawed feet",
+  "lowerGarment": "fitted violet cotton breeches laced up both hips",
+  "palette": [
+   [
+    "fire opal",
+    "#ff6a3d"
+   ],
+   [
+    "stage violet",
+    "#7b2fbf"
+   ],
+   [
+    "fringe cream",
+    "#fff0cf"
+   ]
+  ],
+  "kit": "his own dragon breath, a rolling stream of orange and violet fire",
+  "variant": "fire breath",
+  "work": "artistry: fire-breathing performer, gives evening shows for the company and its guests"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Dragonkin ram-horned giant",
+  "archetypeFamily": "gentle giant",
+  "twist": "A massive, kind dragonkin who lowers his great horns and gently pushes whole ranks backward.",
+  "personality": "kind, calm, patient, sturdy, modest",
+  "expression": "a soft, closed-mouth smile with relaxed eyes",
+  "face": "a broad, friendly dragon head with a short, rounded snout and wide nostrils; matt sea-grey scales, a cream muzzle and throat; giant ridged spiral ram horns in pale stone-grey, curling around the sides of his head; full cheeks and a heavy, smooth brow; mild brown eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "an enormous bear build with a thick neck, sloping heavy shoulders, big arms and a solid round belly; matt sea-grey scales, cream scaled chest and belly, a short, thick tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "thick knit stretched over the chest and belly",
+  "clothes": "a thick barley-yellow wool sweater with a chunky rolled collar, stretched snugly over his chest and round belly, sleeves pushed up to bare grey-scaled forearms, a broad blue woven belt with a plain iron buckle, fitted lichen-green wool trousers, blue wool ankle wraps above bare clawed feet",
+  "palette": [
+   [
+    "barley wool",
+    "#e2c275"
+   ],
+   [
+    "belt blue",
+    "#3a6f9a"
+   ],
+   [
+    "lichen green",
+    "#7fa56a"
+   ]
+  ],
+  "kit": "his own giant spiral ram horns",
+  "variant": "charging horns",
+  "work": "nature: farmhand, pulls the plough and brings in the barley"
+ }
+]

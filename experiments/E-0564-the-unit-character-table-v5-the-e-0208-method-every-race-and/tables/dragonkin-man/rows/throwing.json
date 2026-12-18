@@ -1,0 +1,152 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Dragonkin shield-throwing vanguard",
+  "archetypeFamily": "hero worshipper",
+  "twist": "A starry-eyed dragonkin who throws a returning shield just like the captain he admires.",
+  "personality": "admiring, eager, brave, loyal, earnest",
+  "expression": "bright, open smile with shining eyes",
+  "face": "a handsome adult dragon face with glossy bright blue scales, a white lower jaw and throat, a strong straight snout, a firm chin and smooth cheek ridges; short backswept horns with polished silver caps; neat blond hair in a side-parted short cut growing from his crown between the horns; large adoring blue eyes under straight brows",
+  "body": "hunk",
+  "bodyText": "athletic, muscular scaled build with broad shoulders, a firm chest and a trim waist; glossy bright blue scales, smooth white scales down the chest and belly, a strong blue tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate with short cape",
+  "clothes": "a fitted bright blue steel breastplate with silver edges and a plain silver wing crest on the chest, silver shoulder guards, a short red cape to the waist, bare scaled upper arms, blue forearm guards, close-fitting blue trousers and silver-plated knee boots",
+  "palette": [
+   [
+    "captain blue",
+    "#2a6be0"
+   ],
+   [
+    "crest silver",
+    "#cdd5dc"
+   ],
+   [
+    "cape red",
+    "#d6303a"
+   ]
+  ],
+  "kit": "a round steel throwing shield in blue and silver rings with a sharpened rim",
+  "variant": "returning round shield",
+  "work": "leadership: drill trainer who teaches new recruits to march and hold a line at the drill yard"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Dragonkin deep-sea harpooner",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm dragonkin harpooner who throws once, hits cleanly and coils his rope without a word.",
+  "personality": "calm, silent, patient, dependable",
+  "expression": "level, unhurried gaze with a closed mouth",
+  "face": "a rugged, handsome dragon face with wet-glossy navy scales, a pale grey lower jaw, a long heavy snout, a square jaw and small fin-like frills behind the cheeks; smooth ivory-grey horns like polished whalebone curving back from the brow; no head hair: sleek navy scales over his crown; calm sea-green eyes, deep-set under a heavy brow",
+  "body": "bara",
+  "bodyText": "massive, powerful scaled build with a huge scaled chest, sculpted abs, very thick shoulders and arms and heavy thighs; wet-glossy navy scales, smooth grey scales down the chest and belly, a thick tail with a low fin ridge",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with rope harness",
+  "clothes": "a thick buoy-orange rope coiled from one shoulder across his bare scaled chest to the ribs, a snug dark sealskin loincloth on a plain hide belt with nothing hanging from it, wide wristbands set with green sea glass, dark sealskin shin wraps, bare thighs and bare clawed feet",
+  "palette": [
+   [
+    "sealskin",
+    "#4c4a50"
+   ],
+   [
+    "buoy orange",
+    "#f06a2a"
+   ],
+   [
+    "sea-glass green",
+    "#6fc0b8"
+   ]
+  ],
+  "kit": "a long iron-barbed harpoon with a dark wooden shaft, tied to his orange rope",
+  "variant": "barbed roped harpoon",
+  "work": "survival: fisherman who brings in and guts the big sea fish for the company's stores",
+  "lowerGarment": "a snug dark sealskin loincloth"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Dragonkin veiled feather-blade thrower",
+  "archetypeFamily": "masked mystery",
+  "twist": "A veiled, nimble dragonkin who throws feather-shaped blades and leaves before anyone learns his name.",
+  "personality": "secretive, nimble, watchful, quiet, polite",
+  "expression": "cool, alert eyes above the veil",
+  "face": "a slim adult dragon face with matt dusk-blue scales and a pale lilac throat, a narrow, tapering snout outlined under a white veil mask that covers it from below the eyes; slim backswept horns wrapped in dusk-teal cloth; no head hair: a close teal head wrap over his scaled crown; quick, bright pink eyes, long and narrow, with dark scales around them like kohl",
+  "body": "lean",
+  "bodyText": "lean, wiry scaled build with a narrow waist, light defined muscle and long legs; matt dusk-blue scales, pale lilac scales down the chest and belly, a long slender tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth with feathered collar",
+  "clothes": "dusk-teal cloth wound closely around his torso, arms and legs, with a bare scaled strip at each side of the waist, a broad collar of plum feathers over the shoulders, a white silk veil mask over the snout, a plum sash tied flat at the hip and soft split-toed teal boots",
+  "palette": [
+   [
+    "dusk teal",
+    "#2b5f6b"
+   ],
+   [
+    "veil white",
+    "#f2f5f5"
+   ],
+   [
+    "feather plum",
+    "#8a3d73"
+   ]
+  ],
+  "kit": "a set of slim steel throwing blades shaped like feathers, with plum-wrapped grips, and a flat blade case at the back of his belt",
+  "variant": "feather-shaped blades",
+  "work": "tailoring: needleworker who sews fine veils and mends silk at the tailor's shop"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Dragonkin horseshoe thrower",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly dragonkin who throws heavy horseshoes with perfect aim and cheers when others hit.",
+  "personality": "friendly, generous, cheerful, steady",
+  "expression": "wide, warm grin",
+  "face": "a broad, good-looking dragon face with matt warm-yellow scales, a cream muzzle and throat, a short rounded snout, full cheeks and a wide mouth with blunt fangs; thick brown horns curling once beside the cheeks; no head hair: smooth yellow scales over his crown with a low ridge of rounded bumps; smiling brown eyes with creases at the corners",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, heavy shoulders, thick arms and sturdy legs; matt warm-yellow scales, smooth cream scales over the chest and belly, a thick blunt tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless",
+  "clothes": "a sleeveless denim-blue tunic cut short at the waist and laced wide open over his scaled chest and round belly, snug oat wool breeches on a broad brown belt with nothing hanging from it, iron-studded leather wristbands and sturdy brown ankle boots, arms bare",
+  "palette": [
+   [
+    "laced blue",
+    "#557cb0"
+   ],
+   [
+    "oat breech",
+    "#e4d2aa"
+   ],
+   [
+    "horseshoe iron",
+    "#5f666c"
+   ]
+  ],
+  "kit": "a pair of heavy weighted iron horseshoes, with more on a leather strap at his back",
+  "variant": "weighted iron horseshoes",
+  "work": "cooking: mess-hall cook who ladles out stew and fresh bread to the company",
+  "lowerGarment": "snug oat wool breeches"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "European ring prizefighter",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery European prizefighter who loves a fair bout and always asks for one more round.",
+  "personality": "fiery, fair-minded, tireless, open-hearted",
+  "expression": "a fierce, eager grin with bright eyes",
+  "face": "a European face with flushed fair skin, short spiky auburn hair pushed up by a red cloth headband, blazing green eyes, strong straight brows, a short straight nose and a firm square chin",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and arms, a flat defined midriff, strong thighs, fair skin flushed pink at the shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced corset-top with ring breeches",
+  "clothes": "a short sleeveless fighting corset-top of pale canvas laced up the front with red cord, bare shoulders and midriff, fitted fighting-red knee-length ring breeches with a wide bottle-blue waistband, canvas hand wraps to mid-forearm, flat laced bottle-blue ankle boots",
+  "palette": [
+   [
+    "canvas",
+    "#d9c8a3"
+   ],
+   [
+    "fighting red",
+    "#e0301e"
+   ],
+   [
+    "bottle blue",
+    "#1e3d5c"
+   ]
+  ],
+  "kit": "bare-knuckle fists in thick canvas hand wraps",
+  "variant": "wrapped-fist boxing",
+  "work": "athletics: chops and splits firewood in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Roman bear-hug wrestler",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, vague Roman wrestler who hugs opponents to the ground and forgets to let go.",
+  "personality": "cheerful, vague, affectionate, trusting",
+  "expression": "a sweet, dreamy smile",
+  "face": "a Roman face with rosy ivory skin, honey-brown hair in two thick fluffy low tails with a soft parted fringe, wide-set sweet brown eyes with heavy lashes, a gently arched Roman nose, full cheeks and soft full lips",
+  "body": "voluptuous",
+  "bodyText": "a tall, full adult figure with a very full bust, wide hips, soft strong thighs and sturdy arms, rosy ivory skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front training robe",
+  "clothes": "a loose peach cotton training robe with wide elbow-length sleeves, hanging open over a firmly wound soft-violet chest wrap and a bare midriff, a broad violet cloth sash, roomy leaf-green trousers gathered at the ankle, flat straw sandals",
+  "palette": [
+   [
+    "peach",
+    "#f9b995"
+   ],
+   [
+    "soft violet",
+    "#8e7cc8"
+   ],
+   [
+    "leaf green",
+    "#4c8f4f"
+   ]
+  ],
+  "kit": "bare hands, with soft violet cloth bands around both wrists",
+  "variant": "bear-hug throws",
+  "work": "cooking: kneads the great batches of bread dough in the kitchen",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Roman arena wrestler",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A patient Roman arena wrestler who endures every blow and ends the match with one throw.",
+  "personality": "patient, steady, quiet, enduring",
+  "expression": "a calm, level gaze with a closed mouth",
+  "face": "a Roman face with fair skin, close-cropped black curls, steady dark brown eyes under straight heavy brows, a high-bridged Roman nose, high cheekbones and a strong clean jaw",
+  "body": "athletic",
+  "bodyText": "tall and powerful, with broad firm shoulders, strong arms, a hard waist and solid thighs, fair skin, and a broad pale healed claw scar across her bare left side",
+  "mark": "body scar: a broad pale claw scar across her bare left side",
+  "heightCm": 178,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "side-cut wrestling leotard",
+  "clothes": "a plain sleeveless arena blue-grey wrestling leotard of thick knitted wool with a high round neck, both sides cut open from rib to hip, a broad dark-olive leather belt with a plain buckle, bare arms and legs, clay-pink cloth bindings around the ankles and insteps, bare toes",
+  "palette": [
+   [
+    "arena blue-grey",
+    "#56748c"
+   ],
+   [
+    "clay pink",
+    "#d29a80"
+   ],
+   [
+    "dark olive",
+    "#3c4424"
+   ]
+  ],
+  "kit": "bare hands, with narrow dark-olive leather wrist straps",
+  "variant": "arena grappling",
+  "work": "crafting: twists and lays heavy rope in the workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "European dockside boss",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky European dockside boss who fights with iron knuckles and protects her whole street.",
+  "personality": "cocky, tough, loyal, protective",
+  "expression": "a lopsided, daring smirk",
+  "face": "a European face with fair skin, dark brown hair falling long and straight to the collarbone on one side and shaved close on the other, smirking grey eyes with dark lashes, one sharply arched brow, a slightly upturned nose, a wide mouth and small iron hoop earrings",
+  "body": "curvy",
+  "bodyText": "a compact hourglass figure with a full bust, a clear waist, round hips and firm arms, fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight jersey and leather trousers",
+  "clothes": "a tight dock-grey wool jersey with a high collar and a slanted row of heavy iron buttons, long sleeves pushed to the elbow, a signal-yellow neckerchief, a wide black belt with blunt iron studs, close-fitting matt oxblood leather trousers with stitched knee patches, heavy iron-toed boots",
+  "palette": [
+   [
+    "dock grey",
+    "#555b5f"
+   ],
+   [
+    "signal yellow",
+    "#f0c419"
+   ],
+   [
+    "oxblood",
+    "#6e1f23"
+   ]
+  ],
+  "kit": "a pair of heavy forged iron knuckles",
+  "variant": "iron knuckles",
+  "work": "intimidation: trains new fighters at the Training Pit and keeps them in line",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ }
+]

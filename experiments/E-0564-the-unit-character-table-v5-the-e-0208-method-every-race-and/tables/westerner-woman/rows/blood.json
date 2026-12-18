@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "European crimson-kiss countess",
+  "archetypeFamily": "femme fatale",
+  "twist": "A captivating European countess whose crimson kiss-marks glow on enemies and slow their hearts.",
+  "personality": "seductive, poised, patient, dangerous",
+  "expression": "a slow, knowing half-smile under a lowered eyelid",
+  "face": "a European face with smooth porcelain skin, high cheekbones, a slim straight nose and full scarlet lips; deep red-brown eyes with long lashes, one hidden behind glossy black waves that fall well past her shoulders; thin arched brows",
+  "body": "voluptuous",
+  "bodyText": "tall and voluptuous, a very full bust, a defined waist, wide hips and soft strong thighs, smooth porcelain skin on her bare back and shoulders",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "evening gown with a bare back and a thigh slit",
+  "clothes": "a floor-length evening-white satin gown with a draped cowl neckline and thin shoulder straps, the back bare to the waist, one side slit to mid-thigh showing the scarlet lining, a narrow sable-brown velvet sash, sable-brown elbow gloves and scarlet heeled shoes",
+  "palette": [
+   [
+    "evening white",
+    "#f9f2ee"
+   ],
+   [
+    "scarlet",
+    "#cf1330"
+   ],
+   [
+    "sable",
+    "#2b2023"
+   ]
+  ],
+  "kit": "glowing crimson sigils shaped like kiss-marks, floating in the air as soft red light",
+  "variant": "crimson kiss sigils",
+  "work": "roguery: a courtier of the Salon who charms noble guests with conversation and court manners",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "European red-thread seamstress",
+  "archetypeFamily": "dandere",
+  "twist": "A timid European chapel seamstress whose fine red threads quietly mend her comrades' hearts.",
+  "personality": "shy, gentle, careful, devoted",
+  "expression": "a small, bashful smile with a blush across her cheeks",
+  "face": "a European face with pale, easily blushing skin, a soft oval shape, a narrow slightly upturned nose and a small mole under one eye; shy hazel eyes half behind a long light-brown fringe, the rest of her hair in a loose low braid with fine strands slipping free",
+  "body": "slender",
+  "bodyText": "a slender grown woman, willowy with long legs, a narrow waist, light muscle and graceful hands, pale skin with a rosy flush at the neck",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "seamstress's long work dress",
+  "clothes": "a loose mouse-brown wool work dress to the ankle with long gathered sleeves and buttoned cuffs, a wide pale blue lace collar tied with a thin red cord, a brown leather belt hung with spools of red thread, cream stockings and flat brown laced shoes",
+  "palette": [
+   [
+    "mouse brown",
+    "#8f7a66"
+   ],
+   [
+    "thread red",
+    "#c0182c"
+   ],
+   [
+    "collar blue",
+    "#cfe0ee"
+   ]
+  ],
+  "kit": "slim needles of glowing red light trailing fine red threads, and a small wooden thread spool",
+  "variant": "glowing needles and thread",
+  "work": "tailoring: sews and mends the company's shirts, linens and cloaks at the needle table",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "European crimson-thorn tournament mage",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel European tournament mage who makes her rivals kneel and thanks them politely afterwards.",
+  "personality": "cruel, polite, proud, controlled",
+  "expression": "a cold, delighted smile with narrowed eyes",
+  "face": "a European face with pale skin, a sharp jaw, hollow cheeks, a high-bridged nose and thin dark-red lips; cold amber eyes under straight, heavy brows; dark brown hair scraped back into a high severe tail that falls to the middle of her back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and firm thighs, pale skin on her bare upper arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide bodysuit with armour plates",
+  "clothes": "a sleeveless dark crimson hide bodysuit laced tight up both sides, with flat iron ribs riveted across the waist, a spiked iron collar, curved iron plates strapped at the hips, ash-black fingerless hide gauntlets to the elbow and ash-black knee boots with iron toes",
+  "palette": [
+   [
+    "dark crimson",
+    "#7a0f1d"
+   ],
+   [
+    "spike iron",
+    "#8b8e92"
+   ],
+   [
+    "ash black",
+    "#231f20"
+   ]
+  ],
+  "kit": "a ring of long floating thorns of crimson glass, lit red from within",
+  "variant": "crimson glass thorns",
+  "work": "intimidation: a trainer at the Training Pit who breaks the pride of unruly captives and teaches them obedience",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Roman battlefield midwife",
+  "archetypeFamily": "onee-san",
+  "twist": "A patient Roman midwife of battlefields who steadies weak heartbeats and jokes the fear away.",
+  "personality": "patient, warm, teasing, capable, reassuring",
+  "expression": "a broad, easy smile with laughing eyes",
+  "face": "a Roman face with warm ivory skin, a strong straight nose, rounded cheeks, a wide generous mouth and faint laugh lines; laughing brown eyes under full dark brows; chestnut hair parted in the middle and woven into a long thick plait with small cream flowers",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a soft bare waist, round hips and firm, capable arms, warm ivory skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped sari-gown with a bare waist",
+  "clothes": "a pomegranate-red sari-gown pleated to the ankle and wrapped low at the waist, a fitted rose-milk short-sleeved blouse that leaves the midriff bare, a pomegranate shoulder cloth with a wide gold border pinned at one shoulder, gold bangles, small gold earrings and flat leather sandals",
+  "palette": [
+   [
+    "pomegranate",
+    "#b5263f"
+   ],
+   [
+    "border gold",
+    "#e0b350"
+   ],
+   [
+    "rose milk",
+    "#f7dcd4"
+   ]
+  ],
+  "kit": "a warm, steady red light glowing between her palms, and a small cloth midwife's satchel",
+  "variant": "warm heartbeat light",
+  "work": "doctor: delivers babies and tends the weak and feverish in the infirmary",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

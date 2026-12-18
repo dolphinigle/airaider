@@ -1,0 +1,190 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Dragonkin wild-boar forager",
+  "archetypeFamily": "foodie",
+  "twist": "A happy dragonkin forager who hunts wild boar and knows the best cooking fire in every forest.",
+  "personality": "cheerful, hearty, generous, outdoorsy",
+  "expression": "a broad, hungry grin with bright eyes",
+  "face": "an adult dragon's face with matt acorn-brown scales, a cream lower jaw and throat, a short broad snout, rounded cheeks, a row of small blunt brow scales, short sturdy dark-brown horns angled back, no head hair: smooth scales over his crown, hungry gold eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, matt acorn-brown scales, cream scaled chest and belly, a thick strong tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "laced hide shirt straining over the belly",
+  "clothes": "tight chestnut hide shirt laced up the front and stretched over his round belly, sleeves pushed up to the elbows, rosehip-red neckerchief, plain chestnut belt with nothing hanging from it, snug olive-drab wool trousers, sturdy chestnut ankle boots",
+  "palette": [
+   [
+    "hide chestnut",
+    "#8f5530"
+   ],
+   [
+    "olive drab",
+    "#67692f"
+   ],
+   [
+    "rosehip",
+    "#dd4f3b"
+   ]
+  ],
+  "kit": "a stout boar spear with a crossbar below the broad blade, and a leather herb pouch on a shoulder strap",
+  "variant": "boar spear",
+  "work": "survival: hunts wild boar and gathers wild herbs for the kitchen",
+  "lowerGarment": "snug olive-drab wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Dragonkin marsh-trail guide",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sharp-tongued dragonkin guide who scorns careless travellers and always goes back for them.",
+  "personality": "scornful, sharp-tongued, dependable, stubborn",
+  "expression": "a dry, crooked sneer with one brow ridge raised",
+  "face": "a rugged adult dragon's face with mottled green-brown scales, a grey lower jaw and throat, a long angular snout, a hard jaw edged with short spines, one long swept-back dark horn on the right and a left horn broken to a jagged stub, no head hair: rough scales over his crown, a sharp yellow left eye and a right eye clouded milky white",
+  "body": "hunk",
+  "bodyText": "tall, hard-muscled build with broad shoulders and a narrow waist, mottled green-brown scales, grey scaled chest and belly, a long ridged tail",
+  "mark": "eye: right eye clouded white by an old snakebite",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale jerkin with a single pauldron and a ragged cape",
+  "clothes": "sleeveless marsh-teal scale-armour jerkin belted tight at the waist, one large rust-orange pauldron on the left shoulder, bare scaled upper arms, marsh-teal leather bracers, ragged dusk-mauve cape torn along the hem, dusk-mauve trousers tucked into tall rust-brown wading boots",
+  "palette": [
+   [
+    "marsh teal",
+    "#3f7a74"
+   ],
+   [
+    "rust lichen",
+    "#c9782f"
+   ],
+   [
+    "dusk mauve",
+    "#8a7390"
+   ]
+  ],
+  "kit": "a long-handled trail hatchet and a thick coil of hemp rope",
+  "variant": "trail hatchet",
+  "work": "survival: gathers healing herbs from the marshes and brings them back for the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Dragonkin cliff-nest climber",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky dragonkin who steals eggs from cliff nests and laughs at the height.",
+  "personality": "cocky, daring, restless, teasing",
+  "expression": "a daring, fang-showing smirk",
+  "face": "a handsome adult dragon's face with glossy rust-red scales, a pale sand lower jaw and throat, a sleek narrow snout, sharp cheek ridges, sleek black horns hooked backward, tousled black hair growing from his crown between the horns and falling loosely over his brow, daring orange eyes",
+  "body": "hunk",
+  "bodyText": "compact, athletic hunk build with powerful shoulders, strong forearms and a tight waist, glossy rust-red scales, pale sand scaled chest and belly, a long whip-like tail",
+  "mark": "",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless laced climbing hides",
+  "clothes": "skintight climbing-tan hide top with a high neck and no sleeves, laced down both sides with red cord, bare scaled shoulders and arms, red cords wound round both wrists, matching skintight tan hide leggings with storm-grey knee patches, a narrow storm-grey climbing belt, storm-grey foot wraps that leave his claws bare",
+  "palette": [
+   [
+    "climbing tan",
+    "#c79a62"
+   ],
+   [
+    "cord red",
+    "#d13b3b"
+   ],
+   [
+    "storm",
+    "#4a5568"
+   ]
+  ],
+  "kit": "a pair of curved iron climbing hooks and a long knotted climbing rope",
+  "variant": "climbing hooks",
+  "work": "survival: climbs the cliffs to gather wild eggs and rare herbs"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Dragonkin great-river fisherman",
+  "archetypeFamily": "gentle giant",
+  "twist": "A calm, towering dragonkin who fishes the great river by hand and frees the small ones.",
+  "personality": "calm, gentle, patient, strong",
+  "expression": "a peaceful, closed-mouth smile",
+  "face": "a noble adult dragon's face with wet-glossy deep-green scales, a pale yellow lower jaw and throat, a long blunt snout, two long catfish whiskers, small fin-shaped frills at the jaw, smooth pale horns curved like driftwood, no head hair: smooth scales over his crown, peaceful brown eyes under a heavy brow",
+  "body": "bara",
+  "bodyText": "towering, massively muscled build with a huge chest, sculpted abs and thick thighs, wet-glossy deep-green scales, pale yellow scaled chest and abs, a heavy tail with a broad fin",
+  "mark": "",
+  "heightCm": 200,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with a woven shoulder wrap",
+  "clothes": "short woven river-reed wrap over both shoulders tied with grey cord at the collarbone, bare scaled chest and abs, close-fitting river-green cotton loincloth knotted at the hip, bare thighs, pebble-grey cloth wraps round forearms and shins, bare clawed feet",
+  "palette": [
+   [
+    "reed",
+    "#b7b168"
+   ],
+   [
+    "river green",
+    "#2e7d5b"
+   ],
+   [
+    "pebble",
+    "#8c8f93"
+   ]
+  ],
+  "kit": "a wide hand-knotted fishing net edged with round stone weights",
+  "variant": "weighted fishing net",
+  "work": "survival: catches river fish for the mess hall",
+  "lowerGarment": "close-fitting river-green cotton loincloth knotted at the hip"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Dragonkin dusk snare-setter",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A drowsy dragonkin who sets snares at dusk, naps all day and still eats well.",
+  "personality": "drowsy, easy-going, unhurried, good-natured",
+  "expression": "a sleepy, lopsided smile with heavy eyelids",
+  "face": "a broad adult dragon's face with matt grey-tan scales, a cream lower jaw and throat, a wide soft snout, a strong heavy jaw, thick brown horns drooping lazily beside his cheeks, a shaggy mop of ash-grey hair growing from his crown and falling over one eye, sleepy blue eyes",
+  "body": "bear",
+  "bodyText": "big, heavy bear build with thick arms, a broad soft chest and a full sturdy belly, matt grey-tan scales, cream scaled chest and belly, a thick blunt tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder cropped pullover with a bare belly",
+  "clothes": "loose soft-grey wool pullover cropped above the belly, its wide fur-trimmed neck slipping off one bare scaled shoulder, bare round belly, clay-red drawstring belt with nothing hanging from it, tight faded-blue cotton breeches, clay-red wool leg warmers, soft grey hide shoes",
+  "palette": [
+   [
+    "soft grey",
+    "#a8a39b"
+   ],
+   [
+    "faded blue",
+    "#6f8fb3"
+   ],
+   [
+    "clay",
+    "#b5654a"
+   ]
+  ],
+  "kit": "a bundle of looped wire snares with small wooden pegs",
+  "variant": "wire snares",
+  "work": "survival: snares rabbits and prepares their hides",
+  "lowerGarment": "tight faded-blue cotton breeches"
+ }
+]

@@ -149,7 +149,12 @@ The first women's table: 304 looks (199 mercs, 105 thralls), `tables/elf-woman/`
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**Running (pt 1779: "go ahead and write for all tables i think"): the other 16 tables.** `nohup ./chain.sh man northerner catkin elf orc westerner dragonkin easterner southerner > tables/chain-man.log &` and the same for `woman easterner catkin orc northerner wolfkin westerner dragonkin southerner`. Each table: `draft`, `review` (Opus reads the draft side by side), `tune`, then `finish` behind the chain (write-out, `outfits`, `mend`, `recolour`, `check`); per table `run.log`. A stopped chain is started again with the same line; every step skips what is done.
+**PAUSED 2026-12-18 23:28, tokens running out (the designer, in the events session: "we are running out of tokens though", "ok just pause").** The tables run (pt 1779: "go ahead and write for all tables i think") was stopped by accident with the events pilot (a kill by the pattern `table.py`; the chain now calls `units.py`, a link to `unit_table.py`). **Do not resume before the designer says so.**
+
+- **Done, read and on the artifact (tab 6), 10 of 16:** Northern, cat, elf, orc and Western men; Eastern, cat, orc, Northern and wolfkin women. With the wolfkin men and elf women: 12 of 18.
+- **Drafted, reviewed and partly written:** dragonkin men, Western women. **Not started:** Eastern and Southern men, dragonkin and Southern women.
+- **Resume** (every step skips what is done; about 70 minutes): `nohup ./chain.sh man dragonkin easterner southerner > tables/chain-man.log 2>&1 &` and `nohup ./chain.sh woman westerner dragonkin southerner > tables/chain-woman.log 2>&1 &`.
+- **Then:** read and fix each table, build the page, commit; `gender_read.py man` and `woman` (about 20 Opus low reads each), fixes by `redo` and `mend`.
 
 1. The session reads every table's notes, lines and `check`, and fixes what is left (`redo`, `mend`, or by hand). The first human drafts (Northern men, Eastern women) were read and are good.
 2. Each finished table is committed by path. **No `git pull --autostash` while the events run (E-0553) writes here:** commit, `git fetch`, push.

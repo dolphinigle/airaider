@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "European observatory stargazer",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "An excitable European observatory keeper who talks of stars to anyone who climbs up to her.",
+  "personality": "excitable, brilliant, reclusive, friendly, talkative",
+  "expression": "wide bright eyes, an eager open smile",
+  "face": "a European face with very pale skin, a long oval shape, a slim straight nose with a slightly upturned tip, high cheekbones and thin arched brows; large bright blue eyes with faint tired shadows beneath; short loose black curls falling over her forehead and ears",
+  "body": "slender",
+  "bodyText": "tall and willowy, very pale skin, long legs, a narrow waist, slim arms and light muscle",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "observatory keeper's overcoat-gown",
+  "clothes": "a long dusk-purple wool overcoat-gown falling loosely to the ankle, belted at the waist in brass-green leather, with a parchment fur-lined hood lying open at the neck, wide turned-back cuffs, deep chart pockets at both sides and brass-green buttons, over a high parchment linen collar and soft dark ankle boots",
+  "palette": [
+   [
+    "dusk purple",
+    "#4d4470"
+   ],
+   [
+    "parchment",
+    "#ebdcb4"
+   ],
+   [
+    "brass green",
+    "#7f8a4b"
+   ]
+  ],
+  "kit": "a large brass astrolabe on a chain and a bundle of rolled star charts drawn only with dots and lines",
+  "variant": "brass astrolabe",
+  "work": "Lore: scribe who charts the night sky and keeps the star records",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Roman tavern legend-teller",
+  "archetypeFamily": "lusty",
+  "twist": "A bawdy, flushed Roman barkeep who knows every scandalous legend and tells them with relish.",
+  "personality": "bawdy, merry, frank, generous, bold",
+  "expression": "deeply flushed cheeks, half-lowered laughing eyes, a wide inviting smile",
+  "face": "a Roman face with ivory skin flushed deep pink over the cheeks and nose, a strong high-bridged nose, full rose lips, a rounded jaw and a dimple in each cheek; warm laughing brown eyes under thick dark lashes; auburn curls piled high and falling loose around her neck",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, rounded bare arms, ivory skin flushed pink at the shoulders and chest",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked draped dress with bare arms",
+  "clothes": "a rose linen tavern gown draped in soft folds from two copper shoulder clasps, with a deep low neckline edged in warm cream, fully bare arms, a tight wide belt of hammered copper plates and a full ankle-length skirt with one side slit to mid-thigh, worn with a copper upper-arm band and flat laced sandals",
+  "palette": [
+   [
+    "rose",
+    "#d9566f"
+   ],
+   [
+    "copper",
+    "#b56a36"
+   ],
+   [
+    "warm cream",
+    "#fbeed4"
+   ]
+  ],
+  "kit": "a big two-handled wine jug with painted lovers round its belly and a copper drinking cup",
+  "variant": "painted wine jug",
+  "work": "Lore: barkeep who pours the wine and tells the old legends",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "European forbidden-book keeper",
+  "archetypeFamily": "delinquent",
+  "twist": "A rough European bookkeeper of forbidden texts who stole half the library and guards it fiercely.",
+  "personality": "rough, defiant, clever, possessive, loyal",
+  "expression": "a hard defiant stare with a crooked smirk",
+  "face": "a European face with fair skin, a square firm jaw, a short straight nose, strong straight brows and a wide mouth; narrow defiant green eyes; chestnut hair in a shaggy shoulder-length wolf cut, choppy on top with long ragged ends; small plain steel hoops in both ears",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm arms and strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced leather doublet and fitted breeches",
+  "clothes": "a close-fitting long-sleeved bottle-green leather doublet laced down the front to a short open collar, skintight ash-violet breeches, two bookcloth-orange book straps buckled across the body and one round the thigh, fingerless green leather gloves and high green leather boots over the knee",
+  "palette": [
+   [
+    "bottle leather",
+    "#1f4a3a"
+   ],
+   [
+    "bookcloth orange",
+    "#e07b39"
+   ],
+   [
+    "ash violet",
+    "#9a8fb0"
+   ]
+  ],
+  "kit": "a heavy leather satchel wrapped in iron chain and a padlock, packed with thick forbidden books with plain unlettered covers",
+  "variant": "chained book satchel",
+  "work": "Lore: archive keeper who catalogues and guards the forbidden books",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Roman coin historian",
+  "archetypeFamily": "kuudere",
+  "twist": "An exact, distant Roman coin historian who dates an empire by touch and never boasts.",
+  "personality": "exact, distant, modest, patient, observant",
+  "expression": "a cool, level gaze with closed lips",
+  "face": "a Roman face with pale ivory skin, a fine aquiline nose, long smooth cheeks, a narrow chin and thin precise brows; cool grey-green eyes with heavy upper lids; short black hair set in sculpted waves close to the head, parted at the side and ending at the jaw",
+  "body": "slender",
+  "bodyText": "tall and slim with upright shoulders, a long neck, a narrow waist and long legs, long fine hands, pale ivory skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "curator's fitted side-buttoned tunic with trousers",
+  "clothes": "a curator's ivory wool tunic cut close through the waist and falling to mid-calf, fastened down one side with small verdigris bronze buttons, with a low standing collar, side splits to the knee, slate-blue sleeve guards from wrist to elbow, slim slate-blue ankle trousers and flat verdigris leather shoes",
+  "palette": [
+   [
+    "curator ivory",
+    "#ece3cf"
+   ],
+   [
+    "slate blue",
+    "#4a5a70"
+   ],
+   [
+    "verdigris",
+    "#5f9a8a"
+   ]
+  ],
+  "kit": "a bronze-handled magnifying lens and a small flat coin cabinet with shallow drawers of old bronze and silver coins",
+  "variant": "lens and coins",
+  "work": "Lore: curator who dates, sorts and records the old coins",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "European tavern jester-barkeep",
+  "archetypeFamily": "joker",
+  "twist": "A joking European barkeep who turns every grim chronicle into a story the hall laughs at.",
+  "personality": "joking, quick-witted, sociable, kind, irreverent",
+  "expression": "a broad teasing grin with one raised brow",
+  "face": "a European face with fair skin thickly freckled over the cheeks and nose, a heart-shaped outline, a snub nose, a wide grinning mouth and lively thick brows; twinkling blue eyes with laugh lines at the corners; rust-orange hair in two messy buns high at the back, with loose strands round the face",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and sturdy legs, fair skin freckled over the shoulders and forearms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted patchwork jerkin-dress",
+  "clothes": "a snug knee-length jerkin-dress of violet, lemon and tomato cloth patches, buttoned to a round neckline, with tight violet-and-lemon striped long sleeves, a narrow tomato sash hung with three small brass bells, thick violet wool stockings and tomato-red ankle shoes",
+  "palette": [
+   [
+    "patch violet",
+    "#8a55b5"
+   ],
+   [
+    "patch lemon",
+    "#f3e05e"
+   ],
+   [
+    "tomato",
+    "#d9482f"
+   ]
+  ],
+  "kit": "two foaming wooden beer mugs and a thick picture book with folding paper puppets of kings and knights",
+  "variant": "mugs and puppet book",
+  "work": "Lore: barkeep who serves the beer and retells the chronicles as comic stories",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ }
+]

@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Dragonkin log carrier",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle dragonkin who carries the heaviest logs so that nobody else has to.",
+  "personality": "gentle, patient, generous, quiet",
+  "expression": "soft closed-mouth smile, kind eyes",
+  "face": "a broad, blunt dragon snout in matt olive scales with a butter-yellow lower jaw and throat, broad brown horns curving down beside the cheeks, heavy soft brow ridges, small rounded ear fins, soft green eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "bear",
+  "bodyText": "huge, heavy bear build, thick sloping shoulders, massive arms, broad scaled chest and a big solid belly in butter-yellow belly scales, matt olive scales everywhere else, a thick heavy tail",
+  "mark": "",
+  "heightCm": 199,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a work yoke and trunks",
+  "clothes": "a thick padded canvas yoke collar edged in bottle green resting over the shoulders, bare scaled chest and belly, short sturdy canvas trunks with bottle-green side seams, snug on the thick thighs, a plain tar-black belt with nothing hanging from it, tar-black leather wrist wraps, bare clawed feet",
+  "palette": [
+   [
+    "canvas",
+    "#c8b48a"
+   ],
+   [
+    "bottle green",
+    "#1f5a45"
+   ],
+   [
+    "tar",
+    "#2b2622"
+   ]
+  ],
+  "kit": "a padded wooden shoulder yoke with two iron log chains and a heavy log",
+  "variant": "log yoke",
+  "work": "Athletics: carries logs from the felling ground and stacks them at the Work Yard",
+  "lowerGarment": "short sturdy canvas trunks with bottle-green side seams, snug on the thick thighs"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Dragonkin kindling splitter",
+  "archetypeFamily": "bad boy",
+  "twist": "A cocky dragonkin who splits kindling fast, skips the rules and dares anyone to keep up.",
+  "personality": "cocky, fast, rebellious, competitive",
+  "expression": "crooked fanged smirk, one brow raised",
+  "face": "a lean, sharp-jawed dragon snout in glossy black scales with an ash-grey lower jaw and throat, jagged forked red horns swept back, a spiky red mohawk crest of hair running between them, angular brow ridges, narrow bright yellow eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, wide shoulders, hard defined arms, sculpted ash-grey scaled chest and abs, glossy black scales on the back, arms and legs, a long whip-like tail with small red spines",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged sleeveless shirt",
+  "clothes": "a pitch-black sleeveless linen shirt torn open down the front with ragged armholes, baring the scaled chest and abs, loose signal-orange work trousers belted low on the hips with a black leather belt and big steel buckle, trouser ends stuffed into scuffed black boots, black fingerless leather gloves with steel studs",
+  "palette": [
+   [
+    "pitch black",
+    "#1c1a1f"
+   ],
+   [
+    "signal orange",
+    "#e8702a"
+   ],
+   [
+    "steel",
+    "#8f9aa3"
+   ]
+  ],
+  "kit": "a steel splitting wedge and a long-handled hammer",
+  "variant": "wedge and hammer",
+  "work": "Athletics: splits logs into firewood and kindling at the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Dragonkin water hauler",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary, dry-voiced dragonkin who hauls water all day and expects the well to run out.",
+  "personality": "weary, dry, stubborn, dependable",
+  "expression": "flat, tired stare, mouth slightly turned down",
+  "face": "a long, square-jawed dragon snout in dull grey-blue scales with a pale grey lower jaw, one thick backswept slate horn and the other worn down to a smooth stub, deep-set tired blue eyes under low heavy brow ridges, short blunt chin spines; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "powerful bara build, very broad back and shoulders, thick forearms, heavy pecs and sculpted abs in pale grey belly scales, dull grey-blue scales elsewhere, a thick low-hanging tail",
+  "mark": "",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "loose hauling smock",
+  "clothes": "a loose, knee-length faded-indigo hauling smock with wide sleeves pushed up to the elbows, a thick dust-coloured neckcloth wrapped twice round the throat, baggy iron-grey trousers tied at the ankles, a plain dust-coloured cord belt, worn grey hide boots; only the head, forearms and tail show",
+  "palette": [
+   [
+    "faded indigo",
+    "#5a6591"
+   ],
+   [
+    "dust",
+    "#b3a48f"
+   ],
+   [
+    "iron grey",
+    "#585c5e"
+   ]
+  ],
+  "kit": "a long wooden shoulder pole with two iron-hooped water buckets",
+  "variant": "bucket pole",
+  "work": "Athletics: draws well water and hauls it to the camp's barrels for the Work Yard"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Dragonkin barrel roller",
+  "archetypeFamily": "lazy slacker",
+  "twist": "A lazy, good-humoured dragonkin who rolls barrels downhill and lets gravity do the hard work.",
+  "personality": "lazy, good-humoured, easy-going, friendly",
+  "expression": "sleepy half-lidded grin",
+  "face": "a short, rounded dragon snout in matt leaf-green scales with a yellow lower jaw and throat, small horns curling out sideways, a shaggy brown mop of hair growing out of his crown and falling between the horns, broad cheeks, sleepy amber eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy chest, smooth yellow belly scales from throat to waist, matt leaf-green scales elsewhere, a short fat tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, unbuttoned shirt",
+  "clothes": "a lime linen shirt hanging completely unbuttoned with sleeves rolled above the elbows, the scaled chest and round belly bare, fitted tan wool breeches loosely laced at the waist and close on the thighs, a narrow tan belt with nothing hanging from it, a sky-blue neckerchief knotted loosely at the throat, sky-blue cloth wraps round the shins, bare clawed feet",
+  "palette": [
+   [
+    "lime",
+    "#b7cf4a"
+   ],
+   [
+    "tan",
+    "#b98d5a"
+   ],
+   [
+    "sky",
+    "#8fc3df"
+   ]
+  ],
+  "kit": "an iron barrel hook, a short wooden rolling ramp and an oak barrel",
+  "variant": "barrel hook",
+  "work": "Athletics: rolls and stacks barrels of water and supplies at the Work Yard",
+  "lowerGarment": "fitted tan wool breeches loosely laced at the waist and close on the thighs"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Dragonkin novice sawyer",
+  "archetypeFamily": "earnest rookie",
+  "twist": "An eager dragonkin who learns the two-man saw and never asks for a break.",
+  "personality": "eager, hard-working, honest, determined",
+  "expression": "bright, determined smile, wide-awake eyes",
+  "face": "a young adult dragon face with a neat, straight snout and firm jaw in glossy cobalt scales, pale blue lower jaw and throat, short straight ivory horns, small swept-back cheek fins, bright orange eyes; no head hair: smooth glossy scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "fit hunk build, square shoulders, firm round biceps, defined chest and narrow waist, pale blue belly scales, glossy cobalt scales on the arms, back and legs, a sleek strong tail",
+  "mark": "",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide work suit",
+  "clothes": "a close-fitting sky-blue hide work suit laced with oat cord from collar to waist and down the outer thighs, sleeves cut off at the shoulder to bare the cobalt arms, saddle-brown leather patches on the knees, a thick oat rope belt, saddle-brown leather work gloves and short laced boots",
+  "palette": [
+   [
+    "sky blue",
+    "#5aa7d6"
+   ],
+   [
+    "oat",
+    "#dccba6"
+   ],
+   [
+    "saddle brown",
+    "#7a4a2a"
+   ]
+  ],
+  "kit": "a long two-man crosscut saw with upright wooden handles",
+  "variant": "crosscut saw",
+  "work": "Athletics: saws felled trunks into logs and beams at the Work Yard"
+ }
+]

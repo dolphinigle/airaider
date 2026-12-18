@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Dragonkin river-clan prow carver",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A loud dragonkin of the river clans who carves tall prow beasts and sings over the chips.",
+  "personality": "loud, hearty, proud, fearless",
+  "expression": "a wide, fanged grin",
+  "face": "matt jade scales with a pale yellow jaw and throat, a broad strong snout, heavy brow ridges, bold gold eyes, broad branching antler-like horns, long brown hair growing from his crown between the horns in thick braids with river-blue beads",
+  "body": "bara",
+  "bodyText": "massive sculpted build, huge shoulders and arms, hard carved abs, matt jade scales, pale yellow scaled chest and belly with bold blue wave tattoos across the chest, a thick jade tail",
+  "mark": "tattoo: bold blue wave markings across the bare chest",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a hide breech",
+  "clothes": "bare tattooed chest, kelp-green braided rope armlets, a broad belt of carved wooden plates with nothing hanging from it, a snug deerskin-brown hide breech, deerskin half-leggings laced up the calves with kelp-green rope, bare thighs and clawed feet",
+  "palette": [
+   [
+    "deerskin",
+    "#c08a5a"
+   ],
+   [
+    "kelp green",
+    "#2f7a3f"
+   ],
+   [
+    "river mist",
+    "#8fb0c4"
+   ]
+  ],
+  "kit": "a long-handled shipwright's adze and a heavy round carving mallet",
+  "variant": "adze and mallet",
+  "work": "crafting: carves prow beasts and shapes ship timbers in the woodworking shop",
+  "lowerGarment": "a snug deerskin-brown hide breech"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Dragonkin army wheelwright",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A modest dragonkin who wanted a quiet wheelwright's shop and now keeps every army wagon rolling.",
+  "personality": "modest, dependable, worried, kind",
+  "expression": "a small, uncertain smile under worried brows",
+  "face": "matt earth-brown scales with a cream muzzle and throat, a blunt rounded snout, thick soft brow ridges, worried hazel eyes, short horns curving down beside his jaw, no head hair: smooth brown scales over his crown",
+  "body": "bear",
+  "bodyText": "big heavy-set build, thick arms, a broad chest and a solid round belly, matt brown scales, cream scaled chest and belly, a short heavy tail",
+  "mark": "",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "work shirt straining over the belly",
+  "clothes": "a tight grey-green wool shirt straining over his chest and round belly, a row of small wooden buttons, sleeves pushed up over thick forearms, a pale-straw kerchief knotted at the neck, a broad walnut leather tool belt, thick walnut hide trousers fitted at the thighs, sturdy ankle boots",
+  "palette": [
+   [
+    "grey-green",
+    "#7b8f7a"
+   ],
+   [
+    "walnut",
+    "#5e4430"
+   ],
+   [
+    "pale straw",
+    "#e3d59a"
+   ]
+  ],
+  "kit": "a two-handled spokeshave and a bundle of fresh ash wheel spokes",
+  "variant": "spokeshave and spokes",
+  "work": "crafting: builds and mends wagon wheels in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Dragonkin mask-carving showman",
+  "archetypeFamily": "showman",
+  "twist": "A grand dragonkin who shapes wooden masks before a crowd and makes every chisel stroke a show.",
+  "personality": "grand, confident, charming, generous",
+  "expression": "a dazzling, self-assured smile with one brow raised",
+  "face": "glossy scarlet scales with a golden jaw and throat, a long handsome snout, high sharp cheek ridges, bright gold eyes lined in dark blue paint, tall curved horns set with gold rings, no head hair: gleaming scarlet scales over his crown",
+  "body": "hunk",
+  "bodyText": "tall athletic muscle, broad shoulders, a defined chest and abs tapering to a trim waist, glossy scarlet scales, golden scaled chest and belly, a long sleek tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, short festival coat",
+  "clothes": "a short waist-length vermilion carver's coat with wide elbow sleeves and ink-blue lining, worn wide open over a bare scaled chest, a gold cord round the waist, full-length ink-blue trousers with bold gold stripes gathered at the ankle, soft vermilion shoes",
+  "palette": [
+   [
+    "vermilion",
+    "#e0432b"
+   ],
+   [
+    "gold",
+    "#e2b33c"
+   ],
+   [
+    "ink blue",
+    "#27335c"
+   ]
+  ],
+  "kit": "a pair of curved wood chisels and a half-painted wooden festival mask",
+  "variant": "curved mask chisels",
+  "work": "crafting: carves and paints wooden masks and ornaments in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Dragonkin broom and stool maker",
+  "archetypeFamily": "nice guy",
+  "twist": "A friendly dragonkin who makes brooms, buckets and stools and fixes whatever his neighbours bring him.",
+  "personality": "friendly, helpful, easy-going, honest",
+  "expression": "a warm, open smile",
+  "face": "matt sage-green scales with a cream muzzle and throat, a medium square snout, a strong jaw, friendly brown eyes with soft laugh lines, small neat backswept horns, a low row of rounded scales down the back of his neck, no head hair: smooth sage scales over his crown",
+  "body": "bara",
+  "bodyText": "broad powerful build, thick chest and arms, sculpted abs and strong bare flanks, matt sage scales, cream scaled chest and belly, a sturdy tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open sides, sleeveless",
+  "clothes": "a sleeveless mint linen work tunic, closed at the front and fully open down both sides to show his bare ribs and flanks, held by a wide cedar-brown leather belt, straight dusky-plum trousers rolled above the ankle, cedar-brown leather sandals",
+  "palette": [
+   [
+    "mint",
+    "#9fd6b4"
+   ],
+   [
+    "dusky plum",
+    "#6f5a80"
+   ],
+   [
+    "cedar",
+    "#a5603a"
+   ]
+  ],
+  "kit": "a two-handled drawknife, a coil of broom twine and a half-bound birch broom",
+  "variant": "drawknife and twine",
+  "work": "crafting: makes brooms, buckets and stools and mends household woodenware in the woodworking shop"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Dragonkin ship's-instrument maker",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting dragonkin who builds ship's instruments from wood and rejects any joint he can feel.",
+  "personality": "exacting, composed, sharp, proud",
+  "expression": "a cool, appraising look with lips pressed thin",
+  "face": "glossy indigo scales with a lilac jaw and throat, a narrow refined snout, fine angular brow ridges, cool violet eyes, thin straight horns, silver hair growing from his crown and slicked straight back between the horns",
+  "body": "lean",
+  "bodyText": "lean wiry build, narrow waist, light defined muscle, long arms and clever slim claws, glossy indigo scales, lilac scaled chest and belly, a long slender tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide waistcoat with fitted hose",
+  "clothes": "a narrow black hide waistcoat laced tightly from waist to collarbone, close white linen sleeves buttoned to the wrist, a small high white collar, slim violet wool hose fitted to every line of his legs, flat black ankle boots",
+  "palette": [
+   [
+    "black",
+    "#201d26"
+   ],
+   [
+    "violet",
+    "#7a5bb0"
+   ],
+   [
+    "white",
+    "#f4f3f7"
+   ]
+  ],
+  "kit": "a pair of brass dividers and a small fine-bladed wooden hand plane",
+  "variant": "dividers and plane",
+  "work": "crafting: builds wooden quadrants, instrument cases and fine joinery in the woodworking shop"
+ }
+]

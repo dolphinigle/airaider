@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "European iron-skittles thrower",
+  "archetypeFamily": "tomboy",
+  "twist": "A relaxed European skittles player who hurls chained iron balls and buys the losers drinks.",
+  "personality": "relaxed, friendly, sporty, generous",
+  "expression": "an easy, lopsided grin",
+  "face": "a European face, fair skin with freckles over the nose and cheeks, light auburn hair in a short loose tail under a soft felt cap with a few strands free at the temples, easy blue eyes, straight brows, a slightly upturned nose, a wide friendly mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, firm throwing arms, strong calves, fair freckled skin on the forearms and shoulders",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug laced jerkin with fitted breeches",
+  "clothes": "a snug lawn-green wool jerkin laced up the front over a white linen shirt with sleeves rolled to the elbow, fitted barrel-brown breeches rolled at the knee, white-and-green striped wool stockings, a wide brown leather belt, sturdy low buckled shoes and a soft brown felt cap",
+  "palette": [
+   [
+    "lawn green",
+    "#57a639"
+   ],
+   [
+    "sock white",
+    "#f3f1e8"
+   ],
+   [
+    "barrel brown",
+    "#6d4b2e"
+   ]
+  ],
+  "kit": "two fist-sized iron skittle balls joined by a short chain, with a spare pair in a leather belt pouch",
+  "variant": "chained skittle balls",
+  "work": "athletics: rolls and stacks heavy barrels and logs in the Work Yard",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Roman parasol-dart inventor",
+  "archetypeFamily": "schemer",
+  "twist": "A charming Roman court inventor who hides a spring-dart launcher inside an innocent parasol.",
+  "personality": "charming, clever, calculating, poised",
+  "expression": "a small, knowing smile with one brow slightly raised",
+  "face": "a Roman face, smooth ivory skin, dark brown hair set in glossy sculpted waves and pinned at the nape under a small tilted black hat with a short net veil over the brow, calculating green eyes with long lashes, a high-bridged straight nose, fine arched brows, a narrow elegant jaw",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle, a long neck, slim clever hands, smooth ivory skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "striped sheath walking gown",
+  "clothes": "a cream-and-black vertically striped walking gown of firm satin, cut close from shoulder to knee with a narrow ankle-length skirt and a short back pleat, a high cream lace collar, long tight sleeves with black buttons, an absinthe-green silk waist ribbon, short black gloves and heeled black ankle boots",
+  "palette": [
+   [
+    "stripe cream",
+    "#f6efdd"
+   ],
+   [
+    "stripe black",
+    "#232126"
+   ],
+   [
+    "absinthe",
+    "#9fbf4a"
+   ]
+  ],
+  "kit": "an absinthe-green silk parasol with a brass spring-dart launcher built into its shaft, and a slim case of steel darts",
+  "variant": "spring-dart parasol",
+  "work": "lore: curates the collection of old machines and copies their drawings for the archive",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "European fire-flask siege veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A silent European siege survivor who throws lit oil flasks and dreams of burning towers.",
+  "personality": "silent, watchful, weary, loyal",
+  "expression": "a tired, distant stare with closed lips",
+  "face": "a European face, pale fair skin with faint shadows under the eyes, thick mahogany hair of uneven length, one side to the collarbone and the other past the shoulder, haunted deep-set blue eyes, heavy straight brows, strong cheekbones, full unsmiling lips",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and round hips, strong shoulders and throwing arms, pale fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "fur-lined greatcloak",
+  "clothes": "a heavy scorched-brown wool greatcloak lined with cold-grey fur, its hem singed black and its wide fur collar closed by an iron clasp, over a loose calf-length grey wool tunic with a band of ember-orange braid at the hem, a plain leather belt, thick brown leather gloves, dark wool leg wraps and worn fur-topped boots",
+  "palette": [
+   [
+    "scorched wool",
+    "#57493f"
+   ],
+   [
+    "ember orange",
+    "#e36f2c"
+   ],
+   [
+    "cold grey",
+    "#a4adb3"
+   ]
+  ],
+  "kit": "a long leather sling and a padded satchel of round clay oil flasks with cloth wicks, one flask lit with a small orange flame",
+  "variant": "slung oil flasks",
+  "work": "survival: gathers pine resin and herbs and smokes hides for the camp",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "European glass smoke-float thrower",
+  "archetypeFamily": "airhead",
+  "twist": "A cheerful, dreamy European glassblower's helper who throws her own smoke floats and claps at every burst.",
+  "personality": "cheerful, dreamy, kind, carefree",
+  "expression": "a bright, open smile with a slightly blank gaze",
+  "face": "a European face, sun-kissed fair skin with warm rosy cheeks, short fluffy honey-blonde curls around the ears, large sweet blue eyes with a faraway look, soft rounded brows, a small straight nose, a dimple in each cheek, full smiling lips, a grown woman's soft oval jaw",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth shoulders and a bare midriff, sun-kissed fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "breast band under an open knotted shirt",
+  "clothes": "a sunshine-yellow short-sleeved cotton shirt worn open and knotted under the ribs over a firmly wrapped coral-pink breast band, bare midriff, loose sea-glass-green linen trousers sitting low with a coral cord belt and rolled to mid-calf, and flat woven sandals",
+  "palette": [
+   [
+    "sea glass",
+    "#7fe0cf"
+   ],
+   [
+    "sunshine",
+    "#ffd84f"
+   ],
+   [
+    "coral pink",
+    "#ff9a94"
+   ]
+  ],
+  "kit": "round blue glass floats filled with swirling pale smoke, held in a knotted rope net bag",
+  "variant": "glass smoke floats",
+  "work": "crafting: knots rope nets and builds wooden packing crates for fragile goods",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

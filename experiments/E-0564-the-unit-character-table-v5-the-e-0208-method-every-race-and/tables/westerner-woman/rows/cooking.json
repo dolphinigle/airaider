@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Roman street-oven flatbread baker",
+  "archetypeFamily": "genki",
+  "twist": "A bouncing Roman who bakes flatbreads in the street oven and shouts everyone to the table.",
+  "personality": "cheerful, loud, generous, tireless",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "a Roman face, an adult woman with warm fair skin, a straight high-bridged nose, full cheeks with deep dimples and a wide mouth; thick dark eyebrows, large warm brown eyes; chestnut hair in springy shoulder-length curls bouncing out from under a knotted turquoise headscarf",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear soft waist and round hips, firm kneading arms, warm fair skin on the bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with shorts, market wraps",
+  "clothes": "a tomato-red cotton wrap top with a butter-yellow block-printed border, knotted firmly at the front, shoulders and midriff bare; a short turquoise sarong apron tied at one side over fitted butter-yellow shorts; a turquoise headscarf, brass hoop earrings and flat leather sandals",
+  "palette": [
+   [
+    "tomato",
+    "#dd4632"
+   ],
+   [
+    "turquoise",
+    "#2fa9a6"
+   ],
+   [
+    "butter",
+    "#f7dd8c"
+   ]
+  ],
+  "kit": "a round flat baking stone and a wooden dough board with balls of flatbread dough",
+  "variant": "flat baking stone",
+  "work": "Cooking: bakes the flatbreads for the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "European sugar-castle pastry chef",
+  "archetypeFamily": "brat",
+  "twist": "A smug European pastry chef who builds sugar castles and expects the hall to applaud.",
+  "personality": "smug, spoiled, sharp-tongued, gifted, proud",
+  "expression": "a smug half-smile, chin lifted, one eyebrow raised",
+  "face": "a European face, an adult woman with porcelain fair skin, high cheekbones, a slim upturned nose, a pointed chin and rose-tinted lips; long-lashed violet-blue eyes; glossy honey-blonde hair in two neat coiled buns low behind the ears, with a smooth side-parted fringe",
+  "body": "slender",
+  "bodyText": "tall-lined and willowy, long legs, a narrow waist, a modest bust and light muscle, porcelain fair skin at the throat and hands",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "pastry chef's jacket",
+  "clothes": "a rose-pink pastry chef's jacket tailored close to the waist, two rows of chocolate-brown buttons, white stand collar and turned-back white cuffs; a narrow chocolate-brown pencil skirt to just below the knee; a low puffed white chef's cap, white stockings and heeled brown ankle boots",
+  "palette": [
+   [
+    "rose",
+    "#e58fa6"
+   ],
+   [
+    "white",
+    "#fbf7f2"
+   ],
+   [
+    "chocolate",
+    "#5a3526"
+   ]
+  ],
+  "kit": "a cloth piping bag with a brass nozzle and a set of carved wooden sugar moulds shaped like towers",
+  "variant": "piping bag, sugar moulds",
+  "work": "Cooking: makes the pastries and sugar centrepieces for the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "European tea-room supper hostess",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-voiced European tea-room hostess who learns everyone's secrets over a perfect supper.",
+  "personality": "soft-spoken, observant, patient, calculating, gracious",
+  "expression": "a small closed-lip smile, knowing half-lowered eyes",
+  "face": "a European face, a mature adult woman with pale cool skin, a long oval shape, a fine aquiline nose, deep-set eyes and a thin, elegantly curved mouth in dark red; narrow pale grey eyes under slim arched brows; black hair drawn into a smooth low chignon held by a lacquer-brown comb",
+  "body": "curvy",
+  "bodyText": "a smooth hourglass figure with a full bust, a clear waist and round hips, slim forearms, pale skin at the collarbones, arms and one leg",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe-dress with cleavage window and side slit",
+  "clothes": "a long tea-green silk robe-dress crossed into a low collar edged in ink blue, the wide sleeves tied back with ink-blue cords to bare the forearms; a broad ink-blue sash with a thin lacquer-brown cord; one side slit to mid-thigh over a bare leg; lacquer-brown wooden sandals",
+  "palette": [
+   [
+    "tea green",
+    "#cfd98a"
+   ],
+   [
+    "ink blue",
+    "#20345c"
+   ],
+   [
+    "lacquer brown",
+    "#8a3f24"
+   ]
+  ],
+  "kit": "a lidded porcelain soup tureen and a slim carving knife with a lacquered handle",
+  "variant": "soup tureen, carving knife",
+  "work": "Cooking: prepares and serves the fine suppers in the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Roman spiced-boar roaster",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, merry Roman who roasts spiced boar and flirts boldly with every hungry soldier.",
+  "personality": "bold, merry, flirtatious, frank, warm",
+  "expression": "deeply flushed cheeks, a parted-lip smile, inviting heavy-lidded eyes",
+  "face": "a Roman face, a mature adult woman with fair skin flushed across the cheeks and nose, a strong high-bridged nose, a rounded jaw and very full lips; heavy-lidded dark hazel eyes under thick soft brows; long mahogany curls tumbling loose past the shoulders from a centre parting",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, rounded bare shoulders, fair skin flushed pink at the neck and chest",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "draped gown with low neckline and bare shoulders",
+  "clothes": "a draped wine-red linen tavern gown with a low folded neckline, slipping off both shoulders over a peach underbodice that stays laced and covered; a wide bronze-studded leather girdle cinching the waist; the long skirt hitched up at one side to bare the knee; bronze armbands and laced leather sandals",
+  "palette": [
+   [
+    "wine",
+    "#7d1f3a"
+   ],
+   [
+    "peach",
+    "#f2b48c"
+   ],
+   [
+    "bronze",
+    "#a0743a"
+   ]
+  ],
+  "kit": "an iron roasting spit holding a joint of spiced boar and a long bronze basting ladle",
+  "variant": "roasting spit, basting ladle",
+  "work": "Cooking: roasts the meat for the mess hall",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "European cleaver-bearing camp butcher",
+  "archetypeFamily": "scary softie",
+  "twist": "A glaring European camp butcher who terrifies thieves and secretly feeds scraps to stray kittens.",
+  "personality": "intimidating, gruff, tender-hearted, honest, quiet",
+  "expression": "a hard glare, lips pressed in a firm line",
+  "face": "a European face, an adult woman with pale skin, a square jaw, strong flat cheekbones, a broad straight nose and full unsmiling lips; sharp red-brown eyes with dark shadowed lids glaring from under a heavy blunt fringe; thick black hair pulled into a rough high tail",
+  "body": "curvy",
+  "bodyText": "a powerful hourglass figure, a full bust, a firm waist and round hips, broad shoulders and strong working arms, pale skin on one bare arm and the lower legs",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hides",
+  "clothes": "a soot-violet butcher's dress of thick hide, laced close to the body down to the knee and reinforced with iron rivets along the seams; one heavy padded sleeve of tan hide on the left arm, the right arm bare; a broad tan belt with an iron ring buckle, a raw-pink neckcloth and tall tan hide boots",
+  "palette": [
+   [
+    "soot violet",
+    "#3a2f45"
+   ],
+   [
+    "raw pink",
+    "#d9837b"
+   ],
+   [
+    "hide tan",
+    "#a8794e"
+   ]
+  ],
+  "kit": "a broad iron meat cleaver with a bone handle and a thick wooden chopping block",
+  "variant": "broad meat cleaver",
+  "work": "Cooking: butchers and portions the meat for the kitchen",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ }
+]

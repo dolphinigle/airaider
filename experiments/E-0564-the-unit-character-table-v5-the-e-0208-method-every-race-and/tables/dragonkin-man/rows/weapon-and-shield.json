@@ -1,0 +1,151 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Dragonkin queen's shield guard",
+  "archetypeFamily": "blind loyalist",
+  "twist": "An obedient dragonkin guard whose shield follows his queen's word without question or pause.",
+  "personality": "obedient, devoted, silent, unshakeable",
+  "expression": "blank and calm, eyes fixed straight ahead",
+  "face": "a handsome dragon face with a long, strong snout and a square jaw, glossy black scales edged in gold, a smooth gold throat, two perfectly even black horns swept back with gold tips, no head hair: smooth scales over his crown between the horns, blank pure-gold eyes with thin slit pupils",
+  "body": "bara",
+  "bodyText": "a towering, broad bara build with a huge chest, sculpted abs and thick arms, glossy black scales with fine gold edges, a smooth gold scaled chest and belly, a long heavy black tail",
+  "mark": "",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, black and gold royal guard",
+  "clothes": "smooth, close-fitted full plate in polished black with broad gold breastplate panels and gold edging, a high closed gold collar, rounded black pauldrons, black gauntlets and greaves, a deep crimson sash tied round the base of his tail, head bare",
+  "palette": [
+   [
+    "queen's gold",
+    "#cfa02e"
+   ],
+   [
+    "obedience black",
+    "#141416"
+   ],
+   [
+    "deep crimson",
+    "#8f0f24"
+   ]
+  ],
+  "kit": "a tall oval black shield with a gold rim and a plain gold boss, and a straight gold-hilted shortsword",
+  "variant": "oval shield, shortsword",
+  "work": "Intimidation: stands over the thralls as the thrall master's enforcer and sees every order carried out"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Dragonkin round-shield protector",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A kind, trusting dragonkin who fights behind a round wooden shield and apologises for every bruise.",
+  "personality": "kind, trusting, gentle, apologetic, brave",
+  "expression": "a soft, hopeful smile with slightly worried brows",
+  "face": "a friendly adult dragon face with a short, broad, rounded snout and a heavy jaw, matt baby-blue scales, a cream muzzle underside and throat, short rounded cream horns, small soft ear frills, no head hair: smooth scales over his crown between the horns, big warm honey-coloured eyes",
+  "body": "bear",
+  "bodyText": "a big, heavy bear build with wide shoulders, thick strong arms and a soft round belly, matt baby-blue scales, a cream scaled chest and belly, a thick blunt-ended tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "padded tunic straining over the belly",
+  "clothes": "a snug quilted tunic in wide sky-blue and cream panels, stretched over his chest and round belly, with a soft cream roll collar and close long sleeves, a thick hazelnut leather belt under the belly, fitted cream wool trousers and sturdy hazelnut boots",
+  "palette": [
+   [
+    "padded sky",
+    "#9ac4e6"
+   ],
+   [
+    "soft cream",
+    "#f6ecd2"
+   ],
+   [
+    "hazelnut",
+    "#a2734a"
+   ]
+  ],
+  "kit": "a round shield of plain wooden planks with a hide rim, and a smooth, thick wooden cudgel",
+  "variant": "round shield, cudgel",
+  "work": "Animal Handling: milks the goats and cows, and brushes and feeds them in the barn"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Dragonkin shield-drill instructor",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A severe dragonkin shield instructor who inspects each strap and corrects every stance by a finger's width.",
+  "personality": "strict, precise, proud, disciplined, fair",
+  "expression": "a cool, critical stare with one brow slightly raised",
+  "face": "a sharp, handsome dragon face with a narrow, straight snout and high cheek ridges, glossy silver-blue scales, a white chin and throat, slim symmetrical dark-blue horns trimmed to equal length, long black hair growing from his crown between the horns and pulled into a tight, high ponytail, critical silver eyes",
+  "body": "hunk",
+  "bodyText": "a trim, athletic hunk build with square shoulders, a firm chest, a narrow waist and defined abs, glossy silver-blue scales, a white scaled chest and belly, a sleek tapering tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "polished lamellar",
+  "clothes": "a waist-fitted cuirass of polished white-steel lamellar laced in neat rows of amber cord, squared white-steel pauldrons, close dark blue sleeves under steel forearm guards, short lamellar thigh guards over fitted dark blue trousers, white-steel greaves",
+  "palette": [
+   [
+    "white steel",
+    "#d5dce1"
+   ],
+   [
+    "sleeve blue",
+    "#26407d"
+   ],
+   [
+    "amber cord",
+    "#d98a1f"
+   ]
+  ],
+  "kit": "a spotless white-steel kite shield with a dark blue centre stripe, and a straight arming sword with an amber-corded grip",
+  "variant": "kite shield, arming sword",
+  "work": "Leadership: drill trainer who teaches recruits to hold formation on the drill ground"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Dragonkin dented-shield veteran",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired dragonkin who has outlived four captains and still lifts his dented shield each morning.",
+  "personality": "weary, dry, stubborn, dependable",
+  "expression": "a tired, flat look with a faint crooked smirk",
+  "face": "a rugged dragon face with a blunt, heavy snout, a broad jaw and short chin spines, dull olive scales, a tan throat, short thick brown horns with cracked tips, no head hair: rough scales over his crown between the horns, heavy-lidded tired grey eyes",
+  "body": "musclegut",
+  "bodyText": "a thick musclegut build with massive shoulders and arms, a heavy chest and a big, firm round belly, dull olive scales, a tan scaled chest and belly, a stout ridged tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, unlaced gambeson",
+  "clothes": "a waist-short quilted mustard gambeson, fully unlaced and hanging open over his bare tan chest and round belly, sleeves pushed up to the elbows, a loose slate-green neckcloth, tight brown wool trousers with slate-green knee patches, a plain leather belt with nothing hanging from it, scuffed brown boots",
+  "palette": [
+   [
+    "gambeson mustard",
+    "#b8912f"
+   ],
+   [
+    "patch brown",
+    "#6a4a35"
+   ],
+   [
+    "slate green",
+    "#52665f"
+   ]
+  ],
+  "kit": "a dented steel heater shield with flaking slate-green paint, and a short-hafted iron war hammer",
+  "variant": "heater shield, war hammer",
+  "work": "Negotiation: trader who haggles down the price of the company's grain and supplies at the trading post",
+  "lowerGarment": "tight brown wool trousers with slate-green knee patches"
+ }
+]

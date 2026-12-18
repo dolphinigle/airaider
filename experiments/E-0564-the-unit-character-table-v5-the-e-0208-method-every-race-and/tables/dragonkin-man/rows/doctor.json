@@ -1,0 +1,188 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Dragonkin fearsome ward healer",
+  "archetypeFamily": "scary softie",
+  "twist": "A terrifying dragonkin healer with a deep growl who warms patients' blankets with his breath.",
+  "personality": "gruff, tender, protective, easily embarrassed",
+  "expression": "a fierce glower with worried, gentle eyes",
+  "face": "matt black-violet scales with a plum throat and lower jaw, a long heavy snout with two fangs showing, long crooked demon-like horns, a deep ridged brow, piercing orange eyes; no head hair: smooth scales over his crown between the horns",
+  "body": "bara",
+  "bodyText": "massive sculpted build with huge shoulders, a deep plum scaled chest and hard abs, matt black-violet scales over thick arms, a heavy spined tail",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "tight dark plum healer's tunic with a side-buttoned front and short sleeves straining over his chest and arms, a broad salve-yellow cloth belt, fitted warm salmon trousers tucked into soft dark plum boots",
+  "palette": [
+   [
+    "dark plum",
+    "#47253f"
+   ],
+   [
+    "salve yellow",
+    "#e8cf4a"
+   ],
+   [
+    "warm salmon",
+    "#f08c78"
+   ]
+  ],
+  "kit": "a stack of folded wool blankets warmed by his breath and a thick roll of clean bandages",
+  "variant": "breath-warmed blankets",
+  "work": "doctor: tends the wounded in the infirmary, changing bandages and keeping patients warm"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Dragonkin rakish bathhouse masseur",
+  "archetypeFamily": "bad boy",
+  "twist": "A smirking dragonkin masseur who breaks every bathhouse rule and leaves every patient feeling better.",
+  "personality": "cocky, teasing, rebellious, skilled",
+  "expression": "a crooked smirk with one brow raised",
+  "face": "glossy crimson-black scales with a smoky grey jaw and throat, a lean sharp snout, sharp swept-back horns with a steel ring on the left one, narrow smirking red eyes; spiky black hair growing from his crown, a few spikes falling over his brow",
+  "body": "hunk",
+  "bodyText": "broad-shouldered, defined build with a smooth grey scaled chest and abs, glossy crimson-black scales over strong arms, a curling flame tattoo in bright red over his right shoulder and chest, a long sleek tail",
+  "mark": "tattoo: curling flame pattern over one shoulder and chest",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest robe",
+  "clothes": "black silk bath robe hanging open to the waist over his bare tattooed chest and abs, sleeves pushed to the elbows, steam-white lining and sash, loose lacquer-red trousers, bare clawed feet",
+  "palette": [
+   [
+    "silk black",
+    "#1d1b21"
+   ],
+   [
+    "lacquer red",
+    "#c8302c"
+   ],
+   [
+    "steam",
+    "#dfe5e4"
+   ]
+  ],
+  "kit": "a wooden tray of smooth hot stones and a small glass flask of massage oil",
+  "variant": "hot stones",
+  "work": "doctor: massages strained backs and stiff shoulders in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Dragonkin jolly hot-spring keeper",
+  "archetypeFamily": "genki",
+  "twist": "A jolly dragonkin who runs the hot springs, sings loudly and cheers every patient onward.",
+  "personality": "cheerful, loud, tireless, encouraging",
+  "expression": "a huge open-mouthed laugh",
+  "face": "shiny plum-red scales with a cream muzzle and throat, a short broad snout, round cheeks, blunt upright horns, bright laughing green eyes; a short sandy crest of hair running back between the horns",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round cream-scaled belly, a thick scaled chest, shiny plum-red scales over heavy arms and sturdy thighs, a short fat tail",
+  "mark": "",
+  "heightCm": 176,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "snug sunshine-yellow cotton bath loincloth knotted at the hip, bare scaled chest and round belly, a small white towel round his neck, spring-blue cord bands on his wrists and ankles, bare feet",
+  "palette": [
+   [
+    "sunshine",
+    "#ffd23f"
+   ],
+   [
+    "spring blue",
+    "#49b6d6"
+   ],
+   [
+    "towel white",
+    "#fbf8f0"
+   ]
+  ],
+  "kit": "a long-handled wooden water ladle and a spring-blue bucket of soap suds",
+  "variant": "ladle and bucket",
+  "work": "doctor: runs the bathhouse hot springs, bathing and scrubbing patients back to strength",
+  "lowerGarment": "snug sunshine-yellow cotton bath loincloth knotted at the hip"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Dragonkin steady-handed surgeon",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent dragonkin surgeon who works through the longest night without a tremor in his claws.",
+  "personality": "silent, focused, disciplined, dependable",
+  "expression": "a level, concentrated gaze with a closed mouth",
+  "face": "matt graphite scales with a pale grey jaw and throat, a straight narrow snout, high flat cheek ridges, clean straight horns angled back, focused teal eyes; no head hair: smooth scales over his crown",
+  "body": "hunk",
+  "bodyText": "tall, broad-shouldered build with a firm pale scaled chest and flat abs, matt graphite scales over corded forearms, neat blunt-filed claws, a long straight tail",
+  "mark": "",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "surgeon's coat",
+  "clothes": "long straight-cut charcoal surgeon's coat closed with two rows of buttons, a high buttoned sky-blue collar, sleeves turned back in wide copper-red cuffs over bare scaled forearms, loose charcoal trousers, plain black shoes",
+  "palette": [
+   [
+    "surgeon charcoal",
+    "#3c4046"
+   ],
+   [
+    "clear sky",
+    "#8ab8e0"
+   ],
+   [
+    "copper red",
+    "#b5533a"
+   ]
+  ],
+  "kit": "a flat leather needle case holding curved steel suture needles and spools of silk thread",
+  "variant": "suture needles",
+  "work": "doctor: operates on and stitches the badly wounded in the infirmary"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Dragonkin patient fever nurse",
+  "archetypeFamily": "gentle giant",
+  "twist": "A patient, heavy dragonkin who nurses fever patients and sits with them until morning.",
+  "personality": "patient, soft-spoken, caring, calm",
+  "expression": "a small, reassuring smile",
+  "face": "matt dusty-rose scales with a cream muzzle and throat, a wide blunt snout, soft heavy cheeks, rounded horns curving down beside his jaw, calm brown eyes under a smooth brow; no head hair: smooth scales over his crown",
+  "body": "bear",
+  "bodyText": "heavy, wide build with a broad cream scaled chest and a thick solid belly, matt dusty-rose scales over massive round shoulders and arms, big careful hands, a thick tail",
+  "mark": "",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wide robe with a shawl",
+  "clothes": "wide ankle-length powder-rose wool nursing robe with deep loose sleeves, a chunky moss-green knitted shawl round his shoulders, a warm umber cloth belt, soft umber felt shoes",
+  "palette": [
+   [
+    "powder rose",
+    "#e5b3b5"
+   ],
+   [
+    "moss wool",
+    "#7f8a58"
+   ],
+   [
+    "warm umber",
+    "#6b5344"
+   ]
+  ],
+  "kit": "a basin of cool folded cloths and a lidded clay broth bowl with a wooden spoon",
+  "variant": "cool cloths, broth",
+  "work": "doctor: nurses fever patients through the night in the infirmary, cooling brows and feeding broth"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-1",
+  "name": "European greenhouse seedling keeper",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A worried but capable European who tends the greenhouse seedlings and apologises to every pot she bumps.",
+  "personality": "anxious, careful, kind, capable, easily flustered",
+  "expression": "worried brows, a small apologetic smile",
+  "face": "a European face, an adult woman's long soft oval with rosy fair skin, a slim straight nose, high gentle cheekbones and a pink flush across them; wide-set hazel eyes under worried arched brows; honey-brown hair in two loose braids to the chest, wisps slipping free at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the arms, rosy fair skin",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "greenhouse keeper's smock dress",
+  "clothes": "a loose periwinkle cotton smock dress buttoned down the front to mid-calf, long sleeves gathered at butter-yellow cuffs, two deep moss-green seed pockets, a soft butter-yellow bonnet tied under the chin, moss-green stockings and brown ankle boots; only face and hands show",
+  "palette": [
+   [
+    "periwinkle",
+    "#8d9be0"
+   ],
+   [
+    "butter",
+    "#f6e08a"
+   ],
+   [
+    "moss",
+    "#4f6b35"
+   ]
+  ],
+  "kit": "a long-spouted tin watering can and a wooden tray of green seedlings in small clay pots",
+  "variant": "watering can",
+  "work": "Nature: raises seedlings in the farm's greenhouse",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-2",
+  "name": "Roman olive grove tender",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender Roman who tends the olive grove and shares its fruit with everyone nearby.",
+  "personality": "tender, generous, patient, devoted",
+  "expression": "a soft, open smile with warm eyes",
+  "face": "a Roman face with smooth ivory skin, a high-bridged straight nose, full lips and a softly rounded jaw; large green eyes under dark, even brows; long chestnut waves falling down her back under a terracotta ribbon band",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth ivory shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder pleated drape",
+  "clothes": "a warm white pleated linen harvest drape with a firm banded bodice, both shoulders and arms bare, the waist wrapped many times in terracotta cord, an olive-green cloth panel folded over the ankle-length skirt with one side slit to mid-thigh, flat leather sandals laced at the ankle",
+  "palette": [
+   [
+    "olive",
+    "#7a7f3a"
+   ],
+   [
+    "warm white",
+    "#f7f1e3"
+   ],
+   [
+    "terracotta",
+    "#c2603c"
+   ]
+  ],
+  "kit": "a long-handled wooden olive rake and a wide wicker basket of green and black olives",
+  "variant": "olive rake",
+  "work": "Nature: tends and harvests the farm's olive trees",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-3",
+  "name": "European bramble clearer",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened European who clears bramble land alone and makes the poorest soil feed everyone.",
+  "personality": "tough, self-reliant, blunt, stubborn, quietly generous",
+  "expression": "a hard, level stare with a set jaw",
+  "face": "a European face with wind-flushed fair skin, a strong square jaw, a short firm nose and lean cheeks; narrow grey eyes under thick straight brows; dark brown hair in a rough chin-length crop, uneven at the ends and pushed back from the brow",
+  "body": "curvy",
+  "bodyText": "a strong hourglass figure, a full bust, a firm waist, round hips, working muscle in the shoulders and thighs, fair skin flushed by the wind at the neck and forearms",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece work hides",
+  "clothes": "a close-fitted one-piece suit of thick bramble-purple hide patched in clay-brown leather, fastened up the front with bone toggles to an open collar, sleeves ending at the elbow, shaggy lichen-dyed fur cuffs at the knees, a plain clay leather belt, heavy work gloves and tall scuffed boots",
+  "palette": [
+   [
+    "bramble purple",
+    "#6a3b5e"
+   ],
+   [
+    "lichen",
+    "#b9c46a"
+   ],
+   [
+    "clay",
+    "#b5713f"
+   ]
+  ],
+  "kit": "a long-handled iron billhook with a hooked blade, and a short heavy mattock",
+  "variant": "long billhook",
+  "work": "Nature: clears bramble and breaks new ground for the farm",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-4",
+  "name": "European prize lily grower",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty European lady who grows prize lilies and expects visitors to lower their voices.",
+  "personality": "haughty, exacting, elegant, proud",
+  "expression": "a raised chin, lowered lids and a faint superior smile",
+  "face": "a European face with porcelain fair skin, a fine narrow nose, sculpted cheekbones, a pointed chin and rose-painted lips; cool blue eyes with long lashes under thin arched brows; dark gold hair piled high in glossy ringlets, a few falling beside the neck, with small pollen-gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a narrow waist, wide hips, soft strong thighs, flawless porcelain skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "boned sheath gown",
+  "clothes": "a lily-pink satin garden gown with a boned bodice and square neckline, fitted close down to the knee where it ends in a short stiff petal flounce, short cap sleeves, the back laced with stem-green ribbon, long stem-green kid gloves, pollen-gold piping along the seams, sheer pale stockings and green heeled shoes",
+  "palette": [
+   [
+    "lily pink",
+    "#f08fb8"
+   ],
+   [
+    "stem green",
+    "#2f6b45"
+   ],
+   [
+    "pollen",
+    "#e9b23a"
+   ]
+  ],
+  "kit": "slim silver pruning shears with curled handles and one long-stemmed cut pink lily",
+  "variant": "silver pruning shears",
+  "work": "Nature: grows prize lilies in the garden's flower beds",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "nature",
+  "job": "Nature (work skill)",
+  "id": "nature-5",
+  "name": "Roman herb terrace keeper",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Roman who keeps the herb terraces and feeds every helper before sending them home.",
+  "personality": "warm, teasing, capable, motherly, relaxed",
+  "expression": "a knowing half-smile with laughing eyes",
+  "face": "a Roman face with warm fair skin, a strong aquiline nose, a wide generous mouth and faint laugh lines; heavy-lidded brown-green eyes under full dark brows; thick black hair in a low loose bun at the nape, one long curl loose by the cheek",
+  "body": "voluptuous",
+  "bodyText": "a tall, very full figure, a very full bust, wide hips, soft strong thighs, firm forearms, warm fair skin",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted work gown",
+  "clothes": "a snug thyme-grey wool work gown with a modest scooped neck, sleeves rolled above the elbow, a broad plum leather girdle laced at the side, the fitted skirt easing out below the knee to the ankle, a honey-yellow kerchief knotted at the neck and sturdy brown shoes",
+  "palette": [
+   [
+    "thyme grey",
+    "#9aa58d"
+   ],
+   [
+    "plum",
+    "#6b3a5c"
+   ],
+   [
+    "honey",
+    "#dba64a"
+   ]
+  ],
+  "kit": "a small curved herb sickle and a flat wooden drying rack hung with bundles of thyme and sage",
+  "variant": "herb sickle",
+  "work": "Nature: grows, cuts and dries the garden's kitchen herbs",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

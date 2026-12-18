@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "European chapel nurse",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle European chapel nurse whose small steady light never leaves a frightened soldier alone.",
+  "personality": "gentle, devoted, patient, quietly brave",
+  "expression": "a soft, reassuring smile",
+  "face": "a European face with rosy fair skin, a soft oval shape, full pink cheeks, a small rounded nose and a gentle full mouth; tender blue eyes under soft straight brows; light brown hair in a loose braided bun low at the back, with wavy strands at the temples; a grown woman's calm, kind look",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft arms, rosy fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "healer's dress",
+  "clothes": "a long chapel-ivory wool nurse's dress with a buttoned front, gathered waist and full ankle-length skirt, loose sleeves turned back at the wrist, a short pale gold capelet over the shoulders tied at the throat with a wide blue ribbon, a narrow blue ribbon belt, plain brown leather shoes; only her face, neck and hands show",
+  "palette": [
+   [
+    "chapel ivory",
+    "#faf3df"
+   ],
+   [
+    "pale gold",
+    "#ecd385"
+   ],
+   [
+    "ribbon blue",
+    "#6a9bd8"
+   ]
+  ],
+  "kit": "a single white candle in a small brass hand-holder, its flame a steady globe of warm holy light",
+  "variant": "holy hand candle",
+  "work": "doctor: changes dressings and sits the night watch with the wounded in the infirmary",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "European bell-tower keeper",
+  "archetypeFamily": "kuudere",
+  "twist": "A reserved European bell-tower keeper who answers every alarm with calm arrows of holy light.",
+  "personality": "reserved, precise, watchful, dependable",
+  "expression": "cool and level, lips closed, unmoved",
+  "face": "a European face with pale fair skin, a long oval shape, high smooth cheekbones, a straight narrow nose and a thin, finely cut mouth; unmoved pale gold-hazel eyes with long lashes under slim level brows; light brown hair in a thick braid coiled round her head like a crown, the nape bare",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the shoulders and upper arms, pale fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath dress",
+  "clothes": "a sleeveless cassock-indigo wool sheath dress with a high plain collar, cut close from shoulder to mid-calf, pale radiant-yellow lacing down both sides over an indigo lining, a twisted rowan-orange bell-rope belt, long indigo gloves past the elbow, tall dark indigo boots with rowan-orange straps and brass buckles; her shoulders and upper arms are bare",
+  "palette": [
+   [
+    "cassock indigo",
+    "#3b3f63"
+   ],
+   [
+    "radiant yellow",
+    "#fff2a8"
+   ],
+   [
+    "rowan orange",
+    "#d8582f"
+   ]
+  ],
+  "kit": "a handful of slender arrows made of pale yellow holy light, cast from her gloved hands without a bow",
+  "variant": "arrows of light",
+  "work": "tailoring: weaves plain cloth at the loom and hems the company's blankets and banners",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Roman sun-standard paladin",
+  "archetypeFamily": "born leader",
+  "twist": "A commanding Roman paladin who raises her sunlit standard and gives every soldier new heart.",
+  "personality": "commanding, generous, fearless, warm",
+  "expression": "a proud, bright, confident smile",
+  "face": "a Roman face with golden ivory skin, a strong high-bridged nose, broad cheekbones, a firm chin and a wide, full mouth; bright hazel eyes under bold arched brows; long thick dark gold curls swept off the forehead and bound back with a plain gold band, falling behind her shoulders",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, firm rounded shoulders, golden ivory skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate with strap skirt",
+  "clothes": "a gilded sun-gold cuirass with raised sun rays spreading from the centre, small rounded gold shoulder plates, a dawn-pink cloak hanging behind from two round clasps, a knee-length skirt of sky-enamel blue leather straps tipped with gold over a short white underskirt, gold forearm guards, gilded greaves over laced sandals; her upper arms and knees are bare",
+  "palette": [
+   [
+    "sun gold",
+    "#f2bd3a"
+   ],
+   [
+    "dawn pink",
+    "#f4a6a0"
+   ],
+   [
+    "sky enamel",
+    "#2f78c0"
+   ]
+  ],
+  "kit": "a straight gold-hilted short sword and a shoulder-high standard with a plain dawn-pink cloth and a gilded sun disc that sheds holy light",
+  "variant": "radiant standard and sword",
+  "work": "leadership: drills new recruits and teaches them to hold a line together",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "European last-of-her-order crusader",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A weary European crusader whose light still burns although she has buried most of her order.",
+  "personality": "weary, steadfast, solemn, protective",
+  "expression": "tired and grave, with a steady gaze",
+  "face": "a European face with tired fair skin, a square jaw, hollowed cheeks, a straight strong nose and a full, unsmiling mouth; heavy-lidded, sorrowful blue-grey eyes with faint shadows beneath them; long mahogany hair worn unbound, parted off-centre and falling in rough waves past her chest; a handsome woman in her thirties",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, hard-worked shoulders and forearms, fair skin",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "armored",
+  "clothingSubtype": "battered plate with torn tabard",
+  "clothes": "thick battered-iron plate, dark and dented, with a riveted breastplate, one large jagged shoulder plate and one smaller one, heavy iron gauntlets and knee-high iron boots, over a torn faded-mulberry tabard with a frayed hem at the knee, dark padded trousers, a heavy iron chain wound twice as a belt and closed with a dull ember-gold clasp; only her face and throat show",
+  "palette": [
+   [
+    "battered iron",
+    "#54565a"
+   ],
+   [
+    "faded mulberry",
+    "#8c4468"
+   ],
+   [
+    "dying ember",
+    "#e0a060"
+   ]
+  ],
+  "kit": "a long-hafted iron warhammer with a blunt square head, dim ember-gold holy light glowing from the cracks in the metal",
+  "variant": "dim glowing warhammer",
+  "work": "smithing: hammers out dented plate and rivets worn armour in the armoury",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ }
+]

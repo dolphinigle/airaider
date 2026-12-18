@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Dragonkin flatbread baker",
+  "archetypeFamily": "daddy",
+  "twist": "A fatherly dragonkin who bakes flatbreads on hot stones and saves the softest for new recruits.",
+  "personality": "warm, patient, steady, protective",
+  "expression": "a warm, easy smile with soft eyes",
+  "face": "an anthro dragon head with matt bronze scales and a sand-coloured lower jaw and throat; a broad, blunt snout, a strong square jaw with a row of short chin spines like a beard, heavy kind brows; sturdy ridged dark brown horns swept back; no head hair: smooth scales over his crown; warm brown eyes",
+  "body": "bara",
+  "bodyText": "huge bara build, very broad shoulders, heavy pecs, thick forearms and sculpted abs; matt bronze scales all over, a smooth sand-coloured scaled chest and belly, a thick bronze tail",
+  "mark": "",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the chest and arms",
+  "clothes": "a tight olive-and-cream striped cotton shirt straining over his pecs, sleeves rolled above thick scaled forearms, a cocoa-brown canvas bib apron tied snugly at the waist, snug cocoa trousers and sturdy brown leather shoes",
+  "palette": [
+   [
+    "olive",
+    "#7d7f35"
+   ],
+   [
+    "cream",
+    "#f2e6c9"
+   ],
+   [
+    "cocoa",
+    "#5c3a28"
+   ]
+  ],
+  "kit": "a long wooden baker's peel and a set of flat round baking stones",
+  "variant": "baker's peel",
+  "work": "cooking: bakes the flatbreads for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Dragonkin sauce cook",
+  "archetypeFamily": "bishop cynic",
+  "twist": "A sour dragonkin sauce cook who insults every palate and quietly feeds the beggars at the door.",
+  "personality": "sour, sharp-tongued, proud, secretly kind",
+  "expression": "a disdainful half-sneer with one brow raised",
+  "face": "an anthro dragon head with charcoal scales and a dull gold lower jaw and throat; a lean, angular snout, high sharp cheek ridges, slanted brows; thin black horns curling tightly back beside his head; no head hair: sleek scales over his crown; sharp, narrow yellow eyes",
+  "body": "hunk",
+  "bodyText": "athletic hunk build, square shoulders, firm pecs, a trim waist and defined abs; smooth charcoal scales, a dull gold scaled chest and belly, a slim charcoal tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted cook's jacket",
+  "clothes": "a fitted pepper-grey cook's jacket with two rows of coal-black buttons, cut close to his chest and waist, a mustard neckerchief knotted at the throat, sleeves turned back once, narrow coal-black trousers and polished black ankle boots",
+  "palette": [
+   [
+    "pepper grey",
+    "#6c6a6b"
+   ],
+   [
+    "mustard",
+    "#cf9f22"
+   ],
+   [
+    "coal",
+    "#26252a"
+   ]
+  ],
+  "kit": "a long-handled copper saucepan and a wire whisk",
+  "variant": "saucepan and whisk",
+  "work": "cooking: makes the sauces and gravies in the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Dragonkin oyster cook",
+  "archetypeFamily": "lecher",
+  "twist": "A bold dragonkin who cooks oysters and spiced wine and flirts with everyone who sits down.",
+  "personality": "bold, flirtatious, confident, generous",
+  "expression": "a slow, hungry smile with heavy-lidded eyes",
+  "face": "an anthro dragon head with glossy crimson scales and a rose lower jaw and throat; a long, elegant snout, a full curved mouth with a hint of fang, arched brows; tall, smooth, dark horns curving up in a lyre shape; long dark red hair growing from his crown between the horns and falling loose past his shoulders; heavy-lidded green eyes",
+  "body": "hunk",
+  "bodyText": "sleek hunk build, full firm pecs, a narrow waist, cut abs and strong thighs; glossy crimson scales, a smooth rose scaled chest and belly, a long crimson tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, silk shirt",
+  "clothes": "a deep-sea teal silk shirt with full sleeves, open to the navel over his bare rose scaled chest and tucked in at the sides, tight oyster-pink cotton breeches, a slim teal leather belt with a brass buckle and nothing hanging from it, tall teal leather boots with brass buckles",
+  "palette": [
+   [
+    "deep-sea teal",
+    "#1f4f66"
+   ],
+   [
+    "oyster pink",
+    "#e8b8a8"
+   ],
+   [
+    "brass",
+    "#c19a3f"
+   ]
+  ],
+  "kit": "a short, blunt oyster knife and a brass pan of steaming spiced wine",
+  "variant": "oyster knife and wine pan",
+  "work": "cooking: prepares oysters and spiced wine for the mess hall's evening tables",
+  "lowerGarment": "tight oyster-pink cotton breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Dragonkin fire-breath roaster",
+  "archetypeFamily": "berserker",
+  "twist": "A mild dragonkin who cooks over his own fire breath and fights like a furnace when roused.",
+  "personality": "mild, quiet, good-natured, ferocious when roused",
+  "expression": "a mild, closed-mouth smile under burning eyes",
+  "face": "an anthro dragon head with scorched orange scales darkening to black around the nostrils, and a charcoal lower jaw and throat; a short, massive snout with strong fangs, a thick brow ridge, a faint glow between the teeth; thick, blackened ram horns curling round the sides of his head; no head hair: rough scales over his crown; burning orange eyes",
+  "body": "bara",
+  "bodyText": "towering bara build, massive pecs, boulder shoulders, thick arms and deeply sculpted abs; rough scorched orange scales, a bare charcoal scaled chest and belly, a heavy orange tail with a blackened tip",
+  "mark": "",
+  "heightCm": 197,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with hide shorts",
+  "clothes": "bare scaled chest and arms, a singed red headcloth tied across his brow below the horns, fitted soot-black heatproof hide shorts, a wide ash-grey leather belt with nothing hanging from it, ash-grey cloth wraps round his forearms and shins, bare clawed feet",
+  "palette": [
+   [
+    "singed red",
+    "#b5301f"
+   ],
+   [
+    "ash",
+    "#a59c94"
+   ],
+   [
+    "soot",
+    "#332c2a"
+   ]
+  ],
+  "kit": "a long iron roasting spit holding a browned joint of meat, and his own fire breath to roast it",
+  "variant": "fire-breath roasting spit",
+  "work": "cooking: roasts the meat for the kitchen over his own fire breath",
+  "lowerGarment": "fitted soot-black heatproof hide shorts"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Dragonkin officers' table cook",
+  "archetypeFamily": "gentleman",
+  "twist": "A courteous dragonkin who runs the officers' table and serves every guest with quiet grace.",
+  "personality": "courteous, composed, attentive, gracious",
+  "expression": "a calm, polite smile",
+  "face": "an anthro dragon head with smooth navy scales and a pearl lower jaw and throat; a broad, rounded snout, full cheeks over a strong jaw, level, dignified brows; polished ivory horns swept back in a clean curve; no head hair: smooth scales over his crown; calm grey eyes",
+  "body": "musclegut",
+  "bodyText": "musclegut build, big muscles with a big round belly, a deep chest, thick arms and sturdy legs; smooth navy scales, a pearl scaled chest and belly, a thick navy tail",
+  "mark": "",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "cook's tailcoat",
+  "clothes": "a roomy midnight-blue wool cook's tailcoat with silver buttons, worn over a snow-white shirt with a soft white cravat, a long silver-grey linen apron from waist to shin, loose midnight trousers, white cotton gloves and polished dark shoes",
+  "palette": [
+   [
+    "midnight",
+    "#23294a"
+   ],
+   [
+    "silver grey",
+    "#b9bec4"
+   ],
+   [
+    "snow",
+    "#f5f5f3"
+   ]
+  ],
+  "kit": "a silver carving knife and fork and a domed silver serving dish",
+  "variant": "silver carving set",
+  "work": "cooking: cooks, carves and serves at the officers' table in the mess hall"
+ }
+]

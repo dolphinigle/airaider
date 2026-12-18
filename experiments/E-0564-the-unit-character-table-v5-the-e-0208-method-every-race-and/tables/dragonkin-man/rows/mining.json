@@ -1,0 +1,189 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Dragonkin spring-mapping scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "A brilliant dragonkin who maps underground springs and explains stone layers to anyone who stands still.",
+  "personality": "brilliant, curious, talkative, restless",
+  "expression": "bright, eager half-smile, one brow raised",
+  "face": "a handsome adult dragon face with a narrow, tapered snout, smooth dark green scales, a yellow chin and throat, small forked horns, messy black hair growing from his crown and falling over one eye, quick yellow eyes",
+  "body": "hunk",
+  "bodyText": "athletic scaled build, defined yellow scaled chest and flat stomach, dark green scales on the arms, back and long slim tail",
+  "mark": "",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long work coat",
+  "clothes": "long sulphur-yellow canvas work coat hanging open over a bare scaled chest, sleeves pushed to the elbows, two crossed basalt-grey leather tool straps with sea-glass green buckles, fitted basalt-grey trousers, laced ankle boots",
+  "palette": [
+   [
+    "sulphur",
+    "#dcc63a"
+   ],
+   [
+    "basalt",
+    "#474a52"
+   ],
+   [
+    "sea glass",
+    "#7cc2ae"
+   ]
+  ],
+  "kit": "a bundle of slim iron sounding rods and a round sea-green crystal lens in a brass ring",
+  "variant": "sounding rods",
+  "work": "Mining: finds the water and the good seams for the mine and marks where to dig"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Dragonkin boulder-breaker",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple dragonkin who breaks boulders with his tail and is proud of every crack.",
+  "personality": "sunny, simple, proud, generous",
+  "expression": "wide, beaming grin",
+  "face": "a broad, open adult dragon face with a strong square jaw and blunt snout, shiny gold scales, a cream muzzle and throat, thick proud upswept horns, no head hair: smooth gold scales over his crown, cheerful blue eyes",
+  "body": "bara",
+  "bodyText": "huge muscular scaled build, massive cream scaled chest, sculpted abs, thick arms, shiny gold scales and a very heavy, powerful tail, a light dusting of pink stone powder",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with short breeches",
+  "clothes": "bare dusty scaled chest, wide polished brass belt with nothing hanging from it, tight short royal-blue wool breeches ending at mid-thigh, dust-pink cloth wraps around the forearms, bare clawed feet",
+  "palette": [
+   [
+    "royal blue",
+    "#2c58b8"
+   ],
+   [
+    "brass",
+    "#d1a544"
+   ],
+   [
+    "dust pink",
+    "#d8a79a"
+   ]
+  ],
+  "kit": "a long-handled stone sledge with a blocky granite head bound in brass",
+  "variant": "stone sledge",
+  "work": "Mining: breaks quarry boulders into stone blocks for the builders",
+  "lowerGarment": "tight short royal-blue wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Dragonkin vault-mine guardian",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted dragonkin who guards the company's deep vault mine and has never left his post unasked.",
+  "personality": "devoted, dutiful, steady, modest",
+  "expression": "calm, attentive gaze, closed mouth",
+  "face": "a noble adult dragon face with a straight, even snout and clean cheek ridges, matt gunmetal-grey scales, a silver jaw and throat, close backswept horns, no head hair: smooth scales over his crown between the horns, loyal amber eyes",
+  "body": "hunk",
+  "bodyText": "upright, well-muscled scaled build, firm silver scaled chest, broad shoulders, matt gunmetal-grey scales on the arms, back and straight strong tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "breastplate over quilted sleeves",
+  "clothes": "burnished copper chest plate shaped to the chest, high royal-purple quilted collar and fitted quilted sleeves, copper-plated thigh guards over close pale-grey trousers, copper bands around the tail, pale-grey leather gloves and sturdy boots",
+  "palette": [
+   [
+    "burnished copper",
+    "#b5623a"
+   ],
+   [
+    "royal purple",
+    "#5a2f7a"
+   ],
+   [
+    "pale grey",
+    "#c9cdcc"
+   ]
+  ],
+  "kit": "a square-headed mining pick with a copper-capped handle and a heavy iron vault key on a ring",
+  "variant": "square-headed pick",
+  "work": "Mining: digs gems in the deep vault mine and keeps the finds safe"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Dragonkin cave-in survivor",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim dragonkin who survived a mine collapse and still listens to the roof with care.",
+  "personality": "grim, watchful, careful, protective",
+  "expression": "wary, tired stare, jaw set",
+  "face": "a rugged adult dragon face with a heavy brow, hollow cheeks and a thick jaw, dull umber scales, a grey muzzle and throat, large ridged horns with one cracked and bound with iron wire, no head hair: rough scales over his crown, hollow pale eyes",
+  "body": "bara",
+  "bodyText": "massive, hard-worked scaled build, deep grey scaled chest, sculpted abs, huge shoulders and forearms, dull umber scales on the arms, back and thick tail",
+  "mark": "",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "padded shirt straining over the chest and arms",
+  "clothes": "tight ash-brown padded shirt laced to the throat and straining over the chest and arms, thick candle-yellow rope harness around the shoulders and waist, heavy dark-teal wool trousers, iron-toed boots",
+  "palette": [
+   [
+    "ash brown",
+    "#7a6a60"
+   ],
+   [
+    "dark teal",
+    "#24535c"
+   ],
+   [
+    "candle yellow",
+    "#efd58a"
+   ]
+  ],
+  "kit": "a short iron hammer and two stout timber pit props tied with rope",
+  "variant": "props and hammer",
+  "work": "Mining: sets the pit props and tests the tunnel roofs in the coal mine"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Dragonkin rock-salt digger",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly dragonkin who digs rock salt, tastes every seam and shares his lunch underground.",
+  "personality": "jolly, generous, hearty, easy-going",
+  "expression": "merry, toothy smile, crinkled eyes",
+  "face": "a round-cheeked, good-looking adult dragon face with a short, wide snout, matt salmon scales, a white muzzle and throat, stout curled horns, no head hair: smooth scales over his crown, merry brown eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, smooth white scaled chest and belly, thick arms and thighs, matt salmon scales on the arms, back and short stout tail",
+  "mark": "",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, tied wrap shirt",
+  "clothes": "salt-white linen wrap shirt with turquoise edging, tied in a knot under the chest, sleeves rolled above the elbows, bare round belly, tight rosewood wool breeches with a plain belt and nothing hanging from it, turquoise cloth wristbands, short soft boots",
+  "palette": [
+   [
+    "salt white",
+    "#eef0ef"
+   ],
+   [
+    "rosewood",
+    "#8c3f3f"
+   ],
+   [
+    "turquoise",
+    "#3fb0ac"
+   ]
+  ],
+  "kit": "a narrow-bladed salt pick and a small turquoise pouch of pale lick-stones",
+  "variant": "salt pick",
+  "work": "Mining: cuts rock salt from the seams for the company's kitchen and stores",
+  "lowerGarment": "tight rosewood wool breeches"
+ }
+]

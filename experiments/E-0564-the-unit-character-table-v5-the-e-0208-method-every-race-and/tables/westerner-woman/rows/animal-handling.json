@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-1",
+  "name": "Roman chariot-horse trainer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A shining Roman chariot-horse trainer who enters every paddock as if it were a stadium.",
+  "personality": "radiant, proud, confident, generous, showy",
+  "expression": "a dazzling, wide smile with her chin high",
+  "face": "a Roman face with golden fair skin, a straight high-bridged nose, strong dark brows and full lips; bright hazel eyes lined in dark plum; glossy chestnut hair in a long, streaming high tail bound with a sky-cyan cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, toned horsewoman's thighs, golden fair skin on her bare shoulder, arms and legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered racing tunic with side cutouts",
+  "clothes": "a short racing-orange wool tunic pinned on one shoulder with a round bronze clasp, the other shoulder bare, one side open from ribs to waist and crossed by sky-cyan laces, hem at the upper thigh over fitted dark plum riding shorts; a wide plum leather belt, bronze arm rings, laced plum sandals to the knee",
+  "palette": [
+   [
+    "racing orange",
+    "#f2701d"
+   ],
+   [
+    "sky cyan",
+    "#58c4e6"
+   ],
+   [
+    "dark plum",
+    "#4b1f4a"
+   ]
+  ],
+  "kit": "a long coiled cyan lunge rein and a slender plum-handled training whip",
+  "variant": "lunge rein, whip",
+  "work": "animal handling: trains, exercises and grooms the chariot horses at the stable",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-2",
+  "name": "European pig keeper",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A patient, hard-working European who raises the pigs and knows each one's appetite.",
+  "personality": "patient, diligent, kind, sensible",
+  "expression": "a warm, steady smile with rosy cheeks",
+  "face": "a European face with rosy fair skin, a soft rounded jaw, a short straight nose, light freckles and a wide friendly mouth; clear blue eyes; wheat-brown hair in two thick braids pinned up under a turnip-pink kerchief, a few strands loose at the brow",
+  "body": "curvy",
+  "bodyText": "a sturdy hourglass figure with a full bust, a clear waist and broad round hips, strong working forearms, rosy fair skin",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "pig keeper's work dress",
+  "clothes": "a loose acorn-brown wool overdress with wide shoulder straps and big patch pockets, its calf-length hem hitched up at one side, over a chemise-white linen chemise with a gathered round neck and sleeves rolled above the elbow; a turnip-pink kerchief, a plain rope belt and tall brown leather mud boots",
+  "palette": [
+   [
+    "acorn",
+    "#8a5e34"
+   ],
+   [
+    "chemise white",
+    "#f4efe2"
+   ],
+   [
+    "turnip pink",
+    "#cf7fa0"
+   ]
+  ],
+  "kit": "a wooden feed bucket full of turnips and a short hazel pig crook",
+  "variant": "feed bucket, pig crook",
+  "work": "animal handling: feeds, beds and raises the pigs at the sty",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-3",
+  "name": "European falcon keeper",
+  "archetypeFamily": "tsundere",
+  "twist": "A huffy European falcon keeper who claims she hates the noisy birds and hand-feeds the chicks.",
+  "personality": "huffy, proud, sharp-tongued, secretly tender",
+  "expression": "a cross frown over a faint blush",
+  "face": "a European face with fair skin, a narrow pointed chin, high cheekbones, a slim upturned nose and arched auburn brows; sharp green eyes; smooth auburn hair to the shoulder with one slim braid in front of the ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "falconer's fitted jacket and breeches",
+  "clothes": "a russet wool mews keeper's jacket cut close to the waist, with a double row of horn buttons, a short flared peplum and a pale lemon linen neckcloth; narrow mews-grey breeches, a slim leather belt with a meat pouch, close-fitting brown knee boots and a small russet cap with one short grey plume",
+  "palette": [
+   [
+    "russet",
+    "#a5532d"
+   ],
+   [
+    "mews grey",
+    "#8b9096"
+   ],
+   [
+    "pale lemon",
+    "#f5eba8"
+   ]
+  ],
+  "kit": "a thick leather falconry glove to the elbow and a feathered lure on a short cord",
+  "variant": "falconry glove, lure",
+  "work": "animal handling: feeds, trains and cares for the falcons and their chicks at the mews",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-4",
+  "name": "European high-pasture shepherd",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree European shepherd who walks the high pastures and owns nothing but her flock.",
+  "personality": "carefree, independent, easy-going, warm",
+  "expression": "a relaxed, open smile with half-lowered eyes",
+  "face": "a European face with sun-flushed fair skin, a broad brow, wide cheekbones, a strong straight nose with freckles across it and a generous mouth; blue-green eyes; long, loose, tangled dark gold waves past the shoulder blades, with small brown and heather-purple feathers tied in",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, a soft waist and soft strong thighs, sun-flushed fair skin on her bare shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fleece halter with a short split skirt",
+  "clothes": "a lamb-cream lambskin halter with a curly fleece edge, tied behind the neck, over a bare midriff; a low belt of heather-purple wooden beads; a short turf-green suede skirt split at both sides over matching fitted shorts; fleece-cuffed hide ankle boots and a braided leather wristband",
+  "palette": [
+   [
+    "lamb cream",
+    "#efe3c8"
+   ],
+   [
+    "heather",
+    "#9a6fa8"
+   ],
+   [
+    "turf",
+    "#5c7a3a"
+   ]
+  ],
+  "kit": "a shoulder-high ash shepherd's crook with a curled horn head and a small hide salt pouch",
+  "variant": "horn-headed crook",
+  "work": "animal handling: herds, milks and shears the sheep at the pasture",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-handling",
+  "job": "Animal Handling (work skill)",
+  "id": "animal-handling-5",
+  "name": "Roman cavalry farrier",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A subdued Roman cavalry farrier who lost her squadron and now nurses its last horses.",
+  "personality": "subdued, loyal, gentle, watchful",
+  "expression": "a tired, distant look with a faint softness at the mouth",
+  "face": "a Roman face with tired ivory skin, a long aquiline nose, hollow cheeks, a firm jaw and straight heavy brows; shadowed deep-set brown eyes; unkempt black hair in a short rough tail, with uneven strands falling over the temples",
+  "body": "slender",
+  "bodyText": "tall and lean, with long legs, a narrow waist, wiry forearms and light rider's muscle, ivory skin",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "military",
+  "clothingSubtype": "worn cavalry cloak-coat",
+  "clothes": "a worn dull-rust wool cavalry coat to the knee with an attached shoulder cape, faded misty-blue collar and cuffs and a frayed hem, worn unbuttoned over a plain misty-blue linen shirt; crossed horsehide-brown leather straps over the chest, plain brown riding trousers with leather inner legs and scuffed riding boots",
+  "palette": [
+   [
+    "dull rust",
+    "#93533a"
+   ],
+   [
+    "horsehide",
+    "#5a4030"
+   ],
+   [
+    "misty blue",
+    "#a9bac6"
+   ]
+  ],
+  "kit": "a curved hoof knife with a wooden handle and a worn bristle grooming brush",
+  "variant": "hoof knife, brush",
+  "work": "animal handling: trims hooves, grooms and nurses the old cavalry horses at the stable",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

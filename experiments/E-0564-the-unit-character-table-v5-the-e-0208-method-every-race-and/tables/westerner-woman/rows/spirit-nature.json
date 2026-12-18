@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "European fox-spirit hill messenger",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering European hill messenger who runs beside her fox spirit and answers to no lord.",
+  "personality": "independent, quick, cheerful, restless, honest",
+  "expression": "a bright, open half-smile",
+  "face": "a European face, adult and narrow, with sun-flushed fair skin and freckles over the nose and cheeks; a straight, slightly upturned nose, a pointed chin and a wide mouth; bright gold eyes under straight rust-red brows; rust-red hair in one thick rope braid to the waist, loose wisps at the temples",
+  "body": "slender",
+  "bodyText": "tall and willowy with long runner's legs, a narrow waist and light muscle; sun-flushed fair skin, freckled shoulders and a bare flat midriff",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced chest band with low leggings and a short hooded capelet",
+  "clothes": "a short fox-red wool capelet with a pointed hood and fur edge, over a firm buckskin chest band laced at the front; midriff bare; low-slung, close-fitting buckskin leggings with a twilight-blue woven belt and bone beads; soft fur-cuffed ankle boots and twilight-blue wrist wraps",
+  "palette": [
+   [
+    "fox red",
+    "#d0602a"
+   ],
+   [
+    "buckskin",
+    "#dcb987"
+   ],
+   [
+    "twilight blue",
+    "#43568a"
+   ]
+  ],
+  "kit": "a leaping fox spirit of glowing red-gold light, and a small hide message pouch on a strap",
+  "variant": "fox spirit",
+  "work": "survival: gathers wild herbs and mushrooms from the hills for the camp's stores",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "European badger-spirit gentle giantess",
+  "archetypeFamily": "gentle giant",
+  "twist": "A large, soft-voiced European who walks with a badger spirit and opens her arms to strangers.",
+  "personality": "gentle, welcoming, patient, sturdy, protective",
+  "expression": "a soft, warm smile with kind eyes",
+  "face": "a European face, adult, broad and round, with rosy fair skin; full cheeks, a soft rounded nose, full lips and a small double chin; mild brown eyes under thick dark brows; dark brown hair in loose bushy waves past the shoulders, pushed back from the forehead",
+  "body": "thick",
+  "bodyText": "tall, heavy-set and soft, with a round belly, broad hips and thighs, strong round shoulders and big gentle hands; rosy fair skin on the arms and throat",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug knee-length knit dress with thick leggings",
+  "clothes": "a snug knee-length badger-grey wool knit dress with bold cream stripes down the front and sleeves, a wide scooped neck and sleeves pushed to the elbows; a broad honey-orange hide belt with a carved bone buckle; thick dark grey knit leggings and cream fur-topped boots",
+  "palette": [
+   [
+    "badger grey",
+    "#5f6163"
+   ],
+   [
+    "stripe cream",
+    "#f3ecda"
+   ],
+   [
+    "honey orange",
+    "#eda13a"
+   ]
+  ],
+  "kit": "a stout badger spirit glowing with honey-orange light, and a carved wooden badger charm on a cord",
+  "variant": "badger spirit",
+  "work": "animal handling: milks the cows and goats and beds down the calves in the barn",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Roman salamander-spirit spring keeper",
+  "archetypeFamily": "mysterious",
+  "twist": "A low-voiced Roman spring keeper whose salamander spirit shows her things beneath the earth.",
+  "personality": "secretive, calm, observant, patient, proud",
+  "expression": "a level, unreadable gaze with the faintest smile",
+  "face": "a Roman face, adult and oval, with pale ivory skin; a long high-bridged nose, high smooth cheekbones and full, closed lips; unreadable amber eyes, heavy-lidded under fine arched black brows; black hair in long, wet-looking waves, combed back from the brow and falling down the back",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth pale ivory arms, shoulders and calves",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless scale-patterned wrap sheath dress",
+  "clothes": "a sleeveless calf-length wrap dress of supple black hide mottled with golden-yellow scale patches, wound close from a high crossed collar to the hem, with a short slit at one knee; a narrow cave-teal sash with an old-bronze clasp, bare arms with one coiled bronze armlet, and black strapped sandals",
+  "palette": [
+   [
+    "salamander black",
+    "#1f1d1a"
+   ],
+   [
+    "spot yellow",
+    "#f3b61f"
+   ],
+   [
+    "cave teal",
+    "#2f6f73"
+   ]
+  ],
+  "kit": "a dog-sized black salamander spirit with glowing yellow fire-spots, and a small bronze bowl of spring water",
+  "variant": "salamander spirit",
+  "work": "alchemy: brews mineral salves and healing potions from spring water",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Roman dolphin-spirit wave caller",
+  "archetypeFamily": "genki",
+  "twist": "A laughing Roman who calls up her dolphin spirit and surfs its wave into battle.",
+  "personality": "lively, brave, friendly, loud, tireless",
+  "expression": "a wide, delighted laugh",
+  "face": "a Roman face, adult and heart-shaped, with sun-kissed fair skin and a warm flush across the nose; a short straight nose with a soft bump, deep dimples and a broad white smile; delighted blue eyes under lively light brown brows; caramel hair in tousled, beachy waves to the shoulders, with a coral bead strung into one lock",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong swimmer's legs; sun-kissed fair skin on the bare shoulders, arms and legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "strapless island wrap dress with a side slit",
+  "clothes": "a strapless sea-green island wrap dress with a foam-white wave print, its firm folded bodice banded in white, tied in a big knot at one hip and falling to the knee with a slit to mid-thigh over short white shorts; bare shoulders, strings of coral beads at the neck and one ankle, and flat cord sandals",
+  "palette": [
+   [
+    "wave green",
+    "#2fb89a"
+   ],
+   [
+    "foam",
+    "#f1fbf7"
+   ],
+   [
+    "coral bead",
+    "#f26b55"
+   ]
+  ],
+  "kit": "a small leaping dolphin spirit of clear blue-green water with a curling wave beneath it, and a spiral shell horn on a cord",
+  "variant": "dolphin spirit",
+  "work": "nature: waters the vegetable beds and tends the melon and bean rows on the farm",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "southern"
+ }
+]

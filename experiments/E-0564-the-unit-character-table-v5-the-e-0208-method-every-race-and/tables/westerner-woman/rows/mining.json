@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "European ore-sledge hauler",
+  "archetypeFamily": "genki",
+  "twist": "A loud, cheerful European who hauls ore sledges and turns every long shift into a race.",
+  "personality": "loud, cheerful, tireless, competitive, generous",
+  "expression": "a wide open grin, bright eager eyes",
+  "face": "a European face, fair skin smudged with rock dust, a broad adult face with full cheeks and a firm chin, freckles over a short upturned nose, thick auburn brows, bright brown eyes, auburn hair in a big puffy high tail with loose wisps at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, sturdy thighs and firm hauler's arms, fair dust-smudged skin with freckled shoulders",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "hide chest band with ragged knee breeches",
+  "clothes": "a thick canary-yellow hide chest band with iron rivets and a laced front, ragged clay-red breeches torn off at the knee, a wide slate-violet leather belt hung with boar tusks and iron rings, slate-violet hide wrist wraps and heavy ankle boots; bare shoulders, midriff and calves",
+  "palette": [
+   [
+    "canary",
+    "#f2d23c"
+   ],
+   [
+    "clay red",
+    "#b4483a"
+   ],
+   [
+    "slate violet",
+    "#6c6a90"
+   ]
+  ],
+  "kit": "a long-handled sledgehammer and a thick iron splitting wedge",
+  "variant": "sledgehammer and wedge",
+  "work": "Mining: breaks ore loose and hauls it out by the sledge-load",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "European tunnel-climbing trickster",
+  "archetypeFamily": "trickster",
+  "twist": "A sly, laughing European who finds hidden passages and pops out behind the foreman.",
+  "personality": "sly, playful, curious, nimble, fearless",
+  "expression": "a sly closed-lip smile, one brow raised",
+  "face": "a European face, clear fair skin, a narrow adult face with high cheekbones and a pointed chin, a slim straight nose, thin arched black brows, narrow upturned golden-brown eyes, black hair in two high looped braids tied with marigold cord, small gold hoop earrings",
+  "body": "slender",
+  "bodyText": "tall and lithe, long legs, a narrow waist and light climber's muscle in the arms and back, fair skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "one-piece climbing hose",
+  "clothes": "a plum one-piece climbing hose of matte knitted wool, laced up the front and close from neck to ankle, with leather-patched knees, a marigold silk sash hung with small brass bells, a short pale jade shoulder wrap patterned in plum and marigold, soft split-toed climbing shoes; bare forearms",
+  "palette": [
+   [
+    "plum",
+    "#5d2e63"
+   ],
+   [
+    "marigold",
+    "#eeac2c"
+   ],
+   [
+    "pale jade",
+    "#a9cfb8"
+   ]
+  ],
+  "kit": "a short one-handed pick and a coil of climbing rope with an iron hook",
+  "variant": "hand pick, climbing rope",
+  "work": "Mining: climbs narrow shafts to find new seams and opens them with a hand pick",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Roman marble cutter",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp-tongued Roman marble cutter who scolds careless helpers and carries their loads home.",
+  "personality": "sharp-tongued, proud, skilled, easily flustered, secretly kind",
+  "expression": "a cross frown with a faint blush",
+  "face": "a Roman face, fair skin with a faint blush over the cheeks, an oval adult face with a high-bridged straight nose, full lips and strong dark brows, large flashing hazel eyes, chestnut hair in a thick curly tail at the nape with a loose curling fringe",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a trim waist and round hips, toned shoulders and a strong smooth back from cutting stone, fair skin",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-backed tunic over leggings",
+  "clothes": "a sleeveless marble-white linen quarry tunic with a high draped neckline, a back open to the waist and a mid-thigh hem edged in vermilion, a broad vermilion leather belt with chisel loops, dust-blue cropped leggings, laced leather sandals, dust-blue cloth wrist bands; bare arms, back and calves",
+  "palette": [
+   [
+    "marble white",
+    "#ece9e4"
+   ],
+   [
+    "vermilion",
+    "#d8432c"
+   ],
+   [
+    "dust blue",
+    "#8097ad"
+   ]
+  ],
+  "kit": "a steel point chisel, a round-headed mason's mallet and a marble-splitting wedge",
+  "variant": "point chisel, wedge",
+  "work": "Mining: splits and squares marble blocks at the quarry",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "European gemstone sorter",
+  "archetypeFamily": "dandere",
+  "twist": "A quiet European who sorts gemstones by lamplight and smiles shyly at the prettiest ones.",
+  "personality": "quiet, shy, careful, gentle, observant",
+  "expression": "a small shy smile, eyes slightly lowered",
+  "face": "a European face, very fair skin with a soft pink flush, a smooth oval adult face with a delicate straight nose and a small soft mouth, fine dark brows, long-lashed soft blue eyes half hidden by a long dark brown fringe, the rest of the hair in two low tails over the shoulders, tiny amethyst ear studs",
+  "body": "slender",
+  "bodyText": "a slim, graceful grown woman's figure with a modest bust, a narrow waist, long legs and slender careful hands, very fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gem sorter's blouse-dress",
+  "clothes": "a long deep-teal wool blouse-dress with a buttoned front, a neat turned-down collar, full sleeves gathered at the wrist and a loose calf-length skirt, an amethyst-dyed leather apron with rows of small pockets, a brown belt holding a little brass lantern with lamp-peach glass, a lamp-peach neck ribbon, dark stockings and plain laced boots",
+  "palette": [
+   [
+    "deep teal",
+    "#0f4d5a"
+   ],
+   [
+    "amethyst",
+    "#a07bd0"
+   ],
+   [
+    "lamp peach",
+    "#f6c79a"
+   ]
+  ],
+  "kit": "stacked wooden sorting trays of rough gems and a fine small-headed hammer",
+  "variant": "sorting trays, fine hammer",
+  "work": "Mining: chips raw gems free of rock and sorts them by colour and quality",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Roman deep-tunnel survivor",
+  "archetypeFamily": "tough survivor",
+  "twist": "A stubborn Roman miner who has outlasted the worst tunnels and still goes first into unsafe ground.",
+  "personality": "stubborn, brave, steady, blunt, protective",
+  "expression": "a level, unafraid stare with a slight half-smile",
+  "face": "a Roman face, dusty fair skin, a strong square-jawed adult face with a proud aquiline nose, a wide firm mouth and heavy straight brows, deep-set dark green eyes, thick short umber waves tied back in a stubby knot with a few locks loose at the brow",
+  "body": "voluptuous",
+  "bodyText": "tall and powerful with a very full bust, wide hips and soft strong thighs, broad shoulders and solid arms, dusty fair skin",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bronze scale cape and breastplate",
+  "clothes": "a fitted aged-bronze breastplate with a plain ridged front, a short shoulder cape of overlapping bronze scales, a coal-black leather work skirt to the knee, split at one side to mid-thigh over black fitted breeches, a brick-rose wool sash under a heavy tool belt, coal-black leather gloves and iron-toed boots; bare upper arms",
+  "palette": [
+   [
+    "aged bronze",
+    "#8f6a35"
+   ],
+   [
+    "coal",
+    "#26262a"
+   ],
+   [
+    "brick rose",
+    "#b56a5c"
+   ]
+  ],
+  "kit": "a heavy iron rock bar and a small round bronze shield with an oil lamp set in its centre",
+  "variant": "rock bar, shield lamp",
+  "work": "Mining: tests unsafe tunnels and pries down loose rock before the crew goes in",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "European bonesaw surgeon",
+  "archetypeFamily": "kuudere",
+  "twist": "A composed European bonesaw surgeon whose quiet voice steadies patients better than any wine.",
+  "personality": "composed, precise, quiet, dependable",
+  "expression": "calm, level gaze, lips softly closed",
+  "face": "a European face with pale, cool-toned skin, a long oval shape, a straight narrow nose, high smooth cheekbones and thin dark brows; calm grey eyes with heavy lashes; glossy black hair in a sleek chin-length bob, one side tucked behind her ear",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in the forearms, pale smooth skin",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "tight coat-dress",
+  "clothes": "an ink-green wool surgeon's coat-dress cut close from shoulder to calf, one long row of dull brass buttons down the front, a low stand collar over a bandage-white neckcloth, a short walking split at the back hem, fitted dark green leather gloves, a slim brass-buckled belt and black heeled ankle boots",
+  "palette": [
+   [
+    "surgeon green",
+    "#1e4a3f"
+   ],
+   [
+    "bandage",
+    "#f3eee3"
+   ],
+   [
+    "dull brass",
+    "#a88b4f"
+   ]
+  ],
+  "kit": "a brass-backed bone saw and a rolled leather case of steel surgical instruments",
+  "variant": "bone saw",
+  "work": "Doctor: surgeon of the infirmary, sets and operates on broken limbs",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "European fever scholar",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A keen, unsociable European who studies strange fevers and talks of nothing more happily.",
+  "personality": "keen, unsociable, curious, talkative about her work",
+  "expression": "bright-eyed, eager half-smile",
+  "face": "a European face with pale skin, soft full cheeks, a small rounded nose, a wide expressive mouth and faint tired shadows under the eyes; hazel eyes magnified by thick round brass spectacles; frizzy light brown hair, half pinned up, the rest in a soft cloud to her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, soft pale arms",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "physician's waistcoat",
+  "clothes": "a plum wool physician's waistcoat buttoned snugly to the waist over a pale antiseptic-blue blouse with rolled sleeves, tea-stained linen sleeve covers on the forearms, a loosened blue neck ribbon, fitted plum knee breeches, tea-brown stockings and worn buckled shoes",
+  "palette": [
+   [
+    "plum",
+    "#74345f"
+   ],
+   [
+    "antiseptic blue",
+    "#9fc4d6"
+   ],
+   [
+    "tea",
+    "#b88b5a"
+   ]
+  ],
+  "kit": "a wooden case of tinted glass slides, a brass hand lens and a bundle of fever notes in ink pictures",
+  "variant": "glass slides",
+  "work": "Doctor: fever physician of the infirmary, examines the sick and finds the right cure",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Roman infirmary nurse",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender Roman nurse who washes fevered brows and remembers what makes each patient smile.",
+  "personality": "tender, attentive, patient, quietly strong",
+  "expression": "soft, warm smile, kind eyes",
+  "face": "a Roman face with warm fair skin, a gently arched high-bridged nose, rounded cheeks with a rosy glow, full lips and soft thick brows; gentle brown eyes; chestnut hair parted in the centre and gathered in a soft low bun, wavy strands loose at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth warm fair arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "nurse's gown",
+  "clothes": "a loose ankle-length white linen nursing gown in fine pleats with elbow sleeves, a sleeveless coral overdress pinned at both shoulders and softly belted with a sage cord, a folded white headscarf tied behind the bun, a sage linen towel tucked in the belt and flat leather sandals",
+  "palette": [
+   [
+    "coral",
+    "#ef8d78"
+   ],
+   [
+    "clean white",
+    "#fcfaf5"
+   ],
+   [
+    "sage",
+    "#93a97e"
+   ]
+  ],
+  "kit": "a wide copper water basin and a stack of folded linen cloths",
+  "variant": "water basin",
+  "work": "Doctor: ward nurse of the infirmary, washes, feeds and comforts the patients",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "European tooth surgeon",
+  "archetypeFamily": "sadist",
+  "twist": "A chilling European tooth surgeon who heals perfectly and enjoys every flinch along the way.",
+  "personality": "cold, skilled, cruel, amused, elegant",
+  "expression": "slow, amused smile, narrowed eyes",
+  "face": "a European face with flawless porcelain skin, a sharp jaw, sculpted cheekbones, a slim pointed nose, high arched brows and dark red lips; narrow, amused red-brown eyes; burgundy hair, perfectly straight and cut to a sharp edge at the waist, swept back from the forehead",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a cinched waist, wide hips, soft strong thighs, smooth porcelain skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "scaled corset dress",
+  "clothes": "a black-red leather corset dress worked in small overlapping scales, boned and laced down the back, its narrow skirt close to the knee, a high bronze collar ridged like a dragon's throat, bone-white silk panels at the sides, long black-red gloves past the elbow, dark stockings and bronze-heeled boots",
+  "palette": [
+   [
+    "black red",
+    "#3a0c12"
+   ],
+   [
+    "bronze",
+    "#a9772f"
+   ],
+   [
+    "bone white",
+    "#eee6d6"
+   ]
+  ],
+  "kit": "long polished steel dental tongs and a slim bronze case of tooth picks and small mirrors",
+  "variant": "dental tongs",
+  "work": "Doctor: tooth surgeon of the infirmary, pulls bad teeth and mends broken jaws",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Roman healing-spring priestess",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Roman healer who keeps the healing springs and turns away neither beggar nor enemy.",
+  "personality": "serene, merciful, generous, steadfast",
+  "expression": "peaceful, faint smile, lowered lashes",
+  "face": "a Roman face with luminous ivory skin, a straight classical nose running level from the brow, a smooth wide forehead, a strong graceful chin and pale rose lips; peaceful clear blue eyes; long dark gold hair parted in the centre under a plain sandstone-coloured band, falling in smooth ripples down her back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, a long neck, light muscle across her ivory arms and back",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-backed bath drape",
+  "clothes": "a floor-length white linen bath-priestess drape gathered at the neck by a sandstone-coloured collar band, arms and shoulders bare, the back open to the waist, an aqua cord crossed under the bodice and knotted at the side, opaque double folds in front, a long aqua-edged hem and bare feet with simple cord anklets",
+  "palette": [
+   [
+    "spring aqua",
+    "#9edbd6"
+   ],
+   [
+    "linen white",
+    "#f9f7f0"
+   ],
+   [
+    "sandstone",
+    "#d8b48a"
+   ]
+  ],
+  "kit": "a long-handled silver ladle and a shallow stone bowl of faintly glowing healing water",
+  "variant": "silver ladle",
+  "work": "Doctor: healer of the bathhouse, tends the healing springs and bathes the sick and wounded",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

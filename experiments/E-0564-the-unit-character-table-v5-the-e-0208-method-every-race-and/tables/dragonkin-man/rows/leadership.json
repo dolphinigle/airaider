@@ -1,0 +1,187 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Dragonkin ageless house steward",
+  "archetypeFamily": "ancient sage",
+  "twist": "An ageless, good-humoured dragonkin steward who has served many captains and remembers what each one learned.",
+  "personality": "wise, good-humoured, patient, observant",
+  "expression": "a warm, knowing smile with twinkling eyes",
+  "face": "handsome, ageless dragon face with faded gold scales and an ivory muzzle and throat, a broad rounded snout, great weathered ridged horns sweeping back, a long thick white mane growing from his crown and between the horns, two long white whiskers, heavy white brows, twinkling green eyes",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, thick arms and heavy shoulders, matt faded gold scales all over, smooth ivory scaled chest and belly, a thick ridged tail",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long steward's robe",
+  "clothes": "heavy floor-length moss-gold wool robe with wide sleeves and a broad dark walnut collar, closed over his round belly, a long knotted mist-blue cord at the waist, a mist-blue under-robe showing at the neck, dark walnut fur slippers",
+  "palette": [
+   [
+    "moss gold",
+    "#a39535"
+   ],
+   [
+    "dark walnut",
+    "#452f24"
+   ],
+   [
+    "mist blue",
+    "#b4c8d4"
+   ]
+  ],
+  "kit": "a large ring of old iron steward's keys and a thick walnut-leather staff ledger with a plain cover",
+  "variant": "keys and ledger",
+  "work": "leadership: steward who runs the company's household and assigns the staff their duties"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Dragonkin frontline marshal",
+  "archetypeFamily": "born leader",
+  "twist": "A steady dragonkin marshal who drills beside his recruits and carries the last man's pack himself.",
+  "personality": "steady, confident, fair, protective",
+  "expression": "a level, commanding gaze with a faint encouraging smile",
+  "face": "strong, noble dragon face with glossy deep red scales and a gold muzzle underside and throat, a powerful square jaw, a straight strong snout, tall horns rising like a crown, no head hair: smooth red scales over his crown between the horns, commanding gold eyes under firm brow ridges",
+  "body": "bara",
+  "bodyText": "huge, broad-shouldered bara build with a massive chest, sculpted abs and thick powerful arms, glossy deep red scales, gold scaled chest and belly, a heavy muscular tail",
+  "mark": "",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless scale breastplate with half-cloak",
+  "clothes": "sleeveless bronze-scaled breastplate shaped to his broad chest, crimson half-cloak clasped over one shoulder, both muscular arms bare, wide charcoal leather war belt, charcoal padded trousers, bronze greaves strapped over sturdy charcoal boots",
+  "palette": [
+   [
+    "crimson",
+    "#b01e2f"
+   ],
+   [
+    "scale bronze",
+    "#a77b3b"
+   ],
+   [
+    "charcoal",
+    "#3a3a3f"
+   ]
+  ],
+  "kit": "a blunt-edged steel drill sword and a short bronze-capped marshal's baton",
+  "variant": "drill sword and baton",
+  "work": "leadership: drill trainer who teaches recruits to march and fight in formation"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Dragonkin silver-tongued recruiter",
+  "archetypeFamily": "smiling schemer",
+  "twist": "A pleasant dragonkin recruiter who agrees with everyone and always fills the rolls by evening.",
+  "personality": "pleasant, persuasive, calculating, unhurried",
+  "expression": "a smooth, agreeable smile with half-closed eyes",
+  "face": "sleek, charming dragon face with smooth lavender scales and a white muzzle and throat, a slim tapered snout, fine high cheek ridges, neat ivory horns curled close beside his head, no head hair: smooth lavender scales over his crown, half-closed violet eyes with long lids",
+  "body": "hunk",
+  "bodyText": "fit, well-proportioned hunk build with a firm chest, trim waist and long legs, smooth lavender scales, white scaled chest and belly, a slim smooth tail",
+  "mark": "",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted staff officer's tailcoat",
+  "clothes": "trim double-breasted lilac-grey staff tailcoat buttoned to a high collar, looped parade-gold cords from shoulder to chest, gold-edged cuffs, long split tails, pressed paper-white trousers, polished lilac-grey ankle boots",
+  "palette": [
+   [
+    "lilac grey",
+    "#9a92b3"
+   ],
+   [
+    "parade gold",
+    "#dcb046"
+   ],
+   [
+    "paper white",
+    "#f7f4ec"
+   ]
+  ],
+  "kit": "a bundle of blank recruiting scrolls tied with gold ribbon, a stick of gold sealing wax and a small brass seal stamp",
+  "variant": "scrolls and sealing wax",
+  "work": "leadership: recruiter who talks to newcomers and signs them into the company"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Dragonkin exacting house steward",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "A strict dragonkin house steward who times every duty and praises only work done twice.",
+  "personality": "strict, precise, disciplined, demanding",
+  "expression": "a stern, appraising look with a tight mouth",
+  "face": "sharp, severe, handsome dragon face with dark emerald scales and a silver muzzle underside and throat, a narrow pointed snout, angular cheek ridges, straight dark horns set close together and pointing back, slicked-back glossy black hair growing from his crown between the horns, stern green eyes under straight brows",
+  "body": "hunk",
+  "bodyText": "taut, defined hunk build with square shoulders, a hard chest and a narrow waist, dark emerald scales, silver scaled chest and belly, a sleek tapering tail",
+  "mark": "",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted steward's jacket and waistcoat",
+  "clothes": "waist-length bottle-teal steward's jacket cut close over his shoulders and arms, snug pale citron waistcoat with a single row of small buttons, crisp pale citron neckcloth, slim claret trousers with a pressed crease, polished claret shoes",
+  "palette": [
+   [
+    "bottle teal",
+    "#1f6e5a"
+   ],
+   [
+    "pale citron",
+    "#e3e59a"
+   ],
+   [
+    "claret",
+    "#7b1e36"
+   ]
+  ],
+  "kit": "a folding brass pocket sundial and a slim wooden duty board marked with plain tally strokes",
+  "variant": "sundial and duty board",
+  "work": "leadership: house steward who schedules the household's duties and inspects the finished work"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Dragonkin humble camp paymaster",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A humble dragonkin who never asked for command but quietly makes sure everyone is housed and paid.",
+  "personality": "humble, dependable, kind, self-doubting",
+  "expression": "a modest, uncertain half-smile",
+  "face": "open, honest, rugged dragon face with matt ochre scales and a cream muzzle and throat, a short blunt snout, a wide jaw, soft brow ridges, modest brown horns swept back, no head hair: smooth ochre scales over his crown, uncertain blue eyes",
+  "body": "bara",
+  "bodyText": "big, sturdy bara build with a deep broad chest, sculpted abs and strong working forearms, matt ochre scales, cream scaled chest and abs, a thick blunt tail",
+  "mark": "",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, unlaced work shirt",
+  "clothes": "loose tawny linen shirt unlaced to the belt and open over his bare cream scaled chest and abs, sleeves rolled above the elbow, eggshell cloth sash under a plain leather belt, straight sturdy blue wool trousers, worn tawny leather boots",
+  "palette": [
+   [
+    "tawny",
+    "#c08a4e"
+   ],
+   [
+    "denim blue",
+    "#486a94"
+   ],
+   [
+    "eggshell",
+    "#efe6d4"
+   ]
+  ],
+  "kit": "a small iron-bound wooden pay chest and a roll of house plans drawn as simple ink pictures",
+  "variant": "pay chest and plans",
+  "work": "leadership: steward who pays the company's wages and assigns its living quarters"
+ }
+]

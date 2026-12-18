@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "European phantom thief card-thrower",
+  "archetypeFamily": "trickster",
+  "twist": "A playful European phantom thief who throws razor-edged cards and bows gracefully to everyone she robs.",
+  "personality": "playful, daring, graceful, quick-witted",
+  "expression": "a sly half-smile, one eye winking",
+  "face": "a European face with fair skin, a narrow chin, a slim pointed nose and high arched brows; bright green eyes behind an emerald half-mask; dark brown hair in a jaunty chin-length curled bob, one curl loose on her forehead",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth fair skin",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted breeches with a laced waistcoat and short cape",
+  "clothes": "a moon-yellow satin waistcoat laced tight down the front over a thin white shirt with close sleeves, close-fitting indigo breeches, indigo leather thigh boots with turned-down yellow cuffs, a short swirling indigo cape lined in emerald, emerald gloves and an emerald half-mask",
+  "palette": [
+   [
+    "moon yellow",
+    "#f5e27a"
+   ],
+   [
+    "rooftop indigo",
+    "#2e2b66"
+   ],
+   [
+    "emerald",
+    "#139a6a"
+   ]
+  ],
+  "kit": "a deck of razor-edged steel throwing cards with painted moon and flower pictures, in a slim emerald belt case",
+  "variant": "razor-edged cards",
+  "work": "Roguery: charms the Salon's guests as a witty masked courtier",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "European silver-knife heiress",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A lofty European heiress who throws silver table knives and never soils a glove.",
+  "personality": "haughty, poised, exacting, fearless",
+  "expression": "chin raised, a cool superior smile",
+  "face": "a European face with porcelain-fair skin, an oval shape, a straight fine nose, full rose lips and heavy-lidded cool lilac-blue eyes; honey-blonde hair in long glossy curls falling past her shoulders under a wide dark violet hat with a lavender ribbon",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a defined waist, wide hips, soft strong thighs, porcelain-fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with an open gathered front",
+  "clothes": "a lavender silk afternoon gown with a low lace-edged neckline that bares the shoulders, a boned dark violet bodice, a full skirt gathered up at the front to mid-thigh over dark violet shorts and falling long behind, high dark violet leather boots with silver buckles, long spotless pale silver gloves",
+  "palette": [
+   [
+    "lavender",
+    "#c3aee6"
+   ],
+   [
+    "silver",
+    "#c4c9d1"
+   ],
+   [
+    "dark violet",
+    "#42265e"
+   ]
+  ],
+  "kit": "a matched set of polished silver table knives balanced for throwing, in a velvet-lined violet belt roll",
+  "variant": "silver table knives",
+  "work": "Negotiation: brokers fine silver and luxury goods at the trading house",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Roman axe-hurling berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A soft-spoken Roman gardener who hurls heavy axes and screams like a storm in battle.",
+  "personality": "soft-spoken, patient, intense, savage in battle",
+  "expression": "a quiet closed-lip smile under wide burning eyes",
+  "face": "a Roman face with fair skin, a strong high-bridged nose, a square jaw, thick dark brows and wide burning amber eyes; wild loose black curls tumbling to her shoulder blades, held off her brow by a thin turquoise cord",
+  "body": "athletic",
+  "bodyText": "toned, powerful muscle, broad firm shoulders, strong arms, a defined bare midriff, strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness over a wrapped bust",
+  "clothes": "broad rawhide straps crossed over a thick turquoise cloth breast wrap, bare shoulders, arms and midriff, a brown wolf-pelt mantle hanging down the back, low-slung loose soot-red wool trousers bound from knee to ankle with rawhide cords, a wide hide belt with bone and turquoise beads, soft hide boots",
+  "palette": [
+   [
+    "rawhide",
+    "#b88652"
+   ],
+   [
+    "war turquoise",
+    "#2fa39a"
+   ],
+   [
+    "soot red",
+    "#5a2420"
+   ]
+  ],
+  "kit": "three heavy broad-bladed iron throwing axes with rawhide-wrapped grips, in hide belt loops",
+  "variant": "heavy throwing axes",
+  "work": "Nature: digs, plants and prunes the camp's vegetable garden",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "European night-watch dart matron",
+  "archetypeFamily": "onee-san",
+  "twist": "A soothing European night-watch matron who throws sleeping darts and wishes every intruder a kind goodnight.",
+  "personality": "soothing, caring, gently teasing, unshakeable",
+  "expression": "a warm, knowing smile with softened eyes",
+  "face": "a mature European face with rosy fair skin, soft full cheeks, a rounded nose with a few light freckles, a wide gentle mouth and kind hazel eyes; long mahogany hair gathered low at her nape in a balm-green net, a soft side-parted wave over her brow",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, rosy fair skin",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "matron's fitted double-buttoned uniform with a divided skirt",
+  "clothes": "a navy wool matron's bodice cut close to the waist with two rows of brass buttons, a crisp white rounded collar and white cuffs, fitted sleeves, a navy divided skirt to mid-calf with balm-green pleats inside, a snug leather dart belt, white stockings and low black buckled shoes",
+  "palette": [
+   [
+    "ward navy",
+    "#27365f"
+   ],
+   [
+    "collar white",
+    "#fafaf7"
+   ],
+   [
+    "balm green",
+    "#9ccfb0"
+   ]
+  ],
+  "kit": "a row of slim brass sleeping darts with balm-green feather flights, and a small stoppered flask of sleeping draught on the belt",
+  "variant": "brass sleeping darts",
+  "work": "Doctor: tends the infirmary's patients through the night and gives out sleeping draughts",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ }
+]

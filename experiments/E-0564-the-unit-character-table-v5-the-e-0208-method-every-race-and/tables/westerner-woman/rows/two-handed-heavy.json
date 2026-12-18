@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-1",
+  "name": "European greatsword knight",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm European knight who lets her enormous greatsword speak and shields those behind her.",
+  "personality": "calm, steadfast, protective, sparing with words",
+  "expression": "level, quiet gaze, lips closed, composed",
+  "face": "a European face with fair skin, a long oval shape, a straight narrow nose, strong level dark brows and a firm chin; steady blue eyes; dark brown hair, long and straight, parted in the middle and tied low at the nape",
+  "body": "curvy",
+  "bodyText": "tall hourglass figure with a full bust, clear waist and round hips, firm shoulders, fair skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate with surcoat",
+  "clothes": "full silver-grey fluted plate armour shaped close at the waist, rounded pauldrons, plate gauntlets and greaves, under a sleeveless dark blue surcoat split at the front to mid-thigh, an oak-brown leather sword belt, no helmet",
+  "palette": [
+   [
+    "plate silver",
+    "#b7bec8"
+   ],
+   [
+    "knight blue",
+    "#22407a"
+   ],
+   [
+    "oak",
+    "#7a5a38"
+   ]
+  ],
+  "kit": "a broad two-handed greatsword with a plain steel crossguard and an oak-brown leather grip",
+  "variant": "broad greatsword",
+  "work": "smithing: mends and refits plate armour in the armoury",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-2",
+  "name": "Roman spiked-maul gate-breaker",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering Roman gate-breaker who swings a spiked maul and speaks gently to frightened recruits.",
+  "personality": "gruff-looking, gentle, patient, dependable",
+  "expression": "a heavy glare under lowered brows, jaw set",
+  "face": "a Roman face with fair skin, a high-bridged aquiline nose, thick low brows, hollow cheeks and a square jaw; glaring amber eyes; dark copper hair in a short rough tail with loose ends at the temples",
+  "body": "athletic",
+  "bodyText": "long-limbed and toned, broad firm shoulders, strong bare arms, flat hard stomach, powerful thighs, fair skin",
+  "mark": "",
+  "heightCm": 179,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "studded hide one-piece",
+  "clothes": "a sleeveless rust-brown hide one-piece, high-necked and laced up the side, close-fitting down to the ankle, with rows of iron studs along the ribs and thighs, a wide dark olive belt with a bone skull buckle, dark olive leather wrist guards and heavy iron-capped boots, arms bare",
+  "palette": [
+   [
+    "rust iron",
+    "#8c4a2e"
+   ],
+   [
+    "bone",
+    "#e7dcc3"
+   ],
+   [
+    "dark olive",
+    "#3f4526"
+   ]
+  ],
+  "kit": "a long-hafted iron maul with a blocky head set with short thick spikes",
+  "variant": "spiked maul",
+  "work": "crafting: saws and planes heavy planks in the carpentry workshop",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-3",
+  "name": "European headsman's-axe outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A laughing European outlaw who swings a stolen headsman's axe and never leaves a friend.",
+  "personality": "rowdy, fearless, mocking, loyal",
+  "expression": "a wide, crooked, daring grin",
+  "face": "a European face with fair skin, high sharp cheekbones, a short slightly crooked nose, a wide mouth and arched rust-red brows; mocking green eyes lined with dark kohl; rust-red hair in a mohawk a hand high, the sides shaved, running into a long braided tail",
+  "body": "athletic",
+  "bodyText": "lean, sporty muscle, defined bare midriff, firm shoulders, strong thighs, fair skin",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "ragged crop vest with shorts",
+  "clothes": "a ragged grey wolf-pelt crop vest laced shut over a war-red cloth breast band, torn raw-hide shorts under a low iron chain belt, war-red cloth wraps on the forearms, knee-high raw-hide boots with grey fur cuffs, midriff and thighs bare",
+  "palette": [
+   [
+    "wolf grey",
+    "#7f7c79"
+   ],
+   [
+    "war red",
+    "#c2281f"
+   ],
+   [
+    "raw hide",
+    "#c79d68"
+   ]
+  ],
+  "kit": "a headsman's axe with a wide, flat, single-edged blade and a long haft bound in red cloth",
+  "variant": "headsman's axe",
+  "work": "mining: breaks and hauls stone in the quarry",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-heavy",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "id": "two-handed-heavy-4",
+  "name": "European great-hammer guardian",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm-hearted European who swings a great iron-bound hammer and calls everyone under her care dear.",
+  "personality": "warm, teasing, capable, motherly",
+  "expression": "a soft, knowing smile with relaxed eyes",
+  "face": "a mature European face with rosy fair skin, full cheeks, a soft rounded nose, full lips and light smile lines; warm hazel eyes under gentle curved brows; honey-brown hair in one thick side braid with loose strands at the forehead",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, sturdy arms and rounded shoulders, rosy fair skin",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-necked gown with open riding skirt",
+  "clothes": "a heather-purple wool gown with a deep square neckline edged in birch-cream embroidery, a birch-cream fur mantle over the shoulders, sleeves fitted to the wrist, a broad hearth-orange woven girdle, and a long riding skirt open at the front over thick birch-cream leggings and brown boots",
+  "palette": [
+   [
+    "heather wool",
+    "#8a78b8"
+   ],
+   [
+    "hearth orange",
+    "#d9773a"
+   ],
+   [
+    "birch cream",
+    "#efe4cc"
+   ]
+  ],
+  "kit": "a great two-handed hammer with a broad oak head bound in iron bands and a long ash haft",
+  "variant": "iron-bound great hammer",
+  "work": "cooking: stirs the great stew pots and serves the mess hall",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "northern"
+ }
+]

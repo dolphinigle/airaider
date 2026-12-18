@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-1",
+  "name": "European wandering tinsmith",
+  "archetypeFamily": "free spirit",
+  "twist": "A wandering European tinsmith who carries her forge on a cart and works wherever she likes.",
+  "personality": "independent, easy-going, curious, warm",
+  "expression": "a relaxed, open smile with bright eyes",
+  "face": "a European face with sun-flushed fair skin, a straight nose with a slightly upturned tip, high soft cheekbones and a wide, generous mouth; clear green eyes under light brows; long caramel waves past her shoulders, with a few thin strands threaded with teal and copper beads; small copper hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; sun-flushed fair shoulders, arms and midriff, lightly toned forearms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "a sun-faded sand-coloured cotton wrap top, lined and firmly knotted over one shoulder, the other shoulder and the midriff bare; long loose sky-teal trousers gathered at the ankle; a wide burnt-sienna leather sash-belt with tool loops, one matching leather wrist guard and flat sandals",
+  "palette": [
+   [
+    "sand",
+    "#e3c48c"
+   ],
+   [
+    "sky teal",
+    "#3aa0a8"
+   ],
+   [
+    "burnt sienna",
+    "#a04a26"
+   ]
+  ],
+  "kit": "a small portable anvil on a wooden block, long-handled tin snips and a light tinsmith's hammer",
+  "variant": "tin snips",
+  "work": "Smithing: cuts, shapes and solders tin pans, cups and lanterns at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-2",
+  "name": "European cannon founder",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A blazing-hearted European cannon founder who shouts encouragement at molten bronze and at everyone else.",
+  "personality": "passionate, loud, brave, encouraging",
+  "expression": "a fierce, wide grin with blazing eyes",
+  "face": "a European face with flushed fair skin, a strong jaw, a short straight nose and thick, sharply angled auburn brows; fiery amber eyes; auburn hair shaved close on one side and swept short and thick over to the other; a smudge of soot on one cheek",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm round shoulders, defined arms, a flat hard stomach and strong thighs; flushed fair skin on her bare arms, back and waist",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness bib top with breeches",
+  "clothes": "a thick scorched-brown leather chest bib, cut high and snug and held by a harness of crossed straps, leaving the back, arms and waist bare; steel-blue heavy wool breeches rolled above the knee on a broad brown belt; huge scorched-brown leather gauntlets to the elbow with wide molten-orange cuffs; sturdy brown ankle boots",
+  "palette": [
+   [
+    "molten orange",
+    "#ff7a1f"
+   ],
+   [
+    "scorched brown",
+    "#4b2d1f"
+   ],
+   [
+    "steel blue",
+    "#5b7c99"
+   ]
+  ],
+  "kit": "a long iron casting ladle of glowing bronze and a pair of clay cannon moulds bound with iron hoops",
+  "variant": "casting ladle",
+  "work": "Smithing: melts bronze and casts cannon barrels at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-3",
+  "name": "Roman short-sword smith",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent, steady Roman who forges short swords and tests each one with the same calm stroke.",
+  "personality": "silent, steady, disciplined, patient",
+  "expression": "a level, calm gaze with closed lips",
+  "face": "a Roman face with fair skin, a high-bridged straight nose, long clean cheekbones and a firm, narrow chin; level dark grey eyes under straight black brows; black hair drawn smoothly back into one plain long tail that reaches the middle of her back",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light, lean muscle along the arms and shoulders; fair skin on her bare arms and calves",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sleeveless hide sheath dress",
+  "clothes": "a sleeveless ash-mauve sheath of supple matt forge hide, high at the neck and close from shoulder to knee, fastened down one side by a row of warm copper buckles, with a short side slit to move in; graphite-green cloth bound tightly from wrist to mid-forearm, a narrow graphite-green belt and plain laced graphite-green boots",
+  "palette": [
+   [
+    "ash mauve",
+    "#8f6680"
+   ],
+   [
+    "graphite green",
+    "#2f4038"
+   ],
+   [
+    "warm copper",
+    "#d08a4e"
+   ]
+  ],
+  "kit": "a cross-peen hammer, long flat-jawed tongs and a newly forged Roman short sword without its grip",
+  "variant": "cross-peen hammer",
+  "work": "Smithing: forges and tests short swords for the armoury",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-4",
+  "name": "European plough and cradle smith",
+  "archetypeFamily": "gentle giant",
+  "twist": "A big, gentle European who forges ploughs and cradles and hums softly beside the fire.",
+  "personality": "gentle, strong, patient, motherly",
+  "expression": "a soft, contented smile with kind eyes",
+  "face": "a European face with rosy fair skin, full round cheeks, a broad soft nose and a wide, gentle mouth, a grown woman's faint smile lines at the eyes; kind brown eyes under soft brows; honey-brown hair in two thick plaits hanging over her shoulders, tied with green wool",
+  "body": "thick",
+  "bodyText": "very tall, heavy-set and soft, with a full bust, a round belly, broad hips and thighs, wide shoulders and big strong arms; rosy fair skin on her forearms and throat",
+  "mark": "",
+  "heightCm": 180,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "stretched work shirt with a full skirt",
+  "clothes": "a red flannel work shirt stretched snugly over her arms and round belly, sleeves rolled to the elbow and the collar open at the throat; a very wide oat-coloured leather apron belt buckled at the waist; a heavy meadow-green wool skirt to mid-calf, thick oat-coloured stockings and stout leather clogs",
+  "palette": [
+   [
+    "flannel red",
+    "#c4453c"
+   ],
+   [
+    "oat",
+    "#e9d5a4"
+   ],
+   [
+    "meadow green",
+    "#3f7a45"
+   ]
+  ],
+  "kit": "a great two-handed sledgehammer with a long ash handle and a curved iron ploughshare",
+  "variant": "two-handed sledge",
+  "work": "Smithing: forges ploughshares, iron cradles and farm tools at the forge",
+  "heritage": "european",
+  "skin": "fair",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "smithing",
+  "job": "Smithing (work skill)",
+  "id": "smithing-5",
+  "name": "Roman armour gilder",
+  "archetypeFamily": "brat",
+  "twist": "A vain Roman armour gilder who thinks plain steel is an insult to her talent.",
+  "personality": "vain, spoiled, sharp-tongued, talented",
+  "expression": "a smug, sidelong smile with one raised brow",
+  "face": "a Roman face with smooth ivory-fair skin, a fine aquiline nose, sculpted cheekbones and full, smirking lips; smug bright blue eyes with long lashes; long dark gold curls gathered high on her head under a broad gold band and spilling down her back; gold drop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, a drawn-in waist, wide hips and soft strong thighs; ivory-fair skin on her bare shoulders, back and one bare arm",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "halter sheath dress",
+  "clothes": "a gilding-gold halter sheath dress sewn all over with small overlapping dragon-scale plates, close-fitting to the knee, with bare shoulders and an open upper back; a stiff waist guard of polished gold-toned bronze; one long lapis-blue glove to the upper arm, the other arm bare with a gold armlet; a petal-white silk lining showing at the neckline and hem, and petal-white heeled sandals",
+  "palette": [
+   [
+    "gilding gold",
+    "#e8b923"
+   ],
+   [
+    "lapis",
+    "#1f3f95"
+   ],
+   [
+    "petal white",
+    "#fff1ea"
+   ]
+  ],
+  "kit": "a broad soft gilding brush, a small stack of gold leaf sheets and a half-gilded steel pauldron",
+  "variant": "gilding brush",
+  "work": "Smithing: gilds and finishes breastplates, helmets and pauldrons for the armoury",
+  "heritage": "roman",
+  "skin": "fair",
+  "dress": "dragonkin"
+ }
+]
