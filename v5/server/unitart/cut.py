@@ -113,13 +113,13 @@ def save(arr, path): Image.fromarray(arr.astype(np.uint8), 'RGBA').save(path, 'W
 FACE_TOP = 6  # px of headroom kept above the hair in a face square
 
 
-def square(img, m, side_px=256):
-    """D-1103 point 940: a chest-up portrait into its square: as tall as the portrait plus FACE_TOP of headroom, its bottom on the
+def square(img, m, side_px=256, top=FACE_TOP):
+    """D-1103 point 940: a chest-up portrait into its square: as tall as the portrait plus `top` px of headroom, its bottom on the
     portrait's lowest row (the chest is drawn cut straight across, so it runs to the square's bottom edge, as the set's faces), centred
     across (a portrait wider than tall loses its outer shoulders, not a band under the chest). Was: a square of the longer side plus
     13 px, centred, which left an empty band under the chest of a wide portrait (E-0429's sep3.py)."""
     ys, xs = np.where(m); fill = m.sum(1); bot = int(np.where(fill >= fill.max() / 2)[0].max())  # the chest's last full row (not its anti-aliased fringe)
-    side = bot - int(ys.min()) + 1 + FACE_TOP; cx = (xs.min() + xs.max()) // 2
+    side = bot - int(ys.min()) + 1 + top; cx = (xs.min() + xs.max()) // 2
     src = img.copy(); src[..., 3] = np.where(m, src[..., 3], 0); sq = np.zeros((side, side, 4), np.uint8); sy, sx = bot + 1 - side, cx - side // 2
     H, W = m.shape; y0, x0, y1, x1 = max(0, sy), max(0, sx), min(H, sy + side), min(W, sx + side)
     sq[y0 - sy:y1 - sy, x0 - sx:x1 - sx] = src[y0:y1, x0:x1]
@@ -174,7 +174,17 @@ def splash_full(im, rundir):
     Image.fromarray(art, 'RGB').save(os.path.join(rundir, 'u-splash.webp'), 'WEBP', quality=95, method=6)
     sys.path.insert(0, HERE); from magenta_key import key_sheet
     col, res['key'] = key_sheet(im[:, min(W - 1, v1 + 3):, :3])
-    faces_of(col, (col[..., 3] > 40) & ~masks(col)[0], res, rundir)
+    # D-1103 points 1767, 1781: the faces fill their squares, a thin cyan line between one and the next: cut at those lines (a picture drawn before has none: gaps).
+    # Only the lines go, never a face's own light blue (eyes, hair); a line the model left out is the thinnest row near its quarter
+    cyan = masks(im[:, min(W - 1, v1 + 3):])[0]; a = col[..., 3] > 40; h = H / 4
+    hb = [b for b in bands(np.where(cyan.mean(1) > 0.8)[0]) if b[1] - b[0] < 0.015 * H]
+    lines = [min((b for b in hb if abs(sum(b) / 2 - k * h) < 0.08 * H), key=lambda b: abs(sum(b) / 2 - k * h), default=None) for k in (1, 2, 3)]
+    res['face_lines_found'] = sum(b is not None for b in lines)
+    if not any(lines): faces_of(col, a & ~masks(col)[0], res, rundir); return res
+    prof = a.sum(1); cuts = []
+    for k, b in zip((1, 2, 3), lines):
+        lo = int(H * (k / 4 - 0.08)); y = lo + int(np.argmin(prof[lo:int(H * (k / 4 + 0.08))])); cuts.append((b[0] - 3, b[1] + 4) if b else (y, y))
+    faces_of(col, a, res, rundir, list(zip([0] + [c[1] for c in cuts], [c[0] for c in cuts] + [H - 1])), lined=True)
     return res
 
 
@@ -183,10 +193,11 @@ def splash_cut(im, rundir):
     return splash_full(im, rundir) if int(im[..., 3].min()) == 255 else splash_gaps(im, rundir)
 
 
-def faces_of(src, R, res, rundir, known=None):
-    """The four stacked faces of the column `src` (RGBA) with figure mask `R`, each into its square; `known`: their rows, already registered."""
+def faces_of(src, R, res, rundir, known=None, lined=False):
+    """The four stacked faces of the column `src` (RGBA) with figure mask `R`, each into its square; `known`: their rows, already registered;
+    `lined`: each fills its square between drawn lines, so it may touch every side and takes no headroom."""
     H = src.shape[0]
-    fb = known or [b for b in bands(np.where(R.any(1))[0]) if b[1] - b[0] > 40]; how = 'empty-row gaps'
+    fb = known or [b for b in bands(np.where(R.any(1))[0]) if b[1] - b[0] > 40]; how = 'drawn lines' if lined else 'empty-row gaps'
     if len(fb) != 4:
         prof = R.sum(1); cand = []
         for k in range(1, 4):  # the thinnest row near each quarter
@@ -200,8 +211,8 @@ def faces_of(src, R, res, rundir, known=None):
         e = {'top': int(m[:2].sum()), 'right': int(m[:, -2:].sum()), 'separator': int(m[:, :2].sum()), 'bottom': int(m[-2:].sum())}
         w, h = int(xx.max() - xx.min() + 1), int(yy.max() - yy.min() + 1)
         res['faces'][FACES[k]] = {'box_w_h': [w, h], 'edges_px': e, 'rows': [int(y0), int(y1)],
-                                  'pass': e['top'] <= TOUCH_PX and e['right'] <= TOUCH_PX and e['separator'] <= TOUCH_PX and (k == 3 or e['bottom'] <= TOUCH_PX)}
-        portrait = square(src, m)
+                                  'pass': lined or e['top'] <= TOUCH_PX and e['right'] <= TOUCH_PX and e['separator'] <= TOUCH_PX and (k == 3 or e['bottom'] <= TOUCH_PX)}
+        portrait = square(src, m, top=0 if lined else FACE_TOP)
         if res.get('delivery') == OPAQUE_PANEL and portrait[..., 3].max() < 255:
             portrait = portrait.copy()
             opacity = portrait[..., 3]

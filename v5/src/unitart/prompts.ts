@@ -100,25 +100,29 @@ export const OPAQUE_SPLASH = 'opaque-panel-v1';
 export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across the entire left panel, reaching all four edges. Transparent space surrounds and separates the four portraits on the right.';
 
 const LIVE_SPLASH_STYLE = "Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; crisp dark lineart with soft shading, the light and colours fitting this scene's mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere.";
-const FACES_MAGENTA = 'Background: the faces column, everything right of the cyan line, is one plain, flat, pure magenta (#FF00FF) behind the four portraits, and each portrait is enclosed by a continuous, bold, solid near-black outline that separates it from the magenta all the way round; the character, the clothes and the items use no magenta (#FF00FF) and no near-magenta hot pink.';
+/** What the race shows, said for the picture: a furry or scaled unit's kind, a human-skinned kin's ears and tail, an elf's ears. */
+const KIND: Record<string, [string, string]> = { wolfkin: ['a furry anthro wolf', 'human-skinned, with wolf ears and a tail'], catkin: ['a furry anthro cat', 'human-skinned, with cat ears and a tail'],
+  dragonkin: ['a fully scaled anthro dragon, the same scales all over the body', 'human-skinned, with horns, a few scales and a dragon tail'], elf: ['', 'long pointed ears'] };
+const an = (w: string) => (/^[aeiou]/i.test(w) ? 'an ' : 'a ') + w;
+const bare = (s: string | undefined) => (s ?? '').trim().replace(/[.;\s]+$/, ''), end = (s: string | undefined) => bare(s) + '.';
 
-/** Call 1 of the game's redraw (D-1103 point 1599): a full illustration, edge to edge, left of one cyan line; the four faces on magenta right of it. */
+/** Call 1 of the game's redraw (D-1103 point 1599): a full illustration, edge to edge, left of one cyan line; the four faces on magenta right of it.
+ *  D-1103 point 1781 (a hotfix until the look rules are rewritten from the finished unit table): E-0564's lean prompt (unit_table.py lean), short
+ *  labelled lines from the stored look (labels: a line the player typed, or an older look's, reads right whatever its form), the faces filling
+ *  squares split by cyan lines (unit-art.md section 7). */
 function fullSplashPrompt(sp: ArtSpec): string {
-  const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
-  const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
-  const setting = fullSplashSetting(sp.vignette);
+  const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) }, [he, his] = sp.gender === 'woman' ? ['She', 'her'] : ['He', 'his'];
+  const kind = KIND[sp.race]?.[sp.furry ? 0 : 1], pose = end(sp.poses.splash);
+  const race = HUMAN_RACES.includes(sp.race) ? people(sp).replace(/^, |,$/g, '') || `a ${sp.gender}` : `${an(sp.race)} ${sp.gender}`;
   return [
-    `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a finished full-scene splash illustration on the left and four face portraits of the same character in a column on the right.`,
-    `Subject: ${subjectFull(sp, false)}. ${ADULT}`,
-    ...(sp.furry === 'scales' ? [SCALES] : []),
-    'Layout: the image is 1024 by 1024 pixels. The only cyan (#00FFFF) line in it is ONE thin straight vertical separator line running from the top edge to the bottom edge, exactly three quarters of the way across. Left of it, the splash fills its whole part (768 pixels wide, 1024 tall) like a finished poster. Right of it is the faces column (256 pixels wide). Nothing crosses the separator line.',
-    `Splash: at full-body distance with the camera near chest height, the character is the large, clear centre of the picture. Show the whole figure from hair, ears or horns to soles, standing a little back in the scene: a clear band of the setting, about a tenth of the picture, lies above the highest point of the figure (raised hands and weapons included) and another of open ground lies below the feet. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the splash. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
-    `Scene: ${setting}. Paint the setting in fully opaque color to all four edges of the left panel, up to the cyan separator, with ground under the feet. Let the local light reflect from its own materials onto the character.`,
-    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 215 pixels wide in the middle of the column, the shoulders ending inside it, with clear plain magenta on all four sides of every portrait and no lines between them. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
-    ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
-    cap(layers(sp)),
+    `A square 1024 × 1024 anime game splash${sp.furry ? ', kemono' : ''}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.`,
+    [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet. An attractive ${sp.name.toLowerCase()}, ${race}${kind ? `, ${kind}` : ''}.`,
+      `Build: ${end(sp.body)} Face: ${end(sp.face)}${sp.details ? ` Marks: ${end(sp.details)}` : ''} ${he} is a grown adult with a mature adult face and adult proportions.`,
+      `Outfit: ${end(sp.clothes)} Colours${sp.thrall ? ' of the rags' : ''}: ${end(colorText(sp.colors))} Carries: ${end(sp.gear)}`,
+      `Character: ${end(sp.personality)}`,
+      /^dynamic action shot\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`, `Expression: ${end(sp.expression)}`, `Place: ${end(fullSplashSetting(sp.vignette))}`].join(' '),
+    `In the right column: four portraits of the same character, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. The background behind them is flat magenta (#FF00FF). A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
     LIVE_SPLASH_STYLE,
-    FACES_MAGENTA, // AGENTS.md: a keyed background line goes last
   ].join('\n');
 }
 

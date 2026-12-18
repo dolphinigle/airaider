@@ -132,6 +132,26 @@ print(s.mode, s.size[0], s.size[1], f.size[0], f.getpixel((2, 2))[3], f.getpixel
     expect(Number(look[1])).toBeGreaterThan(1140); expect(Number(look[1])).toBeLessThan(1152); expect(look[2]).toBe('1532');
     expect(look.slice(3)).toEqual(['256', '0', '255']);
   }, 60_000);
+  it('point 1781: faces filling their squares are cut at the cyan lines between them, a light blue face kept whole', () => {
+    const d = mkdtempSync(join(tmpdir(), 'linedfaces-')); tmp.push(d);
+    const make = `
+from PIL import Image, ImageDraw
+im = Image.new('RGB', (1024, 1024), (255, 0, 255)); g = ImageDraw.Draw(im); g.rectangle((0, 0, 765, 1023), fill=(90, 110, 60))
+for k in range(4): g.rectangle((790, 256 * k + 20, 1000, 256 * k + 255), fill=(130, 200, 240)); g.rectangle((770, 256 * k + 180, 1023, 256 * k + 255), fill=(120 + 30 * k, 60, 40))
+g.rectangle((766, 0, 769, 1023), fill=(0, 255, 255))
+for k in (1, 2, 3): g.rectangle((766, 256 * k - 2, 1023, 256 * k + 1), fill=(0, 255, 255))
+im.save(r'${join(d, 'splash.png')}')`;
+    expect(spawnSync('python3', ['-c', make]).status).toBe(0);
+    expect(spawnSync('python3', [resolve(__dirname, '../server/unitart/cut.py'), d, '180', '--no-ai', '--no-fx', '--part', 'splash']).status).toBe(0);
+    const ch = JSON.parse(readFileSync(join(d, 'report.json'), 'utf8')).checks;
+    expect(ch.flags).toEqual([]);
+    expect(ch.splash).toMatchObject({ face_lines_found: 3, faces_split: { how: 'drawn lines' } });
+    const px = spawnSync('python3', ['-c', `
+from PIL import Image
+for n in ('', '-happy', '-serious', '-shocked'):
+    f = Image.open(r'${d}/u-face' + n + '.webp').convert('RGBA'); print(f.getpixel((128, 3))[3], f.getpixel((128, 100))[3], f.getpixel((3, 252))[3], f.getpixel((128, 240))[0] // 30)`], { encoding: 'utf8' }).stdout.trim().split('\n');
+    expect(px).toEqual(['255 255 255 4', '255 255 255 5', '255 255 255 6', '255 255 255 7']);
+  }, 60_000);
 });
 
 /** A merc's facts with no E-0429 files (the stub-cut test runs in any checkout). */
@@ -434,7 +454,7 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(two.asked.map(a => a.url.split('/').pop())).toEqual(['generations']);
     const sent = JSON.parse(String(two.asked[0]!.body)) as { prompt: string };
     for (const k of ['body', 'face', 'expression', 'details', 'clothes', 'gear', 'colours', 'pose', 'neutral', 'happy', 'serious', 'shocked'] as const) expect(sent.prompt, k).toContain(edits[k]);
-    expect(sent.prompt).toContain(`an attractive ${edits.name!.toLowerCase()}`);
+    expect(sent.prompt).toContain(`An attractive ${edits.name!.toLowerCase()}`);
     expect(lookText(r.look.spec)).toMatchObject({ clothes: edits.clothes, colours: edits.colours, pose: edits.pose });
     expect(r.art!.drawnCm).toBe(setSprites(SET)!.cm); // the set's sprites stay
   }, 180_000);
@@ -449,7 +469,7 @@ image.save(sys.stdout.buffer, 'PNG')
     await expect(regenerate(input, { key: KEY, dir, fetch: bad, log: x => logged.push(x) })).rejects.toThrow(/^The splash and faces could not be drawn \(OpenAI image 400: billing\)/);
     expect(logged.map(x => [x.kind, x.status])).toEqual([['art-look', 'ok'], ['art-splash', 'fallback']]);
     expect(logged[1]!.error).toBe('OpenAI image 400: billing');
-    expect(logged[1]!.prompt.user).toMatch(/^Use: one character's art/);
+    expect(logged[1]!.prompt.user).toMatch(/^A square 1024 × 1024 anime game splash/);
   });
 });
 

@@ -104,7 +104,7 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     ? 'A grown adult, sexy and hot, still safe for work. The look and poses show off their body and their confidence. Props carry no readable writing. A tongue out in one pose at most.'
     : 'A grown adult, sexy and hot, still safe for work: every pose shows off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.';
   return [
-    `Each pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
+    `Each ${full ? 'sprite ' : ''}pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
     companion
       ? `The ideas say "the weapon" or "the focus" for anything ${he} carries: leave out any part of an idea that does not fit.`
       : `The ideas say "the weapon" or "the focus" for whatever is carried: write ${noun} there, and leave out any part of an idea that does not fit ${bodyWeapon ? 'them' : 'it'}.`,
@@ -114,22 +114,23 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     `The same outfit in every pose. Only hurt changes it, and the hurt line says what tears: ${hurt}.`,
     // D-1254, D-1256 and points 1400–1401: action and setting are separate.
     ...(full ? [
-      `splash: pick mid-work, mid-attack, or a quiet moment. Show the whole body and clear face. For work, catch ${his} trade mid-motion, tool and task in view, with the reaction on ${his} face.`,
-      'vignette: the whole scene behind them, drawn as a complete background: the place, its light and two or three things there, 8 to 20 words. For work, show the workplace and finished work.', // a full illustration since D-1103 point 1599
+      // D-1103 point 1781 (a hotfix; E-0564 unit_table.py lean): the splash is one big painted picture, so its lines are its own, short and plain
+      `splash: the one big painting, ${his} whole figure seen, and the one pose free to be wide, high or airborne. ONE sentence of 12 to 22 words: "Dynamic action shot: ${he} <one big movement with what ${he} carries>, <what flies with it, from the outfit, the work or the weather>." The movement comes from who ${he} is: an attack, a leap, a spin, or ${his} trade at full swing, for a fighter, a worker or a thrall alike. A quiet person may have a calm moment instead, without "Dynamic action shot:". The idea gives the attitude.${m.thrall ? ` ${capitalize(his)} restraints must allow the movement.` : ''}`,
+      'vignette: the hour, the weather if outdoors, and a PLAIN place in common words, 6 to 14 words. The place is where the splash movement really happens (a smith at a forge, a cook in a kitchen, a fighter wherever the lore puts them); the hour and weather suit their mood.',
     ] : []),
     'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.',
     'rest: a compact sitting, kneeling, leaning or standing rest about as wide as standing; frame A and frame B are one small change each (a sip, then a sigh). In a skirt: seiza or legs folded to one side.',
     'work: the trade\'s real job with one tool and at most one small object; frame A and frame B are the two ends of one motion, each naming the tool and the object.',
     'For rest and work, "line" holds the pose, and the two frames go in "a" and "b".',
     'leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").',
-    ...(full ? ['faces: one short expression each (8 to 16 words), in their own manner.'] : []),
+    ...(full ? ['faces: four short expressions, 2 to 5 words each, each the look of the eyes or mouth, in their own manner, like "a thin, sure smirk".'] : []),
     m.thrall ? adult.replace('their body and their confidence', 'their body, held in check, in their temperament') : adult, // D-1103 point 1081
   ];
 }
 
 const P = (k: string, extra = '', who = 'merc') => `  "${k}": {"from": <idea number> or "own", "line": "<your pose for this ${who}, adapted from the idea, 15-30 words>"${extra}}`;
 const AB = ', "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"';
-const poseShape = (slots: readonly string[], who = 'merc'): string[] => [...slots.filter(k => k !== 'rest' && k !== 'work').map(k => P(k, '', who) + ','), P('rest', AB, who) + ',', P('work', AB, who)];
+const poseShape = (slots: readonly string[], who = 'merc'): string[] => [...slots.filter(k => k !== 'rest' && k !== 'work').map(k => (k === 'splash' ? P(k, '', who).replace('15-30 words', 'one sentence, 12-22 words') : P(k, '', who)) + ','), P('rest', AB, who) + ',', P('work', AB, who)];
 
 /** D-0863, D-0913: the restraints of each weight (a thrall's deal draws the weight by its temperament). */
 const RESTRAINTS: Record<string, (man: boolean) => string> = {
@@ -201,25 +202,25 @@ export function renderWrite(m: ArtInput, d: Deal): { system: string; user: strin
   const pz = poseIdeas(d, [...SLOTS, ...MOODS.map(x => `face-${x}`)]), idea = !!s.appearance?.length;
   const carried = !weapon ? `["<the noun of ${his} tool, e.g. pickaxe>"]` : companion ? '["<the noun of the companion creature, named in every pose, e.g. wolf>"]' : bodyWeapon ? '[]' : '["<the noun of the weapon carried in every pose, e.g. staff>"]';
   const shape = ['{',
-    th ? ' "look": "<your own: their archetype, a colon, one line about them as a thrall, 10-25 words>",' : ' "look": <number> or "<your own: a family label, a colon, one line about them, 10-25 words>",',
-    th ? ` "clothes": "<your own: ${th.bound ? 'the rags, the job piece, the keepsake and the restraints' : 'the rags, the job piece and the keepsake'}, 25-55 words>",` : ' "clothes": <number> or "<your own outfit, top to boots, 25-45 words>",',
+    th ? ' "look": "<your own: their archetype, a colon, one line about them as a thrall, 8-15 words>",' : ' "look": <number> or "<your own: a family label, a colon, one line about them, 8-15 words>",',
+    th ? ` "clothes": "<your own: ${th.bound ? 'the rags, the job piece, the keepsake and the restraints' : 'the rags, the job piece and the keepsake'}, 20-35 words, each piece with its colour>",` : ' "clothes": "<one suggestion said shorter, or your own outfit, top to boots: the main garments, each in one of the colours you choose, 18-25 words>",',
     ' "colours": [<first>, <second>, <third>]   (each a number or your own "name #hex"),',
-    ' "gear": <number> or "<your own line, 5-15 words>",',
+    ' "gear": <number> or "<your own line, under 10 words>",',
     ` "carried": ${carried},`,
     th ? ' "name": "<the art label: race, the word thrall and what they work at, in three or four words, e.g. Elf thrall herb-gatherer; not the thrall\'s own name>",'
       : ' "name": "<the art label: race and fighting role in three or four words, e.g. Southerner brass stargazer; not the merc\'s own name>",',
-    ` "body": "<the build, 12-25 words, adult${idea ? `; the dealt body type's build, with the ${m.fur === 'furry' ? 'fur and tail' : m.fur === 'scales' ? 'scales and tail' : 'skin'} colours of the appearance idea you adapt` : ''}>",`,
-    ` "face": "<hair or fur, skin, eyes and the features that make the face theirs, 20-35 words${idea ? ', from the same appearance idea' : ''}>",`,
-    ' "details": "<one or two small marks or trinkets on the body, e.g. a scar, an earring; 5-12 words>",',
-    ' "expression": "<the look on the face in the splash, 5-10 words>",',
+    ` "body": "<the build, 12-25 words, adult: the body type by name, then its muscles or softness in full${idea ? `; the dealt body type's build, with the ${m.fur === 'furry' ? 'fur and tail' : m.fur === 'scales' ? 'scales and tail' : 'skin'} colours of the appearance idea you adapt` : ''}>",`,
+    ` "face": "<hair or fur, skin, eyes and the one or two features that make the face theirs, 12-25 words${idea ? ', from the same appearance idea' : ''}>",`,
+    ' "details": "<one or two small marks or trinkets on the body, e.g. a scar, an earring; 3-8 words>",',
+    ' "expression": "<the look on the face in the splash, 3-6 words>",',
     ' "posture": "" for a standing, leaping or lunging splash, or "kneeling", "crouching" or "sitting" for a low one,',
-    ' "vignette": "<where they are in the splash: the place and two or three things in it, 8-20 words>",', // D-1103 point 1401
+    ' "vignette": "<where they are in the splash: the hour, the weather if outdoors, a plain place, 6-14 words>",', // D-1103 point 1401
     ' "poses": {', ...poseShape(SLOTS, who), ' },',
-    ' "faces": {', ...MOODS.map(k => `  "${k}": {"from": <idea number> or "own", "line": "<8-16 words>"}` + (k !== 'shocked' ? ',' : '')), ' }', '}'].join('\n');
+    ' "faces": {', ...MOODS.map(k => `  "${k}": {"from": <idea number> or "own", "line": "<2-5 words>"}` + (k !== 'shocked' ? ',' : '')), ' }', '}'].join('\n');
   const user = [
     `Design the art of this ${th ? 'thrall' : 'mercenary'}. The game already decided who they are. You decide how they look and pose, by their traits, archetypes, lore and fighting.`,
     th ? 'For colours and gear: pick a suggestion by its number, or write your own text when your own fits this thrall better; the look and clothes are your own text. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this thrall, or write your own ("from": "own").'
-      : 'For look, clothes, colours and gear: pick a suggestion by its number, or write your own text when your own fits this merc better. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").',
+      : 'For look, colours and gear: pick a suggestion by its number, or write your own text when your own fits this merc better. For clothes: say one suggestion in fewer words, or write your own. For each pose: build it on one of its ideas (say which number in "from") and adapt the words to this merc, or write your own ("from": "own").',
     '', th ? 'THE THRALL' : 'THE MERC', ...p.facts,
     '', 'DEALT BY THE GAME (use as given)', ...dealt,
     '', 'SUGGESTIONS', ...sug,

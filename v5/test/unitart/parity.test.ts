@@ -56,30 +56,33 @@ describe('the writer prompt', () => {
   it('keeps the historical Firoz writer outside D-1254 splash staging', () => {
     const d = json<Deal>('deals/firoz.json'), w = renderWrite(e0429Input('firoz', d), d);
     const previous = readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8');
-    const comparable = (p: string) => p.replace(/^- (?:splash|vignette):.*\n/gm, '')
+    const comparable = (p: string) => p.replace(/^- (?:splash|vignette|faces):.*\n/gm, '').replace(/\nANSWER with JSON[\s\S]*$/, '') // point 1781: the answer's lengths are the lean prompt's
+      .replace('- Each sprite pose line', '- Each pose line').replace(/^For look, .*$/m, '')
       .replace(/^- A grown adult, sexy and hot, still safe for work.*\n/m, '')
       .replace('- The sprites face right', '- The figure faces right')
       .replace('- Every sprite box', '- The splash is its own big panel. Every other box');
-    expect(w.user).toContain('pick mid-work, mid-attack, or a quiet moment');
+    expect(w.user).toContain('"Dynamic action shot: he <one big movement');
+    expect(w.user).toContain('a PLAIN place in common words');
     expect(w.user).toContain('"vignette":');
     expect(comparable(`${w.system}\n\n${w.user}`)).toBe(comparable(previous));
   });
 });
 
-it('D-1103 point 1599: the splash is a full illustration, its scene solid to the edges in the character\'s own finish, the faces on magenta', () => {
+it('D-1103 points 1599, 1781: the splash is E-0564\'s lean prompt: a full painted scene, the faces filling squares split by cyan lines', () => {
   const original = drawn('veylan');
   const posed: ArtSpec = { ...original, posture: 'kneeling', vignette: 'a small forge with a rack of swords', poses: { ...original.poses, splash: 'kneels beside the anvil and hammers a blade' } };
-  const splash = splashPrompt(posed), sheet = sheetPrompt(posed), line = (k: string) => splash.split('\n').find(l => l.startsWith(k))!;
-  expect(line('Splash:')).toContain(posed.poses.splash);
-  expect(line('Scene:')).toContain(posed.vignette);
-  expect(line('Splash:')).not.toContain(posed.vignette);
-  expect(line('Scene:')).toContain('fully opaque color to all four edges of the left panel');
-  expect(line('Scene:')).toContain('reflect from its own materials onto the character');
-  expect(line('Style:')).toContain('crisp dark lineart with soft shading');
-  expect(splash).not.toMatch(/flat color blocks|cel.shad|dense ink hatching|strong rim light|Ink and paint:/i);
-  for (const k of ['Use:', 'Layout:', 'Splash:', 'Scene:', 'Background:']) expect(line(k)).not.toMatch(/transparent|fade|fading|vignette|soft/i); // the words that drew a blurry, half-clear background
+  const splash = splashPrompt(posed), sheet = sheetPrompt(posed), [layout, left, right, style] = splash.split('\n') as [string, string, string, string];
+  expect(layout).toContain('cyan (#00FFFF) line at 75% of the width');
+  expect(left).toContain('a full painted scene to every edge');
+  expect(left).toContain(`Pose: ${posed.poses.splash}.`);
+  expect(left).toContain(`Place: ${posed.vignette}.`);
+  expect(left).toContain(`Build: ${posed.body.replace(/\.$/, '')}.`);
+  expect(left).toContain('is a grown adult with a mature adult face and adult proportions.');
+  expect(right).toMatch(/each FILLING the entire square it occupies.*flat magenta \(#FF00FF\).*thin horizontal cyan line separates each square from the next/);
+  expect(style).toMatch(/crisp dark lineart with soft shading.*No text, letters or numbers anywhere\.$/);
+  expect(splash).not.toMatch(/transparent|fading|chest-up|no lines between|clear plain magenta|\.\.|undefined/i);
+  expect(splashPrompt({ ...posed, poses: { ...posed.poses, splash: 'dynamic action shot: he leaps, his coat flying' } })).toContain(' Dynamic action shot: he leaps, his coat flying.');
   expect(splashPrompt(original)).toContain('the place the pose names, else a place that fits them');
-  expect(splash.split('\n').at(-1)).toMatch(/^Background: the faces column.*#FF00FF/);
   expect(sheet).toBe(sheetPrompt(original));
   expect(sheet).toContain('take only the character from it, none of its scenery');
   expect(sheet.split('\n').at(-1)).toContain('#FF00FF');
