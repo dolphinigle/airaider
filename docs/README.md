@@ -61,7 +61,7 @@ Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page wit
 | Unit Effects System | [TNVFvjzDNunAumXZtJTQWR](https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR) | design/unit-effects-system.artifact.html |
 | Unit Effects | [FaG48FXj9XuNG9ZTHj7ajj](https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj) | design/unit-effects.artifact.html |
 | Particle System | [LihtHssQDyXZNB1XMSwJkL](https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL) | design/particles.page.html |
-| Samples SOP (read before any prompt or sample pool work; D-1103 point 1281) | [RSKmRFhBz95fJi4QCHQmF2](https://claude.ai/artifact/RSKmRFhBz95fJi4QCHQmF2) | design/samples.artifact.html, rendered from design/samples.md by E-0477 render-sop.py |
+| Samples SOP (an old render of what is now [prompts.md](design/prompts.md) Part 2; read prompts.md before any prompt or sample pool work, D-1103 point 1737) | [RSKmRFhBz95fJi4QCHQmF2](https://claude.ai/artifact/RSKmRFhBz95fJi4QCHQmF2) | design/samples.artifact.html, rendered from design/samples.md by E-0477 render-sop.py |
 
 **Reference views and mocks**
 

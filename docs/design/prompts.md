@@ -1,0 +1,548 @@
+# Prompts: how this game's AI writing is prompted (the core prompt document)
+
+**The one document on writing prompts for AI text in this game:** the offline writers that write the game's content once (events, pools, bios), and the calls the game makes while it runs (bubbles, reports, flavor lines). Read it before writing or changing any prompt or sample pool. Image prompts follow the core art document, [art.md](art.md); a picture's scene that a text writer writes follows art.md's "One read".
+
+The designer, 2026-12-18, verbatim: "i think you should create a core PROMPT document, about how to write good writing promtps for this game, and these events are excellent. This should be the core PROMPT document and there should be no other documents about this -- pls ocnsolidate anything esle to just this. this is useful for eg when we later design how ai writes flavors for events etc." (D-1103 point 1737). Moved in: the Samples SOP (Part 2, from `samples.md`), the merc dialogue tone sheet (Part 3), the event writing rules (from [events.md](events.md)) and the prompt rules of AGENTS.md. Those pages now point here.
+
+## Part 1: Writing that works
+
+### The model: the E-0553 events
+
+The standard is the second round of the E-0553 event samples (2026-12-18), two events of each of 28 categories with their pictures: [the samples page](https://claude.ai/artifact/4Ed7LQyhyaP1NMzNvjHbj7). The designer: "way, way WAY better", "ok i read eveyrthing. EXCELLENT". The prompts that wrote them: `experiments/E-0553-*/BRIEF.md` and `BRIEF-WRITE.md`. Four of them:
+
+- **No Coat for an Orc** (it is winter; an orc): "{A} will not wear a coat in winter, because orcs keep warm by eating. He shovelled snow bare-chested all day and went in for another bowl of stew every hour. The food is going fast."
+- **The Cup Was Only Tin** (somebody is Cynical): "The company won a gold cup in a contest, and everyone was proud of it. {A}, who is cynical, scraped it with his knife and showed them it was only painted tin. Nobody is proud of it now."
+- **They Sat Down and Stayed** (the thralls' Wellbeing need): "Our thralls were worn out. {A} and three other thralls sat down in the quarry, locked arms and refused to cut another stone. The mercs could not move them, so they made a bargain: all the thralls get proper rest this week."
+- **Loaf for Loaf at the Ovens** (two of the company are nemeses): "Neither {A} nor {B} would let the other bake more. They raced loaf for loaf at the ovens through the fog, and kept racing at every job after."
+
+The first round of the same events, written before the rules below, is kept under each card on that page: the nomad counting doves "the way his people count the herd home", bookbinders stitching a thrall into a harness, a balance lesson on a clock pendulum.
+
+### What good writing is
+
+1. **Interesting means it comes from who they are, and makes sense** (point 1735; the designer: "when you want to make things interesting you add nonsensical things. interesting should instead means its RELATED to who they are and MAKES SENSE. for example, a proud dragonkin makes sense that he is haughty and use thralls for minor things"). The spark is the people: their trait, their people's ways, their trade, their life as mercenaries in a fort (pay, drink, wounds, drills, boredom, the thralls they own). Never an odd place, an odd prop or a strange twist brought in to be unusual: that is what makes AI stories nonsensical. A plain thing a person like that would really do is the interesting one.
+2. **Sensible and easy to read first** (point 1732: "pls prioritize sensibility", "the events should be more obvious / easier to read"). A player reads it once and gets it: what happened, why, and what came of it. A link that needs explaining is wrong, however clever. Never hang a story on a custom, a saying, an omen or an object made up to join two facts (point 1690).
+3. **Say the facts in words.** What the game knows about the people (the trigger, the trait, the trade) is named in the text, so the player sees why: "smitten by how handsome {A} is", not "wanted {A} as his model" (point 1732). AI text is flavor and facts are data: a number, a chance or a rule goes in a chip, never only in the words (D-0467).
+4. **Plain words: "who says that?"** (D-0620). Animal Crossing plain: every word literal, short sentences, it ends on a fact, not a clever line. Clever, crafted or quotable lines read as cheesy. No figures of speech an image model or a player would take literally ("a rope that bites", "eyes ablaze"), no game terms, no numbers in figures.
+5. **The last sentence says plainly what came of it,** who and what (never "they bring twice as much now" with nobody named).
+6. **Never different for its own sake** (point 1733: "dont force variety for variety sake"). Variety comes from what code deals (section "How a prompt is built"), not from the writer straining to be unusual. A plain story that fits beats an odd one.
+7. **Nothing forced in.** A thing appears only when the facts put it there: a thrall only in a thrall's story (point 1733: "some art has thralls forced into it", "dont do that"); a trade, a pet, a past or a building only from the trigger (point 1688). The story fits every company that meets its facts.
+8. **Low stakes are welcome.** Small, everyday slices of life (a dragonkin moving his bunk next to the kitchen fire in winter) are the heart of the 1★ events (points 1723-1725: "the dragonkin in winter one struck me really great", "because its very rpg ey").
+9. **The tone is the designer's** (D-0339). Agree two or three short ideal samples first, then tune the prompt toward that level; the designer reads about five at a time. Dark is a look, never a sad story (point 1663).
+
+### How a prompt is built
+
+**Two kinds of writer.**
+- **Offline writers** (Opus at medium effort, through the subscription) write the game's content once: events, pools, bios. Their brief may be long; it is read by a strong model and run a few hundred times.
+- **Runtime calls** (cheap models, every week of every game) must be SIMPLE (D-0278; the designer: "in general prompts should be SIMPLE. if you over put things in prompt for CHEAP AI MODELS you are doing it wrong.", "cheap ai models need clear concise instruction. long complex bad"). Short, plain, few fields, few examples. Adding a rule, field, list or example means merging or cutting another first; when output misses, look first for what to remove, or for one short dealt input. Give the word count with every change. One call per artifact: re-rolls, rewrite passes and AI-checks-AI gates measured net-negative at runtime (judges belong offline).
+
+**The parts of a brief, in order.**
+1. **What it is for,** in a line: who reads the text and where.
+2. **The facts it must use:** what the engine knows (the trigger, the people's traits and trade, the effect), each said once.
+3. **The writing rules above,** as positive instructions: say what to do, never a ban list (AGENTS.md). Quote the designer's own words beside a rule: they steer a writer better than a paraphrase.
+4. **One model line,** labelled as a model of the shape, plus dealt samples (Part 2) for anything spoken or descriptive. A single fixed example becomes the output.
+5. **The output shape:** JSON lines, the fields, their word counts.
+
+**Deal the broad inputs in code; leave the writer free** (point 1730: "let writer has freedom. only deal vague tags like tone, etc. dont deal too detailed tags like what kind of restraints, animals etc"). Code deals what spreads a set: the tone, the kind of story, the place, the cast (genders, peoples, builds), the hour. Variety comes from these dealt inputs, never from wording (E-0552, findings). Every dealt input is a hint: where one would bend the story, the writer trades it and says so (point 1735). Details (which restraint, which animal, which prop) are the writer's.
+
+**Every writer gets every rule it needs.** A brief cut short to reuse it for another family dropped all the writing rules for the faction, Prestige and opening events (point 1735). When one brief feeds several writers, check that each rendered prompt still holds the rules.
+
+**Fix the class, not the instance** (AGENTS.md). A failed story is a symptom; find the line of the brief (or of a core document) that invited it. Over-specified pictures came from a splash rule ("two or three props that say whose place it is") applied to event pictures (point 1734).
+
+### Checking it
+
+1. **Render every touched prompt in full and cold-read it:** `npm run -s cli -- prompts` for the game's calls; a zero-context reader explains every input and output field, and what it cannot explain is a bug (D-1214).
+2. **Code checks** what code can: lengths, slots, figures, game terms, a building the facts do not name, titles used twice.
+3. **A zero-context reader for offline writers** (point 1690; Opus at low effort, text only, a batch at a time): it reads each card as a player who sees only the card and fails it when what happened or why is not plain, when it rests on something from nowhere, when the facts are not plainly why it happened, or when its interest is an odd place, prop or twist rather than the people. A failed one goes back to the writer once, with the reason (`E-0553 reader.py`).
+4. **Variety:** the dealt fields' spread and code counts (title and story words, openings, repeated phrasing), plus the reader. Tags read after writing were tried and ditched (points 1729-1732).
+5. **Samples to the designer before any bulk run:** two of every category, in two different tones, written as they would be final, with their pictures; small loops, about five at a time (E-0553 `samples.py`).
+6. **Judges confirm, never lead:** blind judge rounds only confirm a direction the designer already likes (AGENTS.md history; E-0041).
+7. **Lab models:** Opus medium writes, Opus low reads, Sonnet writes pools, Haiku stands in for the game's cheap model in tests (never OpenAI), any image check on Haiku (AGENTS.md).
+
+### Writing events
+
+The event writers' rules, moved from [events.md](events.md) (its Part 2 keeps how events are made; the wording the writers get is in `E-0553 BRIEF.md` and `BRIEF-WRITE.md`):
+
+1. **Something a player would tell a friend about,** that belongs to these people. If it could happen unchanged to anybody anywhere, it is the wrong story.
+2. **Four tellings, four events.** Another place, another incident, another mood; if two can be summed up by the same sentence, one is rewritten. No two tellings in a batch share an incident, and the stock accidents (a rope snapping, a dropped lantern) are skipped because they say nothing about who the people are.
+3. **The trigger is why it happened, said in words, and the effect follows plainly.** A Clumsy unit's clumsiness causes it; a winter event looks like winter. One effect for all four tellings, one or two reward rows worth the star (3 / 6 / 12 / 25 / 50% of the company's week); a gift has a reason; a bad event takes only what it names.
+4. **The text:** a title of two to five words, a plain name for what happened; one or two short sentences, 15 to 40 words: what happened and what came of it.
+5. **Tones are dealt and even** (point 1651): funny, warm, proud, cool, tense, eerie, menacing, fierce, strange, tender, rowdy, hopeful; a funny one is funny, a menacing one dangerous. At most one story in fifty touches death or grief.
+6. **Who {A} and {B} can be:** any merc or thrall unless the trigger says otherwise; a part only a free merc could play is marked `free` (point 1636). A captive is never {A} or {B}.
+7. **Thrall stories live in a hard world** (points 1666, 1679, 1683, 1727, 1729): rags and an iron collar; chains, cages, guards and hunger are allowed, never required, and vary; realistic cruelty is fine, never gore or excess, never sexual; most are tense, about one in five a small relief inside that world.
+8. **A 1★ event is low stakes,** mostly a slice of life (points 1723-1724); a need item or a toggle is a random day with it, never its arrival (point 1727); a Prestige event is our name spreading and who gives or comes because of it (points 1726, 1733).
+9. **The scene is the picture's prompt** (point 1734): one moment of 40 to 80 words that reads at a glance, the place in one clause by what it is and one material, each person once with the one thing the body does, one action everyone is in; show the act, not people looking at it (point 1658). The picture's own rules are in [art.md](art.md).
+
+## Part 2: Samples: every example the game gives its AI, and the offline text
+
+Moved whole from `samples.md` (2026-12-18, point 1737); its section names are kept, so a link to `samples.md#a-section` finds it here at `prompts.md#a-section`.
+
+How the game writes its samples (dealt pools of example lines), how a prompt shows them, how they are checked, and the registry of every AI-written field with its pool. **Read this page before writing or changing any prompt** (AGENTS.md). Draft for the designer's review, 2026-12-09 (D-1103 point 1281; E-0477).
+
+The designer, 2026-12-09, verbatim: "ok i think lets do this properly, fit for v6. pls find ALL of the things in the game where we give examples. anything, dialogue, enemy naems, ANYTHING. read through all prompts we send. then create an artifact that will serve as the key "sample" documents, and propose" / "in particular the "samples" we make will be used for the offline version of the game" / "the goal is to make the SOP for creating samples, so that whenever i ask u to write prompt you will always read that". Earlier the same day, on "Mind the rope, it bites": "make sure they are high quality then, no more of the "bites" thing and other weird ass stuffs". The rule behind it (D-1103 point 1213): "create like 100-200 lines PER ARCHETYPE then engine can randomly give some it to the ai as inspiration" / "in general pls record that this is the preferred way of making ai texts better."
+
+## 1. Why: what one fixed example does
+
+Measured on the designer's own log (`v5/saves/ai-calls.jsonl` in the play folder, 9,974 calls, 2026-11 to 2026-12-08; `experiments/E-0477-*/before.py` and the audit in its README):
+
+| A fixed or small-pool example | What the AI did with it |
+|---|---|
+| recruit Remark, 8 fixed lines, one "That grey mule bit me." | 12% of cards carried their Remark's motif, 65 near word for word; the mule became "Mind the rope, it bites", "That mule's got a mean bite", and spread into 59 later run and moment prompts as the unit's voice |
+| recruit reply lines, one example "Fine. I'll get started." | copied on 135 cards; "I'll put it to good use." on 171, "I'll see it through." on 139: most of the company answers alike |
+| run challenge, one example ending "Someone has to cross first." | "someone has to" in 103 of 105 run answers |
+| abilities weapon, one per class ("worn yew bow", "old oak charm") | copied whole 8-12 times each; "notched" and "scarred" open the rest |
+| report sample "We earned this one." | "A small name, eh?" 28 times, "I hit harder now." 22 |
+| bio example "A border guide who…" | few copies, but 200 bios open "A former", 177 "A scarred" |
+
+A label example ("as "Stoic himbo"", "as "blunt, few words"") was copied under 1%, and a pool dealt per archetype (E-0474's greetings, 23,794 lines) brought self-introductions from 35 of 36 to 9 with no line copied. **A single example becomes the output; a pool dealt per key gives the shape without the words.**
+
+## 2. The rules
+
+1. **One pool, two uses.** Every piece of text the AI writes for the player has a written pool. With the AI on, the engine deals a few lines from it into the call as examples; with the AI off (the offline game, v6 FT-086/FT-087), the engine shows a line from the same pool directly. So every pool line must stand on its own: general (no names, places or numbers), or with the engine's slots (`{n}` a unit's name, `{place}`, `{foe}`, `{c}` a curio) that the engine fills.
+2. **No single fixed example for spoken or descriptive text.** A fixed example is allowed only for a short label or a format (a persona label, tone words, a JSON shape), and only while its copy rate stays under 2%.
+3. **Key the pool by what changes the text.** The speaker's archetype for anything a unit says (152 archetypes, `archetypes.json`); the situation (the quest's start, a fight won, a check failed, the week's note kind); the subject (a location, a foe type, a relic subtype, a fighting style). A line must fit every unit or thing under its key.
+4. **100 lines per key, written in one call** (the designer, 2026-12-09: "just do 100 for each instead of by how often, just make sure all 100 fits in the ai context size so no clear duplicates"), so the writer sees the whole set and repeats nothing. **Short items (a word or a short phrase: a trade like "squire" for the soldier background, a foe name, a weapon, an epithet, a relic name): 1000 per key**, also in one call ("for the short items make them 1000 instead for ultimate variety"; first "like 500"). Epithets and move names keep the first 300 of about 1,100 written: past a few hundred their lists pad out with synonyms (E-0478); a re-merge keeps more. **Longer examples (a bio, a challenge) stay examples the AI can play with**: varied in shape and opening, each a different take, so the AI writes its own rather than filling one frame ("rmb for some like bio, to make sure ai can still play with it, again these are examples").
+5. **Deal by hash, never by `s.rng`.** The key is the seed, the unit or quest and the field (`hashPick(\`${key}:<field>:<archetype>\`, pool)`), so a reload deals the same and no two units of a kind share a line by design.
+6. **Deal for the voice that speaks.** When the AI picks the voice (the recruit call), deal one line beside each choice, labelled, so the example for the picked voice is there; when the engine knows the speaker, deal from that speaker's key only.
+7. **Carried lines are samples too.** A unit's saved `speechExamples` and greeting ride every later run, moment and report call as its voice. A bad line on a card repeats for the whole game, so the pools that make cards get the strictest review.
+8. **Pools live in data.** `v5/src/engine/data/pools/<pool>.json`, keyed (`{ "<key>": ["line", …] }`; a tagged pool keys `<key>/<tag>`, as `Attack/proud`); the spec in `tools/pools/specs.mts`, the raw answers in E-0478's `raw/` (E-0474's greetings, E-0475's remarks and E-0477's small talk sit in `data/` from before); the registry (section 6) names every pool. v6 reads the same files.
+
+## 3. Writing a pool
+
+**The bar is v6** (the designer, 2026-12-09: "remember we want this to be v6 quality" / "it will be used in v6"): every pool ships in the Steam game as its offline text and its AI examples. Write and read it as finished game writing, never as prototype scaffolding.
+
+**The tool is `tools/pools.mts`** (E-0478), one spec a pool in `tools/pools/specs.mts`. Run from `v5`:
+
+| Command | What it does |
+|---|---|
+| `npx tsx ../tools/pools.mts list` | every pool: kind, keys, size, how many written |
+| `npx tsx ../tools/pools.mts write <pool\|all> [keyRegex] [--first] [--tag p1] [--nothink]` | one Sonnet call a key through the local claude CLI (the subscription), plain text out, four at once; a written key is skipped (`--force` rewrites); `--first` only the first key (the pilot) |
+| `npx tsx ../tools/pools.mts show <pool> [n] [keyRegex] [--tag p1]` | n kept items a key, spread through the list: what to read |
+| `npx tsx ../tools/pools.mts merge <pool\|all>` | the code checks, then the first `size` kept a key into the pool's file in `v5/src/engine/data/pools/`; keys with no answer keep what the file holds |
+| `npx tsx ../tools/pools.mts cost [--tag p1]` | tokens a pool and the API-price dollars, and the estimate for all its keys |
+
+1. **A spec** gives the pool's keys from the game's own data (so a new archetype, background or foe type is a new key with no edit to the spec), the writer's system prompt, the user message for one key, the size kept a key and the code checks (word and character limits, lower or Title Case, slots, JSON fields).
+2. **The writer prompt** is built from the shared parts in `specs.mts`: `SHIP` (it ships in a finished game: natural, clear, specific, nothing odd, forced, cheesy or embarrassing), `SET` (every item different in words and idea, cover the whole range, one item a line and nothing else), `SPEAK` for spoken lines (what a real person says out loud, Animal Crossing plain, every word literal, "you" or no address, no names), `ART_RULES` for art pools (section 3b). Then the field's own job, its length, the subjects or tasks to spread over, a register example, and what the key is. Ask 10-20% more than kept. **For names that need a story** (nicknames, move names), have the writer put a short reason after each (`explained: true`: "Two-Pots | carried two cook pots into a fight"); the code keeps only the name, and every name then means something (E-0478).
+3. **No AI review pass** (the designer, 2026-12-09: "just dont have reviews etc"; it dropped 6% of E-0477's lines once the writer prompt was fixed). The faults a review caught live in code instead: the spoken-line filters (`FIGURATIVE`: a rope that "bites", walls that listen; `ADDRESS`: "my lord", "captain"), a gender or a pronoun where the line must fit anyone, digits, markup, an unfilled slot, a duplicate.
+4. **Thinking off** (`--nothink`, `MAX_THINKING_TOKENS=0`): a list of a thousand short items spent 20-55 output tokens an item thinking at low effort; with thinking off, about 9 (E-0478). Use it for every bulk run once the pilot reads well with it.
+5. **The pilot: one key of every pool, read in full.** `write all --first --tag p1`, then `show` each pool and read it yourself for quality and cringe (the designer: "for the pilot, do check quality, cringe-ness, etc."): the nonsense pair ("Wrong Flag" as a nickname), the random noun ("Barley Cut" as a move), the figure an image model would draw literally ("eyes ablaze"), the wrong reading of the brief ("the Smithy makes less" read as money). Fix the prompt for the class of fault, never the one item (AGENTS.md), and pilot again under a new tag until it reads as finished writing. Then the bulk: `write all --nothink`, `merge all`.
+6. **Show the designer** about 20 items of each pool before wiring it (the tone is the designer's, AGENTS.md).
+7. **Record:** the experiment's Setup, Result (sizes, costs, samples), a findings line; the registry row (section 6) in the same commit.
+
+### 3b. Art pools
+
+Art pools (thrall looks, expressions, work poses) carry the unit-art rules: `ART_RULES` in `specs.mts`, from AGENTS.md's art section and the art tables (hot but safe for work, adults only, the opaque structural covers, no fetish gear, no readable writing, the furry and scaled races), and for poses the pose writer rules in full (E-0206 `pose-writer-rules.md`: the feet first, one cell, hands at head height or below, the weapon placed, the same clothes, no effects, the trade's real job). The designer, 2026-12-09: "for the art, do ensure the guideline for making them from the table, eg "must be hot" and stufs".
+
+## 4. Showing samples in a prompt
+
+- **Say what the example is for, and that the words are new:** "an everyday remark shaped like the Remark shown for the voice you took, in new words" (E-0477); "in a tone like: …" (E-0475). Never "like the X below" alone.
+- **One example per field per call** (two or three for a field whose variety matters, as E-0475's three remark lines), from the speaker's key.
+- **The instruction itself sets no fixed words.** "what someone has to do" put "Someone has to" in 98% of challenges; describe the content ("what is in the way, and what it takes"), and let the dealt example carry the shape.
+- **Examples from other keys show register only**, labelled so ("from another company, to show the style only"), and never the unit's own voice.
+- **Prompts stay short (AGENTS.md):** a dealt line replaces a rule, never sits beside it; give the word count with every change.
+- **Render and cold-read** every touched prompt (`npm run -s cli -- prompts`; a zero-context reader explains every field).
+
+## 4b. Adding a key later
+
+A new archetype, background, foe type, fighting style, good, relic kind, location type, temperament or trade gets its own lines in every pool keyed by that kind, before it ships. Add it to its data file (`archetypes.json`, `content.ts`, `foes.json`, `locations.json`, `ledger.json`); the specs read their keys from there. Then, from `v5`, for each pool the registry keys by that kind: `npx tsx ../tools/pools.mts write <pool> '^<key>$' --nothink`, read it with `show <pool> 20 '^<key>$'`, and `merge <pool>`. `list` shows every pool with a key unwritten. A key with no lines deals nothing and shows nothing offline.
+
+## 4c. Seeding a story (E-0543, D-1103 point 1628)
+
+For a text that tells what happened to someone, deal **who they are** (the facts the engine rolled) and **a loose theme of three vague parts** (what happened; who or what it involved; how it turned out), each from its own list of 500, and ask for a one-line summary before the text in the same call. Loose keywords alone came back as a list, fixed story beats as a stitched drama, and whole ready-made situations did not fit the person; a fourth part, or a part that is a whole sentence, is quoted back. "As a game wiki would write it" gives plain words.
+
+## 5. Measuring
+
+- **Lab** (per change): the live call on Haiku (never OpenAI), 36 cases, single-shot; per field: a copy (70% or more of its words in the dealt line), a motif carried (a content word shared with the dealt line), a figurative word (bite, sting, howl, whisper…), first-word spread. Targets: copies under 5%, motifs under 10%.
+- **Log audit** (per playtest): the same measures over the designer's `ai-calls.jsonl`, and per field the share of the ten most common answers (E-0477 `before.py`, the sameness audit in its README). A field whose top ten answers are over 15% of all is a pool to write or grow.
+
+## 6. The registry
+
+Every AI-written field the player sees, by call. **E-0478 wrote the pools proposed below for the short, everyday and long fields** (`v5/src/engine/data/pools/`, 17 files, 218,816 items); each is wired when the designer has read it (only epithets so far). **Pool**: what is dealt to the AI now. **Offline**: what shows with the AI off now. Status: ✅ a keyed pool; 🟡 a small or fixed set; ❌ one fixed example or none.
+
+### recruit (a recruit's card; `ai/prompts/recruit.ts`)
+
+| Field | Pool now | Offline now | Status | Proposal |
+|---|---|---|---|---|
+| greeting | `greetings.json`, 152 archetypes × ~160 (E-0474) | OPENER × HOOK template (8 × 42) | ✅ / 🟡 | offline: deal from `greetings.json` by the voice |
+| speechExamples[1] remark | `small-talk.json`, 152 archetypes × 75-100, one dealt beside each archetype (E-0477; was 8 fixed) | none | ✅ | offline: deal by the voice |
+| speechExamples[0] card line | `gold-samples.json`, 30 personas, one dealt from another persona | CARD pool, 25 traits × 2-3 | 🟡 | a "leader drops by" pool per archetype, ~100, beside the remark |
+| lines.job / quest / gift | `merc-replies.json`, 152 archetypes × 3 × 20 (E-0543), one dealt beside each archetype | the same pool, by the voice (`barkOf`) | ✅ | |
+| background, trade, gist (hidden), bio (D-1103 point 1628, E-0543) | who the unit is (best skills, traits, the background offered with three trades each from `trades.json`, 38 × 700-1000) around a loose theme (`themes.json`, 500 × 500 × 500), and on three units in four three quirks to choose from (`quirks-small.json`, `quirks.json`: 222 kinds of person or oddity) | the old template: race, background, place, turn | ✅ / ❌ | a pool of whole bios for the offline game (v6); `bios.json` is in the old plain style |
+| bio, a captive or thrall (D-1103 points 1399, 1628) | as a merc's, and it tells how they were captured | `captive-bios.json`, 28 backgrounds × 100 (E-0500), by hash; the ten new backgrounds fall back to the template | ✅ / 🟡 | its card writes no voice (speech, examples, greeting, lines, quirk): the thrall call does; write the ten |
+| persona, speech | fixed labels | archetype name; none | ✅ labels (copy under 1%) | keep; offline speech from the archetype's talk cue |
+| quartersUse | two fixed | none | 🟡 | pool per good (~10 each), offline shown beside the good |
+
+### run (a quest's bubbles and foe names; `ai/prompts/run.ts`)
+
+| Field | Pool now | Offline now | Status | Proposal |
+|---|---|---|---|---|
+| intro | one fixed line; a merc's match remark from `remarks.json` (150 × 60 × sure/worried, E-0475) | INTRO pools, 16 lines | 🟡 | pool per archetype × situation (quest start), ~50; deal one for each speaker |
+| fight before / after | fixed squad and solo lines | AFTER tables, 28 fact kinds × 5 | ❌ / 🟡 | pool per archetype × fact group (win, hurt, down, close, quick…), ~20 each; deal the speaker's |
+| check before / after | CHECK_EX, 5 fixed pairs ("Someone has to") | CHECK_BEFORE 5 bands × 6; AFTER 8 per result | 🟡 | pool per check skill × odds band × result, ~20; rewrite the challenge instruction without fixed words |
+| reward end (home talk) | one fixed | END_LINES, 21 topics × 5 | 🟡 | pool per archetype × topic group, ~20 |
+| foe names | one fixed "Bone Hound" | the foe's look in title case | ❌ | pool per foe type (~20 names, `foes.json` types); offline deals one per foe |
+| boss name | a dealt boss word | type + boss word | 🟡 | keep the word; a pool of ~10 boss names per foe type × word group |
+| line (room and challenge prose), start, win, retreat, wipe | inputs only (rooms, curio acts from `locations.json`) | location text | 🟡 | `locations.json` already holds the acts; add start/win/wipe lines per location type (~20) |
+
+### report (the week's bubbles, the paper's comments, the epithet; `ai/prompts/report.ts`)
+
+| Field | Pool now | Offline now | Status | Proposal |
+|---|---|---|---|---|
+| bubbles | two fixed sample lines | REPORT_LINES, 33 note kinds × 5-6 | ❌ / 🟡 | pool per archetype × note group (~20 per group), the speaker's dealt |
+| paper comments | same two | `commentLine`, ~16 fixed | ❌ | pool per event effect (~20) |
+| story (the week's tiny story, D-1103 point 1461) | none (no example) | `week/story.ts` STOCK, 6 good + 6 bad, `{name}` `{building}` | 🟡 | pool per building × good/bad (~50 each), dealt one as the AI's example and the offline line |
+| event news (the list event's line, D-1103 point 1564) | the event's own news line, dealt (the AI tells it again) | `pools/event-news.json`, 3-4 an event (E-0527), dealt by `fire.ts` newsLine | ✅ (E-0527: all 2,157 events, four each) | |
+| epithet | none | `pools/epithets.json`, by the deed (21 skills and ten years' service), dealt at the award (D-1103 point 1284) | 🟡 (building, E-0478) | deal one from the deed's pool as the AI's example too |
+
+### moment, abilities, relic, theme
+
+| Call / field | Pool now | Offline now | Status | Proposal |
+|---|---|---|---|---|
+| moment line | a loose theme (`themes.json`) and each one's hidden gist (D-1103 point 1628) | 6 templates | 🟡 | offline: `moments.json` (six keys × 100, written, unwired) |
+| abilities weapon | one fixed per class | none (the style alone) | ❌ | pool per fighting style (~30), offline shown as the weapon |
+| abilities name | tone rule only | the generic move name | ❌ | pool per move × manner (humble, proud, cruel), ~10 each |
+| relic kind, name, line | the line: its past, around a loose theme (D-1103 point 1628) | adjective + subtype; the ticket line | 🟡 | pool per subtype: ~20 names and ~20 lines (`relic-lines.json` written, unwired) |
+| theme title, flavor | none (the player's own theme) | the Job name; none | n/a | keep: it rewrites the player's text, no offline pool needed |
+
+### art (the Redraw writer; `unitart/write.ts`)
+
+| Field | Pool now | Offline now | Status | Proposal |
+|---|---|---|---|---|
+| look, clothes, gear, appearance, colours | `pools.json`, 18 race × gender tables × 45 rows, 4 dealt (3 for looks) | the shared set's spec | ✅ | keep |
+| poses, faces | `poses.json`, 12-15 ideas per slot, 3 dealt; work per trade 3-6 | the shared set | ✅ / 🟡 | grow work ideas to ~10 per trade; the unused `Medicine` list goes |
+| thrall look, clothes | none (fall back to merc rows the writer never saw) | the shared set | ❌ | a thrall table per race × gender (rags, job piece, keepsake), ~20 |
+| expression | none | `''` | ❌ | ~10 per temperament |
+
+### thrall lines (the thrall call, `ai/prompts/thrall.ts`; D-1103 point 1388)
+
+| Field | Pool now | Offline now | Status | Proposal |
+|---|---|---|---|---|
+| speech (tone words; D-1103 point 1399) | none (a label field) | `THRALL_TONE`, 30 dispositions (`roster/archetypes.ts`) | ✅ label | the reply also sets the speech examples (its greeting and first job line); offline, a greeting and a job line of the pool |
+| greeting, job, quest, thanks | `thrall-speech`, 30 dispositions × 4 moments × 20 (E-0496); two a moment dealt into the call by hash | the same pool, by hash of the unit and week (greeting: seed and unit); the card's bubble for the greeting | ✅ | grow to 100 a moment if the log audit finds copies (E-0498: 5 of 42 near-copies) |
+| chat reply (D-1103 point 1446; its bio as "Who you are", point 1464) | none: the unit's own carried lines (`speechExamples`, a thrall's tone) as its voice, and a thrall's ruled manner | none: the talk needs the AI (the input says so) | 🟡 | v6 FT-097: a dealt pool of reply shapes per archetype × mood, if the log audit finds sameness |
+
+Not AI fields, already offline: quest card titles and hooks (`quest-cards.json`, 5,185, E-0470) and side-quest clients (`quest-givers.json`, E-0470).
+
+## 7. Order (the designer, 2026-12-09)
+
+"i think you should try with the short items, everyday, and long eexamples first. if it works well, then you can do the ultra long unit speech one." Then: "make improvements on pilot, once you are satisfied and the cost is good, go ahead and do everything overnight".
+
+1. Finish E-0477 (everyday remarks, per archetype): merge (the review's drops for the 91 it read, the code filters for all), top-up, lab, wire.
+2. **E-0478: the pilot**, one key of every pool, read for quality and cringe, prompts fixed for each class of fault (section 3 step 5), then **the bulk**, every key of the 17 pools:
+   - **short items, 1000 a key:** foe names (36 foe types), weapons (29 fighting styles), move names (29 moves, about 1000 written, the first 100 a manner kept), epithets (21 skills and ten years' service), trades (28 backgrounds), quarters uses (56 goods), relic names (34 relic kinds);
+   - **everyday, 100 a key:** boss names (36 foe types, on the boss words), check lines (17 skills × sure, unsure, pass, fail), place lines (10 location types × start, win, retreat), paper comments (16 news kinds, with `{building}` and `{region}`), moments (good or bad × around the fort, at a building, on a quest, with `{a}` `{b}` `{at}`), relic lines (34 relic kinds);
+   - **long examples, 100 a key:** bios (28 backgrounds), thrall looks (18 race × gender tables), expressions (20 temperaments), work poses (17 trades).
+3. Wire each pool into its prompt (one dealt example) and into the AI-off text, measure (section 5), show the designer.
+4. **Then, if those work well, the unit speech per archetype × situation** (about 20 situations × 152 archetypes × 100; the reply lines dealt by the engine with no AI). Merge the situations to about 20 first.
+
+**Cost** at API prices (Sonnet 5.5, $2 / $10 per million, through the subscription), measured in E-0478's pilot with thinking off: a short-item key about 13,000-40,000 output tokens (relic names the dearest), an everyday key about 2,000-10,000, a long key about 8,000-30,000. The bulk of step 2 is about $60-75; the unit speech of step 4 about $85 at 20 situations.
+
+## Part 3: Voice: the merc dialogue tone sheet
+
+Moved whole from `merc-dialogue-tone-sheet.md` (2026-12-18, point 1737): hand-written by Fable, 2026-11-12, the target tone for merc dialogue and the persona formula.
+
+> For the designer to read and confirm the target tone before the AI lab runs; examples are hand-written, not generated. The spec behind it: the builder spec in the Claude scratchpad (dialogue-voice-fable-3.md), applied under D-0548.
+
+
+Hand-written by Fable, not generated. Every spoken line is three to eight words. "Stock" is the closest line already in `engine/quest/dialogue.ts`.
+
+## The cast
+
+What a recruit card would hold for six mercs.
+
+**Brakka**, orc woman, old soldier
+- Bio: A veteran soldier who held a border fort for years before selling her sword.
+- Persona: Blunt and steady. Says what she thinks and does not waste time.
+- Speech: blunt, few words
+- Examples: "Fine. I will go." / "Say it plainly."
+
+**Pim**, catfolk man, market juggler
+- Bio: A market juggler who worked the river towns and made a friend in each.
+- Persona: Cheerful and talkative. Makes friends fast and hates a silent room.
+- Speech: cheerful, chatty
+- Examples: "Oh, lovely, soup again!" / "Wait for me, I am coming!"
+
+**Osric**, human man, tax clerk
+- Bio: A tax clerk who kept a lord's ledgers until the lord stopped paying him.
+- Persona: Polite and careful. Follows orders and checks things twice.
+- Speech: formal, polite
+- Examples: "After you, I insist." / "I will make a note."
+
+**Wren**, elf woman, bone setter
+- Bio: A village bone setter who mended farmhands and soldiers until the war reached her door.
+- Persona: Shy and gentle. Listens more than she talks and worries about everyone.
+- Speech: quiet, hesitant
+- Examples: "Um, I can help." / "Sorry. Does that hurt?"
+
+**Gorm**, wolfkin man, hill trapper
+- Bio: A hill trapper who spent long winters alone, selling pelts to passing traders.
+- Persona: Gruff and hard to impress. Complains often and still does the job.
+- Speech: gruff, dry
+- Examples: "Seen worse." / "Wake me when it matters."
+
+**Marta**, dragonkin woman, caravan cook
+- Bio: A caravan cook who fed a whole wagon train and treated every driver as her own.
+- Persona: Warm and protective. Feeds everyone and fusses over the hurt ones.
+- Speech: warm, motherly
+- Examples: "Eat something first, dear." / "Come here, let me look."
+
+## Base report bubbles
+
+End-of-week bubbles, read in order; a later speaker may answer an earlier one.
+
+| Week | Speaker | Line | Stock |
+|---|---|---|---|
+| Good (won Rats at the Ford) | Brakka | We earned this one. | We earned this one. |
+| | Pim | Brakka did most of it! | Good work, all of you. |
+| | Osric | A good result, I believe. | That went well. |
+| Bad (pulled back, one hurt) | Gorm | My leg is bad. Seen worse. | Not my best week. |
+| | Marta | Sit down, Gorm. Let me look. | Stitch me up, please. |
+| | Wren | Sorry. We were not ready. | We were not ready. |
+| Quiet | Pim | So quiet! Give me a job. | Give me a job. |
+| | Gorm | Quiet is good, Pim. | A quiet week. |
+| | Marta | Bread is done. Come and eat. | The work got done. |
+
+## Quest bubbles
+
+Bubbles above the mercs during a quest. The game shows one bubble before an encounter and one or two after.
+
+| Moment | Speaker | Line | Stock |
+|---|---|---|---|
+| Before a fight | Brakka | Stay behind me, Wren. | Stay close. |
+| After the win | Wren | Um, is everyone all right? | Is everyone still standing? |
+| | Brakka | All standing. Good work, Wren. | I'm here. |
+| Before the boss | Gorm | That is the big one. | That's the one we're here for. |
+| After the win | Pim | We got it! Did you see, Gorm? | Here they come. |
+| | Gorm | I saw. Not bad. | That went well. |
+| Before a check (a lock) | Pim | Let me try the lock! | Let me try. |
+| Check passed | Pim | There, it is open! | There we go. |
+| | Osric | Well done. Thank you. | That should do it. |
+| Before a check (a climb) | Osric | Allow me. I will go first. | Let me try. |
+| Check failed | Osric | My apologies. I slipped. | That didn't work. |
+| | Marta | No harm done. Up you get. | We can move on. |
+
+Check lines answer each other without names: the lines are written before the game knows which merc makes the attempt. (D-0599: the lines after a node are now written from the foreseen facts, so they know who tried and may name them; docs/design/ui-ai.md "Reacting to what happened".)
+
+## Reward comments
+
+One comment per merc on the Reward screen; they may answer each other. (D-0599: the end line is written for how the quest really ended; the stock lines are keyed win, costly win, fail, and a pull-back at the hard stop; D-0730 dropped the retreat line with Retreat.)
+
+| Result | Speaker | Line | Stock |
+|---|---|---|---|
+| Win | Brakka | We earned this one. | We earned this one. |
+| | Pim | Drinks for Brakka tonight! | I could use a drink. |
+| | Wren | I will come too, Pim. | Home, then. |
+| Loss | Gorm | We were not ready. | We were not ready. |
+| | Osric | I agree with Gorm. My apologies. | That could have gone better. |
+| | Marta | You both did fine. Home now. | We live to try again. |
+
+## Level-up, injury and hunger
+
+The same three report events, each said by three different mercs.
+
+| Event | Speaker | Line | Stock |
+|---|---|---|---|
+| Level-up | Brakka | I hit harder now. | I feel sharper already. |
+| | Pim | Look, I got better! | Watch what I can do now. |
+| | Wren | I think I am improving. | I have learned a thing or two. |
+| Injury | Gorm | Arm is bad. I will live. | That one will leave a scar. |
+| | Osric | I require a healer, please. | Stitch me up, please. |
+| | Marta | Only a scratch. Do not fuss. | Not my best week. |
+| Hungry | Pim | When do we eat? I am starving! | When do we eat? |
+| | Gorm | No food again. | My belly is empty. |
+| | Marta | Nobody ate this week. Not right. | A full plate would be nice. |
+
+## The old line, rewritten
+
+Before: "Rats at the ford paid better than bone setting ever did, and the rats never once asked me to stop."
+
+| Speaker | Line | Stock |
+|---|---|---|
+| Wren (the bone setter) | The rats paid well. I am glad. | That went well. |
+| Gorm | Rats are dead. Good pay. | Easy money. |
+
+---
+
+## Bad-personality mercs (hand-written by Fable, 2026-11-12; traits as the temper, one rare quirk)
+
+
+Hand-written by Fable, not generated. Five unlikable mercs under the same rules: every line three to eight words, plain, the badness in attitude and word choice only.
+
+## Kessel, human man, sell-sword
+
+- Traits: Greedy, Cynical, Deceitful
+- Bio: A sell-sword who changed sides in every war he fought and kept the pay each time.
+- Persona: Selfish and sour. Trusts nobody, lies when it pays and works only for coin.
+- Speech: dry, mocking
+- Examples: "What is in it for me?" / "Not my problem."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Kessel: "I want my share now." Marta: "You will get it. Eat first." |
+| Report, bad week | Kessel: "I said it was a bad job." Brakka: "You said nothing, Kessel." |
+| Before a fight | "You first, Brakka. I insist." |
+| After the win | "Check their pockets. I hold the coin." |
+| Reward, win | "Pay me. Thank me later." |
+| Reward, loss | "I am not paid to die." |
+| Level-up | "Better. My price just went up." |
+| Injury | "This costs extra." |
+
+## Varro, catfolk man, pit fighter
+
+- Traits: Proud, Gregarious
+- Bio: A pit fighter who won a crowd in every arena town and lets nobody forget it.
+- Persona: Loud and boastful. Tells everyone about his wins and likes an audience.
+- Speech: loud, boasting; speaks of himself by his own name (the rare quirk)
+- Examples: "Did you see that? All me." / "Varro never misses."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Varro: "Varro won that job alone." Gorm: "We were all there, Varro." |
+| Report, bad week | Varro: "I was the last one out." Pim: "You ran first! I saw you!" |
+| Before a fight | "Watch me. This will be quick." |
+| After the win | "Told you. Too easy." |
+| Reward, win | "Varro earned this one." |
+| Reward, loss | "My part went fine." |
+| Level-up | "I am even better now." |
+| Injury | "A scratch. Stop staring." |
+
+The quirk shows in three lines of nine; the rest are plain.
+
+## Druna, orc woman, prison guard
+
+- Traits: Cruel, Wrathful
+- Bio: A prison guard who ran a cell block with her fists until the warden let her go.
+- Persona: Mean and short-tempered. Picks on the weak and snaps at anyone slow.
+- Speech: harsh, snapping
+- Examples: "Move, or I move you." / "Stop crying. Work."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Druna: "They ran. I enjoyed that." Wren: "Um, please stop smiling, Druna." |
+| Report, bad week | Druna: "Wren slowed us down." Brakka: "Leave her alone, Druna." |
+| Before a fight | "Leave the big one to me." |
+| After the win | "Weak. All of them." |
+| Reward, win | "Good. They had it coming." |
+| Reward, loss | "Whose fault was that? Speak up." |
+| Level-up | "Stronger. Stay out of my way." |
+| Injury | "Do not touch it. I mean it." |
+
+## Fenn, elf man, night watchman
+
+- Traits: Craven, Pessimist
+- Bio: A night watchman who quit after a bad night and has expected another ever since.
+- Persona: Timid and gloomy. Expects the worst, hangs back and is first to the door.
+- Speech: nervous, gloomy
+- Examples: "This will go badly." / "Can someone else go first?"
+
+| Moment | Line |
+|---|---|
+| Report, good week | Fenn: "We lived. I am surprised." Pim: "Cheer up, Fenn! We won!" |
+| Report, bad week | Fenn: "I said it would go badly." Gorm: "You say that every week." |
+| Before a fight | "Too many. We should go." |
+| After the win | "Is it over? Is it really over?" |
+| Reward, win | "Next time will be worse." |
+| Reward, loss | "I knew it. I knew it." |
+| Level-up | "Stronger. It will not help." |
+| Injury | "It is bad. Am I dying?" |
+
+## Hobb, wolfkin man, ferryman
+
+- Traits: Lazy, Stubborn
+- Bio: A ferryman who worked a slow river for years and saw no reason to hurry.
+- Persona: Idle and stubborn. Dodges work, argues about every order and will not be moved.
+- Speech: slow, grumbling
+- Examples: "Why is it always me?" / "No. Ask someone else."
+
+| Moment | Line |
+|---|---|
+| Report, good week | Hobb: "Good. Now let me sleep." Osric: "You slept all week, Hobb." |
+| Report, bad week | Hobb: "I am not doing that again." Brakka: "You will. Tomorrow." |
+| Before a fight | "Fine. But I am not running." |
+| After the win | "Done. I am sitting down." |
+| Reward, win | "Wake me when we are home." |
+| Reward, loss | "We should have stayed in." |
+| Level-up | "More work, I suppose." |
+| Injury | "Good. Now I can rest." |
+
+---
+
+## Personas: the core, not its corollaries (Fable, 2026-11-12; designer: "lies when it pays and works only for coin level of persona is bad ... thats a corollary of his persona")
+
+
+Read-only; nothing run. The designer is right: "lies when it pays and works only for coin" lists what follows from a persona. The persona is the belief, want or fear those behaviours come from.
+
+## 1. Research
+
+Limits: the Fandom wikis refused automated fetches, so Pillars of Eternity and Battle Brothers text was not retrieved, and the Dragon Age writer notes are paraphrased from a search summary of a fan extraction, not read first-hand.
+
+| Character | The line | What it states |
+|---|---|---|
+| Bishop, NWN2 | "If you aren't willing to kill for it, how important can it be?" and "I doubt you'll survive, but I will -- and I'm never on the losing side." ([GameBanshee](https://www.gamebanshee.com/neverwinternights2/companions/bishop.php)). A fan wiki has an NPC say he knows only himself and loves no one ([NamuWiki](https://en.namu.wiki/w/%EB%B9%84%EC%88%8D(%EB%84%A4%EB%B2%84%EC%9C%88%ED%84%B0%EB%82%98%EC%9D%B4%EC%B8%A02))). | A creed: survive, owe nothing. |
+| Astarion, BG3 | "Driven by fear, Astarion believes the world is divided into a predator-or-prey binary" ([bg3.wiki](https://bg3.wiki/wiki/Astarion)) | A fear, then the belief it produces. |
+| Lae'zel, BG3 | "A ferocious warrior zealously devoted to the Lich Queen Vlaakith", out to "prove herself to her queen" ([bg3.wiki](https://bg3.wiki/wiki/Lae%27zel)) | A devotion and a want. |
+| Morrigan, Sten, DA:O | Writer notes, paraphrased: survival is Morrigan's first concern; Sten is soft-hearted and hates anyone noticing ([fan extraction](https://planesofduality.tumblr.com/post/630482612139474944/dragon-age-origins-companion-descriptions-and-dev)) | A priority; a hidden side against the surface. |
+| Leper, Darkest Dungeon | "This man understands that adversity and existence are one and the same." ([wiki.gg](https://darkestdungeon.wiki.gg/wiki/Heroes_(Darkest_Dungeon))) | A worldview in one sentence. |
+| Dwarf Fortress, low trust | "sees others as selfish and conniving" ([DF wiki](https://dwarffortresswiki.org/index.php/Personality_trait)) | A belief about people, generated from a number. |
+| Electrochemistry, Disco Elysium | "Go to party planet. Love and be loved by drugs." ([wiki.gg](https://discoelysium.wiki.gg/wiki/Electrochemistry)) | A want, in its own voice. |
+| Wildermyth, Loner | "I'd rather to do it myself." ([wiki](https://wildermyth.com/wiki/Personality)) | A stance, in first person. |
+| RimWorld, Abrasive (the counter-example) | "NAME always says exactly what's on their mind... That tends to rub people the wrong way." ([wiki](https://rimworldwiki.com/wiki/Traits)) | A behaviour and its effect. Right for a trait chip, thin as a persona. |
+
+**The pattern.** The loved ones state one belief about the world or one want or fear, plainly and specifically, and often one thing that pulls against it. Behaviour is left to follow, so the player recognises it in play. None lists habits.
+
+**What makes a bad one.** Piled adjectives plus a list of behaviours. It repeats the trait chips, gives no reason, and every merc with the same traits reads the same.
+
+This is also the shape of the designer's own first sample (D-0339): "Acts like a himbo, but is actually very smart underneath".
+
+## 2. The formula
+
+One or two short sentences, at most 140 characters.
+
+- **State:** the belief, want or fear the merc's lead trait comes from; then one thing that pulls against it, from a second trait or their old trade.
+- **Leave out:** what they do. "Lies when it pays" belongs in the bubbles, where the player sees it happen.
+
+**`v5/src/ai/prompts/recruit.ts`**, replacing the earlier addendum's persona line and samples:
+
+- `'persona: who they are underneath: the belief, want or fear their listed traits come from, then one thing that pulls against it. One or two plain sentences. An unpleasant belief stays unpleasant.'`
+- `'Persona (Greedy, Deceitful): Wants enough coin never to need anyone again. Trusts a deal only while she is winning it.'`
+- `'Persona (Proud, Gregarious): Needs to be the best in the room and to be seen at it. Fears being forgotten.'`
+- `'Persona (Calm, Diligent): Thinks good work speaks for itself. Wants a quiet life more than praise.'`
+
+Nothing else changes. The run prompt reads persona only as attitude, the report prompt never receives it, and the 140-character check stays.
+
+## 3. The eleven personas, rewritten
+
+Traits and speech are unchanged.
+
+| Merc | Traits | New persona |
+|---|---|---|
+| Brakka | Honest, Calm | Believes plain truth keeps a company alive. Would rather be right than liked. |
+| Pim | Gregarious, Kind | Wants everyone to like him and cannot stand a silence. Afraid of being left behind. |
+| Osric | Diligent, Humble | Believes rules are what keep people fed. Still not sure he belongs among fighters. |
+| Wren | Quiet, Kind | Cannot bear to see anyone hurt. Sure she is the weakest one here. |
+| Gorm | Cynical, Diligent | Expects every plan to fail and works hard so it will not be his fault. |
+| Marta | Kind, Patient | Treats the company as her family. Fears the day one of them does not come home. |
+| Kessel | Greedy, Cynical, Deceitful | Believes nobody helps for free, so neither does he. Hates owing anyone. |
+| Varro | Proud, Gregarious | Believes a man is worth what the crowd says. Afraid of the day they stop cheering. |
+| Druna | Cruel, Wrathful | Believes the strong take and the weak put up with it. Cannot stand to be laughed at. |
+| Fenn | Craven, Pessimist | Sure the worst is coming and that he will face it alone. Wants only to grow old. |
+| Hobb | Lazy, Stubborn | Sees no reason to rush toward work or death. Once he has decided, nothing moves him. |
+
+**Speech examples and bubbles: no changes.** They were written from the traits, and they now read as what follows from the persona: Kessel's "What is in it for me?" and "I am not paid to die", Fenn's "Next time will be worse".
+
+## 4. Bio
+
+Keep its current style: the "A/An ..." line is the life so far, in facts; the persona is the inside.
+
+## Sources
+
+- [GameBanshee: Bishop](https://www.gamebanshee.com/neverwinternights2/companions/bishop.php)
+- [NamuWiki: Bishop](https://en.namu.wiki/w/%EB%B9%84%EC%88%8D(%EB%84%A4%EB%B2%84%EC%9C%88%ED%84%B0%EB%82%98%EC%9D%B4%EC%B8%A02))
+- [LP Archive: NWN2, Bishop](https://lparchive.org/Neverwinter-Nights-2/Update%2031/)
+- [bg3.wiki: Astarion](https://bg3.wiki/wiki/Astarion), [Lae'zel](https://bg3.wiki/wiki/Lae%27zel)
+- [Dragon Age: Origins companion descriptions, fan extraction](https://planesofduality.tumblr.com/post/630482612139474944/dragon-age-origins-companion-descriptions-and-dev)
+- [Wikipedia: Characters of Dragon Age: Origins](https://en.wikipedia.org/wiki/Characters_of_Dragon_Age:_Origins)
+- [Darkest Dungeon wiki: Heroes](https://darkestdungeon.wiki.gg/wiki/Heroes_(Darkest_Dungeon))
+- [Dwarf Fortress wiki: Personality trait](https://dwarffortresswiki.org/index.php/Personality_trait)
+- [Disco Elysium wiki: Electrochemistry](https://discoelysium.wiki.gg/wiki/Electrochemistry)
+- [Wildermyth wiki: Personality](https://wildermyth.com/wiki/Personality)
+- [RimWorld wiki: Traits](https://rimworldwiki.com/wiki/Traits)

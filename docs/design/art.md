@@ -51,6 +51,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - **Faces fit the moment**: each face shows what that person feels now (pt 1663). No expression, mood, look or archetype dominates a set: variety (pt 1693, withdrawing a fixed smile share).
 
 ### Content
+- **No urine, faeces or droppings in any picture** (pt 1737; the designer, on an event picture of a bat over a table: "pls disable piss/feces images"). A story may mention them in its text; its picture shows another moment.
 - **Blood** (pts 1674, 1695): the bar is E-0559's wounded wolfkin on a burned watchtower: a bloodied axe, a gash held on the ribs. Cool dark-fantasy blood is fine (blades, clothes, the ground, a fighter, a wound, a lash mark). Out: gaping or gushing gore, dismemberment, **a beaten face** (split lip, black eye, bruised face).
 - **Restraints before blood** to show a hard world (pts 1670, 1675). Thrall restraints: [unit-art section 5](unit-art.md#5-thralls).
 - **Lights of the world**: candles, torches, oil lanterns, braziers; never a lamp that looks like a machine (pt 1670).
@@ -98,9 +99,9 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 
 **What made pictures look good, and what spoiled them:**
 
-- **One read** (pt 1734; the designer on event pictures: "hard to parse", "probably overspeccing the prompt"). A picture is understood in one look: one subject and one action, everything else setting. Each added prop, second action or listed feature of the place costs that read. The more people and the smaller the picture is shown, the fewer things the prompt names: an event picture (2 to 6 people, card size) names the place by what it is and one material, and props only where the action uses them.
+- **One read** (pt 1734; the designer on event pictures: "hard to parse", "probably overspeccing the prompt"). A picture is understood in one look: one subject and one action, everything else setting. Each added prop, second action or listed feature of the place costs that read. The more people and the smaller the picture is shown, the fewer things the prompt names: an event picture (2 to 6 people, card size) names the place by what it is and one material, and props only where the action uses them. A unit splash's setting is at most 30 words: hour, weather, the place in a few words, the props the pose needs, no story (pt 1736: the designer, "i think just the settings in general are over written", "it LOWERS the quality").
 - **Materials and objects nobody else has.** Name the place's stone, tile, cloth or metal, and in a splash two or three props that say whose place it is; with nothing named the picture comes out plain wood (pt 1647). The [place list](places.md) gives each place these: a splash takes them, an event takes one material.
-- **Light from the place.** One hour, one weather, one light source that fits them; a hard key light cutting the figures out of the dark makes the drama (pt 1645, E-0559).
+- **Light from the place.** One hour, one weather, one light source that fits them, said by naming the hour and weather; the prompt's fixed light line does the rest, so a setting adds no sentence about the light (pt 1736); a hard key light cutting the figures out of the dark makes the drama (pt 1645, E-0559).
 - **A story moment, not a pose.** Mood comes from the story first and the mood line second (E-0551); write the most physical instant (pt 1658). People standing and looking read as flat.
 - **Words only.** An attached picture cut fine detail by 40% and got copied (E-0551, pt 1650).
 - **Never "vivid saturated colours" or "flat colour blocks" in an illustration**: they brighten and flatten every scene (E-0551).
