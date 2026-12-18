@@ -4,6 +4,7 @@ import json, os, sys, re, random, collections
 from concurrent.futures import ThreadPoolExecutor
 import write
 from write import ask, lines, P, SYS, BUILD, W, here, read
+from reader import read as reader_read
 V5 = here + '/../../v5/src/engine/data'; F = open(V5 + '/factions.ts').read(); ns = {}; R = random.Random(1611)
 src = open(here + '/deal.py').read(); ns = {'__file__': here + '/deal.py'}; exec(src[:src.index("JOBS = [")], ns); bag = lambda xs, n: (lambda o: (R.shuffle(o), o)[1])([x for _ in range(n // len(xs) + 1) for x in xs])[:n]
 BASE = SYS[:SYS.index('# How this batch works')] + BUILD
@@ -14,7 +15,7 @@ def faction(f):
     D = [x for x in map(json.loads, open(here + '/deals-factions.jsonl')) if x['faction'] == f]; b = read('BRIEF-FACTIONS.md')
     return BASE + '\n\n' + b[:b.index('## Output')] + '\n# The faction\n' + row + OUT % 'the text, 20-45 words', [x['id'] for x in D], '\n'.join(f'## {x["id"]}: {x["happens"]}\n{show(x)}' for x in D), None
 LAND = {}; exec(re.search(r'^LAND = \{.*?\}$', open(__import__('glob').glob(here + '/../E-0539-*/scenes.py')[0]).read(), re.M | re.S)[0], LAND); LAND = LAND['LAND']
-FAME = ['', '', 'nobody knows who lives in the fort', 'somebody noticed us', 'our name is mentioned', 'they know our faces', 'our mark is recognized', 'everyone in the region knows us', 'our word is trusted', 'they step aside for us', 'crowds cheer', 'children copy us', 'we sit among the great houses', 'known abroad', 'people travel to look at us', 'feasts and songs', 'the masters call us the best', 'honours only the great names of history had', 'known in every land', 'a tale people thought invented', 'a living legend']
+FAME = ['', '', 'the first neighbours notice the old fort is lived in', 'somebody noticed us', 'our name is mentioned', 'they know our faces', 'our mark is recognized', 'everyone in the region knows us', 'our word is trusted', 'they step aside for us', 'crowds cheer', 'children copy us', 'we sit among the great houses', 'known abroad', 'people travel to look at us', 'feasts and songs', 'the masters call us the best', 'honours only the great names of history had', 'known in every land', 'a tale people thought invented', 'a living legend']
 GIFT = {**{n: 'a relic nobody has studied; say "relic"' for n in (4, 6, 7, 9, 11, 12, 14, 16, 17, 19, 20)}, 2: 'a healing potion; say "potion"', 3: 'somebody who wants to join us', 5: 'somebody who wants to join us', **{n: 'a prisoner handed to us (it may be a recruit in a fort without cells, so let the words fit both: "was left with us", "is ours to deal with"); never say race or gender of this person in the text' for n in (8, 10, 13, 15, 18)}}
 T = json.load(open(V5 + '/tier-events.json'))
 def tier(r):
@@ -26,8 +27,8 @@ def tier(r):
 
 # The events that mark the company's growing fame
 Each time the company becomes better known, that week's event shows it and brings a gift. These 38 all happen in one land: {LAND[r]}. Two are written for each level of fame, and a game shows one of them, so a pair must be two different incidents. There is no {{A}} here: say "we", "our company", "one of our mercs".
-- **The gift comes BECAUSE our fame grew** (the designer, 2026-12-18: "less specific i think and more about how we got something BECUASE our fame increase"): somebody gives it, sends it or comes to us because of what they now know of us, and the text says so plainly ("they had heard of the company in the fort", "our name was enough"). The story is that link, simply told: who heard of us, what they heard, and why it made them give or come. Never a long chain of chance (a bear dug it up, then somebody mentioned our name).
-- **Show how famous we are by what people do,** by the level given; never name the level. At the low ones only a few have heard of us.
+- **The story is our fame growing, and the gift comes from it** (the designer, 2026-12-18: "less specific i think and more about how we got something BECUASE our fame increase", then on the samples: "te prestige tiers are particularly bad because it made no sense / connection to the trigger (gaining a new prestige level/ becomeing more famous)"). The player sees "our fame grew" on the card, so the first sentence shows our name spreading, by what people now do (by the level given; never name the level), and the second says who gives, sends or comes to us because of it. Nothing else happens in it: no accident, rescue, find or brawl at its centre; the only incident is people hearing of us and acting on it. The models: "Folk at the ash market have started asking who lives in the old fort. One of them walked up the road to see for himself, and asked to join us." "Carters pull off the road now when our banner passes. One left a relic at our gate, with a note: for the company everyone makes way for."
+- **At the lowest levels** we are only just noticed: the first neighbours see smoke from the fort, a carter asks whose banner that is. Fame still grows: it is never "nobody knows us".
 - **Keep the gift general** (D-1103 point 1696): the game rolls who joins, which relic, which prisoner, so the story never gives the newcomer a trade, a weapon, a past or a look, and a relic is named by its kind at most.
 - The first person of the frame belongs to this land and its people; find a different spot of this land for each (a hall, a ford, a market, a shrine, a wreck, a pass...), with its own materials, never the fort's gate twice.
 - `was` is the old story. Make a new one; keep an old idea only where it is really good. The weather and season belong to the land.''' + OUT % 'the text, 20-45 words', [x['id'] for x in xs], '\n'.join(out), None
@@ -45,8 +46,23 @@ def job(name):
     f = f'{W}/more-{name}.jsonl'
     if os.path.exists(f): return
     kind, _, arg = name.partition('-'); s, ids, body, _ = {'fe': faction, 'tier': tier, 'fixed': fixed}[kind](arg); t, k = ask(s, f'Write these {len(ids)}.\n\n{body}'); out = {x['id']: x for x in lines(t) if x.get('id') in ids}
-    bad = [i for i in ids if i not in out or not 12 <= len(out[i].get('l', '').split()) <= 52 or not 40 <= len(out[i].get('scene', '').split()) <= 150 or re.search(r'\{[AB]\}|\d', out[i]['l'])]
-    open(f, 'w').write(''.join(json.dumps(out[i], ensure_ascii=False) + '\n' for i in ids if i in out)); print(name, len(out), 'of', len(ids), 'faults', bad, k, flush=True)
+    # the zero-context reader (point 1690), here too since point 1733: a card it fails, or one with a fault, is written once more with the why
+    FD = {x['id']: x for x in map(json.loads, open(here + '/deals-factions.jsonl'))}; TI = {x['id']: x for x in T}
+    trig = lambda i: (f'our fame grew: {FAME[TI[i]["tier"]]}' if i in TI else f'the faction\'s first: {FD[i]["happens"]}' if i in FD else 'one of the events every game has (an opening, or winter)')
+    gift = lambda i: GIFT[TI[i]['tier']].split(';')[0] if i in TI else ''
+    def faulty(i): return i not in out or not 12 <= len(out[i].get('l', '').split()) <= 52 or not 40 <= len(out[i].get('scene', '').split()) <= 150 or re.search(r'\{[AB]\}|\d', out[i]['l'])
+    why = {i: 'a fault: missing, or the text or scene the wrong length, or a name slot or a figure in the text' for i in ids if faulty(i)}
+    try:
+        r, k2 = reader_read([{'id': i, 'tellings': [{'title': out[i].get('t', ''), 'text': out[i].get('l', '')}]} for i in ids if i in out], {i: {'trigger': trig(i), 'effects': [{'text': gift(i)}] if gift(i) else []} for i in ids}); k += k2
+        for i, ks in r.items(): why[i] = '; '.join(ks.values())
+    except Exception as x: print(name, 'reader:', str(x)[:120], flush=True)
+    if why:
+        blocks = {b.split(':')[0].split('\n')[0].strip(): '## ' + b for b in re.split(r'(?m)^## ', body)[1:]}
+        again = '\n\n'.join(blocks.get(i, '## ' + i) + (f'\nyour line: {json.dumps(out[i], ensure_ascii=False)}' if i in out else '') + f'\nWHY IT FAILED: {w}' for i, w in why.items())
+        try: t2, k3 = ask(s, f'These came back failed. Write each one again whole, plainer and sensible, the trigger plainly why it happened.\n\n{again}'); k += k3; out.update({x['id']: x for x in lines(t2) if x.get('id') in why})
+        except Exception as x: print(name, 'second call:', str(x)[:120], flush=True)
+    bad = [i for i in ids if faulty(i)]
+    open(f, 'w').write(''.join(json.dumps(out[i], ensure_ascii=False) + '\n' for i in ids if i in out)); print(name, len(out), 'of', len(ids), 'faults', bad, 'read again', len(why), k, flush=True)
 ALL = ['fixed'] + ['fe-' + f['id'] for f in ns['N']['factions']] + ['tier-' + r for r in dict.fromkeys(x['region'] for x in T)]
 if __name__ == '__main__':
     with ThreadPoolExecutor(int(sys.argv[1])) as ex: list(ex.map(job, sys.argv[2:] or ALL))
