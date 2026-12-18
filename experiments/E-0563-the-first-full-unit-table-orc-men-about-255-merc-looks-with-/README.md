@@ -24,6 +24,10 @@ E-0562 piloted the rules on four groups (36 looks); the designer: "ok looks good
 
 ## Result
 
+**Sample gallery (2026-12-18, the designer: "can you create an artifact of samples of 10 from the generated ones? do create the images too with codex sub").** At 270 of 1,188 groups written, `build.py sample` picked ten merc looks (ten tables, ten pose shapes; no thralls written yet) and rendered their prompts (`prompts/`); `draw.sh` drew each once on the Codex subscription, three at a time, nothing attached, no zero-context read first. 10 of 10 on the first call, no refusal, 80 to 193 s each. `check_pics.py pics`: all 1254 square, the separator full height at 72.6 to 74.7%, magenta 39 to 53% of the face strip and 0.0% of the painted panel. No vision read. Page: claude.ai/artifact/X4LK3tVzR2oVSgAQCVQFzE, waiting on the designer's read.
+
+**Checker words, rulings on the way (D-1103 point 1731):** only childlike content is out; young adults, novice, apprentice, cute, giggle, pout are fine; petite never.
+
 ## Verdict
 
 ## Next

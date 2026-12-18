@@ -457,5 +457,37 @@ def check(quiet=False):
         for f in F[:400]: print(' ', *f)
     return F
 
+# ---- render: the splash prompt (E-0559 write2.prompt, as the pilot), the race and fur in the subject line ----
+SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.'  # v5 unitart/prompts.ts
+ANIMAL = {'wolfkin': 'wolf', 'catkin': 'cat', 'dragonkin': 'dragon'}
+def subject(g, l):
+    r, gen = g['race'], g['gender']; f = l.get('fur')
+    if r in HUMAN: return f"{'An' if r == 'easterner' else 'A'} {RACE_W[r].split()[0]} human {gen}"
+    if f == 'furry': return f"A {r} {gen}, a furry anthro {ANIMAL[r]}"
+    if f == 'scales': return f"A {r} {gen}, a fully scaled anthro dragon"
+    if f == 'ears': return f"A {r} {gen}, human-skinned, with {ANIMAL[r]} ears and a tail"
+    if f == 'horns': return f"A {r} {gen}, human-skinned, with horns, a few scales and a dragon tail"
+    return f"An {r} {gen}" if r[0] in 'aeiou' else f"A {r} {gen}"
+def render_one(gid, u, D):
+    g = D['groups'][gid]; l = [x for x in g['looks'] if x['id'] == u['id']][0]
+    res = f"Restraints: {u['restraint']}." if g['kind'] == 'thrall' and u.get('restraint', 'none').strip().lower() not in ('none', 'none.', '') else None
+    sub = f"{subject(g, l)}: {u['face']}; {u['bodyText']}." + (' ' + SCALES if l.get('fur') == 'scales' else '')
+    p = prompt({'out': u['clothes'], 'res': res, 'kit': u['kit'], 'sub': sub, 'pose': u['pose'].rstrip('.'), 'view': '', 'f': u['faces'], 'set': u['setting']})
+    if l.get('fur') in ('furry', 'scales'): p = p.replace('Use: a full-body anime game splash', 'Use: a full-body anime game splash, kemono', 1)
+    os.makedirs(HERE + '/prompts', exist_ok=True); open(f"{HERE}/prompts/{u['id']}.txt", 'w').write(p + '\n'); return p
+def sample(n=10, seed=10):
+    """n written looks for the designer's first look: different tables, mercs and thralls, every moment, no shape twice."""
+    D = json.load(open(HERE + '/deal.json')); r = random.Random(seed)
+    pool = [(gid, u) for gid in D['groups'] for u in rows_of(gid) if not u.get('kept')]; r.shuffle(pool)
+    th = min(3, sum(1 for gid, u in pool if D['groups'][gid]['kind'] == 'thrall')); want = {'merc': n - th, 'thrall': th}; got, tabs, shapes, moments = [], set(), set(), Counter()
+    for gid, u in pool:
+        g = D['groups'][gid]; l = [x for x in g['looks'] if x['id'] == u['id']][0]
+        if want[g['kind']] <= 0 or g['table'] in tabs or u.get('shape') in shapes or moments[l['moment']] >= 4: continue
+        got.append((gid, u)); tabs.add(g['table']); shapes.add(u.get('shape')); moments[l['moment']] += 1; want[g['kind']] -= 1
+        if len(got) == n: break
+    for gid, u in got: render_one(gid, u, D)
+    json.dump([u['id'] for gid, u in got], open(HERE + '/samples.json', 'w'))
+    for gid, u in got: print(u['id'], '|', u['name'], '|', u.get('shape'))
+
 if __name__ == '__main__':
-    {'deal': deal, 'write': write, 'check': check}[sys.argv[1]]()
+    {'deal': deal, 'write': write, 'check': check, 'sample': sample}[sys.argv[1]]()
