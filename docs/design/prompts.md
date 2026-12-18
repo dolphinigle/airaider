@@ -17,6 +17,10 @@ The standard is the second round of the E-0553 event samples (2026-12-18), two e
 
 The first round of the same events, written before the rules below, is kept under each card on that page: the nomad counting doves "the way his people count the herd home", bookbinders stitching a thrall into a harness, a balance lesson on a clock pendulum.
 
+### The core tenet: it makes sense
+
+**Everything the AI writes must MAKE SENSE** (the designer, 2026-12-18: "in particular the core tenet is that the thing should MAKE SENSE."). A player reads it once and believes it: these people would do this, here, for this reason, and this is what came of it. Every rule below serves that one; when a rule and sense pull apart, sense wins. Every failure the samples showed was a story that did not make sense: the nomad counting doves like his herd, bookbinders stitching a thrall into a harness, a gift that came for no reason anyone could see.
+
 ### What good writing is
 
 1. **Interesting means it comes from who they are, and makes sense** (point 1735; the designer: "when you want to make things interesting you add nonsensical things. interesting should instead means its RELATED to who they are and MAKES SENSE. for example, a proud dragonkin makes sense that he is haughty and use thralls for minor things"). The spark is the people: their trait, their people's ways, their trade, their life as mercenaries in a fort (pay, drink, wounds, drills, boredom, the thralls they own). Never an odd place, an odd prop or a strange twist brought in to be unusual: that is what makes AI stories nonsensical. A plain thing a person like that would really do is the interesting one.
