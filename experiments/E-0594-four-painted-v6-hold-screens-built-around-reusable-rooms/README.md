@@ -5,7 +5,7 @@ date: 2026-12-20
 status: done
 type: lab
 question: What could a finished v6 home screen look like with the company's actual scale and reusable parts?
-verdict: Four original full-screen paintings for designer review. No layout has been selected.
+verdict: Take B’s central gate and atmosphere and D’s room recognition into the next round. Layout stays open.
 decisions: []
 commit: 0a198a26e
 ---
@@ -33,4 +33,4 @@ From this folder, `python3 prepare.py` builds the [four prompts](prompts/) from 
 
 ## Verdict
 
-Awaiting the designer’s read of the screen as a whole. These are independent paintings at a comparable stage of growth. Room counts, exact footprints, staffing and interface details can vary. The pictures do not establish placement rules or asset layers. [E-0593](../E-0593-a-modular-hold-screen-with-real-moving-workers/README.md) separately tested reusable rooms, foregrounds and worker movement.
+The designer preferred B’s atmosphere and central entrance and D’s recognizable workplaces and fidelity to the game. They disliked D’s layout. See pt 1815 and [the next concepts](../E-0595-three-pairs-of-v6-hold-concepts-around-the-centre-gate/README.md). These are independent paintings at a comparable stage of growth. Room counts, exact footprints, staffing and interface details can vary. The pictures do not establish placement rules or asset layers. [E-0593](../E-0593-a-modular-hold-screen-with-real-moving-workers/README.md) separately tested reusable rooms, foregrounds and worker movement.
