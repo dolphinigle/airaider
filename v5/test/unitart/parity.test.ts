@@ -61,7 +61,7 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
   }
 });
 
-it('uses Shaded Mini F and keeps idle B almost still in both layouts (pts 1797, 1802)', () => {
+it('uses Shaded Mini F and shows a visible breath without a head turn in both layouts (pts 1802, 1805)', () => {
   const guide = readFileSync(resolve('../docs/design/art.md'), 'utf8');
   for (const inset of [false, true]) {
     const sheet = sheetPrompt(drawn('veylan'), inset);
@@ -73,7 +73,7 @@ it('uses Shaded Mini F and keeps idle B almost still in both layouts (pts 1797, 
     expect(guide).toContain('> ' + styles[0]!.slice('Style: '.length));
     const idle = sheet.match(/2 idle B\. (.*?) 3 leisure/)![1]!;
     expect(guide).toContain('> ' + idle);
-    expect(idle).toMatch(/almost identical redraw of Idle A.*same pose, expression, head angle, gaze and equipment placement/);
+    expect(idle).toMatch(/Redraw Idle A.*torso rise visibly.*feet planted.*head angle, gaze and expression unchanged.*same grip/);
     expect(sheet).not.toMatch(/heaved up|angle any held gear up|flat cut-paper|clean flat color fills|Each A and B pair|adult proportions/);
     expect(sheet).toContain('clearly different leg outlines');
     expect(sheet).toContain('Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.');

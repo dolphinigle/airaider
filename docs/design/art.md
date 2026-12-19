@@ -71,9 +71,9 @@ For nonhumanoid enemies, replace only the proportions with “Super-deformed ani
 
 > Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.
 
-**Idle B** (`idleB`, pt 1797). Every idle pair loops between these two frames. Keep this instruction separate from the style and from the larger changes in walk, work and attack.
+**Base 2 / Idle B** (`idleB`, pt 1805). The idle loop alternates Base 1 (Idle A) and Base 2 (Idle B). Keep this instruction separate from the style and from the larger changes in walk, work and attack.
 
-> An almost identical redraw of Idle A, with only the slightest natural breathing movement. Keep the same pose, expression, head angle, gaze and equipment placement.
+> Redraw Idle A at the top of a relaxed breath. Let the torso rise visibly and the arms and clothing follow. Keep the feet planted, the head angle, gaze and expression unchanged, and the same grip on any equipment.
 
 Keep the magenta sheet and let the game add the effects (D-1245).
 
@@ -221,7 +221,7 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 
 **Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini F applies to friendly and enemy sprites alike (pts 1797, 1802). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The E-0585 illustration and E-0586/E-0587 sprite wording are approved (pts 1801–1802). Review the shared icon style next, starting with building chibis (pt 1799, E-0582). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
+**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The E-0585 illustration and E-0586/E-0587 sprite wording are approved (pts 1801–1802). Compare the [Hold concepts](../../experiments/E-0588-four-hold-concepts-at-early-middle-and-late-game/README.md) and [portrait angles](../../experiments/E-0589-current-unit-portraits-compared-with-a-fifteen-degree-turn/README.md). The shared icon style including building chibis remains open (pt 1799, E-0582). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
 
 | Review | What to show | What to judge |
 |---|---|---|
