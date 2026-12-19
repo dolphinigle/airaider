@@ -5,7 +5,7 @@ date: 2026-12-19
 status: done
 type: lab
 question: Which room shapes and depth make one mercenary company inviting and easy to read as it grows?
-verdict: Four treatments at three stages. Low decorations hid up to 16% of the walker and tall ones up to 78% in the mockup. Style awaits review.
+verdict: Four treatments at three stages. Low decorations hid up to 16% of the walker and tall ones up to 78% in the mockup. This measured walkway overlap only.
 decisions: []
 commit: 362075690
 ---
@@ -32,4 +32,4 @@ Twelve distinct opaque outputs. Eleven are 1672 × 941 and C early is 1717 × 91
 
 ## Verdict
 
-For review, try D with low decoration in front of the path, taller pieces behind it and varied outlines on a common construction grid. Keep the worktable as a separate foreground only where a worker needs to stand behind it. Those are proposals. The walk uses an 88 px figure and six selected props. The artwork and heights both differ between rows. It tests overlap, leaving actual construction, combat and room recognition for play.
+The designer clarified the brief in D-1103 pt 1810. All four treatments used Clean Cel. The irregular versions varied the roofline and silhouette. They did not test modular multi-slot rooms or shared art for adjacent Dormitories. The walk used an 88 px figure and six props of different sizes and shapes. It measured obstruction on the corridor only. For the next review, [compare finishes and room footprints separately](../../docs/design/scene-art.md#for-the-rooms-when-they-are-redone) and test the foreground inside each room.
