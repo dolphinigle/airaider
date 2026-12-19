@@ -1,0 +1,45 @@
+---
+id: E-0574
+title: GPT Image 2.6 Sunburst and Flare at Low and Medium
+date: 2026-12-19
+status: done
+type: lab
+question: At the same token rates, what does a matching image cost on 2.6 Low and Medium versus 2.5 Medium, and how does each draw cut?
+verdict: Flare and Sunburst matched on all six costs. The three images cost $0.09479 at Low and $0.14312 at Medium per model.
+decisions: []
+commit: 4699d74f2
+---
+
+## Question
+
+The designer, verbatim: "can you try gpt 2.6 low and medium too" and "then put the $ estimates for each too" and "actually i noticed 2.6 price is now same with 2.5".
+
+## Setup
+
+Reuse the three E-0573 requests for Blidger’s Chunky Mini sheet, Blidger’s C splash with faces and the pillory event. Use GPT Image 2.6 Sunburst at Low and Medium. The designer added "also try flare and sunburst. apparently flare is cheaper?" Repeat the same six draws on 2.6 Flare. Twelve paid images maximum, no retries. Verify all prompt and reference hashes against the saved receipts before sending. E-0462 found trouble with transparent sprites, so keep the opaque sheet on magenta as in E-0573. The portraits use native transparency.
+
+## Result
+
+The [art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47) shows the four matched draws per subject, the four exported expressions and the synchronized 14-pose comparison. Each price is for one request. Both 2.6 variants returned the same usage for every matched pair.
+
+| Sunburst unless specified | Sheet | Splash with faces | Event | Total |
+|---|---:|---:|---:|---:|
+| 2.5 Medium, E-0573 | $0.034800 | $0.016115 | $0.012285 | $0.063200 |
+| 2.6 Low | $0.045210 | $0.027665 | $0.021915 | $0.094790 |
+| 2.6 Medium | $0.060750 | $0.046415 | $0.035955 | $0.143120 |
+| 2.6 Flare Low | $0.045210 | $0.027665 | $0.021915 | $0.094790 |
+| 2.6 Flare Medium | $0.060750 | $0.046415 | $0.035955 | $0.143120 |
+
+The twelve new calls total $0.47582 at standard rates before discounts. [OpenAI 2.6 rates](https://developers.openai.com/api/docs/pricing) and [2.5 Sunburst rates](https://developers.openai.com/api/docs/models/gpt-image-2.5-sunburst) were $5 per million text input tokens, $8 per million image input tokens and $30 per million image output tokens. The 1280 × 1008 sheet took 736 text and 2,480 image tokens in all five cases. The output varied from 376 tokens on 2.5 Medium to 723 on 2.6 Low and 1,241 on 2.6 Medium.
+
+All 56 sprite frames cut. Flare Low’s wind-up and attack touched cell edges. The other 42 frames across the three remaining sheets passed all checks. All four 1024 × 1024 units yielded a full opaque scene and four transparent portraits each. Every unit had three visible portrait separators. The left panel measured 763 px wide after cutting on both Sunburst draws, 683 on Flare Low and 660 on Flare Medium. The difference matters for setting detail and how much space the portraits take. The event used a 1536 × 1024 opaque canvas.
+
+## Verdict
+
+At either quality, switching between these two 2.6 variants saved nothing on this set. Quality and the model generation changed token counts. The sample is one draw per treatment. The designer picks the visual result. Keep the production default unchanged.
+
+## Reproduce offline
+
+Run `bash check.sh` and `BROWSER_PATH=/usr/bin/google-chrome node compare.mjs` here with the saved originals. They run the game cutter without AI, assemble the comparison, verify the output hashes and estimated prices and rebuild `receipts.json`. The cutter uses a fixed 180 cm for all comparisons. IDs 01 to 04 are Sunburst Low, Sunburst Medium, Flare Low and Flare Medium.
+
+The authorized paid runs used Node 22 and the game client with `demo.mts --paid-six` once per model, adding `--flare` on the second run. Each request leaves a start record to prevent duplicate spend. No new text or vision requests.
