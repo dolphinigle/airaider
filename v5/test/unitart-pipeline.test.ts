@@ -488,7 +488,7 @@ image.save(sys.stdout.buffer, 'PNG')
     await expect(regenerate(input, { key: KEY, dir, fetch: bad, log: x => logged.push(x) })).rejects.toThrow(/^The splash and faces could not be drawn \(OpenAI image 400: billing\)/);
     expect(logged.map(x => [x.kind, x.status])).toEqual([['art-look', 'ok'], ['art-splash', 'fallback']]);
     expect(logged[1]!.error).toBe('OpenAI image 400: billing');
-    expect(logged[1]!.prompt.user).toMatch(/^A square 1024 × 1024 anime game splash/);
+    expect(logged[1]!.prompt.user).toMatch(/^A square 1024 × 1024 transparent PNG game asset sheet/);
   });
 });
 

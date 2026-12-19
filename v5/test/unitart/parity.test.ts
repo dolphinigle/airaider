@@ -109,13 +109,15 @@ it('D-1103 points 1599, 1781: the splash is E-0564\'s lean prompt: a full painte
   const original = drawn('veylan');
   const posed: ArtSpec = { ...original, posture: 'kneeling', vignette: 'a small forge with a rack of swords', poses: { ...original.poses, splash: 'kneels beside the anvil and hammers a blade' } };
   const splash = splashPrompt(posed), sheet = sheetPrompt(posed), [layout, left, right, ...style] = splash.split('\n');
+  expect(layout).toContain('transparent PNG game asset sheet');
   expect(layout).toContain('cyan (#00FFFF) line at 75% of the width');
   expect(left).toContain('a full painted scene to every edge');
   expect(left).toContain(`Pose: ${posed.poses.splash}.`);
   expect(left).toContain(`Place: ${posed.vignette}.`);
   expect(left).toContain(`Build: ${posed.body.replace(/\.$/, '')}.`);
   expect(left).toContain('is a grown adult with a mature adult face and adult proportions.');
-  expect(right).toMatch(/each FILLING the entire square it occupies.*transparent .*painted scene on the left stays fully opaque.*thin horizontal cyan line separates each square from the next/);
+  expect(right).toMatch(/four isolated cutout portraits.*tightly framed in its square.*thin horizontal cyan line separates each square from the next/);
+  expect(style.pop()).toBe('Background: Transparent canvas. Leave clear space (alpha 0) around each head and shoulders. Only the rectangular illustration on the left has a painted background.');
   expect(style).toEqual(Object.values(JSON.parse(readFileSync(resolve('src/unitart/illustration-style.json'), 'utf8'))));
   expect(style.map(line => line.split(':')[0])).toEqual(['Style', 'Characters', 'Setting', 'Lighting', 'No text, letters or numbers anywhere.']);
   expect(splash).not.toMatch(/magenta|#FF00FF|fading|chest-up|no lines between|\.\.|undefined/i);

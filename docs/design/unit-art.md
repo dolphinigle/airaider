@@ -423,7 +423,7 @@ The four face lines are written with the poses, after the character table, from 
   > In all four portraits, keep the head level and turned 15° toward the left edge of the image, both eyes visible.
 
 - **Each portrait is a close-up of the head and shoulders FILLING its whole square, with a thin cyan line between one square and the next** (pts 1766, 1767: "cyan one better"; replaces D-1213's gaps). Place the turn instruction immediately after “Close-ups of the head and shoulders.” Filled squares without lines run together (1 of 5 split; with lines 5 of 5, E-0564). The face cutter has to cut at these lines (the game's own redraw does, `cut.py`, point 1781; the offline set's cutter not yet).
-- **Native transparency** (pt 1787, E-0566). Request transparent output for the combined PNG. Keep the painted scene solid and retain real alpha around each portrait. The earlier keyed portraits remain usable. The bulk pipeline also accepts its original inset layout with clear gaps between faces.
+- **Native transparency** (pt 1787, E-0566). Request transparent output for the combined PNG. Keep the painted scene solid and retain real alpha around each portrait. For [v5 redraws](unit-redraw.md), ask for tightly framed cutouts and finish with the background line specifying opaque scenery on the left and PNG alpha 0 around the figures on the right (pt 1809). The earlier keyed portraits remain usable. The bulk pipeline also accepts its original inset layout with clear gaps between faces.
 - Thralls: the disposition's face quartet (dispositions.mjs); Defiant faces angry (D-0865).
 
 ## 8. The sprite sheet

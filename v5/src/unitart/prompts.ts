@@ -114,14 +114,15 @@ function fullSplashPrompt(sp: ArtSpec): string {
   const place = set === DEFAULT_VIGNETTE ? 'a plain place that fits who they are and what they are doing, at an hour and in weather that suit it' : set;
   const race = HUMAN_RACES.includes(sp.race) ? people(sp).replace(/^, |,$/g, '') || `a ${sp.gender}` : `${an(sp.race)} ${sp.gender}`;
   return [
-    `A square 1024 × 1024 anime game splash${sp.furry ? ', kemono' : ''}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.`,
+    `A square 1024 × 1024 transparent PNG game asset sheet${sp.furry ? ', kemono' : ''}. A thin vertical cyan (#00FFFF) line at 75% of the width splits it in two.`,
     [`Left: a full painted scene to every edge, with ${his} whole figure from head to feet. ${sp.gender === 'woman' ? 'A beautiful, womanly' : 'An attractive'} ${sp.name.toLowerCase()}, ${race}${kind ? `, ${kind}` : ''}.`,
       `Build: ${end(sp.body)} Face: ${end(sp.face)}${sp.details ? ` Marks: ${end(sp.details)}` : ''} ${he} is a grown adult with a mature adult face and adult proportions.`,
       `Outfit: ${end(sp.clothes)} Colours${sp.thrall ? ' of the rags' : ''}: ${end(colorText(sp.colors))} Carries: ${end(sp.gear)}`,
       `Character: ${end(sp.personality)}`,
       /^dynamic action shot\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`, `Expression: ${end(sp.expression)}`, `Place: ${end(place)}`].join(' '),
-    `In the right column: four portraits of the same ${sp.gender}, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. ${PORTRAIT_ANGLE} Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
+    `In the right column: four isolated cutout portraits of the same ${sp.gender}, stacked top to bottom, each tightly framed in its square. Close-ups of the head and shoulders. ${PORTRAIT_ANGLE} A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
     LIVE_SPLASH_STYLE,
+    'Background: Transparent canvas. Leave clear space (alpha 0) around each head and shoulders. Only the rectangular illustration on the left has a painted background.',
   ].join('\n');
 }
 
