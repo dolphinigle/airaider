@@ -30,16 +30,16 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 
 ### Prompt lines
 
-**Illustration** (pts 1789, 1793). All illustrations, including events, use the same [editable style file](../../v5/src/unitart/illustration-style.json).
+**Illustration** (pts 1789, 1793, 1794). All illustrations, including events, use the same [editable style file](../../v5/src/unitart/illustration-style.json).
 
-To change the art style, edit `rendering`. The other fields control the `opening` (including “richly detailed”), `materials` and `lighting`. The four fields form one paragraph in file order. Character, scene, pose and layout stay in the individual prompts. [Blidger’s complete B prompt](../../experiments/E-0575-clean-cel-b-versus-hand-inked-c-with-native-portraits-and-th/prompts/splash01.txt) shows the result.
+Keep “richly detailed” in the `opening` (E-0577). Edit `rendering` to change the art style independently of the opening, `materials` and `lighting`. The four fields form one paragraph in file order. Character, scene, pose and layout stay in the individual prompts. [Blidger’s complete B prompt](../../experiments/E-0575-clean-cel-b-versus-hand-inked-c-with-native-portraits-and-th/prompts/splash01.txt) shows the result.
 
 - For a picture with nobody in it, "depth behind the figures" becomes "depth".
 - E-0553 event prompts, the live redraw and offline unit art read that file. The style applies to future draws. Existing pictures stay in place.
 - Light and colour follow the picture's own place, hour and weather, never a house mood (pt 1645).
 - "High quality" means crisp, no blur from the style; never more pixels (pt 1600).
 
-**Sprite · Chunky Mini** (pt 1791). Use the [E-0570 style paragraph](../../experiments/E-0570-chunky-mini-full-sprite-sheets-for-the-seven-returning-units/prompts.json) for mercs and thralls. Enemy and boss sprites share the same finish, keeping each creature’s anatomy and menace.
+**Sprite · Chunky Mini** (pts 1791, 1794). Use the [E-0570 style paragraph](../../experiments/E-0570-chunky-mini-full-sprite-sheets-for-the-seven-returning-units/prompts.json) for mercs and thralls. Enemy and boss sprites share the same finish, keeping each creature’s anatomy and menace.
 
 > Exaggerated chunky graphic miniatures of adult adventurers. Super-deformed, 2.5 heads tall, enormous expressive brow shapes, oversized hands and boots, stocky torsos, chunky oversized tools. Broad confident thick cartoon strokes, very few interior lines, large solid patches of bright color, one flat cut-paper shadow, almost like a screenprint. Retain unmistakable adult features.
 
@@ -152,7 +152,8 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 ## 7. How art is made and checked
 
 - **Table first.** Write and check the concepts, show a small sample to the designer, then draw the set (E-0208, E-0557).
-- **Use the Codex subscription whenever possible** (pts 1689, 1793). Pass each prompt verbatim in a fresh call. For paid offline work use Medium, High with the designer’s approval (D-1203), and Batch for full sets (D-0587). In-game redraws offer Sunburst 2.5 and 2.6, each at Low, Medium or High ([unit redraw](unit-redraw.md)). No Grok pictures (pt 1569).
+- **Offline one-offs.** Use the Codex subscription whenever possible (pts 1689, 1793, 1794). Pass each prompt verbatim in a fresh call. For paid offline work use Medium, High with the designer’s approval (D-1203), and Batch for full sets (D-0587).
+- **On demand in game.** Offer GPT Image 2.5 and 2.6 Sunburst, each at Low, Medium and High. Default to **2.5 Medium** (pt 1794, [unit redraw](unit-redraw.md)). No Grok pictures (pt 1569).
 - **Subscription image quality.** The designer judged the Codex samples almost identical in quality to GPT Image 2.6 Sunburst High (E-0574, E-0575). The underlying model and quality setting remain unconfirmed (E-0462).
 - **Flare is ruled out** for game art (pt 1792). In E-0574 it cost the same as Sunburst on all six matched pairs and the designer preferred Sunburst.
 - **A vision read only when a function needs it** (pts 1692, 1701): code checks first (size, layout, alpha, edges, keyed share); a vision read runs only when the game needs something from the picture, such as a sprite's height and its particle-effect anchors. Quality checks piggyback on that read (an extra arm, a missing hand, clipping, a genital); no read runs only to check quality. One read per picture version (D-1251, D-1266).

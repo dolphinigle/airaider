@@ -5,8 +5,8 @@ date: 2026-12-19
 status: done
 type: lab
 question: Does the phrase “richly detailed” add anything to Clean Cel when concrete material and lighting instructions remain?
-verdict: The shorter event prompt still yielded a detailed town square. One pair per subject cannot isolate a consistent effect.
-decisions: []
+verdict: Keep “richly detailed” in the shared Clean Cel B opening by designer choice (pt 1794).
+decisions: [D-1103]
 commit: 708d8fb3c
 ---
 
@@ -24,7 +24,7 @@ The [art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47) 
 
 ## Verdict
 
-“Richly detailed” was unnecessary for the observed level of scenery in this example. Keep the tested opening until the designer reviews the two pairs. The phrase can be removed from `opening` in `v5/src/unitart/illustration-style.json` independently of `rendering`.
+The designer chose to keep “richly detailed” in the shared Clean Cel B opening (D-1103 pt 1794). The shorter prompt also produced detailed scenery. With one pair per subject and changes in composition, the comparison cannot establish how reliably the phrase affects detail. The `opening` remains editable independently of `rendering` in [the shared style file](../../v5/src/unitart/illustration-style.json).
 
 ## Reproduce offline
 

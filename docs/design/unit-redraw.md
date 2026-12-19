@@ -73,7 +73,7 @@ Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-sugg
 
 ## 5. Models and where the calls run
 
-- **Images:** GPT Image 2.6 Sunburst and 2.5 Sunburst each offer Low, Medium and High in Art AI (pt 1793). The default is 2.5 Medium. Send the chosen model and quality directly for both calls and record them in the AI log (D-0581). The CLI accepts a version and quality after the part, for example `regen m1 splash 2.6 high`. No re-rolls. The combined splash and faces request uses `background: transparent` (pt 1787). Sprite sheets use `background: opaque` on flat magenta (D-1245).
+- **Images:** GPT Image 2.6 Sunburst and 2.5 Sunburst each offer Low, Medium and High in Art AI (pts 1793, 1794). The default is 2.5 Medium. Send the chosen model and quality directly for both calls and record them in the AI log (D-0581). The CLI accepts a version and quality after the part, for example `regen m1 splash 2.6 high`. No re-rolls. The combined splash and faces request uses `background: transparent` (pt 1787). Sprite sheets use `background: opaque` on flat magenta (D-1245).
 - **The look write:** gpt-6-luna, medium.
 - **The height and effects read:** D-1208 says gpt-6-luna medium for art drawn in play and Haiku for art made ahead for offline play. The v76 read was tested on Haiku only: run it once on Luna on E-0429's two v76 sheets before the online path ships (Claude's flag).
 - v5's AI proxy (`v5/server/main.ts`, `/ai/chat`) has no image route yet; the OpenAI key lives there.
