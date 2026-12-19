@@ -5,7 +5,7 @@ date: 2026-12-19
 status: done
 type: lab
 question: At the same token rates, what does a matching image cost on 2.6 Low and Medium versus 2.5 Medium, and how does each draw cut?
-verdict: Flare and Sunburst matched on all six costs. The three images cost $0.09479 at Low and $0.14312 at Medium per model.
+verdict: The designer found Codex subscription quality almost identical to 2.6 Sunburst High. The actual subscription model and setting remain unconfirmed. Flare and Sunburst matched on all six costs.
 decisions: []
 commit: 4699d74f2
 ---
@@ -35,6 +35,10 @@ The twelve new calls total $0.47582 at standard rates before discounts. [OpenAI 
 All 56 sprite frames cut. Flare Low’s wind-up and attack touched cell edges. The other 42 frames across the three remaining sheets passed all checks. All four 1024 × 1024 units yielded a full opaque scene and four transparent portraits each. Every unit had three visible portrait separators. The left panel measured 763 px wide after cutting on both Sunburst draws, 683 on Flare Low and 660 on Flare Medium. The difference matters for setting detail and how much space the portraits take. The event used a 1536 × 1024 opaque canvas.
 
 ## Verdict
+
+The designer on the five-column comparison (E-0574 and E-0575), verbatim: "ok pls record, dcodex sub is very likely to be 2.6 sunburst high. almost identical quality"
+
+The designer considers 2.6 Sunburst High the likely setting behind the Codex subscription based on visual quality. E-0462 left the actual model and quality unresolved. The comparison supplies a visual reference only. The recorded High prices apply to the direct API calls.
 
 At either quality, switching between these two 2.6 variants saved nothing on this set. Quality and the model generation changed token counts. The sample is one draw per treatment. The designer ruled out Flare (D-1103 pt 1792). Keep the production default unchanged.
 
