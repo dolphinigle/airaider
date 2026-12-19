@@ -931,6 +931,24 @@
    ]
   },
   {
+   "name": "chains",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "iron"
+      ]
+     ],
+     "note": "iron links, forged shut",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "cages",
    "tier": 3,
    "raw": false,
@@ -941,10 +959,10 @@
      "recipes": [
       [
        "steel",
-       "rope"
+       "chains"
       ]
      ],
-     "note": "steel bars lashed shut: nothing breaks out",
+     "note": "steel bars chained shut: nothing breaks out",
      "flagged": false
     }
    ]
@@ -1018,11 +1036,11 @@
      "recipes": [
       [
        "steel",
-       "linen",
-       "buckles"
+       "chains",
+       "linen"
       ]
      ],
-     "note": "steel plate and rings over a padded linen coat, buckled on",
+     "note": "steel plate and chainmail over a padded linen coat",
      "flagged": false
     }
    ]
@@ -1229,6 +1247,26 @@
       ]
      ],
      "note": "manure and bone meal quickened with mana",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "elixir",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "mandrake",
+       "potion",
+       "honey"
+      ]
+     ],
+     "note": "a potion strengthened with mandrake and sweetened with honey",
      "flagged": false
     }
    ]
@@ -1979,6 +2017,47 @@
    ]
   },
   {
+   "name": "wands",
+   "tier": 2,
+   "raw": false,
+   "notMade": true,
+   "sources": [
+    {
+     "building": "Mage Tower",
+     "gathered": false,
+     "recipes": [
+      [
+       "mana",
+       "wood"
+      ]
+     ],
+     "note": "a carved stick charged with mana: magic's armaments, for other scenarios",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "fine wands",
+   "tier": 4,
+   "raw": false,
+   "notMade": true,
+   "sources": [
+    {
+     "building": "Mage Tower",
+     "gathered": false,
+     "recipes": [
+      [
+       "wands",
+       "hardwood",
+       "runestones"
+      ]
+     ],
+     "note": "a hardwood wand set with a rune: for other scenarios",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "magic scrolls",
    "tier": 3,
    "raw": false,
@@ -2650,9 +2729,9 @@
    },
    {
     "tier": 4,
-    "label": "Prosthetics",
+    "label": "Elixir",
     "goods": [
-     "machinery"
+     "elixir"
     ]
    }
   ],
@@ -2926,9 +3005,9 @@
    },
    {
     "tier": 3,
-    "label": "Irons",
+    "label": "Chains",
     "goods": [
-     "iron tools"
+     "chains"
     ]
    },
    {
@@ -3189,8 +3268,8 @@
   {
    "building": "Colosseum",
    "tier": 4,
-   "label": "Arena Surgeons",
-   "good": "medicines"
+   "label": "Arena Elixirs",
+   "good": "elixir"
   },
   {
    "building": "Salon",
@@ -3679,6 +3758,24 @@
    "good": "silk"
   },
   {
+   "building": "Broker's Hall",
+   "tier": 2,
+   "label": "Shackles",
+   "good": "chains"
+  },
+  {
+   "building": "Broker's Hall",
+   "tier": 3,
+   "label": "Food Rewards",
+   "good": "jerky"
+  },
+  {
+   "building": "Broker's Hall",
+   "tier": 4,
+   "label": "Mandrake Draughts",
+   "good": "mandrake"
+  },
+  {
    "building": "Training Ground",
    "tier": 2,
    "label": "Sparring",
@@ -3875,7 +3972,9 @@
   }
  },
  "notMade": [
-  "winterwear"
+  "winterwear",
+  "wands",
+  "fine wands"
  ],
  "categories": [
   {
@@ -3986,10 +4085,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Arena Surgeons",
+     "name": "Arena Elixirs",
      "tier": 4,
      "consumes": [
-      "medicines"
+      "elixir"
      ]
     }
    ],
@@ -4991,6 +5090,12 @@
      "good": "iron tools"
     },
     {
+     "kind": "yield",
+     "name": "chains",
+     "tier": 2,
+     "good": "chains"
+    },
+    {
      "kind": "toggle",
      "name": "Coal Hearth",
      "tier": 2,
@@ -5137,6 +5242,12 @@
      "name": "growth serum",
      "tier": 4,
      "good": "growth serum"
+    },
+    {
+     "kind": "yield",
+     "name": "elixir",
+     "tier": 4,
+     "good": "elixir"
     },
     {
      "kind": "toggle",
@@ -5549,6 +5660,12 @@
      "good": "runestones"
     },
     {
+     "kind": "yield",
+     "name": "wands",
+     "tier": 2,
+     "good": "wands"
+    },
+    {
      "kind": "toggle",
      "name": "Scribed Sigils",
      "tier": 2,
@@ -5569,6 +5686,12 @@
      "consumes": [
       "potion"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "fine wands",
+     "tier": 4,
+     "good": "fine wands"
     },
     {
      "kind": "yield",
@@ -6237,10 +6360,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Prosthetics",
+     "name": "Elixir",
      "tier": 4,
      "consumes": [
-      "machinery"
+      "elixir"
      ]
     }
    ],
@@ -6770,10 +6893,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Irons",
+     "name": "Chains",
      "tier": 3,
      "consumes": [
-      "iron tools"
+      "chains"
      ]
     },
     {
@@ -7011,9 +7134,33 @@
    "opens": 2,
    "upgrades": [
     {
+     "kind": "toggle",
+     "name": "Shackles",
+     "tier": 2,
+     "consumes": [
+      "chains"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Second Request",
      "tier": 2
+    },
+    {
+     "kind": "toggle",
+     "name": "Food Rewards",
+     "tier": 3,
+     "consumes": [
+      "jerky"
+     ]
+    },
+    {
+     "kind": "toggle",
+     "name": "Mandrake Draughts",
+     "tier": 4,
+     "consumes": [
+      "mandrake"
+     ]
     }
    ],
    "prestigeBonus": "",
