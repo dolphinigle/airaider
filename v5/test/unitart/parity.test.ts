@@ -47,8 +47,24 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
       expect(splashLayoutStyle(splashPrompt({ ...sp0, faces: tidy(sp0).faces }, true))).toBe(splashLayoutStyle(raw(`sep/${m}-v76-prompt.txt`)));
     });
     it(`${m}: the sheet prompt`, () => {
-      expect(withoutReference(pre919(pre1057(sheetPrompt(v76spec(drawn(m), m)))))).toBe(withoutReference(raw(`art/${m}-v76-sheet-prompt.txt`)));
+      const previous = raw(`art/${m}-v76-sheet-prompt.txt`);
+      const sheet = sheetPrompt(v76spec(drawn(m), m));
+      // Point 1791 replaces just the style here. The ink line is already covered by noInk.
+      const oldStyle = previous.split('\n').find(line => line.startsWith('Style: '))!;
+      expect(withoutReference(pre919(pre1057(sheet.replace(/^Style: .*$/m, oldStyle))))).toBe(withoutReference(previous));
     });
+  }
+});
+
+it('uses the approved Chunky Mini paragraph and ink for both sheet layouts', () => {
+  const samples: string[] = JSON.parse(readFileSync(resolve('../experiments/E-0570-chunky-mini-full-sprite-sheets-for-the-seven-returning-units/prompts.json'), 'utf8'));
+  const style = samples[0]!.split('\n')[2]!;
+  expect(readFileSync(resolve('../docs/design/art.md'), 'utf8')).toContain('> ' + style);
+  for (const inset of [false, true]) {
+    const sheet = sheetPrompt(drawn('veylan'), inset);
+    expect(sheet.split('\n').filter(line => line.startsWith('Style: '))).toEqual(['Style: ' + style]);
+    expect(sheet).toContain('Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.');
+    expect(sheet).not.toMatch(/3\.5 heads tall|glossy highlight/);
   }
 });
 

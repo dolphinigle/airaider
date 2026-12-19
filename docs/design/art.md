@@ -23,7 +23,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
 1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
-2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Keep the flat cel shapes readable in motion.
+2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Chunky Mini** (pt 1791).
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size.
 
 **Illustrations use hand-inked cel shading** ([C in the seven-unit comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pt 1785, E-0565). The early mercs’ crisp contours, hatched shadows and expressive faces carry across humans, furry and scaled characters (D-0311, E-0041 run 11C). Keep full painted backgrounds, material detail and the light of the place, hour and weather.
@@ -39,7 +39,13 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 - Light and colour follow the picture's own place, hour and weather, never a house mood (pt 1645).
 - "High quality" means crisp, no blur from the style; never more pixels (pt 1600).
 
-**Sprite** (every sprite sheet: mercs, thralls, enemies, bosses; pts 924, 1057, 1077, 1146, 1692: "sprite shoul keep their flat cel"). Flat cel: the `MINI` style line and the ink line in `v5/src/unitart/prompts.ts`: compact mini anime figures about 3.5 heads tall, a bold even near-black outline, flat colours with one hard shadow and one highlight, shapes that read small. The sprite-specific “Ink and paint” instruction stays on sheets only (pt 1146).
+**Sprite · Chunky Mini** (pt 1791). Use the [E-0570 style paragraph](../../experiments/E-0570-chunky-mini-full-sprite-sheets-for-the-seven-returning-units/prompts.json) for mercs and thralls. Enemy and boss sprites share the same finish, keeping each creature’s anatomy and menace.
+
+> Exaggerated chunky graphic miniatures of adult adventurers. Super-deformed, 2.5 heads tall, enormous expressive brow shapes, oversized hands and boots, stocky torsos, chunky oversized tools. Broad confident thick cartoon strokes, very few interior lines, large solid patches of bright color, one flat cut-paper shadow, almost like a screenprint. Retain unmistakable adult features.
+
+> Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.
+
+These are the `MINI` and `INK_SHEET` lines in `v5/src/unitart/prompts.ts`. The ink instruction is for sprites only (pt 1146). Keep the magenta sheet and let the game add the effects (D-1245).
 
 **Icon** (icons and chibis, D-0550, D-0551, pt 1783): one bold object filling about 70% of its square, a thick dark outline, chunky shapes, at most three objects, no small details, no text; drawn on a transparent background, the UI adds any backing colour.
 
@@ -98,7 +104,7 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 
 ## 5. Writing an image prompt: what makes a picture look good
 
-Use section 2’s illustration line for splashes, portraits and scenes, flat cel for sprites, and the icon treatment for icons and chibis. Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
+Use section 2’s illustration line for splashes, portraits and scenes, Chunky Mini for sprites, and the icon treatment for icons and chibis. Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
 
 | # | Line | What it says | Source |
 |---|---|---|---|

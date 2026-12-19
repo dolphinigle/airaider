@@ -1,0 +1,170 @@
+[
+  {
+    "name": "event09",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "size": "1536x1024",
+    "background": "opaque",
+    "prompt": "b75d2a1e1b138717e4aaec885fe4d07a771dad9f7eb5b830245702a45e6e045a",
+    "sources": [],
+    "inputs": [],
+    "output": "c285093d481fc2c1db456bd1844581412f66ca5293e5b524ef5142cb85bcb64b",
+    "usage": {
+      "input_tokens": 399,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 399
+      },
+      "output_tokens": 343,
+      "output_tokens_details": {
+        "image_tokens": 343,
+        "text_tokens": 0
+      },
+      "total_tokens": 742
+    },
+    "usd": 0.012285
+  },
+  {
+    "name": "sheet01",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "size": "1280x1008",
+    "background": "opaque",
+    "prompt": "94523b7a21de2c1f5b7298ff9f7ab57bd0ddac1f4da36d16c0e3412ccb0c75e7",
+    "sources": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "613ec59a7186a3074d1536ba00156bf7d56f7ba2aaab9c485266f07aa6723f40"
+    ],
+    "inputs": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "51e81ca8b45adccf0254d397edde26fdcb4e67a566c0c3777e792ca69440fd1d"
+    ],
+    "output": "19d78ea6edb5b6e1a547c6cba5bb58839a8afde15801d9a8341e2adf2b72c393",
+    "usage": {
+      "input_tokens": 3216,
+      "input_tokens_details": {
+        "image_tokens": 2480,
+        "text_tokens": 736
+      },
+      "output_tokens": 376,
+      "output_tokens_details": {
+        "image_tokens": 376,
+        "text_tokens": 0
+      },
+      "total_tokens": 3592
+    },
+    "usd": 0.0348
+  },
+  {
+    "name": "sheet05",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "size": "1280x1008",
+    "background": "opaque",
+    "prompt": "37f25f858b08f3ee241fa68911138c85eaed9d08315430507a5b7ceee913c355",
+    "sources": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "f5f46a1b2f1045d184d48774fbdb42fa42b9ff42dded72e339e15146d164f5f4"
+    ],
+    "inputs": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "dc9cbd73ccd018bcb6a20ffbe694b44c5f65292277dd025cd63c4a5d73c43d78"
+    ],
+    "output": "97229b7bc0188c9261bb523ba588418e7cc0d36bdc48af78426aadb77f9807da",
+    "usage": {
+      "input_tokens": 3210,
+      "input_tokens_details": {
+        "image_tokens": 2480,
+        "text_tokens": 730
+      },
+      "output_tokens": 376,
+      "output_tokens_details": {
+        "image_tokens": 376,
+        "text_tokens": 0
+      },
+      "total_tokens": 3586
+    },
+    "usd": 0.03477
+  },
+  {
+    "name": "sheet07",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "size": "1280x1008",
+    "background": "opaque",
+    "prompt": "2fb0051d2e6a89c3f5c96f2697b6b93f9eb3b2dd3af96985401c8c717b432518",
+    "sources": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "bd28753ffd2b0d9a04912d34d7df2cf74c222104817c29db78427b52203db591"
+    ],
+    "inputs": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "1f6574be5308d450781a63c104c0aa50cceedb3bf8a8562e59967750e890d80f"
+    ],
+    "output": "6b92b95c36a959845b0e5ad4c6358f18e16f10bf5635d9aa8c0b93edd147cebc",
+    "usage": {
+      "input_tokens": 3208,
+      "input_tokens_details": {
+        "image_tokens": 2480,
+        "text_tokens": 728
+      },
+      "output_tokens": 376,
+      "output_tokens_details": {
+        "image_tokens": 376,
+        "text_tokens": 0
+      },
+      "total_tokens": 3584
+    },
+    "usd": 0.03476
+  },
+  {
+    "name": "splash01",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "size": "1024x1024",
+    "background": "transparent",
+    "prompt": "2914d67f5dcec3719e8470d57f3b0e25cd71412f6326846f7c81c9c6889be4c2",
+    "sources": [],
+    "inputs": [],
+    "output": "bab34014706946994f2e4bf0248f4ce028bd677dafa90471358ab363cefc8e9a",
+    "usage": {
+      "input_tokens": 589,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 589
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 1028
+    },
+    "usd": 0.016115
+  },
+  {
+    "name": "splash07",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "medium",
+    "size": "1024x1024",
+    "background": "transparent",
+    "prompt": "82735122280fd95df4d283a0e81fb7d182dc83009da9a1f08e2b959190b9127e",
+    "sources": [],
+    "inputs": [],
+    "output": "ef896e7cc958f52658c77c50ca4166f2e2257595441959fba7b2294da21dc882",
+    "usage": {
+      "input_tokens": 410,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 410
+      },
+      "output_tokens": 439,
+      "output_tokens_details": {
+        "image_tokens": 439,
+        "text_tokens": 0
+      },
+      "total_tokens": 849
+    },
+    "usd": 0.01522
+  }
+]
