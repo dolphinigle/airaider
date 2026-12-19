@@ -169,7 +169,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs, onLast }: Scree
   const data = useHoldData(), painted = v.art === 'painted', building = v.layer === 'build', decorating = v.layer === 'decor';
   const world = useRef<BuildWorld>({ fr: { top: 0, bot: 0, w: 0, h: 0, hw: 0 }, items: [], toWorld: () => ({ x: 0, y: 0, inside: false }) });
   const bm = useBuild({ s, act, toast, world, mode: building ? 'build' : decorating ? 'decor' : null });
-  const { frame: fr, items } = useMemo(() => sceneOf(bm.view, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors, gates: data.gates }), [bm.view, v.art, v.fg, v.layer, season, biome, tier, data.anchors, data.gates]);
+  const { frame: fr, items } = useMemo(() => sceneOf(bm.view, { art: v.art, fg: v.fg, layer: v.layer, season, biome, tier, anchors: data.anchors }), [bm.view, v.art, v.fg, v.layer, season, biome, tier, data.anchors]);
   const rooms = items.filter(i => i.name !== undefined && i.layer === 1);
   const fx = useRaiseFxs(useMemo(() => [...Object.values(s.base.buildings).map(b => [b.name, b.tier] as [string, number]),
     ...Object.entries(s.base.hold.slots).flatMap(([k, v]) => (v === '' ? [[slotFx(k), 1] as [string, number]] : []))], [s]));
@@ -200,7 +200,7 @@ export function Hold({ s, cs, send, act, toast, prefs, setPrefs, onLast }: Scree
   // point 913: the floating panels (App.tsx's stock panel and hero list) stay within the stage's height, the Build or Decorate tray's included
   useEffect(() => { if (size.h) document.documentElement.style.setProperty('--stage-h', `${size.h}px`); }, [size.h]);
   useEffect(() => () => { document.documentElement.style.removeProperty('--stage-h'); }, []);
-  const fit = fitOf(fr, size.w, size.h); // the hold's own width: the gatehouse's band right of it is panned to, never fitted
+  const fit = fitOf(fr, size.w, size.h); // the hold's own width
   const [cam, setCam] = useState<Cam>(() => ({ k: 1, fx: fr.hw / 2, fy: fr.h / 2 })); // opens on the hold's middle (a world lower than the stage: its ground at the bottom)
   const place = (c: Cam): { S: number; tx: number; ty: number } => {
     const S = fit * c.k;

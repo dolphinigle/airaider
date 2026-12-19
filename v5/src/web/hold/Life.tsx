@@ -6,17 +6,17 @@
 
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
-import { P, buildingKey, holdOrder, needScore, slotOf } from '../../engine/index';
+import { GATE, buildingKey, holdOrder, needScore, slotOf } from '../../engine/index';
 import { Frames } from '../ui';
 import { mercImg, mercPlay, type Act } from '../look';
 import { SpriteFx } from '../stage/SpriteFx';
 import { MH, POST, RH, RW, colX, floorLine, walkLine, type Frame } from './geom';
 import type { Item } from './scene';
-import { BREAK, GATE, SPEED, along, lifeOf, pathTo, pickBreak, postX, useLoop, walking, type Body, type Flight, type Path } from './life';
+import { BREAK, ROAD, SPEED, roadAt, along, lifeOf, pathTo, pickBreak, postX, useLoop, walking, type Body, type Flight, type Path } from './life';
 
 type Spot = { floor: number; x: number };
-// D-1103 point 1177: a loaned merc stands outside on the ground's right dirt walk, by the gatehouse (pan right to see it, as the gatehouse), facing it
-const spotOf = (b: Pick<Body, 'cell' | 'i' | 'n'> & { room?: string }): Spot => (b.room === GATE ? { floor: 0, x: colX(P.hold.cols) + RW * 0.55 + 90 * b.i } : { floor: b.cell.floor, x: colX(b.cell.col) + RW * postX(b.i, b.n) });
+// D-1103 points 1177, 1826: a loaned merc waits at the Gate, beside the arch (its way kept clear), left and right in turn
+const spotOf = (b: Pick<Body, 'cell' | 'i' | 'n'> & { room?: string }): Spot => (b.room === GATE ? { floor: b.cell.floor, x: colX(b.cell.col) + RW * (b.i % 2 ? 0.88 - 0.05 * (b.i >> 1) : 0.12 + 0.05 * (b.i >> 1)) } : { floor: b.cell.floor, x: colX(b.cell.col) + RW * postX(b.i, b.n) });
 /** A visitor on a break stands mid-room. */
 const visitSpot = (cell: { col: number; floor: number }): Spot => ({ floor: cell.floor, x: colX(cell.col) + RW * 0.5 });
 /** Each stair's flight from the scene's stair items: the foot at .1 of the picture's width on the lower walking line, the head at .9 on the upper. */
@@ -47,7 +47,7 @@ function PitSprite({ m }: { m: Merc }) {
 }
 const at = (x: number, feet: number): CSSProperties => ({ transform: `translate(${x}px, ${feet - MH * 0.985}px)` });
 
-type Trip = { id: string; path: Path; t0: number; kind: 'move' | 'out' | 'back' };
+type Trip = { id: string; path: Path; t0: number; kind: 'move' | 'out' | 'back'; road?: Spot }; // road: it comes down the road into the Gate first (the arch's spot)
 type Brk = { id: string; to: string; phase: 'out' | 'stay' | 'back' };
 /** Each merc's last spot this session (it outlives the screen: a job changed on the Jobs screen walks when the hold shows again). */
 const seen = new Map<string, { week: string; room: string } & Spot>(); // week: `${seed}:${week}` (a new game starts afresh)
@@ -64,22 +64,27 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   const flights = useMemo(() => flightsOf(fr, items), [fr, items]);
   const [trips, setTrips] = useState<Trip[]>([]);
   const [brk, setBrk] = useState<Brk | null>(null);
+  // the arrivals not yet walked in: the hold shows for a moment before the week's paper opens over it, so one cut short starts again when the hold is back (point 1826)
+  const coming = useRef(new Set<string>());
+  useEffect(() => { const c = coming.current; return () => { for (const id of c) seen.delete(id); c.clear(); }; }, []);
   const live = useRef({ fr, flights, bodies, brk }); live.current = { fr, flights, bodies, brk };
   const walk = (a: Spot, b: Spot): Path | null => pathTo(f => walkLine(live.current.fr, f), live.current.flights, a, b);
   const mercs = useMemo(() => new Map([...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? [])].map(m => [m.id, m])), [s]); // point 1085: thralls drawn too; point 1104: a captive trainee at the Pit
 
   // a merc whose room changed this week walks from its last spot to its new one
   useEffect(() => {
+    const known = [...seen.values()].some(x => x.week.startsWith(`${s.seed}:`)), arch = roomSpot(GATE), joined = new Set(s.roster.mercs.map(m => m.id)); // known: the hold has been in view this game, so a merc never seen is new
     const add: Trip[] = [], calm = calmNow(), week = `${s.seed}:${s.week}`, back = cameBack(s), t0 = performance.now();
     let k = 0;
     for (const b of bodies) {
       const sp = spotOf(b), was = seen.get(b.id);
       seen.set(b.id, { week, room: b.room, ...sp });
       // D-1103 point 1309 (the designer: "mercs who just finished behing loaned or from quests, should start their day from the gate and walk
-      // into the fort (flavor only)"): the week's first sight of a unit back from last week's quest or loan walks it in from the gate, one by one
-      if (on && !calm && (!was || was.week !== week) && back.has(b.id) && b.room !== GATE) {
-        const p = walk(spotOf({ room: GATE, cell: b.cell, i: 0, n: 1 }), sp);
-        if (p) { add.push({ id: b.id, path: p, t0: t0 + 900 * k++, kind: 'move' }); continue; }
+      // into the fort (flavor only)"): the week's first sight of a unit back from last week's quest or loan walks it in from the gate, one by one;
+      // point 1826: down the road and through the Gate's arch, and a merc who joined since too
+      if (on && !calm && arch && b.room !== GATE && (back.has(b.id) ? !was || was.week !== week : known && !was && joined.has(b.id))) {
+        const p = walk(arch, sp);
+        if (p) { add.push({ id: b.id, path: p, t0: t0 + 900 * k++, kind: 'move', road: arch }); coming.current.add(b.id); continue; }
       }
       if (!on || calm || !was || was.week !== week || was.room === b.room) continue;
       const p = walk(was, sp);
@@ -121,8 +126,13 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   useLoop(now => {
     const using = new Set<number>(), done: Trip[] = [];
     for (const t of trips) {
-      const w = along(t.path, ((now - t.t0) / 1000) * SPEED), el = els.current.get(t.id);
-      if (w.done) { done.push(t); continue; }
+      const el = els.current.get(t.id), e = (now - t.t0) / 1000 - (t.road ? ROAD.secs : 0);
+      if (t.road && el) { // down the road: small and far at first; unseen until its turn
+        el.style.opacity = now < t.t0 ? '0' : '1';
+        if (e < 0) { const r = roadAt(1 + e / ROAD.secs); el.style.transform = `translate(${t.road.x}px, ${floorLine(live.current.fr, t.road.floor) - RH * (1 - r.y) - MH * 0.985 * r.size}px) scale(${r.size})`; continue; }
+      }
+      const w = along(t.path, e * SPEED);
+      if (w.done) { done.push(t); coming.current.delete(t.id); continue; }
       if (w.stair != null) using.add(w.stair);
       if (el) { el.style.transform = at(w.at[0], w.at[1]).transform!; el.classList.toggle('flip', w.dir < 0); }
     }
@@ -149,7 +159,7 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   const walkers = useMemo(() => !on ? null : <>
     {trips.map(t => {
       const m = mercs.get(t.id), w = along(t.path, 0);
-      return m && <div key={`${t.id}:${t.t0}`} className={`hmerc walker${w.dir < 0 ? ' flip' : ''}`} data-unit={t.id} data-testid="walker" ref={el => { if (el) els.current.set(t.id, el); else els.current.delete(t.id); }} style={at(w.at[0], w.at[1])}>
+      return m && <div key={`${t.id}:${t.t0}`} className={`hmerc walker${w.dir < 0 ? ' flip' : ''}`} data-unit={t.id} data-testid="walker" ref={el => { if (el) els.current.set(t.id, el); else els.current.delete(t.id); }} style={{ ...at(w.at[0], w.at[1]), ...(t.road ? { opacity: 0 } : {}) }}>
         <Sprite m={m} act="walk" /></div>;
     })}
   </>, [on, trips, mercs]);

@@ -23,7 +23,7 @@ import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
 import { uniqueBonus } from './bonus';
 import { CONTROL_ROOMS, mpText, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
-import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, startItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+import { GATE, LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, startItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
 export { needItems, startItems };
 
 const EPS = 1e-9;
@@ -207,6 +207,8 @@ export function projectedPrestigeWp(s: GameState, away: string[]): Record<string
 
 /** Prestige held from the base as it stands and what ran this week (balance.md "Prestige"); no state change. `wps`: the
  * Prestige buildings' work points to count (this week's by default, as runHomeWork stored them; projectedPrestigeWp for next week). */
+/** D-1103 point 1826: the Prestige the Gate gives at a tier, in all. */
+export const gatePrestige = (tier: number): number => P.prestige.gate[Math.min(P.prestige.gate.length, Math.max(1, tier)) - 1]!;
 export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.base.wp): { sources: Record<string, number>; details: Record<string, PrestigeDetail[]> } {
   const pr = P.prestige, bs = Object.values(s.base.buildings);
   const src: Record<string, number> = {
@@ -219,6 +221,11 @@ export function prestigeContributions(s: GameState, wps: Record<string, Wp> = s.
   };
   for (const b of bs) {
     if (!isPrestigeBuilding(b.name)) continue;
+    if (b.name === GATE) { // D-1103 point 1826: its tier's fixed Prestige, staffed by nobody
+      src[GATE] = gatePrestige(b.tier);
+      details[GATE] = [{ id: 'gate', name: 'The Gate itself', amount: src[GATE]! }];
+      continue;
+    }
     const w = wps[b.name], out = w?.wp ?? 0;
     if (out <= 0) continue; // nobody working (D-0666: no Prestige unstaffed), dimmed to 0%, or not run yet
     const work = pr.buildingPerW * out; // D-0665, D-0666: each point of work counts the same, whatever the places; no flat part a tier

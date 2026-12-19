@@ -19,7 +19,7 @@ describe('the must-happen events queue', () => {
     for (let n = 3; n <= P.prestige.standings.length; n++) { expect(rungManpower(start(n))).toBe(1); expect(rung(start(n)).prize).toBe(true); }
     const rank = (k: number): number => (rung(k).prize ? (rung(k).kind === 'box' ? 0 : 10) + rung(k).star : -1);
     for (let n = 3; n <= P.prestige.standings.length; n++) for (let k = start(n) + 1; k < (P.prestige.standings[n] ? start(n + 1) : P.prestige.ladder.rungs.length); k++) { expect(rank(k)).toBeLessThanOrEqual(rank(start(n))); expect(rung(k).extra).toBeUndefined(); }
-    expect([24, 32, 36, 40].map(at => { const k = P.prestige.ladder.rungs.findIndex(r => r[0] === at); return `${rungManpower(k)} ${rung(k).kind}`; })).toEqual(['1 relicUnknown', '1 item', '0 box', '1 recruit']); // the designer's four
+    expect([34, 42, 46, 50].map(at => { const k = P.prestige.ladder.rungs.findIndex(r => r[0] === at); return `${rungManpower(k)} ${rung(k).kind}`; })).toEqual(['1 relicUnknown', '1 item', '0 box', '1 recruit']); // the designer's four
     // data/tier-events.json was written for these kinds (E-0539): a change here needs its texts rewritten
     const kinds = Array.from({ length: 19 }, (_, i) => rung(start(i + 2)).kind);
     const R = 'relicUnknown', U = 'recruit', C = 'captive'; // the texts of 7, 9, 12, 14, 17 and 20 bring a chest: a relic lies in it

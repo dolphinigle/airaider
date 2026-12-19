@@ -17,7 +17,8 @@ import type { BuildingState, Command, GameState } from '../types';
 import { activeNodes, activeSlots, jobWho, materialUnits, prestigeCovers, prestigeFree, shortOf } from '../base/rules';
 import { AUTO_WHAT, ROOM_NODE, boostId, boostView, buildGate, buildId, buildPrice, buyId, goldLevelId, goldLevelView, firstPrestigeText, libraryOpen, nodeState, researchId, roomBuyText, topUpFor } from '../base/actions';
 import { topUpGoodsText, type TopUpGood } from '../base/stall';
-import { autoNodeName, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
+import { gatePrestige } from '../base/week';
+import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, isPlaceNode, TOGGLE_LIFT, bedWord, housingCapAt, hasPlaceNode, NEED_OF, RELIQUARY, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, isDread, isHousing, isPrestigeBuilding, isProduction, needItems, nodeCost, nodeRecipes, recipeText, researchDepth, stallGold, treeOf, unitWork, inputUnits, itemPoints, type Cost, type NodeDef, type RecipeView } from '../base/tree';
 import { isConsumed } from '../base/week';
 import { goodsMult } from '../base/wp';
 import { figText, raisesText, raisesOf, itemRaise, effRaise, ofWord, toggleCostText, type Raise } from '../base/wp';
@@ -352,6 +353,7 @@ function nodeEffect(s: GameState, name: string, n: NodeDef, b: BuildingState | u
         return { effect: e('place', 'housing', up - housingCapAt(n.tier - 1), 'places', null, opens.map(o => o.id)), line: [`${bedWord(name)} up to ${up}`, raisesText(rs), opened].filter(Boolean).join(' · ') }; // D-1136: the Dormitory's step adds Effectiveness too
       }
       // a step gives a tier step's Effectiveness; it says what else it gives (the War Room's quest pay, D-1019; what it opens). D-0666: no ◆ by itself
+      if (name === GATE) { const add = gatePrestige(n.tier) - gatePrestige(n.tier - 1); return { effect: e('special', 'prestige', add, ''), line: `+${add} Prestige, for good, with nobody at work` }; } // D-1103 point 1826
       const parts = [raisesText(rs)];
       if (name === OFFICE) parts.push(officeText(n.tier, n.tier - 1)); // D-0644: the office's board grows with its tier steps
       if (name === 'War Room') parts.push('quests pay more'); // D-1019: its Effectiveness raises the reward budget

@@ -19,7 +19,7 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
   it('a new game: nothing paid, the first rung next, the rungs ahead to at least LADDER_AHEAD past it, the summary line', () => {
     const s = newGame({ seed: 1 }), v = ladderView(s);
     expect(v.paid).toBe(0);
-    expect(v.rows[0]).toMatchObject({ index: 0, at: rungAt(0), state: 'next', week: null, left: rungAt(0), prize: isMainRung(0) || isRecruitRung(0) }); // D-1103 point 1365: rung 0 is a sub rung now
+    expect(v.rows[0]).toMatchObject({ index: 0, at: rungAt(0), state: 'next', week: null, left: rungAt(0) - P.prestige.gate[0]!, prize: isMainRung(0) || isRecruitRung(0) }); // D-1103 point 1365: rung 0 is a sub rung now
     expect(v.rows.slice(1).every(r => r.state === 'ahead')).toBe(true);
     expect(v.rows.length).toBeGreaterThanOrEqual(LADDER_AHEAD + 1);
     expect(v.rows.map(r => r.at)).toEqual(v.rows.map(r => rungAt(r.index)));
@@ -29,7 +29,7 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
     expect(v.manpowerLater).toHaveLength(MANPOWER_AHEAD - 1);
     expect(v.manpowerLater.every((x, i) => x.at > (i ? v.manpowerLater[i - 1]!.at : mp.at) && x.limit > (i ? v.manpowerLater[i - 1]!.limit : mp.limit))).toBe(true);
     const later = v.manpowerLater.map(x => `${x.limit} at ◆${x.at}`).join(', ');
-    expect(v.summary).toBe(`Prestige held ◆0 · next rung ◆${rungAt(0)} (${rungAt(0)} to go) · next manpower: +${mp.adds} at ◆${mp.at} (limit → ${mp.limit}), then ${later}`);
+    expect(v.summary).toBe(`Prestige held ◆${P.prestige.gate[0]!} · next rung ◆${rungAt(0)} (${rungAt(0) - P.prestige.gate[0]!} to go) · next manpower: +${mp.adds} at ◆${mp.at} (limit → ${mp.limit}), then ${later}`);
   });
 
   it('each rung carries the manpower it adds and the limit after it; a standing header where the standing changes', () => {

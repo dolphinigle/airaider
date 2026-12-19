@@ -7,7 +7,7 @@
 
 import { useEffect, useRef } from 'react';
 import type { GameState } from '../../engine/types';
-import { CONTROL_ROOMS, P, activeLessons, awayIds, builtControl, loanedOut, slotOf, type Cell } from '../../engine/index';
+import { CONTROL_ROOMS, GATE, activeLessons, awayIds, builtControl, loanedOut, slotOf, type Cell } from '../../engine/index';
 import { jobsOf } from '../../engine/base';
 import { BUILDINGS, DREADS, NEED_BUILDING } from '../../engine/data';
 
@@ -40,10 +40,13 @@ export const loungeOf = (rooms: string[], week: number, id: string): string | un
 const resting = new Map<string, number>();
 export const restInDorm = (id: string, week: number): void => { resting.set(id, week); };
 
-/** D-1103 point 1177 (the designer: "mercs going on side quests loans should instead go outside to the gate"): the loaned mercs' spot, the
- *  ground floor's right dirt walk (the column past the hold's last, before the gatehouse). */
-export const GATE = 'gate';
-const GATE_CELL = { col: P.hold.cols, floor: 0 } as Cell;
+/**
+ * D-1103 point 1826 (the designer: "mercs coming is as if they are walking from far into the gate and into the fort"): where an arriving merc
+ * is on the road, `t` 0 (far off) to 1 (through the arch, on the walking line): its feet as a fraction of the room's height from the top and
+ * its size. The Gate's pictures (E-0600) share one horizon; at a steady pace down a straight road a thing's size is 1 over its distance.
+ */
+export const ROAD = { horizon: 0.54, near: 1 - 32 / 270, far: 5, secs: 4 }; // near: the walking line (geom WALK / RH); far: how many times the distance it starts at
+export const roadAt = (t: number): { y: number; size: number } => { const size = 1 / (1 + (ROAD.far - 1) * (1 - Math.min(1, Math.max(0, t)))); return { y: ROAD.horizon + (ROAD.near - ROAD.horizon) * size, size }; };
 /** Where every merc stands now: workers in their building, the squad (and loans) in the War Room, the idle in their week's lounge. */
 export function lifeOf(s: GameState): Body[] {
   const built = (n: string): boolean => !!s.base.buildings[n] && slotOf(s, n).length > 0;
@@ -70,7 +73,7 @@ export function lifeOf(s: GameState): Body[] {
   const terrorRooms = Object.keys(s.base.buildings).filter(n => isTerror(n) && built(n)).sort();
   for (const m of s.roster.mercs) {
     const w = job.get(m.id);
-    if (loans.has(m.id)) { at.push({ id: m.id, room: GATE, pose: 'idle', away: true, rank: 2 }); continue; } // D-1103 point 1177: a loaned merc waits outside by the gate
+    if (loans.has(m.id)) { if (built(GATE)) at.push({ id: m.id, room: GATE, pose: 'idle', away: true, rank: 2 }); continue; } // D-1103 point 1177 (the designer: "mercs going on side quests loans should instead go outside to the gate"): a loaned merc waits at the Gate
     if (away.has(m.id)) { if (built(WAR_ROOM)) at.push({ id: m.id, room: WAR_ROOM, pose: 'idle', away: true, rank: 2 }); continue; }
     if (sparAt(m.id)) continue;
     if (w && built(w)) { at.push({ id: m.id, room: w, pose: jobPose(m.id), away: false, rank: 0 }); continue; }
@@ -103,7 +106,7 @@ export function lifeOf(s: GameState): Body[] {
   for (const room of new Set(at.map(x => x.room))) {
     const sorted = at.filter(x => x.room === room && !x.behind).sort((a, b) => a.rank - b.rank); // workers first, then the idle, then the squad
     const here = sorted.flatMap(x => [x, ...at.filter(y => y.behind === x.id)]); // point 1448: a Torture Chamber worker right behind its thrall
-    here.forEach((x, i) => out.push({ id: x.id, room, cell: room === GATE ? GATE_CELL : slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}), ...(x.flip ? { flip: true } : {}), ...(x.behind ? { behind: x.behind } : {}) }));
+    here.forEach((x, i) => out.push({ id: x.id, room, cell: slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}), ...(x.flip ? { flip: true } : {}), ...(x.behind ? { behind: x.behind } : {}) }));
   }
   return out;
 }

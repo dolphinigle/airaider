@@ -319,6 +319,7 @@ Rules:
 - **The six new enemy idle pairs stayed closer in silhouette.** Bottom-centred overlap rose from 49–88% to 96–99% with the new splashes, Shaded Mini F and quiet Idle B together. Check gaze and equipment in motion separately. (E-0587)
 - **Keep all four unit portraits level and turned 15° toward image left.** The designer preferred this direction on the wolfkin, smith and dragonkin comparison. Put it in the portrait layout so the full-body splash keeps its own pose. (E-0589)
 - **The goods icon and tile prompts work unchanged on the Codex subscription, but its sheets come at 1254 px: scale to 1024 before the tile cutter, whose own checks pass a wrong cut** (E-0597)
+- **Give a picture's geometry as fractions of the frame and separate draws of its tiers agree within 0.05, close enough for one animation over all of them** (E-0600)
 
 ## Doesn't work
 

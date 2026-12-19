@@ -178,7 +178,7 @@ describe('loop.md "The opening"', () => {
   });
   it('the staffed Library\'s own Prestige covers the Farm\'s Prestige after the first week, and the Mess Hall costs none (D-1103 point 1635 (D-0363: a standing base holds none; D-1192: it is part of its build)', () => {
     let s = by(newGame({ seed: 1 }), 'skip');
-    expect(s.base.prestige.held).toBe(0);
+    expect(s.base.prestige.held).toBe(P.prestige.gate[0]!); // D-1103 point 1826: the Gate's
     expect(buildBuy(s, 'Mess Hall')).toMatchObject({ state: 'locked', choice: null }); // closed before the Library
     s = by(s, choices(s).find(c => c.cmd.t === 'build' && (c.cmd as { building: string }).building === 'Library')!.id);
     // D-1103 point 1378 (BT-027): Lore is no longer forced on a starter; this company opens with the Library, so a starter who stays home learns it

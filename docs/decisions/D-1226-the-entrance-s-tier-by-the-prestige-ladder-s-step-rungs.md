@@ -37,3 +37,5 @@ D-1225 gave the fort's Entrance (the homecoming backdrop and the decorative gate
 - **Tests:**
   - `test/hold-scene.test.ts` and `test/present.test.ts` check the tier at rungs 0, 17, 52, 169, 170 and past the cap.
   - The full suite passed: 1,366 passed and 63 skipped, typecheck clean.
+
+**Replaced (2026-12-20, D-1103 point 1828):** the Entrance's tier is the Gate building's own tier. `P.hold.entranceRungs` is gone.

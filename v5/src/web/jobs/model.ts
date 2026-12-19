@@ -32,6 +32,7 @@ export function keyNumber(k: BuildingKey): { n: string; label: string; icon: str
   const f1 = (x: number): string => (Math.round(x * 10) / 10).toFixed(1), G = RESOURCE_GLYPH;
   // D-1103 point 1050 (the designer: "arsenal has work there, which is a bug?" / "same withw arehouse"): a building with no worker Job shows
   // no work: the Warehouse, Arsenal and Reliquary their Effectiveness (×E, the engine's value), the rest nothing
+  if (k.kind === 'prestige' && k.staffless) return { n: f1(k.value), label: '◆ Prestige', icon: G.prestige, bad: false, zero: !k.value }; // D-1103 point 1826: the Gate
   if (k.staffless) return k.icon !== G.work ? { n: `×${k.value.toFixed(2)}`, label: 'Effectiveness', icon: '✨', bad: false, zero: false } : { n: '', label: '', icon: '', bad: false, zero: true, none: true };
   if (k.kind === 'housing') return { n: `${k.value}/${k.cap ?? k.slots}`, label: k.icon === '⛓️' ? 'cells' : 'rooms', icon: k.icon === '⛓️' ? G.cell : G.room, bad: false, zero: !k.value };
   if (k.kind === 'need') return { n: f1(k.wp), label: k.serves ? `${k.need ?? 'need'} served` : `${k.need ?? 'need'} not served`, icon: G.morale, bad: !k.serves, zero: !k.wp };

@@ -38,7 +38,7 @@ describe('new game (loop.md "The opening")', () => {
     expect(s.screen.name).toBe('base');
     expect(s.roster.mercs).toHaveLength(3);
     expect(s.roster.mercs[0]!.battle.length).toBeGreaterThan(0); // D-0331: the 4★ starter is the one sure to fight
-    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'War Room', 'Work Yard']);
+    expect(Object.keys(s.base.buildings).sort()).toEqual(['Dormitory', 'Gate', 'War Room', 'Work Yard']); // D-1103 point 1826: the Gate
     expect(s.base.research).toContain('Library');
     expect(s.base.buildings.Library).toBeUndefined();
     expect(s.quest.board.map(q => q.difficulty)).toEqual(['easy', 'easy', 'easy']); // D-0991: medium, hard and nightmare are War Room upgrades

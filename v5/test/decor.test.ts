@@ -75,6 +75,7 @@ describe('decorations (D-1200)', () => {
 
   it('keeps a decoration on its floor\'s walkway: the ground runs a column further each side (the dirt walk); a floor with no slot is refused', () => {
     let s = owning(1, 2);
+    delete s.base.hold.slots['1,1']; // no floor +1 here (the War Room starts on it, D-1103 point 1826)
     expect(walkSpan(s, 0)).toEqual({ min: -1, max: P.hold.cols + 1 });
     s = run(s, { t: 'decor', n: 1, at: { floor: 0, x: 99 } });
     expect(s.base.hold.decor[0]!.x).toBe(P.hold.cols + 1);

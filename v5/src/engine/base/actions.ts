@@ -20,7 +20,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { BUILDING_NAMES_DATA } from '../data/names';
-import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { GATE, autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -52,7 +52,7 @@ const buyLabel = (b: BuildingState, n: NodeDef, copies: number): string => { con
 
 /** D-1103 point 557 (D-1136): research and Prestige purchases open once ANY Prestige building stands (D-0300, D-0307: unstaffed, any tier;
  *  was the Library only). The name stays. D-1103 point 1378 (BT-027): any Prestige building may come first, whichever fits the starters. */
-export const libraryOpen = (s: GameState): boolean => Object.keys(s.base.buildings).some(isPrestigeBuilding);
+export const libraryOpen = (s: GameState): boolean => Object.keys(s.base.buildings).some(n => isPrestigeBuilding(n) && n !== GATE); // point 1826: the Gate, standing from the start, opens nothing
 /** The words for a shut research: the first Prestige building the company owns (any, D-1103 point 1378). */
 export const firstPrestigeText = 'build a Prestige building first';
 

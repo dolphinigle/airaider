@@ -299,6 +299,12 @@
    "ramp": true,
    "nodes": [
     {
+     "id": "Gate",
+     "parents": [],
+     "subtitle": "Standing Prestige · start",
+     "start": true
+    },
+    {
      "id": "Library",
      "parents": [],
      "subtitle": "Opens research · build first",

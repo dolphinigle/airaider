@@ -49,9 +49,9 @@ describe('housing slots (D-1200)', () => {
     expect(slotOf(s, 'Dormitory')).toEqual([{ col: 0, floor: 0 }, { col: 4, floor: 0 }]);
     expect(blocked(s)).toBe(OPEN_SLOT);
     expect(step({ ...s, screen: { name: 'base' } }, { t: 'buy', building: 'Dormitory', node: 'room' }).events.some(e => e.t === 'error')).toBe(true);
-    run(s, { t: 'openSlot', col: 1, floor: 1 });
+    run(s, { t: 'openSlot', col: 2, floor: 1 });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
-    expect(s.base.hold.slots['1,1']).toBe('Dormitory');
+    expect(s.base.hold.slots['2,1']).toBe('Dormitory');
     expect(dorm(s).rooms).toHaveLength(3 * H.beds);
   });
 
@@ -64,7 +64,7 @@ describe('housing slots (D-1200)', () => {
     expect(nodeCost('Dormitory', room, 1).materials).toEqual(nodeCost('Dormitory', room, 0).materials); // its tier's TX materials (both T1)
     const s = rich();
     run(s, { t: 'build', building: 'Library' });
-    run(s, { t: 'openSlot', col: 0, floor: 1 }); run(s, { t: 'openSlot', col: 1, floor: 1 });
+    run(s, { t: 'openSlot', col: 0, floor: 1 }); run(s, { t: 'openSlot', col: 2, floor: 1 }); // column 2 holds the War Room (D-1103 point 1828)
     expect(housingCap(s, 'Dormitory')).toBe(H.beds * H.band);
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' });
     run(s, { t: 'buy', building: 'Dormitory', node: 'room' }); // slot 3, the T1 band full

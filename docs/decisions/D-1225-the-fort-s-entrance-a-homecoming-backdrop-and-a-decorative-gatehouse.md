@@ -36,3 +36,5 @@ Both are built, for the designer to compare in play. Both take the War Room's ar
 - **Tests:** 7 new (`test/hold-scene.test.ts`, `test/present.test.ts`). The full suite passed: 1,366 passed and 63 skipped, typecheck clean.
 
 **Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).
+
+**Changed (2026-12-20, D-1103 point 1828):** try (B), the decorative gatehouse right of the hold, is gone: the Gate is a building in the middle of the ground floor. The homecoming backdrop (A) stays, in the Gate's tier.

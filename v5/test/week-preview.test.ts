@@ -29,8 +29,8 @@ afterEach(() => { P.prestige.perBuilding = blanket; });
 describe('expected weekly home results (D-0350)', () => {
   it('D-0353: sources match the held snapshot and next resolution without changing the save', () => {
     const s = fixture(), before = JSON.stringify(s), p = prestigeBreakdown(s);
-    expect(p.held).toBe(9);
-    expect(p.sources.find(x => x.name === 'Buildings standing')!.now).toBe(9);
+    expect(p.held).toBe(4 * 3 + P.prestige.gate[0]!); // four standing buildings at 3, and the Gate's own (D-1103 point 1826)
+    expect(p.sources.find(x => x.name === 'Buildings standing')!.now).toBe(12);
     expect(p.sources.find(x => x.name === 'Library')!.now).toBe(0);
     expect(p.sources.find(x => x.name === 'Library')!.expected).toBeGreaterThan(0);
     const actual = step(s, { t: 'endWeek' }).state;

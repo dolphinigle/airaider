@@ -10,10 +10,10 @@ import { autoPick } from '../src/cli/policy';
 const pay = (s: GameState): string[] => claimRungs(s, [] as GameEvent[]);
 
 describe('D-0363: no Prestige for a standing base', () => {
-  it('a new game holds none and lists no "Buildings standing" source', () => {
+  it('a new game holds the Gate\'s alone (D-1103 point 1826) and lists no "Buildings standing" source', () => {
     for (const seed of [1, 2, 3]) {
       const s = newGame({ seed });
-      expect(s.base.prestige.held).toBe(0);
+      expect(s.base.prestige.held).toBe(P.prestige.gate[0]!);
       expect(s.base.prestige.sources.buildings).toBeUndefined();
     }
   });
@@ -42,7 +42,7 @@ describe('D-0367: the Prestige ladder', () => {
   it('a start holds below the first rung (the baseline never pays it) and the top bar names the goal', () => {
     const s = newGame({ seed: 1 });
     const goal = Math.min(rung(0).at, boxRung(0)!.at); // D-1101: the 1★ box rung sits at the first Prestige made, below rung 0
-    expect(nextRung(s)).toMatchObject({ at: goal, left: goal });
+    expect(nextRung(s)).toMatchObject({ at: goal, left: goal - P.prestige.gate[0]! });
     expect(rungsPaid(s)).toBe(0);
     expect(topBar(s).goal).toMatchObject({ at: goal });
     expect(pay(s)).toEqual([]);

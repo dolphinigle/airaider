@@ -9,9 +9,9 @@ import { P, rowPay, stepTarget } from '../params';
 import { worldLevel } from '../quest/board';
 import { stallFamilies } from '../base/stall';
 import { setMoraleProjector } from '../base/training';
-import { goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, activeTier, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { gatePrestige, goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, activeTier, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, nodeEffs, placeTier, prestigeCovers, prestigeShare } from '../base/rules';
-import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, itemPoints, needItems, treeOf } from '../base/tree';
+import { GATE, OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, itemPoints, needItems, treeOf } from '../base/tree';
 import { uniqueBonus } from '../base/bonus';
 import { bestOfOdds, ticketRolls, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
@@ -640,7 +640,7 @@ export function buildingKey(s: GameState, name: string): BuildingKey {
       : kind === 'goods' && goods.length > 1 ? `this week ${goods.map(g => `${g.icon} ${n1(g.units)}`).join(' · ')}` : `this week ${icon} ${n1(value)}${unit}`,
     ...(kind === 'housing' ? [] : [kind === 'goods' && goods.length > 1 ? `last week ${goods.map(g => `${g.icon} ${n1(g.last)}`).join(' · ')}` : `last week ${icon} ${n1(last)}${unit}`]),
     ...(kind === 'prestige' ? [`part of ${RESOURCE_GLYPH.prestige} held`] : []),
-    ...(kind === 'housing' ? [] : [workText(w), ...w.parts.slice(0, 6).map(partLine)]),
+    ...(kind === 'housing' || name === GATE ? [] : [workText(w), ...w.parts.slice(0, 6).map(partLine)]),
     ...(why ? [why] : []), // D-1125: the base's biome on this gatherer's goods
     ...(jobs.length ? [`${working} of ${slots} working${away.length ? ` · ${away.length} away` : ''}`] : []),
     ...(ran < 1 - EPS ? [`efficiency ${Math.round(ran * 100)}%`] : []),
@@ -810,6 +810,10 @@ export function workDoes(s: GameState, name: string): string[] | null {
     `One trainee at a time${name === 'Training Pit' ? ' (a captive or a thrall)' : ' (a merc)'}; a second Trainer place opens at tier 3. A Trainer works at the skill it teaches${name === 'Training Pit' ? ' (a captive\'s Obedience on Intimidation)' : ''}, and its work becomes ${P.training.xpPerWp} skill XP a week for every point, up to its own level in that skill.`,
     ...(name === 'Training Pit' ? [`Every captive request asks Obedience at its level (a thrall has none). It also makes a captive a thrall (a Trainer with any Intimidation, 1 week) or wins it over as a merc (any Trainer, more weeks). This week's lessons: ${pitXp(s)} skill XP.`] : ['More work teaches faster; two Trainers on one trainee add their XP.']),
   ];
+  if (name === GATE) { // D-1103 point 1826: fixed, staffed by nobody
+    const t = s.base.buildings[GATE]?.tier ?? 1, next = t < P.prestige.gate.length ? gatePrestige(t + 1) - gatePrestige(t) : 0;
+    return [`It gives ${gatePrestige(t)} Prestige by itself, with nobody at work.${next ? ` The next step gives ${next} more.` : ''}`];
+  }
   if (isPrestigeBuilding(name)) { const b = specialBonus(s, name); if (b) return [ // D-1103 point 1181; point 1314: "special bonus", the designer's word
     `Special bonus: +${pct1(b.eff)} Effectiveness (more Prestige from its work), growing with ${b.grows}: ${b.now} (+${pct1(b.max)} at the most).`] ; }
   if (name === 'Contracts Office') {

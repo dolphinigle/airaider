@@ -3980,7 +3980,7 @@
  "categories": [
   {
    "name": "Prestige",
-   "note": "One Job slot each. Ten buildings for the 9 Prestige staff at Lv 21: a merc company leaves out the Colosseum (thralls only), a thrall company the Guild Hall (mercs only), and either fills the other nine. A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed: each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
+   "note": "One Job slot each, but the Gate, which has none. Ten buildings for the 9 Prestige staff at Lv 21: a merc company leaves out the Colosseum (thralls only), a thrall company the Guild Hall (mercs only), and either fills the other nine. A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed: each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
   },
   {
    "name": "Gatherers",
@@ -4004,6 +4004,20 @@
   }
  ],
  "buildings": [
+  {
+   "category": "Prestige",
+   "name": "Gate",
+   "status": "settled",
+   "jobs": [],
+   "base": {
+    "goods": [],
+    "text": "standing Prestige; no workers"
+   },
+   "opens": null,
+   "upgrades": [],
+   "prestigeBonus": "",
+   "note": "Stands from the start in the middle of the ground floor, where everyone comes and goes; it cannot move. Each step gives a fixed Prestige and nothing else: 10 at the start, then 20 / 70 / 230 in all."
+  },
   {
    "category": "Prestige",
    "name": "Library",

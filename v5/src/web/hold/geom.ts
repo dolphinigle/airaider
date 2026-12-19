@@ -20,25 +20,18 @@ export type Rect = { x: number; y: number; w: number; h: number };
 /** A stair picture's read (E-0428 stairanchor.py): the top tread and bottom step as fractions of its height, its pixel size. */
 export type Anchor = { top: number; bot: number; w: number; h: number; steps?: number };
 /** The floors the world shows: the ground always, and every floor a slot stands on. `hw` is the hold's own width (its columns and the two
- *  dirt-walk columns), which the view fits and centres; `w` is the world's, wider than hw by the decorative gatehouse's band when it stands
- *  right of the hold (D-1103 point 891; scene.ts). */
+ *  dirt-walk columns), which the view fits and centres; `w` is the world's, the same since the gatehouse right of the hold went (D-1103 point 1826). */
 export type Frame = { top: number; bot: number; w: number; h: number; hw: number };
 
 export function frameOf(floors: number[]): Frame {
   const top = Math.max(0, ...floors), bot = Math.min(0, ...floors), w = RW * (P.hold.cols + 2);
   return { top, bot, w, h: RH * (top - bot + 3) + FOOT, hw: w }; // a row of sky over the top floor, the floors, and a row of earth under the lowest (D-1103 point 951: the view drags one level below it)
 }
-/** The decorative gatehouse right of the hold (D-1103 point 891; Claude's numbers): 1.3 room heights tall, its width from its picture's
- *  aspect (gatehouse.json; 1.8 when unknown), a quarter room's gap of ground on each side of it. */
-export const GATE = { h: 1.3 * RH, aspect: 1.8, gap: RW / 4, sink: 10 } as const; // sink: its base 10 below the ground line, so its road meets the dirt walk (a Haiku read of the GUI: it sat on the grass line, reading as hovering)
-
 /** The view's scale at zoom 1 (D-1103 point 913, the designer: "you want the five rooms to span the entire screen"): the hold's room
- *  columns span the stage's width; the dirt walks either side and floors taller than the stage are panned to, or seen by zooming out.
- *  The gatehouse's band never shrinks it. */
+ *  columns span the stage's width; the dirt walks either side and floors taller than the stage are panned to, or seen by zooming out. */
 export const fitOf = (f: Frame, vw: number, vh: number): number => (vw && vh ? vw / (f.hw - 2 * RW) : 0);
 /** The world's offset on the stage for a view centred on world point (fx, fy) at scale S. Held (free false): a world narrower than the stage
- *  sits centred (bottom-aligned in height), a wider one inside its edges. The gatehouse's band only lets the view pan further right: the
- *  left bound and the rest position are the hold's own, so the view opens on the hold as before. */
+ *  sits centred (bottom-aligned in height), a wider one inside its edges. */
 export function viewAt(f: Frame, vw: number, vh: number, S: number, fx: number, fy: number, free = false): { tx: number; ty: number } {
   let tx = vw / 2 - fx * S, ty = vh / 2 - fy * S;
   if (!free) {

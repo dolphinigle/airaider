@@ -249,6 +249,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   SUB_RUNGS: 2,
   // D-1103 point 1360 (the designer: "there is another +1 manpower and another +1 manpower for total 40. its reserved for T5 ... around
   // 4800 and 6000"): the Prestige of the main rungs past the table (manpower 39 and 40), the designer's, not reached by Lv 21
+  // D-1103 point 1826 (the designer: the Gate, "a worker-less prestige building: each upgrade gives a fixed amount of prestige, nothing else";
+  // "the extra free prestige given from this should be subtracted from the math"; "gate size: sounds correct"): its Prestige in all at tiers
+  // 1-4. A step is the last buy of its tier (T1.5 / T2.5 / T3.5), so it is counted whole at the next tier's first row
+  GATE_PRESTIGE: [10, 20, 70, 230],
   MANPOWER_BEYOND: [4800, 6000],
   // D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
   // week 3-4"): the weeks the first recruit's own rung is paid in; its span (the main rungs around the Prestige held midway) takes one more sub rung
@@ -293,7 +297,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   LEVEL_WEEKS: { 1: 1, 2: 2, 3: 4 },
   WORK_XP: 15, WORK_XP_PER_LEVEL: 0.05, SKILL_XP_WORK: 10,
   // ---- the opening
-  START_BUILDINGS: ['Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
+  START_BUILDINGS: ['Gate', 'Dormitory', 'Work Yard', 'War Room'], STARTERS: 3,
   // D-1100 point 5, the designer: "wood is particularly important because it gates buildings, so you have to have a decent supply at first. i
   // suggest starting with 10 wood as starting point.": the starting wood is the larger of this and the derived lowest point (R26). In WP
   // since D-1103 point 977 (10 wood at 1 WP a wood; a wood is X1 now, so the floor is 10 / X1 units)

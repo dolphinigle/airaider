@@ -32,7 +32,7 @@ import {
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainerCandidates, trainerPlaces, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, openRequests, requestMatches, requestNear, requestPay, captivePrice, trainQueue, weeksFirst, requestWeeksLeft, fullyTrained, markOf,
   thingPrice,
-  rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
+  GATE, rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
   PIT, bestBase, pensOpen,
   FOOD_GOODS, isHalt, marketMult, nextHalt, loanedOut, hasAccess, isConsumed, maxHp, MEDICINE_GOODS, RATION_GOOD, rationUnlocked, goodValue,
   shortOf, starUpOpen, starUpRows, type StarUpRow, previewWeek, autoPaint, lastGood, tilePrice, weekTiles, autoLevel, autoNodeCost, autoNodeReady,
@@ -165,6 +165,7 @@ export const HABITS = {
   prestigeAwayCheck: true, // ... and the research waits while in use plus its cost would pass the held with this week's squad away
   keepPrestigeWorker: false, // E-0350 R6 (D-0794): off: with the staffing habit on it left the trap seed at 16 rungs by week 60 (off: 30); E-0350 follow-up (D-0793): a Prestige building's only worker stays home when its absence alone drops held under in use
   bedAnyInjured: true,    // E-0350 follow-up (D-0793): any injured merc takes a free bed while the gold past the wage reserve pays its fee
+  climbPush: 60,          // D-1103 point 1826: the first Prestige building somebody here can work ranks this much higher while the first rungs are unpaid and nobody works one
   ladderPushRungs: 3,     // ... for the first this many rungs (E-0260: was 1; with no Prestige unstaffed the second Prestige building, built for the first rungs, waited 20 weeks for a spare hand on 2 of 6 seeds)
   idlePrestigePush: true, // B5 loop 2 (E-0158): ... and while gold piles past the reserve and pileWeeks of wages (the next rung waits on Prestige)
   avenueTier: 60,         // an avenue building's tier step ranks here at weight 1 (the weight scales it); its "special" upgrades one more
@@ -1207,7 +1208,9 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
     // E-0376: a hold whose loss would dim most of what is in use (the company's only Scribe) outranks the short ration makers too:
     // with held at 0 the Mess Hall's and the Tavern's research dim and nobody is fed whoever farms (seeds 3 and 7, weeks 5-6)
     if (neededPrestige(s).has(b)) return crashHold(s, b) ? HABITS.prestigeCrashSlot : HABITS.prestigeHoldSlot;
-    return x.prestigeWall ? 94 : 70;
+    // D-1103 point 1826: the Gate's first Prestige covers the opening's purchases, so no wall asks for a hand here: while the ladder's first
+    // rungs (the recruit's among them) are unpaid, the first hand climbs as if one did
+    return x.prestigeWall || rungsPaid(s) < HABITS.ladderPushRungs ? 94 : 70;
   }
   if (cat === 'Gatherers' || cat === 'Workshops') {
     // ticked or not (see servableNeeds); D-0426: in a halt week a halt building's food goods are not made, so its hands go where work counts (rotate around the calendar)
@@ -2345,7 +2348,7 @@ function itemAct(s: GameState): Act | null {
 function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: number): number {
   const sec = Object.values(BUILDINGS).find(b => b.name === id)?.category ?? '';
   const injured = s.roster.mercs.some(m => m.injuries.length);
-  const prestigeBuilt = Object.keys(s.base.buildings).filter(b => category(b) === 'Prestige').length;
+  const prestigeBuilt = Object.keys(s.base.buildings).filter(b => category(b) === 'Prestige' && b !== GATE).length;
   let v = 10;
   if (id === 'Inn') v = fighterShort(s) || freeRooms(s) > 0 || (HABITS.innForMasters && mastersShort(s)) ? 95 : 50; // D-0352: research the newly gated source of recruits; E-0362: and for its Wanted notice while masters are short
   else if (id === 'Mess Hall') v = 100;
@@ -2481,7 +2484,7 @@ function nodeScore(s: GameState, b: string, kind: string, n: { id?: string; good
     // E-0357: the Market's step to the Guild Vaults' tier while a Vaults level would pay back (the step scored 35 and the Market stood at tier 3 to week 240: no Vault on any seed)
     case 'tier': if (b === P.base.decaySlow.building && n.id === `t${treeOf(b).find(x => x.id === DECAY_NODE)?.tier}` && cost <= HABITS.vaultPaybackWeeks * vaultSaving(s)) return HABITS.vaultWant;
       return b === 'Dormitory' ? (freeRooms(s) <= 0 && fitsMine(s, 'merc') ? (roomAtTier(s) ? 55 : handsShort ? 87 : 78) : 30)
-      : b === 'Prison' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed ? 50 : 15) : staffed ? 35 : 15; // D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
+      : b === 'Prison' ? (freeCells(s) <= 0 && fitsMine(s, 'thrall') && !roomAtTier(s, b) ? (handsShort ? 83 : 50) : 25) : need ? (staffed ? 80 : 40) : cat === 'Prestige' ? (staffed || b === GATE ? 50 : 15) : staffed ? 35 : 15; // D-1103 point 1826: the Gate needs nobody; D-0666: a Prestige step pays no ◆ by itself (+5% Effectiveness, what it opens)
     // D-0690: the Inn's Wanted notice: a mid buy while the base lacks a skill it needs, else a spare one
     case 'special': if (n.id === PLACE_NODE) return placeWanted(s, b) ? HABITS.placeWant : 0; // D-1016: the place upgrade once the staffing would put a hand there
       if (n.id && /^special:portions\d$/.test(n.id) && need) { const us = isDread(need) ? s.roster.thralls : s.roster.mercs; return us.some(m => m.level < P.roster.maxLevel && xpBar(m).blocked) ? HABITS.liftWant : 25; } // D-0929
@@ -2515,6 +2518,11 @@ export function candidates(s: GameState): Candidate[] {
   const ahead = top0?.short.includes('goods') ? [top0] : []; // the top goal's goods (pushing every goal's makers spread the hands thin: E-0039 r1)
   const makers = wallMakers(s, ahead), wallGoods = new Set(ahead.flatMap(c => c.materials));
   const idlePrestige = Object.keys(s.base.buildings).some(b => category(b) === 'Prestige' && (JOBS[b] ?? []).length && !staffedBuildings(s).has(b));
+  // D-1103 point 1826: the Gate's first Prestige covers the opening's purchases, so no Prestige wall sends the player to a Prestige building.
+  // While the ladder's first rungs are unpaid and nobody works one, the player wants one somebody here can work (a company with no Lore
+  // builds the Garden, not the Library alone)
+  const climb = rungsPaid(s) < HABITS.ladderPushRungs && !Object.keys(s.base.buildings).some(b => category(b) === 'Prestige' && staffedBuildings(s).has(b));
+  const canStaff = (b: string): boolean => (JOBS[b] ?? []).some(j => j.kind === 'worker' && s.roster.mercs.some(m => canWork(m, j)));
   const pinch = foodPinch(s), base = foodBaseDue(s);
   const held = moraleHeld(s);
   let stallWanted: Set<string> | undefined;
@@ -2534,6 +2542,7 @@ export function candidates(s: GameState): Candidate[] {
       if (cat === 'Prestige' && c.kind === 'node' && staffedBuildings(s).has(c.building) && c.score + far.get(c)! > 0) { c.score += 20; c.serves = true; }
       else if (cat === 'Prestige' && c.kind !== 'node' && !idlePrestige) { c.score += 30; c.serves = true; }
     }
+    if (climb && cat === 'Prestige' && (c.kind === 'research' || c.kind === 'build') && canStaff(c.building)) { c.score += HABITS.climbPush; c.serves = true; }
     if (makers.has(c.building) && pushes(s, c, wallGoods)) { c.score += HABITS.wallPush; c.serves = true; }
     // D-0426: Food short of the winter stockpile or eaten faster than made: another hand on its maker (a slot copy, the building), or the Market (food all winter)
     if (pinchSource(s, c)) { c.score += HABITS.wallPush; c.serves = true; }

@@ -984,7 +984,13 @@ function deriveOnce(C) {
 
   // ---------------------------------------------------------- 8. Prestige: held = the company's Prestige WP; one price a tier; the rungs
   const pr = (D.prestige = { perW: T.POINTS_PER_WP });
-  pr.held = rows.map(r => r.prestige * T.POINTS_PER_WP);
+  // D-1103 point 1826: the held = the staff's Prestige + the Gate's (GATE_PRESTIGE: 10 from the start, each step from the next tier's
+  // first row, as it is the last buy of its tier; before that a company has only the step it stands at). Everything read off the held (the rungs, the boxes, the holds, the raids' start) counts it
+  // in, so the Gate makes nobody climb faster: "the extra free prestige given from this should be subtracted from the math"
+  const gateRow = L => T.GATE_PRESTIGE[tierOf(L) - 1];
+  pr.gate = LEVELS.map(gateRow);
+  pr.held = rows.map((r, i) => r.prestige * T.POINTS_PER_WP + pr.gate[i]);
+  const heldRow = L => pr.held[L - 1]; // read off the table: the rungs look it up millions of times
   pr.atPeak = T.TIER_PEAK.map(L => pr.held[L - 1]);
   pr.delta = pr.atPeak.map((x, i) => x - (i ? pr.atPeak[i - 1] : 0));
   // R40 (the designer: "for determining prestige cost, yea use the level 6, 11, 16, and 21 prestiges." / "and divide into the buildings
@@ -998,7 +1004,8 @@ function deriveOnce(C) {
   pr.purchaseRaw = []; pr.tight = [];
   for (let i = 0, lower = 0; i < 4; i++) {
     const Lp = T.TIER_PEAK[i], rate = (D.treePer[i] * D.count[i].holding) / D.count[i].all, wk = sum(LEVELS.filter(L => tierOf(L) === i + 1).map(L => D.weeks[L - 1]));
-    const x = (pr.held[Math.min(Lp, T.MAX_LEVEL - 1)] - lower) / Math.max(1e-9, rate * wk); // held at the end of the peak (pr.held[L] is row L + 1)
+    // point 1826: T1's hold reads the staff's alone, so the Gate's first Prestige stays the opening's cushion ("so that initially you dont start with negative prestige")
+    const x = (pr.held[Math.min(Lp, T.MAX_LEVEL - 1)] - (i ? 0 : pr.gate[Lp]) - lower) / Math.max(1e-9, rate * wk); // held at the end of the peak (pr.held[L] is row L + 1)
     pr.purchaseRaw.push(x); pr.tight.push(Lp);
     lower += holdOf(i, x) * rate * wk;
   }
@@ -1013,7 +1020,7 @@ function deriveOnce(C) {
   { // the ladder (D-1103 point 1358 below; the held read as D-1101 points 1 and 5 had it)
     // D-1101 points 1 and 5: the held read at a week, linear in weeks between the levels' reach (the rows' Prestige staff smoothed, keyRow)
     const levelAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
-    const heldAt = t => onTime(r => r.prestige * T.POINTS_PER_WP, t);
+    const heldAt = t => onTime(r => heldRow(r.L), t);
     const grid = [...new Set([...D.reach, ...Array.from({ length: Math.ceil(D.reach[T.MAX_LEVEL - 1] * 20) }, (_, i) => i / 20)])].sort((a, b) => a - b);
     const payWeek = at => grid.find(t => heldAt(t) + 1e-9 >= at) ?? D.reach[T.MAX_LEVEL - 1];
     // D-1081: the limit the rungs give: the company's row, or MANPOWER_LIMIT early where that is higher (the carrot ahead of the company);
@@ -1039,7 +1046,7 @@ function deriveOnce(C) {
     const mc = L => (L <= L4 ? row(L).m + T.MANPOWER_LIMIT_OVER : Math.max(row(L).m + T.MANPOWER_LIMIT_OVER, lerp({ [L4]: limRow(L4), [T.MAX_LEVEL]: T.MANPOWER_LIMIT_TOP }, L)));
     const mAt = t => { const i = LEVELS.findIndex(L => D.reach[L - 1] > t + 1e-9); if (i < 0) return mc(T.MAX_LEVEL); if (i === 0) return mc(1);
       const a = D.reach[i - 1], b = D.reach[i]; return mc(i) + ((mc(i + 1) - mc(i)) * (t - a)) / (b - a); };
-    const raw = [[base, 0]];
+    const raw = [[base, heldAt(0)]]; // point 1826: the Gate's, from the start
     for (let k = base + 1; k <= cap; k++) { const t = grid.find(x => mAt(x) + 1e-9 >= k - 0.5) ?? end; raw.push([k, heldAt(t)]); }
     const hull = []; // the lower convex hull of (manpower, Prestige)
     for (const p of raw) { while (hull.length >= 2) { const [a, b] = hull.slice(-2); if ((b[1] - a[1]) * (p[0] - a[0]) >= (p[1] - a[1]) * (b[0] - a[0])) hull.pop(); else break; } hull.push(p); }
@@ -1061,7 +1068,7 @@ function deriveOnce(C) {
     // D-1103 point 1360 (the designer: "there is another +1 manpower and another +1 manpower for total 40. its reserved for T5. can you just
     // put it on some future prestige (thats not attainable yet, its fine), e.g., around 4800 and 6000"): main rungs past the table at
     // MANPOWER_BEYOND, each span with as many sub rungs (up to SUB_RUNGS) as keep its gaps at or over the last one
-    for (const b of T.MANPOWER_BEYOND) {
+    for (const b of T.MANPOWER_BEYOND.map(x => x + T.GATE_PRESTIGE.at(-1))) { // point 1826: the Gate's counted in, as on every rung
       const p0 = exact.at(-1), g = exact.at(-1) - exact.at(-2), n = Math.max(0, Math.min(T.SUB_RUNGS, Math.floor((b - p0) / g + 1e-9) - 1));
       for (let j = 1; j <= n; j++) { exact.push(p0 + ((b - p0) * j) / (n + 1)); isMain.push(false); }
       exact.push(b); isMain.push(true);
@@ -1088,14 +1095,9 @@ function deriveOnce(C) {
     pr.landing = pr.rungPay.map(w => { if (w == null || !(w < D.reach[T.MAX_LEVEL - 1])) return T.MAX_LEVEL;
       const i = Math.max(0, D.reach.findLastIndex(x => x <= w + 1e-9)); return r2(Math.min(T.MAX_LEVEL, i + 1 + (w - D.reach[i]) / ((D.reach[i + 1] ?? Infinity) - D.reach[i]))); });
     pr.standingRungs = [0, 1, pr.recruitRung + 1, ...LEVELS.slice(3).map(L => pr.landing.findIndex(x => Math.round(x) >= L) + 1)];
-    // D-1103 point 895 (the designer: "use the core balancing table to find the step points"): the Entrance's art tier steps at the rung due
-    // when the table reaches T2, T3 and T4 (their first rows), T4's half boundary (HS) and the cap (Lv 21): the first rung priced at or over
-    // the Prestige held there (the engine's entranceTier: a step once more rungs are paid than its index). Derived since the audit
-    // (2026-12-09): it was hand-set [16, 51, 116, 169, 250] against a 318-rung ladder, and its last two never paid on the 160-rung one
-    { const heldAtL = L => lerp({ [Math.floor(L)]: pr.held[Math.floor(L) - 1], [Math.ceil(L)]: pr.held[Math.ceil(L) - 1] }, L);
-      pr.entranceRungs = [T.TIER_START[1], T.TIER_START[2], T.TIER_START[3], HS.tiers[3].level, T.MAX_LEVEL].map(L => { const h = heldAtL(L), k = pr.rungs.findIndex(([at]) => at + 1e-9 >= h); return k < 0 ? pr.rungs.length - 1 : k; }); }
     // the walkthrough's manpower limit at each level's reach (the rungs paid by then), against the row
-    pr.limitAt = LEVELS.map(L => limM(1) + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1e-9).map(r => r[1])));
+    // (a whole price a hundredth over the held at the reach is paid on the next step of `grid`, 1/20 week: by the reach all the same)
+    pr.limitAt = LEVELS.map(L => limM(1) + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1 / 20 + 1e-9).map(r => r[1])));
     // D-1103 point 1365 (the designer: "move the +1 manpower limit to 18 from 12. the first one is wonky its fine"): the first +1 waits for
     // the recruit's rung, so a level reached before it is paid may sit one under its row
     const late = k => pr.recruitRung > 0 && (pr.rungs[0]?.[1] ?? 0) === 0 && (pr.rungPay[pr.recruitRung] ?? Infinity) > D.reach[k] + 1e-9 ? 1 : 0;
@@ -1292,7 +1294,7 @@ function deriveOnce(C) {
   const leftT1 = startGold + lv1.gold * T.WP_TO_GOLD;
   // the Prestige held at the T1 peak over what T1's purchases hold is NOT a sink: it is the headroom T2's price counts on, and held drives
   // the rungs (manpower); reported, not spent
-  const presLeft = row(t1.at(-1) + 1).prestige * T.POINTS_PER_WP - sum(t1.map(L => D.t1Plan[L].hold)) * pr.purchase[0]; // D-1165: the T1 levels' holding purchases by half
+  const presLeft = heldRow(t1.at(-1) + 1) - sum(t1.map(L => D.t1Plan[L].hold)) * pr.purchase[0]; // D-1165: the T1 levels' holding purchases by half
   D.carry = { goldT1: leftT1, presT1: presLeft };
   D.start = { goldWp: startGold / T.WP_TO_GOLD, woodWp, goodsWp, derivedWood: byGood.wood, openLibrarian: openLibrarian(1), gold: startGold, shortLevels: opening.filter(o => o.short > 1e-9).map(o => o.L), buyGoods, buyGold,
     stock: stockUnits, lows: byGood, raised };
@@ -1396,7 +1398,7 @@ function deriveOnce(C) {
     const drawMerc = mo.drawn[L - 1], made = opening[L - 1].made, short = opening[L - 1].short;
     const out = { L, week: D.reach[L - 1], weeks: w, m: r.m, squad: r.squad, scribe, producers: r.producers - openLibrarian(L), served: mo.served[L - 1], out: mo.out[L - 1], outNeeds: mo.outNeeds[L - 1], unmet: T.POINTS_PER_WP * mo.unmetAt[L - 1], buys, boughtBefore: bought,
       made, drawMerc, itemWp: X1, noLinen: T.POINTS_PER_WP * ((mo.served[L - 1] - (mo.outNeeds[L - 1].includes('Clothing') ? 0 : 1)) * X1 * mo.cover[L - 1] - T.UNMET_ITEMS.Clothing * X1), gets: T.POINTS_PER_WP * mo.gets[L - 1], next: mo.forLevel[L + 1], cover: mo.cover[L - 1],
-      held: row(L + 1).prestige * T.POINTS_PER_WP, ...presStep(D.t1Plan[L].hold * pr.purchase[0], row(L + 1).prestige * T.POINTS_PER_WP), goldStart: gold, stockStart: stockWp, short,
+      held: heldRow(L + 1), ...presStep(D.t1Plan[L].hold * pr.purchase[0], heldRow(L + 1)), goldStart: gold, stockStart: stockWp, short,
       xpNext: D.xpToNext[L], questXp: qXp(L), homeXp: xpWeek(L), limit: pr.limitAt[L - 1],
       // E-0376 round 5 (D-1053): a merc with a gloomy trait (1 or 2 old points; 22% of rolled mercs) gets less than the walkthrough's
       // merc, so it reaches the next level only once the next need building is bought early (a sensible player's answer to a held bar)
@@ -1449,7 +1451,7 @@ function deriveOnce(C) {
           for (const x of halves) { const gp = D.cost.half[x][1], n = Math.min(left, pool[x], Math.max(0, gold / gp)); by[x] += n; gold -= n * gp; pool[x] -= n; left -= n; buys += n; hold += (n * D.countHalf[x].holding) / Math.max(1, D.countHalf[x].all); }
           backlog = left; }
         const h = HS.share[L - 1] < 0.5 ? hX + 1 : hX; // the half that holds most of its weeks (a level with none, Lv 21: past the boundary)
-        const heldEnd = (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, ps = presStep(hold * pr.purchase[t - 1], heldEnd);
+        const heldEnd = heldRow(Math.min(T.MAX_LEVEL, L + 1)), ps = presStep(hold * pr.purchase[t - 1], heldEnd);
         return { L, half: h, wTX, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
           planned, buys, by, backlog, idle, poolLeft: { ...pool }, needs: perL('need', wTX, w5), toggles: perL('toggle', wTX, w5), tiers: perL('tier', wTX, w5), relics: perL('relic', wTX, w5), itemsOn: D.needsOn[L - 1][t - 1], draw, Xt,
           eff: { target: r.eff, steps: smooth(T.STEPS, L), toggles: smooth(T.TOGGLES, L), relics: smooth(T.RELICS, L), gold: smooth(T.GOLD_LEVELS, L), presBonus: presBonus(L), presGold: smooth(T.GOLD_LEVELS, L) - presBonus(L) }, // D-1103 point 1189: a Prestige building's gold levels less its bonus
@@ -1666,7 +1668,7 @@ function deriveOnce(C) {
     const after = Math.max(0, pr.rungPay.filter(w => w <= wk + 1e-9).length - 1);
     // D-1101 (a fresh audit: the box placed midway between two rungs paid a level late, the 1★ at Lv 3, the 2★ at Lv 7): its Prestige is
     // the held at its level's reach, so it pays the week that level is reached (at least 1: the first Prestige made, so the 1★ box is won in play, not at setup)
-    const at = Math.max(1, Math.floor(pr.held[L - 1] + 1e-9));
+    const at = Math.max(T.GATE_PRESTIGE[0] + 1, Math.floor(pr.held[L - 1] + 1e-9)); // point 1826: over the Gate's first Prestige, so still won in play
     return { after, at, star, worth: Math.round(row(L).progress * T.WP_TO_GOLD), L, week: wk }; }); // D-1099 point 23: a week of progress where it lands
   // FT-109 (D-1103 points 1659-1686; captives.md "The rework"): the Broker's Hall. A captive's price is its star's (P.captives.price, the
   // designer's ladder); its training is the price / WP_TO_GOLD in the Hall's WP. One merc in the Captive Market at the row's Merc WP P(L)

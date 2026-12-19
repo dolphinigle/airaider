@@ -4,6 +4,7 @@
 // engine's own tree first, so a tree with new entries (toggles, steps, upgrades) is priced by tier and kind with no edit here.
 //   node tools/balance-apply.mjs --dry-run     print what would change (a summary, then the diff); writes nothing
 //   node tools/balance-apply.mjs --except=start. --params-only   write every derived params key but the parked ones (D-1103 point 623); no data/balance.json
+//   node tools/balance-apply.mjs --only=prestige.gate,prestige.purchase --params-only   write only a feature's own keys
 //   node tools/balance-apply.mjs               write params.ts and data/balance.json
 //   node tools/balance-apply.mjs --prune       also delete the old keys the numbers replace (only once the engine no longer reads them)
 //   BAL_V5=/path/to/v5 ...                     another checkout's v5 (with --dry-run: read-only)
@@ -22,8 +23,10 @@ const r3 = x => Math.round(x * 1000) / 1000;
 // --except a,b: skip the keys under these prefixes (the parked start.*, D-1103 point 623); --params-only: write params.ts, not data/balance.json
 // (a feature pass writes only its own keys: never the whole paper while keys are parked)
 const exceptArg = args.find(a => a.startsWith('--except='))?.slice(9), EXCEPT = exceptArg ? exceptArg.split(',').filter(Boolean) : [];
+// --only=a,b: write only the keys at or under these paths (a feature's own keys, D-1103 point 1826)
+const onlyArg = args.find(a => a.startsWith('--only='))?.slice(7), ONLY = onlyArg ? onlyArg.split(',').filter(Boolean) : null;
 const paramsOnly = args.includes('--params-only');
-const ops = writes(D, C).filter(o => !EXCEPT.some(p => o.path === p.replace(/\.$/, '') || o.path.startsWith(p.endsWith('.') ? p : `${p}.`)));
+const ops = writes(D, C).filter(o => !EXCEPT.some(p => o.path === p.replace(/\.$/, '') || o.path.startsWith(p.endsWith('.') ? p : `${p}.`)) && (!ONLY || ONLY.some(p => o.path === p || o.path.startsWith(`${p}.`))));
 
 // the old keys the numbers above replace: delete each once the engine no longer reads it (--prune removes those still in the file)
 const OLD = [

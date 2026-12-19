@@ -19,10 +19,14 @@ export const bedWord = (name: string): string => (name === 'Dormitory' ? 'beds' 
 export const isHousing = (name: string): boolean => name === 'Dormitory' || name === PRISON;
 /** D-1136 (D-1103 point 531): the Dormitory is housing AND Quarters' need building, with a need building's Effectiveness, tiers and
  *  Job; the Prison stays housing only (D-0300: no Effectiveness, no gold level). */
-export const hasEff = (name: string): boolean => (!isHousing(name) || name === 'Dormitory') && name !== MARKET; // point 1294: the Market's tier steps open goods tiers, no Effectiveness
+export const hasEff = (name: string): boolean => (!isHousing(name) || name === 'Dormitory') && name !== MARKET && name !== GATE; // point 1294: the Market's tier steps open goods tiers, no Effectiveness
 // D-1122: the Embassy is a production building too (D-1103 point 351: its tiles make favour, a good), listed last in the ledger
 export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '') || name === EMBASSY;
 export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
+/** D-1103 point 1826 (the designer: "a worker-less prestige building: each upgrade gives a fixed amount of prestige, nothing else"): the
+ *  Gate stands from the start in the ground floor's middle and never moves; its tier's Prestige is P.prestige.gate. No Job, Effectiveness,
+ *  gold level or T5 upgrade. It is no "first Prestige building" (actions.ts libraryOpen): the rest still wait for a staffed one. */
+export const GATE = 'Gate';
 /** D-1103 point 1635 (the designer, 2026-12-17: "only production should cost prestige."): a purchase costs Prestige only at a gatherer or a
  *  workshop: every other building (the Embassy and the Market too) is built, upgraded and gold-levelled for gold and goods alone. It
  *  replaces points 1267, 1289, 1447, 1482 and 1634's lists of free buildings. */
@@ -247,7 +251,7 @@ function buildTree(name: string): NodeDef[] {
   // D-1103 point 1294 (the designer: "market has no upgrades except for direct tier upgrades"): no stall upgrades (D-1138's), no T5, no gold levels
   // the tier-1 step (balance-numbers.md "The target split over the sources": a step a tier, T1 to T4): a named tier-1 upgrade, last so the other nodes keep their places
   // D-1122 (D-1103 point 368): every building's one T5 upgrade, +P.factions.t5Mod Effectiveness, bought at tier 4 once its blueprint is owned; last, so every other node keeps its place
-  if (name !== MARKET) out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
+  if (name !== MARKET && name !== GATE) out.push({ id: T5_NODE, label: 'T5 upgrade', kind: 'special', tier: 4, parent: 't4', max: 1 });
   // D-1103 point 981 (the designer: "do add the T5 upgrade option that increases consumption of goods to T4 level for T3 or less needs, for that
   // building (each building has a separate upgradd)" / "nah just put it in T5. we dont have a faction giving T5 morale building yet its fine"):
   // a need building's Lavish servings, a T5 upgrade behind the building's T5 blueprint like its T5 upgrade, lets its goods rise to tier 4's

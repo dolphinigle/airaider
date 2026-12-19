@@ -67,7 +67,7 @@ function simulate1(x) {
   const standing = new Set(['Dormitory', 'Work Yard', 'War Room']), researched = new Set(['Dormitory', 'Work Yard', 'Library', 'War Room']), yields = new Set();
   const tiles = { 'Work Yard': P.base.tile.start ?? 2 }, tilesBought = {};
   const H = P.base.housing; let slots = 0; // D-1200: the Dormitory's hold slots of H.beds, the first with the build; the k-th bought at H.step x k gold (point 1535; was point 933's list)
-  let rooms = H.beds, gold = gold0, held = 0, inUse = 0, bought = 0, limitAdd = 0, paidRungs = 0, tickets = 0, grace = P.prestige.grace?.weeks ?? 0, graceSpent = 0, innNext = 0;
+  let rooms = H.beds, gold = gold0, held = T.GATE_PRESTIGE[0], inUse = 0, bought = 0, limitAdd = 0, paidRungs = 0, tickets = 0, grace = P.prestige.grace?.weeks ?? 0, graceSpent = 0, innNext = 0;
   const st = { ...stock0 }, lo = {}, out = [];
   const goodsOf = b => ({ 'Work Yard': ['wood', ...(yields.has('water') ? ['water'] : []), ...(yields.has('clay') ? ['clay'] : [])], Farm: ['vegetables', ...(yields.has('flax') ? ['flax'] : [])], "Hunter's Lodge": ['herbs'], Tailor: yields.has('flax') ? ['linen'] : [] })[b] ?? [];
   // D-1165: a build, a yield and a room are T1 purchases (TX: wood); the tree's other purchases are T1 at Lv 1-3 and T1.5 at Lv 4-6 (its
@@ -114,7 +114,7 @@ function simulate1(x) {
       if (bought >= capBuys && !urgent) continue;
       if (it.kind === 'build' && !researched.has(it.b)) continue;
       const pr = it.kind === 'build' ? 0 : held1; // a research or a production yield holds the T1 purchase's Prestige (derive.mjs section 8)
-      if (pr && (free() < pr || ![...standing].some(b => C.buildings.find(x => x.name === b)?.prestige))) continue;
+      if (pr && (free() < pr || ![...standing].some(b => b !== 'Gate' && C.buildings.find(x => x.name === b)?.prestige))) continue;
       if (it.kind === 'yield' && !standing.has(it.b)) continue;
       if (it.kind === 'research') { researched.add(it.b); inUse += pr; acts.push(`research ${it.b}`); }
       else if (it.kind === 'build') { standing.add(it.b); pay(priceT1[1], matsFor(it.b), w); if (goodsOf(it.b).length) tiles[it.b] = P.base.tile.start ?? 2; acts.push(`build ${it.b}`); }
@@ -201,7 +201,7 @@ function simulate1(x) {
     // ---- Prestige (base/week.ts recount): held = floor(the staff's work x 10); in use never over it (the gate). D-1103 point 1189: the unique
     // bonus counts in the table at T4 only (derive.mjs presBonus), so T1's opening counts none
     const libW = mercs.some(m => m.now === 'Library') ? W(mercs.find(m => m.now === 'Library').sk.Lore.lv) : 0, garW = mercs.some(m => m.now === 'Garden') ? W(mercs.find(m => m.now === 'Garden').sk.Nature.lv) : 0;
-    held = Math.floor(10 * (libW + garW) + 1e-9);
+    held = Math.floor(10 * (libW + garW) + T.GATE_PRESTIGE[0] + 1e-9); // the Gate's first Prestige (D-1103 point 1826)
     if (w % (P.prestige.grace?.refillWeeks ?? 12) === 0) grace = Math.min(P.prestige.grace?.weeks ?? 0, grace + 1); // the engine refills, then spends
     if (inUse > held) { if (grace > 0) { grace--; graceSpent++; acts.push('Prestige short: a grace week'); } }
     while (paidRungs < rungs.length && held >= rungs[paidRungs][0]) { const k = paidRungs++; limitAdd += rungs[k][1]; const kind = C.rungKinds[k];

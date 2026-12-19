@@ -32,11 +32,11 @@ const open = (s: GameState, col: number, floor: number): void => { run(s, { t: '
 const at = (s: GameState, col: number, floor: number): string | undefined => s.base.hold.slots[`${col},${floor}`];
 
 describe('the hold (D-1200)', () => {
-  it('starts with the start buildings on the ground, left to right, and the rest of the ground open', () => {
+  it('starts with the Gate in the ground floor\'s middle (D-1103 point 1826), the start buildings left to right, the last upstairs with its stair clear of the arch, and two ground lots open', () => {
     const s = newGame({ seed: 7 });
-    expect(s.base.hold.slots).toEqual({ '0,0': 'Dormitory', '1,0': 'Work Yard', '2,0': 'War Room', '3,0': '', '4,0': '' });
-    expect(s.base.hold.stairs).toEqual({});
-    expect(holdOrder(s)).toEqual(['Dormitory', 'Work Yard', 'War Room']);
+    expect(s.base.hold.slots).toEqual({ '0,0': 'Dormitory', '1,0': 'Work Yard', '2,0': 'Gate', '3,0': '', '4,0': '', '1,1': 'War Room' });
+    expect(s.base.hold.stairs).toEqual({ 0: 1.5 });
+    expect(holdOrder(s)).toEqual(['War Room', 'Dormitory', 'Work Yard', 'Gate']);
   });
 
   it('opens above on any open slot (a building, an empty room, a ground lot: D-1103 point 1001), floor -1 anywhere, deeper under or beside a dug slot; never out of bounds', () => {
@@ -110,9 +110,9 @@ describe('the hold (D-1200)', () => {
     expect(refusal(s, { t: 'move', from: '0,0', to: '1,-1' })).toBe('Mine: goes below ground only.'); // the Dormitory's swap brings the Mine up
     run(s, { t: 'build', building: 'Prison' });
     expect(at(s, 0, 1)).toBe('Prison');
-    open(s, 1, 1);
-    run(s, { t: 'build', building: 'Training Pit' }); // D-1103 point 1225: the Torture Chamber follows the Training Pit
     open(s, 2, 1);
+    run(s, { t: 'build', building: 'Training Pit' }); // D-1103 point 1225: the Torture Chamber follows the Training Pit
+    open(s, 3, 1);
     run(s, { t: 'build', building: 'Torture Chamber' });
     expect(slotOf(s, 'Torture Chamber')[0]!.floor).toBe(1);
   });
@@ -130,7 +130,7 @@ describe('the hold (D-1200)', () => {
     r = step(s, { t: 'move', from: '0,0', to: '1,0' });
     expect(at(r.state, 0, 0)).toBe('Work Yard');
     expect(at(r.state, 1, 0)).toBe('Dormitory');
-    expect(refusal(s, { t: 'move', from: '0,0', to: '2,1' })).toMatch(/not open/);
+    expect(refusal(s, { t: 'move', from: '0,0', to: '3,1' })).toMatch(/not open/);
     expect(refusal(s, { t: 'move', from: '3,0', to: '4,0' })).toMatch(/No building/);
     expect(refusal(s, { t: 'move', from: '0,0', to: '0,0' })).toMatch(/already/);
     s.base.hold.slots['3,0'] = 'Dormitory'; // a second Dormitory slot (housing, WP2): a move onto its own other slot is refused
@@ -139,12 +139,11 @@ describe('the hold (D-1200)', () => {
 
   it('gives a new floor its stair at the new slot, kept where both floors are; a stair slide clamps', () => {
     const s = rich();
-    open(s, 2, 1);
-    expect(s.base.hold.stairs).toEqual({ 0: 2.5 }); // from the ground up to floor +1, at column 3's centre
+    expect(s.base.hold.stairs).toEqual({ 0: 1.5 }); // up to the War Room, at column 2's centre
     open(s, 4, -1);
     expect(s.base.hold.stairs['-1']).toBe(4.5); // from floor -1 up to the ground
-    open(s, 1, 1); // not a new floor: the stair stays
-    expect(s.base.hold.stairs['0']).toBe(2.5);
+    open(s, 2, 1); // not a new floor: the stair stays
+    expect(s.base.hold.stairs['0']).toBe(1.5);
     run(s, { t: 'stair', floor: 0, x: 0 });
     expect(s.base.hold.stairs['0']).toBe(1.5); // floor +1 spans columns 2-3
     run(s, { t: 'stair', floor: 0, x: 9 });
@@ -158,10 +157,10 @@ describe('the hold (D-1200)', () => {
     run(s, { t: 'build', building: 'Mess Hall' });
     run(s, { t: 'build', building: 'Tavern' });
     run(s, { t: 'build', building: 'Mine' });
-    expect(holdOrder(s)).toEqual(['Tavern', 'Dormitory', 'Work Yard', 'War Room', 'Library', 'Mess Hall', 'Mine']);
+    expect(holdOrder(s)).toEqual(['Tavern', 'War Room', 'Dormitory', 'Work Yard', 'Gate', 'Library', 'Mess Hall', 'Mine']);
     expect(holdOrder(s)).toEqual(holdOrder(s));
     s = step(s, { t: 'move', from: '4,0', to: '0,0' }).state;
-    expect(holdOrder(s)).toEqual(['Tavern', 'Mess Hall', 'Work Yard', 'War Room', 'Library', 'Dormitory', 'Mine']); // the Mess Hall and the Dormitory swapped
+    expect(holdOrder(s)).toEqual(['Tavern', 'War Room', 'Mess Hall', 'Work Yard', 'Gate', 'Library', 'Dormitory', 'Mine']); // the Mess Hall and the Dormitory swapped
   });
 
   it('changes no number: the week ahead and the rng are the same wherever the rooms stand', () => {

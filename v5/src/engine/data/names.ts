@@ -284,6 +284,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Menagerie', 'A row of cages and a gate fee.'), s('Beast Garden', 'Moats instead of bars.'), s('Royal Zoo', 'Beasts from the edge of the map.')],
     items: { Grazing: 'Grazing', Feeding: 'Feeding Time', 'New Stock': 'New Stock' },
   },
+  // D-1103 point 1826: the fort's gate, a Prestige building nobody works (its names Claude's)
+  Gate: {
+    icon: '🏯', role: 'Everyone comes and goes by it. It gives Prestige by itself, with nobody at work; each step gives more.', build: 'It has stood since the first day.',
+    steps: [s('Timber Gate', 'New doors that close without a shove.'), s('Stone Gatehouse', 'Travellers slow down to look at it.'), s('Grand Gate', 'Known by sight three towns away.')],
+    card: 'Gives ◆ by itself',
+  },
   Colosseum: {
     icon: '🏟️', gold: 'Grander Games', role: 'Gladiators fight for the crowd here.', build: 'A sand ring and some benches.',
     steps: [s('Arena', 'Tiered seats round the sand.'), s('Amphitheatre', 'Ten thousand voices at once.'), s('Grand Colosseum', 'The whole city comes to watch.')],

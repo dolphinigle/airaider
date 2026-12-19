@@ -2,15 +2,17 @@
 import { describe, expect, it } from 'vitest';
 import { T5_NODE, newGame, type GameState } from '../src/engine';
 import { decorSpot, sceneOf, type Item, type SceneOpts } from '../src/web/hold/scene';
-import { artTier } from '../src/web/hold/art';
-import { GATE, RH, RW, STAIR_DEFAULT, cellAt, colX, fitOf, floorLine, groundLine, rowTop, viewAt, walkLine } from '../src/web/hold/geom';
+import { artTier, entranceTier } from '../src/web/hold/art';
+import { ROAD, roadAt } from '../src/web/hold/life';
+import { RH, RW, STAIR_DEFAULT, cellAt, colX, fitOf, floorLine, groundLine, rowTop, viewAt, walkLine } from '../src/web/hold/geom';
 import { P } from '../src/engine';
-import { moveWhy } from '../src/engine';
+import { moveWhy, slotOf } from '../src/engine';
 
 /** Ground: Dormitory t1, Work Yard t3, three open lots; floor 1: the War Room (t2) over the Work Yard and a foundation; floor -1: two
  *  dug rooms; a stair up from the ground at 1.5 and from -1 at 0.5; a Trophy cup on the first floor. */
 function hold(): GameState {
   const s = newGame({ seed: 7 });
+  delete s.base.buildings.Gate; // the hand-made hold has none (its own test is below)
   s.base.hold.slots = { '0,0': 'Dormitory', '1,0': 'Work Yard', '2,0': '', '3,0': '', '4,0': '', '1,1': 'War Room', '2,1': '', '0,-1': '', '1,-1': '' };
   s.base.hold.stairs = { '0': 1.5, '-1': 0.5 };
   s.base.hold.decor = [{ n: 1, floor: 1, x: 2.2 }];
@@ -169,60 +171,30 @@ describe('the hold scene', () => {
     expect(artTier({ tier: 2, nodes: { 'up:x': 1 } })).toBe(2);
   });
 
-  it('D-1103 point 891: painted, the gatehouse stands right of the last dirt-walk column on the ground line, in the ladder\'s tier (point 895)', () => {
-    const { frame: f, items } = scene({ gates: { t2: [1473, 796] } }, s => { s.base.prestige.rungs = P.hold.entranceRungs[0]! + 1; }), g = one(items, 'gate');
-    expect(f.hw).toBe(RW * (P.hold.cols + 2));
-    expect(f.hw).toBe(colX(P.hold.cols) + RW); // the right dirt-walk column's edge
-    expect(g).toMatchObject({ src: 'img/hold/entrance/gatehouse-t2.webp', tier: 2, layer: 1 });
-    expect(g.fb).toBeUndefined(); // a missing file hides it
-    expect(g.name).toBeUndefined(); // no slot, no click, no label
-    expect(g.rect.x).toBe(f.hw + GATE.gap);
-    expect(g.rect.h).toBeCloseTo(1.3 * RH);
-    expect(g.rect.y + g.rect.h).toBe(groundLine(f) + GATE.sink); // its road meets the dirt walk
-    expect(g.rect.w).toBeCloseTo((1.3 * RH * 1473) / 796);
-    expect(f.w).toBeCloseTo(g.rect.x + g.rect.w + GATE.gap); // the world widens by its band
-    for (const k of ['earth', 'grass']) expect(one(items, k).rect.x + one(items, k).rect.w).toBe(f.w); // the ground runs on under it
-    const r = one(items, 'dirt:r'); expect(r.rect.x + r.rect.w).toBe(f.w);
-    // the panorama keeps the hold's width; the mirrored strip carries it on over the band
-    const pano = one(items, 'pano'), ext = one(items, 'pano:ext');
-    expect([pano.rect.x, pano.rect.w]).toEqual([-f.hw * 0.05, f.hw * 1.1]);
-    expect(ext).toMatchObject({ flip: true, src: pano.src, rect: { x: pano.rect.x + pano.rect.w, y: pano.rect.y, w: pano.rect.w, h: pano.rect.h } });
-    expect(ext.rect.x + ext.rect.w).toBeGreaterThan(f.w + f.hw * 0.05);
+  it('D-1103 point 1826: the Gate is a room in the ground floor\'s middle, in its own tier; no gatehouse stands right of the hold', () => {
+    const s = newGame({ seed: 1 }), at = (n: string) => slotOf(s, n)[0];
+    expect(at('Gate')).toEqual({ col: 2, floor: 0 });
+    expect(at('War Room')).toEqual({ col: 1, floor: 1 }); // upstairs, its stair clear of the arch: the ground keeps two open lots
+    expect(s.base.hold.stairs['0']).toBe(1.5);
+    expect(Object.entries(s.base.hold.slots).filter(([, v]) => v === '').map(([c]) => c)).toEqual(['3,0', '4,0']);
+    const { frame: f, items } = sceneOf(s, O), g = items.find(x => x.name === 'Gate')!;
+    expect(g).toMatchObject({ key: 'room:2,0', src: 'img/hold/rooms/gate-above-t1.webp', tier: 1 });
+    expect(f.w).toBe(f.hw);
+    expect(items.some(x => x.key === 'gate')).toBe(false);
+    expect(entranceTier(s)).toBe(1); // the homecoming's backdrop follows the Gate
+    s.base.buildings.Gate!.tier = 3;
+    expect(entranceTier(s)).toBe(3);
+    for (const [a, b] of [['2,0', '3,0'], ['0,0', '2,0']] as const) expect(moveWhy(s, a, b)).toBe('The Gate stays in the middle of the ground floor');
   });
 
-  it('the gatehouse: its tier the Prestige ladder\'s (D-1103 point 895), the ?tier override; its aspect 1.8 with no size read', () => {
-    const s = hold();
-    expect(one(sceneOf(s, { ...O, tier: 5 }).items, 'gate').src).toBe('img/hold/entrance/gatehouse-t5.webp');
-    const g = one(sceneOf(s, O).items, 'gate');
-    expect(g.rect.w).toBeCloseTo(1.3 * RH * GATE.aspect);
-    s.base.prestige.rungs = 0;
-    expect(one(sceneOf(s, O).items, 'gate').src).toBe('img/hold/entrance/gatehouse-t1.webp');
-    s.base.buildings['War Room']!.tier = 4; s.base.buildings['War Room']!.nodes[T5_NODE] = 1; // the War Room no longer sets it
-    expect(one(sceneOf(s, O).items, 'gate').tier).toBe(1);
-    s.base.prestige.rungs = P.hold.entranceRungs[3]! + 1; // the T4.5 step rung paid: tier 5
-    expect(one(sceneOf(s, O).items, 'gate').tier).toBe(5);
+  it('D-1103 point 1826: an arriving merc comes down the road, small at the horizon, full size on the walking line, never shrinking', () => {
+    expect(roadAt(1)).toEqual({ y: ROAD.near, size: 1 });
+    expect(roadAt(0).size).toBeCloseTo(1 / ROAD.far);
+    for (let t = 0.1; t <= 1; t += 0.1) { expect(roadAt(t).size).toBeGreaterThan(roadAt(t - 0.1).size); expect(roadAt(t).y).toBeGreaterThan(roadAt(t - 0.1).y); }
   });
 
-  it('chibi has no gatehouse and no band; painted, every room, part and cell sits where chibi\'s frame puts it', () => {
-    const c = scene({ art: 'chibi' }), p = scene({ gates: { t2: [1473, 796] } });
-    expect(c.items.filter(i => /gate|pano/.test(i.key))).toEqual([]);
-    expect(c.frame.w).toBe(c.frame.hw);
-    expect({ ...p.frame, w: 0 }).toEqual({ ...c.frame, w: 0 }); // top, bottom, height and the hold's own width unchanged
-    const rooms = (x: typeof c) => x.items.filter(i => i.layer === 1 && i.name !== undefined).map(i => [i.key, i.rect]);
-    expect(rooms(p)).toEqual(rooms(c));
-    // and against a painted frame with no band at all (the grid's parts do not move)
-    const bare = { ...p.frame, w: p.frame.hw };
-    const narrow = sceneOf(hold(), { ...O, gates: { t2: [100, 100] } }).items;
-    for (const it of p.items.filter(i => /^(corr|pillar|roof|end|stair|decor|room|open)/.test(i.key))) {
-      const again = narrow.find(i => i.key === it.key)!;
-      expect(again.rect, it.key).toEqual(it.rect); // a different gatehouse width moves nothing of the hold
-    }
-    expect(cellAt(p.frame, colX(1) + 10, rowTop(p.frame, 1) + 5)).toEqual(cellAt(bare, colX(1) + 10, rowTop(bare, 1) + 5));
-    expect(cellAt(p.frame, p.frame.hw + GATE.gap + 10, groundLine(p.frame) - 10)).toBeNull(); // the gatehouse is no cell
-  });
-
-  it('the view fits and opens on the hold as before; the band only lets it pan further right', () => {
-    const { frame: f } = scene({ gates: { t2: [1473, 796] } }), bare = { ...f, w: f.hw };
+  it('the view fits and opens on the hold as before', () => {
+    const { frame: f } = scene(), bare = { ...f, w: f.hw };
     for (const [vw, vh] of [[1600, 800], [1200, 900], [900, 900]] as const) {
       const fit = fitOf(f, vw, vh);
       expect(fit).toBe(fitOf(bare, vw, vh));

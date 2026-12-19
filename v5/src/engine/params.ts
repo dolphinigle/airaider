@@ -32,7 +32,7 @@ export const P = {
     // D-1103 points 904, 907, 911: the founder carries the AVATAR trait (roster isAvatar): +2 Morale (P.morale.traitMorale.Avatar), no wage,
     // never dismissed, never leaves over Food or Drink. Stand-in until the creation screen (Roll or Build) replaces the founder's lean
     starterSkills: ['Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter). D-1103 point 1378 (BT-027; the designer: "that \"starting merc include lore skill\" and \"first building library\" should only be for tutorial. the general sneario dont have that"): no forced Lore (was D-0363/BT-001's Library Scribe); the first Prestige building is whichever fits the starters
-    buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
+    buildings: ['Gate', 'Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1; the Gate D-1103 point 1826
   },
 
   // ------------------------------------------------------------ the Training Ground: trainer slots and student places (D-0405, D-0385, D-0386; design/training.md)
@@ -239,7 +239,7 @@ export const P = {
     // devasataing", then "raids should only start at certain prestige" / "that roughly correspond to level 6 mercs"): the bandits' clock
     // runs only while the Prestige held reaches this, or while any faction's favour is below 0 (was point 487's third Prestige rung, about
     // week 10). The Core Balancing Table holds 73 at Lv 6
-    raidFromHeld: 73, // balance-numbers.md "events": R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153); was point 487's third rung
+    raidFromHeld: 83, // balance-numbers.md "events": R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153); was 73
     raidEvery: [15, 21],     // D-1103 point 1257 (the designer: "raiders at the gate is a little too often. pls increase time btween it by 50%"): 1.5x point 515's 10-14 (was point 487's 6-8): then a raid every 15-21 weeks (rolled), on the bandits' own clock
     raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
     // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside), the bandits' raid at most medium (point 1513); point
@@ -413,9 +413,6 @@ export const P = {
   hold: {
     cols: 5, low: -8, high: 8, // D-1103 point 1439 (the designer: "add three more upper floors and three more basement, still not enough space for all buildings"); was -5 / 5 (point 1059), -3 / 3 (point 951)
     first: 10,               // D-1103 point 1059 (the designer: "it should be 10 20 30 40 50 etc. toherwise thrall builds are at disadvatnage"): a slot costs this x its floors from the ground, up or down (was point 928's doubling)
-    // D-1103 point 895: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid: the rung due when the
-    // Core Balancing Table reaches T2, T3 and T4, T4's half boundary and Lv 21 (derived on paper since 2026-12-09, D-1103 point 1272)
-    entranceRungs: [20, 47, 75, 85, 99], // balance-numbers.md "prestige": D-1103 point 895: the Entrance's art steps, the first rung priced at or over the Prestige held at T2's, T3's and T4's first rows, T4's half boundary and Lv 21; was [19, 46, 74, 84, 98]
   },
 
   // ------------------------------------------------------------ Morale and Terror (base.md, D-0291, D-0300; balance.md "Mercs", "Baskets")
@@ -509,6 +506,10 @@ export const P = {
     // perRelicStar removed (D-1103 point 1260, the designer: "yes remove it wtf."): a held relic gives no Prestige
     // D-0665, D-0666 (E-0260): a Prestige building's ◆ = buildingPerW × its work (the workers' work × its Effectiveness) + its unique
     // bonus; no division by the Job's places, no flat part a tier (was buildingPerTier 14.5, D-0606), nothing unstaffed (was standingBase 0.1, D-0500)
+    // D-1103 point 1826 (the designer: "a worker-less prestige building: each upgrade gives a fixed amount of prestige, nothing else. So that
+    // initially you dont start with negative prestige"; on these sizes, "sounds correct"): the Gate's Prestige in all at tiers 1-4; the ladder
+    // and the purchases' holds count it in (tools/balance GATE_PRESTIGE)
+    gate: [10, 20, 70, 230],
     buildingPerW: 10, // balance-numbers.md "prestige": Prestige IS WP, shown x10; was 31 (E-0260). The one rate the Prestige side reads
     buildingMaxW: 53.4, // balance-numbers.md "prestige": a staffed Prestige building's work at Lv 21 with every source (the unique bonus's scale); was 55
     // D-0367, D-0426 item 4 (prestige.md "The ladder"): the ladder, the opening's visible goal, an OUTSIDE BONUS (balance.md section 0: "just
@@ -522,17 +523,17 @@ export const P = {
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847). D-1103 points 1052, 1053: at most +1 a rung, a
       // rung's units spread evenly over the rungs since the last one (the first rungs' run on to the next): derive.mjs spaceManpower
       rungs: [
-        [12, 0], [15, 0], [18, 1], [21, 0], [24, 1], [28, 0], [32, 0], [36, 1], [40, 0], [44, 0],
-        [49, 1], [54, 0], [60, 0], [66, 1], [72, 0], [78, 0], [84, 1], [91, 0], [98, 0], [105, 1],
-        [113, 0], [122, 0], [131, 1], [140, 0], [149, 0], [158, 1], [169, 0], [180, 0], [192, 1], [204, 0],
-        [216, 0], [228, 1], [243, 0], [258, 0], [273, 1], [290, 0], [307, 0], [324, 1], [341, 0], [360, 0],
-        [379, 1], [401, 0], [423, 0], [445, 1], [467, 0], [491, 0], [515, 1], [541, 0], [568, 0], [595, 1],
-        [624, 0], [653, 0], [682, 1], [715, 0], [750, 0], [785, 1], [821, 0], [858, 0], [895, 1], [938, 0],
-        [982, 0], [1026, 1], [1073, 0], [1121, 0], [1170, 1], [1225, 0], [1281, 0], [1337, 1], [1399, 0], [1462, 0],
-        [1525, 1], [1594, 0], [1663, 0], [1733, 1], [1813, 0], [1893, 0], [1973, 1], [2063, 0], [2154, 0], [2245, 1],
-        [2345, 0], [2445, 0], [2546, 1], [2658, 0], [2770, 0], [2882, 1], [3003, 0], [3124, 0], [3246, 1], [3377, 0],
-        [3508, 0], [3639, 1], [3779, 0], [3919, 0], [4059, 1], [4205, 0], [4353, 0], [4501, 1], [4650, 0], [4800, 1],
-        [5200, 0], [5600, 0], [6000, 1], [6400, 0],
+        [22, 0], [25, 0], [28, 1], [31, 0], [34, 1], [38, 0], [42, 0], [46, 1], [50, 0], [54, 0],
+        [59, 1], [64, 0], [70, 0], [76, 1], [83, 0], [90, 0], [97, 1], [106, 0], [115, 0], [124, 1],
+        [133, 0], [142, 0], [151, 1], [160, 0], [169, 0], [178, 1], [189, 0], [200, 0], [212, 1], [224, 0],
+        [236, 0], [249, 1], [264, 0], [279, 0], [294, 1], [310, 0], [326, 0], [342, 1], [361, 0], [380, 0],
+        [399, 1], [425, 0], [452, 0], [479, 1], [508, 0], [538, 0], [569, 1], [600, 0], [631, 0], [662, 1],
+        [693, 0], [724, 0], [755, 1], [786, 0], [820, 0], [854, 1], [891, 0], [928, 0], [965, 1], [1008, 0],
+        [1052, 0], [1096, 1], [1144, 0], [1192, 0], [1240, 1], [1296, 0], [1352, 0], [1408, 1], [1483, 0], [1558, 0],
+        [1634, 1], [1727, 0], [1821, 0], [1915, 1], [2009, 0], [2103, 0], [2197, 1], [2291, 0], [2385, 0], [2479, 1],
+        [2575, 0], [2676, 0], [2777, 1], [2888, 0], [2999, 0], [3111, 1], [3232, 0], [3354, 0], [3476, 1], [3607, 0],
+        [3738, 0], [3869, 1], [4009, 0], [4149, 0], [4289, 1], [4436, 0], [4583, 0], [4731, 1], [4880, 0], [5030, 1],
+        [5430, 0], [5830, 0], [6230, 1], [6630, 0],
       ] as [number, number][],
       recruitRung: 2, // balance-numbers.md "prestige": D-1103 point 1362: the first recruit's own rung (the firstStar recruit Unknown), paid in week 3-4
       firstStar: 5,            // D-1103 point 1537 (the designer: "change the first recruit ticket you get from 4* to 5* from the prestige tier rewrad"); was 4, point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
@@ -544,7 +545,7 @@ export const P = {
       // big to break the game at that point"): box rungs, each between ladder rung `after` and the next (its Prestige midway, the main
       // ladder's places unmoved), paying a lootbox of `star` worth `worth` gold, opened at once. PLACEHOLDER worths and places: derived by
       // agent 4 (paper), each pegged to the economy where the paper reaches that rung
-      boxes: [{ after: 0, at: 1, star: 1, worth: 9 }, { after: 14, at: 73, star: 2, worth: 68 }, { after: 41, at: 407, star: 3, worth: 307 }, { after: 68, at: 1419, star: 4, worth: 738 }, { after: 102, at: 4721, star: 5, worth: 2853 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
+      boxes: [{ after: 0, at: 11, star: 1, worth: 9 }, { after: 14, at: 83, star: 2, worth: 68 }, { after: 41, at: 427, star: 3, worth: 307 }, { after: 68, at: 1489, star: 4, worth: 738 }, { after: 102, at: 4951, star: 5, worth: 2853 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
       prizeBoxes: [[10, 1, 56], [19, 2, 68], [28, 2, 197], [37, 2, 263], [46, 3, 307], [55, 3, 500], [64, 3, 638], [73, 4, 738], [82, 4, 1864], [91, 4, 2169], [99, 5, 2853]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
@@ -612,7 +613,7 @@ export const P = {
     // one week back at the recount of every week number that is a multiple of `refillWeeks` (12, 24, ...), before that week's spend.
     grace: { weeks: 3, refillWeeks: 12 },
     roomPrestige: 0,        // E-0357 (D-0854: "the MANPOWER should be the main gate not this"): a room or cell holds this much Prestige (was 1 + copies past the start: rooms waited on Prestige, the rungs' own currency, and stood full while the limit had space 50-70% of weeks 1-20)
-    purchase: [2, 8, 21, 44], // D-1103 point 1635 (only production holds Prestige: fewer purchases share the same held; was 2, 6, 19, 45); balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [2, 7, 20, 45]
+    purchase: [2, 10, 25, 45], // balance-numbers.md "time": the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier); was [2, 8, 21, 44]
   },
 
   // ------------------------------------------------------------ mercs, thralls, relics (mercs.md, D-0298, D-0299, D-0304; balance.md "Mercs")

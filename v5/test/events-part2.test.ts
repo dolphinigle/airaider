@@ -124,7 +124,7 @@ describe('D-1153 (D-1103 point 637): raids only from the Prestige of Lv 6, or in
     expect(clocked(s)).toBe(true);
   });
   it('the threshold is the paper\'s: the Prestige the Core Balancing Table holds at Lv 6 (balance.md R114)', () => {
-    expect(P.threats.raidFromHeld).toBe(73);
+    expect(P.threats.raidFromHeld).toBe(83); // D-1103 point 1826: the Gate's 10 counted in (was 73)
     expect(P.threats.raidTake).toBe(2);
   });
 });

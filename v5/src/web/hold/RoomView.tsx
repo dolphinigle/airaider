@@ -17,7 +17,7 @@ const PAD = { x: PILLAR.w / 2 + 12, top: 46, bot: CORR_H - CORR_TOP + 2 }; // ar
 
 export function RoomView({ s, name }: { s: GameState; name: string }) {
   const data = useHoldData(), season = seasonAt(s, s.week).index + 1;
-  const { frame: fr, items } = useMemo(() => sceneOf(s, { art: 'painted', fg: 'full', layer: 'rooms', season, biome: baseBiome(s), anchors: data.anchors, gates: data.gates }), [s, season, data.anchors, data.gates]);
+  const { frame: fr, items } = useMemo(() => sceneOf(s, { art: 'painted', fg: 'full', layer: 'rooms', season, biome: baseBiome(s), anchors: data.anchors }), [s, season, data.anchors]);
   const room = items.find(i => i.name === name && i.layer === 1);
   const box = useRef<HTMLDivElement | null>(null), world = useRef<HTMLDivElement | null>(null), [w, setW] = useState(0);
   useEffect(() => {

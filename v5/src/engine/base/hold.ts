@@ -4,17 +4,23 @@
 // stands changes no number (the work order is the ledger's, D-0317): only placement rules and the opening price read it.
 
 import { P } from '../params';
+import { GATE } from './tree';
 import type { GameState, HoldState } from '../types';
 
 export type Cell = { col: number; floor: number };
 export const cellKey = (c: Cell): string => `${c.col},${c.floor}`;
 export const parseCell = (k: string): Cell => { const [col, floor] = k.split(',').map(Number); return { col: col!, floor: floor! }; };
 
-/** The opening layout: the start buildings on the ground floor, left to right, the rest of the ground open (D-1200: ground lots are always open). */
+/** The Gate's slot: the ground floor's middle (D-1103 point 1826). */
+export const GATE_AT: Cell = { col: Math.floor(P.hold.cols / 2), floor: 0 };
+/** The opening layout: the Gate in the ground floor's middle (point 1826), the other start buildings left to right, the rest of the ground open
+ *  (D-1200: ground lots are always open). The last one stands upstairs, over the column before the Gate (a new floor's stair stands under
+ *  its first room: over the Gate it would cross the arch), so the ground keeps two open lots for the first buildings (the Farm needs one). */
 export function newHold(start: readonly string[]): HoldState {
-  const slots: Record<string, string> = {};
-  for (let col = 0; col < P.hold.cols; col++) slots[cellKey({ col, floor: 0 })] = start[col] ?? '';
-  return { slots, stairs: {}, decor: [], chest: [] };
+  const slots: Record<string, string> = {}, rest = start.filter(n => n !== GATE), gated = rest.length < start.length, over = gated ? rest.pop() : undefined;
+  for (let col = 0; col < P.hold.cols; col++) slots[cellKey({ col, floor: 0 })] = gated && col === GATE_AT.col ? GATE : rest.shift() ?? '';
+  if (over) slots[cellKey({ col: GATE_AT.col - 1, floor: 1 })] = over;
+  return { slots, stairs: over ? { 0: GATE_AT.col - 0.5 } : {}, decor: [], chest: [] };
 }
 
 /** Top floor first, then left to right: the hold's reading order. */
@@ -63,6 +69,7 @@ export function moveWhy(s: GameState, from: string, to: string): string {
   const slots = s.base.hold.slots, a = slots[from], b = slots[to];
   if (!a) return 'No building stands there';
   if (b === undefined) return 'That slot is not open yet';
+  if (a === GATE || b === GATE) return 'The Gate stays in the middle of the ground floor'; // D-1103 point 1826
   if (a === b) return from === to ? `${a} is already there` : `${a} already stands there`;
   const wa = placeWhy(a, parseCell(to)), wb = b ? placeWhy(b, parseCell(from)) : '';
   return wa ? `${a}: ${wa}` : wb ? `${b}: ${wb}` : '';
