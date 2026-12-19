@@ -23,6 +23,7 @@ V1, V2, V3, require = V4.V1, V4.V2, V4.V3, V4.require
 PRIOR = '6a4948f9edf4151c6782bde624f778dba1f6b0d7f56545aba836e34242259e07'
 DIRECTION = V3.DIRECTION.with_name('splash-composition.mjs')
 FINISH = REPO / 'v6/tools/merc-looks/event-finish.mjs'
+STYLE = REPO / 'v5/src/unitart/illustration-style.json'
 BRIDGE = HERE / 'prepare-style-v5.mts'
 DRAW = HERE / 'draw-opaque.sh'
 KEY = HERE / 'key-portraits.py'
@@ -56,7 +57,7 @@ def v4_rows(capture):
 
 def bindings(controls, prior, mode):
     require(mode in ('opaque', 'alpha'), 'Unknown splash transport')
-    paths = [Path(__file__), BRIDGE, FINISH]
+    paths = [Path(__file__), BRIDGE, FINISH, STYLE]
     if mode == 'opaque':
         paths.extend((DRAW, KEY))
     return {
@@ -71,7 +72,8 @@ def bindings(controls, prior, mode):
 def render(worker, action, rows, policy, directory=None):
     command = [worker.RUNTIME / 'v5/node_modules/.bin/tsx', BRIDGE, worker.RUNTIME,
                DIRECTION, policy['direction_sha256'], FINISH,
-               policy['code_sha256'][str(FINISH.relative_to(REPO))], policy['mode'], action]
+               policy['code_sha256'][str(FINISH.relative_to(REPO))], STYLE,
+               policy['code_sha256'][str(STYLE.relative_to(REPO))], policy['mode'], action]
     if directory is not None:
         command.append(directory)
     bare = {key.split('/', 1)[1]: row for key, row in rows.items()}

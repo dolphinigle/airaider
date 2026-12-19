@@ -4,6 +4,7 @@
 
 import { step } from '../engine/index';
 import type { Command, GameState, Merc } from '../engine/types';
+import { IMAGE_GEN_PICKS, imageGenModel } from '../ai/imagegen';
 import { artInput } from '../unitart/input';
 import { LOOK_ROWS, POSE_ROWS } from '../unitart/edits';
 import { localSetBase } from './shared-art';
@@ -91,9 +92,13 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
   if (m.artNew) { out(`! New art already waits for ${m.name}: \`art ${ref} new\` or \`art ${ref} old\` first.`); return s; }
   const set = localSetBase(m), keeps = (!!m.artSet && !!m.look?.spec) || !!set; // point 923: a merc on the shared set art poses the set's look
   if (part !== 'look' && !keeps) { out(`! ${m.name} has no drawn look to ${part === 'sprites' || part === 'poseonly' || part === 'sheet' ? 'pose' : 'draw again'} yet: \`regen ${ref} look\` first (the look and splash; the sprites come after).`); return s; }
+  const pick = args.slice(2).join(' ');
+  const gen = pick ? IMAGE_GEN_PICKS.find(x => x.label === 'GPT ' + pick)?.gen() : undefined;
+  if (pick && !gen) { out('! Choose 2.5 or 2.6 followed by low, medium or high.'); return s; }
   const t = await tools();
   if (t.missing.length || !t.key) { out(`Art drawing is off: ${t.missing.join(', ') || 'no OpenAI key'}.`); return s; }
   const posed = POSE_ROWS.some(r => m.lookEdits?.[r.key] != null);
+  if (gen) out(`Image setting: ${imageGenModel(gen)}. The price examples below use 2.5 medium.`);
   out(part === 'lookonly' ? `Writing a new look for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
     : part === 'poseonly' ? `Writing new poses for ${m.name} (no picture; the art stays): a few seconds, about $0.002`
     : part === 'sheet' ? `Redrawing ${m.name}'s sprites from the current splash and the pose lines${posed ? ' (your edits on them)' : ''} (the look and splash stay): about 2 minutes, about $0.04`
@@ -102,7 +107,7 @@ export async function regenCmd(s: GameState, args: string[], out: Out, tools: ()
     : `Redrawing ${m.name}'s look and splash (the sprites stay${keeps ? '' : '; `regen ' + ref + ' sprites` draws its own after'}): about 1 minute, about $0.02`); // point 1242: never the sprites with the splash
   let r: RegenResult;
   try {
-    r = await t.regenerate(artInput(m), { key: t.key, part: part as RegenPart, ...(m.artSet ? { current: { art: m.artSet, ...(m.look ? { look: m.look } : {}) } } : {}), ...(set ? { set } : {}),
+    r = await t.regenerate(artInput(m), { key: t.key, gen, part: part as RegenPart, ...(m.artSet ? { current: { art: m.artSet, ...(m.look ? { look: m.look } : {}) } } : {}), ...(set ? { set } : {}),
       onStep: (n, of, label) => out(`[${n}/${of}] ${label}`) });
   } catch (e) {
     out(`! The redraw failed: ${(e instanceof Error ? e.message : String(e)).replace(/[.\s]+$/, '')}. Nothing was kept; you can try again.`);

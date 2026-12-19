@@ -24,7 +24,7 @@ const check=(id:string,old:any,current:any)=>{
 };
 const rows=read('v6/tools/thrall-looks/looks.json');
 const mercs=read('v6/tools/merc-looks/looks.json');
-assert.ok(readFileSync('docs/design/art.md','utf8').includes(EVENT_STYLE));
+assert.equal(Object.values(read('v5/src/unitart/illustration-style.json')).join(' '),EVENT_STYLE);
 const summary=(set:any[])=>[set.length,...['before','after'].map(k=>[Math.min(...set.map(r=>r[k])),Math.max(...set.map(r=>r[k]))])];
 const all=new Map();
 for(const [id,row] of Object.entries<any>(rows)){

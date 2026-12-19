@@ -306,6 +306,7 @@ Rules:
 - **A side-by-side loop of the four sprite pairs exposes continuity errors.** All 98 frames passed cell edge checks, yet Blidger’s sword disappears on his second idle. (E-0570)
 - **Match the pose text and references, then view the three sprite styles in sync.** Flat cel kept Blidger’s sword but lost the smith’s hammer on idle B. The first animated Mini prompt did the reverse. Neither the style nor the shared sheet ensures gear continuity. (E-0571, E-0572)
 - **Compare token counts as well as rates when pricing images.** On three matched requests, 2.6 Flare and Sunburst had identical costs at each quality. The three outputs on either model cost $0.09479 at Low and $0.14312 at Medium, against $0.06320 for 2.5 Sunburst Medium. (E-0574)
+- **The five 2.5 High images matched the 2.6 High token counts for the same requests.** The sheet, Clean Cel unit and Clean Cel event together cost an estimated $0.16705 on either model. (E-0576)
 
 ## Doesn't work
 
@@ -497,3 +498,4 @@ Rules:
 - **How well does the selected MusMus, YouFulca and Nakarada music extend the PeriTune palette?** Fifty recordings are installed with exact commercial-game grants, private game-only handling and working credits; all technical playback checks pass. The designer approved smaller seasonal pools for fit; subjective sound fit awaits playtest listening. (E-0531, E-0535)
 - **Event style on unit splashes needs a separate framing check.** The light integrated the ferryman into the scene, but his background faded. The other two panels exceeded the 5% card crop limit. (E-0556)
 - **Check sprite margins again when changing providers.** The same three Chunky Mini prompts and splash references yielded 42 clear frames on Codex and 38 on the medium API. Four API poses touched an edge, including two wind-ups. One draw per character. (E-0573)
+- **Concrete material and lighting instructions still produced detailed scenery without “richly detailed”.** The two Codex pairs also changed composition. Keep the phrase separately editable pending review. (E-0577)

@@ -1,29 +1,27 @@
-// D-1103 point 1559: the image AI as a setting, browser-safe (the settings' picks; src/ai/images.ts makes the calls, Node only).
-// The designer: "add another settings: image generator ai should be changeable. add: grok (both image gens, the cheaper and the standard
-// ones) and resolution, both via grok api key. ... also add: gpt low, gpt medium, gpt hight. default at gpt medium" (for the in-game image
-// gen). GPT: gpt-image at the picked quality (OpenAI key).
-
+// D-1103 points 1559, 1569, 1793. Only the two Sunburst models are selectable.
 export const IMAGE_MODEL = 'gpt-image-2.5-sunburst';
+export const IMAGE_MODEL_26 = 'gpt-image-2.6-sunburst';
+export type ImageModel = typeof IMAGE_MODEL | typeof IMAGE_MODEL_26;
 export type GptQuality = 'low' | 'medium' | 'high';
-/** D-1103 point 1569 (the designer, after E-0528: "after testings, i think you can ditch grok image generation. we keep the grok
- *  option for chat though"): the pictures are GPT's only (points 1559 and 1566's Grok Imagine picks removed). */
-export type ImageGen = { provider: 'gpt'; quality: GptQuality };
-export const DEFAULT_IMAGE_GEN: ImageGen = { provider: 'gpt', quality: 'medium' };
-/** The settings' picks, in order. */
-export const IMAGE_GEN_PICKS: { id: string; label: string; gen: () => ImageGen }[] = [
-  { id: 'gpt-low', label: 'GPT low', gen: () => ({ provider: 'gpt', quality: 'low' }) },
-  { id: 'gpt-medium', label: 'GPT medium', gen: () => ({ provider: 'gpt', quality: 'medium' }) },
-  { id: 'gpt-high', label: 'GPT high', gen: () => ({ provider: 'gpt', quality: 'high' }) },
-];
-/** A request's image AI, checked (anything else: null). */
-export function parseImageGen(v: unknown): ImageGen | null {
-  const g = v as Partial<{ provider: string; quality: string }> | null;
-  if (!g || typeof g !== 'object') return null;
-  if (g.provider === 'gpt' && (g.quality === 'low' || g.quality === 'medium' || g.quality === 'high')) return { provider: 'gpt', quality: g.quality };
-  return null;
-}
-export const imageGenModel = (g: ImageGen): string => `${IMAGE_MODEL} ${g.quality}`;
+export type ImageGen = { provider: 'gpt'; model: ImageModel; quality: GptQuality };
+export const DEFAULT_IMAGE_GEN: ImageGen = { provider: 'gpt', model: IMAGE_MODEL, quality: 'medium' };
 
+// Preserve existing preference IDs for 2.5.
+export const IMAGE_GEN_PICKS = ([IMAGE_MODEL_26, IMAGE_MODEL] as const).flatMap(model =>
+  (['low', 'medium', 'high'] as const).map(quality => ({
+    id: model === IMAGE_MODEL ? `gpt-${quality}` : `gpt-26-${quality}`,
+    label: `GPT ${model === IMAGE_MODEL ? '2.5' : '2.6'} ${quality}`,
+    gen: (): ImageGen => ({ provider: 'gpt', model, quality }),
+  })));
+
+export function parseImageGen(v: unknown): ImageGen | null {
+  if (!v || typeof v !== 'object') return null;
+  const { provider, quality, model = IMAGE_MODEL } = v as Record<string, unknown>;
+  if (provider !== 'gpt' || (model !== IMAGE_MODEL && model !== IMAGE_MODEL_26)) return null;
+  if (quality !== 'low' && quality !== 'medium' && quality !== 'high') return null;
+  return { provider, model, quality };
+}
+export const imageGenModel = (g: ImageGen): string => `${g.model} ${g.quality}`;
 
 // ------------------------------------------------------------ D-1103 point 1560: the look and pose writer is a setting too
 // The designer: "also another settings: need to allow choosing what AI to use for generating look/poses too, including grok". The writer

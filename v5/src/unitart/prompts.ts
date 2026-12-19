@@ -2,6 +2,7 @@
 // E-0206 prompt-final.mjs's fixed lines with E-0429's v76 changes (sep.mjs VARIANT=v76 for the splash and faces, sepsheet.mjs
 // VARIANT=v76 for the sheet). D-1254 and D-1103 point 1400 cover splash staging. Change the wording only after a zero-context read (D-1214).
 
+import illustrationStyle from './illustration-style.json';
 import type { ArtSpec } from './build';
 import { aiSkill } from '../ai/prompts/common';
 import { colourText as colorText, DEFAULT_FACES, DEFAULT_VIGNETTE } from './edits';
@@ -96,7 +97,7 @@ function fullSplashSetting(vignette: string | undefined): string {
 export const OPAQUE_SPLASH = 'opaque-panel-v1';
 export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across the entire left panel, reaching all four edges. Transparent space surrounds and separates the four portraits on the right.';
 
-const LIVE_SPLASH_STYLE = "Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; bright Japanese mobile RPG anime art. Smooth clean digital colouring, crisp controlled linework, hard-edged cel shadows, glossy highlights and a clear rim of light. Richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows. The light and colours fit this scene's mood, weather and hour. No text, letters or numbers anywhere.";
+const LIVE_SPLASH_STYLE = Object.values(illustrationStyle).join(' ');
 /** What the race shows, said for the picture: a furry or scaled unit's kind, a human-skinned kin's ears and tail, an elf's ears. */
 const KIND: Record<string, [string, string]> = { wolfkin: ['a furry anthro wolf', 'human-skinned, with wolf ears and a tail'], catkin: ['a furry anthro cat', 'human-skinned, with cat ears and a tail'],
   dragonkin: ['a fully scaled anthro dragon, the same scales all over the body', 'human-skinned, with horns, a few scales and a dragon tail'], elf: ['', 'long pointed ears'] };

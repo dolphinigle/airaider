@@ -4,7 +4,8 @@ import {chromium} from '../../v5/node_modules/playwright/index.mjs';
 import {createHash} from 'node:crypto';
 import assert from 'node:assert/strict';
 const raw=id=>'../'+fs.readdirSync('..').find(p=>p.startsWith('E-0'+id+'-'))+'/raw/';
-const out='raw/boards/';
+const extra=process.argv.includes('--with-25-high');
+const out=extra?raw(576)+'paired/':'raw/boards/';
 fs.mkdirSync(out,{recursive:true});
 const ids=['low','medium','high','25medium','codex'];
 const labels=['2.6 Low','2.6 Medium','2.6 High','2.5 Medium','Codex sub'];
@@ -28,6 +29,13 @@ console.log('Estimated USD',receipts.reduce((s,r)=>s+r.usd,0));
 const units=[ids.map(id=>'raw/unit-'+id),[...ids.slice(0,3).map(id=>raw(574)+'unit-'+id),raw(573)+'unit01',raw(567)+'01C']];
 const events=[ids.slice(0,4).map(id=>'raw/pics/event09-'+id+'.png').concat(raw(565)+'pics/09B.png'),
   ids.slice(0,3).map(id=>raw(574)+'pics/event09-'+id+'.png').concat(raw(573)+'pics/event09.png',raw(565)+'pics/09C.png')];
+if(extra){
+ labels.splice(-1,0,'2.5 High');
+ for (const [i,style] of ['B','C'].entries()){
+  units[i].splice(-1,0,raw(576)+'unit-'+style);
+  events[i].splice(-1,0,raw(576)+'pics/event09'+style+'.png');
+ }
+}
 const data=p=>'data:image/'+p.split('.').at(-1)+';base64,'+fs.readFileSync(p,'base64');
 const browser=await chromium.launch({executablePath:process.env.BROWSER_PATH});
 const page=await browser.newPage();
@@ -38,7 +46,7 @@ for(const name of ['event','detail','splash','faces','expressions']){
  const result=await page.evaluate(async ({labels,rows,name,portraits})=>{
   const [w,h]=portraits?[256,256]:name==='splash'?[640,826]:name==='event'?[900,600]:[560,560];
   const gap=Math.round(w*.018),step=w+gap,head=Math.round(w*.185),band=Math.round(w*.13);
-  const c=document.createElement('canvas');c.width=step*5-gap;c.height=head+(band+h)*rows.length;
+  const c=document.createElement('canvas');c.width=step*labels.length-gap;c.height=head+(band+h)*rows.length;
   const g=c.getContext('2d');g.imageSmoothingQuality='high';g.textAlign='center';
   g.fillStyle='#202934';g.fillRect(0,0,c.width,c.height);
   function label(s,x,y,size,color){

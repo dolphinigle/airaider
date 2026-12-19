@@ -1,0 +1,125 @@
+[
+  {
+    "id": "sheet01S",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "high",
+    "size": "1280x1008",
+    "background": "opaque",
+    "prompt": "94523b7a21de2c1f5b7298ff9f7ab57bd0ddac1f4da36d16c0e3412ccb0c75e7",
+    "inputs": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "51e81ca8b45adccf0254d397edde26fdcb4e67a566c0c3777e792ca69440fd1d"
+    ],
+    "output": "cd8b6cb492d33f9aaa3b5add3ec1ec229bb9e85c079f1c1ee9a5cce26863fb5b",
+    "usage": {
+      "input_tokens": 3216,
+      "input_tokens_details": {
+        "image_tokens": 2480,
+        "text_tokens": 736
+      },
+      "output_tokens": 1501,
+      "output_tokens_details": {
+        "image_tokens": 1501,
+        "text_tokens": 0
+      },
+      "total_tokens": 4717
+    },
+    "usd": 0.06855
+  },
+  {
+    "id": "splash01B",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "high",
+    "size": "1024x1024",
+    "background": "transparent",
+    "prompt": "9e964489bc3e01ee105e4502b33f3b8cdeb4b88a8fcfca14a8a8189bde8514e0",
+    "inputs": [],
+    "output": "6f02a292e116ed1b55f339d15c9f16ea8a991f79e00f95e6dd93559beee32e88",
+    "usage": {
+      "input_tokens": 561,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 561
+      },
+      "output_tokens": 1756,
+      "output_tokens_details": {
+        "image_tokens": 1756,
+        "text_tokens": 0
+      },
+      "total_tokens": 2317
+    },
+    "usd": 0.055485
+  },
+  {
+    "id": "event09B",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "high",
+    "size": "1536x1024",
+    "background": "opaque",
+    "prompt": "d2b2f0ccee4e228160d8ae587bf98a10baf483395bcecf4b478221531ecaa1f2",
+    "inputs": [],
+    "output": "c71842869a23d1e626e37c3a9f1616eeaeb02c924d250a42ba3097c5b1eccff9",
+    "usage": {
+      "input_tokens": 371,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 371
+      },
+      "output_tokens": 1372,
+      "output_tokens_details": {
+        "image_tokens": 1372,
+        "text_tokens": 0
+      },
+      "total_tokens": 1743
+    },
+    "usd": 0.043015
+  },
+  {
+    "id": "splash01C",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "high",
+    "size": "1024x1024",
+    "background": "transparent",
+    "prompt": "2914d67f5dcec3719e8470d57f3b0e25cd71412f6326846f7c81c9c6889be4c2",
+    "inputs": [],
+    "output": "8b65620041c7a8509e9ffdd48213e1b59925bf52629f5022e8f58652e6963670",
+    "usage": {
+      "input_tokens": 589,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 589
+      },
+      "output_tokens": 1756,
+      "output_tokens_details": {
+        "image_tokens": 1756,
+        "text_tokens": 0
+      },
+      "total_tokens": 2345
+    },
+    "usd": 0.055625
+  },
+  {
+    "id": "event09C",
+    "model": "gpt-image-2.5-sunburst",
+    "quality": "high",
+    "size": "1536x1024",
+    "background": "opaque",
+    "prompt": "b75d2a1e1b138717e4aaec885fe4d07a771dad9f7eb5b830245702a45e6e045a",
+    "inputs": [],
+    "output": "29c018c907c4df353892e7dc749fb9c60a18221a914e061e897ee2dd7a370a77",
+    "usage": {
+      "input_tokens": 399,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 399
+      },
+      "output_tokens": 1372,
+      "output_tokens_details": {
+        "image_tokens": 1372,
+        "text_tokens": 0
+      },
+      "total_tokens": 1771
+    },
+    "usd": 0.043155
+  }
+]

@@ -3,7 +3,7 @@ import json,hashlib,shutil
 here=Path(__file__).resolve().parent
 queue=next(here.parent.glob('E-0548-*/raw/recovery-v2'))
 initial=queue/'thrall-splashes-v4.json'
-style=next(line[2:] for line in (here.parents[1]/'docs/design/art.md').read_text().splitlines() if line.startswith('> Style:'))
+style=" ".join(json.loads((here.parents[1]/"v5/src/unitart/illustration-style.json").read_text()).values())
 scenes={
  'smith':('orc-woman/thrall-smithing-4', 'Forge light bounces from hammered copper onto her face and linen. Cool daylight through a high vent catches flecks of verdigris and the wet brick floor.'),
  'knife':('orc-woman/thrall-ranged-3', 'Dark fantasy. One shaft of cold light slices through the lamp smoke. The red flame warms her knuckles and the worn ivory. A small streak of dried blood marks the knife and two old drops stain the stone beneath it.'),

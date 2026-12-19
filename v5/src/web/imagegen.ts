@@ -18,7 +18,7 @@ export function setImageGenPref(p: ImageGenPref): void {
   for (const f of listeners) f();
 }
 export const onImageGenPref = (f: () => void): (() => void) => { listeners.add(f); return () => { listeners.delete(f); }; };
-/** The image AI a redraw asks for: the pick, else GPT medium. */
+/** The image AI a redraw asks for: the pick, else GPT 2.5 medium. */
 export function imageGen(): ImageGen {
   const p = imageGenPref();
   return IMAGE_GEN_PICKS.find(x => x.id === p.pick)?.gen() ?? DEFAULT_IMAGE_GEN;

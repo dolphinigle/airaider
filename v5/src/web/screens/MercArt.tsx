@@ -342,8 +342,8 @@ export function ArtPanel({ s, cs, send, m }: { s: GameState; cs: Choice[]; send:
             </span>
             {m.artSet?.splashOnly && <small className="note" data-testid="art-splash-only">Its own sprites are not drawn yet: it shows the shared ones until Redraw poses and sprites</small>}
             <small className="note">{ready === false ? 'Art drawing is off: no AI key or tools'
-              : pose ? 'Look and splash: about 1 minute, about $0.02 · Look only, Pose only: a few seconds, about $0.002 · Splash only: about 1 minute, about $0.02 · Poses and sprites, Sprites only: about 2 minutes, about $0.04'
-                : 'Look and splash first: about 1 minute, about $0.02 · then Poses and sprites from that splash: about 2 minutes, about $0.04'}</small>
+              : pose ? 'At GPT 2.5 medium · Look and splash: about 1 minute, about $0.02 · Look only, Pose only: a few seconds, about $0.002 · Splash only: about 1 minute, about $0.02 · Poses and sprites, Sprites only: about 2 minutes, about $0.04'
+                : 'At GPT 2.5 medium · Look and splash first: about 1 minute, about $0.02 · then Poses and sprites from that splash: about 2 minutes, about $0.04'}</small>
           </div>)}
     </div>
   );

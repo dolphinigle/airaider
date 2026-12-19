@@ -1,20 +1,28 @@
-// Offline contact sheets. Keep the same five columns, using only pictures already drawn.
+// Offline contact sheets. Keep the same column order, using only pictures already drawn.
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {chromium} from '../../v5/node_modules/playwright/index.mjs';
 const raw=id=>'../'+fs.readdirSync('..').find(p=>p.startsWith('E-0'+id+'-'))+'/raw/';
-const out='raw/side-high/';
+const extra=process.argv.includes('--with-25-high');
+const out=extra?raw(576)+'side/':'raw/side-high/';
 fs.mkdirSync(out,{recursive:true});
 const labels=['2.6 Low','2.6 Medium','2.6 High','2.5 Medium','Codex sub'];
 const old=raw(573);
 const units=['raw/unit-low','raw/unit-medium','raw/unit-high',old+'unit01',raw(567)+'01C'];
 const events=['raw/pics/event09-low.png','raw/pics/event09-medium.png','raw/pics/event09-high.png',old+'pics/event09.png',raw(565)+'pics/09C.png'];
 const sprites=['raw/boards/poses-01.png','raw/boards/poses-02.png','raw/boards/poses-05.png',old+'boards/poses-01.png',raw(570)+'boards/poses-01.png'];
+if(extra){
+ labels.splice(-1,0,'2.5 High');
+ sprites.splice(-1,0,raw(576)+'boards/poses-01.png');
+ units.splice(-1,0,raw(576)+'unit-C');
+ events.splice(-1,0,raw(576)+'pics/event09C.png');
+}
 const data=p=>'data:image/'+p.split('.').at(-1)+';base64,'+fs.readFileSync(p,'base64');
 const save=(name,s)=>fs.writeFileSync(out+name,Buffer.from(s.split(',')[1],'base64'));
 const browser=await chromium.launch({executablePath:process.env.BROWSER_PATH});
 const page=await browser.newPage();
 await page.evaluate(labels=>{
+ window.columns=labels.length;
  window.loadAll=async urls=>Promise.all(urls.map(async src=>{const im=new Image();im.src=src;await im.decode();return im}));
  window.board=(w,h)=>{
   const c=document.createElement('canvas'),head=Math.round(w*.21);
@@ -43,7 +51,7 @@ const expressions=['face','face-happy','face-serious','face-shocked'];
 save('faces.png',await page.evaluate(async urls=>{
  const pics=await loadAll(urls),g=board(262,1048);
  pics.forEach((im,i)=>{
-  const x=(i%5)*262+3,y=Math.floor(i/5)*262;
+  const x=(i%columns)*262+3,y=Math.floor(i/columns)*262;
   if(im.width!==256||im.height!==256)throw Error('Unexpected portrait dimensions');
   g.fillStyle='#8997a3';g.fillRect(x,y,256,256);g.drawImage(im,x,y);
  });

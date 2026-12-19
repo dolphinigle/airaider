@@ -389,11 +389,11 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     if (poses) { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
     else {
       step('Drawing splash and faces');
-      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f, SPLASH_SIZE, undefined, gen.quality, 'transparent'), 'splash.png');
+      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f, SPLASH_SIZE, undefined, gen.quality, 'transparent', gen.model), 'splash.png');
     }
     if (!keepsSprites) {
       step('Drawing the sprite sheet');
-      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f, undefined, 'opaque', gen.quality), 'sheet.png');
+      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f, undefined, 'opaque', gen.quality, gen.model), 'sheet.png');
     }
 
     // D-1103 point 1567 (the designer: "once image is done should always proceed" / "we dont want to waste players' tokens then it

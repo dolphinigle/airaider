@@ -6,7 +6,7 @@ import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSy
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
-import { editImage, generateImage, imageUsd, parseArtWriter, parseImageGen, textUsd, type Fetch } from '../src/ai/images';
+import { IMAGE_GEN_PICKS, IMAGE_MODEL, imageGenModel, editImage, generateImage, imageUsd, parseArtWriter, parseImageGen, textUsd, type Fetch } from '../src/ai/images';
 import { EventEmitter } from 'node:events';
 import { PassThrough } from 'node:stream';
 import { getJob, isSplashFlag, partFor, pruneJobs, regenerate, setLook, setSprites, setWrittenLook, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, type RegenResult } from '../server/unitart';
@@ -69,6 +69,21 @@ describe('the image calls', () => {
 
 // D-1103 point 1559 (the designer: "image generator ai should be changeable ... grok ... and resolution ... gpt low, gpt medium, gpt hight")
 describe('D-1103 point 1559: the image AI picked', () => {
+  it('passes all six Sunburst choices to both calls and the log', async () => {
+    const seen = new Set<string>();
+    for (const pick of IMAGE_GEN_PICKS) {
+      const gen = parseImageGen(pick.gen())!;
+      const { f, asked } = stubFetch('{}', Buffer.from('a'), Buffer.from('b'));
+      await generateImage(KEY, 'p', f, '1024x1024', undefined, gen.quality, 'transparent', gen.model);
+      await editImage(KEY, 'p', [Buffer.from('T')], '1280x1008', f, undefined, 'opaque', gen.quality, gen.model);
+      const body = JSON.parse(asked[0]!.body as string), form = asked[1]!.body as FormData;
+      expect(body).toMatchObject({ model: gen.model, quality: gen.quality, background: 'transparent' });
+      expect([form.get('model'), form.get('quality'), form.get('background')]).toEqual([gen.model, gen.quality, 'opaque']);
+      expect(imageGenModel(gen)).toBe(`${gen.model} ${gen.quality}`);
+      seen.add(imageGenModel(gen));
+    }
+    expect(seen.size).toBe(6);
+  });
   it('GPT at the picked quality', async () => {
     const { f, asked } = stubFetch('{}', Buffer.from('a'), Buffer.from('b'));
     await generateImage(KEY, 'p', f, '1024x1024', undefined, 'high');
@@ -77,7 +92,8 @@ describe('D-1103 point 1559: the image AI picked', () => {
     expect((asked[1]!.body as FormData).get('quality')).toBe('low');
   });
   it('a request\'s pick is checked', () => {
-    expect(parseImageGen({ provider: 'gpt', quality: 'high' })).toEqual({ provider: 'gpt', quality: 'high' });
+    expect(parseImageGen({ provider: 'gpt', quality: 'high' })).toEqual({ provider: 'gpt', model: IMAGE_MODEL, quality: 'high' });
+    expect(parseImageGen({ provider: 'gpt', model: 'gpt-image-2.6-flare', quality: 'high' })).toBeNull();
     // D-1103 point 1569: Grok pictures removed: a Grok pick is refused
     expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '1k', quality: 'low' })).toBeNull();
     expect(parseImageGen({ provider: 'gpt', quality: 'ultra' })).toBeNull();

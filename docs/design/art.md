@@ -26,16 +26,16 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Chunky Mini** (pt 1791).
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size.
 
-**Illustrations use hand-inked cel shading** ([C in the seven-unit comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pt 1785, E-0565). The early mercs’ crisp contours, hatched shadows and expressive faces carry across humans, furry and scaled characters (D-0311, E-0041 run 11C). Keep full painted backgrounds, material detail and the light of the place, hour and weather.
+**Illustrations use Clean Cel B** ([comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pt 1793, E-0575). Use sharp controlled linework, hard-edged cel shadows, glossy highlights, expressive eyes and simple shapes in hair and fur. Keep the full painted setting, material detail and the light of the place, hour and weather.
 
 ### Prompt lines
 
-**Illustration** (pts 1654, 1667, 1676, 1687, 1785). Use this same line for all new illustrations, including event cards (pt 1789).
+**Illustration** (pts 1789, 1793). All illustrations, including events, use the same [editable style file](../../v5/src/unitart/illustration-style.json).
 
-> Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; bright Japanese mobile RPG anime art. Smooth clean digital colouring, crisp controlled linework, hard-edged cel shadows, glossy highlights and a clear rim of light. Richly detailed, hand-inked: bold dark outlines, dense ink hatching in the shadows of muscles, cloth and leather, textured strokes on hair and fur, painted shading layered over the cel shadows. The light and colours fit this scene's mood, weather and hour. No text, letters or numbers anywhere.
+To change the art style, edit `rendering`. The other fields control the `opening` (including “richly detailed”), `materials` and `lighting`. The four fields form one paragraph in file order. Character, scene, pose and layout stay in the individual prompts. [Blidger’s complete B prompt](../../experiments/E-0575-clean-cel-b-versus-hand-inked-c-with-native-portraits-and-th/prompts/splash01.txt) shows the result.
 
 - For a picture with nobody in it, "depth behind the figures" becomes "depth".
-- E-0553 `prompts.py` reads this line directly for events. `EVENT_STYLE` in `v6/tools/merc-looks/event-finish.mjs` and `LIVE_SPLASH_STYLE` in `v5/src/unitart/prompts.ts` use the same wording for units.
+- E-0553 event prompts, the live redraw and offline unit art read that file. The style applies to future draws. Existing pictures stay in place.
 - Light and colour follow the picture's own place, hour and weather, never a house mood (pt 1645).
 - "High quality" means crisp, no blur from the style; never more pixels (pt 1600).
 
@@ -152,7 +152,7 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 ## 7. How art is made and checked
 
 - **Table first.** Write and check the concepts, show a small sample to the designer, then draw the set (E-0208, E-0557).
-- **Codex subscription by default** (pt 1689): `codex exec` with its image tool, one fresh call per picture, the prompt file passed word for word (E-0553 `draw.sh`). The paid API only where the subscription cannot do the job; there, quality medium, high only with the designer's word (D-1203), Batch for paid full sets (D-0587). No Grok pictures (pt 1569).
+- **Use the Codex subscription whenever possible** (pts 1689, 1793). Pass each prompt verbatim in a fresh call. For paid offline work use Medium, High with the designer’s approval (D-1203), and Batch for full sets (D-0587). In-game redraws offer Sunburst 2.5 and 2.6, each at Low, Medium or High ([unit redraw](unit-redraw.md)). No Grok pictures (pt 1569).
 - **Subscription image quality.** The designer judged the Codex samples almost identical in quality to GPT Image 2.6 Sunburst High (E-0574, E-0575). The underlying model and quality setting remain unconfirmed (E-0462).
 - **Flare is ruled out** for game art (pt 1792). In E-0574 it cost the same as Sunburst on all six matched pairs and the designer preferred Sunburst.
 - **A vision read only when a function needs it** (pts 1692, 1701): code checks first (size, layout, alpha, edges, keyed share); a vision read runs only when the game needs something from the picture, such as a sprite's height and its particle-effect anchors. Quality checks piggyback on that read (an extra arm, a missing hand, clipping, a genital); no read runs only to check quality. One read per picture version (D-1251, D-1266).
@@ -189,7 +189,7 @@ Keep existing pictures until a redraw is requested. Each redraw follows section 
 - **A designer ruling first becomes a D-1103 point** (`node tools/rec.mjs point`), quoting the designer verbatim; then the rule is rewritten in its one home here, citing the point. Rewrite the line, never append a dated note (pt 1689).
 - **One rule, one place.** A rule for every picture lives here; a rule for one kind lives on that kind's page (table in section 1). The old pages only point here: add no rule to them.
 - **A fix for one art type becomes a rule for all** (section 7): move it up here at once.
-- **A wording change reaches the code.** The quoted lines live in code too: `EVENT_STYLE`, `LIVE_SPLASH_STYLE`, `MINI` (section 2). E-0557 `check.mts` and E-0556 `prepare.py` read this page. Grep for the old words and change them everywhere in the same commit.
+- **A wording change reaches the code.** Edit the illustration style once in the file linked in section 2. Run E-0557 `check.mts` and the unit art prompt tests. Sprite instructions live in `v5/src/unitart/prompts.ts` and section 2.
 - **Lessons from a run** go to [findings.md](../findings.md) (`rec.mjs finding`). A lesson that changes how prompts are written also goes into section 5.
 - **Places**: edit the sources (the location concepts, E-0553 `places.jsonl`, the extras in E-0561 `build.py`), then rebuild: `python3 build.py build` in E-0561. Never edit `places.json` by hand.
 - **Restrictions**: update the table in [unit-art section 11](unit-art.md#11-restrictions-under-review) and the samples page.

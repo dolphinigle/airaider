@@ -43,13 +43,13 @@ export function ImageMenu({ ai }: { ai: GuiAi }) {
   // point 1560: the look and pose writer (the claude CLI also reads the art, so it is always there when the redraw runs)
   const canW = (id: string): boolean => (id === 'grok' ? ai.available.grok : id === 'grok-sub' ? ai.available['grok-sub'] : id === 'sonnet' || id === 'haiku' ? ai.available.sonnet : id === 'codex-luna' || id === 'codex-sol' ? ai.available['codex-luna'] : true);
   const set = (x: typeof p): void => setImageGenPref(x);
-  const NOTE: Record<string, string> = { 'gpt-low': 'OpenAI key, cheapest GPT', 'gpt-medium': 'OpenAI key, the default', 'gpt-high': 'OpenAI key, dearest' };
+
   return (
     <Panel icon="🎨" title="Art AI" testid="image-ai">
-      <span className="note">Pictures drawn by</span>
+      <span className="note">Pictures drawn by GPT Image Sunburst</span>
       <span className="seg sh-seg" role="radiogroup" aria-label="Image AI">
         {IMAGE_GEN_PICKS.map(x => <button key={x.id} type="button" role="radio" aria-checked={p.pick === x.id} aria-pressed={p.pick === x.id} data-pick={x.id}
-          {...tip([x.label, NOTE[x.id]], { named: true })} onClick={() => set({ ...p, pick: x.id })}>{x.label}</button>)}
+          {...tip([x.label, x.id === 'gpt-medium' ? 'Sunburst, OpenAI key, default' : 'Sunburst, OpenAI key'], { named: true })} onClick={() => set({ ...p, pick: x.id })}>{x.label}</button>)}
       </span>
       <span className="note">Look and poses written by</span>
       <span className="seg sh-seg" role="radiogroup" aria-label="Look and pose writer" data-testid="art-writer">

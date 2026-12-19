@@ -78,6 +78,14 @@ describe('D-1216: cli edit (name, height, archetype, lore; no AI)', () => {
 });
 
 describe('D-1215: cli regen and art new|old', () => {
+  it('passes a selected Sunburst model and quality and rejects unknown picks before spending', async () => {
+    const state = newGame({ seed: 7 }), opts: RegenOpts[] = [];
+    await regenCmd(state, ['m1', 'look', '2.6', 'ultra'], () => {}, stub([], opts));
+    expect(opts).toHaveLength(0);
+    await regenCmd(state, ['m1', 'look', '2.6', 'high'], () => {}, stub([], opts));
+    expect(opts[0]?.gen).toEqual({ provider: 'gpt', model: 'gpt-image-2.6-sunburst', quality: 'high' });
+  });
+
   it('regen prints its steps; the new art waits; `art new` keeps it and the Art line changes', async () => {
     let s = newGame({ seed: 7 });
     const m = s.roster.mercs[0]!, calls: unknown[] = [];

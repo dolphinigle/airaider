@@ -40,7 +40,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--comp
                                              a thrall's or captive's disposition: edit th1 disposition Docile (one of the thrall table's 20)
                                              a sprite pose line (poseIdle, poseHurt, poseWorkA, poseAttack, ...: the card lists them; empty undoes)
                                              its voice: speechExamples (lines split by " | "), speech, persona, and a merc's voice, greeting, barkJob, barkQuest, barkGift; empty: the stock text
-       cli regen <unit> look|lookonly|sprites|splash|poseonly|sheet   redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept
+       cli regen <unit> look|lookonly|sprites|splash|poseonly|sheet [2.5|2.6 low|medium|high]   redraw a merc's art (needs the OpenAI key, python3 and the claude CLI): look = a new look, splash and faces, the sprites kept
                                              (about 1 minute, $0.02; a first redraw draws no sprites: the shared ones stay until sprites); lookonly = a new written look into the card's look lines, no picture
                                              (about $0.002); sprites = new poses and sprites on the same look and splash (about 2 minutes, $0.04); splash = the splash and faces from the written look, edits included
                                              (about 1 minute, $0.02); poseonly = new poses into the card's pose lines, no picture (about $0.002); sheet = the sprites from the pose lines, edits included (about 2 minutes, $0.04)

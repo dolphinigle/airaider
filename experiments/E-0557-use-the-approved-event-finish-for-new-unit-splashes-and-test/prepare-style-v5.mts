@@ -3,14 +3,19 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const [, , runtime, helper, expectedDigest, finish, finishDigest, mode, action, directory] = process.argv;
+const [, , runtime, helper, expectedDigest, finish, finishDigest, style, styleDigest, mode, action, directory] = process.argv;
 const digest = (data: Buffer | string) => createHash('sha256').update(data).digest('hex');
 const helperSource = readFileSync(helper);
 if (digest(helperSource) !== expectedDigest) throw new Error('Splash direction helper differs from the sealed policy');
 const { directSplash } = await import('data:text/javascript;base64,' + helperSource.toString('base64'));
 const finishSource = readFileSync(finish);
 if (digest(finishSource) !== finishDigest) throw new Error('Event finish helper differs from the sealed policy');
-const { eventFinish } = await import('data:text/javascript;base64,' + finishSource.toString('base64'));
+// A data URL has no directory to resolve the relative style import. Bind both verified files.
+const styleSource = readFileSync(style);
+if (digest(styleSource) !== styleDigest) throw new Error('Illustration style differs from the sealed policy');
+const bound = finishSource.toString('utf8').replace(/^import illustrationStyle from .*;$/m,
+  () => 'const illustrationStyle = ' + JSON.stringify(JSON.parse(styleSource.toString('utf8'))) + ';');
+const { eventFinish } = await import('data:text/javascript;base64,' + Buffer.from(bound).toString('base64'));
 if (mode !== 'opaque' && mode !== 'alpha') throw new Error('Expected opaque or alpha splash transport');
 const renderer = resolve(runtime, 'v6/tools/thrall-looks/prepare.ts');
 const { prepare, render, THRALL_GEAR } = await import(pathToFileURL(renderer).href);
