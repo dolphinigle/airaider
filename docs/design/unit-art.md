@@ -423,7 +423,7 @@ The four face lines are written with the poses, after the character table, from 
 
 ## 8. The sprite sheet
 
-- **Finish** follows [Chunky Mini](art.md#prompt-lines) (pt 1791, E-0570). Use the shared `MINI` and `INK_SHEET` lines. Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
+- **Finish** follows [Chunky Mini](art.md#prompt-lines) (pts 1791, 1794, E-0570). The [merc comparison](art.md#10-v6-art-review) reopens muscle shading and proportions (pt 1796). Keep the current finish until a replacement is approved. Use the shared `MINI` and `INK_SHEET` lines. Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
 - **14 frames:** idle A, idle B (breathing in), leisure, rest A, rest B | serious, hurt, victory, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell) (D-0565).
 - **Pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:

@@ -1,6 +1,6 @@
 # Enemy art: the 36 types' sheets, and the handover for drawing and wiring them
 
-Use [the core art guide](art.md) and [unit art](unit-art.md) for every new enemy draw (pts 1689, 1693). The [v6 review](art.md#10-v6-art-review) starts with enemy splashes.
+Use [the core art guide](art.md) and [unit art](unit-art.md) for every new enemy draw (pts 1689, 1693). The designer approved the E-0578 enemy splashes (pt 1796). Keep them fixed in the [sprite comparison](art.md#10-v6-art-review).
 
 - **Concepts.** Keep two versions per enemy type × archetype. Use a man and a woman where that fits, otherwise two distinct versions (pt 1693). Each elite needs an independent concept and poses within its faction and role (D-1257).
 - **Splashes.** Use the shared [Clean Cel B paragraph](art.md#prompt-lines) with the full setting. Paint an opaque square edge to edge, without a portrait column, separator or vignette. Show danger through the enemy’s expression, action and setting (pts 1697, 1787, 1793–1794). A source splash establishes the look for its own sheet. Only bosses show their splash in play (D-1231).
