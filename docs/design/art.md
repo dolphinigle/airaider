@@ -33,18 +33,14 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 
 Read [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting) before writing, changing or comparing styles (pts 1797–1798). Start with **Prompting fundamentals** for the model in use. For edits, also read **Transfer a visual style** and **Combine references**.
 
-**What the guide recommends**
+**Four principles for a shared style** (pt 1799)
 
-- Name the intended image and its use. Describe what the viewer can see, including the medium, framing, scale, action, materials, colour and light where relevant.
-- Choose a format that is easy to revise. A short paragraph can be enough. For a complex image, group related details under clear labels.
-- For edits, separate the requested change from what must stay fixed. Identify each reference by number and purpose. Specify which details to carry over.
-- Compare results before adding instructions. Change one thing at a time. Use the request settings for output controls and verify the returned image, including alpha when transparency matters.
+1. **Describe the style concisely using concrete visual characteristics.** Choose the cues that distinguish the look, such as line weight, shapes, colour and shading. “Layered cel shadows and bright highlights” is enough to describe that treatment.
+2. **Keep the style broadly applicable across subjects.** Would the same words still fit a very different subject? Keep the features that define the style. Put individual features with the subject.
+3. **Separate style from subject, composition and technical instructions.** Each part should be editable independently. A style change leaves the same subject doing the same thing in the same composition.
+4. **Avoid redundant or overly specific instructions.** State each requirement once. Add detail only when results show a need for it. Leave out explanations of what a visual cue should accomplish.
 
-**How we write a shared style**
-
-1. **Start with the fewest words that distinguish the look.** Choose concrete cues for medium, line, shape, colour and shading. Keep a precise detail when it defines the style. There is no target word count.
-2. **Keep the style reusable.** Ask whether each phrase still fits a very different subject drawn in the same style. “Layered shadows, warm midtones and bright highlights” describes how to shade many different subjects. A list of muscles to shade belongs to a particular figure. Omit the explanation of what the shading should accomplish.
-3. **Give each instruction one home.** Keep the following parts independently editable. Use the parts the picture needs. A style change should leave the same subject doing the same thing in the same composition.
+Use a format that is easy to revise. A short paragraph can be enough. For complex prompts, group related details under clear labels.
 
 | Part | What belongs here |
 |---|---|
@@ -53,11 +49,7 @@ Read [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/g
 | Composition and delivery | View, placement, relative scale, reading order, panel boundaries, background and transparency. |
 | Edit and constraints | What changes, what stays fixed, required exclusions and the role of each permitted input. |
 
-**How we compare styles**
-
-Keep the original prompt, references, settings and result. Swap only the style block. Try the same wording on contrasting subjects and judge them at the size the player sees. Read the assembled prompt for conflicts. If a result misses the mark, first remove conflicting instructions, then test one concrete change. Keep a new detail in the shared block only if it helps across the intended range.
-
-The guide informs the method. [Section 3](#3-rules-for-every-picture) sets the game’s rules on references and layout. [Section 7](#7-how-art-is-made-and-checked) governs generation and review.
+See [reference images and edits](#reference-images-and-edits) for image inputs and [comparing styles](#comparing-styles) for experiments.
 
 ### Prompt lines
 
@@ -89,13 +81,18 @@ Keep the magenta sheet and let the game add the effects (D-1245).
 ## 3. Rules for every picture
 
 ### Words and prompts
-- **Words only. No reference image, except a sprite sheet drawn from its own splash** (pts 1650, 1693): an attached picture flattens the art (40% less fine detail, E-0551) and gets copied.
 - **Never ask for "flat color blocks" or "vivid saturated colors" in an illustration** (scene-art rule 2, E-0551). Sprites use layered cel shadows. Icons follow section 8.
 - **Plain words, never a game's or artist's name** (D-0311). Genre words such as "kemono" go in only where the rule asks (unit-art section 3).
 - **Name the place's own materials** (tile, brick, plaster, copper, marble, cloth, stone); with none named a place comes out plain wood (pt 1647).
 - **The Background line goes last** in every image prompt (pt 279).
 - **Lean prompts**: every token counts for players (pt 1058). Before any wording change, a reader with no context reads the full rendered prompt and lists contradictions; fix at the source, cutting words before adding any (D-1214).
 - **Read the earlier runs' prompt lessons first** ([findings.md](../findings.md), E-0041) and check the exact copy the designer will see (AGENTS.md).
+
+### Reference images and edits
+
+Use text alone except for sprite sheets drawn from their own splash (pts 1650, 1693). Attached style pictures reduced detail and encouraged copying in E-0551.
+
+For each permitted input, give its number and say exactly what to take from it (pt 1799). On a sprite sheet, **input 1** is the template for cell boundaries, scale and ground position. **Input 2** is the splash for identity, markings, outfit and gear. Leave out the splash scenery. For an edit, specify what changes and separately list what stays fixed.
 
 ### People in any picture
 - **Hot but safe for work; adults only** (pts 915, 272, 1486; AGENTS.md): "A grown adult, sexy and hot, still safe for work". Hotness over variety: popular builds and archetypes come up more often, the rest still exist (memory, E-0048).
@@ -114,6 +111,7 @@ Keep the magenta sheet and let the game add the effects (D-1245).
 - **Never the word "slave"** in an image prompt (pt 245: refused); stacked sultry cues get refused (pt 314).
 
 ### Backgrounds, layout and size
+- For API calls, set size, quality, format and background in the request. Verify the returned dimensions and check the alpha channel where transparency matters.
 - **Painted scenes** fill the panel to every edge. Request opaque output for event cards, enemy splashes and standalone scenes. The UI fades any edges that need to blend (pts 1599, 1787).
 - **Merc and thrall splash with four portraits** (pt 1787, [E-0566 comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47)). Request one transparent PNG. Paint the left scene completely and export it opaque. Leave only the space around the faces on the right transparent. Preserve their native alpha. See [unit art §7](unit-art.md#7-the-faces).
 - **Every character sprite sheet opaque on flat magenta #FF00FF** with a bold near-black outline round every figure, no magenta on the character, keyed by `v5/server/unitart/magenta_key.py` (D-1245, pts 1057, 1077).
@@ -200,6 +198,10 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 - **Existing art stays** until a run replaces it; a text change never triggers a redraw; keep originals, prompts and receipts (D-1269 archive in B2; game files in airaider-assets, D-1247).
 - **Share the principle across art types** (pts 1077, 1798). Record what generalizes here. Each content session applies it to its own prompts.
 
+### Comparing styles
+
+For a style experiment, save the starting prompt, settings, permitted inputs and result. Change one thing at a time (pt 1799). Swap only the style block for each candidate. Try the same wording on contrasting subjects and compare at play size. Check the assembled prompt for conflicts before drawing. Keep a new detail in the shared block only if it helps across the intended range.
+
 ## 8. Icons and small art
 
 - Icons, tiles and minor art come nine to a call as a 3x3 sheet, each panel its own spec (D-0550; trait icons D-1102); never for a picture that needs full resolution.
@@ -217,15 +219,15 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 
 **Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini applies to friendly and enemy sprites alike (pt 1797). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-**Proposed review order** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The compact shared wording and quieter idle are approved but have yet to be drawn together. Compare enemies against the same fixed squad. Use the [shared comparison method](#before-changing-or-testing-a-style) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
+**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The compact shared wording and quieter idle are approved but have yet to be drawn together. Start with building chibis (pt 1799). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
 
 | Review | What to show | What to judge |
 |---|---|---|
-| 1. [Enemy sprites](enemy-art.md) | Keep the approved E-0578 Clean Cel B enemy splashes (pt 1796). Compare enemy sprites in the same encounter with fixed mercs. | Can the player distinguish the three ranks and follow attacks at play size? |
-| 2. [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Shaded Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
-| 3. [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Choose the shared outline, shading and detail level. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
-| 4. Quest curios and surroundings | Show a person and an object before and after interaction beside a sprite. Check the hold’s entrance, stairs, corridors, empty rooms, decorations and seasonal panorama with the same figures. | Do props stand out from the floor? Do the layers fit together in different weather? Check panorama seams (FT-082, FT-106). |
-| 5. [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames, quest papers and Prestige tiers (FT-105) where players see them. | Check landmark and text readability. For Prestige, compare a full illustration with a small emblem and judge whether the rise in fame reads across tiers. |
+| [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Choose the shared outline, shading and detail level. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
+| [Enemy sprites](enemy-art.md) | Keep the approved E-0578 Clean Cel B enemy splashes (pt 1796). Compare enemy sprites in the same encounter with fixed mercs. | Can the player distinguish the three ranks and follow attacks at play size? |
+| [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Shaded Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
+| Quest curios and surroundings | Show a person and an object before and after interaction beside a sprite. Check the hold’s entrance, stairs, corridors, empty rooms, decorations and seasonal panorama with the same figures. | Do props stand out from the floor? Do the layers fit together in different weather? Check panorama seams (FT-082, FT-106). |
+| [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames, quest papers and Prestige tiers (FT-105) where players see them. | Check landmark and text readability. For Prestige, compare a full illustration with a small emblem and judge whether the rise in fame reads across tiers. |
 
 Keep effects in code. A banner symbol or map pin belongs with icons, a painted landscape belongs with illustrations, and a separate figure on that landscape follows the sprite rules. No additional style is needed for a screen that combines them.
 
@@ -234,7 +236,7 @@ Keep effects in code. A banner symbol or map pin belongs with icons, a painted l
 - **A designer ruling first becomes a D-1103 point** (`node tools/rec.mjs point`), quoting the designer verbatim; then the rule is rewritten in its one home here, citing the point. Rewrite the line, never append a dated note (pt 1689).
 - **One rule, one place.** A rule for every picture lives here; a rule for one kind lives on that kind's page (table in section 1). The old pages only point here: add no rule to them.
 - **Keep style reviews at the level of shared principles** (pt 1798). Leave individual fixes to the relevant content session. Older examples document their original experiment. A pending v6 review is an open design question.
-- **When implementing approved prompt wording**, follow [the style comparison method](#before-changing-or-testing-a-style) first. Edit the illustration style once in the file linked in section 2. Run E-0557 `check.mts` and the unit art prompt tests. Edit the sprite fields linked in section 2. Check the assembled prompt in `v5/src/unitart/prompts.ts` and the offline output.
+- **When implementing approved prompt wording**, follow [the four principles](#before-changing-or-testing-a-style) first. Edit the illustration style once in the file linked in section 2. Run E-0557 `check.mts` and the unit art prompt tests. Edit the sprite fields linked in section 2. Check the assembled prompt in `v5/src/unitart/prompts.ts` and the offline output.
 - **Lessons from a run** go to [findings.md](../findings.md) (`rec.mjs finding`). A lesson that changes how prompts are written also goes into section 5.
 - **Places**: edit the sources (the location concepts, E-0553 `places.jsonl`, the extras in E-0561 `build.py`), then rebuild: `python3 build.py build` in E-0561. Never edit `places.json` by hand.
 - **Restrictions**: update the table in [unit-art section 11](unit-art.md#11-restrictions-under-review) and the samples page.
