@@ -405,7 +405,7 @@
        "steel tools"
       ]
      ],
-     "note": "ancient trees that only steel can fell",
+     "note": "ancient trees that only steel can fell; a T4 building material",
      "flagged": false
     }
    ]
@@ -3019,9 +3019,9 @@
    },
    {
     "tier": 3,
-    "label": "Cages",
+    "label": "Thumbscrews",
     "goods": [
-     "cages"
+     "iron tools"
     ]
    },
    {
@@ -3460,8 +3460,8 @@
   {
    "building": "Hunter's Lodge",
    "tier": 3,
-   "label": "Cage Traps",
-   "good": "cages"
+   "label": "Trail Rations",
+   "good": "jerky"
   },
   {
    "building": "Hunter's Lodge",
@@ -3766,14 +3766,14 @@
   {
    "building": "Broker's Hall",
    "tier": 3,
-   "label": "Food Rewards",
-   "good": "jerky"
+   "label": "Punishment Cages",
+   "good": "cages"
   },
   {
    "building": "Broker's Hall",
    "tier": 4,
-   "label": "Mandrake Draughts",
-   "good": "mandrake"
+   "label": "Opium Haze",
+   "good": "opium"
   },
   {
    "building": "Training Ground",
@@ -3808,8 +3808,8 @@
   {
    "building": "Training Pit",
    "tier": 4,
-   "label": "Opium Haze",
-   "good": "opium"
+   "label": "Masterwork Drill",
+   "good": "fine armaments"
   },
   {
    "building": "Embassy",
@@ -3843,7 +3843,8 @@
   "rugs": 3,
   "velvet": 3,
   "machinery": 4,
-  "luxury furniture": 4
+  "luxury furniture": 4,
+  "hardwood": 4
  },
  "materialLines": {
   "Yard": {
@@ -3882,7 +3883,7 @@
     ],
     [
      "machinery",
-     "steel"
+     "hardwood"
     ]
    ]
   },
@@ -3966,7 +3967,7 @@
     ],
     [
      "luxury furniture",
-     "rugs"
+     "hardwood"
     ]
    ]
   }
@@ -4679,10 +4680,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Cage Traps",
+     "name": "Trail Rations",
      "tier": 3,
      "consumes": [
-      "cages"
+      "jerky"
      ]
     },
     {
@@ -6909,10 +6910,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Cages",
+     "name": "Thumbscrews",
      "tier": 3,
      "consumes": [
-      "cages"
+      "iron tools"
      ]
     },
     {
@@ -7148,18 +7149,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Food Rewards",
+     "name": "Punishment Cages",
      "tier": 3,
      "consumes": [
-      "jerky"
+      "cages"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Mandrake Draughts",
+     "name": "Opium Haze",
      "tier": 4,
      "consumes": [
-      "mandrake"
+      "opium"
      ]
     }
    ],
@@ -7289,7 +7290,7 @@
     },
     {
      "kind": "special",
-     "name": "Chilling incense",
+     "name": "Chilling elixir",
      "tier": 4
     },
     {
@@ -7439,10 +7440,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Opium Haze",
+     "name": "Masterwork Drill",
      "tier": 4,
      "consumes": [
-      "opium"
+      "fine armaments"
      ]
     }
    ],

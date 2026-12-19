@@ -81,9 +81,9 @@ export const BATTLE_ITEMS: BattleItemDef[] = [
   ward('Fire', 'Fire', 'Fire-touched'), ward('Frost', 'Frost', 'Frost-touched'), ward('Lightning', 'Storm', 'Storm-touched'),
   bomb('Physical', 'Shrapnel Bomb', 'Iron-skinned'), bomb('Spirit', 'Spirit Bomb', 'Hex-skinned'), bomb('Chaos', 'Dark Bomb', 'Radiant-skinned'),
   // T4: mitigate the nightmare's elite mod to × 1.35, the squad deals +82% to its foes (section 5); D-1003: the Ironclad one Coating: Melting
-  { id: 'turn-undead', name: 'Turn undead scroll', tier: 4, who: 'Magic', goods: ['spirit essence', 'magic scrolls'], unlock: 'Turn undead scroll', effect: 'soften', elite: 'Undying', text: 'Undying foes rise again at 35% HP, not 100%; +82% damage to them' },
+  { id: 'turn-undead', name: 'Turn undead scroll', tier: 4, who: 'Spirit', goods: ['spirit essence', 'magic scrolls'], unlock: 'Turn undead scroll', effect: 'soften', elite: 'Undying', text: 'Undying foes rise again at 35% HP, not 100%; +82% damage to them' },
   { id: 'melting', name: 'Coating: Melting', tier: 4, who: 'Melee', goods: ['fire essence', 'acid'], unlock: 'Coating: Melting', effect: 'soften', elite: 'Ironclad', text: 'Ironclad foes take 26% less damage, not half; +82% damage to them' },
-  { id: 'incense', name: 'Chilling incense', tier: 4, who: 'Spirit', goods: ['frost essence', 'fragrance'], unlock: 'Chilling incense', effect: 'soften', elite: 'Frenzied', text: 'Frenzied foes attack 35% faster, not twice as fast; +82% damage to them' },
+  { id: 'incense', name: 'Chilling elixir', tier: 4, who: 'Magic', goods: ['frost essence', 'elixir'], unlock: 'Chilling elixir', effect: 'soften', elite: 'Frenzied', text: 'Frenzied foes attack 35% faster, not twice as fast; +82% damage to them' },
   { id: 'smoke', name: 'Blinding smoke', tier: 4, who: 'Ranged', goods: ['dark essence', 'bombs'], unlock: 'Blinding smoke', effect: 'soften', elite: 'Herculean', text: 'Herculean foes deal 35% more damage, not double; +82% damage to them' },
 ];
 export const BATTLE_ITEM: Record<string, BattleItemDef> = Object.fromEntries(BATTLE_ITEMS.map(x => [x.id, x]));
