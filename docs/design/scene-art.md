@@ -23,7 +23,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 **Mercenary company direction (pts 1815, 1818).** Use [3B’s golden hour](../../experiments/E-0595-three-pairs-of-v6-hold-concepts-around-the-centre-gate/samples/3B.jpg) for the Hold concepts. Keep B’s airy street and D’s distinctive room colors and silhouettes (E-0594). The central ground-floor arch frames the road beyond the fort. **Use that same gate as the quest completion backdrop.** Show the entrance at the company’s current tier, with the squad moving on a clear strip in front (D-1225, D-1226). Whether the gate uses a building slot remains open.
 
-**One zoomable Hold (pt 1822).** Three rooms across is the close play reference. Pan and zoom freely to see the whole fort. Keep the same rooms, occupants and paths at every scale. The [eleven-storey example](../../experiments/E-0598-eleven-storeys-of-the-hold-and-a-three-room-zoom/README.md) tests crowding. Five upper floors and five basements are an example, not limits.
+**One zoomable Hold (pts 1822, 1824).** The [overview and close view](../../experiments/E-0598-eleven-storeys-of-the-hold-and-a-three-room-zoom/samples/index.jpg) are the accepted concept baseline for the mercenary fort. Three rooms across is the close play reference. Pan and zoom freely to see the whole fort. Keep the same rooms, occupants and paths at every scale. The [eleven-storey example](../../experiments/E-0598-eleven-storeys-of-the-hold-and-a-three-room-zoom/README.md) tests crowding. Five upper floors and five basements are an example, not limits.
 
 **Four scenery layers, back to front (pt 1822, building on D-1195).** Mercs move independently in the two spaces between these layers.
 

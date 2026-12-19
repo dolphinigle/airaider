@@ -5,7 +5,7 @@ date: 2026-12-20
 status: done
 type: lab
 question: Can a crowded fort read at a distance and still show the two paths of movement when zoomed in?
-verdict: Two concept paintings for review. Use free zoom, three across as the close reference and four scenery layers.
+verdict: The designer accepted the fort concept for further iteration (pt 1824).
 decisions: []
 commit: 421aad438
 ---
@@ -28,4 +28,4 @@ Two distinct opaque 1672 × 941 originals, 6,943,554 bytes in total. In A the ho
 
 ## Verdict
 
-Awaiting the designer’s read of the crowded fort and corridor edge. The close painting is a separate interpretation of the middle three bays. The viewer can also magnify the original overview, including its painted interface. In play the same world should zoom continuously with the controls staying at screen scale. Neither painting changes building capacity or the prototype.
+The designer accepted this pair as the starting point for the next round (pt 1824). The close painting is a separate interpretation of the middle three bays. The viewer can also magnify the original overview, including its painted interface. In play the same world should zoom continuously with the controls staying at screen scale. Neither painting changes building capacity or the prototype.
