@@ -2,6 +2,10 @@
 
 > How everything about a quest is shown: the board, places, the walk, checks, fights, effects, sound and the way home. Settled with the designer in D-1103 points 175-196; the mocks are below. **Nothing here is built yet.** The road to building it: [presentation-plan.md](presentation-plan.md).
 
+## V6 concept art
+
+[The Sky Isles](https://chatgpt.com/space/page_178235cf0b588191aea8365cabefa4b3) follows one squad through seven proposed frames from travel to homecoming ([E-0601](../../experiments/E-0601-quest-concept-art-from-the-first-steps-to-the-boss-and-back/README.md), pt 1827). The paintings preview particles and trails. Use [the core art direction](art.md#2-the-finishes) for the separate production assets.
+
 ## The mocks (approved)
 
 | Mock | What it shows | Record |
