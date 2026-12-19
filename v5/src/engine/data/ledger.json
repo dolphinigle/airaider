@@ -3352,8 +3352,8 @@
   {
    "building": "Zoo",
    "tier": 3,
-   "label": "Aquariums",
-   "good": "glassware"
+   "label": "Enclosures",
+   "good": "cages"
   },
   {
    "building": "Zoo",
@@ -4308,10 +4308,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Aquariums",
+     "name": "Enclosures",
      "tier": 3,
      "consumes": [
-      "glassware"
+      "cages"
      ]
     },
     {
