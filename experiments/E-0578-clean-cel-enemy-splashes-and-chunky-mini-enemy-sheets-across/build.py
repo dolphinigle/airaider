@@ -2,7 +2,7 @@ import json, re
 from pathlib import Path
 here = Path(__file__).resolve().parent
 old = next(here.parent.glob("E-0560-*"))
-style = ' '.join(json.loads((here.parents[1]/'v5/src/unitart/illustration-style.json').read_text()).values())
+style = '\n'.join(json.loads((here.parents[1]/'v5/src/unitart/illustration-style.json').read_text()).values())
 entries = [
 ('b-normal-man','a rickety wooden toll bridge over a rocky gorge at dusk under a storm sky. A smashed toll gate, stolen barrels on a cart and lightning over the gorge.'),
 ('b-elite-woman','a ruined mountain watchtower courtyard at night in freezing fog. A guttering brazier lights broken stone lanterns, a fallen bell frame and dark pines.'),
@@ -12,8 +12,9 @@ entries = [
 ('i-boss-a','a ruined marble hall in a jungle at night. Great webs glisten between broken pillars in cold moonlight, cocooned shapes hanging in the shadows.')]
 for n,(slug,setting) in enumerate(entries,1):
     s=(old/'prompts2'/f'{slug}.txt').read_text()
-    s=re.sub('Style: .*',style,s)
+    # Set the location before inserting the shared block, which has its own Setting line.
     s=re.sub('Setting: .*','Setting: '+setting,s)
+    s=re.sub('Style: .*',style,s)
     s=s.replace('grinning, his grin wide and cruel','his grin wide and cruel').replace('face calm, her face blank and cold','her face blank and cold').replace('an imposing Southern man','an imposing adult Southern man').replace('an imposing Western man','an imposing adult Western man')
     (here/'prompts'/f'splash{n}.txt').write_text(s)
 mini = json.loads(next(here.parent.glob("E-0570-*/prompts.json")).read_text())[0].splitlines()[2]

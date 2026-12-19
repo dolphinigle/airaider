@@ -8,7 +8,7 @@ import { render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
 
 const read = (path: string) => JSON.parse(readFileSync(new URL('../../' + path, import.meta.url), 'utf8'));
 const { style, idleB } = read('v5/src/unitart/sprite-prompt.json');
-const clean = Object.values(read('v5/src/unitart/illustration-style.json')).join(' ');
+const clean = Object.values(read('v5/src/unitart/illustration-style.json')).join('\n');
 for (const kind of ['merc', 'thrall']) {
   let count = 0;
   const lengths: number[] = [];

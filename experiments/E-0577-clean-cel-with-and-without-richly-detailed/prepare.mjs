@@ -1,7 +1,8 @@
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const source='../'+fs.readdirSync('..').find(n=>n.startsWith('E-0575-'))+'/prompts/';
-const style=Object.values(JSON.parse(fs.readFileSync('../../v5/src/unitart/illustration-style.json'))).join(' ');
+// Keep the original control fixed when the shared production wording changes.
+const style=fs.readFileSync(source+'splash01.txt','utf8').trimEnd().split('\n').at(-1);
 fs.mkdirSync('prompts',{recursive:true});
 for(const name of ['splash01','event09']){
  const base=fs.readFileSync(source+name+'.txt','utf8').trimEnd();

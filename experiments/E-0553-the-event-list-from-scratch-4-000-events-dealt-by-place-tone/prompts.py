@@ -3,9 +3,9 @@ from pathlib import Path
 import json, sys, os, glob
 here = os.path.dirname(os.path.abspath(__file__)); D = {x['id']: x for f in ('deals.jsonl', 'deals-gifts.jsonl', 'out-thralls/deals-t.jsonl') for x in map(json.loads, open(f'{here}/{f}'))}
 E = {x['id']: x for f in glob.glob(here + '/out/*.jsonl') + glob.glob(here + '/out-thralls/t*.jsonl') for x in map(json.loads, open(f))}
-# Point 1793. The game and event prompts read the same illustration style.
+# Points 1793, 1801. The game and event prompts read the same illustration style.
 style_file = Path(here).parents[1] / "v5/src/unitart/illustration-style.json"
-STYLE = " ".join(json.loads(style_file.read_text(encoding="utf-8")).values())
+STYLE = "\n".join(json.loads(style_file.read_text(encoding="utf-8")).values())
 FRAME = "A 1536 × 1024 (3:2) landscape illustration for a fantasy mercenary-company event card."
 # "like the cast of a gacha game" drew a cast: 5-6 strangers behind a lone cook (12 of the first 20); so the line closes the list of people.
 PEOPLE = "The only people in the picture are the ones described above; the rest of the place is empty. They are striking, attractive adults, drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for the weather and the work in worn leather, wool and linen, and every face shows plainly what that person feels about what is happening to them at this very moment. "

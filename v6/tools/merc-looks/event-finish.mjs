@@ -1,6 +1,6 @@
 // E-0557. The recovery worker loads these exact bytes after the pose renderer.
 import illustrationStyle from '../../../v5/src/unitart/illustration-style.json' with { type: 'json' };
-export const EVENT_STYLE = Object.values(illustrationStyle).join(' ');
+export const EVENT_STYLE = Object.values(illustrationStyle).join('\n');
 export const KEYED_PORTRAITS = 'Background: a fully opaque image. Paint the entire left scene solidly to the top, bottom, left edge and cyan divider, including every corner. Only the rightmost quarter behind the four portraits is flat pure magenta (#FF00FF). Keep magenta off the figures.';
 const light = 'Let the scene’s light reflect from the surrounding materials onto the figure, shaping the face, clothes and gear.';
 

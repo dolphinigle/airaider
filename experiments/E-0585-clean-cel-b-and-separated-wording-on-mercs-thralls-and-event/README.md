@@ -5,8 +5,8 @@ date: 2026-12-19
 status: done
 type: lab
 question: Does the proposed wording keep the look of Clean Cel B across units, expressions and events?
-verdict: Ten matched pairs for review. Three portrait strips have little or no clear space. Both illustration styles remain on the Page.
-decisions: []
+verdict: The designer preferred the separated wording and credited the guide. Adopt N for new illustrations. Check portrait transparency separately.
+decisions: [D-1103]
 commit: a768d8988
 ---
 
@@ -30,4 +30,4 @@ Twelve 1254 × 1254 unit sheets (1024 requested) produced 12 opaque splash expor
 
 ## Verdict
 
-A correct separator count does not guarantee cut-out portraits. Keep the three affected strips visible in the test. The results cannot isolate which wording caused the transparency failures. No re-roll or production change. The designer judges style and setting.
+A correct separator count does not guarantee cut-out portraits. Keep the three affected strips visible in the test. The results cannot isolate which wording caused the transparency failures. No re-rolls. The designer preferred the guide-based N wording (pt 1801). Use the five lines of [01N](prompts/01N.txt) for future illustrations. E-0586 sprite approval is separate.

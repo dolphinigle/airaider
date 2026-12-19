@@ -315,6 +315,7 @@ Rules:
 - **Using the transparent gaps separated all nine building chibis on a 1254 px sheet.** Dividing the image into equal thirds would have cut through the bottom row, which started at y 804. (E-0582)
 - **A 2.5-head target still allows different silhouettes.** At equal standing height Blidger F was about 9% wider than B including equipment. Compare poses at a common height and keep the splash fixed. (E-0584)
 - **All six Shaded Mini F sheets yielded 14 distinct poses each.** The quiet idle pairs shared 95.8–99.4% of their combined silhouettes, across four mercs and two thralls. (E-0586)
+- **Before art work, read docs/design/art.md §2 and the linked OpenAI Image prompting guide.** The guide worked for our shared illustration style. The designer preferred the separated wording after six unit and four event comparisons. Keep style concrete and separate from the subject, setting, lighting and delivery. (E-0585)
 
 ## Doesn't work
 

@@ -98,7 +98,7 @@ describe('the writer prompt', () => {
 it('D-1103 points 1599, 1781: the splash is E-0564\'s lean prompt: a full painted scene, the faces filling squares split by cyan lines', () => {
   const original = drawn('veylan');
   const posed: ArtSpec = { ...original, posture: 'kneeling', vignette: 'a small forge with a rack of swords', poses: { ...original.poses, splash: 'kneels beside the anvil and hammers a blade' } };
-  const splash = splashPrompt(posed), sheet = sheetPrompt(posed), [layout, left, right, style] = splash.split('\n') as [string, string, string, string];
+  const splash = splashPrompt(posed), sheet = sheetPrompt(posed), [layout, left, right, ...style] = splash.split('\n');
   expect(layout).toContain('cyan (#00FFFF) line at 75% of the width');
   expect(left).toContain('a full painted scene to every edge');
   expect(left).toContain(`Pose: ${posed.poses.splash}.`);
@@ -106,8 +106,8 @@ it('D-1103 points 1599, 1781: the splash is E-0564\'s lean prompt: a full painte
   expect(left).toContain(`Build: ${posed.body.replace(/\.$/, '')}.`);
   expect(left).toContain('is a grown adult with a mature adult face and adult proportions.');
   expect(right).toMatch(/each FILLING the entire square it occupies.*transparent .*painted scene on the left stays fully opaque.*thin horizontal cyan line separates each square from the next/);
-  expect(style).toMatch(/^Style: /);
-  expect(style).toBe(Object.values(JSON.parse(readFileSync(resolve('src/unitart/illustration-style.json'), 'utf8'))).join(' '));
+  expect(style).toEqual(Object.values(JSON.parse(readFileSync(resolve('src/unitart/illustration-style.json'), 'utf8'))));
+  expect(style.map(line => line.split(':')[0])).toEqual(['Style', 'Characters', 'Setting', 'Lighting', 'No text, letters or numbers anywhere.']);
   expect(splash).not.toMatch(/magenta|#FF00FF|fading|chest-up|no lines between|\.\.|undefined/i);
   expect(splashPrompt({ ...posed, poses: { ...posed.poses, splash: 'dynamic action shot: he leaps, his coat flying' } })).toContain(' Dynamic action shot: he leaps, his coat flying.');
   expect(splashPrompt(original)).toContain('Place: a plain place that fits who they are and what they are doing');

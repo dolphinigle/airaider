@@ -97,7 +97,7 @@ function fullSplashSetting(vignette: string | undefined): string {
 export const OPAQUE_SPLASH = 'opaque-panel-v1';
 export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across the entire left panel, reaching all four edges. Transparent space surrounds and separates the four portraits on the right.';
 
-const LIVE_SPLASH_STYLE = Object.values(illustrationStyle).join(' ');
+const LIVE_SPLASH_STYLE = Object.values(illustrationStyle).join('\n');
 /** What the race shows, said for the picture: a furry or scaled unit's kind, a human-skinned kin's ears and tail, an elf's ears. */
 const KIND: Record<string, [string, string]> = { wolfkin: ['a furry anthro wolf', 'human-skinned, with wolf ears and a tail'], catkin: ['a furry anthro cat', 'human-skinned, with cat ears and a tail'],
   dragonkin: ['a fully scaled anthro dragon, the same scales all over the body', 'human-skinned, with horns, a few scales and a dragon tail'], elf: ['', 'long pointed ears'] };

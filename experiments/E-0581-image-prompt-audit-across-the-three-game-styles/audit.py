@@ -34,7 +34,7 @@ for name in files.decode().split('\0'):
 print('Historical snapshots', sum(groups.values()), 'experiments', len(groups), dict(signals))
 
 # Use the actual event writer in a temporary mirror. Never overwrite pilot files.
-clean = ' '.join(style('illustration-style.json').values())
+clean = '\n'.join(style('illustration-style.json').values())
 with tempfile.TemporaryDirectory() as temp:
     mirror = Path(temp) / 'experiments' / 'event'
     mirror.mkdir(parents=True)
@@ -50,10 +50,19 @@ with tempfile.TemporaryDirectory() as temp:
     print('Events', len(events), 'full beastfolk glossary', sum('Wolfkin and catfolk men' in p for p in events),
           'animal-only with figure wording', sum('No people in the picture' in p and 'depth behind the figures' in p for p in events))
 
+    # Regenerate enemy prompts in isolation. The archived E-0578 draws used earlier wording.
+    for number in (560, 570):
+        (mirror.parent / run(number).name).symlink_to(run(number))
+    shutil.copy(run(578) / 'build.py', mirror)
+    subprocess.run([sys.executable, 'build.py'], cwd=mirror, check=True)
+    for i in range(1, 7):
+        splash = (mirror / 'prompts' / f'splash{i}.txt').read_text()
+        assert splash.count(clean) == 1 and 'no portraits' in splash
+        assert splash.splitlines()[-1].startswith('Background: a fully opaque image')
+        assert 'Setting: ' in splash.replace(clean, '')
+
 sprite = style('sprite-prompt.json')
 for i in range(1, 7):
-    splash = (run(578) / 'prompts' / f'splash{i}.txt').read_text()
-    assert clean in splash and 'no portraits' in splash and 'Background: a fully opaque image' in splash
     variants = []
     for treatment in ('shaded', 'flat', 'woodcut'):
         lines = (run(579) / 'raw/pt1797/prompts' / treatment / f'{i}.txt').read_text().splitlines()
