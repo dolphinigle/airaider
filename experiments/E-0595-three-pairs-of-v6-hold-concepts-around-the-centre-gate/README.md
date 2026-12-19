@@ -5,7 +5,7 @@ date: 2026-12-20
 status: done
 type: lab
 question: Can the central entrance and village atmosphere of B work with D’s instantly recognizable workplaces?
-verdict: Six screen paintings for designer review. Entrance silhouette, room groupings and growth remain open.
+verdict: The designer chose 3B’s atmosphere and the entrance as the quest completion backdrop. Room scale and foregrounds go to E-0596.
 decisions: []
 commit: b0bb2337e
 ---
@@ -34,4 +34,4 @@ Each source was 1672 × 941 with zero transparent pixels. All six originals tota
 
 ## Verdict
 
-Awaiting the designer’s read. The first two pairs use a Week 19 brief. The third pair shares landmarks across Week 3 and Week 58. These are independent drawings, so scenery, room counts and HUD details may differ. The central gate does not decide slot capacity, costs or placement rules.
+The designer liked the general direction and picked 3B for atmosphere (pt 1818). Use the central gate for homecoming. [E-0596](../E-0596-working-behind-room-foregrounds-in-the-3b-hold/README.md) studies the workers. The first two pairs use a Week 19 brief. The third pair shares landmarks across Week 3 and Week 58. These are independent drawings, so scenery, room counts and HUD details may differ. The central gate does not decide slot capacity, costs or placement rules.
