@@ -19,7 +19,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 ## For the rooms, when they are redone
 
-**Start with the actual Hold screen (pts 1808, 1810–1812).** Use the mercenary company, the game’s five-column cutaway, its real controls and staffing, and a camera the player can use. Show the existing view beside the proposed view on the same state. Compare the screen first and consider the finish last. Keep Clean Cel for the room illustrations.
+**Paint the whole v6 Hold screen first (pts 1808, 1810–1813).** Imagine the mercenary company at play scale, including the roster, resources and controls. The five-column cutaway and interchangeable workers constrain the painting. Give each proposal its own composition, lighting and interface. Use Clean Cel while choosing the screen that looks fun to keep building. Compare finishes last. A prototype can test individual ideas separately.
 
 **Separate the room from its occupants.** Draw an empty room once per building and tier or supported arrangement. The game supplies the worker, their normal animation and their position. An optional transparent foreground such as crops or a bench sits in front of workers and behind the corridor traffic. Keep the player’s decorations separate. Test the room empty, staffed and after an assignment change. No painting depends on a particular merc or roster. See the [working example](../../experiments/E-0593-a-modular-hold-screen-with-real-moving-workers/README.md).
 
