@@ -19,7 +19,7 @@ function libraryOnly(held = 200): GameState {
   const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
   s.gold = 5000;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 200;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood']) s.stock[g] = 200;
   const ev: GameEvent[] = [];
   applyBaseCommand(s, { t: 'build', building: 'Library' }, ev);
   expect(ev.filter(e => e.t === 'error')).toEqual([]);

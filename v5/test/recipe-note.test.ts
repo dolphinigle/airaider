@@ -20,7 +20,7 @@ function base(): GameState {
   const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
   s.gold = 5000;
-  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'grain', 'fruit', 'salt']) s.stock[g] = 200;
+  for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood', 'grain', 'fruit', 'salt']) s.stock[g] = 200;
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 200;
   for (const b of ['Farm', 'Kitchen']) { run(s, { t: 'build', building: b }); }

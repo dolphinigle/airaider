@@ -318,6 +318,7 @@ Rules:
 - **Before art work, read docs/design/art.md §2 and the linked OpenAI Image prompting guide.** The guide worked for our shared illustration style. The designer preferred the separated wording after six unit and four event comparisons. Keep style concrete and separate from the subject, setting, lighting and delivery. (E-0585)
 - **The six new enemy idle pairs stayed closer in silhouette.** Bottom-centred overlap rose from 49–88% to 96–99% with the new splashes, Shaded Mini F and quiet Idle B together. Check gaze and equipment in motion separately. (E-0587)
 - **Keep all four unit portraits level and turned 15° toward image left.** The designer preferred this direction on the wolfkin, smith and dragonkin comparison. Put it in the portrait layout so the full-body splash keeps its own pose. (E-0589)
+- **The goods icon and tile prompts work unchanged on the Codex subscription, but its sheets come at 1254 px: scale to 1024 before the tile cutter, whose own checks pass a wrong cut** (E-0597)
 
 ## Doesn't work
 

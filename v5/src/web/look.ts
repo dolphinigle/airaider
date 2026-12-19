@@ -270,8 +270,8 @@ const TILE_ART: Record<string, string[]> = {
   Mine: ['coal', 'stone', 'ore', 'gems', 'salt', 'empty'],
   Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'salt', 'furniture', 'cushions', 'luxury furniture', 'empty'],
   Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'buckles', 'fine clothes', 'fine boots', 'gloves', 'rags', 'hats', 'rugs', 'winterwear', 'velvet', 'empty'],
-  Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'armaments', 'fine armaments', 'armour', 'machinery', 'empty'],
-  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'lye', 'lotions', 'acid', 'growth serum', 'empty'],
+  Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'armaments', 'fine armaments', 'armour', 'machinery', 'chains', 'empty'], // chains and elixir: E-0597,
+  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'lye', 'lotions', 'acid', 'growth serum', 'elixir', 'empty'],
   Apothecary: ['bandages', 'salve', 'potion', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'lotions', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM)
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'soup', 'sugar', 'jerky', 'preserved food', 'empty'],
   Shrine: ['honey', 'charms', 'spirit essence', 'candles', 'incense', 'holy water', 'empty'],

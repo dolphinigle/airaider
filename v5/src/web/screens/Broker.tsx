@@ -1,6 +1,6 @@
 // The Broker's Hall's own screen, the captives' main menu (FT-109, design/captives.md "The rework"; the designer, 2026-12-17: "it should be
 // the main captive menu ... show the training queue, expected weeks, and requests if any"). The head strip: its Handlers (JobSlots and the
-// place buys) and its work a week. Left, the training queue in the order the work goes: its place, the face (opens its card), the worth,
+// place buys), its toggles (Building's, D-1103 point 1823) and its work a week. Left, the training queue in the order the work goes: its place, the face (opens its card), the worth,
 // the Obedience bar (done, and this week's share as the ghost), the weeks until fully trained, why it is where it is (🎯 trained for a side
 // quest, ⏫ put first), its mark and Train first; then the fully trained (Sell, or the side quest it fills) and those not training (why).
 // Right, the side quests (the Contracts Office's RequestCard) with their rules as chips, or why there are none. Every number is the
@@ -16,6 +16,7 @@ import { ChoiceBtn } from '../ui';
 import { Chip, Gauge, PortraitCard, ScreenHead, tip } from '../kit';
 import { PlaceBuys, Rest, Upgrades } from './parts';
 import { JobSlots } from './JobSlots';
+import { Toggles } from './Building';
 import { RequestCard } from './Contracts';
 import { MarkButtons } from './Pens';
 import type { ScreenProps } from './props';
@@ -59,6 +60,7 @@ export function Broker({ s, cs, send }: ScreenProps) {
       <ScreenHead title={<>⚖️ {BROKER}</>} cs={cs} send={send} right={<Upgrades s={s} name={BROKER} cs={cs} send={send} label />} />
       <div className="bk-strip" data-testid="broker">
         <div className="ct-staff" data-testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={BROKER} cs={cs} send={send} /></div>
+        {cs.some(c => c.cmd.t === 'toggle') && <div className="bs-mods" data-testid="broker-toggles"><Toggles s={s} name={BROKER} cs={cs} send={send} /></div>}
         <Chip icon="⛓" n={r1(work)} text="WP a week" tone={work > 0 ? 'plain' : 'warn'} tip={['Training', `${r1(work)} WP a week into the captives' Obedience`, 'one captive at a time, the cheapest first; leftover work goes to the next', work > 0 ? null : 'put a Handler in it (a merc with Intimidation)']} />
       </div>
       <div className="bk-main">
@@ -88,7 +90,7 @@ export function Broker({ s, cs, send }: ScreenProps) {
           {!reqs.length && <p className="note">⚖️ No side quests now: {pensOpen(s) ? 'new ones come at the start of the week.' : 'they come once the pens (the Prison) stand.'}</p>}
         </div>
       </div>
-      <Rest cs={cs} send={send} handled={['open', 'brokerFill', 'brokerReroll', 'brokerAim', 'brokerMark', 'brokerFirst', 'sell', 'assign', 'unassign', 'buy', 'buyAndUpgrade']} />
+      <Rest cs={cs} send={send} handled={['open', 'toggle', 'toggleLevel', 'brokerFill', 'brokerReroll', 'brokerAim', 'brokerMark', 'brokerFirst', 'sell', 'assign', 'unassign', 'buy', 'buyAndUpgrade']} />
     </section>
   );
 }

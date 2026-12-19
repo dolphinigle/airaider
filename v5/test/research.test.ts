@@ -32,7 +32,7 @@ function rich(): GameState {
   const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
   s.gold = 5000;
-  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 200; // D-1103 points 619, 622: hides for the Halls T2 step
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood']) s.stock[g] = 200; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 200;
   for (const b of ['Mess Hall', 'Farm']) { run(s, { t: 'build', building: b }); }
@@ -73,7 +73,7 @@ describe('every building\'s tree (D-0491: roleplaying step names, effect lines f
     // a base short of building materials with a named step owned: two-material costs ("planks or stone") come up short too
     const poor = rich();
     run(poor, { t: 'buy', building: 'Mess Hall', node: 't2' });
-    for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) poor.stock[g] = 0.5;
+    for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood']) poor.stock[g] = 0.5;
     const whys = everyNode(poor).flatMap(n => [n.line, n.gate ?? '', ...n.why]);
     expect(whys.some(l => /^Need planks or stone worth [\d.]+ more$/.test(l))).toBe(true);
     for (const l of whys) for (const re of BANNED) expect(l).not.toMatch(re);

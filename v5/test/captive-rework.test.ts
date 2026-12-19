@@ -8,7 +8,7 @@ import { learnable } from '../src/engine/base/training';
 import { BROKER, BROKER_SECOND, askCap, brokerBonus, brokerPlaces, dealBroker, dealRequest, hallWeek, notTraining, queueLines, queueThisWeek, queueWeeks, requestPay, trainQueue } from '../src/engine/contracts';
 import { PIT, buildingTicketOdds, ticketIr, captivePrice, fullyTrained, gainSkillXp, meanTicketStar, newMerc, sellables, skillXpNeed, skillXpTo, starPrice, trainNeed, unitStar, weeklyXp } from '../src/engine/roster';
 import { JOBS, RESEARCH_NODES, type SkillName } from '../src/engine/data';
-import { CAPTIVE_MARKET } from '../src/engine/base/tree';
+import { CAPTIVE_MARKET, goodValue } from '../src/engine/base/tree';
 import { mendSave } from '../src/engine/text/ai';
 import { resolveWeek } from '../src/engine/week';
 import { clone, idNum } from '../src/engine/util';
@@ -166,6 +166,22 @@ describe('the Broker\'s Hall queue (FT-109, D-1103 point 1669; captives.md "The 
     weekOf(s, 0);
     expect(s.roster.pens.some(c => c.id === c15.id)).toBe(false);
     expect(s.gold).toBe(g + captivePrice(c15));
+  });
+  it('its toggles raise the Handlers\' work, drawing their goods (D-1103 point 1823): Shackles +50% on chains worth 25% of the base work', () => {
+    const { s } = hall(), b = s.base.buildings[BROKER]!, m = s.roster.mercs[0]!;
+    m.skills.Intimidation = { star: 3, level: 5, xp: 0 }; m.injuries = [];
+    for (const x of Object.values(s.base.buildings)) for (const j of x.jobs) j.workers = j.workers.filter(w => w !== m.id);
+    b.jobs[0]!.workers = [m.id]; b.tier = 2; b.nodes.t2 = 1; b.nodes['toggle:Shackles'] = 1; b.toggles['toggle:Shackles'] = true;
+    s.stock.chains = 0;
+    const bare = buildingWp(s, BROKER);
+    expect(bare.wp).toBeGreaterThan(0);
+    s.stock.chains = 100;
+    const on = buildingWp(s, BROKER);
+    expect(on.eff - bare.eff).toBeCloseTo(0.5);
+    const base = bare.wp / bare.eff;
+    runHomeWork(s, [], []);
+    expect(s.base.output[BROKER]).toBeCloseTo(on.wp);
+    expect(100 - s.stock.chains!).toBeCloseTo((0.25 * base) / goodValue('chains'));
   });
   it('the Hall\'s Job is the Handler, on Intimidation, mercs only, up to three places (the designer, 2026-12-17); its research needs only the Prison (D-1103 point 1682)', () => {
     const j = JOBS[BROKER]![0]!;

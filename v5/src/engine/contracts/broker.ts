@@ -1,7 +1,7 @@
 // engine/contracts/broker: the Broker's Hall (FT-109, D-1103 points 1659-1686; design/captives.md "The rework"). It trains the captives'
 // Obedience by itself and deals side quests that ask for trained captives.
-// - The queue (point 1669): its Handlers' work this week (one Job on Intimidation, mercs, unlimited places, summed; its Effectiveness from
-//   the tier steps) goes to one captive at a time: those a side quest is being trained for first (train and fulfill), then the ones put
+// - The queue (point 1669): its Handlers' work this week (one Job on Intimidation, mercs, unlimited places, summed; its Effectiveness
+//   from the tier steps, its three toggles and a Handler's relic) goes to one captive at a time: those a side quest is being trained for first (train and fulfill), then the ones put
 //   first, then the rest, the cheapest first. Work left over goes to the next in the same week. A captive worth X gold needs X / 10 WP
 //   (roster/captives trainNeed). A captive marked "do not train" waits; one in a conversion lesson or on the run is skipped.
 // - Fully trained, a captive marked "train, then sell" sells at its whole price at the Captive Market (once it stands), and one being

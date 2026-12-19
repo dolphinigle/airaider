@@ -307,7 +307,7 @@ export const P = {
     // (wp.ts toggleUnits), so it pays 2x its input (D-0302). Was toggleMod 0.25 and toggleInputShare 0.5 on WP x efficiency
     toggleNet: [0.25, 0.35, 0.45], // balance-numbers.md "effectiveness": a toggle's net by its step's tier (D-1023, D-1024); was [0.25, 0.375, 0.5]
     toggleShown: 2,
-    // D-1103 point 1014: the War Room, the Contracts Office and the Broker's Hall have no toggles (only buildings with workers do), so no W
+    // D-1103 point 1014: the War Room and the Contracts Office have no toggles (only buildings with workers do; the Broker's Hall's are point 1823's), so no W
     // of their own (was officeW, brokerW, the War Room's squad's base WP); their pay reads rowPay (params rowPay)
     // D-1022, balance-numbers.md "Every source of Effectiveness" (the designer: "it should scale not linearly with the stars", "15% cap
     // for relic is kidan low."): a building relic adds relicModByStar by its slot score (D-1046), no cap. Placeholders for the
@@ -1462,8 +1462,8 @@ export function rowAt(rows: readonly [number, number][], level: number): number 
 }
 /** D-1019: the key table's target Effectiveness at a level (P.contracts.effTarget; 0.5 = +50%). */
 export const effTarget = (level: number): number => rowAt(P.contracts.effTarget, level);
-/** D-1103 point 1014: the tier steps a building has by a level's row (P.contracts.stepTarget): the whole Effectiveness the War Room, the
- *  Contracts Office and the Broker's Hall should have there, with no workers and no toggles. */
+/** D-1103 point 1014: the tier steps a building has by a level's row (P.contracts.stepTarget): the whole Effectiveness the War Room and the
+ *  Contracts Office should have there, with no workers and no toggles. */
 export const stepTarget = (level: number): number => rowAt(P.contracts.stepTarget, level);
 /** D-1103 point 1014 (the designer: "remove them and rebalance them as if the toggles do not exist"): what a worker-less building's pay is
  *  multiplied by: the row's Effectiveness target (the paper's pay), x its own Effectiveness over the tier steps the row expects (the Contracts

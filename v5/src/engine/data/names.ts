@@ -170,7 +170,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   "Hunter's Lodge": {
     icon: '🏹', role: 'Hunters bring in hides here, and with upgrades herbs, fish and mushrooms, and later catch beasts.', build: 'A hut at the forest edge.', gold: 'Keener Eyes', verb: 'brings in',
     steps: [s('Trapper Camp', 'Snares on every trail.'), s('Hunting Lodge', 'Antlers over the door.'), s("Ranger's Hall", 'The woods have no secrets left.')],
-    items: { Snares: 'Snares', 'Cage Traps': 'Cage Traps', 'Hunting Hounds': 'Hunting Hounds' },
+    items: { Snares: 'Snares', 'Trail Rations': 'Trail Rations', 'Hunting Hounds': 'Hunting Hounds' },
   },
   'Work Yard': {
     icon: '🪓', role: 'Laborers cut wood here, and draw water, dig sand and clay, fire bricks and fell hardwood.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
@@ -194,12 +194,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Fulling: 'Fulling', 'Iron Needles': 'Iron Needles', 'Steel Needles': 'Steel Needles' },
   },
   Smithy: {
-    icon: '⚒️', role: 'Smiths make iron, steel, tools, arms and armour here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
+    icon: '⚒️', role: 'Smiths make iron, steel, chains, tools, arms and armour here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
     steps: [s('Smithy Yard', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Smithy', 'Steel that sings when struck.')],
     card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Coal Hearth': 'Coal Hearth', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
-    icon: '⚗️', role: 'Alchemists press oil here, and later lye, soap, bombs, dyes, acid, perfume and growth serum.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
+    icon: '⚗️', role: 'Alchemists press oil here, and later lye, soap, bombs, dyes, acid, perfume, growth serum and elixir.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
     steps: [s('Still Room', 'A copper still and a shelf of jars.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
     items: { 'Coal Burner': 'Coal Burner', Glassware: 'Glass Retorts', Catalysts: 'Catalysts' },
   },

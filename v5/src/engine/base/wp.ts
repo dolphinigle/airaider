@@ -89,7 +89,7 @@ function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePla
  * D-0800 (E-0352 point 6), D-1024: the base work W a building's output toggles are charged on, so a toggle adds its shown share of the
  * work it is paid on and returns P.base.toggleShown for its input at any tile count: a production building's the work its tiles take
  * (its tile plan with no toggle running), any other building's the workers' work (a Prestige building's included). D-1103 point 1014: only
- * buildings with workers have toggles (the War Room's, the Contracts Office's and the Broker's Hall's are gone, with their own W).
+ * buildings with workers have toggles (the War Room's and the Contracts Office's are gone, with their own W; the Broker's Hall's Handlers have theirs again, point 1823).
  */
 export function toggleWork(s: GameState, name: string, o: Pick<WpOpts, 'ctx' | 'act' | 'staff'> = {}): number {
   const b = s.base.buildings[name];

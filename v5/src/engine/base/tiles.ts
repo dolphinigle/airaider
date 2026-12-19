@@ -47,9 +47,10 @@ export function tileRecipe(building: string, key: string): string[] | null {
 export const tileLabel = (key: string): string => (key.includes('/') ? `${tileGood(key)} ← ${key.slice(key.indexOf('/') + 1).split('+').join(' + ')}` : key);
 /** D-0871 (Claude's reading of "the cheaper first"): a recipe's cost here, its inputs' value plus its own work (D-0894). */
 export const recipeCost = (good: string, recipe: string[]): number => recipe.reduce((a, x) => a + goodValue(x) * inputUnits(good, recipe, x), 0) + unitWork(good, recipe);
-/** A good's tile keys at a building, the cheapest recipe first (ledger order on a tie). */
+/** A good's tile keys at a building, the cheapest recipe first (ledger order on a tie). The paper prices every recipe at its good's value,
+ *  so costs within a hundredth are a tie: the goods table's rounding picked between them (iron from coal over wood, D-1103 point 1823). */
 export const keysCheapFirst = (building: string, good: string): string[] =>
-  tileKeys(building, good).map((k, i) => ({ k, i, c: recipeCost(good, tileRecipe(building, k) ?? []) })).sort((a, z) => a.c - z.c || a.i - z.i).map(x => x.k);
+  tileKeys(building, good).map((k, i) => ({ k, i, c: recipeCost(good, tileRecipe(building, k) ?? []) })).sort((a, z) => (Math.abs(a.c - z.c) > 0.01 ? a.c - z.c : a.i - z.i)).map(x => x.k);
 
 /** D-0549: a new production building's tiles: P.base.tile.start, painted with its starting goods in turn (each its cheapest recipe). */
 export function startTiles(name: string): (string | null)[] {

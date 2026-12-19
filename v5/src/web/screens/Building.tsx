@@ -160,7 +160,7 @@ function Flows({ s, name }: { s: GameState; name: string }) {
 /** The building's toggles as icon switches (the tree's toggle nodes; a good it uses is its icon). D-1023, D-1024: an output toggle has
  *  its step bar beside it, the Needs screen's − and + (needs.css .nd-level): each step shows the Effectiveness it adds (twice its net)
  *  and draws goods worth its net of the base work; a step past the cap is locked behind the building's supplies upgrade. */
-function Toggles({ s, name, cs, send, items }: { s: GameState; name: string; cs: Choice[]; send: Send; items?: boolean }) {
+export function Toggles({ s, name, cs, send, items }: { s: GameState; name: string; cs: Choice[]; send: Send; items?: boolean }) {
   // D-1103 point 1014 (the designer: "thrall item toggles arent really toggles, they should be in the same \"needs\" category"): a need's items
   // (merc and thrall needs alike) are their own row, "Serves", apart from the output toggles
   const ts = cs.filter(c => c.cmd.t === 'toggle' && !!treeOf(name).find(x => x.id === (c.cmd as { toggle: string }).toggle)?.item === !!items), b = s.base.buildings[name];

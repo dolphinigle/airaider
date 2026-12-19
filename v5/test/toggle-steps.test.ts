@@ -23,7 +23,7 @@ const refused = (s: GameState, cmd: BaseCommand): boolean => { const ev: GameEve
 function rich(seed = 1): GameState {
   const s = roomyHold(newGame({ seed }));
   s.gold = 1e7; s.phase = 'plan';
-  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4; // D-1103 points 619, 622: hides for the Halls T2 step
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood']) s.stock[g] = 1e4; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });
   s.base.prestige.held = 1e5;
   run(s, { t: 'build', building: 'Farm' });
@@ -141,7 +141,7 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
 
 describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only', () => {
   const outs = (name: string): [string, number, string[]][] => treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => [n.label, n.tier, n.consumes ?? []]);
-  it('Morale and Captive buildings (the three Control buildings aside, D-1103 point 1786; the Inn and the Captive Market have none, point 1069), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
+  it('Morale and Captive buildings (the three Control buildings, D-1103 point 1786, and the Broker\'s Hall, point 1823, aside; the Inn and the Captive Market have none, point 1069), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
     // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's toggles are Quarters need items, no output toggle;
     // point 1356: Plank bunks is Quarters' second T1 item, a T1 purchase
     expect(outs('Dormitory')).toEqual([]);
@@ -149,14 +149,15 @@ describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only'
     for (const [name, def] of Object.entries(BUILDINGS)) {
       if (name === 'Dormitory') continue; // checked above (point 982)
       if (name === 'Captive Market' || name === 'Inn') { expect(outs(name), name).toEqual([]); continue; } // D-1103 point 1069: no toggles
+      if (name === "Broker's Hall") { expect(outs(name)).toEqual([['Shackles', 2, ['chains']], ['Punishment Cages', 3, ['cages']], ['Opium Haze', 4, ['opium']]]); continue; } // D-1103 point 1823: its Handlers work
       if (CONTROL_ROOMS.includes(name)) { expect(outs(name).map(x => x[1]), name).toEqual([2, 3, 4]); continue; } // D-1094 point 35: the Hall's oil, spirits, fragrance // D-1064: Rawhide Whips, Chains, Binding Rites; D-1068: as the Inn's, Rope Lines, Cage Wagons, Binding Sigils (dark essence, the designer)
       if (def.category === 'Morale' || def.category === 'Captives' || ['Arsenal', 'Forge', 'Warehouse'].includes(name)) expect(outs(name), name).toEqual([]);
       if (def.category === 'Gatherers' || def.category === 'Workshops') { expect(outs(name).length, name).toBeGreaterThan(0); expect(Math.min(...outs(name).map(x => x[1])), name).toBeGreaterThanOrEqual(2); }
     }
   });
-  it('D-1103 point 1014: only buildings with workers have output toggles; the War Room, the Contracts Office and the Broker\'s Hall pay at the row', () => {
+  it('D-1103 point 1014: only buildings with workers have output toggles; the War Room and the Contracts Office pay at the row', () => {
     for (const name of BUILDING_NAMES) if (!hasWorkerJob(name)) expect(treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => n.label), name).toEqual([]);
-    for (const name of ['War Room', 'Contracts Office', "Broker's Hall"]) expect(treeOf(name).some(n => n.id === TOGGLE_LIFT(3) || n.id === TOGGLE_LIFT(4)), name).toBe(false);
+    for (const name of ['War Room', 'Contracts Office']) expect(treeOf(name).some(n => n.id === TOGGLE_LIFT(3) || n.id === TOGGLE_LIFT(4)), name).toBe(false);
     // a building upgraded on schedule (its Effectiveness the row's tier steps) pays the row's Effectiveness target; one behind a little less
     for (const L of [1, 6, 11, 16, 21]) {
       expect(rowPay(L, stepTarget(L))).toBeCloseTo(1 + effTarget(L), 9);

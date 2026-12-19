@@ -282,7 +282,7 @@ describe('D-0809 point 3: past the top tier the rooms and cells go on, at the la
       const s = game();
       s.base.buildings.Library = makeBuilding('Library');
       s.base.prestige.held = 1000; s.gold = 1e7;
-      for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e5;
+      for (const g of ['wood', 'planks', 'stone', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood']) s.stock[g] = 1e5;
       const b = s.base.buildings[name] ?? (s.base.buildings[name] = makeBuilding(name));
       Object.assign(b.nodes, { t2: 1, t3: 1, t4: 1, room: L }); b.tier = 4;
       const top = P.base.housing.beds * P.base.housing.band * 4; // D-1200: T4's band

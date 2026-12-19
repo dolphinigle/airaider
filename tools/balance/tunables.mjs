@@ -177,7 +177,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // made nor over one, so the merc company's Lv 21 workers sit at 1.0-1.1 a production building (recipes only; a toggle's draw is unchanged)
   // D-1103 point 1458 (the designer: "actually just put to 1.0"): the Mine 1.0, its Hygiene coal item gone to privy paper (parchment)
   // the T4 goods' pass (D-1103 point 1618, 2026-12-16): re-set for the six new goods, acid at the Alchemy Lab and the fifteen new toggles
-  // the chains and elixir pass (2026-12-20; Claude's, waiting on the designer): goods of the Work Yard 1.05 -> 0.9; recipes at the Smithy 0.85 -> 0.65,
+  // the chains and elixir pass (D-1103 points 1819, 1821; 2026-12-20, agreed): goods of the Work Yard 1.05 -> 0.9; recipes at the Smithy 0.85 -> 0.65,
   // the Mage Tower 0.9 -> 0.7, the Kitchen 1 -> 1.2
   INPUT_SHARE_OF: { Farm: 0.5, Pasture: 0.6, Mine: 1.0, "Hunter's Lodge": 1.3, Kitchen: 0.9, 'Alchemy Lab': 0.4, 'Work Yard': 0.9, Workshop: 0.95, Scriptorium: 1.6, Smithy: 1.6, 'Mage Tower': 2, Atelier: 1.4, Shrine: 1.5, Brewery: 0.8 },
   INPUT_SHARE_AT: { 'Alchemy Lab': 1.55, Workshop: 1.05, Mine: 1.15, Scriptorium: 0.6, Pasture: 1.7, 'Mage Tower': 0.7, Atelier: 0.8, Brewery: 1.2, Shrine: 0.8, Smithy: 0.65, Kitchen: 1.2 },

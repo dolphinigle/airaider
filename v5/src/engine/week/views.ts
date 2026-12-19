@@ -819,7 +819,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name === "Broker's Hall") return [ // D-1094 point 25
-    `Its Handlers train the captives' Obedience, one at a time, the cheapest first: a captive worth X gold needs X / ${P.base.wpToGold} WP. Now ${round1(hallWork(s))} WP a week (its Effectiveness +${pc0(buildingEff(s, name))} raises it). Fully trained, a captive sells at its whole price at the Captive Market.`, // FT-109
+    `Its Handlers train the captives' Obedience, one at a time, the cheapest first: a captive worth X gold needs X / ${P.base.wpToGold} WP. Now ${round1(hallWork(s))} WP a week (its Effectiveness +${pc0(buildingEff(s, name))} raises it; the goods on its switches raise that). Fully trained, a captive sells at its whole price at the Captive Market.`, // FT-109
     `Side quests ask for a fully trained captive with a skill at a least star (up to ${starText(askCap(s))} now), a harder one a trait too; they pay its price x${P.broker.mult} (x${P.broker.harderMult} harder) + ${brokerBonus(s)} gold.`,
   ];
   if (name === 'War Room') {

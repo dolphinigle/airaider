@@ -16,7 +16,7 @@ function card(seed = 1, library = true): GameState {
   const s = newGame({ seed });
   s.phase = 'plan';
   s.gold = 1e6;
-  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e4;
+  for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture', 'hardwood']) s.stock[g] = 1e4;
   if (library) { const ev: GameEvent[] = []; applyBaseCommand(s, { t: 'build', building: 'Library' }, ev); expect(ev.filter(e => e.t === 'error')).toEqual([]); }
   s.screen = { name: 'merc', id: s.roster.mercs[0]!.id, from: 'roster' };
   return s;

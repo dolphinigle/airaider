@@ -68,6 +68,7 @@ export const GOOD_GLYPH: Record<string, string> = {
   // D-1136: the goods rework's new goods
   smokeleaf: '🍂', eggs: '🥚', bricks: '🧱', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', armour: '🛡️', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🥣', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', tomes: '📕', mana: '💠', runestones: '🔯', art: '🖼️', 'fine art': '🖌️',
   bones: '🦴', 'growth serum': '🌟', mandrake: '🪴', silk: '🎀', hardwood: '🌳', 'fine armaments': '🏹', // D-1103 point 1620: the T4 goods
+  chains: '⛓️', elixir: '⚗️', // D-1103 point 1823
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 /** The six needs and the two dreads (the GUI's Needs screen table). */
