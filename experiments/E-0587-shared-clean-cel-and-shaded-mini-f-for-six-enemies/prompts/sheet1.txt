@@ -1,0 +1,22 @@
+Draw one 1280 × 1008 pixel (80:63) 2D game enemy sprite sheet. Ten full-body poses of a single dangerous enemy in a side-view battle, facing right.
+Input 1 is the positioning template. Follow its scale and baseline. Replace the stand-ins. Copy the thin cyan dividers exactly. Three equal-height rows, 4 + 3 + 3 cells. Only the last cells of rows two and three are double width. No outer border.
+Input 2 is the enemy's splash. Preserve identity, anatomy, markings, colors and gear. Leave out the setting. Keep the menace in every pose.
+Toll-Bridge Breaker. Bald, bronze-skinned adult man. Huge arms, black beard, open fur vest, toll purse and wrapped boots. Keep the stone sledgehammer in every pose.
+Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors.
+Top row left to right:
+1 Idle A. Both fists on haft, hammer head resting by front foot.
+2 Idle B. An almost identical redraw of Idle A, with only the slightest natural breathing movement. Keep the same pose, expression, head angle, gaze and equipment placement.
+3 Hurt from right. Reel back on one heel, gripping haft.
+4 Battle cry. Roar with free fist raised, hammer down.
+Middle row left to right:
+5 Kneel. One knee and a fist down, leaning on hammer.
+6 Attack wind-up. Coil back, hammer tucked behind shoulder.
+7 Attack (wide). Step far forward and smash down, stone head at ground level far right.
+Bottom row left to right:
+8 Corpse. Limp on side, eyes shut, hammer lying by legs.
+9 Skill wind-up. Sink low, hammer at rear hip, ready to pivot.
+10 Skill (wide). Lunge into a two-handed horizontal swing at chest height far right.
+Keep the same body scale. In wide cells place the body on the left and strike right. Leave clear magenta margins around every silhouette, even extended limbs. No scenery, ground shadows, letters or numbers.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.
+Effects: show the action through the pose alone. No drawn spells, slash trails, lines of motion, glow, sparks or impact marks.
+Background: flat solid pure magenta #FF00FF in every cell, including between limbs. No magenta or hot pink on the character.

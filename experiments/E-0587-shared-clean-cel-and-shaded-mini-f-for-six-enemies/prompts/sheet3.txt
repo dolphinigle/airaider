@@ -1,0 +1,22 @@
+Draw one 1280 × 1008 pixel (80:63) 2D game enemy sprite sheet. Ten full-body poses of a single dangerous enemy in a side-view battle, facing right.
+Input 1 is the positioning template. Follow its scale and baseline. Replace the stand-ins. Copy the thin cyan dividers exactly. Three equal-height rows, 4 + 3 + 3 cells. Only the last cells of rows two and three are double width. No outer border.
+Input 2 is the enemy's splash. Preserve identity, anatomy, markings, colors and gear. Leave out the setting. Keep the menace in every pose.
+King of the Gallows Road. Towering adult man with dark hair, short beard, open crimson military coat, medal sash and high boots. Keep his wooden gallows beam with its dangling rope in every pose.
+Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors.
+Top row left to right:
+1 Idle A. Sneer, beam propped upright by boot.
+2 Idle B. An almost identical redraw of Idle A, with only the slightest natural breathing movement. Keep the same pose, expression, head angle, gaze and equipment placement.
+3 Hurt from right. Stagger backwards, beam upright, free arm flung out.
+4 Battle cry. Throw head back laughing, free palm open, beam vertical.
+Middle row left to right:
+5 Kneel. One knee down, slumped against beam.
+6 Attack wind-up. Hunch with both hands bracing the beam like a ram.
+7 Attack (wide). Stride forward and ram the beam end-first horizontally to the right.
+Bottom row left to right:
+8 Corpse. Sprawled on back, eyes closed, beam fallen against torso.
+9 Skill wind-up. Twist aside, raise beam close above shoulder.
+10 Skill (wide). Pitch forward into a vicious downward two-handed club strike to the right.
+Keep the same body scale. In wide cells place the body on the left and strike right. Leave clear magenta margins around every silhouette, even extended limbs. No scenery, ground shadows, letters or numbers.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.
+Effects: show the action through the pose alone. No drawn spells, slash trails, lines of motion, glow, sparks or impact marks.
+Background: flat solid pure magenta #FF00FF in every cell, including between limbs. No magenta or hot pink on the character.

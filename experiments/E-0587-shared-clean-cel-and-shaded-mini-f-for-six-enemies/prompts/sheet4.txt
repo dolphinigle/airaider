@@ -1,0 +1,22 @@
+Draw one 1280 × 1008 pixel (80:63) 2D game enemy sprite sheet. Ten full-body poses of a single dangerous enemy in a side-view battle, facing right.
+Input 1 is the positioning template. Follow its scale and baseline. Replace the stand-ins. Copy the thin cyan dividers exactly. Three equal-height rows, 4 + 3 + 3 cells. Only the last cells of rows two and three are double width. No outer border.
+Input 2 is the enemy's splash. Preserve identity, anatomy, markings, colors and gear. Leave out the setting. Keep the menace in every pose.
+Needle Mantis. Green and gold giant praying mantis with two gold compound eyes, mandibles, four walking legs, two hooked scythe forelimbs and a pair of folded wings.
+Super-deformed anime miniatures. Keep the anatomy of the creature in the splash. Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors.
+Top row left to right:
+1 Idle A. Mandibles closed, scythes folded to chest.
+2 Idle B. An almost identical redraw of Idle A, with only the slightest natural breathing movement. Keep the same pose, expression, head angle, gaze and equipment placement.
+3 Hurt from right. Thorax knocked back, scythes thrown up.
+4 Battle cry. Rear up, jaws apart, wings flared.
+Middle row left to right:
+5 Kneel. Belly to ground, forelimbs bent, head drooping.
+6 Attack wind-up. Compress low, near blade cocked back.
+7 Attack (wide). Spring forward with one scythe extended to hook prey far right.
+Bottom row left to right:
+8 Corpse. Lying on side, legs folded limp, eyes dull.
+9 Skill wind-up. Raise both blades apart like open shears.
+10 Skill (wide). Body stretched forward, both long blades crossing in a scissor strike.
+Keep the same body scale. In wide cells place the body on the left and strike right. Leave clear magenta margins around every silhouette, even extended limbs. No scenery, ground shadows, letters or numbers.
+Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.
+Effects: show the action through the pose alone. No drawn spells, slash trails, lines of motion, glow, sparks or impact marks.
+Background: flat solid pure magenta #FF00FF in every cell, including between limbs. No magenta or hot pink on the character.
