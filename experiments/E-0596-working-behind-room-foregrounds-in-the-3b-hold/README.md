@@ -5,7 +5,7 @@ date: 2026-12-20
 status: done
 type: lab
 question: Can a table, bench or crop row make a merc look busy while keeping their pose readable at room scale?
-verdict: Six paintings and a display size comparison for designer review. Keep zoom and furniture heights open.
+verdict: The designer liked the foreground and preferred three rooms across for close play with free zoom.
 decisions: []
 commit: eb50d0de4
 ---
@@ -37,4 +37,4 @@ Six unique opaque originals at 1672 × 941, totaling 19,349,997 bytes. The six s
 
 ## Verdict
 
-Awaiting the designer’s read. Keep five bays for orientation and try three across when watching individual gestures. These are still paintings. D illustrates the changes in a sprite pose or occupant. It does not verify animation, hand contact or exact layer registration. F suggests the framing for homecoming. The final game can reuse the actual gate art behind any squad.
+The designer liked the foregrounds and preferred the scale of three across while keeping free zoom (pt 1822). [E-0598](../E-0598-eleven-storeys-of-the-hold-and-a-three-room-zoom/README.md) tests a crowded overview and the corridor foreground. These are still paintings. D illustrates the changes in a sprite pose or occupant. It does not verify animation, hand contact or exact layer registration. F suggests the framing for homecoming. The final game can reuse the actual gate art behind any squad.
