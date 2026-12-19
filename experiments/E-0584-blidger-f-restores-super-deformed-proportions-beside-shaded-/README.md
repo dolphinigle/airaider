@@ -5,8 +5,8 @@ date: 2026-12-19
 status: done
 type: lab
 question: Does restoring the exaggerated proportions and warm shading in F preserve the appeal of B with simpler directions?
-verdict: F passed all 14 cuts after border removal. Its standing silhouette is wider than B and E. The visual choice is open.
-decisions: []
+verdict: F passed all 14 cuts after border removal. Its standing silhouette is wider than B and E. The designer chose F after E-0586 and E-0587 (pt 1802).
+decisions: [D-1103]
 commit: a0e50cbd5
 ---
 
@@ -36,7 +36,7 @@ The returned sheet was 1413 × 1113. The initial cut reported ten edge touches a
 
 ## Verdict
 
-At equal height F has a 9.5% wider standing silhouette than B. The bounds include the cloak, sword and tail. Overlap is the intersection over union of the two masks at alpha above 80 on the game canvases. It measures idle steadiness. The designer judges anatomy, shading and the preferred style. No production change.
+At equal height F has a 9.5% wider standing silhouette than B. The bounds include the cloak, sword and tail. Overlap is the intersection over union of the two masks at alpha above 80 on the game canvases. It measures idle steadiness. The designer chose F after E-0586 and E-0587 (pt 1802).
 
 ## Splash review, proposal only
 

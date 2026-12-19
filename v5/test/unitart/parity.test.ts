@@ -49,30 +49,32 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
     it(`${m}: the sheet prompt`, () => {
       const previous = raw(`art/${m}-v76-sheet-prompt.txt`);
       const sheet = sheetPrompt(v76spec(drawn(m), m));
-      // Restore only pt 1797's style, proportion and idle changes for the historical comparison.
+      // Restore only the style, proportion and idle changes (pts 1797, 1802) for the historical comparison.
       const oldStyle = previous.split('\n').find(line => line.startsWith('Style: '))!;
       const oldIdle = previous.match(/2 idle B, .*?; 3 leisure/)![0];
       const restored = sheet.replace(/^Style: .*$/m, oldStyle)
         .replace('with a mature adult face.', 'with a mature adult face and adult proportions.')
+        .replace('The rest, work and walk pairs,', 'Each A and B pair,')
         .replace(/2 idle B\. .*? 3 leisure/, oldIdle);
       expect(withoutReference(pre919(pre1057(restored)))).toBe(withoutReference(previous));
     });
   }
 });
 
-it('uses Shaded Mini and keeps idle B almost still in both layouts (pt 1797)', () => {
+it('uses Shaded Mini F and keeps idle B almost still in both layouts (pts 1797, 1802)', () => {
   const guide = readFileSync(resolve('../docs/design/art.md'), 'utf8');
   for (const inset of [false, true]) {
     const sheet = sheetPrompt(drawn('veylan'), inset);
     const styles = sheet.split('\n').filter(line => line.startsWith('Style: '));
     expect(styles).toHaveLength(1);
-    expect(styles[0]).toContain('2.5 heads tall');
+    expect(styles[0]).toContain('Super-deformed anime miniatures, 2.5 heads tall');
+    expect(styles[0]).toContain('broad compact torsos and oversized hands and feet');
     expect(styles[0]).toContain('rich cel shading with layered shadows');
     expect(guide).toContain('> ' + styles[0]!.slice('Style: '.length));
     const idle = sheet.match(/2 idle B\. (.*?) 3 leisure/)![1]!;
     expect(guide).toContain('> ' + idle);
     expect(idle).toMatch(/almost identical redraw of Idle A.*same pose, expression, head angle, gaze and equipment placement/);
-    expect(sheet).not.toMatch(/heaved up|angle any held gear up|flat cut-paper|adult proportions/);
+    expect(sheet).not.toMatch(/heaved up|angle any held gear up|flat cut-paper|clean flat color fills|Each A and B pair|adult proportions/);
     expect(sheet).toContain('clearly different leg outlines');
     expect(sheet).toContain('Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.');
     expect(sheet).not.toMatch(/3\.5 heads tall|glossy highlight/);

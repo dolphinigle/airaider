@@ -174,7 +174,7 @@ export function render(look: Look, profile: Profile = false, fullSplash = look.o
   if (ROLES.some(role => /floor[- ]ring/i.test(look.poses[role]))) {
     lines.splice(subject + 1, 0, 'Only the authored rest pose shows a floor-ring attachment.');
   }
-  const animation = lines.findIndex(line => line.startsWith('Each A and B pair,'));
+  const animation = lines.findIndex(line => line.startsWith('The rest, work and walk pairs,'));
   if (animation < 0) throw new Error('The shared sheet renderer changed its animation line');
   lines[animation] = 'Keep a common ground anchor. Show distinct limb positions in walk, work and rest pairs. The wide attack starts in the left half and acts to the right with the named tool or hand gesture.';
   const compose = look.splashScene?.plan ? directSplash : retainedSplash;

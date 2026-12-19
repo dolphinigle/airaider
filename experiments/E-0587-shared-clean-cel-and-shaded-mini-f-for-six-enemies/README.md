@@ -5,8 +5,8 @@ date: 2026-12-19
 status: done
 type: lab
 question: Can the merc style prompts carry three ranks each of humanoid and creature enemies through all ten poses?
-verdict: All 60 poses cut cleanly. Idle silhouettes overlap by 96–99% across the six new pairs. F awaits designer review.
-decisions: []
+verdict: All 60 poses cut cleanly. Idle silhouettes overlap by 96–99% across the six new pairs. The designer approved F (pt 1802).
+decisions: [D-1103]
 commit: a73ddd31f
 ---
 
@@ -41,4 +41,4 @@ Six opaque 1254 × 1254 splashes. Five 1413 × 1113 sheets and one 1414 × 1113 
 
 ## Verdict
 
-All six new idle pairs have steadier outlines by intersection over union of bottom-centred cutouts with alpha above 80. Splash, style and idle instructions changed together, so this comparison cannot isolate their individual effects. The measure misses changes inside the outline, including gaze and gear. The designer judges the art and rank readability. F remains provisional. The original art and live game stay unchanged.
+All six new idle pairs have steadier outlines by intersection over union of bottom-centred cutouts with alpha above 80. Splash, style and idle instructions changed together, so this comparison cannot isolate their individual effects. The measure misses changes inside the outline, including gaze and gear. The designer approved F for units and enemies (D-1103 pt 1802). The original art stays in place. New v5 redraws use the approved style.

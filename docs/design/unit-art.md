@@ -425,7 +425,7 @@ The four face lines are written with the poses, after the character table, from 
 
 ## 8. The sprite sheet
 
-- **Finish** follows [Shaded Mini and the shared Idle B instruction](art.md#prompt-lines) (pt 1797, E-0580). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
+- **Finish** follows [Shaded Mini F and the shared Idle B instruction](art.md#prompt-lines) (pts 1797, 1802, E-0586). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
 - **14 frames:** idle A, idle B (near-identical redraw), leisure, rest A, rest B | serious, hurt, victory, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell) (D-0565).
 - **Pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
@@ -438,7 +438,7 @@ The four face lines are written with the poses, after the character table, from 
   - work A and B: the same work and tool at the two ends of its motion, clearly moved (E-0213);
   - one small object at most in leisure, rest and work cells; the game places furniture;
   - the same clothes in every frame; hurt adds damage: men's tops burst open bare-chested, women's rips stay off bust and hips; hurt is "sexy but SFW" (memory, D-0565);
-  - A and B pairs differ in silhouette (D-1266).
+  - Rest, work and walk pairs differ in silhouette (D-1266). Idle B keeps the pose and gaze of Idle A (pts 1797, 1802).
 - **Walk:** stock step and passing, or a written walk line (pt 1371).
 - **Combat thralls** do gladiator drills in their work cells (pt 1518).
 

@@ -265,6 +265,7 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 **Presentation.**
 - **Every event shows a full GPT picture** (its banner card), with painted people acting the moment out. Unit events and life events like a wedding do too.
 - **Unit and life events add the cast in a corner.** The cast's real sprites stand on the picture's bottom left and play the moment: idle or work frames, a bubble each, a pose on the result. It reuses MomentScene's animation (web/MomentScene.tsx). A group event draws up to the corner's limit and names the rest.
+  - **Event writer TODO ([FT-110](../future-todo.md#ft-110--event-writer-chooses-each-mercs-pose-for-the-event), pt 1803).** Choose a pose for each merc sprite that fits the incident and the merc’s part in it.
   - **No box.** The sprites stand straight on the painting (the designer: "the box is really ugly. can you try removing the box?").
   - **Outlined.** Each sprite has a light outline (the designer: "maybe just give the characters outline"), a soft shadow at its feet, and its name in white outlined text. A light outline read better than a dark one over the paintings' dark lower corners (E-0514).
   - **Animated bubbles** (the designer: "and animate their bubbles or something"). Each bubble types "…", pops in, bobs and fades before the next unit's.
@@ -312,6 +313,8 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 4. **Into the game:** events-list data, the new triggers, the pictures.
 
 #### Phase 1 in detail: the event table (points 1750-1770)
+
+**Writer TODO (FT-110).** When the cast appears on the card, choose each merc’s sprite pose for that event. See [the task](../future-todo.md#ft-110--event-writer-chooses-each-mercs-pose-for-the-event) before the next writer pass.
 
 `table.py` in the work folder runs it, and `BRIEF-TABLE.md` is the writer's brief. The brief is built from this page and [prompts.md](prompts.md): it takes "Good and bad sides", "Many small 1★ events", "Growing and flat effects", the "How many events" notes, "Every reward and penalty" and "Every trigger" from this page, and "The core tenet", "What good writing is" and "Writing events" from prompts.md. When a rule here changes, change the brief with it.
 

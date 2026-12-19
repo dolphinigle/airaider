@@ -5,8 +5,8 @@ date: 2026-12-19
 status: done
 type: lab
 question: Does the F style work across the full moves of four mercs and two thralls?
-verdict: All 84 cuts passed. Idle silhouette overlap ranged from 95.8% to 99.4%. Await the designer on F.
-decisions: []
+verdict: All 84 cuts passed. Idle silhouette overlap ranged from 95.8% to 99.4%. The designer approved F (pt 1802).
+decisions: [D-1103]
 commit: a768d8988
 ---
 
@@ -16,7 +16,7 @@ D-1103 pt 1800. Before adopting F, does the same wording work across different b
 
 ## Setup
 
-One subscription sheet per adult. Four mercs (Blidger, elf pixie-caller, Nordic smith, dragonkin monk) and two thralls (wolfkin bell founder and human dressmaker). Each sheet takes the positioning template first and its own proposed E-0585 splash second. The E-0570 poses keep their order with the quiet idle from E-0584. F remains provisional.
+One subscription sheet per adult. Four mercs (Blidger, elf pixie-caller, Nordic smith, dragonkin monk) and two thralls (wolfkin bell founder and human dressmaker). Each sheet takes the positioning template first and its own proposed E-0585 splash second. The E-0570 poses keep their order with the quiet idle from E-0584. The designer approved F after the matched enemy trial in E-0587 (pt 1802).
 
 ## Reproduce
 

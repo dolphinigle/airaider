@@ -940,3 +940,9 @@ The designer (2026-12-17), verbatim: "we want to use the same thing for like roo
 ## FT-109 — Rework the Broker's Hall whole (next, after the event images)
 
 The designer (2026-12-17), verbatim: "broker office needs to be reworked completely. it is very annoying right now, requiring much micro management." / "its the only remaining game feature thats not great" / "add a todo after we finish fixing event images". D-1103 point 1659. Start by listing every click it asks for in a week and what each one decides, then propose a design with far fewer (a redesign gets mocks before code).
+
+## FT-110 — Event writer chooses each merc’s pose for the event
+
+The designer (2026-12-19, D-1103 pt 1803), verbatim, “pls add todo for the event writer: the mercs shown on event should pick pose dependsing on what the evnet is.”
+
+For each merc sprite on an event card, choose an existing pose that fits what that merc is doing or how they react. Two mercs in the same incident may need different poses. Carry those choices from the [event writer’s pass](design/events.md#how-events-are-made-now-e-0553) to the cast shown on the card.

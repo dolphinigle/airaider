@@ -27,14 +27,12 @@ const ADULT = 'They are a grown adult in their mid-twenties or older, with a mat
 const WHOLE = 'the clothes are whole and neatly tailored, every hem and cloth edge a clean, smooth, unbroken line';
 const NO_TEXT = 'Writing: any lettering on a prop, label, tag, scroll, banner, sign, brand or tattoo is drawn as abstract squiggles or plain marks, so no readable letters, digits or characters appear anywhere.';
 const SCALES = 'Scales: a fully scaled anthro dragon: the same scales cover the whole body, the chest, belly, arms, hands and legs included, with scaled, clawed hands and a thick dragon tail; the skin never shows.';
-/** D-1103 point 919 (the designer: "say in prompt to make them sharp explicitly"): the sheet's sprites as crisp, full-resolution art. */
-const SHARP = 'Sharpness: draw every sprite fresh at the full 1280 by 1008 resolution, as crisp, high-detail finished game art: sharp hard-edged lineart, clean flat color fills with sharp edges between tones, and fine details (eyes, hair strands, buckles, weapon edges) drawn clearly; the sheet\'s stand-ins are only soft placeholders for size and place.';
 /** D-1103 point 1057, E-0462 (magenta, no effects drawn): the sheet's ink line, its cut-out words dropped (the Background line asks for
  *  the outline against the magenta), then the Effects line (the game's particles draw every effect) and the magenta Background line, last. */
 const INK_SHEET = 'Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.';
 const NO_FX = 'Effects: every cell shows only the character and what it holds. Draw no spell, magic, glow, aura, burst, slash trail, motion line, impact flash, sparks, smoke, projectile trail or any other effect anywhere; attacks are shown by the pose and the weapon alone, and the game adds every effect later.';
 const MAGENTA = 'Background: every cell\'s background is one plain, flat, pure magenta (#FF00FF), with nothing else behind the figure; every figure, with everything it holds, is enclosed by a continuous, bold, solid near-black (#000000 to #1A1A1A) outline that separates it from the magenta all the way round; the character, its clothes and items use no magenta (#FF00FF) and no near-magenta hot pink.';
-// D-1103 pt 1797. Keep the style independent of the pose instructions.
+// D-1103 pts 1797, 1802. Keep the style independent of the pose instructions.
 const MINI = `Style: ${sprite.style.proportions} ${sprite.style.rendering}`;
 const IDLE_A = 'full body in three-quarter view facing right';
 const STEP = 'step: mid-stride walking to the right, the legs spread wide apart, the character\'s left leg in front, reaching forward with the heel down, and the other leg stretched back on its toes, the arms swinging opposite to the legs';
@@ -188,7 +186,7 @@ export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string
     // D-1103 point 1371 (the designer: "also should add a pose for walking too (special instruction for walking)"): the player's own walk, its two frames
     p.walk ? `Bottom row, left to right: 11 walk A, moving to the right: ${p.walk}, the first of its two walking frames; 12 walk B, the same movement to the right, its second frame, the limbs clearly moved from walk A; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`
       : `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
-    `Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its cell (in the wide cell, at its left), only the pose changing. ${p.walk ? 'The walk alternates its two frames, so they have clearly different outlines of the legs and arms.' : 'The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines.'} In the wide cell the attacker stands in the left half and strikes to the right. The wind-up and the attack are shown by the pose and the weapon alone, well inside the cell.`,
+    `The rest, work and walk pairs, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its cell (in the wide cell, at its left), only the pose changing. ${p.walk ? 'The walk alternates its two frames, so they have clearly different outlines of the legs and arms.' : 'The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines.'} In the wide cell the attacker stands in the left half and strikes to the right. The wind-up and the attack are shown by the pose and the weapon alone, well inside the cell.`,
     insetLayout
       ? 'Size and placement: Use one head and body scale throughout, matching the stand-ins. Sitting and crouching keep the same proportions. Place every supporting foot, seat or grounded prop at the stand-in’s sole height, with plain magenta beneath. Keep clear magenta around the entire silhouette, including hair, tails and gear. Tuck backswings in and angle long gear inward while preserving the named pose.'
       : 'Size: in every cell draw the character at the stand-in\'s scale, one consistent size throughout (a sitting or crouching pose keeps that scale and is lower). The feet, the seat when sitting, and anything set on the ground rest on the cell\'s bottom edge; everything else stays inside its cell, clear of every line and every image edge. In the bottom row the cell\'s bottom edge is the image\'s bottom edge: the feet stand on it and no line is drawn there. A long weapon stays inside its cell, its top well below the top of the cell.',
@@ -200,7 +198,7 @@ export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string
     `Outside the hurt cell, ${layers(sp)}`,
     NO_TEXT,
     MINI,
-    insetLayout ? 'Sharpness: crisp, hard-edged detail at full resolution, from eyes to gear edges.' : SHARP,
+    'Sharpness: crisp, hard-edged detail at full resolution, from eyes to gear edges.', // pt 919
     INK_SHEET,
     NO_FX,
     MAGENTA, // AGENTS.md: a keyed background line goes last

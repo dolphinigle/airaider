@@ -28,7 +28,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
 1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
-2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini** (pt 1797). Quest curios also take the sprite style (pt 233).
+2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini F** (pts 1797, 1802). Quest curios also take the sprite style (pt 233).
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size. [Section 10](#10-v6-art-review) separates the existing icon rules from the proposed v6 comparisons.
 
 **Illustrations use Clean Cel B** ([comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pts 1793, 1801, E-0585). Use sharp controlled linework, hard-edged cel shadows, glossy highlights, expressive eyes and simple shapes in hair and fur. Keep the full painted setting, material detail and the light of the place, hour and weather.
@@ -63,11 +63,11 @@ See [reference images and edits](#reference-images-and-edits) for image inputs a
 - Use the light and colours of the actual place, hour and weather (pt 1645). Keep full painted backgrounds. Dialogue portraits retain native transparency.
 - “High quality” means crisp, with no blur from the style. It never means more pixels (pt 1600). The E-0585 wording describes the finish directly. It applies to future draws. Existing pictures stay in place.
 
-**Sprite · Shaded Mini** (pt 1797, [E-0580](../../experiments/E-0580-merc-muscle-definition-in-four-full-sprite-styles-at-combat-/README.md)). Use the [shared sprite file](../../v5/src/unitart/sprite-prompt.json). The approved style is shorter than the trial. For people, combine `style.proportions` and `style.rendering`.
+**Sprite · Shaded Mini F** (pts 1797, 1802). Use the [shared sprite file](../../v5/src/unitart/sprite-prompt.json). For mercs, thralls and humanoid enemies, combine `style.proportions` and `style.rendering` exactly as in [the unit sheets](../../experiments/E-0586-shaded-mini-f-across-four-mercs-and-two-thralls-before-choos/README.md) and [the enemy sheets](../../experiments/E-0587-shared-clean-cel-and-shaded-mini-f-for-six-enemies/README.md).
 
-> Chunky anime miniatures, 2.5 heads tall, expressive mature faces, exaggerated proportions. Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors.
+> Super-deformed anime miniatures, 2.5 heads tall, expressive mature faces, broad compact torsos and oversized hands and feet. Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors.
 
-Keep the creature’s own anatomy or the object’s shape for nonhumanoids and props. Use the same rendering. Keep the ink instruction separate on pose sheets (pt 1146).
+For nonhumanoid enemies, replace only the proportions with “Super-deformed anime miniatures. Keep the anatomy of the creature in the splash.” For props, keep the object’s shape. Use the same rendering throughout. Keep the ink instruction separate on pose sheets (pt 1146).
 
 > Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.
 
@@ -219,14 +219,13 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 
 ## 10. V6 art review
 
-**Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini applies to friendly and enemy sprites alike (pt 1797). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
+**Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini F applies to friendly and enemy sprites alike (pts 1797, 1802). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The proposed F wording with a quiet idle remains under review on four mercs, two thralls and six enemies (E-0584, E-0586, E-0587, pt 1800). The E-0585 illustration wording is approved (pt 1801). Building chibis remain open (pt 1799). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
+**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The E-0585 illustration and E-0586/E-0587 sprite wording are approved (pts 1801–1802). Review the shared icon style next, starting with building chibis (pt 1799, E-0582). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
 
 | Review | What to show | What to judge |
 |---|---|---|
 | [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Choose the shared outline, shading and detail level. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
-| [Enemy sprites](enemy-art.md) | Compare E-0578 with [E-0587](../../experiments/E-0587-shared-clean-cel-and-shaded-mini-f-for-six-enemies/README.md). The same three F mercs face bandits and insects in Bell Tower Yard (pts 1796, 1801). | Can the player distinguish the three ranks and follow attacks at play size? |
 | [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Shaded Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
 | Quest curios and surroundings | Show a person and an object before and after interaction beside a sprite. Check the hold’s entrance, stairs, corridors, empty rooms, decorations and seasonal panorama with the same figures. | Do props stand out from the floor? Do the layers fit together in different weather? Check panorama seams (FT-082, FT-106). |
 | [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames, quest papers and Prestige tiers (FT-105) where players see them. | Check landmark and text readability. For Prestige, compare a full illustration with a small emblem and judge whether the rise in fame reads across tiers. |
