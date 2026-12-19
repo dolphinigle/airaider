@@ -15,7 +15,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 | Merc and thrall splashes, faces, sprite sheets; the concept table | [unit-art.md](unit-art.md) (the in-game redraw: [unit-redraw.md](unit-redraw.md)) | splash and faces: illustration; sheet: sprite |
 | Event pictures; quest (battle location) rooms; fort and building rooms, when redone | [scene-art.md](scene-art.md) (events: [events.md](events.md), [event-sop.md](event-sop.md)) | illustration |
 | Enemies: normal, elite and boss concepts, source splashes and sheets | [enemy-art.md](enemy-art.md); they follow the unit rules of [unit-art.md](unit-art.md) (pt 1693) | as units: splash illustration, sheet sprite |
-| Quest curios (people and objects in the room) | [scene-art.md](scene-art.md) | sprite finish on transparent cut-outs (pt 233, E-0398) |
+| Placeable hold decorations and quest curios | [scene-art.md](scene-art.md#quest-curios) | shared sprite settings on transparent cut-outs (pts 233, 1804, E-0398) |
 | Icons, production tiles, chibi building icons, quest papers, faction marks | section 8 below | icon |
 | World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | illustration (section 10) |
 | The shared place list | [places.md](places.md) (built from the text concepts) | none: words for prompts |
@@ -28,7 +28,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
 1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
-2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini F** (pts 1797, 1802). Quest curios also take the sprite style (pt 233).
+2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini F** (pts 1797, 1802). Placeable hold decorations and quest curios share the sprite settings on transparent cut-outs (pts 233, 1804).
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size. [Section 10](#10-v6-art-review) separates the existing icon rules from the proposed v6 comparisons.
 
 **Illustrations use Clean Cel B** ([comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pts 1793, 1801, E-0585). Use sharp controlled linework, hard-edged cel shadows, glossy highlights, expressive eyes and simple shapes in hair and fur. Keep the full painted setting, material detail and the light of the place, hour and weather.
@@ -227,7 +227,8 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 |---|---|---|
 | [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Choose the shared outline, shading and detail level. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
 | [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Shaded Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
-| Quest curios and surroundings | Show a person and an object before and after interaction beside a sprite. Check the hold’s entrance, stairs, corridors, empty rooms, decorations and seasonal panorama with the same figures. | Do props stand out from the floor? Do the layers fit together in different weather? Check panorama seams (FT-082, FT-106). |
+| [Decorations and quest curios](scene-art.md#quest-curios) | Show a placed decoration on a walkway and an interactive curio in a quest room, each beside a merc. Use the same settings for both (pt 1804). | Can players recognize each object at play size and tell when the curio has been used? |
+| Hold architecture and landscape | Check the entrance, stairs, walkways, empty room slots and seasonal panorama together in the hold view. These use the room illustration style. | Can players follow paths and read the rooms against the landscape in different weather? Check panorama seams (FT-082, FT-106). |
 | [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames, quest papers and Prestige tiers (FT-105) where players see them. | Check landmark and text readability. For Prestige, compare a full illustration with a small emblem and judge whether the rise in fame reads across tiers. |
 
 Keep effects in code. A banner symbol or map pin belongs with icons, a painted landscape belongs with illustrations, and a separate figure on that landscape follows the sprite rules. No additional style is needed for a screen that combines them.

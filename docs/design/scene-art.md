@@ -25,4 +25,4 @@ Keep the 16:9 room usable for the hold, zoom view and raids (D-1197). The standi
 
 ## Quest curios
 
-Standalone people and objects in a room use the [sprite finish](art.md#2-the-finishes) (pt 233). Preserve the transparent cut-out and matching before and after states from E-0398. The magenta template is for character pose sheets. Keep the ground in the room painting and animated effects in the game.
+**Placeable hold decorations and quest curios share one set of generation settings** (pts 233, 1804). Use [Shaded Mini F](art.md#prompt-lines) on native transparency. Keep the object’s own shape and leave the ground in the room painting. For an interactive curio, match its size and position before and after use (E-0398). The magenta template is for character pose sheets. The game adds animated effects.
