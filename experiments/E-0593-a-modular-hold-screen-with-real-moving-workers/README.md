@@ -30,4 +30,4 @@ In the [recording](samples/walk.gif) the farmer leaves work through the real Job
 
 ## Verdict
 
-The same room and foreground assets survived a roster change with no extra drawing. The choice of room art and foreground height awaits designer review. The preview does not implement new building rules, hands gripping objects, assigned seating or a special animation per building.
+The same room and foreground assets survived a roster change with no extra drawing. The designer rejected prototype art for the concept review (pt 1813). Keep this as a feasibility test only. See [E-0594](../E-0594-four-painted-v6-hold-screens-built-around-reusable-rooms/README.md) for the new paintings. The preview does not implement new building rules, hands gripping objects, assigned seating or a special animation per building.
