@@ -5,7 +5,7 @@ date: 2026-12-20
 status: done
 type: lab
 question: Which view of a working mercenary company makes you want to play another week?
-verdict: Four complete screen mockups for review. Try the long table as the everyday view and the courtyard for a returning squad.
+verdict: Retired. Painted groups cannot follow roster changes. Use E-0593 for the game screen.
 decisions: []
 commit: e3f4cf982
 ---
@@ -33,4 +33,4 @@ From this folder, run `python3 prepare.py` to create the [four prompts](prompts/
 
 ## Verdict
 
-Awaiting the designer. A is the proposed everyday camera and B the return from a quest. C explores the appeal of expanding below ground. D explores a close view of an individual room. The week, counts, selections and actions are illustrative. The mockups do not test actual modular placement, animation, data density or interactive controls. Follow the preferred concept through the opening and late game before reviewing the finish.
+The designer rejected this approach (D-1103 pt 1812). Painting a specific cast into each room prevents the game from moving mercs in and out. The mock controls also omit much of the real screen. Keep these as historical illustrations. Use [E-0593](../E-0593-a-modular-hold-screen-with-real-moving-workers/README.md) instead.

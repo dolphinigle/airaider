@@ -1,0 +1,3 @@
+import {mergeConfig} from 'vite';
+import base from '../vite.config';
+export default {...mergeConfig(base,{cacheDir:".tmp/e0593-cache"}), server:{...base.server,watch:null,hmr:false}};

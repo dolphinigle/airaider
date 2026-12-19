@@ -19,7 +19,9 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 ## For the rooms, when they are redone
 
-**Start with the whole screen (pts 1808, 1810–1811).** Show the current mercenary company in Clean Cel with Shaded Mini mercs. [Four screen concepts](../../experiments/E-0592-four-clean-cel-midgame-screens-for-the-mercenary-hold/README.md) explore what the player notices first, what the mercs are up to and what the player might do next. Use temporary controls at play size. The designer chooses the view before reviewing the illustration finish. Any comparison of art styles comes last.
+**Start with the actual Hold screen (pts 1808, 1810–1812).** Use the mercenary company, the game’s five-column cutaway, its real controls and staffing, and a camera the player can use. Show the existing view beside the proposed view on the same state. Compare the screen first and consider the finish last. Keep Clean Cel for the room illustrations.
+
+**Separate the room from its occupants.** Draw an empty room once per building and tier or supported arrangement. The game supplies the worker, their normal animation and their position. An optional transparent foreground such as crops or a bench sits in front of workers and behind the corridor traffic. Keep the player’s decorations separate. Test the room empty, staffed and after an assignment change. No painting depends on a particular merc or roster. See the [working example](../../experiments/E-0593-a-modular-hold-screen-with-real-moving-workers/README.md).
 
 **Questions for the preferred screen.** Follow the same place from the first three rooms through mid and late game. Keep walls straight and floors level. Try a wide Mess Hall (2×1, width first) or tall Smithy (1×2). A pair of stacked Dormitories could share one two-storey bunk hall illustration with a continuous stair and gallery. Check room recognition without labels. Test crops in front of the farmer, a bench in front of diners or a bunk rail in front of a sleeper. This foreground belongs to the individual room. The public walkway and its decorations are separate (D-1195). These are design options under review.
 
