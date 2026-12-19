@@ -160,8 +160,6 @@ export function offlinePrompts(spec: OfflinePromptSpec, equipment?: { splash: st
         'Keep named equipment and materials as worn, held, stowed, leaning or grounded as the pose requires, including worn pouches. Leisure, rest and work may add one small optional prop.')
       .replace('Effects: every cell shows only the character and what it holds.',
         'Effects: every cell shows the character with their named gear and materials.')
-      .replace('the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite',
-        'a ready stance on the same planted feet: straighten the chest, lift and bend the near forearm toward the shoulder, and angle any held gear up within the cell')
       .replace('the weapon carried as in idle', 'keeping hands and any carried kit low')
       .replace('the weapon carried the same way', 'keeping the same low carry'),
   };

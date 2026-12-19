@@ -5,7 +5,7 @@ date: 2026-12-19
 status: done
 type: lab
 question: Can the original hand-inked shading or rounder cel shading bring out adult physiques at play size without losing clear poses?
-verdict: Eleven new sheets and four controls produced 210 distinct cuts. The Shaded Mini archer was refused. Compare the styles in the same fight.
+verdict: Eleven new sheets and four controls produced 210 distinct cuts. The Shaded Mini archer was refused. The designer chose Shaded Mini (pt 1797).
 decisions: [D-1103]
 commit: 64ac4d185
 ---
@@ -33,8 +33,8 @@ The built-in tool returned 11 of 12 sheets. B4 and C2 had pale outside borders. 
 
 ## Verdict
 
-The same encounter and pose set can be compared across all four treatments on three mercs. The archer is a supplementary comparison of A, C and D. The checks measure cut geometry only. Appearance, anatomy and equipment continuity await designer review.
+The same encounter and pose set can be compared across all four treatments on three mercs. The archer is a supplementary comparison of A, C and D. The checks measure cut geometry only. The designer picked B, “shaded mini looks best.” The [approved sprite wording](../../docs/design/art.md#prompt-lines) generalizes B and keeps Idle B nearly still (pt 1797). The original prompts and pictures show the trial wording.
 
 ## Next
 
-Keep Chunky Mini as the production default pending a ruling. The enemy sprite comparison in E-0579 is paused while the merc styles are reviewed.
+Use the shorter wording for future draws. Hold the merc lineup fixed in E-0579.

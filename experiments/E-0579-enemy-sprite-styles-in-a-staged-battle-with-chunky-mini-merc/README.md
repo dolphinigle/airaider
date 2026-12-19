@@ -5,7 +5,7 @@ date: 2026-12-19
 status: running
 type: lab
 question: Which enemy treatment reads best against Chunky Mini mercs in a battle at game scale?
-verdict: Paused for the merc comparison in E-0580. Only the Woodcut Bell-Wrecker was saved.
+verdict: The original pilot paused after the Woodcut Bell-Wrecker. Revised prompts ready with Shaded Mini and the approved idle.
 decisions: [D-1103]
 commit: 64ac4d185
 ---
@@ -18,7 +18,7 @@ The designer, verbatim, "can you mock what a battle looks like now? and can you 
 
 Two matched groups, the three Bandit Heavyweights and three Insect Rogues. One opaque ten-pose sheet per enemy per alternative, built-in Codex subscription only. Keep the template, splash, pose text, ink and background fixed. No new draw for Chunky Mini. No vision checks or changes to installed art.
 
-Run `python3 build.py` to render the [prompts](prompts/). E-0560's enemy template and the matching E-0578 splash are the two inputs in that order. The pilot stopped when the designer moved the merc comparison first (pt 1796). Only `raw/woodcut/sheets/2.png` was saved in this experiment. Do not assume other in-flight requests completed.
+The [original pilot prompts](prompts/) are frozen. E-0560's enemy template and the matching E-0578 splash are the two inputs in that order. The pilot stopped when the designer moved the merc comparison first (pt 1796). Only `raw/woodcut/sheets/2.png` was saved in this experiment. Do not assume other in-flight requests completed.
 
 ## Result
 
@@ -30,4 +30,4 @@ No enemy sprite comparison verdict yet.
 
 ## Next
 
-Resume after the merc sprite review. Reuse the same stage and keep the chosen merc treatment fixed when comparing the enemy alternatives.
+Run `python3 build.py` for the pt 1797 comparison in `raw/pt1797/prompts/`. It uses the shared Idle B on every sheet. The new control is Shaded Mini. Keep the same approved splashes, template and pose list for Flat Cel and Woodcut. The original pilot with a different idle stays separate. Reuse the stage with fixed Shaded Mini mercs.

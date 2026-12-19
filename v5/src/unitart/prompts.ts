@@ -2,6 +2,7 @@
 // E-0206 prompt-final.mjs's fixed lines with E-0429's v76 changes (sep.mjs VARIANT=v76 for the splash and faces, sepsheet.mjs
 // VARIANT=v76 for the sheet). D-1254 and D-1103 point 1400 cover splash staging. Change the wording only after a zero-context read (D-1214).
 
+import sprite from './sprite-prompt.json';
 import illustrationStyle from './illustration-style.json';
 import type { ArtSpec } from './build';
 import { aiSkill } from '../ai/prompts/common';
@@ -33,10 +34,9 @@ const SHARP = 'Sharpness: draw every sprite fresh at the full 1280 by 1008 resol
 const INK_SHEET = 'Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.';
 const NO_FX = 'Effects: every cell shows only the character and what it holds. Draw no spell, magic, glow, aura, burst, slash trail, motion line, impact flash, sparks, smoke, projectile trail or any other effect anywhere; attacks are shown by the pose and the weapon alone, and the game adds every effect later.';
 const MAGENTA = 'Background: every cell\'s background is one plain, flat, pure magenta (#FF00FF), with nothing else behind the figure; every figure, with everything it holds, is enclosed by a continuous, bold, solid near-black (#000000 to #1A1A1A) outline that separates it from the magenta all the way round; the character, its clothes and items use no magenta (#FF00FF) and no near-magenta hot pink.';
-/** D-1103 point 1791, Chunky Mini from the seven E-0570 sheets. */
-const MINI = 'Style: Exaggerated chunky graphic miniatures of adult adventurers. Super-deformed, 2.5 heads tall, enormous expressive brow shapes, oversized hands and boots, stocky torsos, chunky oversized tools. Broad confident thick cartoon strokes, very few interior lines, large solid patches of bright color, one flat cut-paper shadow, almost like a screenprint. Retain unmistakable adult features.';
+// D-1103 pt 1797. Keep the style independent of the pose instructions.
+const MINI = `Style: ${sprite.style.proportions} ${sprite.style.rendering}`;
 const IDLE_A = 'full body in three-quarter view facing right';
-const IDLE_B = 'the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite';
 const STEP = 'step: mid-stride walking to the right, the legs spread wide apart, the character\'s left leg in front, reaching forward with the heel down, and the other leg stretched back on its toes, the arms swinging opposite to the legs';
 const PASSING = 'passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the arms close to the sides';
 const PROPS = 'The leisure, rest and work cells show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.';
@@ -171,7 +171,7 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
 export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
   const p = sp.poses, r = p.rest, w = p.work;
   // the subject names no height (the template's stand-ins carry the scale)
-  const subject = `Subject: ${subjectShort(sp, Boolean(equipment))}. ${equipment ? '' : 'The same character, identical design, drawn fourteen times. '}${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
+  const subject = `Subject: ${subjectShort(sp, Boolean(equipment))}. ${equipment ? '' : 'The same character, identical design, drawn fourteen times. '}They are a grown adult in their mid-twenties or older, with a mature adult face.${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
   return [
     insetLayout
       ? `The first input shows the exact layout, scale and floor position for each pose. Replace each stand-in with the named pose. The burst marks reach only. The second input is the ${equipment ? '' : 'approved '}splash and faces: match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} ${equipment ? 'build and colors. Draw the written outfit, restraints and carried kit. Use the materials and props named in each pose.' : 'build, outfit, colors and gear. Use the scene props named in each pose.'}`
@@ -183,7 +183,7 @@ export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string
     insetLayout
       ? 'Layout: 1280 by 1008, three equal rows. Copy exactly the template’s thin cyan separators between neighboring cells. The canvas perimeter is plain magenta except at separator ends. Five cells in each of the first two rows, three narrow cells and one double-width attack cell below.'
       : 'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',
-    `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
+    `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B. ${sprite.idleB} 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
     `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, the same face as every other cell (the same age, head shape, ears, skin or fur colour, hair, facial hair, glasses and markings), clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, the work is ${aiSkill(w.trade).toLowerCase()}: ${w.pose}, ${w.a ?? 'the start of the motion'}; 10 work B, the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face): ${w.b ?? 'the end of the motion'}. ${PROPS}`,
     // D-1103 point 1371 (the designer: "also should add a pose for walking too (special instruction for walking)"): the player's own walk, its two frames
     p.walk ? `Bottom row, left to right: 11 walk A, moving to the right: ${p.walk}, the first of its two walking frames; 12 walk B, the same movement to the right, its second frame, the limbs clearly moved from walk A; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`

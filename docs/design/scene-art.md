@@ -19,7 +19,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 Keep the 16:9 room usable for the hold, zoom view and raids (D-1197). The standing floor runs to the bottom edge (E-0425). Give each building its own structure and openings. The Farm belongs outdoors. Make production, Prestige and company rooms recognizable by function, and keep the same building recognizable as its materials change across tiers (FT-055, FT-067, pt 1243). [Square chibis and production tiles](art.md#8-icons-and-small-art) are separate from the room.
 
-**Proposed comparison** (FT-108). Show a workshop, the Farm and a quest room at play size with Chunky Mini figures in front. Try two tiers of the same workshop. Compare lighting painted for a particular hour with a room lit by the game at that hour. Check the figures, floor and tier cues together before deciding how much light to bake in. Keep the shared illustration wording intact.
+**Proposed comparison** (FT-108). Show a workshop, the Farm and a quest room at play size with Shaded Mini figures in front. Try two tiers of the same workshop. Compare lighting painted for a particular hour with a room lit by the game at that hour. Check the figures, floor and tier cues together before deciding how much light to bake in. Keep the shared illustration wording intact.
 
 ## Quest curios
 

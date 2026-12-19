@@ -19,7 +19,7 @@ One look = one concept row, drawn as two images and cut into game files:
 | Image | Size and layout | Finish |
 |---|---|---|
 | **Splash and faces** | 1024 x 1024 square. Left 768 x 1024 (3:4): the splash, an opaque painted scene to every edge and corner. One thin cyan (#00FFFF) line top to bottom at three quarters. Right 256 px: four square close-up faces filling their squares, thin cyan lines between them, on native transparency (pt 1787) | illustration ([art.md](art.md#2-the-finishes)) |
-| **Sprite sheet** | 1280 x 1008, opaque, drawn on the template with the splash image as reference (the character only, none of its scenery). Three equal rows: 5 narrow cells, 5 narrow, 3 narrow + 1 double-width attack cell. Separators only, edge to edge | Chunky Mini with the ink line |
+| **Sprite sheet** | 1280 x 1008, opaque, drawn on the template with the splash image as reference (the character only, none of its scenery). Three equal rows: 5 narrow cells, 5 narrow, 3 narrow + 1 double-width attack cell. Separators only, edge to edge | Shaded Mini with the ink line |
 
 (D-0565, D-1210, D-1213, D-1214, D-1245, D-1273, pts 857, 862, 1599, 1600, 1692; E-0547.)
 
@@ -423,9 +423,9 @@ The four face lines are written with the poses, after the character table, from 
 
 ## 8. The sprite sheet
 
-- **Finish** follows [Chunky Mini](art.md#prompt-lines) (pts 1791, 1794, E-0570). The [merc comparison](art.md#10-v6-art-review) reopens muscle shading and proportions (pt 1796). Keep the current finish until a replacement is approved. Use the shared `MINI` and `INK_SHEET` lines. Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
+- **Finish** follows [Shaded Mini and the shared Idle B instruction](art.md#prompt-lines) (pt 1797, E-0580). Keep the sheet opaque on flat magenta with a bold near-black outline around every figure. Keep magenta off the character and put the Background line last (D-1245).
 - **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
-- **14 frames:** idle A, idle B (breathing in), leisure, rest A, rest B | serious, hurt, victory, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell) (D-0565).
+- **14 frames:** idle A, idle B (near-identical redraw), leisure, rest A, rest B | serious, hurt, victory, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell) (D-0565).
 - **Pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
   - every pose fits its one narrow cell, weapon and companion included; only the attack spans two cells, reaching right (D-0569);
   - long weapons upright, planted or slung; level only in the attack (D-0569);

@@ -4,6 +4,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import sprite from '../../../v5/src/unitart/sprite-prompt.json';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
 import { FULL_SPLASH_BACKGROUND, noBulge, OPAQUE_SPLASH } from '../../../v5/src/unitart/prompts';
 import { INSET_LAYOUT, kitDescription, layoutTemplate, offlinePrompts, primaryKit, spriteKitText, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
@@ -82,7 +83,7 @@ function restraintInCell(restraint: Look['restraint']) {
 
 function specFor(look: Look) {
   const { spec, poses, restraint } = look;
-  for (const [a, b] of [['idle', 'idle-b'], ['rest', 'rest-b'], ['work', 'work-b'], ['walk', 'walk-b'], ['windup', 'attack']] as const) {
+  for (const [a, b] of [['rest', 'rest-b'], ['work', 'work-b'], ['walk', 'walk-b'], ['windup', 'attack']] as const) {
     if (phrase(poses[a]) === phrase(poses[b])) throw new Error(`${look.name}: repeated ${a} and ${b}`);
   }
   const worn = phrase(restraint.worn);
@@ -149,7 +150,8 @@ export function render(look: Look, profile: Profile = false, fullSplash = look.o
     if (start < 0) throw new Error('The shared sheet renderer changed its row labels');
     const active = row.map((role, cell) => {
       const position = index * 5 + cell + 1;
-      const authored = removeSharedRestraint(look.poses[role], look.restraint);
+      // Pt 1797 supersedes the separate ready pose in the saved tables.
+      const authored = role === 'idle-b' ? phrase(sprite.idleB) : removeSharedRestraint(look.poses[role], look.restraint);
       const text = explicitGear ? authored.replace(/\bthe small implement\b/g, () => `the ${implement}`) : authored;
       const pose = text.charAt(0).toUpperCase() + text.slice(1);
       const repeated = pose.toLowerCase().includes(cue.toLowerCase());
@@ -174,7 +176,7 @@ export function render(look: Look, profile: Profile = false, fullSplash = look.o
   }
   const animation = lines.findIndex(line => line.startsWith('Each A and B pair,'));
   if (animation < 0) throw new Error('The shared sheet renderer changed its animation line');
-  lines[animation] = 'Keep a common ground anchor and distinct limb positions within each pair. The wide attack starts in the left half and acts to the right with the named tool or hand gesture.';
+  lines[animation] = 'Keep a common ground anchor. Show distinct limb positions in walk, work and rest pairs. The wide attack starts in the left half and acts to the right with the named tool or hand gesture.';
   const compose = look.splashScene?.plan ? directSplash : retainedSplash;
   let splash = fullSplash ? compose(look, live.splash) : live.splash;
   if (skin) splash = splash.replace('\nLayout:', `\n${skin}\nLayout:`);

@@ -310,6 +310,7 @@ Rules:
 - **Keep “richly detailed” in the Clean Cel B opening by designer choice (pt 1794).** Concrete material and lighting instructions still yielded a detailed town square without it. Composition also varied in the two pairs. (E-0577)
 - **The enemy layout yielded ten clean cuts for each of six Chunky Mini sheets, including a flying insect and an arachne.** Check held gear across damage poses too. The Breaker's hammer head vanishes in Hurt despite passing the edge checks. (E-0578)
 - **Check the outside of the sheet before treating cell edge warnings as clipped figures.** Excluding the two-pixel pale border from two demo sheets cleared 20 edge warnings without changing the source files. (E-0580)
+- **Check final image prompts after all substitutions.** Separate merc and thrall renderers overrode the shared second idle. Checking the emitted text caught both paths across 5,303 sheets. (E-0581)
 
 ## Doesn't work
 

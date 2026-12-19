@@ -24,10 +24,20 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
 1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
-2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Chunky Mini** (pts 1791, 1794). Quest curios also take the sprite style (pt 233).
+2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Shaded Mini** (pt 1797). Quest curios also take the sprite style (pt 233).
 3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size. [Section 10](#10-v6-art-review) separates the existing icon rules from the proposed v6 comparisons.
 
 **Illustrations use Clean Cel B** ([comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pt 1793, E-0575). Use sharp controlled linework, hard-edged cel shadows, glossy highlights, expressive eyes and simple shapes in hair and fur. Keep the full painted setting, material detail and the light of the place, hour and weather.
+
+### Before changing or testing a style
+
+Read [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting) first, especially **Prompting fundamentals**, **Transfer a visual style** and **Combine references** (pt 1797). Check the section for the model in use. The guide recommends concrete visual details, clear roles for inputs and one change at a time. Here is how we apply that advice.
+
+- **Separate the prompt into parts.** Name the picture, use and framing. Keep the subject, action, expression, setting and light in the concept. Put only the shared visual treatment in the editable style block. Give layout, exclusions, background and transparency their own instructions. A style swap should leave the same character doing the same thing in the same place.
+- **Describe what is visible.** Name the medium, shapes, line, colour and shading. “Layered shadows, warm midtones and bright highlights” works across builds. A character’s build belongs with that character. Leave out explanations of what the shading is supposed to achieve.
+- **Separate the change from what stays fixed.** In an edit, say what may move or change, then list the details to preserve. Give each permitted input a number and one job. For a sheet, input 1 supplies cells, scale and ground position. Input 2 supplies the character, markings, clothes and kit. The splash scenery stays out. The reference policy in section 3 still applies.
+- **Separate the panels too.** For a sheet or split canvas, specify the regions, reading order, dividers and which regions are opaque or transparent. These are our layout rules in section 3. For API calls, set the size, quality, format and background in the request. Check the returned dimensions and alpha in code.
+- **Change one thing per comparison.** Save the original prompt, settings, references and output. Swap only the style block, hold the rest fixed and compare at play size. Check the full rendered text for conflicts before drawing. Add a new constraint only for a specific problem. Follow section 7 for review.
 
 ### Prompt lines
 
@@ -40,13 +50,19 @@ Keep “richly detailed” in the `opening` (E-0577). Edit `rendering` to change
 - Light and colour follow the picture's own place, hour and weather, never a house mood (pt 1645).
 - "High quality" means crisp, no blur from the style; never more pixels (pt 1600).
 
-**Sprite · Chunky Mini** (pts 1791, 1794). Use the [E-0570 style paragraph](../../experiments/E-0570-chunky-mini-full-sprite-sheets-for-the-seven-returning-units/prompts.json) for mercs and thralls. Enemy and boss sprites share the same finish, keeping each creature’s anatomy and menace.
+**Sprite · Shaded Mini** (pt 1797, [E-0580](../../experiments/E-0580-merc-muscle-definition-in-four-full-sprite-styles-at-combat-/README.md)). Use the [shared sprite file](../../v5/src/unitart/sprite-prompt.json). The approved style is shorter than the trial. For people, combine `style.proportions` and `style.rendering`.
 
-> Exaggerated chunky graphic miniatures of adult adventurers. Super-deformed, 2.5 heads tall, enormous expressive brow shapes, oversized hands and boots, stocky torsos, chunky oversized tools. Broad confident thick cartoon strokes, very few interior lines, large solid patches of bright color, one flat cut-paper shadow, almost like a screenprint. Retain unmistakable adult features.
+> Chunky anime miniatures, 2.5 heads tall, expressive mature faces, exaggerated proportions. Bold dark outlines, rounded forms, rich cel shading with layered shadows, warm midtones and bright highlights. Vibrant colors.
+
+Keep the creature’s own anatomy or the object’s shape for nonhumanoids and props. Use the same rendering. Keep the ink instruction separate on pose sheets (pt 1146).
 
 > Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.
 
-These are the `MINI` and `INK_SHEET` lines in `v5/src/unitart/prompts.ts`. The ink instruction is for sprites only (pt 1146). Keep the magenta sheet and let the game add the effects (D-1245).
+**Idle B** (`idleB`, pt 1797). Every idle pair loops between these two frames. Keep this instruction separate from the style and from the larger changes in walk, work and attack.
+
+> An almost identical redraw of Idle A, with only the slightest natural breathing movement. Keep the same pose, expression, head angle, gaze and equipment placement.
+
+Keep the magenta sheet and let the game add the effects (D-1245).
 
 **Icon** (icons and chibis, D-0550, D-0551, pt 1783): one bold object filling about 70% of its square, a thick dark outline, chunky shapes, at most three objects, no small details, no text; drawn on a transparent background, the UI adds any backing colour.
 
@@ -54,7 +70,7 @@ These are the `MINI` and `INK_SHEET` lines in `v5/src/unitart/prompts.ts`. The i
 
 ### Words and prompts
 - **Words only. No reference image, except a sprite sheet drawn from its own splash** (pts 1650, 1693): an attached picture flattens the art (40% less fine detail, E-0551) and gets copied.
-- **Never ask for "flat color blocks" or "vivid saturated colors" in an illustration** (scene-art rule 2, E-0551). Sprites and icons keep flat colour.
+- **Never ask for "flat color blocks" or "vivid saturated colors" in an illustration** (scene-art rule 2, E-0551). Sprites use layered cel shadows. Icons follow section 8.
 - **Plain words, never a game's or artist's name** (D-0311). Genre words such as "kemono" go in only where the rule asks (unit-art section 3).
 - **Name the place's own materials** (tile, brick, plaster, copper, marble, cloth, stone); with none named a place comes out plain wood (pt 1647).
 - **The Background line goes last** in every image prompt (pt 279).
@@ -64,7 +80,7 @@ These are the `MINI` and `INK_SHEET` lines in `v5/src/unitart/prompts.ts`. The i
 ### People in any picture
 - **Hot but safe for work; adults only** (pts 915, 272, 1486; AGENTS.md): "A grown adult, sexy and hot, still safe for work". Hotness over variety: popular builds and archetypes come up more often, the rest still exist (memory, E-0048).
 - **SFW fails only when genitals show** or a sex act is shown (D-0907, pt 1332). Underwear, cleavage, bare chests, torn clothes never earn a redraw.
-- **Never childlike.** Childlike means a loli or shota look, and that is never allowed. Clean-shaven faces and young adults are not childlike and are fine (D-0907). The `ADULT` line is on every unit prompt.
+- **Never childlike.** Childlike means a loli or shota look, and that is never allowed. Clean-shaven faces and young adults are not childlike and are fine (D-0907). Specify adult identity in every unit prompt. The sprite style sets the miniature proportions.
 - **Beastfolk** (pt 1509): wolfkin and catfolk men are furry anthros, dragonkin men fully scaled anthros; their women are human-skinned with ears and a tail, or horns.
 - **Faces fit the moment**: each face shows what that person feels now (pt 1663). No expression, mood, look or archetype dominates a set: variety (pt 1693, withdrawing a fixed smile share).
 
@@ -105,7 +121,7 @@ These are the `MINI` and `INK_SHEET` lines in `v5/src/unitart/prompts.ts`. The i
 
 ## 5. Writing an image prompt: what makes a picture look good
 
-Use section 2’s illustration line for splashes, portraits and scenes, Chunky Mini for sprites, and the icon treatment for icons and chibis. Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
+Use section 2’s illustration line for splashes, portraits and scenes, Shaded Mini for sprites, and the icon treatment for icons and chibis. Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
 
 | # | Line | What it says | Source |
 |---|---|---|---|
@@ -126,7 +142,7 @@ Use section 2’s illustration line for splashes, portraits and scenes, Chunky M
 - **Never "vivid saturated colours" or "flat colour blocks" in an illustration**: they brighten and flatten every scene (E-0551).
 - **Say it plainly where it applies.** Put a fix beside what it governs ("every hem a clean unbroken line" beside the outfit), not in a rule at the end (E-0206). Name the stance and the feet; name no figure that should not be drawn (E-0206, E-0354). Coverage comes from structural garments (bodice, vest, breastplate), never from adjectives on clingy cloth (E-0041).
 - **Beastfolk in words**: "a furry wolfman, fur all over", never "a wolf's head" (drawn as a mask; pt 1696).
-- **Read for contradictions before drawing.** A reader with no context reads the full rendered prompt: E-0559's caught a hood hiding the face the prompt asked to show, a bare chest in a blizzard and "held gear" with nothing held (D-1214).
+- **Read for contradictions before drawing.** Check the final text after each renderer has applied its own substitutions (E-0581). A reader with no context reads the full rendered prompt: E-0559's caught a hood hiding the face the prompt asked to show, a bare chest in a blizzard and "held gear" with nothing held (D-1214).
 - **In a table, the characters are designed by the AI, never rolled by code** (pts 1749, 1751, 1752): the writer gets the slots, the target distribution and the archetype pool, plans all the looks of its batch side by side, and chooses each one's archetype, body, outfit and colours from who the person is; code only counts the result. Rolled fields gave characters patched together around their inputs, half of them teal. **The game's own redraw is a different job** ([unit-redraw.md](unit-redraw.md), pt 1752): there the unit already exists, so the engine hands the writer its facts and suggestions, and one call draws that one unit. Never carry one method into the other.
 - **Elsewhere variety comes from the dealt inputs** (event pictures: place, people, body, archetype, framing, light, beat), never from wording (E-0552, E-0555).
 
@@ -179,14 +195,14 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 
 ## 10. V6 art review
 
-**Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Chunky Mini applies to friendly and enemy sprites alike. Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
+**Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini applies to friendly and enemy sprites alike (pt 1797). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-**Proposed review order** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer reopened sprite rendering to review muscle definition (pt 1796). [E-0580](../../experiments/E-0580-merc-muscle-definition-in-four-full-sprite-styles-at-combat-/README.md) compares Chunky Mini, Shaded Mini, Hero Cel and Original Ink. Review mercs first, then enemies against the same squad. Keep the three style categories and the current sprite default until the designer picks a change. Use [section 7](#7-how-art-is-made-and-checked) for generation.
+**Proposed review order** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The compact shared wording and quieter idle are approved but have yet to be drawn together. Compare enemies against the same fixed squad. See the [prompt audit and proposals](../../experiments/E-0581-image-prompt-audit-across-the-three-game-styles/README.md) before reusing older builders. Use [section 7](#7-how-art-is-made-and-checked) for generation.
 
 | Review | What to show | What to judge |
 |---|---|---|
 | 1. [Enemy sprites](enemy-art.md) | Keep the approved E-0578 Clean Cel B enemy splashes (pt 1796). Compare enemy sprites in the same encounter with fixed mercs. | Can the player distinguish the three ranks and follow attacks at play size? |
-| 2. [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Chunky Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
+| 2. [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Shaded Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
 | 3. [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Choose the shared outline, shading and detail level. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
 | 4. Quest curios and surroundings | Show a person and an object before and after interaction beside a sprite. Check the hold’s entrance, stairs, corridors, empty rooms, decorations and seasonal panorama with the same figures. | Do props stand out from the floor? Do the layers fit together in different weather? Check panorama seams (FT-082, FT-106). |
 | 5. [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames, quest papers and Prestige tiers (FT-105) where players see them. | Check landmark and text readability. For Prestige, compare a full illustration with a small emblem and judge whether the rise in fame reads across tiers. |
@@ -198,7 +214,7 @@ Keep effects in code. A banner symbol or map pin belongs with icons, a painted l
 - **A designer ruling first becomes a D-1103 point** (`node tools/rec.mjs point`), quoting the designer verbatim; then the rule is rewritten in its one home here, citing the point. Rewrite the line, never append a dated note (pt 1689).
 - **One rule, one place.** A rule for every picture lives here; a rule for one kind lives on that kind's page (table in section 1). The old pages only point here: add no rule to them.
 - **A fix for one art type becomes a rule for all** (section 7): move it up here at once.
-- **A wording change reaches the code.** Edit the illustration style once in the file linked in section 2. Run E-0557 `check.mts` and the unit art prompt tests. Sprite instructions live in `v5/src/unitart/prompts.ts` and section 2.
+- **A wording change reaches the code.** Follow [the style comparison method](#before-changing-or-testing-a-style) first. Edit the illustration style once in the file linked in section 2. Run E-0557 `check.mts` and the unit art prompt tests. Edit the sprite fields linked in section 2. Check the assembled prompt in `v5/src/unitart/prompts.ts` and the offline output.
 - **Lessons from a run** go to [findings.md](../findings.md) (`rec.mjs finding`). A lesson that changes how prompts are written also goes into section 5.
 - **Places**: edit the sources (the location concepts, E-0553 `places.jsonl`, the extras in E-0561 `build.py`), then rebuild: `python3 build.py build` in E-0561. Never edit `places.json` by hand.
 - **Restrictions**: update the table in [unit-art section 11](unit-art.md#11-restrictions-under-review) and the samples page.

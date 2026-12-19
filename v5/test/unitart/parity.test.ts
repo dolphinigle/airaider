@@ -49,20 +49,31 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
     it(`${m}: the sheet prompt`, () => {
       const previous = raw(`art/${m}-v76-sheet-prompt.txt`);
       const sheet = sheetPrompt(v76spec(drawn(m), m));
-      // Point 1791 replaces just the style here. The ink line is already covered by noInk.
+      // Restore only pt 1797's style, proportion and idle changes for the historical comparison.
       const oldStyle = previous.split('\n').find(line => line.startsWith('Style: '))!;
-      expect(withoutReference(pre919(pre1057(sheet.replace(/^Style: .*$/m, oldStyle))))).toBe(withoutReference(previous));
+      const oldIdle = previous.match(/2 idle B, .*?; 3 leisure/)![0];
+      const restored = sheet.replace(/^Style: .*$/m, oldStyle)
+        .replace('with a mature adult face.', 'with a mature adult face and adult proportions.')
+        .replace(/2 idle B\. .*? 3 leisure/, oldIdle);
+      expect(withoutReference(pre919(pre1057(restored)))).toBe(withoutReference(previous));
     });
   }
 });
 
-it('uses the approved Chunky Mini paragraph and ink for both sheet layouts', () => {
-  const samples: string[] = JSON.parse(readFileSync(resolve('../experiments/E-0570-chunky-mini-full-sprite-sheets-for-the-seven-returning-units/prompts.json'), 'utf8'));
-  const style = samples[0]!.split('\n')[2]!;
-  expect(readFileSync(resolve('../docs/design/art.md'), 'utf8')).toContain('> ' + style);
+it('uses Shaded Mini and keeps idle B almost still in both layouts (pt 1797)', () => {
+  const guide = readFileSync(resolve('../docs/design/art.md'), 'utf8');
   for (const inset of [false, true]) {
     const sheet = sheetPrompt(drawn('veylan'), inset);
-    expect(sheet.split('\n').filter(line => line.startsWith('Style: '))).toEqual(['Style: ' + style]);
+    const styles = sheet.split('\n').filter(line => line.startsWith('Style: '));
+    expect(styles).toHaveLength(1);
+    expect(styles[0]).toContain('2.5 heads tall');
+    expect(styles[0]).toContain('rich cel shading with layered shadows');
+    expect(guide).toContain('> ' + styles[0]!.slice('Style: '.length));
+    const idle = sheet.match(/2 idle B\. (.*?) 3 leisure/)![1]!;
+    expect(guide).toContain('> ' + idle);
+    expect(idle).toMatch(/almost identical redraw of Idle A.*same pose, expression, head angle, gaze and equipment placement/);
+    expect(sheet).not.toMatch(/heaved up|angle any held gear up|flat cut-paper|adult proportions/);
+    expect(sheet).toContain('clearly different leg outlines');
     expect(sheet).toContain('Ink and paint: strong solid near-black outlines, thickest around the outer silhouette. Opaque shapes.');
     expect(sheet).not.toMatch(/3\.5 heads tall|glossy highlight/);
   }
