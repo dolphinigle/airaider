@@ -6,7 +6,7 @@ import type { ArtSpec } from '../../src/unitart/build';
 import type { Deal } from '../../src/unitart/deal';
 import { OPAQUE_SPLASH, sheetPrompt, splashPrompt } from '../../src/unitart/prompts';
 import { tidy } from '../../src/unitart/tidy';
-import { renderWrite } from '../../src/unitart/write';
+import { renderPoses, renderWrite } from '../../src/unitart/write';
 import { e0429Input, json, RAW } from './helpers';
 
 const MERCS = ['firoz', 'hedran'];
@@ -48,7 +48,7 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
     });
     it(`${m}: the sheet prompt`, () => {
       const previous = raw(`art/${m}-v76-sheet-prompt.txt`);
-      const sheet = sheetPrompt(v76spec(drawn(m), m));
+      const sheet = sheetPrompt(v76spec(drawn(m), m), false);
       // Restore only the style, proportion and idle changes (pts 1797, 1802) for the historical comparison.
       const oldStyle = previous.split('\n').find(line => line.startsWith('Style: '))!;
       const oldIdle = previous.match(/2 idle B, .*?; 3 leisure/)![0];
@@ -82,17 +82,25 @@ it('uses Shaded Mini F and shows a visible breath without a head turn in both la
 });
 
 describe('the writer prompt', () => {
-  it('keeps the historical Firoz writer outside D-1254 splash staging', () => {
+  it('keeps the historical Firoz writer outside splash staging and point 1807 pose guidance', () => {
     const d = json<Deal>('deals/firoz.json'), w = renderWrite(e0429Input('firoz', d), d);
     const previous = readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8');
-    const comparable = (p: string) => p.replace(/^- (?:splash|vignette|faces):.*\n/gm, '').replace(/\nANSWER with JSON[\s\S]*$/, '') // point 1781: the answer's lengths are the lean prompt's
-      .replace('- Each sprite pose line', '- Each pose line').replace(/^For look, .*$/m, '')
+    const comparable = (p: string) => p.replace(/^- (?:(?:splash|vignette|faces|rest|work):|For rest and work,|Each (?:sprite )?pose line ).*\n/gm, '').replace(/\nANSWER with JSON[\s\S]*$/, '') // point 1781: the answer's lengths are the lean prompt's
+      .replace(/^For look, .*$/m, '')
       .replace(/^- A grown adult, sexy and hot, still safe for work.*\n/m, '')
       .replace('- The sprites face right', '- The figure faces right')
       .replace('- Every sprite box', '- The splash is its own big panel. Every other box');
     expect(w.user).toContain('"Dynamic action shot: he <one big movement');
     expect(w.user).toContain('a PLAIN place in common words');
     expect(w.user).toContain('"vignette":');
+    const { body, clothes, gear, name } = drawn('firoz');
+    const poses = renderPoses(e0429Input('firoz', d), d, { body, clothes, gear, look: name });
+    for (const prompt of [w.user, poses.user]) {
+      expect(prompt).toContain('one clear moment in 12 to 18 words');
+      expect(prompt).toContain('two visibly different ends of one motion');
+      expect(prompt).toContain('12-18 words>');
+    }
+    expect(w.user).toContain('Describe only the eyes, brows or mouth.');
     expect(comparable(`${w.system}\n\n${w.user}`)).toBe(comparable(previous));
   });
 });
@@ -140,4 +148,30 @@ it('paints the new left panel edge to edge and keeps the faces transparent', () 
     expect(splash.split('\n').at(-1)).toMatch(/^Background: opaque .* Transparent space .* portraits on the right/);
     expect(sheetPrompt(spec, inset)).toBe(sheetPrompt(original, inset));
   }
+});
+
+it('uses the E-0589 angle once in the portrait column of every layout (pt 1806)', () => {
+  const angle = 'In all four portraits, keep the head level and turned 15° toward the left edge of the image, both eyes visible.';
+  const sp = drawn('veylan');
+  for (const splash of [splashPrompt(sp), splashPrompt(sp, true), splashPrompt({ ...sp, _offlineSplashDelivery: OPAQUE_SPLASH })]) {
+    expect(splash.split(angle)).toHaveLength(2);
+    const faces = splash.split('\n').find(line => line.includes(angle));
+    expect(faces).toMatch(/^(In the right column|Faces:).*15°.*1 neutral:.*2 happy.*3 serious.*4 shocked/);
+    expect(faces).not.toMatch(/30 degrees|head and shoulders move/);
+  }
+});
+
+it('lays out all fourteen live frames like E-0586 F, with the approved breathing change (pt 1807)', () => {
+  const sp = drawn('veylan'), sheet = sheetPrompt(sp);
+  const frames = sheet.split('\n').filter(line => /^\d+ /.test(line));
+  expect(frames.map(line => parseInt(line))).toEqual(Array.from({ length: 14 }, (_, i) => i + 1));
+  expect(frames[1]).toMatch(/Idle B.*torso rise visibly.*head angle, gaze and expression unchanged.*same grip/);
+  expect(frames[3]).toContain(sp.poses.rest.a);
+  expect(frames[4]).toContain(sp.poses.rest.b);
+  expect(frames[8]).toContain(sp.poses.work.a);
+  expect(frames[9]).toContain(sp.poses.work.b);
+  expect(frames[13]).toContain('Body on left, strike to the right');
+  expect(sheet).toContain('Style: Super-deformed anime miniatures, 2.5 heads tall');
+  expect(sheet).toContain('Copy its thin cyan separators exactly');
+  expect(sheet).not.toMatch(/15°|undefined|[.][.]/);
 });

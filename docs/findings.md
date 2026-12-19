@@ -317,6 +317,7 @@ Rules:
 - **All six Shaded Mini F sheets yielded 14 distinct poses each.** The quiet idle pairs shared 95.8–99.4% of their combined silhouettes, across four mercs and two thralls. (E-0586)
 - **Before art work, read docs/design/art.md §2 and the linked OpenAI Image prompting guide.** The guide worked for our shared illustration style. The designer preferred the separated wording after six unit and four event comparisons. Keep style concrete and separate from the subject, setting, lighting and delivery. (E-0585)
 - **The six new enemy idle pairs stayed closer in silhouette.** Bottom-centred overlap rose from 49–88% to 96–99% with the new splashes, Shaded Mini F and quiet Idle B together. Check gaze and equipment in motion separately. (E-0587)
+- **Keep all four unit portraits level and turned 15° toward image left.** The designer preferred this direction on the wolfkin, smith and dragonkin comparison. Put it in the portrait layout so the full-body splash keeps its own pose. (E-0589)
 
 ## Doesn't work
 
@@ -510,4 +511,3 @@ Rules:
 - **Event style on unit splashes needs a separate framing check.** The light integrated the ferryman into the scene, but his background faded. The other two panels exceeded the 5% card crop limit. (E-0556)
 - **Check sprite margins again when changing providers.** The same three Chunky Mini prompts and splash references yielded 42 clear frames on Codex and 38 on the medium API. Four API poses touched an edge, including two wind-ups. One draw per character. (E-0573)
 - **Compare the Hold across three stages before choosing its architecture.** E-0588 has four directions with matching landmarks. An independent painting at each scale cannot validate the modular room grid. (E-0588)
-- **The current portrait prompt leaves the head angle open.** The 15° trial gave twelve transparent portraits, but fresh draws can change identity details as well as the angle. Check all four expressions together. (E-0589)

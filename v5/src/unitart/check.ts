@@ -47,7 +47,7 @@ export function specCheck(sp: ArtSpec): SpecCheck {
   for (const [k, v] of Object.entries(lines)) {
     if (!v?.trim()) { err(k, `empty pose ${k}`); continue; }
     const n = words(v);
-    if (n < 12 || n > 40) warnings.push(`${k} ${n} words (15-30)`);
+    if (n < 12 || n > 40) warnings.push(`${k} ${n} words (target ${k === 'splash' ? '12-22' : '12-18'})`);
   }
   for (const f of ['a', 'b'] as const) { if (!p.rest?.[f]?.trim()) err('rest', `empty rest.${f}`); if (!p.work?.[f]?.trim()) err('work', `empty work.${f}`); }
   if (!p.work?.trade?.trim()) err('work', 'empty work.trade');

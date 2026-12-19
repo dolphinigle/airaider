@@ -95,6 +95,8 @@ function fullSplashSetting(vignette: string | undefined): string {
 export const OPAQUE_SPLASH = 'opaque-panel-v1';
 export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across the entire left panel, reaching all four edges. Transparent space surrounds and separates the four portraits on the right.';
 
+// D-1103 point 1806, E-0589. The four portrait crops share a view independently of the splash action.
+const PORTRAIT_ANGLE = 'In all four portraits, keep the head level and turned 15° toward the left edge of the image, both eyes visible.';
 const LIVE_SPLASH_STYLE = Object.values(illustrationStyle).join('\n');
 /** What the race shows, said for the picture: a furry or scaled unit's kind, a human-skinned kin's ears and tail, an elf's ears. */
 const KIND: Record<string, [string, string]> = { wolfkin: ['a furry anthro wolf', 'human-skinned, with wolf ears and a tail'], catkin: ['a furry anthro cat', 'human-skinned, with cat ears and a tail'],
@@ -118,7 +120,7 @@ function fullSplashPrompt(sp: ArtSpec): string {
       `Outfit: ${end(sp.clothes)} Colours${sp.thrall ? ' of the rags' : ''}: ${end(colorText(sp.colors))} Carries: ${end(sp.gear)}`,
       `Character: ${end(sp.personality)}`,
       /^dynamic action shot\b/i.test(pose) ? cap(pose) : `Pose: ${pose}`, `Expression: ${end(sp.expression)}`, `Place: ${end(place)}`].join(' '),
-    `In the right column: four portraits of the same ${sp.gender}, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
+    `In the right column: four portraits of the same ${sp.gender}, stacked top to bottom, each FILLING the entire square it occupies. Close-ups of the head and shoulders. ${PORTRAIT_ANGLE} Only the background behind the four portraits is transparent (real alpha). The entire painted scene on the left stays fully opaque to every edge. A thin horizontal cyan line separates each square from the next. Top to bottom: 1 neutral: ${bare(f.neutral)}; 2 happy: ${bare(f.happy)}; 3 serious and angry: ${bare(f.serious)}; 4 shocked: ${bare(f.shocked)}.`,
     LIVE_SPLASH_STYLE,
   ].join('\n');
 }
@@ -128,7 +130,6 @@ function fullSplashPrompt(sp: ArtSpec): string {
 export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
   if (!insetLayout && !equipment && !sp._offlineSplashDelivery) return fullSplashPrompt(sp);
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
-  const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
   const full = sp._offlineSplashDelivery === OPAQUE_SPLASH;
   const margins = sp.posture
     ? 'clear space below and beside the pose and extra headroom to keep natural adult scale'
@@ -152,7 +153,7 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
       ? `Layout: one thin cyan (#00FFFF) vertical separator, three quarters of the way across, runs from top to bottom. Full-body splash at left, four faces at right. Leave a fully transparent margin about 3% of the splash width around all four sides of the splash area, including between the painting and the separator.`
       : 'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
     `Splash: at full-body distance with the camera near chest height, show the whole figure from hair, ears or horns to soles. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the left panel, with ${margins}. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
-    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about ${insetLayout ? 'four fifths of the column' : '230 pixels'} wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
+    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about ${insetLayout ? 'four fifths of the column' : '230 pixels'} wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. ${PORTRAIT_ANGLE} The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
     ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
     cap(layers(sp)),
     NO_TEXT,
@@ -165,11 +166,44 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
   ].join('\n');
 }
 
-/** Call 2: the 14-frame sheet drawn into the template, at the stand-ins' scale (D-1214: no size number). */
-export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
+// D-1103 point 1807, E-0586 F. Keep the poses individually editable and the style independent.
+function liveSheetPrompt(sp: ArtSpec, subject: string): string {
+  const p = sp.poses, r = p.rest, w = p.work;
+  return [
+    `Draw a production 2D RPG sprite sheet, 1280 × 1008 pixels (80:63), fourteen full-body animation frames of ONE adult. Input 1 is only a positioning template. Copy its thin cyan separators exactly, 3 rows of equal height, 5 + 5 + 4 cells with the final attack double width. Replace every placeholder. Input 2 is this character's splash: take only the character from it, none of its scenery. Match face, species, hair, build, palette, clothing and kit.`,
+    subject.replace(/\.([.;])/g, '$1'),
+    MINI,
+    'Top row left to right:',
+    `1 Idle A. ${end(p.idle)}`,
+    `2 Idle B. ${sprite.idleB}`,
+    `3 Leisure. ${end(p.leisure)}`,
+    `4 Rest A. ${end(r.pose)} ${end(r.a)}`,
+    `5 Rest B. Same position. ${end(r.b)}`,
+    'Middle row left to right:',
+    `6 Serious. ${end(p.serious)}`,
+    `7 Hurt from right. ${end(p.hurt)}`,
+    `8 Victory. ${end(p.victory)}`,
+    `9 Work A, ${aiSkill(w.trade).toLowerCase()}. ${end(w.pose)} ${end(w.a ?? 'Start of the motion')}`,
+    `10 Work B. Same tool and object. ${end(w.b ?? 'End of the motion')}`,
+    'Bottom row left to right:',
+    p.walk ? `11 Walk A. First step right. ${end(p.walk)}` : '11 Walk A. Carry idle gear close, moving right with a long stride, front heel down and trailing toes down.',
+    p.walk ? '12 Walk B. Same walk to the right, arms and legs clearly shifted.' : '12 Walk B. Same gear, passing step right, one leg straight under torso, other knee lifted and bent, feet close, arms reversed.',
+    `13 Wind-up. ${end(p.windup ?? WINDUP)}`,
+    `14 Attack, wide cell. Body on left, strike to the right. ${end(p.attack)}`,
+    'Keep adult face, outfit and scale consistent. Face screen right in three-quarter view, feet on the template baseline. For rest, work and walk pairs change the pose clearly while keeping the body anchored. No lettering, numbers, ground shadows, furniture or extra characters. Sharp clean edges at full resolution.',
+    `Outside Hurt, ${layers(sp)} New damage only in Hurt: ${hurtTears(sp)}.`,
+    `${INK_SHEET} Fit whole bodies, ears, tails, hems and every weapon inside their individual cells with clear margins. Keep all characters entirely separate.`,
+    "No painted effects, light, motion lines, sparks, impacts or bursts. Show attack by pose and weapon alone. Remove template's burst and leave the cyan dividers intact.",
+    'Background: solid uniform vivid magenta #FF00FF edge to edge behind every sprite, no magenta on any character.',
+  ].join('\n');
+}
+
+/** Call 2: the game uses E-0586. Bulk tools pass an explicit layout to retain their v76 template instructions. */
+export function sheetPrompt(sp: ArtSpec, insetLayout?: boolean, equipment?: string): string {
   const p = sp.poses, r = p.rest, w = p.work;
   // the subject names no height (the template's stand-ins carry the scale)
   const subject = `Subject: ${subjectShort(sp, Boolean(equipment))}. ${equipment ? '' : 'The same character, identical design, drawn fourteen times. '}They are a grown adult in their mid-twenties or older, with a mature adult face.${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
+  if (insetLayout === undefined && !equipment) return liveSheetPrompt(sp, subject);
   return [
     insetLayout
       ? `The first input shows the exact layout, scale and floor position for each pose. Replace each stand-in with the named pose. The burst marks reach only. The second input is the ${equipment ? '' : 'approved '}splash and faces: match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} ${equipment ? 'build and colors. Draw the written outfit, restraints and carried kit. Use the materials and props named in each pose.' : 'build, outfit, colors and gear. Use the scene props named in each pose.'}`

@@ -5,8 +5,8 @@ date: 2026-12-19
 status: done
 type: lab
 question: Does a slight turn help faces and muzzles read across all four expressions?
-verdict: All twelve new portraits have transparent space. The preferred head angle remains open.
-decisions: []
+verdict: All twelve new portraits have transparent space. The designer approved the 15° turn toward image left.
+decisions: [D-1103]
 commit: e3dcca8bf
 ---
 
@@ -26,6 +26,12 @@ Run `python3 prepare.py` to build the three [prompts](prompts/). The script chec
 
 All three 1254 × 1254 sheets supplied the expected dividers, an opaque scene export and four portraits. Near-clear area (alpha below 16) across the four new exports ranged from 28.0–29.6% for Blidger, 26.8–31.2% for the smith and 13.0–13.9% for the dragonkin. The E-0585 N dragonkin control had no near-clear area. The four-second preview holds each expression for a second.
 
+## Prompt checks for the playtest
+
+The [v5 regression tests](../../v5/test/unitart/parity.test.ts) check that the portrait sentence appears once in each layout and that the live sprite prompt keeps all 14 frames with the new Idle B (pts 1805–1807). On the saved Firoz, Veylan and Hedran fixtures, the sprite prompts went from 1,431–1,480 words to 859–907 with the same stored poses. New writing requests shorter poses too.
+
+Rendering the offline prompts for 3,790 mercs and 1,513 thralls gave the same sprite text and the same splash text outside the portrait line as before. Each portrait column contained the approved sentence once. These checks used text only. The first live v5 redraw remains a visual playtest.
+
 ## Verdict
 
-The 15° turn is a requested angle. The control permits any angle, and a fresh text-only draw can change identity details. No angle measurement or visual judgment. The choice remains with the designer. The live portrait instructions stay unchanged.
+The designer preferred the turned portraits, verbatim, “ok the 15 degree is way, way better. pls record and save that.” Use the [tested sentence](prompts/01T.txt) across the four expressions on new unit sheets (D-1103 pt 1806). The control allowed any angle, and a fresh draw can also change identity details. The 15° value is a prompt target. The checks measured layout and alpha only.

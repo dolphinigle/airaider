@@ -89,6 +89,7 @@ function poseIdeas(d: Deal, slots: readonly string[]): string[] {
 }
 
 /** The pose rules; `full` adds the splash and faces rules (the look write), else the sheet's poses only (the pose write). */
+// D-1103 point 1807: the full look and pose-only writers share the compact sprite lines.
 function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
   const { he, his, weapon, noun, bodyWeapon, companion } = p;
   const hurt = m.thrall ? thrallHurt(m) : m.gender === 'man'
@@ -104,7 +105,7 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     ? 'A grown adult, sexy and hot, still safe for work. The look and poses show off their body and their confidence. Props carry no readable writing. A tongue out in one pose at most.'
     : 'A grown adult, sexy and hot, still safe for work: every pose shows off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.';
   return [
-    `Each ${full ? 'sprite ' : ''}pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
+    `Each ${full ? 'sprite ' : ''}pose line shows one clear moment in 12 to 18 words. Show the stance, hands, expression and where ${noun} ${bodyWeapon ? 'are' : 'is'}.`,
     companion
       ? `The ideas say "the weapon" or "the focus" for anything ${he} carries: leave out any part of an idea that does not fit.`
       : `The ideas say "the weapon" or "the focus" for whatever is carried: write ${noun} there, and leave out any part of an idea that does not fit ${bodyWeapon ? 'them' : 'it'}.`,
@@ -115,22 +116,22 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     // D-1254, D-1256 and points 1400–1401: action and setting are separate.
     ...(full ? [
       // D-1103 point 1781 (a hotfix; E-0564 unit_table.py lean): the splash is one big painted picture, so its lines are its own, short and plain
-      `splash: the one big painting, ${his} whole figure seen, and the one pose free to be wide, high or airborne. ONE sentence of 12 to 22 words: "Dynamic action shot: ${he} <one big movement with what ${he} carries>, <what flies with it, from the outfit, the work or the weather>." The movement comes from who ${he} is: an attack, a leap, a spin, or ${his} trade at full swing, for a fighter, a worker or a thrall alike. A quiet person may have a calm moment instead, without "Dynamic action shot:". The idea gives the attitude.${m.thrall ? ` ${capitalize(his)} restraints must allow the movement.` : ''}`,
-      'vignette: the hour, the weather if outdoors, and a PLAIN place in common words, 6 to 14 words. The place is where the splash movement really happens (a smith at a forge, a cook in a kitchen, a fighter wherever the lore puts them); the hour and weather suit their mood.',
+      `splash: one full-body moment that suits ${his} trade, fighting style or story. In 12 to 22 words: "Dynamic action shot: ${he} <one big movement with what ${he} carries>." Show the motion of cloth or weather if it helps. A quiet moment can omit "Dynamic action shot:".${m.thrall ? ` ${capitalize(his)} restraints must allow the movement.` : ''}`,
+      'vignette: give the hour, weather outdoors and a PLAIN place in common words, 6 to 14 words. Choose a specific place where the action belongs.',
     ] : []),
     'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.',
-    'rest: a compact sitting, kneeling, leaning or standing rest about as wide as standing; frame A and frame B are one small change each (a sip, then a sigh). In a skirt: seiza or legs folded to one side.',
-    'work: the trade\'s real job with one tool and at most one small object; frame A and frame B are the two ends of one motion, each naming the tool and the object.',
-    'For rest and work, "line" holds the pose, and the two frames go in "a" and "b".',
+    'rest: sit, kneel, lean or stand in a compact pose. In a skirt, sit in seiza or fold legs to one side.',
+    "work: show the trade's real job with one tool and at most one small object.",
+    'For rest and work, put the shared stance and gear in "line". In "a" and "b" give only the two visibly different ends of one motion, like cup at lips, then cup at knee.',
     'leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").',
-    ...(full ? ['faces: four short expressions, 2 to 5 words each, each the look of the eyes or mouth, in their own manner, like "a thin, sure smirk".'] : []),
+    ...(full ? ['faces: four distinct expressions in their own manner, 2 to 5 words each. Describe only the eyes, brows or mouth.'] : []),
     m.thrall ? adult.replace('their body and their confidence', 'their body, held in check, in their temperament') : adult, // D-1103 point 1081
   ];
 }
 
-const P = (k: string, extra = '', who = 'merc') => `  "${k}": {"from": <idea number> or "own", "line": "<your pose for this ${who}, adapted from the idea, 15-30 words>"${extra}}`;
+const P = (k: string, extra = '', who = 'merc') => `  "${k}": {"from": <idea number> or "own", "line": "<your pose for this ${who}, adapted from the idea, 12-18 words>"${extra}}`;
 const AB = ', "a": "<frame A, 3-10 words>", "b": "<frame B, 3-10 words>"';
-const poseShape = (slots: readonly string[], who = 'merc'): string[] => [...slots.filter(k => k !== 'rest' && k !== 'work').map(k => (k === 'splash' ? P(k, '', who).replace('15-30 words', 'one sentence, 12-22 words') : P(k, '', who)) + ','), P('rest', AB, who) + ',', P('work', AB, who)];
+const poseShape = (slots: readonly string[], who = 'merc'): string[] => [...slots.filter(k => k !== 'rest' && k !== 'work').map(k => (k === 'splash' ? P(k, '', who).replace('12-18 words', 'one sentence, 12-22 words') : P(k, '', who)) + ','), P('rest', AB, who) + ',', P('work', AB, who)];
 
 /** D-0863, D-0913: the restraints of each weight (a thrall's deal draws the weight by its temperament). */
 const RESTRAINTS: Record<string, (man: boolean) => string> = {
