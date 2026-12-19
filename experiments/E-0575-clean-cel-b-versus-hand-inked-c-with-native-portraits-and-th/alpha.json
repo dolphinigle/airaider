@@ -1,0 +1,242 @@
+{
+  "B-low": {
+    "source": {
+      "min_alpha": 227,
+      "clear_percent": 0.0
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 8.59
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 8.98
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 4.3
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 16.02
+      }
+    ]
+  },
+  "B-medium": {
+    "source": {
+      "min_alpha": 221,
+      "clear_percent": 0.0
+    },
+    "faces": [
+      {
+        "min_alpha": 239,
+        "clear_percent": 0.0
+      },
+      {
+        "min_alpha": 241,
+        "clear_percent": 0.0
+      },
+      {
+        "min_alpha": 242,
+        "clear_percent": 0.0
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 0.39
+      }
+    ]
+  },
+  "B-high": {
+    "source": {
+      "min_alpha": 1,
+      "clear_percent": 5.67
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 26.89
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 25.73
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 24.2
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 25.42
+      }
+    ]
+  },
+  "B-25medium": {
+    "source": {
+      "min_alpha": 0,
+      "clear_percent": 8.27
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 21.52
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 19.99
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 12.28
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 20.55
+      }
+    ]
+  },
+  "B-codex": {
+    "source": {
+      "min_alpha": 0,
+      "clear_percent": 6.85
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 29.06
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 28.56
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 26.03
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 26.1
+      }
+    ]
+  },
+  "C-low": {
+    "source": {
+      "min_alpha": 0,
+      "clear_percent": 6.28
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 25.6
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 25.46
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 22.98
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 24.69
+      }
+    ]
+  },
+  "C-medium": {
+    "source": {
+      "min_alpha": 0,
+      "clear_percent": 7.13
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 21.7
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 21.74
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 23.6
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 30.52
+      }
+    ]
+  },
+  "C-high": {
+    "source": {
+      "min_alpha": 0,
+      "clear_percent": 6.57
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 27.16
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 25.94
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 24.3
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 25.71
+      }
+    ]
+  },
+  "C-25medium": {
+    "source": {
+      "min_alpha": 0,
+      "clear_percent": 6.38
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 14.74
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 13.48
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 7.78
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 13.74
+      }
+    ]
+  },
+  "C-codex": {
+    "source": {
+      "min_alpha": 0,
+      "clear_percent": 5.93
+    },
+    "faces": [
+      {
+        "min_alpha": 0,
+        "clear_percent": 26.03
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 23.46
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 21.51
+      },
+      {
+        "min_alpha": 0,
+        "clear_percent": 23.62
+      }
+    ]
+  }
+}

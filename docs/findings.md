@@ -433,6 +433,7 @@ Rules:
 - **An obvious-defects sprite review can miss an opaque retained magenta pocket.** The E-0530 pilot had one strict hit across 112 exported sprites, from a native component that exceeded the keyer cap. Keep a strict retained-key gate before the first combined review and preserve prior receipts. (E-0530)
 - **A new unit table built from the rules in mind instead of the original table's method (E-0208 brief, quotas, pairwise audit) drifts: archetypes were dealt flat against E-0048's popularity mix, and places dealt before the character made forced backgrounds; mimic how the original was made, character first** (E-0563)
 - **Native transparency in the combined C sheet reduced internal portrait detail in six of seven pairs.** The median fine-detail score was 38% lower, even though all 28 portrait backgrounds had clear pixels. The dragonkin was roughly tied. (E-0566)
+- **Counting four exported faces cannot confirm native transparency.** The Clean Cel 2.6 Low and Medium source PNGs contained no clear pixels despite successful splits. Three Medium exports still had no clear pixels. Check source and cut alpha separately. (E-0575)
 
 ## Open
 

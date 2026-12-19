@@ -1,6 +1,6 @@
 ---
 id: E-0574
-title: GPT Image 2.6 Sunburst and Flare at Low and Medium
+title: GPT Image 2.6 Sunburst at Low, Medium and High with Flare controls
 date: 2026-12-19
 status: done
 type: lab
@@ -38,11 +38,25 @@ All 56 sprite frames cut. Flare Low’s wind-up and attack touched cell edges. T
 
 At either quality, switching between these two 2.6 variants saved nothing on this set. Quality and the model generation changed token counts. The sample is one draw per treatment. The designer ruled out Flare (D-1103 pt 1792). Keep the production default unchanged.
 
-## Four columns on the art Page
+## Sunburst High extension
+
+The designer, verbatim: "can you add sunburst high too for comparison" and "(and record the price)". Do the same three subjects pass the cutter at 2.6 High, and how does the price compare to Medium? Repeat the original requests with only quality changed. Record input and output usage and estimate the standard price per image. One draw each, no rerolls.
+
+The three High requests cost an estimated **$0.167330** at [standard rates](https://developers.openai.com/api/docs/pricing), compared with $0.143120 for 2.6 Medium, a 16.9% increase. No rerolls. The 14 poses cleared every cell edge, the exported scene was opaque and the four 256 × 256 portraits each had alpha values from 0 to 255.
+
+| High image | Text in | Image in | Image out | Estimated USD |
+|---|---:|---:|---:|---:|
+| Sheet | 736 | 2480 | 1501 | $0.068550 |
+| Splash and portraits | 589 | 0 | 1756 | $0.055625 |
+| Event | 399 | 0 | 1372 | $0.043155 |
+
+The authorized extension used `demo.mts --paid-high-three`. The High cut has ID 05. The price and hash checks in `compare.mjs` cover all 15 calls.
+
+## Five columns on the art Page
 
 The designer, verbatim: "can you add a side by side for: 2.6 low, 2.6 medium, 2.5 medium, codex sub." Then "we are ruling out flare, since it costs the same and the quality is lower."
 
-Run `BROWSER_PATH=/usr/bin/google-chrome node side-by-side.mjs` for the remaining comparison. Read left to right in the requested order. Use Sunburst for all three paid columns. The subscription column uses Blidger’s E-0570 poses, E-0567 exported splash and faces and E-0565 event 09C. Each event detail uses a central square covering 60% of the shorter edge. The GIF steps through all 14 frames in sync. This display pass uses the saved files with zero additional API calls.
+Run `BROWSER_PATH=/usr/bin/google-chrome node side-by-side.mjs` for the remaining comparison. High was added after 2.6 Medium, before 2.5 Medium. Use Sunburst for all four paid columns. The subscription column uses Blidger’s E-0570 poses, E-0567 exported splash and faces and E-0565 event 09C. Each event detail uses a central square covering 60% of the shorter edge. The GIF steps through all 14 frames in sync. This display pass uses the saved files with zero additional API calls.
 
 ## Reproduce offline
 

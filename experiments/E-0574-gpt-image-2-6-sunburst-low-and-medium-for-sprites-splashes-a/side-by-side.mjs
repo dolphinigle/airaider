@@ -1,15 +1,15 @@
-// Offline contact sheets. Keep the same four columns, using only pictures already drawn.
+// Offline contact sheets. Keep the same five columns, using only pictures already drawn.
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {chromium} from '../../v5/node_modules/playwright/index.mjs';
 const raw=id=>'../'+fs.readdirSync('..').find(p=>p.startsWith('E-0'+id+'-'))+'/raw/';
-const out='raw/side/';
+const out='raw/side-high/';
 fs.mkdirSync(out,{recursive:true});
-const labels=['2.6 Low','2.6 Medium','2.5 Medium','Codex sub'];
+const labels=['2.6 Low','2.6 Medium','2.6 High','2.5 Medium','Codex sub'];
 const old=raw(573);
-const units=['raw/unit-low','raw/unit-medium',old+'unit01',raw(567)+'01C'];
-const events=['raw/pics/event09-low.png','raw/pics/event09-medium.png',old+'pics/event09.png',raw(565)+'pics/09C.png'];
-const sprites=['raw/boards/poses-01.png','raw/boards/poses-02.png',old+'boards/poses-01.png',raw(570)+'boards/poses-01.png'];
+const units=['raw/unit-low','raw/unit-medium','raw/unit-high',old+'unit01',raw(567)+'01C'];
+const events=['raw/pics/event09-low.png','raw/pics/event09-medium.png','raw/pics/event09-high.png',old+'pics/event09.png',raw(565)+'pics/09C.png'];
+const sprites=['raw/boards/poses-01.png','raw/boards/poses-02.png','raw/boards/poses-05.png',old+'boards/poses-01.png',raw(570)+'boards/poses-01.png'];
 const data=p=>'data:image/'+p.split('.').at(-1)+';base64,'+fs.readFileSync(p,'base64');
 const save=(name,s)=>fs.writeFileSync(out+name,Buffer.from(s.split(',')[1],'base64'));
 const browser=await chromium.launch({executablePath:process.env.BROWSER_PATH});
@@ -18,12 +18,12 @@ await page.evaluate(labels=>{
  window.loadAll=async urls=>Promise.all(urls.map(async src=>{const im=new Image();im.src=src;await im.decode();return im}));
  window.board=(w,h)=>{
   const c=document.createElement('canvas'),head=Math.round(w*.21);
-  c.width=w*4;c.height=h+head;
+  c.width=w*labels.length;c.height=h+head;
   const g=c.getContext('2d');g.imageSmoothingQuality='high';
   g.fillStyle='#202934';g.fillRect(0,0,c.width,c.height);
-  g.font='bold '+Math.round(w*.1)+'px Arial';g.textAlign='center';
+  g.font='bold '+Math.round(w*.108)+'px Arial';g.textAlign='center';
   labels.forEach((l,j)=>{
-   g.fillStyle=['#b8e6f2','#b8e6f2','#ffcf88','#fff7e5'][j];
+   g.fillStyle=['#b8e6f2','#b8e6f2','#a8ebce','#ffcf88','#fff7e5'][j];
    if(g.measureText(l).width>w*.94)throw Error('Label overflow');
    g.fillText(l,(j+.5)*w,head*.66);
   });
@@ -43,7 +43,7 @@ const expressions=['face','face-happy','face-serious','face-shocked'];
 save('faces.png',await page.evaluate(async urls=>{
  const pics=await loadAll(urls),g=board(262,1048);
  pics.forEach((im,i)=>{
-  const x=(i%4)*262+3,y=Math.floor(i/4)*262;
+  const x=(i%5)*262+3,y=Math.floor(i/5)*262;
   if(im.width!==256||im.height!==256)throw Error('Unexpected portrait dimensions');
   g.fillStyle='#8997a3';g.fillRect(x,y,256,256);g.drawImage(im,x,y);
  });
@@ -70,7 +70,7 @@ for(const [i,pose] of poses.entries()){
    g.fillStyle='#e8e3d9';g.fillRect(dx,0,316,346);
    g.drawImage(im,(i%5)*320+2,Math.floor(i/5)*400+2,wide?636:316,346,dx,(346-h)/2,316,h);
   });
-  g.fillStyle='#fff7e5';g.fillText(pose,648,386);
+  g.fillStyle='#fff7e5';g.fillText(pose,g.canvas.width/2,386);
   return g.canvas.toDataURL();
  },{i,pose}));
 }

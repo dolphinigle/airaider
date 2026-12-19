@@ -322,5 +322,86 @@
       "total_tokens": 1531
     },
     "usd": 0.035955
+  },
+  {
+    "name": "sheet01",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "size": "1280x1008",
+    "background": "opaque",
+    "prompt": "94523b7a21de2c1f5b7298ff9f7ab57bd0ddac1f4da36d16c0e3412ccb0c75e7",
+    "sources": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "613ec59a7186a3074d1536ba00156bf7d56f7ba2aaab9c485266f07aa6723f40"
+    ],
+    "inputs": [
+      "88a66868fd368a8186fe852f0807bfffc50a858d2c43ffa956074d3e5e84f64a",
+      "51e81ca8b45adccf0254d397edde26fdcb4e67a566c0c3777e792ca69440fd1d"
+    ],
+    "output": "53a10d02971c95f30eecd5d8c831eea06a5108e82b16d872ad8f8ed7a1bfd944",
+    "usage": {
+      "input_tokens": 3216,
+      "input_tokens_details": {
+        "image_tokens": 2480,
+        "text_tokens": 736
+      },
+      "output_tokens": 1501,
+      "output_tokens_details": {
+        "image_tokens": 1501,
+        "text_tokens": 0
+      },
+      "total_tokens": 4717
+    },
+    "usd": 0.06855
+  },
+  {
+    "name": "splash01",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "size": "1024x1024",
+    "background": "transparent",
+    "prompt": "2914d67f5dcec3719e8470d57f3b0e25cd71412f6326846f7c81c9c6889be4c2",
+    "sources": [],
+    "inputs": [],
+    "output": "773ff97082a4427232dcda7a49281141bcefbbe632a73625daabbedfd986d576",
+    "usage": {
+      "input_tokens": 589,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 589
+      },
+      "output_tokens": 1756,
+      "output_tokens_details": {
+        "image_tokens": 1756,
+        "text_tokens": 0
+      },
+      "total_tokens": 2345
+    },
+    "usd": 0.055625
+  },
+  {
+    "name": "event09",
+    "model": "gpt-image-2.6-sunburst",
+    "quality": "high",
+    "size": "1536x1024",
+    "background": "opaque",
+    "prompt": "b75d2a1e1b138717e4aaec885fe4d07a771dad9f7eb5b830245702a45e6e045a",
+    "sources": [],
+    "inputs": [],
+    "output": "453aa451f76093862b77329802802530ab276b24caec4f954692bfb9674136c0",
+    "usage": {
+      "input_tokens": 399,
+      "input_tokens_details": {
+        "image_tokens": 0,
+        "text_tokens": 399
+      },
+      "output_tokens": 1372,
+      "output_tokens_details": {
+        "image_tokens": 1372,
+        "text_tokens": 0
+      },
+      "total_tokens": 1771
+    },
+    "usd": 0.043155
   }
 ]

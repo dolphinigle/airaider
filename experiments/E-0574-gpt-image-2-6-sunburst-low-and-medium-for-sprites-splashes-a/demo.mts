@@ -8,7 +8,9 @@ const base = src('0570');
 const prompts = JSON.parse(read(base+'/prompts.json','utf8'));
 const hash=(s:Buffer|string)=>createHash('sha256').update(s).digest('hex');
 const key=process.env.OPENAI_API_KEY;
-if(!key || !process.argv.includes('--paid-six') || IMAGE_MODEL!=='gpt-image-2.5-sunburst') throw Error('Explicit paid run only');
+const high=process.argv.includes('--paid-high-three');
+if(high && (process.argv.includes('--flare')||process.argv.includes('--paid-six'))) throw Error('High is Sunburst only');
+if(!key || !(high||process.argv.includes('--paid-six')) || IMAGE_MODEL!=='gpt-image-2.5-sunburst') throw Error('Explicit paid run only');
 execFileSync('sha256sum',['-c','sources.sha256'],{cwd:base});
 mkdirSync('raw/pics',{recursive:true});
 const flare=process.argv.includes('--flare');
@@ -24,7 +26,7 @@ const use26: typeof fetch=async (url,options)=>{
   }
   return fetch(url,{...options,body:JSON.stringify({...JSON.parse(String(body)),model})});
 };
-async function run(name:string,quality:'low'|'medium') {
+async function run(name:string,quality:'low'|'medium'|'high') {
   const id=name.slice(-2), sprite=name.startsWith('sheet'), event=name.startsWith('event');
   const log='raw/'+prefix+name+'-'+quality+'.json';
   if(existsSync(log)) return;
@@ -51,6 +53,8 @@ async function run(name:string,quality:'low'|'medium') {
     process.exitCode=1;
   }
 }
-await Promise.all((['low','medium'] as const).map(async quality=>{
-  for (const name of ['sheet01','splash01','event09']) { if(process.exitCode) break; await run(name,quality); }
+const jobs=['sheet01','splash01','event09'];
+if(high) await Promise.all(jobs.map(name=>run(name,'high')));
+else await Promise.all((['low','medium'] as const).map(async quality=>{
+  for (const name of jobs) { if(process.exitCode) break; await run(name,quality); }
 }));

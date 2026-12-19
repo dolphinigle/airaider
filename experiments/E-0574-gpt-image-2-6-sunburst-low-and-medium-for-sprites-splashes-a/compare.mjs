@@ -9,20 +9,31 @@ const dir='raw/boards/';
 const cases=['sheet01','splash01','event09'];
 const variants=['Sunburst Low','Sunburst Medium','Flare Low','Flare Medium'];
 const receipts=[];
-const runs=variants.map((label,j)=>{
- const prefix=j>1?'flare-':'', q=j%2?'medium':'low';
- const pics=cases.map(name=>{
-  const stem=prefix+name+'-'+q;
+function record(stem) {
   const r=read('raw/'+stem+'.json'),img='raw/pics/'+stem+'.png';
   assert.equal(r.output,createHash('sha256').update(fs.readFileSync(img)).digest('hex'));
   const u=r.usage;
   const dollars=(5*u.input_tokens_details.text_tokens+8*u.input_tokens_details.image_tokens+30*u.output_tokens)/1e6;
   assert.equal(r.usd,dollars);
   receipts.push(r);
+  return {img,receipt:r};
+}
+const runs=variants.map((label,j)=>{
+ const prefix=j>1?'flare-':'', q=j%2?'medium':'low';
+ const pics=cases.map(name=>{
+  const stem=prefix+name+'-'+q;
+  const {img,receipt:r}=record(stem);
   return {img,price:'$'+(Math.round(r.usd*10000)/10000).toFixed(4)};
  });
  return {label,pics,poses:dir+'poses-0'+(j+1)+'.png',unit:'raw/unit-'+prefix+q};
 });
+// High was added later and is shown only on the Sunburst vs. Codex boards.
+for(const name of cases){
+ const {receipt:r}=record(name+'-high');
+ const medium=receipts.find(x=>x.name===name && x.quality==='medium');
+ assert.equal(r.quality,'high');
+ for (const key of ['model','prompt','size','background','inputs','sources']) assert.deepEqual(r[key],medium[key]);
+}
 fs.writeFileSync('receipts.json',JSON.stringify(receipts,null,2)+'\n');
 const browser=await chromium.launch({executablePath:process.env.BROWSER_PATH});
 const page=await browser.newPage();

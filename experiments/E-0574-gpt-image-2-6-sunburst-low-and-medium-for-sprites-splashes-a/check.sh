@@ -1,11 +1,12 @@
 #!/bin/bash
-# Offline only. Reuse E-0570's cutter and layout for the two quality levels.
+# Offline only. Reuse E-0570's cutter and layout for the saved sheets.
 set -eu
 cd "$(dirname "$0")"
 mkdir -p raw/cuts
-for id in 01 02 03 04; do
+for id in 01 02 03 04 05; do
   q=low
   prefix=
+  if [ "$id" = 05 ]; then q=high; fi
   if [ "$id" = 02 ] || [ "$id" = 04 ]; then q=medium; fi
   if [ "$id" = 03 ] || [ "$id" = 04 ]; then prefix=flare-; fi
   if [ -s "raw/pics/${prefix}sheet01-$q.png" ]; then ln -sf "${prefix}sheet01-$q.png" "raw/pics/$id.png"; fi
