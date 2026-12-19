@@ -5,7 +5,7 @@ date: 2026-12-20
 status: done
 type: lab
 question: Which scenery treatment suits Shaded Mini F both at a distance and up close?
-verdict: Gouache gave all three walk frames the strongest median edge contrast at the gate. Finish choice open.
+verdict: The designer chose A, Clean Cel, for the overall illustration direction (pt 1827).
 decisions: [D-1103]
 commit: 45409fd9b
 ---
@@ -40,4 +40,4 @@ Numbers are median absolute differences in luma on a 0–255 scale between the s
 
 ## Verdict
 
-Start with C for how clearly the mercs stand out and B for a closer match to their cel shading. Check the overview for room recognition. The designer chooses the finish. Clean Cel B remains the shared illustration standard and Shaded Mini F stays fixed. The letters on this board are local to this experiment.
+The designer chose **A, Clean Cel**, for the overall game art direction (D-1103 pt 1827). A on this board is Clean Cel B in the core art document. Shaded Mini F stays fixed. C scored highest on local edge contrast for all three figures. That measurement alone cannot settle the fit across the game.
