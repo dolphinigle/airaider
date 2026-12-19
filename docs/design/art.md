@@ -219,7 +219,7 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 
 **Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini applies to friendly and enemy sprites alike (pt 1797). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The compact shared wording and quieter idle are approved but have yet to be drawn together. Start with building chibis (pt 1799). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
+**Open reviews** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The proposed F wording with a quiet idle remains under review on four mercs and two thralls (E-0584, E-0586, pt 1800). E-0585 compares the proposed illustration wording with Clean Cel B on those six units and four events. Both reviews leave the approved prompts in section 2 in force. Building chibis remain open (pt 1799). Use the [shared comparison method](#comparing-styles) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
 
 | Review | What to show | What to judge |
 |---|---|---|

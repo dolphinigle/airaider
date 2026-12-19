@@ -314,6 +314,7 @@ Rules:
 - **Blidger’s two idle silhouettes overlap by 98.6% with the quiet redraw and short Shaded Mini, up from 88.8% with the earlier raised-chin idle.** Compare alpha masks on the game canvases for steadiness. Judge body proportions separately. (E-0583)
 - **Using the transparent gaps separated all nine building chibis on a 1254 px sheet.** Dividing the image into equal thirds would have cut through the bottom row, which started at y 804. (E-0582)
 - **A 2.5-head target still allows different silhouettes.** At equal standing height Blidger F was about 9% wider than B including equipment. Compare poses at a common height and keep the splash fixed. (E-0584)
+- **All six Shaded Mini F sheets yielded 14 distinct poses each.** The quiet idle pairs shared 95.8–99.4% of their combined silhouettes, across four mercs and two thralls. (E-0586)
 
 ## Doesn't work
 
@@ -442,6 +443,7 @@ Rules:
 - **A new unit table built from the rules in mind instead of the original table's method (E-0208 brief, quotas, pairwise audit) drifts: archetypes were dealt flat against E-0048's popularity mix, and places dealt before the character made forced backgrounds; mimic how the original was made, character first** (E-0563)
 - **Native transparency in the combined C sheet reduced internal portrait detail in six of seven pairs.** The median fine-detail score was 38% lower, even though all 28 portrait backgrounds had clear pixels. The dragonkin was roughly tied. (E-0566)
 - **Counting four exported faces cannot confirm native transparency.** The Clean Cel 2.6 Low and Medium source PNGs contained no clear pixels despite successful splits. Three Medium exports still had no clear pixels. Check source and cut alpha separately. (E-0575)
+- **Native portrait delivery can fail despite correct layout.** Three of twelve subscription sheets had at most 1.27% near-clear pixels per exported face, including failures under both Clean Cel prompts. Measure the area of transparency alongside minimum alpha. (E-0585)
 
 ## Open
 
