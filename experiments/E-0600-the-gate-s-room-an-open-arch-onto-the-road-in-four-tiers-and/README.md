@@ -20,7 +20,7 @@ The Gate (D-1103 point 1826) is a room mercs walk into from far away. The walk i
 
 ## Result
 
-5 of 5 calls fine, no re-rolls, no cost. Haiku on the rooms: 4 of 4 pass, nobody and nothing in the arch, floors to the bottom edge, one gate getting richer. Arch 0.31-0.33 to 0.67-0.69 wide, top 0.02-0.09, horizon 0.50-0.55 (the game uses 0.54), road meets the floor at 0.74-0.76. The icon sheet redrew the doors blue and gold on tiers 2 and 4 (a Haiku look), so the icons are cut from the rooms.
+5 of 5 calls fine, no re-rolls, no cost. Haiku on the rooms: 4 of 4 pass, nobody and nothing in the arch, floors to the bottom edge, one gate getting richer. Arch 0.31-0.33 to 0.67-0.69 wide, top 0.02-0.09, horizon 0.50-0.55 (the game uses 0.54), road meets the floor at 0.74-0.76. The icons are cut from the rooms so the two always match. Haiku read "blue and gold doors" on tiers 2 and 4, first on the drawn icon sheet and again on the icons cut from the rooms; measured on the rooms, the blue is the banners beside the doors (and a trim on tier 2's arch), and the doors are brown, brown, grey-brown and dark (median RGB 102/78/59, 120/84/55, 108/96/73, 61/61/70).
 
 ## Verdict
 
