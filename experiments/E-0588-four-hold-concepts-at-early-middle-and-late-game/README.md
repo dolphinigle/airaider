@@ -5,7 +5,7 @@ date: 2026-12-19
 status: done
 type: lab
 question: Which architecture makes a three-room Hold feel like the beginning of a place worth building and keeps its rooms distinct at late game?
-verdict: Twelve opaque scenes at three stages. The architectural direction is open.
+verdict: The twelve paintings vary the setting. The designer wants four treatments of the same mercenary company instead.
 decisions: []
 commit: e3dcca8bf
 ---
@@ -35,4 +35,4 @@ All twelve calls returned distinct opaque 1672 × 941 images for 1920 × 1080 re
 
 ## Verdict
 
-Open for designer review. These are independent concept paintings. Room counts, occupancy and structural alignment can vary. Judge the silhouette and room readability across stages. A final layout needs a separate check with actual sprites and modular room art.
+The four settings changed scenery, architecture and palette together while prescribing the same rectangular rooms and walkway. That left the designer’s questions about shape, depth and room recognition unanswered (D-1103 pt 1808). Keep these as setting studies. For the [next comparison](../../docs/design/scene-art.md#for-the-rooms-when-they-are-redone), use one mercenary company at all three stages. No setting was selected.

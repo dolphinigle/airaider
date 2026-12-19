@@ -19,6 +19,12 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 ## For the rooms, when they are redone
 
+**Hold concept brief (pt 1808).** Each scenario has its own art set. Use the current mercenary company for all four concepts. At each stage (early, mid, late), hold the site, building list, tiers, mercs, daylight and camera scale steady across treatments. Compare how the same home feels and what players can see at a glance. The following tests are proposed. The room rules below remain in force.
+
+- **Shape and depth.** Compare a visible rectangular grid with varied room silhouettes, each with and without a separate room foreground. Try a vaulted ceiling, a projecting bay and an open-sided yard while keeping the walking floors aligned. Treat a change to actual building footprints as a separate design question.
+- **Two kinds of foreground.** A room can put its own table edge in front of the worker. The walkway in front of that room carries passing mercs and has its own stairs and player decorations (D-1195). Toggle the decorations independently. Watch a merc pass a working merc and check the same room in a raid.
+- **Room identity.** At overview size, hide labels and look for the Dormitory, War Room and Work Yard. Compare shared materials alone with a distinct large shape and local colour in each room. Check that the cue survives upgrades and stays recognizable in a crowded late Hold.
+
 Keep the 16:9 room usable for the hold, zoom view and raids (D-1197). The standing floor runs to the bottom edge (E-0425). Give each building its own structure and openings. The Farm belongs outdoors. Make production, Prestige and company rooms recognizable by function, and keep the same building recognizable as its materials change across tiers (FT-055, FT-067, pt 1243). [Square chibis and production tiles](art.md#8-icons-and-small-art) are separate from the room.
 
 **Proposed comparison** (FT-108). Show a workshop, the Farm and a quest room at play size with Shaded Mini figures in front. Try two tiers of the same workshop. Compare lighting painted for a particular hour with a room lit by the game at that hour. Check the figures, floor and tier cues together before deciding how much light to bake in. Keep the shared illustration wording intact.
