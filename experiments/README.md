@@ -476,4 +476,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0595](E-0595-three-pairs-of-v6-hold-concepts-around-the-centre-gate/) | Three pairs of v6 Hold concepts around the centre gate | lab | done | The designer chose 3B’s atmosphere and the entrance as the quest completion backdrop. Room scale and foregrounds go to E-0596. | 2026-12-20 |
 | [E-0596](E-0596-working-behind-room-foregrounds-in-the-3b-hold/) | Working behind room foregrounds in the 3B Hold | lab | done | The designer liked the foreground and preferred three rooms across for close play with free zoom. | 2026-12-20 |
 | [E-0598](E-0598-eleven-storeys-of-the-hold-and-a-three-room-zoom/) | Eleven storeys of the Hold and a three-room zoom | lab | done | The designer accepted the fort concept for further iteration (pt 1824). | 2026-12-20 |
+| [E-0599](E-0599-fort-scenery-styles-at-two-zoom-levels-with-shaded-mini-merc/) | Fort scenery styles at two zoom levels with Shaded Mini mercs | lab | done | Gouache gave all three walk frames the strongest median edge contrast at the gate. Finish choice open. | 2026-12-20 |
 <!-- index:end -->

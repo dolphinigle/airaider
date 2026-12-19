@@ -19,7 +19,7 @@ Blood, lights, materials, no attached style picture, and the words to avoid: [ar
 
 ## For the rooms, when they are redone
 
-**Paint the whole v6 Hold screen first (pts 1808, 1810–1813).** Imagine the mercenary company at play scale, including the roster, resources and controls. The five-column cutaway and interchangeable workers constrain the painting. Give each proposal its own composition, lighting and interface. Use Clean Cel while choosing the screen that looks fun to keep building. Compare finishes last. A prototype can test individual ideas separately.
+**Paint the whole v6 Hold screen first (pts 1808, 1810–1813).** Imagine the mercenary company at play scale, including the roster, resources and controls. The five-column cutaway and interchangeable workers constrain the painting. The screen concept was chosen in Clean Cel. For the [finish comparison](../../experiments/E-0599-fort-scenery-styles-at-two-zoom-levels-with-shaded-mini-merc/README.md) keep both view descriptions, light, interface and Shaded Mini F fixed. Compare the same mercs against each gate (pt 1825). A prototype can test individual ideas separately.
 
 **Mercenary company direction (pts 1815, 1818).** Use [3B’s golden hour](../../experiments/E-0595-three-pairs-of-v6-hold-concepts-around-the-centre-gate/samples/3B.jpg) for the Hold concepts. Keep B’s airy street and D’s distinctive room colors and silhouettes (E-0594). The central ground-floor arch frames the road beyond the fort. **Use that same gate as the quest completion backdrop.** Show the entrance at the company’s current tier, with the squad moving on a clear strip in front (D-1225, D-1226). Whether the gate uses a building slot remains open.
 
