@@ -313,6 +313,7 @@ Rules:
 - **Check final image prompts after all substitutions.** Separate merc and thrall renderers overrode the shared second idle. Checking the emitted text caught both paths across 5,303 sheets. (E-0581)
 - **Blidger’s two idle silhouettes overlap by 98.6% with the quiet redraw and short Shaded Mini, up from 88.8% with the earlier raised-chin idle.** Compare alpha masks on the game canvases for steadiness. Judge body proportions separately. (E-0583)
 - **Using the transparent gaps separated all nine building chibis on a 1254 px sheet.** Dividing the image into equal thirds would have cut through the bottom row, which started at y 804. (E-0582)
+- **A 2.5-head target still allows different silhouettes.** At equal standing height Blidger F was about 9% wider than B including equipment. Compare poses at a common height and keep the splash fixed. (E-0584)
 
 ## Doesn't work
 
