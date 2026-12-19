@@ -43,7 +43,7 @@ import { epithetWeek } from '../names/epithets';
 import { nameCompany } from '../names/company';
 
 /** The room screens with their rooms (the hold's SCREEN_OF): each links to its rooms' upgrade screens (D-1192, D-1103 point 950). */
-const ROOM_SCREEN: Partial<Record<ScreenName, string[]>> = { dorm: ['Dormitory'], cells: [PENS], market: ['Market'], training: [TRAINING], contracts: [OFFICE, BROKER], pens: [PIT] };
+const ROOM_SCREEN: Partial<Record<ScreenName, string[]>> = { dorm: ['Dormitory'], cells: [PENS], market: ['Market'], training: [TRAINING], contracts: [OFFICE, BROKER], broker: [BROKER], pens: [PIT], pit: [PIT] };
 
 export { weekPlan } from './plan';
 export { prepPending, reportPending, revealPending } from './prep';

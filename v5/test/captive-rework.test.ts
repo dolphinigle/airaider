@@ -284,6 +284,15 @@ describe('let a captive go (D-1103 point 1710)', () => {
   });
 });
 
+it('the Broker’s Hall and Training Pit each link to their own upgrades from their separate screens', () => {
+  for (const [screen, building] of [['broker', BROKER], ['pit', PIT]] as const) {
+    const { s } = hall();
+    const room = play(s, choices(s).find(c => c.id === screen)!);
+    const tree = play(room, choices(room).find(c => c.id === 'research')!);
+    expect(tree.screen).toMatchObject({ name: 'research', id: building });
+  }
+});
+
 describe("the Broker's Hall page is the captives' main menu (the designer, 2026-12-17)", () => {
   it('lists the marks, Train first, Sell and open-card for the pens on the broker screen; this week\'s work down the queue; who is not training and why', () => {
     const { s, c15, c2 } = hall();
