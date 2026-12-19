@@ -581,13 +581,11 @@ Today's v5 proxy (`v5/server`, `src/ai/proxy.ts`) is the seed: it forwards text 
 
 This builds on D-0247 (every shipped AI call goes through our server; players spend AI tokens, an in-game currency, and can buy more) and D-0248, amended by D-1217 (sold on Steam first; $10 buys about $4 of provider spend). Point 871 adds the metering: each call takes tokens in proportion to what the server actually spent at the provider (its measured usage, such as image and text tokens, times our price), never a flat fee per call. Point 893: the game is fully playable offline; when a player's credits run out, the game offers to continue offline or to buy more tokens. The draft plan, monorepo and monthly cost: [design/ai-server.artifact.html](design/ai-server.artifact.html) (https://claude.ai/artifact/UFCQCiJi9Uq6Y6cNPSL7C6). The production design (Google Cloud Run and a small Cloud SQL, about $10 a month with few players and $100 at 1,000 AI-on players; capacity, sync text and queued art, the ledger, deployment): D-1227, proposed, on the page's first tab. Before building: mock the redraw job path on Cloud Run first and fall back to GKE if it does not hold (the designer is unsure Cloud Run suits the async jobs).
 
-## FT-065 — gpt-image 2.5 at LOW quality for unit art on the v6 AI server
+## FT-065 — Low as an option for v6 unit art
 
-**Status:** for the final game. The designer, verbatim (D-1103 point 881): "(btw pls add todo for final game to try gpt 2.5 LOW for splash/sprite generation to lower token usage)"
+**Default settled by D-1103 points 1793–1794.** Follow [the core art guide](design/art.md#7-how-art-is-made-and-checked) for on-demand generation. Players can pick Low to save tokens. GPT Image 2.5 Sunburst Medium is the default across the six choices. When checking Low, verify native transparency on the source and exported portraits separately (E-0575).
 
-Splash-and-faces and sprite sheets are drawn at medium today (D-1203; about $0.054 a unit, design/unit-redraw.md section 6). Trial low quality on the same E-0429 v76 setup: compare a few mercs at low and at medium on the code checks (edges, standing frames, faces) and a Haiku read, and measure the tokens. If low passes, the in-game regenerate (FT-064's server, credits by spend, D-1217) costs players less.
-
-**2026-12-06 (D-1103 point 1094):** the designer, verbatim: "for v6 pls add a reminder to lower the image quality to low from medium for the ai server to save player tokens". So for v6 the AI server (FT-064) draws the in-game art at **low**, not medium, to save the players' tokens: the trial above checks low still passes, it no longer decides whether to switch. Today's medium cap (D-1203) stays for v5.
+**Earlier requests.** The designer, verbatim (pt 881), "(btw pls add todo for final game to try gpt 2.5 LOW for splash/sprite generation to lower token usage)" and (pt 1094) "for v6 pls add a reminder to lower the image quality to low from medium for the ai server to save player tokens".
 
 ## FT-066 — Polish: sound effects on sprites, heard by where the camera is
 

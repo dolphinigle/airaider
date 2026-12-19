@@ -10,7 +10,8 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 |---|---|---|
 | Merc and thrall splashes, faces, sprite sheets; the concept table | [unit-art.md](unit-art.md) (the in-game redraw: [unit-redraw.md](unit-redraw.md)) | splash and faces: illustration; sheet: sprite |
 | Event pictures; quest (battle location) rooms; fort and building rooms, when redone | [scene-art.md](scene-art.md) (events: [events.md](events.md), [event-sop.md](event-sop.md)) | illustration |
-| Enemies: normal, elite and boss concepts, sheets, boss splashes | [enemy-art.md](enemy-art.md); they follow the unit rules of [unit-art.md](unit-art.md) (pt 1693) | as units: splash illustration, sheet sprite |
+| Enemies: normal, elite and boss concepts, source splashes and sheets | [enemy-art.md](enemy-art.md); they follow the unit rules of [unit-art.md](unit-art.md) (pt 1693) | as units: splash illustration, sheet sprite |
+| Quest curios (people and objects in the room) | [scene-art.md](scene-art.md) | sprite finish on transparent cut-outs (pt 233, E-0398) |
 | Icons, production tiles, chibi building icons, quest papers, faction marks | section 8 below | icon |
 | World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | illustration (section 10) |
 | The shared place list | [places.md](places.md) (built from the text concepts) | none: words for prompts |
@@ -23,8 +24,8 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 The game uses **three styles** (pt 1783). Choose by what the picture depicts, even when several kinds share a file.
 
 1. **Illustration** covers unit and enemy splashes, dialogue portraits, event cards, rooms, landscapes, the world map and all other full illustrations. The same face belongs in a conversation, a fight scene and a recruitment card. Portraits use the splash style with a transparent background.
-2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Chunky Mini** (pt 1791).
-3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size.
+2. **Sprite** covers the small animated figures and their poses, including enemies and bosses. Use **Chunky Mini** (pts 1791, 1794). Quest curios also take the sprite style (pt 233).
+3. **Icon** covers icons, chibis, tiles, small emblems and decorative marks. Simplify each subject to read at its display size. [Section 10](#10-v6-art-review) separates the existing icon rules from the proposed v6 comparisons.
 
 **Illustrations use Clean Cel B** ([comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47), pt 1793, E-0575). Use sharp controlled linework, hard-edged cel shadows, glossy highlights, expressive eyes and simple shapes in hair and fur. Keep the full painted setting, material detail and the light of the place, hour and weather.
 
@@ -79,8 +80,8 @@ These are the `MINI` and `INK_SHEET` lines in `v5/src/unitart/prompts.ts`. The i
 ### Backgrounds, layout and size
 - **Painted scenes** fill the panel to every edge. Request opaque output for event cards, enemy splashes and standalone scenes. The UI fades any edges that need to blend (pts 1599, 1787).
 - **Merc and thrall splash with four portraits** (pt 1787, [E-0566 comparison](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47)). Request one transparent PNG. Paint the left scene completely and export it opaque. Leave only the space around the faces on the right transparent. Preserve their native alpha. See [unit art §7](unit-art.md#7-the-faces).
-- **Every sprite sheet opaque on flat magenta #FF00FF** with a bold near-black outline round every figure, no magenta on the character, keyed by `v5/server/unitart/magenta_key.py` (D-1245, pts 1057, 1077).
-- **True cut-outs** (icons, decorations) ask the API for a transparent background (pt 282).
+- **Every character sprite sheet opaque on flat magenta #FF00FF** with a bold near-black outline round every figure, no magenta on the character, keyed by `v5/server/unitart/magenta_key.py` (D-1245, pts 1057, 1077).
+- **True cut-outs** (icons, decorations, quest curios) ask the API for a transparent background (pt 282).
 - **No painted effects** on anything the game animates: sprites show the act by pose and weapon; the game adds every effect as particles, read once per image (pts 192, 229, 1057).
 - **Layout lines separate, never surround**; they run edge to edge; a template is copied literally (D-1210, pts 850, 851).
 - **State the pixel size and aspect ratio in every Codex prompt**, then check the returned size in code (E-0547). Never change an image's size unasked (pt 1600).
@@ -168,7 +169,7 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 - Icons, tiles and minor art come nine to a call as a 3x3 sheet, each panel its own spec (D-0550; trait icons D-1102); never for a picture that needs full resolution.
 - Goods, skill, trait, attribute, relic and background icons: transparent, the icon finish (D-0551, D-0560, D-0589).
 - One picture per good everywhere; a production tile per recipe when a good has several (pts 632, 968).
-- Top-view building pictures are deprecated; icons replace them (pt 1693). Production tiles and chibi building icons wait for a new concept (pt 1693); until then they stay as drawn (D-0550, D-1197).
+- Top-view building pictures are deprecated; icons replace them (pt 1693). Production tiles and chibi building icons await a new concept (pt 1693). Keep the current art until then. Chibis are square building icons, one per tier for research, buildings and jobs (D-1197). The full room behind the workers is an illustration.
 - Quest papers: text-free paper, decoration in a narrow border band (E-0469); readability rules govern anything with text near it.
 - Faction banners and card decoration: drawn in the real game (pts 399, 414).
 
@@ -176,14 +177,21 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 
 Art serves the screen: no rotated text, contrast per surface, unit faces big, readability over atmosphere (D-0637, memory).
 
-## 10. Existing art
+## 10. V6 art review
 
-Keep existing pictures until a redraw is requested. Each redraw follows section 2 (pt 1783).
+**Settled.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Chunky Mini applies to friendly and enemy sprites alike. Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-- Quest rooms, fort and building rooms, stairs, panoramas (FT-108; scene-art "For the rooms"). Who sets a room's light, its own mood line or the code's hour grading, is open.
-- Enemy sheets and boss splashes ([enemy-art.md](enemy-art.md)): drawn before the unit rules; they follow them when redrawn (pt 1693).
-- Curios: drawn in the sprite finish (pt 233); not named by pt 1654.
-- The world map keeps its atlas layout. Its landscapes follow the illustration style on redraw.
+**Proposed review order** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The main style choice left is how to draw icons and chibis. The other samples test how the approved styles work together. Use [section 7](#7-how-art-is-made-and-checked) for generation.
+
+| Review | What to show | What to judge |
+|---|---|---|
+| 1. [Enemy splashes](enemy-art.md) | Redraw the bandits and insects from E-0560 round 2 in Clean Cel B, with normal, elite and boss side by side. | Does each rank read as a threat? Can the player tell the elite has its own identity? The style and square format are settled. |
+| 2. [Hold and quest rooms](scene-art.md#for-the-rooms-when-they-are-redone) | Put the same Chunky Mini figures in a workshop, the Farm and a battle location. Compare daylight and night. | Can the player follow the action and tell buildings and tiers apart? Decide how much lighting to paint into the room and how much the game adds by hour. |
+| 3. [Icons, chibis and production tiles](#8-icons-and-small-art) | Compare the existing art with alternatives at actual button size. Try one signature object versus a miniature building across tiers, then a station versus its product for a recipe. Include goods, skills, traits, attributes, backgrounds and relics. | Choose the shared outline, shading and detail level. Can players tell adjacent tiers, similar recipes and different goods apart without labels? |
+| 4. Quest curios and surroundings | Show a person and an object before and after interaction beside a sprite. Check the hold’s entrance, stairs, corridors, empty rooms, decorations and seasonal panorama with the same figures. | Do props stand out from the floor? Do the layers fit together in different weather? Check panorama seams (FT-082, FT-106). |
+| 5. [Atlas](world-map.artifact.html#redo) and remaining screen art | Check the same atlas layout with Clean Cel terrain under pins and faction marks. Review shields, seals, banners, card frames, quest papers and Prestige tiers (FT-105) where players see them. | Check landmark and text readability. For Prestige, compare a full illustration with a small emblem and judge whether the rise in fame reads across tiers. |
+
+Keep effects in code. A banner symbol or map pin belongs with icons, a painted landscape belongs with illustrations, and a separate figure on that landscape follows the sprite rules. No additional style is needed for a screen that combines them.
 
 ## 11. Updating this document
 

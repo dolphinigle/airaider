@@ -68,7 +68,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
   <h1>World Map</h1>
   <p class="lede">One painted map per scenario, the backdrop the whole game happens on. Every place a quest goes is a pin on it, along with the company's base and each faction's home. It exists to look good and to give the story a "where". In play it does very little: distance never matters, and the only thing it affects is the biome of the base's spot, a small production bonus.</p>
   <div class="meta">
-    <span class="chip">Status <b>designed; art style postponed</b></span>
+    <span class="chip">Status <b>atlas layout retained · Clean Cel B on redraw</b></span>
     <span class="chip">Records <b>FT-037 · D-1103 points 335-338, 451-464 · E-0408</b></span>
     <span class="chip">With <b>Factions, Events, the base's rooms</b></span>
   </div>
@@ -164,7 +164,8 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td>5. Check</td><td>The designer sees one overlay of the territories on the painting.</td><td>the designer</td></tr>
     </tbody>
   </table></div>
-  <h3>The painting prompt</h3>
+  <h3>The original painting prompt (E-0408)</h3>
+  <p>On redraw, keep the atlas layout and use the shared <a href="art.md#prompt-lines">Clean Cel B illustration style</a> (points 1783, 1793–1794). The layout supplies positions. Omit the old style strip. The prompt and commands below document the original trial.</p>
   <p>The input image does the placing, and the prompt (v6 in E-0408's <code>prompt.mjs</code>) says what its marks mean, in plain words:</p>
   <blockquote style="font-style:normal">Paint this layout as a hand-painted fantasy world map of a whole continent, seen from high above at a slight angle. Each colour is one kind of land: (one line per biome, for example "white is snowy tundra", "dark teal is snowy pine forest"). The thin dark lines split the land into areas, and the tiny words in each area say what to paint there ("frozen vampire ice palace"): paint it small inside its area, never the words. Each red circle is a faction city: fill the circle and no more (one line per city, with its size word and landmark, for example "a small camp: a war camp of hide tents and spiked palisades", "a great walled capital: a European walled city with a stone castle on a hill"). The scale, smallest to largest: a tree, house or tent is a speck; a place is a small cluster covering about a third of its area; the cities are the largest buildings; ranges, forests, deserts and lakes span many areas. No text, lines, circles, borders, frame or legend in the painting.</blockquote>
   <p class="note">This is how the faction homes come out naturally: each is a circle in its homeland on the input and a named landmark in the prompt, so it gets painted where its territory is, in a fitting look and at its size. The game draws the names, the border tint and the pins.</p>
@@ -186,7 +187,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
 <section id="redo">
   <h2>Known issues, and how to remake the map</h2>
-  <p>The painting is accepted as it is (point 462): <b>round 5's high painting</b> (<code>paint-4-high-v6-3072x2048</code>; round 6's v7 came out the same). It is a trial painting of the mock's world #1, so the scenario build will paint its map again with this recipe. Everything needed is in <code>experiments/E-0408-…/</code>.</p>
+  <p>The painting is accepted as it is (point 462): <b>round 5's high painting</b> (<code>paint-4-high-v6-3072x2048</code>; round 6's v7 came out the same). It is a trial painting of the mock's world #1, so the scenario build will reuse its placement rules with the current illustration style. Everything needed is in <code>experiments/E-0408-…/</code>.</p>
   <h3>Known issues</h3>
   <div class="scroll"><table>
     <thead><tr><th>Issue</th><th>What we saw</th><th>The lever, if we fix it</th></tr></thead>
@@ -194,7 +195,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
       <tr><td><b>Scale not grand enough</b></td><td>A forest is about 20 trees across. The model draws a tree at about the same pixel size whatever the words say: rounds 2, 6.</td><td>The quarter repaint: cut the painting into 4 overlapping quarters, repaint each at 3072 × 2048, blend into about 5460 × 3640. Trees come out half as big against the map. Ready (<code>tiles.py</code>, <code>tile.mjs</code>), not run: the OpenAI account ran out of credits. About $0.16 at medium, $0.45 at high. Watch for: the quarters' seams, and drift between them.</td></tr>
       <tr><td><b>Generic themes</b></td><td>Many places come out as plain towers, temples and ruins; the webs and insect mounds of the south-west jungle do not show: round 5.</td><td><b>Accepted</b> (point 464): the game draws the names and the room images carry the theme. If wanted later: add round 2's region words on top of the per-place looks (one mood line per group of one enemy's places).</td></tr>
       <tr><td><b>Looser fit</b></td><td>Borders within 1 to 2 cells, cities within about a cell; the volcano spreads beyond its area and the north-west coast moved: round 5 overlay.</td><td><b>Accepted</b> (point 464): the layout's biomes stand, with no Haiku read. If wanted later: bolder biome edges in the input.</td></tr>
-      <tr><td><b>Generic art style</b></td><td>A painterly fantasy atlas, not tied to the game's look.</td><td><b>Postponed</b> (point 464). The lever: the mercs' style strip (E-0393) as a second input image.</td></tr>
+      <tr><td><b>Generic art style</b></td><td>A painterly fantasy atlas, not tied to the game's look.</td><td>Use Clean Cel B for terrain on redraw. Check landmark visibility with pins, names and borders overlaid.</td></tr>
       <tr><td><b>Big savanna trees</b></td><td>Acacias almost a quarter of the orc camp: round 3, less in round 5.</td><td>The quarter repaint, or a savanna line in the scale ladder.</td></tr>
       <tr><td><b>Long looks clipped</b></td><td>A few looks wrap to 3 or 4 lines or are cut at the cell edge in the input.</td><td>Smaller text for long looks, or a 4-word cap in the looks pass.</td></tr>
       <tr><td><b>Room on the grid</b></td><td>After FT-040's 100 new places: 339 territories on about 370 land cells.</td><td>Shrink the sea a little, or grow the grid to 33 × 22.</td></tr>
@@ -304,7 +305,7 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 <section id="questions">
   <h2>Open questions</h2>
   <ul>
-    <li><b>The art style</b> is postponed (point 464).</li>
+    <li>How much terrain detail stays legible behind the pins at play size? See the <a href="art.md#10-v6-art-review">v6 art review</a>.</li>
     <li><i>Settled in point 464:</i> the 13 biomes and their effects, and the homes' compass spots and landmark lines (Claude's drafts, "your draft is fine"); step 4 dropped; the generic places accepted.</li>
   </ul>
 </section>
