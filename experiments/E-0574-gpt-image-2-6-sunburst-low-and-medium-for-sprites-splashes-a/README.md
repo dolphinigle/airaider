@@ -36,7 +36,13 @@ All 56 sprite frames cut. Flare Low’s wind-up and attack touched cell edges. T
 
 ## Verdict
 
-At either quality, switching between these two 2.6 variants saved nothing on this set. Quality and the model generation changed token counts. The sample is one draw per treatment. The designer picks the visual result. Keep the production default unchanged.
+At either quality, switching between these two 2.6 variants saved nothing on this set. Quality and the model generation changed token counts. The sample is one draw per treatment. The designer ruled out Flare (D-1103 pt 1792). Keep the production default unchanged.
+
+## Four columns on the art Page
+
+The designer, verbatim: "can you add a side by side for: 2.6 low, 2.6 medium, 2.5 medium, codex sub." Then "we are ruling out flare, since it costs the same and the quality is lower."
+
+Run `BROWSER_PATH=/usr/bin/google-chrome node side-by-side.mjs` for the remaining comparison. Read left to right in the requested order. Use Sunburst for all three paid columns. The subscription column uses Blidger’s E-0570 poses, E-0567 exported splash and faces and E-0565 event 09C. Each event detail uses a central square covering 60% of the shorter edge. The GIF steps through all 14 frames in sync. This display pass uses the saved files with zero additional API calls.
 
 ## Reproduce offline
 

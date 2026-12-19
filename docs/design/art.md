@@ -153,6 +153,7 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 
 - **Table first.** Write and check the concepts, show a small sample to the designer, then draw the set (E-0208, E-0557).
 - **Codex subscription by default** (pt 1689): `codex exec` with its image tool, one fresh call per picture, the prompt file passed word for word (E-0553 `draw.sh`). The paid API only where the subscription cannot do the job; there, quality medium, high only with the designer's word (D-1203), Batch for paid full sets (D-0587). No Grok pictures (pt 1569).
+- **Flare is ruled out** for game art (pt 1792). In E-0574 it cost the same as Sunburst on all six matched pairs and the designer preferred Sunburst.
 - **A vision read only when a function needs it** (pts 1692, 1701): code checks first (size, layout, alpha, edges, keyed share); a vision read runs only when the game needs something from the picture, such as a sprite's height and its particle-effect anchors. Quality checks piggyback on that read (an extra arm, a missing hand, clipping, a genital); no read runs only to check quality. One read per picture version (D-1251, D-1266).
 - **Vision on a cheap model only** (pt 807): Haiku when Claude runs the job, Luna when the designer runs Codex (pt 1691). Never Opus or Sonnet, never Claude reading images itself.
 - **No re-rolls on placeholder runs**; otherwise propose re-rolls for the designer's pick. No dollar cap on a task the designer gave (pts 170, 307).
