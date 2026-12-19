@@ -5,9 +5,9 @@ date: 2026-12-19
 status: done
 type: research
 question: Where do image prompts mix reusable rendering with scene, reference or delivery instructions?
-verdict: All 5303 new offline sheets now share the quiet idle. The table pilot still imports hand-inked art. Proposal below.
+verdict: Keep the shared style independent of subject and layout. Check the complete prompt after assembly.
 decisions: [D-1103]
-commit: 6f6ddab20
+commit: bd016a1a7
 ---
 
 ## Question
@@ -36,26 +36,6 @@ v5/node_modules/.bin/tsx experiments/E-0557-*/check.mts
 
 ## Verdict
 
-Keep the shared finishes. The clearest risk is starting a new draw from a generator that still embeds a previous style. Separate subject, layout and rendering first, then test any actual wording change independently.
+Keep the reusable treatment short and concrete. Keep subject, composition and edit instructions separate. Read the complete prompt after assembly because later substitutions can change the result. These are text checks. Only a controlled visual comparison can show whether a shorter prompt preserves the look.
 
-## Next
-
-**Proposals for the designer.** Only Shaded Mini, Idle B and the guide are settled in this pass. No historical jobs, review policies or installed art change.
-
-| Family and source | What to keep | Proposed change |
-|---|---|---|
-| Live unit splash and four faces, `v5/src/unitart/prompts.ts` and `v5/server/unitart.ts` | Full left panel, native alpha on the right, named expressions, cyan splits, explicit API settings | Move the region and alpha instructions to one last layout block. The live text currently ends with Style. Keep the existing panel sizes and face crops. |
-| Offline units, `v6/tools/merc-looks/event-finish.mjs`, E-0564 `unit_table.py lean` | Current offline finishing step replaces the old style with Clean Cel B | **First fix** the table pilot’s import of E-0559 `write2.G`, which still requests dense hatching. Read the shared style directly in new builders. Keep frozen replays intact. |
-| Shared illustrations, `illustration-style.json` | Keep “richly detailed”, the full setting and location lighting | The lighting field contains the no-text rule. Move it to constraints. Keep eyes, hair and fur with characters, and keep props and depth with settings. Make this a field split preserving the chosen look. |
-| Events including raids, fixed stories and Prestige, E-0553 `table_pics.py`, `art_pilot.py` and `prompts.py` | Card facts, cast, place, time, view and one shared style. Earlier E-0516, E-0534, E-0539 and E-0542 pictures are historical. | Mark the quoted title and story as context only. Give just the visible traits of each race present. Use the existing empty-scene depth variant where appropriate. Keep the opaque delivery instruction distinct. |
-| Enemy and boss splashes and sheets, E-0578 and E-0579 | Square opaque source without faces, ten poses, template first and own splash second | Use the approved example to replace the old batch path before a new set. `tools/foe-art-prompts.mjs` and `foe-art-next.mjs` still use transparent sheets, a style strip and boss-only splash generation. |
-| Merc and thrall sheets, live and offline | Fourteen poses, scale, planted feet, rightward attacks, kit and clothing continuity, distinct action pairs, magenta and no effects | Test combining repeated scale, outline and gear instructions. Offline totals are 1,090–1,274 words per merc sheet and 982–1,635 per thrall sheet. Cut repetition only where it survives the loop comparison. Keep the D-1266 review policy and frozen historical checks separate. |
-| Pose repairs, E-0450 `draw-repair.py` | The anchor provides pose scale, the splash confirms identity | Before reuse, replace the parser for the obsolete `const INK` with a shared ink field. State the exact edit, size and preserved features. The old parser cannot find that literal in current source. |
-| Quest rooms, hold interiors, entrances, corridors, stairs, decorations and seasonal panorama, E-0398, E-0428, E-0430, E-0434, E-0568 | Floor line, tier landmarks, layer boundaries, windows, gaps and seams | Replace old film brushwork, fixed cheerful lighting and room style references with Clean Cel subject to place and hour. Keep separate masks and transparent cut-outs where the game composites the sky or foreground. |
-| Quest curios, `tools/location-art-plan.mjs` and E-0398 `prompts3.mjs` | Same view, size and ground point on the two states. Native transparency. | Replace the old single-shadow finish and hero style strip. Apply Shaded Mini rendering to objects and people. Give only people the human proportion line. |
-| World atlas, E-0408 and `world-map.artifact.html` | Stable terrain geometry, readable scale, separate pins | Use landscape Clean Cel. The old paint-over needs a layout input. Decide whether to allow a geometry-only input for this job under the text-only rule, or composite terrain to the layout in code. |
-| Goods, skills, traits, attributes, relics and backgrounds, E-0198, E-0212, E-0214, E-0384, E-0415–17, E-0541, E-0546 | One clear symbol at button size, dark silhouette, transparent gaps | Use one editable icon line. Let each sheet describe its subjects, grid, reading order and background. The attribute family shares the icon spec. |
-| Production and recipe tiles, chibis and building tiers, E-0441, E-0463, E-0466, E-0471, E-0476, E-0568 | Station or product, one distinctive building feature and visible tier differences | Use that same icon line. Move the number of panels and square fill into layout. Compare transparent symbols and full tiles at play size. Retire the old attached room as a style source. |
-| Quest papers, crests, seals, faction marks and card decoration, E-0469 and art §8 | Blank readable centre, narrow decorated border, crest cut-outs and UI-drawn text | Share icon rendering. Specify border width and clear area per surface. Keep code-drawn banners, effects and frames in code. Prestige scene cards use illustrations and small emblems use icons. |
-
-**First comparison after approval.** Re-render the same Blidger, a thrall, an animal-only card and a beastfolk event. Compare existing and proposed text before drawing. Keep subject and settings fixed per pair. Check the idle at game size and verify alpha and dividers separately. Evaluate room and icon choices in their scheduled reviews.
+The [shared principles and comparison method](../../docs/design/art.md#before-changing-or-testing-a-style) are the outcome of this review (pt 1798). The counts above describe the material sampled. Older experiments remain evidence of how earlier art was made. The v6 direction for work still awaiting review stays open.

@@ -31,13 +31,33 @@ The game uses **three styles** (pt 1783). Choose by what the picture depicts, ev
 
 ### Before changing or testing a style
 
-Read [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting) first, especially **Prompting fundamentals**, **Transfer a visual style** and **Combine references** (pt 1797). Check the section for the model in use. The guide recommends concrete visual details, clear roles for inputs and one change at a time. Here is how we apply that advice.
+Read [OpenAI’s Image prompting guide](https://developers.openai.com/api/docs/guides/image-prompting) before writing, changing or comparing styles (pts 1797–1798). Start with **Prompting fundamentals** for the model in use. For edits, also read **Transfer a visual style** and **Combine references**.
 
-- **Separate the prompt into parts.** Name the picture, use and framing. Keep the subject, action, expression, setting and light in the concept. Put only the shared visual treatment in the editable style block. Give layout, exclusions, background and transparency their own instructions. A style swap should leave the same character doing the same thing in the same place.
-- **Describe what is visible.** Name the medium, shapes, line, colour and shading. “Layered shadows, warm midtones and bright highlights” works across builds. A character’s build belongs with that character. Leave out explanations of what the shading is supposed to achieve.
-- **Separate the change from what stays fixed.** In an edit, say what may move or change, then list the details to preserve. Give each permitted input a number and one job. For a sheet, input 1 supplies cells, scale and ground position. Input 2 supplies the character, markings, clothes and kit. The splash scenery stays out. The reference policy in section 3 still applies.
-- **Separate the panels too.** For a sheet or split canvas, specify the regions, reading order, dividers and which regions are opaque or transparent. These are our layout rules in section 3. For API calls, set the size, quality, format and background in the request. Check the returned dimensions and alpha in code.
-- **Change one thing per comparison.** Save the original prompt, settings, references and output. Swap only the style block, hold the rest fixed and compare at play size. Check the full rendered text for conflicts before drawing. Add a new constraint only for a specific problem. Follow section 7 for review.
+**What the guide recommends**
+
+- Name the intended image and its use. Describe what the viewer can see, including the medium, framing, scale, action, materials, colour and light where relevant.
+- Choose a format that is easy to revise. A short paragraph can be enough. For a complex image, group related details under clear labels.
+- For edits, separate the requested change from what must stay fixed. Identify each reference by number and purpose. Specify which details to carry over.
+- Compare results before adding instructions. Change one thing at a time. Use the request settings for output controls and verify the returned image, including alpha when transparency matters.
+
+**How we write a shared style**
+
+1. **Start with the fewest words that distinguish the look.** Choose concrete cues for medium, line, shape, colour and shading. Keep a precise detail when it defines the style. There is no target word count.
+2. **Keep the style reusable.** Ask whether each phrase still fits a very different subject drawn in the same style. “Layered shadows, warm midtones and bright highlights” describes how to shade many different subjects. A list of muscles to shade belongs to a particular figure. Omit the explanation of what the shading should accomplish.
+3. **Give each instruction one home.** Keep the following parts independently editable. Use the parts the picture needs. A style change should leave the same subject doing the same thing in the same composition.
+
+| Part | What belongs here |
+|---|---|
+| Style | The visual treatment shared across subjects. Include proportions when they define the look. |
+| Subject and scene | Identity, build, action, expression, setting, materials and the light of this moment. |
+| Composition and delivery | View, placement, relative scale, reading order, panel boundaries, background and transparency. |
+| Edit and constraints | What changes, what stays fixed, required exclusions and the role of each permitted input. |
+
+**How we compare styles**
+
+Keep the original prompt, references, settings and result. Swap only the style block. Try the same wording on contrasting subjects and judge them at the size the player sees. Read the assembled prompt for conflicts. If a result misses the mark, first remove conflicting instructions, then test one concrete change. Keep a new detail in the shared block only if it helps across the intended range.
+
+The guide informs the method. [Section 3](#3-rules-for-every-picture) sets the game’s rules on references and layout. [Section 7](#7-how-art-is-made-and-checked) governs generation and review.
 
 ### Prompt lines
 
@@ -121,7 +141,7 @@ Keep the magenta sheet and let the game add the effects (D-1245).
 
 ## 5. Writing an image prompt: what makes a picture look good
 
-Use section 2’s illustration line for splashes, portraits and scenes, Shaded Mini for sprites, and the icon treatment for icons and chibis. Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
+Use section 2’s illustration line for splashes, portraits and scenes, Shaded Mini for sprites, and the icon treatment for icons and chibis. Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). Code assembles each prompt from the concept and the [shared style](#before-changing-or-testing-a-style) (pt 1705). The table below describes a scene with people. Other compositions use the applicable parts and their own layout rules. The scene word count applies only to the scene description.
 
 | # | Line | What it says | Source |
 |---|---|---|---|
@@ -178,7 +198,7 @@ Moved from the samples SOP (now [prompts.md](prompts.md) Part 2, which keeps the
 - **No re-rolls on placeholder runs**; otherwise propose re-rolls for the designer's pick. No dollar cap on a task the designer gave (pts 170, 307).
 - **A refused picture** is held, never reworded to slip past the filter (D-1259).
 - **Existing art stays** until a run replaces it; a text change never triggers a redraw; keep originals, prompts and receipts (D-1269 archive in B2; game files in airaider-assets, D-1247).
-- **A fault fixed for one art type becomes a rule for all** at once (memory, pt 1077).
+- **Share the principle across art types** (pts 1077, 1798). Record what generalizes here. Each content session applies it to its own prompts.
 
 ## 8. Icons and small art
 
@@ -197,7 +217,7 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 
 **Current rules.** The three styles in [section 2](#2-the-finishes) apply across the game (pts 1783, 1787, 1789, 1791, 1793–1794). Clean Cel B replaces C everywhere, including events. Keep “richly detailed” and the full setting. Dialogue portraits have native transparency. Shaded Mini applies to friendly and enemy sprites alike (pt 1797). Icons and chibis share the third style and keep [the existing rules](#8-icons-and-small-art) while their v6 examples are reviewed. Existing art stays until a redraw is requested.
 
-**Proposed review order** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The compact shared wording and quieter idle are approved but have yet to be drawn together. Compare enemies against the same fixed squad. See the [prompt audit and proposals](../../experiments/E-0581-image-prompt-audit-across-the-three-game-styles/README.md) before reusing older builders. Use [section 7](#7-how-art-is-made-and-checked) for generation.
+**Proposed review order** for the [Art Page](https://chatgpt.com/space/page_db1a3d2b5eec819191ecbe20b38f8e47). The designer picked Shaded Mini in E-0580. The compact shared wording and quieter idle are approved but have yet to be drawn together. Compare enemies against the same fixed squad. Use the [shared comparison method](#before-changing-or-testing-a-style) and [generation rules](#7-how-art-is-made-and-checked). Existing art is a starting point for the open v6 reviews below.
 
 | Review | What to show | What to judge |
 |---|---|---|
@@ -213,8 +233,8 @@ Keep effects in code. A banner symbol or map pin belongs with icons, a painted l
 
 - **A designer ruling first becomes a D-1103 point** (`node tools/rec.mjs point`), quoting the designer verbatim; then the rule is rewritten in its one home here, citing the point. Rewrite the line, never append a dated note (pt 1689).
 - **One rule, one place.** A rule for every picture lives here; a rule for one kind lives on that kind's page (table in section 1). The old pages only point here: add no rule to them.
-- **A fix for one art type becomes a rule for all** (section 7): move it up here at once.
-- **A wording change reaches the code.** Follow [the style comparison method](#before-changing-or-testing-a-style) first. Edit the illustration style once in the file linked in section 2. Run E-0557 `check.mts` and the unit art prompt tests. Edit the sprite fields linked in section 2. Check the assembled prompt in `v5/src/unitart/prompts.ts` and the offline output.
+- **Keep style reviews at the level of shared principles** (pt 1798). Leave individual fixes to the relevant content session. Older examples document their original experiment. A pending v6 review is an open design question.
+- **When implementing approved prompt wording**, follow [the style comparison method](#before-changing-or-testing-a-style) first. Edit the illustration style once in the file linked in section 2. Run E-0557 `check.mts` and the unit art prompt tests. Edit the sprite fields linked in section 2. Check the assembled prompt in `v5/src/unitart/prompts.ts` and the offline output.
 - **Lessons from a run** go to [findings.md](../findings.md) (`rec.mjs finding`). A lesson that changes how prompts are written also goes into section 5.
 - **Places**: edit the sources (the location concepts, E-0553 `places.jsonl`, the extras in E-0561 `build.py`), then rebuild: `python3 build.py build` in E-0561. Never edit `places.json` by hand.
 - **Restrictions**: update the table in [unit-art section 11](unit-art.md#11-restrictions-under-review) and the samples page.
