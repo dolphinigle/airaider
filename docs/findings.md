@@ -308,6 +308,7 @@ Rules:
 - **Compare token counts as well as rates when pricing images.** On three matched requests, 2.6 Flare and Sunburst had identical costs at each quality. The three outputs on either model cost $0.09479 at Low and $0.14312 at Medium, against $0.06320 for 2.5 Sunburst Medium. (E-0574)
 - **The five 2.5 High images matched the 2.6 High token counts for the same requests.** The sheet, Clean Cel unit and Clean Cel event together cost an estimated $0.16705 on either model. (E-0576)
 - **Keep “richly detailed” in the Clean Cel B opening by designer choice (pt 1794).** Concrete material and lighting instructions still yielded a detailed town square without it. Composition also varied in the two pairs. (E-0577)
+- **The enemy layout yielded ten clean cuts for each of six Chunky Mini sheets, including a flying insect and an arachne.** Check held gear across damage poses too. The Breaker's hammer head vanishes in Hurt despite passing the edge checks. (E-0578)
 
 ## Doesn't work
 
