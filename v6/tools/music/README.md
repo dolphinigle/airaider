@@ -1,6 +1,6 @@
 # Add music to Airaider
 
-The v5 browser game and v6 Godot music director read the same [catalog](../../apps/game/music/library.json). The library has 717 distinct recordings, including 379 hold recordings: spring 102, summer 101, autumn 88 and winter 88. Every season needs a nonempty pool; musical fit takes priority over a fixed seasonal count (D-1274). Each hold recording belongs to exactly one season, each terrain has at least ten quest scores, and the library includes two victory fanfares. There is no upper count limit. The final [Ogg Vorbis masters](../../apps/game/music/audio) work offline.
+The v5 browser game and v6 Godot music director read the same [catalog](../../apps/game/music/library.json). The library has 701 distinct recordings, including 375 hold recordings: spring 100, summer 99, autumn 88 and winter 88. Every season needs a nonempty pool; musical fit takes priority over a fixed seasonal count (D-1274). Each hold recording belongs to exactly one season, each terrain has at least ten quest scores, and the library includes two victory fanfares. There is no upper count limit. The final [Ogg Vorbis masters](../../apps/game/music/audio) work offline.
 
 ## Musical reference
 
@@ -46,6 +46,8 @@ Dia Scriost belongs to quest combat, not the seasonal hold (D-1103 point 1460; [
 Cold Morning was rejected by the designer and replaced at the winter hold with PeriTune’s *Glimmering Woods*, sharing its existing exploration recording ([E-0513](../../../experiments/E-0513-replace-cold-morning-in-the-winter-hold-playlist/README.md), D-1103 point 1468). Keep Cold Morning out of future additions.
 
 Journey To Ascend was rejected by the designer and replaced at the autumn hold with Alexander Nakarada’s *One Bard Band*, sharing its existing exploration recording ([E-0524](../../../experiments/E-0524-replace-journey-to-ascend-in-the-autumn-hold-playlist/README.md), D-1103 point 1542). Keep Journey To Ascend out of future additions.
+
+Every recording must be free of non-commercial, share-alike and no-derivatives terms, in its file tags as well as on its page; a conflict between the two rules it out (D-1103 point 1843: the designer, "dont want to take risks like that"). So SketchyLogic's *War of the Arcane* (its MP3s say CC BY-NC-SA 3.0, the Jamendo release, though the OpenGameArt page says CC BY 3.0) and John Bartmann's *Public Domain Soundtrack Music Album One* (tagged CC BY-NC-ND 4.0) were removed; do not add them back. Read a candidate's embedded tags (`ffmpeg -i FILE -f ffmetadata -`) before adding it.
 
 Moorland was rejected by the designer and replaced at the autumn hold with PeriTune’s *Minstrel*, sharing its existing exploration recording ([E-0525](../../../experiments/E-0525-replace-moorland-in-the-autumn-hold-playlist/README.md), D-1103 point 1544). Keep Moorland out of future additions.
 

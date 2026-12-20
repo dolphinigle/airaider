@@ -94,18 +94,17 @@ try {
   assert(!await page.evaluate(id => window.music.some(m => m.currentSrc.includes(id)), pair.exploration.id));
   await page.getByTestId('run-speed').getByText('4×').click();
   await page.getByTestId('run-check').waitFor({ timeout: 90000 });
-  const explore = await playing([pair.exploration.id]);
-  assert.equal(await questTrack.getAttribute('title'), `${pair.exploration.title} — ${pair.exploration.artist}`);
-  await parked(battle);
+  // D-1103 point 1837: one track a quest: the battle recording keeps playing through the check room
+  assert.equal(await playing([pair.battle.id]), battle);
+  assert.equal(await questTrack.getAttribute('title'), `${pair.battle.title} — ${pair.battle.artist}`);
   const savedBattle = await cursor(battle);
   await page.getByTestId('run-boss').waitFor({ timeout: 90000 });
   assert.equal(await playing([pair.battle.id]), battle);
   assert.equal(await questTrack.getAttribute('title'), `${pair.battle.title} — ${pair.battle.artist}`);
-  assert.equal(await page.locator('.qp.fighting').count(), 0, 'Boss intro must already have battle music');
-  await parked(explore);
   assert(await cursor(battle) > savedBattle + 0.5);
+  assert(!await page.evaluate(id => window.music.some(m => m.currentSrc.includes(id)), pair.exploration.id), 'The exploration recording must never load');
   await page.locator('.qp.fighting').waitFor({ timeout: 90000 });
-  console.log('Battle music led the first room and resumed before boss attacks at %ss', savedBattle.toFixed(2));
+  console.log('Battle music played the whole quest without a switch (%ss at the check room)', savedBattle.toFixed(2));
   const fanfares = lib.victory.map(t => t.id);
   let fanfare, beforeReward;
   if (process.argv.includes('--skip-boss')) {
@@ -135,12 +134,11 @@ try {
     assert.equal(await playing(spring), baseMusic, 'Continue restarted the seasonal track');
   }
   await parked(battle);
-  await parked(explore);
   await page.locator('[data-testid="settings-btn"] button').click();
   await page.getByRole('button', { name: /Title screen/ }).click();
   await page.waitForFunction(() => window.music.every(m => m.paused && !m.hasAttribute('src')));
   assert.deepEqual(errors, []);
-  console.log('Passed seasonal hold, credits, two fights, victory, return and title exit.');
+  console.log('Passed seasonal hold, credits, one track through the quest, victory, return and title exit.');
 } finally {
   await browser.close();
 }
