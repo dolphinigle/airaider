@@ -946,3 +946,7 @@ The designer (2026-12-17), verbatim: "broker office needs to be reworked complet
 The designer (2026-12-19, D-1103 pt 1803), verbatim, “pls add todo for the event writer: the mercs shown on event should pick pose dependsing on what the evnet is.”
 
 For each merc sprite on an event card, choose an existing pose that fits what that merc is doing or how they react. Two mercs in the same incident may need different poses. Carry those choices from the [event writer’s pass](design/events.md#how-events-are-made-now-e-0553) to the cast shown on the card.
+
+## FT-111 — v6: one music a quest, not two
+
+The designer (2026-12-20), verbatim: "add a todo: for v6 quests, we just want one music instead of two musics." / "so just use the same music for the non battl ean db attle. quests are too short to have two music". Today each quest score is an exploration and battle pair that crossfade at every room ([D-1233](decisions/D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md), the [music authoring guide](../v6/tools/music/README.md), `v6/apps/game/music/music_director.gd`). Owed in v6: one track plays the whole quest, through the walking rooms and the fights alike, with no switch between them. Choose which recording each terrain and named site keeps. Then update the catalog, the director's `set_combat` handling, the authoring guide and D-1233.
