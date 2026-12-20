@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Base screen concept art</title>
+<meta name="claude:search" content="A gallery of painted concept art for a fantasy mercenary-fort management game's base screen. Each round is a tab of full-screen paintings with what to judge in each; click a painting to see it at full size. Like a game art review board.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Philosopher:wght@700&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4efe4,#111a2e);--panel:light-dark(#fffaf0,#18233c);--ink:light-dark(#1b2333,#ece6d8);--dim:light-dark(#5a6275,#a8b0c2);--gold:light-dark(#a77514,#e3b552);--red:#d4482c;--line:light-dark(#dccfb4,#2b3a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1240px;margin:0 auto;padding:0 16px}
+header{padding-top:28px}
+h1{font:700 clamp(32px,5vw,48px)/1.05 Philosopher,Georgia,serif;margin:0 0 6px}
+h2{font:700 24px/1.2 Philosopher,Georgia,serif;margin:0 0 6px}
+.sub{color:var(--dim);margin:0 0 18px;max-width:70ch}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:2px solid var(--line);margin-bottom:18px}
+.tabs button{font:700 15px "Nunito Sans",sans-serif;padding:10px 18px;min-height:44px;border:0;border-radius:8px 8px 0 0;background:transparent;color:var(--dim);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--gold);color:#16120a}
+.tabs button:focus-visible,.nav button:focus-visible,.thumbs button:focus-visible{outline:3px solid var(--red);outline-offset:2px}
+.round{display:none}.round.on{display:block}
+.stage{position:relative;background:#000;border-radius:10px;overflow:hidden;aspect-ratio:16/9}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;height:100%;scrollbar-width:none}
+.track::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;scroll-snap-align:start;height:100%}
+.slide img{width:100%;height:100%;object-fit:contain;cursor:zoom-in;display:block}
+.slide .wait{color:#a8b0c2;display:grid;place-items:center;height:100%;font-weight:700}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:12px 0}
+.nav button{min-width:44px;min-height:44px;border-radius:50%;border:2px solid var(--gold);background:var(--panel);color:var(--ink);font-size:20px;cursor:pointer}
+.cap{flex:1;text-align:center}
+.cap b{color:var(--gold);font:700 20px Philosopher,serif}
+.cap p{margin:2px 0 0;color:var(--dim)}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:24px}
+.thumbs button{padding:0;border:3px solid transparent;border-radius:8px;overflow:hidden;background:#000;cursor:pointer;aspect-ratio:16/9;min-height:44px}
+.thumbs button[aria-current=true]{border-color:var(--gold)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.notes{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:40px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.card ul{margin:6px 0 0;padding-left:20px}.card li{margin:3px 0}
+.card .q{color:var(--red);font-weight:700}
+@media(max-width:720px){.notes{grid-template-columns:minmax(0,1fr)}.thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.lb{position:fixed;inset:0;background:rgba(5,8,15,.94);display:none;overflow:auto;z-index:9}
+.lb.on{display:block}.lb img{display:block;margin:auto;max-width:none;width:max(100%,1672px);cursor:zoom-out}
+.lb .x{position:fixed;top:10px;right:14px;min-width:44px;min-height:44px;border-radius:50%;border:0;background:var(--gold);color:#16120a;font-size:22px;cursor:pointer}
+@media(prefers-reduced-motion:reduce){.track{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Base screen · concept art</h1>
+  <p class="sub">What the finished v6 Base (the Hold) could look like for the mercenary company, interface and all. Each round is a tab. Click a painting to see it full size.</p>
+  <nav class="tabs" role="tablist" id="tabs"></nav>
+</header>
+<main id="rounds"></main>
+<div class="lb" id="lb"><button class="x" id="lbx" aria-label="Close">×</button><img id="lbimg" alt=""></div>
+<script>
+{
+const ROUND1 = {
+    id: 'round-1', name: 'Round 1',
+    pics: [
+      { f: 'A', t: 'The Gate, up close', q: 'Play zoom, three rooms across. Mercs come up the road through the Gate. Asked for: the farmer working behind the cabbages, the smith behind the anvil.' },
+      { f: 'B', t: 'Rooms of different sizes', q: 'Play zoom, high in the fort. Asked for: a Mess Hall two rooms wide and a Dormitory hall two storeys tall, among single rooms.' },
+      { f: 'C', t: 'The whole fort', q: 'Zoomed out. Asked for: five storeys up and five basements down around the central Gate.' },
+      { f: 'D', t: 'Week 3, Build mode', q: 'Asked for: a young fort with the Gate, Farm, Dormitory and War Room, and empty plots waiting to be built.' },
+    ],
+    brief: [
+      'The whole imagined screen with its interface, as concept art (pt 1813)',
+      'The Gate in the middle of the ground floor, mercs walking in from far down the road (1815, 1826)',
+      'Every room recognizable at a glance (1815)',
+      'Rooms may be 2×1 or 1×2; stacked Dormitories share one picture (1810)',
+      'Each room has its own foreground piece, with mercs working behind it (1810, 1818)',
+      'Four depths: the room, its foreground, the walkway, the walkway rail (1822)',
+      'Zoomable: three rooms across up close, a crowded 5-up, 5-down fort zoomed out (1822)',
+      'Golden hour as in 3B (1818); Clean Cel scenery, Shaded Mini mercs (1827)',
+    ],
+    ask: [
+      'Which view is closest to the game you want?',
+      'Do the rooms read without labels?',
+      'Does the walkway in front of the rooms work as the place mercs walk?',
+      'Is this the right amount of interface?',
+    ],
+  };
+const ROUNDS = [
+  ROUND1,
+  {
+    id: 'round-2', name: 'Round 2 · wide rooms',
+    pics: [
+      { f: 'A', t: 'The Gate, up close', q: 'Same brief as round 1, now with every room bay 16:9 like the game (480 × 270): three bays fill the width, three storeys the height.' },
+      { f: 'B', t: 'Rooms of different sizes', q: 'Wide 16:9 bays. A Mess Hall two bays wide, a Dormitory hall two storeys tall, single rooms around them.' },
+      { f: 'C', t: 'The whole fort', q: 'Five up, five down, five wide 16:9 bays across, so the fort is about as wide as it is tall.' },
+      { f: 'D', t: 'Week 3, Build mode', q: 'Two storeys of five wide bays: Gate, Farm, Dormitory, War Room and empty plots.' },
+    ],
+    brief: ['Everything from round 1', 'Room bays 16:9, wider than tall, as in the game (D-1197); round 1 never said, so the model drew them narrow'],
+    ask: ['Is this the room width you want?', 'Which view is closest to the game you want?'],
+  },
+  {
+    id: 'room-1', name: 'One room · 4 layers',
+    pics: [
+      { f: 'A', t: 'The Smithy in play', q: 'All four layers in one view. Asked for: the smith behind the anvil (room foreground), a walker on the walkway in front of it (corridor), her shins behind the flower-box rail (corridor foreground).' },
+      { f: 'B', t: 'The layers pulled apart', q: 'Asked for: the room, worker, room foreground, corridor, walker and corridor foreground fanned out like the layers of a theatre set.' },
+      { f: 'C', t: 'Same room, mercs change', q: 'Asked for: empty; the smith at work; the smith plus a walker; a new smith plus another walker. The room art never changes.' },
+    ],
+    brief: ['Four layers: room, room foreground, corridor, corridor foreground; workers behind the room foreground, walkers behind the corridor foreground (pt 1822)', 'One room, as the designer asked (pt 1832). The Smithy, because the War Room has no worker Job', 'v5 geometry: the room 16:9, the walkway over its bottom fifth, mercs about half the room tall', 'The room art is reused; mercs come and go (pt 1812)'],
+    ask: ['Do the four depths read?', 'Is the walkway in front of the room clear enough as its own strip?', 'How much should the room foreground hide the worker?'],
+  },
+  {
+    id: 'room-2', name: 'Room · smaller rail, two workers',
+    pics: [
+      { f: 'A', t: 'Low rail', q: 'Asked for: a slim rail at the walkers\' ankles, inside the bottom seventh. Two smiths, each behind their own foreground piece: the elf at the quench trough, the dragonkin at the anvil.' },
+      { f: 'B', t: 'Sparse pieces', q: 'Asked for: only a flower box at each pillar and one small barrel, the walkway edge otherwise open. Same two smiths.' },
+      { f: 'C', t: 'Empty, one, two, plus a walker', q: 'Asked for: the same room with the low rail; empty, one smith, two smiths, two smiths plus a walker.' },
+    ],
+    brief: ['Corridor foreground smaller so it never hides the room (pt 1833)', 'Two workers in one room (the designer: "also demo with two workers")', 'Mercs pinned to v5\'s scale: about half the room, heads a third of the way down'],
+    ask: ['Low rail or sparse pieces?', 'Do two workers each behind their own piece read well?'],
+  },
+];
+const $ = id => document.getElementById(id);
+const tabs = $('tabs'), host = $('rounds');
+tabs.innerHTML = ROUNDS.map((r, i) => `<button role="tab" id="t-${r.id}" aria-selected="${i === ROUNDS.length - 1}" data-r="${r.id}">${r.name}</button>`).join('');
+host.innerHTML = ROUNDS.map(r => `<section class="round" id="${r.id}" role="tabpanel">
+  <div class="stage"><div class="track">${r.pics.map(p => `<div class="slide"><img src="img/${r.id}/${p.f}.jpg" alt="${p.f}: ${p.t}" loading="lazy" data-full="img/${r.id}/${p.f}.jpg"></div>`).join('')}</div></div>
+  <div class="nav"><button class="prev" aria-label="Previous">‹</button><div class="cap"></div><button class="next" aria-label="Next">›</button></div>
+  <div class="thumbs">${r.pics.map((p, i) => `<button data-i="${i}" aria-label="${p.f}: ${p.t}"><img src="img/${r.id}/${p.f}.jpg" alt="" loading="lazy"></button>`).join('')}</div>
+  <div class="notes">
+    <div class="card"><h2>What to judge</h2><ul>${r.ask.map(a => `<li class="q">${a}</li>`).join('')}</ul></div>
+    <div class="card"><h2>Built on your rulings</h2><ul>${r.brief.map(b => `<li>${b}</li>`).join('')}</ul></div>
+  </div>
+</section>`).join('');
+
+function show(id) {
+  for (const s of host.children) s.classList.toggle('on', s.id === id);
+  for (const b of tabs.children) b.setAttribute('aria-selected', b.dataset.r === id);
+  if (location.hash.slice(1) !== id) history.replaceState(null, '', '#' + id);
+}
+tabs.addEventListener('click', e => { const b = e.target.closest('button'); if (b) show(b.dataset.r); });
+const pick = () => { const h = location.hash.slice(1); show(ROUNDS.some(r => r.id === h) ? h : ROUNDS[ROUNDS.length - 1].id); };
+addEventListener('hashchange', pick); pick();
+
+for (const r of ROUNDS) {
+  const sec = $(r.id), track = sec.querySelector('.track'), cap = sec.querySelector('.cap'), th = [...sec.querySelectorAll('.thumbs button')];
+  let cur = 0;
+  const set = i => { cur = i; const p = r.pics[i]; cap.innerHTML = `<b>${p.f} · ${p.t}</b><p>${p.q}</p>`; th.forEach((b, j) => b.setAttribute('aria-current', j === i)); };
+  const go = i => { i = (i + r.pics.length) % r.pics.length; track.children[i].scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'start' }); set(i); };
+  sec.querySelector('.prev').onclick = () => go(cur - 1);
+  sec.querySelector('.next').onclick = () => go(cur + 1);
+  th.forEach(b => b.onclick = () => go(+b.dataset.i));
+  track.addEventListener('scroll', () => { const i = Math.round(track.scrollLeft / track.clientWidth); if (i !== cur) set(i); }, { passive: true });
+  track.addEventListener('click', e => { const im = e.target.closest('img'); if (im) { $('lbimg').src = im.dataset.full; $('lb').classList.add('on'); } });
+  sec.goNext = go; sec.cur = () => cur;
+  set(0);
+}
+addEventListener('keydown', e => {
+  if (e.key === 'Escape') $('lb').classList.remove('on');
+  const sec = host.querySelector('.round.on');
+  if (!sec || $('lb').classList.contains('on')) return;
+  if (e.key === 'ArrowRight') sec.goNext(sec.cur() + 1);
+  if (e.key === 'ArrowLeft') sec.goNext(sec.cur() - 1);
+});
+$('lb').addEventListener('click', () => $('lb').classList.remove('on'));
+}
+</script>
+</body>
+</html>
