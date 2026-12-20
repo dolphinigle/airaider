@@ -323,6 +323,7 @@ Rules:
 - **Give a picture's geometry as fractions of the frame and separate draws of its tiers agree within 0.05, close enough for one animation over all of them** (E-0600)
 - **Game-screen concept prompts drawn right on the first try when written as a finished screenshot (not 'concept art'), every interface word quoted, and every geometry fact stated (room shape, which bay gets which feature); a zero-context reader caught 5-7 real faults per round before drawing** (E-0602)
 - **In crowded super-deformed scenes, slim soft-faced figures read young; a shared line giving everyone adult builds plus a figure-by-figure Haiku age read on 2-3x crops caught and cleared them before anything was shown** (E-0603)
+- **Image checks of a whole-frame scene must tile the whole frame with overlap: tiles over the expected middle missed the outer rooms the model drew wider than asked, where several failing figures stood** (E-0605)
 
 ## Doesn't work
 
@@ -453,6 +454,7 @@ Rules:
 - **Counting four exported faces cannot confirm native transparency.** The Clean Cel 2.6 Low and Medium source PNGs contained no clear pixels despite successful splits. Three Medium exports still had no clear pixels. Check source and cut alpha separately. (E-0575)
 - **Native portrait delivery can fail despite correct layout.** Three of twelve subscription sheets had at most 1.27% near-clear pixels per exported face, including failures under both Clean Cel prompts. Measure the area of transparency alongside minimum alpha. In E-0591, a final instruction against a painted checkerboard still gave no clear source pixels. Specifying a transparent canvas with one painted panel succeeded on two subscription samples. Live reliability remains open. (E-0585, E-0591)
 - **Unstated geometry lets the image model choose: no room shape gave narrow rooms, unplaced facade features land on random bays, unstated storey counts drift (basements came out shallower)** (E-0603)
+- **In whole-base views of 40+ tiny chibi figures the image model draws some figures young, bare-chested or animal-headed unless each is ruled out by a named positive line (body build by people, faces human, shifts for captives); flags clustered in catgirls, slim elves, captive women and dragonkin women; a fixed figure line on adults alone did not hold** (E-0605)
 
 ## Open
 
