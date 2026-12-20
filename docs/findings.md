@@ -11,6 +11,7 @@ Rules:
 ## Works
 
 - **Audit exact music versions against their source grants.** E-0532 verified all 789 recordings’ original hashes and paid-game grants, including every selected PeriTune version and two independent publication dates before March 2026. A public media checkout also needs its own per-recording notices; game credits in another repository do not supply them locally. (E-0532)
+- **Read a music file's embedded licence tags, not only its page.** The hash and page audit passed 15 recordings whose own tags said CC BY-NC-SA or BY-NC-ND (a Jamendo release of an album OpenGameArt lists as CC BY; a Bartmann album now called CC0); the designer had them all removed, and the tag check (`ffmpeg -f ffmetadata`) is now part of adding a track. (E-0604, D-1103 point 1843)
 
 - **A cheap vision read is one lean call with the image inline.** Haiku through `claude -p` with stream-json, no tools, no settings and a one-line system prompt costs about $0.0013 and 8 s a read; through the Read tool it was about 49k tokens. (E-0398)
 - **Read a sheet once and map the answer onto its cuts.** One read of a four-cell curio sheet, mapped onto each cut, matched the per-cut reads to within 0.03 at a quarter of the calls. (E-0398)

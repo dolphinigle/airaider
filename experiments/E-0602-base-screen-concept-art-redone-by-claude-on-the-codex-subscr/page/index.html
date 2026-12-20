@@ -151,6 +151,16 @@ const ROUNDS = [
     brief: ['The facade follows the Gate\'s tier, along the rooms\' four-tier material ladder (pt 1838)', 'No roof between storeys; the roof only on top (pt 1838)', 'The 2×2 as two rooms above ground over two below, basement facade the same or different (pt 1838)'],
     ask: ['Same facade underground (A) or its own (B)?', 'Do the four tiers step up clearly (C)?', 'Do the storey bands work five floors high (D)?'],
   },
+  {
+    id: 'room-6', name: 'Fort · five columns, uneven',
+    pics: [
+      { f: 'A', t: 'Uneven heights', q: 'Asked for: five columns at 2, 4, 5, 3 and 2 storeys up and 1, 2, 2, 1 and 0 down, each with its own roof. Bays vary at random (windows, ivy, a shield, a crest, shutters), banners on only two. Basements in their own timber and stone facade with mine props.' },
+      { f: 'B', t: 'Uneven heights and room sizes', q: 'Asked for: the same fort, plus a Mess Hall two bays wide, a Dormitory two storeys tall and a Library two bays wide.' },
+      { f: 'C', t: 'Up close at the steps', q: 'Asked for: play zoom on the stepped top, three columns across. The varied bays and the roofs at each step up close.' },
+    ],
+    brief: ['Facade bays vary; banners on a few only (pt 1842)', 'Basements in their own facade, as round 5 D (pt 1842)', 'Five columns, uneven (pt 1842). My reading: uneven column heights, and in B also rooms of 2×1 and 1×2 (pt 1810)'],
+    ask: ['Is this the kind of uneven you meant: heights (A), sizes too (B), or something else?', 'Is the facade variety enough, or too busy?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');

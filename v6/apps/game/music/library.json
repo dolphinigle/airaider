@@ -132,10 +132,6 @@
       "label": "Juhani Junkala",
       "url": "https://opengameart.org/users/subspaceaudio"
     },
-    "SketchyLogic": {
-      "label": "SketchyLogic",
-      "url": "https://opengameart.org/users/sketchylogic"
-    },
     "Alexandr Zhelanov": {
       "label": "Alexandr Zhelanov",
       "url": "https://soundcloud.com/alexandr-zhelanov"
@@ -179,6 +175,66 @@
     "YouFulca": {
       "label": "音楽：ユーフルカ / YouFulca",
       "url": "https://youfulca.com/"
+    },
+    "Sudocolon": {
+      "label": "Sudocolon",
+      "url": "https://opengameart.org/users/sudocolon"
+    },
+    "nightm4re": {
+      "label": "nightm4re",
+      "url": "https://opengameart.org/users/nightm4re"
+    },
+    "Tausdei": {
+      "label": "Tausdei Music",
+      "url": "https://opengameart.org/users/tausdei"
+    },
+    "Clement Panchout": {
+      "label": "Clement Panchout",
+      "url": "https://opengameart.org/users/clement-panchout-composer"
+    },
+    "Bobjt": {
+      "label": "Bobjt",
+      "url": "https://opengameart.org/users/bobjt"
+    },
+    "Thimras": {
+      "label": "Thimras",
+      "url": "https://opengameart.org/users/thimras"
+    },
+    "Eldritch Grim": {
+      "label": "Eldritch Grim",
+      "url": "https://opengameart.org/users/eldritch-grim"
+    },
+    "Owlish Media": {
+      "label": "Owlish Media",
+      "url": "https://opengameart.org/users/owlishmedia"
+    },
+    "PolygonDan": {
+      "label": "PolygonDan",
+      "url": "https://opengameart.org/users/polygondan"
+    },
+    "Machine": {
+      "label": "Machine",
+      "url": "https://opengameart.org/users/machine"
+    },
+    "Eddie Hoyt": {
+      "label": "Eddie Hoyt (minininja)",
+      "url": "https://opengameart.org/users/minininja"
+    },
+    "Spring Spring": {
+      "label": "Spring Spring",
+      "url": "https://opengameart.org/users/spring-spring"
+    },
+    "Jon K. Fite": {
+      "label": "Jon K. Fite",
+      "url": "https://opengameart.org/users/jkfite01"
+    },
+    "ARoachIFoundOnMyPillow": {
+      "label": "ARoachIFoundOnMyPillow",
+      "url": "https://opengameart.org/users/aroachifoundonmypillow"
+    },
+    "nene": {
+      "label": "nene",
+      "url": "https://opengameart.org/users/nene"
     }
   },
   "hold": [
@@ -1502,30 +1558,6 @@
       "credit_note": "Western Skies album licence and credit: https://freemusicarchive.org/music/John_Bartmann/western-skies/"
     },
     {
-      "id": "hold-bartmann-earning-happiness",
-      "title": "Earning Happiness",
-      "artist": "John Bartmann",
-      "license": "CC0 1.0",
-      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/earning-happiness/",
-      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_04_-_Earning_Happiness.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "d75937b87f8ad440d7655d33b5ffbd36e374ac71ad794976fdebd325541ae628"
-    },
-    {
-      "id": "hold-bartmann-mad-hatter-tea-party",
-      "title": "Mad Hatter Tea Party",
-      "artist": "John Bartmann",
-      "license": "CC0 1.0",
-      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/mad-hatter-tea-party/",
-      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_01_-_Mad_Hatter_Tea_Party.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "b8763715e6bae776b5ed0bdfcc7ab789236630bb13329fd0de476b6a255a7906"
-    },
-    {
       "id": "hold-bartmann-running-through-the-fields",
       "title": "Running Through the Fields",
       "artist": "John Bartmann",
@@ -2150,30 +2182,6 @@
       ],
       "source_sha256": "f4e702aaf150dd072594a2ea99725bd456716a778e7430699fee593a768d2de7",
       "credit_note": "Western Skies album licence and credit: https://freemusicarchive.org/music/John_Bartmann/western-skies/"
-    },
-    {
-      "id": "hold-bartmann-balkan-gypsy-party",
-      "title": "Balkan Gypsy Party",
-      "artist": "John Bartmann",
-      "license": "CC0 1.0",
-      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/balkan-gypsy-party/",
-      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_06_-_Balkan_Gypsy_Party.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "818a27b6158b402cf8000b516c9cdbbf2a8056661406f9bd6cb5721508550a61"
-    },
-    {
-      "id": "hold-bartmann-bouncy-gypsy-beats",
-      "title": "Bouncy Gypsy Beats",
-      "artist": "John Bartmann",
-      "license": "CC0 1.0",
-      "source": "https://freemusicarchive.org/music/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/bouncy-gypsy-beats/",
-      "download": "https://files.freemusicarchive.org/storage-freemusicarchive-org/music/ccCommunity/John_Bartmann/Public_Domain_Soundtrack_Music_Album_One/John_Bartmann_-_03_-_Bouncy_Gypsy_Beats.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "59bc640506ebbf88da85f8debfe2fb378d430b33023e80145d8d0e0164e9e13e"
     },
     {
       "id": "hold-bartmann-heart-of-the-old-country",
@@ -6265,14 +6273,13 @@
       "id": "sanctum-09",
       "terrain": "sanctum",
       "exploration": {
-        "id": "quest-sketchylogic-sacred-omen",
-        "title": "Sacred Omen",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "11 - Sketchy Logic - Sacred Omen.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+        "id": "peritune-complete-departure",
+        "title": "Departure",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2015/06/12/departure/",
+        "download": "https://peritune.com/music/PerituneMaterial_Departure.mp3",
+        "source_sha256": "a19f5af7099ab13143ee0807deefdd3efbccc056128704cdcf340b193787015d"
       },
       "battle": {
         "id": "quest-alexandr-zhelanov-battle-theme-5",
@@ -6338,30 +6345,6 @@
       "id": "wilderness-07",
       "terrain": "wilderness",
       "exploration": {
-        "id": "quest-sketchylogic-golden-green-hills",
-        "title": "Golden-Green Hills",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "03 - Sketchy Logic - Golden-Green Hills.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
-      },
-      "battle": {
-        "id": "quest-hitctrl-rpg-to-arms-battle-music-1",
-        "title": "RPG – To Arms! Battle Music 1",
-        "artist": "HitCtrl",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/rpg-to-arms-battle-music-1",
-        "download": "https://opengameart.org/sites/default/files/RPG%20-%20To%20Arms%21%20Battle%20Music%201.mp3",
-        "source_sha256": "c202566a93d5cb5d3e92e981be7b5640993c81b512cd9f690f16a12796971ba8",
-        "entry_seconds": 0.0
-      }
-    },
-    {
-      "id": "wilderness-08",
-      "terrain": "wilderness",
-      "exploration": {
         "id": "quest-juhani-junkala-marshlands",
         "title": "Marshlands",
         "artist": "Juhani Junkala",
@@ -6372,14 +6355,13 @@
         "source_sha256": "f5b126c8eab419bf8100da6da2f35b13932f06478033d4385af0abb1a71e8cf7"
       },
       "battle": {
-        "id": "quest-sketchylogic-on-silver-wings",
-        "title": "On Silver Wings",
-        "artist": "SketchyLogic",
+        "id": "quest-hitctrl-rpg-to-arms-battle-music-1",
+        "title": "RPG – To Arms! Battle Music 1",
+        "artist": "HitCtrl",
         "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "04 - Sketchy Logic - On Silver Wings.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
+        "source": "https://opengameart.org/content/rpg-to-arms-battle-music-1",
+        "download": "https://opengameart.org/sites/default/files/RPG%20-%20To%20Arms%21%20Battle%20Music%201.mp3",
+        "source_sha256": "c202566a93d5cb5d3e92e981be7b5640993c81b512cd9f690f16a12796971ba8",
         "entry_seconds": 0.0
       }
     },
@@ -6501,31 +6483,6 @@
         "download": "https://peritune.com/music/PerituneMaterial_Rapid3.mp3",
         "source_sha256": "b4b44cb853a929094bbdc667d7b5a65cb0b9d633e76d27a7b794bc93788a548a",
         "entry_seconds": 2.14
-      }
-    },
-    {
-      "id": "mountains-frozen-north-09",
-      "terrain": "mountains-frozen-north",
-      "exploration": {
-        "id": "quest-sketchylogic-one-true-path",
-        "title": "One True Path",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "15 - Sketchy Logic - One True Path.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
-      },
-      "battle": {
-        "id": "quest-sketchylogic-taste-my-blade",
-        "title": "Taste My Blade",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "08 - Sketchy Logic - Taste My Blade.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
-        "entry_seconds": 0.0
       }
     },
     {
@@ -6757,14 +6714,18 @@
       "id": "wastes-09",
       "terrain": "wastes",
       "exploration": {
-        "id": "quest-sketchylogic-shop-of-the-arcane",
-        "title": "Shop of the Arcane",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "07 - Sketchy Logic - Shop of the Arcane.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+        "id": "musmus-bgm-040",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_17.html#BGM-040",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-040.ogg",
+        "source_sha256": "7e4ced00e42f95341694297ced5528b98ca68249a5af1d0448d2a180fe009bfc",
+        "title": "People of the Grasslands",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 13.99952380952381,
+        "clip_seconds": 118.85716553287982,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 草原の民. Selected composer-authored loop body from 13.999524s for 118.857166s; original source retained."
       },
       "battle": {
         "id": "quest-alexandr-zhelanov-battle-theme-4",
@@ -6783,14 +6744,13 @@
       "id": "wastes-10",
       "terrain": "wastes",
       "exploration": {
-        "id": "quest-sketchylogic-no-man-s-desert",
-        "title": "No Man’s Desert",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "10 - Sketchy Logic - No man_s Desert.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+        "id": "peritune-complete-desert",
+        "title": "Desert",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2017/07/19/desert/",
+        "download": "https://peritune.com/music/PerituneMaterial_Desert.mp3",
+        "source_sha256": "2be78b34a9f5a3ce44978d2825f524309eeb271d2caae53bc84f3960dfaa6282"
       },
       "battle": {
         "id": "quest-peritune-rapid2",
@@ -6847,31 +6807,6 @@
         "source": "https://opengameart.org/content/jrpg-epic-rock-battle-theme-1",
         "download": "https://opengameart.org/sites/default/files/jrpg_battle_full_0.mp3",
         "source_sha256": "811ae1740c3f4875f860f5f22e415bd56674605aa856de6d1bb09634b951729f",
-        "entry_seconds": 0.0
-      }
-    },
-    {
-      "id": "ruins-08",
-      "terrain": "ruins",
-      "exploration": {
-        "id": "quest-sketchylogic-the-forgotten-land",
-        "title": "The Forgotten Land",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "09 - Sketchy Logic - The Forgotten Land.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
-      },
-      "battle": {
-        "id": "quest-sketchylogic-duel-with-the-angel-slayer",
-        "title": "Duel with the Angel Slayer",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "12 - Sketchy Logic - Duel with the Angel Slayer.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
         "entry_seconds": 0.0
       }
     },
@@ -7123,14 +7058,13 @@
       "id": "stronghold-09",
       "terrain": "stronghold",
       "exploration": {
-        "id": "quest-sketchylogic-shop-of-steel",
-        "title": "Shop of Steel",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "13 - Sketchy Logic - Shop of Steel.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76"
+        "id": "peritune-complete-creep",
+        "title": "Creep",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2022/06/28/creep/",
+        "download": "https://peritune.com/music/PerituneMaterial_Creep.mp3",
+        "source_sha256": "99341d1bf2ea805d4d8cb737dfba155ab7edc12eb7696569e17baca28a4f2a90"
       },
       "battle": {
         "id": "quest-juhani-junkala-preparing-for-battle",
@@ -7214,31 +7148,6 @@
         "download": "https://peritune.com/music/PerituneMaterial_Rapid.mp3",
         "source_sha256": "1a58f0b329da80692b6f72c752115d6fed6ee57a48aa292a101dcc0e83793e7a",
         "entry_seconds": 0.0
-      }
-    },
-    {
-      "id": "otherworld-08",
-      "terrain": "otherworld",
-      "exploration": {
-        "id": "quest-juhani-junkala-whispers-from-beyond",
-        "title": "Whispers From Beyond",
-        "artist": "Juhani Junkala",
-        "license": "CC0 1.0",
-        "source": "https://opengameart.org/content/jrpg-pack-3-evil",
-        "download": "https://opengameart.org/sites/default/files/JRPG%20Music%20Pack%20%233%20%5BEvil%5D%20by%20Juhani%20Junkala.zip",
-        "archive_member": "Evil5 - Whispers From Beyond.ogg",
-        "source_sha256": "9f01fafed371d5f5cfdc29fcd4f2df117d4cf733633f667e66c1839f45f7ac71"
-      },
-      "battle": {
-        "id": "quest-sketchylogic-destroy-the-divine",
-        "title": "Destroy the Divine",
-        "artist": "SketchyLogic",
-        "license": "CC BY 3.0",
-        "source": "https://opengameart.org/content/war-of-the-arcane-18-rpg-tracks",
-        "download": "https://opengameart.org/sites/default/files/WaroftheArcane.zip",
-        "archive_member": "16 - Sketchy Logic - Destroy the Divine.mp3",
-        "source_sha256": "2fdf5238400268576f331ef989034f65617a5f2728d789cc6b16a2827439bb76",
-        "entry_seconds": 9.88
       }
     },
     {
@@ -9619,17 +9528,17 @@
     "wilderness/celestials": "score-musmus-bgm-158",
     "wilderness/constructs": "wilderness-04",
     "wilderness/cultists": "peritune-score-moonforest",
-    "wilderness/demons": "wilderness-08",
+    "wilderness/demons": "peritune-score-deep-woods",
     "wilderness/devils": "wilderness-05",
     "wilderness/dragon-throne": "wilderness-10",
     "wilderness/dragons": "wilderness-09",
-    "wilderness/eastern-empire": "wilderness-08",
+    "wilderness/eastern-empire": "peritune-score-deep-woods2",
     "wilderness/eldritch": "wilderness-02",
     "wilderness/elven-woods": "score-youfulca-dungeon-primal-prayer",
     "wilderness/ensorcelled-thralls": "wilderness-05",
     "wilderness/gargoyles": "wilderness-04",
     "wilderness/ghosts": "wilderness-10",
-    "wilderness/golems": "wilderness-08",
+    "wilderness/golems": "peritune-score-deep-woods3",
     "wilderness/greenskins": "peritune-score-deep-woods5",
     "wilderness/inquisitors": "wilderness-07",
     "wilderness/insects": "wilderness-01",
@@ -9652,7 +9561,7 @@
     "mountains-frozen-north/bandits": "score-youfulca-stage-wild-road",
     "mountains-frozen-north/beasts": "peritune-score-deep-valley2",
     "mountains-frozen-north/catfolk-bazaar": "mountains-frozen-north-01",
-    "mountains-frozen-north/celestials": "mountains-frozen-north-09",
+    "mountains-frozen-north/celestials": "mountains-frozen-north-07",
     "mountains-frozen-north/constructs": "mountains-frozen-north-10",
     "mountains-frozen-north/cultists": "mountains-frozen-north-02",
     "mountains-frozen-north/demons": "mountains-frozen-north-10",
@@ -9673,7 +9582,7 @@
     "mountains-frozen-north/northern-jarldom": "score-youfulca-stage-frozen-air",
     "mountains-frozen-north/orc-horde": "score-musmus-bgm-065",
     "mountains-frozen-north/plants": "mountains-frozen-north-08",
-    "mountains-frozen-north/skeletons": "mountains-frozen-north-09",
+    "mountains-frozen-north/skeletons": "peritune-score-deep-valley",
     "mountains-frozen-north/slavers": "mountains-frozen-north-01",
     "mountains-frozen-north/slimes": "peritune-score-limpid-water",
     "mountains-frozen-north/soldiers": "mountains-frozen-north-07",
@@ -9797,7 +9706,7 @@
     "ruins/beasts": "ruins-03",
     "ruins/catfolk-bazaar": "ruins-03",
     "ruins/celestials": "ruins-02",
-    "ruins/constructs": "ruins-08",
+    "ruins/constructs": "peritune-score-augury",
     "ruins/cultists": "ruins-10",
     "ruins/demons": "ruins-10",
     "ruins/devils": "ruins-02",
@@ -9809,11 +9718,11 @@
     "ruins/ensorcelled-thralls": "ruins-04",
     "ruins/gargoyles": "ruins-05",
     "ruins/ghosts": "ruins-07",
-    "ruins/golems": "ruins-08",
+    "ruins/golems": "peritune-score-legacy-ruins",
     "ruins/greenskins": "peritune-score-minstrel",
     "ruins/inquisitors": "ruins-02",
     "ruins/insects": "peritune-score-lost-place4",
-    "ruins/mermen": "ruins-08",
+    "ruins/mermen": "peritune-score-lost-place4",
     "ruins/northern-jarldom": "ruins-09",
     "ruins/orc-horde": "ruins-04",
     "ruins/plants": "ruins-01",
@@ -9951,14 +9860,14 @@
     "otherworld/eldritch": "peritune-score-nightmare",
     "otherworld/elven-woods": "score-youfulca-staqge-illusion-field",
     "otherworld/ensorcelled-thralls": "otherworld-09",
-    "otherworld/gargoyles": "otherworld-08",
+    "otherworld/gargoyles": "peritune-score-cnoc-lore",
     "otherworld/ghosts": "otherworld-04",
     "otherworld/golems": "otherworld-02",
     "otherworld/greenskins": "otherworld-05",
     "otherworld/inquisitors": "peritune-score-sacred-rite",
     "otherworld/insects": "otherworld-02",
     "otherworld/mermen": "otherworld-10",
-    "otherworld/northern-jarldom": "otherworld-08",
+    "otherworld/northern-jarldom": "peritune-score-doppel",
     "otherworld/orc-horde": "otherworld-05",
     "otherworld/plants": "peritune-score-doppel",
     "otherworld/skeletons": "peritune-score-glowing-moon-192k",
@@ -9972,7 +9881,7 @@
     "otherworld/vampires": "peritune-score-cnoc-lore",
     "otherworld/western-kingdom": "otherworld-03",
     "otherworld/wolfkin-tribes": "otherworld-04",
-    "otherworld/zombies": "otherworld-08"
+    "otherworld/zombies": "peritune-score-dream-and-reality"
   },
   "victory": [
     {
@@ -10000,6 +9909,398 @@
       "loop_start_seconds": 4.5556,
       "clip_seconds": 29.3298,
       "credit_note": "Edited to the opening fanfare and one refrain."
+    },
+    {
+      "id": "victory-wilderness-matthew-pablo-lively-meadow-victory-fanfare",
+      "title": "Lively Meadow Victory Fanfare",
+      "artist": "Matthew Pablo",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/lively-meadow-victory-fanfare-and-song",
+      "download": "https://opengameart.org/sites/default/files/Lively%20Meadow%20Collection_0.zip",
+      "archive_member": "Lively Meadow Collection/Lively Meadow Victory Fanfare.wav",
+      "source_sha256": "050b2e336fc8f25826d0a6621c8ab3e30b99f7ba91a7a12485e600f8bcbdf6ca",
+      "clip_seconds": 7.4476,
+      "loop_start_seconds": 1.8619,
+      "terrain": "wilderness"
+    },
+    {
+      "id": "victory-wilderness-syncopika-a-triumphant-theme-short-ver",
+      "title": "a triumphant theme (short ver.)",
+      "artist": "syncopika",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/a-triumphant-theme",
+      "download": "https://opengameart.org/sites/default/files/071914triumphanttheme%28shortver.%29_0.mp3",
+      "source_sha256": "2642dec11a09b93a8df4fe5e0a80f1bf2c1ad69ab743ce61ee8aeb558c4375da",
+      "clip_seconds": 31.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 7.75,
+      "terrain": "wilderness",
+      "credit_note": "Edited to 0–31 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-wilderness-emma-ma-triumphant",
+      "title": "Triumphant",
+      "artist": "Emma_MA",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/triumphant",
+      "download": "https://opengameart.org/sites/default/files/triumphant_0.mp3",
+      "source_sha256": "2da7ebd179e4564684b25d3c0704cb8fe5ee7ba7e7432517eae90ea89371778b",
+      "source_start_seconds": 1.5,
+      "clip_seconds": 23.5,
+      "loop_start_seconds": 5.875,
+      "terrain": "wilderness",
+      "credit_note": "Edited to 1.5–25 s."
+    },
+    {
+      "id": "victory-mountains-frozen-north-sudocolon-icy-level-up",
+      "title": "Icy Level Up",
+      "artist": "Sudocolon",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/icy-level-up",
+      "download": "https://opengameart.org/sites/default/files/Icy%20Level%20Up.mp3",
+      "source_sha256": "c211506200077c51ff2b9181104f01c5803a978f8957b92b31ee4d62cb8b57e5",
+      "clip_seconds": 7.0928,
+      "loop_start_seconds": 1.7732,
+      "terrain": "mountains-frozen-north"
+    },
+    {
+      "id": "victory-mountains-frozen-north-nightm4re-viking-march",
+      "title": "Viking March",
+      "artist": "nightm4re",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/viking-march",
+      "download": "https://opengameart.org/sites/default/files/viking-march.ogg",
+      "source_sha256": "275f8928ac84ee4edf6fad9b92ed7123f9070d6966818109d20dc51a581ff35a",
+      "clip_seconds": 41.1313,
+      "loop_start_seconds": 10.2828,
+      "terrain": "mountains-frozen-north"
+    },
+    {
+      "id": "victory-mountains-frozen-north-tausdei-varyag-war-drum",
+      "title": "Varyag War Drum",
+      "artist": "Tausdei",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/varyag-war-drum",
+      "download": "https://opengameart.org/sites/default/files/varyag_war_drum.ogg",
+      "source_sha256": "bf3e7ad02b3a1a0f889c2963f78f044e69102c2e8248367f73bd2bbdad89187c",
+      "source_start_seconds": 8.0,
+      "clip_seconds": 32.0,
+      "fade_out_seconds": 3.0,
+      "loop_start_seconds": 8.0,
+      "terrain": "mountains-frozen-north",
+      "credit_note": "Edited to 8–40 s with a 3 s fade-out."
+    },
+    {
+      "id": "victory-caves-undercity-clement-panchout-horror-unsettling-victory",
+      "title": "(Horror) Unsettling Victory",
+      "artist": "Clement Panchout",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/horror-unsettling-victory-loop",
+      "download": "https://opengameart.org/sites/default/files/clement_panchout_unsettling_victory_2019.wav",
+      "source_sha256": "d61735b9dc7f27e13908a7eca926637866ef02f5bf74e4cc9f752276cd0ed667",
+      "clip_seconds": 23.9948,
+      "loop_start_seconds": 5.9987,
+      "terrain": "caves-undercity"
+    },
+    {
+      "id": "victory-caves-undercity-bobjt-orcs-victorious-2024",
+      "title": "Orcs Victorious (2024)",
+      "artist": "Bobjt",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/orcs-victorious",
+      "download": "https://opengameart.org/sites/default/files/orcs_victorious_2024.ogg",
+      "source_sha256": "81cb617d57e30596e8a2b3395920ee40a7193c8d15baf465d3b173431e3da183",
+      "source_start_seconds": 30.0,
+      "clip_seconds": 30.0,
+      "loop_start_seconds": 7.5,
+      "terrain": "caves-undercity",
+      "credit_note": "Edited to 30–60 s."
+    },
+    {
+      "id": "victory-caves-undercity-musmus-jingle-008",
+      "title": "Jingle 008",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle_03.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-008.mp3",
+      "source_sha256": "6c6ef85e6482e7521b5842c5d9aa2bfd43c2f957040e797198e3380271046668",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 13.3908,
+      "loop_start_seconds": 3.3477,
+      "terrain": "caves-undercity",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル008."
+    },
+    {
+      "id": "victory-waterside-thimras-a-sailor-s-chant",
+      "title": "A sailor's chant",
+      "artist": "Thimras",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/a-sailors-chant",
+      "download": "https://opengameart.org/sites/default/files/oga_jam_menu_music_loopable_0.ogg",
+      "source_sha256": "f830d37ad4c15a31282dd792c050c36e16b97251d9a3b0150e8be645d75a1cc7",
+      "source_start_seconds": 13.0,
+      "clip_seconds": 14.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 3.5,
+      "terrain": "waterside",
+      "credit_note": "Edited to 13–27 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-waterside-eldritch-grim-pirate-adventure",
+      "title": "Pirate Adventure",
+      "artist": "Eldritch Grim",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/pirate-adventure",
+      "download": "https://opengameart.org/sites/default/files/pirate_adventure.wav",
+      "source_sha256": "54c3bff9b139054685cd3ecb62c2da8815496df5cc8df7c8888d97891dcb5640",
+      "clip_seconds": 21.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 5.25,
+      "terrain": "waterside",
+      "credit_note": "Edited to 0–21 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-waterside-owlish-media-smooth-guitar-fanfare",
+      "title": "Smooth Guitar Fanfare",
+      "artist": "Owlish Media",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/smooth-guitar-fanfare",
+      "download": "https://opengameart.org/sites/default/files/fanfare.wav",
+      "source_sha256": "ebe40c2ddc89c8175aaa3462230a763b6c4e5f6a4db77e674dae8d697ed9d4a8",
+      "clip_seconds": 7.1661,
+      "loop_start_seconds": 1.7915,
+      "terrain": "waterside"
+    },
+    {
+      "id": "victory-wastes-polygondan-desert-mystic",
+      "title": "Desert Mystic",
+      "artist": "PolygonDan",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/desertmystic-dynastic-egyptian-theme-cc0",
+      "download": "https://opengameart.org/sites/default/files/Desert_Mystic%20By%20Polygondan.zip",
+      "archive_member": "Desert Mystic.mp3",
+      "source_sha256": "9ae24816254f9631bd8c53de373db9346a83b9298d44be19d764e2970542d0fd",
+      "source_start_seconds": 17.0,
+      "clip_seconds": 23.0,
+      "loop_start_seconds": 5.75,
+      "terrain": "wastes",
+      "credit_note": "Edited to 17–40 s."
+    },
+    {
+      "id": "victory-wastes-machine-ancient-egypt",
+      "title": "Ancient Egypt",
+      "artist": "Machine",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/ancient-egypt",
+      "download": "https://opengameart.org/sites/default/files/ancient_egypt.mp3",
+      "source_sha256": "5a7dec609ba93c0a99795652b227c2096b445ab9c457d1ec9aa8d772c0447c53",
+      "source_start_seconds": 12.5,
+      "clip_seconds": 37.5,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 9.375,
+      "terrain": "wastes",
+      "credit_note": "Edited to 12.5–50 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-wastes-musmus-jingle-017",
+      "title": "Jingle 017",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle_02.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-017.mp3",
+      "source_sha256": "9cb41c4d45d77ba6bc1336aee01fd61ef7fceb004672854f262c5cdd651bb0fd",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 14.4357,
+      "loop_start_seconds": 3.6089,
+      "terrain": "wastes",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル017."
+    },
+    {
+      "id": "victory-ruins-jonathan-shaw-the-precipice-of-victory",
+      "title": "The Precipice of Victory",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/the-precipice-of-victory-rpg-orchestral-essentials-battle-results-music",
+      "download": "https://opengameart.org/sites/default/files/The%20Precipice%20of%20Victory%20MP3.zip",
+      "archive_member": "The Precipice of Victory MP3.mp3",
+      "source_sha256": "a6eb6c53b3324a4c7dc0a1450c50fee7b4692d30c3586d4b725e8a5c978a9e9f",
+      "clip_seconds": 30.0,
+      "fade_out_seconds": 3.0,
+      "loop_start_seconds": 7.5,
+      "terrain": "ruins",
+      "credit_note": "Edited to 0–30 s with a 3 s fade-out."
+    },
+    {
+      "id": "victory-ruins-jonathan-shaw-can-t-stop-winning",
+      "title": "Can't Stop Winning",
+      "artist": "Jonathan Shaw",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/cant-stop-winning-rpg-orchestral-essentials-battle-victory-music",
+      "download": "https://opengameart.org/sites/default/files/Can%27t%20Stop%20Winning%20MP3.zip",
+      "archive_member": "Can't Stop Winning MP3.mp3",
+      "source_sha256": "743f384f95fa9f5988ccfc2bf7e70107cd29f06fc3c3bd4f4966587a29c90ead",
+      "clip_seconds": 31.0,
+      "fade_out_seconds": 2.0,
+      "loop_start_seconds": 7.75,
+      "terrain": "ruins",
+      "credit_note": "Edited to 0–31 s with a 2 s fade-out."
+    },
+    {
+      "id": "victory-settlement-randommind-medieval-victory-theme",
+      "title": "Medieval: Victory Theme",
+      "artist": "RandomMind",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/medieval-victory-theme",
+      "download": "https://opengameart.org/sites/default/files/victory_0.mp3",
+      "source_sha256": "2d9efe57361c016ee8c86853abb8a5f58ba30d59dbae222537165c000eb080c4",
+      "clip_seconds": 29.0,
+      "loop_start_seconds": 7.25,
+      "terrain": "settlement",
+      "credit_note": "Edited to 0–29 s."
+    },
+    {
+      "id": "victory-settlement-eddie-hoyt-winner",
+      "title": "Winner",
+      "artist": "Eddie Hoyt",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/winner",
+      "download": "https://opengameart.org/sites/default/files/winner_0.ogg",
+      "source_sha256": "e7274101fea752cc2ad8e3aa12ff093aeda68adcb9c59a23609676a4654c7c3c",
+      "clip_seconds": 12.0,
+      "fade_out_seconds": 1.5,
+      "loop_start_seconds": 3.0,
+      "terrain": "settlement",
+      "credit_note": "Edited to 0–12 s with a 1.5 s fade-out."
+    },
+    {
+      "id": "victory-settlement-musmus-wine-break",
+      "title": "Wine Break",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-027.mp3",
+      "source_sha256": "85b889ce0cd12079e680f4b37d30912b960f57b40093899aad5bc39040c16d73",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 7.9051,
+      "loop_start_seconds": 1.9763,
+      "terrain": "settlement",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ワインブレイク."
+    },
+    {
+      "id": "victory-stronghold-spring-spring-fanfares-win-against-champion",
+      "title": "Fanfares: WIN AGAINST CHAMPION",
+      "artist": "Spring Spring",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/fanfares",
+      "download": "https://opengameart.org/sites/default/files/WIN_AGAINST_CHAMPION_0.ogg",
+      "source_sha256": "6af3e4d45e22c2b2e46d4fbb04ea3e691c1991f2199eef50283f5918c87b7766",
+      "clip_seconds": 10.0801,
+      "loop_start_seconds": 2.52,
+      "terrain": "stronghold"
+    },
+    {
+      "id": "victory-stronghold-jon-k-fite-fanfare-for-the-king",
+      "title": "Fanfare for the King",
+      "artist": "Jon K. Fite",
+      "license": "CC BY 3.0",
+      "source": "https://opengameart.org/content/fanfare-for-the-king",
+      "download": "https://opengameart.org/sites/default/files/Fanfare%20for%20the%20King.wav",
+      "source_sha256": "d18fd93eec71c63e390d636407d1ff1fc49865ff6908fac93873efe7201e331e",
+      "clip_seconds": 11.0891,
+      "loop_start_seconds": 2.7723,
+      "terrain": "stronghold"
+    },
+    {
+      "id": "victory-stronghold-cynicmusic-victory-fanfare-short",
+      "title": "Victory Fanfare Short",
+      "artist": "cynicmusic",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/victory-fanfare-short",
+      "download": "https://opengameart.org/sites/default/files/Heavy_ConceptB.wav",
+      "source_sha256": "cf7aca1193530c804f41a22cfd9a2813c25d3c244fa96ad88c88c6206daa033d",
+      "clip_seconds": 11.8318,
+      "loop_start_seconds": 2.9579,
+      "terrain": "stronghold"
+    },
+    {
+      "id": "victory-sanctum-aroachifoundonmypillow-victory-fanfare-church-organ",
+      "title": "Victory Fanfare (church organ)",
+      "artist": "ARoachIFoundOnMyPillow",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/victory-fanfare",
+      "download": "https://opengameart.org/sites/default/files/fanfare1_0.ogg",
+      "source_sha256": "c120cf8b3c60aacdcb9d48711aa250a701f6fe0ca97cd9a178daa9e3b9d5c4a1",
+      "clip_seconds": 6.8457,
+      "loop_start_seconds": 1.7114,
+      "terrain": "sanctum"
+    },
+    {
+      "id": "victory-sanctum-peritune-choir-chant2",
+      "title": "Choir Chant2",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2016/04/14/j_choir_chant1-3/",
+      "download": "https://peritune.com/Jingle/J_Choir_Chant1-3.zip",
+      "archive_member": "PerituneMaterial_J_Choir_Chant2.ogg",
+      "source_sha256": "7f85a9bbbdafd1eb03971950737bb125a407cc72620a2c934c4189e7e48d8061",
+      "clip_seconds": 9.1005,
+      "loop_start_seconds": 2.2751,
+      "terrain": "sanctum"
+    },
+    {
+      "id": "victory-sanctum-nene-hero-s-reprise",
+      "title": "Hero's Reprise",
+      "artist": "nene",
+      "license": "CC0 1.0",
+      "source": "https://opengameart.org/content/heros-reprise",
+      "download": "https://opengameart.org/sites/default/files/hero_reprise.ogg",
+      "source_sha256": "d84fdd82d483ac6051973f051afee114d2ecc5dc4fd564bac2c12722eb172f92",
+      "clip_seconds": 29.8846,
+      "loop_start_seconds": 7.4711,
+      "terrain": "sanctum"
+    },
+    {
+      "id": "victory-otherworld-musmus-jingle-001",
+      "title": "Jingle 001",
+      "artist": "MusMus",
+      "license": "MusMus free BGM terms",
+      "source": "https://musmus.main.jp/jingle_03.html",
+      "download": "https://musmus.main.jp/music/MusMus-JGL-001.mp3",
+      "source_sha256": "1ca4aabe3ce9865603d18dfefde66d8eb5594ab84f66cd66bb153b2f22ac458e",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "clip_seconds": 6.4161,
+      "loop_start_seconds": 1.604,
+      "terrain": "otherworld",
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ジングル001."
+    },
+    {
+      "id": "victory-otherworld-tcarisland-victory",
+      "title": "Victory",
+      "artist": "tcarisland",
+      "license": "CC BY 4.0",
+      "source": "https://opengameart.org/content/victory-5",
+      "download": "https://opengameart.org/sites/default/files/victory_2.mp3",
+      "source_sha256": "68113d16ccd666ffbdad6cd92169fd932173b5fc473220eaa3922e7139da35ef",
+      "clip_seconds": 33.6357,
+      "loop_start_seconds": 8.4089,
+      "terrain": "otherworld"
+    },
+    {
+      "id": "victory-otherworld-peritune-healing2b",
+      "title": "Healing2b",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2016/11/22/healing1-3/",
+      "download": "https://peritune.com/Jingle/PerituneMaterial_J_Healing.zip",
+      "archive_member": "PerituneMaterial_J_Healing2b.ogg",
+      "source_sha256": "b0afc1d5ce125d91309fc9f83df714809effd8c5345228896a7829e423f4e449",
+      "clip_seconds": 16.2179,
+      "loop_start_seconds": 4.0545,
+      "terrain": "otherworld"
     }
   ]
 }
