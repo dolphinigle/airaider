@@ -212,6 +212,17 @@ const ROUNDS = [
     brief: ['The corridor is its own band: one plank walkway per storey across the piers, the only band between storeys (round 1 read as balconies)', 'Every storey linked to the next by a ladder, upright through a hatch (pt 1852, from A)', 'Trophies in two sizes: small beside the piers on the corridors, big showpieces outside (pt 1852)', 'The land in three separate layers for parallax; weather tried (pt 1852, FT-106)'],
     ask: ['Do the corridors now read as walkways on every storey?', 'Do the ladders show how mercs move between storeys?', 'Do the weathers read, and do they keep the rooms clear?'],
   },
+  {
+    id: 'hold-3', name: 'Stairs and decorations',
+    pics: [
+      { f: 'ZA', t: 'Zoom: foreground stairs', q: 'Asked for: broad stair flights in the very front, as v5 draws them, each resting on one corridor and landing on the corridor above through gaps in the rails, covering part of a room; a thrall climbing one. Drawn: real flights with treads and a rail, the thrall on the lower one; the corridor breaks where a flight crosses it.' },
+      { f: 'ZB', t: 'Zoom: stair room', q: 'Asked for: a narrow stair shaft between two columns, closed by the facade but for an arched doorway on each storey; a thrall steps in on the ground floor, a merc steps out at the top. Second draw (the first showed the stairs inside and drew the thrall at child scale): dark doorways, nothing visible inside.' },
+      { f: 'FA', t: 'Whole fort: foreground stairs', q: 'Asked for: a flight in front of the fort on every storey link, basements too. Drawn twice; both times the model left out flights (here four of five), so the top two storeys link only to each other. In the game the engine places one on every link.' },
+      { f: 'FB', t: 'Whole fort: stair room', q: 'Asked for: one narrow shaft between the second and middle columns, from the lowest basement to the top storey, every corridor reaching a doorway. Second draw (the first showed stairs in the doorways and had figures read as young); doorways dark, corridors continuous.' },
+    ],
+    brief: ['Stairs, never ladders: no climbing animation (pt 1853)', 'Two ways, as you named them: foreground flights like v5, or a tiny stair room the merc vanishes into, like a lift (pt 1853)', 'Decorations are v5\'s catalogue pieces standing on the corridor\'s front edge in front of the walkers: a potted palm, a hero bust, a weapon rack, a treasure chest, a lemon tree (pt 1853)'],
+    ask: ['Foreground stairs (A) or a stair room (B)?', 'Do the decorations read as placed pieces on the corridors?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
