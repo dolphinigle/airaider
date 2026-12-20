@@ -41,37 +41,38 @@
   "group": "polearm",
   "job": "Polearm (Melee fighting style)",
   "id": "polearm-2",
-  "name": "Catkin arena guandao star",
-  "archetypeFamily": "showman",
-  "twist": "A dashing catkin arena star who spins his long guandao and bows grandly to roaring crowds.",
-  "personality": "dashing, proud, playful, generous with the crowd",
-  "expression": "a bright, confident grin with one brow raised",
-  "face": "a white tiger's face with snowy white fur, crisp thin black stripes over the brow and cheeks, a clean white muzzle, a long straight nose with a soft grey-pink tip, sharp high cheekbones and short neat cheek ruffs; long glossy black hair growing out of his crown fur, gathered into a high topknot bound with a cinnabar cord, the rounded black-backed ears clear of it; ice-blue eyes under bold dark brows",
-  "body": "hunk",
-  "bodyText": "hunk furry build, broad shoulders, a firm chest, defined abs and a narrow waist, strong long legs; white fur with black stripes banding the arms and flanks, white furry chest, a long striped tail with a black tip",
-  "mark": "",
-  "heightCm": 186,
-  "bulge": "none",
+  "name": "Catkin lancer captain",
+  "archetypeFamily": "lecher",
+  "twist": "A laid-back, flirting catkin lancer captain who winks at every beauty and spears foes without hurry.",
+  "personality": "easygoing, flirtatious, confident, unhurried, charming",
+  "expression": "a lazy, lopsided grin with one eye half-winking, a gold fang glinting at the corner of his mouth",
+  "face": "a broad ginger tabby cat's face with bold dark-orange stripes across the brow and down the cheeks, a wide cream muzzle and chin, full fluffy cheek ruffs, a short pink nose and one gold fang; short copper hair growing out of his crown fur, combed and slicked straight back, clear of upright pointed ears; heavy-lidded honey-amber eyes under thick, amused brows",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy rounded shoulders and thick arms; ginger fur with dark-orange stripes on the arms and flanks, a cream furry chest and belly, a long striped tail",
+  "mark": "fang or ear: one gold fang",
+  "heightCm": 185,
+  "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "cutouts: sleeveless high-collared tunic with open sides",
-  "clothes": "a sleeveless imperial-yellow silk tunic with a tall stiff mandarin collar edged in jade green and frog fastenings down one side, cut open along both sides from the armpit to the hip so his striped white flanks and ribs show, its hem falling in two narrow panels to mid-thigh; close-fitting jade-green trousers tucked into cinnabar cloth leg wraps below the knee, cinnabar silk wraps from wrist to elbow on both arms, and black soft-soled cloth shoes",
+  "clothingSubtype": "open chest: short hussar dolman open over bare chest and belly",
+  "clothes": "a short hunter-green cavalry dolman jacket ending at the lower ribs, rows of pale-gold braid frogging across its front and pale-gold cuffs on the tight sleeves, worn hanging open over his bare furry chest and round belly; fitted jet-black wool riding breeches tucked into tall black cavalry boots, a narrow jet leather belt with a small pale-gold buckle and nothing hanging from it",
   "palette": [
    [
-    "imperial yellow",
-    "#f2c230"
+    "hunter green",
+    "#1e5c46"
    ],
    [
-    "jade green",
-    "#1f9a6e"
+    "jet",
+    "#1c1c22"
    ],
    [
-    "cinnabar red",
-    "#c8302a"
+    "pale gold",
+    "#e8d48a"
    ]
   ],
-  "kit": "a long guandao with a broad curved crescent blade, a cinnabar silk tassel at the blade's base and a lacquered jade-green shaft with a bronze butt cap",
-  "variant": "guandao",
-  "work": "Artistry: performs spinning guandao displays for the crowds on the tavern stage"
+  "kit": "a boar spear with a broad leaf-shaped steel blade and two short side lugs below it, on a black ash shaft wrapped with pale-gold cord at the grip",
+  "variant": "lugged boar spear",
+  "work": "Leadership: recruits new fighters for the company as recruiter",
+  "lowerGarment": "fitted jet-black wool riding breeches"
  },
  {
   "kind": "merc",

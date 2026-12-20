@@ -4,36 +4,36 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-1",
-  "name": "Dragonkin coal hewer",
-  "archetypeFamily": "gruff grump",
-  "twist": "A grumbling dragonkin coal hewer who complains about every seam and still digs more than anyone.",
-  "personality": "grumbling, stubborn, hardworking, blunt, quietly reliable",
-  "expression": "a narrow-eyed scowl with a downturned mouth",
-  "face": "ruddy fair skin smudged with coal dust across one cheek and the brow, a few freckles over the nose; a round, broad-cheeked adult face with a short upturned nose, a strong chin and full lips pressed tight; narrowed hazel eyes with slit pupils under thick dark brows; thick dark-brown hair twisted into a messy low bun with loose strands at the neck; short blunt black horns set close above the brow",
-  "body": "thick",
-  "bodyText": "heavy-set and soft, a round belly, broad hips and thick strong thighs, broad shoulders and heavy forearms; ruddy fair skin with a scatter of black scales on the forearms; a heavy black scaled tail",
+  "name": "Dragonkin salt miner",
+  "archetypeFamily": "lusty",
+  "twist": "A bawdy, flushed dragonkin salt miner who swings her pick to rude songs and loves a hard shift.",
+  "personality": "bawdy, merry, frank, tireless, flirtatious",
+  "expression": "a flushed, wide-mouthed grin with heavy-lidded eyes",
+  "face": "olive skin with a hot rosy flush across the cheeks and nose, a few dusky-red scales at the temples; a broad, full adult face, a strong rounded jaw, a short straight nose, deep dimples and a wide full-lipped mouth; warm brown eyes under thick dark straight brows and heavy lashes; thick black curls piled in a loose bun on top of her head, stray curls springing loose around the face and nape; short forked dusky-red horns rising from the temples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, sturdy rounded arms; olive skin, dusky-red scales at the shoulders and forearms; a thick dusky-red scaled tail",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 174,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "work shirt straining over the arms with belted work trousers",
-  "clothes": "a buttoned rust-red wool work shirt straining across the shoulders and arms, sleeves rolled to the elbow, a knotted linen neckerchief, thick slate-blue canvas trousers on a wide dark leather belt, linen-colour leather knee pads and heavy hobnailed boots; bare coal-dusted forearms show",
+  "clothingSubtype": "laced hide jerkin with tight trousers",
+  "clothes": "a deep umber hide mining jerkin laced tight with salt-rose cord from the waist up to a high closed collar, fitted close over the bust and waist, long sleeves pushed above the elbow; tight salt-blue canvas trousers hugging the hips and thighs, tucked into knee-high umber hide boots; a wide umber leather belt with nothing hanging from it, a salt-rose kerchief knotted at the throat; bare forearms show and every line of her figure follows the cut",
   "palette": [
    [
-    "rust red",
-    "#9e3b26"
+    "salt rose",
+    "#e8b4ae"
    ],
    [
-    "slate blue",
-    "#4a5d78"
+    "deep umber",
+    "#5a3424"
    ],
    [
-    "linen",
-    "#e6dcc6"
+    "salt blue",
+    "#8fb7d6"
    ]
   ],
-  "kit": "a short-hafted coal pick with a chipped iron head and a broad iron coal shovel",
-  "variant": "coal pick",
-  "work": "Mining: hews coal from the seam and shovels it into carts for the forge and the kitchens"
+  "kit": "a double-headed salt pick with a stout ash handle and a pale block of rock salt",
+  "variant": "double-headed salt pick",
+  "work": "Mining: cuts rock-salt blocks from the seam in the salt mine and hauls them up for the stores"
  },
  {
   "kind": "merc",

@@ -76,36 +76,36 @@
   "group": "animal-handling",
   "job": "Animal Handling (work skill)",
   "id": "animal-handling-3",
-  "name": "Dragonkin poultry keeper",
-  "archetypeFamily": "sweetheart",
-  "twist": "A gentle dragonkin who keeps the hens and ducks and warms newly hatched chicks in her hands.",
-  "personality": "gentle, patient, cheerful, devoted",
-  "expression": "a soft, warm smile with rosy cheeks",
-  "face": "fair rosy skin with a dusting of pale yellow scales at the temples; a round-cheeked adult face with a softly upturned nose, a wide kind mouth and gently arched brows; soft blue eyes; light brown hair in two short thick braids with loose wisps at the forehead; small smooth cream horns curving up on either side of her kerchief",
+  "name": "Dragonkin stable hand",
+  "archetypeFamily": "dandere",
+  "twist": "A shy, gentle dragonkin stable hand who calms nervous horses with her soft voice and patient hands.",
+  "personality": "shy, gentle, patient, kind, quietly steady",
+  "expression": "a soft, shy half-smile with lowered eyes",
+  "face": "warm deep-brown skin with a few small plum scales along the line of the jaw; a round, soft adult face with full cheeks, a broad soft nose and full, gently curved lips; wide-set soft hazel eyes with slit pupils under straight dark brows; glossy black hair cut in a neat chin-length bob with heavy blunt bangs falling low over the brows; small slate-grey horns curling forward in tight short spirals around the tops of her ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and capable working arms; rosy fair skin, a few pale yellow scales on the forearms; a plump, smooth butter-yellow scaled tail",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, soft strong forearms; warm deep-brown skin, a few plum scales along the backs of the forearms; a thick plum scaled tail",
   "mark": "",
   "heightCm": 168,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "poultry keeper's dress and apron",
-  "clothes": "a buttercup-yellow cotton work dress with a round neck, elbow sleeves and a full calf-length skirt; a gingham-blue checked bib apron with deep pockets, a matching blue kerchief tied at the nape, and straw-brown leather clogs over cream stockings",
+  "clothingSubtype": "stable hand's smock-dress with blouse collar and gaiters",
+  "clothes": "a loose cornflower-blue cotton smock-dress gathered from a high yoke and falling to mid-calf, a buttermilk blouse beneath with a high buttoned collar edged in a narrow frill and its sleeves rolled to the elbow, a short buttermilk half-apron with a deep brush pocket, fern-moss leather gaiters buttoned up the outside of the shin over sturdy brown work boots; covered from neck to calf, only the forearms bare",
   "palette": [
    [
-    "buttercup",
-    "#f8dc7c"
+    "cornflower blue",
+    "#6f8fd0"
    ],
    [
-    "gingham blue",
-    "#6d9ad0"
+    "buttermilk",
+    "#f5ecc8"
    ],
    [
-    "straw brown",
-    "#b48a55"
+    "fern moss",
+    "#505c28"
    ]
   ],
-  "kit": "a woven basket of eggs and a wooden grain scoop, with a small fluffy chick in her apron pocket",
-  "variant": "egg basket, grain scoop",
-  "work": "Animal Handling: feeds the hens and ducks, gathers eggs and raises the chicks on the farm"
+  "kit": "a soft round horsehair grooming brush and a braided fern-moss lead rope",
+  "variant": "grooming brush and lead rope",
+  "work": "Animal Handling: grooms, feeds and settles the horses in the stables"
  },
  {
   "kind": "merc",

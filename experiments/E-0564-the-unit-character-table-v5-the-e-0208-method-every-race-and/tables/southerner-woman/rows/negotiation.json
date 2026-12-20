@@ -82,36 +82,36 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-3",
-  "name": "Tribal cloth broker",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A steady Tribal cloth broker who names one fair price and never moves an inch from it.",
-  "personality": "steady, fair, unshakable, reserved, patient",
-  "expression": "a calm level gaze, mouth set in a faint firm line",
-  "face": "a Tribal face, rich brown skin, wide-set dark brown eyes under a strong straight brow line, a broad rounded nose, wide full lips, a small dark mole under one eye, a long elegant neck, hair bound in a tall patterned headwrap with short black coils at the nape",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth rich brown neck and hands",
+  "name": "Tribal market singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A famous Tribal market singer who draws crowds to her stall and sells every beaded collar with a song.",
+  "personality": "radiant, confident, playful, persuasive, generous",
+  "expression": "a bright, knowing stage smile, chin lifted",
+  "face": "a Tribal face, deep brown skin, wide-set almond eyes of dark amber-brown under long lashes, a fine straight nose, a defined angular jaw, full lips, long black braids gathered high on the crown and bound with cowrie beads, falling down her back, small coral bead earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; deep brown bare shoulders, midriff, arms and legs",
   "mark": "",
   "heightCm": 171,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted wrap blouse and ankle wrap skirt",
-  "clothes": "a snug long-sleeved buttercream cotton wrap blouse crossed over the bust and tied at one side of the waist, a fitted deep-teal ankle-length wrap skirt hugging the hips with a burnt-orange geometric border, a tall teal-and-orange patterned headwrap, a short collar of orange clay beads, flat leather sandals",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapless wrap top with short fringe skirt",
+  "clothes": "a strapless malachite-green cotton top wrapped firmly round the bust and knotted at the side, bare shoulders and midriff, a wide coral-pink beaded corset belt laced tight at the waist, a short deep-plum fringe skirt over fitted plum shorts, coral bead armbands, bare feet with beaded anklets",
   "palette": [
    [
-    "deep teal",
-    "#1d5d6b"
+    "malachite",
+    "#1e7f5c"
    ],
    [
-    "burnt orange",
-    "#d9693a"
+    "coral pink",
+    "#f08a7a"
    ],
    [
-    "buttercream",
-    "#f3e4b5"
+    "deep plum",
+    "#4a1e46"
    ]
   ],
-  "kit": "a brass-tipped wooden measuring rod and a folded bolt of teal-and-orange patterned cloth",
-  "variant": "measuring rod and cloth bolt",
-  "work": "Negotiation: brokers bolts of cloth for the trading post",
+  "kit": "an armful of bright beaded collars and a cowrie-strung tally cord",
+  "variant": "beaded collars and tally cord",
+  "work": "Negotiation: trader at the company's market stall",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern"

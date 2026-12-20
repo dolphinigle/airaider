@@ -48,43 +48,43 @@
   "group": "thrall-crafting",
   "job": "Crafting (top skill of a thrall)",
   "id": "thrall-crafting-2",
-  "name": "Wolfkin toymaker thrall",
-  "archetypeFamily": "otaku / NEET",
-  "twist": "A shut-in wolfkin toymaker who builds clever wooden puzzles and talks happily only about them.",
-  "personality": "shy, absorbed, clever, quietly cheerful",
-  "expression": "a shy downward glance with a small, pleased half-smile",
-  "face": "a grown woman's narrow face with pale skin and light freckles across the nose and cheeks, a small straight nose, a softly pointed chin and a closed mouth with a fuller upper lip; wide sleepy violet eyes half hidden by a heavy uneven fringe; messy shoulder-length ash-brown hair sticking out at the ends; ash-brown wolf ears turned slightly down",
-  "body": "slender",
-  "bodyText": "tall and willowy, with long legs, a narrow waist and light muscle, pale freckled skin on the collarbones and forearms; a bushy ash-brown wolf tail",
+  "name": "Wolfkin navy-rigger thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet wolfkin, once a navy rigger, who twists strong rope all day without a word.",
+  "personality": "cool, quiet, steady, patient, tough",
+  "expression": "a calm, level look with her lips pressed together",
+  "face": "a grown woman's strong, calm face with deep brown skin, broad high cheekbones, a wide straight nose, a firm squared jaw and full level lips; pale ice-blue eyes under straight dark brows; ash-silver hair in a tight crown braid wrapped close round the head, no fringe; grey wolf ears with dark tips standing clear of the braid",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong shoulders and forearms from years of hauling line, deep brown skin; a thick grey wolf tail with a dark tip",
   "mark": "",
   "heightCm": 171,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "an oversized faded-mustard sackcloth smock to mid-thigh, hood down, patched all over with mismatched squares of pale pine-cream and dull indigo cloth, its wide neck slipping to show the collarbones and its frayed sleeves falling past the knuckles; loose dull indigo trousers rolled at the ankle; scuffed wooden-soled sandals",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "navy rigger's working uniform",
+  "clothes": "a loose faded slate-blue rigger's smock-shirt to the hip with a wide square gull-white sailor collar frayed at the corners, sleeves rolled above the elbow and patched at one shoulder, tucked into loose tarred-hemp canvas trousers rolled to mid-calf and stained dark at the knees, a plain rope belt, bare forearms and bare ankles above worn flat hide deck shoes",
   "palette": [
    [
-    "faded mustard",
-    "#b9a160"
+    "faded slate blue",
+    "#5e7187"
    ],
    [
-    "pine shaving",
-    "#d2bf98"
+    "tarred hemp",
+    "#8c7550"
    ],
    [
-    "dull indigo",
-    "#4f5875"
+    "gull white",
+    "#dcd8cc"
    ]
   ],
-  "kit": "a small wooden puzzle box of interlocking sliding blocks",
-  "variant": "puzzle box",
-  "work": "Crafting: carves wooden puzzles and toys in the workshop",
-  "disposition": "Shy",
-  "before": "A toymaker who sold wooden puzzles from her back room",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "none",
-  "restraint": "none",
-  "jobPiece": "wooden puzzle box",
+  "kit": "a coil of new hemp rope",
+  "variant": "hemp rope coil",
+  "work": "Crafting: twists hemp rope for the camp",
+  "disposition": "Enduring",
+  "before": "A navy rigger who worked the masts of warships",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are tied together with rough hemp rope, a slack rope lead hanging from the knot, and a hinged iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "coil of new hemp rope",
   "keepsake": ""
  },
  {

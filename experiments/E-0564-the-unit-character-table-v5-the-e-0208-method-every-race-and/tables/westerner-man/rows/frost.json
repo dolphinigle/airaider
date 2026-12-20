@@ -84,37 +84,37 @@
   "group": "frost",
   "job": "Frost (Magic fighting style)",
   "id": "frost-3",
-  "name": "European ice fisher",
-  "archetypeFamily": "reluctant hero",
-  "twist": "A reluctant European ice fisher who never wanted frost magic but uses it to protect others.",
-  "personality": "gentle, reluctant, steady, protective, quiet",
-  "expression": "shy, rueful half-smile",
-  "face": "a European face with fair ruddy skin flushed pink across the cheeks and nose, a broad slightly crooked nose, round soft cheeks, a wide kind mouth; shaggy dark-gold hair falling loose over the ears and brow, a short dark-gold beard; soft grey eyes under heavy fair brows",
-  "body": "bear",
-  "bodyText": "big, heavy and broad, a soft round belly over solid muscle, fair ruddy skin, thick strong arms, wide shoulders and sturdy thighs",
-  "mark": "",
-  "heightCm": 183,
+  "name": "European hailstorm sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "A cold, quiet European winter mercenary who sells his ice for coin and never asks whose war it is.",
+  "personality": "cold, quiet, mercenary, patient, unbothered",
+  "expression": "flat, heavy-lidded stare",
+  "face": "a European face with weathered fair skin reddened by wind across the cheekbones, deep-set eyes under a heavy brow, a broad flat-bridged nose and a hard wide mouth; thick black hair swept back loose to the collar with a few strands fallen forward, a short dense black beard rimed white with frost at the edges; steel-grey eyes, the right one clouded pale icy white by old frostbite",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, weathered fair skin, a heavy broad chest, thick neck and thick strong forearms, sturdy heavy thighs",
+  "mark": "eye: right eye clouded pale icy white by old frostbite",
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "hooded greatcoat",
-  "clothes": "long loose seal-grey wool greatcoat to the shins, buttoned from collar to belly with plain horn toggles, its deep hood lined with shaggy cream fur lying back on the shoulders, cream fur trim along the cuffs and hem, a wide cloudberry-orange knitted scarf wound twice round the neck, thick knitted cloudberry mittens, dark grey wool trousers tucked into tall fur-topped sealskin boots; only the face shows",
+  "clothingSubtype": "greatcoat",
+  "clothes": "long double-breasted sable-brown wool greatcoat falling to the shins, buttoned to the throat with two rows of brass buttons and stretched round his belly, a deep shaggy dark fur collar over the shoulders, the coat's skirt split at the back and lined in hoarfrost-blue wool that shows at the hem, a wide brass-buckled belt, thick sable-brown gloves, dark wool trousers tucked into tall worn brown boots; only face and neck show",
   "palette": [
    [
-    "seal grey",
-    "#6a6f76"
+    "sable brown",
+    "#4a352c"
    ],
    [
-    "frost cyan",
-    "#8fd9e6"
+    "hoarfrost blue",
+    "#a9d4e8"
    ],
    [
-    "cloudberry",
-    "#f09a3a"
+    "brass",
+    "#c2933c"
    ]
   ],
-  "kit": "frost magic that forms a pair of barbed harpoons of clear frost-cyan ice, and a short wooden fishing gaff",
-  "variant": "ice-shard harpoons",
-  "work": "Survival: catches and smokes fish for the camp's stores",
+  "kit": "a churning hailstorm of hard white ice stones and freezing wind gathered round one gloved hand, no weapon, a heavy brass-clasped coin purse at his belt",
+  "variant": "hailstorm",
+  "work": "Intimidation: thrall master, keeps the thralls in line and sets their daily tasks",
   "heritage": "european",
   "skin": "fair",
   "dress": "northern"

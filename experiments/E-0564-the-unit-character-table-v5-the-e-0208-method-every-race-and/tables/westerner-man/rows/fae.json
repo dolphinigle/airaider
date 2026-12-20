@@ -84,37 +84,37 @@
   "group": "fae",
   "job": "Fae (Spirit fighting style)",
   "id": "fae-3",
-  "name": "European fae-sworn knight",
-  "archetypeFamily": "blind loyalist",
-  "twist": "A devoted European fae knight whose sworn queen's word is his only law, calm and unquestioning.",
-  "personality": "devoted, calm, unquestioning, courteous, steadfast",
-  "expression": "serene, steady gaze with a faint calm smile",
-  "face": "a European face with pale porcelain skin, a straight narrow nose, high fine cheekbones, a sharp clean-shaven jaw and a firm mouth; straight honey-brown hair worn long and loose to mid-back, parted in the centre; clear green eyes under level dark-honey brows",
-  "body": "hunk",
-  "bodyText": "tall and handsomely muscled, broad shoulders, a defined pale chest and flat abs, long strong legs, smooth pale skin",
+  "name": "European fairy champion",
+  "archetypeFamily": "golden himbo",
+  "twist": "A sunny, simple European whom the fairies chose as their champion, and who proudly fights for them.",
+  "personality": "sunny, simple, proud, loyal, brave",
+  "expression": "broad, proud grin with deep dimples",
+  "face": "a European face with fair, glowing skin, a broad grin with deep dimples in both cheeks, a squared jaw with a faint golden stubble and a short rounded nose; honey-gold wavy hair falling loose to the shoulders; bright blue eyes under light gold brows",
+  "body": "bara",
+  "bodyText": "massive sculpted muscle with hard abs, broad fair-skinned shoulders and huge bare arms, a deep chest and thick strong thighs",
   "mark": "",
-  "heightCm": 186,
+  "heightCm": 187,
   "bulge": "none",
-  "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, sheer court coat",
-  "clothes": "a sheer twilight-blue court coat with a high collar and long tails, its edges embroidered in briar-red thorn vines, worn open down the front over his bare chest and abs, fine thorn-silver chains looped across the chest from shoulder to shoulder, a briar-red silk sash at the waist, fitted opaque twilight-blue breeches, tall thorn-silver knee boots",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless leaf-plate cuirass",
+  "clothes": "sleeveless birch-white lacquered cuirass of overlapping leaf-shaped plates moulded to the chest, worn over quilted foxglove-magenta padding that shows at the arm holes and collar, huge arms fully bare, a skirt of long white leaf-plate tassets over fitted buttercup-gold wool breeches, birch-white leaf greaves over soft gold boots",
   "palette": [
    [
-    "twilight blue",
-    "#3b4a8c"
+    "birch white",
+    "#f2efe6"
    ],
    [
-    "thorn silver",
-    "#c3c8d0"
+    "buttercup gold",
+    "#f5cf3a"
    ],
    [
-    "briar red",
-    "#8c2433"
+    "foxglove magenta",
+    "#b8357a"
    ]
   ],
-  "kit": "a slim thorn-silver longsword with a briar-wrapped hilt, shimmering with fae glamour, and a single briar-red rose pinned at his collar",
-  "variant": "glamoured thorn sword",
-  "work": "Roguery: charms and attends the guests as a courtier in the Salon",
+  "kit": "a longsword grown from pale living thornwood with a rose-thorn edge and a foxglove-bloom guard, a few tiny golden fairy lights circling it",
+  "variant": "thornwood longsword",
+  "work": "Nature: tends the flower and herb beds in the garden",
   "heritage": "european",
   "skin": "fair",
   "dress": "elven"

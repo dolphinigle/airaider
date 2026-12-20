@@ -115,36 +115,37 @@
   "group": "holy",
   "job": "Holy (Spirit fighting style)",
   "id": "holy-4",
-  "name": "Elf dawn god",
-  "archetypeFamily": "divine entity",
-  "twist": "A radiant elf dawn god walking among mortals who heals the faithful and judges others calmly.",
-  "personality": "serene, proud, merciful, just, distant",
-  "expression": "a calm, faintly lofty half-smile with steady, glowing eyes",
-  "face": "long pointed elf ears, warm golden-brown skin, a strong oval adult face with high sculpted cheekbones, a straight fine nose, full calm lips, a smooth clean-shaven jaw, level dark-gold brows, bright amber eyes with a soft inner glow, long straight white-gold hair falling loose past the shoulders, parted in the middle",
-  "body": "hunk",
-  "bodyText": "tall and handsome with broad shoulders, a firm sculpted chest, defined abs and strong smooth arms, warm golden-brown skin",
+  "name": "Elf temple healer",
+  "archetypeFamily": "gentle giant",
+  "twist": "A huge, gentle elf temple healer who mends the wounded with radiant hands and speaks very softly.",
+  "personality": "gentle, soft-spoken, patient, caring, serene",
+  "expression": "a soft, warm half-smile with lowered, tender eyes",
+  "face": "long pointed elf ears, warm golden-tan skin, a broad kind brow over a smooth, wide adult face with a straight nose, full lips and a dimpled chin, soft green eyes set deep under gentle level brows, thick wavy honey-blond hair gathered loosely in a low tail with soft waves loose at the temples, a short neatly trimmed honey-blond beard",
+  "body": "bara",
+  "bodyText": "towering and massively muscled with broad shoulders, a huge sculpted chest, thick arms and hard, sculpted abs, warm golden-tan skin",
   "mark": "",
-  "heightCm": 189,
-  "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "breastplate over bare skin with a war skirt",
-  "clothes": "a polished white-gold breastplate shaped to his chest and ending above the navel, worn on bare skin with his arms, shoulders and lower abs showing, broad sunburst-rayed white-gold pauldrons fixed by thin straps, a knee-length dawn-rose war skirt of layered pleated cloth strips hemmed in morning azure, a morning-azure cloth sash knotted at the hip, white-gold vambraces, dawn-rose-strapped sandals laced up the calves",
+  "heightCm": 194,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short stole and fitted trousers",
+  "clothes": "a short sea-glass mint silk stole edged in dawn gold, draped around the neck and ending above the ribs over his bare chest and abs, deep indigo cloth wraps around both forearms stitched with dawn-gold thread at the cuffs, fitted low-slung cream linen trousers, a plain deep indigo cloth belt with nothing hanging from it, soft cream leather sandals laced to the ankle",
   "palette": [
    [
-    "white gold",
-    "#f3e3b0"
+    "dawn gold",
+    "#eab54d"
    ],
    [
-    "dawn rose",
-    "#b0305a"
+    "sea-glass mint",
+    "#9ad8c4"
    ],
    [
-    "morning azure",
-    "#6cc4f0"
+    "deep indigo",
+    "#2b2d6e"
    ]
   ],
-  "kit": "a small hovering sun disc of warm white-gold light",
-  "variant": "halo-sun disc",
-  "work": "Doctor: tends and heals the sick and wounded in the infirmary"
+  "kit": "warm golden healing light glowing on his open palms and a shoulder-high pale wooden staff topped with a round gold sun disc",
+  "variant": "healing palms and sun-disc staff",
+  "work": "Doctor: sets bones and dresses wounds in the infirmary",
+  "lowerGarment": "fitted low-slung cream linen trousers"
  }
 ]

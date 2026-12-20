@@ -40,36 +40,36 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-2",
-  "name": "Dragonkin parade-blade noblewoman",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud, elegant dragonkin noblewoman who fights with a long ceremonial zweihander and expects a bow first.",
-  "personality": "proud, elegant, demanding, gracious to the worthy",
-  "expression": "a cool, lofty half-smile with lowered lids",
-  "face": "fair rosy skin with a few glossy emerald scales at the temples; a long, poised adult face with a strong straight nose, a defined jaw and full rose-gold-tinted lips; cool green eyes with slit pupils under level dark-gold brows; pale-gold hair wound in a sleek crown braid around the head, with a short smooth tail at the nape; elegant ivory horns rising straight up and curving back at the tips",
+  "name": "Dragonkin glaive knight",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing dragonkin knight who sweeps a long crescent glaive in wide arcs and mothers her squad.",
+  "personality": "warm, teasing, protective, steady, quietly proud",
+  "expression": "a knowing sideways half-smile with soft, amused eyes",
+  "face": "deep brown skin with a few pearl-white scales along the cheekbones; a long, elegant adult face with high sculpted cheekbones, a straight, strong nose, a firm squared chin and a wide mouth with full lips; soft violet eyes with slit pupils under straight dark silver brows; long wavy silver-white hair falling to the waist, one side tucked behind a horn; long, smooth pearl horns sweeping straight back from the brow",
   "body": "voluptuous",
-  "bodyText": "a tall, voluptuous figure with a very full bust, wide hips and soft strong thighs; fair rosy skin, a scatter of emerald scales over the shoulders; a thick emerald scaled tail with a paler underside",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, broad capable shoulders and strong arms; deep brown skin, pearl-white scales along the shoulders and forearms; a thick pearl-scaled tail",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 177,
   "clothingFamily": "armored",
-  "clothingSubtype": "enamelled parade half-plate over split velvet skirt",
-  "clothes": "emerald-enamelled parade half-plate: a moulded cuirass with fluted bright-gold edging, a high bright-gold gorget, rounded emerald pauldrons and bright-gold tassets at the hips, over a long ink-black velvet skirt split at the front to mid-thigh, fitted black breeches beneath, emerald-enamelled vambraces and tall polished black boots",
+  "clothingSubtype": "knee-length scale coat over quilted gown",
+  "clothes": "a knee-length coat of small overlapping pewter scales with short capped sleeves and a high stand collar, split at the front below the waist and cinched by a broad deep-forest leather belt, over a dusk-rose quilted arming gown to the ankle with a side slit to the knee, deep-forest leather gauntlets and tall deep-forest riding boots; forearms and a glimpse of the gown's quilting show",
   "palette": [
    [
-    "emerald",
-    "#17704f"
+    "pewter scale",
+    "#9aa0a8"
    ],
    [
-    "bright gold",
-    "#e0b23a"
+    "dusk rose",
+    "#c76f80"
    ],
    [
-    "ink black",
-    "#1c1a22"
+    "deep forest",
+    "#1f3d33"
    ]
   ],
-  "kit": "a long ceremonial zweihander with a long leather-wrapped ricasso, small parrying hooks, a wide bright-gold cross-guard and an emerald-wrapped grip",
-  "variant": "ceremonial zweihander",
-  "work": "Roguery: Salon courtier, receives guests with court manners and keeps the evening's conversation polished"
+  "kit": "a long-hafted glaive with a wide crescent-moon blade, a pearl-white haft wrapped in deep-forest leather and a small pewter butt cap",
+  "variant": "crescent-moon glaive",
+  "work": "Cooking: runs the mess hall kitchen, simmers big pots of stew and bakes bread for the squad"
  },
  {
   "kind": "merc",

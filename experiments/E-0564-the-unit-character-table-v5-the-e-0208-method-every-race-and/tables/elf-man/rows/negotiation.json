@@ -4,37 +4,37 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Elf supply broker",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A hard elf supply broker who closes every deal the fastest way and spares no sentiment.",
-  "personality": "cold, efficient, decisive, blunt",
-  "expression": "a flat, level stare with a faint, unimpressed set to the mouth",
-  "face": "long pointed elf ears, warm brown skin, a lean angular adult face with high sharp cheekbones, a straight narrow nose, a firm clean-shaven jaw and a thin hard mouth; cold pale green eyes, very bright against the skin, under straight black brows; short black hair slicked straight back under the cap",
+  "name": "Elf quartermaster",
+  "archetypeFamily": "foodie",
+  "twist": "A jolly elf quartermaster who buys the company's food and wine and seals every deal over a meal.",
+  "personality": "jolly, generous, shrewd, sociable, hearty",
+  "expression": "an easy, wide open smile with warm, crinkled eyes",
+  "face": "long pointed elf ears, fair rosy skin with flushed cheeks, a broad, handsome adult face with full cheeks, a short straight nose, a strong clean-shaven chin and a dimple at one side of the mouth; warm amber eyes under thick straight chestnut brows; glossy chestnut hair in a short crop swept back from the brow, neat at the sides",
   "body": "hunk",
-  "bodyText": "broad-shouldered and well muscled, a firm chest, strong arms and a trim waist, warm brown skin",
+  "bodyText": "tall and broad with wide shoulders, a deep chest, strong arms and a trim, firm waist, fair rosy skin",
   "mark": "",
   "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "fitted quartermaster's coat, infantry cut",
-  "clothes": "a single-breasted ink-green quartermaster's coat cut close over the chest and arms and ending at the hip, a single row of polished steel buttons from throat to waist, a high brick-red standing collar and brick-red turned-back cuffs, a low flat-topped ink-green peaked cap with a steel badge and a short black visor, a narrow black leather cross belt with a steel buckle, fitted steel-grey wool breeches and tall polished black riding boots",
+  "clothingSubtype": "fitted infantry quartermaster's jacket over a waistcoat",
+  "clothes": "a short, fitted deep teal quartermaster's jacket cut to the waist, its broad lapels turned back in mustard to show a snug cherry-red waistcoat with a row of small brass buttons, mustard collar facings and turned-back mustard cuffs, a single mustard shoulder cord, a cream linen shirt with a loosely tied cream neckcloth, fitted dark teal wool trousers, a plain brown leather belt and polished brown knee boots",
   "palette": [
    [
-    "ink green",
-    "#1f3b33"
+    "quartermaster teal",
+    "#2a6f6b"
    ],
    [
-    "steel buckle",
-    "#a7adb3"
+    "mustard",
+    "#d4a22a"
    ],
    [
-    "brick red",
-    "#a8402e"
+    "cherry",
+    "#c2283e"
    ]
   ],
-  "kit": "a heavy brass abacus with dark wooden beads and a tied bundle of plain rolled requisitions closed with brick-red wax seals",
-  "variant": "brass abacus",
-  "work": "Negotiation: buys and sells the camp's supplies as its broker"
+  "kit": "a thick leather-bound provisions ledger with a brass clasp and a dented pewter tasting cup",
+  "variant": "provisions ledger and tasting cup",
+  "work": "Negotiation: buys the camp's food and wine from passing merchants"
  },
  {
   "kind": "merc",

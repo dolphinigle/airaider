@@ -76,36 +76,36 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-3",
-  "name": "Wolfkin pilgrim drummer",
-  "archetypeFamily": "genki",
-  "twist": "A bright, loud wolfkin pilgrim drummer who marches with the holy company and cheers every tired step.",
-  "personality": "bright, loud, tireless, faithful, encouraging",
-  "expression": "a wide open grin, eyes bright",
-  "face": "an adult face with light peach skin, freckles across the nose and cheeks, a strong square jaw, a straight short nose and a wide mouth; bright green eyes under thick copper brows; long copper-red hair in two waist-length braids wound with sunrise-yellow ribbon, a short straight fringe; russet wolf ears with cream tips",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; light freckled peach skin on the arms and knees; a bushy russet wolf tail with a cream tip",
-  "mark": "",
-  "heightCm": 166,
+  "name": "Wolfkin war chaplain",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave wolfkin war chaplain who swings a battered relic censer and still prays for fallen comrades.",
+  "personality": "grave, devoted, gentle, steadfast, quietly sorrowful",
+  "expression": "a grave, steady gaze with a faint, sad softness at the corners of the mouth",
+  "face": "a calm, oval adult face with pale ivory skin, a fine straight nose, high soft cheekbones, a small full mouth and straight dark-grey brows; one cool grey eye, the left eye scarred shut by a pale old healed slash running from brow to cheek; ash-grey hair in one long, thick low braid falling over one shoulder to the waist, with a short soft fringe across the brow; tall grey wolf ears with silver-tipped fur, standing upright",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; pale ivory skin at the throat and hands; a long grey wolf tail with a silver tip",
+  "mark": "eye: left eye scarred shut by an old healed slash",
+  "heightCm": 176,
   "clothingFamily": "military",
-  "clothingSubtype": "infantry drummer's jacket, fitted",
-  "clothes": "a short pilgrim-green wool drummer's jacket cropped at the waist and buttoned to a high collar, sunrise-yellow braided frogging across the front, yellow shoulder cords and short fringed epaulettes, a plaster-pink pleated wool skirt to the knee, a white leather cross-belt for the drum, and pilgrim-green buttoned gaiters over brown leather shoes; knees bare",
+  "clothingSubtype": "high-buttoned regimental chaplain's coat",
+  "clothes": "a frayed sage-green wool regimental chaplain's coat with a high standing collar buttoned to the throat with deep blue enamel buttons, cut close through the waist and flaring to the knee in skirts split at the back, deep blue facings, cuffs and shoulder boards with black piping, fine black-iron relic chains looped across the chest from button to button, a deep blue silk sash knotted at the hip, slim sage-green breeches and tall black riding boots with black-iron buckles",
   "palette": [
    [
-    "pilgrim green",
-    "#2f7f5f"
+    "chaplain sage",
+    "#7f9a78"
    ],
    [
-    "sunrise yellow",
-    "#f6c63a"
+    "mourning black",
+    "#222024"
    ],
    [
-    "plaster pink",
-    "#f0b8a8"
+    "vow blue",
+    "#2f52a0"
    ]
   ],
-  "kit": "a shallow wooden side drum with yellow rope tensioning, hung with small brass relic charms and ribbons, and two wooden drumsticks",
-  "variant": "relic-hung side drum",
-  "work": "Artistry: drums the marching songs and dance rhythms for the camp's evening gatherings"
+  "kit": "a battered black-iron relic censer on a long black chain, giving off a thin pale smoke that glows faintly with her prayers",
+  "variant": "chained relic censer",
+  "work": "Doctor: tends and comforts the wounded in the infirmary"
  },
  {
   "kind": "merc",

@@ -190,37 +190,37 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-6",
-  "name": "Orc pit drill-trainer",
-  "archetypeFamily": "tsundere",
-  "twist": "A hot-tempered orc pit trainer who shouts at every recruit and blushes whenever one thanks him.",
-  "personality": "hot-tempered, loud, proud, secretly caring",
-  "expression": "a sharp scowl with a faint blush",
-  "face": "a striking, sharp adult orc face with sea-green skin, a narrow straight nose, a firm pointed chin, high angular cheekbones, small sharp tusks, sharp orange eyes under slanted brows, clean-shaven, crimson-red hair cut short and spiked up stiffly from a shaved undercut",
-  "body": "hunk",
-  "bodyText": "tall and toned, broad shoulders, defined chest and arms, smooth sea-green skin",
-  "mark": "",
-  "heightCm": 184,
+  "name": "Orc greatcoated thrall master",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet orc thrall master who keeps the captives in order with a single calm look.",
+  "personality": "cool, quiet, composed, watchful, fair",
+  "expression": "a calm, level, heavy-lidded stare",
+  "face": "a broad, handsome adult orc face with slate grey-green skin, full strong cheeks, a heavy rounded jaw under a short, neatly trimmed silver-white beard, a wide straight nose, heavy-lidded pale blue eyes under thick level brows, small neat ivory tusks, long silver-white hair drawn back smoothly into a low tail at the nape, thin dark navy tribal lines tattooed along both cheekbones",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a deep barrel chest, thick neck and heavy arms, smooth slate grey-green skin",
+  "mark": "tattoo: thin dark navy tribal lines along both cheekbones",
+  "heightCm": 188,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "fitted infantry drill jacket",
-  "clothes": "a cornflower-blue wool drill jacket buttoned to its standing collar and cut close over the chest and narrow waist, wide mustard-tan cuffs and a mustard-tan collar band, brass buttons in two rows, close black wool breeches, a black leather belt with a brass buckle, tall polished black boots, short black leather gloves",
+  "clothingSubtype": "fitted double-breasted greatcoat, infantry officer",
+  "clothes": "an ankle-length slate-navy double-breasted wool greatcoat buttoned high to a stand collar and drawn snug over his chest and round belly, broad frost-white lapel facings, frost-white turned-back cuffs and silver buttons, a plum-wine silk sash wrapped at the waist, a slate-navy peaked cap with a frost-white band and a short black visor, black leather gloves, tall polished black boots",
   "palette": [
    [
-    "cornflower blue",
-    "#5a84d0"
+    "slate navy",
+    "#283447"
    ],
    [
-    "mustard tan",
-    "#c9a45a"
+    "frost white",
+    "#eef3f6"
    ],
    [
-    "drill black",
-    "#1a1a1d"
+    "plum wine",
+    "#6e2a48"
    ]
   ],
-  "kit": "a short wooden practice staff wrapped in black leather at both ends",
-  "variant": "practice staff",
-  "work": "Intimidation: trains recruits in the Training Pit"
+  "kit": "a heavy iron key ring and a short black lacquered wooden baton with a silver cap",
+  "variant": "short baton",
+  "work": "Intimidation: thrall master, keeps the thralls in order and sets their daily work"
  },
  {
   "kind": "merc",

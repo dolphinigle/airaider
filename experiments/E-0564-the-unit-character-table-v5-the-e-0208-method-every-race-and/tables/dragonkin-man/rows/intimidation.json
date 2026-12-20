@@ -42,37 +42,37 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-2",
-  "name": "Dragonkin thrall master",
-  "archetypeFamily": "ruthless pragmatist",
-  "twist": "A cold, practical dragonkin thrall master who keeps the captives fed, sorted and working without fuss.",
-  "personality": "cold, orderly, practical, unhurried, fair in his own way",
-  "expression": "a flat, measuring look that misses nothing",
-  "face": "matt dark charcoal scales with a dull verdigris-green jaw and throat, a long squared snout, heavy smooth brow ridges, straight horns swept flat back along the skull, a cold green left eye, the right eye clouded pale; no head hair: smooth scales over his crown between the horns",
+  "name": "Dragonkin weary thrall master",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A tired, dry-voiced dragonkin thrall master who has heard every excuse and still treats captives fairly.",
+  "personality": "dry, tired, fair, patient, unimpressed",
+  "expression": "a heavy-lidded, unimpressed look with a faint dry half-smile",
+  "face": "dull moss-green scales with a smoky grey jaw and throat, a long narrow snout with a squared tip, short blunt horns rising straight back from the brow, a low smoky-grey frill fanning behind each jaw, heavy-lidded yellow eyes with slit pupils, three old pale claw scars raked across the snout; no head hair: smooth scales over his crown between the horns",
   "body": "hunk",
-  "bodyText": "tall hunk build, broad shoulders, firm chest and a trim waist, matt charcoal scales all over, verdigris-green scaled chest and belly, long tapering tail",
-  "mark": "eye: right eye clouded pale",
-  "heightCm": 188,
+  "bodyText": "tall hunk build, broad shoulders, firm chest and arms, a narrow waist, dull moss-green scales all over, smoky grey scaled chest and belly, long tapering tail",
+  "mark": "face scar: three old claw marks raked across the snout",
+  "heightCm": 187,
   "bulge": "none",
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "thrall master's coat, side-buttoned",
-  "clothes": "a hip-length storm-black wool coat buttoned up one side from hip to a high stiff collar with tallow horn buttons, oxidised-green piping along the edges, cut close over his chest and waist, sleeves rolled to the elbow over bare scaled forearms, slim oxidised-green breeches and black buckled shoes",
+  "clothingSubtype": "warden's jacket, side-buttoned",
+  "clothes": "a snug wine-red warden's jacket buttoned down the right side with pale lavender buttons, a tall stiff collar and slate-teal piping, cut tight over the chest and upper arms and closed to the waist, slate-teal cuffs, fitted slate-teal trousers, a plain dark leather belt, tall black leather boots",
   "palette": [
    [
-    "storm black",
-    "#1c2230"
+    "warden wine",
+    "#5e1f33"
    ],
    [
-    "oxidised green",
-    "#4f8a6f"
+    "slate teal",
+    "#3d6b6e"
    ],
    [
-    "tallow",
-    "#e4d6b0"
+    "pale lavender",
+    "#c9c3dc"
    ]
   ],
-  "kit": "a heavy iron key ring and a wax ledger tablet scored with tally strokes",
-  "variant": "key ring and tally tablet",
-  "work": "Intimidation: thrall master, keeping the captives fed, counted and set to their work"
+  "kit": "a heavy iron ring of cell keys and a short braided leather quirt",
+  "variant": "key ring and quirt",
+  "work": "Intimidation: thrall master, keeps the captives' cells and sets their daily work"
  },
  {
   "kind": "merc",

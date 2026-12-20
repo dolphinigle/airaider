@@ -4,75 +4,75 @@
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-1",
-  "name": "Orc mountain-clan ore breaker",
-  "archetypeFamily": "wild barbarian",
-  "twist": "A loud orc of the mountain clans who breaks ore with a huge pick and sings over the noise.",
-  "personality": "loud, cheerful, fearless, rowdy",
-  "expression": "a wide, open-mouthed laughing grin",
-  "face": "a broad, handsome adult orc face with dark moss-green skin, high wide cheekbones, a wide flat nose, a strong clean-shaven jaw with thick black sideburns, big upcurved ivory tusks, pointed ears, wide bright yellow eyes under thick black brows, and long black hair in four thick braids pulled back from the brow and bound with iron rings",
-  "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, massive arms and heavy shoulders, smooth dark moss-green skin",
+  "name": "Orc coal hewer",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc coal hewer who snaps at his partners and quietly shores up their tunnels.",
+  "personality": "prickly, stubborn, secretly caring, hard-working",
+  "expression": "a sharp scowl with a faint blush across the cheeks",
+  "face": "a hard, handsome adult orc face with moss-green skin, a heavy brow, a strong straight nose, a square clean-shaven jaw, two medium curved white tusks, narrowed amber eyes under thick black brows, and black hair shaved at the sides and pulled into a short tied topknot",
+  "body": "bara",
+  "bodyText": "massive sculpted chest and shoulders, deep-cut abs, thick arms and thighs, smooth moss-green skin",
   "mark": "",
   "heightCm": 192,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "loincloth",
-  "clothes": "bare chest and bare round belly, a torch-yellow wool band tied around the brow, wide iron-ore red hide wrist cuffs, a snug iron-ore red hide breechclout on a plain cave-slate leather belt with nothing hanging from it, bare thighs, cave-slate leather knee guards over heavy iron-ore red hide boots",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a bare chest under a crossed anthracite-black leather miner's harness with ember-amber brass rings at the centre, snug dusty-rose canvas trunks cut high on the thighs, a plain anthracite leather belt with nothing hanging from it, anthracite leather knee pads strapped over bare legs, sturdy anthracite ankle boots",
   "palette": [
    [
-    "torch yellow",
-    "#f5b83a"
+    "anthracite",
+    "#2c2e33"
    ],
    [
-    "iron ore",
-    "#8c3a2c"
+    "ember amber",
+    "#e8962a"
    ],
    [
-    "cave slate",
-    "#3f4b57"
+    "dusty rose",
+    "#c4808e"
    ]
   ],
-  "kit": "a heavy double-headed iron mining pick with a long ash haft, and a small brass miner's lamp",
-  "variant": "double-headed pick",
-  "work": "Mining: breaks iron ore from the mine's rock face",
-  "lowerGarment": "a snug iron-ore red hide breechclout"
+  "kit": "a short double-ended coal pick with an iron head and a soot-dark ash haft",
+  "variant": "double-ended coal pick",
+  "work": "Mining: hews coal from the seam in the mine",
+  "lowerGarment": "snug dusty-rose canvas trunks cut high on the thighs"
  },
  {
   "kind": "merc",
   "group": "mining",
   "job": "Mining (work skill)",
   "id": "mining-2",
-  "name": "Orc granite quarryman",
-  "archetypeFamily": "berserker",
-  "twist": "A quiet orc quarryman who splits granite with steady strokes and hides a temper like a rockslide.",
-  "personality": "quiet, steady, patient, fierce when provoked",
-  "expression": "a calm, level stare",
-  "face": "a long, rugged adult orc face with clay-brown green skin, deep-set calm dark brown eyes, a long straight nose, a hard square jaw with a close-trimmed dark beard, medium straight tusks, pointed ears, and dark brown hair pulled back into a short low tail",
-  "body": "bara",
-  "bodyText": "a broad sculpted chest and hard abs, thick arms and shoulders, clay-brown green skin, a long pale scar running across his chest and abs",
-  "mark": "body scar: a long pale scar running across his chest and abs",
-  "heightCm": 189,
+  "name": "Orc marble quarryman",
+  "archetypeFamily": "zealot",
+  "twist": "A humble, fervent orc who quarries white marble for temple altars and works as if praying.",
+  "personality": "humble, devout, earnest, steady, intense",
+  "expression": "a calm, earnest half-smile with a far, fervent gaze",
+  "face": "a long, refined adult orc face with jade-green skin, a high forehead, high cheekbones, a narrow straight nose, a clean-shaven tapered jaw, small neat tusks capped in pale silver, pale grey eyes under level ash-brown brows, and ash-brown hair cropped short with a neat side part",
+  "body": "hunk",
+  "bodyText": "broad shoulders, a firm defined chest and flat abs, long strong arms, smooth jade-green skin",
+  "mark": "",
+  "heightCm": 184,
   "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest",
-  "clothes": "a sleeveless granite-grey canvas vest hanging open over his bare chest and abs, chalk-blue cloth wraps from wrist to elbow, fitted quarry-rust wool trousers, a wide granite-grey leather belt, dust-grey leather work boots",
+  "clothingSubtype": "open chest (long work coat)",
+  "clothes": "a long garnet-red wool work coat reaching the calves, worn open over a bare chest and abs, sleeves rolled to the forearm, a quartz-pink linen neckcloth loosely knotted at the throat, fitted slate-blue wool breeches tucked into dark slate knee boots",
   "palette": [
    [
-    "granite grey",
-    "#8b8680"
+    "garnet",
+    "#8a1f3a"
    ],
    [
-    "quarry rust",
-    "#a94e2a"
+    "quartz pink",
+    "#f2c4d0"
    ],
    [
-    "chalk blue",
-    "#b8cfdc"
+    "slate blue",
+    "#4a5c7a"
    ]
   ],
-  "kit": "a short-handled iron quarry hammer and a set of iron splitting wedges",
-  "variant": "quarry hammer and wedges",
-  "work": "Mining: splits granite blocks at the stone quarry"
+  "kit": "a set of steel marble-splitting wedges and a heavy round-headed wooden mallet",
+  "variant": "splitting wedges and mallet",
+  "work": "Mining: quarries and splits white marble blocks"
  },
  {
   "kind": "merc",

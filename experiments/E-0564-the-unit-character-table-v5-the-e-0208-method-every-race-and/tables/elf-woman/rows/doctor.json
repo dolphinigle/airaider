@@ -148,35 +148,35 @@
   "group": "doctor",
   "job": "Doctor (work skill)",
   "id": "doctor-5",
-  "name": "Elf field surgeon",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A steady, silent elf field surgeon who treats the wounded through every battle without flinching.",
-  "personality": "steady, silent, unflinching, protective, patient",
-  "expression": "a calm, level gaze with her mouth set in a quiet line",
-  "face": "an adult elf face with warm golden skin, long pointed ears, a soft rounded jaw, a straight nose with a gentle bridge, full unpainted lips and a small cleft in the chin; soft wavy rose-brown hair gathered into a loose low bun with a few waves falling free at the temples; warm, wide-set amber eyes under straight dark brows",
+  "name": "Elf noble physician",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A gracious elf noblewoman physician who treats every wounded soldier like an honoured guest.",
+  "personality": "gracious, refined, generous, composed, quietly proud",
+  "expression": "a gracious, warm smile with softly lowered lids and her chin lifted a little",
+  "face": "an elegant adult elf face with fair, rosy-cheeked skin, a soft heart shape with gentle dimples, a small slightly upturned nose and full plum-tinted lips; long pointed ears with small gold pearl studs; honey-blonde hair gathered high at the back of her head and falling in a cascade of long sculpted ringlets to her shoulder blades, two ringlets framing her face; warm violet eyes with thick dark-gold lashes under softly rounded brows",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, smooth golden skin on strong bare forearms",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, fair skin on her face, throat and hands",
   "mark": "",
   "heightCm": 172,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "wrap-front surgeon's dress with a leather bib apron",
-  "clothes": "a loose ankle-length plum blossom linen surgeon's dress wrapped high across the chest and tied at the side, long sleeves rolled above the elbow to bare her forearms, a wide cedar brown oiled-leather bib apron from collarbone to shin with deep front pockets, a mist white linen kerchief knotted at the throat, a mist white cloth band around her bun, sturdy cedar brown lace-up ankle boots",
+  "clothingSubtype": "physician's coat-dress",
+  "clothes": "a long wine wool physician's coat-dress fastened from throat to hem with a single row of gold buttons, fitted through the bodice and flaring to a full ankle-length skirt, long sleeves puffed at the shoulder and narrowing to the wrist with turned-back slate lavender cuffs, a tall standing collar of pale gold lace at the throat, a slate lavender silk sash tied flat at the waist, short pale gold kid gloves and wine heeled ankle boots; only her face, throat and hands show",
   "palette": [
    [
-    "plum blossom",
-    "#d98aa6"
+    "wine",
+    "#6e1f3b"
    ],
    [
-    "cedar brown",
-    "#8a5a3c"
+    "pale gold",
+    "#e6c77a"
    ],
    [
-    "mist white",
-    "#eef2f0"
+    "slate lavender",
+    "#8c86a8"
    ]
   ],
-  "kit": "a surgeon's bone saw with a polished wooden handle and a rolled leather suture kit of curved steel needles and waxed thread",
-  "variant": "bone saw",
-  "work": "Doctor: surgeon of the infirmary, setting bones and stitching wounds"
+  "kit": "a small gilded wooden medicine chest with brass corner caps, a carrying handle and a plain carved leaf emblem on the lid, filled with stoppered glass vials and rolled linen",
+  "variant": "gilded medicine chest",
+  "work": "Doctor: tends the wounded in the infirmary and doses them with medicines"
  }
 ]

@@ -51,46 +51,46 @@
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-2",
-  "name": "Island bath-attendant thrall",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A drowsy Island bath attendant who loves the warm steam and tends the sick unhurriedly.",
-  "personality": "drowsy, easy-going, warm, content",
-  "expression": "a sleepy, contented half-smile",
-  "face": "a Polynesian islander face with sun-tanned skin, curly brown hair piled in a high soft puff, sleepy brown eyes under heavy lids, a broad soft nose and full round cheeks",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, bare tanned shoulders and back",
+  "name": "Island reef-healer thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Island reef healer who cleans and binds coral cuts exactly as she was taught.",
+  "personality": "cool, precise, composed, obedient, quietly attentive",
+  "expression": "a calm, level gaze, her mouth closed and still",
+  "face": "a Polynesian islander face with sun-tanned skin, wide high cheekbones, a broad straight nose, full level lips and a smooth strong brow; glossy black hair with blunt bangs, the waist-length rest bound at the nape and twice down her back with pandanus ties; calm grey-brown eyes",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, tanned forearms and long tanned calves",
   "mark": "",
-  "heightCm": 163,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "deep-scooped sleeveless shift",
-  "clothes": "a worn faded-aqua sleeveless linen shift to the knee, its deep scooped neck and wide armholes baring her shoulders and sides, frayed coral edging, a cream bath towel knotted at the hip as a belt",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long undyed bark-cloth shift with a plain round neck and elbow sleeves, falling straight to the ankles with side slits to the knee, tied at the waist with a frayed faded kelp-green sash, the hem worn ragged, bare feet",
   "palette": [
    [
-    "faded aqua",
-    "#78b2b0"
+    "bark cloth",
+    "#b49a78"
    ],
    [
-    "cream",
-    "#ebe2cc"
+    "faded kelp",
+    "#5e7458"
    ],
    [
-    "coral",
-    "#d98a74"
+    "shell grey",
+    "#c9c3b8"
    ]
   ],
-  "kit": "a sea sponge and a wooden bath bucket",
-  "variant": "sponge bath",
-  "work": "Doctor: bathing and soaking the sick in the bathhouse",
+  "kit": "a coconut-shell bowl of green leaf poultice",
+  "variant": "leaf poultice bowl",
+  "work": "Doctor: cleaning and binding cuts and scrapes in the infirmary",
   "heritage": "beach",
   "skin": "tanned",
   "dress": "southern",
-  "disposition": "Content in slavery",
-  "before": "A seaside bathhouse girl at a harbour inn",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Perfectly trained",
+  "before": "Tended coral cuts for the divers of her village",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A plain rough cord tied loosely round her left wrist.",
-  "jobPiece": "a sea sponge and bucket",
+  "restraint": "A thin plaited fibre cord tied round one ankle.",
+  "jobPiece": "a coconut-shell bowl of leaf poultice",
   "keepsake": ""
  },
  {

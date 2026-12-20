@@ -4,49 +4,49 @@
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-1",
-  "name": "Chinese army-orderly thrall",
-  "archetypeFamily": "stoic warrior",
-  "twist": "A silent Chinese former army orderly who carries stretchers and cleans wounds without ever flinching.",
-  "personality": "silent, steady, enduring, dutiful",
-  "expression": "a calm, level gaze with a firmly closed mouth",
-  "face": "a Chinese face with light tan skin, a strong square jaw with a faint cleft chin, full high cheekbones, a straight flat-bridged nose, wide-set calm black eyes under low straight brows; short cropped black hair, a short neat black beard traced along the jaw",
+  "name": "Chinese village-healer thrall",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery Chinese village healer who shouts down despair and keeps every patient fighting to live.",
+  "personality": "fiery, stubborn, fiercely caring, loud, unbowed",
+  "expression": "a hard, angry glare with clenched jaw and flared nostrils",
+  "face": "a Chinese face with light tan skin, a strong square jaw with a faint cleft, a broad straight nose, wide flat cheekbones and full firm lips; black hair in a short spiky crop pushed back under a frayed madder cloth strip tied round the forehead; burning dark brown eyes under thick straight black brows; clean-shaven",
   "body": "bara",
-  "bodyText": "broad sculpted chest and hard abs, a thick neck and heavy arms, light tan skin on the chest, arms and back",
+  "bodyText": "a heavy sculpted bara build, a broad deep chest, sculpted abs, thick arms and shoulders, light tan skin on the bare chest, abs and arms",
   "mark": "",
-  "heightCm": 183,
+  "heightCm": 182,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "quilted orderly's tunic, straining fit",
-  "clothes": "a faded stone-grey quilted orderly's tunic to the hip with a high round collar, fastened at the side with cloth knots, the quilting pulled tight over his big chest and arms, frayed at the cuffs and patched at one elbow, a plain dull red cloth band round the left upper arm, fitted darned stone-grey trousers, bandage-white cloth wraps wound from ankle to knee, worn black cloth shoes",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sleeveless faded-madder hemp jacket with one front panel torn away, the other hanging loose at his side, his chest and abs bare, frayed raw armholes over bare shoulders, loose linen-grey trousers rolled to mid-calf and patched at both knees, tied with a plain cord at the waist, worn straw sandals",
   "lowerGarment": "",
   "palette": [
    [
-    "faded stone grey",
-    "#8a877c"
+    "faded madder",
+    "#9a5848"
    ],
    [
-    "dull red",
-    "#8a4a42"
+    "linen grey",
+    "#b9b2a0"
    ],
    [
-    "bandage white",
-    "#d6d0c2"
+    "old brass",
+    "#b08f4c"
    ]
   ],
-  "kit": "a wooden basin of water and folded clean cloths",
-  "variant": "water basin and cloths",
-  "work": "Doctor: carries patients and washes and dresses their wounds in the infirmary",
+  "kit": "a bundle of clean white bandage rolls tied with linen cord",
+  "variant": "bandage roll bundle",
+  "work": "Doctor: binds wounds, sets dressings and nurses the sick in the infirmary",
   "heritage": "chinese",
   "skin": "light tan",
   "dress": "eastern",
-  "disposition": "Enduring",
-  "before": "An army orderly who carried stretchers from the line",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Defiant",
+  "before": "A village healer who never gave up a patient",
+  "clothesKind": "rags",
+  "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "Rough dark iron cuffs close round both thick wrists, joined by a long slack chain, and a broad flat collar of rough dark iron sits round his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden basin of water with folded clean cloths",
-  "keepsake": ""
+  "restraint": "A riveted collar of rough dark iron sits tight round his thick neck, its front smooth and plain all the way round, and his wrists are bound with coarse hemp rope biting into his forearms, a slack length between them.",
+  "jobPiece": "a bundle of clean white bandage rolls",
+  "keepsake": "a small old-brass needle case on a cord round his neck"
  },
  {
   "kind": "thrall",

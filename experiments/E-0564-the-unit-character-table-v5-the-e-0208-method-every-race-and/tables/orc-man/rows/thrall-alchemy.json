@@ -95,46 +95,46 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-3",
-  "name": "Orc rosewater-distiller thrall",
-  "archetypeFamily": "kuudere",
-  "twist": "A cool, quiet orc rosewater distiller who measures every drop exactly and rarely shows a feeling.",
-  "personality": "cool, quiet, exact, reserved, patient",
-  "expression": "a level, unreadable gaze, lips closed and still",
-  "face": "a narrow, fine-boned, handsome adult orc face with pale sage-green skin, high sharp cheekbones, a long thin straight nose, a small firm mouth and a clean-shaven pointed chin; small neat ivory tusks; ash-silver hair in a straight blunt cut to the jaw, a heavy blunt fringe level above the brows, pointed ears showing through; cool pale grey eyes under straight fine brows",
-  "body": "slender",
-  "bodyText": "tall and slim with long limbs, narrow shoulders and a flat lean torso, pale sage-green skin",
+  "name": "Orc ship's caulker thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "A weary orc ship's caulker who boils pine tar and pitch now and expects no better days.",
+  "personality": "weary, resigned, dry, hardworking",
+  "expression": "a flat, tired half-lidded look, mouth set in a weary line",
+  "face": "a round, broad, handsome adult orc face with moss-green skin, full heavy cheeks, a thick neck, a low brow and a broad flat-bridged nose; small blunt tusks; shaggy dark brown hair pulled back in a short low tail with loose strands at the temples, thick dark stubble over the jaw and upper lip; tired amber eyes under drooping lids",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms and thighs, moss-green skin with smudges of black tar on the forearms",
   "mark": "",
-  "heightCm": 188,
-  "bulge": "none",
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "distiller's guild coat",
-  "clothes": "a faded lilac-grey distiller's guild coat, long to mid-thigh and buttoned high to a stiff stand collar, scuffed at the hem, cuffs darned with slate-black thread, narrow slate-black wool trousers worn shiny at the knees, plain scuffed black ankle boots; only his face and hands show",
+  "heightCm": 189,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a snug tar-stained faded-linen loincloth on a knotted pitch-black cord belt with nothing hanging from it, a tar-brown rag tied round his brow as a sweatband; chest, belly, arms, legs and feet bare",
   "palette": [
    [
-    "lilac grey",
-    "#9a92a3"
+    "pitch black",
+    "#2c2826"
    ],
    [
-    "slate black",
-    "#3b3a40"
+    "tar brown",
+    "#5e4330"
    ],
    [
-    "faded rose",
-    "#b9727f"
+    "faded linen",
+    "#c8bca3"
    ]
   ],
-  "kit": "a small clear glass flask of pale rosewater with a glass stopper",
-  "variant": "rosewater flask",
-  "work": "Alchemy: distils rosewater and scented oils at the still",
-  "disposition": "Cold",
-  "before": "A guild distiller in a fine perfume house",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a long iron tar ladle with a deep round bowl",
+  "variant": "tar ladle",
+  "work": "Alchemy: boils pine tar and pitch for sealing barrels and waterproofing",
+  "disposition": "Resigned",
+  "before": "A ship's caulker who sealed hulls with hot pitch",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide cord collar sits snug round his neck above the coat's high collar, its front smooth and plain all the way round.",
-  "jobPiece": "a small glass flask of rosewater",
-  "keepsake": "a faded rose-pink ribbon tied in a small bow at his coat's stand collar",
-  "lowerGarment": ""
+  "restraint": "A small blank iron tag hangs from a rough hide thong tied round his left upper arm, the thong biting into the thick muscle.",
+  "jobPiece": "a long iron tar ladle",
+  "keepsake": "",
+  "lowerGarment": "a snug tar-stained faded-linen loincloth"
  },
  {
   "kind": "thrall",

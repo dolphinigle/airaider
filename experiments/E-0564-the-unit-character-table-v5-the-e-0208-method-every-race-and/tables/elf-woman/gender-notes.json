@@ -1,138 +1,94 @@
 {
- "faith-1": {
-  "what": "person",
-  "note": "person of the easterner Japanese white-robed ascetic (A serene Japanese ascetic who owns one white robe and blesses friends and enemies alike. a single plain white robe of coarse cotton, wrapped across the chest and knotted on the left shoulder, the rig): Same serene ascetic with one possession who blesses everyone, in a one-shoulder drape."
- },
- "faith-4": {
-  "what": "outfit",
-  "note": "outfit of the northerner Slavic pilgrim-march leader (A hardy Slavic leader of pilgrims who demands discipline and encourages every tired walker with prayer. a pilgrim-white wool cassock cut close from throat to hip, with a single row of small iron buttons, a penance-): Another skintight button-row cassock with a prayer book, drawn the same way."
- },
- "firearm-1": {
-  "what": "person",
-  "note": "person of the westerner European corsair captain (A roaring European corsair captain who fires two flintlocks and shares every prize equally. a ragged corsair-red sea coat with torn-off sleeves and a frayed knee-length hem, worn open over a bottle-gree): Same roaring outlaw captain who shares spoils fairly, in an open coat over a laced top."
- },
- "firearm-4": {
-  "what": "person",
-  "note": "person of the southerner Desert gazelle hunter (A calm Desert hunter who rests her long jezail on its forked stick and waits without a sound for the one shot. a knee-length dune-pink suede hunting kaftan crossed over at the chest and fastened with olive toggles at the ): Same silent sharpshooter waiting patiently for one shot in a skintight long coat."
- },
- "leadership-4": {
-  "what": "person",
-  "note": "person of the southerner Tribal drill matron (A seasoned Tribal drill trainer who teaches recruits the hard way and is proud when they grow. a sky-blue beaded hide corset bodice laced at the back, tight bark-brown hide breeches to the calf, a short fr): Same seasoned drill trainer teaching recruits the hard way, secretly proud"
- },
- "mining-1": {
-  "what": "person",
-  "note": "person of the westerner Roman deep-tunnel survivor (A stubborn Roman miner who has outlasted the worst tunnels and still goes first into unsafe ground. a fitted aged-bronze breastplate with a plain ridged front, a short shoulder cape of overlapping bronze scales): Tough survivor miner who outlasted bad tunnels and still leads the crew."
- },
- "nature-5": {
-  "what": "person",
-  "note": "person of the westerner European prize lily grower (A haughty European lady who grows prize lilies and expects visitors to lower their voices. a lily-pink satin garden gown with a boned bodice and square neckline, fitted close down to the knee where it ): Haughty lady growing prize flowers and demanding proper admiration."
- },
- "roguery-3": {
-  "what": "person",
-  "note": "person of the southerner Tribal Salon favourite (A spoiled Tribal favourite who teases rich admirers until they bring her gifts. a cobalt-blue high-cut leotard covered in peach-orange and mint glass beadwork in patterned rows, a sheer pale): Same spoiled brat favourite teasing rich admirers into bringing gifts"
- },
- "spirit-unorthodox-4": {
-  "what": "person",
-  "note": "person of the easterner Korean spirit-flute palace attendant (A placid Korean attendant who lets a guardian spirit speak through her and obeys it smiling. a loose, straight ceremonial attendant's tunic of spotless pale primrose silk to the knee, with a wide, smooth): Placid brainwashed attendants who smile at every order from their bound spirit, in plain attendant dresses."
- },
- "thrall-artistry-4": {
-  "what": "person",
-  "note": "person of the southerner Tribal thumb-piano player thrall (A shy Tribal thumb-piano player whose soft music says what she cannot say aloud. long plain ash-brown dress falling straight to the ankle, high round neck and elbow sleeves, a hem stitched wi): Both shy dandere musicians whose quiet music says what they cannot say aloud."
- },
- "thrall-artistry-1": {
-  "what": "person",
-  "note": "person of the southerner Island hand-drummer thrall (A bright Island drummer who keeps the whole yard dancing with her quick rhythms. knotted bark-cloth bodice tied snug under the bust, a washed red cloth band wrapped at the waist, a short belt): Both bubbly genki hand drummers who keep the whole yard dancing with quick rhythms."
- },
- "thrall-cooking-1": {
-  "what": "person",
-  "note": "person of the westerner Roman fig-cake baker thrall (A tender Roman fig-cake baker who remembers everyone's favourite and serves with her whole heart. a faded fig-purple linen feast-day dress, sleeveless with a gathered round neckline, its back open to the wais): Both sweetheart bakers who remember everyone's favourite."
- },
- "thrall-crafting-3": {
-  "what": "person",
-  "note": "person of the westerner Roman plank-sawyer thrall (A sporty Roman plank sawyer who works at her own speed and laughs at every threat. a faded green sleeveless chariot-yard vest cut off at the ribs, laced shut at the front with sawdust-tan cord ): Both sporty tomboy woodworkers who laugh at every threat."
- },
- "thrall-magic-3": {
-  "what": "person",
-  "note": "person of the southerner Mediterranean ember-mage thrall (A hot-tempered Mediterranean fire mage who insults her trainers and blushes at praise. a scorched red halter top tied behind the neck with singed edges, a short soot-black skirt over fitted shorts,): Both hot-tempered tsundere mages who insult trainers and blush at praise."
- },
- "thrall-nature-1": {
-  "what": "person",
-  "note": "person of the southerner Island breadfruit-grower thrall (A wistful Island breadfruit grower who tends her trees and looks often toward the sea. a faded sea-green sleeveless vest cut off above the ribs with ragged armholes and laced at the front with twin): Same wistful free spirit tending crops while gazing toward the distance."
- },
- "thrall-negotiation-4": {
-  "what": "person",
-  "note": "person of the westerner Roman tax-collector thrall (A hard Roman tax collector who names each sum once and never listens to excuses. an ash-brown sackcloth tunic dress folded in sharp pleats across the front and wrapped close to the body, a st): Same hard pragmatist who names one price and never changes it."
- },
- "thrall-roguery-3": {
-  "what": "person",
-  "note": "person of the southerner Indian chess companion thrall (A polished Indian chess companion who charms the powerful and learns what each one wants. a worn faded-teal silk kameez to the knee with a deep scooped neck, slit to the waist at both sides, loose sal): Both are polished schemers who charm the powerful, learn what each wants, and play board games."
- },
- "thrall-spirit-1": {
-  "what": "person",
-  "note": "person of the westerner European fairy-scholar thrall (A shy European fairy scholar who studies her own small companions and forgets the roaring crowd. a snug mushroom-brown vest pieced from cloth scraps and closed with mismatched buttons, over a close fairy-gre): Both are shy scholars who study their own spirit companions instead of people."
- },
- "thrall-survival-5": {
-  "what": "person",
-  "note": "person of the northerner Nordic avalanche-rescuer thrall (A homesick Nordic avalanche rescuer who never wanted danger and still climbs for anyone lost. a bulky thigh-length mountain coat of faded orange wool, weather-stained and patched at the shoulders, closed ): Both are reluctant mountain rescuers who wanted a quiet life but still bring everyone home.; outfit of the westerner European alpine-trapper thrall (A hardened European alpine trapper who survived alone for years and trusts only careful preparation. a weather-cracked grey-brown mountain-hide jerkin laced close down the front, with full-length sleeves laced a): Both wear a grey hide mountain jerkin laced close down the front over skintight legs."
- },
- "thrall-tailoring-1": {
-  "what": "person",
-  "note": "person of the westerner European brocade-mending baroness thrall (A stately European baroness who mends gold brocade beautifully and waits to be addressed correctly. a faded champagne brocade ball gown with a broad neckline baring the shoulders and cleavage, a boned bodice ed): Both are proud noblewomen who embroider masterfully and expect to be addressed correctly."
- },
- "throwing-3": {
-  "what": "person",
-  "note": "person of the westerner European phantom thief card-thrower (A playful European phantom thief who throws razor-edged cards and bows gracefully to everyone she robs. a moon-yellow satin waistcoat laced tight down the front over a thin white shirt with close sleeves, close-fit): Same playful phantom thief trickster throwing small blades."
- },
- "doctor-2": {
-  "what": "outfit",
-  "note": "outfit of the westerner European bonesaw surgeon (A composed European bonesaw surgeon whose quiet voice steadies patients better than any wine. an ink-green wool surgeon's coat-dress cut close from shoulder to calf, one long row of dull brass buttons dow): Both wear a close, dark green surgeon's coat to the calf or knee with one button row and a stand collar."
- },
- "bow-1": {
-  "what": "outfit",
-  "note": "outfit of the elf Elf company commander (A confident elf commander who takes charge calmly and is followed without question. an imperial-blue wool officer's coat tailored close to the waist, two rows of gold buttons, gold-fringed epaul): Same close-tailored officer's coat with two button rows and standing collar"
- },
- "thrall-alchemy-1": {
-  "what": "person",
-  "note": "person of the southerner Desert perfumer (A secretive Desert perfumer who blends rare oils and shares little of her recipes. a long plum velvet elven surcoat laced closed from hip to collarbone and fitted close to the bust, waist and h): Both secretive perfumers blending rare scents and saying nothing about them."
- },
- "artistry-4": {
-  "what": "outfit",
-  "note": "outfit of the northerner Slavic raven secret-seeker (A shadowy Slavic whose old raven finds lost things and tells her where secrets are buried. a floor-length blue-black wool gown moulded close from throat to knee and flaring slightly at the hem, fastene): Same floor-length dark gown moulded from throat to knee, flaring slightly at the hem."
- },
  "animal-handling-4": {
-  "what": "person",
-  "note": "person of the northerner Slavic lynx-tamer thrall (A theatrical Slavic lynx tamer from a travelling show who grandly presents each cat as a lost king. a faded deep-wine ringmaster's gown cut like a tailcoat to the waist, with a high stiff winged collar, a deep ): Both are grandiose ringmaster beast tamers in tailcoats who crown their animals"
- },
- "lightning-1": {
-  "what": "person",
-  "note": "person of the easterner Japanese storm-caller thrall (A solemn, theatrical Japanese storm caller who announces that the heavens themselves have chosen her. a tattered floor-length cloak-robe in storm grey and faded black sackcloth, closed high over the chest, with w): Both grandiose storm callers claim the heavens themselves chose or serve them"
- },
- "thrall-animal-handling-5": {
-  "what": "person",
-  "note": "person of the westerner Roman cavalry farrier (A subdued Roman cavalry farrier who lost her squadron and now nurses its last horses. a worn dull-rust wool cavalry coat to the knee with an attached shoulder cape, faded misty-blue collar and cuf): Same weary cavalry veteran tending the old warhorses"
- },
- "thrall-survival-3": {
-  "what": "person",
-  "note": "person of the westerner European oakwood mushroom forager (A contented European charcoal-wood forager who naps under oaks and still fills her basket. a loose cream linen blouse slipped off both shoulders with wide gathered sleeves, a firmly laced mulberry wool): Both languid mushroom foragers strolling woods, always filling baskets in time."
- },
- "elemental-3": {
   "what": "outfit",
-  "note": "outfit of the easterner Japanese flower-fairy charmer (A beaming Japanese whom the fair folk adore because she accepts every gift without question. a lined halter top of overlapping petal-pink silk petals tied at the neck, a short skirt of layered fresh-gree): Same lined halter top of overlapping silk petals with short skirt."
+  "note": "outfit of the westerner European falcon keeper (A huffy European falcon keeper who claims she hates the noisy birds and hand-feeds the chicks. a kingfisher-teal wool mews keeper's jacket cut close to the waist, with a double row of horn buttons, a short): Same close falconer's jacket with a double row of buttons and flared tails."
  },
- "tailoring-3": {
+ "artistry-2": {
   "what": "person",
-  "note": "person of the westerner European uniform-cutter thrall (A strict European uniform cutter who measures everything twice and works harder than her helpers. a close sleeveless bodice of faded navy cloth scraps pinned neatly up the front over a chalk-white linen shirt): Same strict uniform cutter who measures everything twice, demanding the same of others."
+  "note": "person of the southerner Desert sword dancer (A sultry Desert dancer who spins in coin-belt silks and holds the tavern breathless. a wine silk bandeau woven with a gold leopard-rosette pattern, tied behind with long teal silk ribbons, a shor): Same sultry coin-adorned dancer holding the whole room breathless."
  },
- "thrall-negotiation-5": {
+ "bow-4": {
   "what": "person",
-  "note": "person of the orc Orc wine-cellar secret-keeper (A slow-smiling orc who keeps the wine cellar and trades old secrets for new ones. an ankle-length black-cherry satin sheath fitted from bodice to knee, its boned neckline set off the shoulders): Both slow, seductive wine keepers trading with a decanter in a dark sheath gown."
+  "note": "person of the westerner Roman horn-bow huntress (A teasing Roman huntress who shoots a great horn bow and patiently corrects everyone's elbows. a hunter-russet halter dress of supple suede, cut close from the neck to the knee with a short back split, bar): Both are teasing onee-san huntresses who patiently coach other archers' form, in close suede sheath dresses."
  },
  "doctor-5": {
   "what": "person",
-  "note": "person of the southerner Desert bathhouse masseuse (A frank, merry Desert bath masseuse, always flushed, who kneads sore soldiers and enjoys the view. a damp peony-pink linen bath wrap folded snug from bust to knee and tied with a wide saffron sash, shoulders a): Frank flushed bathhouse masseuse flirting with every guest."
+  "note": "person of the orc Orc infirmary surgeon (A steady, silent orc surgeon who holds the saw firmly and the patient's hand gently. thick rust-red surgeon's jacket wrapped snugly across the front and over her round belly, linen-grey shirt sle): Both are steady, silent stoic surgeons carrying a bone saw."
  },
- "thrall-roguery-1": {
+ "doctor-2": {
+  "what": "person",
+  "note": "person of the westerner European bonesaw surgeon (A composed European bonesaw surgeon whose quiet voice steadies patients better than any wine. an ink-green wool surgeon's coat-dress cut close from shoulder to calf, one long row of dull brass buttons dow): Both are composed, expressionless kuudere surgeons whose calm steadies patients."
+ },
+ "doctor-3": {
+  "what": "person",
+  "note": "person of the westerner Roman healing-spring priestess (A serene Roman healer who keeps the healing springs and turns away neither beggar nor enemy. a floor-length white linen bath-priestess drape gathered at the neck by a sandstone-coloured collar band, arms): Both are serene saintly healers defined by turning nobody away."
+ },
+ "faith-2": {
+  "what": "person",
+  "note": "person of the southerner Mediterranean temple guard (A devoted Mediterranean temple guard who follows her high priestess's every word without a doubt. a deep crimson linen chiton pinned at both shoulders with small bronze discs, arms bare, cinched under the bus): Both obedient temple guards treating the high priestess's every word as unquestioned law."
+ },
+ "two-handed-heavy-3": {
+  "what": "person",
+  "note": "person of the southerner Tribal basalt-maul berserker (A soft-spoken Tribal warrior who swings a stone maul and rages in battle. a long terracotta hide coat with a fringed wolf-fur collar, sleeveless and worn open down the front over a sla): Both are soft-spoken heavy-weapon berserkers who lose themselves in battle rage, almost the same line."
+ },
+ "unarmed-2": {
+  "what": "person",
+  "note": "person of the southerner Island sea-wrestler (A gentle, warm Island wrestler who pins her opponents with calm and patient strength. lagoon-blue island cloth wrapped tight from bust to knee and knotted firmly at one hip, a hibiscus-red wrestli): Both are gentle, voluptuous onee-san wrestlers who pin opponents softly and patiently."
+ },
+ "unarmed-1": {
+  "what": "person",
+  "note": "person of the westerner European ring prizefighter (A fiery European prizefighter who loves a fair bout and always asks for one more round. a short sleeveless fighting corset-top of pale canvas laced up the front with red cord, bare shoulders and mid): Both are hot-blooded athletic boxers who love a fair fight and always come back for more."
+ },
+ "two-handed-graceful-3": {
   "what": "outfit",
-  "note": "outfit of the orc Orc massage-oil maker thrall (A flushed, playful orc massage-oil maker who praises fine bodies and tests every blend herself. a faded magenta velvet robe with worn cuffs, hanging open off the shoulders, over an opaque rose-oil satin sli): Same faded robe slipping off shoulders, open over opaque satin slip with low neckline."
+  "note": "outfit of the westerner European flame-blade swordswoman (A merry European who spins a flame-bladed greatsword like a dancing partner and laughs throughout. a yellow and blue striped regimental doublet fitted at the waist, a square neckline over a white linen shirt, ): Same fitted regimental doublet with puffed, slashed sleeves showing a contrasting lining."
+ },
+ "weapon-and-shield-2": {
+  "what": "person",
+  "note": "person of the westerner European sword-and-shield squire (An eager European squire who copies her favourite knight's stance, speech and painted shield. a snug squire-blue quilted gambeson ending at the upper thigh, stitched in diamonds and buckled down one side,): Both are eager hero worshippers copying their idol's stance and shield."
+ },
+ "thrall-cooking-5": {
+  "what": "person",
+  "note": "person of the southerner Indian palace-cook thrall (A flawless Indian palace cook who serves every dish exactly on time without a word. a worn faded-white wrap-front kitchen blouse crossed snug over the bust and tied at the side with turmeric tap): Same flawless silent palace cook serving every meal exactly on time without a word"
+ },
+ "intimidation-7": {
+  "what": "person",
+  "note": "person of the westerner European thrall-market duchess (A disdainful European duchess who runs the thrall market and punishes bad manners first. a royal-violet satin Gothic court gown with a boned bodice edged in black lace, a wide neckline baring the col): Both are haughty royals ruling thralls or the pit with a riding crop in purple gowns."
+ },
+ "lore-4": {
+  "what": "person",
+  "note": "person of the westerner Roman oracle-keeper thrall (A secretive Roman oracle keeper who guards old prophecies and answers questions with a peaceful smile. a worn smoke-blue cloth column wrapped snug to the body, the bodice wound in a spiral of overlapping folds and): Both are secretive keepers of ancient guarded things who answer questions with a quiet smile."
+ },
+ "thrall-athletics-2": {
+  "what": "person",
+  "note": "person of the dragonkin Dragonkin roof-beam carrier (A silent, steady dragonkin who carries the great roof beams and never sets one down early. storm-teal cloth labour wraps wound close from one shoulder down to the knee, the other shoulder and both arms): Both silent tireless women who carry roof beams all day and never rest."
+ },
+ "doctor-1": {
+  "what": "person",
+  "note": "person of the northerner Slavic blood-magic nurse (A smiling, muddled Slavic nurse whose red glow mends soldiers even when she treats the wrong one. a tight white wool nurse's dress to the knee, buttoned down one side with heart-red piping and a red waist bel): Both are sweet, muddled nurses in white nurse dresses whose good cheer does the healing."
+ },
+ "thrall-tailoring-2": {
+  "what": "person",
+  "note": "person of the easterner Japanese silk laundress (A dreamy, smiling Japanese laundress who hangs up silks and forgets which sheet is whose. an airy mint dress with a gathered neckline held by two silver leaf clasps, shoulders and arms bare, the sides): Both are cheerful, dreamy laundresses smiling over the washing."
+ },
+ "single-weapon-2": {
+  "what": "person",
+  "note": "person of the westerner European fan-blade spy (An alluring European spy who hides two fan-hilted blades and leaves before the last dance. a short peacock silk qipao scattered with cherry-pale petals, with a high collar, a teardrop cleavage window e): Both are alluring ballroom spies who hide blades and slip away before anyone notices."
+ },
+ "survival-1": {
+  "what": "person",
+  "note": "person of the westerner European alpine-trapper thrall (A hardened European alpine trapper who survived alone for years and trusts only careful preparation. a weather-cracked grey-brown mountain-hide jerkin laced close down the front, with full-length sleeves laced a): Wary lone trapper with cord snares, in a laced hide top"
+ },
+ "thrall-lore-5": {
+  "what": "person",
+  "note": "person of the westerner European almanac-copier thrall (A diligent European almanac copier who fills every page neatly and always asks for another. a loose dull-olive work shift to mid-calf with a square neckline and a plain sewn-on pinafore front, parchment): Neat copier with a quill who always asks for more work"
+ },
+ "thrall-nature-1": {
+  "what": "outfit",
+  "note": "outfit of the elf Elf stick-fighter thrall (A friendly elf stick fighter who shakes hands before each match and laughs when she loses. a cropped raw-linen sackcloth halter, double-layered and tied at the nape, leaving the shoulders, back and mid): Same ragged double-layered burlap halter baring shoulders, back and midriff, worn by an elf thrall."
+ },
+ "thrall-mining-3": {
+  "what": "outfit",
+  "note": "outfit of the easterner Korean stone-hauler thrall (A big, mild Korean stone hauler who does what is asked and steadies anyone who stumbles. a loose undyed flax sack tunic with broad elbow-length sleeves and a wide neck, tied at the waist with a dull ): Same loose sack tunic with wide neck, elbow sleeves and waist tie on a gentle thrall labourer."
  }
 }

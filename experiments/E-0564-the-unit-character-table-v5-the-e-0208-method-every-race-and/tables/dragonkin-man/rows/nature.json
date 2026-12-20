@@ -79,37 +79,38 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-3",
-  "name": "Dragonkin orchard keeper",
-  "archetypeFamily": "jaded cynic",
-  "twist": "A weary dragonkin orchard keeper who expects frost every spring and grows the best apples anyway.",
-  "personality": "dry, weary, patient, quietly diligent",
-  "expression": "a heavy-lidded, unimpressed look with a faint crooked half-smile",
-  "face": "dusty sage-green scales flecked with fine darker speckles across the snout, a pale cream jaw and throat, a slender tapered snout, long smooth horns curving up and back like a gazelle's, a sharp brow ridge, heavy-lidded hazel eyes, a lean handsome jaw; no head hair: smooth scales over his crown between the horns",
-  "body": "hunk",
-  "bodyText": "tall hunk build, broad shoulders, firm pecs and defined abs, dusty sage scales all over, a pale cream scaled chest and belly, long tapering tail",
+  "name": "Dragonkin rose-garden charmer",
+  "archetypeFamily": "lecher",
+  "twist": "A charming dragonkin flower grower who gives every passer-by a rose and a long, warm look.",
+  "personality": "charming, warm, flirtatious, generous, unhurried",
+  "expression": "a slow, warm smile with a lingering sidelong look",
+  "face": "deep bronze scales with a gold lower jaw and throat, a tapered medium snout, a wide easy smile with a glint of fang, a strong ridged brow, small gold flecks of scale across the cheeks, thick ridged ram horns curling in a full spiral behind his ears, warm amber eyes; wavy dark-auburn hair growing out of his crown fur-line of scales and swept back between the horns to the nape",
+  "body": "bara",
+  "bodyText": "massive bara build, broad heavy shoulders, thick arms, sculpted abs, deep bronze scales all over, a broad gold-scaled chest and belly, a thick bronze tail",
   "mark": "",
-  "heightCm": 186,
-  "bulge": "none",
+  "heightCm": 192,
+  "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, work shirt with braces",
-  "clothes": "a faded cornflower-blue linen work shirt worn fully unbuttoned and open over the bare scaled chest and abs, sleeves rolled above the elbows, wheat-coloured canvas braces over both shoulders, straight wheat twill trousers, an apple-red cotton neckerchief knotted loosely at the throat, worn brown work boots",
+  "clothingSubtype": "open chest, cropped vest",
+  "clothes": "a cropped sleeveless rose-red gardener's vest buttoned once over the abs and open over the bare gold-scaled chest, fitted deep umber wool trousers on a plain umber leather belt with nothing hanging from it, sage-green suede gardening gloves, sturdy umber leather boots",
   "palette": [
    [
-    "faded cornflower",
-    "#6a86a8"
+    "rose red",
+    "#c22f4f"
    ],
    [
-    "wheat",
-    "#e2cc8c"
+    "sage",
+    "#a3b89c"
    ],
    [
-    "apple red",
-    "#b83a3a"
+    "deep umber",
+    "#4a2e24"
    ]
   ],
-  "kit": "a long-handled wooden fruit picker with a wire basket head, and a small folding grafting knife",
-  "variant": "fruit picker and grafting knife",
-  "work": "Nature: tends, grafts and harvests the farm's apple orchard"
+  "kit": "a long-handled iron flower-bed hoe and a pair of iron garden shears, with a fresh-cut red rose",
+  "variant": "flower hoe and shears",
+  "work": "Nature: grows, prunes and cuts roses and tends the flower beds in the garden",
+  "lowerGarment": "fitted deep umber wool trousers"
  },
  {
   "kind": "merc",

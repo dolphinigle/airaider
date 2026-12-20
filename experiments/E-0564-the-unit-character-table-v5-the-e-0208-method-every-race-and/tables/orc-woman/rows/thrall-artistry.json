@@ -4,88 +4,88 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-1",
-  "name": "Orc camp juggler thrall",
+  "name": "Orc street tumbler thrall",
   "archetypeFamily": "genki",
-  "twist": "A bright, tireless orc juggler who keeps the whole camp laughing with her spinning wooden clubs.",
-  "personality": "cheerful, tireless, playful, warm-hearted",
-  "expression": "a big laughing grin with crinkled bright eyes",
-  "face": "a lively adult orc face with moss-green skin and darker green freckles across full cheeks, a squarish jaw, a short broad nose, a wide laughing mouth with short blunt tusks, bright green eyes under thick copper brows, pointed ears with small wooden ring earrings, and bouncy short copper curls with the fringe pinned back off the forehead by a wooden pin",
+  "twist": "A bright, tireless orc street tumbler who flips and cartwheels for every crowd with a huge grin.",
+  "personality": "cheerful, energetic, brave, friendly, resilient",
+  "expression": "a huge open grin with both small tusks showing and bright, crinkled eyes",
+  "face": "a lively adult orc face with sage-green skin, a broad oval face with firm high cheekbones and a strong rounded chin, a short straight nose dusted with darker green freckles, a wide grinning mouth with two small neat white lower tusks, bright amber eyes under thick copper brows, long pointed ears with a single small brass stud each, and copper-orange hair pulled into a high, springy ponytail wound with a faded teal headband, short curls loose at the brow",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, quick strong arms and firm legs, moss-green skin",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm tumbler's shoulders and strong springy thighs, sage-green skin",
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "a crop top with short shorts",
-  "clothes": "a faded harlequin crop vest of red and mustard diamonds, sleeveless and buttoned down the front, ending above the midriff and mended with odd patches at every seam, short worn-teal shorts with a frayed frill at each hem, a faded mustard sash knotted at one hip and soft scuffed teal cloth slippers; shoulders, arms, midriff and legs bare",
+  "clothingSubtype": "a one-shouldered crop top with short trunks",
+  "clothes": "a faded one-shouldered tumbler's crop top patched in harlequin-red and washed-saffron diamonds, ending under the bust in a frayed row of diamond points, snug short saffron trunks with red diamond patches at the hips and a darned seam, saffron cloth wraps round the wrists and ankles, bare feet; one shoulder, midriff, arms and legs bare",
   "palette": [
    [
     "faded harlequin red",
-    "#b2574f"
+    "#a95a4c"
    ],
    [
-    "faded mustard",
-    "#c4a24f"
+    "washed saffron",
+    "#c4a258"
    ],
    [
-    "worn teal",
-    "#4f8580"
+    "patched teal",
+    "#4f7d7b"
    ]
   ],
-  "kit": "three painted wooden juggling clubs in red, mustard and teal",
-  "variant": "juggling clubs",
-  "work": "Artistry: juggling to entertain the camp",
+  "kit": "a painted wooden tumbling hoop with chipped red and saffron stripes",
+  "variant": "tumbling hoop",
+  "work": "Artistry: tumbling and hoop acrobatics for the camp's crowds",
   "disposition": "Cheerful survivor",
-  "before": "A juggler with a travelling troupe of players",
+  "before": "A travelling fair's street tumbler and hoop acrobat",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A single band of rough rawhide is tied round her left ankle, knotted at the side.",
-  "jobPiece": "three painted wooden juggling clubs",
-  "keepsake": ""
+  "restraint": "A thin hemp cord is tied round her left ankle in a tight knot.",
+  "jobPiece": "a painted wooden tumbling hoop",
+  "keepsake": "a faded teal headband from her fair troupe, wound round the base of her ponytail"
  },
  {
   "kind": "thrall",
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-2",
-  "name": "Orc tavern fiddler thrall",
-  "archetypeFamily": "tsundere",
-  "twist": "A prickly orc fiddler who claims she hates playing for her captors, yet plays beautifully every night.",
-  "personality": "prickly, proud, bitter, secretly tender",
-  "expression": "a sour sidelong scowl with a faint blush",
-  "face": "a sharp adult orc face with olive-green skin, high cheekbones, a slim straight nose, a pointed sharp chin and firm lips over small sharp lower tusks, narrow amber eyes under straight dark brows, long pointed ears, and long dark plum hair shaved short on the left side and swept over the right shoulder",
+  "name": "Orc tavern lutenist thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug orc tavern lutenist who sings sweetly, teases her listeners and expects every coin.",
+  "personality": "smug, charming, sharp-tongued, vain, playful",
+  "expression": "a smug, heavy-lidded smile with one brow arched in a tease",
+  "face": "a sultry adult orc face with jade-green skin, a softly rounded jaw and full cheeks, a short slightly hooked nose, full lips with a deep cupid's bow, two short polished white tusks, heavy-lidded hazel-gold eyes with long dark lashes under arched, expressive brows, long pointed ears, and dark chocolate hair in long loose waves falling past the shoulders from a deep side part, one heavy wave over a cheek",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs, a fiddler's lean forearms, olive-green skin",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, soft rounded arms and bare shoulders, jade-green skin",
   "mark": "",
-  "heightCm": 176,
+  "heightCm": 172,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a frayed slate-blue sleeveless linen shirt with its laces hanging loose, open low at the neck to show cleavage, tucked into a knee-length dull rust wool skirt mended with darker patches and tied with a frayed rope belt, bare feet; arms, collarbones and calves bare",
+  "clothes": "a frayed, faded mulberry velvet doublet with its sleeves torn away, laced loosely down the front with fraying brass-coloured cord over a worn, low-cut undyed linen chemise that shows her cleavage, a ragged mid-calf skirt of undyed linen torn at one side to mid-thigh and patched with a mulberry scrap, bare feet; shoulders, arms and collarbones bare",
   "palette": [
    [
-    "slate blue",
-    "#59677a"
+    "faded mulberry",
+    "#7d4a5e"
    ],
    [
-    "dull rust",
-    "#8b5a40"
+    "chemise linen",
+    "#d8ccb2"
    ],
    [
-    "bottle green",
-    "#3f6a55"
+    "tarnished brass",
+    "#a3864a"
    ]
   ],
-  "kit": "a battered wooden fiddle with a cracked varnish and a horsehair bow",
-  "variant": "fiddle",
-  "work": "Artistry: playing the fiddle for the camp's evening dances",
-  "disposition": "Resentful",
-  "before": "A fiddler who played in a harbour tavern",
+  "kit": "a battered pear-shaped lute with a cracked soundboard and mismatched pegs",
+  "variant": "battered lute",
+  "work": "Artistry: singing and playing the lute for the camp's mess hall",
+  "disposition": "Charmer",
+  "before": "A tavern lutenist who sang for coin",
   "clothesKind": "rags",
   "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "A hinged collar of rough dark iron closes round her throat, its front smooth and plain all the way round.",
-  "jobPiece": "a battered fiddle and bow",
-  "keepsake": "a frayed bottle-green ribbon tied to her fiddle's scroll"
+  "restraint": "A riveted dark iron collar sits round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a battered lute",
+  "keepsake": ""
  },
  {
   "kind": "thrall",

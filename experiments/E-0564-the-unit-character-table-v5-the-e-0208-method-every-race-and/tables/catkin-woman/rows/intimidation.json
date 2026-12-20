@@ -76,36 +76,36 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-3",
-  "name": "Catkin pit sparring coach",
-  "archetypeFamily": "rival",
-  "twist": "A competitive catkin pit trainer who drives her fighters hard to beat a rival trainer's champions.",
-  "personality": "competitive, loud, driven, proud, demanding",
-  "expression": "a sharp, challenging grin with one brow raised",
-  "face": "a bold, sporty adult face with tanned skin, a square jaw, a short upturned nose, a wide grinning mouth and a light dusting of freckles; bright green eyes with slit pupils under thick auburn brows; dark auburn hair pulled into a short, tight high tail with two narrow braids running back along the temples; russet Abyssinian cat ears with ticked darker tips",
+  "name": "Catkin whip pit trainer",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, unblinking catkin pit trainer who corrects her fighters with a cracking whip and few words.",
+  "personality": "cool, terse, exacting, fair, unflappable",
+  "expression": "a level, unblinking stare with a flat, composed mouth",
+  "face": "a sharp heart-shaped adult face with fair skin, high wide cheekbones, wide-set eyes, a short straight nose, a small firm mouth with a clean cupid's bow and a pointed chin; pale ice-blue eyes with slit pupils under straight silver brows; silver-white hair in a sharp inverted bob, short at the nape and cut to long straight points at the chin, with a blunt fringe just above the brows; smoky grey tabby cat ears with charcoal stripes and white inner fur",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips with firm muscle, smooth tanned skin, a bare tanned midriff, a long russet cat tail",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth fair skin, bare toned arms and a bare midriff, a long smoky grey tail ringed in charcoal bands",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 171,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "crop top with wrestling shorts",
-  "clothes": "a cropped grass-olive training top of thick laced cotton with a high round neck and short cap sleeves, ending above the ribs, a bare midriff, short sand-coloured wrestling shorts with a wide rust-orange waistband, a rust-orange cloth belt knotted at the hip, sand linen hand wraps to the wrists and flat sand canvas training shoes",
+  "clothingSubtype": "strap harness over a chest band",
+  "clothes": "a glacier-cobalt leather strap harness crossing over the shoulders and ribs, worn over a structured frost-white leather chest band, the midriff bare; short close-cut glacier-cobalt hide trunks edged in venom-lime stitching; a narrow frost-white belt with nothing hanging from it; elbow-length cobalt fingerless gloves and knee-high frost-white laced boots with lime cords",
   "palette": [
    [
-    "grass olive",
-    "#6f7d3c"
+    "glacier cobalt",
+    "#2346a8"
    ],
    [
-    "sand",
-    "#d8b98a"
+    "frost white",
+    "#eef4f8"
    ],
    [
-    "rust orange",
-    "#c9622e"
+    "venom lime",
+    "#b6d62c"
    ]
   ],
-  "kit": "a pair of padded wooden sparring staves bound in rust-orange cloth",
-  "variant": "padded sparring staves",
-  "work": "Intimidation: trainer in the Training Pit who drills pit fighters in sparring bouts"
+  "kit": "a long coiled bullwhip of braided cobalt leather with a frost-white grip and a lime-green cracker",
+  "variant": "bullwhip",
+  "work": "Intimidation: trains fighters in footwork and discipline in the Training Pit"
  },
  {
   "kind": "merc",
@@ -150,7 +150,7 @@
   "id": "intimidation-5",
   "name": "Catkin galley-born thrall master",
   "archetypeFamily": "tough survivor",
-  "twist": "A hardened catkin former galley slave who runs the thrall pens firmly, fairly and without cruelty.",
+  "twist": "A hardened catkin former galley rower who runs the thrall pens firmly, fairly and without cruelty.",
   "personality": "hardened, firm, fair, steady, blunt",
   "expression": "a steady, unflinching stare with a firm, closed mouth",
   "face": "a broad, handsome adult face with ruddy brown skin, full cheeks, a wide strong nose, a heavy square jaw and a wide firm mouth; level green eyes with slit pupils under heavy ash-blonde brows, the left eye scarred half-closed by a healed pale line through the lid; thick ash-blonde hair in one heavy braid down her back; silver tabby cat ears with dark stripes",

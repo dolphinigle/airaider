@@ -4,43 +4,43 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-1",
-  "name": "Catkin court silversmith thrall",
-  "archetypeFamily": "brat",
-  "twist": "A smug catkin silversmith who knows her filigree is the finest and loves to be admired.",
-  "personality": "smug, vain, charming, playful, deeply skilled",
-  "expression": "a pleased, smug half-smile under half-lidded eyes",
-  "face": "a refined adult face with cool porcelain skin, a narrow oval shape, high cheekbones, a delicate straight nose, a softly dimpled chin and thin smirking lips; vivid violet eyes with slit pupils under fine dark brows; sleek silver-white hair pinned up in a smooth high chignon with a long straight fringe sweeping over one brow; Siamese pointed cat ears, cream shading to dark brown at the tips",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a narrow waist and round hips, cool porcelain skin on her bare collarbones, upper chest and forearms; a slim Siamese tail, cream shading to dark brown at the tip",
-  "mark": "",
-  "heightCm": 163,
+  "name": "Catkin farrier thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "A glowering, rough-spoken catkin farrier who frightens the guards but goes soft over every foal.",
+  "personality": "gruff, intimidating, blunt, secretly tender",
+  "expression": "a hard green glare under a low warning scowl",
+  "face": "a fierce adult face with deep brown skin, a strong square jaw, high broad cheekbones, a broad straight nose and full lips set in a hard line; three healed claw scars across her left cheek; hard green eyes with slit pupils under heavy black brows; thick ash-black hair shaved close on the left side, the rest pulled into a heavy high tail; black cat ears with grey-white tips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, powerful rounded arms and broad shoulders, smooth deep brown skin; a thick black cat tail with a grey-white tip",
+  "mark": "face scar: three healed claw marks across her left cheek",
+  "heightCm": 176,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a scorched cream linen shirt unlaced low to a cleavage-baring neckline, sleeves rolled above the elbows, tucked into close-fitting patched soot-black breeches, a frayed dull lilac rag knotted round her waist as a sash, bare feet",
+  "clothes": "a snug sleeveless burlap work vest laced tight up the front and patched with rough saddle-tan hide, bare arms, close-fitting anvil-grey breeches tucked into worn hide boots, and a scorched saddle-tan hide apron strip strapped down one thigh",
   "palette": [
    [
-    "scorched cream",
-    "#d8ccb2"
+    "anvil grey",
+    "#5e6164"
    ],
    [
-    "soot black",
-    "#39363a"
+    "faded saddle tan",
+    "#a37c57"
    ],
    [
-    "dull lilac",
-    "#9a85a8"
+    "burlap",
+    "#b5a17c"
    ]
   ],
-  "kit": "a small jeweller's hammer with a slim polished head and a short wooden handle",
-  "variant": "jeweller's chasing hammer",
-  "work": "Smithing: works fine silver filigree and fittings at the forge",
-  "disposition": "Charmer",
-  "before": "A court silversmith famed for her silver filigree",
+  "kit": "a farrier's hammer and an iron horseshoe",
+  "variant": "farrier's hammer",
+  "work": "Smithing: forges horseshoes and shoes the horses at the forge",
+  "disposition": "Menacing",
+  "before": "A village farrier who shod a lord's warhorses",
   "clothesKind": "rags",
-  "ragsCut": "open",
-  "restraintWeight": "middle",
-  "restraint": "A rough iron cuff on each wrist, the two joined by a short chain, and a slim riveted iron collar round her throat, its front smooth and plain all the way round.",
-  "jobPiece": "a small jeweller's hammer",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "Rough dark iron chains loop round each shoulder and through each armpit to a ring between her shoulder blades, pulled taut across her chest; a rough iron manacle on her left wrist and another on her right wrist, joined by a short chain; and a riveted iron collar, its front smooth and plain all the way round.",
+  "jobPiece": "a farrier's hammer",
   "keepsake": ""
  },
  {

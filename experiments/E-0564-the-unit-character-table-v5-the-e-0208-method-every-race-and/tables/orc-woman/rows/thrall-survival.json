@@ -4,44 +4,44 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-1",
-  "name": "Orc mushroom-forager thrall",
-  "archetypeFamily": "otaku / NEET",
-  "twist": "A bookish orc mushroom forager who knows every fungus and talks happily only about them.",
-  "personality": "shy, studious, absorbed, gentle, quietly eager",
-  "expression": "a shy, sidelong glance with a faint blush and a small hopeful smile",
-  "face": "a sweet adult orc face with cool slate-green skin, a soft heart-shaped jaw, a small rounded nose, a full lower lip, two small neat tusks just showing, pointed ears tucked under the hair, large round green eyes behind small round wire spectacles, and a messy chin-length dark teal bob with thick blunt bangs falling to the spectacle rims",
+  "name": "Orc eel-fisher thrall",
+  "archetypeFamily": "yandere",
+  "twist": "A sweet, devoted orc eel fisher whose gentle smile hides a fierce, jealous love for one chosen guard.",
+  "personality": "sweet, devoted, gentle, possessive, jealous",
+  "expression": "a soft, sweet smile with a fixed, adoring stare and a faint blush",
+  "face": "a gentle adult orc face with olive-grey green skin, a soft rounded shape with full cheeks, a small rounded chin, a short straight nose and soft full lips over two small curved white tusks, large deep violet eyes with heavy dark lashes and a steady unblinking gaze, long pointed ears, and glossy blue-black hair falling straight to the waist with a blunt fringe at the brows, two thin locks tucked behind the ears",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft strong thighs, cool slate-green skin",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth olive-grey green skin on bare calves and throat",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 172,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a snug moss-brown linen tunic wrapped across the front and belted tight with a frayed loam-brown cord, sleeves torn short above the elbow, hem at the upper thigh, close moss-brown cloth-wrapped breeches bound at the calves with loam strips, a row of small loam-brown cloth pouches tied round the waist, and bare feet wrapped in rags; forearms and the line of her figure show",
+  "clothes": "a snug river-slate linen net-mender's tunic wrapped across the bust and tied at one hip, fitted close to the waist and ending at mid-thigh with a frayed hem, belted with a length of knotted wet-reed twine, its long sleeves bound tight to the forearms with reed cord, over bare legs and bare feet; throat, calves and ankles show",
   "palette": [
    [
-    "moss brown",
-    "#6e6449"
+    "river slate",
+    "#5a6670"
    ],
    [
-    "loam",
-    "#4e4236"
+    "wet reed",
+    "#8a8a5c"
    ],
    [
-    "toadstool red",
-    "#a8483d"
+    "faded coral",
+    "#b97769"
    ]
   ],
-  "kit": "a round wicker basket heaped with wild mushrooms",
-  "variant": "mushroom basket",
-  "work": "Survival: gathering wild mushrooms and herbs",
-  "disposition": "Shy",
-  "before": "A village forager who gathered and sold rare mushrooms",
+  "kit": "a long wicker eel trap with a narrow funnel mouth",
+  "variant": "wicker eel trap",
+  "work": "Survival: setting traps and catching eels for the kitchen",
+  "disposition": "Obsessive",
+  "before": "A river eel fisher who mended her village's nets",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "light",
-  "restraint": "A cuff of rough hide tied with cord sits on each wrist, the two cuffs separate with nothing joining them.",
-  "jobPiece": "a round wicker basket of wild mushrooms",
-  "keepsake": "a small carved wooden toadstool charm on a red string"
+  "restraint": "A rough dark iron cuff is locked round each of her bare ankles, the two cuffs unjoined, with no chain between them.",
+  "jobPiece": "a long wicker eel trap",
+  "keepsake": "a faded coral bead on a thin cord at her throat"
  },
  {
   "kind": "thrall",

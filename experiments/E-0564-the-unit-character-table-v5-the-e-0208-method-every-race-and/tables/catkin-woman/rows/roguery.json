@@ -76,36 +76,36 @@
   "group": "roguery",
   "job": "Roguery (work skill)",
   "id": "roguery-3",
-  "name": "Catkin zither courtesan",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A languid, unhurried catkin courtesan who lounges on silk cushions and makes every guest relax.",
-  "personality": "languid, easygoing, warm, unhurried",
-  "expression": "a slow, sleepy half-smile under heavy lids",
-  "face": "a long oval adult face with warm olive skin, a straight elegant nose with a slight bump at the bridge, full lips and a small beauty spot under one eye; drowsy copper-gold eyes with slit pupils and heavy lids; thick dark-honey hair piled in a loose, slipping bun with long strands falling to the waist; tufted tawny lynx ears",
+  "name": "Catkin Salon hostess",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly catkin Salon hostess who leads the parlour games and keeps every guest laughing all night.",
+  "personality": "bubbly, warm, quick-witted, sociable, tireless",
+  "expression": "a bright open-mouthed laugh with sparkling, crinkled eyes",
+  "face": "a soft heart-shaped adult face with warm tan skin, high rounded cheekbones, a small straight nose, a beauty mark under the left eye and full apricot-tinted lips; bright green eyes with slit pupils and long upswept lashes under arched honey brows; honey-blonde hair in big bouncy curls gathered into a high side tail over the right shoulder, a few loose curls framing the face; ginger-and-cream cat ears with cream inner fur and small gilt stud earrings",
   "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth warm olive skin, bare shoulders and midriff, a long tawny tail",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, smooth warm tan skin over a bare soft midriff and bare shoulders, a long fluffy ginger-and-cream tail",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 166,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "two-piece silk wrap",
-  "clothes": "a firm saffron-cream silk chest band wrapped twice round and knotted at the centre front, edged in smoky-rose cord; a floor-length teal-ink silk skirt slung low on the hips and slit at both sides to mid-thigh, held by a thin gold hip chain; a sheer smoky-rose silk shawl looped loose round the elbows; bare shoulders, arms and midriff, bare feet with thin gold toe rings",
+  "clothingSubtype": "ruffled two-piece",
+  "clothes": "an apricot-blush silk bandeau top, boned and firmly lined, edged with a deep gilt-cream ruffle and tied with a small sea-lavender bow at the centre; loose apricot puffed sleeve bands worn low on the upper arms, a short frilled skirt of layered apricot and sea-lavender silk over fitted gilt-cream shorts, a narrow gilt-cream ribbon sash at the hips, sea-lavender ribbon chokers at the throat and gilt-cream heeled slippers laced at the ankle; shoulders, midriff and legs bare",
   "palette": [
    [
-    "saffron cream",
-    "#f6d08a"
+    "apricot blush",
+    "#f9a77e"
    ],
    [
-    "teal ink",
-    "#155a62"
+    "sea lavender",
+    "#9b8fd9"
    ],
    [
-    "smoky rose",
-    "#b97a86"
+    "gilt cream",
+    "#f6e2a8"
    ]
   ],
-  "kit": "a low lap zither of polished pale wood with silk strings and saffron tassels",
-  "variant": "zither",
-  "work": "Roguery: keeps Salon guests at ease with idle talk and soft zither music"
+  "kit": "a fanned hand of parlour cards with backs painted in lavender flowers and gilt stars, and a round-bellied glass wine carafe of rosé with a gilt stopper",
+  "variant": "parlour cards",
+  "work": "Roguery: hosts the Salon's parlour games and pours wine to keep the guests charmed and laughing"
  },
  {
   "kind": "merc",

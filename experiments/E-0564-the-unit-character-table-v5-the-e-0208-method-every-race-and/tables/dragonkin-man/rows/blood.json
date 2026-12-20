@@ -41,38 +41,37 @@
   "group": "blood",
   "job": "Blood (Magic fighting style)",
   "id": "blood-2",
-  "name": "Dragonkin blood-ward bodyguard",
-  "archetypeFamily": "loyal retainer",
-  "twist": "A devoted dragonkin bodyguard whose crimson light rises into a shield whenever his master is threatened.",
-  "personality": "devoted, watchful, steady, protective, quietly proud",
-  "expression": "a level, watchful gaze with a firm, calm mouth",
-  "face": "deep maroon scales with a dusky rose jaw and throat, a long tapered snout with a smooth bridge, a crest of short rose-tipped spines running from the brow back over the head, thick dark horns curving down and back behind the jaw like a ram's, a straight noble brow, steady red eyes; no head hair: smooth maroon scales over his crown between the horns",
-  "body": "bara",
-  "bodyText": "tall bara build, huge rounded shoulders and arms, deep chest, sculpted abs, deep maroon scales all over, broad dusky rose-scaled chest and belly, long thick tail",
+  "name": "Dragonkin needle blood mage",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, quiet dragonkin blood mage who draws crimson needles of light from his palm and rarely speaks.",
+  "personality": "cool, quiet, precise, watchful, quietly kind",
+  "expression": "a calm, half-lidded look with a faint unreadable line to the mouth",
+  "face": "glossy pale silver-grey scales with a pearly sheen and a white jaw and throat, a long narrow wedge-shaped snout, high sharp cheek ridges, a fine crest of small charcoal spines along the jawline, slender charcoal horns swept straight back, cold garnet eyes under level brows; no head hair: smooth scales over his crown between the horns",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad shoulders, firm chest and defined arms, glossy pale silver-grey scales all over, white-scaled chest and abs showing down the tunic's split, long tapering tail",
   "mark": "",
-  "heightCm": 194,
-  "bulge": "large",
+  "heightCm": 188,
+  "bulge": "none",
   "clothingFamily": "revealing",
-  "clothingSubtype": "open chest, sleeveless long coat",
-  "clothes": "a sleeveless guard-black long coat with a high stiff collar and rose quartz lining, worn open over the bare scaled chest and abs and cut away at the waist in front into long tails behind, steel-violet trim along the edges, fitted steel-violet wool breeches, a plain narrow black belt with nothing hanging from it, black leather bracers and tall black boots",
+  "clothingSubtype": "open chest: high-necked tunic split to the navel",
+  "clothes": "a frost-white silk high-necked sleeveless tunic falling to mid-calf with long side slits, split from the collar to the navel over a bare scaled chest and held loosely across by three fine garnet chains, bare scaled arms with a plain charcoal cuff on each wrist, slim fitted charcoal trousers and soft charcoal leather boots",
   "palette": [
    [
-    "guard black",
-    "#1a1418"
+    "frost white",
+    "#eef1f4"
    ],
    [
-    "rose quartz",
-    "#e8a0b0"
+    "garnet",
+    "#8a1538"
    ],
    [
-    "steel violet",
-    "#6a6898"
+    "charcoal",
+    "#2e2f36"
    ]
   ],
-  "kit": "a tall kite-shaped ward of glowing crimson light rising over his open palm",
-  "variant": "crimson light-ward",
-  "work": "Athletics: hauls water barrels and stacks logs in the Work Yard",
-  "lowerGarment": "fitted steel-violet wool breeches"
+  "kit": "a fan of fine needles of glowing crimson light above his open palm",
+  "variant": "crimson light needles",
+  "work": "Doctor: sets broken bones and stitches wounds in the infirmary"
  },
  {
   "kind": "merc",

@@ -4,44 +4,44 @@
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-1",
-  "name": "Wolfkin army mess-cook thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A grim, steady wolfkin, once an army mess cook, who keeps the stewpot full and asks for nothing.",
-  "personality": "grim, steady, patient, quietly caring",
-  "expression": "a tired, level look with her mouth set firm",
-  "face": "a broad, handsome adult face with fair skin flushed ruddy across the cheeks and nose, a short straight nose, a firm full mouth and faint lines at the corners of the eyes; tired grey-green eyes under straight auburn brows; dark auburn hair in a low practical bun at the nape with loose strands falling by the temples; russet wolf ears with darker tips, half of the left ear gone",
-  "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong forearms, fair ruddy skin; a russet wolf tail with a darker tip",
-  "mark": "half ear: half of her left wolf ear gone",
-  "heightCm": 169,
-  "clothingFamily": "uniform, plain",
-  "clothingSubtype": "army cook's coat",
-  "clothes": "a faded field-blue army cook's coat to the knee, double-breasted with dull old-brass buttons, worn loose and open at the collar with the sleeves rolled to the elbow, over a collarless kitchen-linen shirt; a long stained linen apron tied at the waist, its hem frayed; loose field-blue trousers patched at one knee, tucked into scuffed hide boots",
+  "name": "Wolfkin innkeeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, easy-going wolfkin who once ran a roadside inn and keeps the camp kitchen calm.",
+  "personality": "warm, easy-going, capable, teasing, steady",
+  "expression": "a relaxed, knowing half-smile with soft, amused eyes",
+  "face": "a grown woman's round, generous face with warm tanned skin, a gently arched nose, dimpled cheeks, a cleft in the chin and a wide, full-lipped mouth; warm hazel eyes set wide under easy, level brows; thick chestnut hair in a loose low bun with heavy curls escaping at the neck and temples; chestnut wolf ears with cream tips",
+  "body": "voluptuous",
+  "bodyText": "a soft, strong figure with a very full bust, wide hips and sturdy thighs, warm tanned skin on round shoulders and forearms; a bushy chestnut wolf tail with a cream tip",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded-russet wool kirtle patched in oatcake and sage-blue squares, laced loosely at the front, its sleeves rolled above the elbow to show bare forearms; a coarse oatcake sackcloth cook's apron tied high under the bust and falling to the shin, frayed at the hem; a sage-blue rag knotted round the waist; worn wooden clogs",
   "palette": [
    [
-    "faded field blue",
-    "#5d6f86"
+    "faded russet",
+    "#995c46"
    ],
    [
-    "kitchen linen",
-    "#d6cdb8"
+    "oatcake",
+    "#d2bf98"
    ],
    [
-    "old brass",
-    "#a88a4f"
+    "sage blue",
+    "#7e959a"
    ]
   ],
-  "kit": "a big iron stew ladle with a long hooked handle",
-  "variant": "stew ladle",
-  "work": "Cooking: keeps the mess hall's stewpots going",
-  "disposition": "Enduring",
-  "before": "An army mess cook who fed a regiment through a long war",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "kit": "a heavy cast-iron skillet with a long handle",
+  "variant": "cast-iron skillet",
+  "work": "Cooking: fries and stews the camp's meals in the mess hall",
+  "disposition": "Unruffled",
+  "before": "Ran a busy roadside inn and its kitchen",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "a thin rawhide cord collar tied snug at her throat, plain and without a ring",
-  "jobPiece": "iron stew ladle",
-  "keepsake": "a dented brass regimental button on a cord round her neck"
+  "restraint": "A thin rawhide cord collar sits snug round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "cast-iron skillet",
+  "keepsake": "a small brass inn key on a cord round her neck"
  },
  {
   "kind": "thrall",

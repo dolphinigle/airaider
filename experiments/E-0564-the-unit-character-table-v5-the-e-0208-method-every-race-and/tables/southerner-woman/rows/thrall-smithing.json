@@ -4,47 +4,47 @@
   "group": "thrall-smithing",
   "job": "Smithing (top skill of a thrall)",
   "id": "thrall-smithing-1",
-  "name": "Desert bladesmith's striker thrall",
-  "archetypeFamily": "tough survivor",
-  "twist": "A hardy Desert bladesmith's striker who welcomes the fiercest heat and the heaviest hammer.",
-  "personality": "hardy, stubborn, patient, proud",
-  "expression": "a hard, level stare with a faint, set mouth",
-  "face": "A Desert face: warm brown skin, a high hawkish nose, strong straight brows, high sharp cheekbones, hard dark eyes, a full firm mouth; thick black hair in one heavy braid to the middle of her back",
-  "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; warm brown arms and flat brown midriff with a sheen of forge sweat",
+  "name": "Desert bellows-worker thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A bold, flushed Desert bellows worker who loves the forge heat and the strong smiths around her.",
+  "personality": "bold, flirtatious, warm, playful, shameless",
+  "expression": "flushed cheeks, a wide teasing smile, eyes half-lidded",
+  "face": "a Desert face with warm tanned skin, long wavy dark auburn hair tied high with a rag and falling down her back, honey-brown eyes, a slim slightly hooked nose, full lips and cheeks flushed pink",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, tanned shoulders and arms bare and shining with forge sweat",
   "mark": "",
-  "heightCm": 174,
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "two-piece",
-  "clothes": "worn scorched-brown hide bust guard, strapless and laced up the back, with a bare midriff, and low-slung soot-black desert sirwal trousers gathered at the ankle, patched at the knees and tied with a frayed ember-orange cord; one rolled hide wrap on her right forearm",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a soot-streaked sleeveless sackcloth vest laced loosely and low at the front with twine, a narrow charcoal cloth band wrapped snug beneath it, ragged charcoal knee trousers tied with a rope belt, bare tanned arms and calves, bare feet",
   "palette": [
    [
-    "scorched hide",
-    "#6f5038"
+    "soot sack",
+    "#8c8170"
    ],
    [
-    "soot",
-    "#3b3a3a"
+    "charcoal",
+    "#43403e"
    ],
    [
-    "ember orange",
-    "#c2683a"
+    "copper",
+    "#b06a3c"
    ]
   ],
-  "kit": "a long-handled iron sledgehammer",
-  "variant": "striker's sledgehammer",
-  "work": "Smithing: striker at the forge, swinging the sledge for the bladesmith",
+  "kit": "a goatskin forge bellows with wooden handles",
+  "variant": "goatskin bellows",
+  "work": "Smithing: working the bellows and feeding charcoal to the forge fire",
   "heritage": "desert",
-  "skin": "brown",
+  "skin": "tanned",
   "dress": "southern",
-  "disposition": "Enduring",
-  "before": "A bladesmith's striker in a caravan-town forge",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Charmer",
+  "before": "Pumped the bellows at a desert caravan forge",
+  "clothesKind": "rags",
+  "ragsCut": "open",
   "restraintWeight": "light",
-  "restraint": "Rough dark iron ankle irons locked round each bare ankle, with no chain between them.",
-  "jobPiece": "a sledgehammer",
-  "keepsake": ""
+  "restraint": "A thin rawhide cord collar sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a goatskin forge bellows",
+  "keepsake": "a worn copper coin on a cord at her throat"
  },
  {
   "kind": "thrall",

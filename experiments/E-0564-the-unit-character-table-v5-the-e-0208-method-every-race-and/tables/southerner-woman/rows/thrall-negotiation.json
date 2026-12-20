@@ -145,46 +145,46 @@
   "group": "thrall-negotiation",
   "job": "Negotiation (top skill of a thrall)",
   "id": "thrall-negotiation-4",
-  "name": "Indian tea-heiress thrall",
-  "archetypeFamily": "brat",
-  "twist": "A spoiled Indian tea-estate heiress who teases buyers until they beg for her leaves.",
-  "personality": "spoiled, smug, sharp-tongued, playful, confident",
-  "expression": "a smug, teasing smirk, chin tilted up",
-  "face": "an Indian face with tanned skin, a fine straight nose, arched brows and full lips; glossy long black hair with side-swept bangs; smug dark eyes with long lashes",
+  "name": "Indian cloth-broker thrall",
+  "archetypeFamily": "joker",
+  "twist": "A merry Indian cloth broker who jokes through every haggle and keeps the whole yard laughing.",
+  "personality": "merry, quick-witted, warm, shrewd, resilient",
+  "expression": "a wide dimpled grin, eyes crinkled with laughter",
+  "face": "an Indian face with warm tanned skin, deep dimples in both cheeks, thick black curls cut bouncy to the jaw, laughing dark brown eyes under full arched brows, a rounded nose and a wide expressive mouth",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned arms",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm tanned forearms and throat",
   "mark": "",
-  "heightCm": 161,
-  "clothingFamily": "skintight",
-  "clothingSubtype": "fitted kurta-dress",
-  "clothes": "a worn faded-peacock silk kurta-dress fitted close to the hip with dusty-gold trim and frayed side slits, three-quarter sleeves, snug tea-green churidar trousers",
+  "heightCm": 164,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "draper's fitted jacket with churidar",
+  "clothes": "a faded rust-orange cotton draper's jacket buttoned snug down the front to the waist and flaring short over the hips, an open round neckline, elbow sleeves turned back to show faded print-blue block-printed cuff linings, a patch at one elbow, slim patched cream churidar trousers gathered in folds at the ankles, a frayed print-blue cloth tie at the waist, scuffed flat sandals",
   "palette": [
    [
-    "faded peacock",
-    "#2f6e78"
+    "faded rust orange",
+    "#b56a3c"
    ],
    [
-    "dusty gold",
-    "#bba052"
+    "patched cream",
+    "#e0d5bd"
    ],
    [
-    "tea green",
-    "#8a9a6a"
+    "faded print blue",
+    "#5a6e94"
    ]
   ],
-  "kit": "a painted tea tin",
-  "variant": "painted tea tin",
-  "work": "Negotiation: trader, selling fine tea at the trading post",
+  "kit": "a bolt of block-printed cotton cloth",
+  "variant": "cloth bolt",
+  "work": "Negotiation: haggling cloth and goods prices as the camp's trader",
   "heritage": "indian",
   "skin": "tanned",
   "dress": "southern",
-  "disposition": "Charmer",
-  "before": "A tea-estate heiress who sold the finest leaves",
+  "disposition": "Cheerful survivor",
+  "before": "Brokered cloth bolts between village weavers and city drapers",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "Her wrists chained together by a short length of rough dark iron chain between two iron cuffs, and a riveted iron collar with a short chain hanging from its front.",
-  "jobPiece": "a painted tea tin",
+  "restraint": "Rough dark iron cuffs on each wrist joined by a short chain, and a broad flat dark iron collar at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a bolt of block-printed cotton cloth",
   "keepsake": ""
  },
  {

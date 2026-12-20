@@ -41,37 +41,37 @@
   "group": "two-handed-graceful",
   "job": "Two-handed graceful (Melee fighting style)",
   "id": "two-handed-graceful-2",
-  "name": "Dragonkin nodachi samurai",
-  "archetypeFamily": "cool guy",
-  "twist": "A cool, unhurried dragonkin samurai who draws his long nodachi with perfect grace and an easy half-smile.",
-  "personality": "cool, unhurried, self-assured, quietly amused",
-  "expression": "an easy, lopsided half-smile under lowered lids",
-  "face": "a striking adult dragon face with lustrous pearl-white scales and a soft grey lower jaw and throat, a slim tapered snout, fine high cheek ridges with a faint blush-pink sheen, long branching antler-like horns in pale gold, long glossy black hair growing from his crown between the horns and tied in a high tail with a plum cord that falls down his back, dark near-black eyes with slit pupils",
+  "name": "Dragonkin glaive banner-knight",
+  "archetypeFamily": "loyal retainer",
+  "twist": "A devoted dragonkin knight who wields a long glaive with grace and never leaves his lord's banner.",
+  "personality": "devoted, steady, dutiful, quietly proud",
+  "expression": "a calm, level gaze with a faint, assured smile",
+  "face": "a lean, handsome adult dragon face with matt deep steel-blue scales darkening to slate along the snout and a pale ash-grey jaw and throat, a long tapered snout with a slight hook at the tip, high sharp cheek ridges, a row of short dark spines down the back of the head, long dark horns that fork near their tips and sweep back, steady grey eyes with slit pupils; long black hair growing from his crown between the horns and worn in a single thick braid down his back",
   "body": "hunk",
-  "bodyText": "lithe hunk build, broad shoulders, defined arms and abs, pearl-white scales all over, soft grey scaled chest and belly, a long slender tail",
+  "bodyText": "tall hunk build, broad shoulders, a firm chest and narrow waist, strong arms, matt deep steel-blue scales all over, pale ash-grey scaled chest and belly, a long tapering tail",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "armored",
-  "clothingSubtype": "samurai armour, lamellar over hakama",
-  "clothes": "a plum-black lacquered lamellar cuirass laced in cherry-blossom pink cord, broad matching shoulder guards, bare scaled upper arms, plum lacquered forearm guards, a cherry-blossom ash obi knotted at the waist, wide loose sage-teal hakama to the ankle, black split-toe sandals",
+  "clothingSubtype": "mail hauberk with tabard",
+  "clothes": "a knee-length hauberk of fine silver mail with elbow-length sleeves and a mail coif folded down round the neck, a sleeveless oxblood tabard to the knee edged in cobalt blue and marked with one plain cobalt stripe down the chest, split front and back below a narrow cobalt cloth belt, polished steel vambraces over bare scaled forearms, dark oxblood leather boots to the knee",
   "palette": [
    [
-    "cherry-blossom ash",
-    "#d8a8b0"
+    "mail silver",
+    "#b9c0c7"
    ],
    [
-    "lacquer plum",
-    "#3a2a3e"
+    "tabard oxblood",
+    "#6e1a2a"
    ],
    [
-    "sage teal",
-    "#5f9e8f"
+    "banner blue",
+    "#2f5fb5"
    ]
   ],
-  "kit": "a very long nodachi with a gently curved blade, a plain round iron guard and a long plum-corded grip, in a black lacquered scabbard",
-  "variant": "nodachi",
-  "work": "Lore: curates the company's archive of old maps, scrolls and trophies"
+  "kit": "a long knightly glaive with a broad single-edged steel blade, a back hook, a small plain cobalt pennant tied below the head and a steel-shod ash shaft",
+  "variant": "knightly glaive",
+  "work": "Leadership: steward of the company hall, keeps its watches, stores and household in order"
  },
  {
   "kind": "merc",

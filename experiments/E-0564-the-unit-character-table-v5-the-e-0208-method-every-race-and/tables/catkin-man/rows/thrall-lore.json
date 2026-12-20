@@ -4,45 +4,46 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-1",
-  "name": "Catkin archive-scribe thrall",
-  "archetypeFamily": "brainwashed",
-  "twist": "A calm catkin archive scribe, conditioned long ago, who copies every page with a fixed smile.",
-  "personality": "calm, obedient, precise, distant, polite",
-  "expression": "a fixed, serene smile with glassy, unblinking eyes",
-  "face": "a slim, handsome adult pointed cat face, short cream fur with dark brown points on the ears, mask and muzzle, a narrow straight nose, high fine cheekbones, a neat pointed chin, tall upright dark brown ears, wide pale blue eyes with a faraway look, fine brows; short sleek cream fur over his crown, no head hair",
+  "name": "Catkin star-chart keeper thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, distant catkin royal star-chart keeper who answers every question with short, exact facts.",
+  "personality": "cool, precise, reserved, quietly proud",
+  "expression": "a flat, level gaze under half-lowered lids, mouth set and unimpressed",
+  "face": "a narrow adult snow leopard face, smoky-white fur with bold charcoal rosettes across the brow and cheeks, a pale grey muzzle, a long straight nose ending in a dark slate nose leather, sharp high cheekbones, heavy-lidded pale ice-blue eyes, thin dark brows, small rounded ears; shoulder-length straight ash-grey hair growing out of his crown fur with one darker streak at the temple, combed back between his ears and tied in a short low tail at the nape",
   "body": "lean",
-  "bodyText": "lean furry build, long light muscle, a flat cream furry chest and belly, slim dark brown hands and feet, a long slender dark brown tail",
+  "bodyText": "long lean furry build, narrow waist and wiry shoulders, smoky-white fur with charcoal rosettes down the arms and flanks, a pale cream chest, a long thick ringed tail",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 183,
   "bulge": "none",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a plain long ash-white linen shift falling to the shins, loose and closed at the neck, its long sleeves stained ink grey from wrist to elbow, gathered at the waist by a thin grey cord; faded sky-blue cloth wraps round the ankles; bare dark brown feet",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted scholar's suit",
+  "clothes": "a faded slate-blue wool scholar's suit cut close from a high standing collar to the ankles, fastened down the right side with a row of small tarnished silver buttons, the sleeves fitted tight with threadbare patches at the elbows, dusk-grey cuffs and collar band frayed at the edges, narrow dusk-grey cloth slippers worn thin at the toes",
   "palette": [
    [
-    "ash white",
-    "#d0cbbd"
+    "faded slate blue",
+    "#5e6f86"
    ],
    [
-    "ink grey",
-    "#545660"
+    "tarnished silver",
+    "#9c9a94"
    ],
    [
-    "faded sky",
-    "#8aa0b0"
+    "dusk grey",
+    "#4a4a52"
    ]
   ],
-  "kit": "a white goose quill and a neat stack of blank pages",
-  "variant": "quill and blank pages",
-  "work": "Lore: scribe, copies old books and records page by page in the archive",
-  "disposition": "Brainwashed",
-  "before": "A copyist in a noble house's archive",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
+  "kit": "a dented brass astrolabe with a worn engraved star plate",
+  "variant": "brass astrolabe",
+  "work": "Lore: copies, files and keeps the star charts in the archive as its curator",
+  "disposition": "Cold",
+  "before": "Keeper of star charts in a royal observatory",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a stack of blank pages and a quill",
-  "keepsake": ""
+  "jobPiece": "a dented brass astrolabe",
+  "keepsake": "",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

@@ -145,47 +145,47 @@
   "group": "thrall-cooking",
   "job": "Cooking (top skill of a thrall)",
   "id": "thrall-cooking-4",
-  "name": "Indian palace-cook thrall",
-  "archetypeFamily": "kuudere",
-  "twist": "A flawless Indian palace cook who serves every dish exactly on time without a word.",
-  "personality": "precise, composed, reserved, diligent",
-  "expression": "a cool, unreadable calm",
-  "face": "an Indian face, fair skin, straight black hair to the waist with a clean centre part, calm almond-shaped dark eyes, a fine high-bridged nose, arched brows, small composed lips",
-  "body": "slender",
-  "bodyText": "slender: tall and willowy, long legs, a narrow waist, light muscle; fair slim hands and throat",
+  "name": "Indian sweets-maker thrall",
+  "archetypeFamily": "brat",
+  "twist": "A smug Indian sweets maker who teases the kitchen until everyone praises her sugar work.",
+  "personality": "smug, playful, vain, sharp-tongued, charming",
+  "expression": "a pleased sidelong smirk, one brow raised",
+  "face": "an Indian face with light brown skin, glossy black hair in a high swinging ponytail tied with a faded raspberry ribbon, bright kohl-lined dark eyes under arched brows, a small upturned nose, round cheeks and a full curved mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a light brown bare midriff and smooth light brown legs",
   "mark": "",
-  "heightCm": 170,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "wrap kitchen blouse and wrap apron-skirt",
-  "clothes": "a worn faded-white wrap-front kitchen blouse crossed snug over the bust and tied at the side with turmeric tape, three-quarter sleeves with frayed cuffs, a long slate apron-skirt wrapped tight round the hips and tied at the back",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped puff-sleeved blouse with a short ruffled skirt over shorts",
+  "clothes": "a faded pistachio silk blouse cropped high above the ribs with short puffed sleeves and a snug laced front, bare midriff, a short three-tiered faded raspberry ruffled skirt with a frayed hem over fitted pistachio cotton shorts, bare feet",
   "palette": [
    [
-    "faded white",
-    "#e3ded2"
+    "faded pistachio",
+    "#a3b47e"
    ],
    [
-    "turmeric",
-    "#c69a3a"
+    "faded raspberry",
+    "#a8506a"
    ],
    [
-    "slate",
-    "#5a6270"
+    "silver",
+    "#b0b1b4"
    ]
   ],
-  "kit": "a round brass spice tray with small lidded bowls",
-  "variant": "spice tray",
-  "work": "Cooking: seasons and plates the dishes in the kitchen",
+  "kit": "a round brass tray of sugar sweets",
+  "variant": "sweets tray",
+  "work": "Cooking: making sugar sweets and desserts in the kitchen",
   "heritage": "indian",
-  "skin": "fair",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Perfectly trained",
-  "before": "Cooked for a maharaja's palace table",
+  "disposition": "Charmer",
+  "before": "Made sugar sweets for a busy town confectioner",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "light",
-  "restraint": "A thin rough iron collar round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a brass spice tray",
-  "keepsake": ""
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a round brass tray of sugar sweets",
+  "keepsake": "a tiny silver bell anklet"
  },
  {
   "kind": "thrall",

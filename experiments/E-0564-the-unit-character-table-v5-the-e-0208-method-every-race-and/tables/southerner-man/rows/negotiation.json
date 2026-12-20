@@ -164,40 +164,39 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-5",
-  "name": "Island pearl trader",
-  "archetypeFamily": "lecher",
-  "twist": "A flirtatious Island pearl trader who sweet-talks every buyer and openly admires anyone handsome.",
-  "personality": "flirtatious, charming, smooth-talking, openly admiring",
-  "expression": "a lazy, appreciative grin, eyes looking you up and down",
-  "face": "a Polynesian islander face, warm sun-tanned skin, long loose glossy black waves past the shoulders, warm brown eyes under heavy lids, high wide cheekbones, full lips, a broad nose, a short dark goatee",
-  "body": "musclegut",
-  "bodyText": "big musclegut build, heavy tanned chest and thick arms over a big round belly",
+  "name": "Island cargo auctioneer",
+  "archetypeFamily": "showman",
+  "twist": "A booming Island auctioneer who sells whole cargoes with a song, a wink and a grand bow.",
+  "personality": "booming, charming, bold, quick-witted, generous",
+  "expression": "a wide laughing grin with a wink",
+  "face": "a Polynesian islander face, golden-tanned skin, thick wavy black hair cut short at the sides and swept up and back from the brow, a neat black moustache and short chin beard, laughing dark brown eyes under heavy expressive brows, a strong hooked nose, high wide cheekbones, deep dimples",
+  "body": "hunk",
+  "bodyText": "tall hunk build, broad golden-tanned chest and shoulders, firm abs, strong arms",
   "mark": "",
-  "heightCm": 182,
-  "bulge": "large",
+  "heightCm": 185,
+  "bulge": "none",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with a silk sash and fitted breeches",
-  "clothes": "bare chest and round belly, a lagoon-green silk sash slung from one shoulder across the chest and knotted behind the hip, snug deep-orchid cotton breeches to the calf, a pearl-white cord belt with nothing hanging from it, small brass bells on cords at the wrists and ankles, bare feet",
+  "clothingSubtype": "cord harness over a bare torso with fitted breeches",
+  "clothes": "bare chest under a braided palm-bark cord harness crossing the chest and back with conch-peach shell rings at the joins, fitted lagoon-violet cotton breeches to below the knee, a wide palm-bark woven sash tied at the hip, conch-peach shell cuffs on both wrists, bare feet",
   "palette": [
    [
-    "pearl sheen",
-    "#e6e9ec"
+    "lagoon violet",
+    "#6a4fb5"
    ],
    [
-    "lagoon green",
-    "#1fa889"
+    "conch peach",
+    "#f6c59a"
    ],
    [
-    "deep orchid",
-    "#6d2e6b"
+    "palm bark",
+    "#5b3a26"
    ]
   ],
-  "kit": "long strands of white pearls and a small brass hanging scale",
-  "variant": "pearl strands",
-  "work": "Negotiation: grading and selling pearls to traders at the market",
+  "kit": "a polished spiral conch horn and a carved wooden auction mallet",
+  "variant": "auction mallet",
+  "work": "Negotiation: auctioning ship cargoes to traders at the market hall",
   "heritage": "beach",
   "skin": "tanned",
-  "dress": "catfolk",
-  "lowerGarment": "snug deep-orchid cotton breeches to the calf"
+  "dress": "southern"
  }
 ]

@@ -4,36 +4,36 @@
   "group": "draconic",
   "job": "Draconic (Spirit fighting style)",
   "id": "draconic-1",
-  "name": "Dragonkin serpent-pact broker",
-  "archetypeFamily": "schemer",
-  "twist": "A soft-smiling dragonkin who strikes quiet bargains with an old serpent dragon spirit and keeps the better half.",
-  "personality": "patient, polite, calculating, quietly greedy",
-  "expression": "a soft closed-lip smile with half-lowered eyes",
-  "face": "cool ivory skin with a fine line of pale jade scales along the jaw; a narrow, angular adult face with high sharp cheekbones, a long straight nose, a small pointed chin and thin violet-tinted lips; narrow gold eyes with slit pupils under straight dark brows; glossy blue-black hair drawn back flat from the brow and gathered in a sleek low tail over one shoulder; long ridged black horns sweeping straight back past the crown",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle; cool ivory skin with a few jade scales at the wrists; a long slim jade scaled tail",
+  "name": "Dragonkin dragon-rider",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A steady, war-worn dragonkin dragon-rider who fights beside the spirit of her old war dragon and rarely speaks.",
+  "personality": "steady, quiet, loyal, watchful, gentle underneath",
+  "expression": "a level, faraway look with a faint tired softness at the mouth",
+  "face": "fair skin, wind-reddened across the cheeks and nose, with a scatter of freckles and a few bronze scales along the jaw; a broad-cheeked adult face, a strong straight nose, a firm full mouth and heavy straight brows; tired grey-green eyes with slit pupils and faint lines at their corners; dark auburn hair in a short shaggy bob, ragged at the ends and pushed back off the brow; heavy bronze horns curling back and down around the ears in thick ridged coils",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, strong shoulders and riding thighs; fair wind-reddened skin with bronze scales along the shoulders and forearms; a thick bronze-scaled tail",
   "mark": "",
-  "heightCm": 178,
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted gown with tailored jacket bodice",
-  "clothes": "a black-jade wool gown fitted close from throat to hip, its bodice cut like a tailored jacket with a high standing serpent-violet collar and a single row of small gold buttons down the front, a narrow serpent-violet leather belt with a gold buckle at the waist, long close sleeves ending in antique-ivory silk cuffs, and a straight column skirt to the ankle with a short back kick pleat; pointed black heeled boots",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry: cropped dragon-rider's regimental jacket",
+  "clothes": "a short wine-dark leather dragon-rider's regimental jacket cut to the waist and buttoned snug with two rows of dull brass buttons, a thick bronze-dyed sheepskin collar turned up around the throat, lichen-slate wool facings at the cuffs and shoulder straps, a lichen-slate wool shirt collar showing at the neck, fitted wine-dark leather riding breeches, a plain wine-dark belt with nothing hanging from it, and tall worn black riding boots",
   "palette": [
    [
-    "black jade",
-    "#0f2a24"
+    "wine-dark leather",
+    "#4a1a24"
    ],
    [
-    "antique ivory",
-    "#efe4c8"
+    "lichen slate",
+    "#5d7a6e"
    ],
    [
-    "serpent violet",
-    "#6a3e9a"
+    "dragon bronze",
+    "#b07a3a"
    ]
   ],
-  "kit": "a coiling black-jade serpent dragon spirit with an antique-ivory belly, long and thin as a tiger is long, with a smooth hornless head and gold eyes, and a folded contract sealed with plain violet wax",
-  "variant": "serpent dragon spirit",
-  "work": "Negotiation: brokers contracts and supply deals for the company's traders"
+  "kit": "the spirit of her old bronze war dragon, as long as a tiger, with a torn wing, a frayed saddle strap still round its chest and soft amber eyes",
+  "variant": "old war-dragon spirit",
+  "work": "Survival: hunts game for the camp, skins it and dresses the hides"
  },
  {
   "kind": "merc",

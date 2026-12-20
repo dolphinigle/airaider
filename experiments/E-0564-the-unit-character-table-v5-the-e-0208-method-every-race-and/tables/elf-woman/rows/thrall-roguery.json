@@ -92,44 +92,44 @@
   "group": "thrall-roguery",
   "job": "Roguery (top skill of a thrall)",
   "id": "thrall-roguery-3",
-  "name": "Elf courtesan thrall",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A languid elf courtesan who lounges on Salon cushions and charms guests without ever hurrying.",
-  "personality": "easy-going, unhurried, warm, unflappable, quietly charming",
-  "expression": "a slow, lazy half-smile under half-lidded eyes, completely at ease",
-  "face": "a soft, broad adult elf face with smooth golden-tan skin, long pointed ears that sweep gently back, full rounded cheeks over high cheekbones, a short straight nose, a wide, relaxed mouth with full coral-tinted lips, heavy half-lidded teal eyes under thick, softly arched dark-rose brows, dusky rose-pink hair in loose, heavy waves gathered over one shoulder to the waist and held at the temple with a lapis-blue glass hairpin",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, a soft round waist, smooth golden-tan skin on her bare arms and sides",
+  "name": "Elf salon companion thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A tender elf Salon companion who listens kindly to every guest and serves her household faithfully.",
+  "personality": "tender, attentive, loyal, warm, patient",
+  "expression": "a soft, attentive smile with warm, adoring eyes turned fully on her listener",
+  "face": "a soft, round adult elf face with long pointed ears, smooth warm brown skin, full rounded cheekbones, wide-set gentle sea-green eyes under softly arched dark-gold brows, a small broad nose, full rose-brown lips and a faint dimple in the chin; soft honey-blonde hair in loose glossy waves falling unbound to the waist, a few strands tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth warm brown skin over her bare back and shoulders",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 170,
   "clothingFamily": "revealing",
-  "clothingSubtype": "side cutouts: a tunic open at both sides over full-length trousers",
-  "clothes": "a thigh-length faded coral silk tunic, rubbed dull and frayed at the hem, sleeveless with a soft rounded neckline, open down both sides from the armpit to the hip and caught at the waist by a single thin knotted coral cord, over a snug, firmly wrapped worn-ivory linen chest band, loose worn-ivory silk trousers gathered at the ankles and tied low on the hips, scuffed flat ivory slippers; her bare arms, sides and a strip of waist show",
+  "clothingSubtype": "gown with a bare back",
+  "clothes": "a faded rose-silk salon gown with a high rounded neckline under a pearl-grey lace yoke at the front, a firmly boned bodice and a high empire waist, the back cut open to the waist and crossed by thin frayed moss-green ribbons laced in a ladder, long sheer pearl-grey gauze sleeves gathered at the wrists; a full rose-silk underskirt to the ankle under a sheer pearl-grey overskirt worn frayed and torn at the hem, a narrow moss-green ribbon at the waist with nothing hanging from it, worn rose satin slippers; her warm brown back and the line of her spine show",
   "palette": [
    [
-    "faded coral",
-    "#c97a6a"
+    "faded rose",
+    "#c98f96"
    ],
    [
-    "worn ivory",
-    "#e8ddc8"
+    "pearl grey",
+    "#c9c6c0"
    ],
    [
-    "lapis",
-    "#4d6aa0"
+    "moss green",
+    "#6c7d5a"
    ]
   ],
-  "kit": "a painted silk hand fan on slim bamboo sticks, painted with ink pictures of curling waves",
-  "variant": "painted silk hand fan",
-  "work": "Roguery: keeps Salon guests at ease with slow, warm conversation and court charm",
-  "disposition": "Unruffled",
-  "before": "A pampered courtesan of a seaside pleasure house",
+  "kit": "a small round silver serving tray of sweet honey pastries",
+  "variant": "silver tray of honey pastries",
+  "work": "Roguery: keeps Salon guests company with kind conversation and serves them sweets",
+  "disposition": "Devoted",
+  "before": "A paid companion in a noble elf household",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a painted silk hand fan",
-  "keepsake": "a lapis-blue glass hairpin in her hair"
+  "jobPiece": "a small silver tray of honey pastries",
+  "keepsake": "a small honey-amber bead on a thread round her wrist"
  },
  {
   "kind": "thrall",

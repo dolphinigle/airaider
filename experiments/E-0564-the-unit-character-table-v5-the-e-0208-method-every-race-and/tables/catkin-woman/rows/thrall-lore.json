@@ -92,44 +92,44 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-3",
-  "name": "Catkin archive bookbinder thrall",
+  "name": "Catkin harbour-clerk thrall",
   "archetypeFamily": "earnest hard worker",
-  "twist": "A diligent catkin bookbinder who mends torn archive volumes all day and takes pride in every spine.",
-  "personality": "diligent, patient, proud of her craft, warm, steady",
-  "expression": "a small satisfied smile with focused, softened eyes",
-  "face": "a warm, full adult face with warm medium-brown skin, broad soft cheekbones, a straight nose with a rounded tip, full lips and a gently rounded chin; warm amber eyes with slit pupils under thick, softly arched dark brows; dark chocolate hair gathered in a big loose low bun at the nape, soft waves escaping round her temples and cheeks; brown tabby cat ears striped in dark and light brown",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, a soft waist, wide hips and soft strong thighs, smooth warm medium-brown skin on her forearms and neck; a long striped brown tabby tail",
+  "twist": "A diligent catkin archive clerk, once a harbour tally-keeper, who catalogues every scroll and gladly works late.",
+  "personality": "diligent, earnest, orderly, cheerful, eager to please",
+  "expression": "a bright, attentive smile with lifted brows",
+  "face": "a fresh adult face with fair skin and a light spray of freckles across the nose and cheeks, a softly squared jaw, a neat straight nose, full rosy lips and a small dimple in the chin; clear blue eyes with slit pupils under straight copper brows; copper-red hair in a neat crown braid wound round the head, a faded harbour-blue ribbon woven through it, a few fine strands loose at the nape; ginger-and-cream cat ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and shapely legs, fair freckled skin on the throat and forearms; a long ginger-and-cream cat tail with a cream tip",
   "mark": "",
-  "heightCm": 166,
+  "heightCm": 163,
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "fitted knit dress with an apron",
-  "clothes": "a snug faded-walnut wool knit dress darned at the elbows and hem, close-fitting from the high round neck to the calf, its long sleeves pushed up above the elbows, a stiff glue-stained buff canvas bib apron tied tight at the waist, an ink-green cloth band round one wrist and scuffed walnut cloth slippers; brown forearms show",
+  "clothingSubtype": "fitted clerk's jacket with a close skirt",
+  "clothes": "a fitted, shiny-worn mulberry wool clerk's jacket cut close through the bust and waist, buttoned to the collarbone with mismatched horn buttons, its cuffs darned in a paler thread and its sleeves turned back over the forearms; a close-cut chalk-buff wool skirt to mid-calf, scuffed and faded at the hem; dark grey wool stockings and worn brown cloth ankle shoes",
   "palette": [
    [
-    "faded walnut",
-    "#6e5340"
+    "worn mulberry",
+    "#7a3f5c"
    ],
    [
-    "glue-stained buff",
-    "#cbb58d"
+    "chalk buff",
+    "#d6c7a4"
    ],
    [
-    "ink green",
-    "#4a6656"
+    "harbour blue",
+    "#4f6f99"
    ]
   ],
-  "kit": "a half-bound book with a blank board cover and loose stitched spine, and a smooth bone folder",
-  "variant": "bone folder and half-bound book",
-  "work": "Lore: mends and rebinds torn old volumes for the curator's archive",
+  "kit": "a stack of round wooden scroll cases with blank tags tied on cords",
+  "variant": "stacked scroll cases",
+  "work": "Lore: scribe in the archive, sorting and cataloguing scrolls",
   "disposition": "Earnest worker",
-  "before": "A bookbinder in a busy city archive bindery",
+  "before": "A harbour tally-keeper who logged every ship's cargo",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A plain rough dark iron cuff locked round each ankle, the left cuff and the right cuff not joined by any chain.",
-  "jobPiece": "a half-bound book and a bone folder",
-  "keepsake": ""
+  "restraint": "A plain rough dark iron cuff closed round each wrist, the two cuffs not joined by any chain.",
+  "jobPiece": "a stack of scroll cases",
+  "keepsake": "a faded harbour-blue ribbon woven into her braid"
  },
  {
   "kind": "thrall",

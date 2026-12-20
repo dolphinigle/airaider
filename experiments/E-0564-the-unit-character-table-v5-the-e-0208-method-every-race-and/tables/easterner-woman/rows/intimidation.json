@@ -43,39 +43,39 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-2",
-  "name": "Chinese pit trainer",
-  "archetypeFamily": "hot-blooded",
-  "twist": "A fiery Chinese pit trainer who roars encouragement at her fighters and throws herself into every bout.",
-  "personality": "fiery, loud, passionate, encouraging, fearless",
-  "expression": "a wide, fierce grin with bright, eager eyes",
-  "face": "a Chinese face, a grown woman around thirty; light tan skin, a square-cut jaw, a broad flat-bridged nose, full wide lips and strong level brows; warm dark brown eyes with a lively glint; thick glossy black hair cut in a shaggy layered mane to the shoulder blades, the sides pulled back in tight braids threaded with small bone beads",
+  "name": "Chinese thrall master",
+  "archetypeFamily": "femme fatale",
+  "twist": "An alluring Chinese thrall master who commands captives with a low voice and a coiled whip.",
+  "personality": "alluring, commanding, cool-headed, watchful",
+  "expression": "a slow, knowing smile under half-lowered eyes",
+  "face": "a Chinese face, adult and striking, fair skin with a warm undertone, a defined angular jaw, high sculpted cheekbones and a slim straight nose; narrow dark amber eyes under straight black brows, lips tinted dusky orchid; jet-black hair drawn into a long sleek high tail bound with an antique gold ring and falling to the waist, a small gold cuff on one ear",
   "body": "athletic",
-  "bodyText": "toned, sporty muscle, firm broad shoulders, strong thighs and a hard flat stomach, light tan skin over bare arms and midriff",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, a flat hard stomach, fair warm-toned skin over a lean bare midriff and long strong legs",
   "mark": "",
   "heightCm": 170,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "hide two-piece with a bone-bead harness",
-  "clothes": "a charcoal hide chest band wrapped firmly around the bust and laced at the front with rust red cord; a criss-cross harness of rust red straps strung with bone beads over the bare shoulders and midriff; a short charcoal hide kilt of overlapping panels over fitted dark hide shorts, rust red stitching on the hems; a wolf grey-blue fur pelt fastened over one shoulder with a bone toggle, grey-blue fur wraps around both calves and bare feet in hide sandals; arms, belly and thighs bare",
+  "clothingSubtype": "bra top under an open coat",
+  "clothes": "a structured dusky orchid silk bra top with stiff boned cups, a high square edge and antique gold piping, under a long midnight teal brocade coat worn fully open from collar to calf, with long fitted sleeves, wide antique gold cuffs and a swirling gold cloud pattern along the hem; bare midriff, a short dusky orchid silk wrap skirt to mid-thigh over fitted midnight teal shorts, a narrow gold-buckled hip belt with nothing hanging from it and tall black heeled riding boots to the knee",
   "palette": [
    [
-    "charcoal hide",
-    "#2e2a29"
+    "midnight teal",
+    "#0f3b40"
    ],
    [
-    "rust red",
-    "#b5412a"
+    "antique gold",
+    "#c9a03f"
    ],
    [
-    "wolf grey-blue",
-    "#7d8fa3"
+    "dusky orchid",
+    "#9c5b8f"
    ]
   ],
-  "kit": "a long ash training staff with iron-weighted ends bound in rust red cord, and her own bare fists wrapped in pale hide strips",
-  "variant": "weighted training staff",
-  "work": "Intimidation: trains the fighters and spars with them in the Training Pit",
+  "kit": "a long braided black leather whip with an antique gold handle cap and a heavy chain of iron pen keys on a gold ring",
+  "variant": "braided whip",
+  "work": "Intimidation: thrall master who keeps the captives in the thrall pens in order and obedient",
   "heritage": "chinese",
-  "skin": "light tan",
-  "dress": "wolfkin"
+  "skin": "fair",
+  "dress": "eastern"
  },
  {
   "kind": "merc",

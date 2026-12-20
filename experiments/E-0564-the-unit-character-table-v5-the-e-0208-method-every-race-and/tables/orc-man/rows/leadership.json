@@ -4,38 +4,38 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-1",
-  "name": "Orc drill sergeant",
-  "archetypeFamily": "scary softie",
-  "twist": "A scarred, growling orc drill trainer who bellows at recruits and fusses over every blister they get.",
-  "personality": "loud, gruff, demanding, caring, protective",
-  "expression": "a fierce glare through a heavy black beard",
-  "face": "a hard, broad, handsome adult orc face with deep olive skin, a smooth shaved head, a heavy black beard trimmed square at the jaw, thick black brows low over glaring green eyes, a short broken-bridged nose, two big upturned ivory tusks, and three healed pale claw scars running down the right cheek into the beard",
+  "name": "Orc drill trainer",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery orc drill trainer who shouts encouragement and runs every exercise alongside his recruits.",
+  "personality": "fiery, loud, encouraging, tireless, warm-hearted",
+  "expression": "a wide, open-mouthed rallying grin",
+  "face": "a rugged, handsome adult orc face with olive green skin, a square jaw, a broad straight nose and heavy copper brows; large, thick upcurved ivory tusks; bright green eyes full of fire; a thick copper-red mane swept straight back from the brow to the nape, and a short clipped copper beard along the jaw",
   "body": "bara",
-  "bodyText": "massive sculpted muscle, a deep broad chest, hard defined abs and thick arms, smooth deep olive skin",
-  "mark": "face scar: three pale claw scars down the right cheek",
-  "heightCm": 193,
+  "bodyText": "huge sculpted muscle, a deep chest, sharp abs and thick arms and thighs, smooth olive green skin",
+  "mark": "",
+  "heightCm": 194,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with breeches and a short cape",
-  "clothes": "a short charcoal wool drill cape reaching the shoulder blades, fastened at the collarbone with a plain brass chain and edged with sky-blue piping, a bare chest and abs, tight drill-ochre wool breeches tucked into tall charcoal boots, a plain charcoal leather belt with nothing hanging from it, sky-blue cloth wraps round both wrists",
+  "clothingSubtype": "bare-chested with a drill sash and trunks",
+  "clothes": "a broad sash-teal drill sash worn from the right shoulder across his bare chest and abs to the left hip, its end tucked away behind the hip, oxide-red cloth wraps on both forearms, fitted sand khaki wool trunks, a plain oxide-red leather belt with nothing hanging from it, tall oxide-red leather boots to the knee",
   "palette": [
    [
-    "drill ochre",
-    "#c08a3a"
+    "sash teal",
+    "#138a8a"
    ],
    [
-    "charcoal",
-    "#2e2f33"
+    "sand khaki",
+    "#c9b27a"
    ],
    [
-    "sky blue",
-    "#8fc0e6"
+    "oxide red",
+    "#9c3a2a"
    ]
   ],
-  "kit": "a curled brass drill horn on a sky-blue cord and a short rattan drill cane with a brass tip",
-  "variant": "drill horn and cane",
-  "work": "Leadership: drill trainer who marches and drills the new recruits",
-  "lowerGarment": "tight drill-ochre wool breeches"
+  "kit": "a curved brass signal horn on a teal braided cord",
+  "variant": "signal horn",
+  "work": "Leadership: drill trainer who leads the recruits through their daily drill",
+  "lowerGarment": "fitted sand khaki wool trunks"
  },
  {
   "kind": "merc",

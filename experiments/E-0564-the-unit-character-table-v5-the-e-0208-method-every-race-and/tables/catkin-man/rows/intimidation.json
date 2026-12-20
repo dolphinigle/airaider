@@ -42,44 +42,45 @@
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-2",
-  "name": "Catkin veteran pit trainer",
-  "archetypeFamily": "old hand",
-  "twist": "A seasoned catkin pit trainer who knocks recruits down hard and is quietly proud when they rise.",
-  "personality": "seasoned, gruff, patient, quietly proud",
-  "expression": "a dry, knowing half-smile under lowered brows",
-  "face": "a grizzled grey lynx's face with silver-grey fur flecked with faint dark spots, a pale cream muzzle, long white-tipped cheek ruffs falling past his jaw like side whiskers, tall ears with long black tufts, a broad slate-pink nose, heavy grey brows over steady yellow eyes; short sleek fur over his crown, no head hair",
+  "name": "Catkin roster keeper",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "An exacting catkin thrall master who keeps every roster, chain and duty in flawless order.",
+  "personality": "exacting, orderly, stern, fair, watchful",
+  "expression": "a level, appraising look with one brow raised",
+  "face": "a broad, handsome lynx's face with short sand-grey fur faintly flecked darker on the brow, a pale cream muzzle and chin, a full pale cheek ruff framing a strong jaw, a short broad rose-brown nose, tall ears tipped with long dark tufts; a short, neat crop of slate-grey hair growing out of his crown fur, squared off at the brow and clear of his ears; sharp pale green eyes under heavy straight brows",
   "body": "musclegut",
-  "bodyText": "musclegut furry build, big muscles with a big round belly, thick neck and heavy forearms; grizzled grey fur with faint spots on the arms, pale cream furry chest and belly, a short black-tipped bobtail",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick neck, heavy shoulders and powerful forearms; sand-grey fur with faint dark flecks on the arms, pale cream furry chest and belly, a short stubby dark-tipped tail",
   "mark": "",
-  "heightCm": 182,
-  "bulge": "none",
+  "heightCm": 186,
+  "bulge": "large",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "quilted training doublet straining over the belly",
-  "clothes": "a snug hemp-coloured quilted training doublet in tight diamond stitching, closed up the front with faded-cobalt cord loops and straining over his chest and round belly, a short standing collar and close quilted sleeves ending at the wrist in oxblood leather cuffs; close faded-cobalt wool trousers tucked into oxblood leather calf boots, an oxblood belt with a plain iron buckle",
+  "clothingSubtype": "buttoned doublet straining over the belly",
+  "clothes": "a short mulberry wool doublet ending at the waist, buttoned tight from a low standing collar down over his broad chest and round belly with a close row of small pewter buttons that pull at the cloth, sleeves fitted snug on his thick arms with crisp ice-blue turned-back cuffs and an ice-blue edging at the collar; fitted slate wool breeches tucked into polished black knee boots, a narrow black belt with a pewter buckle and nothing hanging from it",
   "palette": [
    [
-    "hemp",
-    "#c8b78c"
+    "mulberry",
+    "#6e2a5a"
    ],
    [
-    "faded cobalt",
-    "#4a63a0"
+    "slate",
+    "#5e6670"
    ],
    [
-    "oxblood",
-    "#6a2a24"
+    "ice blue",
+    "#cfe4f0"
    ]
   ],
-  "kit": "a long wooden training staff with both ends wrapped in thick padded hemp and bound with oxblood leather",
-  "variant": "padded training staff",
-  "work": "Intimidation: trains the recruits in the Training Pit"
+  "kit": "a shoulder-high oak drill staff capped with steel at both ends, and a neatly coiled length of polished iron chain",
+  "variant": "steel-capped drill staff",
+  "work": "Intimidation: thrall master who keeps the thralls' rosters, chains and duties in order",
+  "lowerGarment": "fitted slate wool breeches"
  },
  {
   "kind": "merc",
   "group": "intimidation",
   "job": "Intimidation (work skill)",
   "id": "intimidation-3",
-  "name": "Catkin thrall master",
+  "name": "Catkin yard overseer",
   "archetypeFamily": "ruthless pragmatist",
   "twist": "A cold, practical catkin thrall master who keeps the yard running and spends neither mercy nor effort.",
   "personality": "cold, practical, exacting, unhurried",

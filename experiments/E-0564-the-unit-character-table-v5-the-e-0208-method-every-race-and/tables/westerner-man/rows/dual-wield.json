@@ -125,39 +125,39 @@
   "group": "dual-wield",
   "job": "Dual wield (Melee fighting style)",
   "id": "dual-wield-4",
-  "name": "European landsknecht sellsword",
-  "archetypeFamily": "heartless sellsword",
-  "twist": "A cold European landsknecht who fights with sword and dagger and counts his pay before anything.",
-  "personality": "cold, mercenary, disciplined, blunt",
-  "expression": "flat, unimpressed stare with a hard set mouth",
-  "face": "a European face with fair ruddy skin, a broad square jaw, a short straight nose and heavy straight brows; dark-gold hair cropped short and a neatly trimmed dark-gold beard; hard pale blue eyes; a long pale healed slash scar running from his left brow down across the cheek to the jaw",
-  "body": "bara",
-  "bodyText": "massive sculpted muscle with a broad chest, a flat hard waist and sculpted abs, thick arms and heavy thighs, fair ruddy skin flushed over the neck and forearms",
-  "mark": "face scar: a long healed slash from the left brow down across the cheek to the jaw",
-  "heightCm": 186,
+  "name": "European twin-falchion vanguard",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "A fiery European swordsman who charges with twin falchions and shouts courage to everyone behind him.",
+  "personality": "brave, loud, warm-hearted, reckless, loyal",
+  "expression": "wide fierce grin, eyes blazing",
+  "face": "a European face with fair, wind-reddened skin and light freckles over the nose, a straight nose, a cleft chin and a strong jaw under a short trimmed dark-gold beard; thick wavy dark-gold hair swept back into a short low tail, loose strands at the temples; bright grey-blue eyes under heavy dark-gold brows",
+  "body": "hunk",
+  "bodyText": "broad shoulders and a tapered waist, fair freckled skin, a thick bare right arm, firm chest and strong legs",
+  "mark": "",
+  "heightCm": 184,
   "bulge": "none",
-  "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "landsknecht slashed doublet, tight over muscle",
-  "clothes": "a deep teal landsknecht doublet cut tight over his huge chest and arms, its sleeves and chest slashed open in rows to show puffs of cream linen beneath, saffron-yellow banding at the cuffs and high collar, close-fitting hose striped in teal and saffron down each leg, a wide cream leather belt with a brass buckle, broad flat-toed brown cow-mouth shoes, and a flat slashed teal beret with one short cream plume",
+  "clothingFamily": "armored",
+  "clothingSubtype": "lamellar, one-shouldered",
+  "clothes": "a short tangerine lacquered lamellar coat laced with saddle-brown cord, ending at the hips, one big layered tangerine shoulder guard on the left, the right arm bare to the shoulder, a fitted sky-blue quilted sleeve on the left arm, a wide saddle-brown leather belt, loose sky-blue hakama-style trousers tied at the shin with saddle-brown wraps, saddle-brown leather boots",
   "palette": [
    [
-    "slash teal",
-    "#1f7a7a"
+    "tangerine",
+    "#f2782a"
    ],
    [
-    "saffron",
-    "#e8b52a"
+    "saddle brown",
+    "#6b3d22"
    ],
    [
-    "puff cream",
-    "#f2e8d2"
+    "sky blue",
+    "#9cc8e8"
    ]
   ],
-  "kit": "a short broad katzbalger sword with an S-shaped guard and a parrying dagger with a ring guard",
-  "variant": "katzbalger sword and parrying dagger",
-  "work": "Smithing: grinds, edges and repairs the company's blades in the armoury",
+  "kit": "a matched pair of broad, single-edged falchions with heavy clipped tips, brass crossguards and saddle-brown leather grips",
+  "variant": "twin falchions",
+  "work": "Athletics: chops and stacks firewood in the Work Yard",
   "heritage": "european",
   "skin": "fair",
-  "dress": "western"
+  "dress": "eastern"
  }
 ]

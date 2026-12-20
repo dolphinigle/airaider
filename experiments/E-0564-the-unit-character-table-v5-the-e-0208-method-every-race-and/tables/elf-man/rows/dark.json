@@ -41,38 +41,37 @@
   "group": "dark",
   "job": "Dark (Magic fighting style)",
   "id": "dark-2",
-  "name": "Elf shadow berserker",
-  "archetypeFamily": "berserker",
-  "twist": "A quiet elf whose shadow magic breaks loose in battle as a black, roaring frenzy.",
-  "personality": "quiet, gentle, brooding, ferocious in battle",
-  "expression": "a heavy-lidded, calm stare with a firm closed mouth",
-  "face": "long pointed elf ears, deep brown skin, a broad rugged adult face with a heavy square jaw, a wide strong nose, full lips and thick low black brows, a pale healed scar running from brow to cheek over the left eye, which is scarred shut, a single warm amber right eye, a shaggy black mane falling to the shoulders, clean-shaven",
-  "body": "bara",
-  "bodyText": "huge and powerful with massive shoulders, sculpted pecs, deeply cut abs and thick arms and thighs, deep brown skin",
-  "mark": "eye: left eye scarred shut by a pale healed cut from brow to cheek",
-  "heightCm": 192,
-  "bulge": "large",
-  "clothingFamily": "skimpy",
-  "clothingSubtype": "chain harness over a bare chest with fitted breeches",
-  "clothes": "a pitch-black iron chain harness crossing the bare chest in an X, joined at a round ember-amber brass ring over the breastbone, fitted charcoal wool breeches, a plain black leather belt with nothing hanging from it, deep-teal cloth wraps around the forearms, black leather boots to mid-calf",
+  "name": "Elf soul-chain necromancer",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, practical elf necromancer who binds the fallen with soul chains to hold the line, wasting no pity.",
+  "personality": "cold, practical, unsentimental, disciplined, watchful",
+  "expression": "a level, unimpressed stare with a firmly set mouth",
+  "face": "long pointed elf ears, deep dusky brown skin, a long angular adult face with high hard cheekbones, a narrow straight nose and a firm clean-shaven jaw, low straight black brows, cool pale violet eyes, long straight black hair drawn back smooth and tied in a low tail reaching between the shoulder blades",
+  "body": "hunk",
+  "bodyText": "tall and broad-shouldered with firm muscular bare arms, a strong chest and a trim waist, deep dusky brown skin",
+  "mark": "",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless knee-length lamellar coat",
+  "clothes": "a sleeveless knee-length coat of small black lacquered lamellar plates laced in rows with soul-violet cord, a stiff high collar closed to the throat, fitted close over the chest and split from the waist down the front and back, bare muscular arms with broad tarnished silver bracers from wrist to elbow, a soul-violet silk sash wound twice around the waist and knotted at the left hip, fitted black wool breeches and tall black riding boots",
   "palette": [
    [
-    "pitch black",
-    "#1c1a1f"
+    "lamellar black",
+    "#1d1b22"
    ],
    [
-    "ember amber",
-    "#eca030"
+    "soul violet",
+    "#8b5fd0"
    ],
    [
-    "deep teal",
-    "#1f5a63"
+    "tarnished silver",
+    "#8d9196"
    ]
   ],
-  "kit": "long curved claws of solid black shadow sheathing both fists, edged in ember-amber light",
-  "variant": "shadow claws",
-  "work": "Athletics: splits logs and hauls water in the Work Yard",
-  "lowerGarment": "fitted charcoal wool breeches"
+  "kit": "long chains of pale violet light linked from glowing rings around both silver bracers",
+  "variant": "soul-binding chains",
+  "work": "Intimidation: thrall master keeping the captives' work rota"
  },
  {
   "kind": "merc",

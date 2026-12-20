@@ -192,46 +192,46 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-5",
-  "name": "Mediterranean magistrate's widow thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A stately Mediterranean magistrate's widow who directs the storehouse as calmly as her old estate.",
-  "personality": "proud, composed, gracious, commanding",
-  "expression": "serene, faintly haughty smile",
-  "face": "a Mediterranean face: light olive skin, a high-bridged nose, heavy-lidded eyes, strong dark brows, full lips, black hair in a high braided coronet, proud brown eyes",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, a bare olive shoulder and arm",
+  "name": "Mediterranean harbour-innkeeper thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A cheerful Mediterranean harbour innkeeper who keeps the work gangs fed, rested and in good order.",
+  "personality": "cheerful, warm, teasing, capable, resilient",
+  "expression": "a broad warm grin, eyes crinkled with laughter",
+  "face": "a Mediterranean face with warm olive skin, a straight strong nose, thick dark brows, warm hazel eyes with laugh lines, full rosy cheeks, a wide generous mouth and a rounded chin; dark chestnut curls piled in a loose bun with soft ringlets falling at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm olive shoulders and arms",
   "mark": "",
-  "heightCm": 177,
+  "heightCm": 166,
   "clothingFamily": "revealing",
-  "clothingSubtype": "toga drape",
-  "clothes": "torn faded violet chiton pinned at one shoulder, the other shoulder and arm bare, a high old-gold girdle under the bust, the skirt split at one side to mid-thigh, frayed ivory-and-gold hem",
+  "clothingSubtype": "low-laced tavern bodice over a torn chemise with a long skirt",
+  "clothes": "a faded apricot linen tavern bodice laced low and snug at the front over a torn off-shoulder cream chemise with frayed short sleeves, bare olive shoulders, a long patched russet wool skirt to the ankle hitched at one side over a plain underskirt, a scuffed hide belt, worn hide shoes",
   "palette": [
    [
-    "faded violet",
-    "#6e5a8a"
+    "faded apricot",
+    "#d29a6c"
    ],
    [
-    "old gold",
-    "#b8994f"
+    "russet",
+    "#8a4b33"
    ],
    [
-    "ivory",
-    "#e7e0cf"
+    "sea glass",
+    "#6f9fa6"
    ]
   ],
-  "kit": "a bronze steelyard balance",
-  "variant": "bronze steelyard",
-  "work": "Leadership: steward, running the storehouse",
+  "kit": "a wide wicker basket of round bread loaves",
+  "variant": "bread basket",
+  "work": "Leadership: steward sharing out meals and rest turns for the work gangs",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern",
-  "disposition": "Captured noble",
-  "before": "A magistrate's widow who ran a coastal estate",
+  "disposition": "Cheerful survivor",
+  "before": "Ran a busy harbour inn for sailors and dockhands",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a bronze steelyard balance",
-  "keepsake": ""
+  "jobPiece": "a wide wicker basket of bread loaves",
+  "keepsake": "a sea-glass bead on a cord at her throat"
  }
 ]

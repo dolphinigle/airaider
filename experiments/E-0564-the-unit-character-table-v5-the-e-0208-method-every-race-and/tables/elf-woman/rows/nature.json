@@ -148,35 +148,35 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-5",
-  "name": "Elf irrigation digger",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A weary elf ex-soldier who digs the irrigation ditches and still wakes at every night sound.",
-  "personality": "weary, watchful, quiet, dependable",
-  "expression": "a still, guarded look with tired eyes that flick up at every sound",
-  "face": "a long, calm adult elf face with deep brown skin, strong straight black brows, a long straight nose, a firm wide mouth and a small cleft in the chin, long pointed ears held slightly back, straight glossy black hair falling to the waist in a single low tie at the nape, pale gold eyes with faint shadows beneath them",
-  "body": "slender",
-  "bodyText": "a tall, willowy build with long legs, a narrow waist and light wiry muscle, smooth deep brown skin on lean bare arms and shoulders",
+  "name": "Elf harvest wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree elf who follows the harvest from farm to farm and sings as she scythes the grain.",
+  "personality": "carefree, cheerful, hardworking, easygoing",
+  "expression": "an open, singing smile with bright eyes",
+  "face": "an ageless adult elf face with deep brown skin, a heart-shaped face with a pointed chin, a narrow straight nose, deep dimples and a full smiling mouth, long pointed ears with small gold hoops, black hair in many tight braids gathered into a high tail that falls past her shoulders, bright jade-green eyes under strong dark brows",
+  "body": "curvy",
+  "bodyText": "a curvy build with a full bust, a clear waist and round hips, smooth deep brown skin on bare shoulders, arms and a strip of midriff",
   "mark": "",
-  "heightCm": 181,
+  "heightCm": 172,
   "clothingFamily": "skintight",
-  "clothingSubtype": "wrapped linen tunic with fitted breeches",
-  "clothes": "a sleeveless barley-gold linen tunic to the upper thigh, bound close to the body by crisscrossing field-olive cloth strips from the ribs to the hips, a high wrapped neck and bare arms, fitted field-olive breeches tucked into dusk-rose cloth leg wraps wound from ankle to knee, low brown leather work shoes, a dusk-rose strip tied around one wrist",
+  "clothingSubtype": "wrapped cloth top with laced hide breeches",
+  "clothes": "a ripe-barley linen cloth wrapped snugly round the chest and tied behind the neck, bare shoulders, arms and a strip of midriff, a long poppy-red sash wound twice round the waist and knotted at the hip, tight hedge-green hide breeches laced up the outer seams from ankle to hip, soft barley-coloured ankle boots, a plaited straw band round one wrist",
   "palette": [
    [
-    "barley gold",
-    "#d1b04a"
+    "ripe barley",
+    "#d1ab45"
    ],
    [
-    "field olive",
-    "#556b2f"
+    "hedge green",
+    "#3f6b3c"
    ],
    [
-    "dusk rose",
-    "#c47a83"
+    "poppy",
+    "#c8352e"
    ]
   ],
-  "kit": "a long iron spade with a narrow squared blade and a worn ash-wood handle",
-  "variant": "long iron spade",
-  "work": "Nature: digs the irrigation ditches and tends the fields"
+  "kit": "a long harvest scythe with a curved steel blade on a wooden snath, and a bundle of straw binding cords at her belt",
+  "variant": "harvest scythe",
+  "work": "Nature: scythes and binds the grain at harvest"
  }
 ]

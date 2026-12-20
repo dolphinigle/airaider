@@ -94,44 +94,44 @@
   "group": "thrall-magic",
   "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-magic-3",
-  "name": "Elf arena frost-mage thrall",
-  "archetypeFamily": "lazy slacker",
-  "twist": "A sleepy, easygoing elf frost mage who wins his arena bouts without hurrying and dozes between them.",
-  "personality": "easygoing, unhurried, drowsy, quietly capable",
-  "expression": "drowsy and unbothered, heavy lids half closed, a lazy little smile",
-  "face": "a broad, handsome adult elf face with pale fair skin, long pointed ears, wide soft cheekbones, a straight nose, a small cleft in a firm clean-shaven chin and full relaxed lips, heavy-lidded ice-blue eyes under pale silver brows, messy silver-white hair falling over his forehead in soft waves to the jaw",
+  "name": "Elf volcano raider thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "A fierce elf volcano-clan raider who hurls roaring fire in the arena and glares at every master.",
+  "personality": "fierce, proud, hot-tempered, untamed",
+  "expression": "a low burning glare, heavy brows drawn down, lips pulled back off clenched teeth",
+  "face": "a broad, rugged, handsome adult elf face with ruddy copper-bronze skin, long pointed ears, a heavy brow, a wide flat-bridged nose and full cheeks over a thick jaw, deep molten-orange eyes, long coal-black hair worn as a loose swept-back mane with ember-orange tips, a close-cropped black beard",
   "body": "musclegut",
-  "bodyText": "big, solid musclegut build, pale fair skin, broad heavy shoulders, thick arms, a deep chest and a big round firm belly",
+  "bodyText": "massive musclegut build, ruddy copper-bronze skin, huge rounded shoulders and thick arms, a broad heavy chest over a big hard round belly, tree-trunk legs",
   "mark": "",
-  "heightCm": 188,
+  "heightCm": 191,
   "bulge": "none",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a patched quilt worn as a hooded thigh-length poncho, faded frost-blue and oatmeal squares stitched together with dark slate seams, falling loose over his broad shoulders and round belly, baggy dark slate trousers gathered at the ankles, bare feet",
+  "clothes": "a long sleeveless soot-black homespun tunic to the knees, stretched tight over his chest and round belly, its armholes torn wide to bare his heavy arms, rough scraps of singed grey fur stitched round the collar, a thick twisted cinder-orange rope belt at the waist, bare shins, feet wrapped in ash-grey cloth strips",
   "palette": [
    [
-    "faded frost blue",
-    "#8ca3b3"
+    "soot black",
+    "#3e3a38"
    ],
    [
-    "quilt oatmeal",
-    "#c4b594"
+    "dull cinder orange",
+    "#a85a36"
    ],
    [
-    "dark slate",
-    "#555d66"
+    "ash grey",
+    "#8f8a82"
    ]
   ],
-  "kit": "a frost-rimed driftwood wand, a thin curl of pale frost mist rising from its tip",
-  "variant": "driftwood wand",
-  "work": "Magic: fights frost-magic bouts for show in the arena",
-  "disposition": "Unruffled",
-  "before": "A frost conjurer who kept a lord's icehouse cold",
+  "kit": "a short staff of dark ironwood capped with a rough black basalt head, small flames licking around the stone",
+  "variant": "basalt fire staff",
+  "work": "Magic: fights fire-mage bouts for show in the arena",
+  "disposition": "Menacing",
+  "before": "A volcano-clan raider who burned frontier forts",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "very light",
-  "restraint": "A thin rawhide thong is tied round his right ankle.",
-  "jobPiece": "a frost-rimed driftwood wand",
+  "restraint": "A thin collar of rough rawhide cord sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a basalt fire staff",
   "keepsake": "",
   "lowerGarment": ""
  },

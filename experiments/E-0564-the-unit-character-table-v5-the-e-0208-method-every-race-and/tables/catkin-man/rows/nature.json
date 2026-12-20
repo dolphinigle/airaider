@@ -116,38 +116,38 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-4",
-  "name": "Catkin fig grower",
-  "archetypeFamily": "lazy slacker",
-  "twist": "A drowsy, easygoing catkin fig grower who tends his trees slowly and naps in their shade.",
-  "personality": "drowsy, easygoing, gentle, unhurried",
-  "expression": "a sleepy, contented half-smile under heavy lids",
-  "face": "a broad, soft-cheeked blue-grey house cat's face with plush short fur, a white muzzle and chin, full cheek fluff; a shaggy mop of darker slate-blue hair growing out of his crown fur, falling between and behind round upright ears; sleepy gold eyes, a small dusky-pink nose, long white whiskers",
-  "body": "musclegut",
-  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy thighs; plush blue-grey fur, a white furry chest and belly, white paws, a thick blue-grey tail",
-  "mark": "",
-  "heightCm": 183,
+  "name": "Catkin orchard grafter",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned catkin orchard grafter who has worked the apple trees for decades and trains new hands.",
+  "personality": "seasoned, patient, gruff, encouraging",
+  "expression": "a calm, knowing half-smile with steady eyes",
+  "face": "a rugged grey tabby cat's face, cool grey fur with bold charcoal stripes across the brow and cheeks, a silver muzzle and chin, short neat cheek ruffs, tall upright ears with a few grey whisker-tufts; short sleek fur over his crown, no head hair; calm grey-green eyes under heavy brows, a broad dusky-grey nose, a strong square jaw",
+  "body": "bara",
+  "bodyText": "bara furry build, broad heavy shoulders, a deep chest and sculpted abs, thick arms and thighs; grey tabby fur with charcoal bars on the arms and flanks, a white furry chest and belly crossed by a long pale healed slash scar from shoulder to ribs, a long ringed grey tail",
+  "mark": "body scar: a long healed slash across his chest",
+  "heightCm": 186,
   "bulge": "large",
   "clothingFamily": "skimpy",
-  "clothingSubtype": "bare-chested with short trousers",
-  "clothes": "bare-chested, his chest, round belly and arms all showing; fitted pale apricot linen shorts rolled above the knee, a sky-blue cloth belt with nothing hanging from it; a loose fig-purple headcloth knotted at the back of his head below the ears, and bare feet",
+  "clothingSubtype": "bare-chested with a tool bandolier and breeches",
+  "clothes": "bare-chested, a worn straw-gold leather bandolier slung diagonally across his chest holding small grafting tools in loops, leaving the scar and his abs in view; low-slung fitted orchard-olive canvas breeches patched at the knees in apple-red cloth, ending below the knee, held by a plain brown belt with nothing hanging from it; a flat-crowned straw hat with slits for his ears, bare furry calves and sturdy brown clogs",
   "palette": [
    [
-    "fig purple",
-    "#5e2a52"
+    "orchard olive",
+    "#6b7a34"
    ],
    [
-    "pale apricot",
-    "#f4c58f"
+    "straw gold",
+    "#e6cf86"
    ],
    [
-    "sky blue",
-    "#8fc3e6"
+    "apple blush",
+    "#d9605a"
    ]
   ],
-  "kit": "a long wooden fig-picking hook and a shallow wicker tray of ripe purple figs",
-  "variant": "fig-picking hook",
-  "work": "Nature: tends and picks the fig trees in the garden",
-  "lowerGarment": "fitted pale apricot linen shorts rolled above the knee"
+  "kit": "a curved grafting knife and a folding pruning saw",
+  "variant": "grafting knife and pruning saw",
+  "work": "Nature: grafts and prunes the apple trees in the farm orchard",
+  "lowerGarment": "low-slung fitted orchard-olive canvas breeches patched at the knees in apple-red cloth, ending below the knee"
  },
  {
   "kind": "merc",

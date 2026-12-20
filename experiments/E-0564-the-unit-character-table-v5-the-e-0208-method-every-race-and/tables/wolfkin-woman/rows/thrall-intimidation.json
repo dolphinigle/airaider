@@ -48,44 +48,44 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-2",
-  "name": "Wolfkin prison-matron thrall",
-  "archetypeFamily": "strict disciplinarian",
-  "twist": "A stern wolfkin, once a prison matron, who sets the captives' rules and enforces every one exactly.",
-  "personality": "stern, exact, dutiful, fair, unbending",
-  "expression": "a cold, level stare with her lips pressed into a thin line",
-  "face": "a grown woman's composed oval face with pale fair skin, a fine straight nose, a small firm chin and a neat narrow mouth; cold ice-blue eyes under thin arched dark brows; dark brown hair woven into a tight coiled braid pinned flat at the crown, not one strand loose; upright steel-grey wolf ears with paler inner fur",
+  "name": "Wolfkin fortress-captain thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A tired, distant wolfkin, once a fortress captain, who now trains pit fighters with quiet orders.",
+  "personality": "tired, distant, quiet, dutiful, hollow",
+  "expression": "a blank, far-off stare with a still, closed mouth",
+  "face": "a grown woman's broad, strong face with olive skin and faint freckles over the cheekbones, a wide square jaw, a straight strong nose, heavy level brows and a full mouth held still; wide-set dull amber eyes that look past whoever stands before her; bright copper-red hair grown long and tangled, tied in a messy low tail at the nape with loose strands across her temples; russet wolf ears with a black saddle, laid flat back",
   "body": "voluptuous",
-  "bodyText": "a full, upright figure with a very full bust, a cinched waist, wide hips and soft strong thighs, pale fair skin at the throat and hands; a thick steel-grey wolf tail held straight",
+  "bodyText": "a big, strong figure with broad shoulders, a very full bust, wide hips and soft strong thighs, olive skin on the bare arms and throat; a thick russet wolf tail with a black saddle along its top",
   "mark": "",
-  "heightCm": 172,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "matron's fitted coat-dress",
-  "clothes": "a faded slate-blue wool matron's coat-dress cut close from shoulder to hip and buttoned to the throat with a row of black iron buttons, a dingy white standing collar and turned-back white cuffs gone grey at the edges, darned patches at both elbows, its skirt flaring to mid-calf with a frayed hem; scuffed black hide ankle boots; only the face and hands bare",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine vest over a torn arming shirt",
+  "clothes": "a sleeveless brigandine vest of faded oxblood cloth riveted with dented, blackened steel plates, laced shut at both sides with worn hide cord; one battered blackened-steel pauldron on the left shoulder; a worn-bone linen arming shirt beneath, its sleeves ripped off above the elbow and its collar torn open at the throat; fitted faded oxblood wool breeches patched at the knees, scuffed dark hide boots; forearms and throat bare",
   "palette": [
    [
-    "faded slate blue",
-    "#586a7e"
+    "blackened steel",
+    "#4a4c50"
    ],
    [
-    "dingy white",
-    "#d7d2c6"
+    "faded oxblood",
+    "#7e3e3c"
    ],
    [
-    "black iron",
-    "#3a3a3c"
+    "worn bone",
+    "#cbbfa6"
    ]
   ],
-  "kit": "a heavy ring of old iron keys",
-  "variant": "key ring",
-  "work": "Intimidation: keeps the captives' rules and roll calls in the thrall pens",
-  "disposition": "Earnest worker",
-  "before": "A prison matron who kept a women's gaol in order",
+  "kit": "a short, broad blunted wooden arming sword with a plain wooden crossguard and notched edges",
+  "variant": "short wooden arming sword",
+  "work": "Intimidation: trains the Training Pit's fighters with quiet orders",
+  "disposition": "Broken will",
+  "before": "A fortress captain who lost her last siege",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "middle",
-  "restraint": "Rough hemp rope binds her wrists together in front of her waist with a short slack length hanging down, and a riveted dark iron collar sits snug over her high white collar, its front smooth and plain all the way round.",
-  "jobPiece": "ring of heavy iron keys",
-  "keepsake": ""
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each of her shoulders and through each armpit to a ring between her shoulder blades, a rough iron cuff closes on her left wrist and another on her right wrist, a riveted iron collar sits at her throat with a short chain hanging from its front, and iron fetters join her ankles.",
+  "jobPiece": "blunted wooden arming sword",
+  "keepsake": "a faded blue garrison ribbon tied round her upper arm"
  },
  {
   "kind": "thrall",

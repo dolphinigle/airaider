@@ -4,36 +4,36 @@
   "group": "lightning",
   "job": "Lightning (Magic fighting style)",
   "id": "lightning-1",
-  "name": "Elf storm duchess",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud elf duchess who strikes with lightning from her sceptre and expects every enemy to bow.",
-  "personality": "proud, commanding, elegant, sharp-witted, generous to the loyal",
-  "expression": "a haughty curl of the lips, chin raised, looking down along her nose",
-  "face": "an ageless adult elf face with dusky brown skin, long pointed ears hung with gold lightning-bolt drop earrings, high sculpted cheekbones, a straight proud nose, full lips painted deep plum, a small gold beauty mark under the right eye; long gleaming gold hair in heavy loose waves swept over one shoulder; violet-grey eyes under strong arched brows and heavy lashes",
-  "body": "curvy",
-  "bodyText": "a tall curvy hourglass figure with a full bust, a clear narrow waist and round hips, smooth dusky brown skin on her bare back, sides and one long leg",
+  "name": "Elf storm herald",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical elf who names herself the storm's chosen and hurls lightning with grand speeches.",
+  "personality": "theatrical, proud, fearless, earnest, loud",
+  "expression": "a bold, triumphant grin with her chin raised high",
+  "face": "a vivid adult elf face with warm golden tan skin, long pointed ears swept slightly back, sharp winged dark brows, a strong straight nose and a full wide mouth with pale lilac lips; storm-white hair long, thick and wild, tousled in loose windswept waves to the hips, one thin braid at the left temple tied off with a spark-teal cord; bright amber eyes rimmed in dark lashes",
+  "body": "slender",
+  "bodyText": "a tall, willowy build with long legs, a narrow waist and light muscle, smooth golden tan skin on bare shoulders, arms and the sides of the ribs",
   "mark": "",
-  "heightCm": 175,
+  "heightCm": 176,
   "clothingFamily": "revealing",
-  "clothingSubtype": "boned gown with an open back and laced side cutouts",
-  "clothes": "a boned amethyst-night satin gown with a stiff high collar edged in gold, a structured closed front bodice piped with gold zigzag braid, the back cut open to the waist, diamond-shaped cutouts at both sides of the ribs laced across with gold cord, short puffed pale orchid cap sleeves, a full floor-length skirt slit up the front to mid-thigh over a pale orchid silk underskirt, long gold satin gloves to the elbow and gold heeled pumps",
+  "clothingSubtype": "gown with side cutouts under an open mantle",
+  "clothes": "an off-shoulder storm-plum gown with a firm fitted bodice and a sweetheart neckline, open diamond cutouts at both sides of the ribcage showing tan skin, a floor-length skirt of layered plum cloth with a high-low hem that rises to the knee in front, long sheer pale lilac sleeves gathered at the wrists, over it a long open storm-plum mantle with a tall stiff flared collar and a full spark-teal lining, held at the chest by a thin teal cord, pale lilac laced knee boots",
   "palette": [
    [
-    "amethyst night",
-    "#3b1f5e"
+    "storm plum",
+    "#4a2457"
    ],
    [
-    "lightning gold",
-    "#f7d23e"
+    "spark teal",
+    "#2bc6c0"
    ],
    [
-    "pale orchid",
-    "#e6c4ec"
+    "pale lilac",
+    "#d9c6ee"
    ]
   ],
-  "kit": "a waist-high gilded storm sceptre crowned with a small gold coronet that cradles a crackling orb of golden lightning",
-  "variant": "storm sceptre",
-  "work": "Negotiation: brokers the camp's grain deals with merchants"
+  "kit": "a long spear of forked teal-white lightning conjured in her hand, its tip split into three crackling prongs",
+  "variant": "conjured lightning spear",
+  "work": "Lore: curator who keeps the archive and copies old weather charts"
  },
  {
   "kind": "merc",

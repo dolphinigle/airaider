@@ -145,47 +145,47 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-4",
-  "name": "Indian street boss thrall",
-  "archetypeFamily": "delinquent",
-  "twist": "A rowdy Indian street boss who stares down guards and teaches captives to hold their ground.",
-  "personality": "rowdy, bold, loyal to her own, scornful",
-  "expression": "a mocking sneer, chin raised",
-  "face": "an Indian face: tanned skin, a straight nose, thick dark brows, a strong full mouth; long wavy black hair, half tied up; defiant dark eyes",
-  "body": "curvy",
-  "bodyText": "curvy: an hourglass figure, a full bust, a clear waist, round hips; tanned arms and collarbones",
+  "name": "Indian wrestling-mistress thrall",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Indian wrestling-school mistress who trains new captives firmly and looks after every one.",
+  "personality": "warm, unruffled, firm, protective, gently teasing",
+  "expression": "a calm easy half-smile, steady warm eyes under one slightly raised brow",
+  "face": "an Indian face with warm brown skin, a broad soft nose, dark amber-brown eyes under thick straight brows, round full cheeks, a wide warm mouth and a strong rounded jaw; thick black hair in a single heavy rope braid hanging straight down her back",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, solid rounded warm brown shoulders and strong bare brown arms",
   "mark": "",
-  "heightCm": 167,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "torn dull-saffron sleeveless kurta split down the front to the waist over an ash-grey breast band, frayed hem at mid-thigh, rolled ash dhoti trousers to the calf, a faded crimson cloth belt",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide wrestling bodice with wrapped leggings",
+  "clothes": "a worn faded saffron hide wrestling bodice, scuffed and cracked, sleeveless with a high square neck, laced snug down both sides from the ribs to the hips with clay-red cord, bare shoulders and arms, clay-red cloth leggings wound tight from hip to ankle and patched at both knees with darker cloth, frayed cloth wraps round the bare feet",
   "palette": [
    [
-    "dull saffron",
-    "#b88d48"
+    "faded saffron",
+    "#c99a4a"
    ],
    [
-    "ash",
-    "#807b74"
+    "clay red",
+    "#9a5040"
    ],
    [
-    "faded crimson",
-    "#94413f"
+    "brass",
+    "#a88b4f"
    ]
   ],
-  "kit": "a rattan training cane",
-  "variant": "rattan cane",
-  "work": "Intimidation: the Training Pit's trainer",
+  "kit": "a heavy wooden mudgar club with a rounded head and a worn grip",
+  "variant": "mudgar club",
+  "work": "Intimidation: training new thralls to wrestle in the Training Pit",
   "heritage": "indian",
-  "skin": "tanned",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Defiant",
-  "before": "A street boss who ran a city bazaar",
-  "clothesKind": "rags",
-  "ragsCut": "open",
+  "disposition": "Unruffled",
+  "before": "Ran a wrestling school in a river town",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "light",
-  "restraint": "A pair of rough dark iron cuffs on her wrists, with no chain between them.",
-  "jobPiece": "a rattan training cane",
-  "keepsake": "a crimson thread bracelet"
+  "restraint": "A riveted band of rough dark iron sits close round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a heavy wooden mudgar club",
+  "keepsake": "a small brass ring on a cord at her throat"
  },
  {
   "kind": "thrall",

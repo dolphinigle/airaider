@@ -92,43 +92,43 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-3",
-  "name": "Dragonkin salt-cutter thrall",
-  "archetypeFamily": "earnest hard worker",
-  "twist": "A diligent dragonkin salt miner who cuts the most blocks each shift and helps the slow ones finish.",
-  "personality": "diligent, kind, steady, determined",
-  "expression": "an earnest, focused look with a small encouraging smile",
-  "face": "an adult dragonkin woman's open, round-cheeked face with golden-tan skin, broad soft cheekbones, a straight nose with a rounded tip, a firm chin and a dimple in one cheek; warm hazel eyes with slit pupils under thick level brows; dark brown hair in two thick braids looped up and pinned at the back of the head, short wisps loose at the nape; short curved rose-grey horns sweeping back close to the head",
+  "name": "Dragonkin tunnel-smuggler thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A sly, smiling dragonkin, once a tunnel smuggler, who digs garnets and charms the overseers into longer breaks.",
+  "personality": "sly, charming, quick-witted, easy-going",
+  "expression": "a knowing, lopsided half-smile with one brow raised and her eyes narrowed in amusement",
+  "face": "an adult dragonkin woman's soft oval face with light olive skin, a gently squared jaw, a straight nose with a small bump at the bridge, full cheeks and a crooked, sly mouth; bright green eyes with slit pupils, half-lidded under straight honey-coloured brows; honey-blonde loose curls pinned up in a messy low bun at the nape, stray curls slipping free round the ears; small bronze horns curled close to the head like a ram's; a few glossy bronze scales along the jawline",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist, round hips and strong working arms; golden-tan skin, rose-pink scales across the shoulders and upper arms, a thick rose-grey scaled tail",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; light olive skin with a smudge of red rock dust on the forearms, a few bronze scales across the shoulders, a thick bronze-scaled tail",
   "mark": "",
-  "heightCm": 170,
+  "heightCm": 169,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a knee-length salt-white linen shift with short capped sleeves, crusted with salt at the hem, bound snug to the body by dull rock-pink cords crossing from below the bust to the hips, a frayed grey-brown underhem showing at the knee, worn grey-brown cloth wrappings round the feet and shins; bare forearms and calves show",
+  "clothes": "a sleeveless rust-red sackcloth tunic to mid-thigh with a frayed square neck, wound tight round the ribs and waist with crossed rope-tan cord so it hugs her figure, close dust-grey leggings patched at one knee, and rope-tan rag wraps round the feet; bare arms and shoulders show",
   "palette": [
    [
-    "salt white",
-    "#d8d4c9"
+    "faded garnet",
+    "#8a4b4d"
    ],
    [
-    "dull rock pink",
-    "#b8928a"
+    "rope tan",
+    "#b39a6c"
    ],
    [
-    "worn grey-brown",
-    "#7a6a5c"
+    "dust grey",
+    "#8a857d"
    ]
   ],
-  "kit": "a broad-bladed salt pick with a worn ash handle",
-  "variant": "broad salt pick",
-  "work": "Mining: cuts and squares blocks of rock salt",
-  "disposition": "Earnest worker",
-  "before": "A rock-salt cutter in a small family mine",
+  "kit": "a short iron pick and a handful of rough dark-red garnets",
+  "variant": "short iron pick",
+  "work": "Mining: digs garnets out of the rock face",
+  "disposition": "Schemer",
+  "before": "A smuggler who ran goods through hidden tunnels",
   "clothesKind": "rags",
   "ragsCut": "fitted",
   "restraintWeight": "none",
   "restraint": "none",
-  "jobPiece": "a broad salt pick",
+  "jobPiece": "a short iron pick",
   "keepsake": ""
  },
  {

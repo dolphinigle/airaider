@@ -4,47 +4,47 @@
   "group": "thrall-spirit",
   "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-spirit-1",
-  "name": "European forest-hermit thrall",
+  "name": "Roman grove-priestess thrall",
   "archetypeFamily": "holy saint",
-  "twist": "A serene European hermit whose ancient tortoise spirit shields her in the arena and never strikes first.",
-  "personality": "serene, compassionate, patient, steadfast",
-  "expression": "a calm, faint smile with soft, half-lowered eyes",
-  "face": "a European face, grown and gentle, with fair skin, a long straight nose, softly rounded cheekbones, a small cleft chin and full, quiet lips; light auburn hair, fine and straight, parted in the centre and falling loose to her waist; calm grey-green eyes under level light brows",
+  "twist": "A serene Roman grove priestess who fights beside a pale owl spirit and blesses every opponent she faces.",
+  "personality": "serene, gentle, patient, forgiving",
+  "expression": "a calm, soft half-smile with steady, kind eyes",
+  "face": "a Roman face, grown and gentle, with fair skin, softly rounded cheeks, a straight Roman nose, full lips and dark gently arched brows; wide-set calm grey eyes; dark chestnut hair parted at one side in soft waves over the temples, gathered into one long low braid hanging straight down her back to the waist",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; fair skin on her bare forearms, throat and feet",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips; fair skin on her hands, forearms and throat",
   "mark": "",
-  "heightCm": 168,
+  "heightCm": 166,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long faded sage-green wool robe, closed to the collarbones, with wide sleeves turned back to the elbow, drawn in at the waist by a knotted bark-brown cord so the curves show, the hem frayed and torn up one side to the shin, bare feet; forearms, throat and one shin show",
+  "clothes": "a long undyed temple-white linen grove robe, loose and covered to the ankles, with wide sleeves falling past the wrists and a deep hood worn down on her back, cinched at the waist by a plain dusk-sage cord, the frayed hem patched in dusk-sage linen; bare feet, only her hands, throat and face show",
   "palette": [
    [
-    "faded sage",
-    "#8f9e86"
+    "temple white",
+    "#dcd6c8"
    ],
    [
-    "bark brown",
-    "#6b5845"
+    "dusk sage",
+    "#8a9683"
    ],
    [
-    "pale jade",
-    "#8fbfa8"
+    "old bronze",
+    "#9a7442"
    ]
   ],
-  "kit": "a polished round tortoiseshell shield with a bark-brown wooden rim, with a small glowing pale-jade tortoise spirit no bigger than the shield, its shell lined with soft light",
-  "variant": "tortoiseshell shield and tortoise spirit",
-  "work": "Spirit: fights for show as an arena gladiator, guarding with her tortoise spirit",
-  "heritage": "european",
+  "kit": "a plain olive-wood staff, with a pale glowing owl spirit",
+  "variant": "olive-wood staff with owl spirit",
+  "work": "Spirit: fights staged bouts for the arena crowd beside her owl spirit",
+  "heritage": "roman",
   "skin": "fair",
   "dress": "western",
   "disposition": "Serene",
-  "before": "A hermit healer who lived alone in the forest hills",
+  "before": "Priestess who tended a sacred olive grove",
   "clothesKind": "rags",
   "ragsCut": "covered",
   "restraintWeight": "middle",
-  "restraint": "Rough dark iron manacles close round each wrist, joined by a long slack chain hanging to her knees, and a thin hammered iron collar sits at her throat, its front smooth and plain all the way round.",
-  "jobPiece": "a tortoiseshell shield",
-  "keepsake": "a pale jade glass bead on a thin cord at her neck"
+  "restraint": "Rough rope is tied round each wrist with a short slack length between them, and a thin rawhide cord collar sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "an olive-wood staff",
+  "keepsake": "a small old-bronze owl pin at her throat"
  },
  {
   "kind": "thrall",

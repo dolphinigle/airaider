@@ -76,36 +76,36 @@
   "group": "animal-handling",
   "job": "Animal Handling (work skill)",
   "id": "animal-handling-3",
-  "name": "Wolfkin shepherdess",
-  "archetypeFamily": "lazy / laid-back",
-  "twist": "A drowsy, easy-going wolfkin shepherdess who tends the flock at her own unhurried pace.",
-  "personality": "drowsy, easy-going, gentle, unhurried",
-  "expression": "a slow, sleepy half-smile under drooping lids",
-  "face": "a soft, wide adult face with light olive skin, a rounded jaw, a gentle sloped nose and full pink lips; wide-set sleepy amber eyes under faint sandy brows, long lashes; long sandy-blonde waves left loose and swept forward over one shoulder, a few strands across her cheek; large cream wolf ears tipped softly forward",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs, a soft round belly line; light olive skin across her bare back and shoulders; a thick, fluffy cream wolf tail hanging low and relaxed",
-  "mark": "",
-  "heightCm": 173,
+  "name": "Wolfkin horse breaker",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle, devoted wolfkin horse breaker who calms wild colts with soft words and a steady hand.",
+  "personality": "gentle, devoted, patient, steady, warm",
+  "expression": "a soft, open smile with calm, kind eyes",
+  "face": "a warm adult face with deep brown skin, high rounded cheekbones, a broad soft nose, full lips and a strong gentle jaw; clear green eyes under straight dark brows; copper-red hair in two tight braids falling past the shoulders, short loose strands at the temples; tall tawny wolf ears with cream inner fur",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm rider's thighs and strong arms; deep brown skin over the shoulders and arms, running-horse tribal markings in dark ink down both bare arms; a bushy tawny wolf tail",
+  "mark": "tattoo: running-horse tribal markings down both bare arms",
+  "heightCm": 168,
   "clothingFamily": "revealing",
-  "clothingSubtype": "slipping wrap-dress with a bare back",
-  "clothes": "a soft sage-green knitted wool wrap-dress crossed over the front and tied at the hip with a long berry-red cord, slipping off one shoulder, the back open down to the waist, the skirt falling to mid-calf with a wrap opening to mid-thigh, a buttercream sheep's-fleece shawl worn loose low around the elbows, berry-red felted wool ankle boots",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a sleeveless meadow-sage dyed hide riding tunic to mid-thigh with a high round neck, its front and back panels joined only by rose-clay criss-cross lacing down both sides from underarm to hem so her bare sides show, a rose-clay sash at the waist, fitted deep-chestnut suede riding breeches and tall deep-chestnut riding boots; shoulders, arms and sides bare",
   "palette": [
    [
-    "sage green",
-    "#8fa68a"
+    "meadow sage",
+    "#8fa86a"
    ],
    [
-    "buttercream",
-    "#f6e3a8"
+    "rose clay",
+    "#c97b84"
    ],
    [
-    "berry red",
-    "#9c2f4a"
+    "deep chestnut",
+    "#5a3324"
    ]
   ],
-  "kit": "a long oak shepherd's crook with a smooth curled head and a small brass sheep bell tied below it",
-  "variant": "long shepherd's crook",
-  "work": "Animal Handling: herds, feeds and shears the camp's sheep and brings them back to the fold at dusk"
+  "kit": "a coiled braided lunge rope in rose-clay and chestnut cord and a soft rope halter with a brass ring",
+  "variant": "braided lunge rope",
+  "work": "Animal Handling: breaks and gentles the young horses in the stables"
  },
  {
   "kind": "merc",

@@ -145,47 +145,47 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-4",
-  "name": "Indian court genealogist thrall",
-  "archetypeFamily": "brainwashed",
-  "twist": "A calm, smiling Indian court genealogist who recites each family list exactly and never asks why.",
-  "personality": "placid, exact, obedient, smiling",
-  "expression": "a fixed gentle smile, calm empty eyes",
-  "face": "an Indian face, fair skin, long black hair in one neat braid down her back, placid dark eyes with long lashes, arched brows, a fine straight nose, a soft small chin",
-  "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair arms and smooth neck",
+  "name": "Indian noblewoman thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Indian noblewoman who keeps the camp's records in perfect order and expects due respect.",
+  "personality": "haughty, exacting, proud, composed, dutiful",
+  "expression": "chin lifted, a cool disdainful gaze, lips pressed in a faint unimpressed line",
+  "face": "an Indian face with light brown skin, long straight glossy black hair falling to the waist with a clean centre part, proud almond-shaped dark eyes under fine arched brows, a fine high-bridged nose, full shapely lips and a sharp elegant jawline",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth light brown shoulders, arms and collarbones",
   "mark": "",
-  "heightCm": 166,
-  "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "scribe's angarkha coat",
-  "clothes": "a faded lavender angarkha coat tied at the side, fitted close through the bust and waist and flared to the knee, ivory slim churidar trousers, ink-spotted cuffs",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn ivory silk underslip to the ankle, ripped low at the neckline to show deep cleavage, its thin straps intact and its hem frayed and dirt-marked, a frayed faded-plum cotton shawl draped loosely round her shoulders and falling to her hips, bare feet",
   "palette": [
    [
-    "faded lavender",
-    "#9a8ab0"
-   ],
-   [
     "ivory",
-    "#e8e2d2"
+    "#e4dccb"
    ],
    [
-    "ink",
-    "#2d2f3a"
+    "faded plum",
+    "#6e4a63"
+   ],
+   [
+    "gold",
+    "#c3a052"
    ]
   ],
-  "kit": "a thick cloth-bound ledger and a reed pen",
-  "variant": "ledger and pen",
-  "work": "Lore: scribe, keeping the household's family registers",
+  "kit": "a lacquered writing box",
+  "variant": "lacquered writing box",
+  "work": "Lore: keeping the camp's ledgers and records as scribe",
   "heritage": "indian",
-  "skin": "fair",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Brainwashed",
-  "before": "A palace genealogist trained to recite noble lines",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
+  "disposition": "Captured noble",
+  "before": "A noble house's daughter who kept the family accounts",
+  "clothesKind": "rags",
+  "ragsCut": "open",
   "restraintWeight": "middle",
-  "restraint": "A hinged iron collar, its front smooth and plain all the way round, and both wrists in dark iron cuffs joined by a short chain.",
-  "jobPiece": "a ledger and reed pen",
-  "keepsake": ""
+  "restraint": "Her wrists tied together in front with rough hemp cord, and a hinged dark iron collar at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a lacquered writing box",
+  "keepsake": "a single gold bangle on her left wrist"
  },
  {
   "kind": "thrall",

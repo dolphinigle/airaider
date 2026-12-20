@@ -1,1946 +1,440 @@
 [
  {
-  "change": "easterner/alchemy-3",
-  "like": "westerner/alchemy-1",
-  "what": "person",
-  "why": "Both theatrical chuunibyou alchemists promising eternal night with a flask."
- },
- {
-  "change": "southerner/alchemy-3",
-  "like": "easterner/alchemy-1",
-  "what": "person",
-  "why": "Both ruthless poison brewers asking only for the dose and the payment."
- },
- {
-  "change": "orc/alchemy-4",
-  "like": "southerner/alchemy-2",
-  "what": "person",
-  "why": "Both airhead makers who pour things together and smile at whatever comes out."
- },
- {
-  "change": "westerner/athletics-5",
-  "like": "elf/athletics-1",
-  "what": "person",
-  "why": "Both easy-going tomboy woodcutters treating the work crew like brothers."
- },
- {
   "change": "dragonkin/animal-companion-4",
-  "like": "elf/animal-companion-1",
+  "like": "catkin/animal-companion-2",
   "what": "person",
-  "why": "Both speedy genki couriers racing beside their animal."
+  "why": "Same weary veteran soldier devoted to her old war dog."
  },
  {
-  "change": "westerner/animal-companion-2",
-  "like": "elf/animal-companion-1",
-  "what": "person",
-  "why": "Both genki women charging beside a big dog and praising her constantly."
- },
- {
-  "change": "catkin/blood-2",
-  "like": "southerner/blood-1",
-  "what": "person",
-  "why": "Same tough survivor fighter hardening crimson light into gauntlets who refuses to fall."
- },
- {
-  "change": "southerner/blood-2",
-  "like": "easterner/blood-1",
-  "what": "person",
-  "why": "Same lovesick yandere mage believing a red thread joins her to her beloved."
- },
- {
-  "change": "wolfkin/blood-4",
-  "like": "southerner/blood-4",
-  "what": "person",
-  "why": "Both grim healers lending their own strength to the wounded through red light."
- },
- {
-  "change": "southerner/blood-3",
-  "like": "orc/blood-1",
-  "what": "person",
-  "why": "Proud ojou-sama countesses in ball gowns making hearts bow and pay tribute."
- },
- {
-  "change": "easterner/blood-3",
-  "like": "westerner/blood-3",
-  "what": "person",
-  "why": "Cruel sadist mages who make victims kneel and smile politely about it."
- },
- {
-  "change": "southerner/cooking-5",
-  "like": "westerner/cooking-4",
-  "what": "person",
-  "why": "Flushed lusty tavern cooks roasting meat and flirting with every guest, off-shoulder gowns."
- },
- {
-  "change": "wolfkin/cooking-5",
-  "like": "orc/cooking-5",
-  "what": "person",
-  "why": "Huge kindly gentle giants making sure everyone gets fed, second helpings."
- },
- {
-  "change": "dragonkin/cooking-1",
-  "like": "elf/cooking-4",
-  "what": "person",
-  "why": "Bouncing genki cooks over high fire calling the whole camp to eat."
- },
- {
-  "change": "southerner/doctor-5",
-  "like": "easterner/doctor-3",
-  "what": "person",
-  "why": "Same cold field surgeon who saves whom she can and wastes no words on comfort."
- },
- {
-  "change": "southerner/dark-1",
-  "like": "easterner/dark-1",
-  "what": "person",
-  "why": "Same enigmatic shadow mage who answers every question with another question."
- },
- {
-  "change": "southerner/draconic-2",
-  "like": "westerner/draconic-1",
-  "what": "person",
-  "why": "Same stoic dragon knight bound by an iron oath to a dragon, in scale armour."
- },
- {
-  "change": "catkin/draconic-1",
-  "like": "westerner/draconic-1",
-  "what": "person",
-  "why": "Same stoic oath-bound dragon knight with a lance and horned scale pauldrons."
- },
- {
-  "change": "catkin/draconic-2",
-  "like": "southerner/draconic-4",
-  "what": "person",
-  "why": "Same bespectacled scholar who befriended the spirit inside an old dragon egg."
- },
- {
-  "change": "wolfkin/fae-3",
-  "like": "westerner/fae-4",
-  "what": "person",
-  "why": "Same cool fairy-court knight who keeps her bargain to the letter, only the season differs."
- },
- {
-  "change": "orc/elemental-1",
-  "like": "westerner/elemental-3",
-  "what": "person",
-  "why": "Same gracious schemer who sells weather to the highest bidder or to both sides."
- },
- {
-  "change": "easterner/dark-2",
-  "like": "northerner/dark-4",
+  "change": "elf/animal-handling-4",
+  "like": "westerner/animal-handling-3",
   "what": "outfit",
-  "why": "Same loose calf-length plain wool coat with collar and button rows, for a shadow mage."
+  "why": "Same close falconer's jacket with a double row of buttons and flared tails."
  },
  {
-  "change": "orc/dark-1",
-  "like": "easterner/dark-3",
-  "what": "outfit",
-  "why": "Same black cloth bands wound tight from throat to ankle, for a shadow mage."
- },
- {
-  "change": "westerner/faith-1",
-  "like": "northerner/faith-1",
+  "change": "elf/doctor-5",
+  "like": "orc/doctor-1",
   "what": "person",
-  "why": "Same placid brainwashed temple attendant who smiles and recites the same blessing exactly."
+  "why": "Both are steady, silent stoic surgeons carrying a bone saw."
  },
  {
-  "change": "wolfkin/faith-3",
-  "like": "northerner/faith-1",
+  "change": "orc/draconic-2",
+  "like": "wolfkin/draconic-4",
   "what": "person",
-  "why": "Another placid brainwashed temple servant who smiles, obeys and repeats one soft blessing."
+  "why": "Both are sunny airheads fighting beside a beloved cloud dragon spirit."
+ },
+ {
+  "change": "dragonkin/draconic-1",
+  "like": "elf/draconic-3",
+  "what": "person",
+  "why": "Both are poised schemers who bargain with a serpent dragon and keep the better terms."
  },
  {
   "change": "southerner/faith-3",
-  "like": "westerner/faith-2",
-  "what": "person",
-  "why": "Same warm, generous voluptuous abbess who comforts everyone over food and wine."
- },
- {
-  "change": "elf/faith-1",
-  "like": "easterner/faith-1",
-  "what": "person",
-  "why": "Same serene ascetic with one possession who blesses everyone, in a one-shoulder drape."
- },
- {
-  "change": "catkin/faith-2",
   "like": "elf/faith-2",
   "what": "person",
-  "why": "Same obedient temple guard treating the high priest's word as unquestioned law, similar robe."
+  "why": "Both obedient temple guards treating the high priestess's every word as unquestioned law."
  },
  {
-  "change": "wolfkin/faith-1",
-  "like": "elf/faith-3",
+  "change": "wolfkin/faith-3",
+  "like": "northerner/faith-2",
   "what": "person",
-  "why": "Same choir singer whose hymns steady the army, in a near-identical fitted velvet choir gown."
+  "why": "Both loud cheerful faith drummers making pilgrim marches and prayers festive."
  },
  {
-  "change": "westerner/faith-4",
-  "like": "northerner/faith-3",
+  "change": "southerner/frost-4",
+  "like": "catkin/frost-4",
   "what": "outfit",
-  "why": "Same skintight cassock with a single row of small buttons, and an iron-bound book."
- },
- {
-  "change": "elf/faith-4",
-  "like": "northerner/faith-3",
-  "what": "outfit",
-  "why": "Another skintight button-row cassock with a prayer book, drawn the same way."
- },
- {
-  "change": "catkin/faith-4",
-  "like": "dragonkin/faith-2",
-  "what": "outfit",
-  "why": "Same skintight vestment gown, close to the knee and flaring, with tight sleeves and a tall stiff collar."
- },
- {
-  "change": "catkin/fire-3",
-  "like": "wolfkin/fire-1",
-  "what": "person",
-  "why": "Same laughing berserker throwing uncontrolled wildfire, both in skimpy scorched-leather looks."
- },
- {
-  "change": "catkin/fire-2",
-  "like": "southerner/fire-3",
-  "what": "person",
-  "why": "Same cold war mage who burns strategically and calls honour a luxury."
- },
- {
-  "change": "catkin/fire-1",
-  "like": "westerner/fire-4",
-  "what": "person",
-  "why": "Same comforting hearth keeper whose flame warms the camp and guards it."
- },
- {
-  "change": "elf/firearm-1",
-  "like": "westerner/firearm-1",
-  "what": "person",
-  "why": "Same roaring outlaw captain who shares spoils fairly, in an open coat over a laced top."
- },
- {
-  "change": "southerner/firearm-4",
-  "like": "easterner/firearm-1",
-  "what": "person",
-  "why": "Same reclusive gunsmith obsessed with her own gun and her workbench."
- },
- {
-  "change": "elf/firearm-4",
-  "like": "southerner/firearm-2",
-  "what": "person",
-  "why": "Same silent sharpshooter waiting patiently for one shot in a skintight long coat."
- },
- {
-  "change": "wolfkin/frost-1",
-  "like": "northerner/frost-1",
-  "what": "person",
-  "why": "Same majestic voluptuous kuudere ice mage in a sweeping open satin robe."
- },
- {
-  "change": "catkin/holy-3",
-  "like": "wolfkin/holy-2",
-  "what": "person",
-  "why": "Same flustered tsundere paladin who scolds the comrades she protects."
- },
- {
-  "change": "orc/holy-2",
-  "like": "southerner/holy-4",
-  "what": "person",
-  "why": "Same loud hot-blooded crusader charging into battle with a shining blunt weapon."
- },
- {
-  "change": "catkin/holy-1",
-  "like": "westerner/holy-1",
-  "what": "person",
-  "why": "Same gentle nursing sister using soft light on the wounded, in a similar nurse dress."
- },
- {
-  "change": "southerner/lightning-1",
-  "like": "northerner/lightning-3",
-  "what": "person",
-  "why": "Same wild storm-chasing rider who belongs to no banner, nearly word for word"
- },
- {
-  "change": "southerner/lightning-2",
-  "like": "easterner/lightning-1",
-  "what": "person",
-  "why": "Same sparkling singer who sings with the thunder and lights up the field"
- },
- {
-  "change": "catkin/intimidation-2",
-  "like": "southerner/intimidation-1",
-  "what": "person",
-  "why": "Same flushed, lusty thrall-breaker who laughs at breaking proud captives"
- },
- {
-  "change": "wolfkin/intimidation-3",
-  "like": "southerner/intimidation-1",
-  "what": "person",
-  "why": "Another flushed, lusty sadist delighting in breaking proud captives"
- },
- {
-  "change": "catkin/intimidation-5",
-  "like": "northerner/intimidation-7",
-  "what": "person",
-  "why": "Same seasoned pit master training beginners roughly, proud of first victories"
- },
- {
-  "change": "elf/leadership-4",
-  "like": "southerner/leadership-3",
-  "what": "person",
-  "why": "Same seasoned drill trainer teaching recruits the hard way, secretly proud"
- },
- {
-  "change": "wolfkin/intimidation-4",
-  "like": "southerner/intimidation-2",
-  "what": "person",
-  "why": "Same bellowing scary-softie pit trainer with a secret soft spot"
- },
- {
-  "change": "catkin/intimidation-3",
-  "like": "orc/intimidation-3",
-  "what": "person",
-  "why": "Same cheerful pit trainer in a training band, fight skirt and padded mitts"
- },
- {
-  "change": "southerner/intimidation-8",
-  "like": "northerner/intimidation-3",
-  "what": "person",
-  "why": "Same easy-going tomboy wrestling trainer who treats fighters as family"
- },
- {
-  "change": "orc/intimidation-2",
-  "like": "elf/intimidation-3",
-  "what": "person",
-  "why": "Same silent armored gatekeeper whose presence alone turns trouble away"
- },
- {
-  "change": "catkin/intimidation-6",
-  "like": "elf/intimidation-3",
-  "what": "person",
-  "why": "Same silent gatekeeper who stops anyone just by standing there"
- },
- {
-  "change": "dragonkin/intimidation-7",
-  "like": "westerner/intimidation-5",
-  "what": "person",
-  "why": "Same hollow-eyed former captive guarding prisoners fairly"
- },
- {
-  "change": "orc/intimidation-6",
-  "like": "elf/intimidation-7",
-  "what": "person",
-  "why": "Same haughty queen of the Training Pit holding court over fighters"
- },
- {
-  "change": "southerner/intimidation-5",
-  "like": "easterner/intimidation-7",
-  "what": "person",
-  "why": "Same snapping tsundere guard who secretly looks after her captives"
+  "why": "Tight snow-white coat-dress with high collar for sadistic ice mages."
  },
  {
   "change": "easterner/intimidation-2",
-  "like": "westerner/intimidation-6",
+  "like": "southerner/intimidation-6",
   "what": "person",
-  "why": "Same soft-spoken seductive interrogator in a fitted green gown"
+  "why": "Both hot-blooded pit trainers who roar at fighters and throw themselves into every bout."
  },
  {
-  "change": "catkin/lore-4",
-  "like": "southerner/lore-2",
+  "change": "wolfkin/intimidation-2",
+  "like": "catkin/intimidation-4",
   "what": "person",
-  "why": "Same lazy barkeep pouring slowly and telling old songs and legends"
+  "why": "Both grandiose chuunibyou jailers who give themselves a dramatic warden title."
  },
  {
-  "change": "westerner/melee-natural-or-beast-1",
-  "like": "northerner/melee-natural-or-beast-2",
+  "change": "wolfkin/intimidation-4",
+  "like": "orc/intimidation-3",
   "what": "person",
-  "why": "Brash delinquent outlaw beast who laughs at locked gates, same line and idea."
+  "why": "Both loud, cheerful genki pit trainers shouting encouragement, in a band top and short kilt over shorts."
  },
  {
-  "change": "catkin/melee-natural-or-beast-2",
-  "like": "wolfkin/melee-natural-or-beast-4",
+  "change": "catkin/intimidation-3",
+  "like": "wolfkin/intimidation-1",
   "what": "person",
-  "why": "Laughing genki beastfolk using quick pouncing claws and celebrating every landing or win."
+  "why": "Both competitive pit trainers driving fighters to beat one rival school's champions."
  },
  {
-  "change": "southerner/melee-unorthodox-1",
-  "like": "easterner/melee-unorthodox-1",
+  "change": "elf/lightning-1",
+  "like": "wolfkin/lightning-2",
   "what": "person",
-  "why": "Clowning joker cook swinging kitchen ware and laughing through brawls."
- },
- {
-  "change": "easterner/mining-4",
-  "like": "northerner/mining-1",
-  "what": "outfit",
-  "why": "Quilted work jacket pulled tight over arms and belly with very broad sash, both miners."
- },
- {
-  "change": "wolfkin/mining-5",
-  "like": "easterner/mining-3",
-  "what": "person",
-  "why": "Rowdy delinquent convict breaking rock with sledge and wedges in the pit."
- },
- {
-  "change": "elf/mining-1",
-  "like": "westerner/mining-5",
-  "what": "person",
-  "why": "Tough survivor miner who outlasted bad tunnels and still leads the crew."
+  "why": "Both proud ojou-sama nobles striking with a lightning sceptre and expecting obedience."
  },
  {
   "change": "dragonkin/mining-1",
-  "like": "wolfkin/mining-4",
+  "like": "northerner/mining-1",
   "what": "person",
-  "why": "Flushed lusty gem or gold digger openly admiring strong arms, off-shoulder work blouse."
- },
- {
-  "change": "dragonkin/mining-5",
-  "like": "catkin/mining-5",
-  "what": "person",
-  "why": "Haughty heiress who digs her own precious stones because nobody else does it properly."
- },
- {
-  "change": "dragonkin/nature-4",
-  "like": "elf/nature-4",
-  "what": "person",
-  "why": "Grumbling grump vegetable farmer scolding weather, snug ribbed high-neck wool shirt, sleeves pushed."
+  "why": "Grumbling, thick stone worker who complains constantly yet takes the hardest work; same straining work shirt."
  },
  {
   "change": "elf/nature-5",
-  "like": "westerner/nature-4",
+  "like": "catkin/nature-2",
   "what": "person",
-  "why": "Haughty lady growing prize flowers and demanding proper admiration."
+  "why": "Quiet veteran turned field labourer who still wakes before dawn or at night sounds."
  },
  {
-  "change": "wolfkin/nature-1",
-  "like": "elf/nature-1",
+  "change": "southerner/negotiation-3",
+  "like": "northerner/negotiation-3",
   "what": "person",
-  "why": "Warm teasing onee-san tending a fruit orchard and caring for every helper."
- },
- {
-  "change": "dragonkin/nature-1",
-  "like": "northerner/nature-2",
-  "what": "person",
-  "why": "Quiet secretive woman tending a strange walled garden in calm silence."
- },
- {
-  "change": "southerner/negotiation-2",
-  "like": "easterner/negotiation-2",
-  "what": "person",
-  "why": "Chatty genki trader who befriends every buyer before bargaining."
+  "why": "Stoic trader who names one honest price and silently waits until accepted."
  },
  {
   "change": "orc/negotiation-1",
-  "like": "westerner/negotiation-3",
+  "like": "dragonkin/negotiation-4",
   "what": "person",
-  "why": "Radiant diva auctioneer whose voice makes buying feel glorious."
+  "why": "Haunted veteran negotiating ransoms for captured soldiers, sworn to bring every one home."
  },
  {
-  "change": "catkin/negotiation-4",
-  "like": "westerner/negotiation-1",
+  "change": "elf/thrall-alchemy-1",
+  "like": "catkin/thrall-alchemy-1",
   "what": "person",
-  "why": "Spoiled brat seller who mocks poor first offers and still gets her price."
- },
- {
-  "change": "dragonkin/negotiation-1",
-  "like": "wolfkin/negotiation-5",
-  "what": "outfit",
-  "why": "Same fitted mermaid gown flaring to the floor, both merchant dealers."
- },
- {
-  "change": "southerner/roguery-2",
-  "like": "westerner/roguery-3",
-  "what": "person",
-  "why": "Same sweetheart companion who dances with shy guests and makes them feel brave"
- },
- {
-  "change": "southerner/roguery-5",
-  "like": "easterner/roguery-5",
-  "what": "person",
-  "why": "Same regal ojou-sama companion who grants her company like a favour"
- },
- {
-  "change": "catkin/roguery-5",
-  "like": "southerner/roguery-4",
-  "what": "person",
-  "why": "Same gyaru who knows all the Salon gossip and dresses to start more"
- },
- {
-  "change": "elf/roguery-3",
-  "like": "southerner/roguery-3",
-  "what": "person",
-  "why": "Same spoiled brat favourite teasing rich admirers into bringing gifts"
- },
- {
-  "change": "dragonkin/roguery-5",
-  "like": "southerner/roguery-5",
-  "what": "outfit",
-  "why": "Both wear an ankle-length long-sleeved qipao with a stand collar, piping and knot buttons"
- },
- {
-  "change": "wolfkin/polearm-1",
-  "like": "elf/polearm-1",
-  "what": "person",
-  "why": "Same genki parade halberdier who twirls her weapon festively and loves the charge"
- },
- {
-  "change": "wolfkin/polearm-3",
-  "like": "orc/polearm-2",
-  "what": "person",
-  "why": "Same flirty onee-san caravan polearm fighter in an open coat over a laced bodice"
- },
- {
-  "change": "dragonkin/polearm-3",
-  "like": "catkin/polearm-1",
-  "what": "person",
-  "why": "Same icy kuudere knight who silently holds the bridge or gate in plate"
- },
- {
-  "change": "southerner/polearm-1",
-  "like": "northerner/polearm-2",
-  "what": "outfit",
-  "why": "Both wear a high-collared commander's tailcoat with long tails and epaulettes"
- },
- {
-  "change": "southerner/polearm-2",
-  "like": "elf/polearm-2",
-  "what": "outfit",
-  "why": "Both wear a lamellar cuirass with bare arms and bracers over a split skirt and trousers"
- },
- {
-  "change": "westerner/smithing-4",
-  "like": "northerner/smithing-1",
-  "what": "person",
-  "why": "Same thick, gentle giant smith who works softly by the fire in a long apron"
- },
- {
-  "change": "easterner/smithing-3",
-  "like": "westerner/smithing-2",
-  "what": "person",
-  "why": "Same hot-blooded shouting smith in a leather chest bib with crossed straps over a bare back"
- },
- {
-  "change": "wolfkin/single-weapon-2",
-  "like": "elf/single-weapon-1",
-  "what": "person",
-  "why": "Same rival duellist training daily to beat one particular swordswoman"
- },
- {
-  "change": "easterner/spirit-nature-3",
-  "like": "northerner/spirit-nature-1",
-  "what": "person",
-  "why": "Serene holy-saint healers whose great tree spirits shelter anyone in need."
- },
- {
-  "change": "catkin/spirit-unorthodox-1",
-  "like": "easterner/spirit-unorthodox-3",
-  "what": "person",
-  "why": "Placid, smiling brainwashed attendants who obey the spirit commanding them, in plain attendant dresses."
- },
- {
-  "change": "elf/spirit-unorthodox-4",
-  "like": "easterner/spirit-unorthodox-3",
-  "what": "person",
-  "why": "Placid brainwashed attendants who smile at every order from their bound spirit, in plain attendant dresses."
- },
- {
-  "change": "orc/thrall-alchemy-4",
-  "like": "southerner/thrall-alchemy-3",
-  "what": "person",
-  "why": "Haunted former war-weapon brewers who now make only burn salve in atonement."
- },
- {
-  "change": "wolfkin/thrall-alchemy-1",
-  "like": "westerner/thrall-alchemy-3",
-  "what": "person",
-  "why": "Blank kuudere recipe followers who never spill a drop, both in bleached linen sheaths with cloth ties."
- },
- {
-  "change": "dragonkin/survival-4",
-  "like": "wolfkin/survival-1",
-  "what": "person",
-  "why": "Comfortable, capable onee-san forager-cooks who feed their whole group from their catch."
- },
- {
-  "change": "orc/tailoring-4",
-  "like": "northerner/tailoring-1",
-  "what": "outfit",
-  "why": "Both tailors wear gowns fitted to the knee, then flaring: the same mermaid silhouette."
- },
- {
-  "change": "easterner/thrall-animal-handling-5",
-  "like": "southerner/thrall-animal-handling-4",
-  "what": "person",
-  "why": "Both timid reluctant keepers who fear their dangerous animal yet feed it faithfully every day."
- },
- {
-  "change": "catkin/thrall-animal-handling-4",
-  "like": "westerner/thrall-animal-handling-4",
-  "what": "person",
-  "why": "Both pampered brat keepers charming stable hands into doing their heavy work."
- },
- {
-  "change": "orc/thrall-artistry-1",
-  "like": "southerner/thrall-artistry-1",
-  "what": "person",
-  "why": "Both diva singers treating every yard as their stage and expecting silence."
- },
- {
-  "change": "elf/thrall-artistry-4",
-  "like": "southerner/thrall-artistry-3",
-  "what": "person",
-  "why": "Both shy dandere musicians whose quiet music says what they cannot say aloud."
- },
- {
-  "change": "elf/thrall-artistry-1",
-  "like": "southerner/thrall-artistry-2",
-  "what": "person",
-  "why": "Both bubbly genki hand drummers who keep the whole yard dancing with quick rhythms."
- },
- {
-  "change": "orc/thrall-artistry-2",
-  "like": "easterner/thrall-artistry-1",
-  "what": "person",
-  "why": "Both tender sweetheart musicians whose songs always drift back toward their home."
- },
- {
-  "change": "westerner/thrall-athletics-1",
-  "like": "northerner/thrall-athletics-1",
-  "what": "person",
-  "why": "Both calm onee-san rope haulers steadying the crew with teasing words."
- },
- {
-  "change": "orc/thrall-athletics-3",
-  "like": "elf/thrall-athletics-4",
-  "what": "person",
-  "why": "Both spoiled brat heiresses charming workers into carrying their loads."
- },
- {
-  "change": "catkin/thrall-athletics-5",
-  "like": "westerner/thrall-athletics-5",
-  "what": "person",
-  "why": "Both proud noble ojou-sama sawing or stacking wood, refusing pity, in close riding habits."
- },
- {
-  "change": "wolfkin/thrall-athletics-1",
-  "like": "westerner/thrall-athletics-3",
-  "what": "person",
-  "why": "Both big gentle giant carriers who obey and help weaker workers."
- },
- {
-  "change": "southerner/thrall-athletics-4",
-  "like": "easterner/thrall-athletics-5",
-  "what": "person",
-  "why": "Both klutz porters dropping loads and carrying firewood bundles, never stopping."
- },
- {
-  "change": "southerner/thrall-cooking-4",
-  "like": "elf/thrall-cooking-5",
-  "what": "person",
-  "why": "Both flawless kuudere cooks serving every meal on time without a word."
+  "why": "Both are sweetheart bath-soap makers who serve their household with gentle devotion."
  },
  {
   "change": "wolfkin/thrall-cooking-1",
-  "like": "easterner/thrall-cooking-1",
+  "like": "orc/thrall-cooking-5",
   "what": "person",
-  "why": "Both calm teasing onee-san soup or noodle keepers feeding everyone."
+  "why": "Same grim haunted ex-army cook silently keeping the stewpot full."
  },
  {
-  "change": "elf/thrall-cooking-1",
-  "like": "westerner/thrall-cooking-5",
+  "change": "orc/thrall-artistry-1",
+  "like": "elf/thrall-artistry-1",
   "what": "person",
-  "why": "Both sweetheart bakers who remember everyone's favourite."
+  "why": "Same bright, tireless genki juggler with clubs."
  },
  {
-  "change": "wolfkin/thrall-crafting-2",
-  "like": "southerner/thrall-crafting-2",
+  "change": "wolfkin/thrall-lore-5",
+  "like": "dragonkin/thrall-lore-3",
   "what": "person",
-  "why": "Both gentle sweethearts who joined the household willingly and craft for everyone at its table."
- },
- {
-  "change": "elf/thrall-crafting-3",
-  "like": "westerner/thrall-crafting-5",
-  "what": "person",
-  "why": "Both sporty tomboy woodworkers who laugh at every threat."
- },
- {
-  "change": "orc/thrall-crafting-3",
-  "like": "southerner/thrall-crafting-3",
-  "what": "person",
-  "why": "Both shut-in craftswomen who love fine wood parts and hide from visitors."
- },
- {
-  "change": "westerner/thrall-crafting-3",
-  "like": "northerner/thrall-crafting-3",
-  "what": "person",
-  "why": "Both remorseful woodworkers who made instruments of cruelty and now make only humble goods."
- },
- {
-  "change": "easterner/thrall-doctor-2",
-  "like": "westerner/thrall-doctor-1",
-  "what": "person",
-  "why": "Both teasing onee-san steam-bath healers easing sore backs and shoulders with oil."
+  "why": "Proud duchess who once owned a great library and now catalogues books gracefully, same idea."
  },
  {
   "change": "southerner/thrall-doctor-2",
   "like": "northerner/thrall-doctor-2",
   "what": "person",
-  "why": "Both lazy, unhurried steam bath attendants tending bodies slowly."
+  "why": "Lazy, unhurried bath or sauna attendant who loves warm steam and tends patients slowly."
  },
  {
   "change": "southerner/thrall-intimidation-4",
   "like": "easterner/thrall-intimidation-3",
   "what": "person",
-  "why": "Both rowdy delinquent bosses staring down guards, teaching captives to hold their ground."
- },
- {
-  "change": "wolfkin/thrall-lore-5",
-  "like": "southerner/thrall-lore-3",
-  "what": "person",
-  "why": "Both serene keepers of old lore who forgive captors and teach anyone who asks."
- },
- {
-  "change": "dragonkin/thrall-lore-4",
-  "like": "wolfkin/thrall-lore-3",
-  "what": "person",
-  "why": "Both lazy barkeeps pouring slowly, telling old tales, in off-shoulder taproom dresses."
- },
- {
-  "change": "elf/thrall-magic-3",
-  "like": "southerner/thrall-magic-5",
-  "what": "person",
-  "why": "Both hot-tempered tsundere mages who insult trainers and blush at praise."
- },
- {
-  "change": "southerner/thrall-lore-4",
-  "like": "easterner/thrall-lore-5",
-  "what": "person",
-  "why": "Both calm smiling brainwashed court scribes copying exactly, in faded lavender fitted robes."
- },
- {
-  "change": "dragonkin/thrall-magic-1",
-  "like": "wolfkin/thrall-magic-2",
-  "what": "person",
-  "why": "Both grandiose chuunibyou mages proclaiming themselves a fallen or last comet."
- },
- {
-  "change": "dragonkin/thrall-intimidation-2",
-  "like": "westerner/thrall-intimidation-2",
-  "what": "person",
-  "why": "Both scowling gate guards frightening newcomers and secretly giving them blankets."
- },
- {
-  "change": "catkin/thrall-melee-1",
-  "like": "orc/thrall-melee-1",
-  "what": "person",
-  "why": "Same savage raider berserker with twin axes and a fur chest strap who frightens even the staff."
- },
- {
-  "change": "dragonkin/thrall-melee-3",
-  "like": "orc/thrall-melee-2",
-  "what": "person",
-  "why": "Same glamorous crowd-pleasing diva with a gilded trident in a structured-bodice arena gown."
- },
- {
-  "change": "wolfkin/thrall-melee-2",
-  "like": "elf/thrall-melee-4",
-  "what": "person",
-  "why": "Same diva sword dancer turning every bout into a show, in an open-midriff arena gown."
- },
- {
-  "change": "dragonkin/thrall-melee-2",
-  "like": "southerner/thrall-melee-1",
-  "what": "person",
-  "why": "Same dignified stoic caravan guard with a sword, in a sashed sleeveless tunic."
- },
- {
-  "change": "wolfkin/thrall-melee-1",
-  "like": "elf/thrall-melee-2",
-  "what": "person",
-  "why": "Same stoic legion soldier holding her line, in a banded cuirass."
- },
- {
-  "change": "westerner/thrall-mining-3",
-  "like": "northerner/thrall-mining-1",
-  "what": "person",
-  "why": "Same silent haunted miner who lost her crew, in a shin-length blanket tunic."
- },
- {
-  "change": "westerner/thrall-mining-5",
-  "like": "northerner/thrall-mining-4",
-  "what": "person",
-  "why": "Same cold pragmatist who weighs every risk and spares no sympathy."
- },
- {
-  "change": "dragonkin/thrall-mining-3",
-  "like": "westerner/thrall-mining-1",
-  "what": "person",
-  "why": "Same savage convict miner defying overseers, in an open sleeveless shirt over chest bindings."
- },
- {
-  "change": "catkin/thrall-mining-1",
-  "like": "westerner/thrall-mining-1",
-  "what": "person",
-  "why": "Same savage convict pick miner who bows to no guard."
- },
- {
-  "change": "orc/thrall-mining-5",
-  "like": "catkin/thrall-mining-2",
-  "what": "person",
-  "why": "Same genki digger who loves the hardest work and comes up beaming."
- },
- {
-  "change": "orc/thrall-nature-1",
-  "like": "elf/thrall-nature-2",
-  "what": "outfit",
-  "why": "Same sleeveless grey sackcloth sheath with a high neck, bound with cord to the knee."
- },
- {
-  "change": "orc/thrall-nature-4",
-  "like": "southerner/thrall-nature-1",
-  "what": "person",
-  "why": "Same teasing onee-san orchard keeper who settles the whole field crew with a smile."
- },
- {
-  "change": "wolfkin/thrall-nature-4",
-  "like": "easterner/thrall-nature-4",
-  "what": "person",
-  "why": "Same proud lady of a famous garden tending its beds with dignity."
- },
- {
-  "change": "dragonkin/thrall-nature-1",
-  "like": "wolfkin/thrall-nature-1",
-  "what": "person",
-  "why": "Same tireless genki picker who sings along the rows and cheers the crew."
- },
- {
-  "change": "catkin/thrall-nature-1",
-  "like": "southerner/thrall-nature-3",
-  "what": "person",
-  "why": "Same obedient gentle giant farmer in a pocketed mid-calf sack dress."
- },
- {
-  "change": "elf/thrall-nature-1",
-  "like": "southerner/thrall-nature-2",
-  "what": "person",
-  "why": "Same wistful free spirit tending crops while gazing toward the distance."
- },
- {
-  "change": "westerner/thrall-negotiation-3",
-  "like": "northerner/thrall-negotiation-3",
-  "what": "person",
-  "why": "Same loud genki dairy seller in a torn-open loose blouse with pushed-up sleeves."
- },
- {
-  "change": "elf/thrall-negotiation-4",
-  "like": "westerner/thrall-negotiation-2",
-  "what": "person",
-  "why": "Same hard pragmatist who names one price and never changes it."
- },
- {
-  "change": "dragonkin/thrall-negotiation-2",
-  "like": "westerner/thrall-negotiation-4",
-  "what": "person",
-  "why": "Same glib faker praising worthless goods while studying the guards' routines."
- },
- {
-  "change": "southerner/thrall-negotiation-1",
-  "like": "westerner/thrall-negotiation-4",
-  "what": "person",
-  "why": "Same trickster peddler praising shoddy wares while watching for escape."
- },
- {
-  "change": "westerner/thrall-negotiation-5",
-  "like": "northerner/thrall-negotiation-5",
-  "what": "person",
-  "why": "Same shy collector-dealer with a lens who avoids every gaze."
- },
- {
-  "change": "southerner/thrall-ranged-4",
-  "like": "westerner/thrall-ranged-5",
-  "what": "person",
-  "why": "Same flushed, laughing shooter flirting with the crowd before every shot."
- },
- {
-  "change": "elf/thrall-roguery-3",
-  "like": "southerner/thrall-roguery-4",
-  "what": "person",
-  "why": "Both are polished schemers who charm the powerful, learn what each wants, and play board games."
- },
- {
-  "change": "dragonkin/thrall-roguery-1",
-  "like": "easterner/thrall-roguery-2",
-  "what": "person",
-  "why": "Both are velvet-voiced femme fatale spies who entertain powerful men."
- },
- {
-  "change": "easterner/thrall-roguery-5",
-  "like": "westerner/thrall-roguery-4",
-  "what": "person",
-  "why": "Both are airhead dancing hostesses who say yes to every dance."
- },
- {
-  "change": "southerner/thrall-smithing-1",
-  "like": "northerner/thrall-smithing-3",
-  "what": "person",
-  "why": "Both are hardy survivors who welcome the fiercest heat and the heaviest hammer, sledgehammer in hand."
- },
- {
-  "change": "westerner/thrall-smithing-5",
-  "like": "northerner/thrall-smithing-3",
-  "what": "person",
-  "why": "Both are hardy sledgehammer smiths who enjoy the fiercest heat and take the hardest work."
- },
- {
-  "change": "catkin/thrall-smithing-1",
-  "like": "southerner/thrall-smithing-3",
-  "what": "person",
-  "why": "Both are glaring smiths who frighten the apprentices but melt over small animals."
- },
- {
-  "change": "elf/thrall-spirit-1",
-  "like": "westerner/thrall-spirit-3",
-  "what": "person",
-  "why": "Both are shy scholars who study their own spirit companions instead of people."
- },
- {
-  "change": "wolfkin/thrall-spirit-2",
-  "like": "southerner/thrall-spirit-5",
-  "what": "outfit",
-  "why": "Both temple singers wear a close white high-necked silk column gown."
- },
- {
-  "change": "southerner/thrall-survival-4",
-  "like": "westerner/thrall-survival-4",
-  "what": "person",
-  "why": "Both are diligent shore fishers who wade out before dawn and never return empty-handed."
- },
- {
-  "change": "dragonkin/thrall-survival-2",
-  "like": "westerner/thrall-survival-4",
-  "what": "person",
-  "why": "Both are diligent tide gatherers who wade out before sunrise and never come back with empty baskets."
- },
- {
-  "change": "orc/thrall-survival-1",
-  "like": "southerner/thrall-survival-2",
-  "what": "person",
-  "why": "Both are cheerful cliff egg-gatherers who climb the crags and cheer everyone up."
- },
- {
-  "change": "wolfkin/thrall-survival-3",
-  "like": "southerner/thrall-survival-3",
-  "what": "person",
-  "why": "Both are proud noble ladies who treat forest gathering as beneath them."
- },
- {
-  "change": "elf/thrall-survival-5",
-  "like": "northerner/thrall-survival-5",
-  "what": "person",
-  "why": "Both are reluctant mountain rescuers who wanted a quiet life but still bring everyone home."
- },
- {
-  "change": "elf/thrall-survival-5",
-  "like": "westerner/thrall-survival-2",
-  "what": "outfit",
-  "why": "Both wear a grey hide mountain jerkin laced close down the front over skintight legs."
- },
- {
-  "change": "elf/thrall-tailoring-1",
-  "like": "westerner/thrall-tailoring-1",
-  "what": "person",
-  "why": "Both are proud noblewomen who embroider masterfully and expect to be addressed correctly."
- },
- {
-  "change": "westerner/thrall-tailoring-4",
-  "like": "northerner/thrall-tailoring-5",
-  "what": "person",
-  "why": "Both are yandere seamstresses who sew only for one beloved and resent everyone else."
- },
- {
-  "change": "orc/thrall-tailoring-1",
-  "like": "elf/thrall-tailoring-4",
-  "what": "person",
-  "why": "Both are glamorous former stage stars who now sew costumes and still act the star."
- },
- {
-  "change": "dragonkin/thrall-tailoring-1",
-  "like": "catkin/thrall-tailoring-1",
-  "what": "person",
-  "why": "Both are cold, exact lace or veil makers who never waste a movement."
- },
- {
-  "change": "southerner/two-handed-heavy-1",
-  "like": "easterner/two-handed-heavy-2",
-  "what": "person",
-  "why": "Same cheerful genki swinging a greatsword as big as herself with a smile."
- },
- {
-  "change": "wolfkin/two-handed-heavy-1",
-  "like": "easterner/two-handed-heavy-2",
-  "what": "person",
-  "why": "Same genki with greatsword as big as herself and smile; also slab greatsword, skimpy green top."
- },
- {
-  "change": "southerner/two-handed-graceful-2",
-  "like": "easterner/two-handed-graceful-2",
-  "what": "person",
-  "why": "Identical radiant sword dancer idol who thanks her rivals."
- },
- {
-  "change": "southerner/two-handed-graceful-3",
-  "like": "easterner/two-handed-graceful-3",
-  "what": "person",
-  "why": "Same carefree masterless wanderer with long polearm-blade."
- },
- {
-  "change": "southerner/unarmed-1",
-  "like": "easterner/unarmed-1",
-  "what": "person",
-  "why": "Same bubbly boxer bouncing on toes, greeting opponents like friends; similar collared orange-striped top."
- },
- {
-  "change": "southerner/unarmed-3",
-  "like": "easterner/unarmed-2",
-  "what": "person",
-  "why": "Same calm grappler throwing foes twice her size and quietly helping them up."
- },
- {
-  "change": "wolfkin/two-handed-heavy-2",
-  "like": "southerner/two-handed-heavy-4",
-  "what": "person",
-  "why": "Same proud noble with gilded heavy weapon expecting the enemy to make room."
- },
- {
-  "change": "southerner/two-handed-heavy-2",
-  "like": "northerner/two-handed-heavy-2",
-  "what": "person",
-  "why": "Same cold sellsword whose great axe finishes what she was paid for."
- },
- {
-  "change": "wolfkin/two-handed-graceful-3",
-  "like": "southerner/two-handed-graceful-4",
-  "what": "person",
-  "why": "Same smug duellist announcing how easily she wins."
- },
- {
-  "change": "southerner/weapon-and-shield-2",
-  "like": "westerner/weapon-and-shield-4",
-  "what": "person",
-  "why": "Same crowd-saluting gladiator before every thrilling fight."
- },
- {
-  "change": "orc/weapon-and-shield-3",
-  "like": "southerner/weapon-and-shield-3",
-  "what": "person",
-  "why": "Same proud noble behind a gilded shield demanding bows or kneeling."
- },
- {
-  "change": "southerner/weapon-and-shield-4",
-  "like": "orc/weapon-and-shield-4",
-  "what": "person",
-  "why": "Same reluctant commoner raising her shield whenever trouble comes."
- },
- {
-  "change": "catkin/weapon-and-shield-3",
-  "like": "southerner/weapon-and-shield-1",
-  "what": "person",
-  "why": "Same diligent guard polishing her round shield, never missing a watch."
- },
- {
-  "change": "elf/throwing-3",
-  "like": "westerner/throwing-1",
-  "what": "person",
-  "why": "Same playful phantom thief trickster throwing small blades."
- },
- {
-  "change": "wolfkin/two-handed-graceful-2",
-  "like": "elf/two-handed-graceful-2",
-  "what": "outfit",
-  "why": "Same off-both-shoulders silk robe over dark bodice with high sash, glaive."
- },
- {
-  "change": "southerner/roguery-2",
-  "like": "westerner/roguery-3",
-  "what": "person",
-  "why": "Same sweet companion who dances with shy guests and makes them feel brave."
- },
- {
-  "change": "dragonkin/thrall-spirit-2",
-  "like": "northerner/two-handed-graceful-2",
-  "what": "outfit",
-  "why": "Same shrine jacket with tied-back wide sleeves over pleated hakama."
- },
- {
-  "change": "westerner/thrall-cooking-3",
-  "like": "northerner/cooking-5",
-  "what": "person",
-  "why": "Both sweet waffle bakers serving breakfast; differ only in shyness, near-identical idea."
- },
- {
-  "change": "wolfkin/frost-1",
-  "like": "northerner/frost-1",
-  "what": "person",
-  "why": "Both are majestic, calm, voluptuous ice mages in an open robe-coat that falls off the shoulders."
- },
- {
-  "change": "wolfkin/intimidation-2",
-  "like": "elf/intimidation-6",
-  "what": "person",
-  "why": "Both are quiet, expressionless prison keepers holding a key staff who keep order without effort."
- },
- {
-  "change": "catkin/thrall-animal-handling-2",
-  "like": "wolfkin/animal-handling-5",
-  "what": "person",
-  "why": "Both are calm, fearless snake keepers who feed the deadliest serpents unharmed."
- },
- {
-  "change": "catkin/roguery-3",
-  "like": "westerner/roguery-2",
-  "what": "person",
-  "why": "Both are remote Salon beauties in satin sheath gowns who play board games with nobles and rarely smile."
- },
- {
-  "change": "orc/thrall-leadership-4",
-  "like": "elf/thrall-leadership-4",
-  "what": "person",
-  "why": "Both are silent, flawless palace household managers who run every hour exactly."
- },
- {
-  "change": "wolfkin/thrall-alchemy-1",
-  "like": "westerner/thrall-alchemy-3",
-  "what": "person",
-  "why": "Both are blank recipe followers who never spill a drop, in a bleached linen sheath with ties."
- },
- {
-  "change": "elf/thrall-cooking-5",
-  "like": "southerner/thrall-cooking-4",
-  "what": "person",
-  "why": "Both are flawless palace cooks who serve every meal on time without a word."
- },
- {
-  "change": "orc/thrall-nature-1",
-  "like": "elf/thrall-nature-2",
-  "what": "outfit",
-  "why": "Both wear a sleeveless sackcloth sheath with a high neck, corded close, for pruning crops."
- },
- {
-  "change": "elf/doctor-2",
-  "like": "westerner/doctor-1",
-  "what": "outfit",
-  "why": "Both wear a close, dark green surgeon's coat to the calf or knee with one button row and a stand collar."
- },
- {
-  "change": "orc/weapon-and-shield-3",
-  "like": "westerner/weapon-and-shield-3",
-  "what": "person",
-  "why": "Grand noble behind a gilded shield demanding deference; same pose, role and manner"
- },
- {
-  "change": "southerner/weapon-and-shield-3",
-  "like": "westerner/weapon-and-shield-3",
-  "what": "person",
-  "why": "Proud noble behind a fancy shield demanding proper bows and introductions"
- },
- {
-  "change": "wolfkin/two-handed-heavy-2",
-  "like": "southerner/two-handed-heavy-4",
-  "what": "person",
-  "why": "Proud noble swinging a gilded heavy weapon who expects the enemy to make room"
- },
- {
-  "change": "wolfkin/thrall-nature-4",
-  "like": "easterner/thrall-nature-4",
-  "what": "person",
-  "why": "Captive lady of a famous garden tending beds with dignity"
- },
- {
-  "change": "southerner/thrall-nature-4",
-  "like": "easterner/thrall-nature-4",
-  "what": "person",
-  "why": "Captive garden heiress tending flower beds with unbroken dignity"
- },
- {
-  "change": "elf/nature-5",
-  "like": "westerner/nature-4",
-  "what": "person",
-  "why": "Haughty lady growing prize flowers who expects reverence, both with shears"
- },
- {
-  "change": "southerner/roguery-5",
-  "like": "easterner/roguery-5",
-  "what": "person",
-  "why": "Regal companion who grants her company like a favour"
- },
- {
-  "change": "orc/intimidation-6",
-  "like": "elf/intimidation-7",
-  "what": "person",
-  "why": "Queen of the training pit with a crop, treating fighters as her court"
+  "why": "Rowdy delinquent boss who stares down guards and teaches captives to hold their ground, same wording."
  },
  {
   "change": "southerner/thrall-leadership-5",
   "like": "westerner/thrall-leadership-3",
   "what": "person",
-  "why": "Fallen noblewoman running the storehouse as calmly as her old estate"
+  "why": "Stately fallen noblewoman who runs the storehouse as calmly as her old castle or estate."
  },
  {
-  "change": "dragonkin/thrall-leadership-1",
-  "like": "northerner/thrall-leadership-1",
+  "change": "catkin/thrall-mining-1",
+  "like": "westerner/thrall-mining-3",
   "what": "person",
-  "why": "Royal heiress calmly assigning captive work with a rolled roster"
+  "why": "Both glowering scary-softie coal hewers who frighten overseers yet are gentle; same long soot smock too."
  },
  {
-  "change": "catkin/thrall-athletics-5",
-  "like": "westerner/thrall-athletics-5",
+  "change": "catkin/thrall-mining-1",
+  "like": "westerner/thrall-mining-3",
   "what": "person",
-  "why": "Proud noblewoman cutting logs in a riding habit, refusing pity"
+  "why": "Both glowering scary-softie coal hewers who frighten guards yet are gentle, in long soot smocks."
  },
  {
-  "change": "elf/thrall-tailoring-1",
-  "like": "westerner/thrall-tailoring-1",
+  "change": "southerner/thrall-ranged-4",
+  "like": "westerner/thrall-ranged-5",
   "what": "person",
-  "why": "Captive noble needlewoman who still expects to be addressed correctly"
+  "why": "Both flushed, laughing lusty ranged fighters who flirt with the crowd before every shot."
  },
  {
-  "change": "dragonkin/mining-5",
-  "like": "catkin/mining-5",
+  "change": "dragonkin/thrall-mining-3",
+  "like": "orc/thrall-mining-5",
+  "what": "outfit",
+  "why": "Salt miners in long salt-crusted white linen shift with pink cord accents."
+ },
+ {
+  "change": "elf/thrall-roguery-3",
+  "like": "orc/thrall-roguery-2",
   "what": "person",
-  "why": "Heiress digging her own precious stones because nobody else does it properly"
+  "why": "Both are languid, lounging Salon hostesses whose slow, unhurried charm is their whole idea."
+ },
+ {
+  "change": "southerner/thrall-smithing-1",
+  "like": "northerner/thrall-smithing-3",
+  "what": "person",
+  "why": "Both are hardy tough-survivor smiths who relish the fiercest heat and the heaviest hammer."
+ },
+ {
+  "change": "catkin/thrall-smithing-1",
+  "like": "elf/thrall-smithing-3",
+  "what": "person",
+  "why": "Both are smug brat smiths of precious metal who love admiration and look down on others."
+ },
+ {
+  "change": "orc/thrall-survival-1",
+  "like": "catkin/thrall-survival-3",
+  "what": "person",
+  "why": "Both are shy, nerdy mushroom foragers who know every fungus and talk only about them."
+ },
+ {
+  "change": "southerner/thrall-survival-4",
+  "like": "westerner/thrall-survival-4",
+  "what": "person",
+  "why": "Both are diligent dawn tide or river workers who never come back empty-handed."
  },
  {
   "change": "dragonkin/two-handed-graceful-2",
-  "like": "westerner/single-weapon-3",
+  "like": "catkin/two-handed-graceful-3",
   "what": "person",
-  "why": "Captain who raises her sword once and the whole line follows"
+  "why": "Both are voluptuous ojou-sama nobles wielding ceremonial zweihanders and demanding proper form."
  },
  {
-  "change": "orc/single-weapon-1",
-  "like": "westerner/single-weapon-3",
+  "change": "southerner/weapon-and-shield-2",
+  "like": "westerner/weapon-and-shield-2",
   "what": "person",
-  "why": "Captain raising her blade to pull the whole line forward"
+  "why": "Both are eager curvy hero worshippers copying their mentor's stance behind a round shield."
  },
  {
-  "change": "elf/bow-1",
-  "like": "elf/leadership-1",
+  "change": "dragonkin/leadership-1",
+  "like": "northerner/leadership-1",
+  "what": "person",
+  "why": "Both gentle stewards who remember every soldier's name and keep things running."
+ },
+ {
+  "change": "dragonkin/thrall-roguery-1",
+  "like": "northerner/roguery-1",
   "what": "outfit",
-  "why": "Same close-tailored officer's coat with two button rows and standing collar"
+  "why": "Both Salon ladies in a pale velvet riding jacket with high collar and short flared peplum"
  },
  {
-  "change": "dragonkin/thrall-leadership-2",
-  "like": "northerner/thrall-leadership-2",
+  "change": "southerner/thrall-cooking-4",
+  "like": "elf/thrall-cooking-5",
   "what": "person",
-  "why": "Battered militia leader shielding fellow captives, both carrying a crew whistle"
+  "why": "Same flawless silent palace cook serving every meal exactly on time without a word"
  },
  {
-  "change": "elf/roguery-3",
-  "like": "southerner/roguery-3",
+  "change": "wolfkin/thrall-lore-5",
+  "like": "dragonkin/thrall-lore-3",
   "what": "person",
-  "why": "Favourite who teases rich admirers until they bring her gifts"
+  "why": "Both are captive duchesses who once owned a great library and now catalogue books with grace."
  },
  {
-  "change": "orc/thrall-ranged-4",
-  "like": "westerner/thrall-ranged-4",
+  "change": "southerner/thrall-leadership-5",
+  "like": "westerner/thrall-leadership-3",
   "what": "person",
-  "why": "Conceited arena shooter winking at the crowd and fishing for adoration"
+  "why": "Both are fallen noble widows or lords who run the storehouse as calmly as their old estate."
  },
  {
-  "change": "catkin/thrall-animal-handling-4",
-  "like": "westerner/thrall-animal-handling-4",
+  "change": "southerner/thrall-nature-4",
+  "like": "easterner/thrall-nature-4",
   "what": "person",
-  "why": "Pampered keeper charming stable hands into doing her heavy work"
+  "why": "Both are proud captive heiresses of a famous flower garden who tend beds with unbroken dignity."
+ },
+ {
+  "change": "elf/lightning-1",
+  "like": "wolfkin/lightning-2",
+  "what": "person",
+  "why": "Both are proud aristocrats casting lightning from a gold sceptre and expecting enemies to obey."
+ },
+ {
+  "change": "dragonkin/two-handed-graceful-2",
+  "like": "catkin/two-handed-graceful-3",
+  "what": "person",
+  "why": "Both are proud nobles with a ceremonial zweihander who demand perfect form and respect."
  },
  {
   "change": "southerner/thrall-negotiation-4",
   "like": "northerner/thrall-negotiation-4",
   "what": "person",
-  "why": "Spoiled merchant's daughter teasing buyers until they pay more"
+  "why": "Both are smug captive trade heiresses who tease buyers until they pay more."
  },
  {
-  "change": "orc/thrall-athletics-3",
-  "like": "elf/thrall-athletics-4",
+  "change": "wolfkin/thrall-nature-4",
+  "like": "elf/nature-1",
   "what": "person",
-  "why": "Spoiled heiress charming fellow workers into lifting her loads"
- },
- {
-  "change": "wolfkin/two-handed-graceful-3",
-  "like": "southerner/two-handed-graceful-4",
-  "what": "person",
-  "why": "Smug duellist with long two-handed blade announcing how easily she wins"
- },
- {
-  "change": "southerner/dark-1",
-  "like": "easterner/dark-1",
-  "what": "person",
-  "why": "Both enigmatic shadow mages who answer every question with another question."
- },
- {
-  "change": "elf/thrall-alchemy-1",
-  "like": "southerner/alchemy-1",
-  "what": "person",
-  "why": "Both secretive perfumers blending rare scents and saying nothing about them."
- },
- {
-  "change": "catkin/thrall-lore-3",
-  "like": "westerner/thrall-lore-1",
-  "what": "person",
-  "why": "Both secretive keepers of old knowledge who answer with a calm smile and carry a sealed scroll."
- },
- {
-  "change": "dragonkin/nature-1",
-  "like": "northerner/nature-2",
-  "what": "person",
-  "why": "Both quiet, secretive keepers of a walled garden of strange plants."
- },
- {
-  "change": "dragonkin/thrall-intimidation-4",
-  "like": "easterner/thrall-intimidation-5",
-  "what": "person",
-  "why": "Both unreadable questioners who wait in patient silence until people confess."
- },
- {
-  "change": "southerner/lightning-1",
-  "like": "northerner/lightning-3",
-  "what": "person",
-  "why": "Both wild riders who follow thunderstorms and belong to no banner."
- },
- {
-  "change": "elf/artistry-4",
-  "like": "northerner/animal-companion-3",
-  "what": "outfit",
-  "why": "Same floor-length dark gown moulded from throat to knee, flaring slightly at the hem."
- },
- {
-  "change": "westerner/thrall-athletics-1",
-  "like": "northerner/thrall-athletics-1",
-  "what": "person",
-  "why": "Both are calm rope-crew haulers who steady the crew with teasing words."
- },
- {
-  "change": "wolfkin/intimidation-1",
-  "like": "easterner/intimidation-1",
-  "what": "person",
-  "why": "Both are sweet, kindly-smiling thrall mistresses who are obeyed at once."
- },
- {
-  "change": "westerner/thrall-negotiation-5",
-  "like": "northerner/thrall-negotiation-5",
-  "what": "person",
-  "why": "Both are timid, bookish old-coin or stone dealers who avoid every gaze."
- },
- {
-  "change": "orc/smithing-4",
-  "like": "easterner/firearm-1",
-  "what": "person",
-  "why": "Both are reclusive gunsmiths who adore old locks and explain every part for hours."
- },
- {
-  "change": "wolfkin/thrall-smithing-3",
-  "like": "easterner/firearm-1",
-  "what": "person",
-  "why": "Both are shy gunsmiths who light up explaining their beloved flintlocks or matchlocks."
- },
- {
-  "change": "orc/thrall-nature-4",
-  "like": "southerner/thrall-nature-1",
-  "what": "person",
-  "why": "Both are warm orchard keepers who settle the whole field crew with a teasing smile."
- },
- {
-  "change": "catkin/draconic-2",
-  "like": "southerner/draconic-4",
-  "what": "person",
-  "why": "Both are scholars who befriended the spirit inside an old dragon egg."
- },
- {
-  "change": "dragonkin/thrall-doctor-5",
-  "like": "westerner/thrall-doctor-1",
-  "what": "person",
-  "why": "Both are teasing bath healers who soak away aches and make patients rest."
- },
- {
-  "change": "dragonkin/thrall-roguery-2",
-  "like": "northerner/roguery-3",
-  "what": "person",
-  "why": "Both are gracious wine hostesses with decanters who make every guest feel special."
- },
- {
-  "change": "southerner/faith-3",
-  "like": "westerner/faith-2",
-  "what": "person",
-  "why": "Both are warm, generous abbesses who keep a good table and comfort everyone."
- },
- {
-  "change": "catkin/roguery-5",
-  "like": "southerner/roguery-4",
-  "what": "person",
-  "why": "Both glamorous Salon gossips who dress specifically to start new gossip; same idea and role."
- },
- {
-  "change": "easterner/thrall-ranged-5",
-  "like": "westerner/throwing-1",
-  "what": "person",
-  "why": "Both showy phantom thieves throwing bladed cards and bowing gracefully; same archetype, role, idea."
- },
- {
-  "change": "easterner/thrall-tailoring-4",
-  "like": "westerner/negotiation-5",
-  "what": "person",
-  "why": "Both chatty fashionable ribbon sellers who know all fashion and gossip."
- },
- {
-  "change": "dragonkin/draconic-1",
-  "like": "westerner/draconic-1",
-  "what": "person",
-  "why": "Not applicable"
- },
- {
-  "change": "easterner/alchemy-3",
-  "like": "westerner/alchemy-1",
-  "what": "person",
-  "why": "Both theatrical alchemists swearing their brews will bring eternal night"
- },
- {
-  "change": "wolfkin/roguery-5",
-  "like": "orc/thrall-roguery-3",
-  "what": "person",
-  "why": "Both stay in character as a night or midnight countess greeting guests"
- },
- {
-  "change": "wolfkin/nature-4",
-  "like": "westerner/thrall-nature-5",
-  "what": "person",
-  "why": "Both gardeners carry watering cans and call their night flowers a dark empire or servants"
- },
- {
-  "change": "orc/draconic-2",
-  "like": "westerner/draconic-3",
-  "what": "person",
-  "why": "Both claim to be the last dragon emperor or empress, or that ruler's heir"
- },
- {
-  "change": "elf/animal-handling-4",
-  "like": "northerner/thrall-animal-handling-4",
-  "what": "person",
-  "why": "Both are grandiose ringmaster beast tamers in tailcoats who crown their animals"
- },
- {
-  "change": "elf/lightning-1",
-  "like": "easterner/thrall-magic-2",
-  "what": "person",
-  "why": "Both grandiose storm callers claim the heavens themselves chose or serve them"
- },
- {
-  "change": "southerner/unarmed-1",
-  "like": "easterner/unarmed-1",
-  "what": "person",
-  "why": "Same bouncy boxer who bounces on her toes and greets each opponent like a friend"
- },
- {
-  "change": "catkin/thrall-melee-3",
-  "like": "easterner/unarmed-1",
-  "what": "person",
-  "why": "Same cheerful bouncing boxer who greets every opponent like a friend"
- },
- {
-  "change": "southerner/unarmed-1",
-  "like": "easterner/weapon-and-shield-2",
-  "what": "outfit",
-  "why": "Same orange tiger-striped cropped top with high collar and knot buttons over short trunks"
- },
- {
-  "change": "southerner/two-handed-heavy-1",
-  "like": "easterner/two-handed-heavy-2",
-  "what": "person",
-  "why": "Same smiling warrior with a greatsword as big as herself"
- },
- {
-  "change": "wolfkin/two-handed-heavy-1",
-  "like": "easterner/two-handed-heavy-2",
-  "what": "person",
-  "why": "Same smiling warrior with a greatsword as big as herself"
- },
- {
-  "change": "wolfkin/crafting-1",
-  "like": "northerner/thrall-crafting-1",
-  "what": "person",
-  "why": "Same cheerful drum maker who tests each new drum loudly and lifts the camp"
- },
- {
-  "change": "elf/thrall-artistry-1",
-  "like": "southerner/thrall-artistry-2",
-  "what": "person",
-  "why": "Same bright hand drummer keeping the whole yard dancing with quick rhythms"
- },
- {
-  "change": "wolfkin/animal-handling-1",
-  "like": "northerner/thrall-animal-handling-1",
-  "what": "person",
-  "why": "Same loud happy sled-dog handler running with her huskies"
+  "why": "Both warm, teasing fruit orchard keepers with a fruit picker who fuss over their helpers."
  },
  {
   "change": "orc/thrall-survival-1",
-  "like": "southerner/thrall-survival-2",
+  "like": "catkin/thrall-survival-3",
   "what": "person",
-  "why": "Same cheerful cliff egg-gatherer climbing crags for everyone"
+  "why": "Both timid mushroom scholars with a basket who only talk about fungi."
  },
  {
-  "change": "dragonkin/leadership-1",
-  "like": "northerner/leadership-3",
+  "change": "wolfkin/thrall-crafting-2",
+  "like": "elf/crafting-1",
   "what": "person",
-  "why": "Same booming drill trainer who runs beside her recruits"
+  "why": "Both reclusive makers of wooden puzzle boxes who stay in their workshop."
  },
  {
-  "change": "catkin/intimidation-3",
-  "like": "orc/intimidation-3",
+  "change": "elf/doctor-5",
+  "like": "orc/doctor-1",
   "what": "person",
-  "why": "Same cheerful pit trainer cheering fighters on, band top and fight skirt"
+  "why": "Both steady silent battlefield surgeons with bone saws, calm and unflinching."
  },
  {
-  "change": "catkin/roguery-1",
-  "like": "northerner/thrall-roguery-1",
+  "change": "orc/thrall-artistry-1",
+  "like": "elf/thrall-artistry-1",
   "what": "person",
-  "why": "Same sparkling Salon hostess drawing every guest into the fun"
- },
- {
-  "change": "westerner/thrall-negotiation-3",
-  "like": "northerner/thrall-negotiation-3",
-  "what": "person",
-  "why": "Same loud dairy seller in a torn-open blouse greeting every customer"
- },
- {
-  "change": "southerner/negotiation-2",
-  "like": "easterner/negotiation-2",
-  "what": "person",
-  "why": "Same chatty trader who befriends every buyer before bargaining"
- },
- {
-  "change": "westerner/thrall-magic-4",
-  "like": "northerner/thrall-magic-4",
-  "what": "person",
-  "why": "Same burnt-out fire mage casting only on command, in a long ash-grey dress"
+  "why": "Both are bright, tireless thrall jugglers with wooden clubs who keep everyone laughing."
  },
  {
   "change": "southerner/thrall-alchemy-3",
   "like": "westerner/alchemy-5",
   "what": "person",
-  "why": "Same former war-fire brewer who now makes only burn salves"
+  "why": "Both are former war-fire or war-poison brewers who now make only burn salves."
  },
  {
-  "change": "orc/thrall-alchemy-4",
-  "like": "westerner/alchemy-5",
+  "change": "orc/negotiation-1",
+  "like": "dragonkin/negotiation-4",
   "what": "person",
-  "why": "Same former siege-fire maker now brewing burn salve"
+  "why": "Both are veteran ransom brokers sworn to bring every captured soldier home."
  },
  {
-  "change": "westerner/thrall-mining-3",
-  "like": "northerner/thrall-mining-1",
+  "change": "catkin/roguery-3",
+  "like": "elf/thrall-roguery-3",
   "what": "person",
-  "why": "Same silent miner who lost her crew, in a long loose blanket smock"
+  "why": "Both are languid courtesans lounging on cushions who make guests forget their hurry."
  },
  {
-  "change": "elf/thrall-animal-handling-5",
-  "like": "westerner/animal-handling-5",
+  "change": "dragonkin/thrall-intimidation-4",
+  "like": "catkin/intimidation-2",
   "what": "person",
-  "why": "Same weary cavalry veteran tending the old warhorses"
+  "why": "Both are weary war veterans keeping the thrall pens orderly and quiet."
  },
  {
   "change": "wolfkin/animal-handling-3",
-  "like": "westerner/animal-handling-5",
+  "like": "catkin/thrall-animal-handling-5",
   "what": "person",
-  "why": "Same subdued cavalry veteran caring for retired warhorses"
+  "why": "Both are drowsy, contented shepherds tending a flock at an unhurried pace."
  },
  {
-  "change": "wolfkin/thrall-lore-4",
-  "like": "elf/lore-5",
+  "change": "southerner/thrall-doctor-2",
+  "like": "northerner/thrall-doctor-2",
   "what": "person",
-  "why": "Same grave chronicler recording every fallen comrade's name"
+  "why": "Both are drowsy, warm bath or sauna attendants who tend bodies slowly."
  },
  {
-  "change": "dragonkin/intimidation-7",
-  "like": "westerner/intimidation-5",
+  "change": "wolfkin/thrall-cooking-1",
+  "like": "orc/thrall-cooking-5",
   "what": "person",
-  "why": "Same hollow-eyed former captive guarding prisoners fairly"
+  "why": "Both are haunted former army cooks silently keeping the stewpot going."
  },
  {
-  "change": "dragonkin/thrall-athletics-4",
-  "like": "catkin/thrall-athletics-2",
-  "what": "person",
-  "why": "Same broken army sapper hauling all day and hardly speaking or looking up"
- },
- {
-  "change": "westerner/thrall-intimidation-2",
-  "like": "elf/intimidation-5",
-  "what": "person",
-  "why": "Both scowling captive guards who frighten newcomers and secretly bring them warm blankets."
- },
- {
-  "change": "dragonkin/thrall-intimidation-2",
-  "like": "elf/intimidation-5",
-  "what": "person",
-  "why": "Another growling guard who frightens newcomers and gives them her own blanket."
- },
- {
-  "change": "wolfkin/intimidation-4",
-  "like": "southerner/intimidation-2",
-  "what": "person",
-  "why": "Both bellowing pit trainers, gruff to fighters, secretly tender; same role and idea."
- },
- {
-  "change": "wolfkin/thrall-lore-3",
-  "like": "dragonkin/thrall-lore-4",
-  "what": "person",
-  "why": "Both languid barkeeps pouring slowly and telling old tales, sagging off-shoulder taproom dresses."
- },
- {
-  "change": "catkin/lore-4",
-  "like": "southerner/lore-2",
-  "what": "person",
-  "why": "Both easy-going barkeeps pouring slowly and telling old legends in island garb."
- },
- {
-  "change": "wolfkin/roguery-4",
-  "like": "orc/thrall-roguery-2",
-  "what": "person",
-  "why": "Both languid lounge hostesses calming guests in slipping lilac silk lounging robes."
- },
- {
-  "change": "wolfkin/crafting-3",
-  "like": "catkin/thrall-crafting-4",
-  "what": "person",
-  "why": "Both relaxed hammock knotters working slowly at their own pace."
- },
- {
-  "change": "elf/thrall-survival-3",
-  "like": "westerner/survival-4",
-  "what": "person",
-  "why": "Both languid mushroom foragers strolling woods, always filling baskets in time."
- },
- {
-  "change": "dragonkin/doctor-3",
-  "like": "elf/spirit-unorthodox-3",
+  "change": "catkin/thrall-mining-1",
+  "like": "westerner/thrall-mining-3",
   "what": "outfit",
-  "why": "Same floor-length billowing blue quilted robe with wide sleeves and sleepy-plum cord."
+  "why": "Both coal hewers wear the same long soot sackcloth smock to the shin, with pushed-up sleeves."
  },
  {
-  "change": "elf/elemental-3",
-  "like": "easterner/fae-1",
-  "what": "outfit",
-  "why": "Same lined halter top of overlapping silk petals with short skirt."
- },
- {
-  "change": "wolfkin/athletics-3",
-  "like": "elf/thrall-nature-3",
-  "what": "outfit",
-  "why": "Same gingham puffed-sleeve crop blouse tied at front over shorts."
- },
- {
-  "change": "northerner/negotiation-4",
-  "like": "orc/thrall-negotiation-2",
+  "change": "orc/draconic-2",
+  "like": "wolfkin/draconic-4",
   "what": "person",
-  "why": "Both sweet honey sellers too kind and simple to profit; same trade and manner."
+  "why": "Both are sunny, trusting airheads who fight beside a small cloud dragon spirit."
  },
  {
-  "change": "dragonkin/thrall-athletics-3",
-  "like": "elf/athletics-5",
-  "what": "outfit",
-  "why": "Same one-shoulder crop top with quilted carrying strap pad, other shoulder bare."
- },
- {
-  "change": "elf/tailoring-3",
-  "like": "westerner/thrall-tailoring-5",
+  "change": "wolfkin/thrall-intimidation-2",
+  "like": "westerner/intimidation-1",
   "what": "person",
-  "why": "Same strict uniform cutter who measures everything twice, demanding the same of others."
+  "why": "Both are cold, severe prison matrons in close dark buttoned coats who enforce every rule."
  },
  {
-  "change": "catkin/lore-3",
-  "like": "elf/thrall-lore-2",
+  "change": "easterner/intimidation-2",
+  "like": "southerner/intimidation-6",
   "what": "person",
-  "why": "Both stern head librarians enforcing books returned and order."
+  "why": "Both are fiery pit trainers who throw their whole heart into every bout, nearly the same concept."
  },
  {
-  "change": "elf/thrall-negotiation-5",
-  "like": "orc/lore-5",
+  "change": "southerner/thrall-ranged-4",
+  "like": "westerner/thrall-ranged-5",
   "what": "person",
-  "why": "Both slow, seductive wine keepers trading with a decanter in a dark sheath gown."
- },
- {
-  "change": "westerner/tailoring-1",
-  "like": "northerner/thrall-tailoring-1",
-  "what": "person",
-  "why": "Both velvet-voiced silk-stocking makers who charm each customer."
- },
- {
-  "change": "elf/thrall-roguery-3",
-  "like": "southerner/thrall-roguery-4",
-  "what": "person",
-  "why": "Both polished game-playing companions who entertain the powerful and learn what each wants."
- },
- {
-  "change": "westerner/thrall-ranged-3",
-  "like": "easterner/thrall-leadership-3",
-  "what": "person",
-  "why": "Both eager soldiers copying their old commander and obeying every signal without question."
- },
- {
-  "change": "orc/thrall-alchemy-5",
-  "like": "catkin/thrall-alchemy-5",
-  "what": "person",
-  "why": "Both meticulous dose and bottle checkers expecting others to match them."
- },
- {
-  "change": "southerner/lightning-2",
-  "like": "easterner/lightning-1",
-  "what": "person",
-  "why": "Identical concept: sparkling singer who sings with the thunder and lights up the field."
- },
- {
-  "change": "southerner/two-handed-graceful-2",
-  "like": "easterner/two-handed-graceful-2",
-  "what": "person",
-  "why": "Same radiant sword dancer turning battle into show and thanking her rivals."
- },
- {
-  "change": "orc/thrall-artistry-1",
-  "like": "southerner/thrall-artistry-1",
-  "what": "person",
-  "why": "Same celebrated singer treating every yard as her stage and expecting silence."
- },
- {
-  "change": "easterner/fire-4",
-  "like": "orc/two-handed-heavy-4",
-  "what": "outfit",
-  "why": "Same boned corset-leotard laced up front with hot pink/rose cord, structured neckline."
- },
- {
-  "change": "southerner/intimidation-1",
-  "like": "catkin/intimidation-2",
-  "what": "person",
-  "why": "Flushed lusty sadist who loves breaking proud captives and laughs about it."
- },
- {
-  "change": "westerner/dark-1",
-  "like": "northerner/melee-unorthodox-4",
-  "what": "outfit",
-  "why": "Same boned strapless corset look on a flushed whip-style sadist."
- },
- {
-  "change": "elf/doctor-5",
-  "like": "southerner/doctor-1",
-  "what": "person",
-  "why": "Frank flushed bathhouse masseuse flirting with every guest."
- },
- {
-  "change": "wolfkin/fire-2",
-  "like": "easterner/throwing-1",
-  "what": "outfit",
-  "why": "Same strapless sequin/scale mermaid gown with structured bodice and flared hem."
- },
- {
-  "change": "elf/thrall-roguery-1",
-  "like": "orc/thrall-alchemy-3",
-  "what": "outfit",
-  "why": "Same faded robe slipping off shoulders, open over opaque satin slip with low neckline."
- },
- {
-  "change": "westerner/melee-natural-or-beast-1",
-  "like": "northerner/melee-natural-or-beast-2",
-  "what": "person",
-  "why": "Brash outlaw shapeshifter who laughs at locked gates, same idea and manner."
- },
- {
-  "change": "catkin/blood-2",
-  "like": "southerner/blood-1",
-  "what": "person",
-  "why": "Tough fighter hardening crimson magic into gauntlets who refuses to fall, identical concept."
+  "why": "Both are flushed, laughing ranged thralls who flirt with the crowd before every shot."
  },
  {
   "change": "southerner/thrall-intimidation-4",
   "like": "easterner/thrall-intimidation-3",
   "what": "person",
-  "why": "Rowdy boss staring down guards, teaching captives to hold ground; same role and manner."
+  "why": "Rowdy captive gang boss who stares down guards and teaches captives to hold their ground."
  },
  {
-  "change": "elf/firearm-1",
-  "like": "westerner/firearm-1",
+  "change": "southerner/thrall-smithing-1",
+  "like": "northerner/thrall-smithing-3",
   "what": "person",
-  "why": "Loud outlaw captain with heavy guns sharing spoils fairly, open long coat over laced top."
+  "why": "Same hardy hammer striker who relishes the fiercest heat and the heaviest hammer"
  },
  {
-  "change": "dragonkin/doctor-4",
-  "like": "northerner/doctor-4",
-  "what": "outfit",
-  "why": "Striped nurse dress with white bib apron, same cut and job."
- },
- {
-  "change": "westerner/thrall-smithing-5",
-  "like": "southerner/thrall-smithing-1",
+  "change": "dragonkin/thrall-mining-3",
+  "like": "easterner/mining-5",
   "what": "person",
-  "why": "Hardy smith's striker who enjoys fiercest heat and heaviest hammer, same idea."
+  "why": "Diligent salt miner who works fastest and then helps others, both in salt-white wraps"
  },
  {
-  "change": "southerner/blood-2",
-  "like": "easterner/blood-1",
+  "change": "catkin/thrall-lore-3",
+  "like": "wolfkin/lore-5",
   "what": "person",
-  "why": "Both lovesick blood mages believing a red thread joins them to their beloved."
+  "why": "Diligent bookbinder who mends worn volumes with pride in every stitch"
  },
  {
-  "change": "elf/thrall-magic-3",
-  "like": "southerner/thrall-magic-5",
+  "change": "southerner/thrall-survival-4",
+  "like": "westerner/thrall-survival-4",
   "what": "person",
-  "why": "Both hot-tempered thrall mages who insult trainers and blush at praise."
- },
- {
-  "change": "wolfkin/thrall-lore-5",
-  "like": "southerner/thrall-lore-3",
-  "what": "person",
-  "why": "Both peaceful keepers who forgive their captors and teach anyone who asks."
- },
- {
-  "change": "orc/thrall-smithing-4",
-  "like": "easterner/smithing-4",
-  "what": "person",
-  "why": "Both prickly locksmiths who snap at praise and secretly mend things perfectly."
+  "why": "Diligent pre-dawn wader who never comes back empty-handed"
  },
  {
   "change": "westerner/thrall-spirit-1",
-  "like": "northerner/thrall-spirit-1",
+  "like": "orc/spirit-nature-4",
   "what": "person",
-  "why": "Both serene thrall priestesses with white bird spirits sheltering friend and foe, in ragged grey shifts."
+  "why": "Peaceful hermit sheltered by a tortoise spirit's shell"
  },
  {
-  "change": "wolfkin/holy-2",
-  "like": "elf/holy-1",
+  "change": "orc/thrall-artistry-2",
+  "like": "catkin/artistry-5",
+  "what": "person",
+  "why": "Prickly fiddler who denies caring, yet plays beautifully"
+ },
+ {
+  "change": "elf/thrall-nature-1",
+  "like": "elf/thrall-melee-3",
   "what": "outfit",
-  "why": "Same white/silver paladin breastplate with pauldrons and radiant longsword."
+  "why": "Same ragged double-layered burlap halter baring shoulders, back and midriff, worn by an elf thrall."
  },
  {
-  "change": "westerner/athletics-5",
-  "like": "elf/athletics-1",
+  "change": "orc/thrall-alchemy-5",
+  "like": "elf/alchemy-4",
   "what": "person",
-  "why": "Both easy-going woodcutters treating the work crew like brothers."
+  "why": "Same sweet obsessive apothecary brewing for one beloved, in a close buttoned apothecary dress."
  },
  {
-  "change": "wolfkin/thrall-athletics-1",
-  "like": "easterner/thrall-athletics-2",
+  "change": "southerner/thrall-lore-4",
+  "like": "easterner/thrall-lore-5",
   "what": "person",
-  "why": "Both big mild thrall haulers who obey and steady weaker workers, in loose sack tunics."
- },
- {
-  "change": "orc/thrall-roguery-4",
-  "like": "dragonkin/thrall-roguery-4",
-  "what": "person",
-  "why": "Both adoring Salon servants devoted to one favourite guest, glaring at others."
- },
- {
-  "change": "westerner/faith-1",
-  "like": "northerner/faith-1",
-  "what": "person",
-  "why": "Both placid temple attendants repeating the same blessing, in spotless ankle-length temple gowns."
- },
- {
-  "change": "southerner/doctor-5",
-  "like": "easterner/doctor-3",
-  "what": "person",
-  "why": "Both cold field surgeons who save whom they can and waste no words on comfort."
- },
- {
-  "change": "southerner/alchemy-3",
-  "like": "easterner/alchemy-1",
-  "what": "person",
-  "why": "Both practical poison makers asking only dose and payment."
- },
- {
-  "change": "southerner/two-handed-heavy-2",
-  "like": "northerner/two-handed-heavy-2",
-  "what": "person",
-  "why": "Both cold sellswords whose great axe finishes what she was paid for."
- },
- {
-  "change": "catkin/fire-2",
-  "like": "southerner/fire-3",
-  "what": "person",
-  "why": "Both cold war/siege fire mages calling honour a luxury."
- },
- {
-  "change": "wolfkin/firearm-4",
-  "like": "northerner/firearm-4",
-  "what": "outfit",
-  "why": "Both long pistols... actually differ; ignore"
- },
- {
-  "change": "catkin/thrall-melee-1",
-  "like": "orc/thrall-melee-1",
-  "what": "person",
-  "why": "Same savage arena raider whose rage frightens even guards and trainers, fighting with paired axes."
- },
- {
-  "change": "wolfkin/thrall-intimidation-2",
-  "like": "elf/thrall-intimidation-1",
-  "what": "person",
-  "why": "Same savage raider turned feared pit trainer with a club, intimidating captives."
- },
- {
-  "change": "southerner/melee-unorthodox-1",
-  "like": "easterner/melee-unorthodox-1",
-  "what": "person",
-  "why": "Both are clowning cooks in cook's uniform and apron who brawl with kitchenware and jokes."
- },
- {
-  "change": "southerner/crossbow-3",
-  "like": "easterner/weapon-and-shield-4",
-  "what": "person",
-  "why": "Same unquestioning bodyguard who strikes exactly where her commander points, in a close guard uniform."
- },
- {
-  "change": "catkin/faith-2",
-  "like": "elf/faith-2",
-  "what": "person",
-  "why": "Same obedient temple guard of the high priest in a long straight ankle robe with a broad border."
- },
- {
-  "change": "southerner/leadership-5",
-  "like": "easterner/leadership-4",
-  "what": "person",
-  "why": "Same ambitious adjutant climbing upward through each assignment."
- },
- {
-  "change": "wolfkin/thrall-leadership-5",
-  "like": "westerner/thrall-lore-5",
-  "what": "person",
-  "why": "Same ambitious clerk in a faded, worn tailcoat with patched elbows, angling for advancement."
- },
- {
-  "change": "southerner/cooking-2",
-  "like": "dragonkin/cooking-3",
-  "what": "person",
-  "why": "the fourth race with a onee-san in cooking; three races is the most"
- },
- {
-  "change": "southerner/doctor-3",
-  "like": "catkin/doctor-1",
-  "what": "person",
-  "why": "the fourth race with a onee-san in doctor; three races is the most"
+  "why": "Same calm smiling court record-keeper who copies or recites exactly, in faded lavender fitted coat."
  },
  {
   "change": "southerner/frost-4",
-  "like": "easterner/frost-1",
+  "like": "catkin/frost-4",
   "what": "person",
-  "why": "the fourth race with a kuudere in frost; three races is the most"
+  "why": "Both are cruel ice mages who pin victims and savour their shivers, in close white high-collared coats."
  },
  {
-  "change": "southerner/leadership-1",
-  "like": "catkin/leadership-1",
+  "change": "southerner/faith-3",
+  "like": "elf/faith-2",
   "what": "person",
-  "why": "the fourth race with a born leader in leadership; three races is the most"
- },
- {
-  "change": "southerner/negotiation-3",
-  "like": "catkin/negotiation-2",
-  "what": "person",
-  "why": "the fourth race with a schemer in negotiation; three races is the most"
- },
- {
-  "change": "southerner/survival-2",
-  "like": "dragonkin/survival-2",
-  "what": "person",
-  "why": "the fourth race with a kuudere in survival; three races is the most"
+  "why": "Both are temple guards who obey the high priestess's every word without question."
  }
 ]

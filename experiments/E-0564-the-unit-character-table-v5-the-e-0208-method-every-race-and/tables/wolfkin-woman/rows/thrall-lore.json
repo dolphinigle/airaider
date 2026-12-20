@@ -180,43 +180,43 @@
   "group": "thrall-lore",
   "job": "Lore (top skill of a thrall)",
   "id": "thrall-lore-5",
-  "name": "Wolfkin duchess thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud wolfkin duchess who once owned a great library and now catalogues its books with grace.",
-  "personality": "proud, composed, cultured, exacting, quietly sad",
-  "expression": "a cool, level gaze with a faint haughty lift of the chin",
-  "face": "a grown woman's aristocratic face with porcelain-fair skin, a long refined jaw, a slim straight nose, a small firm mouth and a small beauty mark above the lip; cool sapphire eyes under fine arched brows; long honey-blonde hair gathered in a heavy loose chignon at the nape, a few soft ringlets escaping at the temples; cream wolf ears",
-  "body": "voluptuous",
-  "bodyText": "a voluptuous figure with a very full bust, wide hips and soft strong thighs, porcelain-fair skin at the throat and hands; a plush cream wolf tail",
+  "name": "Wolfkin manuscript-illuminator thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A reclusive wolfkin manuscript illuminator who paints tiny pictures and speaks softly about her work.",
+  "personality": "shy, gentle, absorbed, patient, quietly passionate",
+  "expression": "a bashful sideways glance over her spectacles with a faint blush",
+  "face": "a grown woman's delicate long face with pale skin and a light dusting of freckles over the nose and cheekbones, a small straight nose, a soft narrow mouth and a gently pointed chin; soft dove-grey eyes behind small thin silver-wire round spectacles; long straight glossy black hair falling to the waist, cut in heavy blunt bangs to the brows; tall black wolf ears with soft grey inner fur",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, pale skin freckled faintly over the shoulders and forearms; a long black wolf tail with a grey underside",
   "mark": "",
-  "heightCm": 174,
+  "heightCm": 171,
   "clothingFamily": "non-revealing, plain",
-  "clothingSubtype": "court gown",
-  "clothes": "a faded burgundy brocade court gown with long sleeves and a full skirt to the floor, a high yellowed lace collar standing to the jaw and matching lace at the cuffs, one cuff torn, the brocade worn shiny at the elbows and the hem frayed and dust-grey; scuffed burgundy slippers; only her face and hands bare",
+  "clothingSubtype": "gown with a shawl",
+  "clothes": "a threadbare wheat wool gown, loose and ankle-length with a high round neck and long straight sleeves, its cuffs stained with gold and black ink and darned at the elbows; a huge faded mulberry knitted shawl wrapped round her shoulders and crossed over the chest, its fringe unravelling; a thin verdigris cloth sash at the waist; worn wheat felt slippers",
   "palette": [
    [
-    "faded burgundy",
-    "#7f3d4a"
+    "faded mulberry",
+    "#7d5068"
    ],
    [
-    "yellowed lace",
-    "#ddd0b2"
+    "wheat",
+    "#cdb98e"
    ],
    [
-    "tarnished silver",
-    "#9b9c9a"
+    "verdigris",
+    "#5f8f80"
    ]
   ],
-  "kit": "a thick bound catalogue book with a blank cover",
-  "variant": "catalogue book",
-  "work": "Lore: catalogues the archive's books as its curator",
-  "disposition": "Captured noble",
-  "before": "A duchess who owned a great library",
+  "kit": "a fine sable brush and a small lidded pot of gold paint",
+  "variant": "illuminator's brush",
+  "work": "Lore: scribe who paints the small pictures and gilded borders in the archive's copied chronicles",
+  "disposition": "Shy",
+  "before": "A court illuminator who painted gilded chronicles for nobles",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "a rough dark iron chain loops round each shoulder and through each armpit, pulling taut over the brocade across her full chest to a ring between her shoulder blades, with a rough iron cuff closed on each wrist and a riveted iron collar over her lace collar, its front smooth and plain all the way round",
-  "jobPiece": "catalogue book",
-  "keepsake": "a tarnished silver signet ring"
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "fine sable brush and pot of gold paint",
+  "keepsake": ""
  }
 ]

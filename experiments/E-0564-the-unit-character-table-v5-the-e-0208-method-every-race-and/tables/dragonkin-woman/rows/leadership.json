@@ -4,36 +4,36 @@
   "group": "leadership",
   "job": "Leadership (work skill)",
   "id": "leadership-1",
-  "name": "Dragonkin company steward",
-  "archetypeFamily": "sweetheart",
-  "twist": "A kind, devoted dragonkin company steward who learns every recruit's name and sees each one paid fairly.",
-  "personality": "kind, devoted, attentive, fair, patient",
-  "expression": "a warm, attentive smile with soft eyes",
-  "face": "warm medium-brown skin with a soft glow; a full oval adult face with high rounded cheekbones, a straight nose with a soft tip, full lips and a small dimple in one cheek; warm hazel eyes with slit pupils and heavy dark lashes under softly arched brows; dark chocolate hair in loose shoulder-length waves parted at the side; thick walnut-brown horns ridged along their length, sweeping back over the crown and curling once behind the head; a few amber scales at the shoulders",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips and soft strong thighs; warm medium-brown skin with a few amber scales across the shoulders; a thick walnut-brown scaled tail",
+  "name": "Dragonkin camp quartermaster",
+  "archetypeFamily": "genki",
+  "twist": "A bright, tireless dragonkin quartermaster who runs the camp stores and greets every soldier with a grin.",
+  "personality": "bright, energetic, friendly, organised, tireless",
+  "expression": "a big open grin with crinkled, sparkling eyes",
+  "face": "light skin with a heavy spray of freckles over the nose, cheeks and brow; a long adult face with a firm squared jaw, a straight slightly long nose, a wide grinning mouth and strong straight copper brows; bright grass-green eyes with slit pupils; thick copper-red hair pulled into a high bouncy ponytail that swings past the shoulders, a few short wisps loose at the temples; short stubby sand-coloured horns rising just behind the hairline; a few small copper scales along the cheekbones",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, a flat strong waist; light freckled skin with copper scales along the shoulders and forearms; a thick copper scaled tail",
   "mark": "",
-  "heightCm": 171,
+  "heightCm": 172,
   "clothingFamily": "uniform, plain",
-  "clothingSubtype": "steward's coat-dress",
-  "clothes": "a long cornflower-blue wool coat-dress buttoned from the collar to the hip with walnut horn buttons, a soft wide rose-cream shawl collar and turned-back rose-cream cuffs, deep flapped pockets at the hips, a broad walnut leather belt, the loose skirt falling to the ankle with a walking vent at the back, and walnut leather ankle boots",
+  "clothingSubtype": "quartermaster's work coat",
+  "clothes": "a roomy knee-length tangerine canvas quartermaster's work coat, single-breasted with wooden toggle buttons, rolled cuffs and four deep storeroom-navy patch pockets, worn over a store-mint linen shirt buttoned to the collar; loose storeroom-navy wool trousers gathered into sturdy brown leather work boots, a plain brown leather belt over the coat; covered from collar to boot",
   "palette": [
    [
-    "cornflower",
-    "#6f8fd8"
+    "tangerine",
+    "#f48a2c"
    ],
    [
-    "rose cream",
-    "#f4d6d2"
+    "storeroom navy",
+    "#23365a"
    ],
    [
-    "walnut",
-    "#5a3a28"
+    "store mint",
+    "#a8dcc0"
    ]
   ],
-  "kit": "a thick walnut-bound company ledger with a plain cover, and a large iron ring of storeroom keys",
-  "variant": "ledger and key ring",
-  "work": "Leadership: company steward who keeps the muster rolls, hands out the pay and sees every recruit housed and fed"
+  "kit": "a bundle of notched wooden tally sticks tied with mint cord and a thick navy-bound supply ledger with a blank cover",
+  "variant": "tally sticks and supply ledger",
+  "work": "Leadership: camp steward, keeps the stores, counts the supplies and hands out rations and kit to the troops"
  },
  {
   "kind": "merc",

@@ -44,40 +44,40 @@
   "group": "smithing",
   "job": "Smithing (work skill)",
   "id": "smithing-2",
-  "name": "Roman legion armourer",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A grim Roman ex-legionary armourer who rivets every mail shirt as if a friend will wear it.",
-  "personality": "grim, careful, quiet, devoted",
-  "expression": "steady, solemn gaze",
-  "face": "a Roman face with fair, weathered skin, a broad once-broken nose, a heavy square jaw and deep lines across the brow; greying black hair cut close to the scalp, a full black beard shot with silver and trimmed close at the jaw; one steady grey right eye, the left eye scarred half-closed by a healed slash through the brow",
+  "name": "Roman bronze smith",
+  "archetypeFamily": "lecher",
+  "twist": "A bold, openly flirtatious Roman bronze smith who winks at every customer across his anvil.",
+  "personality": "bold, flirtatious, warm, confident, playful",
+  "expression": "a sly wink and a wide, teasing grin",
+  "face": "a Roman face with warm fair skin glowing from the forge, a strong high-bridged nose, full lips, round cheeks and laugh lines; short dense curly black hair and a neat close-trimmed black beard framing a wide mouth; bright hazel eyes under thick dark lashes and arched black brows",
   "body": "bear",
-  "bodyText": "big and heavy-set, broad thick shoulders, a solid round belly, burly bare arms with fair weathered skin, heavy sturdy thighs",
-  "mark": "eye: left eye scarred half-closed by a healed slash through the brow",
+  "bodyText": "big heavy build with thick soft muscle, a broad chest and a round belly, warm fair skin over massive shoulders and thick forearms, sturdy heavy thighs",
+  "mark": "",
   "heightCm": 181,
   "bulge": "none",
-  "clothingFamily": "armored",
-  "clothingSubtype": "sleeveless mail",
-  "clothes": "a sleeveless hip-length shirt of dull riveted iron mail over a faded ash-blue sleeveless wool tunic showing at the hem, bare thick arms, a long leather-tan forge apron hanging over the mail to the shins with ember-gold stitched edges and brass buckles at the neck strap, tan leather wristguards, dark ash-blue wool trousers and heavy laced leather boots",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a short copper-red linen tunic laced open to the navel over his broad bare chest and belly, the sleeves rolled above the elbows, cinched at the waist with a wide aegean-teal leather belt set with bright brass studs, the hem at mid-thigh, teal wool calf wraps over hobnailed leather sandals, a plain brass armlet on one bare upper arm",
   "palette": [
    [
-    "ash blue",
-    "#5d7186"
+    "copper red",
+    "#b8452c"
    ],
    [
-    "leather tan",
-    "#a7744a"
+    "bright brass",
+    "#e0b44a"
    ],
    [
-    "ember gold",
-    "#e8b045"
+    "aegean teal",
+    "#1f6f86"
    ]
   ],
-  "kit": "a small steel riveting hammer and a coil of bright iron mail rings on a leather thong",
-  "variant": "riveting hammer",
-  "work": "Smithing: rivets and mends mail shirts in the armoury",
+  "kit": "a pair of long iron casting tongs and a polished planishing hammer, with a freshly finished bronze bowl",
+  "variant": "casting tongs and planishing hammer",
+  "work": "Smithing: casts and planishes bronze fittings and vessels at the forge",
   "heritage": "roman",
   "skin": "fair",
-  "dress": "western"
+  "dress": "southern"
  },
  {
   "kind": "merc",

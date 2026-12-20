@@ -4,36 +4,36 @@
   "group": "negotiation",
   "job": "Negotiation (work skill)",
   "id": "negotiation-1",
-  "name": "Orc ransom broker",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A weary, gentle orc veteran who brokers ransoms and prisoner exchanges and brings every soldier home.",
-  "personality": "gentle, patient, weary, steadfast, kind",
-  "expression": "a soft, tired smile, warm eyes",
-  "face": "a warm, handsome mature orc face with dusky olive skin, a wide rounded face with full cheeks and a soft chin, a broad gentle nose, smile lines at the mouth and fine lines at the corners of kind grey-green eyes, soft arched dark brows, full lips, two short rounded tusks capped in faded brass, long pointed ears with small brass hoops; wavy ash-brown hair threaded with grey, gathered in a loose low bun with soft curls escaping at the temples and nape",
+  "name": "Orc spice trader",
+  "archetypeFamily": "ambitious",
+  "twist": "A driven, sharp-eyed orc spice trader who bargains hard and means to own the greatest trading house.",
+  "personality": "driven, shrewd, bold, confident, tireless",
+  "expression": "a knowing half-smile, one brow raised, eyes measuring",
+  "face": "a bold, handsome adult orc face with warm moss green skin, high sculpted cheekbones, a strong straight nose with a slight hook, full dark lips and a firm rounded chin; gold-flecked brown eyes lined in dark kohl under arched copper brows; small neat ivory tusks with thin gold caps; long pointed ears with small gold hoops; glossy copper-red hair swept back from the brow into a sleek high tail falling in loose waves to mid-back",
   "body": "curvy",
-  "bodyText": "a full hourglass figure with a full bust, a clear waist and round hips, soft strong arms and shoulders, dusky olive skin",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft strong arms, warm moss green skin",
   "mark": "",
-  "heightCm": 178,
+  "heightCm": 176,
   "clothingFamily": "revealing",
-  "clothingSubtype": "coat-dress with a cleavage window",
-  "clothes": "a fitted midnight-blue velvet coat-dress to mid-calf, high-collared at the throat and opening below it into a keyhole cleavage window laced across with faded brass cord over a structured inner bodice, a row of faded brass buttons from the waist to the hem, long sleeves with wide turned-back candle-lilac silk cuffs, candle-lilac lining showing at the hem's front split to the knee, dark blue stockings and low buckled brown boots; the throat window and upper chest show",
+  "clothingSubtype": "open-front coat over a low-cut laced bodice, slit skirt",
+  "clothes": "a long cinnamon brocade merchant's coat with a woven pattern of tiny leaves, worn open with wide turned-back cuffs and a high flared collar, over a low-cut black pepper laced bodice with cardamom green lacing, firmly boned; a long black pepper skirt slit to mid-thigh on one side, a cardamom green silk sash tied at the waist, gold rings on both hands, heeled black pepper ankle boots",
   "palette": [
    [
-    "ransom blue",
-    "#1c2a5a"
+    "cinnamon",
+    "#9a4422"
    ],
    [
-    "faded brass",
-    "#b39250"
+    "black pepper",
+    "#2a2626"
    ],
    [
-    "candle lilac",
-    "#b8a3d6"
+    "cardamom green",
+    "#9cb04a"
    ]
   ],
-  "kit": "a thick leather-bound ransom ledger with faded brass corners and a bundle of folded letters tied with lilac ribbon, each sealed with a plain wax seal",
-  "variant": "ransom ledger and sealed letters",
-  "work": "Negotiation: brokers ransoms and prisoner exchanges at the trading post"
+  "kit": "a small hanging brass spice balance with shallow pans, and a belt of round tin sample boxes with plain lids holding peppercorns, cinnamon bark and saffron threads",
+  "variant": "brass spice balance",
+  "work": "Negotiation: buys and sells spices and strikes deals with caravans at the trading post"
  },
  {
   "kind": "merc",

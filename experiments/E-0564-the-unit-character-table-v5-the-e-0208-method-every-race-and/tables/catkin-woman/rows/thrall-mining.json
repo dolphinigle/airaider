@@ -4,43 +4,43 @@
   "group": "thrall-mining",
   "job": "Mining (top skill of a thrall)",
   "id": "thrall-mining-1",
-  "name": "Catkin coal-hewer thrall",
-  "archetypeFamily": "scary softie",
-  "twist": "A glowering catkin coal hewer who frightens the guards and quietly carries the weakest workers' loads.",
-  "personality": "intimidating, gruff, silent, protective, quietly kind",
-  "expression": "a deep, threatening frown with a hard, unblinking stare",
-  "face": "a strong, handsome adult face with dark olive-brown skin smudged with coal dust, broad high cheekbones, a straight strong nose and a full, set mouth; stormy grey slit-pupilled eyes under heavy dark brows drawn into a deep frown; heavy straight black hair cut bluntly at the jaw with a thick fringe over the brow; grey-and-black striped cat ears laid slightly back",
+  "name": "Catkin tin-miner thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, merry catkin tin miner who flirts boldly with the guards and loves the sweaty work.",
+  "personality": "flirtatious, merry, bold, hardworking",
+  "expression": "a flushed, playful grin with a sly wink",
+  "face": "a lively adult face with warm tan skin and cheeks always deeply flushed, a soft oval jaw, a short straight nose, full curving lips and a grin that shows one gold fang; heavy-lidded honey-gold eyes with slit pupils under soft dark brows; long chestnut waves tied back in a loose low tail with a few strands falling at the temples; tawny cat ears with darker tips",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips and strong working arms, dark olive-brown skin smudged with coal dust on the forearms and calves; a long grey-and-black striped tail",
-  "mark": "",
-  "heightCm": 176,
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, smooth warm tan skin with a sheen of sweat on her chest and forearms; a long tawny tail darkening to the tip",
+  "mark": "fang: one gold fang that shows in her grin",
+  "heightCm": 165,
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "a long soot-grey sackcloth smock falling to the shins, its hood hanging down her back, the sleeves patched in coal-dust brown cloth and pushed to the elbows, cinched at the waist with a faded mustard rope belt, and worn cloth-wrapped boots; only her forearms and face bare",
+  "clothes": "a sweat-damp oatmeal linen miner's shirt unlaced deep down the front over a firm dusty-cinnabar cloth band, sleeves rolled above the elbow, lamp-soot brown canvas trousers rolled to mid-calf and cinched with a rope belt, worn wooden clogs; cleavage, forearms and lower legs show",
   "palette": [
    [
-    "soot grey",
-    "#57565a"
+    "oatmeal",
+    "#cdbb99"
    ],
    [
-    "coal-dust brown",
-    "#4f4239"
+    "dusty cinnabar",
+    "#a5483c"
    ],
    [
-    "faded mustard",
-    "#b49548"
+    "lamp-soot brown",
+    "#5a4638"
    ]
   ],
-  "kit": "a heavy iron coal pick with a worn ash-wood haft",
-  "variant": "coal pick",
-  "work": "Mining: hews coal from the coal face",
-  "disposition": "Menacing",
-  "before": "A coal hewer who led the deep night shift",
+  "kit": "a short-handled miner's pick with a worn iron head",
+  "variant": "short-handled pick",
+  "work": "Mining: digs tin ore from the seams in the mine",
+  "disposition": "Charmer",
+  "before": "A tin miner in a hill-country village pit",
   "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, a rough iron manacle locks round her left wrist and another round her right wrist, the two joined by a short chain, and a riveted iron collar sits round her neck, its front smooth and plain all the way round.",
-  "jobPiece": "a coal pick",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round both wrists, joined by a long slack chain that hangs between her hands.",
+  "jobPiece": "a short-handled miner's pick",
   "keepsake": ""
  },
  {

@@ -124,40 +124,41 @@
   "group": "nature",
   "job": "Nature (work skill)",
   "id": "nature-4",
-  "name": "Mediterranean vineyard hand",
-  "archetypeFamily": "earnest rookie",
-  "twist": "An eager Mediterranean vineyard hand who learns every task gladly and works the vines from dawn.",
-  "personality": "eager, earnest, cheerful, hardworking",
-  "expression": "a bright, eager grin",
-  "face": "a Mediterranean face, light olive skin, tousled dark brown curls, bright hazel eyes, a straight Roman nose, thick dark brows, a clean-shaven dimpled chin",
-  "body": "hunk",
-  "bodyText": "hunky athletic build, broad light olive shoulders, toned arms and firm olive flanks",
+  "name": "Mediterranean lemon grower",
+  "archetypeFamily": "daddy",
+  "twist": "A warm, fatherly Mediterranean lemon grower who tends his terraced grove and calls every picker son.",
+  "personality": "warm, fatherly, generous, patient",
+  "expression": "a warm, proud smile under his beard",
+  "face": "a Mediterranean face, sun-warmed olive skin, short salt-and-pepper curls, a full grey-flecked beard trimmed close and neat, warm hazel eyes with crow's feet, a strong aquiline nose, thick dark brows, a wide generous mouth",
+  "body": "musclegut",
+  "bodyText": "big musclegut build, thick olive arms and broad olive chest over a big round belly",
   "mark": "",
-  "heightCm": 181,
-  "bulge": "none",
+  "heightCm": 182,
+  "bulge": "large",
   "clothingFamily": "revealing",
-  "clothingSubtype": "sleeveless with side slits",
-  "clothes": "a sleeveless grape-blue linen tunic to mid-thigh with deep side slits showing his olive flanks, fitted terracotta breeches to the calf, a sunflower-yellow plaited cord belt, plain leather sandals",
+  "clothingSubtype": "sleeveless with deep armholes",
+  "clothes": "a short sleeveless lemon-yellow linen tunic cut with deep open armholes baring the sides of his olive chest and belly, tucked in at the waist, snug coral-red wool trousers, a plain sea-glass-white cord belt with nothing hanging from it, leather sandals",
   "palette": [
    [
-    "grape blue",
-    "#4a5fa8"
+    "lemon peel",
+    "#f6e04a"
    ],
    [
-    "sunflower",
-    "#f2c230"
+    "terrace coral",
+    "#e0705a"
    ],
    [
-    "terracotta",
-    "#c75a37"
+    "sea-glass white",
+    "#e8f3ee"
    ]
   ],
-  "kit": "a curved iron pruning knife and a wicker grape basket",
-  "variant": "pruning knife",
-  "work": "Nature: pruning vines and picking grapes in the vineyard",
+  "kit": "a curved pruning saw and a woven lemon basket",
+  "variant": "pruning saw",
+  "work": "Nature: pruning lemon trees and picking the fruit",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "southern"
+  "dress": "southern",
+  "lowerGarment": "snug coral-red wool trousers"
  },
  {
   "kind": "merc",

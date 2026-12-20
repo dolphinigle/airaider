@@ -43,36 +43,36 @@
   "group": "weapon-and-shield",
   "job": "Weapon and shield (Melee fighting style)",
   "id": "weapon-and-shield-2",
-  "name": "Mediterranean hoplite",
-  "archetypeFamily": "hero worshipper",
-  "twist": "An eager Mediterranean hoplite who copies her old captain's every stance behind her round bronze shield.",
-  "personality": "eager, earnest, admiring, brave, a little proud",
-  "expression": "a keen, shining look, chin up",
-  "face": "a Mediterranean face, warm olive skin, a high-bridged Greek nose, strong straight dark brows, a firm square chin, almond-shaped brown eyes, a small beauty mark beside the mouth, dark brown hair pulled into a high tail tied with a long blue ribbon",
+  "name": "Mediterranean shield-sister",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Mediterranean shield-sister who guards the whole line with a boarding axe and oval shield.",
+  "personality": "warm, teasing, protective, confident, steady",
+  "expression": "a knowing half-smile, one brow raised",
+  "face": "a Mediterranean face, light olive skin, a strong straight nose with a slight bump at the bridge, heavy-lidded hazel-green eyes under thick dark lashes, full arched brows, a wide amused mouth with full lips, a defined jaw, thick dark-brown curls pulled into a high ponytail bound with copper rings",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; olive bare shoulder, arms and thighs",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; light olive shoulders, arms, midriff and thighs with firm sword-arm muscle",
   "mark": "",
-  "heightCm": 168,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "one-shoulder tunic baring the shoulder and thighs",
-  "clothes": "short Aegean-blue wool exomis pinned at one shoulder with a wheat-gold brooch, baring the other shoulder and arm over a linen-white breast band, hem at mid-thigh, wide brown leather strap belt with gold studs and nothing hanging from it, polished bronze greaves, laced leather sandals",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness over a breast band",
+  "clothes": "fitted aegean-blue linen breast band laced firmly at the back, a pomegranate leather strap harness crossing over it and around the ribs, studded with bright brass, bare midriff and shoulders, short pleated pomegranate leather war skirt over fitted aegean-blue linen shorts, brass-studded leather bracer on the axe arm, pomegranate leather greaves, laced sandals",
   "palette": [
    [
-    "Aegean blue",
-    "#2b6cb0"
+    "pomegranate",
+    "#8e1f2c"
    ],
    [
-    "wheat gold",
-    "#d9b860"
+    "bright brass",
+    "#d9b23c"
    ],
    [
-    "linen white",
-    "#f3eee3"
+    "aegean blue",
+    "#3f8fc8"
    ]
   ],
-  "kit": "a round bronze aspis shield with a plain blue-painted rim and a leaf-bladed xiphos short sword",
-  "variant": "aspis and xiphos",
-  "work": "Athletics: hauls water and stacks logs in the Work Yard",
+  "kit": "a bearded boarding axe with a brass-bound haft and a wooden oval shield painted aegean blue with a pomegranate wave and a brass rim",
+  "variant": "bearded axe and oval shield",
+  "work": "Intimidation: trains new recruits in the Training Pit",
   "heritage": "mediterranean",
   "skin": "olive",
   "dress": "southern"

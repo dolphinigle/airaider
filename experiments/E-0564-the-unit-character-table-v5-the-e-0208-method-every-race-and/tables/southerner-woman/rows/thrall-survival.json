@@ -145,47 +145,47 @@
   "group": "thrall-survival",
   "job": "Survival (top skill of a thrall)",
   "id": "thrall-survival-4",
-  "name": "Indian river-fisher thrall",
-  "archetypeFamily": "earnest hard worker",
-  "twist": "A diligent Indian river fisher who wades out before dawn and never returns empty-handed.",
-  "personality": "diligent, earnest, cheerful, dependable",
-  "expression": "an eager, determined small smile",
-  "face": "an Indian face, tanned skin, large almond eyes, a softly rounded nose and gentle full cheeks; a single long black braid down her back with a loose fringe over the brow; earnest dark brown eyes",
+  "name": "Indian army-scout thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grave Indian former army scout who still sets fine snares but rarely lifts her eyes.",
+  "personality": "grave, quiet, watchful, weary, skilled",
+  "expression": "tired downcast eyes, a still closed mouth",
+  "face": "an Indian face with warm brown skin, high sharp cheekbones, deep-set tired dark eyes under straight dark brows, a long straight nose and full lips held still; long black hair in a single heavy braid down her back, the left side of her head shaved short",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, tanned skin on her collarbones and bare calves",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown shoulders and bare brown arms",
   "mark": "",
-  "heightCm": 160,
+  "heightCm": 166,
   "clothingFamily": "",
-  "clothingSubtype": "rags, open: wrap blouse loose at the neck",
-  "clothes": "a river-blue cotton wrap blouse tied at the waist and slipping loose at the neck to show the collarbones and cleavage, a linen skirt rolled up and tucked to the knee, a faded saffron cloth sash",
+  "clothingSubtype": "",
+  "clothes": "a frayed dun cotton sleeveless kurta to mid-thigh, torn open to the breastbone over a snug wrapped dull olive cotton breast band, its side slits ragged, loose dull olive cloth leggings wrapped and tied at the calves, bare brown arms, bare feet",
   "palette": [
    [
-    "river blue",
-    "#6a849a"
+    "dun",
+    "#9c8a6a"
    ],
    [
-    "linen",
-    "#d6cbb3"
+    "dull olive",
+    "#646c4e"
    ],
    [
-    "faded saffron",
-    "#c09650"
+    "faded scarlet",
+    "#9a3f38"
    ]
   ],
-  "kit": "a round hand net on a short bamboo hoop",
-  "variant": "hoop hand net",
-  "work": "Survival: netting river fish for the kitchen",
+  "kit": "a string of game birds and a looped snare of fine cord",
+  "variant": "snare and game birds",
+  "work": "Survival: setting snares and bringing in game birds for the camp kitchen",
   "heritage": "indian",
-  "skin": "tanned",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Earnest worker",
-  "before": "A river fisher who fed her whole village",
+  "disposition": "Broken will",
+  "before": "Scouted the hill passes for a royal army",
   "clothesKind": "rags",
   "ragsCut": "open",
-  "restraintWeight": "light",
-  "restraint": "A pair of rough dark iron cuffs, one round each wrist, unchained.",
-  "jobPiece": "a hand net",
-  "keepsake": ""
+  "restraintWeight": "very light",
+  "restraint": "A plain rough hide cord tied round one wrist.",
+  "jobPiece": "a string of game birds",
+  "keepsake": "a frayed faded scarlet scout's armband tied round her upper arm"
  },
  {
   "kind": "thrall",

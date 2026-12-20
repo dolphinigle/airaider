@@ -141,44 +141,44 @@
   "group": "thrall-leadership",
   "job": "Leadership (top skill of a thrall)",
   "id": "thrall-leadership-4",
-  "name": "Catkin general thrall",
-  "archetypeFamily": "kuudere",
-  "twist": "A cool, distant catkin former general who drills the work crews with few, exact words.",
-  "personality": "cool, distant, exact, proud, disciplined",
-  "expression": "a flat, cold stare with a firmly set mouth",
-  "face": "a strong, handsome adult snow leopard face, smoky white fur with grey rosettes, a pale white muzzle and chin, a broad straight nose with a dark grey tip, a firm square jaw, thick cheek ruffs, level ice-blue eyes under heavy pale brows, small rounded ears; three pale claw scars running across his left cheek; short smoky-white fur over his crown, no head hair",
+  "name": "Catkin drill-sergeant thrall",
+  "archetypeFamily": "sadistic villain",
+  "twist": "A cruel, grinning catkin drill sergeant who loved breaking recruits and still mocks every work crew.",
+  "personality": "cruel, mocking, proud, sharp-eyed, menacing",
+  "expression": "a slow, toothy grin with narrowed amber eyes",
+  "face": "a lean, handsome adult puma's face with short tawny fur, a cream muzzle, chin and throat, a long straight nose bridge, a dark-rimmed pink-brown nose, black lip lines curling up at the corners, sharp amber eyes under low heavy brows, small rounded ears with dark backs; three healed claw-mark scars raked across the left cheek; short sleek fur over his crown, no head hair",
   "body": "hunk",
-  "bodyText": "tall hunk furry build, broad shoulders, a firm chest and narrow waist under smoky-white fur with grey rosettes, a pale chest, a very long thick ringed tail",
-  "mark": "face scar: three pale claw scars across his left cheek",
-  "heightCm": 188,
+  "bodyText": "tall broad-shouldered hunk furry build, a firm muscular chest and flat hard stomach in cream fur, sleek tawny fur over the arms, back and flanks, a long dark-tipped tail",
+  "mark": "face scar: three healed claw marks across the left cheek",
+  "heightCm": 186,
   "bulge": "none",
   "clothingFamily": "military",
-  "clothingSubtype": "fitted officer greatcoat",
-  "clothes": "a faded slate-grey general's greatcoat to the knee, double-breasted with dull silver buttons and buttoned to the throat under a frayed high collar, cut close across his broad chest and waist, loose threads on both shoulders where the epaulettes were torn off; worn faded frost-blue trousers and scuffed black knee boots",
+  "clothingSubtype": "fitted infantry sergeant's jacket, worn out",
+  "clothes": "a tight faded mustard sergeant's jacket buttoned to the throat, cut close over his broad chest and narrow waist, its right epaulette torn off and the stitching hanging loose, two brass buttons missing, dried-red cuffs frayed and scuffed, a dark stain down one sleeve; fitted field-grey wool breeches worn thin at the knees, a scuffed dried-red hide belt, battered dark grey hide knee boots",
   "palette": [
    [
-    "faded slate grey",
-    "#6a7078"
+    "faded mustard",
+    "#a88a45"
    ],
    [
-    "dull silver",
-    "#9c9ea2"
+    "field grey",
+    "#6b6c68"
    ],
    [
-    "faded frost blue",
-    "#7d93a6"
+    "dried red",
+    "#84413a"
    ]
   ],
-  "kit": "a plain wooden drill baton",
-  "variant": "wooden drill baton",
-  "work": "Leadership: drill trainer, drilling the camp's work crews into neat lines and orderly shifts",
-  "disposition": "Cold",
-  "before": "A general who lost his last campaign",
+  "kit": "a knotted drill cane of dark wood",
+  "variant": "knotted drill cane",
+  "work": "Leadership: drills the camp's new recruits in marching and formation",
+  "disposition": "Menacing",
+  "before": "A drill sergeant who broke recruits in a frontier regiment",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "His wrists are locked in rough dark iron cuffs chained up close to a hinged dark iron collar, and a rough iron fetter on each ankle is joined to the other by a short chain.",
-  "jobPiece": "a plain wooden drill baton",
+  "restraint": "A broad flat iron collar, its front smooth and plain all the way round, is chained to a rough dark iron cuff on his left wrist and another on his right wrist, the short chains pulling taut down his chest, and rough iron fetters join his ankles.",
+  "jobPiece": "a knotted drill cane",
   "keepsake": "",
   "lowerGarment": ""
  },

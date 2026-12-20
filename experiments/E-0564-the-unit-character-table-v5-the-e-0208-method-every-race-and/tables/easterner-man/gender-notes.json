@@ -1,106 +1,70 @@
 {
- "alchemy-1": {
+ "alchemy-3": {
   "what": "person",
-  "note": "person of the northerner Nordic pine-tar soap boiler (A big, mild Nordic who boils pine tar soap and salves for sore-handed workers. a tight pine-green ribbed wool shirt stretched over his chest, belly and upper arms, the sleeves rolled above ): Both gentle giant salve/soap boilers in tight green knit shirts with kettle and paddle."
+  "note": "person of the northerner Nordic fizzy-tonic brewer (A jolly Nordic brewer of fizzy tonics who jokes with every customer who walks in. a cropped fizzy-lime waxed-cloth bib that ends above the ribs and ties behind the neck and back, bare shoulder): Both jolly joking brewers who clown with every customer at the counter"
  },
- "alchemy-2": {
+ "alchemy-4": {
   "what": "person",
-  "note": "person of the catkin Catkin poisoner (A cold catkin poisoner who sells acids and venoms to any side that pays. a narrow venom-green leather coat buttoned close from the high collar to the thigh, fitted to his chest and wa): Both cold poison sellers selling to anyone, lean, skintight green high-collared garment with vials."
+  "note": "person of the elf Elf master perfumer (An exact, dry-mannered elf who distils fine perfumes and measures every drop twice. a bottle-green guild waistcoat tailored close to his narrow waist, high-collared and double-buttoned to the th): Both strict distillers who measure every drop twice"
  },
- "crossbow-1": {
+ "animal-companion-4": {
   "what": "person",
-  "note": "person of the northerner Nordic crossbow engineer (A clever Nordic engineer who built his own geared crossbow and improves it every week. a waist-length teal wool engineer's jacket with a slanted row of brass buttons, cut tight over his chest and a): Clever engineer who built his own mechanised crossbow and refines it after shots."
+  "note": "person of the orc Orc panther manhunter (A cold orc manhunter whose silent black panther finds anyone with a price on him. sleeveless dark olive studded brigandine fitted to the chest and waist, bare upper arms, long tracker-grey lea): Both cold bounty hunters whose big spotted or black cat tracks targets for the fee"
  },
- "dual-wield-3": {
-  "what": "person",
-  "note": "person of the northerner Nordic twin-sword rival (A fiercely competitive Nordic who trains with twin swords to beat his own brother. broad magenta cloth bands wrapped tightly from chest to hip, one long fitted ice-white sleeve fastened at the ): Both are competitive rivals training with twin blades to beat a brother."
- },
- "fae-4": {
-  "what": "person",
-  "note": "person of the northerner Nordic fairy-court innkeeper (A grumbling Nordic innkeeper bound to a fairy court who protects his guests with its magic. a brown wool shirt unbuttoned to the top of the belly with his broad hairy chest showing, sleeves rolled above): Both are reluctant innkeepers bound in service to the fair folk who keep doing their duty."
- },
- "faith-3": {
-  "what": "person",
-  "note": "person of the northerner Slavic temple guard (A solemn Slavic temple guard who has sworn his life to protecting his high priest. a polished ceremonial bronze cuirass moulded to the chest with a fine scale pattern along its edges, a long te): Both are devoted temple guards in moulded scale cuirasses, sworn for life to one shrine or priest."
- },
- "frost-3": {
-  "what": "person",
-  "note": "person of the westerner European glacier warden (A grim European glacier warden who terrifies raiders and builds ice houses for stranded families. knee-length coat of ice-grey iron lamellar, its plates rimmed with pale ice, belted under the belly over a dee): Both are grim, terrifying snow wardens who rescue stranded travellers from the drifts."
- },
- "intimidation-3": {
-  "what": "person",
-  "note": "person of the northerner Slavic hussar pit trainer (A mild-mannered Slavic pit trainer who turns into a storm once the fighting starts. an old waist-length hussar-red jacket with the sleeves cut off, buttoned tight over the chest with rows of wor): Mild, soft-spoken pit trainer who turns into a storm once a real fight begins"
- },
- "mining-3": {
-  "what": "person",
-  "note": "person of the northerner Nordic salt miner (A kind Nordic salt miner who carries the lamp for his mates and shares his lunch. a salt-white padded miner's jacket quilted in broad bands and buttoned to the neck, close over his chest, arms): Kind, plump miner who shares his lunch and carries the load for his mates"
- },
- "ranged-unorthodox-3": {
-  "what": "person",
-  "note": "person of the westerner Roman cymbal-throwing plate spinner (A jaunty Roman plate spinner who flings sharpened cymbals and catches them behind his back. a wide violet collar hung with small gold bells above a fully bare chest and abs; fitted violet cotton trunks ): Same showman juggler: flings bladed plates and catches them with a trick, bell collar and trunks."
- },
- "survival-2": {
-  "what": "person",
-  "note": "person of the northerner Slavic bear hunter (A roaring Slavic bear hunter who loves the wild and shares his meat with all. a sleeveless shaggy brown bearskin vest hanging wide open over a bare hairy chest; a necklace of ivory-coloure): Both roaring bear-hunter barbarians in fur who share food with everyone."
- },
- "tailoring-3": {
-  "what": "person",
-  "note": "person of the northerner Nordic indigo dyer (A silent Nordic dyer who works among his indigo vats with a warrior's patience. a bright indigo cotton kimono with a white resist-dyed wave pattern, dropped off both shoulders so the sleeves): Both silent stoic dyers with paddles, top garment dropped to the waist."
- },
- "tailoring-4": {
-  "what": "person",
-  "note": "person of the westerner Roman sandal maker (A scowling Roman sandal maker who looks ready for murder and pads every sole for comfort. two broad oxhide leather straps crossed over a bare chest and joined by a heavy iron ring, round belly bare, d): Both scowling leatherworkers who look murderous yet pad everything for comfort."
- },
- "thrall-intimidation-2": {
-  "what": "person",
-  "note": "person of the orc Orc war-chief thrall (A savage orc war chief who roars at new captives and strikes at every trainer near him. bare chest and abs, a torn strip of black bear fur over the left shoulder, tight scarred brown hide breeches w): Another savage war chief who roars at newcomers and fights his captors."
- },
- "thrall-melee-1": {
-  "what": "person",
-  "note": "person of the westerner European village-swordsman thrall (A fiery European village swordsman who fights for every captive beside him and will not kneel. a shredded sunset-orange linen shirt hanging open to the waist over his bare chest and abs, sleeves torn off a): Both fiery village champions fighting for every captive, in torn orange shirts open over bare chests."
- },
- "thrall-negotiation-5": {
-  "what": "person",
-  "note": "person of the northerner Nordic fish-auctioneer thrall (A gloomy Nordic fish auctioneer who expects poor prices and still sells every last crate. a heavy knee-length coat sewn from an old seaweed-green wool blanket, toggled shut with driftwood pegs, its de): Both bear-built fish auctioneers in rough fishing-themed rags; a gruff, heavy auctioneer reads the same."
- },
- "thrall-tailoring-1": {
-  "what": "person",
-  "note": "person of the northerner Slavic standard-bearer thrall (A hollow Slavic standard-bearer who mends old banners in silence and no longer hopes for much. a dust-brown wool blanket wrapped and pinned as a long hooded cloak to the ankles, its edges frayed and its ho): Both haunted former standard-bearers silently mending cloth."
- },
- "lore-1": {
-  "what": "person",
-  "note": "person of the westerner European dead-language scholar thrall (A brilliant European language scholar who deciphers dead scripts all night and forgets everything else. an oversized stained-ivory linen nightshirt-tunic falling loose to the shins, spattered with ink blue at the c): Sleepless brilliant scholar of dead languages, disheveled and absorbed"
- },
- "thrall-negotiation-1": {
-  "what": "person",
-  "note": "person of the southerner Indian spice-broker thrall (A soft-spoken Indian spice broker who agrees with everyone and always comes out ahead. long faded-turmeric high-collared merchant's coat to the knees, buttoned down the front with several frayed bu): Pleasant dealer agreeing with everybody and leaving richer, with brass hand scales"
- },
- "thrall-crafting-3": {
+ "animal-companion-1": {
   "what": "outfit",
-  "note": "outfit of the elf Elf basket-weaver thrall (A drowsy elf basket weaver who works at his own pace and lets no shouting bother him. a rumpled willow grey-green linen shirt, unfastened and sliding off both shoulders to show his bare chest and ): Same rumpled shirt slipped off both shoulders over bare chest and abs."
+  "note": "outfit of the elf Elf wolf-companion border walker (A silent elf border walker who travels with a grey wolf and needs no one else. a thick wolf-grey fur mantle, knee-length and sleeveless, hanging open over a bare chest and abs, a plain fros): Same silent ranger look: a long fur coat or mantle hanging open over a bare chest"
  },
- "thrall-lore-3": {
+ "dark-1": {
   "what": "person",
-  "note": "person of the westerner Roman scroll-hall philosopher (A wise old Roman philosopher who tends the scroll halls and enjoys every honest question. a heavy toga-white wool toga in deep layered folds over a loose, ankle-length sky-blue linen tunic with elbow ): Both wise old teachers answering every question with patience, scroll in hand."
+  "note": "person of the westerner European shadow marquis (An elegant European marquis who torments his enemies slowly and kisses their hands afterwards. a long ink-navy velvet court coat worn open over his bare chest and abs, bottle-emerald silk lining, silver la): Elegant noble sadist tender to tormented foes, open court robe over a bare chest"
  },
- "thrall-lore-4": {
-  "what": "outfit",
-  "note": "outfit of the northerner Nordic mead-hall barkeep thrall (A relaxed Nordic barkeep who pours strong mead and never loses his calm. a faded-black linen shirt strained tight across the chest and upper arms, pewter buttons pulling at the front,): Both barkeeps wear a faded black shirt strained tight over chest and arms, sleeves rolled up."
+ "firearm-1": {
+  "what": "person",
+  "note": "person of the westerner Roman siege gunner (A practical Roman siege gunner who spends powder carefully and lives without any regret. a plain blackened steel half-cuirass strapped tight over a dull red thick leather buff coat, the coat knee-len): Both are pragmatic gunners with a bronze hand cannon who spend powder coldly, without regret."
+ },
+ "holy-1": {
+  "what": "person",
+  "note": "person of the northerner Nordic healing-light giant (A mountain of a Nordic whose warm light mends wounds and calms frightened hearts. a wide ankle-length white wool robe hanging in heavy folds from huge shoulders, sunrise-gold stitching along t): Both are gentle giants whose warm light mends wounds and calms."
+ },
+ "thrall-doctor-5": {
+  "what": "person",
+  "note": "person of the northerner Nordic army-surgeon thrall (A frank Nordic army surgeon who treats the worst wounds first and speaks plainly to everyone. a fitted faded-oxblood linen shirt buttoned to the collarbones with steel-grey buttons, its sleeves cut off at): Ruthless war surgeons, plain-spoken and efficient, both in fitted tops with sleeves cut off at the shoulder."
  },
  "thrall-doctor-1": {
   "what": "person",
-  "note": "person of the northerner Nordic needle healer (A sarcastic Nordic needle healer who complains about every patient and cures them all. a deep aubergine cotton eastern healer's robe, open from the collar to the waist over his bare chest and abs, ): Both are grumbling needle healers who scold every patient yet cure them all."
+  "note": "person of the westerner European field-orderly thrall (A steady European field orderly who lifts the wounded with care and never leaves his ward. a plain sage-grey linen gown to the knees, frayed at the hem and patched in pale linen at one shoulder, sleeve): Both are steady, silent former army orderlies who carry stretchers and tend wounds unflinchingly."
  },
- "thrall-lore-2": {
+ "thrall-lore-4": {
   "what": "person",
-  "note": "person of the westerner European map-room curator (A precise European map keeper who redraws every coastline until each line is truly correct. a long pale-mint wool curator's coat falling straight to the calf, buttoned to a high collar with silver leaf-): Both are perfectionist map makers redrawing every line until correct."
+  "note": "person of the northerner Nordic mead-hall barkeep thrall (A relaxed Nordic barkeep who pours strong mead and never loses his calm. a faded-black linen shirt strained tight across the chest and upper arms, pewter buttons pulling at the front,): Both are cool, calm barkeepers in tight dark tops who pour drinks smoothly."
  },
- "survival-4": {
+ "thrall-roguery-4": {
   "what": "person",
-  "note": "person of the northerner Nordic veteran barley farmer (A grim old Nordic soldier who found peace in growing barley on quiet ground. a long storm-grey wolf-fur cloak closed at the shoulders with carved bone clasps, a loose barley-gold wool tun): Both ex-soldiers quietly retired, finding peace; borderline, but tone matches."
+  "note": "person of the westerner European miller's-man thrall (A bashful European miller's man who pours wine for Salon guests and tries very hard. a washed-peach linen wrap shirt crossed snugly over the chest and tied at the side of the waist, frayed sleeve): Same bashful humble working man serving Salon guests and trying very hard."
+ },
+ "unarmed-3": {
+  "what": "person",
+  "note": "person of the northerner Nordic fairground kick-fighter (A bouncing, cheerful Nordic fairground kick-fighter who greets every opponent warmly. a short-sleeved candy-pink wrap jacket with a woven spring-green diamond pattern, tied close across the chest ): Both are bouncing, cheerful kick-fighters who treat their opponents warmly."
+ },
+ "thrall-doctor-2": {
+  "what": "person",
+  "note": "person of the dragonkin Dragonkin bath-attendant thrall (A kind, easygoing dragonkin bathhouse attendant who scrubs every back gently and listens to every worry. snug steam-grey hemp shorts ending at mid-thigh, patched at one hip, on a knotted tan rope belt with nothing h): Both bathhouse scrubbers washing patients gently, bare chest in snug short trousers with scrub brush and tub."
+ },
+ "doctor-2": {
+  "what": "person",
+  "note": "person of the northerner Slavic bathhouse-masseur thrall (A bold Slavic bathhouse masseur who admires every guest openly and has wonderful hands. a long faded-peach cotton bath sheet, washed thin and frayed along its edge, draped like a toga over the left ): Both are flirtatious bathhouse masseurs who openly admire every guest they treat."
+ },
+ "thrall-athletics-2": {
+  "what": "person",
+  "note": "person of the westerner Roman marble-block carrier (A sunny, simple Roman who carries marble blocks all day and happily asks for bigger ones. completely bare chest and arms, broad tan leather lifting belt high on the waist with nothing hanging from it,): Both sunny stone haulers who happily ask for heavier loads"
+ },
+ "ranged-unorthodox-1": {
+  "what": "outfit",
+  "note": "outfit of the northerner Slavic court-astronomer thrall (A brilliant Slavic astronomer who charts the stars and explains them to anyone who listens. a loose ankle-length midnight-blue wool gown embroidered with small old-gold stars, many threads pulled loose,): Both wear long loose blue astronomer robes embroidered with small stars"
  },
  "athletics-2": {
-  "what": "outfit",
-  "note": "outfit of the westerner Roman discus champion (A joyful Roman discus champion who leaps, throws and cheers for both sides of the match. a light sleeveless lemon-yellow beach tunic, hip-length and hanging fully open over a bare chest and abs, its ): Same sleeveless lemon-yellow tunic open over bare chest, pink trim, loose trousers."
+  "what": "person",
+  "note": "person of the westerner Roman foot-racer thrall (A lively Roman foot racer who runs water to every worker with endless good cheer. a faded sky-blue racing loincloth with short side-slit panels and a frayed dull-gold hem, a narrow brown hide ): Both cheerful runners who carry water to others and love racing."
  }
 }

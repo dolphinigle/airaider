@@ -180,43 +180,43 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-5",
-  "name": "Orc salve-maker thrall",
-  "archetypeFamily": "yandere",
-  "twist": "A sweet, possessive orc salve maker who mixes soothing balms for one beloved soldier alone.",
-  "personality": "sweet, devoted, attentive, possessive, jealous",
-  "expression": "a soft, dreamy smile with an adoring, unblinking gaze",
-  "face": "a sweet, soft adult orc face with jade-green skin, a round face with full cheeks, a small upturned nose, a gentle rosebud mouth, small blunt tusks, long pointed ears, deep red eyes with heavy lashes under soft rounded brows, and long glossy black hair side-parted with no fringe, worn in two low tails tied with balm-green ribbons",
+  "name": "Orc potion-brewer thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "A prickly orc potion brewer who resents her captors yet brews careful remedies for the sick thralls.",
+  "personality": "prickly, proud, bitter, caring, meticulous",
+  "expression": "a sullen sidelong glare with a tight frown and a faint, unwilling blush",
+  "face": "a sharp, handsome adult orc face with slate grey-green skin, a firm jaw tapering to a neat chin, a straight nose with a slight bump at the bridge, a full lower lip pressed into a frown, two small neat white lower tusks, narrow green eyes under straight dark-silver brows, long pointed ears, and ash-silver hair in a blunt chin-length bob with a sharp side fringe slanting over one brow",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft careful hands, jade-green skin",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, firm forearms, slate grey-green skin",
   "mark": "",
-  "heightCm": 170,
+  "heightCm": 172,
   "clothingFamily": "uniform, body-hugging",
-  "clothingSubtype": "a fitted apothecary's dress with a bib apron",
-  "clothes": "a faded rosewood apothecary's dress cut close through the bodice and long sleeves, buttoned to the throat with small horn buttons, darned at the cuffs, the skirt fitted to the knee, a worn ivory bib apron smeared with balm-green salve, scuffed brown hide ankle boots; fully covered, the figure showing",
+  "clothingSubtype": "a fitted apothecary's coat-dress",
+  "clothes": "a faded verdigris apothecary's coat-dress cut close through the bust and waist, buttoned high to a stand collar with a row of dull rust-brown buttons, flaring slightly to the knee and stained with old potion splashes, sleeves rolled to mid-forearm over stained parchment linen cuffs, parchment patches sewn on both elbows, a narrow dull rust hide belt with empty vial loops, scuffed rust-brown hide ankle boots; forearms and calves show",
   "palette": [
    [
-    "faded rosewood",
-    "#9a6a6e"
+    "faded verdigris",
+    "#5f8577"
    ],
    [
-    "balm green",
-    "#8ea383"
+    "stained parchment",
+    "#d2c39c"
    ],
    [
-    "worn ivory",
-    "#d9d0bc"
+    "dull rust",
+    "#9a5a3e"
    ]
   ],
-  "kit": "a small clay pot of salve",
-  "variant": "salve pot",
-  "work": "Alchemy: mixing salves and balms in the alchemy workshop",
-  "disposition": "Obsessive",
-  "before": "A camp salve maker devoted to one soldier",
+  "kit": "a stoppered glass potion bottle of green remedy and a glass stirring rod",
+  "variant": "potion bottle and stirring rod",
+  "work": "Alchemy: brewing healing remedies in the alchemy lab",
+  "disposition": "Resentful",
+  "before": "A town apothecary's journeywoman who brewed fever draughts",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "very light",
-  "restraint": "A thin braided cord is knotted round her left wrist.",
-  "jobPiece": "a small clay pot of salve",
+  "restraint": "A thin plain rawhide cord collar is knotted at the side of her neck, with no chain or ring on it.",
+  "jobPiece": "a stoppered glass potion bottle",
   "keepsake": ""
  }
 ]

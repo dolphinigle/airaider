@@ -140,45 +140,46 @@
   "group": "thrall-artistry",
   "job": "Artistry (top skill of a thrall)",
   "id": "thrall-artistry-4",
-  "name": "Catkin fair-minstrel thrall",
-  "archetypeFamily": "innocent sweetheart",
-  "twist": "A shy, gentle catkin flute player who plays sweet tunes and blushes at every cheer.",
-  "personality": "shy, gentle, sweet-natured, eager to please",
-  "expression": "a small bashful smile and a warm blush, eyes glancing down",
-  "face": "a soft, round adult cream house cat face, short plush cream fur with faint apricot ticking on the brow, a broad white muzzle and chin, full rounded cheeks over a firm jaw, a small peach-pink nose, peach-pink inner ears on rounded upright ears, big hazel eyes under soft arched brows; a short crop of soft honey-blond curls growing out of his crown fur and sitting between his ears, the ears clear",
+  "name": "Catkin court-drummer thrall",
+  "archetypeFamily": "brainwashed",
+  "twist": "A calm catkin court drummer, conditioned long ago, who plays every rhythm with a fixed smile.",
+  "personality": "calm, obedient, tireless, eerily pleasant",
+  "expression": "a fixed, gentle smile with calm, faraway eyes",
+  "face": "a round, handsome adult blue-grey house cat face, soft dense slate fur, a white muzzle and chin, full plush cheeks, a short broad nose in dusky grey, neat white whiskers, rounded upright ears; a neat short-cropped head of darker charcoal-grey hair growing out of his crown fur, combed tidily back behind the ears; wide, pale green eyes with a still, glassy calm",
   "body": "musclegut",
-  "bodyText": "big soft-strong musclegut furry build, thick arms and broad shoulders, a full chest and big round firm belly in white fur, cream fur over the back, arms and thighs, a long plush cream tail",
+  "bodyText": "big musclegut furry build, thick strong arms and broad shoulders, a powerful chest over a big round belly, dense slate-grey fur with a white chest and belly and white paws, a long smooth slate tail",
   "mark": "",
-  "heightCm": 183,
-  "bulge": "none",
+  "heightCm": 186,
+  "bulge": "large",
   "clothingFamily": "non-revealing, body-hugging",
-  "clothingSubtype": "snug knitted minstrel tunic",
-  "clothes": "a snug faded moss-green knitted minstrel tunic to the upper thigh, stretched close over his broad chest and round belly, darned in cream yarn at one elbow, its round neck and cuffs edged in a faded peach knitted band, long sleeves pushed to the forearms; close darned cream wool hose with mismatched patches at the knees; worn soft moss-green cloth slippers",
+  "clothingSubtype": "fitted drummer's jacket",
+  "clothes": "a short, snug faded-teal wool drummer's jacket buttoned tight over his chest and round belly and ending at the waist, its rows of tarnished brass frogging across the front scuffed and bent, one sleeve patched at the elbow, the seams straining over his thick arms; fitted stained-buff wool breeches to the knee, worn thin at the thighs, on a plain dark hide belt with nothing hanging from it; scuffed buff stockings and worn grey hide shoes",
   "palette": [
    [
-    "faded moss",
-    "#6f7a55"
+    "faded teal",
+    "#4f7a7a"
    ],
    [
-    "darned cream",
-    "#d4c9ac"
+    "tarnished brass",
+    "#9d8448"
    ],
    [
-    "faded peach",
-    "#c69378"
+    "stained buff",
+    "#bcab88"
    ]
   ],
-  "kit": "a plain wooden transverse flute with a faded peach cord wound round one end",
-  "variant": "wooden transverse flute",
-  "work": "Artistry: plays gentle flute tunes for the camp at meals and evenings",
-  "disposition": "Shy",
-  "before": "A wandering minstrel who played at village fairs",
+  "kit": "a small round hand drum with a goatskin head and a faded teal-painted wooden rim",
+  "variant": "small goatskin hand drum",
+  "work": "Artistry: drums steady marching and dancing rhythms for the camp's evening performances",
+  "disposition": "Brainwashed",
+  "before": "A drummer in a duke's court band",
   "clothesKind": "worn-out",
   "ragsCut": "",
   "restraintWeight": "middle",
-  "restraint": "Rough rawhide cuffs tied with cord sit snug on both thick wrists, joined by a slack length of rope, and a thin hammered iron collar rings his neck, its front smooth and plain all the way round.",
-  "jobPiece": "a wooden transverse flute",
-  "keepsake": ""
+  "restraint": "Rough dark iron manacles close snugly round both thick furry wrists, joined by a long sagging iron chain.",
+  "jobPiece": "a small goatskin hand drum",
+  "keepsake": "",
+  "lowerGarment": "fitted stained-buff wool breeches to the knee"
  },
  {
   "kind": "thrall",

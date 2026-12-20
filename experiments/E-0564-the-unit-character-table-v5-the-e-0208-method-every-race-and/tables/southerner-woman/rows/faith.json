@@ -82,39 +82,39 @@
   "group": "faith",
   "job": "Faith (Spirit fighting style)",
   "id": "faith-3",
-  "name": "Mediterranean temple guard",
-  "archetypeFamily": "blind loyalist",
-  "twist": "A devoted Mediterranean temple guard who follows her high priestess's every word without a doubt.",
-  "personality": "devoted, earnest, unquestioning, gentle, brave",
-  "expression": "a soft devoted smile, wide steady green eyes",
-  "face": "a Mediterranean face, light olive skin, a straight classical nose, full rounded lips, dark straight brows, soft dimpled cheeks and a rounded chin, clear green eyes, long dark-brown hair drawn up in a high tail bound with a trailing cobalt ribbon",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive bare shoulders, arms and one bare side from ribs to hip",
+  "name": "Mediterranean reliquary bearer",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Mediterranean reliquary bearer who carries her shrine's silver censer into battle and prays for everyone.",
+  "personality": "gentle, devoted, warm, brave, kind",
+  "expression": "a soft warm smile, eyes gentle and kind",
+  "face": "a Mediterranean face, smooth olive skin, a gently aquiline nose, full dark brows, long lashes over soft warm-brown eyes, full rosy lips, a small beauty mark above her lip, glossy black hair in a thick crown braid wound around her head",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; olive throat, face and hands",
   "mark": "",
-  "heightCm": 171,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "sleeveless chiton with side cutout",
-  "clothes": "a deep crimson linen chiton pinned at both shoulders with small bronze discs, arms bare, cinched under the bust with a crossed laurel-green cord, cut open down one side from the ribs to the hip over bare olive skin, the knee-length skirt slit to mid-thigh over pale-gold linen shorts, pale-gold-laced bronze-studded sandals",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted cassock-gown",
+  "clothes": "black-plum wool cassock-gown with a high round collar, a single row of pale silver buttons from throat to hem, cut close over the bust and waist and flaring to the ankle, long narrow sleeves with pale-silver-buttoned cuffs, an apricot-gold cord girdle knotted low at one hip with tasselled ends, soft black leather boots",
   "palette": [
    [
-    "deep crimson",
-    "#8a1c2c"
+    "black plum",
+    "#3a1d33"
    ],
    [
-    "laurel green",
-    "#6a8a3a"
+    "pale silver",
+    "#d0d3d8"
    ],
    [
-    "pale gold",
-    "#e8d48a"
+    "apricot gold",
+    "#e8a85c"
    ]
   ],
-  "kit": "a pierced bronze reliquary lantern on a short chain glowing with warm devotional light, and a short leaf-bladed spear",
-  "variant": "reliquary lantern and short spear",
-  "work": "Lore: curator who keeps and catalogues the relics in the camp's archive hall",
+  "kit": "a pale silver reliquary censer on a long chain, softly smoking with incense",
+  "variant": "reliquary censer on a chain",
+  "work": "Doctor: tends the wounded in the infirmary",
   "heritage": "mediterranean",
   "skin": "olive",
-  "dress": "southern"
+  "dress": "western"
  },
  {
   "kind": "merc",

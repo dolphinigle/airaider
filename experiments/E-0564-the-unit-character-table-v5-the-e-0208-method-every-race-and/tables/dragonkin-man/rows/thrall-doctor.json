@@ -50,46 +50,46 @@
   "group": "thrall-doctor",
   "job": "Doctor (top skill of a thrall)",
   "id": "thrall-doctor-2",
-  "name": "Dragonkin bath-attendant thrall",
-  "archetypeFamily": "nice guy",
-  "twist": "A kind, easygoing dragonkin bathhouse attendant who scrubs every back gently and listens to every worry.",
-  "personality": "kind, easygoing, patient, loyal",
-  "expression": "a warm, soft smile, attentive brown eyes",
-  "face": "a big friendly adult dragon's face with warm honey-amber scales and a cream muzzle and throat, a short deep rounded snout, broad soft jaw, darker amber bands across the cheeks, a smooth gentle brow, soft brown eyes, short pale ivory horns curling back in a tight ram-like curl; no head hair: smooth amber scales over his crown between the horns",
+  "name": "Dragonkin army-medic thrall",
+  "archetypeFamily": "blind loyalist",
+  "twist": "A faithful dragonkin army medic who served one general for years and obeys his master without question.",
+  "personality": "faithful, obedient, steady, earnest, gentle-handed",
+  "expression": "an earnest, attentive gaze with a small ready nod, waiting for the next order",
+  "face": "an adult dragon's face with deep glossy bronze scales and a cream lower jaw and throat, a broad blunt snout, heavy rounded cheeks, a thick soft jaw, a short row of rounded spikes along the chin, short tightly curled ram-like bronze horns, warm earnest amber eyes with slit pupils; no head hair: smooth bronze scales over his crown between the horns",
   "body": "bear",
-  "bodyText": "big bear build, broad heavy shoulders, thick strong arms, a full round belly over solid muscle, heavy thighs; warm honey-amber scales all over, cream scaled chest and belly, a thick amber tail with a cream underside",
+  "bodyText": "big heavy bear build, broad thick shoulders, strong heavy arms, a full rounded chest over a big round belly, thick sturdy thighs; deep glossy bronze scales all over, a cream scaled chest and belly, a thick bronze tail with a cream underside",
   "mark": "",
-  "heightCm": 187,
+  "heightCm": 188,
   "bulge": "large",
   "clothingFamily": "",
   "clothingSubtype": "",
-  "clothes": "snug steam-grey hemp shorts ending at mid-thigh, patched at one hip, on a knotted tan rope belt with nothing hanging from it, a soap-white cloth wrapped round his right wrist, his scaled chest, belly, arms and legs bare, bare clawed feet",
+  "clothes": "a torn sleeveless field-hospital smock in faded army grey, slit open down the chest from collar to hem to show his cream scaled chest and the top of his belly, its ragged hem ending at the waist, bandage-linen stitching along the frayed armholes, snug patched army-grey wool trousers with bandage-linen patches at both knees, a plain rope belt with nothing hanging from it, bare clawed feet",
   "palette": [
    [
-    "steam grey",
-    "#8e8c86"
+    "faded army grey",
+    "#7c7f78"
    ],
    [
-    "rope tan",
-    "#b49f78"
+    "bandage linen",
+    "#cfc6ae"
    ],
    [
-    "soap white",
-    "#d6d0c2"
+    "faded red",
+    "#9a4a3e"
    ]
   ],
-  "kit": "a wooden bath bucket and a coarse scrubbing brush",
-  "variant": "bucket and scrubbing brush",
-  "work": "Doctor: bathes and scrubs the patients in the bathhouse",
-  "disposition": "Devoted",
-  "before": "An attendant at a lord's spa town bathhouse",
+  "kit": "a thick roll of clean linen bandages",
+  "variant": "linen bandage roll",
+  "work": "Doctor: dresses and binds wounds in the infirmary",
+  "disposition": "Blind loyalty",
+  "before": "An army medic who served one general for years",
   "clothesKind": "rags",
-  "ragsCut": "bare",
+  "ragsCut": "open",
   "restraintWeight": "very light",
-  "restraint": "A narrow rawhide band tied snugly round his thick left upper arm, pressing lightly into the muscle.",
-  "jobPiece": "a wooden bath bucket and scrubbing brush",
-  "keepsake": "",
-  "lowerGarment": "snug steam-grey hemp shorts"
+  "restraint": "A thin braided rawhide cord collar sits snug round his thick neck, its front smooth and plain all the way round.",
+  "jobPiece": "a roll of linen bandages",
+  "keepsake": "a faded red general's armband tied round his left upper arm",
+  "lowerGarment": "snug patched army-grey wool trousers"
  },
  {
   "kind": "thrall",

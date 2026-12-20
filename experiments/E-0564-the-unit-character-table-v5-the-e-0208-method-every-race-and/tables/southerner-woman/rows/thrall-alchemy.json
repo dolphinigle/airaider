@@ -98,47 +98,47 @@
   "group": "thrall-alchemy",
   "job": "Alchemy (top skill of a thrall)",
   "id": "thrall-alchemy-3",
-  "name": "Tribal salve-brewer thrall",
-  "archetypeFamily": "haunted veteran",
-  "twist": "A hollow Tribal war-poison brewer who now makes only burn salve and rarely looks up.",
-  "personality": "hollow, quiet, careful, remorseful, gentle-handed",
-  "expression": "downcast hollow eyes, a still, tired mouth",
-  "face": "a Tribal face: deep brown skin, a long narrow face with sharp high cheekbones, a broad flat nose, hollow dark eyes under heavy lids, long loose braids falling from under a lowered cowl",
-  "body": "slender",
-  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; long deep brown hands and forearms",
+  "name": "Tribal soap-boiler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A lively Tribal soap boiler who stirs the ash-soap pots tirelessly and cheers up the workroom.",
+  "personality": "lively, tireless, warm, loud, hopeful",
+  "expression": "a wide bright grin, eyes shining",
+  "face": "a Tribal face with deep brown skin, a broad soft nose, full lips, a strong rounded chin and softly arched brows; bright dark eyes; short springy black coils cut close in a rounded crop, held back from the brow by a tangerine cord tied at the side",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a deep brown bare midriff and strong deep brown legs",
   "mark": "",
-  "heightCm": 177,
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a long smoke-grey robe falling to the ankles with a plain cowl draped at the neck, wide ash sleeves pushed up, a faded ochre cord tied at the waist",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "back-tied crop top with a short wrapped hide skirt",
+  "clothes": "a faded tangerine cloth crop top cut above the ribs and knotted at the back, bare shoulders and midriff, a short wrapped hide-tan skirt to mid-thigh tied at one hip over plain fitted shorts, a frayed soap-stained cloth apron strip hanging at the front, bare legs and feet",
   "palette": [
    [
-    "smoke grey",
-    "#6c6a67"
+    "faded tangerine",
+    "#d0844a"
    ],
    [
-    "ash",
-    "#8a857d"
+    "hide tan",
+    "#957454"
    ],
    [
-    "faded ochre",
-    "#a88550"
+    "seed red",
+    "#a8402f"
    ]
   ],
-  "kit": "a small lidded clay salve pot",
-  "variant": "clay salve pot",
-  "work": "Alchemy: brews burn salve in the workshop",
+  "kit": "a long wooden soap paddle",
+  "variant": "soap paddle",
+  "work": "Alchemy: boiling and stirring ash soap in the workroom",
   "heritage": "tribal",
   "skin": "brown",
   "dress": "southern",
-  "disposition": "Broken will",
-  "before": "A war band's poison brewer for its arrowheads",
-  "clothesKind": "rags",
-  "ragsCut": "covered",
-  "restraintWeight": "middle",
-  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a riveted iron collar with a length of broken chain hanging from its front.",
-  "jobPiece": "a clay salve pot",
-  "keepsake": ""
+  "disposition": "Earnest worker",
+  "before": "Boiled ash soap for her village market",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough rawhide cuffs tied with cord round each wrist, no chain between them.",
+  "jobPiece": "a long wooden soap paddle",
+  "keepsake": "a string of red seed beads round one ankle"
  },
  {
   "kind": "thrall",

@@ -145,47 +145,47 @@
   "group": "thrall-nature",
   "job": "Nature (top skill of a thrall)",
   "id": "thrall-nature-4",
-  "name": "Indian jasmine-garden heiress thrall",
-  "archetypeFamily": "ojou-sama",
-  "twist": "A proud Indian jasmine-garden heiress who waters the beds with unbroken dignity.",
-  "personality": "proud, dignified, refined, composed, quietly stubborn",
-  "expression": "chin high, a cool level gaze",
-  "face": "an Indian face with warm tanned skin, a waist-long black braid threaded with old gold, large dark brown almond eyes, arched brows, a fine high-bridged nose and full lips",
-  "body": "voluptuous",
-  "bodyText": "a very full bust, wide hips, soft strong thighs, a tanned bare midriff and smooth tanned shoulders",
+  "name": "Indian tea-picker thrall",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Indian tea picker who plucks the high terraces quietly and warms slowly to her crew.",
+  "personality": "shy, quiet, gentle, patient, warm once trusted",
+  "expression": "a small hesitant smile, a faint blush, eyes glancing down",
+  "face": "an Indian face with warm brown skin, soft round cheeks, large gentle dark eyes under thick soft brows, a small rounded nose, a soft full mouth and a faintly dimpled chin; soft black waves to the shoulder tucked behind her ears under a frayed linen headcloth tied back over the crown, a faded marigold ribbon in her hair",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm brown arms and throat",
   "mark": "",
-  "heightCm": 166,
-  "clothingFamily": "revealing",
-  "clothingSubtype": "midriff top over full-length bottoms: sari and short choli",
-  "clothes": "a faded marigold silk sari draped low on the hips and over one shoulder, a fitted short dusty plum choli baring the midriff, old gold border on the pleats, the hem torn and frayed",
+  "heightCm": 162,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded leaf-green cotton smock falling to the shins with a modest round neck and elbow sleeves, gathered at the waist by a narrow undyed linen cord so it shows her curves, frayed at the hem and patched on one sleeve, a frayed undyed linen headcloth tied back over her hair, bare feet",
   "palette": [
    [
+    "faded leaf green",
+    "#6d8358"
+   ],
+   [
+    "undyed linen",
+    "#d6cbb1"
+   ],
+   [
     "faded marigold",
-    "#d39a3a"
-   ],
-   [
-    "dusty plum",
-    "#7d4a63"
-   ],
-   [
-    "old gold",
-    "#b8954a"
+    "#c98b3e"
    ]
   ],
-  "kit": "a dented brass watering pot",
-  "variant": "brass watering pot",
-  "work": "Nature: watering and tending flower beds in the garden",
+  "kit": "a wicker tea basket of fresh green leaves",
+  "variant": "tea basket",
+  "work": "Nature: picking and drying tea leaves in the garden",
   "heritage": "indian",
-  "skin": "tanned",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Captured noble",
-  "before": "Heiress of a famous jasmine garden estate",
-  "clothesKind": "worn-out",
-  "ragsCut": "",
-  "restraintWeight": "heavy",
-  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, a hinged iron collar sits at her throat with its front smooth and plain all the way round, and iron fetters close round both ankles.",
-  "jobPiece": "a brass watering pot",
-  "keepsake": "a gold-thread hair ribbon woven into her braid"
+  "disposition": "Shy",
+  "before": "Picked tea leaves on hillside terraces",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wicker tea basket",
+  "keepsake": "a faded marigold hair ribbon"
  },
  {
   "kind": "thrall",

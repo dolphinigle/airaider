@@ -40,36 +40,36 @@
   "group": "draconic",
   "job": "Draconic (Spirit fighting style)",
   "id": "draconic-2",
-  "name": "Orc cloud-dragon dreamer",
-  "archetypeFamily": "airhead",
-  "twist": "A sunny, dreamy orc who floats through battle beside a sleepy cloud dragon spirit.",
-  "personality": "sunny, dreamy, gentle, trusting, easily distracted",
-  "expression": "soft half-lidded gaze, a faint smile",
-  "face": "a gentle oval adult orc face with light mint-green skin, a small pointed chin, a slim upturned nose and soft full lips; a light dusting of darker green freckles over the cheeks; small neat ivory tusks; long pointed ears with tiny cream pearl studs; wide dreamy cornflower-blue eyes under fine lavender brows; long fluffy lavender waves to the waist, loose and parted to one side, with one thin braid woven in at the temple",
+  "name": "Orc dragon-bonded veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim, steady orc veteran who fights beside an old grey dragon spirit and speaks little.",
+  "personality": "grim, steady, loyal, reserved, quietly gentle",
+  "expression": "steady, guarded amber gaze, mouth set in a firm line",
+  "face": "a striking, strong-boned adult orc face with sage-green skin, a broad smooth brow, wide-set amber eyes under dark level brows, a strong straight nose and full, firm lips; two short upturned ivory tusks; long pointed ears with a single plain bronze cuff on each; dark brown hair streaked with silver at the front, swept back from the brow into one long, loose low braid that falls past the waist",
   "body": "curvy",
-  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips, soft rounded arms and shoulders, light mint-green skin",
+  "bodyText": "a tall hourglass figure with a full bust, a clear waist and round hips, strong rounded shoulders and firm arms, sage-green skin",
   "mark": "",
-  "heightCm": 172,
+  "heightCm": 182,
   "clothingFamily": "revealing",
-  "clothingSubtype": "wrap dress with a cleavage window",
-  "clothes": "a lavender cotton-silk wrap dress fitted through the bodice and waist, crossed at the neck over a small oval cleavage window edged in butter-cream lace, cinched with a wide butter-cream sash tied in a soft bow at the side; long sheer dream-mint sleeves split open from shoulder to wrist and gathered at the cuffs; the skirt falls to mid-calf and wraps open at one side to mid-thigh; soft butter-cream slippers; bare shoulders through the split sleeves",
+  "clothingSubtype": "robe-dress with a cleavage window and thigh slit",
+  "clothes": "a sleeveless charcoal-teal robe-dress with a high standing collar edged in old gold and a diamond-shaped cleavage window, fitted through the waist and falling to the ankle, slit up one side to mid-thigh; a wide dragon-rose cloth sash wound twice around the waist, close dragon-rose wool breeches under the skirt, soft old-gold leather boots to the knee; bare arms, the cleavage window and one thigh show",
   "palette": [
    [
-    "dream mint",
-    "#9fe3c6"
+    "charcoal teal",
+    "#263d3f"
    ],
    [
-    "lavender",
-    "#8a6fbf"
+    "dragon rose",
+    "#c0566a"
    ],
    [
-    "butter cream",
-    "#fbefc6"
+    "old gold",
+    "#b8892e"
    ]
   ],
-  "kit": "a fox-sized cloud dragon spirit of soft white mist with drooping sleepy eyelids and a long wispy tail",
-  "variant": "cloud dragon spirit",
-  "work": "Nature: weeds and waters the mint and chamomile beds in the garden"
+  "kit": "a lean, large-hound-sized old grey dragon spirit of drifting ash-grey light with torn, scar-crossed wings and a blunted horn, and a plain bronze armlet bearing its scale pattern",
+  "variant": "scar-winged old dragon spirit",
+  "work": "Crafting: twists and lays hemp rope at the ropewalk"
  },
  {
   "kind": "merc",

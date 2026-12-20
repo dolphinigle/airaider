@@ -95,46 +95,46 @@
   "group": "thrall-intimidation",
   "job": "Intimidation (top skill of a thrall)",
   "id": "thrall-intimidation-3",
-  "name": "Orc pit-fighter thrall",
-  "archetypeFamily": "berserker",
-  "twist": "A brooding orc pit fighter who trains new fighters hard and barely holds back his red temper.",
-  "personality": "brooding, fierce, hot-tempered, hard, intense",
-  "expression": "a low, menacing glare, jaw clenched, tusks bared",
-  "face": "a heavy, brooding adult orc face with dark pine-green skin, a thick jutting brow, a broad flat nose and a wide jaw under a thick short black beard; long heavy ivory tusks; a shaved head with a long black topknot bound in a rawhide tie; pointed ears; deep-set red-brown eyes",
+  "name": "Orc fortress-gaoler thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold, calculating orc, once a fortress gaoler, who keeps new captives in line without wasted words.",
+  "personality": "cold, calculating, terse, patient, unsentimental",
+  "expression": "a flat, unblinking stare, mouth set hard and level",
+  "face": "a heavy, hard-set handsome adult orc face with deep grey-green skin, a thick brow, a broad blunt nose, wide solid cheeks and a heavy clean-shaven jaw; large lower tusks jutting up past the upper lip; thick black hair cut in a blunt straight fringe across the brow and squared off at the nape; flat steel-grey eyes, the left one scarred half-closed by a pale old cut through brow and lid",
   "body": "musclegut",
-  "bodyText": "big muscles with a big round belly, a heavy chest and thick arms, dark pine-green skin, a long pale scar across the left shoulder and back",
-  "mark": "body scar: a long pale gash across his left shoulder and back",
-  "heightCm": 188,
-  "bulge": "large",
-  "clothingFamily": "",
-  "clothingSubtype": "",
-  "clothes": "a snug rust-brown hide breechclout torn at one hip, held by a plain grey rope belt with nothing hanging from it; chest, belly, legs and feet bare",
+  "bodyText": "big muscles with a big round belly, a heavy chest, thick neck and thick forearms, deep grey-green skin",
+  "mark": "eye: left eye scarred half-closed by a pale old cut through brow and lid",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "gaoler's coat, worn out",
+  "clothes": "a faded gaol-blue wool gaoler's coat, single-breasted and buttoned to the chest with dull pewter buttons, two of them missing, falling to the knee and drawn tight over the round belly, scuffed-grey patches stitched at both elbows, sleeves rolled to the forearm; loose scuffed-grey wool trousers frayed at the hem; worn black hide boots",
   "palette": [
    [
-    "rust hide",
-    "#7a4a34"
+    "faded gaol blue",
+    "#4f5d6e"
    ],
    [
-    "rope grey",
-    "#8f8879"
+    "scuffed grey",
+    "#7c7a76"
    ],
    [
-    "dried mud",
-    "#5a4a3c"
+    "rust red",
+    "#8e4a3c"
    ]
   ],
-  "kit": "a padded wooden training club wrapped in worn cloth",
-  "variant": "padded training club",
-  "work": "Intimidation: trains new fighters in the Training Pit",
-  "disposition": "Menacing",
-  "before": "An arena pit fighter feared for his rages",
-  "clothesKind": "rags",
-  "ragsCut": "bare",
+  "kit": "a long iron prod with a blunt rounded cap",
+  "variant": "blunt iron prod",
+  "work": "Intimidation: the thrall master's hand, keeping new captives orderly and quiet",
+  "disposition": "Cold",
+  "before": "A fortress gaoler who kept the deepest cells",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
   "restraintWeight": "heavy",
-  "restraint": "Rough hemp rope wound in tight coils round his bare chest, his muscle swelling between the coils, a riveted dark iron collar, its front smooth and plain all the way round, and a rough dark iron fetter on each ankle joined by a short chain.",
-  "jobPiece": "a padded wooden training club",
-  "keepsake": "",
-  "lowerGarment": "a snug rust-brown hide breechclout torn at one hip"
+  "restraint": "A rough dark riveted iron collar, its front smooth and plain all the way round, with a short heavy chain running down from it to a rough iron manacle on his left wrist and another to a rough iron manacle on his right wrist, the cuffs biting into his thick forearms, and rough iron fetters on both ankles joined by a short chain.",
+  "jobPiece": "a long iron prod",
+  "keepsake": "a faded rust-red cloth band tied round his left upper arm",
+  "lowerGarment": ""
  },
  {
   "kind": "thrall",

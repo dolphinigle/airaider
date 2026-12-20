@@ -145,45 +145,45 @@
   "group": "thrall-ranged",
   "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
   "id": "thrall-ranged-4",
-  "name": "Indian court archer thrall",
-  "archetypeFamily": "lusty",
-  "twist": "A flushed, laughing Indian archer who flirts with the crowd before every shot.",
-  "personality": "flirtatious, bold, merry, confident",
-  "expression": "flushed cheeks, a wide laughing smile, one eyebrow raised",
-  "face": "an Indian face, warm tanned skin, long black hair in a high tail tied with a coral ribbon, flushed dark eyes lined with kohl, a fine straight nose with a small gold stud, full laughing lips, blushing cheeks",
+  "name": "Indian palace-archer thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady Indian palace archer who shoots in calm silence and endures every arena bout.",
+  "personality": "steady, patient, silent, enduring",
+  "expression": "a level, composed gaze, mouth set firm",
+  "face": "an Indian face with deep brown skin, a high-bridged nose, strong straight dark brows, full lips and a small firm chin, steady dark brown eyes, black hair in a long low braid wound with ochre cord",
   "body": "curvy",
-  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a bare tanned midriff",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, deep brown shoulders, midriff and strong thighs",
   "mark": "",
-  "heightCm": 165,
+  "heightCm": 168,
   "clothingFamily": "skimpy",
-  "clothingSubtype": "crop top with a short skirt",
-  "clothes": "a faded parrot-green archer's choli cropped above the ribs with frayed old-gold trim, a short pleated parrot-green skirt over coral shorts, a coral sash at the hip, a hide arm guard on one forearm",
+  "clothingSubtype": "cropped archer's choli with a short wrapped dhoti",
+  "clothes": "a faded peacock-teal cotton archer's choli with short sleeves, fitted and cropped high above the ribs, bare deep brown midriff, a frayed washed-ochre dhoti wrapped short to mid-thigh and tucked at the waist, a scuffed brown hide arm guard laced on the left forearm, bare feet",
   "palette": [
    [
-    "faded parrot",
-    "#5f8c4f"
+    "faded peacock",
+    "#3e7a80"
    ],
    [
-    "old gold",
-    "#b99a50"
+    "washed ochre",
+    "#b38a48"
    ],
    [
-    "coral",
-    "#cf7f6a"
+    "hide",
+    "#7d5f45"
    ]
   ],
-  "kit": "a tall bamboo longbow wrapped with coral cord and a quiver of red-fletched arrows",
+  "kit": "a tall bamboo longbow and a cane quiver of fletched arrows at the hip",
   "variant": "bamboo longbow",
-  "work": "Ranged: archery for show in the arena",
+  "work": "Ranged: gladiator archery drills and bouts in the arena",
   "heritage": "indian",
-  "skin": "tanned",
+  "skin": "brown",
   "dress": "southern",
-  "disposition": "Charmer",
-  "before": "A court archer who performed at royal hunts",
+  "disposition": "Enduring",
+  "before": "A guard archer at a princely palace",
   "clothesKind": "worn-out",
   "ragsCut": "",
-  "restraintWeight": "none",
-  "restraint": "none",
+  "restraintWeight": "middle",
+  "restraint": "Rough hemp rope wound round both wrists with a short slack length between them, and a thin hammered dark iron ring collar at her throat, its front smooth and plain all the way round.",
   "jobPiece": "a bamboo longbow",
   "keepsake": ""
  },
