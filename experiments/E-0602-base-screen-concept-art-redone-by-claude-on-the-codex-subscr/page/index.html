@@ -223,6 +223,39 @@ const ROUNDS = [
     brief: ['Stairs, never ladders: no climbing animation (pt 1853)', 'Two ways, as you named them: foreground flights like v5, or a tiny stair room the merc vanishes into, like a lift (pt 1853)', 'Decorations are v5\'s catalogue pieces standing on the corridor\'s front edge in front of the walkers: a potted palm, a hero bust, a weapon rack, a treasure chest, a lemon tree (pt 1853)'],
     ask: ['Foreground stairs (A) or a stair room (B)?', 'Do the decorations read as placed pieces on the corridors?'],
   },
+  {
+    id: 'final-merc', name: 'Final: merc company',
+    pics: [
+      { f: 'M1', t: 'T1: spring', q: 'T1: logs, shingle roofs; 5 rooms up, 1 below; spring.' },
+      { f: 'M2', t: 'T2: summer', q: 'T2: timber framing and plaster, terracotta roofs; 9 up, 2 below; summer.' },
+      { f: 'M3', t: 'T3: autumn', q: 'T3: dressed stone, round arches, slate roofs; 13 up, 4 below; autumn.' },
+      { f: 'M4', t: 'T4: winter', q: 'T4: carved stone, dark wood and gold, gilded slate roofs; 18 up, 8 below; winter.' },
+    ],
+    brief: ['Mercenaries only, red banners with a gold wolf.', 'The facade, roofs and Gate follow the tier; the fort grows with it (mine); one season a tier (my lean, pt 1857)', 'One art set for all three companies: only the buildings and people differ (pt 1846)', 'Foreground stairs on every storey link (pt 1856); v5 decorations on the corridors, more each tier'],
+    ask: ['Is this the finished look of the base?', 'Does the company read from the buildings and people alone?', 'Do T1 to T4 read as one company growing?'],
+  },
+  {
+    id: 'final-thrall', name: 'Final: thrall company',
+    pics: [
+      { f: 'T1', t: 'T1: spring', q: 'T1: logs, shingle roofs; 5 rooms up, 1 below; spring.' },
+      { f: 'T2', t: 'T2: summer', q: 'T2: timber framing and plaster, terracotta roofs; 9 up, 2 below; summer.' },
+      { f: 'T3', t: 'T3: autumn', q: 'T3: dressed stone, round arches, slate roofs; 13 up, 4 below; autumn.' },
+      { f: 'T4', t: 'T4: winter', q: 'T4: carved stone, dark wood and gold, gilded slate roofs; 18 up, 8 below; winter.' },
+    ],
+    brief: ['Thralls do the work, a few merc overseers in the War Room, Watchtower and Pillory Hall; prisons below; black banners with a white bull, iron grilles on some windows.', 'The facade, roofs and Gate follow the tier; the fort grows with it (mine); one season a tier (my lean, pt 1857)', 'One art set for all three companies: only the buildings and people differ (pt 1846)', 'Foreground stairs on every storey link (pt 1856); v5 decorations on the corridors, more each tier'],
+    ask: ['Is this the finished look of the base?', 'Does the company read from the buildings and people alone?', 'Do T1 to T4 read as one company growing?'],
+  },
+  {
+    id: 'final-mixed', name: 'Final: mixed company',
+    pics: [
+      { f: 'X1', t: 'T1: spring', q: 'T1: logs, shingle roofs; 5 rooms up, 1 below; spring.' },
+      { f: 'X2', t: 'T2: summer', q: 'T2: timber framing and plaster, terracotta roofs; 9 up, 2 below; summer.' },
+      { f: 'X3', t: 'T3: autumn', q: 'T3: dressed stone, round arches, slate roofs; 13 up, 4 below; autumn.' },
+      { f: 'X4', t: 'T4: winter', q: 'T4: carved stone, dark wood and gold, gilded slate roofs; 18 up, 8 below; winter.' },
+    ],
+    brief: ['Mostly mercs; thralls in the Kitchen, Laundry, Smithy and Mine; prisons below; blue banners with a silver stag.', 'The facade, roofs and Gate follow the tier; the fort grows with it (mine); one season a tier (my lean, pt 1857)', 'One art set for all three companies: only the buildings and people differ (pt 1846)', 'Foreground stairs on every storey link (pt 1856); v5 decorations on the corridors, more each tier'],
+    ask: ['Is this the finished look of the base?', 'Does the company read from the buildings and people alone?', 'Do T1 to T4 read as one company growing?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
