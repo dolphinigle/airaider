@@ -220,7 +220,8 @@ function buildTree(name: string): NodeDef[] {
     const copyTiers = (j.max == null ? P.base.slotCopyTiers : slotTiers(name, j, j.max)) // D-1066 (the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..."): an unlimited slot's copies by P.base.slotCopyTiers, every further one at its last (T5 not made yet)
       .map(t => (j.kind === 'worker' ? Math.max(t, P.base.placeTier[name] ?? 1) : t));
     // D-1122 (D-1103 point 352): the Embassy's unlimited Job is capped at half the factions in workers (priced as any unlimited Job's copies)
-    const max = j.max == null ? (name === EMBASSY ? Math.floor(FAVOUR_KEYS.length * P.factions.workerShare) - initial : null) : j.max - initial;
+    // D-1103 point 1834: an unlimited Job stops at P.base.workerCap places (the Control buildings excepted), priced as before
+    const max = j.max == null ? (name === EMBASSY ? Math.floor(FAVOUR_KEYS.length * P.factions.workerShare) - initial : def.base.text === 'Control' ? null : P.base.workerCap - initial) : j.max - initial;
     out.push({ id: `slot${k}`, label: `${j.name} slot`, kind: 'slot', tier: copyTiers[0] ?? 1, parent: tierParent(copyTiers[0] ?? 1), max, job: k, copyTiers });
   });
   const need = NEED_OF[name];

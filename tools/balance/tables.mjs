@@ -43,7 +43,7 @@ export const BLOCKS = {
     '',
     md(['Anchor Lv', 'Relic from', 'Its value (gold)', 'Value star', 'Value bonus (the share divides by it)'], [11, 16, 21].map(L => { const v = D.relicValue(L); return [L, v.fromLoot ? 'the weekly quest\'s relic Unknown' : 'the ladder', f(v.value, 0), `${v.star}★`, `x${f(v.bonus, 2)}`]; })),
     '',
-    md(['Broker\'s Hall (FT-109) at Lv', 'Merc WP', 'Average weekly captive (gold)', 'Its training (weeks of one Handler, toggles at their net)', 'On screen, toggles on (weeks)', 'No toggles (weeks)', 'A Handler\'s toggle goods (WP a week)', 'S (gold)', 'Asked star\'s price', 'Team share of a job: no side quests', 'One every 4 weeks', 'Every 2', 'Every week (harder)', 'A quest after its losses'], lo.hall.map(h => [h.L, f(h.wp), f(h.avg, 0), f(h.weeks), f(h.weeksOn), f(h.weeksBare), f(h.bill), f(h.S, 0), h.ask, f(h.none, 2), f(h.every4, 2), f(h.every2, 2), f(h.every1, 2), f(h.quest, 2)])),
+    md(['Broker\'s Hall (FT-109) at Lv', 'Captive Market merc (WP, no toggles)', 'Handler, toggles on (WP)', 'Average weekly captive (gold)', 'Its training (weeks of one Handler)', 'A Handler\'s toggle goods (WP a week)', 'S (gold)', 'Asked star\'s price', 'Team share of a job: no side quests', 'One every 4 weeks', 'Every 2', 'Every week (harder)', 'A quest after its losses'], lo.hall.map(h => [h.L, f(h.bare), f(h.gross), f(h.avg, 0), f(h.weeks), f(h.bill), f(h.S, 0), h.ask, f(h.none, 2), f(h.every4, 2), f(h.every2, 2), f(h.every1, 2), f(h.quest, 2)])),
     '',
     md(['Inn / Captive Market at Lv', 'One worker\'s base WP', 'Effectiveness (whole, toggles on, as shown)', 'Ticket IR = k x WP x E'], lo.innIr.map(x => [x.L, f(x.b), pct(x.E), pct(x.ir)])),
     '',

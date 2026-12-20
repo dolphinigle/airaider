@@ -217,10 +217,10 @@ export function checkRules(D, C, ops) {
   { const bt = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1])); for (const b of D.buys) if (bt[b.building] && b.tier < bt[b.building]) bad('R52', `${b.building}'s ${b.what} counted at T${b.tier}`, 'derive.mjs buys'); }
   // R53: the office's offers from the peg
   D.office.forEach(o => { if (!near(o.S, o.side / T.OFFERS[o.tier - 1])) bad('R53', `T${o.tier}: an offer's S is not the side incomes / the offers`, 'derive.mjs office'); });
-  // R54 (FT-109, D-1103 points 1680, 1684): the captive price ladder is the designer's; a side quest pays the price x 1.1 (x 1.2 harder) + S;
+  // R54 (FT-109, D-1103 points 1680, 1684, 1830): the captive price ladder is the designer's; a side quest pays the price x 1.1 (x 1.2 harder) + S;
   // the Hall's team earns less than a quest after its losses, even with a side quest every week
   { const pr = C.P.captives?.price ?? [];
-    if (pr[2] !== 20 || pr[3] !== 50 || pr[4] !== 100 || pr[5] !== 400) bad('R54', `the captive prices ${JSON.stringify(pr)}: the designer's 2★ 20, 2.5★ 50, 3★ 100, 3.5★ 400`, 'P.captives.price');
+    if (JSON.stringify(pr) !== JSON.stringify([5, 15, 50, 120, 300, 750, 2000, 5000, 15000])) bad('R54', `the captive prices ${JSON.stringify(pr)}: the designer's 5 / 15 / 50 / 120 / 300 / 750 / 2,000 / 5,000 / 15,000 (D-1103 point 1830)`, 'P.captives.price');
     if (C.P.broker?.mult !== 1.1 || C.P.broker?.harderMult !== 1.2) bad('R54', 'a side quest\'s multipliers are not the designer\'s 1.1 / 1.2', 'P.broker.mult, harderMult');
     for (const h of D.loot.hall ?? []) if (h.every1 >= h.quest) bad('R54', `Lv ${h.L}: the Broker's Hall's team earns ${h.every1.toFixed(2)} of a job with a side quest every week, not under a quest's ${h.quest.toFixed(2)}`, 'P.broker, P.captives.price'); }
   // R56: the flat gold share

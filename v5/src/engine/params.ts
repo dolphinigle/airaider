@@ -123,8 +123,9 @@ export const P = {
   captives: {
     pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens for each Prison in the hold (D-1063: the pens moved there from the Yard; D-1103 point 1238: no tier term)
     // FT-109 (D-1103 points 1664, 1672, 1680; captives.md "The rework" item 1): a captive's price by its star alone, 1★ to 5★ by half stars
-    // (the designer's 2★ 20, 2.5★ 50, 3★ 100, 3.5★ 400; the rest Claude's); the Broker's Hall's work it needs is the price / 10 in WP
-    price: [5, 10, 20, 50, 100, 400, 1000, 4000, 10000] as number[],
+    // (the designer's, D-1103 point 1830, so one Handler with the Hall's toggles on trains the Captive Market's weekly captive in about a week
+    // at Lv 21; was 5 / 10 / 20 / 50 / 100 / 400 / 1000 / 4000 / 10000); the Broker's Hall's work it needs is the price / 10 in WP
+    price: [5, 15, 50, 120, 300, 750, 2000, 5000, 15000] as number[],
     marketCut: 0.5,          // D-1096 point 10: the Market buys a relic at this of its price (a captive sells whole since FT-109)
     // D-1063: Control = controlPerWp x the WP of the Thrall masters at work in the Torture Chamber (at its Effectiveness), against the
     // thralls' summed Defiance; short, every thrall's Terror x Control / Defiance. 4: D-1060's peg (the masters' WP x 4 covers that
@@ -301,6 +302,10 @@ export const P = {
     // balance-numbers.md "The target split over the sources": a tier step +10% each, T1 to T4 (the T1 step is a building's Fittings
     // upgrade, tree.ts STEP1_NODE; 10 / 20 / 30 / 40% by tier). Was 0.05 on T2-T4 (D-0643). (D-1178: the Forge, which kept its own, is gone)
     tierStepMod: 0.1,
+    // D-1103 point 1834 (the designer: "change it so each building has a worker cap of 5. -- this is because with more than 5 it doesnt fit well
+    // (in the aniation)"): an unlimited worker Job stops at this many places. The Control buildings keep theirs: a thrall company needs
+    // about 11 Thrall masters at Lv 21, and past three posts they are drawn behind a thrall (point 1448)
+    workerCap: 5,
     // D-1023, D-1024: a running toggle's NET Effectiveness by its step's tier T2 / T3 / T4 (its own tier the lowest step, each step up
     // +10%; one step a tier, raised with the -/+ bar once the building's supplies upgrade of that tier is bought, tree.ts TOGGLE_LIFT).
     // It SHOWS and adds toggleShown x its net (+50 / 70 / 90%) and draws goods worth its net x the building's base WP a week

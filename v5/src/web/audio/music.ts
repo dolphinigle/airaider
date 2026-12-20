@@ -27,7 +27,7 @@ interface Voice {
   from: number; to: number; at: number; park?: ReturnType<typeof setTimeout>;
 }
 const bags = new Map<string, Recording[]>(), lastHold = new Map<string, string>();
-let season: string | null = null, place: string | null = null, combat = false;
+let season: string | null = null, place: string | null = null;
 let active: Voice | null = null, voices = new Map<string, Voice>();
 let gap: ReturnType<typeof setTimeout> | undefined;
 // D-1103 point 1163 (the designer: "for base music, if the season havent changed, it should resume from the base music played last
@@ -101,7 +101,6 @@ function clearScene() {
   voices = new Map();
   announce(null);
   active = null;
-  combat = false;
   victoryKey = null;
   victoryCue = null;
 }
@@ -128,8 +127,10 @@ function sync() {
   if (victoryCue) {
     track = victoryCue;
   } else if (place) {
+    // D-1103 point 1837 (the designer: "just use the battle music for the entier quest"; "quests are too short to have two music"):
+    // one track, the score's battle recording, plays through every room of the quest (was: exploration, crossfading to battle in fights).
     const id = library.routes[place] ?? library.routes[place.split('/')[0]!];
-    track = id ? pairs.get(id)?.[combat ? 'battle' : 'exploration'] : undefined;
+    track = id ? pairs.get(id)?.battle : undefined;
   } else if (season && !active) {
     if (resume && resume.season !== season) resume = null;
     track = resume?.track ?? nextHold(season);
@@ -173,13 +174,10 @@ function sync() {
   void v.media.play().catch(() => { /* User gesture retries blocked playback. */ });
 }
 
-export function setGameMusic(homeSeason: string | null, questPlace: string | null, opensInCombat = false) {
+export function setGameMusic(homeSeason: string | null, questPlace: string | null) {
   // D-1103 point 1301 (the designer: "it is still playing in spring. i think theres a bug where season change doesnt change the bg music"):
   // a new season at home fades the old season's song out for one of its own (was: only home vs quest changed it)
-  if (victoryCue || place !== questPlace || season !== homeSeason) {
-    clearScene();
-    combat = !!questPlace && opensInCombat;
-  }
+  if (victoryCue || place !== questPlace || season !== homeSeason) clearScene();
   season = homeSeason;
   place = questPlace;
   sync();
@@ -198,14 +196,6 @@ export function setVictoryMusic(questId: string, homeSeason: string) {
     }
   }
   season = homeSeason;
-  sync();
-}
-
-export function setQuestCombat(on: boolean) {
-  if (!place || combat === on) return;
-  combat = on;
-  clearTimeout(gap);
-  gap = undefined;
   sync();
 }
 

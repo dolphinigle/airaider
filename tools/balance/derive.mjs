@@ -1677,21 +1677,22 @@ function deriveOnce(C) {
   // (the asked star's price x (mult - 1) + S) every `every` weeks, against an ordinary job's WP_TO_GOLD x P(L) a merc-week; a quest earns
   // its multiplier x (1 - its risk). The designer: "trainer earning less is intentional ... trainingi has NO RISK so the multiplier must
   // be less than quests" (point 1684). Side quests ask 2 / 2 / 2.5 / 3★ at Lv 6 / 11 / 16 / 21 (P.broker.askStar by the row's tier).
-  // Its toggles (D-1103 point 1823: T2 chains, T3 cages, T4 opium): P(L) counts them at their net, as every building's row (R18). On the
-  // screen the Handler works at `gross` (they show twice their net) and draws goods worth `bill` WP a week, so a captive takes `weeksOn`
-  // weeks; the Handler's weeks saved and the goods' work cancel, so the team's shares read `weeks` at P(L) and stay as they were. `bare` is
-  // the Hall with no toggle on (the game before them)
+  // Its toggles (D-1103 point 1823: T2 chains, T3 cages, T4 opium) and the Captive Market's none (point 1069), D-1103 point 1830: the Market's
+  // merc rolls on the row's work less the toggles' share (`bare`: P(L) counts every building's toggles at their net, R18), the Handler works
+  // at `gross` (its toggles show twice their net) and draws goods worth `bill` WP a week. `weeks` is what one Handler takes for the Market's
+  // weekly captive on the screen (the designer, point 1669: "staffing the same number of staff in Captive Quarters and Broker Hall will make
+  // them work roughly at the same pace"; point 1680: "average train > 1 is fine"); the team's shares pay the goods out of the captive's price
   { const price = C.P.captives.price ?? [], one = C.P.roster.ticketOne ?? [], tot = one.reduce((a, x) => a + x[1], 0);
     const priceAt = st => price[Math.min(price.length - 1, Math.round((Math.max(1, Math.min(5, st)) - 1) * 2))] ?? 0;
     const bestOf = n => { let cum = 0, prev = 0; return one.map(([st, p]) => { cum += p / tot; const at = Math.pow(Math.min(1, cum), Math.max(1, n)), q = at - prev; prev = at; return [st, q]; }); };
     const B = C.P.broker ?? {}, risk = [0.05, 0.2, 0.3, 0.3]; // the quests' losses by tier (R42 / R88's winnable share, D-1263)
     lo.hall = [6, 11, 16, 21].map(L => {
-      const wp = P(L), avg = bestOf(wp / P(1)).reduce((a, [st, q]) => a + q * priceAt(st), 0), weeks = avg / T.WP_TO_GOLD / wp, tier = T.TIER_START.filter(x => L >= x).length;
+      const wp = P(L), bill = smooth(T.TOGGLES, L) * BASE(L), bare = wp - bill, gross = wp + (T.TOGGLE_SHOWN - 1) * bill;
+      const avg = bestOf(bare / P(1)).reduce((a, [st, q]) => a + q * priceAt(st), 0), weeks = avg / T.WP_TO_GOLD / gross, tier = T.TIER_START.filter(x => L >= x).length;
       const S = (D.surplusWp?.[L - 1] ?? C.P.contracts.surplusWp[L - 1] ?? 0) * T.WP_TO_GOLD, ask = priceAt((B.askStar ?? [])[tier - 1] ?? 2), job = T.WP_TO_GOLD * wp * (1 + weeks);
-      const net = smooth(T.TOGGLES, L), bill = net * BASE(L), gross = wp + (T.TOGGLE_SHOWN - 1) * bill, bare = wp - bill;
-      const team = (every, m) => (avg + (every ? (ask * (m - 1) + S) / every : 0)) / job;
+      const team = (every, m) => (avg - T.WP_TO_GOLD * bill * weeks + (every ? (ask * (m - 1) + S) / every : 0)) / job;
       const d = ['easy', 'medium', 'hard', 'nightmare'][tier - 1];
-      return { L, wp, avg, weeks, bill, gross, weeksOn: avg / T.WP_TO_GOLD / gross, weeksBare: avg / T.WP_TO_GOLD / bare, makers: bill / wp, S, ask, none: team(0), every4: team(4, B.mult), every2: team(2, B.mult), every1: team(1, B.harderMult), quest: (C.P.quest.mult[d] ?? 1) * (1 - risk[tier - 1]) }; }); }
+      return { L, wp, bare, gross, avg, weeks, bill, S, ask, none: team(0), every4: team(4, B.mult), every2: team(2, B.mult), every1: team(1, B.harderMult), quest: (C.P.quest.mult[d] ?? 1) * (1 - risk[tier - 1]) }; }); }
   // the Inn's and the Captive Market's ticket IR (D-1099 points 13 to 15): IR = k x the staff's base WP x the whole Effectiveness (D-1101
   // point 6); k so a one-worker building at the Lv 21 row (base WP BASE(21), its whole Effectiveness with its toggles on) gives INN_IR_TOP
   // R70 (D-1100 point 12, the designer: "(3) fix it."): the engine reads the building's whole Effectiveness, its toggles on at what they show
