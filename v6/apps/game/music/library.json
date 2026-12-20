@@ -176,14 +176,6 @@
       "label": "音楽：ユーフルカ / YouFulca",
       "url": "https://youfulca.com/"
     },
-    "Sudocolon": {
-      "label": "Sudocolon",
-      "url": "https://opengameart.org/users/sudocolon"
-    },
-    "nightm4re": {
-      "label": "nightm4re",
-      "url": "https://opengameart.org/users/nightm4re"
-    },
     "Tausdei": {
       "label": "Tausdei Music",
       "url": "https://opengameart.org/users/tausdei"
@@ -211,14 +203,6 @@
     "PolygonDan": {
       "label": "PolygonDan",
       "url": "https://opengameart.org/users/polygondan"
-    },
-    "Machine": {
-      "label": "Machine",
-      "url": "https://opengameart.org/users/machine"
-    },
-    "Eddie Hoyt": {
-      "label": "Eddie Hoyt (minininja)",
-      "url": "https://opengameart.org/users/minininja"
     },
     "Spring Spring": {
       "label": "Spring Spring",
@@ -9952,30 +9936,6 @@
       "credit_note": "Edited to 1.5–25 s."
     },
     {
-      "id": "victory-mountains-frozen-north-sudocolon-icy-level-up",
-      "title": "Icy Level Up",
-      "artist": "Sudocolon",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/icy-level-up",
-      "download": "https://opengameart.org/sites/default/files/Icy%20Level%20Up.mp3",
-      "source_sha256": "c211506200077c51ff2b9181104f01c5803a978f8957b92b31ee4d62cb8b57e5",
-      "clip_seconds": 7.0928,
-      "loop_start_seconds": 1.7732,
-      "terrain": "mountains-frozen-north"
-    },
-    {
-      "id": "victory-mountains-frozen-north-nightm4re-viking-march",
-      "title": "Viking March",
-      "artist": "nightm4re",
-      "license": "CC0 1.0",
-      "source": "https://opengameart.org/content/viking-march",
-      "download": "https://opengameart.org/sites/default/files/viking-march.ogg",
-      "source_sha256": "275f8928ac84ee4edf6fad9b92ed7123f9070d6966818109d20dc51a581ff35a",
-      "clip_seconds": 41.1313,
-      "loop_start_seconds": 10.2828,
-      "terrain": "mountains-frozen-north"
-    },
-    {
       "id": "victory-mountains-frozen-north-tausdei-varyag-war-drum",
       "title": "Varyag War Drum",
       "artist": "Tausdei",
@@ -10088,21 +10048,6 @@
       "credit_note": "Edited to 17–40 s."
     },
     {
-      "id": "victory-wastes-machine-ancient-egypt",
-      "title": "Ancient Egypt",
-      "artist": "Machine",
-      "license": "CC BY 3.0",
-      "source": "https://opengameart.org/content/ancient-egypt",
-      "download": "https://opengameart.org/sites/default/files/ancient_egypt.mp3",
-      "source_sha256": "5a7dec609ba93c0a99795652b227c2096b445ab9c457d1ec9aa8d772c0447c53",
-      "source_start_seconds": 12.5,
-      "clip_seconds": 37.5,
-      "fade_out_seconds": 2.0,
-      "loop_start_seconds": 9.375,
-      "terrain": "wastes",
-      "credit_note": "Edited to 12.5–50 s with a 2 s fade-out."
-    },
-    {
       "id": "victory-wastes-musmus-jingle-017",
       "title": "Jingle 017",
       "artist": "MusMus",
@@ -10159,20 +10104,6 @@
       "loop_start_seconds": 7.25,
       "terrain": "settlement",
       "credit_note": "Edited to 0–29 s."
-    },
-    {
-      "id": "victory-settlement-eddie-hoyt-winner",
-      "title": "Winner",
-      "artist": "Eddie Hoyt",
-      "license": "CC BY 3.0",
-      "source": "https://opengameart.org/content/winner",
-      "download": "https://opengameart.org/sites/default/files/winner_0.ogg",
-      "source_sha256": "e7274101fea752cc2ad8e3aa12ff093aeda68adcb9c59a23609676a4654c7c3c",
-      "clip_seconds": 12.0,
-      "fade_out_seconds": 1.5,
-      "loop_start_seconds": 3.0,
-      "terrain": "settlement",
-      "credit_note": "Edited to 0–12 s with a 1.5 s fade-out."
     },
     {
       "id": "victory-settlement-musmus-wine-break",
