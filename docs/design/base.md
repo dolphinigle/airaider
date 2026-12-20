@@ -227,7 +227,7 @@ None.
 3. Building and upgrading complete instantly (D-0291).
 4. A building can be built only after research has unlocked it (D-0301, D-0307).
 5. Building a production building gives its first Job slot and its one starting good (the Smithy: no good until its metal upgrade); every other yield, recipe, toggle and special is a separate upgrade with a tier (D-0303).
-6. Every further Job slot is bought; unlimited Jobs accept slot purchases without cap, each costlier; capped Jobs stop at their maximum (D-0300, D-0303).
+6. Every further Job slot is bought; an unlimited Job's slots cost more each, up to five in a building (the worker cap, D-1103 point 1834: more do not fit the room's animation; the Control buildings' Thrall masters excepted, point 1448 draws them behind the thralls); capped Jobs stop at their maximum (D-0300, D-0303).
 7. A building with a Job and no worker in it produces nothing (D-0300).
 8. The War Room, Dormitory, Prison and Captive Yard work with no worker; the Library opens research once built, unstaffed (D-0300, D-0307).
 9. A merc on the quest produces nothing that week and is back in its slot next week (D-0320).

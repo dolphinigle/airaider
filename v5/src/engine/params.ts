@@ -302,6 +302,10 @@ export const P = {
     // balance-numbers.md "The target split over the sources": a tier step +10% each, T1 to T4 (the T1 step is a building's Fittings
     // upgrade, tree.ts STEP1_NODE; 10 / 20 / 30 / 40% by tier). Was 0.05 on T2-T4 (D-0643). (D-1178: the Forge, which kept its own, is gone)
     tierStepMod: 0.1,
+    // D-1103 point 1834 (the designer: "change it so each building has a worker cap of 5. -- this is because with more than 5 it doesnt fit well
+    // (in the aniation)"): an unlimited worker Job stops at this many places. The Control buildings keep theirs: a thrall company needs
+    // about 11 Thrall masters at Lv 21, and past three posts they are drawn behind a thrall (point 1448)
+    workerCap: 5,
     // D-1023, D-1024: a running toggle's NET Effectiveness by its step's tier T2 / T3 / T4 (its own tier the lowest step, each step up
     // +10%; one step a tier, raised with the -/+ bar once the building's supplies upgrade of that tier is bought, tree.ts TOGGLE_LIFT).
     // It SHOWS and adds toggleShown x its net (+50 / 70 / 90%) and draws goods worth its net x the building's base WP a week

@@ -167,7 +167,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     const s = rich(), inn = s.base.buildings.Inn!, m = s.roster.mercs.find(m => m.skills.Leadership)!;
     expect(inn.tier).toBe(1);
     expect(inn.jobs[0]!.slots).toBe(1);
-    expect(treeOf('Inn').filter(n => n.kind === 'slot').map(n => [n.tier, n.max])).toEqual([[1, null]]);
+    expect(treeOf('Inn').filter(n => n.kind === 'slot').map(n => [n.tier, n.max])).toEqual([[1, P.base.workerCap - 1]]); // D-1103 point 1834: up to the worker cap
     run(s, { t: 'assign', building: 'Inn', job: 0, unit: m.id });
     week(s);
     expect(s.base.output.Inn).toBeGreaterThan(0);

@@ -72,7 +72,7 @@ describe('D-1103 point 1499: one Unknown a week, the best of the summed work\'s 
     const { makeBuilding } = await import('../src/engine/base');
     const { ticketRolls } = await import('../src/engine/roster');
     const { nextWeekQuest } = await import('../src/engine/quest');
-    for (const name of ['Inn', 'Captive Market']) expect(treeOf(name).filter(n => n.kind === 'slot').map(n => [n.tier, n.max]), name).toEqual([[1, null]]);
+    for (const name of ['Inn', 'Captive Market']) expect(treeOf(name).filter(n => n.kind === 'slot').map(n => [n.tier, n.max]), name).toEqual([[1, 4]]); // D-1103 point 1834: up to the worker cap (5)
     const s = newGame({ seed: 12 });
     s.base.buildings.Inn = makeBuilding('Inn');
     const b = s.base.buildings.Inn!;

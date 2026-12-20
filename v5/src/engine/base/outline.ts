@@ -3,7 +3,7 @@
 // boostView) into the outline's groups, buildings and tier columns, and counts what can be bought now, so the GUI and the text
 // UI print the same rows and the same numbers.
 
-import { BUILDINGS, RESEARCH, RESEARCH_NODES } from '../data';
+import { BUILDINGS, JOBS, RESEARCH, RESEARCH_NODES } from '../data';
 import type { BuildingState, GameState, PrestigeEntry } from '../types';
 import { activeNodes, activeTier, prestigeCovers, prestigeFree, shortOf } from './rules';
 import { boostView, libraryOpen, nodeState, researchOpen, type BoostView } from './actions';
@@ -114,7 +114,7 @@ export function treeView(s: GameState, b: BuildingState): TierView[] {
     const state: NodeView['state'] = maxed ? 'bought' : !st.blocked ? 'buy' : /^short of /.test(st.blocked) ? 'short' : 'locked';
     return {
       node: n, index: i + 1, copies: st.copies, on: act[n.id] ?? 0, cost: maxed ? nodeCost(b.name, n, Math.max(0, st.copies - 1)) : st.cost,
-      state, why: maxed ? null : st.blocked, noPrestige: n.kind === 'slot' && n.max == null,
+      state, why: maxed ? null : st.blocked, noPrestige: n.kind === 'slot' && JOBS[b.name]?.[n.job ?? 0]?.max == null, // an unlimited Job's places hold none, capped at the worker cap or not (point 1834)
     };
   });
   return [1, 2, 3, 4].map(t => {
