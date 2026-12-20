@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Desert caravan factor",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed Desert caravan factor who haggles over spices and always counts her profit first.",
+  "personality": "shrewd, cool, blunt, patient",
+  "expression": "a level, appraising stare with a faint knowing smile",
+  "face": "a Desert face with warm brown skin, heavy-lidded dark eyes lined in kohl, a strong straight nose, full lips and defined cheekbones; long black hair falls loose beneath a sheer ash-pink headscarf",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs, with warm brown skin at the throat and wrists",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted factor's coat",
+  "clothes": "a knee-length burgundy caravan factor's coat, buttoned and tailored close to her figure, with a wide pistachio silk sash wound at the waist, slim dark trousers and soft ankle boots; an ash-pink sheer headscarf trails over one shoulder",
+  "palette": [
+   [
+    "burgundy",
+    "#7a1e3a"
+   ],
+   [
+    "pistachio",
+    "#a8c47a"
+   ],
+   [
+    "ash pink",
+    "#d4a5a5"
+   ]
+  ],
+  "kit": "a brass-beaded wooden abacus and a heavy tooled-leather coin pouch",
+  "variant": "abacus and coin pouch",
+  "work": "Negotiation: trader buying and selling the caravan's spices",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Island pearl dealer",
+  "archetypeFamily": "genki",
+  "twist": "A chatty Island pearl dealer who befriends every buyer before naming her price.",
+  "personality": "bubbly, friendly, talkative, quick",
+  "expression": "a wide open grin, eyes bright",
+  "face": "a Polynesian islander face with tanned golden-brown skin, round full cheeks, a broad soft nose and a wide dimpled smile; warm brown eyes and bouncy shoulder-length wavy dark-brown hair with a peach flower tucked over one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with tanned golden-brown shoulders and midriff",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strapless pearl corset top with a double-slit skirt",
+  "clothes": "a pearl-lavender strapless corset top laced at the back and edged with strung seed pearls, bare shoulders and midriff, a long kelp-green skirt slit at both sides to the hip over short matching shorts, a sunset-peach shell anklet",
+  "palette": [
+   [
+    "pearl lavender",
+    "#cbb9e0"
+   ],
+   [
+    "kelp",
+    "#4f6b3a"
+   ],
+   [
+    "sunset peach",
+    "#f6b38e"
+   ]
+  ],
+  "kit": "a woven palm tray of loose pearls and a small brass hand scale",
+  "variant": "pearl tray, scales",
+  "work": "Negotiation: trader dealing pearls at the market stall",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Tribal salt trader",
+  "archetypeFamily": "schemer",
+  "twist": "A smiling Tribal salt trader who reads the other side's need before naming her price.",
+  "personality": "perceptive, smooth, calculating, warm on the surface",
+  "expression": "a slow, knowing half-smile under watchful eyes",
+  "face": "a Tribal face with tanned bronze-brown skin, high wide cheekbones, almond-shaped dark eyes and a firm square jaw; long thin braids bound at intervals with dark leather cords",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, with a bronze-brown sculpted stomach",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open vest over a band",
+  "clothes": "a sleeveless brown hide vest trimmed with thick fur, worn open over a wrapped ivory chest band that bares her toned midriff, and a long slate-blue hide skirt slit at one side to the knee; leather cuffs on both wrists",
+  "palette": [
+   [
+    "brown fur",
+    "#7a5634"
+   ],
+   [
+    "ivory",
+    "#efe7d3"
+   ],
+   [
+    "slate blue",
+    "#4a5a7a"
+   ]
+  ],
+  "kit": "a net sling of pressed white salt blocks and a bundle of notched tally sticks",
+  "variant": "salt and tally sticks",
+  "work": "Negotiation: broker trading salt with passing caravans",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Indian silk merchant",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A haughty Indian silk merchant who sells only to princes and demands proper manners.",
+  "personality": "proud, refined, demanding, elegant",
+  "expression": "chin raised, a cool disdainful look",
+  "face": "an Indian face with fair wheat-toned skin, sharply arched brows, kohl-lined dark eyes, a fine high-bridged nose and a small gold nose stud; sleek black hair pinned high in a polished knot with gold pins",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist and light muscle, with fair wheat-toned arms and neck",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "knee-length qipao",
+  "clothes": "a royal-purple silk qipao cut skin-close to the knee, a gold-brocade mandarin collar, gold frog buttons across the chest, short cap sleeves and side slits to mid-thigh, sheer ivory silk stockings, gold-embroidered cloth shoes",
+  "palette": [
+   [
+    "royal purple",
+    "#4b2a7b"
+   ],
+   [
+    "gold",
+    "#d8a838"
+   ],
+   [
+    "ivory",
+    "#f6efe1"
+   ]
+  ],
+  "kit": "a gilt-edged leather ledger and a heavy gold seal ring",
+  "variant": "ledger and seal",
+  "work": "Negotiation: broker selling fine silks to noble houses",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Mediterranean wine merchant",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A laid-back Mediterranean wine merchant who seals deals over a shared cup.",
+  "personality": "relaxed, easy-going, generous, unhurried",
+  "expression": "a drowsy, contented smile, eyes half-lidded",
+  "face": "a Mediterranean face with warm olive skin, heavy-lidded hazel eyes, a strong Roman nose, full lips and a small beauty mark by her mouth; long loose dark-brown waves falling past her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, with warm olive arms and one bare shoulder",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder drape",
+  "clothes": "an ochre-gold linen gown draped loosely over one shoulder, leaving the other bare, gathered at the waist by a rose-madder sash and falling to the ankle with a slit to mid-thigh; a sky-grey light shawl knotted low on the hips",
+  "palette": [
+   [
+    "ochre gold",
+    "#c99a2e"
+   ],
+   [
+    "rose madder",
+    "#b5485f"
+   ],
+   [
+    "sky grey",
+    "#9fb4c7"
+   ]
+  ],
+  "kit": "a painted clay wine amphora and two shallow wine cups",
+  "variant": "amphora and cups",
+  "work": "Negotiation: trader selling wine to taverns and quartermasters",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

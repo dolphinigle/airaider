@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-1",
+  "name": "Island cane-field forewoman",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Island cane-field forewoman who swings a broad cane knife and keeps her crew laughing.",
+  "personality": "warm, teasing, capable, generous, steady",
+  "expression": "a wide, knowing smile with a teasing glint",
+  "face": "a Pacific islander face, warm tanned skin, wide hazel eyes with laugh lines, a broad soft nose, full lips, long wild dark-brown curls bursting out from under a knotted mango bandana",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm tanned shoulders and forearms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "covered top knotted high over a slit skirt",
+  "clothes": "bleached linen shirt with rolled sleeves knotted under the bust to bare a tanned midriff, long faded-teal wrap skirt slit to mid-thigh over fitted linen knee breeches, mango sash at the waist, mango bandana, rope sandals",
+  "palette": [
+   [
+    "faded teal",
+    "#4a8a8a"
+   ],
+   [
+    "mango",
+    "#f2a541"
+   ],
+   [
+    "bleached linen",
+    "#ede6d6"
+   ]
+  ],
+  "kit": "a broad cane knife with a hooked tip and a wrapped wooden grip",
+  "variant": "hooked cane knife",
+  "work": "nature: cuts and stacks sugar cane in the company fields",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-2",
+  "name": "Tribal leaf-blade veteran",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A solemn Tribal swordswoman who carries a broad leaf blade and asks for nothing.",
+  "personality": "solemn, quiet, watchful, self-reliant",
+  "expression": "a level, faraway gaze with a closed mouth",
+  "face": "a Tribal face, deep warm brown skin, high wide cheekbones, a broad nose, full lips, dark heavy-lidded eyes, close-cropped tight black curls",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep warm brown arms and legs",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "iron breastplate with a spiked trophy pauldron",
+  "clothes": "a heavy graphite-black hammered iron breastplate with a rough tusk-shaped boss, one huge spiked iron pauldron hung with trophy teeth on a chain, the other arm bare, a knee-length skirt of riveted iron strips over fitted ochre leather breeches, ochre cloth bindings from ankle to knee, a pale green sash knotted at the hip",
+  "palette": [
+   [
+    "graphite",
+    "#4a4a50"
+   ],
+   [
+    "ochre",
+    "#c98b2f"
+   ],
+   [
+    "pale green",
+    "#b7d3a8"
+   ]
+  ],
+  "kit": "a broad leaf-shaped iron short sword with a hide-wrapped grip",
+  "variant": "iron leaf blade",
+  "work": "crafting: carves wooden bowls and tool handles in the workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-3",
+  "name": "Indian urumi bodyguard",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A cheerful Indian guard who swings her urumi whip-sword and laughs at near misses.",
+  "personality": "fiery, cheerful, bold, loud, loyal",
+  "expression": "a fierce, delighted grin",
+  "face": "an Indian face, rich brown skin, large dark almond eyes, strong arched brows, a straight nose, full lips, long black hair in a high swinging tail",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, rich brown skin over a bare midriff and long legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bust band with dhoti shorts",
+  "clothes": "marigold cotton bust band wrapped and bound tight, low-slung maroon dhoti-style shorts knotted at the hip, cream wrapped waist cloth, brass anklets and arm cuffs, bare feet",
+  "palette": [
+   [
+    "marigold",
+    "#f0a020"
+   ],
+   [
+    "maroon",
+    "#6e1e2a"
+   ],
+   [
+    "cream",
+    "#f4ead3"
+   ]
+  ],
+  "kit": "an urumi, a coiled flexible steel whip-sword with a brass hilt",
+  "variant": "urumi whip-sword",
+  "work": "athletics: splits firewood and hauls water in the work yard",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "single-weapon",
+  "job": "Single weapon (Melee fighting style)",
+  "id": "single-weapon-4",
+  "name": "Mediterranean smallsword duellist",
+  "archetypeFamily": "rival",
+  "twist": "A smug Mediterranean fencer who duels with a smallsword and announces every point.",
+  "personality": "competitive, smug, precise, proud, driven",
+  "expression": "a sly, superior half-smile, one brow raised",
+  "face": "a Mediterranean face, light olive skin, sharp green eyes, a high-bridged nose, a pointed chin, glossy dark curls tied at the nape under a small black cocked hat",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light olive skin",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted infantry officer's spencer",
+  "clothes": "cropped royal-blue officer's spencer jacket buttoned snug to the ribs with silver frogging and a high standing collar, red silk waist sash, fitted silver-grey breeches, tall black riding boots, small black cocked hat with a red cockade",
+  "palette": [
+   [
+    "royal blue",
+    "#22398c"
+   ],
+   [
+    "silver",
+    "#c0c4cc"
+   ],
+   [
+    "red",
+    "#b32d2d"
+   ]
+  ],
+  "kit": "a slim smallsword with a silver shell guard",
+  "variant": "silver smallsword",
+  "work": "leadership: recruiter, signs on new hands for the company",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

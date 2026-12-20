@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-1",
+  "name": "Indian peacock-spirit shaman",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Indian shaman whose peacock spirit spreads its splendid tail over the wounded.",
+  "personality": "refined, gracious, discerning, gently proud",
+  "expression": "a serene, approving half-smile",
+  "face": "an Indian face with warm tanned golden-brown skin, large almond-shaped dark eyes lined with kohl, finely arched brows, a straight elegant nose and full lips; straight glossy black hair to the waist with a centre part and a small gold forehead chain",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with a full bust, a clear waist and round hips; smooth tanned golden-brown shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cleavage window with a split skirt",
+  "clothes": "a short peacock-blue mantle edged in eye-patterned feathers, open at the front over a gold-jewelled emerald bodice with a cleavage window, and a long emerald silk skirt slit to mid-thigh, gold armlets",
+  "palette": [
+   [
+    "peacock",
+    "#1d6e8c"
+   ],
+   [
+    "emerald",
+    "#1a8a56"
+   ],
+   [
+    "gold",
+    "#d6aa3a"
+   ]
+  ],
+  "kit": "a glowing peacock spirit with a jewelled eye-feathered tail, and a fan of peacock feathers",
+  "variant": "peacock spirit",
+  "work": "nature: tends the company's medicinal herb garden",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-2",
+  "name": "Mediterranean seal-spirit shaman",
+  "archetypeFamily": "genki",
+  "twist": "A laughing Mediterranean who romps into battle beside her playful monk seal spirit.",
+  "personality": "bright, loud, tireless, playful, brave",
+  "expression": "a wide open-mouthed laugh",
+  "face": "a Mediterranean face with light olive skin, freckles across the nose, bright hazel eyes, strong dark brows, a high-bridged nose and a wide grin; long loose dark-brown waves stiff with sea salt",
+  "body": "slender",
+  "bodyText": "tall and willowy with long legs, a narrow waist and light muscle; light olive shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short hooded cloak over a strapless bodice and net skirt",
+  "clothes": "a short sleeveless deep-sea-blue hooded sea-cloak tied at the collarbone, a lemon-yellow strapless sailcloth bodice knotted at the front, bare midriff, a short seal-grey netted fishing skirt with a weighted hem over fitted grey shorts, barefoot",
+  "palette": [
+   [
+    "seal grey",
+    "#8a9aa8"
+   ],
+   [
+    "lemon",
+    "#f6e05a"
+   ],
+   [
+    "deep sea",
+    "#1a3a5a"
+   ]
+  ],
+  "kit": "a sleek grey monk seal spirit made of sea-foam light, and a small hand net",
+  "variant": "monk seal spirit",
+  "work": "survival: gathers shellfish and nets fish for the camp",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-3",
+  "name": "Desert scorpion-spirit shaman",
+  "archetypeFamily": "mysterious",
+  "twist": "A wary Desert shaman who fights beside her scorpion spirit and trusts few people.",
+  "personality": "wary, watchful, quiet, self-reliant",
+  "expression": "a cool sidelong look with a faint knowing smile",
+  "face": "a Desert face with warm brown skin, kohl-lined amber eyes under heavy lids, high sharp cheekbones, a slim hooked nose and full dark lips; long black hair in a thick braid falling from under a sand-linen headcloth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips and soft strong thighs; smooth brown chest and arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top",
+  "clothes": "a long hooded black kaftan open to the waist over a laced sand-linen bodice, fitted dusk-amber trousers, black wrapped sandals",
+  "palette": [
+   [
+    "dusk amber",
+    "#c78a2e"
+   ],
+   [
+    "black",
+    "#161616"
+   ],
+   [
+    "sand",
+    "#d6bf8c"
+   ]
+  ],
+  "kit": "a small glowing amber-gold scorpion spirit, and a curved desert knife",
+  "variant": "golden scorpion spirit",
+  "work": "survival: hunts game and gathers desert herbs",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "spirit-nature",
+  "job": "Nature (Spirit fighting style)",
+  "id": "spirit-nature-4",
+  "name": "Island octopus-spirit shaman",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Island shaman whose octopus spirit pulls her friends out of harm's way.",
+  "personality": "warm, teasing, capable, motherly, unflappable",
+  "expression": "a broad, teasing smile",
+  "face": "a Polynesian islander face with deep warm brown skin, round full cheeks, a broad soft nose, warm dark eyes and a wide generous mouth; a big bun of thick black curls pinned with white frangipani",
+  "body": "thick",
+  "bodyText": "heavy-set and soft with a round belly and broad hips and thighs; deep brown bare arms and shoulders",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug tunic",
+  "clothes": "a snug kelp-green woven tunic hugging her belly and hips, an ankle-length sand-coloured wrap skirt, a sky-blue flower lei",
+  "palette": [
+   [
+    "kelp green",
+    "#4c8a4a"
+   ],
+   [
+    "sand",
+    "#e4cfa2"
+   ],
+   [
+    "sky",
+    "#8cc5e6"
+   ]
+  ],
+  "kit": "a soft glowing sea-blue octopus spirit, and a woven taro basket",
+  "variant": "octopus spirit",
+  "work": "nature: farms the camp's taro and breadfruit patch",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

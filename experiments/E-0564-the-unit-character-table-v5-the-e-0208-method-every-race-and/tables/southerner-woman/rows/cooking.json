@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-1",
+  "name": "Desert tannur baker",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A quiet Desert army cook who bakes flatbread in the clay oven and finds peace in feeding everyone.",
+  "personality": "quiet, watchful, kind, steady",
+  "expression": "soft, faraway half-smile",
+  "face": "a Desert face, warm tanned skin, dark curls in two round puffs, hazel eyes under heavy straight brows, a strong straight nose, full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm tanned shoulders and bare midriff",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter with short skirt over shorts",
+  "clothes": "pomegranate-red halter top embroidered in saffron thread and tied behind the neck, bare midriff, low saffron sash skirt split at the front over fitted mint cotton shorts, soft leather sandals",
+  "palette": [
+   [
+    "pomegranate",
+    "#b3283b"
+   ],
+   [
+    "saffron",
+    "#f5b82e"
+   ],
+   [
+    "mint",
+    "#9fd8b5"
+   ]
+  ],
+  "kit": "a round padded tannur baking cushion and a long iron bread hook, a wooden dough bowl",
+  "variant": "tannur cushion and hook",
+  "work": "Cooking: bakes the mess hall's flatbread in the kitchen's clay tannur oven",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-2",
+  "name": "Island shore-grill cook",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, teasing Island cook who runs the shore grill and looks after the whole mess.",
+  "personality": "warm, teasing, capable, generous",
+  "expression": "knowing, teasing smile",
+  "face": "a Polynesian islander face, rich brown skin, long black waves with a red hibiscus behind one ear, dark eyes, high wide cheekbones, a broad soft nose, a wide generous mouth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth rich brown arms and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cleavage window",
+  "clothes": "lime cotton blouse with a low laced neckline open over the cleavage, short puffed sleeves, ankle-length tiered rust-brown skirt, powder-blue waist apron tied at the hip, bare feet with shell anklets",
+  "palette": [
+   [
+    "lime",
+    "#b5d33d"
+   ],
+   [
+    "rust brown",
+    "#8b4513"
+   ],
+   [
+    "powder blue",
+    "#a7c7e7"
+   ]
+  ],
+  "kit": "a long two-pronged iron grill fork and a banana-leaf serving platter",
+  "variant": "grill fork and platter",
+  "work": "Cooking: runs the mess hall's grill and serves the evening meal",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-3",
+  "name": "Tribal stew-pot cook",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Tribal cook who stews roots and game in a great pot and serves everyone first.",
+  "personality": "gentle, devoted, patient, quietly firm",
+  "expression": "warm, round-cheeked smile",
+  "face": "a Tribal face, deep brown skin, short coiled hair under a bright sunflower headwrap, brown eyes, full soft cheeks, a broad nose, a wide sweet smile",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, deep brown arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "wrapped gown",
+  "clothes": "wide earth-brown cloth gown wrapped from chest to ankle and knotted at the shoulder, sky-blue patterned border along the hem, sunflower-yellow headwrap tied high",
+  "palette": [
+   [
+    "earth brown",
+    "#6b4226"
+   ],
+   [
+    "sunflower",
+    "#f2c12e"
+   ],
+   [
+    "sky",
+    "#8ec5e8"
+   ]
+  ],
+  "kit": "a big three-legged iron stew pot and a carved wooden stirring paddle",
+  "variant": "three-legged pot",
+  "work": "Cooking: stews roots and game for the mess hall in the kitchen",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-4",
+  "name": "Indian kitchen mistress",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict Indian kitchen mistress who runs the mess curries by the clock and accepts no slop.",
+  "personality": "strict, exacting, punctual, proud",
+  "expression": "cool, appraising stare, one brow raised",
+  "face": "an Indian face, fair wheat-toned skin, sleek black hair in a tight bun, dark almond eyes lined with kohl, high arched brows, a fine straight nose with a small gold stud",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair wheat-toned hands and throat",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted cook's coat",
+  "clothes": "crisp white cook's kurta-coat cut close to the waist, high collar and side buttons piped in chilli red, knee-length side slits over slim black churidar trousers, black leather slippers",
+  "palette": [
+   [
+    "white",
+    "#f7f7f7"
+   ],
+   [
+    "chilli red",
+    "#c0262d"
+   ],
+   [
+    "black",
+    "#1c1c1c"
+   ]
+  ],
+  "kit": "a round brass masala box and a long curved chef's knife",
+  "variant": "masala box and knife",
+  "work": "Cooking: runs the kitchen and the mess hall's curries",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "cooking",
+  "job": "Cooking (work skill)",
+  "id": "cooking-5",
+  "name": "Mediterranean tavern roast cook",
+  "archetypeFamily": "lusty",
+  "twist": "A frank, flushed Mediterranean tavern cook who roasts lamb and flirts with every guest.",
+  "personality": "frank, merry, bold, flirtatious",
+  "expression": "flushed cheeks, bold half-lidded grin",
+  "face": "a Mediterranean face, light olive skin flushed pink, wild dark curls tumbling loose, warm brown eyes, thick dark brows, a strong Roman nose, full red lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth light olive shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder blouse with laced bodice",
+  "clothes": "sage-green peasant blouse pulled off both shoulders, aubergine laced corset bodice, tangerine skirt hitched to the knee at one side over fitted aubergine breeches, low leather boots",
+  "palette": [
+   [
+    "aubergine",
+    "#4b2c4f"
+   ],
+   [
+    "tangerine",
+    "#f39c3d"
+   ],
+   [
+    "sage",
+    "#a3b18a"
+   ]
+  ],
+  "kit": "a deep iron roasting pan of herbed lamb, a long carving fork and a clay wine jug",
+  "variant": "roasting pan and fork",
+  "work": "Cooking: roasts the meat for the mess hall in the kitchen",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ }
+]

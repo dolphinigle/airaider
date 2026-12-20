@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-1",
+  "name": "Tribal crimson-gauntlet smith",
+  "archetypeFamily": "tough survivor",
+  "twist": "A tough Tribal fighter who hardens crimson light into gauntlets and refuses to fall.",
+  "personality": "tough, stubborn, blunt, steady",
+  "expression": "a level, unbothered stare with a half-smile",
+  "face": "A Tribal face with deep warm brown skin, a broad soft nose, strong high cheekbones and a firm square jaw; amber eyes under straight dark brows; long black locs tied back and wound into a heavy crown at the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs; deep brown arms and bare shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "rust-red cloth wrapped tight from bust to hips into a laced bodice, bare shoulders and arms, fitted teal cloth bindings wound down both legs to the ankle, pale lilac cord belt, bare feet",
+  "palette": [
+   [
+    "rust red",
+    "#a83a2a"
+   ],
+   [
+    "teal",
+    "#2a7a7a"
+   ],
+   [
+    "pale lilac",
+    "#d8c8e8"
+   ]
+  ],
+  "kit": "crimson light hardened into heavy, rough forge-iron-shaped gauntlets up to the elbow",
+  "variant": "forged light gauntlets",
+  "work": "smithing: hammering hoops and nails at the forge",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-2",
+  "name": "Indian red-thread tailor mage",
+  "archetypeFamily": "yandere",
+  "twist": "A lovesick Indian mage who believes a red thread joins her to her beloved.",
+  "personality": "sweet, devoted, possessive, attentive",
+  "expression": "a tender smile with eyes that never look away",
+  "face": "An Indian face with fair warm skin, large dark almond eyes lined with kohl, a fine straight nose, full lips and soft rounded cheeks; long black hair falling loose and glossy to the hips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair warm skin on her bare waist and arms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "scarlet silk sari draped low on the hips with a navy border, a short peach silk choli with puffed sleeves, the waist and navel bare, gold bangles",
+  "palette": [
+   [
+    "scarlet",
+    "#c8102e"
+   ],
+   [
+    "peach",
+    "#f6c0a0"
+   ],
+   [
+    "navy",
+    "#1f2a4a"
+   ]
+  ],
+  "kit": "a silver spool of glowing red thread, one loose end trailing from her little finger",
+  "variant": "red thread spool",
+  "work": "tailoring: stitching and mending at the loom-room needle bench",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-3",
+  "name": "Mediterranean crimson countess",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Mediterranean countess whose crimson light makes rivals' hearts bow before she does.",
+  "personality": "proud, gracious, haughty, sharp",
+  "expression": "a cool, amused smile with a lifted chin",
+  "face": "A Mediterranean face with smooth olive skin, a high-bridged Roman nose, arched dark brows and full lips; green eyes under heavy lashes; glossy dark brown waves pinned up high with a few curls loose at the neck",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; olive shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder gown with a slit",
+  "clothes": "champagne silk ball gown worn off both shoulders, a structured garnet velvet bodice laced at the back, full skirt slit to mid-thigh, slate-teal silk gloves to the elbow",
+  "palette": [
+   [
+    "garnet",
+    "#7a1a3a"
+   ],
+   [
+    "champagne",
+    "#ecd8a8"
+   ],
+   [
+    "slate teal",
+    "#3a6a6a"
+   ]
+  ],
+  "kit": "a black lace fan that sheds glowing crimson light petals",
+  "variant": "light-petal fan",
+  "work": "roguery: courtier hosting card evenings in the Salon",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "blood",
+  "job": "Blood (Magic fighting style)",
+  "id": "blood-4",
+  "name": "Desert red-light field healer",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grim Desert healer who lends her strength to the wounded through red light.",
+  "personality": "grave, quiet, tireless, kind underneath",
+  "expression": "tired, steady eyes and a closed mouth",
+  "face": "A Desert face with warm brown skin, deep-set dark eyes with faint shadows under them, a long straight nose and hollowed high cheekbones; long black hair in a single tight braid down her back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; warm brown hands and throat",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "healer's robe",
+  "clothes": "long charcoal healer's coat-robe buttoned high to the throat, sleeves rolled to the forearm, dusty-rose sash wrapped twice at the waist, pale sky-blue headcloth tied loose over the braid",
+  "palette": [
+   [
+    "dusty rose",
+    "#c08a8a"
+   ],
+   [
+    "charcoal",
+    "#33333a"
+   ],
+   [
+    "pale sky",
+    "#c4dcef"
+   ]
+  ],
+  "kit": "steady red light rising from one open palm, a brass water bowl at her belt",
+  "variant": "strength-sharing palm light",
+  "work": "doctor: tending the wounded in the infirmary",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

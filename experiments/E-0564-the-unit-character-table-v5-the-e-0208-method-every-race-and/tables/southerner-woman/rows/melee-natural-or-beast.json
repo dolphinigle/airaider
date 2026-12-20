@@ -1,0 +1,162 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Mediterranean lioness shepherdess",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A sunny Mediterranean shepherdess who becomes a great golden lioness to protect the flock.",
+  "personality": "warm, gentle, devoted, brave when it counts",
+  "expression": "a soft, open smile with bright eyes",
+  "face": "a Mediterranean face, warm olive skin, round soft cheeks with a light flush, a straight nose, full lips, warm amber eyes under dark brows, loose shoulder-length dark brown curls with a few sun-lightened strands",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth olive shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder dress",
+  "clothes": "a loose sage-green linen dress worn low off both shoulders, a laced bodice front, the skirt falling to the calf with a poppy-coral hem band, a dark-brown braided rope belt at the waist, bare feet in simple leather sandals",
+  "palette": [
+   [
+    "sage green",
+    "#9bb08a"
+   ],
+   [
+    "poppy coral",
+    "#e8604a"
+   ],
+   [
+    "dark brown",
+    "#4f3422"
+   ]
+  ],
+  "kit": "bare hands; a carved wooden shepherd's whistle on a cord",
+  "variant": "golden lioness form",
+  "work": "animal handling: shearing and tending the camp's sheep and goats",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "transform": "a great golden lioness woman, powerful and graceful, short sunlit fur with a cream belly and throat, heavy paws with curved claws, glowing amber eyes, a long tufted tail"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Desert panther court spy",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry Desert court spy who turns into a sleek black panther when she strikes.",
+  "personality": "seductive, patient, cunning, cool-headed",
+  "expression": "a slow, knowing half-smile under lowered lashes",
+  "face": "a Desert face, fair skin with a warm undertone, high sharp cheekbones, a fine high-bridged nose, full dark-tinted lips, almond green eyes lined thickly in kohl, long sleek straight black hair falling to the waist, held back with a thin gold chain",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; smooth fair arms and back",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "jewelled bodice with open overskirt",
+  "clothes": "a fitted black bodice crusted with gold beadwork, bare shoulders and arms, a sweeping black silk overskirt split open at the front over fitted midnight-sapphire silk trousers, gold arm cuffs and a gold chain girdle",
+  "palette": [
+   [
+    "black",
+    "#141414"
+   ],
+   [
+    "gold",
+    "#d4a93b"
+   ],
+   [
+    "midnight sapphire",
+    "#23306e"
+   ]
+  ],
+  "kit": "bare hands; a gold-chained silk veil",
+  "variant": "black panther form",
+  "work": "roguery: courtier in the Salon, charming guests with gossip and attention",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "transform": "a sleek black panther woman, long lithe limbs, glossy short black fur with a faint rosette sheen, gold-tipped claws, narrowed green eyes, a long whipping tail"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Island sea-beast berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A wild Island islander who turns into a great shark-toothed sea beast in battle.",
+  "personality": "wild, fearless, loyal, quick to rage, quick to laugh",
+  "expression": "a fierce wide grin showing her teeth",
+  "face": "a Polynesian islander face, sun-browned skin, broad high cheekbones, a broad soft nose, strong dark brows, storm-grey eyes, long salt-tangled dark brown waves with sun-bleached ends falling past her shoulders",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; sun-browned arms, back and belly",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "band top and torn hip wrap",
+  "clothes": "a storm-blue cloth band top trimmed with small white shells, a torn foam-green hip wrap knotted low at one side over short storm-blue shorts, coral-red cord anklets, bare feet",
+  "palette": [
+   [
+    "storm blue",
+    "#3f5d7d"
+   ],
+   [
+    "foam green",
+    "#a8e0c8"
+   ],
+   [
+    "coral",
+    "#f2735a"
+   ]
+  ],
+  "kit": "bare hands; a string of white shells at her wrist",
+  "variant": "finned sea beast",
+  "work": "survival: diving and net-fishing for the camp's table",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "transform": "a great sea beast woman, broad shouldered and powerful, smooth storm-blue hide speckled with coral spots, a frilled fin crest down her spine, webbed clawed hands, rows of shark teeth, glinting grey eyes, a long finned tail"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Beast form (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Tribal hyena huntress",
+  "archetypeFamily": "mysterious",
+  "twist": "A quiet Tribal hunter who becomes a huge spotted hyena beast and laughs while hunting.",
+  "personality": "quiet, watchful, enigmatic, patient",
+  "expression": "a faint secret smile, heavy-lidded eyes",
+  "face": "a Tribal face, warm brown skin, high rounded cheekbones, a broad nose, full lips, deep-set amber eyes under straight brows, long thick locs falling to the waist, bound with small bronze rings and clay beads",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; smooth brown shoulders and arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide sheath gown",
+  "clothes": "an ankle-length russet hide sheath gown fitted close from the bust to the calves, open tawny lacing up both sides showing skin from ribs to thigh, a high bead collar in lavender-grey and tawny, bare arms with braided cord bands",
+  "palette": [
+   [
+    "russet",
+    "#9a3e22"
+   ],
+   [
+    "tawny",
+    "#dcb878"
+   ],
+   [
+    "lavender grey",
+    "#a9a2c4"
+   ]
+  ],
+  "kit": "bare hands; a bone-beaded hunting cord at her hip",
+  "variant": "spotted hyena form",
+  "work": "survival: hunting game and dressing hides for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "transform": "a huge spotted hyena woman, heavy shoulders and a strong curved back, coarse dusty-orange fur with dark brown spots, a short shaggy mane down her neck, blunt powerful claws, a wide grinning jaw, glowing amber eyes"
+ }
+]

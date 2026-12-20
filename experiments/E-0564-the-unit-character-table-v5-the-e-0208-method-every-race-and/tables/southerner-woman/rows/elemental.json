@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-1",
+  "name": "Indian monsoon weather mage",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Indian monsoon mage who calls rain and summer sun across the fields with a bright laugh.",
+  "personality": "cheerful, loud, tireless, warm, impulsive",
+  "expression": "a wide open grin, eyes bright",
+  "face": "an Indian face, warm tanned skin, long black hair in two thick braids tied with saffron tassels, large brown eyes under strong arched brows, a straight nose with a small gold nose stud, full smiling lips, round soft cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned shoulders, arms and collarbone",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole-neck gown",
+  "clothes": "a rani-pink silk anarkali gown fitted to the waist, a deep keyhole neckline and short cap sleeves, the full skirt flaring in tiers edged in storm blue, chartreuse sash, fitted rani-pink churidar trousers beneath, bare forearms with stacked glass bangles",
+  "palette": [
+   [
+    "rani pink",
+    "#d93a7a"
+   ],
+   [
+    "storm blue",
+    "#4a6a8a"
+   ],
+   [
+    "chartreuse",
+    "#c8d84a"
+   ]
+  ],
+  "kit": "a brass-belled monsoon staff with rain, sun-fire, wind and earth whirling around its head",
+  "variant": "monsoon staff",
+  "work": "Nature: waters and tends the farm's crop terraces and garden beds",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-2",
+  "name": "Mediterranean water-and-fire sculptor mage",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Mediterranean mage who shapes water and fire into living sculptures and shows only the perfect ones.",
+  "personality": "refined, exacting, graceful, proud, quietly passionate",
+  "expression": "a cool, appraising half-smile",
+  "face": "a Mediterranean face, light olive skin, dark brown hair in a loose low bun with soft strands at the temples, hazel eyes with long lashes, a high-bridged nose, strong elegant cheekbones, a small beauty mark under one eye",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive back, shoulders and long arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare-back column gown",
+  "clothes": "a narrow pale aqua silk column gown in elven cut with fine silver leaf trim, the back bare from the nape to the waist, a sheer peach half-cape falling from one shoulder, a white pleated hem to the ankle, thin silver arm cuffs",
+  "palette": [
+   [
+    "pale aqua",
+    "#a8e0d8"
+   ],
+   [
+    "peach",
+    "#f6c0a0"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a slim silver sculpting wand with small living figures of water and fire floating around it",
+  "variant": "sculpting wand",
+  "work": "Artistry: performs water-and-fire sculpture shows at feasts and on the stage",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-3",
+  "name": "Desert sand-and-flame warden sage",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A calm Desert sage who raises walls of sand and flame and holds the line without a word.",
+  "personality": "calm, steady, disciplined, protective, reserved",
+  "expression": "level, unreadable gaze, lips closed",
+  "face": "a Desert face, deep warm brown skin, a long black braid falling to the hips, almond-shaped amber eyes lined with kohl, a straight strong nose, high sharp cheekbones, a firm full mouth",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; deep brown bare shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth bodice and leggings",
+  "clothes": "sand-coloured linen wrapped and bound tight from bust to hip, close-wound sand leggings into soft wrapped boots, bare shoulders and arms, a broad flame-orange waist sash, a sky-blue gauze scarf around the neck trailing behind",
+  "palette": [
+   [
+    "sand",
+    "#d4bc89"
+   ],
+   [
+    "flame",
+    "#d8541d"
+   ],
+   [
+    "sky",
+    "#7fb8e0"
+   ]
+  ],
+  "kit": "a curved bronze sand-sceptre with ribbons of sand, wind and flame rising from it",
+  "variant": "sand-sceptre",
+  "work": "Mining: cuts and lifts sandstone blocks in the quarry",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "elemental",
+  "job": "Elemental (Magic fighting style)",
+  "id": "elemental-4",
+  "name": "Island tide priestess healer",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Island tide priestess who calls sea and wind to heal the wounded with gentle hands.",
+  "personality": "serene, gentle, kind, patient, devoted",
+  "expression": "a soft, peaceful smile, eyes half-lowered",
+  "face": "a Polynesian islander face, warm brown skin, long dark curls crowned with white frangipani, dark gentle eyes, a broad soft nose, full lips, wide rounded cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; warm brown hands and throat",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "elven healer's robe with a hooded capelet",
+  "clothes": "a long flowing sea-green elven healer's robe closed to the collarbone with silver leaf clasps, a short white hooded capelet over the shoulders, long white bell sleeves, a sand-coloured braided cord belt hung with a silver shell token, soft sand slippers",
+  "palette": [
+   [
+    "sea green",
+    "#3c9e86"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ],
+   [
+    "sand",
+    "#e6d3aa"
+   ]
+  ],
+  "kit": "a pale spiral conch and a driftwood staff with soft sea water and sea wind curling around it",
+  "variant": "tide conch",
+  "work": "Doctor: tends the wounded in the bathhouse's salt-water baths",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "elven"
+ }
+]

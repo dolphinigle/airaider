@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-1",
+  "name": "Desert bathhouse masseuse",
+  "archetypeFamily": "lusty",
+  "twist": "A frank, merry Desert bath masseuse, always flushed, who kneads sore soldiers and enjoys the view.",
+  "personality": "bold, merry, frank, generous, playful",
+  "expression": "flushed cheeks, a wide delighted smile",
+  "face": "a Desert face, warm tanned skin, long dark-brown waves piled up loosely with strands falling at the temples, warm brown kohl-lined eyes, arched brows, full lips, high flushed cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, warm tanned shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bath wrap with bare shoulders",
+  "clothes": "a damp peony-pink linen bath wrap folded snug from bust to knee and tied with a wide saffron sash, shoulders and arms bare, a deep-teal cloth knotted in her hair, brass anklets",
+  "palette": [
+   [
+    "peony",
+    "#e47ba6"
+   ],
+   [
+    "saffron",
+    "#f0b03c"
+   ],
+   [
+    "deep teal",
+    "#1f6f73"
+   ]
+  ],
+  "kit": "a brass bath ewer and a stoppered flask of warm massage oil",
+  "variant": "massage oils",
+  "work": "Doctor: massages and bathes sore soldiers in the bathhouse",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-2",
+  "name": "Island leaf-bandage nurse",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A cheerful Island nurse who wraps wounds in leaf bandages and hums while she works.",
+  "personality": "cheerful, diligent, kind, tireless",
+  "expression": "a bright open smile, eyes crinkled",
+  "face": "a Polynesian islander face, warm brown skin, a springy black curly bob under a knotted hibiscus-red headscarf, dark round eyes, a broad soft nose, full cheeks, dimples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "island nurse's dress",
+  "clothes": "a long sky-blue cotton wrap dress with short puffed sleeves, a broad white bib apron tied at the back, a hibiscus-red headscarf, woven sandals",
+  "palette": [
+   [
+    "sky blue",
+    "#87bfe0"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ],
+   [
+    "hibiscus",
+    "#d9455f"
+   ]
+  ],
+  "kit": "a roll of banana-leaf bandages and a coconut-shell salve jar",
+  "variant": "leaf bandages",
+  "work": "Doctor: dresses wounds and tends patients in the infirmary",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-3",
+  "name": "Tribal bonesetter",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm, steady Tribal bonesetter who resets limbs and teases her patients gently through the pain.",
+  "personality": "warm, steady, teasing, capable, protective",
+  "expression": "a knowing half-smile, calm eyes",
+  "face": "a Tribal face, deep brown skin, long locs tied back with bone beads, dark almond eyes, high wide cheekbones, a broad nose, full lips",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm brown shoulders, strong arms and thighs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide dress",
+  "clothes": "a close buckskin hide dress wrapped from bust to knee, crossed with forest-green cloth bindings, a bone-bead belt at the waist, bare arms, bound calves",
+  "palette": [
+   [
+    "buckskin",
+    "#c4a079"
+   ],
+   [
+    "forest",
+    "#2f5a3a"
+   ],
+   [
+    "bone",
+    "#ede4cf"
+   ]
+  ],
+  "kit": "a bundle of bark splints, rawhide strapping and a herb pouch",
+  "variant": "bark splints",
+  "work": "Doctor: sets bones and splints limbs in the infirmary",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-4",
+  "name": "Indian clumsy physician",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A clumsy but gifted Indian physician who drops her tools and never misses a stitch.",
+  "personality": "anxious, gifted, earnest, gentle",
+  "expression": "a flustered blush, wide worried eyes",
+  "face": "an Indian face, fair wheat skin, long black hair in a slipping bun with loose strands, large brown doe eyes, thick dark brows, a small nose stud, soft rounded cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair hands and forearms",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted mandarin-collar physician's jacket",
+  "clothes": "a fitted lavender silk physician's jacket with a forest-green mandarin collar and copper frog buttons, cut close to the waist with a short flared peplum, slim forest-green trousers, soft cloth shoes",
+  "palette": [
+   [
+    "lavender",
+    "#b9a7d6"
+   ],
+   [
+    "forest green",
+    "#2f5d3a"
+   ],
+   [
+    "copper",
+    "#b87333"
+   ]
+  ],
+  "kit": "a copper instrument case of suture needles and silk thread",
+  "variant": "suture needles",
+  "work": "Doctor: stitches wounds in the infirmary",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "doctor",
+  "job": "Doctor (work skill)",
+  "id": "doctor-5",
+  "name": "Mediterranean battlefield surgeon",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A cold Mediterranean field surgeon who saves whom she can and spends no words on comfort.",
+  "personality": "cold, decisive, precise, unsentimental",
+  "expression": "a level stare, lips pressed flat",
+  "face": "a Mediterranean face, light olive skin, straight black hair to the jaw with a blunt fringe, narrow grey eyes, a straight high-bridged nose, sharp cheekbones",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light olive neck and hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "fitted Norse apron-dress",
+  "clothes": "a wine-red wool Norse apron-dress cut close from bust to calf, pinned at both shoulders with pewter oval brooches, over a fitted pale-blue linen underdress with long tight sleeves, a pewter-grey leather belt, long pewter-grey gloves, soft leather boots",
+  "palette": [
+   [
+    "wine",
+    "#722f37"
+   ],
+   [
+    "pewter",
+    "#8a8d91"
+   ],
+   [
+    "pale blue",
+    "#bcd4e6"
+   ]
+  ],
+  "kit": "a leather roll of brass cautery irons and a tourniquet",
+  "variant": "cautery irons",
+  "work": "Doctor: operates on the badly wounded in the infirmary",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "northern"
+ }
+]

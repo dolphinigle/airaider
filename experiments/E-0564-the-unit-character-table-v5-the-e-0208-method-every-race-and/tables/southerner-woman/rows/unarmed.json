@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Desert bare-knuckle boxer",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Desert boxer who bounces on her toes and greets each opponent like a friend.",
+  "personality": "bubbly, friendly, tireless, brave, sporting",
+  "expression": "a wide, bright grin, eyes sparkling",
+  "face": "a Desert face, warm tanned skin, black curls bound up in two high round buns with loose ringlets at the temples, bright amber eyes, straight dark brows, a wide generous mouth, a rounded chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; a smooth tanned midriff",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "high-collared cropped silk top with belled shorts",
+  "clothes": "a sleeveless orange silk top with a high collar fastened by turquoise frog knots, cropped above the navel and patterned with white tiger stripes, short turquoise silk shorts with tiny bells at the hems, a white silk sash knotted at the hip with a long trailing tail, bare midriff and legs, soft leather ankle wraps",
+  "palette": [
+   [
+    "orange",
+    "#f07a1e"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ],
+   [
+    "turquoise",
+    "#1fa8a8"
+   ]
+  ],
+  "kit": "white cotton hand wraps tied off with turquoise cords",
+  "variant": "wrapped fists",
+  "work": "athletics: hauling water and stacking logs in the Work Yard",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Island sea-wrestler",
+  "archetypeFamily": "onee-san",
+  "twist": "A gentle, warm Island wrestler who pins her opponents with calm and patient strength.",
+  "personality": "warm, patient, teasing, protective, steady",
+  "expression": "a soft, knowing half-smile",
+  "face": "a Polynesian islander face, warm brown skin, long dark waves tied back in a thick low tail, deep dark eyes under heavy lashes, a broad soft nose, full lips, rounded high cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth brown shoulders and arms with solid strength under the softness",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "body wraps",
+  "clothes": "lagoon-blue island cloth wrapped tight from bust to knee and knotted firmly at one hip, a hibiscus-red wrestling band bound around the waist, bare shoulders and arms, black cloth wraps at the ankles, bare feet",
+  "palette": [
+   [
+    "lagoon blue",
+    "#2ab0c8"
+   ],
+   [
+    "hibiscus red",
+    "#c8283a"
+   ],
+   [
+    "black",
+    "#181818"
+   ]
+  ],
+  "kit": "bare hands, nothing carried",
+  "variant": "leg holds and pins",
+  "work": "doctor: lifting and turning the wounded in the infirmary and rubbing out cramped muscles",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Tribal hip-throw grappler",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A stoic Tribal grappler who throws foes twice her size and quietly helps them up.",
+  "personality": "calm, quiet, grounded, fair, kind",
+  "expression": "steady, serious, a faint calm look",
+  "face": "a Tribal face, deep brown skin, short neat twists close to the head, dark brown eyes, a broad flat nose, full lips, strong wide cheekbones, a firm jaw",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs, broad powerful brown shoulders and thick arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "studded strap harness with wrestling trunks",
+  "clothes": "a harness of broad slate-violet leather straps studded with iron, crossed over a padded slate-violet halter, a wide clay-red wrestling belt plated with hammered iron, short slate-violet leather trunks, a pale lime-dyed bone trophy band on each upper arm, bare belly and legs, iron-ringed ankle wraps",
+  "palette": [
+   [
+    "slate violet",
+    "#5e5a8a"
+   ],
+   [
+    "clay",
+    "#b8653a"
+   ],
+   [
+    "pale lime",
+    "#d6e6a0"
+   ]
+  ],
+  "kit": "bare hands, nothing carried",
+  "variant": "heavy hip throws",
+  "work": "intimidation: Training Pit trainer who teaches fighters to throw and to fall",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Indian kalari kick fighter",
+  "archetypeFamily": "tomboy",
+  "twist": "A cocky Indian kalari fighter who kicks high and dares anyone to land a blow.",
+  "personality": "cocky, easy-going, sporty, bold, friendly",
+  "expression": "a cocky lopsided grin, one brow raised",
+  "face": "an Indian face, warm tanned skin, a long black braid wound in a crown around her head, large brown eyes with a dark kohl line, thick arched brows, a fine straight nose, a confident pointed chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a lithe tanned midriff and strong legs",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff top over full-length bottoms",
+  "clothes": "cropped sleeveless black top with a high round neck, a bare midriff, full turmeric-yellow dhoti trousers wrapped and gathered at the waist and ankles, a peacock-green sash at the hip, bare feet with peacock-green ankle cords",
+  "palette": [
+   [
+    "black",
+    "#181818"
+   ],
+   [
+    "turmeric",
+    "#e0a51e"
+   ],
+   [
+    "peacock green",
+    "#0f7a6a"
+   ]
+  ],
+  "kit": "bare hands and feet, nothing carried",
+  "variant": "kalari leaps and kicks",
+  "work": "athletics: chopping and sawing firewood in the Work Yard",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

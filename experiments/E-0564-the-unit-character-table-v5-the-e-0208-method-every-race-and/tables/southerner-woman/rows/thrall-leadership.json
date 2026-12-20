@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-1",
+  "name": "Desert caravan quartermaster thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Desert caravan quartermaster who shares out rations by need and spends no words on pity.",
+  "personality": "cold, exact, fair, unsentimental",
+  "expression": "level, unimpressed stare",
+  "face": "a Desert face: warm brown skin, long straight nose, high sharp cheekbones, a firm narrow mouth, black hair pulled into a tight low knot, cold dark eyes under straight brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, brown skin on her wrists and throat",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry, fitted",
+  "clothes": "faded sand camel-corps riding coat buttoned high, crossed dull-brown belts, tarnished brass buttons, loose sand trousers tucked into scuffed hide boots, a sand head-cloth worn loose round the neck",
+  "palette": [
+   [
+    "faded sand",
+    "#c4ab7e"
+   ],
+   [
+    "dull brown",
+    "#6a5038"
+   ],
+   [
+    "tarnished brass",
+    "#9d8650"
+   ]
+  ],
+  "kit": "a brass grain scoop",
+  "variant": "brass ration scoop",
+  "work": "Leadership: steward, sharing out the stores and the day's work",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "Quartermaster of a camel-corps supply caravan",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat iron collar, its front smooth and plain all the way round, with a rough dark chain running down to an iron cuff on her left wrist and an iron cuff on her right wrist, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a brass grain scoop",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-2",
+  "name": "Island fishing-fleet captain thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Island fishing-fleet captain who keeps her crew laughing and stares down the guards.",
+  "personality": "easy-going, bold, joking, stubborn",
+  "expression": "a crooked defiant grin",
+  "face": "a Island islander face: sun-tanned skin, a broad soft nose, full lips, freckles across the cheeks, chin-length windswept wavy brown hair, grinning brown eyes, a gold eyetooth flashing in her grin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, tanned arms and midriff",
+  "mark": "fang or ear: a gold eyetooth",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "salt-faded navy sleeveless vest unlaced over a sand cloth chest band, knee-length sand trousers rolled and frayed, a rope belt with a knotted dull-red rag",
+  "palette": [
+   [
+    "salt-faded navy",
+    "#4a5a72"
+   ],
+   [
+    "sand",
+    "#cdbb98"
+   ],
+   [
+    "dull red",
+    "#9a4c43"
+   ]
+  ],
+  "kit": "a coil of tarred rope",
+  "variant": "coil of rope",
+  "work": "Leadership: drill trainer, leading the work crews",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "Captain of an island fishing fleet",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists roped together with rough hemp cord, the coils biting into her strong forearms with a short slack end hanging.",
+  "jobPiece": "a coil of tarred rope",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-3",
+  "name": "Tribal chief's aide thrall",
+  "archetypeFamily": "hero worshipper",
+  "twist": "An eager Tribal chief's aide who copies her old chief in everything and obeys every order.",
+  "personality": "eager, loyal, earnest, obedient",
+  "expression": "bright, attentive eyes, waiting for orders",
+  "face": "a Tribal face: warm brown skin, a broad nose, round full cheeks, a wide smile, short braids close to the scalp, eager dark eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, warm brown skin on her forearms and neck",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "robe",
+  "clothes": "faded ochre long aide's robe with wide sleeves and a squared neck, a bark-brown sash, patched hem brushing the ankles",
+  "palette": [
+   [
+    "faded ochre",
+    "#b28d4f"
+   ],
+   [
+    "bark",
+    "#5d4532"
+   ],
+   [
+    "bead blue",
+    "#4f78a0"
+   ]
+  ],
+  "kit": "a short carved staff",
+  "variant": "carved aide's staff",
+  "work": "Leadership: recruiter, bringing in and settling new hands",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Blind loyalty",
+  "before": "Aide and staff-bearer to a tribal chief",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron ring collar, its front smooth and plain all the way round.",
+  "jobPiece": "a short carved staff",
+  "keepsake": "a collar of blue glass beads below the iron ring"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-4",
+  "name": "Indian palace housekeeper thrall",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A precise Indian palace housekeeper who keeps every servant and every hour in order.",
+  "personality": "strict, precise, diligent, demanding",
+  "expression": "pursed lips, one raised brow",
+  "face": "an Indian face: fair skin, large almond eyes, a fine straight nose, arched brows, a small firm mouth, black hair in a centre-parted low bun, strict dark eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair skin on her hands and throat",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "high-necked bodice and full skirt",
+  "clothes": "a worn faded-maroon high-necked bodice buttoned to the throat with ivory buttons, long sleeves, a full ankle-length maroon skirt, an ivory half-apron on a brass-studded waistband",
+  "palette": [
+   [
+    "faded maroon",
+    "#6f3540"
+   ],
+   [
+    "ivory",
+    "#e6dfcf"
+   ],
+   [
+    "brass",
+    "#a78d52"
+   ]
+  ],
+  "kit": "a brass-framed sandglass",
+  "variant": "brass sandglass",
+  "work": "Leadership: steward, keeping the household's servants and hours",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Earnest worker",
+  "before": "Head housekeeper of a palace's women's quarters",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord tied round her left wrist.",
+  "jobPiece": "a brass-framed sandglass",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-leadership",
+  "job": "Leadership (top skill of a thrall)",
+  "id": "thrall-leadership-5",
+  "name": "Mediterranean magistrate's widow thrall",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A stately Mediterranean magistrate's widow who directs the storehouse as calmly as her old estate.",
+  "personality": "proud, composed, gracious, commanding",
+  "expression": "serene, faintly haughty smile",
+  "face": "a Mediterranean face: light olive skin, a high-bridged nose, heavy-lidded eyes, strong dark brows, full lips, black hair in a high braided coronet, proud brown eyes",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a bare olive shoulder and arm",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "toga drape",
+  "clothes": "torn faded violet chiton pinned at one shoulder, the other shoulder and arm bare, a high old-gold girdle under the bust, the skirt split at one side to mid-thigh, frayed ivory-and-gold hem",
+  "palette": [
+   [
+    "faded violet",
+    "#6e5a8a"
+   ],
+   [
+    "old gold",
+    "#b8994f"
+   ],
+   [
+    "ivory",
+    "#e7e0cf"
+   ]
+  ],
+  "kit": "a bronze steelyard balance",
+  "variant": "bronze steelyard",
+  "work": "Leadership: steward, running the storehouse",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Captured noble",
+  "before": "A magistrate's widow who ran a coastal estate",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bronze steelyard balance",
+  "keepsake": ""
+ }
+]

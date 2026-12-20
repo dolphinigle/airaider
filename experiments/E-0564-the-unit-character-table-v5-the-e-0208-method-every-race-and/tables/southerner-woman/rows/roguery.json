@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-1",
+  "name": "Desert Salon courtesan",
+  "archetypeFamily": "lusty",
+  "twist": "A bawdy, flushed Desert courtesan who loves the Salon's music, wine and handsome guests, and says so.",
+  "personality": "bold, merry, frank, warm, indulgent",
+  "expression": "flushed cheeks, a wide wicked laugh, heavy-lidded eyes",
+  "face": "a Desert face, warm tanned skin, long glossy black hair falling straight to the waist, kohl-lined amber eyes, a high-bridged nose, full painted lips, a small beauty mark at the corner of the mouth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth tanned shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer gown over an opaque layer",
+  "clothes": "a sheer hot-coral veil gown open down the front and sides, over a fitted aubergine bodice stitched with champagne-gold beads and matching high-waisted aubergine silk shorts, gold arm cuffs and coin anklets",
+  "palette": [
+   [
+    "hot coral",
+    "#f0685a"
+   ],
+   [
+    "aubergine",
+    "#4a2342"
+   ],
+   [
+    "champagne",
+    "#eedc9a"
+   ]
+  ],
+  "kit": "a jewelled hand fan of coral silk and a small silver perfume flask",
+  "variant": "jewelled hand fan",
+  "work": "Roguery: Salon courtier, entertaining guests with wine, music and charm",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-2",
+  "name": "Island Salon hostess",
+  "archetypeFamily": "sweetheart",
+  "twist": "A sweet Island hostess who dances with shy guests and makes them feel brave.",
+  "personality": "kind, encouraging, gentle, cheerful",
+  "expression": "a soft dimpled smile, bright welcoming eyes",
+  "face": "a Polynesian islander face, warm brown skin, long springy dark curls woven with pink frangipani and hibiscus, warm brown eyes, a broad soft nose, round full cheeks, deep dimples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown shoulders and belly",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "striped tube top with a big bell-tailed bow sash",
+  "clothes": "a cropped lilac-pink silk tube top patterned with palm-green tiger stripes, bare shoulders and midriff, tiny ruffled lilac silk shorts, a palm-green silk sash tied in a huge bow at the small of the back with honey-gold bells on its long tails, honey-gold flower garlands at the wrists, a woven flower crown",
+  "palette": [
+   [
+    "lilac pink",
+    "#e2a3c7"
+   ],
+   [
+    "palm green",
+    "#3f7a3b"
+   ],
+   [
+    "honey",
+    "#e8b54a"
+   ]
+  ],
+  "kit": "a hibiscus flower crown and a small skin-headed hand drum tied with honey-gold cord",
+  "variant": "island hand drum",
+  "work": "Roguery: Salon courtier, dancing with and putting guests at ease",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-3",
+  "name": "Tribal Salon favourite",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Tribal favourite who teases rich admirers until they bring her gifts.",
+  "personality": "smug, playful, sharp-tongued, spoiled, confident",
+  "expression": "a lopsided smirk, one brow arched, chin tipped up",
+  "face": "an East African tribal face, deep brown skin, sleek long braids to the hips tipped with small brass bells, amber eyes, high wide cheekbones, a slim straight nose, full curved lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, glowing deep brown skin",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "high-cut leotard with a hip wrap",
+  "clothes": "a cobalt-blue high-cut leotard covered in peach-orange and mint glass beadwork in patterned rows, a sheer pale-mint hip wrap tied low with a bell-hung sash, beaded cobalt stockings to the thigh",
+  "palette": [
+   [
+    "cobalt",
+    "#2a4fb5"
+   ],
+   [
+    "peach orange",
+    "#f5a46b"
+   ],
+   [
+    "pale mint",
+    "#c8ead8"
+   ]
+  ],
+  "kit": "arms stacked with gifted gold and beaded bangles and a little velvet gift purse",
+  "variant": "gift bangles",
+  "work": "Roguery: Salon courtier, charming rich admirers at court",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-4",
+  "name": "Indian Salon beauty",
+  "archetypeFamily": "gyaru",
+  "twist": "A glamorous, chatty Indian beauty who knows all the Salon's gossip and dresses to start more.",
+  "personality": "chatty, glamorous, sociable, fashionable, lively",
+  "expression": "a bright gossiping grin, eyes wide with news",
+  "face": "an Indian face, warm tanned skin, long loose black waves with a jewelled side clip, large brown eyes lined in kohl, arched thick brows, a small gold nose stud, glossy rosy lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth tanned waist and back",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "low-backed lehenga with bare midriff",
+  "clothes": "a rose-pink lehenga skirt embroidered in gold, a short rose choli tied with gold tassels across a bare back, a sheer mint dupatta draped over one arm, bare midriff, layered gold necklaces",
+  "palette": [
+   [
+    "rose pink",
+    "#e46e95"
+   ],
+   [
+    "mint",
+    "#a6dcc2"
+   ],
+   [
+    "gold",
+    "#d8b34a"
+   ]
+  ],
+  "kit": "silver ankle bells and stacked glass and gold bangles",
+  "variant": "ankle bells",
+  "work": "Roguery: Salon courtier, trading gossip and charming guests",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "roguery",
+  "job": "Roguery (work skill)",
+  "id": "roguery-5",
+  "name": "Mediterranean Salon companion",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A regal Mediterranean companion who plays chess with princes and grants her company like a favour.",
+  "personality": "regal, proud, clever, poised",
+  "expression": "a cool half-smile, lowered lashes, composed",
+  "face": "a Mediterranean face, light olive skin, dark hair in a smooth low chignon with a gold pin, clear grey eyes, a straight classical nose, strong dark brows, a long elegant neck",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth light olive arms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "full-length qipao",
+  "clothes": "an ankle-length jade satin qipao fitted close from a high mandarin collar to the ankle, long close sleeves, black piping and black frog buttons across the chest, a slit to mid-thigh, a silver collar necklace",
+  "palette": [
+   [
+    "jade",
+    "#2e9d74"
+   ],
+   [
+    "black",
+    "#151515"
+   ],
+   [
+    "silver",
+    "#c4c8ce"
+   ]
+  ],
+  "kit": "an onyx-and-ivory travelling chess box and a gold signet ring",
+  "variant": "travelling chess box",
+  "work": "Roguery: Salon courtier, keeping noble company at court games",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "eastern"
+ }
+]

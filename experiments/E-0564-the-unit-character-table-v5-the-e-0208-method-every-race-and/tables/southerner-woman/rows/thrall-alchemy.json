@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Desert attar-maker thrall",
+  "archetypeFamily": "aesthete",
+  "twist": "A refined Desert attar maker who blends only beautiful scents and judges every one.",
+  "personality": "refined, exacting, proud, theatrical, sensual",
+  "expression": "a raised brow and a disdainful little sniff",
+  "face": "a Desert face: warm brown skin, a high-bridged aquiline nose, long kohl-lined almond eyes of glowing amber, full lips, long black hair braided round her head in a crown laced with old gold thread",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth warm brown shoulders and arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cleavage window, sleeveless robe",
+  "clothes": "a faded rose perfumer's robe, sleeveless and bare-armed, its deep V neck open to a laced old-gold bodice beneath, fitted at the waist with a kohl-dark sash, frayed gold edging on the floor-length hem",
+  "palette": [
+   [
+    "faded rose",
+    "#c48a8e"
+   ],
+   [
+    "old gold",
+    "#ba9a52"
+   ],
+   [
+    "kohl",
+    "#34303a"
+   ]
+  ],
+  "kit": "a slender cut-glass attar bottle with a gold stopper",
+  "variant": "glass attar bottle",
+  "work": "Alchemy: blends scented oils and attars in the workshop",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A perfumer to a caravan city's wealthiest houses",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "Rough rawhide cuffs tied with cord on each wrist, binding snug over her slim brown forearms.",
+  "jobPiece": "a glass attar bottle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Island lamp-oil presser thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Island lamp-oil presser who bows to nobody and mocks every overseer.",
+  "personality": "rowdy, defiant, scornful, loyal to her own, tough",
+  "expression": "a mocking sneer, chin up",
+  "face": "a Polynesian islander face: sun-tanned golden-brown skin, a broad soft nose, high wide cheekbones, heavy dark brows, scornful dark eyes, a long thick mane of black waves tumbling past her shoulders",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; a tanned bare midriff with hard abs and sun-browned arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an oil-stained dull-blue cloth band top knotted tight across the chest, ragged sand canvas short trousers held on a rope belt, midriff, arms and legs bare",
+  "palette": [
+   [
+    "oil brown",
+    "#6e5a3e"
+   ],
+   [
+    "dull blue",
+    "#5d7390"
+   ],
+   [
+    "sand",
+    "#c9b693"
+   ]
+  ],
+  "kit": "a heavy round clay oil jar with a rope handle",
+  "variant": "clay oil jar",
+  "work": "Alchemy: presses and strains lamp oil in the workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A harbour lamp-oil presser who led dock brawls",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain crosses from over her left shoulder to under her right arm, pulled taut across her straining back and chest, and a broad flat iron collar sits heavy on her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a clay oil jar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Tribal salve-brewer thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A hollow Tribal war-poison brewer who now makes only burn salve and rarely looks up.",
+  "personality": "hollow, quiet, careful, remorseful, gentle-handed",
+  "expression": "downcast hollow eyes, a still, tired mouth",
+  "face": "a Tribal face: deep brown skin, a long narrow face with sharp high cheekbones, a broad flat nose, hollow dark eyes under heavy lids, long loose braids falling from under a lowered cowl",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; long deep brown hands and forearms",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long smoke-grey robe falling to the ankles with a plain cowl draped at the neck, wide ash sleeves pushed up, a faded ochre cord tied at the waist",
+  "palette": [
+   [
+    "smoke grey",
+    "#6c6a67"
+   ],
+   [
+    "ash",
+    "#8a857d"
+   ],
+   [
+    "faded ochre",
+    "#a88550"
+   ]
+  ],
+  "kit": "a small lidded clay salve pot",
+  "variant": "clay salve pot",
+  "work": "Alchemy: brews burn salve in the workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Broken will",
+  "before": "A war band's poison brewer for its arrowheads",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, and a riveted iron collar with a length of broken chain hanging from its front.",
+  "jobPiece": "a clay salve pot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Indian incense-mixer thrall",
+  "archetypeFamily": "trickster",
+  "twist": "A teasing Indian incense mixer who jokes with the guards and quietly studies every lock.",
+  "personality": "teasing, sly, cheerful, quick-fingered, observant",
+  "expression": "a sly grin and a playful wink",
+  "face": "an Indian face: tanned light-brown skin, large dark eyes under arched brows, a straight fine nose with a small gold stud, a dimpled smile, long loose black hair with a deep side part",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; a bare tanned midriff and soft tanned arms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a faded mustard short-sleeved choli cropped under the bust, a low-slung dull maroon wrap skirt slit to mid-thigh over ivory shorts, midriff bare",
+  "palette": [
+   [
+    "faded mustard",
+    "#c09a3e"
+   ],
+   [
+    "dull maroon",
+    "#6f3a40"
+   ],
+   [
+    "ivory",
+    "#e5ddcb"
+   ]
+  ],
+  "kit": "a brass incense burner on short chains, pierced with flower holes",
+  "variant": "brass incense burner",
+  "work": "Alchemy: mixes and rolls incense in the workshop",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A bazaar incense seller who opened locks for friends",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord tied round her right wrist.",
+  "jobPiece": "a brass incense burner",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Mediterranean lemon-oil distiller thrall",
+  "archetypeFamily": "otaku / NEET",
+  "twist": "A bookish Mediterranean lemon-oil distiller who follows each recipe perfectly and blushes at visitors.",
+  "personality": "bookish, precise, shy, obedient, absorbed",
+  "expression": "a shy, composed face with a faint blush",
+  "face": "a Mediterranean face: light olive skin, a dusting of freckles across a straight nose, soft round cheeks, shy brown eyes under thick lashes, black hair in a messy bun with loose strands",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; slim light olive arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a grey linen apron-dress wrapped snug and tied in a bow at the back, square bib front, short sleeves, a lemon-stained olive pocket at the hip, calf-length hem",
+  "palette": [
+   [
+    "linen grey",
+    "#9a968c"
+   ],
+   [
+    "lemon",
+    "#d9c25a"
+   ],
+   [
+    "olive",
+    "#767850"
+   ]
+  ],
+  "kit": "a round-bellied glass retort with a long curved spout",
+  "variant": "glass retort",
+  "work": "Alchemy: distils lemon oil in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Perfectly trained",
+  "before": "An apothecary's shut-in apprentice distilling citrus oils",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a glass retort",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-1",
+  "name": "Desert flesh-market overseer thrall",
+  "archetypeFamily": "sadist",
+  "twist": "A cruel Desert flesh-market overseer who enjoys frightened silence and smiles slowly.",
+  "personality": "cruel, patient, composed, proud",
+  "expression": "a slow cruel half-smile under heavy lids",
+  "face": "a Desert face: warm brown skin, a high-bridged nose, sharp arched brows, full dark lips; long sleek black hair in a high tail; cruel gold-brown eyes lined with kohl",
+  "body": "voluptuous",
+  "bodyText": "voluptuous: a very full bust, wide hips, soft strong thighs; warm brown shoulders and bare arms",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped hide sheath",
+  "clothes": "worn-out close-fitted black hide sheath-robe, cracked and scuffed, wrapped across the body and fastened with tarnished brass buckles at the hip, high round neck, sleeveless over bare brown arms, slit to mid-thigh, a faded deep-red sash, scuffed wrapped hide ankle boots",
+  "palette": [
+   [
+    "cracked black",
+    "#2e2a2b"
+   ],
+   [
+    "dried blood",
+    "#6e2c2c"
+   ],
+   [
+    "brass",
+    "#a1874d"
+   ]
+  ],
+  "kit": "a coiled rawhide whip",
+  "variant": "coiled rawhide whip",
+  "work": "Intimidation: the thrall master",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A flesh-market overseer who ruled the auction pens",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A heavy rough wooden neck-and-wrist stock locks her neck and both wrists in one board, and rough dark iron fetters join her ankles with a short chain.",
+  "jobPiece": "a coiled rawhide whip",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-2",
+  "name": "Island shark-pit wrestler thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Island shark-pit wrestler who trains captives calmly until a sudden red rage takes her.",
+  "personality": "quiet, calm, patient, explosive",
+  "expression": "a flat calm stare, jaw set hard",
+  "face": "a Polynesian islander face: sun-tanned skin, a broad soft nose, high wide cheekbones, a full mouth; thick long black hair in one heavy braid; hooded dark brown eyes",
+  "body": "athletic",
+  "bodyText": "athletic: toned sporty muscle, firm shoulders, a hard midriff, strong thighs; sun-tanned arms, belly and legs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn shark-grey band top knotted at the back, bare midriff, ragged short trousers on a washed-red cord, sand-coloured cloth wraps bound round both fists",
+  "palette": [
+   [
+    "shark grey",
+    "#757c82"
+   ],
+   [
+    "washed red",
+    "#a4483f"
+   ],
+   [
+    "sand",
+    "#c8b693"
+   ]
+  ],
+  "kit": "a hardwood training staff bound with cord at both ends",
+  "variant": "hardwood quarterstaff",
+  "work": "Intimidation: the Training Pit's trainer",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A shark-pit wrestler who fought for island chiefs",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain wound twice round her torso pins her upper arms to her sides, its coils tight across her ribs, and a hinged iron collar is locked at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a hardwood training staff",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-3",
+  "name": "Tribal war-camp guard thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Tribal war-camp guard who trains new captives with patience and one steady look.",
+  "personality": "silent, steady, patient, firm",
+  "expression": "calm, level, unblinking",
+  "face": "a Tribal face: deep brown skin, a broad nose, high round cheekbones, a strong jaw; short tight black curls; steady dark eyes",
+  "body": "curvy",
+  "bodyText": "curvy: an hourglass figure, a full bust, a clear waist, round hips; deep brown shoulders and strong bare arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "bone-plate breastplate over clothes",
+  "clothes": "worn-out scuffed breastplate of pale bone plates laced over a faded hide wrap top, bare shoulders and arms, a cracked faded hide skirt to the knee, dull red cord binding at the waist",
+  "palette": [
+   [
+    "bone",
+    "#dcd2bc"
+   ],
+   [
+    "faded hide",
+    "#87694c"
+   ],
+   [
+    "dull red",
+    "#8c4537"
+   ]
+  ],
+  "kit": "a knob-headed wooden cudgel",
+  "variant": "knob-headed cudgel",
+  "work": "Intimidation: the Training Pit's trainer",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A war-camp guard who kept a chief's prisoners",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters join her ankles with a short chain, and a broad flat iron collar sits snug at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden cudgel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-4",
+  "name": "Indian street boss thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Indian street boss who stares down guards and teaches captives to hold their ground.",
+  "personality": "rowdy, bold, loyal to her own, scornful",
+  "expression": "a mocking sneer, chin raised",
+  "face": "an Indian face: tanned skin, a straight nose, thick dark brows, a strong full mouth; long wavy black hair, half tied up; defiant dark eyes",
+  "body": "curvy",
+  "bodyText": "curvy: an hourglass figure, a full bust, a clear waist, round hips; tanned arms and collarbones",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn dull-saffron sleeveless kurta split down the front to the waist over an ash-grey breast band, frayed hem at mid-thigh, rolled ash dhoti trousers to the calf, a faded crimson cloth belt",
+  "palette": [
+   [
+    "dull saffron",
+    "#b88d48"
+   ],
+   [
+    "ash",
+    "#807b74"
+   ],
+   [
+    "faded crimson",
+    "#94413f"
+   ]
+  ],
+  "kit": "a rattan training cane",
+  "variant": "rattan cane",
+  "work": "Intimidation: the Training Pit's trainer",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A street boss who ran a city bazaar",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron cuffs on her wrists, with no chain between them.",
+  "jobPiece": "a rattan training cane",
+  "keepsake": "a crimson thread bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-intimidation",
+  "job": "Intimidation (top skill of a thrall)",
+  "id": "thrall-intimidation-5",
+  "name": "Mediterranean prison-matron thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A cool-voiced Mediterranean prison matron who holds every captive in place with a slow, dangerous smile.",
+  "personality": "cool, poised, persuasive, dangerous",
+  "expression": "a slow, dangerous smile, lids half lowered",
+  "face": "a Mediterranean face: light olive skin, a high-bridged nose, sharp cheekbones, a full red-brown mouth; straight black blunt bob at the jaw; heavy-lidded grey eyes",
+  "body": "slender",
+  "bodyText": "slender: tall and willowy, long legs, a narrow waist, light muscle; light olive neck and hands",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted officer's frock coat",
+  "clothes": "worn-out faded navy warden's frock coat fitted to the waist and buttoned with tarnished silver buttons, a short shoulder cape, frayed cuffs, open below the waist over a long slim ivory skirt, scuffed low boots",
+  "palette": [
+   [
+    "faded navy",
+    "#384660"
+   ],
+   [
+    "tarnished silver",
+    "#a5a6a8"
+   ],
+   [
+    "ivory",
+    "#e2dccd"
+   ]
+  ],
+  "kit": "a heavy iron warden's key ring",
+  "variant": "warden's key ring",
+  "work": "Intimidation: the thrall master",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western",
+  "disposition": "Menacing",
+  "before": "A prison matron of a harbour fortress",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a heavy iron warden's key ring",
+  "keepsake": ""
+ }
+]

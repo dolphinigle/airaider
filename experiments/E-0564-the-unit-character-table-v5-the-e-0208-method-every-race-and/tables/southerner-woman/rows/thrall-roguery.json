@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-1",
+  "name": "Desert coffee-cup reader thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An enigmatic Desert coffee hostess who reads each guest's cup and smiles knowingly.",
+  "personality": "enigmatic, calm, perceptive, quietly amused",
+  "expression": "a faint knowing smile, half-lidded amber eyes",
+  "face": "a Desert face, fair skin with a warm undertone, long straight black hair swept over one shoulder, kohl-rimmed almond-shaped amber eyes, a fine high-bridged nose, full calm lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; fair warm-toned shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "a dress with a cleavage window",
+  "clothes": "faded midnight-blue brocade kaftan gown, sleeveless, a keyhole opening at the neckline, fitted to the waist with a tarnished old-gold coin belt, a slit from the hem to the knee, frayed edges",
+  "palette": [
+   [
+    "faded midnight",
+    "#2f3452"
+   ],
+   [
+    "old gold",
+    "#b7984f"
+   ],
+   [
+    "coffee",
+    "#6a4a35"
+   ]
+  ],
+  "kit": "a long-spouted brass coffee pot and a small handleless cup",
+  "variant": "brass coffee pot",
+  "work": "Roguery: Salon courtier, serving coffee and reading guests' cups",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Unruffled",
+  "before": "A caravanserai hostess who read fortunes in coffee grounds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cord collar sits snug round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a brass coffee pot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-2",
+  "name": "Island festival song-and-dance star thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A celebrated Island song-and-dance star who leads every Salon evening like a festival.",
+  "personality": "radiant, theatrical, proud, warm to her audience",
+  "expression": "a dazzling stage smile, chin raised, bright eyes",
+  "face": "a Polynesian islander face, sun-tanned skin, very long wavy black hair falling past the hips, a dried flower pin above one ear, bright wide brown eyes, high rounded cheekbones, a broad warm smile",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; sun-tanned shoulders, arms and midriff",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a washed-ruby cloth sarong wound tight round the bust as a strapless top, a second ruby length wrapped into a long skirt knotted high at one hip, a cream cloth strip bound round the waist, frayed edges",
+  "palette": [
+   [
+    "washed ruby",
+    "#a4474f"
+   ],
+   [
+    "cream",
+    "#e6dcc6"
+   ],
+   [
+    "faded green",
+    "#6c8a6c"
+   ]
+  ],
+  "kit": "a small four-string wooden lute",
+  "variant": "four-string lute",
+  "work": "Roguery: Salon courtier, leading the evening's songs and dances",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Dramatic",
+  "before": "A famous festival singer of the island harbours",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord is tied round one wrist.",
+  "jobPiece": "a small four-string lute",
+  "keepsake": "a dried flower hair pin in faded green and cream"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-3",
+  "name": "Tribal salon hostess thrall",
+  "archetypeFamily": "femme fatale",
+  "twist": "A bewitching Tribal hostess who holds the Salon with a low voice and a steady gaze.",
+  "personality": "alluring, composed, persuasive, patient",
+  "expression": "a slow, inviting half-smile, steady heavy-lidded gaze",
+  "face": "a Tribal face, deep brown skin, long slim braids gathered high on the crown, slow dark eyes under thick lashes, a broad soft nose, full sculpted lips, high wide cheekbones",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; deep brown bare shoulder and arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath dress",
+  "clothes": "a faded garnet sheath dress moulded from bust to ankle, one shoulder bare, the bodice worked with tarnished gold beads, the hem slit to mid-thigh and frayed, a bronze armlet",
+  "palette": [
+   [
+    "faded garnet",
+    "#7c2f3c"
+   ],
+   [
+    "bead gold",
+    "#c2a252"
+   ],
+   [
+    "bronze",
+    "#8a6a45"
+   ]
+  ],
+  "kit": "a carved wooden cup of palm wine",
+  "variant": "palm-wine cup",
+  "work": "Roguery: Salon courtier, hosting guests with wine and conversation",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A chieftain's hostess who charmed visiting envoys",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles chain her wrists together on a short chain, and a rawhide cord collar sits at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a cup of palm wine",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-4",
+  "name": "Indian chess companion thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A polished Indian chess companion who charms the powerful and learns what each one wants.",
+  "personality": "polished, clever, patient, calculating",
+  "expression": "a demure smile, eyes sharply watching",
+  "face": "an Indian face, fair skin, long black hair in a thick side braid over one shoulder, large clever dark eyes with kohl, arched brows, a straight fine nose with a small nose stud",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair bare back and midriff",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-slit scoop-neck kameez over salwar",
+  "clothes": "a worn faded-teal silk kameez to the knee with a deep scooped neck, slit to the waist at both sides, loose salwar trousers gathered at the ankle with rose-gold embroidery worn thin, a torn ivory dupatta over both shoulders",
+  "palette": [
+   [
+    "faded teal",
+    "#3d7576"
+   ],
+   [
+    "rose gold",
+    "#c08d78"
+   ],
+   [
+    "ivory",
+    "#e6dfcf"
+   ]
+  ],
+  "kit": "a carved wooden chess board with its pieces",
+  "variant": "chess board",
+  "work": "Roguery: Salon courtier, playing chess and conversing with guests",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A royal court's chess companion who traded secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters chain her ankles together, and a thin hammered iron ring collar sits round her throat.",
+  "jobPiece": "a carved wooden chess board",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-roguery",
+  "job": "Roguery (top skill of a thrall)",
+  "id": "thrall-roguery-5",
+  "name": "Mediterranean tavern wine-pourer thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bubbly Mediterranean wine pourer who makes every Salon guest laugh.",
+  "personality": "bubbly, quick-witted, warm, tireless",
+  "expression": "a wide laughing grin, sparkling eyes",
+  "face": "a Mediterranean face, light olive skin, chestnut curls piled in a loose bun with springing strands, merry brown eyes, a dusting of freckles across a straight nose, dimpled cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; light olive bare shoulders and arms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "open",
+  "clothes": "a wine-stained linen blouse slipping off both shoulders in a low neckline, a wine-red cloth sash cinched tight at the waist, a full olive skirt to the calf with a torn hem",
+  "palette": [
+   [
+    "wine stain",
+    "#8a4152"
+   ],
+   [
+    "linen",
+    "#ddd2ba"
+   ],
+   [
+    "olive",
+    "#7a7a50"
+   ]
+  ],
+  "kit": "a round clay wine jug",
+  "variant": "clay wine jug",
+  "work": "Roguery: Salon courtier, pouring wine and keeping the guests merry",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A harbour tavern's favourite wine girl",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wine jug",
+  "keepsake": ""
+ }
+]

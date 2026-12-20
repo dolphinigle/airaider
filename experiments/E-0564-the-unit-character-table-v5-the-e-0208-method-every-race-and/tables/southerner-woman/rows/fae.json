@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Desert djinn-glamour courtesan",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy Desert beauty who drifts through battle in a haze of djinn glamour and smiles at everything.",
+  "personality": "dreamy, sweet, carefree, easily delighted",
+  "expression": "soft, faraway smile with half-lidded eyes",
+  "face": "a Desert face, warm tanned skin, heavy-lidded almond amber eyes lined with kohl, a high-bridged nose, full soft lips, waist-length loose glossy black waves threaded with fine gold chains",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth tanned shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "layered caftan with keyhole and side slits",
+  "clothes": "layered lilac silk caftan dress with a deep keyhole neckline, fitted bodice under the layers, side slits to mid-thigh over turquoise silk harem trousers, gold chain belt and gold chain armlets, bare shoulders",
+  "palette": [
+   [
+    "lilac",
+    "#b49ad8"
+   ],
+   [
+    "gold",
+    "#d8ad3c"
+   ],
+   [
+    "turquoise",
+    "#22a8a8"
+   ]
+  ],
+  "kit": "a small brass djinn lamp trailing rose-gold glamour smoke and drifting mirage lights",
+  "variant": "mirage glamour",
+  "work": "roguery: Salon courtier who entertains guests with charm and song",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Island sea-fairy cook",
+  "archetypeFamily": "onee-san",
+  "twist": "A teasing Island islander who cooks for the sea fairies and leads them into battle like a big sister.",
+  "personality": "warm, teasing, capable, protective, generous",
+  "expression": "knowing, playful grin with one raised brow",
+  "face": "a Polynesian islander face, deep warm brown skin, a broad soft nose, round high cheeks, wide dark eyes under thick brows, a generous smile, long wavy black hair half-up with pink orchids tucked behind one ear",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown shoulders and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "halter gown with cleavage window",
+  "clothes": "aquamarine halter gown with a laced cleavage window and a bare back, sheer orchid-pink overlay on the long skirt over an opaque aquamarine underskirt, ropes of pearls at the neck and wrists, sand-gold sash knotted at the hip",
+  "palette": [
+   [
+    "aquamarine",
+    "#5fd8c8"
+   ],
+   [
+    "orchid pink",
+    "#d87ac0"
+   ],
+   [
+    "sand gold",
+    "#d8b86a"
+   ]
+  ],
+  "kit": "a carved shell ladle, with tiny sea fairies riding glowing bubbles around her",
+  "variant": "bubble-riding sea fairies",
+  "work": "cooking: mess-hall cook who runs the stew pots and feeds the company",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Tribal pollen-glamour wanderer",
+  "archetypeFamily": "free spirit",
+  "twist": "A wild Tribal wanderer who runs with the savanna grass sprites and goes wherever they lead.",
+  "personality": "free, restless, bold, joyful",
+  "expression": "bright wild grin, eyes alight",
+  "face": "a Tribal savanna face, rich brown skin, high wide cheekbones, a broad nose, full lips, bright amber eyes, long thin braids to the hips bound with gold leaf-shaped cuffs",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a soft rich brown midriff and long legs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "leaf bandeau and trailing split wrap",
+  "clothes": "bandeau of overlapping gold-edged leaf-green silk leaves, low-slung trailing wrap skirt of long leaf-cut panels split to the hip over short earth-brown hide shorts, gold leaf armlets and anklets, bare midriff and legs",
+  "palette": [
+   [
+    "leaf green",
+    "#3d8a3a"
+   ],
+   [
+    "earth",
+    "#6a4426"
+   ],
+   [
+    "gold",
+    "#d4a83a"
+   ]
+  ],
+  "kit": "a beaded gourd rattle, with a swirl of golden pollen glamour and flickering grass-sprite lights",
+  "variant": "pollen glamour",
+  "work": "survival: forager who gathers wild herbs and roots for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "elven"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Indian moon-favour schemer",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-voiced Indian schemer who collects favours from the moon fairies and spends them sweetly.",
+  "personality": "soft-spoken, patient, calculating, gracious",
+  "expression": "gentle closed-lip smile, watchful grey eyes",
+  "face": "an Indian face, fair warm skin, a fine straight nose with a small silver nose stud, large almond grey eyes, a soft rounded jaw, long black hair in a single jewelled braid with silver crescent pins",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair bare arms and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "slit-sleeve elven gown",
+  "clothes": "a flowing deep-plum velvet elven gown with a high silver leaf-filigree collar, long trailing sleeves slit open from shoulder to wrist to bare the arms, a side slit to mid-thigh, a moon-yellow silk sash with silver crescent tassels, silver crescent anklets",
+  "palette": [
+   [
+    "silver",
+    "#c6cbd2"
+   ],
+   [
+    "deep plum",
+    "#4a1d4e"
+   ],
+   [
+    "moon yellow",
+    "#efe28a"
+   ]
+  ],
+  "kit": "a silver crescent locket of fairy favours, with pale moon glamour and small moth fairies",
+  "variant": "crescent moon glamour",
+  "work": "negotiation: broker who arranges the company's trades and favours",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "elven"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-1",
+  "name": "Indian palace-guard shieldmaiden",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A dependable Indian palace guard who polishes her round shield and never misses a watch.",
+  "personality": "diligent, dutiful, steady, warm, proud of her post",
+  "expression": "focused, earnest half-smile",
+  "face": "an Indian face, warm tanned skin, large dark almond eyes under strong arched brows, a straight nose, full lips; long thick black hair in a single braid to the waist bound with a saffron cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm tanned forearms and throat",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "armored",
+  "clothingSubtype": "Norse mail byrnie",
+  "clothes": "a knee-length short-sleeved steel ring mail byrnie over a maroon wool tunic, belted with a wide saffron-woven tablet belt, a rounded steel shoulder piece on the shield side, maroon wool leg wraps with steel shin plates, a short maroon cloak pinned at one shoulder with a brass brooch",
+  "palette": [
+   [
+    "steel",
+    "#8a9098"
+   ],
+   [
+    "saffron",
+    "#e8a02a"
+   ],
+   [
+    "maroon",
+    "#6d1f2a"
+   ]
+  ],
+  "kit": "a curved talwar sword and a polished round steel dhal shield with four brass bosses",
+  "variant": "talwar and dhal",
+  "work": "intimidation: thrall master, keeping the thralls' quarters in strict order",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-2",
+  "name": "Mediterranean arena shieldmaiden",
+  "archetypeFamily": "genki",
+  "twist": "A bouncy Mediterranean gladiator who salutes the crowd before every thrilling fight.",
+  "personality": "bubbly, showy, brave, tireless, crowd-loving",
+  "expression": "wide bright grin",
+  "face": "a Mediterranean face, light olive skin, sparkling hazel eyes, thick dark brows, a strong straight nose, dimpled cheeks; dark curls pulled into a high bouncing tail with a red cord",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive shoulders, midriff and legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece with arena armour",
+  "clothes": "red leather two-piece of a structured bust band and a short pleated arena skirt over shorts, a wide bronze-studded belt, a small bronze shoulder guard on the shield arm, bronze greaves on both shins, white wrist wraps, bare midriff and thighs",
+  "palette": [
+   [
+    "bronze",
+    "#a7702e"
+   ],
+   [
+    "arena red",
+    "#b4232a"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a leaf-bladed short sword and a big round bronze hoplon shield with a red-painted rim",
+  "variant": "short sword and hoplon",
+  "work": "artistry: performs tumbling and crowd-rousing arena shows",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-3",
+  "name": "Desert noblewoman duellist",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A proud Desert noble who fights behind a gilded shield and demands proper bows.",
+  "personality": "haughty, refined, proud, sharp, secretly generous",
+  "expression": "lifted chin, cool small smile",
+  "face": "a Desert face, fair skin, kohl-lined amber eyes, a high-bridged nose, high cheekbones, a small beauty mark under one eye; long black hair in loose glossy curls held by a thin gold chain",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair skin on the arms and chest",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "court coat-dress with a sheer scale yoke",
+  "clothes": "a high-collared black-violet court coat-dress fitted to the waist and embroidered with fine gold scales, a sheer aqua scale-patterned yoke over the shoulders and upper chest, bare arms, the skirts parting from the waist in a long front split over slim pearl-blush silk trousers, gold scale cuffs, gilded slippers",
+  "palette": [
+   [
+    "pearl blush",
+    "#f2d7d0"
+   ],
+   [
+    "black-violet",
+    "#2a1e3a"
+   ],
+   [
+    "aqua",
+    "#5cc8c8"
+   ]
+  ],
+  "kit": "a jewelled shamshir sabre and a small round gilded kalkan shield enamelled in aqua",
+  "variant": "shamshir and kalkan",
+  "work": "negotiation: brokers horse and silk deals for the company",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "weapon-and-shield",
+  "job": "Weapon and shield (Melee fighting style)",
+  "id": "weapon-and-shield-4",
+  "name": "Island fisherwoman shield fighter",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A grumbling Island fisherwoman who raises her shield whenever trouble finds her.",
+  "personality": "grumbling, practical, stubborn, loyal, braver than she admits",
+  "expression": "a scowl with a tired sigh",
+  "face": "a Polynesian islander face, deep brown skin, dark heavy-lidded eyes, a broad soft nose, full lips, freckles across the cheeks; short tight curls under a lime bandana",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown sun-warmed forearms",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "snug jersey and fitted trousers",
+  "clothes": "snug faded-navy knitted fisher's jersey with sleeves pushed to the elbow, close-fitting salmon canvas trousers belted with rope, bare feet",
+  "palette": [
+   [
+    "faded navy",
+    "#3c4f6e"
+   ],
+   [
+    "lime",
+    "#a5c64a"
+   ],
+   [
+    "salmon",
+    "#f08b6b"
+   ]
+  ],
+  "kit": "a hardwood fish-club and a round woven pandanus shield",
+  "variant": "fish-club and woven shield",
+  "work": "tailoring: mends nets and sails",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ }
+]

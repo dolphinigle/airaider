@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-1",
+  "name": "Desert turquoise-mine crew boss thrall",
+  "archetypeFamily": "born leader",
+  "twist": "A fearless Desert turquoise miner who stands in front of her crew and answers every guard.",
+  "personality": "bold, protective, steady, outspoken",
+  "expression": "a level, challenging glare with set jaw",
+  "face": "a Desert face: warm brown skin, high strong cheekbones, a straight proud nose, thick dark brows, bold dark eyes, full firm lips, black hair in two tight braids falling past her shoulders",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, warm brown arms and back dusted with pale stone grit",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "dust-crusted turquoise cloth wound tight from bust to hip with the shoulders and arms bare, close-fitted patched faded-hide breeches, a broad scuffed hide belt, worn hide boots",
+  "palette": [
+   [
+    "faded hide",
+    "#7f6247"
+   ],
+   [
+    "turquoise",
+    "#4f9a94"
+   ],
+   [
+    "dust",
+    "#b9ab92"
+   ]
+  ],
+  "kit": "a miner's pick with a worn ash haft",
+  "variant": "miner's pick",
+  "work": "Mining: cutting turquoise from the mine's veins",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "A turquoise miner who spoke for her whole crew",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain loops round each shoulder and through each armpit to a ring between her shoulder blades, framing her strong back; a broad flat iron collar sits on her neck; and a rough iron ankle cuff drags a short chain to a dark iron ball.",
+  "jobPiece": "a miner's pick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-2",
+  "name": "Island shell-and-gem sorter thrall",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty Island shell-and-gem sorter who loves glitter and knows every bit of gossip.",
+  "personality": "chatty, sociable, fashionable, sunny",
+  "expression": "a wide sparkling grin, mid-gossip",
+  "face": "a Polynesian islander face: golden tanned skin, a broad soft nose, round full cheeks, long lashes, sparkling hazel eyes, glossy lips, long brown hair with sun-blonde streaks in a high side tail, small shell earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, golden tanned shoulders and legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder top with a short skirt",
+  "clothes": "a faded coral cotton blouse worn off both shoulders and gathered under the bust, a short split lagoon-blue wrap skirt over close shorts, bare legs, a stack of gilt bangles on one arm",
+  "palette": [
+   [
+    "faded coral",
+    "#dd8f78"
+   ],
+   [
+    "lagoon",
+    "#4f97a8"
+   ],
+   [
+    "gilt",
+    "#c9a752"
+   ]
+  ],
+  "kit": "a round woven gem-sorting sieve full of polished shell and small stones",
+  "variant": "sorting sieve",
+  "work": "Mining: sorting gems and shell from the washed gravel",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "A pearl-shell trader's girl at a busy harbour stall",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain cord bracelet with a blank wooden tag is tied round one wrist.",
+  "jobPiece": "a gem-sorting sieve",
+  "keepsake": "a stack of gilt bangles"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-3",
+  "name": "Tribal ochre-pit digger thrall",
+  "archetypeFamily": "berserker",
+  "twist": "A quiet Tribal ochre digger who swings her pick calmly until a red rage takes her.",
+  "personality": "quiet, patient, volatile, fierce",
+  "expression": "a still, hard stare with a hint of a snarl",
+  "face": "a Tribal face: deep brown skin, a broad nose, wide high cheekbones, heavy-lidded hard dark eyes, full lips, ochre smudged on one cheek, long locs tied back at the nape",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and a hard flat midriff, strong thighs, deep brown skin streaked with red ochre dust",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a narrow ochre-stained linen breast band knotted at the side, a low-slung ragged dirt-brown loin skirt over short trousers, shins bound in ash-grey cloth, midriff and legs bare",
+  "palette": [
+   [
+    "ochre red",
+    "#9a4b30"
+   ],
+   [
+    "dirt brown",
+    "#5c4432"
+   ],
+   [
+    "ash",
+    "#85807a"
+   ]
+  ],
+  "kit": "a heavy double-headed pickaxe on a thick haft",
+  "variant": "heavy pickaxe",
+  "work": "Mining: digging red ochre from the clay pits",
+  "heritage": "tribal",
+  "skin": "deep brown",
+  "dress": "southern",
+  "disposition": "Menacing",
+  "before": "A clan's ochre digger and feared war-dancer",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are joined by a short rough dark iron chain between rough cuffs biting into her forearms, and a rawhide cord collar is knotted round her neck.",
+  "jobPiece": "a heavy pickaxe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-4",
+  "name": "Indian mine-clerk thrall",
+  "archetypeFamily": "penitent",
+  "twist": "A remorseful Indian mine clerk who once drove others hard and now takes the worst seam.",
+  "personality": "remorseful, quiet, dutiful, self-denying",
+  "expression": "downcast eyes, a small tight-lipped frown",
+  "face": "an Indian face: fair skin, a fine straight nose, large almond-shaped downcast dark eyes, arched brows, a soft rounded chin, black hair in a single long braid over her shoulder",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, fair arms smudged with coal dust",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long coal-grey cotton shift to the shins with long sleeves and a square neck, tied at the waist with a faded blue cloth, a frayed linen headcloth hanging loose at her shoulders",
+  "palette": [
+   [
+    "coal grey",
+    "#4d4b4a"
+   ],
+   [
+    "linen",
+    "#d4c9b0"
+   ],
+   [
+    "faded blue",
+    "#5d6f88"
+   ]
+  ],
+  "kit": "a deep woven coal basket heaped with coal",
+  "variant": "coal basket",
+  "work": "Mining: hauling coal from the deepest seam",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A coal mine clerk who overworked her diggers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron cuffs closes on her slender wrists, with no chain between them.",
+  "jobPiece": "a coal basket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-mining",
+  "job": "Mining (top skill of a thrall)",
+  "id": "thrall-mining-5",
+  "name": "Mediterranean marble-splitter thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, bold Mediterranean marble splitter who chose this crew gladly and flirts with every strong arm.",
+  "personality": "bold, flirtatious, merry, frank",
+  "expression": "flushed cheeks, a sly open-mouthed smile",
+  "face": "a Mediterranean face: light olive skin, a high-bridged nose, dark arched brows, warm flushed brown eyes, full smiling lips, a beauty mark by the mouth, long black waves tied back with a rust scarf",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive skin dusted white with marble",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dusty marble-white linen shirt unlaced deep with cleavage showing and sleeves pushed up, a wide dull-rust cloth belt cinching her waist, rough slate-grey trousers",
+  "palette": [
+   [
+    "marble dust",
+    "#e0dbd0"
+   ],
+   [
+    "dull rust",
+    "#8d5240"
+   ],
+   [
+    "slate",
+    "#5e6672"
+   ]
+  ],
+  "kit": "a stonecutter's wooden mallet and an iron splitting wedge",
+  "variant": "stonecutter's mallet",
+  "work": "Mining: splitting marble blocks in the quarry",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Willing",
+  "before": "A quarry splitter who signed on for better food",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a stonecutter's mallet",
+  "keepsake": ""
+ }
+]

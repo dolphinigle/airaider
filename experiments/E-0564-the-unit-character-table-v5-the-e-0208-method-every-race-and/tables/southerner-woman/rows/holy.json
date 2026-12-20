@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-1",
+  "name": "Mediterranean sunlit-shield paladin",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A radiant, steady Mediterranean paladin who shields the weak behind her sunlit plate and great shield.",
+  "personality": "steadfast, quiet, protective, dutiful",
+  "expression": "calm, level gaze, a faint resolute smile",
+  "face": "a Mediterranean face, light olive skin, dark brown hair in a thick crown braid, warm hazel eyes under straight dark brows, a strong straight nose, full lips, a firm chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong light olive arms and shoulders",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, white-and-gold paladin",
+  "clothes": "ivory-enamelled full plate edged in thin gold, rose-enamelled rounded pauldrons, a sapphire surcoat split at the front over armoured sapphire tassets to the knee, plated boots",
+  "palette": [
+   [
+    "ivory white",
+    "#f6f1e4"
+   ],
+   [
+    "sapphire",
+    "#2a4aa8"
+   ],
+   [
+    "rose",
+    "#d88a9a"
+   ]
+  ],
+  "kit": "a large ivory kite shield with a glowing gold sunburst and a holy longsword wreathed in soft light",
+  "variant": "sunburst kite shield",
+  "work": "leadership: drill trainer who teaches recruits to hold a shield line",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-2",
+  "name": "Desert sun-staff priestess",
+  "archetypeFamily": "genki",
+  "twist": "A cheerful Desert priestess who heals bruises with glowing light and big smiles.",
+  "personality": "bright, loud, warm, tireless",
+  "expression": "wide open grin, sparkling eyes",
+  "face": "a Desert face, warm brown skin, long loose black curls with a thin gold circlet, bright amber eyes, high round cheekbones, a broad soft nose, a wide laughing mouth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth warm brown shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "midriff cutout ritual dress",
+  "clothes": "a sleeveless high-collared sun-yellow ritual dress embroidered with gold scales, a wide round cutout baring the midriff, a full ankle skirt in pale-teal pleats slit to mid-thigh, a coral-red cord sash with a gold sun disc, gold sandals",
+  "palette": [
+   [
+    "sun yellow",
+    "#f6d040"
+   ],
+   [
+    "coral red",
+    "#e0503a"
+   ],
+   [
+    "pale teal",
+    "#9ad6d0"
+   ]
+  ],
+  "kit": "a short gilded staff topped with a glowing sun disc that sheds warm holy light",
+  "variant": "sun-disc staff",
+  "work": "doctor: bathhouse healer who soothes soldiers' bruises with warm salves",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "dragonkin"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-3",
+  "name": "Island shell-lantern infirmary sister",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A gentle Island infirmary sister who carries a lantern of warm light to every wounded sailor.",
+  "personality": "gentle, kind, patient, devoted",
+  "expression": "soft caring smile, a light blush",
+  "face": "a Polynesian islander face, tanned golden-brown skin, short dark curls under a sand-white headscarf tied at the nape, soft dark brown eyes, full cheeks, a broad soft nose, a gentle full mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, tanned golden-brown arms",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "infirmary sister's dress",
+  "clothes": "a long soft lavender short-sleeved infirmary dress with a rounded collar and a row of shell buttons, a leaf-green sash tied at the waist, a sand-white headscarf, woven sandals",
+  "palette": [
+   [
+    "soft lavender",
+    "#c8b8e0"
+   ],
+   [
+    "leaf green",
+    "#5a9a4a"
+   ],
+   [
+    "white sand",
+    "#f0e8d4"
+   ]
+  ],
+  "kit": "a small woven shell lantern glowing with warm healing light",
+  "variant": "shell lantern",
+  "work": "doctor: infirmary nurse who sits with the wounded through the night",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "holy",
+  "job": "Holy (Spirit fighting style)",
+  "id": "holy-4",
+  "name": "Tribal war-club crusader",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A loud, fiery Tribal crusader who charges into battle with a shining war club.",
+  "personality": "fiery, loud, brave, passionate",
+  "expression": "fierce shouting grin, eyes blazing",
+  "face": "a Tribal face, deep brown skin, tall natural coils held back by a sky-blue headband, bright amber eyes, high wide cheekbones, a broad nose, a strong jaw",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, bare deep brown arms",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "armored",
+  "clothingSubtype": "spiked bronze-banded war corslet with a high gorget",
+  "clothes": "a massive iron war corslet banded in bronze with a high bronze gorget, wide bronze pauldrons spiked along the rims, bare upper arms with heavy bronze vambraces, a sky-blue warcloth hanging front and back between bronze thigh plates over fitted grass-green breeches, iron-banded boots",
+  "palette": [
+   [
+    "bronze",
+    "#a8722e"
+   ],
+   [
+    "sky blue",
+    "#7ab8e8"
+   ],
+   [
+    "grass green",
+    "#4a8a2a"
+   ]
+  ],
+  "kit": "a heavy ironwood war club studded with bronze, shining with holy light",
+  "variant": "bronze-studded war club",
+  "work": "athletics: Work Yard log hauler who drags the heaviest trunks",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-1",
+  "name": "Desert palm-fibre rope maker",
+  "archetypeFamily": "dandere",
+  "twist": "A careful Desert rope maker who braids palm-fibre lines and smiles shyly at compliments.",
+  "personality": "quiet, careful, shy, patient, warm once known",
+  "expression": "a small shy smile, eyes lowered",
+  "face": "a Desert face, fair sun-kissed skin, long straight glossy black hair falling to her waist, soft grey eyes under long lashes, a narrow straight nose, gently arched dark brows, a delicate pointed chin",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; fair smooth arms and long pale back",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "sheer gown over an opaque layer, open sides",
+  "clothes": "loose ankle-length dusty rose gauze robe open down both sides from underarm to hip, over a wrapped ivory linen breast band and fitted camel linen trousers, a thin braided camel cord at the waist",
+  "palette": [
+   [
+    "dusty rose",
+    "#c98a8a"
+   ],
+   [
+    "camel",
+    "#c19a6b"
+   ],
+   [
+    "ivory",
+    "#fdf6e8"
+   ]
+  ],
+  "kit": "a wooden rope-twisting hook and a coil of braided palm-fibre line",
+  "variant": "palm-fibre rope",
+  "work": "Crafting: twisting and braiding palm-fibre rope in the workshop",
+  "heritage": "desert",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-2",
+  "name": "Island canoe-hull carver",
+  "archetypeFamily": "joker",
+  "twist": "A boisterous Island canoe builder who carves hulls and calls out jokes across the shore.",
+  "personality": "loud, merry, quick-witted, generous, easy-going",
+  "expression": "a wide open laugh, eyebrows up",
+  "face": "a Polynesian islander face, warm brown skin, a bouncy chin-length curly black bob, dark laughing eyes, a broad soft nose, full lips, round high cheekbones",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; warm brown shoulders and strong brown arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "woven sunny yellow palm-fibre halter top tied at the neck, a short ocean blue wrap skirt knotted at one hip over snug bark-brown linen shorts, bare midriff and legs, a plain bark-brown cord belt",
+  "palette": [
+   [
+    "sunny yellow",
+    "#ffd23f"
+   ],
+   [
+    "ocean blue",
+    "#0077b6"
+   ],
+   [
+    "bark",
+    "#7a5230"
+   ]
+  ],
+  "kit": "a stone-bladed hand adze and a roll of carving chisels",
+  "variant": "adze and chisels",
+  "work": "Crafting: carving canoe hulls and outrigger planks in the workshop",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-3",
+  "name": "Tribal drum carver",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Tribal drum carver who scolds bad wood and makes every drum sing true.",
+  "personality": "gruff, blunt, exacting, secretly kind, proud of her craft",
+  "expression": "a skeptical frown, one brow raised",
+  "face": "a Tribal face, warm tanned skin, thick grey-streaked black locs tied back in a heavy bundle, dark deep-set eyes, a broad nose, full lips pressed flat, strong square jaw, faint laugh lines of a mature woman",
+  "body": "thick",
+  "bodyText": "heavy-set and soft, a round belly, broad hips and thighs; tanned strong forearms and full tanned shoulders",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knitted tunic",
+  "clothes": "snug moss green heavy-knit wool tunic hugging her round belly, bone toggles at the collar and iron rings sewn at the hem, a long cinnamon wool wrap skirt, cream wool wrap around her forearms",
+  "palette": [
+   [
+    "moss",
+    "#5b7a3a"
+   ],
+   [
+    "cinnamon",
+    "#9d5b2e"
+   ],
+   [
+    "cream",
+    "#efe3c8"
+   ]
+  ],
+  "kit": "a curved drum-hollowing knife and a short wooden mallet",
+  "variant": "drum knife",
+  "work": "Crafting: hollowing logs into drum shells in the workshop",
+  "heritage": "tribal",
+  "skin": "tanned",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-4",
+  "name": "Indian painted-toy carver",
+  "archetypeFamily": "trickster",
+  "twist": "A playful Indian toymaker who carves and paints bright wooden animals with a merry grin.",
+  "personality": "playful, mischievous, cheerful, clever, warm",
+  "expression": "a sly merry grin, one eye half-winked",
+  "face": "an Indian face, rich brown skin, long black hair in two thick braids ending in magenta tassels, bright amber eyes, a small nose stud, a soft rounded nose, full curved brows, dimpled cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth brown midriff and brown arms with stacked thin gold bangles",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt over shorts",
+  "clothes": "short magenta mirror-work choli cropped above the ribs, a low-slung knee-length lime green lehenga skirt with gold border over fitted magenta shorts, bare midriff, gold anklets",
+  "palette": [
+   [
+    "magenta",
+    "#c2185b"
+   ],
+   [
+    "lime",
+    "#9ccc3b"
+   ],
+   [
+    "gold",
+    "#e0b13a"
+   ]
+  ],
+  "kit": "a small carving knife, a bundle of paint brushes and a brightly painted wooden elephant",
+  "variant": "painted toys",
+  "work": "Crafting: carving and painting wooden toy animals in the workshop",
+  "heritage": "indian",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "crafting",
+  "job": "Crafting (work skill)",
+  "id": "crafting-5",
+  "name": "Mediterranean master shipwright",
+  "archetypeFamily": "old hand",
+  "twist": "A dignified Mediterranean shipwright who shapes oak ribs and tests each joint with care.",
+  "personality": "dignified, steady, experienced, patient, quietly proud",
+  "expression": "a calm knowing half-smile",
+  "face": "a Mediterranean face, light olive skin, a heavy silver-streaked black braid over one shoulder, warm brown eyes with fine lines at the corners, a strong high-bridged nose, full dark brows, a firm mature jaw",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive arms and strong olive hands",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "shipwright's work dress",
+  "clothes": "long navy wool shipwright's work dress with a square neck and sleeves rolled to the elbow, a heavy oak-brown leather apron with deep pockets, a sail white linen kerchief at the throat, sturdy laced boots",
+  "palette": [
+   [
+    "navy",
+    "#23395b"
+   ],
+   [
+    "oak",
+    "#a0703c"
+   ],
+   [
+    "sail white",
+    "#f2efe6"
+   ]
+  ],
+  "kit": "a long-handled shipwright's spoon auger and a wooden bevel gauge",
+  "variant": "auger and gauge",
+  "work": "Crafting: shaping and joining oak ship's ribs in the workshop",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

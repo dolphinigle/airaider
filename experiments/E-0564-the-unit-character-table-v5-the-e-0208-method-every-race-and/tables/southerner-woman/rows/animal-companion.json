@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Desert falconer",
+  "archetypeFamily": "dandere",
+  "twist": "A gentle Desert falconer who fights beside her hawk and trusts it with her life.",
+  "personality": "quiet, shy, patient, loyal, observant",
+  "expression": "a soft, shy half-smile, eyes lowered",
+  "face": "a Desert face with warm tanned skin, a long black braid falling over one shoulder, large amber eyes under thick dark brows, a fine high-bridged nose and full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm tanned arms and bare shoulders",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top",
+  "clothes": "a sleeveless sand-coloured leather falconer's jerkin laced open over a brown cloth band, wide turquoise trousers gathered at the ankle, a long brown leather glove to the elbow on one arm",
+  "palette": [
+   [
+    "sand",
+    "#d6bd8a"
+   ],
+   [
+    "brown",
+    "#6a4527"
+   ],
+   [
+    "turquoise",
+    "#22a6a6"
+   ]
+  ],
+  "kit": "a sharp-eyed red-tailed hawk companion with leather jesses, and a short curved dagger at her belt",
+  "variant": "hawk and dagger",
+  "work": "Animal Handling: keeping, feeding and flying the zoo's birds of prey",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Island ferrywoman",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Island ferrywoman who fights beside her big loyal dog and jokes with everyone.",
+  "personality": "easy-going, sporty, friendly, brave, loud",
+  "expression": "a wide, easy grin",
+  "face": "a Polynesian islander face with warm brown skin, long loose black curls, bright dark eyes, high wide cheekbones, a broad soft nose and a wide mouth",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, brown sun-warmed shoulders, arms and belly",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness",
+  "clothes": "a brick-red leather strap harness crossed over a sand-coloured breast band, bare midriff, short sea-green hide trunks with a plain rope belt, bare legs and leather sandals",
+  "palette": [
+   [
+    "brick red",
+    "#b0402a"
+   ],
+   [
+    "sea green",
+    "#2a9a8a"
+   ],
+   [
+    "sand",
+    "#e8d6b0"
+   ]
+  ],
+  "kit": "a big loyal brindle mastiff-hound in a brick-red leather collar, and a short wooden boat oar",
+  "variant": "mastiff and oar",
+  "work": "Animal Handling: milking and feeding the goats at the stable",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Tribal cheetah scout",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool, silent Tribal scout who runs beside her cheetah and moves just as quietly.",
+  "personality": "cool, silent, watchful, swift, self-reliant",
+  "expression": "a calm, level stare",
+  "face": "a Tribal face with deep brown skin, short black coils close to the head, narrow amber eyes, high sharp cheekbones, a long straight jaw and full lips",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, long deep brown legs and a flat bare belly",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "one-shoulder hide top and tasselled belt",
+  "clothes": "a one-shouldered tan spotted-hide top fastened with a bone toggle, bare midriff, short black hide shorts under a beaded bone-white belt hung with tufted fur tassels, bone-bead anklets, bare feet",
+  "palette": [
+   [
+    "tan",
+    "#cfa66b"
+   ],
+   [
+    "black",
+    "#161616"
+   ],
+   [
+    "bone",
+    "#ece2c8"
+   ]
+  ],
+  "kit": "a sleek spotted cheetah companion in a bone-bead collar, and a carved wooden throwing stick",
+  "variant": "cheetah and throwing stick",
+  "work": "Survival: hunting antelope and scraping the hides",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Indian forest-ranger captain",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A strict Indian forest-ranger captain who patrols beside her tiger and demands discipline.",
+  "personality": "strict, commanding, fair, proud, protective",
+  "expression": "a stern look with one raised brow",
+  "face": "an Indian face with golden-tanned skin, long straight black hair loose to the waist, dark almond eyes, sharp arched brows, a straight fine nose and gold hoop earrings",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, golden-tanned bare arms and collarbones",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open-front top",
+  "clothes": "a sleeveless tiger-orange hunting angarkha cut short and open over a deep green breast band, a cream sash at the waist, fitted deep green trousers tucked into soft cream boots",
+  "palette": [
+   [
+    "tiger orange",
+    "#e2842a"
+   ],
+   [
+    "deep green",
+    "#1f4a2a"
+   ],
+   [
+    "cream",
+    "#f4ead2"
+   ]
+  ],
+  "kit": "a great Bengal tiger companion in a brass-studded collar, and a ranger's short horn bugle on a cord",
+  "variant": "tiger and bugle",
+  "work": "Leadership: drill trainer, drilling the company's recruits",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

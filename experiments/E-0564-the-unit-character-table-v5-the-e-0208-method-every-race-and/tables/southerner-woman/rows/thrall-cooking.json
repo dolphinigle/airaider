@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Desert flatbread-baker thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, dreamy Desert flatbread baker who loves her warm oven and wants nothing more.",
+  "personality": "sunny, dreamy, easy-going, gentle, content",
+  "expression": "a sleepy, happy half-smile",
+  "face": "a Desert face, warm tanned skin, long black waves falling past the shoulders with a fine coin chain across the brow, sleepy heavy-lidded brown eyes, a straight nose, full soft lips, a dusting of flour on one cheek",
+  "body": "voluptuous",
+  "bodyText": "voluptuous: a very full bust, wide hips, soft strong thighs; warm tanned shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with a cleavage window",
+  "clothes": "a worn faded saffron inn caftan, sleeveless, its keyhole neckline open to a cleavage window, cinched by a frayed terracotta sash, the ankle-length skirt flour-dusted and patched at the hem",
+  "palette": [
+   [
+    "faded saffron",
+    "#d9a84a"
+   ],
+   [
+    "flour white",
+    "#ece6d8"
+   ],
+   [
+    "terracotta",
+    "#a65a3d"
+   ]
+  ],
+  "kit": "a long wooden bread paddle with a round flat blade",
+  "variant": "bread paddle",
+  "work": "Cooking: bakes the flatbread for the mess hall",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "Baked flatbread in a caravan inn's clay oven",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a wooden bread paddle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Island fish-stew cook thrall",
+  "archetypeFamily": "joker",
+  "twist": "A merry Island fish-stew cook who jokes through every meal and feeds everyone generously.",
+  "personality": "merry, generous, loud, warm, quick-witted",
+  "expression": "a wide open laugh",
+  "face": "a Polynesian islander face, rich brown skin, big black curls tied up high with a washed-red cloth band, laughing brown eyes, a broad soft nose, round full cheeks, a wide generous mouth",
+  "body": "thick",
+  "bodyText": "thick: heavy-set and soft, a round belly, broad hips and thighs; rich brown bare midriff, arms and legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a sackcloth bandeau knotted at the front in a big floppy bow, rolled-up short trousers of faded blue net-mender's cloth, a washed-red cloth tied loose at one hip, bare midriff and legs",
+  "palette": [
+   [
+    "sackcloth",
+    "#b9a888"
+   ],
+   [
+    "washed red",
+    "#a5574c"
+   ],
+   [
+    "faded blue",
+    "#6d86a0"
+   ]
+  ],
+  "kit": "a deep wooden ladle",
+  "variant": "stew ladle",
+  "work": "Cooking: cooks the fish stew for the mess hall",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "Ran a fish-stew pot on a harbour beach",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough cord tied round her left wrist.",
+  "jobPiece": "a wooden ladle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Tribal millet-pounder thrall",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A silent Tribal millet pounder who grinds grain from dawn and never complains.",
+  "personality": "silent, steady, patient, enduring",
+  "expression": "a calm, closed, level gaze",
+  "face": "a Tribal face, deep brown skin, tight cornrows running back to a crown bun, steady dark eyes under straight brows, high sculpted cheekbones, a broad nose, a firm full mouth",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; deep brown shoulders and bare arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a millet-brown cloth wound snug round the chest as a strapless tube bodice with a frayed edge, a long dull-green cloth skirt wrapped tight and knotted at one hip, a bone-coloured cloth sash, shoulders and arms bare",
+  "palette": [
+   [
+    "millet brown",
+    "#8f7651"
+   ],
+   [
+    "bone",
+    "#dcd2bc"
+   ],
+   [
+    "dull green",
+    "#66725a"
+   ]
+  ],
+  "kit": "a heavy wooden pestle as long as her arm",
+  "variant": "grain pestle",
+  "work": "Cooking: pounds millet into flour and porridge for the mess hall",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "Pounded grain for a whole village's cooking fires",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on each wrist, joined by a short chain, and a thin hammered iron ring collar round her neck.",
+  "jobPiece": "a heavy wooden pestle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Indian palace-cook thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A flawless Indian palace cook who serves every dish exactly on time without a word.",
+  "personality": "precise, composed, reserved, diligent",
+  "expression": "a cool, unreadable calm",
+  "face": "an Indian face, fair skin, straight black hair to the waist with a clean centre part, calm almond-shaped dark eyes, a fine high-bridged nose, arched brows, small composed lips",
+  "body": "slender",
+  "bodyText": "slender: tall and willowy, long legs, a narrow waist, light muscle; fair slim hands and throat",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "wrap kitchen blouse and wrap apron-skirt",
+  "clothes": "a worn faded-white wrap-front kitchen blouse crossed snug over the bust and tied at the side with turmeric tape, three-quarter sleeves with frayed cuffs, a long slate apron-skirt wrapped tight round the hips and tied at the back",
+  "palette": [
+   [
+    "faded white",
+    "#e3ded2"
+   ],
+   [
+    "turmeric",
+    "#c69a3a"
+   ],
+   [
+    "slate",
+    "#5a6270"
+   ]
+  ],
+  "kit": "a round brass spice tray with small lidded bowls",
+  "variant": "spice tray",
+  "work": "Cooking: seasons and plates the dishes in the kitchen",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Perfectly trained",
+  "before": "Cooked for a maharaja's palace table",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A thin rough iron collar round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a brass spice tray",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Mediterranean dockside fry-cook thrall",
+  "archetypeFamily": "delinquent",
+  "twist": "A rowdy Mediterranean dockside fry cook who ran a smugglers' tavern and bows to nobody.",
+  "personality": "rowdy, defiant, loyal to her own, sharp-tongued",
+  "expression": "a scornful, angry sneer",
+  "face": "a Mediterranean face, light olive skin, long black hair swept to one side with the other side shaved, scornful brown eyes, a strong Roman nose, dark heavy brows, a full lip curled up at one corner",
+  "body": "curvy",
+  "bodyText": "curvy: an hourglass figure, a full bust, a clear waist, round hips; light olive chest and arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn grease-grey dockhand's waistcoat hanging open and unbuttoned over a knotted linen chest wrap, a washed-red kerchief at the throat, loose striped linen sailor trousers on a rope belt",
+  "palette": [
+   [
+    "grease grey",
+    "#6e6a63"
+   ],
+   [
+    "washed red",
+    "#9a4b42"
+   ],
+   [
+    "linen",
+    "#d6cbb2"
+   ]
+  ],
+  "kit": "a heavy square meat cleaver",
+  "variant": "meat cleaver",
+  "work": "Cooking: fries fish and chops meat in the kitchen",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Defiant",
+  "before": "Ran a smugglers' fry tavern on the docks",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged rough iron collar with a chain running down to a dark iron cuff on her left wrist and another on her right wrist, and an iron fetter on each ankle joined by a short chain.",
+  "jobPiece": "a meat cleaver",
+  "keepsake": ""
+ }
+]

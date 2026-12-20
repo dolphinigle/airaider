@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-1",
+  "name": "Tribal grassland huntress",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A steady, quiet Tribal huntress who follows game across the grasslands with her long bow.",
+  "personality": "calm, patient, watchful, steady, few-worded",
+  "expression": "level, unhurried gaze, mouth relaxed",
+  "face": "a Tribal face, deep brown skin, high wide cheekbones, a broad soft nose, full lips, calm amber eyes under straight brows, long thin braids bound with bone beads falling to her waist",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, deep brown arms, midriff and legs",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "laced crop vest and loincloth",
+  "clothes": "a moss-green hide crop vest laced at the front with bone toggles and fringed at the hem, bare midriff, a low rust-red hide loincloth front and back over short shorts, sky-grey wolf-fur armlets and leg wraps, a bone-bead necklace",
+  "palette": [
+   [
+    "moss",
+    "#5a7a2a"
+   ],
+   [
+    "rust red",
+    "#a33a22"
+   ],
+   [
+    "sky grey",
+    "#b9c7d4"
+   ]
+  ],
+  "kit": "tall plain-wood long hunting bow, a hide quiver of grey-fletched arrows at her hip",
+  "variant": "tall self longbow",
+  "work": "survival: hunting game and dressing hides for the camp",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-2",
+  "name": "Indian horn-bow archer",
+  "archetypeFamily": "onee-san",
+  "twist": "A warm Indian archer who looks after the whole company and shoots a horn bow beautifully.",
+  "personality": "warm, teasing, capable, generous, unflappable",
+  "expression": "soft knowing smile, one brow raised",
+  "face": "an Indian face, fair warm skin, large dark almond eyes lined with kohl, a straight nose with a small gold nose stud, full lips, long black hair in a thick braid over one shoulder",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair warm skin on her bare arms and waist",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "cleavage window top over full-length bottoms",
+  "clothes": "short saffron silk archer's choli with a deep keyhole front and short sleeves, bare waist, violet full trousers gathered at the ankle, a rose-pink dupatta tied as a hip sash, leather arm guard on the left forearm, gold bangles",
+  "palette": [
+   [
+    "saffron",
+    "#f0a73a"
+   ],
+   [
+    "violet",
+    "#6a4a9a"
+   ],
+   [
+    "rose pink",
+    "#e88aa8"
+   ]
+  ],
+  "kit": "lacquered recurve horn bow with painted tips, a tooled leather quiver",
+  "variant": "lacquered horn recurve",
+  "work": "leadership: the company's recruiter, signing on new mercenaries",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-3",
+  "name": "Mediterranean orchard archer",
+  "archetypeFamily": "airhead",
+  "twist": "A dreamy Mediterranean orchard keeper who shoots a small bow to scare crows from the fruit.",
+  "personality": "dreamy, sunny, easily distracted, kind, cheerful",
+  "expression": "faraway happy smile, eyes half-dreaming",
+  "face": "a Mediterranean face, light olive skin, round hazel eyes with long lashes, a gently rounded nose, soft full cheeks, dark loose curls to the shoulders tied with sky-blue ribbons",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light olive shoulders and legs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder short chiton",
+  "clothes": "short white pleated linen chiton pinned at one shoulder, the other shoulder and arm bare, hem at mid-thigh, sky-blue rope belt, olive-green laced sandals to the calf",
+  "palette": [
+   [
+    "sky",
+    "#8ec4e6"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ],
+   [
+    "olive",
+    "#758537"
+   ]
+  ],
+  "kit": "small curved hunting bow, a short linen quiver of blunt-tipped arrows",
+  "variant": "small orchard bow",
+  "work": "nature: tending the fruit orchard and garden",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "bow",
+  "job": "Bow (Ranged fighting style)",
+  "id": "bow-4",
+  "name": "Desert horse archer",
+  "archetypeFamily": "rival",
+  "twist": "A proud Desert horse archer who shoots from the saddle and must beat every rival.",
+  "personality": "proud, competitive, bold, driven, stubborn",
+  "expression": "challenging smirk, chin lifted",
+  "face": "a Desert face, brown skin, sharp amber eyes under arched brows, a high-bridged nose, defined cheekbones, long black hair in a high swinging ponytail bound with a wheat-gold cord",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, brown skin at her open collar and chest",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "military",
+  "clothingSubtype": "hussar dolman and pelisse, open at the chest",
+  "clothes": "a short mulberry hussar dolman with black braided frogging, unbuttoned to the breastbone over a pale turquoise linen shirt, a black fur-trimmed pelisse slung from one shoulder, a black-and-turquoise barrel sash, tight black breeches, tall brown boots",
+  "palette": [
+   [
+    "mulberry",
+    "#7a2a5e"
+   ],
+   [
+    "black",
+    "#1a1a1a"
+   ],
+   [
+    "pale turquoise",
+    "#a6e0dc"
+   ]
+  ],
+  "kit": "short composite horse bow of horn and sinew, a hip quiver of red-fletched arrows",
+  "variant": "composite horse bow",
+  "work": "animal handling: grooming and feeding the company's horses",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "northern"
+ }
+]

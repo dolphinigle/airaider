@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-1",
+  "name": "Desert eye-healer thrall",
+  "archetypeFamily": "holy saint",
+  "twist": "A serene Desert eye healer who treats every patient gently and bears no grudge.",
+  "personality": "serene, gentle, forgiving, patient",
+  "expression": "a calm, soft smile with half-lowered eyes",
+  "face": "a Desert face with warm brown skin, long straight black hair falling loose to the waist, serene dark eyes under straight brows, a fine high-bridged nose and full calm lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, smooth brown arms and throat",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "an undyed linen wrap robe crossed at the front and bound snug at the waist by a broad sand-coloured sash, the deep hood fallen back on her shoulders, sleeves knotted up at the elbow, ankle-length hem, a dull-blue cloth folded at her hip",
+  "palette": [
+   [
+    "undyed",
+    "#ddd4bf"
+   ],
+   [
+    "sand",
+    "#c4ad84"
+   ],
+   [
+    "dull blue",
+    "#5f7188"
+   ]
+  ],
+  "kit": "a clay bowl of crushed green herbs",
+  "variant": "herbal eye poultice",
+  "work": "Doctor: eye care and poultices in the infirmary",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Serene",
+  "before": "A caravan-town healer who treated sand-blinded eyes",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a clay bowl of crushed herbs",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-2",
+  "name": "Island bath-attendant thrall",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A drowsy Island bath attendant who loves the warm steam and tends the sick unhurriedly.",
+  "personality": "drowsy, easy-going, warm, content",
+  "expression": "a sleepy, contented half-smile",
+  "face": "a Polynesian islander face with sun-tanned skin, curly brown hair piled in a high soft puff, sleepy brown eyes under heavy lids, a broad soft nose and full round cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, bare tanned shoulders and back",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "deep-scooped sleeveless shift",
+  "clothes": "a worn faded-aqua sleeveless linen shift to the knee, its deep scooped neck and wide armholes baring her shoulders and sides, frayed coral edging, a cream bath towel knotted at the hip as a belt",
+  "palette": [
+   [
+    "faded aqua",
+    "#78b2b0"
+   ],
+   [
+    "cream",
+    "#ebe2cc"
+   ],
+   [
+    "coral",
+    "#d98a74"
+   ]
+  ],
+  "kit": "a sea sponge and a wooden bath bucket",
+  "variant": "sponge bath",
+  "work": "Doctor: bathing and soaking the sick in the bathhouse",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A seaside bathhouse girl at a harbour inn",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A plain rough cord tied loosely round her left wrist.",
+  "jobPiece": "a sea sponge and bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-3",
+  "name": "Tribal midwife thrall",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Tribal midwife who teaches younger healers and stays calm through any night.",
+  "personality": "seasoned, calm, practical, kindly firm",
+  "expression": "a steady, knowing look with a faint smile",
+  "face": "a West African tribal face with deep brown skin, thin braids wound into a high crown, calm dark eyes with fine laugh lines, high rounded cheekbones and a broad soft nose; a grown woman in her prime",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, strong deep-brown arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a clay-red cotton wrap dress tied snug round the body, short sleeves, a knee-to-calf hem frayed at the edge, belted with a strand of blue clay beads and a bone-white cloth tucked through it",
+  "palette": [
+   [
+    "clay red",
+    "#9c5a42"
+   ],
+   [
+    "bone",
+    "#ddd3bd"
+   ],
+   [
+    "bead blue",
+    "#4e6f98"
+   ]
+  ],
+  "kit": "a carved gourd of salve",
+  "variant": "midwife's salve",
+  "work": "Doctor: midwifery and night care in the infirmary",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "The village midwife who delivered a whole generation",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered iron ring collar round her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a gourd of salve",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-4",
+  "name": "Indian bonesetter thrall",
+  "archetypeFamily": "gruff grump",
+  "twist": "A grumbling Indian bonesetter who complains about every patient and treats each one well.",
+  "personality": "grumbling, blunt, skilled, secretly caring",
+  "expression": "a heavy scowl with pursed lips",
+  "face": "an Indian face with fair skin, long straight black hair with a blunt fringe, scowling dark eyes under thick arched brows, a straight strong nose and full lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, fair forearms bared by rolled sleeves",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "side-laced tabard over a shift",
+  "clothes": "a worn faded steel-blue tabard laced snug down both sides over a long-sleeved ivory linen shift to the ankle, sleeves rolled to the elbow, a turmeric cloth sash at the waist, the hem mended",
+  "palette": [
+   [
+    "faded steel blue",
+    "#5a6f86"
+   ],
+   [
+    "ivory",
+    "#e5ded0"
+   ],
+   [
+    "turmeric",
+    "#c29a45"
+   ]
+  ],
+  "kit": "a brass needle case and splint wraps",
+  "variant": "bonesetting",
+  "work": "Doctor: setting bones and splinting in the infirmary",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "A market bonesetter who scolded every wrestler she fixed",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists bound in rough dark iron cuffs joined by a short chain, and a riveted iron collar round her throat.",
+  "jobPiece": "a brass needle case",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-doctor",
+  "job": "Doctor (top skill of a thrall)",
+  "id": "thrall-doctor-5",
+  "name": "Mediterranean field-nurse thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardy Mediterranean former legion field nurse who binds every wound without a word of complaint.",
+  "personality": "hardy, steady, unflinching, quiet",
+  "expression": "a set jaw and a level, steady gaze",
+  "face": "a Mediterranean face with olive skin, dark brown hair in two low braids, steady green eyes under strong straight brows, a defined jaw and a slightly aquiline nose",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, light olive arms and collarbones",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "open",
+  "clothes": "a torn linen shirt unlaced and open over a faded red chest band, sleeves ripped off at the shoulder, a stained ash-grey half apron over a long linen skirt",
+  "palette": [
+   [
+    "linen",
+    "#d9cfb8"
+   ],
+   [
+    "faded red",
+    "#9c4b45"
+   ],
+   [
+    "ash",
+    "#807b74"
+   ]
+  ],
+  "kit": "a roll of linen bandages",
+  "variant": "field dressing",
+  "work": "Doctor: dressing wounds in the infirmary",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A legion field nurse taken after a lost battle",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "heavy",
+  "restraint": "A hinged dark iron collar chained down to a rough iron cuff on her left wrist and another on her right wrist, the chain taut against her collarbones, and iron fetters on both ankles.",
+  "jobPiece": "a roll of bandages",
+  "keepsake": ""
+ }
+]

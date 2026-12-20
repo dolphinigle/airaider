@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Island shell-dye painter",
+  "archetypeFamily": "trickster",
+  "twist": "A playful Island painter who flings enchanted shell dyes that spring to life as painted sea creatures.",
+  "personality": "playful, mischievous, quick, warm, restless",
+  "expression": "a crooked teasing grin, one brow raised",
+  "face": "a Polynesian islander face, warm tanned skin, a broad soft nose, round full cheeks, wide hazel eyes with thick lashes, a full-lipped grin, messy dark-brown curls piled into a loose bun with a paintbrush stuck through it",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, sun-tanned shoulders, arms and midriff with a few smudges of blue paint",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped smock with short shorts",
+  "clothes": "a pale-peach painter's smock cut off at the ribs, with puffed short sleeves and a wide cord-drawn neck, splashed with cornflower and sea-green paint, bare midriff, short rolled sea-green shorts, rope sandals",
+  "palette": [
+   [
+    "cornflower",
+    "#7a9ae8"
+   ],
+   [
+    "pale peach",
+    "#f8d0b0"
+   ],
+   [
+    "sea green",
+    "#3a9a7a"
+   ]
+  ],
+  "kit": "a palette made of a large seashell holding glowing enchanted dyes, two long brushes tucked in her belt, painted fish and crabs of dye swirling around her",
+  "variant": "flung shell dyes",
+  "work": "crafting: painting and finishing woodenware in the workshop",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Tribal speaking-mask maker",
+  "archetypeFamily": "chuunibyou",
+  "twist": "A theatrical Tribal mask maker whose carved masks speak spells aloud.",
+  "personality": "theatrical, proud, intense, devoted, loud",
+  "expression": "a grand knowing smirk, chin lifted",
+  "face": "a Tribal face, rich brown skin, high sharp cheekbones, a broad straight nose, full dark lips, strong arched brows, fierce amber eyes, a tall puff of tight black coils crowned with violet and saffron feathers",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth brown shoulders, arms and sides",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "dress with side cutouts",
+  "clothes": "a long cobalt feathered mantle fringed with vermilion plumes, worn open over a fitted pale-bone wrap dress with a laced bodice, deep cutouts at both sides of the waist, a slit to mid-thigh, vermilion bead collar",
+  "palette": [
+   [
+    "cobalt",
+    "#2448a8"
+   ],
+   [
+    "vermilion",
+    "#e03c1e"
+   ],
+   [
+    "pale bone",
+    "#ece2c8"
+   ]
+  ],
+  "kit": "three carved and painted wooden spell masks with open mouths, floating at her side and hung from her belt",
+  "variant": "speaking carved masks",
+  "work": "crafting: carving masks and woodenware in the workshop",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Indian kite-blade maker",
+  "archetypeFamily": "dandere",
+  "twist": "A shy Indian kite maker whose enchanted kites cut through the sky.",
+  "personality": "shy, gentle, attentive, patient, quietly brave",
+  "expression": "a soft downward glance with a faint blush",
+  "face": "an Indian face, light tanned skin, large almond-shaped brown eyes, a fine straight nose with a small gold nose stud, soft full lips, gently rounded cheeks, long glossy black hair tied low in a cerulean ribbon down her back",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, a light tanned bare shoulder and slim arms",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder yukata over leggings",
+  "clothes": "a knee-length orange cotton yukata printed with small cerulean kites at the hem, worn slipping off one shoulder, tied with a cerulean obi, over fitted cream-lilac leggings, wooden geta sandals",
+  "palette": [
+   [
+    "orange",
+    "#f39a2a"
+   ],
+   [
+    "cerulean",
+    "#2a7ab5"
+   ],
+   [
+    "cream lilac",
+    "#e6dcf0"
+   ]
+  ],
+  "kit": "a wooden string reel and three diamond kites of orange and cerulean paper with glinting razor-edged frames, flying on glowing strings",
+  "variant": "bladed fighter kites",
+  "work": "crafting: making kites, cord and light woodenware in the workshop",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "eastern"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Mediterranean tarot conjurer",
+  "archetypeFamily": "brat",
+  "twist": "A smug Mediterranean card reader who fights with enchanted tarot and grins at every draw.",
+  "personality": "smug, spoiled, sharp-tongued, confident, showy",
+  "expression": "a smug lopsided grin, half-lidded eyes",
+  "face": "a Mediterranean face, light olive skin, a strong high-bridged nose, a beauty mark under one eye, bold arched brows, bright green eyes lined dark, glossy dark curls spilling from under a plum silk headscarf",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive shoulders and legs",
+  "mark": "",
+  "heightCm": 162,
+  "clothingFamily": "costume",
+  "clothingSubtype": "stage magician",
+  "clothes": "a cropped midnight-plum conjurer's tailcoat lined in lime satin, a rose-gold laced corset vest, a short plum tiered skirt with a rose-gold coin-fringed hem, dark stockings, heeled ankle boots, a plum silk headscarf",
+  "palette": [
+   [
+    "midnight plum",
+    "#3a1f4a"
+   ],
+   [
+    "lime",
+    "#a8c83a"
+   ],
+   [
+    "rose gold",
+    "#d9a07a"
+   ]
+  ],
+  "kit": "a deck of oversized gilt-edged enchanted tarot cards with painted pictures and blank borders, fanned in one hand, a few spinning in the air as blades",
+  "variant": "flying tarot blades",
+  "work": "negotiation: broker striking deals at the trading post",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-1",
+  "name": "Desert water carrier",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A tireless Desert water carrier who hauls jars from the well and cheers the whole yard on.",
+  "personality": "diligent, cheerful, encouraging, steady",
+  "expression": "bright open smile, eyes eager",
+  "face": "a Desert face with warm brown skin, high sharp cheekbones, a straight slender nose, full lips, dark almond eyes under thick brows, long black hair falling from under a knotted apricot headscarf",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle on lean brown shoulders and a flat firm midriff, strong thighs",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrapped bust band with loose trousers",
+  "clothes": "deep plum cloth bust band wrapped tight and knotted at the side, bare midriff and arms, low-slung loose steel-grey work trousers gathered at the ankle, knotted apricot headscarf, plain leather sandals",
+  "palette": [
+   [
+    "deep plum",
+    "#5b2e5e"
+   ],
+   [
+    "apricot",
+    "#f2b27a"
+   ],
+   [
+    "steel grey",
+    "#7d858c"
+   ]
+  ],
+  "kit": "a carved wooden carrying yoke with two big round clay water jars hung on rope slings",
+  "variant": "yoke and clay jars",
+  "work": "Athletics: hauling the camp's water from the well in the Work Yard",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-2",
+  "name": "Island driftwood splitter",
+  "archetypeFamily": "free spirit",
+  "twist": "A carefree Island islander who splits driftwood on the shore and works wherever the breeze takes her.",
+  "personality": "carefree, easy-going, playful, restless",
+  "expression": "lazy lopsided grin, eyes half-squinted in amusement",
+  "face": "a Polynesian islander face with sun-tanned skin, a broad soft nose, round full cheeks, a wide easy mouth, warm brown eyes, messy shoulder-length dark curls pushed back with a knotted coral cloth tie",
+  "body": "athletic",
+  "bodyText": "compact toned muscle, firm tanned shoulders and arms, a sporty bare midriff, strong legs",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "knotted crop shirt with short shorts",
+  "clothes": "faded coral sleeveless shirt with the hem knotted high under the bust, bare midriff, navy canvas shorts rolled high on the thigh, rope belt, barefoot",
+  "palette": [
+   [
+    "coral",
+    "#ff7f50"
+   ],
+   [
+    "navy",
+    "#1c2b4a"
+   ],
+   [
+    "driftwood",
+    "#a89077"
+   ]
+  ],
+  "kit": "a short-handled splitting axe with a weathered wooden haft",
+  "variant": "short splitting axe",
+  "work": "Athletics: splitting driftwood and logs for the camp fires in the Work Yard",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-3",
+  "name": "Tribal log hauler",
+  "archetypeFamily": "rival",
+  "twist": "A proud Tribal log hauler who drags the heaviest trunks and must always finish first.",
+  "personality": "proud, competitive, stubborn, fierce",
+  "expression": "chin raised, challenging half-smile",
+  "face": "a Tribal face with deep brown skin, white dotted tattoo lines across both cheeks, wide high cheekbones, a broad nose, full lips, bright amber eyes under strong brows, thick dark locs wound up into a crown",
+  "body": "curvy",
+  "bodyText": "an hourglass figure with strong brown shoulders and arms, white dotted tattoo lines running across her shoulders, round hips",
+  "mark": "tattoo: white dotted lines across cheeks and shoulders",
+  "heightCm": 176,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shouldered tunic, open sides",
+  "clothes": "rust-dyed hide tunic over one shoulder, mid-thigh, open down both sides and laced loosely with forest-green cord, sand-gold beaded belt, bone bead armbands, wrapped hide ankle boots",
+  "palette": [
+   [
+    "rust",
+    "#a4471f"
+   ],
+   [
+    "forest",
+    "#2f5233"
+   ],
+   [
+    "sand gold",
+    "#d8b45a"
+   ]
+  ],
+  "kit": "coiled hemp hauling ropes and heavy iron log tongs",
+  "variant": "ropes and log tongs",
+  "work": "Athletics: dragging felled trunks to the stacks in the Work Yard",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-4",
+  "name": "Indian pit sawyer",
+  "archetypeFamily": "lazy / laid-back",
+  "twist": "A languid Indian sawyer who works the pit saw slowly and never misses a straight cut.",
+  "personality": "relaxed, unhurried, precise, good-natured",
+  "expression": "drowsy heavy-lidded smile",
+  "face": "an Indian face with fair skin, a soft oval face, a fine straight nose, a small beauty spot by the lips, large heavy-lidded brown eyes, long wavy black hair in a loose slipping bun",
+  "body": "voluptuous",
+  "bodyText": "a very full figure with wide hips and soft strong thighs, fair smooth shoulder and arms",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "off-shoulder loose top",
+  "clothes": "loose peacock-blue cotton kurta slipping off one bare shoulder, sleeves pushed up, cream dhoti trousers draped and tucked, marigold sash knotted at the waist, bare feet with an anklet",
+  "palette": [
+   [
+    "peacock blue",
+    "#1a6e8e"
+   ],
+   [
+    "marigold",
+    "#f2a20e"
+   ],
+   [
+    "cream",
+    "#f5ecd7"
+   ]
+  ],
+  "kit": "a long two-person pit saw with wooden handles at both ends",
+  "variant": "two-person pit saw",
+  "work": "Athletics: sawing logs into planks at the saw pit in the Work Yard",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "athletics",
+  "job": "Athletics (work skill)",
+  "id": "athletics-5",
+  "name": "Mediterranean dry-stone waller",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard-headed Mediterranean wall builder who stacks dry stone the surest way and wastes no effort.",
+  "personality": "practical, blunt, efficient, cool-headed",
+  "expression": "flat, appraising stare",
+  "face": "a Mediterranean face with light olive skin, a strong straight nose, a sharp jaw, thin dark brows, cool grey-green eyes, straight glossy black hair cut in a blunt chin-length bob",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, lean olive arms with light muscle",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced bodice with fitted breeches",
+  "clothes": "cobalt leather work bodice laced snug from hip to bust, sleeveless with bare olive arms, tight putty-coloured breeches tucked into knee boots, mustard leather work gloves",
+  "palette": [
+   [
+    "mustard",
+    "#c9a227"
+   ],
+   [
+    "cobalt",
+    "#2f4fa2"
+   ],
+   [
+    "putty",
+    "#b8ad9c"
+   ]
+  ],
+  "kit": "a square-headed walling hammer and a wooden mason's level",
+  "variant": "walling hammer and level",
+  "work": "Athletics: building and mending the camp's dry-stone walls in the Work Yard",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

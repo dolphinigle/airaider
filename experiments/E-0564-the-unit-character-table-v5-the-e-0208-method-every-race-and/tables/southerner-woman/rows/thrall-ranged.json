@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-1",
+  "name": "Desert caravan-hunter archer thrall",
+  "archetypeFamily": "mysterious",
+  "twist": "An unreadable Desert archer who watches every rival in silence before each shot.",
+  "personality": "quiet, watchful, guarded, patient",
+  "expression": "a level, unreadable stare with a faint closed smile",
+  "face": "a Desert face, smooth warm brown skin, long straight black hair falling loose past the shoulders, kohl-dark lashes around half-lidded amber eyes, a fine high-bridged nose, high sharp cheekbones, full unsmiling lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle in smooth brown arms and shoulders",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted hunting coat",
+  "clothes": "a snug faded indigo desert hunter's coat cut close to the waist and hips, its hood down and its sleeves frayed, buttoned high with dull silver toggles, over fitted sand-coloured breeches and worn soft boots",
+  "palette": [
+   [
+    "faded indigo",
+    "#3f4a70"
+   ],
+   [
+    "sand",
+    "#c7ae84"
+   ],
+   [
+    "silver",
+    "#a9abaf"
+   ]
+  ],
+  "kit": "a short horn-and-wood recurve bow and a quiver of fletched arrows at the hip",
+  "variant": "short recurve bow",
+  "work": "Ranged: shooting for show in the arena",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A caravan's hired hunter who never spoke at fires",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "A rawhide cord collar knotted close round her throat, no chain.",
+  "jobPiece": "a short recurve bow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-2",
+  "name": "Island reef spear-fisher thrall",
+  "archetypeFamily": "rival",
+  "twist": "A proud Island spear thrower who sulks at every loss and trains to beat the arena's best.",
+  "personality": "proud, competitive, sulky, stubborn",
+  "expression": "a pouting scowl with narrowed eyes",
+  "face": "a Polynesian islander face, sun-tanned golden-brown skin, long wavy brown hair streaked lighter by sun in a loose thick braid, sulky brown eyes under strong straight brows, a broad soft nose, full lips pressed into a pout",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, sun-tanned shoulders and long throwing arms",
+  "mark": "",
+  "heightCm": 168,
+  "clothingFamily": "",
+  "clothingSubtype": "net-wrapped bodice",
+  "clothes": "a bodice of old brown fishing net wound snug over a sea-blue cloth band, a short belted skirt of frayed sea-blue cloth, shell-white cord wrapped at her calves, bare feet",
+  "palette": [
+   [
+    "net brown",
+    "#7c6a52"
+   ],
+   [
+    "sea blue",
+    "#5d86a0"
+   ],
+   [
+    "shell",
+    "#e6dac8"
+   ]
+  ],
+  "kit": "a carved wooden spear-thrower and two barbed light fishing spears",
+  "variant": "barbed spears, spear-thrower",
+  "work": "Ranged: spear-throwing for show in the arena",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "The reef's best spear-fisher who never lost a contest",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A plain twisted cord tied round her left wrist.",
+  "jobPiece": "a barbed fishing spear",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-3",
+  "name": "Tribal javelin-hunter thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fierce Tribal javelin thrower who roars at the stands and fears no punishment.",
+  "personality": "fierce, loud, fearless, fiery",
+  "expression": "a bared-teeth snarl, eyes blazing",
+  "face": "a Tribal face, deep brown skin, short braids threaded with red and bone beads, fierce dark eyes under heavy brows, a broad soft nose, wide high cheekbones, a strong square jaw",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, a hard bare deep brown midriff and powerful throwing arms",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "",
+  "clothingSubtype": "hide band and loin skirt",
+  "clothes": "a torn hide-brown band wrapped tight over the chest, a ragged dull-red loin skirt hanging over short ash-grey shorts, midriff and long legs bare, bare feet",
+  "palette": [
+   [
+    "hide",
+    "#8c6b4a"
+   ],
+   [
+    "dull red",
+    "#8f4338"
+   ],
+   [
+    "ash",
+    "#807b74"
+   ]
+  ],
+  "kit": "a bundle of three ash-wood javelins with iron heads",
+  "variant": "javelin bundle",
+  "work": "Ranged: javelin-throwing for show in the arena",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Violent",
+  "before": "A javelin hunter who speared lions for her village",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron wrist bar locks her wrists apart in heavy cuffs that bite into her flexed forearms, a riveted iron collar sits round her neck, and iron fetters close round each ankle with a short chain between.",
+  "jobPiece": "a bundle of javelins",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-4",
+  "name": "Indian court archer thrall",
+  "archetypeFamily": "lusty",
+  "twist": "A flushed, laughing Indian archer who flirts with the crowd before every shot.",
+  "personality": "flirtatious, bold, merry, confident",
+  "expression": "flushed cheeks, a wide laughing smile, one eyebrow raised",
+  "face": "an Indian face, warm tanned skin, long black hair in a high tail tied with a coral ribbon, flushed dark eyes lined with kohl, a fine straight nose with a small gold stud, full laughing lips, blushing cheeks",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, a bare tanned midriff",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "crop top with a short skirt",
+  "clothes": "a faded parrot-green archer's choli cropped above the ribs with frayed old-gold trim, a short pleated parrot-green skirt over coral shorts, a coral sash at the hip, a hide arm guard on one forearm",
+  "palette": [
+   [
+    "faded parrot",
+    "#5f8c4f"
+   ],
+   [
+    "old gold",
+    "#b99a50"
+   ],
+   [
+    "coral",
+    "#cf7f6a"
+   ]
+  ],
+  "kit": "a tall bamboo longbow wrapped with coral cord and a quiver of red-fletched arrows",
+  "variant": "bamboo longbow",
+  "work": "Ranged: archery for show in the arena",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A court archer who performed at royal hunts",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bamboo longbow",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-ranged",
+  "job": "Ranged (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-ranged-5",
+  "name": "Mediterranean siege-crossbow loader thrall",
+  "archetypeFamily": "earnest hard worker",
+  "twist": "A hardy Mediterranean crossbow loader who loves the drills and asks for more.",
+  "personality": "eager, tireless, earnest, hardy",
+  "expression": "a bright, eager half-smile, eyes keen",
+  "face": "a Mediterranean face, light olive skin, black hair in a tight braid down the back, eager brown eyes, a straight Grecian nose, dark arched brows, a firm rounded chin",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light lean muscle in light olive arms and shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "",
+  "clothingSubtype": "wrapped bodice with loading straps",
+  "clothes": "a sleeveless linen-grey cloth bodice wrapped snug and tied at the side, crossed dull-brown hide loading straps over it, olive knee breeches rolled and bound below the knee, bare calves and worn sandals",
+  "palette": [
+   [
+    "linen grey",
+    "#9b978d"
+   ],
+   [
+    "olive",
+    "#747650"
+   ],
+   [
+    "dull brown",
+    "#6a5038"
+   ]
+  ],
+  "kit": "a heavy windlass arbalest with an iron crank and a pouch of square-headed bolts",
+  "variant": "windlass arbalest",
+  "work": "Ranged: arbalest shooting for show in the arena",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Masochistic",
+  "before": "A siege engine crew's fastest bolt loader",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron fetters close round both ankles with a short chain between them, and a hinged iron collar sits round her neck.",
+  "jobPiece": "a windlass arbalest",
+  "keepsake": ""
+ }
+]

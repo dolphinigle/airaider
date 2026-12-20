@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-1",
+  "name": "Desert well-digger thrall",
+  "archetypeFamily": "hot-blooded",
+  "twist": "A fiery Desert well digger who hauls stone all day and glares at every guard.",
+  "personality": "fiery, proud, quick-tempered, tireless",
+  "expression": "a hard glare, jaw clenched",
+  "face": "a Desert face with deep brown skin, black hair shaved at both sides with one long braid down her back, fierce dark eyes under straight heavy brows, a strong straight nose, full lips pressed tight",
+  "body": "athletic",
+  "bodyText": "toned, corded athletic muscle, firm shoulders and strong thighs, a bare deep brown midriff and long brown legs",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "torn sand linen wrap crossed over one shoulder and knotted at the side of her ribs, ragged faded-rust short trousers rolled high on a frayed rope belt, midriff and legs bare, bare feet",
+  "palette": [
+   [
+    "sand",
+    "#c8a878"
+   ],
+   [
+    "faded rust",
+    "#8e4d36"
+   ],
+   [
+    "ash",
+    "#7e7a74"
+   ]
+  ],
+  "kit": "a heavy woodsplitting axe with a worn ash-wood haft",
+  "variant": "woodsplitting axe",
+  "work": "Athletics: splitting and stacking logs in the Work Yard",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Resentful",
+  "before": "A well digger who struck the deepest desert wells",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "heavy",
+  "restraint": "A rough dark iron chain runs over her left shoulder and under her right arm, pulled taut across her back and her chest wrap, a broad flat iron collar sits at her throat with its front smooth and plain all the way round, and rough iron fetters close each ankle with a short chain between them.",
+  "jobPiece": "a woodsplitting axe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-2",
+  "name": "Island outrigger-paddler thrall",
+  "archetypeFamily": "genki",
+  "twist": "A bright Island outrigger paddler who carries water at a run and cheers the whole yard.",
+  "personality": "bright, loud, tireless, encouraging",
+  "expression": "a wide open grin, eyes shining",
+  "face": "a Polynesian islander face with sun-tanned skin, honey-brown waves in a high bouncing tail, bright brown eyes, round full cheeks, a broad soft nose and a wide easy smile",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, sun-tanned shoulders, belly and legs",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with short shorts",
+  "clothes": "faded coral rower's halter tied at the front, short frayed sun-cream canvas shorts, a washed teal paddling sash knotted at one hip, shoulders, midriff and legs bare, bare feet",
+  "palette": [
+   [
+    "faded coral",
+    "#d9876e"
+   ],
+   [
+    "sun cream",
+    "#eadfc4"
+   ],
+   [
+    "washed teal",
+    "#5f9a96"
+   ]
+  ],
+  "kit": "a full wooden water bucket with a rope handle",
+  "variant": "water bucket",
+  "work": "Athletics: hauling water to the Work Yard troughs",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Cheerful survivor",
+  "before": "An outrigger paddler who raced the reef crossings",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar sits loose at her throat, its front smooth and plain all the way round.",
+  "jobPiece": "a full wooden water bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-3",
+  "name": "Tribal log-hauler thrall",
+  "archetypeFamily": "tomboy",
+  "twist": "An easy-going Tribal log hauler who loves the heaviest loads and grins through the sweat.",
+  "personality": "easy-going, hardy, sporty, cheerful toiler",
+  "expression": "a crooked, sweaty grin",
+  "face": "a Tribal face with brown skin, short springy twists, warm dark eyes, high wide cheekbones, a broad nose and a strong square jaw",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, broad firm shoulders, strong arms and thighs, brown skin shining with sweat",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "hide-tan sleeveless tunic slit deep down both sides and open at the neck over a bark-brown wrap band, long rough bark-brown trousers with a dull red cloth tied at the waist, ribs and arms bare",
+  "palette": [
+   [
+    "hide tan",
+    "#9c7a55"
+   ],
+   [
+    "bark brown",
+    "#5a4130"
+   ],
+   [
+    "dull red",
+    "#8a3f35"
+   ]
+  ],
+  "kit": "a heavy split log of rough timber",
+  "variant": "split log",
+  "work": "Athletics: hauling and stacking logs in the Work Yard",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Masochistic",
+  "before": "A log hauler who dragged timber for her village",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A rough dark iron cuff closes on each wrist, no chain between them.",
+  "jobPiece": "a split log",
+  "keepsake": "a red bead bracelet"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-4",
+  "name": "Indian water-bearer thrall",
+  "archetypeFamily": "dojikko / anxious klutz",
+  "twist": "A nervous Indian palace water-bearer who drops things often and never stops working.",
+  "personality": "nervous, diligent, apologetic, gentle",
+  "expression": "wide worried eyes, biting her lip",
+  "face": "an Indian face with tanned skin, long loose black hair with soft bangs, large worried dark eyes under arched brows, a fine straight nose and soft full lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist and round hips, tanned forearms and throat",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "long dull-blue cotton smock to the knee with wide elbow sleeves, loose linen trousers beneath, an ash cloth belt tied at the waist",
+  "palette": [
+   [
+    "dull blue",
+    "#5b6f8c"
+   ],
+   [
+    "linen",
+    "#d8ceb4"
+   ],
+   [
+    "ash",
+    "#8a857c"
+   ]
+  ],
+  "kit": "a bundle of firewood tied with twine",
+  "variant": "firewood bundle",
+  "work": "Athletics: carrying firewood to the Work Yard stacks",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Fearful",
+  "before": "A palace water-bearer who carried jars for the women's court",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are tied together with rough rope, a short slack length hanging between them.",
+  "jobPiece": "a bundle of firewood",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-athletics",
+  "job": "Athletics (top skill of a thrall)",
+  "id": "thrall-athletics-5",
+  "name": "Mediterranean galley-oarswoman thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Mediterranean galley oarswoman who saws timber in silence and wastes no movement.",
+  "personality": "cool, silent, precise, self-contained",
+  "expression": "a level, unreadable stare",
+  "face": "a Mediterranean face with olive skin, dark brown hair in a tight low chignon, cool grey eyes, a long straight nose, sharp cheekbones and a calm closed mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light lean muscle in bare olive arms",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "military",
+  "clothingSubtype": "naval, sleeveless",
+  "clothes": "faded navy marine jacket with the sleeves torn off, buttoned to the chest with tarnished brass buttons, patched dirty-white breeches tucked into scuffed low boots, arms bare",
+  "palette": [
+   [
+    "faded navy",
+    "#3e4a66"
+   ],
+   [
+    "dirty white",
+    "#ddd8cc"
+   ],
+   [
+    "tarnished brass",
+    "#a28a4e"
+   ]
+  ],
+  "kit": "a wooden-framed bucksaw",
+  "variant": "bucksaw",
+  "work": "Athletics: sawing timber in the Work Yard",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A galley oarswoman who pulled the stroke oar",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a bucksaw",
+  "keepsake": ""
+ }
+]

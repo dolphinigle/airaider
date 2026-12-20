@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Desert salt miner",
+  "archetypeFamily": "tough survivor",
+  "twist": "A tough Desert salt miner who cuts slabs from the flats and always brings her crew home.",
+  "personality": "hardy, watchful, protective, blunt",
+  "expression": "level, unimpressed stare with a slight frown",
+  "face": "a Desert face, warm brown skin, a high-bridged nose, strong straight black brows over deep-set dark eyes, a firm mouth; cropped black hair with one long braid falling at the left side",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders and strong thighs, warm brown arms with lean corded forearms",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced suede work suit",
+  "clothes": "pale sage suede work bodice laced snug up the front to a high collar, long fitted sleeves, close pale sage breeches tucked into charcoal-brown wrapped boots, charcoal-brown cloth bindings from wrist to elbow, a cobalt headcloth hanging loose around her neck",
+  "palette": [
+   [
+    "pale sage",
+    "#c2d1b0"
+   ],
+   [
+    "charcoal brown",
+    "#3a2c26"
+   ],
+   [
+    "cobalt",
+    "#2f5fb8"
+   ]
+  ],
+  "kit": "a long-handled iron salt pick and a flat iron pry bar",
+  "variant": "salt pick, pry bar",
+  "work": "Mining: cuts and lifts rock-salt slabs in the company's salt pit",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Island coral diver",
+  "archetypeFamily": "free spirit",
+  "twist": "A grinning Island coral diver who pries up red coral and laughs off every scrape.",
+  "personality": "carefree, bold, sunny, restless",
+  "expression": "wide easy grin, eyes half-squinted with laughter",
+  "face": "a Polynesian islander face, sun-tanned skin, a broad soft nose, full round cheeks, a wide smiling mouth, bright blue-grey eyes; long dark brown waves with a wet, salt-heavy look falling past her shoulders",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, tanned shoulders and long sun-browned legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece",
+  "clothes": "coral red knotted cloth two-piece, the top tied at the sternum and trimmed with small pearl-white shells, matching short bottoms, an aqua cord net wrap knotted low on one hip, bare feet",
+  "palette": [
+   [
+    "coral red",
+    "#e2483d"
+   ],
+   [
+    "aqua",
+    "#3ec1d3"
+   ],
+   [
+    "pearl",
+    "#f2ede3"
+   ]
+  ],
+  "kit": "a short iron pry knife and a small aqua diving net bag",
+  "variant": "pry knife, dive net",
+  "work": "Mining: dives the reef to pry up red coral for the company's stores",
+  "heritage": "beach",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Tribal ochre digger",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky Tribal ochre digger who breaks the red cliffs and dares anyone to keep up.",
+  "personality": "cocky, rowdy, competitive, loyal to her own",
+  "expression": "smug lopsided smirk, chin tipped up",
+  "face": "a Tribal face, deep brown skin, broad high cheekbones, a wide nose, full lips, bold amber eyes, a smudge of red ochre dust on one cheek; tight black coils pulled into a tall high tail bound with clay beads",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, deep brown skin over strong arms",
+  "mark": "",
+  "heightCm": 169,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "cropped jerkin over a chest band",
+  "clothes": "burnt sienna hide jerkin cropped above the ribs, laced open over a sea teal chest band and studded with iron rings, low-slung straw-coloured trousers on a wide sienna belt, bare midriff, wrapped ankles",
+  "palette": [
+   [
+    "burnt sienna",
+    "#b5532a"
+   ],
+   [
+    "sea teal",
+    "#2d6e7e"
+   ],
+   [
+    "straw",
+    "#e4cf7a"
+   ]
+  ],
+  "kit": "a heavy double-headed iron pick",
+  "variant": "heavy double pick",
+  "work": "Mining: breaks red ochre from the cliff face for pigment and trade",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "orcish"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Indian gem cutter",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Indian gem cutter who shapes rough stones on her wheel in perfect, unhurried silence.",
+  "personality": "cool, precise, reserved, quietly proud",
+  "expression": "calm, unreadable gaze, lips closed",
+  "face": "an Indian face, light golden-tan skin, a long straight nose, almond eyes in cool grey, finely arched brows, a small gold nose stud; straight black hair pulled back hard into a severe high tail",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, light golden-tan forearms and throat",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "fitted gem-cutter's kurta-jacket",
+  "clothes": "sapphire blue kurta-jacket cut close to the waist and hips, high mandarin collar, silver frog buttons and saffron piping, sleeves to the elbow, slim silver-grey churidar trousers, soft saffron slippers",
+  "palette": [
+   [
+    "sapphire",
+    "#1f3c88"
+   ],
+   [
+    "silver",
+    "#b9bec4"
+   ],
+   [
+    "saffron",
+    "#f0a530"
+   ]
+  ],
+  "kit": "a brass jeweller's loupe and a hand-cranked lapidary cutting wheel",
+  "variant": "loupe, lapidary wheel",
+  "work": "Mining: cuts and polishes rough gems from the company mine at the sorting bench",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Mediterranean marble quarrier",
+  "archetypeFamily": "haunted veteran",
+  "twist": "A grumbling Mediterranean marble quarrier who swings mallet and wedge and curses every flaw.",
+  "personality": "grumbling, weary, exacting, steady under pressure",
+  "expression": "tired scowl, heavy-lidded and distant",
+  "face": "a Mediterranean face, light olive skin, a strong Roman nose, a square jaw, heavy-lidded brown eyes with faint shadows beneath; dark wavy hair in a low loose knot with strands falling at the temples",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive arms and a dusting of marble dust on her collarbones",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "orcish overseer's studded jack",
+  "clothes": "a sleeveless hip-length dusty khaki leather overseer's jack studded with iron rivets, an iron gorget at the throat and oxblood rank cords looped across one shoulder, over a marble-white linen shirt with sleeves rolled to the elbow, a broad iron-buckled oxblood war belt, fitted khaki breeches, iron-capped boots",
+  "palette": [
+   [
+    "dusty khaki",
+    "#b4a57b"
+   ],
+   [
+    "marble white",
+    "#f0ede6"
+   ],
+   [
+    "oxblood",
+    "#6b2121"
+   ]
+  ],
+  "kit": "a set of iron splitting wedges and a heavy oak mallet",
+  "variant": "wedges, oak mallet",
+  "work": "Mining: splits marble blocks from the quarry face",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "orcish"
+ }
+]

@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-1",
+  "name": "Desert curved-knife alley outlaw",
+  "archetypeFamily": "delinquent",
+  "twist": "A cocky Desert street outlaw who throws curved knives and shares her takings with the alley.",
+  "personality": "cocky, rowdy, loyal, quick-tongued",
+  "expression": "a crooked, challenging grin",
+  "face": "a Desert face, warm tanned skin, sharp high cheekbones, a narrow high-bridged nose, strong dark brows over bright amber eyes, long black hair in one thick rope braid to the hip, a loose charcoal veil-scarf around her neck",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, tanned arms and bare shoulders",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "bell-fastened brocade body-wrap and silk breeches",
+  "clothes": "a sleeveless violet silk brocade body-wrap patterned with lime-green spots, wound close from a high collar to the hips and fastened down one side with small brass bells, close charcoal silk breeches bound at the calf with lime ribbons, a lime-green sash knotted at the hip with knife loops, a loose charcoal neck veil, bell anklets",
+  "palette": [
+   [
+    "violet",
+    "#6a3fa0"
+   ],
+   [
+    "lime green",
+    "#9acd32"
+   ],
+   [
+    "charcoal",
+    "#2e2e33"
+   ]
+  ],
+  "kit": "a sash of curved steel throwing knives",
+  "variant": "curved throwing knives",
+  "work": "roguery: courtier in the Salon, winning guests with sharp banter",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-2",
+  "name": "Island harpoon huntress",
+  "archetypeFamily": "femme fatale",
+  "twist": "A sultry Island harpoon huntress who throws with deadly grace and smiles slowly at her prey.",
+  "personality": "sultry, patient, confident, teasing",
+  "expression": "a slow, knowing half-smile under heavy lids",
+  "face": "a Polynesian islander face, warm brown skin, full lips, a broad soft nose, high wide cheekbones, dark heavy-lidded eyes, a mass of long glossy black curls falling past her shoulders, a shell earring",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown shoulders and long brown legs",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short halter dress over shorts",
+  "clothes": "a short fitted aqua halter dress tied at the neck, slit up one side to the hip over snug sunset-orange shorts, bare back and shoulders, a driftwood-grey cord belt, bare feet with shell anklets",
+  "palette": [
+   [
+    "aqua",
+    "#4fd1c5"
+   ],
+   [
+    "sunset orange",
+    "#f08030"
+   ],
+   [
+    "driftwood grey",
+    "#9a9088"
+   ]
+  ],
+  "kit": "a bundle of light barbed throwing harpoons with driftwood shafts",
+  "variant": "light throwing harpoons",
+  "work": "survival: spearing and gutting fish for the camp",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-3",
+  "name": "Tribal club-throwing herd guard",
+  "archetypeFamily": "tough survivor",
+  "twist": "A hardened Tribal herd guard who drives lions off the cattle with heavy throwing clubs.",
+  "personality": "hardened, watchful, blunt, dependable",
+  "expression": "a steady, narrowed stare",
+  "face": "a Tribal face, deep brown skin, a strong square jaw, a broad soft nose, deep-set amber eyes, full lips set firm, tight cornrows running back to a short knot at the nape",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, deep brown arms and bare sides",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bone-ringed halter and strip skirt",
+  "clothes": "a sienna hide halter of bone-ringed straps over a sky-blue beaded breast panel, bare midriff, a short skirt of overlapping fringed pale-olive hide strips over short shorts, a wide fur-trimmed club belt, beaded calf wraps",
+  "palette": [
+   [
+    "sienna",
+    "#a0522d"
+   ],
+   [
+    "sky blue",
+    "#87ceeb"
+   ],
+   [
+    "pale olive",
+    "#c8c89a"
+   ]
+  ],
+  "kit": "a belt of heavy knobbed hardwood throwing clubs",
+  "variant": "knobbed throwing clubs",
+  "work": "animal handling: herding, milking and guarding the cattle",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "wolfkin"
+ },
+ {
+  "kind": "merc",
+  "group": "throwing",
+  "job": "Throwing (Ranged fighting style)",
+  "id": "throwing-4",
+  "name": "Indian chakram garden warden",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Indian palace-garden warden who guards the gardens with steel chakrams and kind words.",
+  "personality": "gentle, devoted, kind, steady",
+  "expression": "a soft, warm smile",
+  "face": "an Indian face, light tanned skin, large almond-shaped brown eyes, a fine straight nose with a small gold nose stud, soft rounded cheeks, long loose dark waves to her waist with one jasmine sprig",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, light tanned arms and waist",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side-open jerkin over salwar",
+  "clothes": "a short padded deep-teal leather jerkin open and laced at the sides over a fitted magenta silk bodice, a slim magenta salwar gathered at the ankles, a silver-studded belt with chakram rings",
+  "palette": [
+   [
+    "silver",
+    "#c0c4cc"
+   ],
+   [
+    "magenta",
+    "#c2307a"
+   ],
+   [
+    "deep teal",
+    "#1a5a5a"
+   ]
+  ],
+  "kit": "a stack of sharp steel chakram rings at her belt",
+  "variant": "steel chakrams",
+  "work": "nature: tending the flower beds and fruit trees in the garden",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ }
+]

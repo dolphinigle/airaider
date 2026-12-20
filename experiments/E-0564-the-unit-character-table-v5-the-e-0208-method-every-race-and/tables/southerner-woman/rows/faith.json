@@ -1,0 +1,158 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Tribal shrine elder",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Tribal shrine elder who teaches young acolytes the old prayers sternly and shares her bread.",
+  "personality": "stern, patient, generous, steady, dry-humoured",
+  "expression": "level gaze with a faint knowing smile",
+  "face": "a Tribal face, deep brown skin, short tight coils gone silver at the temples, dark calm eyes, high wide cheekbones, a broad soft nose and full lips, fine laugh lines at the eyes",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; smooth deep brown arms, shoulders and midriff",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder wrap with bare midriff",
+  "clothes": "a cloud-white cloth wrapped across the bust and knotted on one shoulder, leaving the other shoulder and the midriff bare; a kingfisher-blue wrap skirt split to mid-thigh; a deep-brown beaded waist cord and plain leather sandals",
+  "palette": [
+   [
+    "cloud white",
+    "#f8f6f0"
+   ],
+   [
+    "kingfisher blue",
+    "#1f8fc4"
+   ],
+   [
+    "deep brown",
+    "#4a2a1a"
+   ]
+  ],
+  "kit": "carved hardwood prayer staff ringed with small iron bells under its head, and old chanted prayers",
+  "variant": "bell-ringed prayer staff",
+  "work": "Cooking: bakes flatbread and stews millet for the mess hall",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Indian temple guard captain",
+  "archetypeFamily": "strict disciplinarian",
+  "twist": "A stern Indian temple guard captain who drills her sisters at dawn and keeps every vow.",
+  "personality": "strict, upright, dutiful, demanding, fair",
+  "expression": "firm mouth, sharp watchful eyes",
+  "face": "an Indian face, tanned golden-brown skin, a long thick black braid falling from under a rose-white turban scarf, brown almond eyes under strong arched brows, a straight nose, a small gold nose stud",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; tanned golden-brown hands and throat",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "temple guard's angarkha coat",
+  "clothes": "a long deep-violet quilted temple guard's angarkha coat tied at the side and falling to the calves, worn over loose leaf-green salwar trousers; a fringed leaf-green waist sash, a rose-white turban scarf with its tail crossing the chest, and leather sandals",
+  "palette": [
+   [
+    "deep violet",
+    "#3e2f8a"
+   ],
+   [
+    "leaf green",
+    "#5aa03a"
+   ],
+   [
+    "rose white",
+    "#f6e0e0"
+   ]
+  ],
+  "kit": "long brass-bound lathi staff, a small brass temple bell on her sash, and vow prayers",
+  "variant": "brass-bound lathi",
+  "work": "Intimidation: trains fighters in the Training Pit with staff drills",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Mediterranean convent abbess",
+  "archetypeFamily": "onee-san",
+  "twist": "A cheerful, warm Mediterranean abbess who keeps a generous table and comforts everyone.",
+  "personality": "warm, cheerful, teasing, motherly, capable",
+  "expression": "broad warm smile, soft amused eyes",
+  "face": "a Mediterranean face, light olive skin, dark wavy hair escaping a loose cream veil, warm brown eyes, thick dark brows, a strong straight nose, full rosy cheeks and a beauty mark by the lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; light olive arms and shoulders",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "gown with laced open sides",
+  "clothes": "a sleeveless midnight-green linen abbess's gown with a deep square neckline and peach-blossom lacing down both open sides; a wide gold-leaf cord belt, a loose cream veil over the hair, and sandals",
+  "palette": [
+   [
+    "midnight green",
+    "#12403a"
+   ],
+   [
+    "peach blossom",
+    "#f4b4a0"
+   ],
+   [
+    "gold leaf",
+    "#c8a24a"
+   ]
+  ],
+  "kit": "bronze relic censer on a short chain, smoking sweetly with blessed incense",
+  "variant": "relic censer",
+  "work": "Lore: barkeep who pours and serves at the company tavern",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "western"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Desert penitent pilgrim",
+  "archetypeFamily": "penitent",
+  "twist": "A quiet Desert pilgrim who walks the war roads in penance and gives water to the wounded of every side.",
+  "personality": "quiet, humble, remorseful, devoted, tireless",
+  "expression": "lowered eyes, calm sorrowful mouth",
+  "face": "a Desert face, warm brown skin, black hair under a burnt-orange headwrap with loose strands at the cheeks, dark deep-set eyes, a high-bridged nose, sharp cheekbones and thin dark brows",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; warm brown hands and throat",
+  "mark": "",
+  "heightCm": 176,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "close-wrapped pilgrim's kosode",
+  "clothes": "a sage-grey cotton kosode wrapped close and tight from collar to knee with long narrow sleeves, a deep blue-green obi wound twice at the waist, sage-grey leg wraps bound snug to the knee, a burnt-orange headwrap, plain straw sandals",
+  "palette": [
+   [
+    "sage grey",
+    "#a8b0a0"
+   ],
+   [
+    "deep blue-green",
+    "#1f4f6e"
+   ],
+   [
+    "burnt orange",
+    "#c85a1a"
+   ]
+  ],
+  "kit": "tall plain pilgrim staff hung with a small brass water bowl, and whispered penitent prayers",
+  "variant": "pilgrim staff",
+  "work": "Alchemy: boils healing salves and lamp oil in the workshop",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "eastern"
+ }
+]

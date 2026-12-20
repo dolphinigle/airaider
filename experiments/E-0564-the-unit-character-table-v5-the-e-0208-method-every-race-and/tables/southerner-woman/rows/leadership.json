@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-1",
+  "name": "Desert caravan captain",
+  "archetypeFamily": "born leader",
+  "twist": "A confident Desert caravan captain whom every rider follows gladly across the dunes.",
+  "personality": "confident, decisive, warm, fearless",
+  "expression": "a calm, assured half-smile",
+  "face": "a Desert face: warm brown skin, long black hair in a single thick braid down her back, dark eyes under straight strong brows, a high-bridged nose, high cheekbones, full lips",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs; warm brown hands and throat",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry: Cossack cherkeska",
+  "clothes": "a long faded khaki Cossack cherkeska fitted to the waist with rows of brass-capped cartridge loops across the chest, skirts to the calf split for riding, a rust-red tunic showing at the throat, a narrow slate belt, slate riding breeches, tall soft brown boots, a short slate fur hat",
+  "palette": [
+   [
+    "faded khaki",
+    "#a89f7a"
+   ],
+   [
+    "slate",
+    "#4e5d6c"
+   ],
+   [
+    "rust red",
+    "#9e3d22"
+   ]
+  ],
+  "kit": "a short brass-capped officer's baton and a curved brass signal horn on a cord",
+  "variant": "baton and horn",
+  "work": "Leadership: recruiter, signs on new riders and guards for the company",
+  "heritage": "desert",
+  "skin": "brown",
+  "dress": "northern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-2",
+  "name": "Island port singer",
+  "archetypeFamily": "idol / diva",
+  "twist": "A beaming Island singer who recruits in every port with songs, garlands and a bright smile.",
+  "personality": "radiant, outgoing, generous, theatrical",
+  "expression": "a wide, dazzling smile, eyes bright",
+  "face": "a Polynesian islander face: rich brown skin, long dark waves with a pink hibiscus behind one ear, dark sparkling eyes, a broad soft nose, full lips, round cheeks with dimples",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs; glowing brown shoulders and arms",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare shoulders: off-shoulder island gown",
+  "clothes": "flowing frangipani-white island gown with a fitted bodice cut straight across off both shoulders, hot pink hibiscus print at the hem, skirt slit to mid-thigh; palm-green sash at the waist; a heavy garland of white and pink blossoms around her neck",
+  "palette": [
+   [
+    "frangipani white",
+    "#fbf6ee"
+   ],
+   [
+    "hot pink",
+    "#e8467c"
+   ],
+   [
+    "palm",
+    "#2f7a3f"
+   ]
+  ],
+  "kit": "a large pink-lipped conch horn and an armful of flower garlands",
+  "variant": "conch horn",
+  "work": "Leadership: recruiter, sings up new soldiers in every port",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-3",
+  "name": "Tribal drill matron",
+  "archetypeFamily": "old hand",
+  "twist": "A seasoned Tribal drill trainer who teaches recruits the hard way and is proud when they grow.",
+  "personality": "seasoned, demanding, dry, quietly proud",
+  "expression": "a level, knowing look with a hint of a smile",
+  "face": "a Tribal face: deep brown skin, tight cornrows to the nape threaded with a few grey lines, amber eyes, high wide cheekbones, a strong jaw, faint laugh lines at the eyes",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; firm deep brown arms and shoulders",
+  "mark": "",
+  "heightCm": 170,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "beaded corset and tight breeches with a fringed cape",
+  "clothes": "a sky-blue beaded hide corset bodice laced at the back, tight bark-brown hide breeches to the calf, a short fringed bark-brown hide cape over the shoulders, a lime-yellow beaded collar, plain leather sandals",
+  "palette": [
+   [
+    "bark brown",
+    "#6b4e37"
+   ],
+   [
+    "sky blue",
+    "#6fa8dc"
+   ],
+   [
+    "lime yellow",
+    "#d4d96b"
+   ]
+  ],
+  "kit": "a tall hardwood staff carved with bands of ring patterns",
+  "variant": "carved staff",
+  "work": "Leadership: drill trainer, drills the recruits in the yard",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-4",
+  "name": "Indian company steward",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "A cheerful Indian steward who keeps the company's ledgers in order and looks after everyone.",
+  "personality": "cheerful, kind, orderly, attentive",
+  "expression": "a soft, sunny smile",
+  "face": "an Indian face: tanned golden-brown skin, long hair in a loose side braid over one shoulder, warm brown almond eyes, a soft round face, a small straight nose, a tiny gold nose stud",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips; smooth tanned golden-brown forearms",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "steward's kurta dress",
+  "clothes": "long mint cotton steward's kurta dress to the calves with coral piping at the neck and cuffs; coral dupatta draped over one shoulder; white churidar trousers; a chatelaine chain at the waist",
+  "palette": [
+   [
+    "mint",
+    "#a7dbc0"
+   ],
+   [
+    "coral",
+    "#f07e6a"
+   ],
+   [
+    "white",
+    "#fafafa"
+   ]
+  ],
+  "kit": "a cloth-bound account ledger and a brass key ring on a chatelaine chain",
+  "variant": "ledger and keys",
+  "work": "Leadership: steward, keeps the company's accounts and stores",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "leadership",
+  "job": "Leadership (work skill)",
+  "id": "leadership-5",
+  "name": "Mediterranean naval adjutant",
+  "archetypeFamily": "ambitious",
+  "twist": "A cold Mediterranean adjutant who climbs the ranks one perfect report at a time.",
+  "personality": "ambitious, precise, cool, tireless",
+  "expression": "a cool, appraising gaze",
+  "face": "a Mediterranean face: light olive skin, black hair in a sleek low bun, narrow grey eyes, thick dark brows, a high-bridged Roman nose, sharp cheekbones",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle; light olive neck and hands",
+  "mark": "",
+  "heightCm": 177,
+  "clothingFamily": "military",
+  "clothingSubtype": "cavalry: hussar dolman and pelisse",
+  "clothes": "a fitted midnight-teal hussar dolman jacket with rows of rose-gold braid across the chest and rose-gold buttons, a midnight-teal pelisse trimmed with pearl-grey fur slung from one shoulder, a pearl-grey barrel sash at the waist, fitted midnight-teal riding breeches, tall black boots",
+  "palette": [
+   [
+    "midnight teal",
+    "#1f4e5f"
+   ],
+   [
+    "pearl grey",
+    "#c9cdd2"
+   ],
+   [
+    "rose gold",
+    "#c98f6b"
+   ]
+  ],
+  "kit": "sealed orders in a leather dispatch tube and a rose-gold pocket watch",
+  "variant": "dispatch tube",
+  "work": "Leadership: steward, keeps the officers' duty rosters and dispatches",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "northern"
+ }
+]

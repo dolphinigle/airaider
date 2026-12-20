@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-1",
+  "name": "Desert oasis lamp-tender thrall",
+  "archetypeFamily": "sweetheart",
+  "twist": "A gentle Desert lamp-tender whose small glowing gazelle spirit guards her household with warm light.",
+  "personality": "gentle, devoted, warm, quietly brave",
+  "expression": "a soft, adoring smile",
+  "face": "a Desert face, tanned skin, a soft rounded face with full cheeks, a small straight nose, full lips, warm amber eyes under thick dark brows, long loose straight black hair falling past her shoulders",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth tanned arms and shoulders",
+  "mark": "",
+  "heightCm": 165,
+  "clothingFamily": "",
+  "clothingSubtype": "rags: long shawl robe",
+  "clothes": "a long sand-coloured shawl robe of coarse linen wrapped over both shoulders and belted with a warm brown cloth sash, faded rose stitching at the frayed hem, bare forearms",
+  "palette": [
+   [
+    "sand",
+    "#cbb38a"
+   ],
+   [
+    "warm brown",
+    "#7a5a3d"
+   ],
+   [
+    "faded rose",
+    "#b9878a"
+   ]
+  ],
+  "kit": "a pierced brass lantern glowing with warm light, a small golden gazelle-fawn spirit made of soft light at her side",
+  "variant": "lantern and gazelle spirit",
+  "work": "Spirit: gladiator, fighting for show in the arena",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Devoted",
+  "before": "A lamp-tender who kept the caravanserai lights burning",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "a rough rawhide cord collar tied snug round her neck, its front smooth and plain all the way round",
+  "jobPiece": "a pierced brass lantern",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-2",
+  "name": "Island reef-shaman thrall",
+  "archetypeFamily": "tough survivor",
+  "twist": "A weathered Island shaman who fights beside her frigatebird spirit and never stays down.",
+  "personality": "tough, steady, stubborn, protective",
+  "expression": "a set jaw and a steady, unbowed look",
+  "face": "a Polynesian islander face, warm brown skin, a broad soft nose, high wide cheekbones, a strong jaw, steady brown eyes, long thick black waves pushed back off her face by the wind",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm broad shoulders, strong thighs, a firm brown belly and back",
+  "mark": "",
+  "heightCm": 172,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "halter top with a short skirt",
+  "clothes": "a faded storm-grey bark-cloth halter top tied at the neck, a short sea-blue fringed bark-cloth kilt over shorts, frayed shell-cream cord at the waist, bare midriff, arms and legs",
+  "palette": [
+   [
+    "faded storm grey",
+    "#6f7780"
+   ],
+   [
+    "sea blue",
+    "#5c87a1"
+   ],
+   [
+    "shell",
+    "#e7dbc8"
+   ]
+  ],
+  "kit": "a feather-bound shell rattle, a dark frigatebird spirit with a glowing red throat pouch flying with her",
+  "variant": "shell rattle and frigatebird",
+  "work": "Spirit: gladiator, fighting for show in the arena",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Enduring",
+  "before": "A reef shaman who guided fishing canoes through storms",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "a plain rough cord tied round her left wrist",
+  "jobPiece": "a feather-bound shell rattle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-3",
+  "name": "Tribal vulture-shaman thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "A cool Tribal shaman whose vulture spirit watches the arena in silence beside her.",
+  "personality": "cool, silent, watchful, unflinching",
+  "expression": "a flat, unreadable stare",
+  "face": "a Tribal face, deep brown skin, a long narrow face, sharp high cheekbones, a long straight nose, full composed lips, cool dark heavy-lidded eyes, long locs falling to her waist",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, deep brown shoulders and long arms",
+  "mark": "",
+  "heightCm": 178,
+  "clothingFamily": "",
+  "clothingSubtype": "rags: wrapped bodice and narrow skirt",
+  "clothes": "a bone-white cloth bodice wrapped tight from bust to waist and knotted at the side, a narrow ash-grey ankle skirt bound with a dull ochre cord, bare shoulders and arms",
+  "palette": [
+   [
+    "bone",
+    "#ddd4bf"
+   ],
+   [
+    "ash",
+    "#827d76"
+   ],
+   [
+    "dull ochre",
+    "#a68048"
+   ]
+  ],
+  "kit": "a bone rattle, a great pale-headed vulture spirit of grey smoke with her",
+  "variant": "bone rattle and vulture",
+  "work": "Spirit: gladiator, fighting for show in the arena",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A burial-ground watcher who read vultures for her clan",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "a rough hide harness of straps crossing over both bare shoulders and under each arm to a ring between the blades, framing her shoulders, and a hinged dark iron collar round her neck",
+  "jobPiece": "a bone rattle",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-4",
+  "name": "Indian court-astrologer thrall",
+  "archetypeFamily": "schemer",
+  "twist": "A soft-spoken Indian court astrologer whose quick mongoose spirit sniffs out every lie in the arena.",
+  "personality": "soft-spoken, clever, patient, calculating",
+  "expression": "a sly, knowing half-smile",
+  "face": "an Indian face, tanned skin, a heart-shaped face, large almond-shaped dark eyes lined with kohl, a fine curved nose, full lips, long loose black hair with small white flowers tucked in",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, a bare tanned midriff and back",
+  "mark": "",
+  "heightCm": 167,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare back with a midriff top",
+  "clothes": "a faded green half-sari, its frayed pallu draped over one shoulder, a short backless old-gold choli tied with strings, bare midriff, a long pleated rose-edged skirt",
+  "palette": [
+   [
+    "faded green",
+    "#5c8456"
+   ],
+   [
+    "old gold",
+    "#b8994f"
+   ],
+   [
+    "rose",
+    "#c48e8a"
+   ]
+  ],
+  "kit": "a small brass astrolabe, a sleek glowing mongoose spirit with her",
+  "variant": "astrolabe and mongoose",
+  "work": "Spirit: gladiator, fighting for show in the arena",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Schemer",
+  "before": "A court astrologer who traded royal secrets",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "her wrists in rough dark iron manacles joined by a short chain",
+  "jobPiece": "a small brass astrolabe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-spirit",
+  "job": "Spirit (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-spirit-5",
+  "name": "Mediterranean temple-chorus thrall",
+  "archetypeFamily": "idol / diva",
+  "twist": "A placid Mediterranean temple singer who sings her owl spirit into the arena exactly as she was taught.",
+  "personality": "placid, graceful, obedient, sweet-voiced",
+  "expression": "a serene, empty smile",
+  "face": "a Mediterranean face, light olive skin, an oval face, a straight Grecian nose, softly arched brows, full lips, placid grey-green eyes, long straight dark brown hair parted in the centre and falling smooth to her waist",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth olive arms",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "sheath dress",
+  "clothes": "a faded white silk column dress fitted close from the high neck to the ankle, sleeveless, owl-brown cord crossed at the waist, a silver-grey frayed hem",
+  "palette": [
+   [
+    "faded white",
+    "#e4dfd4"
+   ],
+   [
+    "owl brown",
+    "#7a6248"
+   ],
+   [
+    "silver",
+    "#b0b2b5"
+   ]
+  ],
+  "kit": "a small bronze hand bell, a soft brown-and-silver owl spirit with her",
+  "variant": "hand bell and owl",
+  "work": "Spirit: gladiator, fighting for show in the arena",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Brainwashed",
+  "before": "A temple chorus singer raised to obey",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "a thin hammered dark iron ring collar round her neck",
+  "jobPiece": "a small bronze hand bell",
+  "keepsake": ""
+ }
+]

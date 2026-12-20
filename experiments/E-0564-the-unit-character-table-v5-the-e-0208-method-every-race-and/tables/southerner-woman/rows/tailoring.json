@@ -1,0 +1,197 @@
+[
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-1",
+  "name": "Desert silk-veil seller",
+  "archetypeFamily": "gyaru",
+  "twist": "A chatty Desert silk seller who stitches jewel-bright veils and knows every bazaar rumour.",
+  "personality": "chatty, fashionable, generous, nosy, warm",
+  "expression": "a bright gossiping grin, eyebrows raised",
+  "face": "A Desert face with warm tanned skin, long glossy black hair in loose curls swept over one shoulder, kohl-lined almond green eyes, full lips, a high-bridged nose, thick dark brows, small gold hoop earrings",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, smooth tanned arms and sides",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "keyhole panel tunic open at the sides over silk trousers",
+  "clothes": "a long emerald silk tunic woven with a gold leopard pattern, high collar and deep keyhole at the chest, cut into two long panels front and back that hang open down both sides from the waist, over loose fuchsia silk trousers, a fuchsia sash hung with small gold bells, stacked gold bangles, soft gold slippers",
+  "palette": [
+   [
+    "emerald",
+    "#1b8a5a"
+   ],
+   [
+    "gold",
+    "#d4af37"
+   ],
+   [
+    "fuchsia",
+    "#e3368e"
+   ]
+  ],
+  "kit": "a case of silver needles and a bolt of shimmering emerald silk",
+  "variant": "silk veil sewing",
+  "work": "Tailoring: stitches and hems silk veils and scarves at the loom house",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "catfolk"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-2",
+  "name": "Island net weaver",
+  "archetypeFamily": "dandere",
+  "twist": "A soft-spoken Island net weaver who mends sails and fishing nets with patient fingers.",
+  "personality": "quiet, shy, patient, gentle, observant",
+  "expression": "a small shy half-smile, eyes lowered",
+  "face": "A Polynesian islander face with warm brown skin, short wavy dark-brown hair tucked behind her ears, soft dark eyes under long lashes, a broad soft nose, round full cheeks, a faint blush",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, smooth brown shoulders and belly",
+  "mark": "",
+  "heightCm": 160,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "short open-front tunic over a band top",
+  "clothes": "a short sleeveless seafoam bark-cloth tunic to the upper thigh, open in a deep V to the waist over a sand-coloured band top, belted with a woven deep-blue cord, bare legs, a woven cord anklet, bare feet",
+  "palette": [
+   [
+    "seafoam",
+    "#9be3d0"
+   ],
+   [
+    "sand",
+    "#e9d8b4"
+   ],
+   [
+    "deep blue",
+    "#1d3557"
+   ]
+  ],
+  "kit": "a wooden net-mending needle and a coil of tarred twine",
+  "variant": "net and sail mending",
+  "work": "Tailoring: mends fishing nets and sailcloth at the loom house",
+  "heritage": "beach",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-3",
+  "name": "Tribal beaded-hide leatherworker",
+  "archetypeFamily": "tsundere",
+  "twist": "A sharp Tribal leatherworker who stitches beaded hides and insists her gifts are leftovers.",
+  "personality": "prickly, proud, skilled, secretly caring, quick",
+  "expression": "a sharp sideways scowl with a faint blush",
+  "face": "A Tribal savanna face with deep brown skin, a high ponytail of thick springy curls bound with a beaded cord, bright amber eyes, high sculpted cheekbones, a strong straight nose, full lips pressed together",
+  "body": "athletic",
+  "bodyText": "toned, sporty muscle, firm shoulders, strong thighs, smooth deep-brown arms and legs",
+  "mark": "",
+  "heightCm": 174,
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide",
+  "clothes": "buckskin hide dress fitted snug from a high neck to mid-thigh, laced with black thongs up both sides, a turquoise and black beaded yoke across the chest and a beaded hem, sleeveless, soft buckskin wrap boots",
+  "palette": [
+   [
+    "buckskin",
+    "#c9a27a"
+   ],
+   [
+    "turquoise",
+    "#30b7b0"
+   ],
+   [
+    "black",
+    "#1b1b1b"
+   ]
+  ],
+  "kit": "a bone awl, sinew thread and a pouch of turquoise glass beads",
+  "variant": "beaded hide stitching",
+  "work": "Tailoring: stitches and beads hide garments and belts at the loom house",
+  "heritage": "tribal",
+  "skin": "brown",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-4",
+  "name": "Indian bridal embroiderer",
+  "archetypeFamily": "ojou-sama",
+  "twist": "A queenly Indian embroiderer who sews wedding saris for rajas and accepts nothing less.",
+  "personality": "proud, refined, exacting, elegant, gracious",
+  "expression": "a cool regal smile, chin lifted",
+  "face": "An Indian face with fair warm-ivory skin, long black hair in a heavy jewelled braid with gold beads, large dark eyes lined in kohl, arched brows, a fine straight nose with a small gold nose stud, soft rounded chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, fair smooth back and midriff",
+  "mark": "",
+  "heightCm": 163,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "plunging-neck coat-dress open below the waist",
+  "clothes": "a saffron-orange brocade anarkali coat-dress buttoned down the front to the waist with jade-tasselled buttons, a deep V neckline to the breastbone, three-quarter sleeves, the full ankle skirt falling open below the waist over fitted deep-magenta trousers, gold jhumka earrings",
+  "palette": [
+   [
+    "saffron orange",
+    "#f08c1e"
+   ],
+   [
+    "deep magenta",
+    "#8e1f5a"
+   ],
+   [
+    "jade",
+    "#3a9a7a"
+   ]
+  ],
+  "kit": "spools of golden thread and a carved rosewood embroidery frame",
+  "variant": "gold-thread embroidery",
+  "work": "Tailoring: embroiders bridal saris and fine court garments at the loom house",
+  "heritage": "indian",
+  "skin": "fair",
+  "dress": "southern"
+ },
+ {
+  "kind": "merc",
+  "group": "tailoring",
+  "job": "Tailoring (work skill)",
+  "id": "tailoring-5",
+  "name": "Mediterranean singing laundress",
+  "archetypeFamily": "idol / diva",
+  "twist": "A warm Mediterranean laundress who scrubs and folds the camp's linen while singing.",
+  "personality": "warm, sunny, expressive, hard-working, charming",
+  "expression": "a wide open-mouthed singing smile",
+  "face": "A Mediterranean face with light olive skin, dark chestnut waves spilling from under a lemon headscarf, bright hazel eyes, a gently arched nose, a wide generous mouth, a beauty mark by her lips",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, light olive forearms and collarbones",
+  "mark": "",
+  "heightCm": 171,
+  "clothingFamily": "uniform, body-hugging",
+  "clothingSubtype": "laundress's work dress",
+  "clothes": "fitted sky-blue cotton bodice-dress laced at the front, sleeves rolled above the elbows, a narrow calf-length skirt, a crisp white bib apron tied tight at the waist, a lemon headscarf, wooden clogs",
+  "palette": [
+   [
+    "sky blue",
+    "#7fb3d5"
+   ],
+   [
+    "white",
+    "#fdfdfd"
+   ],
+   [
+    "lemon",
+    "#f6e27f"
+   ]
+  ],
+  "kit": "a wooden washboard, a small bluing pot and a basket of folded linen",
+  "variant": "bluing and folding",
+  "work": "Tailoring: washes, blues and folds the camp's linen in the laundry",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern"
+ }
+]

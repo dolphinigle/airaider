@@ -1,0 +1,237 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Desert camel-herder thrall",
+  "archetypeFamily": "free spirit",
+  "twist": "A wistful Desert camel herder who grooms the caravan beasts and longs for the open dunes.",
+  "personality": "wistful, free-hearted, gentle with animals, quietly restless",
+  "expression": "a soft faraway gaze, lips parted as if about to sigh",
+  "face": "a Desert face, sun-tanned skin, long wind-tangled black hair falling loose past her shoulders, hazel eyes under straight dark brows, a fine high-bridged nose, a wide soft mouth",
+  "body": "slender",
+  "bodyText": "tall and willowy, long legs, a narrow waist, light muscle, tanned bare midriff and long tanned legs",
+  "mark": "",
+  "heightCm": 173,
+  "clothingFamily": "",
+  "clothingSubtype": "bare",
+  "clothes": "a sand-linen chest wrap knotted at one side with long tasselled ends hanging free, short dull-red rag shorts with frayed side splits, midriff and legs bare, faded indigo cloth wound round both ankles",
+  "palette": [
+   [
+    "sand",
+    "#c8ad80"
+   ],
+   [
+    "faded indigo",
+    "#4c5778"
+   ],
+   [
+    "dull red",
+    "#94493d"
+   ]
+  ],
+  "kit": "a braided goat-hair lead rope with a wooden toggle",
+  "variant": "camel lead rope",
+  "work": "Animal Handling: grooming and feeding the camels and horses at the stables",
+  "heritage": "desert",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Longing",
+  "before": "A caravan camel herder who crossed the deep desert",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a braided goat-hair lead rope",
+  "keepsake": "a faded indigo scarf knotted round one wrist"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Island flamingo-keeper thrall",
+  "archetypeFamily": "airhead",
+  "twist": "A sunny, simple Island flamingo keeper who loves her pink birds and her warm pen.",
+  "personality": "sunny, simple, affectionate, easily delighted",
+  "expression": "a wide happy smile, dreamy half-lidded brown eyes",
+  "face": "a Polynesian islander face, fair sun-pinked skin, honey-brown waves in two low loose pigtails, warm brown eyes, round soft cheeks, a broad soft nose, full smiling lips",
+  "body": "voluptuous",
+  "bodyText": "a very full bust, wide hips, soft strong thighs, fair sun-pinked shoulders and arms",
+  "mark": "",
+  "heightCm": 164,
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "two-piece",
+  "clothes": "a faded pink crocheted halter top tied at the neck and back, a long faded lagoon-blue sarong knotted low on the hips and open at one side to mid-thigh over sun-cream short shorts, belly bare, barefoot",
+  "palette": [
+   [
+    "faded pink",
+    "#e1a4ae"
+   ],
+   [
+    "lagoon",
+    "#5b9fa4"
+   ],
+   [
+    "sun cream",
+    "#ece3c9"
+   ]
+  ],
+  "kit": "a wooden pail of pink shrimp",
+  "variant": "shrimp feed pail",
+  "work": "Animal Handling: feeding and tending the flamingo flock at the zoo",
+  "heritage": "beach",
+  "skin": "fair",
+  "dress": "southern",
+  "disposition": "Content in slavery",
+  "before": "A lagoon-village girl who fed the wading birds",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rawhide collar rests loosely round her neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden pail of shrimp",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Tribal lion-keeper thrall",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "A hard Tribal lion keeper who feeds the great cats by the rule and wastes no pity.",
+  "personality": "hard, practical, unflinching, sparing with words",
+  "expression": "a level unblinking stare, mouth set flat",
+  "face": "a Tribal face, deep brown skin, long locs pulled back and tied at the nape, unflinching dark eyes, high sharp cheekbones, a strong straight jaw, full unsmiling lips",
+  "body": "athletic",
+  "bodyText": "toned sporty muscle, firm shoulders, strong thighs, deep brown arms with clear muscle",
+  "mark": "",
+  "heightCm": 175,
+  "clothingFamily": "",
+  "clothingSubtype": "fitted",
+  "clothes": "a tawny cloth bodice wrapped and knotted snug across her chest and waist, shoulders and arms bare, a tight bark-brown wrapped skirt to the knee, a thick quilted ash-grey guard bound on her left forearm only",
+  "palette": [
+   [
+    "tawny",
+    "#a9844f"
+   ],
+   [
+    "bark",
+    "#5b4331"
+   ],
+   [
+    "ash",
+    "#85817a"
+   ]
+  ],
+  "kit": "a wooden bucket of raw meat with an iron hook",
+  "variant": "meat bucket",
+  "work": "Animal Handling: feeding and keeping the lions at the zoo",
+  "heritage": "tribal",
+  "skin": "deep brown",
+  "dress": "southern",
+  "disposition": "Cold",
+  "before": "A chief's warden who kept the royal lions",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "middle",
+  "restraint": "Her wrists are roped together with rough hide cord drawn tight over her toned forearms, and a rawhide cord collar is knotted at her throat.",
+  "jobPiece": "a meat bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Indian cobra-keeper thrall",
+  "archetypeFamily": "reluctant hero",
+  "twist": "A timid Indian cobra keeper who would rather be anywhere else but never lets a single snake go hungry.",
+  "personality": "timid, dutiful, tired, kinder than she shows",
+  "expression": "nervous eyes cast down, a small worried frown",
+  "face": "an Indian face, warm tanned skin, a thick black braid over one shoulder, nervous dark eyes under arched brows, a straight nose, a soft rounded chin",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, warm tanned hands and forearms",
+  "mark": "",
+  "heightCm": 161,
+  "clothingFamily": "",
+  "clothingSubtype": "covered",
+  "clothes": "a long dull-green cotton kurta smock to the knee with side slits and elbow sleeves, loose linen trousers gathered at the ankle, a faded saffron cloth sash tied at the waist",
+  "palette": [
+   [
+    "dull green",
+    "#6c7a5b"
+   ],
+   [
+    "linen",
+    "#d7ccb3"
+   ],
+   [
+    "faded saffron",
+    "#c09a50"
+   ]
+  ],
+  "kit": "a long wooden snake stick forked at the tip",
+  "variant": "forked snake stick",
+  "work": "Animal Handling: feeding and cleaning the cobra pit at the zoo",
+  "heritage": "indian",
+  "skin": "tanned",
+  "dress": "southern",
+  "disposition": "Resigned",
+  "before": "A snake charmer's unwilling helper at the spice market",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A pair of rough dark iron cuffs sits heavy on her wrists, unchained.",
+  "jobPiece": "a forked snake stick",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Mediterranean dove-keeper thrall",
+  "archetypeFamily": "brat",
+  "twist": "A spoiled Mediterranean dove keeper who expects the finest birds and the softest work, and gets both with a smile.",
+  "personality": "spoiled, smug, teasing, sure she will win",
+  "expression": "a smug little smile, one brow raised",
+  "face": "a Mediterranean face, light olive skin, glossy black waves tied back with a sky-blue ribbon, smug brown eyes with long lashes, a straight high-bridged nose, full pouting lips",
+  "body": "curvy",
+  "bodyText": "an hourglass figure, a full bust, a clear waist, round hips, light olive arms and sides",
+  "mark": "",
+  "heightCm": 166,
+  "clothingFamily": "revealing",
+  "clothingSubtype": "side cutouts",
+  "clothes": "a faded sky-blue pinned peplos gown fastened at each shoulder with tarnished gold pins, its sides open to the waist over a dove-white underbodice, belted high with a tarnished gold cord, hem frayed at the calf",
+  "palette": [
+   [
+    "faded sky",
+    "#8aa8c4"
+   ],
+   [
+    "dove white",
+    "#e8e4dc"
+   ],
+   [
+    "tarnished gold",
+    "#ad914f"
+   ]
+  ],
+  "kit": "a soft bristle grooming brush",
+  "variant": "feather brush",
+  "work": "Animal Handling: keeping and feeding the doves in the dovecote",
+  "heritage": "mediterranean",
+  "skin": "olive",
+  "dress": "southern",
+  "disposition": "Charmer",
+  "before": "A merchant's pampered daughter who raised prize doves",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy rough iron bracers clamp both forearms, joined by a short dark chain; a broad flat iron collar circles her neck, its front smooth and plain all the way round; dark iron fetters close round each ankle.",
+  "jobPiece": "a grooming brush",
+  "keepsake": "a sky-blue silk hair ribbon"
+ }
+]
