@@ -52,14 +52,13 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
       '1 joined 2: Velir Silversong joined the company: a 2★ founder.',
       // D-1127 (point 492): each week's moment of the week is a memory, and a solo moment (news) writes its event memory
       // D-1136: the seed's board moved with the goods rework (the first quest's place)
-      '1 moment 0: Garlak and Velir argued around the fort.',
+      '1 moment 0: Garlak said something that stung Tibbi around the fort.', // 2026-12-20: the main-skill attribute tiebreak moved the stream: week 2 won (was lost with a wound)
       // D-1219: the enemy deal's weights (the 36 types) moved the seed's quests: week 3 a win at the blank (was lost at the taken temple)
       `1 quest_won 0: Garlak Flintshank won the quest "${weekOne.title}" at ${placeText(weekOne)}, on easy.`,
       `1 first 10: The company's first quest won: Garlak Flintshank at ${placeText(weekOne)}.`,
       '2 event 2: An Old Comrade: An old comrade from Elven Woods sends Velir Silversong word from home.',
       '2 moment 0: Garlak said something that stung Tibbi around the fort.',
-      `2 injured 0: Garlak Flintshank was hurt: Bad Cough (1★) at ${placeText(weekTwo)}.`,
-      `2 quest_lost 0: Garlak Flintshank lost the quest "${weekTwo.title}" at ${placeText(weekTwo)}, on easy.`,
+      `2 quest_won 0: Garlak Flintshank won the quest "${weekTwo.title}" at ${placeText(weekTwo)}, on easy.`,
       // D-1153 (D-1103 point 635): no random event before week 10, so week 3's scripted good event (Dry Logs) is gone
       '3 event 2: An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home.',
       "3 moment 0: Tibbi and Velir got in each other's way around the fort.",
@@ -78,22 +77,19 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
     const firstWin = `The company's first quest won: Garlak Flintshank at ${placeText(planned[0]!)}.`;
     expect(memoryRows(s, 'm1').reverse().map(r => `${r.when} | ${r.text} | ${r.word} | ${r.n}`)).toEqual([
       'Y1 Spr | Garlak Flintshank joined the company: a 4★ founder. | Epic | 1',
-      'Y1 Spr | Garlak and Velir argued around the fort. | Common | 1', // D-1127: the moments of the week (a moment never folds)
-      `Y1 Spr | Garlak Flintshank won the quest "${planned[0]!.title}" at ${placeText(planned[0]!)}, on easy. | Common | 1`,
+      'Y1 Spr | Garlak said something that stung Tibbi around the fort. | Common | 1', // D-1127: the moments of the week (a moment never folds)
+      'Y1 Spr | Won 2 quests. | Common | 2', // 2026-12-20: weeks 1 and 2 both won, folded
       `Y1 Spr | ${firstWin} | Mythic | 1`,
       'Y1 Spr | Garlak said something that stung Tibbi around the fort. | Common | 1',
-      // D-1153 (point 635): week 3's Dry Logs gone (no random event before week 10)
-      `Y1 Spr | Garlak Flintshank was hurt: Bad Cough (1★) at ${placeText(planned[1]!)}. | Common | 1`,
-      `Y1 Spr | Garlak Flintshank lost the quest "${planned[1]!.title}" at ${placeText(planned[1]!)}, on easy. | Common | 1`,
       'Y1 Sum | An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home. | Uncommon | 1', // D-1127: a solo moment
       `Y1 Sum | Garlak Flintshank won the quest "${weekThree.title}" at ${placeText(weekThree)}, on easy. | Common | 1`, // D-1219: week 3 won (was hurt and lost)
     ]);
     // Tibbi Pongee never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event; D-1127: its moments of the week
-    expect(memoryRows(s, 'm2').reverse().map(r => r.text)).toEqual(['Tibbi Pongee joined the company: a 3★ founder.', firstWin,
+    expect(memoryRows(s, 'm2').reverse().map(r => r.text)).toEqual(['Tibbi Pongee joined the company: a 3★ founder.', 'Garlak said something that stung Tibbi around the fort.', firstWin,
       'Garlak said something that stung Tibbi around the fort.', "Tibbi and Velir got in each other's way around the fort."]); // D-1237: the stream moved
     const v = chronicleView(s);
     expect(v.seasons.map(x => [x.when, x.rows.map(r => r.word)])).toEqual([['Y1 Spr', ['Epic', 'Rare', 'Mythic']]]); // D-1237: Tibbi joins at 3★ (Rare)
-    expect([v.shown, v.total]).toEqual([3, 13]); // D-1237: the rivals' tie; // D-1127: the moments; D-1153 (point 635): week 3's event gone; D-1219: week 3 won, no wound
+    expect([v.shown, v.total]).toEqual([3, 12]); // 2026-12-20: week 2 won, no wound; // D-1237: the rivals' tie; // D-1127: the moments; D-1153 (point 635): week 3's event gone; D-1219: week 3 won, no wound
   });
 
   it('folding names the others who were there, and a lone Common entry stays a sentence', () => {
@@ -226,13 +222,13 @@ describe('D-1121 both screens in the text game', () => {
     expect(textChoices(s).some(c => c.id === 'chronicle')).toBe(true);
     s = go(s, c => c.id === 'chronicle');
     const chron = renderScreen(s, textChoices(s));
-    expect(chron).toMatch(/Chronicle: the story of .+, Rare and up \(3 of 13 entries/); // D-1237: Tibbi joins at 3★, the rivals' tie; D-1219: week 3 won, no wound
+    expect(chron).toMatch(/Chronicle: the story of .+, Rare and up \(3 of 12 entries/); // 2026-12-20: week 2 won, no wound; // D-1237: Tibbi joins at 3★, the rivals' tie; D-1219: week 3 won, no wound
     expect(chron).toContain(`    The company's first quest won: Garlak Flintshank at ${placeText(planned[0]!)}. (Mythic)`);
     expect(chron).toContain('Memorial (0):');
     s = go(s, c => c.cmd.t === 'back');
     s = go(s, c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === 'm1');
     const card = renderScreen(s, textChoices(s));
-    expect(card).toContain('  Memories (9):'); // D-1237: the rivals' tie and a second moment; D-1127: its two moments of the week and a solo moment; D-1153 (point 635): week 3's event gone; D-1219: week 3 won, no wound
-    expect(card).toContain('    Y1 Spr  Garlak and Velir argued around the fort. (Common)');
+    expect(card).toContain('  Memories (8; the Common ones folded by season):'); // 2026-12-20: week 2 won, no wound, weeks 1-2 fold; // D-1237: the rivals' tie and a second moment; D-1127: its two moments of the week and a solo moment; D-1153 (point 635): week 3's event gone; D-1219: week 3 won, no wound
+    expect(card).toContain('    Y1 Spr  Won 2 quests. (Common)');
   });
 });

@@ -5,7 +5,7 @@ date: 2026-12-20
 status: running
 type: lab
 question: Does one room painted in four depth layers read clearly, with the worker behind the room foreground and the walker behind the corridor foreground?
-verdict: The facade follows the Gate's tier, bays vary, basements take their own facade (pts 1836-1842). Round 6 shows a five-column uneven fort for the designer's read.
+verdict: Round 6 C (play zoom, varied bays) is the reference (pt 1845). Round 7 paints it for a merc and a thrall company; the thrall company's own grim facade reads as a different place at a glance.
 decisions: [D-1103]
 commit:
 ---
@@ -237,10 +237,37 @@ All were fixed. A second apostrophe broke `prepare.mjs`, but the draw was chaine
 - **C:** the steps as asked, with the middle roof out of frame. All six rooms as briefed. Three banners in view (asked two).
 - No lettering.
 
+### Round 7: a merc company and a thrall company
+
+Pt 1845 (verbatim there):
+- "by uneven i mean the player doesnt construct say the full 5 column of level 2 yet" (round 6 was right);
+- "C is the closest to what we ant. in particular the facades are varied which is excellent";
+- "pls have two variations now, one with mercs and one for thrall company".
+
+| Id | Picture |
+|---|---|
+| A | Round 6 C's prompt unchanged, drawn again (merc company) |
+| B | The same view for a company run on thralls. Rooms and Jobs from `ledger.json`: a Watchtower overseer and a Pillory Hall guard (mercs only), the Thrall Mess and Prison (no Job), thralls working the Laundry and Smithy. Its own facade (Claude's, as a scenario's own art set, pt 1808): soot-stained stone and tarred timber, bars, rings, torches, a hound crest, varying by bay, slate roofs. Thrall looks by unit-art.md section 5. |
+
+A zero-context reader found:
+- "standing in place" clashed with seated figures;
+- "iron bars" was used three ways;
+- the cell bars would hide the only prisoner;
+- the pillory hall was crowded;
+- the foreground pieces were not tied to rooms.
+
+It also flagged likely content-filter wording (a "punisher" with a rod beside a woman locked by the neck, a chain to a collar, "attractive" next to restraints). These were written plainer before any draw: a guard with keys, the chain held between handler and thrall, a wrist cuff.
+
+**A child-safety catch, recorded:** the first B passed the filter, but the Haiku read flagged the boardwalk thrall carrying the grain sack as reading closer to a boy than a man. It was taken off the page, kept unused in `raw/pics/round-7-flagged/`, and B was redrawn with the walker as "a bearded, broad-shouldered grown human man in his thirties" and "Every figure is a grown adult with an adult face and build". The redrawn B, checked figure by figure on 2-3× crops: no figure reads as a child or teen. Two women's faces (the thrall mess, the pillory) read as young adults (allowed: art.md section 3), for the designer's look.
+
+3 calls fine (A 86 s, B 134 s and 127 s), 1672 × 941 opaque RGB. [A](samples/round-7/A.jpg) · [B](samples/round-7/B.jpg). The Haiku reads:
+- **A:** the steps and roofs as briefed, the bays varied, but one red banner (asked two); all six rooms with their occupants; layers right; no lettering.
+- **B:** the slate roofs step with the middle out of frame, though the one-and-two-storey steps are only roughly met. Grey stone and tarred timber, the bays varied, three dark red banners (asked two). All six rooms with their occupants and foregrounds. Restraints from none to heavy. Nothing sexual; a small scratch on the orc is the only blood. No lettering. It reads as a grimmer company than A at a glance.
+
 ## Verdict
 
-An uneven five-column fort reads as one building that grew: stepped roofs, plain bands between storeys, varied bays and its own basement facade. The model keeps the outline but not exact storey counts (B's heights match; basements come out shallower than asked).
+The same varied-bay view carries both companies: the thrall company's own stone, tarred timber, iron and slate make it a different place at a glance, with its rooms and Jobs as the game has them.
 
 ## Next
 
-The designer's read: is this the uneven they meant, and is the facade variety right?
+The designer's read of A and B, including the two young-adult faces in B.

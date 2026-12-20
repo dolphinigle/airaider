@@ -1128,4 +1128,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1272](D-1272-recover-held-offline-unit-art-after-the-thrall-first-pass.md) | Recover held offline unit art after the thrall first pass | accepted, amended by D-1273 | designer | 2026-12-16 |
 | [D-1273](D-1273-fill-new-merc-and-thrall-splashes-with-full-painted-scenes.md) | Fill new merc and thrall splashes with full painted scenes | accepted | designer | 2026-12-16 |
 | [D-1274](D-1274-prioritize-soundtrack-fit-over-a-fixed-seasonal-minimum.md) | Prioritize soundtrack fit over a fixed seasonal minimum | accepted | designer | 2026-12-16 |
+| [D-1275](D-1275-a-tie-at-the-main-skill-s-top-star-goes-to-the-highest-attri.md) | A tie at the main skill's top star goes to the highest attribute before chance | accepted | designer | 2026-12-20 |
 <!-- index:end -->

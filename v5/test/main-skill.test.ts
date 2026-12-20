@@ -3,7 +3,7 @@
 // chagned to increasing their MAIN skill instead"; a work main skill keeps the -50% improvised cut).
 import { describe, expect, it } from 'vitest';
 import { P, choices, fightMerc, newGame, step } from '../src/engine';
-import { isBattleSkill } from '../src/engine/data';
+import { RACE_ATTRS, SKILL_ATTR, isBattleSkill, type Race, type SkillName } from '../src/engine/data';
 import { makeBuilding } from '../src/engine/base';
 import { giveItem, itemKey, itemTargets } from '../src/engine/inventory';
 import { artKey, attackOf, mainSkill, newMerc, topSkill } from '../src/engine/roster';
@@ -24,7 +24,7 @@ function useOn(s: GameState, m: Merc, it: Item): Merc {
 describe('the main skill (D-1103 point 1019)', () => {
   it('is the art\'s skill when made, and the attack is built on it', () => {
     const ms = recruits(400);
-    let workMainWithCombat = 0;
+    let workMainWithCombat = 0, attrTies = 0;
     for (const m of ms) {
       expect(m.skills[m.main!]!.star).toBe(m.skills[topSkill(m)!]!.star); // D-1103 point 1200: one of the skills tied at the top star
       expect(mainSkill(m)).toBe(m.main);
@@ -39,8 +39,20 @@ describe('the main skill (D-1103 point 1019)', () => {
         if ((['Melee', 'Ranged', 'Magic', 'Spirit'] as const).some(k => m.skills[k])) workMainWithCombat++;
       }
       expect(attackOf(m)).toBeDefined();
+      // the designer 2026-12-20: among skills tied at the top star, the main skill's attribute (base + race) is the highest
+      const top = m.skills[m.main!]!.star, race = m.traits.find(t => t.kind === 'race')!.name as Race, at = (k: SkillName) => m.attrs[SKILL_ATTR[k]] + (RACE_ATTRS[race]?.[SKILL_ATTR[k]] ?? 0);
+      for (const k of Object.keys(m.skills) as SkillName[]) if (m.skills[k]!.star === top) { expect(at(m.main!)).toBeGreaterThanOrEqual(at(k)); if (SKILL_ATTR[k] !== SKILL_ATTR[m.main!]) attrTies++; }
     }
+    expect(attrTies).toBeGreaterThan(0); // ties across attributes happened and the attribute settled them
     expect(workMainWithCombat).toBeGreaterThan(0); // the case the rule changed: a combat skill that is not main does not fight
+  });
+  it('a tie at the top star goes to the higher attribute (the designer 2026-12-20)', () => {
+    const skills = { Melee: { star: 5, level: 1, xp: 0 }, Magic: { star: 5, level: 1, xp: 0 } };
+    const attrs: Record<string, number> = { STR: 120, INT: 80, DEX: 100, CON: 100, CHA: 100 };
+    for (const key of ['a', 'b', 'c', 'd']) {
+      expect(topSkill({ skills }, undefined, key, a => attrs[a]!)).toBe('Melee');
+      expect(topSkill({ skills }, undefined, key, a => (a === 'INT' ? 130 : attrs[a]!))).toBe('Magic');
+    }
   });
   it('stays when another skill passes it; the art keeps it', () => {
     const m = recruits(40).find(x => !isBattleSkill(x.main!) && x.main !== 'Nature' && x.main !== 'Athletics')!;

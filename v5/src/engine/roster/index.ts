@@ -524,7 +524,7 @@ export const styleText = (m: Pick<Merc, 'traits'>): string => { const t = styleO
 
 /** D-1103 point 1019 (the designer: "merc ability is based off their MAIN skill (the skill their image is based on)"): the main skill, fixed
  *  once its picks land (`main`); before it is set, the skill its art would show (its highest star, topSkill). */
-export const mainSkill = (m: Pick<Merc, 'skills' | 'main'>): SkillName | null => (m.main && m.skills[m.main] ? m.main : topSkill(m, ART_PENDING));
+export const mainSkill = (m: Pick<Merc, 'skills' | 'main'>): SkillName | null => (m.main && m.skills[m.main] ? m.main : topSkill(m, ART_PENDING, undefined, 'attrs' in m && 'traits' in m ? a => attrTenths(m as Merc, a) : undefined));
 /** D-1103 point 1019: the work skill an improvised attack is built on: the main skill (a work one), else the best work skill (bestSkill). */
 export const improvisedSkill = (m: Pick<Merc, 'skills' | 'main'>): WorkSkill => { const k = mainSkill(m); return k && isWorkSkill(k) ? k : bestSkill(m); };
 /** D-1103 point 1019: the skill a merc's attack is built on: its combat main skill, else the work skill its improvised attack uses. */
@@ -619,7 +619,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   picked.forEach((b, i) => { skills[b] = { star: pStars[i]!, level: 1, xp: 0 }; });
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits (D-1179: no room wants)
-  const main = topSkill({ skills }, ART_PENDING, mainTieKey(s.seed, id)); // D-1103 points 1019, 1200 (a tie at the top star: one at random): the main skill, the art's (the AI's picks may move it before they land)
+  const main = topSkill({ skills }, ART_PENDING, mainTieKey(s.seed, id), a => attrs[a] + (RACE_ATTRS[race]?.[a] ?? 0)); // D-1103 points 1019, 1200 (a tie at the top star: the highest attribute, then one at random): the main skill, the art's (the AI's picks may move it before they land)
   const offer = offerBackgrounds(r, storySkills({ skills, ...(main ? { main } : {}) }), starredSkills({ skills }), opts.favour?.backgrounds), background = offer[0]!; // D-1103 point 1628: the background follows the skills; D-1137's lean
   const combat = rollCombat(r, skills, battle, background, race, undefined, main), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits);
 
@@ -1031,12 +1031,16 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
 
 // ------------------------------------------------------------ art (D-0327)
 
-/** The unit's highest-star skill, battle and work alike; ties go to the skill listed first in ALL_SKILLS (D-0327). `skip`: skills left out. */
-export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>, tieKey?: string): SkillName | null {
+/** The unit's highest-star skill, battle and work alike; ties go to the skill listed first in ALL_SKILLS (D-0327). `skip`: skills left out.
+ *  `attr`: the unit's attributes; with it, a tie at the top star goes to the skill whose attribute is highest first (the designer 2026-12-20). */
+export function topSkill(m: Pick<Merc, 'skills'>, skip?: ReadonlySet<SkillName>, tieKey?: string, attr?: (a: Attr) => number): SkillName | null {
   const ks = ALL_SKILLS.filter(k => m.skills[k] && !skip?.has(k));
   if (!ks.length) return null;
-  const top = Math.max(...ks.map(k => m.skills[k]!.star)), ties = ks.filter(k => m.skills[k]!.star === top);
-  // D-1103 point 1200: skills tied at the top star: the main skill is one of them at random (hashed on tieKey, so no s.rng draw moves); without a key, the first
+  const top = Math.max(...ks.map(k => m.skills[k]!.star));
+  let ties = ks.filter(k => m.skills[k]!.star === top);
+  // the designer 2026-12-20: a tie at the top star goes first to the highest attribute (Two-handed 5★ and Magic 5★: STR against INT)
+  if (attr && ties.length > 1) { const best = Math.max(...ties.map(k => attr(SKILL_ATTR[k]))); ties = ties.filter(k => attr(SKILL_ATTR[k]) === best); }
+  // D-1103 point 1200: skills still tied: the main skill is one of them at random (hashed on tieKey, so no s.rng draw moves); without a key, the first
   return tieKey && ties.length > 1 ? ties[hash(tieKey) % ties.length]! : ties[0]!;
 }
 /** The key a unit's main-skill tie is dealt on (D-1103 point 1200). */
