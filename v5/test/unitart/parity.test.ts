@@ -55,7 +55,8 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
       const restored = sheet.replace(/^Style: .*$/m, oldStyle)
         .replace('with a mature adult face.', 'with a mature adult face and adult proportions.')
         .replace('The rest, work and walk pairs,', 'Each A and B pair,')
-        .replace(/2 idle B\. .*? 3 leisure/, oldIdle);
+        .replace(/2 idle B\. .*? 3 leisure/, oldIdle)
+        .replace('The leisure and rest cells show', 'The leisure, rest and work cells show').replace(/ The work cells draw the work props[^\n]*?inside the cell\./, ''); // the designer 2026-12-20: the work cells' props
       expect(withoutReference(pre919(pre1057(restored)))).toBe(withoutReference(previous));
     });
   }
@@ -87,6 +88,7 @@ describe('the writer prompt', () => {
     const previous = readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8');
     const comparable = (p: string) => p.replace(/^- (?:(?:splash|vignette|faces|rest|work):|For rest and work,|Each (?:sprite )?pose line ).*\n/gm, '').replace(/\nANSWER with JSON[\s\S]*$/, '') // point 1781: the answer's lengths are the lean prompt's
       .replace(/^For look, .*$/m, '')
+      .replace(/ (?:He|She) works at the [^.\n]*\./, '') // the designer 2026-12-20: the work pose's buildings
       .replace(/^- A grown adult, sexy and hot, still safe for work.*\n/m, '')
       .replace('- The sprites face right', '- The figure faces right')
       .replace('- Every sprite box', '- The splash is its own big panel. Every other box');

@@ -6,6 +6,21 @@ import { thrallTemperament, type Deal } from './deal';
 import { DISPOSITION_GLOSS } from '../engine/roster/archetypes';
 import type { ArtInput } from './input';
 import { aiSkill } from '../ai/prompts/common';
+import { BUILDINGS } from '../engine/data';
+
+/** The designer 2026-12-20 (a hotfix): the buildings a trade works in (ledger.json's jobs on that skill; a teaching Trainer and the Patient
+ *  left out; a job for mercs only or thralls only kept for those alone), so the work pose is set in one of them, with its props. */
+export function workPlaces(trade: string, thrall: boolean): string[] {
+  const out: string[] = [];
+  for (const b of Object.values(BUILDINGS)) for (const j of b.jobs) {
+    const [skill, ...notes] = j.skill.split(';').map(x => x.trim()), note = notes.join(' ');
+    if (skill !== trade || /teaches/.test(note) || (thrall ? /mercs only/.test(note) : /thralls only/.test(note))) continue;
+    if (!out.includes(b.name)) out.push(b.name);
+  }
+  const first = (n: string) => (['Gatherers', 'Workshops'].includes(BUILDINGS[n]!.category) ? 0 : 1); // the production building first (the Smithy, then the Armory)
+  return out.sort((a, b) => first(a) - first(b));
+}
+const places = (ns: string[]): string => ns.map(n => `the ${n}`).join(' or ');
 
 /** P3's call: gpt-6-luna, reasoning medium, JSON mode (single-shot: an invalid answer ends the run). */
 export const WRITE_CALL = { model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } } as const;
@@ -69,7 +84,8 @@ function parts(m: ArtInput): Parts {
   const fl = furLine(m);
   const dealt = [
     `Body type for the art: ${BODY_GLOSS[m.body] ?? m.body}. Height: ${m.heightCm} cm.` + (fl ? ` Species look: ${fl}.` : ''),
-    BATTLE_JOB[m.job] ? `Work trade: ${aiSkill(m.job)} (the work pose is ${BATTLE_JOB[m.job]}).` : `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`, // D-1103 point 1518
+    (BATTLE_JOB[m.job] ? `Work trade: ${aiSkill(m.job)} (the work pose is ${BATTLE_JOB[m.job]}).` : `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`) // D-1103 point 1518
+      + (!BATTLE_JOB[m.job] && workPlaces(m.job, !!m.thrall).length ? ` ${capitalize(he)} works at ${places(workPlaces(m.job, !!m.thrall))}.` : ''), // the designer 2026-12-20: the work pose is set in the building
   ];
   const bodyWeapon = style === 'Natural weapons' || style === 'Unarmed';
   const noun = companion ? 'the companion' : bodyWeapon ? `${his} ${weapon}` : weapon ? `the ${weapon}` : `${his} tool`;
@@ -121,7 +137,8 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     ] : []),
     'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.',
     'rest: sit, kneel, lean or stand in a compact pose. In a skirt, sit in seiza or fold legs to one side.',
-    "work: show the trade's real job with one tool and at most one small object.",
+    // the designer 2026-12-20 (a hotfix): "the work pose is like he is working in the corresponding in-game building, with props"
+    "work: caught in the middle of the trade's real job in one of the buildings on the Work trade line, with the tool and the building's work props, drawn full size: e.g. smithing strikes a red-hot bar on an anvil, or plunges a finished blade into a water trough; athletics shovels sand from a heap, splits a log on a chopping stump, or hauls a large crate. Name each prop in line, a and b. A prop stands on the ground in front of or beside the body, or is held, inside the narrow box.",
     'For rest and work, put the shared stance and gear in "line". In "a" and "b" give only the two visibly different ends of one motion, like cup at lips, then cup at knee.',
     'leisure: one held moment from what they probably like, going by their lore and traits, with the count of what they hold ("one cup").',
     ...(full ? ['faces: four distinct expressions in their own manner, 2 to 5 words each. Describe only the eyes, brows or mouth.'] : []),

@@ -37,7 +37,7 @@ const MINI = `Style: ${sprite.style.proportions} ${sprite.style.rendering}`;
 const IDLE_A = 'full body in three-quarter view facing right';
 const STEP = 'step: mid-stride walking to the right, the legs spread wide apart, the character\'s left leg in front, reaching forward with the heel down, and the other leg stretched back on its toes, the arms swinging opposite to the legs';
 const PASSING = 'passing: walking to the right, the legs together under the body, the far leg straight and carrying the weight, the near knee lifted and bent as that foot passes forward, the body at its highest, the arms close to the sides';
-const PROPS = 'The leisure, rest and work cells show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.';
+const PROPS = 'The leisure and rest cells show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room. The work cells draw the work props their lines name (an anvil, a water trough, a heap of sand, a crate) at full size, standing on the cell\'s bottom edge in front of or beside the character, inside the cell.'; // the designer 2026-12-20: the work pose has its building's props
 
 // ── the subject, from the spec ──
 const COVERS: [string, RegExp][] = [['bodice', /\bbodice\b/], ['band', /\b(breast|chest)[- ]?band\b|\bbandeau\b/], ['shorts', /\bshorts\b/], ['leggings', /\bleggings\b/], ['underskirt', /\bunderskirt\b|\bunder-kimono\b/], ['hose', /\bhose\b/]];
@@ -184,14 +184,14 @@ function liveSheetPrompt(sp: ArtSpec, subject: string): string {
     `6 Serious. ${end(p.serious)}`,
     `7 Hurt from right. ${end(p.hurt)}`,
     `8 Victory. ${end(p.victory)}`,
-    `9 Work A, ${aiSkill(w.trade).toLowerCase()}. ${end(w.pose)} ${end(w.a ?? 'Start of the motion')}`,
-    `10 Work B. Same tool and object. ${end(w.b ?? 'End of the motion')}`,
+    `9 Work A, ${aiSkill(w.trade).toLowerCase()} at its workplace, mid-motion. ${end(w.pose)} ${end(w.a ?? 'Start of the motion')}`,
+    `10 Work B. Same tool and work props. ${end(w.b ?? 'End of the motion')}`,
     'Bottom row left to right:',
     p.walk ? `11 Walk A. First step right. ${end(p.walk)}` : '11 Walk A. Carry idle gear close, moving right with a long stride, front heel down and trailing toes down.',
     p.walk ? '12 Walk B. Same walk to the right, arms and legs clearly shifted.' : '12 Walk B. Same gear, passing step right, one leg straight under torso, other knee lifted and bent, feet close, arms reversed.',
     `13 Wind-up. ${end(p.windup ?? WINDUP)}`,
     `14 Attack, wide cell. Body on left, strike to the right. ${end(p.attack)}`,
-    'Keep adult face, outfit and scale consistent. Face screen right in three-quarter view, feet on the template baseline. For rest, work and walk pairs change the pose clearly while keeping the body anchored. No lettering, numbers, ground shadows, furniture or extra characters. Sharp clean edges at full resolution.',
+    'Keep adult face, outfit and scale consistent. Face screen right in three-quarter view, feet on the template baseline. For rest, work and walk pairs change the pose clearly while keeping the body anchored. No lettering, numbers, ground shadows or extra characters. No furniture, except in Work A and B: draw the work props they name (an anvil, a water trough, a heap of sand, a crate) at full size on the baseline in front of or beside the character, inside the cell. Sharp clean edges at full resolution.',
     `Outside Hurt, ${layers(sp)} New damage only in Hurt: ${hurtTears(sp)}.`,
     `${INK_SHEET} Fit whole bodies, ears, tails, hems and every weapon inside their individual cells with clear margins. Keep all characters entirely separate.`,
     "No painted effects, light, motion lines, sparks, impacts or bursts. Show attack by pose and weapon alone. Remove template's burst and leave the cyan dividers intact.",

@@ -441,7 +441,7 @@ The four face lines are written with the poses, after the character table, from 
   - solo: no second person, ghost or "the foe" (write "to the right"; E-0206);
   - serious and leisure are held, never alternated, and differ per unit, not everyone arms crossed (D-0566, D-0567);
   - work A and B: the same work and tool at the two ends of its motion, clearly moved (E-0213);
-  - one small object at most in leisure and rest cells; the game places furniture. Work cells get the building's props, "sitting on a table working" (pt 1847; worded after the concept art);
+  - one small object at most in leisure and rest cells; the game places furniture. Work cells get the building's props: the in-game generator since D-1276 (the designer 2026-12-20, a hotfix: mid-job in the trade's building, its props at full size, e.g. an anvil or a water trough for smithing, a sand heap, a chopping stump or a large crate for athletics; each prop named in A and B, on the ground or held, inside the cell); the E-0564 table's `work` lines, "sitting on a table working", after the concept art (pt 1847);
   - the same clothes in every frame; hurt adds damage: men's tops burst open bare-chested, women's rips stay off bust and hips; hurt is "sexy but SFW" (memory, D-0565);
   - Rest, work and walk pairs differ in silhouette (D-1266). Idle B shows a breath with the head angle and gaze of Idle A (pt 1805).
 - **Walk:** stock step and passing, or a written walk line (pt 1371).
