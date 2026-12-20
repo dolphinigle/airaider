@@ -557,11 +557,11 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - **Status:** holds: T2's side incomes 8.8 WP a week over its 2 offers (one written in `contracts.byTier`, the other point 1164's Second Offer upgrade), S 4.4 an offer (T3 11.6, T4 41.3; the office block). The office has no toggles (D-1103 point 1014), so it has no toggle work to price.
 
 **R54. The Broker's Hall (FT-109): a captive's price is its star's, its training the price / 10 in WP; a side quest pays the price x 1.1 (x 1.2 harder) + the Contracts Office's S, and the Hall's team earns less than a quest after its losses** (D-1103 points 1680, 1684; the old request budget, D-1263 / D-1264, and D-1173's route went).
-- Designer: "i suggest: 2* 20, 2.5* 50, 3* 100, 3.5* 400" (point 1680); "a SLIGHT multipler plus bonus. e.g., 1.1x ultiplier, or 1.2x for harder ones" / "trainer earning less is intentional ... trainingi has NO RISK so the multiplier must be less than quests" (point 1684).
-- **Reads:** the loot block's Broker's Hall table (derive.mjs `lo.hall`: one Captive Market merc's weekly captive, the best of its rolls, trained by one Handler at the row's Merc WP, its toggles at their net; the team's merc-week against an ordinary job's).
+- Designer: "i suggest: 2* 20, 2.5* 50, 3* 100, 3.5* 400" (point 1680), then, with the toggles making the Hall the faster: "5 15 50 120 300 750 2000 5000 15000 is my suggestion" (point 1830); "a SLIGHT multipler plus bonus. e.g., 1.1x ultiplier, or 1.2x for harder ones" / "trainer earning less is intentional ... trainingi has NO RISK so the multiplier must be less than quests" (point 1684).
+- **Reads:** the loot block's Broker's Hall table (derive.mjs `lo.hall`: one Captive Market merc's weekly captive, the best of its rolls at the row's work less the toggles' share (the Market has none, point 1069), trained by one Handler with its toggles on at twice their net, its goods paid out of the price; the team's merc-week against an ordinary job's).
 - **Its toggles** (D-1103 point 1823): T2 Shackles (chains), T3 Punishment Cages (cages), T4 Opium Haze (opium), at R18's net 25 / 35 / 45%. The paper always trained at the row's whole Effectiveness, the toggles' share in; the game's Hall had none, so a captive took 2.1 / 2.1 / 1.8 Handler weeks at Lv 11 / 16 / 21 against the paper's 1.7 / 1.4 / 1.1. With them on it takes 1.5 / 1.1 / 0.8, and a Handler's goods cost 1.5 / 6.0 / 14.9 WP a week; the weeks saved and the goods cancel, so no price, training cost or side quest moves and the team's shares stay.
 - **Check:** `R54` (the designer's prices and multipliers; the team under a quest even with a side quest every week).
-- **Status:** holds.
+- **Status:** holds (point 1830): one Handler trains the Market's weekly captive in 2.7 / 1.7 / 1.2 weeks at Lv 11 / 16 / 21 (the old prices with the toggles: 1.3 / 0.8 / 0.6, as the Market kept no pace with the Hall's toggles; the paper had read the Market at the toggled row, so it missed this); a harder side quest every week 0.94 / 0.98 / 1.23 of a job against a quest's 1.96 / 1.92 / 2.13.
 
 **R55. Wages stay out of the table and small in the engine** (10% of progress at the T2 middle, Claude's).
 - Designer: "wages and decay are also minor can ignore i think" (2026-11-18; decay is in the table, R5).
@@ -1665,12 +1665,12 @@ The ladder's recruit prizes past the first two unit tickets, as boxes (D-1099 po
 | 16 | the weekly quest's relic Unknown | 1037 | 4★ | x1 |
 | 21 | the weekly quest's relic Unknown | 5087 | 4★ | x1 |
 
-| Broker's Hall (FT-109) at Lv | Merc WP | Average weekly captive (gold) | Its training (weeks of one Handler, toggles at their net) | On screen, toggles on (weeks) | No toggles (weeks) | A Handler's toggle goods (WP a week) | S (gold) | Asked star's price | Team share of a job: no side quests | One every 4 weeks | Every 2 | Every week (harder) | A quest after its losses |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 6 | 3.9 | 80 | 2.1 | 2.1 | 2.1 | 0 | 26 | 10 | 0.67 | 0.73 | 0.79 | 0.91 | 2.04 |
-| 11 | 9 | 155 | 1.7 | 1.5 | 2.1 | 1.5 | 59 | 20 | 0.63 | 0.70 | 0.76 | 0.89 | 1.96 |
-| 16 | 18.3 | 262 | 1.4 | 1.1 | 2.1 | 5.9 | 149 | 50 | 0.59 | 0.68 | 0.76 | 0.95 | 1.92 |
-| 21 | 38.5 | 432 | 1.1 | 0.8 | 1.8 | 14.9 | 516 | 100 | 0.53 | 0.69 | 0.85 | 1.18 | 2.13 |
+| Broker's Hall (FT-109) at Lv | Captive Market merc (WP, no toggles) | Handler, toggles on (WP) | Average weekly captive (gold) | Its training (weeks of one Handler) | A Handler's toggle goods (WP a week) | S (gold) | Asked star's price | Team share of a job: no side quests | One every 4 weeks | Every 2 | Every week (harder) | A quest after its losses |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 6 | 3.9 | 3.9 | 172 | 4.5 | 0 | 26 | 15 | 0.82 | 0.85 | 0.88 | 0.95 | 2.04 |
+| 11 | 7.5 | 10.5 | 289 | 2.7 | 1.5 | 59 | 50 | 0.73 | 0.78 | 0.83 | 0.94 | 1.96 |
+| 16 | 12.3 | 24.2 | 413 | 1.7 | 5.9 | 149 | 120 | 0.63 | 0.71 | 0.79 | 0.98 | 1.92 |
+| 21 | 23.6 | 53.4 | 636 | 1.2 | 14.9 | 516 | 300 | 0.54 | 0.71 | 0.87 | 1.23 | 2.13 |
 
 | Inn / Captive Market at Lv | One worker's base WP | Effectiveness (whole, toggles on, as shown) | Ticket IR = k x WP x E |
 |---|---|---|---|

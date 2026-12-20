@@ -123,8 +123,9 @@ export const P = {
   captives: {
     pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens for each Prison in the hold (D-1063: the pens moved there from the Yard; D-1103 point 1238: no tier term)
     // FT-109 (D-1103 points 1664, 1672, 1680; captives.md "The rework" item 1): a captive's price by its star alone, 1★ to 5★ by half stars
-    // (the designer's 2★ 20, 2.5★ 50, 3★ 100, 3.5★ 400; the rest Claude's); the Broker's Hall's work it needs is the price / 10 in WP
-    price: [5, 10, 20, 50, 100, 400, 1000, 4000, 10000] as number[],
+    // (the designer's, D-1103 point 1830, so one Handler with the Hall's toggles on trains the Captive Market's weekly captive in about a week
+    // at Lv 21; was 5 / 10 / 20 / 50 / 100 / 400 / 1000 / 4000 / 10000); the Broker's Hall's work it needs is the price / 10 in WP
+    price: [5, 15, 50, 120, 300, 750, 2000, 5000, 15000] as number[],
     marketCut: 0.5,          // D-1096 point 10: the Market buys a relic at this of its price (a captive sells whole since FT-109)
     // D-1063: Control = controlPerWp x the WP of the Thrall masters at work in the Torture Chamber (at its Effectiveness), against the
     // thralls' summed Defiance; short, every thrall's Terror x Control / Defiance. 4: D-1060's peg (the masters' WP x 4 covers that

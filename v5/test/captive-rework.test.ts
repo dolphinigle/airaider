@@ -99,7 +99,7 @@ describe('one trainee, two Trainers (D-1096 point 40)', () => {
 describe('the captive price (FT-109, D-1103 points 1672, 1680; captives.md "The rework" items 1, 2)', () => {
   it('a captive\'s price is its star\'s alone (5 / 10 / 20 / 50 / 100 / 400 / 1,000 / 4,000 / 10,000 gold); its training needs the price / 10 WP', () => {
     const s = newGame({ seed: 9 });
-    expect([1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(starPrice)).toEqual([5, 10, 20, 50, 100, 400, 1000, 4000, 10000]);
+    expect([1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(starPrice)).toEqual([5, 15, 50, 120, 300, 750, 2000, 5000, 15000]); // D-1103 point 1830
     for (const star of [1.5, 2, 3, 4, 5]) {
       const c = newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Cooking', star, strength: 'guaranteed' }] });
       expect(captivePrice(c)).toBe(starPrice(unitStar(c)));

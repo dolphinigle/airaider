@@ -8,7 +8,7 @@ The designer's, D-1103 points 1661 to 1684; "Claude's" marks a number or reading
 
 **In one line:** the Captive Market brings captives in, the Broker's Hall's work makes them obedient, and a trained captive sells for gold.
 
-1. **Price by star only** (the captive's best skill star; skill levels no longer count): 1★ to 5★ by half stars 5 / 10 / 20 / 50 / 100 / 400 / 1,000 / 4,000 / 10,000 gold.
+1. **Price by star only** (the captive's best skill star; skill levels no longer count): 1★ to 5★ by half stars 5 / 15 / 50 / 120 / 300 / 750 / 2,000 / 5,000 / 15,000 gold (the designer's, D-1103 point 1830; was 5 / 10 / 20 / 50 / 100 / 400 / 1,000 / 4,000 / 10,000 before the Hall's toggles).
 2. **Training.** A captive worth X gold needs X / 10 WP of the Broker's Hall's work, its one Obedience bar. The price is worth nothing until the work is done, so loot and events give captives at their small token value, as now; a captive in the pens is no wealth. A skill star raised by an item raises the price and the work; the work done stays (Claude's).
 3. **The Broker's Hall** opens at T2 and needs only the Prison (not the Training Pit), so a company without thralls uses its Intimidation here. One Job on Intimidation, mercs, up to three places (D-1103 point 1708), their work summed, as the Captive Market's (the name Claude's: Handler). The Hall has its own screen, apart from the Contracts Office's (point 1708), and it is the captives' main menu (point 1715): its Handlers, the training queue with each captive's weeks until fully trained and its mark, the fully trained and those not training, and the side quests. Its Effectiveness raises the work: its tier steps, its gold levels, its Handlers' relics and three toggles, T2 Shackles (chains), T3 Punishment Cages (cages) and T4 Opium Haze (opium) (D-1103 point 1823; it had none, Claude's).
 4. **The queue runs itself:** one captive at a time, the cheapest first; work left over goes to the next in the same week. Each captive has a mark: **train only** (every new captive), **train then sell**, or **do not train**; and a captive can be put first.
@@ -21,14 +21,14 @@ The designer's, D-1103 points 1661 to 1684; "Claude's" marks a number or reading
 11. **Events** (D-1103 points 1685, 1686) may move a captive's training on or back, or bring an extra side quest beside the board's places.
 12. **Goes:** asked levels, Obedience as a level, Medium / Hard / Nightmare Requests, reward targeting, the captive's skill XP in its price.
 
-**The math (paper, from Lv 6; one merc at the key table's Merc WP in each building; the Captive Market's star odds are the best of as many rolls as its WP, point 1499).** The average week's captive takes 2.07 / 1.73 / 1.43 / 1.12 weeks of one Handler at Lv 6 / 11 / 16 / 21, its toggles at their net (on screen, with them on, 2.07 / 1.48 / 1.08 / 0.81, their goods worth 0 / 1.5 / 6.0 / 14.9 WP a Handler-week), and sells for 80 / 155 / 262 / 432 gold. A merc-week of the whole team (the Captive Market's merc and the Handlers its captives keep busy), as a share of an ordinary job's (the paper's `lo.hall`, balance.md R54; Lv 6 is T1, so its side quest asks 1.5★):
+**The math (paper, from Lv 6; one merc at the key table's Merc WP in each building; the Captive Market has no toggles, so its merc rolls at the row's work less their share, and the Handler has its three toggles on; the Market's star odds are the best of as many rolls as its WP, point 1499).** The average week's captive takes 4.5 / 2.7 / 1.7 / 1.2 weeks of one Handler at Lv 6 / 11 / 16 / 21 and sells for 172 / 289 / 413 / 636 gold (D-1103 point 1830). A merc-week of the whole team (the Captive Market's merc and the Handlers its captives keep busy), as a share of an ordinary job's, the Handler's toggle goods paid out of the price (the paper's `lo.hall`, balance.md R54; Lv 6 is T1, so its side quest asks 1.5★):
 
 | | Lv 6 | Lv 11 | Lv 16 | Lv 21 |
 |---|---|---|---|---|
-| No side quests | 0.67 | 0.63 | 0.59 | 0.53 |
-| One side quest every 4 weeks | 0.73 | 0.70 | 0.68 | 0.69 |
-| One every 2 weeks | 0.79 | 0.76 | 0.76 | 0.85 |
-| One every week | 0.91 | 0.89 | 0.95 | 1.18 |
+| No side quests | 0.82 | 0.73 | 0.63 | 0.54 |
+| One side quest every 4 weeks | 0.85 | 0.78 | 0.71 | 0.71 |
+| One every 2 weeks | 0.88 | 0.83 | 0.79 | 0.87 |
+| One every week (harder) | 0.95 | 0.94 | 0.98 | 1.23 |
 | A quest, after its losses (multiplier x (1 - risk)) | 2.04 | 1.96 | 1.92 | 2.13 |
 
 Earning less is intended (the designer: "trainer earning less is intentional ... trainingi has NO RISK so the multiplier must be less than quests"). Captives from quests, events and the Prestige ladder come on top, with no Captive Market merc to pay for.
@@ -123,7 +123,7 @@ Replaced by FT-109 (the rework at the top of this page, built 2026-12-17). The o
 | A lesson's weeks w(L): 2 weeks an easy request at Lv 1, 3 at Lv 11, 4 at Lv 21, straight between | the designer's (D-1096 §42, §43) |
 | Organic and loan skill XP | derived: the level's bar / the key table's weeks at the level (organic: the skill's level, x its headroom, R120) |
 | Quest skill XP | derived: today's per-difficulty amounts as a share of the bar |
-| A captive's price | the designer's ladder by star (FT-109, D-1103 point 1680) |
+| A captive's price | the designer's ladder by star (FT-109, D-1103 points 1680, 1830) |
 | A side quest's pay | the captive's price x 1.1 (x 1.2 harder) + the Contracts Office's S (FT-109, point 1684) |
 | The Broker's Hall's Effectiveness | derived: the key table's Effectiveness row, its three toggles at their net (D-1103 point 1823) |
 | The XP items | derived: 1 gold an XP |
