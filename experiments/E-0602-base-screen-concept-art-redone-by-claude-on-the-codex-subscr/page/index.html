@@ -96,6 +96,16 @@ const ROUNDS = [
     brief: ['Everything from round 1', 'Room bays 16:9, wider than tall, as in the game (D-1197); round 1 never said, so the model drew them narrow'],
     ask: ['Is this the room width you want?', 'Which view is closest to the game you want?'],
   },
+  {
+    id: 'room-1', name: 'One room · 4 layers',
+    pics: [
+      { f: 'A', t: 'The Smithy in play', q: 'All four layers in one view. Asked for: the smith behind the anvil (room foreground), a walker on the walkway in front of it (corridor), her shins behind the flower-box rail (corridor foreground).' },
+      { f: 'B', t: 'The layers pulled apart', q: 'Asked for: the room, worker, room foreground, corridor, walker and corridor foreground fanned out like the layers of a theatre set.' },
+      { f: 'C', t: 'Same room, mercs change', q: 'Asked for: empty; the smith at work; the smith plus a walker; a new smith plus another walker. The room art never changes.' },
+    ],
+    brief: ['Four layers: room, room foreground, corridor, corridor foreground; workers behind the room foreground, walkers behind the corridor foreground (pt 1822)', 'One room, as the designer asked (pt 1832). The Smithy, because the War Room has no worker Job', 'v5 geometry: the room 16:9, the walkway over its bottom fifth, mercs about half the room tall', 'The room art is reused; mercs come and go (pt 1812)'],
+    ask: ['Do the four depths read?', 'Is the walkway in front of the room clear enough as its own strip?', 'How much should the room foreground hide the worker?'],
+  },
 ];
 const $ = id => document.getElementById(id);
 const tabs = $('tabs'), host = $('rounds');
